@@ -15,7 +15,7 @@
   },
   {
    "t": "narrate",
-   "text": "Cale had assumed for thirty years it had been a sixteen-year-old talking weird at three in the morning. Brandon Tillman had not assumed. Brandon had a working theory."
+   "text": "Cale had decided, for thirty years, that it was a sixteen-year-old talking weird at three in the morning. Brandon Tillman hadn't decided anything. Brandon had a working theory."
   },
   {
    "t": "narrate",
@@ -37,17 +37,17 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert couch]Finn, on the couch, who had not yet spoken, said: \"The crow.\""
+   "text": "[shot:insert couch]Finn, on the couch, who hadn't said a word yet, said: \"The crow.\""
   },
   {
    "t": "narrate",
-   "text": "[panel:off]The three of them looked at him."
+   "text": "[panel:off]Everybody looked at him. Finn saying anything at all was an event."
   },
   {
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "[shot:closeup person]\"The crow used to belong to Brandon,\" Finn said. \"Tem said yesterday. The crow used to belong to Brandon. The crow has been bringing me wood for nine months. The wood is from whatever Brandon was investigating."
+   "text": "[shot:closeup person]\"The crow was Brandon's,\" Finn said. \"Tem said so yesterday. The crow was Brandon's. The crow has been bringing me wood for nine months. The wood is from whatever Brandon was looking into."
   },
   {
    "t": "say",
@@ -63,7 +63,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bread]Kai stopped cutting. He set the knife down on the cutting board."
+   "text": "[shot:insert bread]Kai stopped cutting and put the knife down."
   },
   {
    "t": "say",
@@ -87,7 +87,7 @@
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "\"No. I don't. I'm putting it together. The crow brings wood. The wood is from whatever Brandon was investigating. Brandon was investigating Nate. Nate was making a daughter. The wood is part of the daughter. Possibly."
+   "text": "\"No. I don't. I'm putting it together. Write it down and tell me first — that was Brandon's rule. So I'm telling you first. The crow brings wood. The wood is from whatever Brandon was investigating. Brandon was investigating Nate. Nate was making a daughter. The wood is part of the daughter. Possibly."
   },
   {
    "t": "say",
@@ -97,13 +97,13 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bread]Kai picked the knife back up and resumed cutting."
+   "text": "[shot:insert bread]Kai flinched — Brandon's rule, out loud, in Finn's voice, in this kitchen — and picked the knife back up and went on cutting."
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "calculating",
-   "text": "\"Or,\" Kai said, \"the wood is evidence. The wood is what Brandon collected to prove what Nate was doing. The wood is forensic. The crow is bringing you the case file.\""
+   "text": "\"Or,\" Kai said, \"the wood is evidence. It's what Brandon collected to prove what Nate was doing. It's forensic. The crow isn't bringing you a daughter, Finn. It's bringing you the case file.\""
   },
   {
    "t": "narrate",
@@ -119,7 +119,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "\"Both could be true.\""
+   "text": "\"Both could be true. I hate that both could be true.\""
   },
   {
    "t": "say",

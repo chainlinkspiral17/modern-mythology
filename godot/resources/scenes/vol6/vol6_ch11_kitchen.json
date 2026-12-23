@@ -24,7 +24,7 @@
     {
       "t": "interlude",
       "text": "The Kitchen at Four Thirty",
-      "sub": "Mid-August — 04:11 — 1428 Meadowlark Circle",
+      "sub": "Mid-August — Meadowlark Circle",
       "duration": 2000
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "t": "narrate",
-      "text": "The number is not, exactly, a thing she has decided on. The number is the number her body has, since the second week of June, settled into. She had, in the first week, been waking at five something.",
+      "text": "She didn't pick the number. Her body did, sometime around the second week of June. The first week it was five-something.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/006.ogg"
     },
     {
       "t": "narrate",
-      "text": "By the second week she was at four forty. By the fourth week she was at four eighteen. By the sixth week she was, on most mornings, within a window of three minutes around four eleven. She has not, in some weeks now, set an alarm.",
+      "text": "Then four-forty. Then four-eighteen. By the sixth week it was four eleven, give or take three minutes, most mornings. She hasn't set an alarm in weeks.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/007.ogg"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "t": "narrate",
-      "text": "She has thought, for sixteen years, that she would, eventually, repaint that ceiling. She has not. She is, she suspects, not going to.",
+      "text": "For sixteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/013.ogg"
     },
     {
@@ -79,12 +79,12 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in the getting up, make the bed. The bed is a queen. There is a side that is hers and a side that has, since June, not been used. She has, for sixteen weeks, been sleeping on her side and not on his.",
+      "text": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For sixteen weeks she has slept on hers and left his alone.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/015.ogg"
     },
     {
       "t": "narrate",
-      "text": "She does not, in the morning, pull his side of the comforter up. She does not pull her own up either. The bed stays open.",
+      "text": "She doesn't pull his side of the comforter up. She doesn't pull hers up either. The bed stays open.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/016.ogg"
     },
     {
@@ -104,17 +104,17 @@
     },
     {
       "t": "narrate",
-      "text": "The stairs are, in their middle three steps, the ones that creak. She has known this for sixteen years.",
+      "text": "The middle three stairs creak. Sixteen years she's known that.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/020.ogg"
     },
     {
       "t": "narrate",
-      "text": "She steps wide, on the outside edges, the way she had taught herself to step in the early years when Sammy had been small and a creaking stair would have woken her. She does not need to step wide now.",
+      "text": "She steps wide, on the outside edges, the way she taught herself when Sammy was small and one creak meant an hour of rocking her back down. She doesn't need to anymore.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/021.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sammy is seventeen and sleeps through almost anything. But the stepping wide is a habit her body has retained, and her body, this summer, retains its habits with a small fierce loyalty she has decided not to argue with.",
+      "text": "Sammy is seventeen and could sleep through a tornado siren. But her body kept the habit, and this summer her body keeps its habits with a fierce little loyalty she's decided not to argue with.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/022.ogg"
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "t": "narrate",
-      "text": "She measures the grounds — two scoops, which is what she has been measuring since June, which is one less scoop than the three she had measured for sixteen years before June, because the third scoop had been Mike's and she had, in the second week, stopped putting it in.",
+      "text": "Two scoops. It was three for sixteen years. The third scoop was Mike's, and somewhere in the second week of June she stopped putting it in.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/026.ogg"
     },
     {
@@ -150,12 +150,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]The kitchen window faces the front yard and the cul-de-sac. At four thirty-two, the cul-de-sac is dark. The sprinklers will come on at six twelve.",
+      "text": "[shot:insert window]The kitchen window looks out on the front yard and the cul-de-sac, still dark. The sprinklers won't come on for another hour and a half.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/029.ogg"
     },
     {
       "t": "narrate",
-      "text": "The newspaper — they still get the Sentinel, Mike had insisted on it for years — will arrive at six fifteen. Between four thirty and six, she will have the kitchen.",
+      "text": "The Sentinel — they still get it; Mike insisted for years — won't land until after six. Until then, the kitchen is hers.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/030.ogg"
     },
     {
@@ -165,17 +165,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]The coffee finishes brewing at four thirty-eight.",
+      "text": "[shot:insert coffee_maker]The coffee finishes.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pour 0.35]She pours a cup. She does not, this morning, put cream in it. She had, for sixteen years, put cream in her coffee.",
+      "text": "[sfx:vn_pour 0.35]She pours a cup. No cream. Sixteen years of cream, and then, the second week of June, no cream.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/033.ogg"
     },
     {
       "t": "narrate",
-      "text": "She had stopped, in the second week of June, for no reason she had been able to articulate at the time, and the not-putting-cream-in-it had become, by the third week, the next layer of small ritual. She drinks it black.",
+      "text": "She couldn't have told you why. By the third week it was just one more small ritual. She drinks it black.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/034.ogg"
     },
     {
@@ -210,22 +210,22 @@
     },
     {
       "t": "narrate",
-      "text": "[view:bianca_kitchen_morning]At five oh-two the porch light at the Gellers' across the way comes on. Don Geller is going to work. Don Geller works for the city water department in New Auburn and goes in at five thirty for the early shift.",
+      "text": "[view:bianca_kitchen_morning]Across the way the Gellers' porch light comes on. Don Geller: city water department in New Auburn, the early shift.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/041.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert porch_light]Don has been going in at five thirty for as long as she can remember, and she has been watching his porch light come on at five oh-two for almost as long, because Don is the only person on the cul-de-sac who keeps the same hours she now keeps.",
+      "text": "[shot:insert porch_light]Don has gone in at five thirty for as long as she can remember. These days she knows his porch light comes on at five oh-two, because Don is the only other person on the cul-de-sac who keeps her hours.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/042.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]Don, this morning, comes out at five oh-six. He is in his work clothes. He is carrying his lunch cooler. He gets in his truck.",
+      "text": "[shot:insert window]This morning Don's four minutes late. Work clothes. Lunch cooler. He gets in his truck.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/043.ogg"
     },
     {
       "t": "narrate",
-      "text": "The truck takes a moment to start — it is, she registers, the same hesitation it has had all summer, which means Don has not yet replaced the battery, which means Don is, like her, doing the things he is doing without doing the things he is not.",
+      "text": "The truck takes a second to catch — the same hesitation it's had all summer, which means Don still hasn't replaced the battery, which means Don, like her, is doing the things he's doing and not the things he isn't.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/044.ogg"
     },
     {
@@ -245,12 +245,12 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in this hour, think about Mike.",
+      "text": "She doesn't, in this hour, think about Mike.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/048.mp3"
     },
     {
       "t": "narrate",
-      "text": "This is the thing she has been working on, in the small private way a person works on a thing they have not told anybody they are working on. In the first weeks she had spent these hours thinking about him.",
+      "text": "That's the thing she's been working on, the private way you work on something you haven't told anybody about. The first weeks, she spent these hours thinking about him.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/049.ogg"
     },
     {
@@ -260,7 +260,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_c]About the courthouse and the man in the charcoal suit and the federal arrangement and the small careful way Hernando had explained to her, in the hallway after, what the next ten years were probably going to look like.",
+      "text": "[shot:establish_c]About the courthouse, and Mike's right hand up while he lied. About the man in the charcoal suit. About the June night Mike finally called Hernando from wherever Dean's people had been keeping him and said, I'm ready, bring the lawyer. And about the small careful way Hernando had explained to her, after the plea, what the next ten years were probably going to look like.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/051.ogg"
     },
     {
@@ -270,12 +270,12 @@
     },
     {
       "t": "narrate",
-      "text": "By the seventh week she had registered that the thinking was not, in any useful way, accomplishing anything.",
+      "text": "By the seventh week she'd noticed the thinking wasn't accomplishing anything.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/053.mp3"
     },
     {
       "t": "narrate",
-      "text": "The thinking was a tape. The tape was a tape she had made herself, in the first weeks, of the things she wanted to be sure she remembered, and the tape was now playing whether or not she put it on.",
+      "text": "The thinking was a tape. She'd made it herself, those first weeks — everything she wanted to be sure she remembered — and now it played whether she put it on or not.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/054.ogg"
     },
     {
@@ -285,22 +285,22 @@
     },
     {
       "t": "narrate",
-      "text": "She did not, by the seventh week, need any more of the tape than she was already getting.",
+      "text": "By the seventh week she didn't need any more of the tape than she was already getting.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/056.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She had decided, sometime around the eighth week, that the four-thirty hour was going to be, on purpose, not the tape. The four-thirty hour was going to be the hour she did not, deliberately, think about him.",
+      "text": "[shot:establish]Somewhere around the eighth week she decided the four-thirty hour would be, on purpose, not the tape. The one hour she would deliberately not think about him.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/057.ogg"
     },
     {
       "t": "narrate",
-      "text": "She had not, at the time, known what the four-thirty hour was going to be instead.",
+      "text": "She didn't know yet what it would be instead.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/058.ogg"
     },
     {
       "t": "narrate",
-      "text": "She has, in the four weeks since, been finding out.",
+      "text": "She's spent the four weeks since finding out.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/059.mp3"
     },
     {
@@ -330,11 +330,11 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in the thinking, cry. She does not need to."
+      "text": "She doesn't cry. She doesn't need to."
     },
     {
       "t": "narrate",
-      "text": "The thinking is, in its small way, the thing she is doing instead of the tape, and the not-crying is not because she is suppressing anything — it is because the thinking is, in this hour, a thing her body wants to do, and her body is, finally, being allowed to do the things it wants to do.",
+      "text": "The thinking is what she's doing instead of the tape, and the not-crying isn't her holding anything down. It's that, in this hour, this is what her body wants to do, and her body is finally being allowed.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/066.mp3"
     },
     {
@@ -344,22 +344,22 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]At five forty-seven she gets up and starts the second pot.",
+      "text": "[shot:insert coffee_maker]Before six she gets up and starts a second pot.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/068.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not, generally, drink a second pot. She is, this morning, going to.",
+      "text": "She never drinks a second pot. This morning she's going to.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/069.ogg"
     },
     {
       "t": "narrate",
-      "text": "She is going to because she has, this morning, decided that she is going to make a French toast for Sammy, and Sammy is going to come downstairs in about an hour and a half,",
+      "text": "Because she's decided she's making Sammy French toast, and Sammy won't be down for an hour and a half,",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/070.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert hands]and the second pot is going to give her something to do with her hands during the next ninety minutes that is not the not-thinking-about-Mike.",
+      "text": "[shot:insert hands]and a second pot gives her hands something to do for ninety minutes that isn't not-thinking-about-Mike.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/071.ogg"
     },
     {
@@ -369,12 +369,12 @@
     },
     {
       "t": "narrate",
-      "text": "She had not told Sammy. The French toast is going to be a small surprise. The surprise is not, she understands, the point. The point is the having-decided.",
+      "text": "She hasn't told Sammy. It's a surprise. The surprise isn't really the point. The point is having decided.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/073.ogg"
     },
     {
       "t": "narrate",
-      "text": "The having-decided was the thing, on Sunday night, that her body had needed to do.",
+      "text": "Sunday night, deciding something — anything — was what her body needed.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/074.ogg"
     },
     {
@@ -389,27 +389,27 @@
     },
     {
       "t": "narrate",
-      "text": "This morning, at five fifty-eight, she cuts the slices Mike's thickness.",
+      "text": "This morning she cuts them Mike's thickness.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/077.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is, she registers, not exactly sure why.",
+      "text": "She isn't sure why.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/078.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not interrogate it.",
+      "text": "She doesn't ask.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/079.mp3"
     },
     {
       "t": "narrate",
-      "text": "The pan goes on at six oh-two.",
+      "text": "The pan goes on.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/080.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert slice]The first slice goes in at six oh-six.",
+      "text": "[shot:insert slice]The first slice goes in. It sizzles like it's glad to see her.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/081.mp3"
     },
     {
@@ -438,7 +438,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam comes downstairs at six fifteen.",
+      "text": "Sam comes downstairs.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/086.mp3"
     },
     {
@@ -465,7 +465,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom.",
+      "text": "Mom? ...Mom. What is happening.",
       "expr": "surprised",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/091.mp3"
     },
@@ -499,7 +499,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "It's a Monday.",
+      "text": "It's a Monday. It's a MONDAY, Mom.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/097.mp3"
     },
@@ -513,7 +513,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "You don't make French toast on a Monday.",
+      "text": "You don't make French toast on a Monday. That's, like, a rule. You made the rule.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/099.mp3"
     },
@@ -527,14 +527,14 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom.",
+      "text": "Mom. Are you dying? You can tell me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/101.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I felt like it. Eat.",
+      "text": "Nobody's dying. I felt like it. Eat.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/102.mp3"
     },
@@ -556,27 +556,27 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom. This is — this is really good.",
+      "text": "Oh my God. Mom. This is really, really good.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/106.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "Good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/107.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Did you sleep?",
+      "text": "Did you even sleep?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/108.mp3"
     },
     {
       "t": "narrate",
-      "text": "Bianca pauses, briefly. Then she says, evenly: \"I slept until four eleven, Sammy. I was up at four thirty. The coffee's strong. Eat.\"",
+      "text": "Bianca pauses — just for a second — and answers evenly.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/109.mp3"
     },
     {
@@ -593,12 +593,12 @@
     },
     {
       "t": "narrate",
-      "text": "Sam does not say Mom, you've been getting up at four eleven every morning since June and we have not really talked about it.",
+      "text": "Sam doesn't say: Mom, you've been up at four eleven every single morning since June and we haven't talked about it once.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/112.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam, who has been training herself out of saying things that close down conversations, holds the sentence inside her head and lets the sentence sit there without delivering it.",
+      "text": "Sam, who has been teaching herself not to say the things that slam conversations shut, holds the sentence in her head and lets it sit there.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/113.ogg"
     },
     {
@@ -632,7 +632,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person_b]Mom. Sit with me. The pan can wait two minutes. I'll wait two minutes. Sit.",
+      "text": "[shot:closeup person_b]Mom. Sit. The pan can survive two minutes without you. I'll literally wait. Look at me waiting.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/118.mp3"
     },
@@ -676,7 +676,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/126.mp3"
     },
@@ -702,7 +702,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "It's okay. I just — I just noticed.",
+      "text": "It's fine. It's good. I'm just — I noticed. I notice things now. It's a whole problem.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/130.mp3"
     },
@@ -716,7 +716,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "Cool. Okay. Cool.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/132.mp3"
     },
@@ -733,7 +733,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Are you — are you doing okay, Mom.",
+      "text": "Are you — are you okay, Mom? Like, actually?",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/135.mp3"
     },
@@ -745,21 +745,21 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Sammy. I am — I am not okay. But I am doing the small things that, eventually, become okay. I am, this morning, sitting in my chair.",
+      "text": "Sammy. I'm not okay. But I'm doing the small things that turn into okay, eventually. This morning I'm sitting in my chair. That's today's thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/137.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I have been, for some weeks, getting up at four thirty and watching the cul-de-sac, and that is a thing I have, in the past four weeks, been doing on purpose. I am — I am working on it. I am not going to perform okay for you.",
+      "text": "I get up at four thirty and watch the cul-de-sac. For the last four weeks I've been doing it on purpose. I'm working on it. And I'm not going to perform okay for you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/138.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I told you that in June. I am still not going to. But I am — I am working on it.",
+      "text": "I told you that in June. Still true. But I'm working on it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/139.ogg"
     },
@@ -771,7 +771,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person_b]Mom. I want to tell you something.",
+      "text": "[shot:closeup person_b]Mom. Can I tell you something? Don't freak out.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/141.mp3"
     },
@@ -785,7 +785,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "I have been — I have been thinking about college.",
+      "text": "I've been — I've been thinking about college.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/143.mp3"
     },
@@ -804,7 +804,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Not — not soon. Senior year. Applications in the fall. I have been — I have been thinking. Not about which one. About — about whether to leave.",
+      "text": "Not, like, now. Senior year. Applications in the fall. I've been thinking — not about which one. About whether to go. At all. Leave, I mean.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/146.mp3"
     },
@@ -823,7 +823,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/149.mp3"
     },
@@ -842,28 +842,28 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom.",
+      "text": "Mom!",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/152.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Sammy. I — I want you to listen to me. You are seventeen. You have lived in this house your whole life. You have been, this past spring, through more than most people are through in their entire adulthoods. You are going to leave.",
+      "text": "Sammy. Listen to me. You're seventeen. You've lived in this house your whole life. This spring you went through more than most people go through in their entire adulthood. You're going to leave.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/153.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You are going to go to college somewhere that you choose, for reasons that you choose, because there is something there you want. You are not going to stay in this house because of me.",
+      "text": "You're going to go somewhere you pick, for reasons you pick, because there's something there you want. You are not going to stay in this house because of me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/154.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You are not, Sammy, going to be a person who stays.",
+      "text": "You are not going to be a person who stays, Sammy. Not for me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/155.ogg"
     },
@@ -875,21 +875,21 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]What if — what if I want to stay.",
+      "text": "[shot:closeup person]What if — what if I want to stay? What if I just like it here? It could happen. People like Texas.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/157.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Then you tell me, in March, when the acceptances come in, that you want to stay. And then we talk about it then. But you don't decide it now. You don't decide it in August before senior year.",
+      "text": "Then you tell me in March, when the acceptances come in, and we talk about it then. But you don't decide it now. Not in August, before senior year even starts.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/158.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You don't decide it because you are looking at me at this table and you are watching me work on the small things, and you are deciding, in your head, that I cannot be left here alone. Because, Sammy — Sammy, look at me.",
+      "text": "And you don't decide it because you're sitting at this table watching me work on the small things and deciding, in your head, that I can't be left here alone. Because, Sammy — look at me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/159.ogg"
     },
@@ -901,20 +901,20 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]I can be left here alone. Not — not happily. Not without grief. But I can be. I am, in the four-thirty hour, learning how. By the time you would leave, I will know.",
+      "text": "[shot:closeup person]I can be left here alone. Not happily. Not without grief. But I can. That's what the four-thirty hour is. I'm learning how. By the time you'd go, I'll know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/161.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I am working on it now so that, when the time comes, you do not have to make the decision for me. You will get to make it for you. That is the thing I am doing. I want you to know it. I want you to let me do it.",
+      "text": "I'm working on it now so that when the time comes, you don't have to make the decision for me. You get to make it for you. That's what I'm doing. I need you to let me do it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/162.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam does not, immediately, respond.",
+      "text": "Sam doesn't say anything for a second.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/163.mp3"
     },
     {
@@ -930,7 +930,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay, Mom.",
+      "text": "...Okay. Okay, Mom.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/166.mp3"
     },
@@ -951,7 +951,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "What, baby.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/169.mp3"
     },
@@ -981,7 +981,7 @@
     },
     {
       "t": "narrate",
-      "text": "At six fifty-three Sam goes upstairs to shower.",
+      "text": "Then Sam goes up to shower.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/174.mp3"
     },
     {
@@ -990,7 +990,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sink_light]Bianca clears the plates. She rinses them in the sink. She puts them in the dishwasher. She does not, in the rinsing, hum. She has been a hummer, for years, at the sink. She is, this summer, not yet a hummer again.",
+      "text": "[shot:insert sink_light]Bianca clears the plates, rinses them, loads the dishwasher. She doesn't hum. She's hummed at this sink for years. This summer she isn't a hummer yet. Not again.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/176.ogg"
     },
     {
@@ -1015,7 +1015,7 @@
     },
     {
       "t": "narrate",
-      "text": "The kitchen, by seven oh-four, is clean.",
+      "text": "The kitchen is clean.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/181.mp3"
     },
     {
@@ -1094,7 +1094,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert porch]The smell of the rosin in the solder, which she has not, in years, smelled and which is, this morning at seven oh-eight on the back porch in mid-August, suddenly, vividly available to her in a way she had not, on Sunday night, been preparing herself for.",
+      "text": "[shot:insert porch]The smell of rosin in the solder — she hasn't smelled it in years, and here it is, suddenly, vividly, on the back porch in mid-August, and she was not ready for it.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/197.ogg"
     },
     {
@@ -1149,7 +1149,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert cordless]She has not called her brother in some weeks. He has, in his way, called her four times since June. She has, in her way, picked up twice. She has been — avoiding is too strong a word — not calling.",
+      "text": "[shot:insert cordless]She hasn't called her brother in weeks. He's called her four times since June, in his way. She's picked up twice, in hers. She's been — avoiding is too strong — not calling.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/208.ogg"
     },
     {
@@ -1194,7 +1194,7 @@
     },
     {
       "t": "narrate",
-      "text": "At seven thirty-one Sam comes downstairs in her Kwik Stop polo.",
+      "text": "Sam comes down in her Kwik Stop polo.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/217.mp3"
     },
     {
@@ -1211,7 +1211,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom. I'm out. Eight to four.",
+      "text": "Mom. I'm out. Eight to four. Don't do anything crazy while I'm gone, like make waffles.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/220.mp3"
     },
@@ -1251,7 +1251,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/226.mp3"
     },
@@ -1270,7 +1270,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah, Sammy.",
+      "text": "Anytime, Sammy. Not Mondays.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/229.mp3"
     },
@@ -1293,7 +1293,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Going. I'm going.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/233.mp3"
     },

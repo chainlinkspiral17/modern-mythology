@@ -93,11 +93,22 @@ if command -v git >/dev/null 2>&1 && git -C "$ROOT" rev-parse --git-dir >/dev/nu
 		fi
 	fi
 fi
+# (2026-12-22) every model wears its OWN pictures: Godot extracts a model's
+# maps once and never replaces them, so a re-cut, re-made or pulled model kept
+# the first maps it was given (white or scrambled on a new model). This
+# rewrites any map that is not the GLB's own and leaves the mark below.
+if command -v python3 >/dev/null 2>&1; then
+	python3 "$ROOT/godot/tools/meshy_pipeline.py" maps --quiet || echo "  !! the model-picture check failed (the lines above say why) — send Claude those lines"
+fi
 # (2026-11-10) Godot plays a model from its import cache, not from the .glb:
 # a model the pipeline just re-cut (`meshy_pipeline.py slim` leaves this
 # mark) is re-imported first, or the game would show the old one.
+# (2026-12-22) twice: a pass that re-imports a model's maps can leave the
+# model itself for the next pass (measured: a re-cut GLB whose four maps
+# re-imported was still the old scene after one pass).
 if [ -f "$ROOT/godot/.godot/models_changed" ]; then
-	echo "· models changed on disk: re-importing first (a minute or two) …"
+	echo "· models changed on disk: re-importing first (a few minutes) …"
+	"${GODOT[@]}" --headless --path "$ROOT/godot" --import >/dev/null 2>&1 || true
 	"${GODOT[@]}" --headless --path "$ROOT/godot" --import >/dev/null 2>&1 || true
 	rm -f "$ROOT/godot/.godot/models_changed"
 fi

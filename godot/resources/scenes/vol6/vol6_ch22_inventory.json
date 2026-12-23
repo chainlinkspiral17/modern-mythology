@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "Inventory",
-   "sub": "Saturday — 06:18 — Centro Foods",
+   "sub": "Saturday — Centro Foods",
    "duration": 2000
   },
   {
@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:kitchen_practical][shot:insert scanner]By six eighteen Diego is in canned soup, on his fourth pass, with Russell at the head of the aisle reading codes off the master sheet in the half-voice Russell uses for inventory nights —",
+   "text": "[mood:kitchen_practical][shot:insert scanner]By the time the sky outside the loading dock is going grey, Diego is in canned soup, on his fourth pass, with Russell at the head of the aisle reading codes off the master sheet in the half-voice Russell uses for inventory nights —",
    "voice": "assets/audio/voice/vol6_ch22_inventory/006.mp3"
   },
   {
@@ -101,7 +101,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "I know.",
+   "text": "I know, Russell.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/017.mp3"
   },
@@ -115,7 +115,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Stragglers always count. You say it every aisle. I'm going to hear it in my sleep.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/019.mp3"
   },
@@ -206,7 +206,7 @@
   },
   {
    "t": "narrate",
-   "text": "At five fifty he had passed the head of cereal aisle. BT had looked up. BT had nodded. Diego had nodded. Nothing else. They have not spoken since the taqueria run Tuesday morning.",
+   "text": "Before six he had passed the head of the cereal aisle. BT had looked up. BT had nodded. Diego had nodded. Nothing else. They have not spoken since the taqueria run Tuesday morning.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/037.mp3"
   },
   {
@@ -351,7 +351,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup bt]At six forty-two BT comes around the end of the aisle.",
+   "text": "[shot:closeup bt]Just before seven, BT comes around the end of the aisle.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/066.mp3"
   },
   {
@@ -585,7 +585,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Yeah.",
+   "text": "That's a whole conversation, for Doug.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/104.mp3"
   },
@@ -711,7 +711,7 @@
   },
   {
    "t": "narrate",
-   "text": "At seven twenty-eight canned soup is done.",
+   "text": "When canned soup is done, Russell is already waiting at the end of the aisle.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/125.mp3"
   },
   {
@@ -731,7 +731,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Yeah.",
+   "text": "Forty minutes. Sure. Easy.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/128.mp3"
   },
@@ -742,7 +742,7 @@
   },
   {
    "t": "narrate",
-   "text": "At seven fifty-eight the inventory is done.",
+   "text": "A little before eight, the inventory is done.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/130.mp3"
   },
   {
@@ -861,7 +861,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Yeah.",
+   "text": "Anytime. Thanks for scanning. My wrist says thanks.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/151.mp3"
   },
@@ -887,7 +887,7 @@
   },
   {
    "t": "narrate",
-   "text": "The dock door, at eight oh-one, closes.",
+   "text": "The dock door closes.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/156.mp3"
   },
   {
@@ -1200,7 +1200,7 @@
   },
   {
    "t": "narrate",
-   "text": "Jessa comes in at eight oh-six. She does not, on entering, ask what is happening. Jessa is fifty-two and has been running this night team for nine years and can read a break room. She crosses to the coffee pot.",
+   "text": "Jessa comes in a few minutes later. She does not, on entering, ask what is happening. Jessa is fifty-two and has been running this night team for nine years and can read a break room. She crosses to the coffee pot.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/204.mp3"
   },
   {
@@ -1300,7 +1300,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup jessa]Jessa comes back at eight twelve. She sits in the chair across from him.",
+   "text": "[shot:closeup jessa]Jessa comes back. She sits in the chair across from him.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/222.mp3"
   },
   {
@@ -1346,7 +1346,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Okay.",
+   "text": "Okay. Thanks. I — okay.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/229.mp3"
   },
@@ -1445,7 +1445,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Yeah, Jessa.",
+   "text": "...Okay. I'll — okay, Jessa.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/244.mp3"
   },
@@ -1457,7 +1457,7 @@
   {
    "t": "say",
    "char": "Jessa",
-   "text": "Sleep good. Tonight is Friday night. Friday night is the regular shift. I'll see you at ten.",
+   "text": "Sleep good. Friday's the regular shift. I'll see you at ten.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/246.mp3"
   },

@@ -35,7 +35,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:morning_bright][shot:closeup graciela][sfx:vn_pull_in 0.25 @25%]His grandmother is at the kitchen window when he pulls into the driveway. She has been at the window since six forty-five, the same as every morning since June. She has a cup of espresso.",
+   "text": "[mood:morning_bright][shot:closeup graciela][sfx:vn_pull_in 0.25 @25%]His grandmother is at the kitchen window when he pulls into the driveway. She's been at that window every morning since June. She has a cup of espresso.",
    "voice": "assets/audio/voice/vol6_ch10_home/006.ogg"
   },
   {
@@ -125,7 +125,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "There's a guy at work. The other summer hire. He told the team he used to be a cop.",
+   "text": "There's a guy at work. The other summer hire. He told everybody he used to be a cop.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch10_home/022.mp3"
   },
@@ -144,7 +144,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "And the team has — they don't believe him. Or they don't trust him. They have, in the way the team does, decided about him.",
+   "text": "And the team — they don't believe him. Or they don't trust him. They've decided about him. The way teams decide.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch10_home/025.mp3"
   },
@@ -163,14 +163,14 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "I don't know, abuela. I don't know if he's lying. I don't know if he isn't. The team has — the team has moved around me and not him.",
+   "text": "I don't know, abuela. I don't know if he's lying. I don't know if he's not. The team closed up around me and not him.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch10_home/028.ogg"
   },
   {
    "t": "say",
    "char": "Diego",
-   "text": "[shot:closeup person]And he came out on the dock with me on second break tonight and tried to — tried to get me to be on his side about something. And I did the thing the team would have done. I — I closed the conversation.",
+   "text": "[shot:closeup person]And he came out on the dock with me tonight and tried to get me on his side about something. And I did what the team would do. I closed it. The conversation. I just — closed it.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch10_home/029.ogg"
   },
@@ -189,7 +189,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Yeah.",
+   "text": "...Yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch10_home/032.mp3"
   },
@@ -371,7 +371,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:diego_bedroom_blackout]He wakes, in his bedroom, at four eleven PM.",
+   "text": "[view:diego_bedroom_blackout]He wakes, in his bedroom, in the late afternoon.",
    "voice": "assets/audio/voice/vol6_ch10_home/066.mp3"
   },
   {
@@ -399,13 +399,13 @@
   {
    "t": "think",
    "char": "Diego",
-   "text": "I did not, on the dock, deny it.",
+   "text": "I didn't deny it. On the dock. In the dream, I didn't deny it.",
    "voice": "assets/audio/voice/vol6_ch10_home/071.mp3"
   },
   {
    "t": "think",
    "char": "Diego",
-   "text": "I am going to have to figure out, this week, what I am going to do about BT.",
+   "text": "I'm going to have to figure out what I'm doing about BT. This week.",
    "voice": "assets/audio/voice/vol6_ch10_home/072.mp3"
   },
   {
@@ -480,12 +480,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert clock]The clock above the stove reads four thirty-eight PM.",
+   "text": "[shot:insert clock]The clock above the stove says he's got about five hours before his next shift.",
    "voice": "assets/audio/voice/vol6_ch10_home/087.mp3"
   },
   {
    "t": "narrate",
-   "text": "He has, before his next shift starts, five hours and twenty-two minutes.",
+   "text": "For once, he doesn't count them.",
    "voice": "assets/audio/voice/vol6_ch10_home/088.mp3"
   },
   {

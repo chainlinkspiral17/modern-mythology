@@ -35,7 +35,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert porch][mood:morning_bright]The back porch, at eight twenty-two, is in the specific warm morning Texas does in mid-August when the ninety-five of the day has not yet fully settled in and the porch is in the small shaded window where a woman in a robe can sit and eat coffee cake without, yet, sweating through the robe.",
+   "text": "[shot:insert porch][mood:morning_bright]The back porch is in that mid-August morning window before the day's ninety-five settles in — the little shaded stretch where a woman in a robe can sit and eat coffee cake without sweating through the robe.",
    "voice": "assets/audio/voice/vol6_ch17_porch/006.mp3"
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]She thinks about the other four — the oldest brother in Lubbock who she has not spoken to on the phone since Christmas, the two older sisters in Lubbock whom she speaks to once a month each,",
+   "text": "[shot:insert phone]She thinks about the other four — the oldest brother in Lubbock she hasn't talked to on the phone since Christmas, the two older sisters in Lubbock she talks to once a month each,",
    "voice": "assets/audio/voice/vol6_ch17_porch/011.mp3"
   },
   {
@@ -80,42 +80,42 @@
   },
   {
    "t": "narrate",
-   "text": "Bianca had not, in eight years, told anyone about Rosa.",
+   "text": "In eight years Bianca has not told anyone about Rosa.",
    "voice": "assets/audio/voice/vol6_ch17_porch/015.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]She has not told Sam. She has not told Mike. She has not, until this morning, been asked about any of it by anybody who was in a position to hear the whole story.",
+   "text": "[shot:establish]She hasn't told Sam. She hasn't told Mike. And until this morning, nobody who could hear the whole story had ever asked.",
    "voice": "assets/audio/voice/vol6_ch17_porch/016.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup bianca~]She thinks, on the porch: Anita is going to ask me about Rosa next Friday.",
+   "text": "[shot:closeup bianca~]She thinks, on the porch: Anita's going to ask me about Rosa next Friday.",
    "voice": "assets/audio/voice/vol6_ch17_porch/017.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks, Anita is going to ask me about Rosa because Anita is the middle of six and Anita knows, by instinct, that a woman who says she is the fifth of six and stops there is a woman who has an older or a younger that the fifth is not, this morning, telling the table about.",
+   "text": "Anita's going to ask because Anita is the middle of six, and Anita knows by instinct that a woman who says she's the fifth of six and stops there has a sister or a brother the fifth isn't telling the table about.",
    "voice": "assets/audio/voice/vol6_ch17_porch/018.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks, Anita is going to ask carefully. Anita is going to ask in a way that gives me room to not answer if I don't want to. I am going to answer.",
+   "text": "She'll ask carefully. She'll leave me room not to answer. I'm going to answer.",
    "voice": "assets/audio/voice/vol6_ch17_porch/019.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks: I am going to tell Anita about Rosa. I am, next Friday, going to tell the table about Rosa. I have not told anybody. I have been — I have been holding Rosa for eight years without telling anybody.",
+   "text": "She thinks: I'm going to tell Anita about Rosa. Next Friday I'm going to tell the table. I've been holding Rosa for eight years without telling a soul.",
    "voice": "assets/audio/voice/vol6_ch17_porch/020.mp3"
   },
   {
    "t": "narrate",
-   "text": "The holding was, until this summer, a thing I had decided to do.",
+   "text": "Until this summer, the holding was a thing I'd decided to do.",
    "voice": "assets/audio/voice/vol6_ch17_porch/021.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks: it is not, this summer, the thing I am going to keep doing.",
+   "text": "She thinks: this summer, it isn't the thing I'm going to keep doing.",
    "voice": "assets/audio/voice/vol6_ch17_porch/022.mp3"
   },
   {
@@ -140,22 +140,22 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]She sits on the porch.",
+   "text": "[shot:establish]She sits.",
    "voice": "assets/audio/voice/vol6_ch17_porch/027.mp3"
   },
   {
    "t": "narrate",
-   "text": "The sprinklers in the cul-de-sac — Friday is a sprinkler day — are running their long morning cycle. The cicadas in the crepe myrtle are warming up.",
+   "text": "The sprinklers in the cul-de-sac — Friday's a sprinkler day — are running their long morning cycle. The cicadas in the crepe myrtle are warming up.",
    "voice": "assets/audio/voice/vol6_ch17_porch/028.mp3"
   },
   {
    "t": "narrate",
-   "text": "A mockingbird in the neighbor's oak is doing the specific four-note imitation it has been doing every morning all summer and that Bianca has, in the past six weeks, come to know as one of the small sounds of her mornings.",
+   "text": "A mockingbird in the neighbor's oak does the four-note imitation it's done every morning all summer, which Bianca has, in the last six weeks, come to count as one of the sounds of her mornings.",
    "voice": "assets/audio/voice/vol6_ch17_porch/029.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks, finally: this is — this is enough, for this morning.",
+   "text": "She thinks, finally: this is enough, for this morning.",
    "voice": "assets/audio/voice/vol6_ch17_porch/030.mp3"
   },
   {
@@ -165,37 +165,37 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert wicker]She leaves the wicker chair.",
+   "text": "[shot:insert wicker]She gets up out of the wicker chair.",
    "voice": "assets/audio/voice/vol6_ch17_porch/032.mp3"
   },
   {
    "t": "narrate",
-   "text": "She goes inside.",
+   "text": "Inside.",
    "voice": "assets/audio/voice/vol6_ch17_porch/033.mp3"
   },
   {
    "t": "narrate",
-   "text": "She washes the plate.",
+   "text": "Washes the plate.",
    "voice": "assets/audio/voice/vol6_ch17_porch/034.mp3"
   },
   {
    "t": "narrate",
-   "text": "She puts the plate in the drying rack.",
+   "text": "Into the rack.",
    "voice": "assets/audio/voice/vol6_ch17_porch/035.mp3"
   },
   {
    "t": "narrate",
-   "text": "She goes upstairs.",
+   "text": "Upstairs.",
    "voice": "assets/audio/voice/vol6_ch17_porch/036.mp3"
   },
   {
    "t": "narrate",
-   "text": "She takes off the robe.",
+   "text": "Out of the robe.",
    "voice": "assets/audio/voice/vol6_ch17_porch/037.mp3"
   },
   {
    "t": "narrate",
-   "text": "She gets dressed for the day.",
+   "text": "Dressed for the day, whatever the day turns out to be.",
    "voice": "assets/audio/voice/vol6_ch17_porch/038.mp3"
   },
   {
@@ -204,27 +204,27 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bills]At nine seventeen AM Friday she is at her desk in the small office off the master bedroom, paying the August bills that have come in this week.",
+   "text": "[shot:insert bills]By a little after nine she's at the desk in the small office off the bedroom, paying the August bills.",
    "voice": "assets/audio/voice/vol6_ch17_porch/040.mp3"
   },
   {
    "t": "narrate",
-   "text": "The electric bill is ninety-six dollars, which is up from last August by twenty-one percent, which is — she registers, paying it — the small local evidence of the summer having been hotter.",
+   "text": "Electric's ninety-six dollars, up twenty-one percent from last August — the summer's heat, itemized.",
    "voice": "assets/audio/voice/vol6_ch17_porch/041.mp3"
   },
   {
    "t": "narrate",
-   "text": "The water bill is fifty-eight.",
+   "text": "Water's fifty-eight.",
    "voice": "assets/audio/voice/vol6_ch17_porch/042.mp3"
   },
   {
    "t": "narrate",
-   "text": "The cable bill is one seventy-two.",
+   "text": "Cable's one seventy-two, which is criminal.",
    "voice": "assets/audio/voice/vol6_ch17_porch/043.mp3"
   },
   {
    "t": "narrate",
-   "text": "The Visa bill is — she opens it — higher than she had expected, because it has, on it, the charge from the grocery run she had done Tuesday at the H-E-B that had been larger than her usual run because she had stocked up on the specific things she had been meaning to stock up on for weeks.",
+   "text": "The Visa's higher than she expected, because of Tuesday's run to the H-E-B — bigger than usual, because she finally stocked up on everything she's been meaning to stock up on for weeks.",
    "voice": "assets/audio/voice/vol6_ch17_porch/044.mp3"
   },
   {
@@ -234,7 +234,7 @@
   },
   {
    "t": "narrate",
-   "text": "The online payment, at nine twenty-eight, goes through.",
+   "text": "It all goes through.",
    "voice": "assets/audio/voice/vol6_ch17_porch/046.mp3"
   },
   {
@@ -258,7 +258,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert coffee_maker]She starts the second pot of coffee of the day — which is, she registers, different than the second pot on the days when the second pot was just for her. Today the second pot is just the pot. The first pot had been the three-woman pot. The second pot is hers.",
+   "text": "[shot:insert coffee_maker]She starts the day's second pot of coffee — which is different, she notices, from the second pot on the days when the second pot was just for her. The first pot this morning was the three-woman pot. The second pot is hers.",
    "voice": "assets/audio/voice/vol6_ch17_porch/051.mp3"
   },
   {
@@ -283,7 +283,7 @@
   },
   {
    "t": "narrate",
-   "text": "The cicadas are, by nine forty-one, fully on.",
+   "text": "The cicadas are all the way on now.",
    "voice": "assets/audio/voice/vol6_ch17_porch/056.mp3"
   },
   {
@@ -293,22 +293,22 @@
   },
   {
    "t": "narrate",
-   "text": "She thinks: I have not, all morning, thought about Mike. I did not think about him for the whole of the three-woman table. I did not think about him for the coffee cake. I did not think about him at the desk paying the bills. I am thinking about him now.",
+   "text": "She thinks: I haven't thought about Mike all morning. Not at the table. Not over the coffee cake. Not paying the bills. I'm thinking about him now.",
    "voice": "assets/audio/voice/vol6_ch17_porch/058.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks: he would be glad about Eileen and Anita. He would be — he would be glad I have them. He was always — he was always, in his way, glad when I had friends.",
+   "text": "She thinks: he'd be glad about Eileen and Anita. He'd be glad I have them. He was always glad, in his way, when I had friends.",
    "voice": "assets/audio/voice/vol6_ch17_porch/059.mp3"
   },
   {
    "t": "narrate",
-   "text": "She thinks: he is in Alabama. He is, per the last letter, fine. He is going to call in October for the twenty-minute window we are allowed.",
+   "text": "She thinks: he's in Alabama. By the last letter, he's fine. He'll call in October, for the twenty minutes they allow.",
    "voice": "assets/audio/voice/vol6_ch17_porch/060.mp3"
   },
   {
    "t": "narrate",
-   "text": "He has, by the letter, been reading the same two novels on a rotation because the facility has a limited library and he has, in the eleven weeks since he got there, been going through them at a rate that is going to outpace the library's turnover unless he slows down.",
+   "text": "By the letter, he's been reading the same two novels on rotation, because the library there is small, and in the eleven weeks since he got there he's been going through it fast enough to outrun the turnover unless he slows down.",
    "voice": "assets/audio/voice/vol6_ch17_porch/061.mp3"
   },
   {
@@ -318,7 +318,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]She thinks: missing him is — this morning, after the three-woman table — the specific small thing I am allowed to do today that does not require anything else of me.",
+   "text": "[shot:insert table]She thinks: missing him is — this morning, after the table — the one thing she's allowed to do today that doesn't ask anything else of her.",
    "voice": "assets/audio/voice/vol6_ch17_porch/063.mp3"
   },
   {
@@ -328,12 +328,12 @@
   },
   {
    "t": "narrate",
-   "text": "She does not, today, cry.",
+   "text": "She doesn't cry.",
    "voice": "assets/audio/voice/vol6_ch17_porch/065.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]She does not need to.",
+   "text": "[shot:establish]She doesn't need to.",
    "voice": "assets/audio/voice/vol6_ch17_porch/066.mp3"
   },
   {
@@ -348,7 +348,7 @@
   },
   {
    "t": "narrate",
-   "text": "She goes on with the Friday.",
+   "text": "She gets on with the Friday.",
    "voice": "assets/audio/voice/vol6_ch17_porch/069.mp3"
   },
   {
@@ -357,62 +357,62 @@
   },
   {
    "t": "narrate",
-   "text": "[view:diego_bedroom_blackout dissolve][shot:establish~]Elsewhere in town, Diego, who had gotten home at eight thirty and had eaten eggs with his grandmother and had climbed into bed by nine, is asleep.",
+   "text": "[view:diego_bedroom_blackout dissolve][shot:establish~]Across town, Diego — home from his shift, fed eggs by his grandmother, in bed by nine — is asleep.",
    "voice": "assets/audio/voice/vol6_ch17_porch/071.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:kwik_stop_interior dissolve]Sam, at the Kwik Stop, is on shift.",
+   "text": "[view:kwik_stop_interior dissolve]Sam's behind the counter at the Kwik Stop, probably straightening the gum.",
    "voice": "assets/audio/voice/vol6_ch17_porch/072.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:school_field_day dissolve]Ben is at football.",
+   "text": "[view:school_field_day dissolve]Ben's at football, being told about his right foot.",
    "voice": "assets/audio/voice/vol6_ch17_porch/073.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:cosmic_comics_interior dissolve]Maya is at the comic shop.",
+   "text": "[view:cosmic_comics_interior dissolve]Maya's alone at the comic shop, bagging and boarding something nobody's going to buy.",
    "voice": "assets/audio/voice/vol6_ch17_porch/074.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:pit_stop_interior dissolve]Jesse, who is on the eleven-to-seven at the Pit Stop, is just now arriving.",
+   "text": "[view:pit_stop_interior dissolve]Jesse's just pulling into the Pit Stop for the eleven-to-seven, apologizing to the parking lot for being almost late.",
    "voice": "assets/audio/voice/vol6_ch17_porch/075.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:meadowlark_circle_day dissolve][shot:insert porch]Linda, at her own porch, is watching the morning do its morning thing.",
+   "text": "[view:meadowlark_circle_day dissolve][shot:insert porch]Linda's on her own porch, watching the morning do its morning thing.",
    "voice": "assets/audio/voice/vol6_ch17_porch/076.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:meadowlark_circle_day dissolve]Peggy, across the fence from Eileen's house, is canning.",
+   "text": "[view:meadowlark_circle_day dissolve]Peggy, across the fence from Eileen's, is canning. Still canning.",
    "voice": "assets/audio/voice/vol6_ch17_porch/077.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:meadowlark_circle_day dissolve]Anita, in her own bed, is asleep.",
+   "text": "[view:meadowlark_circle_day dissolve]Anita's in her own bed, out cold.",
    "voice": "assets/audio/voice/vol6_ch17_porch/078.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:henderson_kitchen dissolve]Eileen, in her kitchen, is talking to Jim about a piano.",
+   "text": "[view:henderson_kitchen dissolve]Eileen's in her kitchen, telling Jim about a piano.",
    "voice": "assets/audio/voice/vol6_ch17_porch/079.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:meadowlark_circle_day dissolve]The Friday, in the small ways Fridays in mid-August do this work, moves forward.",
+   "text": "[view:meadowlark_circle_day dissolve]And the Friday, the way Fridays in the middle of August do, keeps moving.",
    "voice": "assets/audio/voice/vol6_ch17_porch/080.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:miller_kitchen dissolve][shot:insert table]Bianca, at her kitchen table, with the second pot's coffee finished, does the thing she has been, all summer, getting better at,",
+   "text": "[view:miller_kitchen dissolve][shot:insert table]Bianca, at her kitchen table with the second pot finished, does the thing she's been getting better at all summer,",
    "voice": "assets/audio/voice/vol6_ch17_porch/081.mp3"
   },
   {
    "t": "narrate",
-   "text": "which is to sit in the house at an ordinary hour with no specific task in front of her and not, in the sitting, need to fill the space with an argument about whether she is okay.",
+   "text": "which is to sit in her own house at an ordinary hour with nothing in front of her and not fill the quiet with an argument about whether she's okay.",
    "voice": "assets/audio/voice/vol6_ch17_porch/082.mp3"
   },
   {
@@ -427,7 +427,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]She is, this Friday morning, the specific woman sitting at her specific kitchen table in her specific life in her specific summer, and the specificity is — she has decided — enough.",
+   "text": "[shot:insert table]She is, this Friday morning, one particular woman at her particular kitchen table in her particular life in this particular summer — and the particular is, she has decided, enough.",
    "voice": "assets/audio/voice/vol6_ch17_porch/085.mp3"
   },
   {

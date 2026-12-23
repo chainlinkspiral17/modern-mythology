@@ -38,7 +38,7 @@
       "t": "narrate"
     },
     {
-      "text": "The bedroom at six was gray with the rain-light, the same gray it had been every morning of the last week.",
+      "text": "The bedroom at six was gray with rain-light, the same gray it had been every morning this week.",
       "t": "narrate"
     },
     {
@@ -74,11 +74,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert coffee]She made the coffee. She drank it standing at the window. She did not think about the patch, which was not the same as not seeing it.",
+      "text": "[shot:insert coffee]She made the coffee and drank it standing at the window. She didn't think about the patch, which was not the same thing as not seeing it.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert coat]At six-forty she pulled on the boots and the coat and went downstairs.",
+      "text": "[shot:insert coat]Before seven she pulled on the boots and the coat and went downstairs.",
       "t": "narrate"
     },
     {
@@ -108,7 +108,7 @@
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_lock 0.45]She unlocked the back door. The bookstore was at sixty-two.",
+      "text": "[sfx:vn_lock 0.45]She unlocked the back door. The bookstore was cold — sixty-two, by Petra's thermometer, which Petra considered warm.",
       "t": "narrate"
     },
     {
@@ -156,7 +156,7 @@
       "t": "narrate"
     },
     {
-      "text": "[view:salty_tome_kitchenette_monday][shot:closeup petra]Petra came out at seven-twenty. She picked up the cup. She drank from it standing. She did not, immediately, complain about the coffee.",
+      "text": "[view:salty_tome_kitchenette_monday][shot:closeup petra]Petra came out at last. She picked up the cup and drank standing. She did not complain about the coffee. That was how Lena knew it was bad.",
       "t": "narrate"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "char": "lena",
-      "text": "Hi.",
+      "text": "Morning. Your coffee's on the desk. It's perfect. You'll hate it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -191,7 +191,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup person]Of course.",
       "expr": "neutral",
       "t": "say"
     },
@@ -200,12 +200,12 @@
       "t": "narrate"
     },
     {
-      "text": "Lena registered the chainsaw and registered that Petra had not slept since Jonas's wife had called and that Petra was, by the level of her composure, somewhere past anger and into the calm a person gets when she has decided to fix something.",
+      "text": "Lena heard the chainsaw in it, and heard that Petra hadn't slept since Jonas's wife called — that Petra was past angry and into the calm a person gets when she's decided to fix something.",
       "t": "narrate"
     },
     {
       "char": "lena",
-      "text": "What time should I expect you back.",
+      "text": "When do I expect you back?",
       "expr": "neutral",
       "t": "say"
     },
@@ -217,7 +217,7 @@
     },
     {
       "char": "lena",
-      "text": "All right.",
+      "text": "Chainsaws. Brother in Eugene. Got it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -259,7 +259,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]You are leaving.",
+      "text": "[shot:closeup person]Go. Chainsaws wait for no one.",
       "expr": "neutral",
       "t": "say"
     },
@@ -278,7 +278,7 @@
       "t": "bg"
     },
     {
-      "text": "[shot:establish]The bookstore at seven-thirty on a Monday morning was Lena's.",
+      "text": "[shot:establish]By half past seven on a Monday morning, the bookstore was Lena's.",
       "t": "narrate"
     },
     {
@@ -286,7 +286,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]The first customer came in at nine-eleven, which was a man named Edgar Lindstrom whom Lena had known by face for two years and whose name she had only learned that summer when Petra had introduced them.",
+      "text": "[shot:establish]The first customer was Edgar Lindstrom, whom Lena had known by face for two years and by name only since this summer, when Petra introduced them.",
       "t": "narrate"
     },
     {
@@ -298,7 +298,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell rang at nine-thirty-two.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell again.",
       "t": "narrate"
     },
     {
@@ -322,7 +322,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert counter]The Marsden woman came in for her hold at eleven-forty. The hold was a 1984 hardcover of a novel Lena had never heard of with a torn dust jacket Petra had taped along the spine. Mrs. Marsden paid in cash.",
+      "text": "[shot:insert counter]The Marsden woman came in for her hold before noon. The hold was a 1984 hardcover of a novel Lena had never heard of, with a torn dust jacket Petra had taped along the spine. Mrs. Marsden paid in cash.",
       "t": "narrate"
     },
     {
@@ -330,7 +330,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]The mother and the children left at eleven-fifty with two of the three picture books. The girl had not wanted to leave the third behind. The mother told the girl they would come back on Saturday for the third.",
+      "text": "[shot:establish]The mother and the children left just before noon with two of the three picture books. The girl had not wanted to leave the third behind. The mother told the girl they'd come back Saturday for the third.",
       "t": "narrate"
     },
     {
@@ -338,7 +338,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell rang at eleven-fifty-eight.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell rang again, a little before noon.",
       "t": "narrate"
     },
     {
@@ -367,7 +367,7 @@
     },
     {
       "char": "roy",
-      "text": "Lena.",
+      "text": "Lena. Sweet kid.",
       "expr": "happy",
       "t": "say"
     },
@@ -608,12 +608,12 @@
       "t": "say"
     },
     {
-      "text": "[shot:closeup lena~]She did not, this time, manage to keep her face entirely flat. The half-second of registration was enough. Roy saw it. The smile widened a degree.",
+      "text": "[shot:closeup lena~]This time her face didn't stay entirely flat. Half a second was enough. Roy saw it. The smile widened one degree.",
       "t": "narrate"
     },
     {
       "char": "roy",
-      "text": "He's a hell of a painter. I was up there in June. Bought a small one off him for the wife. She likes it. Doesn't know what it is. Likes it anyway.",
+      "text": "He's a hell of a painter. I was up there in June. Bought a small one off him for the wife. She likes it. Doesn't know what it is. Likes it anyway. You were drawing octopuses on Aud's placemats when you were about this high. Look at you now.",
       "expr": "happy",
       "t": "say"
     },
@@ -641,7 +641,7 @@
     },
     {
       "char": "roy",
-      "text": "Yeah.",
+      "text": "Mm-hm.",
       "expr": "happy",
       "t": "say"
     },

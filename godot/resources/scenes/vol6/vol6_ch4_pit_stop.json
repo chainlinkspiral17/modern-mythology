@@ -23,7 +23,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:lunch][air:rain]Jesse comes in at 14:22 for his three-PM shift. He is early. He is early because he has been asked to be.",
+   "text": "[mood:lunch][air:rain]Jesse comes in way early for his three o'clock, because Ben texted him to. Ben never texts him to.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/004.mp3"
   },
   {
@@ -52,25 +52,25 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Hey. You asked me to come early.",
+   "text": "Hey. You said come early. You never say come early. What happened? Is it bad?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/009.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. Three things. One: the match Saturday got moved to Friday. McClary texted me this morning.",
+   "text": "Three things. One: Saturday's match got moved to Friday. McClary texted me this morning.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/010.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Okay.",
+   "text": "Of course it's three things. Okay. Go.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/011.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Two: your dad came by this morning. Eleven-fifteen. Bought a coffee. Sat in the back booth by the window for twenty minutes. Did not order food. Did not take his phone out. Just — sat.",
+   "text": "Two: your dad came by this morning. Bought a coffee. Sat in the back booth by the window, twenty minutes. Didn't order food. Didn't take his phone out. Just — sat.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/012.mp3"
   },
   {
@@ -82,7 +82,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]My dad was here.",
+   "text": "[shot:closeup person]My dad was — here? My dad?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/014.mp3"
   },
   {
@@ -94,25 +94,25 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Why.",
+   "text": "Why? Why would he — why.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/016.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "I don't know. He didn't say anything to anybody. He looked — Jess. He looked like a guy trying to decide whether to come inside the office and talk to me, and deciding not to, and sitting out in the booth long enough that I'd know he'd been there.",
+   "text": "Don't know. He didn't say anything to anybody. He looked — Jess. He looked like a guy trying to decide whether to come back to the office and talk to me. Deciding not to. And sitting out there long enough that I'd know he'd been there.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/017.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Did he see you.",
+   "text": "Did he see you?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/018.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person_b]Through the pass-through, maybe. He was sitting at an angle that could see the grill. I don't know if he looked.",
+   "text": "[shot:closeup person_b]Through the pass-through, maybe. He was sitting where he could see the grill. I don't know if he looked.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/019.mp3"
   },
   {
@@ -129,13 +129,13 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "What's three.",
+   "text": "What's — what's three.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/022.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]Three. Sam Miller filed a missing-persons report on Diego this morning. From the Kwik Stop. It was deleted from the system within forty minutes. A New Auburn detective came in to tell her. He gave her a fake-name card. He told her not to use the PSA for this.",
+   "text": "[shot:closeup ben]Three. Sam Miller filed a missing-persons report on Diego this morning, from the Kwik Stop. It got deleted inside forty minutes. A New Auburn detective came in and told her. Gave her a fake-name card. Told her to stay off the PSA.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/023.mp3"
   },
   {
@@ -152,13 +152,13 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup jesse]How do you know this.",
+   "text": "[shot:closeup jesse]How do you KNOW all this?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/026.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Because the detective's nephew comes here after his high school practice every afternoon. He came in at two and told me his uncle had had a weird morning. The nephew is sixteen. He doesn't know what he said. I know what he said.",
+   "text": "The detective's nephew comes in after practice every afternoon. He came in at two and said his uncle had a weird morning. He's sixteen. He doesn't know what he said. I know what he said.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/027.mp3"
   },
   {
@@ -176,31 +176,31 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "What are we going to do.",
+   "text": "So what do we — what are we going to do?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/030.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]We are going to go ahead with Saturday morning breakfast with your mom, as planned. We are going to cover Friday night's match with the caveat that I may, depending on how it's shaping up, not go in the ring this time.",
+   "text": "[shot:closeup ben]Breakfast with your mom Saturday, like we planned. Friday's match — I'll go, but I might not get in the ring this time. Depends how it's shaping up.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/031.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "And we are going to, if your dad shows up in the booth again, let him sit.",
+   "text": "And if your dad shows up in the booth again, we let him sit.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/032.ogg"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup jesse]Let him sit.",
+   "text": "[shot:closeup jesse]Let him — sit?",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/033.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]Yeah. He's trying to decide something, Jess. Let him. Don't pressure him. Don't tell him we know. If he decides on his own, it's going to be cleaner.",
+   "text": "[shot:closeup ben]He's trying to decide something, Jess. Let him. Don't push. Don't tell him we know. If he decides on his own, it'll stick.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/034.mp3"
   },
   {
@@ -218,7 +218,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "How are you so calm about this.",
+   "text": "How are you so calm. How are you THIS calm? I'm the — I'm the opposite of calm.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/037.mp3"
   },
   {
@@ -229,13 +229,13 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Because I've been watching cars for three months, Jess. It's the same skill. Nobody moves fast unless they're supposed to move fast. Most things resolve themselves if you let them breathe.",
+   "text": "Three months of watching cars. Same skill. Nobody moves fast unless they're supposed to. Most things sort themselves out if you let them breathe.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/039.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "That's terrifying.",
+   "text": "That's — that's terrifying, actually.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/040.mp3"
   },
   {
@@ -247,7 +247,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Okay.",
+   "text": "Okay. Okay.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/042.mp3"
   },
   {
@@ -257,7 +257,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bell][sfx:vn_shop_bell 0.5 @56%]At 14:34, twelve minutes into Jesse's shift, the bell over the diner door chimes.",
+   "text": "[shot:insert bell][sfx:vn_shop_bell 0.5 @56%]A few minutes into Jesse's shift, the bell over the diner door chimes.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/044.mp3"
   },
   {
@@ -278,12 +278,12 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:macro_haze][shot:closeup henderson~]Mr. Henderson sits in the booth for forty-one minutes. He does not, for the forty-one minutes, move.",
+   "text": "[mood:macro_haze][shot:closeup henderson~]Mr. Henderson sits in the booth for forty-one minutes. In forty-one minutes, he doesn't move.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/048.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:pit_stop_kitchen_ten][shot:insert bill][sfx:vn_shop_bell @87%]At 15:15 he gets up. He leaves a ten-dollar bill on the table for the coffee he did not order. He walks out. The bell chimes.",
+   "text": "[view:pit_stop_kitchen_ten][shot:insert bill][sfx:vn_shop_bell @87%]Then he gets up. He leaves a ten on the table for the coffee he never ordered. He walks out. The bell chimes.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/049.mp3"
   },
   {
@@ -330,7 +330,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "He's trying.",
+   "text": "He's — he's trying. Right? That's him trying.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/058.mp3"
   },
   {
@@ -342,7 +342,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "He's — he's fighting it.",
+   "text": "He's fighting it. Whatever it — he's fighting.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/060.mp3"
   },
   {
@@ -366,7 +366,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[beat:still]I need you to hold on to that bill for me.",
+   "text": "[beat:still]Can you hold on to that? The bill. For me. I'll lose it. I'll lose it on purpose.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/064.mp3"
   },
   {

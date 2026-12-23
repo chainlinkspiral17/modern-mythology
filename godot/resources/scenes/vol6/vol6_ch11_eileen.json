@@ -24,7 +24,7 @@
     {
       "t": "interlude",
       "text": "Tomorrow, Five AM",
-      "sub": "08:03 — 1428 Meadowlark Circle",
+      "sub": "Monday morning — Meadowlark Circle",
       "duration": 2000
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:morning_bright][shot:insert door][sfx:vn_doorbell 0.5 @59%]At eight oh-three the doorbell rings.",
+      "text": "[mood:morning_bright][shot:insert door][sfx:vn_doorbell 0.5 @59%]The doorbell rings.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She is not, at eight oh-three on a Monday morning, expecting anybody.",
+      "text": "[shot:establish]She isn't expecting anybody. Nobody rings a doorbell at eight in the morning on a Monday.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/007.mp3"
     },
     {
@@ -75,13 +75,13 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen is in jeans and a sleeveless blouse. Eileen has, in her hand, a paper bag from the bakery on Magnolia.",
+      "text": "Jeans, a sleeveless blouse, and a paper bag from the bakery on Magnolia, held up like a peace offering.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/014.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Bianca. I am — I am sorry to come by without calling. I was driving back from the bakery. I thought of you. I have, in this bag, two cinnamon rolls and one of those cheese danishes. I am willing to share. May I come in for half an hour.",
+      "text": "Bianca. I'm sorry — I should have called. I was driving back from the bakery and I thought of you. I have two cinnamon rolls and one of those cheese danishes in here, and I'm willing to share. Can I come in? Half an hour. I'll go when you say.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/015.mp3"
     },
@@ -103,7 +103,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]Eileen. Yes. Come in. I made coffee already. There's a second pot.",
+      "text": "[shot:closeup person]Eileen. Yes. Come in. There's coffee — there's a second pot, actually. Don't ask.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/019.mp3"
     },
@@ -140,7 +140,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Bianca. How are you.",
+      "text": "So. How are you. Really.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/026.mp3"
     },
@@ -152,14 +152,14 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup bianca]I am — I am at four eleven on most mornings. I am working on it. I am okay. I am not okay. The four-thirty hour is the hour I am, on purpose, doing something other than the tape.",
+      "text": "[shot:closeup bianca]I'm up at four eleven most mornings. I'm working on it. I'm okay. I'm not okay. Both. Four-thirty is the hour I'm doing something other than the tape, on purpose.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/028.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "The tape is — the tape is a thing I have stopped trying to argue with. It plays. I let it. It is not, today, the project. The project is the four-thirty hour.",
+      "text": "The tape — I've stopped arguing with the tape. It plays. I let it. It's not the project. The four-thirty hour is the project. That sounds insane out loud.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/029.ogg"
     },
@@ -171,14 +171,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "It doesn't. It really doesn't.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/031.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You?",
+      "text": "And you?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/032.mp3"
     },
@@ -190,21 +190,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]Jim is — Jim is doing okay. He is in the photography class. He likes it. He is at week four of the six. He has been taking pictures of small things — the back fence, the cat next door, his own coffee cup.",
+      "text": "[shot:closeup person_b]Jim's doing okay. He's in the photography class — week four of six. He likes it. He's taking pictures of small things. The back fence. The cat next door. His own coffee cup. Eleven pictures of his coffee cup, Bianca.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/034.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "He develops them in the basement. The basement, by the way, has been properly vented since July. The smell is gone. I never, until July, knew how much of my last fourteen months had been the smell.",
+      "text": "He develops them in the darkroom off the garage, which, by the way, has been properly vented since July. The smell's gone. I didn't know until July how much of the last fourteen months had been that smell.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/035.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "The smell is gone and I am sleeping. I sleep most nights now.",
+      "text": "The smell's gone, and I'm sleeping. Most nights.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/036.ogg"
     },
@@ -218,14 +218,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "Yeah. It's good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/038.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]And you.",
+      "text": "[shot:closeup person]And you. Not Jim. You.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/039.mp3"
     },
@@ -237,21 +237,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup eileen]Bianca. I am — I am okay. I am, also, four-thirty awake some mornings. Different reason, same hour. I have been thinking — Bianca.",
+      "text": "[shot:closeup eileen]Me. Okay. I'm — I'm okay. I'm also four-thirty awake some mornings. Different reason, same hour. And I've been thinking — Bianca.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_eileen/041.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have been thinking about the fact that there are, in this town, several women who are, on most mornings, four-thirty awake for one reason or another.",
+      "text": "There are a lot of women in this town who are wide awake at four-thirty, for one reason or another. I've started counting.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_eileen/042.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "And I have been thinking that the four-thirty hour might — might be a thing some of us could, sometimes, do together.",
+      "text": "And I've been thinking maybe the four-thirty hour could be a thing some of us did together. Sometimes.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch11_eileen/043.ogg"
     },
@@ -270,41 +270,41 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I am not — I am not proposing anything. I am floating. I am floating because I had the cinnamon rolls and I thought of you. I am — Bianca.",
+      "text": "I'm not proposing anything. I'm floating. I'm floating because I had cinnamon rolls and I thought of you. I'm — Bianca, I'm nervous. Let me finish.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/046.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I am thinking that, sometimes, on some Tuesdays, two or three of us could come over here at five in the morning with coffee, and we could sit at this table, and we could not, for an hour, perform okay for each other.",
+      "text": "Some Tuesdays, maybe, two or three of us come over here at five in the morning with coffee and sit at this table and, for one hour, don't perform okay for each other.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/047.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "We would not fix anything. We would just be the women at the four-thirty table.",
+      "text": "We don't fix anything. We're just the women at the four-thirty table.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/048.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "And then at six thirty we would all go home and I would put Jim's lunch together for the day and you would start your morning for Sammy and Anita Kowalski would go to bed because she'd be coming off the night shift.",
+      "text": "And at six-thirty everybody goes home. I make Jim's lunch. You start Sammy's morning. Anita Kowalski goes to bed, because she'd be coming off nights.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/049.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "It would be — it would be a small thing. It would not be a group. It would be the small thing it would be.",
+      "text": "It'd be small. It wouldn't be a group. God, not a group. It'd just be the small thing it is.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/050.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Bianca, at the table, does not, for a long moment, respond.",
+      "text": "[shot:insert table]Bianca doesn't answer for a long moment.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/051.mp3"
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "t": "narrate",
-      "text": "She thinks: and now Eileen Henderson is sitting at my kitchen table at eight oh-three on a Monday morning with a bag of cinnamon rolls and is, in her gentle way, asking whether the four-thirty hour might also, sometimes, be the four-thirty table.",
+      "text": "She thinks: and now Eileen Henderson is at my kitchen table on a Monday morning with a bag of cinnamon rolls, asking, in her gentle way, whether the four-thirty hour could sometimes be the four-thirty table.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/057.mp3"
     },
     {
@@ -344,18 +344,18 @@
     },
     {
       "t": "narrate",
-      "text": "She is, she registers, slightly surprised by this.",
+      "text": "It surprises her a little.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/059.mp3"
     },
     {
       "t": "narrate",
-      "text": "She had not, at four eleven, predicted that she was going to say yes to anything today.",
+      "text": "At four eleven this morning she wouldn't have bet on saying yes to anything today.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/060.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Eileen. I would like that. Not — not every morning. Not even most. But once in a while. Yes.",
+      "text": "Eileen. I'd like that. Not every morning. Not even most. But once in a while. Yes.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/061.mp3"
     },
@@ -386,7 +386,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Eileen. Tomorrow.",
+      "text": "Eileen. Tomorrow? You don't waste time.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch11_eileen/066.mp3"
     },
@@ -414,21 +414,21 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I have plenty of coffee.",
+      "text": "I have so much coffee, Eileen.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch11_eileen/070.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I'll bring it anyway. The kind I like is from the place on Magnolia. You'll like it.",
+      "text": "I'll bring it anyway. The kind I like, from the place on Magnolia. You'll like it.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch11_eileen/071.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Okay.",
+      "text": "Fine. Bring the coffee.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/072.mp3"
     },
@@ -440,21 +440,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Anita Kowalski is on the night shift tonight. She is off tomorrow morning. I am going to, when I leave here, drive over to the Kowalskis' and see if Anita wants to be at the table tomorrow too. If she does, she is welcome.",
+      "text": "Anita Kowalski's on nights tonight, off tomorrow morning. When I leave here I'm going to drive over and ask if she wants to come too. If she does, she's welcome.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/074.ogg"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "If she doesn't, she is welcome to come the time after. Or the time after that. Or never. The table will be the table. People will come or not come.",
+      "text": "If she doesn't, she's welcome the time after. Or the time after that. Or never. The table's the table. People come or they don't.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/075.ogg"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Okay.",
+      "text": "Anita would like that. I think.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/076.mp3"
     },
@@ -468,14 +468,14 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/078.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]I have wanted to do this since June. I have been waiting until I thought you would say yes. I am sorry it took me this long. I should have come earlier.",
+      "text": "[shot:closeup person_b]I've wanted to do this since June. I was waiting until I thought you'd say yes. I'm sorry it took me this long. I should've come sooner.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch11_eileen/079.mp3"
     },
@@ -487,7 +487,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Eileen. You came at the right time. Don't be sorry. I would have said no, in June. I am — I am ready, today, to say yes. That is — that is the thing that matters. You came when I was ready. Thank you.",
+      "text": "Eileen. You came at the right time. Don't be sorry. In June I'd have said no and shut the door on you. Today I'm ready to say yes. That's what matters. You came when I was ready. Thank you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/081.mp3"
     },
@@ -538,27 +538,27 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup bianca]They do not, in the forty minutes, talk about Mike.",
+      "text": "[shot:closeup bianca]They don't talk about Mike.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/091.mp3"
     },
     {
       "t": "narrate",
-      "text": "They do not, in the forty minutes, talk about Jim's confession.",
+      "text": "They don't talk about Jim's confession.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/092.mp3"
     },
     {
       "t": "narrate",
-      "text": "They do not, in the forty minutes, talk about the substation, which has been, since July, an empty building with a FOR SALE sign in the front window that nobody has, in the six weeks the sign has been up, called about.",
+      "text": "They don't talk about the substation, an empty building since July with a FOR SALE sign in the front window that nobody, in six weeks, has called about.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/093.mp3"
     },
     {
       "t": "narrate",
-      "text": "They do not, in the forty minutes, talk about NexCorp.",
+      "text": "They don't talk about NexCorp.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/094.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]They talk about the small things that two women in their late forties talk about, in a kitchen, on a Monday morning, when they have decided, together, that this is going to be one of the hours in which they do not perform anything.",
+      "text": "[shot:establish_b]They talk about the small things two women in their late forties talk about in a kitchen on a Monday morning, once they've decided, together, that for one hour they aren't performing anything.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/095.mp3"
     },
     {
@@ -573,7 +573,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert doorway]At eight forty-six Eileen leaves.",
+      "text": "[shot:insert doorway]Then Eileen goes.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/098.mp3"
     },
     {
@@ -597,7 +597,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_away 0.25 @42%]Eileen goes to her Honda. Eileen pulls out. Eileen drives off.",
+      "text": "[sfx:vn_pull_away 0.25 @42%]Eileen gets in her Honda, waves too big, and drives off.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/102.mp3"
     },
     {
@@ -616,17 +616,17 @@
     },
     {
       "t": "narrate",
-      "text": "She thinks, at the sink: I am going to call my brother.",
+      "text": "At the sink she thinks: I'm going to call my brother.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/106.mp3"
     },
     {
       "t": "narrate",
-      "text": "She thinks: I am going to call him today. Not Tuesday. Today.",
+      "text": "Today. Not Tuesday. Today.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/107.mp3"
     },
     {
       "t": "narrate",
-      "text": "She thinks: I am going to ask him about the radio.",
+      "text": "I'm going to ask him about the radio.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/108.mp3"
     },
     {
@@ -657,7 +657,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Carlos. Hey, it's me. I — I want to ask you something. About Dad's radio. The one he was working on when he died. Do you still have it. Call me back when you can.",
+      "text": "Carlos. Hey, it's me. I — I want to ask you something. About Dad's radio. The one he was working on when he died. Do you still have it? Call me back. When you can. It's not an emergency. It's me. Okay. Bye.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch11_eileen/114.mp3"
     },
@@ -697,7 +697,7 @@
     },
     {
       "t": "narrate",
-      "text": "The cicadas, by nine fourteen, are at their full pitch.",
+      "text": "By now the cicadas are at full pitch.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/122.mp3"
     },
     {

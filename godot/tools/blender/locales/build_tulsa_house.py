@@ -152,13 +152,18 @@ def build_show():
     make_box("Bar_Foot_Rail_Mounted", (bx + 0.32, 4.6, 0.20), (0.04, 3.4, 0.04), BRASS)
     for k in range(3):
         make_cyl(f"Bar_Foot_Rail_Post_{k}", (bx + 0.32, 3.1 + k * 1.5, 0.09), 0.015, 0.18, BRASS, segments=6)
+    # (2026-12-21) the back bar fits the wall BETWEEN the two windows: its
+    # shelves ran 3.0..6.2 when the windows came (2026-10-22), across both
+    # openings and through both drapes, a bottle standing in each window.
+    # The drapes leave y 3.30..5.70; the shelves and the mirror take 3.35..5.65,
+    # standing on the panelling's face (x -5.88), not 1 cm into the boards.
     for lvl in range(3):
-        make_box(f"Bar_Back_Shelf_{lvl}", (-5.9 + 0.16, 4.6, 1.30 + lvl * 0.42), (0.30, 3.2, 0.03), (0.30, 0.20, 0.14, 1.0))
-        for k in range(10):
+        make_box(f"Bar_Back_Shelf_{lvl}", (-5.9 + 0.175, 4.5, 1.30 + lvl * 0.42), (0.30, 2.30, 0.03), (0.30, 0.20, 0.14, 1.0))
+        for k in range(7):
             col = ((0.20, 0.06, 0.08, 1.0), (0.30, 0.30, 0.12, 1.0), (0.40, 0.20, 0.10, 1.0))[(k + lvl) % 3]
-            make_lathe(f"Bar_Bottle_{lvl}_{k}", (-5.9 + 0.16, 3.2 + k * 0.30, 1.315 + lvl * 0.42),
+            make_lathe(f"Bar_Bottle_{lvl}_{k}", (-5.9 + 0.175, 3.6 + k * 0.30, 1.315 + lvl * 0.42),
                        [(0.0, 0.0), (0.04, 0.0), (0.04, 0.20), (0.015, 0.26), (0.015, 0.32), (0.0, 0.32)], col, segments=8)
-    make_box("Bar_Back_Mirror_Mounted", (-5.9 + 0.01, 4.6, 2.40), (0.02, 3.0, 0.50), (0.60, 0.64, 0.64, 1.0))
+    make_box("Bar_Back_Mirror_Mounted", (-5.9 + 0.03, 4.5, 2.40), (0.02, 2.30, 0.50), (0.60, 0.64, 0.64, 1.0))
     for k in range(4):
         make_lathe(f"Bar_Wine_Ready_{k}", (bx, 3.4 + k * 0.30, 1.14), [(0.0, 0.0), (0.04, 0.0), (0.04, 0.22), (0.014, 0.28),
                                                                    (0.014, 0.34), (0.0, 0.34)], (0.24, 0.06, 0.08, 1.0), segments=8)

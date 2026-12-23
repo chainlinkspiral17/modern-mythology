@@ -61,7 +61,7 @@
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "[beat:hit][shot:closeup tem]\"Yeah.\""
+   "text": "[beat:hit][shot:closeup tem]\"Go on.\""
   },
   {
    "t": "say",
@@ -73,49 +73,49 @@
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "\"Take it.\""
+   "text": "\"I'll take it.\""
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "\"Some of what you just said is true. The image-protecting part is true. I have watched you do that for the two years I have known you and I have, on a couple of occasions, thought you were doing it and not said anything."
+   "text": "\"Some of what you said is true. The image-protecting part is true. I've watched you do it for the two years I've known you, and a couple of times I thought, there she goes, and I didn't say anything."
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "I am going to start saying something. That part, the apology is good. I take it.\""
+   "text": "I'm going to start saying something. That part — the apology — is good. I'll take it.\""
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "[shot:closeup person]\"The other part — the part where you say you made all of us wait and you made Cale wait and you made the patches wait — that part is too much. You did not make the patches wait. The patches are not on a schedule you set."
+   "text": "[shot:closeup person]\"The other part — the part where you made all of us wait and made Cale wait and made the patches wait — that's too much. You did not make the patches wait. The patches are not on a schedule you set."
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "You did not make Cale wait. Cale told Lena he was tired of waiting. He chose to wait. He could have come to any of us at any point in the last two years and he didn't, and that's on him as much as it's on you."
+   "text": "You didn't make Cale wait. Cale told Lena he was tired of waiting. He chose to. He could have walked into any one of our places any time in two years, and he didn't, and that's on him as much as it's on you."
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "You do not get to take that on.\""
+   "text": "You don't get to carry that too. You don't get to carry everything. Believe me. I've tried.\""
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "\"You did make us wait. That part you can have. The rest — Tem. Stop. You're doing it again. The big apology is also a kind of image-protecting."
+   "text": "\"You did make us wait. That part you can have. The rest — Tem. Stop. You're doing it again. The big apology is image-protecting too."
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "It's the version where you are the person who can identify everything she did wrong and itemize it for the table. Don't itemize for us. We don't need the itemization. We just need you to be in the room.\""
+   "text": "It's the version where you're the person who can find everything she did wrong and itemize it for the table. Don't itemize for us. We don't need the list. We just need you in the room.\""
   },
   {
    "t": "narrate",

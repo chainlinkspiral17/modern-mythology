@@ -36,7 +36,7 @@
       "t": "narrate"
     },
     {
-      "text": "The building was three blocks from Board Lords if you cut across the small wood by the path. Kai cut across. He was at Finn's door at eleven-twenty-six.",
+      "text": "The building was three blocks from Board Lords if you cut across the small wood by the path. Kai cut across. He was at Finn's door in eight minutes flat.",
       "t": "narrate"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "char": "kai",
-      "text": "Hawaiian shirt guy. South end. The creep my mom told me about when I was eighteen.",
+      "text": "Hawaiian shirt. Cedar Place. The porch we used to ride past fast. The one my mom told me to stay away from when I was eighteen.",
       "expr": "neutral",
       "t": "say"
     },
@@ -139,7 +139,7 @@
     },
     {
       "char": "finn",
-      "text": "Did he say who they was.",
+      "text": "Did he say who 'they' was.",
       "expr": "neutral",
       "t": "say"
     },
@@ -165,7 +165,7 @@
     },
     {
       "char": "finn",
-      "text": "He came in at eleven-oh-six and asked you about me.",
+      "text": "He came into your shop. On a Sunday. And asked you about me.",
       "expr": "neutral",
       "t": "say"
     },
@@ -207,7 +207,7 @@
     },
     {
       "char": "kai",
-      "text": "Ninety seconds. Maybe two minutes.",
+      "text": "Two minutes. Felt like a year.",
       "expr": "neutral",
       "t": "say"
     },
@@ -219,25 +219,25 @@
     },
     {
       "char": "kai",
-      "text": "Tem went where.",
+      "text": "Tem went WHERE.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Tem met a man named Brandon Tillman three times in 2050 at the museum-town museum. Brandon was a man who had been investigating something. Tem told me about it yesterday afternoon at the cabin. Brandon died a year ago.",
+      "text": "Tem met a man named Brandon Tillman three times in 2050, at the museum-town museum. He'd been investigating something. She told me yesterday afternoon at the cabin. He died a year ago.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "The wood the crow has been bringing me — these three pieces — Tem thinks they are pieces of evidence Brandon collected. Tem thinks Brandon meant for them to come to me. The crow used to belong to Brandon, by Tem's reading.",
+      "text": "The wood the crow keeps bringing me — these three — Tem thinks it's evidence Brandon collected. Meant to come to me. The crow was his.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Brandon trained the crow to bring me the wood after he died. It has been doing that for nine months.",
+      "text": "He taught it to bring me the wood after he was gone. Nine months it's been doing that. Nine months, Kai, and I thought it just liked me.",
       "expr": "neutral",
       "t": "say"
     },
@@ -247,7 +247,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]You were going to tell me when.",
+      "text": "[shot:closeup person]And you were going to tell me when, exactly.",
       "expr": "neutral",
       "t": "say"
     },
@@ -431,7 +431,7 @@
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "Okay. Yeah. Okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -447,7 +447,7 @@
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "Fine. You drive like somebody's grandmother, but fine.",
       "expr": "neutral",
       "t": "say"
     },
@@ -465,7 +465,7 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]All right.",
+      "text": "[shot:closeup person]Okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -474,7 +474,7 @@
       "t": "narrate"
     },
     {
-      "text": "[beat:still]Which Finn had also never done in the four years Kai had known him, and the locking was the small thing that registered, more than anything else that morning, that something had changed.",
+      "text": "[beat:still]Which Finn had also never done in the fifteen years Kai had known him, and the locking was the small thing that told him, more than anything else that morning, that something had changed.",
       "t": "narrate"
     },
     {
@@ -498,7 +498,7 @@
       "t": "narrate"
     },
     {
-      "text": "[mood:day_bright][shot:insert patch]The drive out of town went past Board Lords. Kai looked at the sanderling patch through the rain-streaked window as they passed. He looked at his own shop with the CLOSED sign in the door at eleven-thirty-five on a Sunday morning.",
+      "text": "[mood:day_bright][shot:insert patch]The drive out of town went past Board Lords. Kai looked at the sanderling patch through the rain-streaked window as they passed. He looked at his own shop with the CLOSED sign in the door on a Sunday morning.",
       "t": "narrate"
     },
     {
@@ -521,7 +521,7 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say"
     },
@@ -539,7 +539,7 @@
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Cool. Great. Love that.",
       "expr": "neutral",
       "t": "say"
     },
@@ -551,7 +551,7 @@
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "Okay. I believe you. I always believe you. That's the problem.",
       "expr": "neutral",
       "t": "say"
     },
@@ -563,7 +563,7 @@
     },
     {
       "char": "kai",
-      "text": "What tower.",
+      "text": "The tower? Second-gate tower?",
       "expr": "neutral",
       "t": "say"
     },
@@ -596,7 +596,7 @@
       "t": "narrate"
     },
     {
-      "text": "He had skated the access road as a sixteen-year-old and gotten stopped at the gate by a drone that had asked him, in a synthesized voice, to please leave. He had laughed about it for weeks.",
+      "text": "He had skated the access road at sixteen — Finn on his bike behind him, Lena with her sketchbook — and a drone had stopped them at the second gate and asked them, in a synthesized voice, to please leave. They'd laughed about it for weeks. Second gate turned into the thing they said when something was as far as they'd go.",
       "t": "narrate"
     },
     {
@@ -617,13 +617,13 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Second gate.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "Not this time.",
       "expr": "neutral",
       "t": "say"
     },
@@ -650,7 +650,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup tem]They got to the cabin at twelve-twelve. Tem was on the porch with a coffee in her hand. She had heard the truck on the road and come out to see who it was.",
+      "text": "[shot:closeup tem]They got to the cabin a little after noon. Tem was on the porch with a coffee in her hand. She'd heard the truck on the road and come out to see who it was.",
       "t": "narrate"
     },
     {
@@ -685,7 +685,7 @@
     },
     {
       "char": "finn",
-      "text": "A man named Roy Hummel came into Kai's shop forty minutes ago and asked Kai whether I have been in possession of materials belonging to the museum-town historical society.",
+      "text": "Roy Hummel came into Kai's shop forty minutes ago and asked him whether I've got materials that belong to the museum-town historical society.",
       "expr": "neutral",
       "t": "say"
     },

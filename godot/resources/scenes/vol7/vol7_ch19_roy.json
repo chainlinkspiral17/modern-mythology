@@ -51,7 +51,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert bowl]The bowls were warm — Per registered the warmth as he sat, the air around the bowls at maybe sixty-seven against the cabin's sixty-three, the warmth coming off the cedar and not from anything else in the room.",
+   "text": "[shot:insert bowl]The bowls were warm — Per felt it as he sat, the air around them maybe sixty-seven against the cabin's sixty-three, the warmth coming off the cedar and nothing else.",
    "t": "narrate"
   },
   {
@@ -95,12 +95,12 @@
   },
   {
    "char": "per",
-   "text": "She was holding herself together at the kitchen all afternoon. By what I could see, she was at the edge of weeping for four hours. She did not weep. She was at the kitchen with Greta. Greta did not ask her to weep. Greta made soup.",
+   "text": "She held herself together in the kitchen all afternoon. From what I could see she was at the edge of weeping for four hours, and didn't. Greta didn't ask her to. Greta made soup.",
    "t": "say"
   },
   {
    "char": "per",
-   "text": "[shot:closeup person]The three of us were at the kitchen and Marit was at the edge for four hours. She has gone up to her room now to lie down. She will be down for the stew at five-thirty.",
+   "text": "[shot:closeup person]The three of us were in the kitchen and Marit was at the edge for four hours. She's gone up to lie down now. She'll be down for the stew at half past five.",
    "t": "say"
   },
   {
@@ -130,7 +130,7 @@
   },
   {
    "char": "tem",
-   "text": "She's doing what she's doing because she's one of the people who has been at this work the longest. One of the carriers. The carriers are at the moment now. Your mother is doing what a person does at the moment of the work she has been doing.",
+   "text": "She's doing what she's doing because she's one of the people who've been at this work the longest. The carriers are at the moment now. Your mother is doing what a person does when the thing she's carried for forty-six years finally arrives.",
    "t": "say"
   },
   {
@@ -198,7 +198,7 @@
   },
   {
    "char": "per",
-   "text": "Yeah.",
+   "text": "Yes?",
    "t": "say"
   },
   {
@@ -208,7 +208,7 @@
   },
   {
    "char": "per",
-   "text": "Yeah.",
+   "text": "Yes. I know.",
    "t": "say"
   },
   {
@@ -218,7 +218,7 @@
   },
   {
    "char": "per",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]Me too, Tem.",
    "t": "say"
   },
   {
@@ -226,11 +226,11 @@
    "t": "bg"
   },
   {
-   "text": "[mood:dusk][shot:insert truck]Roy came up the road at four-twelve. His F-100 — the only one still on the road in town, by Per's count. Per had seen it parked on Cedar Place when he had walked past two summers ago.",
+   "text": "[mood:dusk][shot:insert truck]Roy came up the road a little after four, in his F-100 — the only one still on the road in town, as far as Per knew. He'd seen it parked on Cedar Place two summers ago.",
    "t": "narrate"
   },
   {
-   "text": "He had not, until today, registered that he had been registering Roy's truck for years.",
+   "text": "He hadn't realized, until today, that he'd been noticing Roy's truck for years.",
    "t": "narrate"
   },
   {
@@ -238,11 +238,11 @@
    "t": "narrate"
   },
   {
-   "text": "He looked at the cabin. He looked at it for what Per could see from the porch was a count he was taking.",
+   "text": "He looked at the cabin. From the porch, Per watched him take a long count over it.",
    "t": "narrate"
   },
   {
-   "text": "Roy was, by Per's read of him from the porch, a man who had been at the road below this cabin some number of times in the past twenty-one years without coming up. Roy had been at the road's start. Roy had not been at the cabin.",
+   "text": "Roy was — Per could read it from the porch — a man who had come to the bottom of this road some number of times in twenty-one years and never once come up.",
    "t": "narrate"
   },
   {
@@ -386,7 +386,7 @@
    "t": "narrate"
   },
   {
-   "text": "Roy set the bowl on the table beside Marit's. The four were now in the bakery's row, transposed to the cabin's table. Per registered, looking at the four, that they had arrived where they had been waiting to be.",
+   "text": "Roy set the bowl beside Marit's. The bakery's row, moved up to the cabin's table. Looking at the four, Per understood that they had arrived where they'd been waiting to be.",
    "t": "narrate"
   },
   {

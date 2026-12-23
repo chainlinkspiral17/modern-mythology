@@ -38,19 +38,19 @@
       "t": "narrate"
     },
     {
-      "text": "She had said Roy in a voice that was not the voice she had been using with him. She had pushed back. The pushing back had felt good at the time.",
+      "text": "She'd said Roy in a voice that wasn't the one she'd been using with him. She'd pushed back. It had felt good. For about a minute.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]It also gave Roy a piece of information he had not had before walking in, which was that she could be made to push back. Tem had told them yesterday: the danger is being known by the wrong thing.",
+      "text": "[shot:establish]It had also told Roy something he hadn't known walking in: she could be made to push back. Tem had said it last night \u2014 the danger is being known by the wrong thing.",
       "t": "narrate"
     },
     {
-      "text": "She had let the wrong thing know her this morning a little better than it had known her at eleven-fifty-eight.",
+      "text": "And she'd just let the wrong thing know her a little better.",
       "t": "narrate"
     },
     {
-      "text": "She picked up her phone and called Tem. It rang four times. Tem picked up on the fifth.",
+      "text": "She called Tem. Four rings. Tem picked up on the fifth.",
       "t": "narrate"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "char": "lena",
-      "text": "Yes.",
+      "text": "Yep. He knows.",
       "expr": "neutral",
       "t": "say"
     },
@@ -118,13 +118,13 @@
     {
       "char": "tem",
       "via": "call",
-      "text": "He saw me react. I gave it to him.",
+      "text": "Did he see you react?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "You gave him a half-second. He probably already had it. The half-second was confirmation. Don't carry it too hard.",
+      "text": "For half a second. I gave it to him. He probably already had it \u2014 the half-second was just confirmation. Tell me not to carry it too hard.",
       "expr": "neutral",
       "t": "say"
     },
@@ -144,16 +144,16 @@
       "t": "narrate"
     },
     {
-      "text": "She had been at the bookstore for five hours running a Monday alone, had handled three customers and a hold and a child crying in the doorway and a man whose existence in her shop she had been managing for two and a half years walking in and asking her about her private correspondence,",
+      "text": "She'd been running the bookstore alone for five hours \u2014 three customers and a hold and a kid crying in the doorway and a man she'd been managing for two and a half years asking about her private mail,",
       "t": "narrate"
     },
     {
-      "text": "and Tem on the other end of the line was asking how she was, and she did not know. She had not asked herself. She had not been doing the kind of thinking that included that question.",
+      "text": "and Tem was on the other end of the line asking how she was, and she didn't know. She hadn't asked herself. She hadn't been doing the kind of thinking that had room for that question.",
       "t": "narrate"
     },
     {
       "char": "lena",
-      "text": "I don't know yet.",
+      "text": "I don't know. I genuinely don't know. Ask me later.",
       "expr": "neutral",
       "t": "say"
     },
@@ -173,7 +173,7 @@
     },
     {
       "char": "lena",
-      "text": "All right.",
+      "text": "Okay. Two.",
       "expr": "neutral",
       "t": "say"
     },
@@ -186,7 +186,7 @@
     },
     {
       "char": "lena",
-      "text": "All right.",
+      "text": "I won't. I'll lock it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -195,19 +195,19 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert counter]Mrs. Marsden's husband came in at twelve-twenty for a book he had ordered. Lena gave it to him. He paid in tokens.",
+      "text": "[shot:insert counter]Mrs. Marsden's husband came in for a book he'd ordered. Lena gave it to him. He paid in tokens.",
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pen 0.35 @66%]A woman she did not know came in at one-fifteen and asked for the Inga monograph. Lena pulled it from the office hold, took the cash, wrote the name down in the hold ledger as Petra had taught her to do.",
+      "text": "[sfx:vn_pen 0.35 @66%]A woman she didn't know came in and asked for the Inga monograph. Lena pulled it from the hold, took the cash, and wrote the name in the ledger the way Petra had taught her.",
       "t": "narrate"
     },
     {
-      "text": "A drone passed low over Hemlock at one-thirty-five, north to south, doing whatever it was doing at that hour. Lena registered the drone the way she registered drones, which was as a thing that was always somewhere in the sky. The drone went past and was gone.",
+      "text": "A drone passed low over Hemlock, north to south, doing whatever drones did at that hour. Lena watched it the way she'd watched drones since the one on the tower road, which was without wanting to. It went past and was gone.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]Tem came in at one-fifty-eight.",
+      "text": "[shot:establish]Tem came in just before two.",
       "t": "narrate"
     },
     {
@@ -236,25 +236,25 @@
     },
     {
       "char": "lena",
-      "text": "Petra.",
+      "text": "Petra's not back yet.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Should be back by three.",
+      "text": "She said three? I'll take three.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I'll wait with you.",
+      "text": "Wait with me.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "All right.",
+      "text": "That's why I came.",
       "expr": "neutral",
       "t": "say"
     },

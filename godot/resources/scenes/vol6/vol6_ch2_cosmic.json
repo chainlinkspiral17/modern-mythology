@@ -40,21 +40,21 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert rack]She has been re-alphabetizing the indie rack since ten. Rick had not asked her to.",
+      "text": "[shot:insert rack]She's been re-alphabetizing the indie rack since ten. Nobody asked her to. It's what she does with her hands when her head won't stop.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/007.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Rick was, in fact, napping in the back office when she'd come in at nine-forty-five with two iced coffees from the Kwik Stop — one for him, one for her — and had set his on the counter and gone to the indie rack without a word.",
+      "text": "[shot:establish]Rick was asleep in the back office when she came in with two iced coffees from the Kwik Stop — one for him, one for her. She put his on the counter and went to the rack without a word.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/008.ogg"
     },
     {
       "t": "narrate",
-      "text": "Rick had not woken up for another forty minutes."
+      "text": "Rick didn't wake up for another forty minutes."
     },
     {
       "t": "narrate",
-      "text": "When he had, he had come out of the back office, nodded at the coffee, nodded at Maya, taken his coffee, and returned to the office to do whatever it was Rick did in the office when the store was quiet, which was, as far as Maya could tell, mostly sit.",
+      "text": "When he did, he came out, nodded at the coffee, nodded at Maya, took the coffee, and went back into the office to do whatever Rick does in there when the store is quiet — which, as far as Maya can tell, is mostly sit and think about the nineties.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/010.mp3"
     },
     {
@@ -82,7 +82,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Morning. Can I help you?\"",
+      "text": "\"Morning! Hi. Can I help you? We have — comics. Obviously.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/015.mp3"
     },
     {
@@ -117,12 +117,12 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"One second.\"",
+      "text": "[shot:closeup person]\"...One second.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[view:cosmic_comics_back_office]She goes to the back office. Rick is at the desk, reading the Love and Rockets volume again. He has been reading that specific volume for three days now. Maya has noticed.",
+      "text": "[view:cosmic_comics_back_office]She goes to the back office. Rick's at the desk, reading the same Love and Rockets volume he's been reading for three days. Maya has noticed. Maya notices everything. It's a curse.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/021.mp3"
     },
     {
@@ -139,7 +139,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Rick. Someone's here to see you. She said to tell you she's the friend of the friend. From the piece.\"",
+      "text": "\"Rick. There's a lady here for you. She said to say she's 'the friend of the friend. From the piece.' Which is the most spy-novel sentence anyone has ever said in this store.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/024.mp3"
     },
     {
@@ -172,7 +172,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Okay.\"",
+      "text": "\"Okay. Tap twice. Got it. Like a — got it.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/029.mp3"
     },
     {
@@ -212,7 +212,7 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "Rick is a node. My grandmother is a node. F.T. is a node. Whatever the network is, it has already been running in this town before I got here. I have been inserted into it. I do not yet know what my own position is.",
+      "text": "Rick's a node. Grandma's a node. F.T.'s a node. Whatever this network is, it was running before I got here, and somebody plugged me into it, and nobody gave me the manual. I don't even know what I'm for yet.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/036.mp3"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup rick]At 12:02, Rick finally emerges. He looks older than he had at nine. He crosses to the counter. He says, in the small careful voice he uses for things he means:",
+      "text": "[shot:closeup rick]When Rick finally comes out, he looks older than he did this morning. He crosses to the counter and says, in the small careful voice he saves for things he means:",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/041.mp3"
     },
     {
@@ -256,7 +256,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Okay.\"",
+      "text": "\"...Okay.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/043.mp3"
     },
     {
@@ -274,7 +274,7 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "This is the test. He already knows. The question is whether I lie or tell the truth.",
+      "text": "This is a test. He already knows. The only question is whether I lie. I'm a terrible liar. My face does a thing.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/046.mp3"
     },
     {
@@ -300,7 +300,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Three things. He said Diego is alive. He said the water tower is rebroadcasting my grandmother's shortwave. And he said my dad is the reason F.T. can reach me.\"",
+      "text": "\"Three things. Diego's alive. The water tower is rebroadcasting my grandmother's shortwave. And my dad is the reason F.T. can reach me. Which — I have questions about. Many questions.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/050.mp3"
     },
     {
@@ -314,7 +314,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Is that true?\"",
+      "text": "\"Is it true? Any of it?\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/052.mp3"
     },
     {
@@ -340,7 +340,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Who is F.T.\"",
+      "text": "\"Who IS F.T.?\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/056.mp3"
     },
     {
@@ -366,7 +366,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Where is he.\"",
+      "text": "\"Where is he?\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/060.mp3"
     },
     {
@@ -394,7 +394,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"Okay.\"",
+      "text": "[shot:closeup person]\"...Fine. Okay. Fine.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/064.mp3"
     },
     {
@@ -413,7 +413,7 @@
       "t": "say",
       "char": "Rick",
       "expr": "neutral",
-      "text": "Inside there will be an envelope. Bring the envelope back. Don't open it. Bring me my sandwich from the deli across the street while you're there. Turkey, no mayo, extra pickle. Here's twenty for the sandwich and the gas.\"",
+      "text": "Inside there'll be an envelope. Bring the envelope back. Don't open it. And bring me my sandwich from the deli across the street. Turkey, no mayo, extra pickle. Here's twenty for the sandwich and a Gatorade, because you're biking.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/067.ogg"
     },
     {
@@ -425,14 +425,14 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"New Auburn's forty minutes each way, Rick.\"",
+      "text": "\"New Auburn's forty minutes each way, Rick. On a bike. In June. In Texas.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/069.mp3"
     },
     {
       "t": "say",
       "char": "Rick",
       "expr": "neutral",
-      "text": "\"I know. I'm giving you the afternoon. Close the store when you get back and take off. I'll settle up with you Friday.\"",
+      "text": "\"I know. I'm giving you the afternoon. Lock up when you get back and take off. I'll settle up with you Friday.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/070.mp3"
     },
     {
@@ -453,7 +453,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Yeah.\"",
+      "text": "\"Yeah?\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/073.mp3"
     },
     {
@@ -467,7 +467,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"That's what he said, too.\"",
+      "text": "\"That's what he said too. Word for word. That's — honestly, that's a little creepy.\"",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/075.mp3"
     },
     {

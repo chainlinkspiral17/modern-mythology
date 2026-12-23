@@ -47,13 +47,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]Ben, in the driver's seat, does not start the engine.",
+   "text": "[mood:night]Ben doesn't start the engine. The windows fog up almost immediately. Four people, one bench seat, a lot of knees.",
    "voice": "assets/audio/voice/vol6_ch5_truck/008.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person]Okay. We have eight minutes. Go. What does everyone know that the others don't.",
+   "text": "[shot:closeup person]Eight minutes. Everybody says what they know that nobody else does. Go.",
    "voice": "assets/audio/voice/vol6_ch5_truck/009.mp3"
   },
   {
@@ -102,55 +102,55 @@
   },
   {
    "t": "narrate",
-   "text": "Maya goes first. Maya says, in a flat steady voice that surprises Sam:",
+   "text": "Maya goes first, which surprises everyone, including Maya.",
    "voice": "assets/audio/voice/vol6_ch5_truck/016.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya]Rick told me yesterday. F.T. is Frasier Temple. He lives in a warehouse in Graustark. He is a friend of my father's.",
+   "text": "[shot:closeup maya]Okay. Rick told me yesterday. F.T. is Frasier Temple. He lives in a warehouse in Graustark, and he was friends with my dad, which — I'm still processing that, so nobody look at me.",
    "voice": "assets/audio/voice/vol6_ch5_truck/017.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "He has been running what he calls imps — some kind of software — through the electronic systems of this subdivision for some period of time. His imps are how he knows what he knows.",
+   "text": "He runs these things he calls imps. Software, kind of? Through basically every electronic system in the subdivision. That's how he knows things. He's like the Oracle, if the Oracle lived in a warehouse and didn't return calls.",
    "voice": "assets/audio/voice/vol6_ch5_truck/018.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "He told Rick they are fond of me, which is an unusual sentence.",
+   "text": "He told Rick the imps are 'fond of me.' Which is the strangest compliment I've ever gotten, and once a substitute teacher complimented my handwriting while crying.",
    "voice": "assets/audio/voice/vol6_ch5_truck/019.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "He told Rick they are moving Diego tomorrow morning from the east-side building to Zone-G, whatever Zone-G is, and that the intercept happens Friday morning, and that the sedan people are handling the mechanics.",
+   "text": "And — they're moving Diego tomorrow morning. From the east-side building to someplace called Zone-G. The intercept's Friday morning. The sedan people are doing the — the actual part.",
    "voice": "assets/audio/voice/vol6_ch5_truck/020.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "The sedan people have a name?",
+   "text": "The sedan people have NAMES?",
    "voice": "assets/audio/voice/vol6_ch5_truck/021.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "The woman is Claire Moyer. She's with the Houston Chronicle. She is working on a piece. Her partner is — I don't know his name. I think he's her brother. My grandmother has met them. My grandmother vouched.",
+   "text": "The woman's Claire Moyer. Houston Chronicle, she's writing something. Her partner — I don't know his name. I think maybe her brother? Same eyebrows. My grandmother met them. She vouched.",
    "voice": "assets/audio/voice/vol6_ch5_truck/022.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup person]Okay.",
+   "text": "[shot:closeup person]Your grandmother vouched for Sunburn Man.",
    "voice": "assets/audio/voice/vol6_ch5_truck/023.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Okay. Sam?",
+   "text": "Sam. You're up.",
    "voice": "assets/audio/voice/vol6_ch5_truck/024.mp3"
   },
   {
@@ -194,60 +194,60 @@
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup sam]Detective Hernando Ramirez, NAPD. Came into the Kwik Stop Wednesday. Told me the PSA deleted my missing-persons report. Gave me a fake-name card. Told me to save him as Dr. Patel.",
+   "text": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Patel. It's a whole thing.",
    "voice": "assets/audio/voice/vol6_ch5_truck/030.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Told me my dad is — and I am quoting — doing what he is told, and he is good at keeping the town quiet while he does it. He is not, as far as I can tell, the bad guy in this.",
+   "text": "He said my dad — quote — does what he's told and keeps the town quiet while he does it. He said Dad's not the bad guy. He's the middle. Which, cool. Love being the daughter of the middle.",
    "voice": "assets/audio/voice/vol6_ch5_truck/031.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "He is realizing that he may have to decide which side of the road he is standing on. Ramirez is — he's a good guy. He's off the books on this. He's outside the subdivision's PSA jurisdiction.",
+   "text": "He said my dad's figuring out which side of the road he's on. And Ramirez is — I think he's okay? He's outside the subdivision. The PSA can't touch him.",
    "voice": "assets/audio/voice/vol6_ch5_truck/032.ogg"
   },
   {
    "t": "narrate",
-   "text": "Ben nods.",
+   "text": "Ben nods, slowly. Filing it.",
    "voice": "assets/audio/voice/vol6_ch5_truck/033.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "And. Last night at dinner my dad — my dad told me about a safe deposit box at the Bank of New Auburn on Live Oak. Box number 287. The key is in his sock drawer.",
+   "text": "And then last night at dinner my dad tells me about a safe deposit box. Bank of New Auburn. Live Oak. Box 287. Key's in a tin in his sock drawer. Like a spy movie, except it's my dad. And his socks.",
    "voice": "assets/audio/voice/vol6_ch5_truck/034.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "He said if anything happens to him, what I need to know is in that box. He said he is choosing the accounting. He is not dying. He said I love you. He left at seven-thirty to handle something.",
+   "text": "He said if anything happens to him, it's all in the box. He said when he answers for it, that's his choice. He said he's not dying. He said he loves me. Then he got a text and left.",
    "voice": "assets/audio/voice/vol6_ch5_truck/035.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "He came home at midnight and talked to my mom in the kitchen for four hours. I am going to be told in the morning — this morning, today — what he decided. I have not been told yet.",
+   "text": "He came home at midnight and talked to my mom in the kitchen till it got light. They're supposed to tell me this morning — today — what he decided. And they didn't. So I'm just — waiting. In a truck. With you guys.",
    "voice": "assets/audio/voice/vol6_ch5_truck/036.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]Jesus.",
+   "text": "[shot:closeup person_b]Jesus, Sam.",
    "voice": "assets/audio/voice/vol6_ch5_truck/037.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Yeah.",
+   "text": "Yeah. Your turn's coming, Jess, don't think I can't see you sweating.",
    "voice": "assets/audio/voice/vol6_ch5_truck/038.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person]Jess?",
+   "text": "[shot:closeup person]Jess.",
    "voice": "assets/audio/voice/vol6_ch5_truck/039.mp3"
   },
   {
@@ -259,19 +259,19 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup jesse]My dad came to the Pit Stop Wednesday afternoon. He sat in the back booth for forty-one minutes without ordering. He left a ten-dollar bill on the table on the way out with a pencil note on the back.",
+   "text": "[shot:closeup jesse]Okay. So. My dad — Wednesday. He came to the Pit Stop. He sat in the back booth for — a long time. Forty minutes? And didn't order anything. Who goes to a diner and doesn't — sorry. He left a ten on the table. With a note. In pencil.",
    "voice": "assets/audio/voice/vol6_ch5_truck/041.ogg"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "The note said: The red light lies. I am sorry. I will come back when I can. Ben has the bill. My dad is — something is using his camera. Something is using his eyes. He is fighting it. He came to the diner to be near me.",
+   "text": "It said The red light lies. I am sorry. I will come back when I can. Ben has it. And I think — I think something's using his camera. Using his eyes. And he's fighting it. And he came to the diner to be — near me. That's the — sorry. I'm saying it wrong.",
    "voice": "assets/audio/voice/vol6_ch5_truck/042.ogg"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "He could not come inside. He sat as close as he could. That's — that's where we are.",
+   "text": "He couldn't come in. So he sat as close as he could. That's — that's where we are. That's my thing.",
    "voice": "assets/audio/voice/vol6_ch5_truck/043.ogg"
   },
   {
@@ -283,19 +283,19 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah.",
+   "text": "I know. I know, I said it wrong—",
    "voice": "assets/audio/voice/vol6_ch5_truck/045.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup person]Your dad is a good man.",
+   "text": "[shot:closeup person]You said it fine. Your dad's a good man. He came as close as he could.",
    "voice": "assets/audio/voice/vol6_ch5_truck/046.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "I'm — yeah, Sam. I know. Thanks.",
+   "text": "I — yeah. Okay. Thanks. Don't be nice to me right now or I'll lose it in Ben's truck.",
    "voice": "assets/audio/voice/vol6_ch5_truck/047.mp3"
   },
   {
@@ -307,48 +307,48 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "[mood:macro_haze][shot:closeup ben]Okay. Me. I have been keeping a legal pad for three months. You can read it whenever you want. Short version: McClary backyard wrestling is an informal recruitment filter.",
+   "text": "[mood:macro_haze][shot:closeup ben]My turn. Legal pad. Three months. You can all read it. Short version: the backyard wrestling at the McClary place isn't wrestling. It's a filter.",
    "voice": "assets/audio/voice/vol6_ch5_truck/049.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Certain off-duty officers show up, certain parents encourage it, certain kids get evaluated. They evaluated me Saturday. My wrist brace is fake — I engineered the injury to sit out the next match. Jesse is next.",
+   "text": "Off-duty cops show up. Some parents push it. Some kids get looked at. They looked at me Saturday. The wrist brace is fake. I hurt myself on purpose so I'd sit out the next one. Jesse's next.",
    "voice": "assets/audio/voice/vol6_ch5_truck/050.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Diego, I now believe, was already evaluated earlier this spring and — flagged. The red dots on his phone, Jess — they mapped specific shifts at the Gas & Go when NexCorp handoffs were happening. He saw something.",
+   "text": "Diego got looked at this spring. And flagged. Those red dots on his phone, Jess — they lined up with shifts at the Gas & Go when the NexCorp handoffs happened. He saw something.",
    "voice": "assets/audio/voice/vol6_ch5_truck/051.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "He was seen seeing it. That's what got him taken. The McClary thing is — I think the McClary thing is how they've been quietly identifying kids who can be — and I hate the word — processed.",
+   "text": "And somebody saw him see it. That's why he's gone. I think McClary's is how they quietly pick out kids who can be — (he stops) — I hate the word. Processed.",
    "voice": "assets/audio/voice/vol6_ch5_truck/052.ogg"
   },
   {
    "t": "narrate",
-   "text": "[mood:night][shot:establish]A long silence in the truck.",
+   "text": "[mood:night][shot:establish]Nobody says anything. The windshield's completely fogged now. Nobody wipes it.",
    "voice": "assets/audio/voice/vol6_ch5_truck/053.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "I think the building on the east side that is not on any map is either a holding location or a processing location. I do not know which. I suspect both. Frasier's imps — through Rick — are running surveillance.",
+   "text": "The building on the east side, the one that's not on the map — holding, or processing. Maybe both. Frasier's imps are watching it, through Rick.",
    "voice": "assets/audio/voice/vol6_ch5_truck/054.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "The reporter is working on the piece that would, if published, destroy NexCorp's cover in this town. The piece cannot go public until we have Diego out, because if it goes public before, Diego does not get out. That is the timing.",
+   "text": "And the reporter's story would blow NexCorp open in this town. But it can't run till Diego's out. If it runs before, he doesn't get out. That's the clock.",
    "voice": "assets/audio/voice/vol6_ch5_truck/055.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "That's why Claire has been watching Sam. She's protecting the story's source — Sam is not, yet, a source, but Sam is the key to the story's credibility, because Sam is the chief's daughter.",
+   "text": "That's why Claire's been on Sam. Sam's not a source. Yet. But she's the chief's daughter. She's the credibility. She's the guy in act three who makes everybody believe the hero.",
    "voice": "assets/audio/voice/vol6_ch5_truck/056.mp3"
   },
   {
@@ -359,78 +359,78 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. That's my read too.",
+   "text": "That's my read too.",
    "voice": "assets/audio/voice/vol6_ch5_truck/058.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup person_b]We are in a thing.",
+   "text": "[shot:closeup person_b]Cool. So I'm a plot device. Awesome. We're in a thing.",
    "voice": "assets/audio/voice/vol6_ch5_truck/059.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[beat:still]We are in a thing.",
+   "text": "[beat:still]We're in a thing.",
    "voice": "assets/audio/voice/vol6_ch5_truck/060.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "What do we do tomorrow.",
+   "text": "So what do we — tomorrow. What do we do tomorrow? We should do something. Shouldn't we do something?",
    "voice": "assets/audio/voice/vol6_ch5_truck/061.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]Tomorrow is the rescue. Tomorrow is the adults. Tomorrow is not us. Tomorrow, we stay visible and normal in our usual places and we do not go near anything out of pattern.",
+   "text": "[shot:closeup ben]Tomorrow's the rescue. Tomorrow's the grown-ups. Tomorrow's not us. Tomorrow we stay where people can see us, doing normal stuff, and we stay away from anything weird.",
    "voice": "assets/audio/voice/vol6_ch5_truck/062.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "If the rescue works, Diego is in a safe house by Friday afternoon. If it does not work, we go to Plan B. Plan B is the map and the five of us and one hell of a Saturday.",
+   "text": "If it works, Diego's in a safe house by Friday afternoon. If it doesn't — Plan B. The map, the five of us, and one hell of a Saturday.",
    "voice": "assets/audio/voice/vol6_ch5_truck/063.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "What's Plan B.",
+   "text": "What's Plan B? Ben. What is Plan B.",
    "voice": "assets/audio/voice/vol6_ch5_truck/064.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "I don't know yet. I am not going to know until we see if Plan A works. Plan A is, on paper, better. Plan A is the adults. We let them.",
+   "text": "Don't know yet. Can't till we see if A works. A's better. A is grown-ups with lawyers and badges. We let them.",
    "voice": "assets/audio/voice/vol6_ch5_truck/065.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "Saturday.",
+   "text": "I hate letting people. For the record.",
    "voice": "assets/audio/voice/vol6_ch5_truck/066.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. Saturday, separately: my breakfast with Jesse's mom. She needs to know. She is going to need to be told about the bill. She is going to need to help with Mr.",
+   "text": "Saturday's also breakfast with Jesse's mom. She has to know. About the bill. About Mr.",
    "voice": "assets/audio/voice/vol6_ch5_truck/067.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Henderson, because what's using his camera is — I do not know what it is, but it is not something Mr. Henderson is going to get clear of without his wife. We have to make sure Eileen is a node before the thing using him escalates.",
+   "text": "Henderson. Whatever's using his camera, he's not getting loose of it without her. We need Eileen on our side before it gets worse.",
    "voice": "assets/audio/voice/vol6_ch5_truck/068.ogg"
   },
   {
    "t": "narrate",
-   "text": "Jesse exhales.",
+   "text": "Jesse lets out a breath that shakes on the way out.",
    "voice": "assets/audio/voice/vol6_ch5_truck/069.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]You want to tell my mother —",
+   "text": "[shot:closeup person]You want to tell my mom that her husband is—",
    "voice": "assets/audio/voice/vol6_ch5_truck/070.mp3"
   },
   {
@@ -442,13 +442,13 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "— that her husband is being —",
+   "text": "—that he's being—",
    "voice": "assets/audio/voice/vol6_ch5_truck/072.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Yeah. Me. Not you. I'll say it.",
    "voice": "assets/audio/voice/vol6_ch5_truck/073.mp3"
   },
   {
@@ -460,112 +460,112 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Mm.",
    "voice": "assets/audio/voice/vol6_ch5_truck/075.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Thank you.",
+   "text": "Thank you. I couldn't — I'd say it wrong. I'd say it so wrong.",
    "voice": "assets/audio/voice/vol6_ch5_truck/076.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah, Jess.",
+   "text": "I know, Jess. That's why it's me.",
    "voice": "assets/audio/voice/vol6_ch5_truck/077.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]They sit for a moment.",
+   "text": "[shot:establish]They sit with that for a while.",
    "voice": "assets/audio/voice/vol6_ch5_truck/078.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Friday, I — I have the six-to-two at the Kwik Stop. I am on shift when the rescue is happening.",
+   "text": "Friday I have the six-to-two. I'm going to be ringing up Slim Jims while they're — while it's happening. That's insane.",
    "voice": "assets/audio/voice/vol6_ch5_truck/079.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. On purpose. You are in a public location, visible, with Jen as a witness, doing exactly what a seventeen-year-old should be doing. That is your alibi. That is also the thing that makes your dad sleep slightly better Friday night.",
+   "text": "On purpose. You're in public, on camera, with Jen watching, doing exactly what a seventeen-year-old should be doing. That's your alibi. And it lets your dad breathe a little Friday night.",
    "voice": "assets/audio/voice/vol6_ch5_truck/080.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup sam~]My dad is going to be involved in the rescue.",
+   "text": "[shot:closeup sam~]My dad's going to be there. At the rescue. Isn't he.",
    "voice": "assets/audio/voice/vol6_ch5_truck/081.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yes. In some way. I don't know which side of it. But yes.",
+   "text": "Some way. I don't know which side of it. But yeah.",
    "voice": "assets/audio/voice/vol6_ch5_truck/082.mp3"
   },
   {
    "t": "narrate",
-   "text": "A long silence.",
+   "text": "Nobody says anything for a long time.",
    "voice": "assets/audio/voice/vol6_ch5_truck/083.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Okay.",
+   "text": "Okay. I'm — okay. That's fine. That's totally fine.",
    "voice": "assets/audio/voice/vol6_ch5_truck/084.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Okay.",
+   "text": "It's not fine.",
    "voice": "assets/audio/voice/vol6_ch5_truck/085.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "Okay.",
+   "text": "It's extremely not fine.",
    "voice": "assets/audio/voice/vol6_ch5_truck/086.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]Okay.",
+   "text": "[shot:closeup person]It's — no. Not fine. But — okay.",
    "voice": "assets/audio/voice/vol6_ch5_truck/087.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Home. Sleep. Text each other by midnight that you made it in. We regroup Saturday morning — I'll text Maya the meet time. Jesse, I'll see you Saturday at breakfast with your mom. Sam — text me Friday morning when you're on shift.",
+   "text": "Home. Sleep. Text the group when you're inside, before midnight. Saturday morning we regroup — I'll text Maya the time. Jess, breakfast with your mom. Sam, text me Friday when you're behind the counter.",
    "voice": "assets/audio/voice/vol6_ch5_truck/088.ogg"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "If I don't hear from you by seven-thirty, I'm calling Ramirez.",
+   "text": "If I don't hear from you by seven-thirty, I call Ramirez. I'm not kidding.",
    "voice": "assets/audio/voice/vol6_ch5_truck/089.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Okay.",
+   "text": "I know you're not. You've never kidded in your life.",
    "voice": "assets/audio/voice/vol6_ch5_truck/090.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "Ben. My bike's here. I —",
+   "text": "Ben. My bike's here, I can just—",
    "voice": "assets/audio/voice/vol6_ch5_truck/091.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "I'm driving you home. Truck, now. Sam and Jesse, out.",
+   "text": "In this? No. I'm driving you. Sam, Jess — out.",
    "voice": "assets/audio/voice/vol6_ch5_truck/092.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish][sfx:vn_engine_start 0.35 @31%]Sam and Jesse get out. Ben starts the engine. Maya, in the passenger seat, looks at Ben.",
+   "text": "[shot:establish][sfx:vn_engine_start 0.35 @31%]Sam and Jesse climb out. Ben starts the engine. Maya, in the passenger seat, looks over at him.",
    "voice": "assets/audio/voice/vol6_ch5_truck/093.mp3"
   },
   {
@@ -585,7 +585,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Thank you.",
+   "text": "...Thank you. You didn't have to.",
    "voice": "assets/audio/voice/vol6_ch5_truck/097.mp3"
   },
   {

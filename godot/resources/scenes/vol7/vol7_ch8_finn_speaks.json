@@ -25,13 +25,13 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "[panel:vol7_freq_log]\"I'm not. The Roy thing this morning is going to take me a minute to come down from. I am still hot. I want you to know my saying this is not me being hot. This is me trying to be honest with you the way you are trying to be honest with us.\""
+   "text": "[panel:vol7_freq_log]\"I'm not. The Roy thing this morning is going to take me a while to come down from. I'm still hot. But this isn't me being hot. This is me trying to be honest with you the way you're trying to be with us.\""
   },
   {
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "\"Yes.\""
+   "text": "\"Thank you.\""
   },
   {
    "t": "show",
@@ -53,13 +53,13 @@
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "\"Yeah.\""
+   "text": "\"Finn.\""
   },
   {
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "\"I want to add one thing to what Kai said, and then I'm done.\""
+   "text": "\"I want to add one thing to what Kai said, and then I'm done talking for about a month.\""
   },
   {
    "t": "say",
@@ -77,7 +77,7 @@
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "You could have walked into Board Lords any day in 2050 and said Kai, something is happening with the patches, and he would have said all right, what do you need."
+   "text": "You could have walked into Board Lords any day in 2050 and said, Kai, something's happening with the patches, and he'd have said okay, what do you need."
   },
   {
    "t": "say",

@@ -39,11 +39,11 @@
    "t": "show"
   },
   {
-   "text": "[trip:1.2][mood:dawn_warm]Tuesday, September 2, 2052. Six forty-seven in the morning.",
+   "text": "[trip:1.2][mood:dawn_warm]Tuesday, September 2, 2052. Early.",
    "t": "narrate"
   },
   {
-   "text": "The cabin at six forty-seven was the cabin after.",
+   "text": "The cabin, the morning after.",
    "t": "narrate"
   },
   {
@@ -51,7 +51,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:establish]Kai was at the stove making coffee. He had been up since six-fifteen by Tem's read of the coffee's progress.",
+   "text": "[shot:establish]Kai was at the stove making coffee. By the look of the coffee he'd been up half an hour.",
    "t": "narrate"
   },
   {
@@ -63,7 +63,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert coffee][sfx:vn_pour 0.35]Kai poured coffee. They drank. They did not, for a count, talk.",
+   "text": "[shot:insert coffee][sfx:vn_pour 0.35]Kai poured. They drank and didn't talk.",
    "t": "narrate"
   },
   {
@@ -107,12 +107,12 @@
   },
   {
    "char": "kai",
-   "text": "Yes.",
+   "text": "Go. We've got you.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "We'll be here.",
+   "text": "We'll be right here. Write it down. Tell us first.",
    "t": "say"
   },
   {

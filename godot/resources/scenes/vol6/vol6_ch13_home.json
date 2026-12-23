@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "The Chart",
-   "sub": "Friday — 11:52 — Kowalski House",
+   "sub": "Friday — Kowalski House",
    "duration": 2000
   },
   {
@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:kowalski_front_yard][sfx:vn_pull_in 0.4]He pulls into the driveway at eleven fifty-two.",
+   "text": "[view:kowalski_front_yard][sfx:vn_pull_in 0.4]He pulls into the driveway a little before noon.",
    "voice": "assets/audio/voice/vol6_ch13_home/006.mp3"
   },
   {
@@ -103,7 +103,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Vinton. Don't remind me.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/018.mp3"
   },
@@ -117,7 +117,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Noon. Yeah. Noon.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/020.mp3"
   },
@@ -141,7 +141,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "I think so. Coach K hasn't said. But I think so. The half-line work this week was good. The cone work is where he wants it. I think I'm at TE-1.",
+   "text": "I think so. He hasn't said. But — yeah. Half-line was good this week. Cone work's where he wants it. My right foot's almost even. I think I'm TE-1.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/024.mp3"
   },
@@ -181,7 +181,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. I'll mention it.",
+   "text": "Okay. I'll — I'll mention it. Maybe.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/030.mp3"
   },
@@ -195,7 +195,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah. Thanks, Dad.",
+   "text": "Got it. Thanks, Dad.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/032.mp3"
   },
@@ -211,12 +211,12 @@
   },
   {
    "t": "narrate",
-   "text": "[view:kowalski_kitchen_friday][shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits with Daisy on the couch for twenty minutes.",
+   "text": "[view:kowalski_kitchen_friday][shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits on the couch with Daisy, which is the only thing that helps.",
    "voice": "assets/audio/voice/vol6_ch13_home/035.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert tv]He watches, with the sound off, the noon news, which has — at twelve oh-five — a story about the heat that has been in every noon broadcast for three weeks and that says, today, the heat is going to break by Tuesday.",
+   "text": "[shot:insert tv]He watches the noon news with the sound off — the same story about the heat that's been on every noon broadcast for three weeks, which says, today, that the heat breaks by Tuesday.",
    "voice": "assets/audio/voice/vol6_ch13_home/036.ogg"
   },
   {
@@ -253,7 +253,7 @@
   {
    "t": "say",
    "char": "Bill",
-   "text": "Yeah.",
+   "text": "Do.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/042.mp3"
   },
@@ -287,7 +287,7 @@
   {
    "t": "say",
    "char": "Bill",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/048.mp3"
   },
@@ -313,7 +313,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "I don't know. For — for the advice.",
+   "text": "I don't know. For — the advice. The second-half thing. Whatever.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/052.mp3"
   },
@@ -327,7 +327,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "...Okay.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_home/054.mp3"
   },
@@ -363,7 +363,7 @@
   },
   {
    "t": "narrate",
-   "text": "He has, in the past two hours, eaten a sandwich, sat with the dog, watched five minutes of the noon news, and had a forty-second exchange with his father at the kitchen table that was, by Bill's standard, one of the longest forty-second exchanges Bill has had with him this summer.",
+   "text": "Since he got home he's eaten a sandwich, sat with the dog, watched five minutes of the news, and had a forty-second exchange with his father that was, by Bill standards, practically a speech.",
    "voice": "assets/audio/voice/vol6_ch13_home/061.mp3"
   },
   {

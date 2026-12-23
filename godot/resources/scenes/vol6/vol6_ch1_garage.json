@@ -29,52 +29,52 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:dusk][shot:closeup miller][sfx:vn_pull_in 0.35 @36%]Sam's father is in the garage. He is on the phone. He is speaking quietly. As Sam pulls in, he looks up. He says, into the phone: \"Gotta go. She's back.\" He hangs up. He slips the phone into his chest pocket.",
+      "text": "[trip:1.2][mood:dusk][shot:closeup miller][sfx:vn_pull_in 0.35 @36%]Her dad's in the garage on the phone, talking low. When the Corolla pulls in he looks up and says into the phone, \"Gotta go. She's back,\" and the phone disappears into his chest pocket like a magic trick.",
       "voice": "assets/audio/voice/vol6_ch1_garage/004.ogg"
     },
     {
       "t": "narrate",
-      "text": "He smiles — the warm automatic smile he has been smiling at Sam since she was born, the smile Sam has never, in seventeen years, thought to question.",
+      "text": "Then the smile. The big easy Dad smile she's been getting her whole life. She has never once, until right now, wondered what's behind it.",
       "voice": "assets/audio/voice/vol6_ch1_garage/005.ogg"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "expr": "warm",
-      "text": "\"Hey, Sammy.\"",
+      "text": "\"Your shift ended at four.\"",
       "voice": "assets/audio/voice/vol6_ch1_garage/006.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"Hey, Dad.\"",
+      "text": "\"Hi. Hey. Hi, Dad.\"",
       "voice": "assets/audio/voice/vol6_ch1_garage/007.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "expr": "warm",
-      "text": "\"How was work?\"",
+      "text": "\"It's after five, Sam.\"",
       "voice": "assets/audio/voice/vol6_ch1_garage/008.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"Quiet. One beer sale.\"",
+      "text": "\"I got a slushie. Is that — am I under arrest? Should I call a lawyer?\"",
       "voice": "assets/audio/voice/vol6_ch1_garage/009.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "expr": "warm",
-      "text": "\"Same old.\"",
+      "text": "\"Don't get smart.\" A beat. The smile again, like it never left. \"Dinner's at six-thirty. Be at it.\"",
       "voice": "assets/audio/voice/vol6_ch1_garage/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze][shot:closeup sam~]Sam gets out of the Corolla. She walks past him into the house. She feels his eyes on her for perhaps three seconds longer than his eyes usually stay on her. Then she feels the attention lift.",
+      "text": "[mood:macro_haze][shot:closeup sam~]She gets out and goes past him into the house, smiling too hard. She can feel him watching her back all the way to the door — a beat longer than he ever has. Then it lifts. Her hands are shaking. She sits on them.",
       "voice": "assets/audio/voice/vol6_ch1_garage/011.mp3"
     },
     {

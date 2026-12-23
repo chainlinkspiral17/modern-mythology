@@ -114,7 +114,7 @@
       "voice": "assets/audio/voice/vol7_ch3_studio/021.mp3"
     },
     {
-      "text": "[shot:insert canvas]She got up at one-forty. She had put one brushstroke on the canvas — a line of bone black in the upper-left quadrant, no wider than her smallest brush, that she would decide tomorrow whether to keep.",
+      "text": "[shot:insert canvas]When she finally got up she had put one brushstroke on the canvas — a line of bone black in the upper-left quadrant, no wider than her smallest brush, that she'd decide tomorrow whether to keep. One. In two years she'd learned to count those.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/022.mp3"
     },
@@ -137,7 +137,7 @@
       "t": "bg"
     },
     {
-      "text": "[mood:dusk][shot:establish][sfx:vn_shop_bell @48%]ChillWave Video at four-twelve was quiet in the way Cale ran the place on Saturday afternoons. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
+      "text": "[mood:dusk][shot:establish][sfx:vn_shop_bell @48%]ChillWave Video was Saturday-afternoon quiet, the way Cale ran it. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/027.mp3"
     },
@@ -159,14 +159,14 @@
     },
     {
       "char": "cale",
-      "text": "Lena.",
+      "text": "Lena. Look at you. Wet.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/031.mp3"
     },
     {
       "char": "lena",
-      "text": "Hi, Cale.",
+      "text": "Hi, Cale. Yes. It's raining. You might've heard.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/032.mp3"
@@ -208,7 +208,7 @@
     },
     {
       "char": "lena",
-      "text": "Okay.",
+      "text": "Great. Can I —",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/038.mp3"
@@ -222,7 +222,7 @@
     },
     {
       "char": "lena",
-      "text": "All right.",
+      "text": "...Okay. Where is it, then?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/040.mp3"
@@ -243,7 +243,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/043.mp3"
@@ -264,7 +264,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup lena]All right.",
+      "text": "[shot:closeup lena]Okay. Tomorrow. That's — okay.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_studio/046.mp3"
@@ -298,12 +298,12 @@
       "voice": "assets/audio/voice/vol7_ch3_studio/050.mp3"
     },
     {
-      "text": "[shot:closeup cale]He smiled — the small Cale-smile she had been getting from him since she was nineteen and walked into the store for the first time,",
+      "text": "[shot:closeup cale]He smiled — the small Cale-smile she'd been getting from him since she was twelve and sneaking slow sticks off the kids' shelf with Kai and Finn, and then, differently, since she came back at twenty,",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/051.mp3"
     },
     {
-      "text": "when she had come up from the south coast with a duffel and a set of brushes and he had recognized, at the counter, that she was somebody who would be in the store often.",
+      "text": "off the south coast with a duffel and a set of brushes, and he'd looked at her across the counter and seen that she was going to be in the store a lot.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/052.mp3"
     },

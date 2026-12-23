@@ -8,11 +8,11 @@
   "nodes": [
     {
       "t": "narrate",
-      "text": "[mood:night][air:rain]They ate the rest in a quiet that was not the quiet of a held breath but the quiet of a meal getting eaten by four people who had said the things they needed to say to start eating again. Kai got up at one point and made tea."
+      "text": "[mood:night][air:rain]They ate the rest in a quiet that wasn't a held breath anymore — just four people eating again, now that the things that needed saying had been said. At some point Kai got up and made tea."
     },
     {
       "t": "narrate",
-      "text": "Finn cleared the bowls. Lena cut more bread. Tem sat at the table and watched all three of them moving through the kitchen and did not, for a count of about ten minutes, do anything but watch."
+      "text": "Finn cleared the bowls. Lena cut more bread. Tem sat at the table and watched the three of them move around the kitchen like they'd done it a thousand times, which they had, and for about ten minutes she didn't do anything but watch."
     },
     {
      "t": "narrate",
@@ -60,19 +60,19 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"What did he say. Word for word.\""
+      "text": "[shot:closeup person]\"What did he say. Word for word. Don't clean it up.\""
     },
     {
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"I told you on the porch at the cabin. I told Tem. I'll tell it again. He came in at eleven-oh-six. Orange shirt under wax canvas. Boat shoes. Walked in like he'd been in before. He hadn't. He said Kai? Roy Hummel."
+      "text": "[shot:closeup person]\"I told you on the porch at the cabin. I told Tem. Fine — again. He came in a little after eleven. Orange shirt under wax canvas. Boat shoes. Walked in like he'd been in before. He hadn't. He said Kai? Roy Hummel."
     },
     {
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "I see you at the Daily Grind. Lena makes me a hot chocolate sometimes. Sweet kid. That was the lead. He used Lena's name in the third sentence.\""
+      "text": "I see you at the Daily Grind. Lena makes me a hot chocolate sometimes. Sweet kid. That was his opener. He had your name in the third sentence.\""
     },
     {
       "t": "say",
@@ -108,7 +108,7 @@
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"Twice. Once in the lead and once on the way out.\""
+      "text": "\"Twice. Once coming in, once going out. Like bookends.\""
     },
     {
       "t": "say",
@@ -120,7 +120,7 @@
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"No.\""
+      "text": "\"No kidding.\""
     },
     {
       "t": "say",
@@ -132,13 +132,13 @@
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"Yes.\""
+      "text": "\"I got that, Tem. I got it in my stomach.\""
     },
     {
       "t": "say",
       "char": "Lena",
       "expr": "cold",
-      "text": "\"Tem. Who is he.\""
+      "text": "\"Tem. Who is he. Actually.\""
     },
     {
       "t": "narrate",
@@ -160,7 +160,7 @@
       "t": "say",
       "char": "Tem",
       "expr": "neutral",
-      "text": "The locals under thirty have, since they were teenagers, registered him as a man you do not want to be alone with.\""
+      "text": "Everybody under thirty has known since they were teenagers that he's a man you don't want to be alone with.\""
     },
     {
       "t": "say",

@@ -28,12 +28,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup maya]Maya Daigle is in the back, going through the DO NOT SORT YET pile with the patient indifference of a sixteen-year-old who has been given the kind of task adults use to keep teenagers busy.",
+      "text": "[shot:closeup maya]Maya Daigle is in the back, going through the DO NOT SORT YET pile with the deep, patient boredom of a sixteen-year-old who knows exactly what kind of job this is: the kind grown-ups invent to keep teenagers from touching anything important.",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/004.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_phone_buzz]Maya's phone, in her back pocket, buzzes. It is a notification from the browser on her old ThinkPad. The notification reads: new message from F.T.",
+      "text": "[sfx:vn_phone_buzz]Her phone buzzes in her back pocket. A notification from the browser on her old ThinkPad: new message from F.T. Her stomach does a small, specific flip.",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/005.mp3"
     },
     {
@@ -46,33 +46,33 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Rick, I'm gonna run home for lunch. Be back at four.\"",
+      "text": "\"Rick, I'm gonna run home for lunch. Back by four. Is four okay? Four's okay.\"",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/007.mp3"
     },
     {
       "t": "say",
       "char": "Rick",
       "expr": "neutral",
-      "text": "\"Four's fine. Bring me a sweet tea from the Kwik Stop if you pass.\"",
+      "text": "\"Four's fine. Bring me a sweet tea from the Kwik Stop if you pass it.\"",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/008.mp3"
     },
     {
       "t": "say",
       "char": "Rick",
       "expr": "neutral",
-      "text": "\"Everything okay, Maya?\"",
+      "text": "\"You okay, kiddo? You look like you saw a ghost. Or a variant cover.\"",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/009.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Yeah, Rick. Just forgot my charger.\"",
+      "text": "\"Yes! Totally. I just forgot my charger. Which is a thing people forget. Constantly.\"",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert book]He returns to his book. She leaves.",
+      "text": "[shot:insert book]He goes back to his book. She goes. Fast.",
       "voice": "assets/audio/voice/vol6_ch1_cosmic_comics/011.mp3"
     },
     {

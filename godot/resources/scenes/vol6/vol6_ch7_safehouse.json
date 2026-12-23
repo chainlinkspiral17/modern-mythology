@@ -85,14 +85,14 @@
     {
       "t": "say",
       "char": "Graciela Ramos",
-      "text": "Diego asked about you again this morning. He asked twice. He asked when he could see you. The doctor said Monday, maybe Tuesday. Diego said Monday. The doctor said we will see how Diego feels.",
+      "text": "He asked about you again this morning. Twice. He asked when he can see you. The doctor says Monday, maybe Tuesday. Diego says Monday. The doctor says we will see how Diego feels.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/015.mp3"
     },
     {
       "t": "say",
       "char": "Graciela Ramos",
-      "text": "[shot:closeup person]Diego asked about your father, mija. I told him your father turned himself in yesterday. Diego cried. He cried because he had been afraid your father had — I will not say it.",
+      "text": "[shot:closeup person]He asked about your father, mija. Whether your father knew where he was, all those days. I did not answer him. He cried. He cried because he had been afraid your father would — I will not say it.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/016.ogg"
     },
@@ -121,7 +121,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Graciela. Tell him. Tell him I love him. Tell him he should not have been carrying me. Tell him I have been carrying him too. Tell him — tell him Monday.",
+      "text": "Graciela — tell him I love him. Tell him he's an idiot for carrying me, he's such an idiot. Tell him I've been carrying him too. Tell him — tell him Monday. Tell him Monday.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/020.mp3"
     },
@@ -184,17 +184,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Sam sits in the car for another five minutes.",
+      "text": "[shot:establish]Sam sits in the car another five minutes.",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then she goes back into the Kwik Stop. She finishes her break. She works her shift.",
+      "text": "Then she goes back in, finishes her break, and works her shift.",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "The shift is, today, easy. The shift is, today, just a shift.",
+      "text": "And the shift is easy. It's just a shift. She'd forgotten a shift could be just a shift.",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/031.mp3"
     },
     {

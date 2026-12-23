@@ -34,19 +34,19 @@
       "t": "show"
     },
     {
-      "text": "[mood:day_bright][shot:closeup per]Per was at the back kitchen the way Hans had said. Per was sixty.",
+      "text": "[mood:day_bright][shot:closeup per]Per was in the back kitchen, the way Hans said. Per was sixty.",
       "t": "narrate"
     },
     {
-      "text": "Per was in the kind of canvas work coat that the foundation contractors wore in winter and that Per had clearly grabbed off a hook on his way out of the house at four. The coat had flour on the shoulder. Per had flour on his hand.",
+      "text": "He was in the kind of canvas work coat the foundation contractors wore in winter, clearly grabbed off a hook on his way out at four. Flour on the shoulder. Flour on his hand.",
       "t": "narrate"
     },
     {
-      "text": "He had been kneading. He was at the floured board with his hands at rest on the dough.",
+      "text": "He'd been kneading. He stood at the floured board with his hands resting on the dough like he'd forgotten them there.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert trays]Hans was at the stove. He had two trays out of the oven and was, when Kai came in, lifting a third. Per turned.",
+      "text": "[shot:insert trays]Hans was at the stove, two trays out of the oven, lifting a third when Kai came in. Per turned.",
       "t": "narrate"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]Going at eleven. I'm going early. We can leave whenever you're ready.",
+      "text": "[shot:closeup person]Supposed to be eleven. I'm early. We can go whenever you're ready.",
       "expr": "neutral",
       "t": "say"
     },
@@ -81,13 +81,13 @@
     },
     {
       "char": "kai",
-      "text": "Your mother.",
+      "text": "Your mother?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "My mother is at Hans's house. Greta is with her — Hans's wife — and they are going to be at the house for the morning. My mother has been told. My mother knows where I am going.",
+      "text": "My mother is at Hans's house. Greta is with her — Hans's wife — for the morning. My mother has been told. She knows where I am going.",
       "expr": "neutral",
       "t": "say"
     },
@@ -97,19 +97,19 @@
     },
     {
       "char": "hans",
-      "text": "[shot:closeup person_b]Greta is staying at the house. She and Marit. They have been at the table since five and they are going to be at the table until Per gets back. The bakery is closed today.",
+      "text": "[shot:closeup person_b]Greta is staying with her. She and Marit have been at the table since five and they will be at the table until Per gets back. The bakery is closed today.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "The bakery has been closed today since I figured out at four-thirty that Per was at the bakery because he could not be in the house and that the day was a day the bakery was not going to be open. The sign is on the door.",
+      "text": "The bakery has been closed since half past four, when I understood that Per was in my bakery because he could not be in my house, and that today was not a day for bread. The sign is on the door.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "Petra knows. Soren knows. The town will know by noon. I am going home in twenty minutes after the trays cool.",
+      "text": "Petra knows. Soren knows. The town will know by noon. The town always knows by noon. I am going home when the trays cool.",
       "expr": "neutral",
       "t": "say"
     },
@@ -132,11 +132,11 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert wooden_box]Per pulled the canvas coat from where he had hung it on the peg and put it on. He picked up a wooden box from the bench by the door. The box was about a foot long and six inches deep, with a hinged lid. The box was old.",
+      "text": "[shot:insert wooden_box]Per took the canvas coat off its peg and put it on. He picked up a wooden box from the bench by the door — a foot long, six inches deep, a hinged lid. Old.",
       "t": "narrate"
     },
     {
-      "text": "The lid had a spiral carved into it in a hand Kai did not, for the moment, recognize as the hand it was.",
+      "text": "The lid had a spiral carved into it, in a hand Kai didn't yet know was the hand it was.",
       "t": "narrate"
     },
     {
@@ -147,7 +147,7 @@
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "That's — okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -159,7 +159,7 @@
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Sure. Papers.",
       "expr": "neutral",
       "t": "say"
     },
@@ -183,13 +183,13 @@
     },
     {
       "char": "kai",
-      "text": "Don't thank me. Hans asked me to. I would have asked you if Hans hadn't asked me first. We're all going to be at this table by Saturday. I'd rather you were at it now.",
+      "text": "Don't thank me. Hans asked. I'd have asked you myself if he hadn't beaten me to it. We're all going to be at this table by Saturday anyway. I'd rather you were at it now.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "...Yes. All right.",
       "expr": "neutral",
       "t": "say"
     },
@@ -208,19 +208,19 @@
       "t": "bg"
     },
     {
-      "text": "[shot:insert wooden_box]Per's wooden box was on the bench seat between them in the truck. Kai drove. The rain on Main was steady.",
+      "text": "[shot:insert wooden_box]Per's wooden box rode on the bench seat between them. Kai drove. The rain on Main was steady.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]The wagon Lena was driving — Tem's wagon, which Tem must have lent her — passed them going the other way on Hemlock at ten-oh-eight. Lena waved. He waved back.",
+      "text": "[shot:establish]Lena passed them on Hemlock in Tem's wagon — Tem must have lent it to her. Lena waved. He waved back.",
       "t": "narrate"
     },
     {
-      "text": "He did not, at the wave, register that Lena was driving Tem's wagon up the cabin road in the rain, with Tem in the passenger seat, and that the wagon was a thing Tem had been driving herself for six years.",
+      "text": "It took him a block to notice: Lena was driving Tem's wagon up the cabin road in the rain, with Tem in the passenger seat, and that wagon was a thing Tem had driven herself, and only herself, for six years.",
       "t": "narrate"
     },
     {
-      "text": "Tem had handed Lena the keys this morning. He registered it three minutes later, at the second light. Tem was, this morning, the passenger.",
+      "text": "Tem had handed Lena the keys this morning. He got it three minutes later, at the second light. Tem was, this morning, the passenger. Huh.",
       "t": "narrate"
     },
     {
@@ -237,19 +237,19 @@
     },
     {
       "char": "per",
-      "text": "I have known Tem since she was a child. I have not, in maybe ten years, been to the cabin. I last went in 2042 for her grandfather's funeral. I have not been since.",
+      "text": "I have known her since she was a child. I have not been to the cabin in ten years. The last time was 2042, her grandfather's funeral. Not since.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have been — I have been keeping a distance for some specific reasons of my own that I will, if you ask me, tell you about, but which I am going to ask you not to ask me about until we are at the cabin with Tem in the room.",
+      "text": "I have kept a distance, for reasons of my own. I will tell you, if you ask — but I am going to ask you not to ask until we are at the cabin with Tem in the room.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The reasons are not — the reasons are not bad reasons. The reasons are the reasons a man like me has for not being at a cabin Olaf built that I have not been to in ten years.",
+      "text": "They are not bad reasons. They are the reasons a man like me has for staying away from a cabin his father built.",
       "expr": "neutral",
       "t": "say"
     },
@@ -261,7 +261,7 @@
     },
     {
       "char": "per",
-      "text": "[shot:closeup person]Olaf made me a bowl in '06. He gave it to my mother for her birthday. Olaf carved bowls his whole life.",
+      "text": "[shot:closeup person]Olaf made my mother a bowl in '06. For her birthday. He carved bowls his whole life.",
       "expr": "neutral",
       "t": "say"
     },
@@ -273,7 +273,7 @@
     },
     {
       "char": "per",
-      "text": "My mother has had the bowl on the kitchen shelf since '06. The bowl was warm in the second week of July of this year. My mother called me in Eugene the next Sunday.",
+      "text": "It has been on her kitchen shelf since '06. It went warm in the second week of July this year. She called me in Eugene the next Sunday.",
       "expr": "neutral",
       "t": "say"
     },
@@ -291,7 +291,7 @@
     },
     {
       "char": "kai",
-      "text": "Did Olaf — was Olaf in the lineage Tem's grandfather was in.",
+      "text": "Was Olaf — was he in whatever Tem's grandfather was in?",
       "expr": "neutral",
       "t": "say"
     },
@@ -301,19 +301,19 @@
     },
     {
       "char": "per",
-      "text": "[shot:closeup person]What lineage.",
+      "text": "[shot:closeup person]What do you mean, in.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Tem said yesterday in the truck — Tem said her grandfather had a bowl too. She said the bowl had been on the shelf at the cabin since '11. She said the bowl had been warm since the second week of July. The same week your mother's.",
+      "text": "Tem said yesterday in the truck — her grandfather had a bowl too. On the shelf at the cabin since '11. Warm since the second week of July. Same week as your mother's.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "She said her grandfather had — Tem said her grandfather had been in some kind of network. She has been figuring out the network since Brandon Tillman died. She — she didn't name the network. She just said network.",
+      "text": "She said her grandfather had been in some kind of network. She's been piecing the network together since Brandon Tillman died. She didn't name it. She just kept saying network, like it was a word that might bite.",
       "expr": "neutral",
       "t": "say"
     },
@@ -323,37 +323,37 @@
     },
     {
       "char": "per",
-      "text": "My father was — Olaf was, by my own reading of the papers he left when he died, in something. The something was not, by anything he ever told me when I was a kid, a thing he was in.",
+      "text": "My father was — by my reading of the papers he left — in something. Nothing he ever told me, as a boy, was a thing he was in.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The something was a thing that, after he died, I figured out he had been in. I figured it out at nineteen by reading his papers. I have been carrying it since 2010, when he died.",
+      "text": "It was something I worked out, after he died, that he had been in. I worked it out at nineteen, reading his papers. I have been carrying it since 2010.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have not, in the fifty-something years since, said the name of it to anybody. I have not, in those years, had reason to think anybody else knew.",
+      "text": "I have not said the name of it to anybody since. I have had no reason to think anybody else knew it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "My mother has — by what I have been able to figure out from how she has talked about the bowl — known some of it. She has been keeping it from me the way fathers keep things from sons in the families I come from.",
+      "text": "My mother has known some of it — by the way she talks about the bowl. She has kept it from me the way fathers keep things from sons, in the families I come from.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have been keeping it from her the way sons keep things from their mothers. We have been keeping it from each other for fifty years.",
+      "text": "And I have kept it from her the way sons keep things from their mothers. We have been keeping it from each other my whole life.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The bowl going warm in July has been the thing that — the bowl going warm has been the way the keeping stopped.",
+      "text": "The bowl going warm in July is how the keeping stopped.",
       "expr": "serious",
       "t": "say"
     },
@@ -369,13 +369,13 @@
     },
     {
       "char": "per",
-      "text": "I'm going to say it when I'm with Tem. I have been waiting fifty years to say it to somebody who would know what I meant by saying it.",
+      "text": "I'll say it when I'm with Tem. I have waited a long time to say it to somebody who would know what I meant by it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I am going to say it once, today, at the cabin, in front of Tem and you and whoever else is there. I am going to say it once and then we are going to figure out what the saying of it means.",
+      "text": "I am going to say it once, today, at the cabin, in front of Tem and you and whoever else is there. Once. And then we will work out what the saying means.",
       "expr": "serious",
       "t": "say"
     },
@@ -387,29 +387,29 @@
     },
     {
       "char": "per",
-      "text": "[shot:closeup person_b]I am not asking because I am being precious. I am asking because the saying is the only — the saying is the only thing I have left from when my father was alive. He never said the name to me.",
+      "text": "[shot:closeup person_b]Not because I am being precious. Because the saying is the only thing I have left from when my father was alive. He never said it to me.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have been keeping the name as the thing I would say to him if he came back. I am going to say it at the cabin to Tem because Tem is the closest thing to him I have. I want to say it where she can hear it.",
+      "text": "I have kept it as the thing I would say to him if he came back. I am going to say it to Tem because she is the closest thing to him I have left. I want to say it where she can hear.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I want to say it at the table where her grandfather sat. I am — I am asking for that.",
+      "text": "At the table where her grandfather sat. That is what I am asking for.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "Kai did not, for a count, respond. He drove. After a while he said:",
+      "text": "Kai didn't answer for a while. He drove. Eventually he said:",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "Per. Take the time.",
+      "text": "Per. Take all the time you need.",
       "expr": "serious",
       "t": "say"
     },
@@ -436,7 +436,7 @@
       "t": "narrate"
     },
     {
-      "text": "Tem's wagon was a hundred yards ahead through the cedars on the third switchback, and Kai followed her up to the clearing, and at eleven-twelve they came up the bluff and the cabin was where it was.",
+      "text": "Tem's wagon was a hundred yards ahead through the cedars on the third switchback. Kai followed it up to the clearing, and they came up the bluff, and the cabin was where it always was.",
       "t": "narrate"
     },
     {
@@ -450,11 +450,11 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup tem]Tem was on the porch. She had come out before the trucks pulled in. She had a coffee. She had the wool sweater.",
+      "text": "[shot:closeup tem]Tem was on the porch with a coffee and the wool sweater.",
       "t": "narrate"
     },
     {
-      "text": "She had been standing on the porch a count before they got there because she had heard the wagon at the second creek crossing and she had wanted to be on the porch when they arrived. The four of them got out.",
+      "text": "She and Lena had pulled in a minute ahead, and she'd gone straight up to the porch so she'd be standing there when Per arrived. Kai and Per got out of the truck.",
       "t": "narrate"
     },
     {
@@ -498,7 +498,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:establish]The cabin held the morning. The wood stove was banked low for the rain. The kettle was on. The reader was on the shelf where it had been since '46. The sticks were in their wax-paper sleeves on the table.",
+      "text": "[shot:establish]The cabin held the morning. The stove was banked low for the rain, the kettle was on, the reader sat on the shelf where it had been since '46, and the sticks lay on the table in their wax-paper sleeves.",
       "t": "narrate"
     },
     {
@@ -509,13 +509,13 @@
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Noon.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Per first. Per is going to tell us a thing he has been keeping for fifty years. Then we are going to eat. Then we are going to start.",
+      "text": "Per first. Per is going to tell us something he's kept for a very long time. Then we eat. Then we start.",
       "expr": "neutral",
       "t": "say"
     },

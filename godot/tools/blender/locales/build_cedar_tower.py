@@ -235,7 +235,14 @@ def build_quarters():
             make_box(f"Bunk_{bi}_Mattress_{lvl}", (bx, by, z0 + lz), (bw - 0.14 - 0.02, bl - 0.14 - 0.02, 0.14), (0.86, 0.82, 0.74, 1.0))
             make_box(f"Bunk_{bi}_Blanket_{lvl}", (bx, by - 0.35, z0 + lz + 0.09), (bw - 0.18, 1.0, 0.04), (0.42, 0.46, 0.55, 1.0))
         rx = bx + bw / 2.0 - 0.035                     # the room side
-        make_box(f"Bunk_{bi}_GuardRail", (rx, by - 0.20, z0 + 1.30 + 0.24), (0.05, bl - 0.70, 0.06), CEDAR_DK)
+        # (2026-12-21) the rail runs INTO the head post and stands on a stile
+        # at its open end: it hung 8 cm short of the post with nothing under it
+        # (support_audit, once the pack-props stubs let the audits run again)
+        y_head = by - (bl / 2.0 - 0.035) + 0.035     # the head post's inner face
+        y_open = by + 0.45                            # the open end, where she climbs in
+        make_box(f"Bunk_{bi}_GuardRail", (rx, (y_head + y_open) / 2.0 - 0.01, z0 + 1.30 + 0.24),
+                 (0.05, y_open - y_head + 0.02, 0.06), CEDAR_DK)
+        make_box(f"Bunk_{bi}_GuardRail_Stile", (rx, y_open - 0.02, z0 + 1.38), (0.05, 0.04, 0.28), CEDAR_DK)
     # Kitchen at the EAST end: cedar cabinets + wood-stove
     make_box("Q_Counter", (5.1, 4.0, z0 + 0.46), (0.9, 3.2, 0.92), CEDAR_DK)
     make_box("Q_Counter_Top", (5.1, 4.0, z0 + 0.94), (0.95, 3.3, 0.05), CEDAR)
@@ -367,7 +374,9 @@ def build_draft2_density_2026_08():
     # Coat rack (one coat — somebody IS here) + umbrella stand.
     make_cyl("Lobby_CoatRack_Pole", (-4.5, 6.8, z0 + 0.95), 0.03, 1.90, CEDAR_DK, segments=8)
     make_cyl("Lobby_CoatRack_Base", (-4.5, 6.8, z0 + 0.03), 0.22, 0.05, CEDAR_DK, segments=10)
-    make_box("Lobby_Coat", (-4.5, 6.75, z0 + 1.30), (0.34, 0.16, 0.85), (0.30, 0.32, 0.38, 1.0))
+    # (pass 818) hung off the rack's pole (radius 3 cm), not a slab
+    make_hanging_coat("Lobby_Coat", (-4.5, 6.8 - 0.03 - 0.06, z0 + 1.75), (0.0, -1.0), (0.30, 0.32, 0.38, 1.0),
+                      length=0.85, width=0.40, seed=31)
     make_cyl("Lobby_Umbrella_Stand", (-4.0, 6.9, z0 + 0.25), 0.11, 0.50, BRASS, segments=10)
     make_cyl("Lobby_Umbrella", (-3.97, 6.87, z0 + 0.55), 0.03, 0.75, (0.20, 0.24, 0.30, 1.0), segments=6)
     # Low table by the bench, brochures fanned.

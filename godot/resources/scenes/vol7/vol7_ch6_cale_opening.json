@@ -31,7 +31,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:lena_apartment_bedroom]She slept until eight-twelve."
+      "text": "[view:lena_apartment_bedroom]She slept until after noon."
     },
     {
       "t": "narrate",
@@ -39,7 +39,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:lena_apartment_letter][shot:insert phone]There was a message from Tem at twelve-fourteen the night before. Kai and Finn just got here. Something happened. Come up when you can."
+      "text": "[view:lena_apartment_letter][shot:insert phone]There was a message from Tem, twenty minutes old. Kai and Finn just got here. Something happened. Come up when you can."
     },
     {
       "t": "narrate",
@@ -47,7 +47,7 @@
     },
     {
       "t": "narrate",
-      "text": "Kai's truck was at Board Lords, which meant Board Lords was closed at eight-thirty on a Sunday morning, which it had not been in four years."
+      "text": "Kai's truck was parked at Board Lords and the shop was dark — closed, at half past twelve on a Sunday, which it had not been in four years."
     },
     {
       "t": "narrate",

@@ -166,6 +166,11 @@ var _time_lbl:      Label = null
 var _progress:      ColorRect = null
 var _progress_fill: ColorRect = null
 var _sleeve_tex:    TextureRect = null
+# (2026-12-21, the user: "images also cut off in the music player for the
+# album art" / "have an option to view the whole image") the sleeve shows the
+# whole picture, and a click (or ui_accept on the focused sleeve) opens it
+# full-size over the card; Escape or another click closes it
+var _art_view:      Control = null
 var _sleeve_draw:   SleeveArt = null
 var _full_btn:      Button = null
 var _full_layer:    Control = null
@@ -213,6 +218,11 @@ const _SynthScene := preload("res://scenes/menu/DinerPulseSynth.gd")
 # its own Control class. It's listed alongside the others so the
 # [VIZ ▾] dropdown shows it; the resolver routes it specially.
 const _SYNTH_ID := "diner_pulse_synth"
+# (2026-12-21, the user: "music player is nice. needs a random that changes
+# every song.") Settings.music_viz = "random": a new (unlocked, passive)
+# visualizer each time the track changes
+const _RANDOM_ID := "random"
+const _RANDOM_MENU_ID := 9001
 const _SYNTH_ENTRY := {
 	"id": _SYNTH_ID,
 	"name": "Diner Pulse Synth",
@@ -243,6 +253,9 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.is_action_pressed("ui_cancel") or event.is_action_pressed("menu_back"):
 		get_viewport().set_input_as_handled()
+		if _art_view != null and is_instance_valid(_art_view) and _art_view.visible:
+			_art_view.visible = false
+			return
 		if _full_layer != null and _full_layer.visible:
 			_set_full(false)
 			return
@@ -259,6 +272,7 @@ func open() -> void:
 	_track_buttons.clear()
 	_built = false
 	_full_layer = null
+	_art_view = null
 	_viz = null          # the old one is queued for free with the old card
 	_preview_src = ""
 	_skin = _resolve_active_skin()
@@ -419,8 +433,18 @@ func _build() -> void:
 	_sleeve_tex.offset_bottom = -1
 	_sleeve_tex.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_sleeve_tex.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	_sleeve_tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	_sleeve_tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	sleeve.add_child(_sleeve_tex)
+	sleeve.mouse_filter = Control.MOUSE_FILTER_STOP
+	sleeve.focus_mode = Control.FOCUS_ALL
+	sleeve.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	sleeve.tooltip_text = "the whole picture"
+	sleeve.gui_input.connect(func(ev: InputEvent) -> void:
+		var click: bool = ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed \
+			and (ev as InputEventMouseButton).button_index == MOUSE_BUTTON_LEFT
+		if click or ev.is_action_pressed("ui_accept"):
+			_open_art_view()
+			sleeve.accept_event())
 
 	var info := VBoxContainer.new()
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -717,6 +741,8 @@ func _on_skin_picked(id: int) -> void:
 # whatever modes the visualizer knows how to draw.
 func _resolve_active_viz_id() -> String:
 	var want: String = Settings.music_viz
+	if want == _RANDOM_ID:
+		return _random_viz_id()
 	# Synth lives outside MusicVisualizer.VIZ — handle it explicitly.
 	if want == _SYNTH_ID and _viz_entry_unlocked(_SYNTH_ENTRY):
 		return _SYNTH_ID
@@ -730,6 +756,10 @@ func _populate_viz_menu() -> void:
 	var pop: PopupMenu = _viz_menu_btn.get_popup()
 	pop.clear()
 	var active: String = _current_viz_id()
+	var rmark: String = "• " if Settings.music_viz == _RANDOM_ID else "  "
+	pop.add_item(rmark + "Random  (a new one every song)", _RANDOM_MENU_ID)
+	if Settings.music_viz == _RANDOM_ID:
+		active = ""                        # the • is on Random, not on today's pick
 	for i in _VizScene.VIZ.size():
 		var v: Dictionary = _VizScene.VIZ[i]
 		if not _VizScene.viz_unlocked(v):
@@ -783,6 +813,11 @@ func _on_viz_picked(id: int) -> void:
 	# the DinerPulseSynth entry — the populate fn assigns the synth
 	# entry a sentinel id past the regular range.
 	var picked_id: String = ""
+	if id == _RANDOM_MENU_ID:
+		Settings.music_viz = _RANDOM_ID
+		_mount_viz(_random_viz_id())
+		_populate_viz_menu()
+		return
 	if id == _SYNTH_MENU_ID:
 		if not _viz_entry_unlocked(_SYNTH_ENTRY):
 			return
@@ -1131,8 +1166,72 @@ func _on_play_pause() -> void:
 
 
 func _on_track_changed(_src: String) -> void:
+	if Settings.music_viz == _RANDOM_ID and _viz != null and is_instance_valid(_viz) \
+			and not _viz.has_method("_make_tone_stream"):
+		_mount_viz(_random_viz_id())
 	if visible:
 		_refresh()
+
+
+## An unlocked passive visualizer, never the one up now (when there is a
+## choice) — "random" moves on with every song.
+func _random_viz_id() -> String:
+	var now: String = ""
+	if _viz != null and is_instance_valid(_viz) and not _viz.has_method("_make_tone_stream"):
+		now = String(_viz.mode)
+	var pool: Array[String] = []
+	for v: Dictionary in _VizScene.VIZ:
+		if _VizScene.viz_unlocked(v) and String(v["id"]) != now:
+			pool.append(String(v["id"]))
+	if pool.is_empty():
+		return now if now != "" else String((_VizScene.VIZ[0] as Dictionary)["id"])
+	return pool[randi() % pool.size()]
+
+
+## The sleeve's picture, whole and as large as the card allows, over the card.
+func _open_art_view() -> void:
+	if _sleeve_tex == null or _sleeve_tex.texture == null:
+		return
+	if _art_view == null or not is_instance_valid(_art_view):
+		_art_view = Control.new()
+		_art_view.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		_art_view.mouse_filter = Control.MOUSE_FILTER_STOP
+		_art_view.focus_mode = Control.FOCUS_ALL
+		_art_view.z_index = 50
+		var shade := ColorRect.new()
+		shade.color = Color(0, 0, 0, 0.92)
+		shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_art_view.add_child(shade)
+		var pic := TextureRect.new()
+		pic.name = "Pic"
+		pic.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		pic.offset_left = 24
+		pic.offset_top = 24
+		pic.offset_right = -24
+		pic.offset_bottom = -48
+		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_art_view.add_child(pic)
+		var hint := Label.new()
+		hint.text = "click or Esc to close"
+		hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		hint.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
+		hint.offset_top = -36
+		hint.offset_bottom = -12
+		hint.add_theme_color_override("font_color", Color(1, 1, 1, 0.6))
+		hint.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_art_view.add_child(hint)
+		_art_view.gui_input.connect(func(ev: InputEvent) -> void:
+			var press: bool = ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed
+			if press or ev.is_action_pressed("ui_accept"):
+				_art_view.visible = false
+				_art_view.accept_event())
+		add_child(_art_view)
+	(_art_view.get_node("Pic") as TextureRect).texture = _sleeve_tex.texture
+	_art_view.visible = true
+	_art_view.grab_focus()
 
 
 func _style_track_btn(btn: Button, active: bool) -> void:

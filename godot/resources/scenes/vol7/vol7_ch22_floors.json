@@ -69,37 +69,37 @@
       "t": "narrate"
     },
     {
-      "text": "Tem registered the photograph. She did not, for a count, move from the doorway. Then she walked to the reception desk. She stood at it. She looked at the photograph. Kai and Finn behind her.",
+      "text": "Tem looked at the photograph. For a moment she didn't move from the doorway. Then she walked to the reception desk and stood at it and looked. Kai and Finn behind her.",
       "t": "narrate"
     },
     {
       "char": "tem",
-      "text": "[shot:insert photograph]He was thirty-five here.",
+      "text": "[shot:insert photograph]This is the tower-completion shoot.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "How do you know.",
+      "text": "How do you know?",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The long shirt. The cuffs. He wore that shirt in interviews from 2010 to 2012. I've seen it in the Oneironautics promotional materials from then. He stopped wearing the long shirt in '13 when the tower was finished. He wore it for the construction years. The portrait's from the tower-completion shoot. He was thirty-five.",
+      "text": "The long shirt. The cuffs. He wore that shirt in interviews from 2010 to 2012 — it's all over the Oneironautics promo stuff from then. He quit wearing it in '13, when the tower was finished.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "He wore it for the construction years. The portrait's from the tower-completion shoot. He was forty-eight.",
+      "text": "He wore it for the construction years. So this is the shoot for the finished tower. He was forty-eight.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "You followed him.",
+      "text": "You followed him. Like, followed him followed him.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I followed his sticks. The man behind the sticks was always in the materials. I read the materials. I have not, until now, registered that I read them.",
+      "text": "I followed his sticks. The man behind the sticks was always in the materials. I read the materials. I didn't know until right now how closely.",
       "t": "say"
     },
     {
@@ -163,7 +163,7 @@
       "t": "narrate"
     },
     {
-      "text": "The series went back to '97. The substrate had been in Estuary for fifty-five years. Tem registered this. She moved on.",
+      "text": "The series went back to '97. The substrate had been in Estuary for fifty-five years. Tem filed that away and moved on.",
       "t": "narrate"
     },
     {
@@ -192,7 +192,7 @@
     },
     {
       "char": "kai",
-      "text": "Tem. Come look.",
+      "text": "Tem. Come look at this.",
       "t": "say"
     },
     {
@@ -206,27 +206,27 @@
     },
     {
       "char": "kai",
-      "text": "Brandon T.",
+      "text": "Brandon T. That's — Finn.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Brandon Tillman submitted Tideline Survey to Oneironautics in '46 as a template.",
+      "text": "Brandon submitted Tideline Survey to Oneironautics in '46. As a template.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "He did.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "He played the commercialized version of his own template thirty-eight times before he died.",
+      "text": "And he played the commercial version of his own template thirty-eight times before he died. Thirty-eight times, and he never told anybody what it was.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "He didn't.",
       "t": "say"
     },
     {
@@ -244,7 +244,7 @@
       "t": "say"
     },
     {
-      "text": "Finn did not, for a count, say anything more. He stood at the poster and looked at the headland and the two pools.",
+      "text": "Finn didn't say anything else. He stood at the poster and looked at the headland and the two pools. Kai put a hand on his back for a second and took it away.",
       "t": "narrate"
     },
     {
@@ -254,7 +254,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Up.",
       "t": "say"
     },
     {

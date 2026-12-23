@@ -1,9 +1,10 @@
 """Home darkroom — vol6 placement script.
 
 A generic home photographic darkroom, reusable for any darkroom scene.
-First use: vol6 ch0 prelude, Rick Salazar developing photographs in a
-converted half-bath off the garage at 3017 Verbena Way (canon: original
-1974 avocado tile). Small, cramped, light-tight. The look is
+First use: vol6 ch0 prelude, Mr. Henderson (Jesse's father) developing
+photographs in the converted half-bath off the Henderson garage on Meadowlark
+Circle, 1974 avocado tile (2026-12-22, Andy: the prologue's darkroom is Jesse's
+dad's, not Rick Salazar's at 3017 Verbena Way). Small, cramped, light-tight. The look is
 RED-AND-BLACK by design: matte-black walls +
 dark floor, and the only practical is the red safelight dome on the
 east wall (the tscn's Omni sits at Safelight_Dome). Vertex colors carry

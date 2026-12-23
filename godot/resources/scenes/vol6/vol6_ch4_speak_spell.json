@@ -43,7 +43,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert speak_and_spell~]It is broadcasting now. Its red speaker grille is glowing faintly. Not the ordinary amber of its ordinary LED — a different red, more like the red of the darkroom safelight in Mr. Henderson's converted broom closet across town.",
+   "text": "[shot:insert speak_and_spell~]It is broadcasting now. Its red speaker grille is glowing faintly. Not the ordinary amber of its ordinary LED — a different red, more like the red of the darkroom safelight in the half-bath Mr. Henderson turned into a darkroom, across town.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/008.mp3"
   },
   {
@@ -383,7 +383,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Was that you.",
+   "text": "Rick. Was that — was that you?",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/065.mp3"
   },
   {
@@ -395,7 +395,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "The Speak & Spell.",
+   "text": "The Speak & Spell. It said my name. It SPELLED at me.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/067.mp3"
   },
   {
@@ -412,7 +412,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "I liked it.",
+   "text": "I liked it. Is that weird? I liked it.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/070.mp3"
   },
   {
@@ -436,7 +436,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]Who is he.",
+   "text": "[shot:closeup person_b]Who is he?",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/074.mp3"
   },
   {
@@ -460,7 +460,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Does he know Diego.",
+   "text": "Does he know Diego?",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/078.mp3"
   },
   {
@@ -484,7 +484,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Opinions.",
+   "text": "The imps have... opinions.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/082.mp3"
   },
   {
@@ -507,7 +507,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]Rick. Is Frasier — is he well.",
+   "text": "[shot:closeup person_b]Rick. Is Frasier — is he okay? Like, okay okay?",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/086.mp3"
   },
   {

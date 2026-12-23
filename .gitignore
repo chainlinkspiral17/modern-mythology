@@ -86,6 +86,9 @@ godot/assets/audio/voice/**/*.ogg
 godot/assets/audio/voice/**/*.wav
 godot/assets/audio/voice/**/*.webm
 godot/assets/audio/voice/**/*.import
+# (2026-12-22) the Voice Studio's PERFORMANCE takes: new ones waiting and replaced ones kept (voice_recast.py; on the Drive)
+godot/tools/voice_takes/
+godot/tools/voice_replaced/
 godot/assets/audio/drive/
 
 # Locale GLBs are build artifacts (Blender, per machine): godot/tools/blender

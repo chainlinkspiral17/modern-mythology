@@ -33,7 +33,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:dusk]He walked to Lena's at seven-fifty. The town at the hour was in the gray-blue going to dark. The streetlights had come on. The rain had thinned to the kind of rain a person walks in without getting wet.",
+      "text": "[trip:1.2][mood:dusk]He walked to Lena's a little before eight. The town was going from gray-blue to dark. The streetlights had come on. The rain had thinned to the kind you walk in without getting wet.",
       "t": "narrate"
     },
     {
@@ -50,7 +50,7 @@
       "t": "narrate"
     },
     {
-      "text": "Cale had come down from ChillWave at ten to. He was in the wax canvas coat. He had two coffees from the Daily Grind in his hands and was passing them around to Wren and Jameson.",
+      "text": "Cale had come down from ChillWave a few minutes early, in the wax canvas coat, with two coffees from the Grind that he was handing to Wren and Jameson.",
       "t": "narrate"
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "char": "lena",
-      "text": "Everybody's here.",
+      "text": "Everybody came. Everybody actually came.",
       "t": "say"
     },
     {
@@ -90,37 +90,37 @@
     },
     {
       "char": "lena",
-      "text": "Petra's coming at eight-fifteen. Aud said she might come if she could close the diner up early.",
+      "text": "Petra's coming at quarter past. Aud might, if she can close up early.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Finn is — Finn is at his apartment with the crow. He said he wanted to be at his apartment tonight. He said the crow was working something out. He said he would be here tomorrow morning at the bakery.",
+      "text": "Finn's at his place with the crow. He says she's working something out. He'll be at the bakery in the morning. He said it like that was a normal sentence.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Tem and Marina are at the cabin. Tem texted ten minutes ago to say they would be at the cabin all night and would come down in the morning.",
+      "text": "Tem and Marina are staying up at the cabin tonight. They'll come down in the morning.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Per is at Hans's with Marit. Cale will go back to the cabin tonight with you and me.",
+      "text": "Per's at Hans's with Marit. Cale rides up to the cabin with us after.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]All right.",
+      "text": "[shot:closeup person]So it's us.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]Cale. We are at the entrance until nine.",
+      "text": "[shot:closeup person_b]Cale. We're at the entrance till nine.",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Till nine. Got it.",
       "t": "say"
     },
     {
@@ -129,22 +129,22 @@
     },
     {
       "char": "lena",
-      "text": "You three. You are at the alley. You are here because you came to the wall today and because the wall asked you to come back. You are — you are at the room with us, by Kai's invitation, by mine.",
+      "text": "You three. You're here because you came to the wall today, and — I think the wall asked you back. You're with us. Kai invited you. So did I.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "We are going to stand at the entrance and look at the face for an hour. We are not going to walk to the wall. We are not going to touch the wall. We are going to stand at the entrance. We are going to look.",
+      "text": "We stand at the entrance and look at the face for an hour. We don't walk up to the wall. We don't touch it. We stand. We look.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "We are going to do this for an hour. If you have questions, ask them after. We will answer what we can.",
+      "text": "An hour. Questions after. We'll answer what we can.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "If you have a quiet thing happen to you in the hour — if you see something, if you feel something, if the face does something — you tell us after. Not during. We are at the entrance. We are quiet.",
+      "text": "If something happens in the hour — you see something, you feel something, the face does something — tell us after. Not during. We're quiet.",
       "t": "say"
     },
     {
@@ -154,27 +154,27 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "t": "say"
     },
     {
       "char": "jameson",
-      "text": "What kind of something might happen.",
+      "text": "What kind of something?",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Jameson. I do not know. The face has been doing things for two days. The face might do something. The face might not.",
+      "text": "Jameson, I don't know. The face has been doing things for two days. It might do something. It might not.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "The hour is — the hour is for paying attention. Pay attention.",
+      "text": "The hour's for paying attention. That's all it is. Pay attention.",
       "t": "say"
     },
     {
       "char": "hannes",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Okay.",
       "t": "say"
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "char": "wren",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "t": "say"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "char": "lena",
-      "text": "Standing at the entrance scared is what we are doing. The rest of us are scared too. Stand with us.",
+      "text": "Standing at the entrance scared is the whole plan. The rest of us are scared too. I'm scared. Stand with us.",
       "t": "say"
     },
     {
@@ -216,11 +216,11 @@
       "t": "narrate"
     },
     {
-      "text": "The wall at the far end was visible by the back-door light Petra had turned on at seven-thirty so the alley would not be dark for the people Lena had told her were coming.",
+      "text": "The wall at the far end was lit by the back-door light Petra had turned on so the alley wouldn't be dark for the people Lena said were coming.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert face]The face on the wall in the back-door light was at rest — closed eyelids closed in the way Kai had registered at four forty-five. The hair held the light.",
+      "text": "[shot:insert face]The face, in that light, was at rest — the eyelids closed the way Kai had seen them that afternoon. The hair held the light.",
       "t": "narrate"
     },
     {
@@ -228,7 +228,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]Wren stood between Lena and Cale. Jameson and Hannes stood on the other side of Kai. The eight people who had committed to the hour were at the entrance the hour. They looked.",
+      "text": "[shot:establish]Wren between Lena and Cale. Jameson and Hannes on Kai's other side. Eight people who'd promised an hour, giving it. They looked.",
       "t": "narrate"
     },
     {
@@ -257,17 +257,17 @@
     },
     {
       "char": "hannes",
-      "text": "What.",
+      "text": "What. What was —",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Hannes. Quiet. We are looking at the wall.",
+      "text": "Hannes. Quiet. Look at the wall.",
       "t": "say"
     },
     {
       "char": "hannes",
-      "text": "Yeah.",
+      "text": "Sorry. Okay.",
       "t": "say"
     },
     {
@@ -275,11 +275,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert face]At nine the face on the wall — by what Kai could see in the back-door light — did one thing. The closed lids of the closed eyes shifted by what Kai counted as the smallest possible amount.",
+      "text": "[shot:insert face]At nine the face did one thing. The closed lids shifted — the smallest amount Kai had ever seen anything move.",
       "t": "narrate"
     },
     {
-      "text": "The face — by what Kai could read — acknowledged. The face had acknowledged the eight at the entrance the way the face had acknowledged the figure when the figure had been at the corner.",
+      "text": "It acknowledged them. He couldn't have said how he knew. The way it had acknowledged the figure at the corner.",
       "t": "narrate"
     },
     {
@@ -288,7 +288,7 @@
     },
     {
       "char": "lena",
-      "text": "Okay.",
+      "text": "Okay. Okay. That's the hour.",
       "t": "say"
     },
     {
@@ -301,12 +301,12 @@
     },
     {
       "char": "kai",
-      "text": "We'll tell you the rest. Not tonight. Tomorrow afternoon. Come to Lena's apartment at three. Bring whoever you want to bring. We'll be there. We'll tell you what we've been figuring out.",
+      "text": "We'll tell you the rest. Not tonight. Tomorrow afternoon — Lena's apartment, three o'clock. Bring whoever you want. We'll tell you what we've been figuring out.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Morning we're at Hans's. Afternoon at Lena's. You'll know everything we know by the end of the day tomorrow. You're in now.",
+      "text": "Morning we're at Hans's. Afternoon, Lena's. By tomorrow night you'll know everything we know. Which is less than you'd think. You're in now.",
       "t": "say"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "t": "say"
     },
     {
@@ -341,12 +341,12 @@
     },
     {
       "char": "wren",
-      "text": "I have to be home.",
+      "text": "I have to be home. My mom's going to — I have to be home.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Yeah. Cale will walk you.",
+      "text": "Yeah. Cale'll walk you.",
       "t": "say"
     },
     {
@@ -377,7 +377,7 @@
       "t": "show"
     },
     {
-      "text": "Kai and Lena were the two of them at the alley entrance.",
+      "text": "Then it was just Kai and Lena at the mouth of the alley. Like it used to be, minus one.",
       "t": "narrate"
     },
     {
@@ -397,7 +397,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah. She did.",
       "t": "say"
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "I know.",
       "t": "say"
     },
     {
@@ -431,7 +431,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "The Tide Pool Society's getting big.",
       "t": "say"
     },
     {
@@ -441,7 +441,7 @@
     },
     {
       "char": "lena",
-      "text": "I didn't think — I didn't register that telling them to stand with us would put them in this. They're in by her looking at them. She looked at the eight of us and made us the eight of us.",
+      "text": "It didn't occur to me that telling them to stand with us would put them in it. They're in because she looked at them. She looked at the eight of us and made us the eight of us.",
       "t": "say"
     },
     {
@@ -451,7 +451,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Yeah. Remember when it was a booth and a map and three dollars?",
       "t": "say"
     },
     {
@@ -461,12 +461,12 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "Since 1870. No pressure.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Are you going to be okay.",
+      "text": "Are you going to be okay?",
       "t": "say"
     },
     {
@@ -481,7 +481,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Okay.",
       "t": "say"
     },
     {
@@ -503,7 +503,7 @@
       "t": "narrate"
     },
     {
-      "text": "They went down to Kai's truck. The town at nine forty-something held the quiet that came after the diner crews had closed and before the late drinkers had walked home. The streetlights threw their yellow on the wet pavement.",
+      "text": "They went down to Kai's truck. The town held the quiet between the diner crews closing up and the late drinkers walking home. The streetlights threw their yellow on the wet pavement.",
       "t": "narrate"
     },
     {
@@ -519,7 +519,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert headlights]The first creek crossing came at ten-fifteen. The second at ten-thirty. The Sitka stand at the top of the switchbacks stood close around the road as the headlights pushed through.",
+      "text": "[shot:insert headlights]The first creek crossing. The second. The Sitka stand at the top of the switchbacks closing in around the headlights.",
       "t": "narrate"
     },
     {
@@ -553,7 +553,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "All four bowls. One room. And Roy.",
       "t": "say"
     },
     {
@@ -567,7 +567,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah. We're it. God help everybody.",
       "t": "say"
     },
     {

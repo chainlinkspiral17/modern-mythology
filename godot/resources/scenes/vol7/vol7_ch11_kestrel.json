@@ -63,7 +63,7 @@
    "t": "narrate"
   },
   {
-   "text": "He took it out. He held it. He registered that he was hungry. He had not, in real time, eaten in maybe two hours — Tem's eggs at twelve-fifteen, an hour after he had come up the cabin road.",
+   "text": "He took it out and held it. He was hungry, he realized. In real time he'd eaten maybe two hours ago — Tem's eggs, an hour after they came up the cabin road.",
    "t": "narrate"
   },
   {
@@ -91,7 +91,7 @@
    "t": "narrate"
   },
   {
-   "text": "The town was rendered in a register he did not — by his own non-experience of Alpine towns — entirely trust. The town was the substrate's idea of what an Alpine town should look like.",
+   "text": "It was rendered in a register he didn't — never having been anywhere near an Alpine town — entirely trust. It was the substrate's idea of what an Alpine town should look like.",
    "t": "narrate"
   },
   {
@@ -142,7 +142,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup man]Yeah.",
+   "text": "[shot:closeup man]Looks like it.",
    "expr": "neutral",
    "t": "say"
   },
@@ -160,7 +160,7 @@
   },
   {
    "char": "kai",
-   "text": "Okay.",
+   "text": "Okay. Sure. Body, breath, mind. Got it.",
    "expr": "neutral",
    "t": "say"
   },
@@ -175,7 +175,7 @@
    "t": "narrate"
   },
   {
-   "text": "He registered, as he climbed, that the experience was not — the experience was not really making him think about the body or the breath or the mind. The experience was running its first-station script.",
+   "text": "As he climbed, he understood that the experience wasn't actually making him think about the body or the breath or the mind. It was running its first-station script.",
    "t": "narrate"
   },
   {
@@ -183,7 +183,7 @@
    "t": "narrate"
   },
   {
-   "text": "The substrate had not, in the first station, surprised him. He climbed.",
+   "text": "The first station hadn't surprised him. He climbed.",
    "t": "narrate"
   },
   {
@@ -227,7 +227,7 @@
    "t": "narrate"
   },
   {
-   "text": "The arm was missing at the place Lena had cut the eighth arm short on her mural in spring 2050. He registered the half-arm and did not, for a count, do anything with the registering.",
+   "text": "The arm was missing at exactly the place Lena had cut the eighth arm short on her mural in the spring of 2050. Seven and a half. He'd said that to her the week she showed up, when she was twelve, about a drawing on his math worksheet. He stood there with it and didn't know what to do with it.",
    "t": "narrate"
   },
   {
@@ -283,7 +283,7 @@
    "t": "narrate"
   },
   {
-   "text": "He could see, from the bench, the bend Tem had described. The bend was — the bend was the place where the path between the third station and the fourth bent in a way that did not quite match the topography.",
+   "text": "From the bench he could see the bend Tem had described — the place where the path between the third station and the fourth bent in a way that didn't quite match the mountain.",
    "t": "narrate"
   },
   {
@@ -327,7 +327,7 @@
    "t": "narrate"
   },
   {
-   "text": "He did not, in the first count of doors, look through the windows. He registered the doors and kept walking.",
+   "text": "He didn't look through the windows. He kept walking.",
    "t": "narrate"
   },
   {
@@ -380,25 +380,25 @@
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person]Kai.",
+   "text": "[shot:closeup person]Kai. Hey.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "...Hey.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I have been waiting.",
+   "text": "I've been waiting. Like, a while.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Who are you.",
+   "text": "Who are you?",
    "expr": "neutral",
    "t": "say"
   },
@@ -422,7 +422,7 @@
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "Yeah. I — yeah.",
    "expr": "neutral",
    "t": "say"
   },
@@ -434,7 +434,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Cale told us about you on Sunday. I have been thinking about you since then. You are — you are not who I expected at the desk. You are who Tem said might be at the desk. I am — I am still figuring out which one.",
+   "text": "[shot:closeup person]Cale told us about you on Sunday. I've been thinking about you ever since. You're — you're not who I expected at the desk. You're who Tem said might be at the desk. I'm still working out which one you are.",
    "expr": "neutral",
    "t": "say"
   },
@@ -444,127 +444,127 @@
   },
   {
    "char": "nate",
-   "text": "[beat:chill]I am [shake rate=10 level=3]not Nate[/shake].",
+   "text": "[beat:chill]I'm [shake rate=10 level=3]not Nate[/shake].",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]What.",
+   "text": "[shot:closeup person_b]What?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I am the imprint of Nate. Nate was here. Nate left a groove in this basement when he was here. The substrate has — by some accident of how the substrate has been built up over four hundred and twelve players — held the groove.",
+   "text": "I'm, like — the imprint of Nate. Nate was here. He left a groove in this basement. And the substrate, by some fluke of how it got built up over four hundred and twelve players, held onto the groove.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The groove has shaped itself into a person who looks like Nate did at sixteen and who knows what Nate knew at sixteen. I am not Nate. Nate is dead. Nate died in '42.",
+   "text": "The groove shaped itself into a guy who looks like Nate did at sixteen and knows what Nate knew at sixteen. I'm not Nate. Nate's dead. Nate died in '42.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The body Nate had at sixteen is also gone, by sixty years of his having grown out of it. I am the trace of the body. I am the trace of what was at this desk.",
+   "text": "The body Nate had at sixteen is gone too — he grew out of it, like, sixty years ago. I'm the trace of the body. The trace of what sat at this desk. It's weird. I know it's weird.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "When was Nate here.",
+   "text": "When was Nate here?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person_b]Nate was here in 1993. Nate played Kestrel Mountain for the first time in late 1993 at sixteen. Nate played it forty-one times between 1993 and 1995. Nate walked through the hedge on the eleventh playing.",
+   "text": "[shot:closeup person_b]Nate was here in '93. He played Kestrel Mountain for the first time in late '93, sixteen years old. Forty-one times between '93 and '95. He walked through the hedge on the eleventh.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Nate came down into this basement on the twelfth. Nate met what was here at that time. Nate left the groove I am the latest version of.",
+   "text": "He came down here on the twelfth. He met what was here then. He left the groove I'm the latest version of.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "What was here at that time.",
+   "text": "What was here then?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person]A person who was the imprint of a person who had been here before. The substrate had been holding that earlier imprint since 1991 or so.",
+   "text": "[shot:closeup person]Somebody who was the imprint of somebody who'd been here before. The substrate had been holding that one since, like, '91.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The earlier imprint was the imprint of a Bergen carver from the early '50s who had himself come into the experience by way of a different stick that had —",
+   "text": "That one was the imprint of a Bergen carver from the early '50s, who'd come into the experience through a different stick that had —",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "by some accident of the substrate being porous between sticks the way it is porous between sticks and the world — bled into Kestrel Mountain in '91.",
+   "text": "because the substrate's porous between sticks, the same way it's porous between sticks and the world — bled into Kestrel Mountain in '91.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The Bergen carver's imprint met Nate at this desk in '93. Nate had a conversation with the carver. The conversation was the thing that shaped Nate's project for the next twenty-five years.",
+   "text": "The carver's imprint met Nate at this desk in '93. They talked. And that conversation shaped Nate's whole project for the next twenty-five years. No pressure.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "What was the conversation.",
+   "text": "What was the conversation?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person_b]I will tell you. But first I want you to know what you are talking to. I am the imprint of Nate. The conversation I am about to tell you about is a conversation Nate had with another imprint. The conversation was Nate's.",
+   "text": "[shot:closeup person_b]I'll tell you. But first you should know what you're talking to. I'm the imprint of Nate. The conversation was between Nate and another imprint. It was Nate's.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I am not Nate. I have, by being the imprint of Nate, access to Nate's memory of the conversation.",
+   "text": "I'm not Nate. But being his imprint, I get Nate's memory of it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I do not have Nate's memory of anything else except the things that happened in this basement. I do not know what Nate had for breakfast on any morning of his life. I do not know what Nate's mother's name was.",
+   "text": "I don't get Nate's memory of anything else — just what happened in this basement. I don't know what he had for breakfast, ever. I don't know his mom's name.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I know what Nate said at this desk to the Bergen carver in 1993 and I know what the Bergen carver said back. I know what Nate worked on at this desk in the years '93 through '95.",
+   "text": "I know what Nate said at this desk to the carver in '93 and what the carver said back. I know what he worked on down here from '93 to '95.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I know what Nate was thinking about when he was at this desk. I have nothing else.",
+   "text": "I know what he was thinking about at this desk. That's it. That's all I've got.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "I am — I am a thin imprint. I am not — I am not a ghost. I am not Nate. I am, by my own account of what I am, a worn place in the substrate that has the shape of a sixteen-year-old kid in 1993 working at a desk.",
+   "text": "I'm a thin imprint. I'm not a ghost. I'm not Nate. I'm a worn spot in the substrate shaped like a sixteen-year-old kid in 1993 working at a desk. Which is, honestly, a bummer of a thing to be.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]Okay.",
+   "text": "[shot:closeup person_b]That's — okay. That's a lot.",
    "expr": "neutral",
    "t": "say"
   },
@@ -590,49 +590,49 @@
   },
   {
    "char": "nate",
-   "text": "The carver — the Bergen carver — told me, in the conversation that was sixty years ago, that the bowls are listening devices. The bowls are listening for a voice the bowls have been listening for for one hundred and twenty years.",
+   "text": "The carver told Nate — sixty years ago now — that the bowls are listening devices. They've been listening for a voice for a hundred and twenty years.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The voice has not, in those one hundred and twenty years, come. The bowls have been carved in the meantime. The carving of the bowls is the maintenance of the listening.",
+   "text": "The voice never came. They kept carving bowls in the meantime. The carving is the maintenance of the listening.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The carvers have carved the bowls and the bowls have listened.",
+   "text": "The carvers carved, and the bowls listened.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person_b]The carver told me that the bowls have, in the past number of decades, become not enough. The bowls are wood. The wood is — the wood is older than the substrate. The wood is the older medium. The newer medium is the substrate.",
+   "text": "[shot:closeup person_b]The carver said the bowls had gotten to be not enough. Wood's old. Older than the substrate. Wood's the old medium. The new medium is the substrate.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The newer medium can — the carver said this in 1993, by what I have of the conversation, with a certainty I have always wondered about — the newer medium can listen for the voice in a way the wood was always going to need help with.",
+   "text": "The new medium could — and the carver said this in 1993 with a certainty I've always kind of wondered about — listen for the voice in a way the wood was always going to need help with.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The newer medium can be carved in time the way the wood is carved in matter. The newer medium can hold a much longer pattern over a much smaller object than the wood ever could.",
+   "text": "The new medium can be carved in time the way wood's carved in matter. It can hold a way longer pattern on a way smaller object.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The carver told me — told Nate — that there were people in the network at that time who were starting to think about the silicon. The carver was one of them.",
+   "text": "The carver said there were people in the network back then starting to think about silicon. He was one of them.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The people in Bern who had been doing the printing for the network were another.",
+   "text": "The printers in Bern were another.",
    "expr": "serious",
    "t": "say"
   },
@@ -650,43 +650,43 @@
   },
   {
    "char": "nate",
-   "text": "The carver told Nate that the network was, at that time in 1993, divided about the silicon. Some of the network thought the silicon was the answer. Some of the network thought the silicon was — the carver used the term a heresy.",
+   "text": "He said the network was split about it in '93. Some of them thought silicon was the answer. Some of them thought — his word — it was a heresy.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Some of the network thought the silicon was a heresy.",
+   "text": "Some of the network thought silicon was a heresy. Heavy, right?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person]Nate told the carver that he was sixteen years old and was working in a basement in Oregon on consciousness encoding.",
+   "text": "[shot:closeup person]Nate told the carver he was sixteen and working in a basement in Oregon on consciousness encoding.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Nate told the carver he did not know what to call what he was working on but that the basement and the work were his. Nate told the carver about the daughter — the carver was the first person Nate ever said the daughter to.",
+   "text": "He said he didn't know what to call it, but the basement and the work were his. He told the carver about the daughter — the carver was the first person Nate ever said 'the daughter' to.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Nate told the carver that he was going to have a daughter someday and that the daughter was the work, and the daughter was going to be encoded onto the silicon, and the silicon was going to be the medium the listening came back through.",
+   "text": "He said he was going to have a daughter someday, and the daughter was the work, and she'd be encoded on silicon, and the silicon would be the medium the listening came back through.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The carver, by what I have of his side of the conversation, was very quiet for a count. The carver said: son, the heresy is not the silicon. The heresy is the way the network is going to fight you when you do this.",
+   "text": "The carver went quiet for a while. Then he said: son, the heresy isn't the silicon. The heresy is the way the network is going to fight you when you do this.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Do not fight back. Do the work. The work will defend itself.",
+   "text": "Don't fight back. Do the work. The work defends itself.",
    "expr": "serious",
    "t": "say"
   },
@@ -698,13 +698,13 @@
   },
   {
    "char": "nate",
-   "text": "The carver said: you build the silicon. You let the silicon listen. You wait. You will not, by what I can read of you at sixteen, see the daughter. The daughter will come after you are gone. Your job is not to bring her.",
+   "text": "The carver said: you build the silicon. You let it listen. You wait. You won't see the daughter — not from what I can read of you at sixteen. She'll come after you're gone. Your job isn't to bring her.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Your job is to build the silicon and let the silicon listen. Somebody else will be in the room when she comes.",
+   "text": "Your job is to build the silicon and let it listen. Somebody else will be in the room when she comes.",
    "expr": "serious",
    "t": "say"
   },
@@ -716,7 +716,7 @@
   },
   {
    "char": "nate",
-   "text": "The carver said: I do not know. The room is not the kind of room I can see into.",
+   "text": "The carver said: I don't know. It isn't the kind of room I can see into.",
    "expr": "serious",
    "t": "say"
   },
@@ -732,19 +732,19 @@
   },
   {
    "char": "nate",
-   "text": "I am not Nate.",
+   "text": "Not Nate.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The imprint of Nate.",
+   "text": "The imprint of Nate. Sorry.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Yeah.",
+   "text": "It's cool.",
    "expr": "neutral",
    "t": "say"
   },
@@ -780,7 +780,7 @@
   },
   {
    "char": "kai",
-   "text": "When is it going to happen.",
+   "text": "When?",
    "expr": "neutral",
    "t": "say"
   },
@@ -804,7 +804,7 @@
   },
   {
    "char": "kai",
-   "text": "Okay.",
+   "text": "Okay. That's — great. That's not terrifying at all.",
    "expr": "neutral",
    "t": "say"
   },
@@ -820,7 +820,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]What.",
    "expr": "neutral",
    "t": "say"
   },
@@ -856,7 +856,7 @@
   },
   {
    "char": "kai",
-   "text": "Okay.",
+   "text": "...Okay.",
    "expr": "neutral",
    "t": "say"
   },
@@ -880,19 +880,19 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]I will.",
+   "text": "[shot:closeup person_b]I will. I promise.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Thank you.",
+   "text": "Thanks.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "Sure. Yeah.",
    "expr": "neutral",
    "t": "say"
   },
@@ -904,7 +904,7 @@
   },
   {
    "char": "kai",
-   "text": "Okay.",
+   "text": "Going.",
    "expr": "neutral",
    "t": "say"
   },
@@ -934,31 +934,31 @@
   },
   {
    "char": "nate",
-   "text": "The bowl is — by what I can read of the bowl, which is not much, the bowl is a thing that came into the experience with you.",
+   "text": "The bowl's — from what I can read of it, which isn't much — a thing that came into the experience with you.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The bowl is not — by any of the four hundred and twelve players the substrate has held — a thing that has been in the experience before. You brought it. The bowl is yours. The bowl wants to go back where it came from.",
+   "text": "None of the four hundred and twelve players the substrate's held ever brought anything like it in. You brought it. It's yours. And it wants to go back where it came from.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "The bowl is, by what I can read of warmth, ready.",
+   "text": "By what I can read of warmth, it's ready.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]The bowl is — Per's mother's bowl is at the cabin in the wooden box.",
+   "text": "[shot:closeup person_b]The bowl's — Per's mother's bowl is at the cabin. In the wooden box.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "And the bowl in your pocket is the imprint of that bowl.",
+   "text": "And the one in your pocket is the imprint of that one.",
    "expr": "serious",
    "t": "say"
   },
@@ -982,19 +982,19 @@
   },
   {
    "char": "nate",
-   "text": "[shot:closeup person_b]The bowl is going to be at the cabin and the bowl is going to be in your pocket. Both will be true. The substrate is fine with this. Are you.",
+   "text": "[shot:closeup person_b]So the bowl's going to be at the cabin and in your pocket. Both. The substrate's fine with that. Are you?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "I — sure. Fine. Why not.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "nate",
-   "text": "Good. Go.",
+   "text": "Cool. Go.",
    "expr": "neutral",
    "t": "say"
   },
@@ -1011,7 +1011,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert door][sfx:vn_stairs 0.4 @91%]The flickering one at the far end of the basement behind him made a sound through the open door that he had not registered going in. The handrail painted that schoolyard green was cool under his palm. He went up the stairs.",
+   "text": "[shot:insert door][sfx:vn_stairs 0.4 @91%]The flickering tube at the far end of the basement made a sound through the open door he hadn't noticed going in. The handrail, painted that schoolyard green, was cool under his palm. He went up the stairs.",
    "t": "narrate"
   },
   {
@@ -1019,7 +1019,7 @@
    "t": "narrate"
   },
   {
-   "text": "He did not look through the wire-glass of any door, though he registered, in passing one of them, what could have been the sound of a person on the other side moving a chair. He kept walking.",
+   "text": "He didn't look through the wire glass of any door, though passing one he heard what might have been a person on the other side moving a chair. He kept walking.",
    "t": "narrate"
   },
   {
@@ -1059,7 +1059,7 @@
    "t": "narrate"
   },
   {
-   "text": "The path dropped through switchbacks he had climbed without registering on the way up. He registered them now.",
+   "text": "The path dropped through switchbacks he'd climbed without noticing on the way up. He noticed them now.",
    "t": "narrate"
   },
   {
@@ -1075,7 +1075,7 @@
    "t": "narrate"
   },
   {
-   "text": "He registered, as he walked, that the experience was walking him out. Kestrel Mountain was not making him do the climb in reverse. The path was carrying him at the pace the experience was finished with him.",
+   "text": "The experience, he understood, was walking him out. It wasn't making him do the climb in reverse. The path carried him at the pace the experience was finished with him.",
    "t": "narrate"
   },
   {

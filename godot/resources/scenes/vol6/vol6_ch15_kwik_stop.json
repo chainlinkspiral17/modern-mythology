@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright]Sam clocks in at eight oh-two.",
+      "text": "[mood:day_bright]Sam clocks in at eight on the dot, by the real clock.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/006.mp3"
     },
     {
@@ -70,12 +70,12 @@
     },
     {
       "t": "narrate",
-      "text": "She is on the eight-to-four. Jen is at the back office doing the deposit paperwork from yesterday.",
+      "text": "She's on the eight-to-four. Jen's in the back office doing yesterday's deposit paperwork.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/013.ogg"
     },
     {
       "t": "narrate",
-      "text": "Skip Donnelly's replacement at the Gas & Go across the intersection has been a guy named Rory since June, and Rory is, by Sam's eight-AM count of the cars in the Gas & Go lot, doing his job the way Skip used to: not very.",
+      "text": "Skip Donnelly's replacement at the Gas & Go across the intersection has been a guy named Rory since June, and Rory — by Sam's count of the cars in his lot this morning — is doing the job exactly the way Skip used to: badly.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/014.ogg"
     },
     {
@@ -90,17 +90,17 @@
     },
     {
       "t": "narrate",
-      "text": "A construction guy comes in at eight-fourteen for a breakfast burrito and a coffee. A woman Sam has not seen before comes in at eight twenty-six for a pack of Marlboro Lights.",
+      "text": "A construction guy for a breakfast burrito and a coffee. A woman Sam has never seen for a pack of Marlboro Lights.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/017.ogg"
     },
     {
       "t": "narrate",
-      "text": "A high school kid Sam vaguely recognizes from school comes in at eight forty-four for a Red Bull and a bag of jerky.",
+      "text": "A kid she sort of knows from school for a Red Bull and a bag of jerky.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/018.ogg"
     },
     {
       "t": "narrate",
-      "text": "By nine the store has had eleven customers, which is the standard Thursday morning rate, and Sam has — between rings — done the work of restocking the front cooler from the walk-in,",
+      "text": "By nine she's had eleven customers, the standard Thursday-morning rate, and between rings she's restocked the front cooler from the walk-in —",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/019.ogg"
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]At nine oh-six her phone, on the counter beside the register, vibrates.",
+      "text": "[shot:insert phone]A little after nine her phone buzzes on the counter beside the register.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/021.mp3"
     },
     {
@@ -138,14 +138,14 @@
     },
     {
       "t": "narrate",
-      "text": "She types back, with the small care she has been bringing to her replies since June:",
+      "text": "She types back, with the care she's been putting into every reply since June:",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/026.mp3"
     },
     {
       "t": "say",
       "via": "text",
       "char": "Sam",
-      "text": "[shot:closeup sam]morning. drive safe. love you.",
+      "text": "[shot:closeup sam]morning!! drive safe. love you. eat something that isn't a slushie",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/027.mp3"
     },
@@ -203,7 +203,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert car][sfx:vn_pull_in 0.25]The red car pulls into the lot at nine forty-seven.",
+      "text": "[shot:insert car][sfx:vn_pull_in 0.25]Then the red car pulls in.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/037.mp3"
     },
     {
@@ -289,7 +289,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Jen. Two people. Car broke down in the lot. They're going to come in.",
+      "text": "[shot:closeup sam]Jen. Incoming. Two people, their car just died in the lot. They're about to come in. I can feel it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/053.mp3"
     },
@@ -308,7 +308,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "I'm good. Go.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/056.mp3"
     },
@@ -322,7 +322,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Jen.",
+      "text": "Jen!",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/058.mp3"
     },
@@ -355,7 +355,7 @@
     },
     {
       "t": "narrate",
-      "text": "Mark — Sam will learn his name in fourteen minutes — comes in alone at nine fifty-one.",
+      "text": "Mark — she'll learn his name in about fourteen minutes — comes in alone.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/064.mp3"
     },
     {
@@ -429,7 +429,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Yeah. I saw. It's — steaming.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/077.mp3"
     },
@@ -476,7 +476,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Oh.",
+      "text": "Oh. Oh, wow.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/084.mp3"
     },
@@ -495,7 +495,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "What kind of car is it.",
+      "text": "What is it? It's really pretty. Dying, but pretty.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/087.mp3"
     },
@@ -692,7 +692,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lucy comes in at ten oh-six.",
+      "text": "Lucy comes in a few minutes later.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/121.mp3"
     },
     {
@@ -903,7 +903,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lottery]A regular comes in at ten twenty-two — Stan, retired, in for his morning lottery tickets, the same five he buys every morning. Sam rings him up. Stan says, on his way out: that's a hell of a Peugeot out there.",
+      "text": "[shot:insert lottery]A regular comes in — Stan, retired, in for the same five lottery tickets he buys every morning. Sam rings him up. On his way out Stan says: that's a hell of a Peugeot out there.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/158.ogg"
     },
     {
@@ -1154,7 +1154,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "I — I overheard. I'm sorry. The store is small.",
+      "text": "I — okay, I overheard. Sorry. The store's really small. Like, acoustically.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/202.mp3"
     },
@@ -1166,21 +1166,21 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But — I have one twenty in my wallet. It's mine. It's not the store's. You can have it. It's not — it's not enough to do any of what you need to do.",
+      "text": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But I have one twenty in my wallet. It's mine, not the store's. You can have it. It's not — it's not enough to fix any of it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/204.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "But it might be enough to — to get a motel tonight. Eat. Make a call from somewhere with AC. I'm — I'm offering it because I can. You don't have to take it. You don't have to talk about it.",
+      "text": "But it might get you a motel tonight. Food. A phone call from somewhere with AC. I'm offering because I can. You don't have to take it. You don't have to talk about it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/205.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "You can just — take it, if you want, and figure the rest out from there.",
+      "text": "You can just take it, if you want, and figure the rest out from there. Okay. I'm done. That was the whole speech.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/206.ogg"
     },
@@ -1250,28 +1250,28 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Because my dad — my dad had a thing happen to him, last year, and the help he needed at the time was the kind of help that does not, generally, come from people you know. It came from people he didn't know.",
+      "text": "[shot:closeup sam]Because my dad — something happened to my dad this spring. And when he finally needed help, it didn't come from the people he knew. It came from people he didn't.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/218.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I have been, this whole summer, watching how that worked out for him.",
+      "text": "I've spent this whole summer watching how that worked out for him.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/219.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I think — I think I have learned, this summer, that sometimes you give the help you can give to the people who happen to be in front of you, and you don't get to know what they do with it, and you don't get to ask.",
+      "text": "I think I've learned that sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/220.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "So this is — this is the help I can give. You can take it or not take it. I'm not — I'm not going to remember this conversation in a week. You shouldn't either.",
+      "text": "So this is the help I can give. Take it or don't. I'm not going to remember this conversation in a week. You shouldn't either.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/221.ogg"
     },
@@ -1327,21 +1327,21 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "There's a motel called the Cypress on the eastern edge of town, off the Linden exit. Forty-five a night. They take cash. The owner is a guy named Hal — different Hal, not the one in New Auburn — he's, he's quiet.",
+      "text": "There's a motel called the Cypress on the east edge of town, off the Linden exit. Forty-five a night. They take cash. The owner's a guy named Hal — different Hal, not the one in New Auburn — he's quiet.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/231.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "He won't ask questions. There's a bus station two blocks west of the motel. The bus to Atlanta runs once a day, leaves at six AM, takes about twenty hours, costs about eighty per person if you buy at the counter.",
+      "text": "He won't ask questions. There's a bus station two blocks west of it. The Atlanta bus leaves once a day, six AM, about twenty hours, about eighty a person if you buy at the counter.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/232.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I don't know the exact number. The Greyhound site will.",
+      "text": "Don't quote me on the number. The Greyhound site will know. I just — know a lot of bus facts now, apparently.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/233.ogg"
     },
@@ -1388,12 +1388,12 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_shop_bell]The bell chimes at ten thirty-eight.",
+      "text": "[sfx:vn_shop_bell]The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/241.mp3"
     },
     {
       "t": "narrate",
-      "text": "A construction guy comes in for a Powerade. Sam rings him up. Stan's wife — Sam knows her from Stan's stories — comes in at ten forty-six for a single can of Diet Coke and a copy of the New Auburn Sentinel. Sam rings her up.",
+      "text": "A construction guy for a Powerade. Sam rings him up. Then Stan's wife — Sam knows her from Stan's stories — for a single can of Diet Coke and a copy of the New Auburn Sentinel. Sam rings her up.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/242.ogg"
     },
     {
@@ -1408,7 +1408,7 @@
     },
     {
       "t": "narrate",
-      "text": "At ten fifty-three Mark gets up. He goes to the counter.",
+      "text": "Not long after, Mark gets up and comes to the counter.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/245.mp3"
     },
     {
@@ -1421,7 +1421,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Yeah.",
+      "text": "[shot:closeup sam]Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/247.mp3"
     },
@@ -1454,7 +1454,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "Okay. That's — good. That's smart.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/252.mp3"
     },
@@ -1482,7 +1482,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/256.mp3"
     },
@@ -1520,7 +1520,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Okay. Thanks for saying.",
+      "text": "[shot:closeup sam]Okay. Thanks for saying. Seriously.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/262.mp3"
     },
@@ -1536,7 +1536,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lot][sfx:vn_pull_in 0.25 @37%]At eleven oh-eight the tow truck pulls into the lot.",
+      "text": "[shot:insert lot][sfx:vn_pull_in 0.25 @37%]Around eleven, the tow truck pulls into the lot.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/265.mp3"
     },
     {
@@ -1559,7 +1559,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lot]By eleven twenty-eight the Peugeot is on the truck.",
+      "text": "[shot:insert lot]Twenty minutes later the Peugeot is up on the truck.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/268.mp3"
     },
     {
@@ -1642,7 +1642,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jen comes back from the bank at eleven forty-one.",
+      "text": "Jen comes back from the bank before noon.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/284.mp3"
     },
     {
@@ -1660,7 +1660,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Tow came. Truck took the car. They walked to the Cypress.",
+      "text": "Tow came. Car's gone. They walked to the Cypress. It's two miles. In this. I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/287.mp3"
     },
@@ -1679,7 +1679,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Yeah.",
+      "text": "[shot:closeup sam]...Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/290.mp3"
     },
@@ -1726,7 +1726,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Yeah. It's my wallet. I'm allowed to have a wallet.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/297.mp3"
     },
@@ -1745,7 +1745,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "I know, I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/300.mp3"
     },
@@ -1766,7 +1766,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Okay.",
+      "text": "[shot:closeup sam]Okay. Once a summer. Got it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/303.mp3"
     },
@@ -1780,7 +1780,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "I'm good.",
+      "text": "I'm good. I'm weird. But good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/305.mp3"
     },
@@ -1794,7 +1794,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "Okay. Thanks, Jen.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/307.mp3"
     },
@@ -1834,7 +1834,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]At eleven fifty-eight she takes her lunch at the table by the window.",
+      "text": "[shot:insert table]At noon she takes her lunch at the table by the window.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/315.mp3"
     },
     {
@@ -1959,7 +1959,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][sfx:vn_phone_buzz @33%]At three forty-six Sam's phone, on the counter, vibrates.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz @33%]Late in the afternoon her phone buzzes on the counter.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/340.mp3"
     },
     {
@@ -1989,7 +1989,7 @@
       "t": "say",
       "via": "text",
       "char": "Sam",
-      "text": "[shot:closeup sam]ok. couple from oakland broke down in the lot. helped them out. was a thing.",
+      "text": "[shot:closeup sam]ok!! weird. a couple from oakland broke down in the lot. i helped. it was a whole thing",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/345.mp3"
     },
@@ -2005,7 +2005,7 @@
       "t": "say",
       "via": "text",
       "char": "Sam",
-      "text": "i think so. they're at the cypress tonight. bus tomorrow.",
+      "text": "i think so? they're at the cypress tonight. bus tomorrow. atlanta",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/347.mp3"
     },
@@ -2026,7 +2026,7 @@
       "t": "say",
       "via": "text",
       "char": "Sam",
-      "text": "yeah. i think so. i'll tell you later.",
+      "text": "yeah. i think. i'll tell you later. in person. it's a later story",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/350.mp3"
     },
@@ -2079,7 +2079,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]She clocks out at four oh-six.",
+      "text": "[shot:establish_b]She clocks out a little after four.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/359.mp3"
     },
     {
@@ -2092,7 +2092,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah, Jen.",
+      "text": "Always do, Jen.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/361.mp3"
     },

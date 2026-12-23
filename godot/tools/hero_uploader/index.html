@@ -885,7 +885,13 @@ async function api(method, path, body, ctype) {
   } catch (netErr) {
     // (2026-10-14) "Failed to fetch" meant the Studio program had stopped
     // (closed, crashed, or `meshy_pipeline.py stop`) while this page stayed
-    // open — say that, and how to start it again
+    // open — say that, and how to start it again.
+    // (2026-12-22, "it stops when I save") but one failed request is not a
+    // stopped Studio: a long one can outlive the browser's patience. Ask the
+    // Studio first; only when it does not answer is it gone.
+    if (await studioAnswers()) {
+      throw new Error(`the Studio is running, but this request did not come back (${path}) — try again`);
+    }
     markStudioGone();
     throw new Error('Hero Studio is not running — start it again: bash godot/tools/hero_studio.sh (then use the page it opens)');
   }
@@ -899,6 +905,16 @@ async function api(method, path, body, ctype) {
     throw err;
   }
   return data;
+}
+
+async function studioAnswers() {
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 4000);
+    const r = await fetch('/api/git/save', { cache: 'no-store', signal: ctl.signal });
+    clearTimeout(t);
+    return r.ok;
+  } catch (e) { return false; }
 }
 
 function markStudioGone() {
@@ -1019,13 +1035,33 @@ async function saveToGit() {
   const b = $('btn-save'); b.disabled = true; b.textContent = 'SAVING…';
   log('info', 'SAVE: committing and pushing…');
   try {
-    const r = await api('POST', '/api/git/push', {});
+    // (2026-12-22) SAVE runs in the Studio's background; this asks how it is
+    // going every two seconds (a Drive upload can take many minutes)
+    let r = await api('POST', '/api/git/push', {});
+    let misses = 0;
+    while (r && r.running) {
+      await new Promise(res => setTimeout(res, 2000));
+      try {
+        r = await api('GET', '/api/git/save');
+        misses = 0;
+        const sec = r.seconds || 0;
+        b.textContent = `SAVING… ${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+      } catch (pollErr) {
+        if (!state.connected || ++misses > 10) throw pollErr;
+      }
+    }
+    if (r && r.result) {
+      r = r.result;
+    }
+    if (!r || !Array.isArray(r.steps)) {
+      r = { ok: false, steps: ['SAVE ended without a report — see the Studio\'s log (~/.cache/hero_studio.log)'], status: (r && r.status) || {} };
+    }
     // (2026-10-14) a failed SAVE logged every step green and the count never
     // moved ("I keep hitting the button"): failures are red, and the button
     // says SAVE FAILED with the reason until the next save
     const bad = /STOPPED|REFUSED|failed|rejected|not set up|not installed|error/i;
     for (const s of r.steps) log(r.ok || !bad.test(s) ? 'ok' : 'err', `SAVE: ${s}`);
-    renderGit(r.status);
+    if (r.status && Array.isArray(r.status.unsaved)) renderGit(r.status);
     if (!r.ok) {
       const why = r.steps.filter(s => bad.test(s)).pop() || r.steps[r.steps.length - 1] || 'unknown';
       b.className = 'save small dirty';

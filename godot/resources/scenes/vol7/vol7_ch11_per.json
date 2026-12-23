@@ -49,11 +49,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert coffee]The four of them were at the table by the kerosene lamp. The lamp was lit against the rain-darkened light. The kettle was on. Tem had brought the coffee to the table on the cabin's folded towel. The cabin was at sixty-one by the thermometer.",
+      "text": "[shot:insert coffee]The four of them were at the table by the kerosene lamp, lit against the rain-dark. The kettle was on. Tem had brought the coffee over on the cabin's folded towel. The thermometer said sixty-one.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert wooden_box]Per had been quiet for some count after sitting down. He had set the wooden box on the table in front of him and had opened the hinged lid and had taken out a bowl.",
+      "text": "[shot:insert wooden_box]Per sat quiet a long time. Then he set the wooden box in front of him, opened the hinged lid, and took out a bowl.",
       "t": "narrate"
     },
     {
@@ -85,11 +85,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]The cut was deep enough that the grain showed in everything. The cut was old. The cut was the hand Kai had seen in the lid of the box and had not, in the truck, named.",
+      "text": "[shot:insert bowl]The cut was deep enough that the grain showed in everything. The cut was old. It was the hand Kai had seen in the lid of the box and hadn't, in the truck, been able to name.",
       "t": "narrate"
     },
     {
-      "text": "The cut was, by Per's hand setting the bowl on the table without ceremony and without explanation, his father's.",
+      "text": "And it was — by the way Per set the bowl down without ceremony and without explanation — his father's.",
       "t": "narrate"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Tell it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -124,13 +124,13 @@
     },
     {
       "char": "per",
-      "text": "I have not been at this place since 2042 because I have not wanted to be. The wanting-not has been mine.",
+      "text": "I have not been here since 2042 because I did not want to be. The not-wanting was mine.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have not asked you why.",
+      "text": "I've never asked you why.",
       "expr": "neutral",
       "t": "say"
     },
@@ -142,7 +142,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]I have been waiting.",
+      "text": "[shot:closeup person]I've been waiting.",
       "expr": "neutral",
       "t": "say"
     },
@@ -286,7 +286,7 @@
     },
     {
       "char": "per",
-      "text": "I have been carrying those words for fifty years. I have not said them to a person. I have not written them.",
+      "text": "I have carried those words my whole adult life. I have not said them to a person. I have not written them.",
       "expr": "serious",
       "t": "say"
     },
@@ -304,7 +304,7 @@
     },
     {
       "char": "per",
-      "text": "The burning did not — the burning did not take the words. The words have been in my head the whole time. The words have been there at twenty-six and thirty-four and forty and fifty and sixty.",
+      "text": "The burning did not take the words. They have been in my head the whole time — at twenty-six, at thirty-four, at forty and fifty and sixty.",
       "expr": "serious",
       "t": "say"
     },
@@ -316,7 +316,7 @@
     },
     {
       "char": "per",
-      "text": "The words are why I came home. I came home because the network my father was in is, after fifty years of not being a network, becoming a network again. The bowls going warm is what becoming-a-network looks like.",
+      "text": "The words are why I came home. I came home because the network my father was in is, after decades of not being a network, becoming one again. The bowls going warm is what that looks like.",
       "expr": "serious",
       "t": "say"
     },
@@ -338,49 +338,49 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "...Yes.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have not heard those words before.",
+      "text": "You've never heard those words before.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "No.",
+      "text": "No. Never.",
+      "expr": "neutral",
+      "t": "say"
+    },
+    {
+      "char": "tem",
+      "text": "[shot:closeup person]My grandfather never wrote them. Not once. Not anywhere I've found.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "[shot:closeup person]My grandfather did not write them.",
+      "text": "Eddvard would not have written them. Eddvard was a man who carved the bowls. He was not a man who put a name on what he was part of.",
+      "expr": "neutral",
+      "t": "say"
+    },
+    {
+      "char": "per",
+      "text": "My father was a man who put names on things — by training, by temperament. He needed to know what he was part of in order to be part of it. He named things.",
+      "expr": "neutral",
+      "t": "say"
+    },
+    {
+      "char": "per",
+      "text": "He named the network because, when he came into it, nobody had.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Eddvard did not write them. Eddvard would not have written them. Eddvard was a man who carved the bowls. He was not a man who put a name on what he was a part of.",
-      "expr": "neutral",
-      "t": "say"
-    },
-    {
-      "char": "tem",
-      "text": "My father was a man who put names on things because my father was — by training, by temperament — a man who needed to know what he was a part of in order to be part of it. He named things.",
-      "expr": "neutral",
-      "t": "say"
-    },
-    {
-      "char": "tem",
-      "text": "He named the network because the network had not, by his coming into it, been named.",
-      "expr": "neutral",
-      "t": "say"
-    },
-    {
-      "char": "tem",
-      "text": "Did your father name it. Or did somebody before him name it.",
+      "text": "Did your father name it? Or did somebody before him?",
       "expr": "neutral",
       "t": "say"
     },
@@ -431,7 +431,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]The room was, for a count, quiet.",
+      "text": "[shot:establish]The room went quiet.",
       "t": "narrate"
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "char": "tem",
-      "text": "Hans's brother was the one who printed the poem cycle in 2021.",
+      "text": "Hans's brother printed the poem cycle in 2021.",
       "expr": "serious",
       "t": "say"
     },
@@ -506,37 +506,37 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Hans has known you fifty years.",
+      "text": "[shot:closeup person_b]Hans has known you your whole life.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans has known me fifty years.",
+      "text": "Hans has known me my whole life.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You have not — the two of you have not, in fifty years, said any of this to each other.",
+      "text": "And in all that time the two of you have never said any of this to each other.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "We have not. Hans, by my reading of Hans, has known what my father was in since my father was in it. Hans has not — Hans has not been the kind of man to bring up a thing his friend's son might not have known.",
+      "text": "We have not. Hans, by my reading of him, has known what my father was in since my father was in it. Hans is not a man to bring up a thing his friend's son might not know.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans has been waiting for me to bring it up. I have not, in fifty years, brought it up. Hans has been at our family table once a month for fifty years. He has — he has been holding the conversation.",
+      "text": "He has been waiting for me to bring it up. I never did. He has been at our family table once a month my whole life. He has been holding the conversation.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have been holding the other half. We have been holding it together by not saying it.",
+      "text": "I have been holding the other half. We have held it together by not saying it.",
       "expr": "serious",
       "t": "say"
     },
@@ -558,7 +558,7 @@
     },
     {
       "char": "tem",
-      "text": "You came up here today because the network is becoming a network again.",
+      "text": "You came up here today because of it.",
       "expr": "serious",
       "t": "say"
     },
@@ -570,31 +570,31 @@
     },
     {
       "char": "tem",
-      "text": "Hans sent you up here today because the network is becoming a network again.",
+      "text": "And Hans sent you.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans did not send me up here. Hans asked Kai to bring me up.",
+      "text": "Hans did not send me. Hans asked Kai to bring me.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans asked Kai because Hans has been waiting fifty years for the day this would be a thing the four of us — Hans, me, Eddvard's granddaughter, and a person who would be willing to put a hand on it — could be in a room about.",
+      "text": "Hans asked Kai because Hans has waited a long time for a day when the four of us — Hans, me, Eddvard's granddaughter, and somebody willing to put a hand on it — could be in a room about this.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans has been waiting. Hans is not in the room because Hans is sixty-eight and Hans is at his house with my mother and Greta. Hans is going to be in the room on Saturday at six in the morning at the bakery. Hans has told us to come. We are going to come.",
+      "text": "He is not in the room because he is sixty-eight and at his house with my mother and Greta. He will be in the room Saturday at six, at the bakery. He has told us to come. We will come.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Hans is in the room with us today by being the one who sent me up. He is, by my reading of him, fully in the room.",
+      "text": "He is in the room today by being the one who sent me. By my reading of him, he is entirely in the room.",
       "expr": "neutral",
       "t": "say"
     },
@@ -606,7 +606,7 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "neutral",
       "t": "say"
     },
@@ -624,7 +624,7 @@
     },
     {
       "char": "tem",
-      "text": "I am going to use it.",
+      "text": "I'm going to use it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -636,7 +636,7 @@
     },
     {
       "char": "tem",
-      "text": "I am going to use it carefully.",
+      "text": "Carefully.",
       "expr": "neutral",
       "t": "say"
     },
@@ -657,7 +657,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert bowl]Per opened the bowl on the table in front of him. He held it up. The spiral on the outside ran from the rim to the base. The inside was not, as Kai had assumed from across the table when he had first seen it, sanded smooth. The inside had work on it too.",
+      "text": "[shot:insert bowl]Per lifted his mother's bowl and held it up. The spiral on the outside ran rim to base. The inside wasn't, as Kai had assumed from across the table, sanded smooth. The inside had work on it too.",
       "t": "narrate"
     },
     {
@@ -710,7 +710,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Where.",
+      "text": "[shot:closeup person_b]Where?",
       "expr": "neutral",
       "t": "say"
     },
@@ -756,31 +756,31 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "...Yes.",
+      "expr": "neutral",
+      "t": "say"
+    },
+    {
+      "char": "per",
+      "text": "You know her?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You know her.",
-      "expr": "neutral",
-      "t": "say"
-    },
-    {
-      "char": "tem",
-      "text": "I have not met her. I have heard her name twice in the past month. I have heard it from Brandon's papers and I have heard it from a phone call Annika took with somebody at the foundation in Eugene three weeks ago when she was here at the cabin for a Wednesday.",
+      "text": "I've never met her. I've heard her name twice this month — once in Brandon's papers, once on a phone call Annika took with somebody at the foundation in Eugene three weeks ago, when she was up here on a Wednesday.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Marina Lindholm is — by what I have figured out — the granddaughter of the man your father gave the second bowl to. The granddaughter has been on the foundation's coast staff since 2046. The granddaughter is forty-one.",
+      "text": "Marina Lindholm is — as far as I can work out — the granddaughter of the man your father gave the second bowl to. She's been on the foundation's coast staff since 2046. She's forty-one.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The granddaughter has — by Brandon's papers — been the foundation's eyes on this town since the spring of 2050. The granddaughter is — Per. The granddaughter is in Eugene this morning.",
+      "text": "By Brandon's papers, she's been the foundation's eyes on this town since the spring of 2050. And she's — Per. She's in Eugene this morning.",
       "expr": "serious",
       "t": "say"
     },
@@ -792,7 +792,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "neutral",
       "t": "say"
     },
@@ -816,7 +816,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Yes.",
+      "text": "[shot:closeup person_b]That's my reading.",
       "expr": "neutral",
       "t": "say"
     },
@@ -840,7 +840,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Holding. Keeping. That's their word.",
       "expr": "neutral",
       "t": "say"
     },
@@ -852,43 +852,43 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "That's what the papers say.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Tem. Has the granddaughter come to this town.",
+      "text": "Tem. Has the granddaughter come to this town?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "She has come three times in the past two years. Once in March of '50 when Brandon was alive. Once in September of '50 a few weeks after Brandon died. Once in June of this year.",
+      "text": "Three times in two years. March of '50, while Brandon was alive. September of '50, a few weeks after he died. And June of this year.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have not — I have not met her on any of those visits. I have known about them after the fact. Brandon kept a record of his contacts with her in '50, and the record is in his papers, and I have been reading the papers.",
+      "text": "I never met her on any of them. I found out after. Brandon kept a record of his contacts with her in '50, and the record's in his papers, and I've been reading the papers.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]The June visit I figured out from a credit-card receipt in a folder my mother in Eugene mailed me last month. The granddaughter has not, on any of those three visits, contacted any of the four of us.",
+      "text": "[shot:closeup person_b]The June visit I pieced together from a credit-card receipt in a folder my mother in Eugene mailed me last month. On none of the three did she contact any of the four of us.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The granddaughter has been — by the foundation's standard practice for the kind of watching they do — watching at a distance.",
+      "text": "She's been watching at a distance — the foundation's standard practice for the kind of watching they do.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "She has not approached because she has not, by what I have read in the papers about how the foundation operates, been ordered to approach.",
+      "text": "She hasn't come closer because, from what I've read about how they operate, nobody has ordered her to.",
       "expr": "serious",
       "t": "say"
     },
@@ -900,7 +900,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "t": "say"
     },
@@ -916,55 +916,55 @@
     },
     {
       "char": "tem",
-      "text": "I cannot order her here. The foundation does not take orders from me. The foundation does not know I am a person.",
+      "text": "I can't order her anywhere. The foundation doesn't take orders from me. The foundation doesn't know I'm a person.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Get her here.",
+      "text": "Then get her here.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Per.",
+      "text": "Per —",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "I have been carrying the name for fifty years and the granddaughter of the man my father gave a bowl to has been at the foundation in Eugene for six years and you have not, in the time you have been at this, contacted her.",
+      "text": "I have carried the name my whole life, and the granddaughter of the man my father gave a bowl to has been at the foundation in Eugene for six years, and in all the time you have been at this you have not once contacted her.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]I have not.",
+      "text": "[shot:closeup person_b]I haven't.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "Why.",
+      "text": "Why?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Because — Per. Because I did not have a name to say to her.",
+      "text": "Because — Per. Because I didn't have a name to bring her.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have been pulling the threads since Brandon died and I have been pulling them at the speed I have been able to pull them, and I have been waiting for the day I had something to bring to her that was the kind of thing she could not, without being ordered by the foundation to do so, hand back to me.",
+      "text": "I've been pulling the threads since Brandon died, as fast as I've been able to pull them, waiting for the day I had something to bring her that she couldn't hand back to me without the foundation ordering her to.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have been waiting for the day I had the name.",
+      "text": "I've been waiting for the day I had the name.",
       "expr": "serious",
       "t": "say"
     },
@@ -994,13 +994,13 @@
     },
     {
       "char": "per",
-      "text": "When.",
+      "text": "When?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Today. I'll call her this afternoon. The phone is at the apartment. I'll drive down. I'll call her. I'll get her up here tomorrow.",
+      "text": "Today. I'll call her this afternoon. The phone's at the apartment. I'll drive down and call her. I'll get her up here tomorrow.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1018,7 +1018,7 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "neutral",
       "t": "say"
     },

@@ -35,7 +35,7 @@
       "t": "narrate"
     },
     {
-      "text": "He was in a body. Not his body. He looked at the hands — a man maybe twenty years older than him, fingers a little thicker, knuckles a little more knotted.",
+      "text": "He was in a body. Not his. He looked at the hands — a man maybe twenty years older, fingers a little thicker, knuckles a little more knotted.",
       "t": "narrate"
     },
     {
@@ -99,7 +99,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert notebook]Finn looked up from the notebook. He was at the first pool. He had not yet walked to the second pool. The substrate had given him the notebook so he would know what the second pool was.",
+      "text": "[shot:insert notebook]Finn looked up from the notebook. He was at the first pool. He hadn't walked to the second yet. The substrate had handed him the notebook so he'd know what the second pool was for.",
       "t": "narrate"
     },
     {
@@ -139,7 +139,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup finn]Finn registered, holding the notebook: the last entry was October 4, 2050. Brandon died October 8, 2050. Brandon had been at the second pool five days before he died.",
+      "text": "[shot:closeup finn]Holding the notebook, Finn did the math. The last entry was October 4, 2050. Brandon died October 8. Five days. He'd been at the second pool five days before he died.",
       "t": "narrate"
     },
     {
@@ -159,7 +159,7 @@
       "t": "narrate"
     },
     {
-      "text": "The headland was — by what Finn could read at this angle — the substrate's idea of a headland, with the marks of having been worked by some number of players over the years.",
+      "text": "It was the substrate's idea of a headland, worn smooth in places by however many players had walked it over the years.",
       "t": "narrate"
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "char": "finn",
-      "text": "I'm Finn.",
+      "text": "Hi. I'm Finn.",
       "t": "say"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "char": "finn",
-      "text": "She doesn't have a name. Brandon called her the bird. I've been calling her friend. She hasn't, by either name, told me what her name is.",
+      "text": "She doesn't have a name. Brandon called her the bird. I call her friend. She's said Aria to me — I thought she meant the daughter. I thought she was telling me who was coming. Not who she was.",
       "t": "say"
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "char": "finn",
-      "text": "How does the crow ring.",
+      "text": "How does a crow ring a bell?",
       "t": "say"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "char": "finn",
-      "text": "I understand.",
+      "text": "I don't understand. That's all right. I don't have to.",
       "t": "say"
     },
     {
@@ -362,7 +362,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert cedar]Finn registered: the cedar was the same cedar as the eighth piece in his duffel at the apartment. The hand was Olaf's. The figure on this piece was — by Finn's read at the angle of the water — the figure of a hand.",
+      "text": "[shot:insert cedar]The cedar was the same cedar as the eighth piece in his duffel back at the apartment. Olaf's hand. And the figure carved on this piece, as far as he could make it out through the water, was a hand.",
       "t": "narrate"
     },
     {
@@ -502,7 +502,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup finn]He registered the warmth — by what he had been feeling at the cabin Wednesday afternoon when Kai had been on the daybed with the cap — the warmth of the cedar of the bowls. The piece in his hand was at the same temperature.",
+      "text": "[shot:closeup finn]The warmth was the warmth he'd felt at the cabin Wednesday afternoon, with Kai on the daybed under the cap — the warmth of the bowls. The same temperature exactly.",
       "t": "narrate"
     },
     {
@@ -586,7 +586,7 @@
     },
     {
       "char": "finn",
-      "text": "Thank you.",
+      "text": "Thank you. For sitting with him. Brandon. Thirty-eight times.",
       "t": "say"
     },
     {

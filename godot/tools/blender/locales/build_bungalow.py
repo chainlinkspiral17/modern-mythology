@@ -1177,6 +1177,9 @@ def build_bathroom():
     make_box("Bathroom_Toilet_Bowl",
              (tlt_x, tlt_y + 0.30, 0.32),
              (0.40, 0.50, 0.36), COL_TRIM_WHITE)
+    # (2026-12-21) the pedestal: the bowl's foot stood 12 cm over the tile with
+    # nothing under it (support_audit, once the audits measured this house again)
+    make_box("Bathroom_Toilet_Pedestal", (tlt_x, tlt_y + 0.32, 0.018 + 0.061), (0.24, 0.32, 0.122), COL_TRIM_WHITE)
 
     # Tub — full east side of bathroom
     tb_x, tb_y = -2.9, +1.10   # clear of the bath partition (2026-09-24: 10 cm into it)

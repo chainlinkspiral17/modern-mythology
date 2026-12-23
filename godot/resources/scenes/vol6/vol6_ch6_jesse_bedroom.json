@@ -58,36 +58,36 @@
     },
     {
       "t": "narrate",
-      "text": "Jesse reads it. He puts the phone face-down on the bed. He stares at the ceiling.",
+      "text": "Jesse reads it. Reads it again. Puts the phone face-down on the bed and stares at the ceiling like it might say something back.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/010.mp3"
     },
     {
       "t": "think",
       "char": "Jesse",
-      "text": "[shot:closeup jesse]Sam knows by now.",
+      "text": "[shot:closeup jesse]Sam knows by now. Sam KNOWS. Okay.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/011.mp3"
     },
     {
       "t": "think",
       "char": "Jesse",
-      "text": "Diego is alive.",
+      "text": "Diego's alive. He's — alive. Okay. Okay okay okay.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/012.mp3"
     },
     {
       "t": "think",
       "char": "Jesse",
-      "text": "I get to play music tonight.",
+      "text": "I get to — I can play tonight. I'm allowed.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/013.mp3"
     },
     {
       "t": "think",
       "char": "Jesse",
-      "text": "I am going to play music tonight without it being for my dad's empty booth at the diner. I am going to play it for nobody.",
+      "text": "Not for my dad's empty booth at the diner. Not for anybody. Just — for nobody. For the air. That came out weird. It's fine. Nobody heard it. It was in my head.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert telecaster]He gets up. He gets the Telecaster from its stand. He sits on the floor. He plugs into the amp. He turns the amp on, just to the practice setting, just enough that the strings have body when he hits them.",
+      "text": "[shot:insert telecaster]He gets the Telecaster off its stand, sits on the floor, plugs into the amp, and turns it on — just the practice setting, just enough that the strings have some body when he hits them.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/015.mp3"
     },
     {

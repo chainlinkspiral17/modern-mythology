@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter][mood:day_bright][sfx:vn_pull_in 0.25 @34%]Claire is at the counter, paying for a Diet Coke and a bag of pretzels, when Tomé's car pulls into the lot. She watches it through the front window. Tomé is, Frasier had said, the third contractor — Vince's relief, Boyd's swap.",
+      "text": "[shot:insert counter][mood:day_bright][sfx:vn_pull_in 0.25 @34%]Claire's at the counter buying a Diet Coke and a bag of pretzels she doesn't want when Tomé's car pulls in. She watches through the front window. Tomé: the third contractor, Frasier said. Vince's relief. Boyd's swap.",
       "voice": "assets/audio/voice/vol6_ch6_tome/006.ogg"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "He is, Claire suspects, calling Vince to confirm Vince is at the swap point. Vince does not pick up. Tomé waits.",
+      "text": "He's calling Vince, Claire figures, to confirm Vince is at the swap. Vince doesn't pick up. Tomé waits.",
       "voice": "assets/audio/voice/vol6_ch6_tome/008.ogg"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "t": "narrate",
-      "text": "Claire pays. She walks out of the station. She crosses the lot. She walks directly to Tomé's driver's side window and knocks, twice, with the small efficient knuckle-knock of a woman who has, in many parking lots in many states, established the habit.",
+      "text": "Claire pays, walks out, crosses the lot, and goes straight to Tomé's window and knocks twice — the quick, efficient knuckle-knock of a woman who has knocked on a lot of windows in a lot of parking lots.",
       "voice": "assets/audio/voice/vol6_ch6_tome/009.mp3"
     },
     {
@@ -78,13 +78,13 @@
     {
       "t": "say",
       "char": "Claire",
-      "text": "Hi. Plans changed. Vince is gone. The van's been picked up. I need a ride to the next truck stop. I'll pay you two hundred for the ride. Three if you don't ask questions.",
+      "text": "Hi. Plans changed. Vince is gone. The van's been picked up. I need a ride to the next truck stop. Two hundred for the ride. Three if you don't ask questions.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_tome/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "Tomé looks at her. Tomé is, Claire has noted, much younger than Vince — maybe twenty-six, maybe twenty-eight. He has the alert nervous look of a man who has only been doing this work for a year or two and who is not, yet, hardened to it.",
+      "text": "Tomé looks at her. He's a lot younger than Vince — twenty-six, maybe twenty-eight — with the twitchy, alert look of a guy who's only been doing this a year or two and hasn't gone hard yet.",
       "voice": "assets/audio/voice/vol6_ch6_tome/014.mp3"
     },
     {
@@ -97,14 +97,14 @@
     {
       "t": "say",
       "char": "Claire",
-      "text": "[shot:closeup person]Tomé. I know your name. I know what you were here to do. I know what Vince was doing and I know where the van is going. I am not law enforcement. I am paying you cash.",
+      "text": "[shot:closeup person]Tomé. I know your name. I know what you came here to do. I know what Vince was doing and where the van's going. I'm not a cop. I'm paying cash.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_tome/016.ogg"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "I want you to drive me to the next truck stop and then continue west on your own and never come back to this exit. Three hundred. I have it in twenties.",
+      "text": "Drive me to the next truck stop, then keep going west and never come back to this exit. Three hundred. I've got it in twenties.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_tome/017.ogg"
     },
@@ -135,13 +135,13 @@
     {
       "t": "say",
       "char": "Tomé",
-      "text": "Get in.",
+      "text": "...Get in.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_tome/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "She gets in. She buckles her seatbelt. She hands him three hundred-dollar bills before he has finished pulling out.",
+      "text": "She gets in, buckles up, and counts fifteen twenties into his hand before he's even out of the lot.",
       "voice": "assets/audio/voice/vol6_ch6_tome/023.mp3"
     },
     {

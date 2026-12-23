@@ -34,27 +34,27 @@
     },
     {
       "t": "narrate",
-      "text": "The unmarked transport van — the one carrying Diego Ramos, the one that had been driving in slow loops through southwest Texas since eleven Wednesday night, the one Claire Moyer and her partner had been three vehicles back from in shifts of six hours on,",
+      "text": "The unmarked van — the one with Diego Ramos in it, the one that's been driving slow loops through southwest Texas since Wednesday night, the one Claire Moyer and her partner have been tailing three cars back in shifts,",
       "voice": "assets/audio/voice/vol6_ch6_interstate/006.ogg"
     },
     {
       "t": "narrate",
-      "text": "six hours off — is, at this moment, twelve miles west of their position, parked at the back of a NexCorp-branded fueling station off the FM-3411 exit, doing what Claire had calculated as a high-probability scheduled stop: fuel, driver swap, seven-minute window.",
+      "text": "six hours on, six off — is twelve miles west of them right now, parked behind a NexCorp fueling station off the FM-3411 exit, doing what Claire's notes call a high-probability scheduled stop: fuel, driver swap, a seven-minute window.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/007.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Claire is on her phone. The earpiece is in. The conversation is with a man whose voice she has never heard in person and who, until last night, had been a contact she identified to her partner only as F.",
+      "text": "[shot:insert phone]Claire's on the phone, earpiece in. The voice on the other end belongs to a man she's never heard in person — a man who, until last night, she only ever called F. when she talked about him to her partner.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/008.ogg"
     },
     {
       "t": "narrate",
-      "text": "She is not, this morning, certain whether F is Frasier Temple — Maya, via Rick, had been told the name; Claire had not. Claire's instructions had been delivered, all week, through a channel that had not used names.",
+      "text": "She isn't sure, even now, that F. is Frasier Temple. Maya got the name through Rick; Claire never did. All week her instructions came through a channel that didn't use names.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/009.ogg"
     },
     {
       "t": "narrate",
-      "text": "This morning, the channel is using a name.",
+      "text": "This morning, it does.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/010.ogg"
     },
     {
@@ -74,7 +74,7 @@
     {
       "t": "say",
       "char": "Claire",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Speaking.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/013.mp3"
     },
@@ -82,19 +82,19 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Frasier Temple. Hi. It's good to hear your voice.",
+      "text": "Frasier Temple. Hi. Wow. You sound exactly like your emails. That's a compliment. Mostly.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "She smiles, briefly, despite herself.",
+      "text": "She smiles, despite herself. She's annoyed that she smiles.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/015.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "[shot:closeup person]You too, Frasier.",
+      "text": "[shot:closeup person]You sound nothing like yours. You use a lot of semicolons.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch6_interstate/016.mp3"
     },
@@ -102,7 +102,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Two-mile-marker north, you'll see a green pickup. It's mine. The driver is a man named Hal — bookshop guy in New Auburn, you'll like him. He's going to be your radio relay if your line goes down. He's been there since five this morning. He'll wait.",
+      "text": "Two miles north of the marker you'll see a green pickup. Mine. The driver's Hal — runs a bookshop in New Auburn, you'll like him, everybody likes Hal, it's exhausting. He's your radio relay if your line drops. He's been sitting there since five. He'll wait.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/017.mp3"
     },
@@ -117,7 +117,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "At the FM-3411 exit, the NexCorp station. The transport van is currently parked at pump six on the back side. There are two operatives in the van. Driver and passenger.",
+      "text": "FM-3411 exit, the NexCorp station. The van's at pump six, on the back side. Two operatives in the van. Driver and passenger.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/019.ogg"
     },
@@ -125,7 +125,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Driver is a contractor named Vince Kane — record's clean on paper, dirty everywhere it isn't, you don't need the long version. Passenger is Diego Ramos and a second contractor, name's Boyd.",
+      "text": "The driver's a contractor named Vince Kane — clean on paper, dirty everywhere paper isn't, you don't need the long version. In the back: Diego Ramos, and a second contractor. Boyd.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/020.ogg"
     },
@@ -133,13 +133,13 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "[shot:closeup person_b]Boyd is the one you have to be careful about. Boyd has, in the past, been the one who hurts the kids.",
+      "text": "[shot:closeup person_b]Boyd's the one you watch. Boyd's the one who, historically, hurts the kids.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/021.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup claire~]Claire's jaw tightens.",
+      "text": "[shot:closeup claire~]Claire's jaw goes tight.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/022.mp3"
     },
     {
@@ -153,7 +153,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Yes. Less than he could have. The Demons have been — interfering with Boyd's command authority all week. We have not been able to make him a complete coward, but we have made him hesitate.",
+      "text": "Yes. Less than he could have. The Demons have been messing with Boyd's chain of command all week. We couldn't make him a coward. We made him hesitate. That's — that's what we could do.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/024.ogg"
     },
@@ -161,19 +161,19 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Diego is, by Wednesday's last assessment, beat up but not broken. Bruises, dehydration, a moderate concussion. No broken bones. He has not been — there's no sexual assault, Claire. I want you to know that going in.",
+      "text": "As of Wednesday: beat up, not broken. Bruises, dehydration, a moderate concussion. Nothing broken. And Claire — nothing sexual. I wanted you to know that before you got there.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/025.ogg"
     },
     {
       "t": "narrate",
-      "text": "Claire exhales.",
+      "text": "Claire breathes out.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/026.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "Okay.",
+      "text": "...Okay. Okay. Thank you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/027.mp3"
     },
@@ -181,7 +181,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "[shot:establish]Your window is the driver swap. They're scheduled to swap drivers at zero seven thirty. Vince hands off to a third contractor, Tomé, who arrives in a separate vehicle from the south.",
+      "text": "[shot:establish]Your window is the driver swap. Seven-thirty. Vince hands off to a third contractor, Tomé, who comes in from the south in his own car.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/028.ogg"
     },
@@ -189,14 +189,14 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "During the seven minutes of the swap, Boyd will go inside the station to use the restroom. He always does. It is the only consistent break in the chain we've found.",
+      "text": "During the swap, Boyd goes inside to use the restroom. Every single time. It's the only reliable gap we've found in the whole chain.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/029.ogg"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "Boyd's the only obstacle.",
+      "text": "So Boyd's the only problem.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/030.mp3"
     },
@@ -204,14 +204,14 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Boyd is the obstacle. Vince and Tomé will drive whoever pays them. They are not loyal. They are paid. Boyd is — Boyd has a personal investment. Boyd is the one who would pursue.",
+      "text": "Boyd's the problem. Vince and Tomé will drive whoever pays them — they're not loyal, they're employed. Boyd's invested. Boyd's the one who'd come after you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/031.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "How do you want it played.",
+      "text": "How do you want it played?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/032.mp3"
     },
@@ -219,7 +219,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "[shot:closeup person_b]Your partner approaches Vince during the swap, badge out, NAPD courtesy badge — Ramirez has authorized you to flash it.",
+      "text": "[shot:closeup person_b]Your partner walks up to Vince during the swap, badge out — NAPD courtesy badge. Ramirez says you can flash it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/033.ogg"
     },
@@ -227,7 +227,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "You tell Vince there's a federal-level investigation closing on him in forty-five minutes and that he can either walk away from the van right now and never come back, or he can be standing next to it when the federals pull up.",
+      "text": "He tells Vince there's a federal task force forty-five minutes out, and Vince can walk away from that van right now and never come back, or he can be standing next to it when the feds pull in.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/034.ogg"
     },
@@ -235,7 +235,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Vince walks. Vince has done this before. He'll be a free man inside an hour and a hundred miles from here by noon.",
+      "text": "Vince walks. Vince has done this before. He'll be a free man inside an hour and a hundred miles away by noon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/035.ogg"
     },
@@ -250,7 +250,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "[shot:closeup person_b]Tomé arrives at zero seven thirty-three. By the time he arrives, the van is yours. He sees the van still there but he sees Vince gone and a different man — your partner — at the wheel. He'll hesitate.",
+      "text": "[shot:closeup person_b]Tomé shows up at seven thirty-three. By then the van's yours. He'll see the van, no Vince, some stranger at the wheel. He'll hesitate.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/037.ogg"
     },
@@ -258,7 +258,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Claire, this is the thing I need you to do. You go to Tomé. You get in his car. You ask him to drive you to the truck stop on the next exit. You pay him, in cash, two hundred dollars, for the ride.",
+      "text": "Here's the part I need from you. You walk up to Tomé. You get in his car. You ask him to drive you to the truck stop at the next exit. You pay him two hundred, cash, for the ride.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/038.ogg"
     },
@@ -266,7 +266,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "You tell him there's been a change of plans and his services aren't needed today. You ride with him to the next exit. You get out. You walk away. You tip him another hundred. He is not, in any meaningful sense, your enemy.",
+      "text": "You tell him plans changed and he's not needed today. You ride to the next exit, you get out, you walk away. You tip him another hundred. He isn't, in any real sense, your enemy.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/039.ogg"
     },
@@ -274,14 +274,14 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "He just doesn't want to be standing next to a van full of trouble. Pay him to leave. He will leave.",
+      "text": "He just doesn't want to be standing next to a van full of trouble. Pay him to leave. He'll leave.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/040.ogg"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "That's two hundred I have.",
+      "text": "I've got two hundred on me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/041.mp3"
     },
@@ -289,14 +289,14 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Three hundred. I am not asking you to be poor today, Claire.",
+      "text": "Three. I'll pay you back. I am not asking you to be poor today, Claire.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/042.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "Three hundred. Okay. Where's Boyd in all this.",
+      "text": "Three hundred. Fine. Where's Boyd in all this?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/043.mp3"
     },
@@ -304,7 +304,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Boyd is in the station's bathroom for nine minutes. By the time he comes out, the van is gone. Your partner and Diego will be on FM-3411, heading north, with Hal in the green pickup leading them to the safehouse.",
+      "text": "Boyd's in the station bathroom for nine minutes. When he comes out, the van's gone — your partner and Diego heading north on FM-3411, with Hal's green pickup leading them to the safehouse.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/044.ogg"
     },
@@ -312,14 +312,14 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Boyd will walk out, see no van, and have a problem. Boyd will call his handlers. By the time the handlers respond, it will be eight oh-five and the van will be inside the safehouse perimeter.",
+      "text": "Boyd walks out, sees no van, has a very bad day. He calls his handlers. By the time they answer it's five after eight and the van's inside the safehouse perimeter.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/045.ogg"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "[shot:closeup person]Where's the safehouse.",
+      "text": "[shot:closeup person]Where's the safehouse?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/046.mp3"
     },
@@ -327,13 +327,13 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "You don't need to know yet. Hal does. Just trust the green pickup.",
+      "text": "You don't need to know yet. Hal does. Trust the green pickup. Everybody should trust a green pickup once in their life.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "Claire is quiet for a moment.",
+      "text": "Claire is quiet for a second.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/048.mp3"
     },
     {
@@ -354,7 +354,7 @@
     {
       "t": "say",
       "char": "Claire",
-      "text": "[mood:arcana_cool][shot:closeup claire]Why is Boyd in the bathroom for nine minutes.",
+      "text": "[mood:arcana_cool][shot:closeup claire]Why is Boyd in the bathroom for exactly nine minutes.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch6_interstate/051.mp3"
     },
@@ -367,7 +367,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Because the Demon attached to the station's plumbing system is going to give him gastrointestinal distress consistent with a moderate stomach bug. The distress will be uncomfortable but not dangerous.",
+      "text": "Because the Demon attached to that station's plumbing is going to give him gastrointestinal distress consistent with a moderate stomach bug. Uncomfortable. Not dangerous.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/053.ogg"
     },
@@ -375,19 +375,19 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "He will not be able to leave the bathroom for the duration of the operation. We have, ah, been working on this technique for a little while. This is the first field test.",
+      "text": "He won't be able to leave the bathroom for the whole operation. We've, ah, been working on the technique for a while. This is the first field test. I'm a little nervous, honestly.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/054.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Claire stares at her phone.",
+      "text": "[shot:insert phone]Claire stares at her phone like it just bit her.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/055.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "Frasier. You — your imps can give a man a stomach bug from a hundred miles away.",
+      "text": "Frasier. Your imps can give a man a stomach bug from a hundred miles away.",
       "expr": "surprised",
       "voice": "assets/audio/voice/vol6_ch6_interstate/056.mp3"
     },
@@ -395,7 +395,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "[shot:closeup person_b]Through the water supply. Yes. We were going to do something more — invasive — but we decided this would be sufficient and ethically cleaner.",
+      "text": "[shot:closeup person_b]Through the water. Yes. We considered something more — invasive — but this felt sufficient, and ethically cleaner, and frankly funnier.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/057.mp3"
     },
@@ -425,7 +425,7 @@
       "t": "say",
       "char": "Frasier Temple",
       "via": "call",
-      "text": "Yeah, Claire. I know. I'm sorry. You picked the right one. Go.",
+      "text": "Yeah, Claire. I know. I'm sorry. You picked the right story. Go.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/061.mp3"
     },
@@ -442,13 +442,13 @@
     },
     {
       "t": "narrate",
-      "text": "Claire turns to her partner — Doyle, her partner, who has been her colleague at the Chronicle for nine years and who is, in the small administrative fact of their working relationship, her older brother. Doyle has been listening through the second earpiece.",
+      "text": "Claire turns to her partner — Doyle, her colleague at the Chronicle for nine years and, as a small administrative fact of their working relationship, her older brother. He's been listening on the second earpiece the whole time.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/064.mp3"
     },
     {
       "t": "say",
       "char": "Doyle",
-      "text": "He gives people the runs through pipes.",
+      "text": "He gives people the runs. Through pipes.",
       "expr": "surprised",
       "voice": "assets/audio/voice/vol6_ch6_interstate/065.mp3"
     },
@@ -462,14 +462,14 @@
     {
       "t": "say",
       "char": "Doyle",
-      "text": "Claire. We are inside a story I am not going to be able to write.",
+      "text": "Claire. We are inside a story I am never going to be allowed to write.",
       "expr": "surprised",
       "voice": "assets/audio/voice/vol6_ch6_interstate/067.mp3"
     },
     {
       "t": "say",
       "char": "Claire",
-      "text": "Yeah, Doyle. Welcome to the part of journalism nobody covers.",
+      "text": "Welcome to the part of journalism nobody teaches.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/068.mp3"
     },

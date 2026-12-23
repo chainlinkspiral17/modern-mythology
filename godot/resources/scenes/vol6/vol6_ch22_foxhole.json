@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "The Foxhole",
-   "sub": "Saturday — 17:52 — New Auburn",
+   "sub": "Saturday — New Auburn",
    "duration": 2000
   },
   {
@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_engine_off 0.35 @72%][sfx:vn_pull_in 0.4]Jesse pulls into the lot at five fifty-two. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
+   "text": "[sfx:vn_engine_off 0.35 @72%][sfx:vn_pull_in 0.4]Jesse pulls into the lot a little before six. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/006.mp3"
   },
   {
@@ -79,7 +79,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert unit]Two doors down at the back of the strip mall is the unit — the unit Jesse has been watching since June, the unit with the white panel van that comes Tuesday and Wednesday nights between eleven and one, the unit that is, this evening at five fifty-two, dark.",
+   "text": "[shot:insert unit]Two doors down at the back of the strip mall is the unit — the unit Jesse has been watching since June, the unit with the white panel van that comes Tuesday and Wednesday nights between eleven and one, the unit that is, this evening, dark.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/015.mp3"
   },
   {
@@ -166,7 +166,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Em.",
+   "text": "Em. Hey. Hi.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/030.mp3"
   },
@@ -185,7 +185,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person_b]Fine.",
+   "text": "[shot:closeup person_b]Fine. They're fine. They're hands.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/033.mp3"
   },
@@ -199,7 +199,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Some.",
+   "text": "Some? Like — some. Four hours. In the car. That counts.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/035.mp3"
   },
@@ -213,7 +213,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Got it.",
+   "text": "Got it. Mostly. I've got it. Ask me again in an hour.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/037.mp3"
   },
@@ -283,7 +283,7 @@
   },
   {
    "t": "narrate",
-   "text": "The sound check moves through the kit, through Nate's bass, through Em's mic, through Jesse's Telecaster. Ricky takes about twenty minutes. By six forty-three he is satisfied.",
+   "text": "The sound check moves through the kit, through Nate's bass, through Em's mic, through Jesse's Telecaster. Ricky takes about twenty minutes, and then he is satisfied.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/051.mp3"
   },
   {
@@ -387,7 +387,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]Yeah. Yes. I'm — yeah. Good. I'm good. Is it hot in here? It's hot in here.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/069.mp3"
   },
@@ -401,7 +401,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah, Carl.",
+   "text": "Root walk. High-hat. Bridge does what it does. Okay. Yeah, Carl.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/071.mp3"
   },
@@ -415,7 +415,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah.",
+   "text": "What. Yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/073.mp3"
   },
@@ -471,7 +471,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_knock_two @30%]At eight fifty-eight Ricky knocks on the door. He says: Five. He goes.",
+   "text": "[sfx:vn_knock_two @30%]Then Ricky knocks on the door. He says: Five. He goes.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/082.mp3"
   },
   {
@@ -533,7 +533,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert setlist]The set list — written on the back of the same flyer the bridge is on — is at his feet, taped to the floor with masking tape Ricky put down at six forty-eight.",
+   "text": "[shot:insert setlist]The set list — written on the back of the same flyer the bridge is on — is at his feet, taped to the floor with the masking tape Ricky put down at sound check.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/095.mp3"
   },
   {
@@ -805,7 +805,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_applause 0.4 @22%]The set ends at nine forty-three. The applause is what a small Texas venue audience gives a band that, in forty-five minutes, they have decided to remember.",
+   "text": "[sfx:vn_applause 0.4 @22%]And then the set is over. The applause is what a small Texas venue audience gives a band that, in forty-five minutes, they have decided to remember.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/148.mp3"
   },
   {
@@ -908,7 +908,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah.",
+   "text": "Yeah. I — yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/166.mp3"
   },
@@ -922,7 +922,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]I played it. I played it, Em. I played the — yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/168.mp3"
   },
@@ -960,7 +960,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah, Em.",
+   "text": "You too. Good — you were — good work. Yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/174.mp3"
   },
@@ -1009,7 +1009,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert beer]Jesse, at the bar in the back, drinks a beer he is not technically old enough to buy but that he has been buying at this venue since he was nineteen. The bartender, who knows, does not ask. The bartender slides him the bottle. He drinks.",
+   "text": "[shot:insert beer]Jesse, at the bar in the back, drinks a beer he is nowhere near old enough to buy. The bartender, who knows, does not ask. The bartender slides him the bottle. He drinks.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/183.mp3"
   },
   {
@@ -1061,7 +1061,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]I'm gonna head.",
+   "text": "[shot:closeup person]I'm gonna — I should go. I'm gonna head.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/193.mp3"
   },
@@ -1095,7 +1095,7 @@
   },
   {
    "t": "narrate",
-   "text": "The lot at midnight oh-six is mostly cars. The Civic is two rows back. He starts walking toward it. He gets halfway across the lot.",
+   "text": "The lot after midnight is mostly cars. The Civic is two rows back. He starts walking toward it. He gets halfway across the lot.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/200.mp3"
   },
   {
@@ -1130,7 +1130,7 @@
   },
   {
    "t": "narrate",
-   "text": "He does not, at midnight oh-six on a Saturday in mid-August in a parking lot in New Auburn, find out tonight which one it is.",
+   "text": "He doesn't find out tonight which one it is.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/207.mp3"
   },
   {
@@ -1150,7 +1150,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_door_open 0.4 @81%]He pulls into his parents' driveway at twelve thirty-one. The kitchen light is on. He gets out. He goes up the walk. He opens the front door quietly.",
+   "text": "[sfx:vn_door_open 0.4 @81%]He pulls into his parents' driveway. The kitchen light is on. He gets out. He goes up the walk. He opens the front door quietly.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/211.mp3"
   },
   {
@@ -1183,7 +1183,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup doorway]Jesse, at the kitchen doorway, does not, at twelve thirty-one in the morning after a forty-five-minute set at the venue across the lot from the unit, fully know what to say.",
+   "text": "[shot:closeup doorway]Jesse, in the kitchen doorway, has no idea what to say. He has just spent forty-five minutes saying things into a microphone, and there is nothing left.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/217.mp3"
   },
   {

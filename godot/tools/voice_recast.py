@@ -1,0 +1,453 @@
+#!/usr/bin/env python3
+"""voice_recast.py — a character's whole performance, found and re-taken (2026-12-22).
+
+The user: "I'd like to be able to replace a voice actor's lines for their
+whole performance, if I'm unhappy, so an easy way to find all the lines for a
+character's performance and regenerate them" — "or replace them".
+
+The Voice Studio's PERFORMANCE panel uses this through Hero Studio:
+
+  cast()              every voice in the book with how many lines it speaks
+                      and how many of those have a take;
+  performance(key)    every line that voice speaks, in every scene (resolved
+                      exactly as the game and elevenlabs_render.py resolve
+                      them: voice_common), with its current take and any NEW
+                      take waiting;
+  save_pending()      a new take (generated, recorded or uploaded) written to
+                      godot/tools/voice_takes/<scene>/<NNN>.<ext> at once — a
+                      take the user paid for is never only in a browser — and
+                      not yet in the game;
+  keep()              the new take INTO the game: the current take moves to
+                      godot/tools/voice_replaced/<scene>/<NNN>.<ext>.<time>
+                      (kept, never deleted — "the recordings are the user's"),
+                      the new one takes its place in assets/audio/voice/, the
+                      scene's "voice" key points at it (patch_text: that key
+                      only, the file otherwise byte for byte), and the line's
+                      level in voice_levels.json is dropped (it measured the
+                      old take; sound_survey.py measures the new one);
+  restore()           the newest replaced take back (the current one is kept
+                      in its turn);
+  discard()           a waiting take thrown away.
+
+A browser recording (webm) or a wav is converted to Ogg Vorbis with ffmpeg,
+as import_voice_dropins.py does; mp3 (ElevenLabs) and ogg go in as they are.
+Both folders carry a .gdignore (Godot does not import or export them) and are
+on the Drive with the voice lines (DRIVE_DIRS).
+
+    python3 godot/tools/voice_recast.py cast
+    python3 godot/tools/voice_recast.py lines <voice key>
+"""
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import voice_common as VC  # noqa: E402
+
+TOOLS = Path(__file__).resolve().parent
+TAKES = TOOLS / "voice_takes"
+REPLACED = TOOLS / "voice_replaced"
+LEVELS = VC.REPO / "resources" / "audio" / "voice_levels.json"
+REWRITES = TOOLS / "voice_rewrites.json"   # lines rewritten after their take (vol6_voice_pass.py)
+
+
+def _rewrites():
+    try:
+        return json.loads(REWRITES.read_text(encoding="utf-8")).get("lines", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _forget_rewrite(scene_id, index):
+    """A new take was kept for a rewritten line: it no longer needs one."""
+    try:
+        d = json.loads(REWRITES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    if d.get("lines", {}).pop(f"{scene_id}#{index}", None) is not None:
+        REWRITES.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+MODELS_CHANGED = VC.REPO / ".godot" / "models_changed"     # play.sh re-imports when it is there
+KEEP_EXTS = {".mp3", ".ogg"}
+CONVERT_EXTS = {".webm", ".wav", ".m4a", ".opus", ".flac"}
+_SCENE_ID = re.compile(r"^[A-Za-z0-9_\-]+$")
+
+
+def _vmap():
+    try:
+        return json.loads(VC.MAP_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _scene_file(scene_id):
+    if not _SCENE_ID.match(scene_id or ""):
+        return None
+    hits = sorted(VC.SCENES_ROOT.glob(f"vol*/{scene_id}.json"))
+    return hits[0] if hits else None
+
+
+_SCAN = {}
+
+
+def _take_on_disk(scene_id, index, node):
+    """The line's current take: its "voice" key when that file is there,
+    else whatever NNN.<ext> the voice folder holds (voice_common's order)."""
+    v = (node or {}).get("voice") or ""
+    if v and (VC.REPO / v).is_file():
+        return v
+    if scene_id not in _SCAN:
+        _SCAN[scene_id] = VC.scan_voice_dir(scene_id)
+    return _SCAN[scene_id].get(index, "")
+
+
+def _pending(scene_id, index):
+    d = TAKES / scene_id
+    if not d.is_dir():
+        return ""
+    for f in sorted(d.glob(f"{index:03d}.*")):
+        if f.suffix.lower() in KEEP_EXTS | CONVERT_EXTS:
+            return f.relative_to(TOOLS).as_posix()
+    return ""
+
+
+def _replaced(scene_id, index):
+    d = REPLACED / scene_id
+    if not d.is_dir():
+        return []
+    return sorted((f for f in d.glob(f"{index:03d}.*") if f.is_file()), key=lambda f: f.stat().st_mtime)
+
+
+def _iter_lines(vmap, only=None):
+    """(scene_id, vol, index, node, key, chain) for every voiceable line
+    (of one scene when `only` names it)."""
+    aliases = VC.alias_table(vmap)
+    chars = vmap.get("characters", {})
+    paths = [_scene_file(only)] if only else VC.find_scenes(index_order=True)
+    for path in paths:
+        if path is None:
+            continue
+        data = VC.load_scene(path)
+        if data is None:
+            continue
+        sid = data["id"]
+        vol = VC.scene_vol_number(data, path)
+        for i, n in enumerate(data["nodes"]):
+            if not isinstance(n, dict) or n.get("t") not in VC.VOICE_KINDS:
+                continue
+            if not VC.speakable_text(n.get("text", "")):
+                continue
+            kind = n["t"]
+            raw = "" if kind == "narrate" else (n.get("char") or "")
+            key, fb = VC.resolve_char(vmap, raw, kind, sid, aliases, vol)
+            chain = [key] + fb
+            if key not in chars and not fb:
+                # voice_for: a character with no entry at all is read by the narrator
+                nk, nfb = VC.resolve_char(vmap, "", "narrate", sid, aliases, vol)
+                chain += [nk] + nfb
+            yield sid, vol, i, n, key, chain
+
+
+def _speaker(vmap, chain):
+    """The key whose voice actually reads a line (the first in its chain
+    with a voice ID), or the first key when none has one."""
+    chars = vmap.get("characters", {})
+    for k in chain:
+        if ((chars.get(k) or {}).get("voice_id") or "").strip():
+            return k
+    return chain[0]
+
+
+def cast():
+    _SCAN.clear()
+    vmap = _vmap()
+    rew = _rewrites()
+    out = {}
+    for sid, _vol, i, n, key, chain in _iter_lines(vmap):
+        who = _speaker(vmap, chain)
+        for k in {key, who}:
+            r = out.setdefault(k, {"key": k, "lines": 0, "voiced": 0, "scenes": set(),
+                                   "voice_id": ((vmap.get("characters", {}).get(k) or {}).get("voice_id") or "")})
+            r["lines"] += 1
+            r["scenes"].add(sid)
+            r["rewritten"] = r.get("rewritten", 0) + (1 if f"{sid}#{i}" in rew else 0)
+            if _take_on_disk(sid, i, n):
+                r["voiced"] += 1
+    rows = []
+    for r in out.values():
+        r["scenes"] = len(r["scenes"])
+        rows.append(r)
+    rows.sort(key=lambda r: (-r["lines"], r["key"]))
+    return rows
+
+
+def performance(key):
+    """Every line `key` speaks: its own lines, the lines it reads as a stand-in
+    (a character with no voice of its own falls to the narrator), and chorus
+    lines it is one of the speakers of (flagged; their take is the chorus's)."""
+    _SCAN.clear()
+    vmap = _vmap()
+    rew = _rewrites()
+    lines = []
+    for sid, vol, i, n, k, chain in _iter_lines(vmap):
+        who = _speaker(vmap, chain)
+        role = "own" if k == key else "stand_in" if who == key else "chorus" if (k == VC.CHORUS and key in chain) else ""
+        if not role:
+            continue
+        take = _take_on_disk(sid, i, n)
+        pend = _pending(sid, i)
+        lines.append({
+            "scene": sid, "vol": vol, "index": i, "kind": n["t"], "char": n.get("char") or "",
+            "text": n.get("text", ""), "chain": chain, "role": role, "speaker": who,
+            "take": take, "take_url": ("/" + take) if take else "",
+            "pending": pend, "pending_url": ("/" + pend) if pend else "",
+            "replaced": len(_replaced(sid, i)),
+            "rewritten": f"{sid}#{i}" in rew,
+        })
+    entry = vmap.get("characters", {}).get(key) or {}
+    return {"key": key, "voice_id": (entry.get("voice_id") or ""), "lines": lines,
+            "chars": sum(len(VC.speakable_text(l["text"])) for l in lines if l["role"] != "chorus")}
+
+
+def scene_lines(scene_id):
+    """Every voiced line of ONE scene, in the performance's shape (the Voice
+    Studio's scene view: KEEP ALL puts a scene's new takes in the game too)."""
+    _SCAN.clear()
+    vmap = _vmap()
+    rew = _rewrites()
+    lines = []
+    for sid, vol, i, n, k, chain in _iter_lines(vmap, only=scene_id):
+        take = _take_on_disk(sid, i, n)
+        pend = _pending(sid, i)
+        lines.append({
+            "scene": sid, "vol": vol, "index": i, "kind": n["t"], "char": n.get("char") or "",
+            "text": n.get("text", ""), "chain": chain, "role": "own", "speaker": _speaker(vmap, chain),
+            "take": take, "take_url": ("/" + take) if take else "",
+            "pending": pend, "pending_url": ("/" + pend) if pend else "",
+            "replaced": len(_replaced(sid, i)),
+            "rewritten": f"{sid}#{i}" in rew,
+        })
+    return {"scene": scene_id, "lines": lines}
+
+
+def _node(scene_id, index):
+    f = _scene_file(scene_id)
+    if f is None:
+        raise ValueError(f"no scene {scene_id!r}")
+    data = json.loads(f.read_text(encoding="utf-8"))
+    nodes = data.get("nodes") or []
+    if not (0 <= index < len(nodes)) or not isinstance(nodes[index], dict) or nodes[index].get("t") not in VC.VOICE_KINDS:
+        raise ValueError(f"{scene_id} #{index} is not a voiced line")
+    return f, data, nodes[index]
+
+
+def find_ffmpeg():
+    hit = shutil.which("ffmpeg")
+    if hit:
+        return hit
+    local = Path.home() / ".local" / "bin" / "ffmpeg"
+    if local.exists():
+        return str(local)
+    try:
+        out = subprocess.run(["bash", str(TOOLS / "get_ffmpeg.sh")], capture_output=True, text=True,
+                             timeout=900).stdout.strip().splitlines()
+        return out[-1] if out and Path(out[-1]).exists() else None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def _to_ogg(src, dst):
+    ff = find_ffmpeg()
+    if not ff:
+        raise RuntimeError("this take needs converting to Ogg and no ffmpeg was found (bash godot/tools/get_ffmpeg.sh)")
+    r = subprocess.run([ff, "-hide_banner", "-loglevel", "error", "-y", "-i", str(src),
+                        "-vn", "-c:a", "libvorbis", "-q:a", "5", str(dst)], capture_output=True, text=True)
+    if r.returncode or not dst.exists() or dst.stat().st_size == 0:
+        raise RuntimeError((r.stderr or "ffmpeg failed").strip()[-200:])
+
+
+def _gdignore(d):
+    """Make `d`; its top folder (voice_takes/ or voice_replaced/) carries a
+    .gdignore, so Godot neither imports nor exports what is in it."""
+    d.mkdir(parents=True, exist_ok=True)
+    for top in (TAKES, REPLACED):
+        if d == top or top in d.parents:
+            (top / ".gdignore").touch()
+
+
+def save_pending(scene_id, index, ext, data, text=None):
+    """Write a new take for one line beside the game (not in it yet). `text`,
+    when given, must be the line's text now: a take for words the scene no
+    longer has is refused."""
+    _f, _data, node = _node(scene_id, index)
+    if text is not None and VC.speakable_text(text) != VC.speakable_text(node.get("text", "")):
+        raise ValueError(f"{scene_id} #{index} has changed since the page loaded it — reload the performance")
+    ext = "." + (ext or "mp3").lower().lstrip(".")
+    if ext not in KEEP_EXTS | CONVERT_EXTS:
+        raise ValueError(f"not an audio type the game takes: {ext}")
+    if not data:
+        raise ValueError("an empty take")
+    d = TAKES / scene_id
+    _gdignore(d)
+    for old in d.glob(f"{index:03d}.*"):
+        old.unlink()
+    out = d / f"{index:03d}{ext}"
+    if ext in CONVERT_EXTS:
+        with tempfile.NamedTemporaryFile(suffix=ext, delete=False) as tf:
+            tf.write(data)
+            tmp = Path(tf.name)
+        try:
+            out = d / f"{index:03d}.ogg"
+            try:
+                _to_ogg(tmp, out)
+            except RuntimeError:
+                out = d / f"{index:03d}{ext}"        # kept as it came; keep() converts or says why
+                shutil.copyfile(tmp, out)
+        finally:
+            tmp.unlink(missing_ok=True)
+    else:
+        out.write_bytes(data)
+    return out.relative_to(TOOLS).as_posix()
+
+
+def _drop_levels(scene_id, index):
+    """The levels table measured the old take: its entries go (no entry: the
+    line plays as recorded until sound_survey.py measures the new one)."""
+    if not LEVELS.exists():
+        return 0
+    try:
+        raw = LEVELS.read_text(encoding="utf-8")
+        table = json.loads(raw)
+    except (OSError, ValueError):
+        return 0
+    pre = f"{scene_id}/{index:03d}."
+    n = 0
+    for sec in ("lines", "tails"):
+        d = table.get(sec)
+        if isinstance(d, dict):
+            for k in [k for k in d if k.startswith(pre)]:
+                del d[k]
+                n += 1
+    if n:
+        ind = 1 if raw.startswith("{\n ") and not raw.startswith("{\n  ") else 2
+        LEVELS.write_text(json.dumps(table, indent=ind, ensure_ascii=False) + "\n", encoding="utf-8")
+    return n
+
+
+def _set_voice_key(scene_file, data, index, rel):
+    import import_voice_dropins as IVD
+    orig = scene_file.read_text(encoding="utf-8")
+    data["nodes"][index]["voice"] = rel
+    scene_file.write_text(IVD.patch_text(orig, data), encoding="utf-8")
+
+
+def _archive_current(scene_id, index):
+    """Every current take file of the line moved to voice_replaced/, stamped."""
+    moved = []
+    vd = VC.VOICE_ROOT / scene_id
+    if vd.is_dir():
+        stamp = time.strftime("%Y%m%d-%H%M%S")
+        for f in sorted(vd.glob(f"{index:03d}.*")):
+            if f.suffix.lower() == ".import":
+                f.unlink()                    # Godot's, made again on import
+                continue
+            if f.suffix.lower() not in VC.AUDIO_EXTS + tuple(CONVERT_EXTS):
+                continue
+            dst = REPLACED / scene_id / f"{f.name}.{stamp}"
+            k = 2
+            while dst.exists():
+                dst = REPLACED / scene_id / f"{f.name}.{stamp}-{k}"
+                k += 1
+            _gdignore(dst.parent)
+            shutil.move(str(f), str(dst))
+            moved.append(dst.relative_to(TOOLS).as_posix())
+    return moved
+
+
+def _mark_changed():
+    try:
+        MODELS_CHANGED.parent.mkdir(exist_ok=True)
+        MODELS_CHANGED.touch()
+    except OSError:
+        pass
+
+
+def keep(scene_id, index):
+    """The waiting take into the game, the current one kept aside."""
+    scene_file, data, node = _node(scene_id, index)
+    pend = _pending(scene_id, index)
+    if not pend:
+        raise ValueError(f"{scene_id} #{index} has no new take waiting")
+    src = TOOLS / pend
+    ext = src.suffix.lower()
+    archived = _archive_current(scene_id, index)
+    vd = VC.VOICE_ROOT / scene_id
+    vd.mkdir(parents=True, exist_ok=True)
+    if ext in CONVERT_EXTS:
+        dst = vd / f"{index:03d}.ogg"
+        _to_ogg(src, dst)
+        src.unlink()
+    else:
+        dst = vd / f"{index:03d}{ext}"
+        shutil.move(str(src), str(dst))
+    rel = dst.relative_to(VC.REPO).as_posix()
+    _set_voice_key(scene_file, data, index, rel)
+    levels = _drop_levels(scene_id, index)
+    _forget_rewrite(scene_id, index)
+    _mark_changed()
+    return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
+
+
+def restore(scene_id, index):
+    """The newest replaced take back into the game; the current one is kept."""
+    scene_file, data, node = _node(scene_id, index)
+    old = _replaced(scene_id, index)
+    if not old:
+        raise ValueError(f"{scene_id} #{index} has no earlier take kept")
+    last = old[-1]
+    name = last.name.rsplit(".", 1)[0]          # NNN.ext.<stamp>[-k] → NNN.ext
+    archived = _archive_current(scene_id, index)
+    vd = VC.VOICE_ROOT / scene_id
+    vd.mkdir(parents=True, exist_ok=True)
+    dst = vd / name
+    shutil.move(str(last), str(dst))
+    rel = dst.relative_to(VC.REPO).as_posix()
+    _set_voice_key(scene_file, data, index, rel)
+    levels = _drop_levels(scene_id, index)
+    _mark_changed()
+    return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
+
+
+def discard(scene_id, index):
+    _node(scene_id, index)
+    n = 0
+    d = TAKES / scene_id
+    if d.is_dir():
+        for f in d.glob(f"{index:03d}.*"):
+            f.unlink()
+            n += 1
+    return {"scene": scene_id, "index": index, "discarded": n}
+
+
+def main(argv):
+    if not argv or argv[0] not in ("cast", "lines"):
+        print(__doc__)
+        return 1
+    if argv[0] == "cast":
+        for r in cast():
+            print(f"{r['key']:<28} {r['lines']:>5} lines  {r['voiced']:>5} with a take  {r['scenes']:>4} scenes"
+                  + ("" if r["voice_id"] else "  (no voice ID)"))
+        return 0
+    p = performance(argv[1])
+    for l in p["lines"]:
+        print(f"{l['scene']:<40} #{l['index']:03d} {l['role']:<8} {l['take'] or '(no take)':<50} {VC.speakable_text(l['text'])[:60]}")
+    print(f"{len(p['lines'])} line(s), {p['chars']} characters to speak · voice {p['voice_id'] or '(none)'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -53,7 +53,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm?",
       "t": "say"
     },
     {
@@ -63,12 +63,12 @@
     },
     {
       "char": "tem",
-      "text": "What.",
+      "text": "What kind of thing?",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I want to take the cedar and the four bowls to the painted face on the alley wall.",
+      "text": "I want to take the cedar and the four bowls down to the face on the alley wall.",
       "t": "say"
     },
     {
@@ -77,17 +77,17 @@
     },
     {
       "char": "lena",
-      "text": "Not tonight. Tomorrow. Tomorrow morning. I want to bring the bowls and the bell-piece down to the alley. I want to set them on the milk crate at the foot of the wall. I want them at the wall for a count of an hour.",
+      "text": "Not tonight. Tomorrow morning. We bring the bowls and the bell-piece down to the alley and set them on the milk crate at the foot of the wall. And leave them there for a count of an hour.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "The four bowls and the cedar with the bell, in proximity to the face. The face is alone on the wall right now. The bowls have been at the cabin. The face has been at the wall.",
+      "text": "The bowls have been up here. The face has been down there, by herself. I painted her by myself and then I left her by herself.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I want to see what happens if they're in the same place.",
+      "text": "I want to see what happens if they're in the same place. I want to know what I made. Whether I made it.",
       "t": "say"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "I know what you're going to say.",
       "t": "say"
     },
     {
@@ -132,7 +132,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "Yes, Roy?",
       "t": "say"
     },
     {
@@ -167,17 +167,17 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]What.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Tomorrow at seven. We will take the bowls down. Per will come. Roy will come. Cale will come. Finn will come with the crow. Kai will come. I will come. The seven of us will go down at six-thirty in the trucks.",
+      "text": "Tomorrow, then. All seven of us. Per, Roy, Cale, Finn with the crow, Kai, me, you. Down in the trucks first thing, at the wall by seven.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "We will be at the wall by seven. We will set up. We will sit for an hour. We will come back up by ten. Marit will come up with you at noon.",
+      "text": "An hour at the wall. Back up by ten. Marit comes up at noon.",
       "t": "say"
     },
     {
@@ -191,7 +191,7 @@
       "t": "say"
     },
     {
-      "text": "At ten Cale and Roy and Finn made up the sleeping arrangements. Roy in the loft. Per in one of the chairs by the stove. Cale in the other. Finn on the floor by the south window. Kai on the daybed. Tem and Lena in the bedroom.",
+      "text": "Around ten they sorted out where everyone would sleep. Roy in the loft. Per and Cale in the chairs by the stove. Finn on the floor by the south window. Kai on the daybed. Tem and Lena in the bedroom.",
       "t": "narrate"
     },
     {
@@ -215,7 +215,7 @@
       "t": "narrate"
     },
     {
-      "text": "He thought about Olaf. He had not, in the past five days, thought about Olaf for the length of a count without thinking about something else also. He thought about Olaf now.",
+      "text": "He thought about Olaf. For five days he hadn't been able to think about Olaf for more than a moment without something else crowding in. He thought about Olaf now.",
       "t": "narrate"
     },
     {
@@ -227,7 +227,7 @@
       "t": "narrate"
     },
     {
-      "text": "Eddvard not, in the next sixty-six years, taking it down. The bell-piece in Eddvard's drawer at this cabin from '08 to '42. The bell-piece in Tem's drawer in town from '42 to now.",
+      "text": "Eddvard not, in the thirty-four years after, taking it down. The bell-piece in Eddvard's drawer at this cabin from '08 to '42. The bell-piece in Tem's drawer in town from '42 to now.",
       "t": "narrate"
     },
     {
@@ -239,7 +239,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert armchair]Per registered, in the chair by the stove, that he was at the cabin with his father in the way Tem had said this afternoon he would be.",
+      "text": "[shot:insert armchair]In the chair by the stove, Per understood that he was at the cabin with his father, the way Tem had said this afternoon he would be.",
       "t": "narrate"
     },
     {
@@ -261,11 +261,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert crow]The crow on the back of the chair was awake — by what Per could see at this distance, the crow was looking at the bowls on the table.",
+      "text": "[shot:insert crow]The crow on the back of the chair was awake. From where Per sat, she was looking at the bowls on the table.",
       "t": "narrate"
     },
     {
-      "text": "[beat:still][shot:insert bowls~]The bowls on the table were — by what Per could see in the kerosene light, by the small alarm in his body that had woken him without his asking — still.",
+      "text": "[beat:still][shot:insert bowls~]The bowls on the table were — he could see it in the kerosene light, and feel it in the small alarm in his body that had woken him without asking — still.",
       "t": "narrate"
     },
     {
@@ -277,7 +277,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]The young women on all four bowls were — by Per's read across the table — in the same position. The four had their hands raised. The four had their hands at the height a person's hand would be at the bell-pull of a door.",
+      "text": "[shot:insert bowls]The young women on all four bowls were in the same position. Hands raised. Raised to the height a hand would be at the bell-pull of a door.",
       "t": "narrate"
     },
     {
@@ -293,7 +293,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]He registered that the bowls were giving the room a count of seconds.",
+      "text": "[shot:insert bowls]The bowls were giving the room its count of seconds.",
       "t": "narrate"
     },
     {
@@ -339,7 +339,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]The cast at three-oh-one on the morning of the first of September of 2052 was at the cabin in the bedclothes they had been in, standing in a row at the table, looking at the bowls.",
+      "text": "[shot:insert bowls]At one minute past three on the morning of the first of September, 2052, the seven of them stood in a row at the table in whatever they had slept in, looking at the bowls.",
       "t": "narrate"
     },
     {
@@ -372,7 +372,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]The seven of them at the table did not, for the count of the sound, breathe.",
+      "text": "[shot:establish]The seven of them at the table did not, for the length of the sound, breathe. Lena's hand found Kai's sleeve. Finn closed his eyes like a man in church.",
       "t": "narrate"
     },
     {

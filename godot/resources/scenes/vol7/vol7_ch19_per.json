@@ -27,11 +27,11 @@
    "t": "interlude"
   },
   {
-   "text": "[trip:1.2][mood:dusk]Per drove up at three twenty-eight.",
+   "text": "[trip:1.2][mood:dusk]Per drove up in the middle of the afternoon.",
    "t": "narrate"
   },
   {
-   "text": "He had been at Hans's house in town from eight-forty until twenty-five past three.",
+   "text": "He'd been at Hans's house in town since the bakery.",
    "t": "narrate"
   },
   {
@@ -39,7 +39,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:closeup marit]The three of them had not, in the four hours after the bakery, said much.",
+   "text": "[shot:closeup marit]The three of them hadn't said much in the hours since the bakery.",
    "t": "narrate"
   },
   {
@@ -51,7 +51,7 @@
    "t": "narrate"
   },
   {
-   "text": "The three of them had been at the kitchen for four hours and the kitchen had been the kitchen.",
+   "text": "Four hours in the kitchen, and the kitchen had stayed a kitchen.",
    "t": "narrate"
   },
   {
@@ -71,7 +71,7 @@
   },
   {
    "char": "per",
-   "text": "Marit. I am — I am at the house. I am with you.",
+   "text": "Mama. I'm at the house. I'm with you.",
    "t": "say"
   },
   {
@@ -86,7 +86,7 @@
   },
   {
    "char": "per",
-   "text": "[shot:closeup person]Marit. You should be at the cabin.",
+   "text": "[shot:closeup person]Mama. You should be at the cabin.",
    "t": "say"
   },
   {
@@ -101,7 +101,7 @@
   },
   {
    "char": "per",
-   "text": "Yeah, Mama.",
+   "text": "Okay, Mama.",
    "t": "say"
   },
   {
@@ -129,7 +129,7 @@
    "t": "bg"
   },
   {
-   "text": "The road up at three-thirty in the rain was a road Per had not, in his life, driven this much. He had been up Wednesday with Kai. Thursday night. Down Friday morning with Hans to the bakery. Up again Friday afternoon.",
+   "text": "The road up in the rain was a road Per had never driven this much in his life. Up Wednesday with Kai. Thursday night. Down Friday morning with Hans for the bakery. Up again Friday afternoon.",
    "t": "narrate"
   },
   {
@@ -141,11 +141,11 @@
    "t": "narrate"
   },
   {
-   "text": "The Sitka stand was — by what Per registered as he came through it — a stand of trees he had been at the bottom of in '11 when he had been nineteen and Olaf had been alive and the cabin had been a stand of studs.",
+   "text": "The Sitka stand was — he thought of it as he came through — the stand of trees he had stood at the bottom of in '11, nineteen years old, Olaf alive, the cabin a frame of studs.",
    "t": "narrate"
   },
   {
-   "text": "He came up to the clearing at three fifty-two.",
+   "text": "He came up into the clearing just before four.",
    "t": "narrate"
   },
   {
@@ -185,7 +185,7 @@
    "t": "show"
   },
   {
-   "text": "[shot:closeup tem]Tem had heard him on the road. She had come out at the second creek crossing the way Tem came out when someone she expected was on the road. She had a cup of coffee.",
+   "text": "[shot:closeup tem]Tem had heard him on the road. She'd come out the way she always came out when someone she was expecting was on the way, with a cup of coffee.",
    "t": "narrate"
   },
   {
@@ -220,7 +220,7 @@
   },
   {
    "char": "tem",
-   "text": "Roy isn't here yet. Cale's at the trailhead waiting for Finn. Kai and Lena are coming up around six. The crow's at Lena's apartment because Finn left it at his place and Lena went to get it. By the schedule, we'll be the seven of us at the cabin by seven.",
+   "text": "Roy isn't here yet. Cale's down at the trailhead waiting for Finn. Finn's bringing the crow; Lena's fetching her perch from his place. Kai and Lena come up around six. By seven we'll be seven.",
    "t": "say"
   },
   {
@@ -245,7 +245,7 @@
   },
   {
    "char": "per",
-   "text": "What.",
+   "text": "What happened?",
    "t": "say"
   },
   {
@@ -260,7 +260,7 @@
   },
   {
    "char": "tem",
-   "text": "Come inside, have a cup of coffee, sit at the table with me until Roy comes. The order tonight is Roy, then Finn and Cale, then Kai and Lena. By Marit's saying you should be up, she gave you a place in the order. Be in your place.",
+   "text": "Come in. Have a coffee. Sit with me till Roy comes. Tonight goes Roy, then Finn and Cale, then Kai and Lena. Marit sending you up gave you a place in it. Be in your place.",
    "t": "say"
   },
   {

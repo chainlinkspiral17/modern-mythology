@@ -173,7 +173,8 @@ def build_clock():
 def build_window():
     # on the wall's room face, glass in front of the frame (2026-09-24: frame and glass
     # were offset from the wall's CENTRE line — inside the wall, never visible)
-    make_frame_ring("Window_E_Frame", (ROOM_W/2.0-0.12, ROOM_D/2.0+0.5, 1.45), (0.04, 1.60, 1.50), P.METAL_STEEL)
+    make_frame_ring("Window_E_Frame", (ROOM_W/2.0-0.12, ROOM_D/2.0+0.5, 1.45), (0.04, 1.60, 1.50), P.METAL_STEEL,
+                    trim={"room_dir": -1, "face_off": 0.02, "color": (0.88, 0.86, 0.80, 1.0)})   # (pass 820) a painted stool, casing, apron
     make_box("Window_E_Glass", (ROOM_W/2.0-0.1425, ROOM_D/2.0+0.5, 1.45), (0.005, 1.50, 1.40), (0.78, 0.84, 0.86, 0.55))
 
 def build_ceiling_infra():

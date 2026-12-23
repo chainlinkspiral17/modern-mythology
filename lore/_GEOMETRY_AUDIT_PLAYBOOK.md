@@ -158,6 +158,46 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-21 · hung fabric is rigid; a moved rod moves its hand-hung panels (pass 820)
+
+- The overlap gate let every curtain through: hung cloth matched "draped
+  fabric conforms" (15 cm allowed) and the window stool matched WALLISH. But
+  a curtain on a rod does not conform to a stool — it hangs straight and the
+  stool goes through it, which is what the Machine's screenshot showed in
+  Sam's room. A hung curtain is now judged first, before the soft and the
+  wall exemptions: against anything that is not its wall, rod, hardware,
+  glass or trim, it may only kiss (2 cm). It found 95 clips in nine rooms
+  the day it went in, every one real.
+- When a shared helper changes a dimension (make_curtains stood its rod 22 cm
+  out on 2026-12-20 to clear the stool), hand-made parts that copied the OLD
+  dimension stay behind: Diego's drawn blackout pair still hung at 7.5-10 cm
+  under the moved rod. Grep the builders for the helper's prefix after such a
+  change and move the siblings with it.
+- A fix that spreads a row to clear one overlap can push its end into a
+  wall: four 1.54 m booths will not fit 5.80 m, and spacing them to 1.52
+  put the last one 24 cm into the Pit Stop's kitchen partition. Check the
+  row's END against the room, not just the neighbour pairs. Sizing the unit
+  to the room is the fix; overlapping again is not.
+- Audit stubs must keep pace with builders: two fit passes added a builder
+  doing arithmetic on `o.location` and one joining a stub module attribute
+  as a path, and both crashed the dry-run and the vantage gate in every
+  full suite until the stubs learned to add and to be a path.
+
+### 2026-12-21 · a module-level path test under the stubs hides whole builders (pass 819)
+
+- The pack-props rollout added `USE_PACKS = os.path.isdir(os.path.join(
+  _PK.PACK_ROOT, ...))` at import in kitchen_kit / views / trees. Under the
+  stubs PACK_ROOT is a _StubVal, os.path.join raised, and every builder that
+  imports those kits stopped before recording anything. support_audit and
+  prop_overlap_audit printed a traceback or NOTHING for them — not a failure
+  the eye catches. The stub now gives `_props.pack_props` a real (absent)
+  PACK_ROOT: the packs read as missing, as in a container without them.
+- Builder code that edits bpy objects after the build (vehicle_cab's
+  _raise_jd_roof) returns early unless `bpy.app.version` is a real tuple.
+- The first run after the fix found a real defect the blindness had let in
+  (Cedar Tower's three bunk guard rails, hung in air): after un-blinding a
+  gate, read what it finds before anything else.
+
 ### 2026-12-18 · a stub's length from a sign-flipped subtraction (pass 766)
 
 - The cabin's loft rail west of the ladder gap: centre `(X0 + 0.10 - 3.65) / 2`

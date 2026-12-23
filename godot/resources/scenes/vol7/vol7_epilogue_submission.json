@@ -36,7 +36,7 @@
    "caption": "The blank template. The river. The bar of sand. The flats. The bluff. The forested ridge."
   },
   {
-   "text": "She did not, for a long count, do anything. She looked at the template. She held the headset's controls in her hands. The cursor at the planner's-view blinked at the center of the template, waiting for her to place something.",
+   "text": "For a long time she didn't do anything. She looked at the template. She held the headset's controls in her hands. The cursor blinked at the center of the planner's-view, waiting for her to place something.",
    "t": "narrate"
   },
   {
@@ -48,7 +48,7 @@
    "t": "narrate"
   },
   {
-   "text": "The drone — a single Oneironautics Inc. drone-unit, rendered in the planner's-view — held at the cabin position. The substrate registered the placement. The clock at the upper-right began to count.",
+   "text": "The drone — a single Oneironautics Inc. unit, rendered in the planner's-view — held at the cabin position. The substrate took the placement. The clock at the upper-right began to count.",
    "t": "narrate"
   },
   {
@@ -80,7 +80,7 @@
    "t": "show"
   },
   {
-   "text": "[shot:closeup kai]Kai was across the table. He had finished his coffee. He had been watching her for the length of the playthrough — perhaps twenty minutes by the wall clock. Finn was beside Kai.",
+   "text": "[shot:closeup kai]Kai was across the table. He'd finished his coffee. He'd watched her the whole playthrough — twenty minutes, maybe, by the wall clock. Finn was beside him.",
    "t": "narrate"
   },
   {
@@ -94,7 +94,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]What did they build.",
+   "text": "[shot:closeup finn]What did they build?",
    "t": "say"
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup kai]All of them.",
+   "text": "[shot:closeup kai]All of them? Aud? Aud built a diner in a video game and then built the diner?",
    "t": "say"
   },
   {
@@ -119,7 +119,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]And you.",
+   "text": "[shot:closeup finn]And you?",
    "t": "say"
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "char": "kai",
-   "text": "Where.",
+   "text": "One drone. Where?",
    "t": "say"
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]What are you going to build.",
+   "text": "[shot:closeup finn]What are you going to build?",
    "t": "say"
   },
   {

@@ -649,6 +649,42 @@ def save_tool_state(key, value, saved_at=None):
     return {"saved": True, "key": key, "saved_at": rec["saved_at"]}
 
 
+# (2026-12-22, the Steam Machine: "it stops when I save") SAVE ran inside the
+# page's request: a long Drive upload outlived the browser's patience for one
+# answer (Firefox gives up after 300 s), the request failed, and the page said
+# "Hero Studio is NOT running" while the Studio was still uploading. SAVE now
+# runs in the background; the page starts it and asks how it is going.
+_SAVE_JOB = {"running": False, "started": 0.0, "finished": 0.0, "result": None}
+_SAVE_JOB_LOCK = threading.Lock()
+
+
+def start_save(message=None):
+    """Start SAVE in the background unless one is running. Returns the job."""
+    with _SAVE_JOB_LOCK:
+        if _SAVE_JOB["running"]:
+            return dict(_SAVE_JOB)
+        _SAVE_JOB.update(running=True, started=time.time(), finished=0.0, result=None)
+
+    def run():
+        try:
+            res = git_save_push(message)
+        except BaseException as ex:  # noqa: BLE001 — a SAVE that dies says so, and the Studio stays up
+            res = {"ok": False, "steps": [f"SAVE stopped with an error: {type(ex).__name__}: {ex}"],
+                   "status": git_status()}
+            print(f"Hero Studio: SAVE stopped with an error: {type(ex).__name__}: {ex}", flush=True)
+        with _SAVE_JOB_LOCK:
+            _SAVE_JOB.update(running=False, finished=time.time(), result=res)
+    threading.Thread(target=run, daemon=True).start()
+    return dict(_SAVE_JOB)
+
+
+def save_job():
+    with _SAVE_JOB_LOCK:
+        j = dict(_SAVE_JOB)
+    j["seconds"] = round((time.time() if j["running"] else (j["finished"] or time.time())) - (j["started"] or time.time()))
+    return j
+
+
 def git_save_push(message=None):
     """SAVE: git FIRST (the small files — scene JSON, roster, manifest), then
     the big files to Google Drive, then the updated manifest to git.
@@ -707,6 +743,8 @@ DRIVE_DIRS = [
     "godot/assets/concept/scenes",       # PAINT OR PASS — generations + composites
     "godot/assets/video",                # the opening movie (install_intro_video.sh)
     "godot/assets/audio/voice",          # Voice Studio lines (import_voice_dropins.sh)
+    "godot/tools/voice_takes",           # (2026-12-22) new takes waiting for KEEP (voice_recast.py)
+    "godot/tools/voice_replaced",        # takes a new one replaced: the user's, kept
     "godot/assets/audio/drive",          # music + sound sent from the AUDIO page
 ]
 DRIVE_EXTS = {".glb", ".png", ".jpg", ".jpeg", ".webp", ".ogv", ".mp3", ".ogg", ".wav"}
@@ -1405,7 +1443,16 @@ REQUIRED_ENTRY_KEYS = ("slug", "kind", "name", "file", "prompt")
 def load_roster(path=ROSTER_PATH):
     if not path.exists():
         sys.exit(f"roster not found: {path}")
-    data = json.loads(path.read_text())
+    raw = path.read_text()
+    try:
+        data = json.loads(raw)
+    except ValueError as ex:
+        # (2026-12-22, "hero studio didn't start up") say WHY instead of a traceback
+        if "<<<<<<<" in raw or ">>>>>>>" in raw:
+            sys.exit(f"Hero Studio cannot start: {rel(path)} is half-merged (the last git pull stopped in a conflict). "
+                     f"Send Claude the output of:  git status --short | head -20")
+        sys.exit(f"Hero Studio cannot start: {rel(path)} is not readable JSON ({ex}). "
+                 f"Send Claude the output of:  git status --short | head -20")
     entries = data.get("entries")
     if not isinstance(entries, list) or not entries:
         sys.exit("roster has no 'entries' list")
@@ -1768,6 +1815,87 @@ def _glb_json(path):
         return None
 
 
+def glb_pictures(path):
+    """The pictures a GLB carries: [(index, map file name, bytes)], the map
+    file named as Godot extracts it beside the GLB (<stem>_<image name or
+    index>.jpg / .png). [] when the file is unreadable or carries none."""
+    import struct
+    path = Path(path)
+    try:
+        b = path.read_bytes()
+        if b[:4] != b"glTF":
+            return []
+        jl = struct.unpack_from("<I", b, 12)[0]
+        j = json.loads(b[20:20 + jl])
+        off = 20 + jl
+        bl = struct.unpack_from("<I", b, off)[0]
+        binc = b[off + 8:off + 8 + bl]
+    except (OSError, ValueError, struct.error):
+        return []
+    out = []
+    views = j.get("bufferViews", [])
+    for i, im in enumerate(j.get("images", [])):
+        mime = im.get("mimeType") or ""
+        ext = "png" if "png" in mime else "jpg" if "jpeg" in mime or "jpg" in mime else None
+        bv = im.get("bufferView")
+        name = im.get("name") or str(i)
+        if ext is None or not isinstance(bv, int) or bv >= len(views) or not re.fullmatch(r"[A-Za-z0-9_\-]+", name):
+            continue
+        v = views[bv]
+        o = int(v.get("byteOffset", 0))
+        out.append((i, f"{path.stem}_{name}.{ext}", binc[o:o + int(v["byteLength"])]))
+    return out
+
+
+def sync_model_maps(glb, log=print):
+    """Make the map files beside `glb` the GLB's OWN pictures (2026-12-22).
+
+    Godot paints a model with the maps it extracted beside the GLB, and it
+    only ever extracts them once: an extracted map whose .import carries no
+    md5 of its own (every .import this pipeline wrote, and every one Godot
+    writes for a picture that arrived by drive-pull) is never overwritten
+    again. So a re-cut, a re-generated model or a pulled one kept the FIRST
+    maps it was given — measured in Godot 4.6: a re-cut GLB with a red-tinted
+    colour map re-imported, and the game still showed the old map. A model
+    re-made from a new original (Sam, 2026-12-15) then wore the old model's
+    pictures on its new texture layout: white, grey, or scrambled. The map
+    files are written from the GLB's own bytes (the same bytes Godot writes
+    when it extracts), so what the model carries is what the game shows.
+    Returns how many files it rewrote."""
+    wrote = 0
+    # (2026-12-22) first the GLB itself: a JPEG in it with an ICC colour
+    # profile (every one the Steam Machine's Blender writes) is one Godot 4.6
+    # cannot decode, and the model imports WHITE. Dropped losslessly (jpeg_clean).
+    try:
+        import jpeg_clean
+        fixed = jpeg_clean.clean_glb(glb)
+    except ImportError:
+        fixed = 0
+    if fixed:
+        log(f"    maps · {Path(glb).name}: {fixed} picture(s) in it had a colour profile Godot cannot read — removed")
+        wrote += fixed
+    for _i, fname, data in glb_pictures(glb):
+        mp = Path(glb).parent / fname
+        try:
+            if mp.exists() and mp.read_bytes() == data:
+                continue
+            tmp = mp.with_name(mp.name + ".part")
+            tmp.write_bytes(data)
+            os.replace(tmp, mp)
+            wrote += 1
+        except OSError as ex:
+            log(f"    maps · {fname}: not written ({ex})")
+    if wrote > fixed:
+        log(f"    maps · {Path(glb).name}: {wrote - fixed} map file(s) were not the model's own pictures — rewritten from the GLB")
+    if wrote:
+        try:
+            (REPO / ".godot").mkdir(exist_ok=True)
+            (REPO / ".godot" / "models_changed").touch()
+        except OSError:
+            pass
+    return wrote
+
+
 def model_texture_settings(glb, kind, log=print):
     # `kind` is a budget CLASS (budget_class(entry)); a bare kind still works
     """Write the .import of every texture Godot extracts from `glb`
@@ -1779,6 +1907,7 @@ def model_texture_settings(glb, kind, log=print):
     Godot has already extracted — run after an import. Returns how many
     files it wrote."""
     glb = Path(glb).resolve()
+    sync_model_maps(glb, log=log)
     budget = SLIM_BUDGET.get(kind)
     j = _glb_json(glb)
     if budget is None or not j:
@@ -1813,11 +1942,21 @@ def model_texture_settings(glb, kind, log=print):
         nm = 1 if r == "normal" else 0
         want = [f"process/size_limit={limit}", "compress/mode=2", f"compress/normal_map={nm}"]
         imp = path.with_name(path.name + ".import")
-        if imp.exists() and all(w in imp.read_text() for w in want):
+        old = imp.read_text(errors="replace") if imp.exists() else ""
+        # (2026-12-22) an md5 entry in generator_parameters is what lets
+        # Godot's glTF import replace this map when the model changes; with
+        # none it keeps the first one for good (see sync_model_maps). Any
+        # value but the true one ("stale") makes the next import rewrite it
+        # from the GLB and record the real one. The uid is kept, so the
+        # model's imported scene still finds the texture by it.
+        if old and all(w in old for w in want) and '"md5"' in old and "\nvalid=false" not in old:
             continue
+        uid = re.search(r'^uid="(uid://[^"]+)"', old, re.M)
         res = "res://" + str(path.relative_to(REPO)).replace(os.sep, "/")
         imp.write_text("\n".join([
-            "[remap]", "", 'importer="texture"', 'type="CompressedTexture2D"', "",
+            "[remap]", "", 'importer="texture"', 'type="CompressedTexture2D"']
+            + ([f'uid="{uid.group(1)}"'] if uid else [])
+            + ['generator_parameters={"md5": "stale"}', "",
             "[deps]", "", f'source_file="{res}"', "",
             "[params]", "",
             "compress/mode=2", "compress/high_quality=false", "compress/lossy_quality=0.8",
@@ -1983,6 +2122,46 @@ def _drop_stale_maps(glb, log=print):
         log(f"    slim · {glb.name}: removed {dropped} stale full-size map file(s)")
 
 
+def cmd_maps(roster, args):
+    """Every installed model's extracted maps made its own pictures, and their
+    import settings set (see sync_model_maps). Cheap: it reads each GLB once
+    and writes only what differs, so tools/play.sh runs it before each game."""
+    sel = set(args.slugs or [])
+    quiet = bool(getattr(args, "quiet", False))
+    models = fixed = 0
+    say = (lambda *_a, **_k: None) if quiet else print
+    for e in roster["entries"]:
+        kind = budget_class(e)
+        if not kind or (sel and e["slug"] not in sel):
+            continue
+        out = entry_out_path(e)
+        if not out.exists():
+            continue
+        models += 1
+        n = sync_model_maps(out, log=print)
+        model_texture_settings(out, kind, log=say)
+        fixed += 1 if n else 0
+    # (2026-12-22) every other JPEG the game reads (music sleeves, hero art,
+    # panels): one with an ICC profile does not import at all (valid=false)
+    pics = []
+    try:
+        import jpeg_clean
+        pics = jpeg_clean.clean_tree(str(REPO / "assets"))
+    except ImportError:
+        pass
+    if pics:
+        print(f"maps · {len(pics)} picture(s) had a colour profile Godot cannot read — removed (the game re-imports them)")
+        try:
+            (REPO / ".godot").mkdir(exist_ok=True)
+            (REPO / ".godot" / "models_changed").touch()
+        except OSError:
+            pass
+    if fixed or not quiet:
+        print(f"maps · {models} model(s) read · {fixed} wore pictures that were not their own or that Godot cannot read — fixed; "
+              + ("the game re-imports them before it starts (tools/play.sh)" if fixed else "nothing to do"))
+    return 0
+
+
 def cmd_slim(args):
     """Slim every installed hero / demon / prop model that is over budget."""
     roster = load_roster()
@@ -2108,6 +2287,13 @@ def _to_jpeg(src, dst, max_w, quality):
     if size is None:
         tail = ((r.stderr or "") + (r.stdout or "")).strip()[-600:] or f"(no output; exit code {r.returncode})"
         raise RuntimeError(f"Blender could not write {dst.name}: {tail}")
+    # (2026-12-22) Blender's JPEG carries an ICC profile Godot 4.6 cannot
+    # decode (the picture then never imports): dropped, losslessly
+    try:
+        import jpeg_clean
+        jpeg_clean.clean_jpeg_file(dst)
+    except ImportError:
+        pass
     return size
 
 
@@ -3550,7 +3736,7 @@ def make_handler(runner, roster_path):
 
         def _file_page_save_route(self):
             path = urllib.parse.urlparse(self.path).path
-            return (path in ("/api/voice_map", "/api/tool_state")
+            return ((path in ("/api/voice_map", "/api/tool_state") or path.startswith("/api/voice/"))
                     and self.headers.get("Origin") == "null"
                     and self.client_address[0] in ("127.0.0.1", "::1"))
 
@@ -3608,6 +3794,18 @@ def make_handler(runner, roster_path):
                 except (OSError, ValueError):
                     vmap = {}
                 return self._json({"ids": voice_ids.load_ids(), "map": vmap})
+            if p == "/api/voice/cast":
+                # (2026-12-22) the Voice Studio's PERFORMANCE panel: every voice + its lines
+                import voice_recast
+                return self._json({"cast": voice_recast.cast()})
+            if p == "/api/voice/scene":
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                return self._json(voice_recast.scene_lines((q.get("id") or [""])[0]))
+            if p == "/api/voice/performance":
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                return self._json(voice_recast.performance((q.get("key") or [""])[0]))
             if p == "/api/scenes":
                 return self._json({"scenes": list_scene_frames()})
             if p == "/api/audio":
@@ -3620,6 +3818,8 @@ def make_handler(runner, roster_path):
                 return self._json({"prompt": scene_prompt((q.get("preset") or [""])[0], (q.get("note") or [""])[0])})
             if p == "/api/git":
                 return self._json(git_status())
+            if p == "/api/git/save":
+                return self._json(save_job())
             if p == "/api/roster":
                 roster = load_roster(roster_path)
                 for e in roster["entries"]:
@@ -3709,6 +3909,36 @@ def make_handler(runner, roster_path):
                 print("Hero Studio: quit requested — stopping.", flush=True)
                 threading.Thread(target=lambda: (time.sleep(0.3), os._exit(0)), daemon=True).start()
                 return
+            if p.startswith("/api/voice/"):
+                # (2026-12-22) a voice's performance re-taken: a new take is saved
+                # at once (voice_takes/), KEEP puts it in the game, the old take is
+                # kept (voice_replaced/), RESTORE brings it back — voice_recast.py
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                try:
+                    if p == "/api/voice/pending":
+                        rel = voice_recast.save_pending((q.get("scene") or [""])[0], int((q.get("index") or ["-1"])[0]),
+                                                        (q.get("ext") or ["mp3"])[0], self._body(),
+                                                        (q.get("text") or [None])[0])
+                        return self._json({"pending": rel, "pending_url": "/" + rel})
+                    req = json.loads(self._body().decode("utf-8") or "{}")
+                    if p == "/api/voice/keep":
+                        done, bad = [], []
+                        for it in req.get("items") or []:
+                            try:
+                                done.append(voice_recast.keep(str(it.get("scene")), int(it.get("index"))))
+                            except (ValueError, RuntimeError, OSError) as ex:
+                                bad.append({"scene": it.get("scene"), "index": it.get("index"), "error": str(ex)})
+                        return self._json({"kept": done, "failed": bad})
+                    if p == "/api/voice/restore":
+                        return self._json(voice_recast.restore(str(req.get("scene")), int(req.get("index"))))
+                    if p == "/api/voice/discard":
+                        return self._json(voice_recast.discard(str(req.get("scene")), int(req.get("index"))))
+                except (ValueError, RuntimeError, OSError) as ex:
+                    return self._json({"error": str(ex)}, 400)
+                return self._json({"error": "unknown voice route"}, 404)
             if p == "/api/tool_state":
                 if self.client_address[0] not in ("127.0.0.1", "::1"):
                     return self._json({"error": "localhost only"}, 403)
@@ -3791,8 +4021,11 @@ def make_handler(runner, roster_path):
                     req = json.loads(self._body().decode("utf-8") or "{}")
                 except json.JSONDecodeError:
                     req = {}
-                res = git_save_push(str(req.get("message") or "").strip() or None)
-                return self._json(res, 200 if res.get("ok") else 409)
+                msg = str(req.get("message") or "").strip() or None
+                if req.get("wait"):          # the old one-request SAVE (scripts)
+                    res = git_save_push(msg)
+                    return self._json(res, 200 if res.get("ok") else 409)
+                return self._json(start_save(msg), 202)
             if p == "/api/assign":
                 # a recovered model (concept/meshy/recovered/<task>.glb) → a roster entry's canonical GLB
                 try:
@@ -4141,6 +4374,10 @@ def main():
                         "texture coordinates, maps baked from the original): for a model the locked cut distorted. "
                         "A model in shards is rebuilt without being asked.")
     sub.add_parser("drive-pull", help="download the models and pictures this checkout lacks from Google Drive")
+    p = sub.add_parser("maps", help="make every installed model's map files its OWN pictures (a re-cut, re-made or "
+                                    "pulled model kept the maps it was first given) — tools/play.sh runs it")
+    p.add_argument("slugs", nargs="*", help="only these (default: every installed model)")
+    p.add_argument("--quiet", action="store_true", help="print only what changed")
     sub.add_parser("budget", help="what the models cost: per budget class, disk + video memory (measured / estimated), the heaviest sets")
 
     p = sub.add_parser("serve", help="serve the browser UI + JSON API")
@@ -4183,6 +4420,8 @@ def main():
         return 0
 
     roster = load_roster()
+    if args.cmd == "maps":
+        return cmd_maps(roster, args)
     if args.cmd == "list":
         return cmd_list(roster, args)
     if args.cmd == "budget":

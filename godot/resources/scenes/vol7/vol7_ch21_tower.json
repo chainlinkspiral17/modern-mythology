@@ -45,7 +45,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:day_bright]Cale arrived at the cabin at two-oh-five. He had the disc-case in his coat. He came up the porch steps. He came in. He did not take off the coat.",
+      "text": "[mood:day_bright]Cale got to the cabin just after two with the disc-case in his coat. He came up the porch steps and in, and didn't take the coat off.",
       "t": "narrate"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I know.",
       "t": "say"
     },
     {
@@ -92,23 +92,23 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert disc]The disc-case was the case the stick had been in when Cale had sold it to Tem at ChillWave on the eleventh of July for nineteen dollars. It was the case that had been on Tem's writing desk through July.",
+      "text": "[shot:insert disc]It was the case the stick had come in when Cale sold it to her at ChillWave on the eleventh of July, for nineteen dollars. It had sat on her writing desk all July.",
       "t": "narrate"
     },
     {
-      "text": "It was the case Tem had brought back to Cale on the eighth of August when she had decided the stick was broken. It was the case Cale had put on the inventory shelf behind his register on the seventeenth of August.",
+      "text": "It was the case she'd brought back to Cale on the eighth of August, when she decided the stick was broken — and the case he'd shelved behind his register on the seventeenth.",
       "t": "narrate"
     },
     {
-      "text": "It was the case that had moved itself onto Cale's processing counter sometime between ten last night and one this afternoon.",
+      "text": "And it was the case that had moved itself onto his processing counter sometime between ten last night and one this afternoon.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert disc]It sat on the kitchen table at the cabin at two-oh-eight in the afternoon of the first of September of 2052 between the two bowls and the cedar bell-piece.",
+      "text": "[shot:insert disc]Now it sat on the kitchen table at the cabin, between the two bowls and the cedar bell-piece.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]Tem looked at it. Kai looked at it. Finn looked at it. None of them, for a long count, moved to pick it up.",
+      "text": "[shot:establish]Tem looked at it. Kai looked at it. Finn looked at it. For a long time nobody reached for it.",
       "t": "narrate"
     },
     {
@@ -123,11 +123,11 @@
     },
     {
       "char": "finn",
-      "text": "Are you going to play it now.",
+      "text": "Are you going to play it now?",
       "t": "say"
     },
     {
-      "text": "[shot:closeup tem]Tem looked at the disc-case. She said, after a count:",
+      "text": "[shot:closeup tem]Tem looked at the case. After a while she said:",
       "t": "narrate"
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup kai]When.",
+      "text": "[shot:closeup kai]When, then?",
       "t": "say"
     },
     {
@@ -146,12 +146,12 @@
       "t": "say"
     },
     {
-      "text": "The two of them did not, for a count, say anything.",
+      "text": "Neither of them said anything.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "The tower.",
+      "text": "The tower. Last time I went up that road, a drone asked me to please leave.",
       "t": "say"
     },
     {
@@ -181,7 +181,7 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup finn]All three of us.",
+      "text": "[shot:closeup finn]All three of us. We laughed about that drone for weeks, Kai.",
       "t": "say"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup kai]When.",
+      "text": "[shot:closeup kai]When?",
       "t": "say"
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "char": "kai",
-      "text": "Yes.",
+      "text": "Yeah. Okay. Yes.",
       "t": "say"
     },
     {
@@ -210,7 +210,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Tem stood up from the table. She walked to the bedroom. She came back with her coat. She put it on. Kai stood up. Finn stood up. The three of them at the cabin.",
+      "text": "[shot:establish]Tem stood up from the table, went to the bedroom, and came back with her coat on. Kai stood up. Finn stood up. The three of them in the cabin, ready, sort of.",
       "t": "narrate"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "char": "kai",
-      "text": "Yes.",
+      "text": "The bowls stay. Got it.",
       "t": "say"
     },
     {
@@ -233,7 +233,7 @@
       "t": "say"
     },
     {
-      "text": "[view:cabin_porch_day][shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she did not, on most days, lock it, but she locked it now.",
+      "text": "[view:cabin_porch_day][shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she didn't, most days, lock it. She locked it now.",
       "t": "narrate"
     },
     {

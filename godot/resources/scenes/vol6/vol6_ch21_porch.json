@@ -64,7 +64,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Fifty-four customers. Curtis's good Saturday number is forty-five. I beat it.",
+      "text": "Fifty-four customers. Curtis's good-Saturday number is forty-five. I beat it. I'm not bragging. I'm a little bragging.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/011.mp3"
     },
@@ -83,7 +83,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah. He is. He'll get over it.",
+      "text": "Yeah. He is. He'll survive.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/014.mp3"
     },
@@ -113,7 +113,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya tells her. Briefly. The wanderer. The device. The slow walk through the back of the store. The intercept. The blink. Must have been the heat. The recovery. She tells her about the text to Hal. She tells her about Rick's reply. She does not dramatize.",
+      "text": "Maya tells her. Quickly. The wanderer. The device. The slow walk through the back of the store. The intercept. The blink. Must have been the heat. The recovery. The call with Hal. Rick's reply. She doesn't dramatize. Mostly.",
       "voice": "assets/audio/voice/vol6_ch21_porch/019.mp3"
     },
     {
@@ -139,7 +139,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Why did it pick him.",
+      "text": "Why did it pick him?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/024.mp3"
     },
@@ -160,7 +160,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Linda. Can I ask you something.",
+      "text": "Grandma. Can I ask you something?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/027.mp3"
     },
@@ -174,7 +174,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Has it ever picked somebody it should not have picked. Someone — someone the network does not want it to have picked.",
+      "text": "Has it ever picked somebody it shouldn't have? Somebody the network didn't want it to pick?",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch21_porch/029.mp3"
     },
@@ -214,7 +214,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]And the 2003 one.",
+      "text": "[shot:closeup person]And the 2003 one?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/035.mp3"
     },
@@ -249,7 +249,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Today's was the right person?",
+      "text": "Today's was the right person? Tell me today's was the right person.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/040.mp3"
     },
@@ -292,7 +292,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]I am going to ask Rick to let me work through senior year.",
+      "text": "[shot:closeup person]I'm going to ask Rick to let me keep working through senior year.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/047.mp3"
     },
@@ -306,7 +306,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "How.",
+      "text": "How do you always know?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/049.mp3"
     },
@@ -320,7 +320,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I am going to ask. I don't want to assume.",
+      "text": "I'm going to ask. I don't want to just assume. Assuming is how you end up looking dumb in front of people.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_porch/051.mp3"
     },
@@ -333,7 +333,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya, in the second chair, drinks her iced tea. The two of them sit on the porch in the quiet of a Saturday at nine oh-four PM.",
+      "text": "Maya, in the second chair, drinks her iced tea. The two of them sit on the porch in the quiet of a Saturday night.",
       "voice": "assets/audio/voice/vol6_ch21_porch/053.mp3"
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya does not, immediately, respond. She says: \"Thanks, Grandma.\"",
+      "text": "Maya doesn't answer right away. Her throat's doing a thing.",
       "voice": "assets/audio/voice/vol6_ch21_porch/057.mp3"
     },
     {
@@ -441,7 +441,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:caldwell_porch_night_car][shot:insert car]A car comes down the street at nine fifty-three. The car is not a car Maya recognizes. The car is going slow — the way cars go slow on a residential street when the driver is looking for an address.",
+      "text": "[view:caldwell_porch_night_car][shot:insert car]A car comes down the street. Not a car Maya knows. It's going slow — the way cars go slow on a residential street when the driver is looking for an address.",
       "voice": "assets/audio/voice/vol6_ch21_porch/073.mp3"
     },
     {
@@ -456,7 +456,7 @@
     },
     {
       "t": "narrate",
-      "text": "She thinks, with the careful attention she has been training all summer: probably nothing.",
+      "text": "She thinks, with the careful attention she's been training all summer: probably nothing.",
       "voice": "assets/audio/voice/vol6_ch21_porch/076.mp3"
     },
     {

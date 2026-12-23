@@ -15,6 +15,12 @@ class _Any:
     def __getitem__(self, k): return _Any()
     def __setitem__(self, k, v): pass
     def __bool__(self): return True
+    # (2026-12-21) arithmetic on a stand-in (build_vehicle_cab's
+    # `o.location.z += rise` on objects read back from bpy.data) stays a stand-in
+    def _num(self, *a): return _Any()
+    __add__ = __radd__ = __iadd__ = __sub__ = __rsub__ = __isub__ = _num
+    __mul__ = __rmul__ = __imul__ = __truediv__ = __rtruediv__ = __itruediv__ = _num
+    def __float__(self): return 0.0
 STATS = {"meshes": 0, "verts": 0, "faces": 0, "bad": []}
 
 class _Layer:

@@ -33,11 +33,11 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:dawn_warm]The seven of them got out. The alley at six forty-three on the first of September of 2052 was dim — rain on the asphalt and the back-door light Petra had turned on for the people coming.",
+      "text": "[trip:1.2][mood:dawn_warm]The seven of them got out. The alley was dim — rain on the asphalt, and the back-door light Petra had left on for the people coming.",
       "t": "narrate"
     },
     {
-      "text": "The face on the wall at the far end of the alley was — by what Tem could see at the alley's length — at rest. The closed eyes were closed.",
+      "text": "The face at the far end of the wall was at rest. The eyes were closed.",
       "t": "narrate"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "char": "lena",
-      "text": "Put the bowls on the crate.",
+      "text": "Put the bowls on the crate. Carefully — sorry. I know you know. Carefully.",
       "t": "say"
     },
     {
@@ -131,15 +131,15 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert face]The face on the wall above them was — by Tem's read at the wall — looking down at the milk crate.",
+      "text": "[shot:insert face]The face on the wall above them seemed to be looking down at the crate.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup face]The closed eyes were not, this morning, all the way closed. The eyes were open by what Tem could read at the wall as the smallest possible amount.",
+      "text": "[shot:closeup face]The eyes weren't all the way closed this morning. Open, if you looked hard, by the smallest possible amount.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]People started arriving at six fifty-six.",
+      "text": "[shot:establish]People started arriving before seven.",
       "t": "narrate"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Petra. Thank you.",
+      "text": "[shot:closeup person]Petra. You came. Thank you.",
       "t": "say"
     },
     {
@@ -175,23 +175,23 @@
       "t": "bg"
     },
     {
-      "text": "Margaret came at six fifty-nine with two co-op workers Tem recognized by face. Margaret nodded at Finn and at Tem and went and stood at the wall.",
+      "text": "Margaret came with two co-op workers Tem knew by face. She nodded at Finn and at Tem and went and stood at the wall.",
       "t": "narrate"
     },
     {
-      "text": "Aud came at seven-oh-one — in the wool coat she had been in at the bakery yesterday. Aud came up to Roy at the wall. Aud put her hand on Roy's arm. Roy put his hand over Aud's hand. The two of them stood at the wall.",
+      "text": "Aud came in the wool coat she'd worn at the bakery yesterday. She went straight to Roy and put her hand on his arm. Roy put his hand over hers. The two of them stood at the wall.",
       "t": "narrate"
     },
     {
-      "text": "Jameson came at seven-oh-three with Hannes.",
+      "text": "Jameson came with Hannes.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert face]Wren came at seven-oh-five with her mother — a woman Tem had seen at the Daily Grind perhaps three times in her life, who came up the alley behind Wren with her hand on Wren's shoulder and stopped at the wall and looked at the face on the wall and did not say anything.",
+      "text": "[shot:insert face]Wren came with her mother — a woman Tem had seen at the Daily Grind maybe three times in her life — who walked up the alley behind Wren with a hand on her shoulder, stopped at the wall, looked at the face, and didn't say anything.",
       "t": "narrate"
     },
     {
-      "text": "Hans's van came up Hemlock at seven-oh-eight. Hans parked at the entrance behind the trucks. Greta got out of the passenger side. Marit got out of the back, slowly, in the blue cardigan with Greta's wool coat pulled over it — too big for her at the shoulders.",
+      "text": "Hans's van came up Hemlock. Hans parked at the mouth of the alley behind the trucks. Greta got out of the passenger side. Marit got out of the back, slowly, in the blue cardigan with Greta's wool coat over it — too big for her at the shoulders.",
       "t": "narrate"
     },
     {
@@ -203,7 +203,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup marit]She stopped maybe ten feet from the milk crate. She looked at the face on the wall for what Tem counted as forty-something seconds without saying anything.",
+      "text": "[shot:closeup marit]She stopped maybe ten feet from the crate and looked at the face on the wall for a long time — forty seconds, maybe more — without saying anything.",
       "t": "narrate"
     },
     {
@@ -221,7 +221,7 @@
     },
     {
       "char": "lena",
-      "text": "I'm sorry it's so cold.",
+      "text": "I'm sorry it's so cold. I should've — I'm sorry.",
       "t": "say"
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Do you want to sit. There's the crate, but it's only got the bowls. I can get you a chair from Petra.",
+      "text": "[shot:closeup person]Do you want to sit? There's the crate, but it's got the bowls on it. I can get you a chair from Petra. I can get you anything.",
       "t": "say"
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah. Yes.",
+      "text": "Of course. Yes.",
       "t": "say"
     },
     {
@@ -257,7 +257,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]She held the bowl. She looked up at the face on the wall. She held the bowl that way for some count.",
+      "text": "[shot:insert bowl]She held the bowl and looked up at the face on the wall and stayed like that a long time.",
       "t": "narrate"
     },
     {
@@ -267,7 +267,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Marit.",
+      "text": "[shot:closeup person]Marit —",
       "t": "say"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "char": "lena",
-      "text": "Yes.",
+      "text": "She is. I don't — I don't know how I did her.",
       "t": "say"
     },
     {
@@ -296,7 +296,7 @@
     },
     {
       "char": "lena",
-      "text": "Thank you for the bowl.",
+      "text": "Thank you for the bowl. For keeping it. For — all of it.",
       "t": "say"
     },
     {
@@ -308,7 +308,7 @@
       "t": "bg"
     },
     {
-      "text": "The town kept coming. By seven-fifteen the alley was — Tem registered, standing back — full. Perhaps thirty people. Perhaps more. Tem counted to twenty-eight and stopped.",
+      "text": "The town kept coming. Soon the alley was full. Thirty people. More. Tem counted to twenty-eight and gave up.",
       "t": "narrate"
     },
     {
@@ -320,7 +320,7 @@
       "t": "narrate"
     },
     {
-      "text": "Marina's wagon came up Hemlock at seven twenty-six. She had driven straight from the foundation's hotel at three forty-five with one stop in Salem for coffee. Four and a half hours in three forty-something.",
+      "text": "Marina's wagon came up Hemlock. She'd driven straight from the foundation's hotel before four, one stop in Salem for coffee, and made the four-and-a-half-hour drive in under four.",
       "t": "narrate"
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup person]You made it.",
       "t": "say"
     },
     {
@@ -344,7 +344,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "You are.",
       "t": "say"
     },
     {
@@ -352,15 +352,15 @@
       "t": "narrate"
     },
     {
-      "text": "Tem registered it.",
+      "text": "Tem saw it happen.",
       "t": "narrate"
     },
     {
-      "text": "The face had been — by what she had been watching at the wall since six forty-three — at the smallest-possible-amount of opening. At rest. The face Lena had painted with the closed eyes.",
+      "text": "Since they'd arrived it had been at the smallest possible opening. At rest. The face Lena had painted with its eyes closed.",
       "t": "narrate"
     },
     {
-      "text": "At seven-thirty — by what Tem could see at the wall, by what the perhaps thirty-five people in the alley were now seeing — the eyes opened.",
+      "text": "Now — in front of thirty-five people who could all see it — the eyes opened.",
       "t": "narrate"
     },
     {
@@ -384,7 +384,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face — by every measure Tem could take, by what was happening at the wall in the alley behind The Salty Tome at seven thirty-one on the first of September of 2052 in a town of seventeen hundred people on the Oregon coast — saw the room.",
+      "text": "The face — by every measure Tem had, in an alley behind The Salty Tome, in a town of seventeen hundred people on the Oregon coast — saw the room.",
       "t": "narrate"
     },
     {
@@ -454,7 +454,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I know.",
       "t": "say"
     },
     {
@@ -463,11 +463,11 @@
       "t": "say"
     },
     {
-      "text": "Tem did not, for a count, do anything.",
+      "text": "For a long moment Tem didn't do anything.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup tem]She said the name aloud, herself, at the wall, in front of the perhaps thirty-five people in the alley.",
+      "text": "[shot:closeup tem]Then she said the name out loud herself, at the wall, in front of everyone in the alley.",
       "t": "narrate"
     },
     {
@@ -490,31 +490,31 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Lena.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "The name has been waiting.",
+      "text": "The name's been waiting for you.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I know.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "It's the next thing to carry.",
+      "text": "It's the next thing to carry. You're good at carrying. It's kind of your whole deal.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes, Lena.",
+      "text": "Says the woman who painted a god on an alley wall.",
       "t": "say"
     },
     {
-      "text": "[shot:establish c]The crowd in the alley did not, for a long count, leave. Petra brought out the coffee thermos and the four mugs.",
+      "text": "[shot:establish c]The crowd didn't leave for a long time. Petra brought out the coffee thermos and the four mugs.",
       "t": "narrate"
     },
     {
@@ -562,11 +562,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert mural]She watched the perhaps thirty-five people in the alley at the wall. She watched the substrate doing what the substrate had been doing.",
+      "text": "[shot:insert mural]She watched the thirty-five people at the wall. She watched the substrate doing what it had been doing.",
       "t": "narrate"
     },
     {
-      "text": "The face on the wall had — Tem registered — gone back to closed-eyed. It had returned to what Lena had painted. It was waiting for the next time.",
+      "text": "The face had gone back to closed eyes. Back to what Lena painted. Waiting for the next time.",
       "t": "narrate"
     },
     {
@@ -598,7 +598,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert notebook]She was — at seven forty-six on the first of September of 2052 in the alley behind The Salty Tome with perhaps thirty-five people of her town standing at the face on the wall with the bowls and the bell-piece and the notebook at the milk crate at the foot — she was in it.",
+      "text": "[shot:insert notebook]She was — in the alley behind The Salty Tome on the first of September, 2052, with thirty-five people of her town standing at the face on the wall, with the bowls and the bell-piece and the notebook on the crate at its foot — she was in it.",
       "t": "narrate"
     },
     {

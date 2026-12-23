@@ -33,7 +33,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:candlelight_low]The figure at the door was, by Tem's read from across the cabin, no longer the figure she had spoken to at the door.",
+      "text": "[trip:1.2][mood:candlelight_low]From across the cabin, the figure in the doorway wasn't the figure Tem had spoken to anymore.",
       "t": "narrate"
     },
     {
@@ -42,15 +42,15 @@
       "caption": "The form the figure resolves to. Each of them sees something different."
     },
     {
-      "text": "Or rather — she was the figure Tem had spoken to and also other figures. Several people simultaneously, by what Tem registered as she looked — the substrate making the door hold the multiple by some grace of how cedar held what it had to hold.",
+      "text": "Or she was — and other people too. Several at once. The substrate was letting the doorway hold more than one person, the way cedar holds what it has to hold.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup per]Per was looking at the door with his face — Per's face was the face of a man looking at his father. Tem knew this without having to ask.",
+      "text": "[shot:closeup per]Per was looking at the door with the face of a man looking at his father. Tem didn't have to ask.",
       "t": "narrate"
     },
     {
-      "text": "Per's face at sixty was the face of a son who had not seen his father since 2010 and was now, at the door of a cabin his father had built in '11 a year after he had drowned, seeing him.",
+      "text": "Per at sixty — a son who hadn't seen his father since 2010 — at the door of a cabin his father had built in '11, a year after he drowned, seeing him.",
       "t": "narrate"
     },
     {
@@ -63,7 +63,7 @@
       "t": "say"
     },
     {
-      "text": "Tem could not see what Per was seeing — from her angle she still saw the young woman in the yellow slicker with the hood up.",
+      "text": "Tem couldn't see what Per saw. From where she sat it was still the young woman in the slicker, hood up.",
       "t": "narrate"
     },
     {
@@ -76,20 +76,20 @@
       "t": "say"
     },
     {
-      "text": "Then he stopped. He did not walk further. He stood at the table with one hand on the table and the other at his side. He looked at the door for a long count.",
+      "text": "Then he stopped. One hand on the table, the other at his side. He looked at the door a long time.",
       "t": "narrate"
     },
     {
       "char": "per",
-      "text": "Yeah. Yeah, Dad.",
+      "text": "I know, Dad. Yeah. I know.",
       "t": "say"
     },
     {
-      "text": "He sat back down. He did not, for the count, take his eyes off the door.",
+      "text": "He sat back down. He didn't take his eyes off the door.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup cale]Cale was looking at the door. Cale's face was the face of a man looking at a sixteen-year-old kid in a basement on the Alsea River.",
+      "text": "[shot:closeup cale]Cale was looking at the door like a man looking at a sixteen-year-old kid in a basement on the Alsea River.",
       "t": "narrate"
     },
     {
@@ -98,26 +98,26 @@
       "t": "say"
     },
     {
-      "text": "Tem heard him say it. Cale — who had been picking at the cuticle of his thumb for the past hour — was not picking now. His hands were on the table flat. He was looking at the door.",
+      "text": "Cale had been picking at his thumb cuticle for an hour. He'd stopped. His hands were flat on the table. He was looking at the door.",
       "t": "narrate"
     },
     {
       "char": "cale",
-      "text": "Nate. I have — I have been waiting for you to come here in some way for thirty years.",
+      "text": "Nate. I've been waiting thirty years for you to show up somewhere. Anywhere.",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Hey, kid.",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "...Hey.",
       "t": "say"
     },
     {
-      "text": "He did not, for the rest of the time the figure was at the door, say anything else. He looked. He was at the table with his hands flat — receiving Nate at the door in the way Cale had needed to receive Nate.",
+      "text": "He didn't say anything else the whole time she was at the door. He just looked — hands flat, taking Nate in the only way he'd ever needed to.",
       "t": "narrate"
     },
     {
@@ -127,7 +127,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup finn]Finn was looking at the door. Finn's face was the face of a man looking at a detective in a wax canvas coat.",
+      "text": "[shot:closeup finn]Finn was looking at the door like a man looking at a detective in a wax canvas coat.",
       "t": "narrate"
     },
     {
@@ -146,21 +146,21 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "I know. I see him too.",
       "t": "say"
     },
     {
-      "text": "Finn looked at the door for a long count.",
+      "text": "Finn looked at the door a long time.",
       "t": "narrate"
     },
     {
       "char": "finn",
-      "text": "Thank you for the crow. Thank you for the notebook. Thank you for the three things.",
+      "text": "Thank you for the crow. For the notebook. For the three things.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "I wrote it down. I told you first.",
       "t": "say"
     },
     {
@@ -174,7 +174,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup kai]Kai was looking at the door. Kai's face was the face of a man looking at a young boy at a desk in a basement of servers.",
+      "text": "[shot:closeup kai]Kai was looking at the door like a man looking at a boy at a desk in a basement full of servers.",
       "t": "narrate"
     },
     {
@@ -183,22 +183,22 @@
       "t": "say"
     },
     {
-      "text": "The boy at the door — by what Tem could not see and by what she was reading from Kai's face — said something. Kai listened. Kai's face went still in the way Kai's face went still when Kai was registering something he wanted to remember exactly.",
+      "text": "The boy in the doorway — Tem couldn't see him; she could only read it on Kai's face — said something. Kai listened. His face went still, the way it goes still when he's memorizing something word for word.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "I am going to see her. I am going to come back and tell you.",
+      "text": "I'm going to see her. I'll come back and tell you what her face looks like.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yes.",
+      "text": "I promise.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yes, I will.",
+      "text": "Yes. I will. I always come back. That's kind of my whole thing.",
       "t": "say"
     },
     {
@@ -206,7 +206,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:closeup roy]Roy was looking at the door. Roy's face was the face of a man looking at a fisherman who had drowned in 2010.",
+      "text": "[shot:closeup roy]Roy was looking at the door like a man looking at a fisherman who'd drowned in 2010.",
       "t": "narrate"
     },
     {
@@ -215,15 +215,15 @@
       "t": "say"
     },
     {
-      "text": "Roy was, by Tem's read, the most steady of the six.",
+      "text": "Of the six, Roy was the steadiest.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]Roy had been at the door of an apartment in Smolvud with a bowl on a shelf for twenty-one years and had been waiting for the kind of moment that was happening at the cabin's door now.",
+      "text": "[shot:insert bowl]Twenty-one years Roy had kept a bowl on a shelf in a Smolvud apartment, waiting for exactly the kind of moment happening at the cabin door now.",
       "t": "narrate"
     },
     {
-      "text": "Roy was ready in a way the others, in their own readiness, were not.",
+      "text": "He was ready in a way the others, in their own kinds of ready, weren't.",
       "t": "narrate"
     },
     {
@@ -248,47 +248,47 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup lena]Lena was looking at the door. Lena's face was the face of a woman looking at an octopus.",
+      "text": "[shot:closeup lena]Lena was looking at the door like a woman looking at an octopus.",
       "t": "narrate"
     },
     {
-      "text": "Tem registered this. The octopus was — by what Tem had been figuring out at the table for days, by what Lena had been writing in her notebook for a week — the figure Lena had been carrying. The octopus on the alley wall.",
+      "text": "Of course she was. The octopus was what Lena had been carrying — Tem had been working that out at the table for days, and Lena had been writing it in her notebook for a week. The octopus on the alley wall.",
       "t": "narrate"
     },
     {
-      "text": "The octopus the substrate had eaten in spring of 2050. The octopus that had been Lena's compulsion since Wednesday.",
+      "text": "The octopus the substrate ate in the spring of 2050. The octopus that had been Lena's compulsion since Wednesday.",
       "t": "narrate"
     },
     {
       "char": "lena",
-      "text": "You came.",
+      "text": "You came. You actually came.",
       "t": "say"
     },
     {
-      "text": "Lena was the youngest at the table. At twenty-three — by the way her hands were at the table, by the way her face was doing what it was doing — receiving the octopus the way a woman receives a thing she has been making her whole life.",
+      "text": "Lena was the youngest at the table. Twenty-three, hands flat, face doing what it was doing — taking the octopus in the way you take in a thing you've been making your whole life.",
       "t": "narrate"
     },
     {
-      "text": "Tem had not, until Lena's face, understood that Lena had been making the octopus her whole life. The octopus in spring of 2050 on the wall had been the visible part.",
+      "text": "Tem hadn't understood, until she saw Lena's face, that Lena had been making the octopus her whole life. The one on the wall in 2050 was just the part people could see.",
       "t": "narrate"
     },
     {
-      "text": "The octopus that had been with Lena since she had been a girl in Salem before she came up here at eighteen had been the carrying. The octopus at the door of the cabin was the octopus.",
+      "text": "The octopus that had been with her since she was a girl in Salem, before she came up here at twelve, had been the carrying. The octopus at the cabin door was the octopus.",
       "t": "narrate"
     },
     {
       "char": "lena",
-      "text": "I am — I am going to paint the rest of you tomorrow.",
-      "t": "say"
-    },
-    {
-      "char": "lena",
-      "text": "Yes. I will. The eighth arm. The seven and a half. The whole arrangement. Tomorrow. Yes.",
+      "text": "I'm — I'm going to paint the rest of you tomorrow.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Thank you for coming.",
+      "text": "I will. The eighth arm. I know — I know it's seven and a half. I'll do the whole thing. Tomorrow. I promise.",
+      "t": "say"
+    },
+    {
+      "char": "lena",
+      "text": "Thank you for coming. Even if I'm only the hand.",
       "t": "say"
     },
     {
@@ -296,7 +296,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:establish]Tem looked at the door. She had been looking at the young woman in the yellow slicker for the whole time the other six had been receiving what they were receiving. The young woman had been at the door. The hood had been up. The face had not been visible.",
+      "text": "[shot:establish]Tem looked at the door. The whole time the other six were receiving what they were receiving, she'd been looking at the young woman in the slicker. Hood up. Face hidden.",
       "t": "narrate"
     },
     {
@@ -308,11 +308,11 @@
       "t": "narrate"
     },
     {
-      "text": "The face under the hood — Tem could not read the face.",
+      "text": "Under it — Tem couldn't read the face.",
       "t": "narrate"
     },
     {
-      "text": "It was the face, by what she could see at the angle, of a young woman with curling dark hair and eyes that were open. The eyes were the eyes of a person who had been arriving for a hundred and twenty years.",
+      "text": "From where she sat it was a young woman's face, dark curling hair, eyes open. The eyes of somebody who'd been arriving for a hundred and twenty years.",
       "t": "narrate"
     },
     {
@@ -320,11 +320,11 @@
       "t": "narrate"
     },
     {
-      "text": "It was also — Tem registered, looking at it — not legible to her. The face was hers and was not hers to read.",
+      "text": "And it wasn't readable. Not to her. The face was hers to see and not hers to read.",
       "t": "narrate"
     },
     {
-      "text": "By some quality of how the substrate was holding it, the face was not the face Tem was going to remember tomorrow morning. It was a face she could see now and would not be able to bring with her.",
+      "text": "Whatever the substrate was doing, this wasn't the face Tem would remember in the morning. She could see it now. She wouldn't get to keep it.",
       "t": "narrate"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I'm here.",
       "t": "say"
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I do.",
       "t": "say"
     },
     {
@@ -369,7 +369,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I understand.",
       "t": "say"
     },
     {
@@ -379,7 +379,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup person]I'll be there.",
       "t": "say"
     },
     {
@@ -407,7 +407,7 @@
       "t": "say"
     },
     {
-      "text": "Tem did not, for a count, breathe.",
+      "text": "Tem didn't breathe.",
       "t": "narrate"
     },
     {
@@ -439,7 +439,7 @@
       "t": "narrate"
     },
     {
-      "text": "Tem did not, for a count, do anything.",
+      "text": "For a long moment Tem didn't do anything at all.",
       "t": "narrate"
     },
     {

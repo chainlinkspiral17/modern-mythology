@@ -23,7 +23,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "surprised",
-      "text": "\"Nate.\""
+      "text": "\"Nate. As in — Nate Dean.\""
     },
     {
       "t": "say",
@@ -132,7 +132,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"And you were what.\""
+      "text": "\"And you were what? His — what were you?\""
     },
     {
       "t": "say",

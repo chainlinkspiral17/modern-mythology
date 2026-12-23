@@ -128,7 +128,8 @@ def build_finished_room():
             if abs(y - 5.80) > 0.75:   # the E wall's window and its AC
                 make_chamfer_box(f"Foam_E_{r}_{c}", (ROOM_W / 2.0 - 0.10 - 0.03, y, z), (0.05, 0.60, 0.60), COL_FOAM, chamfer=0.02)
     # the window AC in the E window (opening y 5.35..6.25, z 1.05..1.85)
-    make_frame_ring("East_Window_Frame", (ROOM_W / 2.0 - 0.12, 5.80, 1.45), (0.04, 1.00, 0.90), COL_TRIM)
+    make_frame_ring("East_Window_Frame", (ROOM_W / 2.0 - 0.12, 5.80, 1.45), (0.04, 1.00, 0.90), COL_TRIM,
+                    trim={"room_dir": -1, "face_off": 0.02})   # (pass 822) stool, casing, apron: the AC sits on the stool
     make_box("East_Window_Glass_Top", (ROOM_W / 2.0 - 0.14, 5.80, 1.68), (0.02, 0.86, 0.30), (0.42, 0.52, 0.55, 0.6))
     make_box("Window_AC", (ROOM_W / 2.0 - 0.05, 5.80, 1.28), (0.70, 0.60, 0.42), (0.80, 0.80, 0.78, 1.0))
     for gi in range(5):

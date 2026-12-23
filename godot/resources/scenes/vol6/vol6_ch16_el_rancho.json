@@ -34,7 +34,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jessa runs the team meeting at ten oh-two.",
+      "text": "Jessa runs the team meeting, like always.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/006.mp3"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "t": "narrate",
-      "text": "Doug is, by ten forty-eight, two pages into Book Seven of The Brothers Karamazov. He has been in Book Seven for three nights.",
+      "text": "Within the hour Doug is two pages into Book Seven of The Brothers Karamazov. He has been in Book Seven for three nights.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/014.mp3"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "t": "narrate",
-      "text": "At one fifty-six AM Diego is in canned soup when BT comes around the end of the aisle.",
+      "text": "Deep into the shift, Diego is in canned soup when BT comes around the end of the aisle.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/024.mp3"
     },
     {
@@ -177,7 +177,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Four. Yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/033.mp3"
     },
@@ -288,7 +288,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup doug]In dairy, Doug — who has, from the half-gallons, peripherally registered the exchange at the end of canned soup because the store at one fifty-six AM has the small acoustic openness",
+      "text": "[shot:closeup doug]In dairy, Doug — who has caught the whole exchange from the half-gallons, because a grocery store at two in the morning has the acoustic openness",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/054.mp3"
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "t": "narrate",
-      "text": "By three fifty-seven AM the team is at the small unspoken pre-lunch convergence at the front of the store.",
+      "text": "Just before four, the team does its unspoken pre-lunch drift toward the front of the store.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/062.mp3"
     },
     {
@@ -394,7 +394,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah, Doug.",
+      "text": "Got it, Doug. Medium.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/074.mp3"
     },
@@ -473,7 +473,7 @@
     },
     {
       "t": "narrate",
-      "text": "past a single working streetlight that has been the only working streetlight on this stretch since Diego started at Centro five weeks ago. The road, at four oh-two AM, is empty.",
+      "text": "past a single working streetlight that has been the only working streetlight on this stretch since Diego started at Centro five weeks ago. At four in the morning, the road is empty.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/089.mp3"
     },
     {
@@ -764,7 +764,7 @@
     },
     {
       "t": "narrate",
-      "text": "Hugo looks at BT. Hugo looks at Diego. Hugo's face does the small Hugo-thing of registering Diego in BT's car at four-oh-six AM and not, externally, commenting on the registering.",
+      "text": "Hugo looks at BT. Hugo looks at Diego. Hugo's face does the small Hugo-thing of noticing Diego in BT's car at four in the morning and not, out loud, commenting on it.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/142.mp3"
     },
     {
@@ -796,7 +796,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "You're a legend, Hugo.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/147.mp3"
     },
@@ -955,7 +955,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Yeah. Four AM lunch. Very glamorous.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/173.mp3"
     },
@@ -969,7 +969,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Yeah. Hugo's the night guy.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/175.mp3"
     },
@@ -1052,7 +1052,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Yeah. That's — yeah. That's true.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/188.mp3"
     },
@@ -1135,7 +1135,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The food comes out at four-thirteen.",
+      "text": "[shot:establish]The food comes out fast.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/203.mp3"
     },
     {
@@ -1327,7 +1327,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Right?",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/238.mp3"
     },
@@ -1341,7 +1341,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Told you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/240.mp3"
     },
@@ -1395,7 +1395,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Yep.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/250.mp3"
     },
@@ -1409,7 +1409,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Yep. Inventory.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/252.mp3"
     },
@@ -1501,7 +1501,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Yeah. Kind of.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/266.mp3"
     },
@@ -1580,7 +1580,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]I know. But he is.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/279.mp3"
     },
@@ -1622,7 +1622,7 @@
     },
     {
       "t": "narrate",
-      "text": "By four twenty-eight the food is mostly gone.",
+      "text": "Not long after, the food is mostly gone.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/286.mp3"
     },
     {
@@ -1647,7 +1647,7 @@
     },
     {
       "t": "narrate",
-      "text": "The horchatas, by four twenty-eight, are gone — both Diego's large and the medium for Doug, which Diego has been holding the entire meal between his thighs to keep from sliding around on the floor.",
+      "text": "The horchatas are gone — both Diego's large and the medium for Doug, which Diego has been holding between his thighs the entire meal to keep it from sliding around on the floor.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/291.mp3"
     },
     {

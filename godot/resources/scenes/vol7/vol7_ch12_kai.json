@@ -39,15 +39,15 @@
    "t": "show"
   },
   {
-   "text": "[mood:lunch]He left at ten-thirty. He had drunk the coffee. He had eaten a piece of bread Lena had cut for him. He had taken the eighth piece back into the canvas bag with the rest of the hexagon, because he had to take it to Kai before he went home.",
+   "text": "[mood:lunch]He left Lena's around half past ten, with her coffee in him and a piece of her bread, and the eighth piece back in the canvas bag with the rest of the hexagon, because Kai had to see it before he went home.",
    "t": "narrate"
   },
   {
-   "text": "He drove the three blocks to Board Lords. Kai was at the counter. There was a kid in the back of the shop on the bench by the front window with a board across his lap.",
+   "text": "He drove the three blocks to Board Lords. Kai was at the counter. A kid was on the bench by the front window with a board across his lap.",
    "t": "narrate"
   },
   {
-   "text": "Finn waved at Kai from the door and held up the canvas bag and pointed to the back office. Kai held up two fingers. Finn went to the back office.",
+   "text": "Finn waved from the door, held up the bag, and pointed at the back office. Kai held up two fingers — two minutes — the same two fingers he'd been holding up since they were fourteen. Finn went back.",
    "t": "narrate"
   },
   {
@@ -55,34 +55,34 @@
     "src": "3d:board_lords_office"
   },
   {
-   "text": "[shot:establish]The back office was the back office. Devon's old desk against the wall, a chair Devon had also left, two cardboard boxes of bearings on the floor. Finn sat at the chair. He took the cloth out of the bag. He laid the hexagon on the desk.",
+   "text": "[shot:establish]The back office was the back office: Devon's old desk against the wall, the chair Devon had also left, two boxes of bearings on the floor. Finn took the chair, took out the cloth, and laid the hexagon on the desk.",
    "t": "narrate"
   },
   {
-   "text": "Kai came in two minutes later. Kai closed the door behind him. Kai looked at the desk.",
+   "text": "Kai came in two minutes later, closed the door behind him, and looked at the desk.",
    "t": "narrate"
   },
   {
    "char": "kai",
-   "text": "Finn.",
+   "text": "Oh, come on.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "That's — that's the same face.",
+   "text": "That's the same face. Finn. That's the same face.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]Yeah. I went to Lena's first. She — she said. She said she's going to paint the face into the alley wall tonight. Where the substrate has been eating.",
+   "text": "[shot:closeup person]I went to Lena's first. She says she's going to paint it into the alley wall tonight. Where the substrate's been eating.",
    "expr": "neutral",
    "t": "say"
   },
@@ -94,19 +94,19 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Mm-hm.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "On the cedar in the middle.",
+   "text": "On the cedar. In the middle. Of course it is.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Of course it is.",
    "expr": "neutral",
    "t": "say"
   },
@@ -116,13 +116,13 @@
   },
   {
    "char": "kai",
-   "text": "The crow said her name.",
+   "text": "And the crow said her name. Lena texted me. In capitals.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "It did.",
    "expr": "neutral",
    "t": "say"
   },
@@ -162,25 +162,25 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "I am — I am going to tell you a thing I did not, last night, tell Lena on the phone. I will tell her tonight at the cabin. I am telling you now because you are the one with the crow and the wood and the face and you should know first.",
+   "text": "I'm going to tell you something I didn't tell Lena on the phone last night. I'll tell her at the cabin. I'm telling you now because you're the one with the crow and the wood and the face, and you should hear it first. Before I talk myself out of it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]Okay.",
+   "text": "[shot:closeup person]Okay. Go.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup kai~]The bowl the substrate carved yesterday — the second bowl, the one with the updated imagery — the bowl is moving.",
+   "text": "[shot:closeup kai~]The bowl the substrate carved yesterday — the second one, with the new pictures — is moving.",
    "expr": "serious",
    "t": "say"
   },
@@ -192,13 +192,13 @@
   },
   {
    "char": "kai",
-   "text": "The figures on the bowl are moving. Slowly. By a quarter inch at a time. The crow's head moved a few degrees in the time we ate dinner last night. The young woman walked past the stenciled doorway by maybe an inch over six hours.",
+   "text": "The figures. Slowly. A quarter inch at a time. The crow's head turned a few degrees while we ate dinner last night. The girl walked past the stenciled doorway, maybe an inch, over six hours.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The substrate carved the bowl and the substrate is — the substrate is keeping the bowl running. The bowl is — the bowl is a kind of animation. The figures are not staying where Olaf would have put them. The figures are moving as the substrate listens.",
+   "text": "It carved the bowl and it's — it's keeping the bowl running. Like an animation. The figures aren't staying where Olaf would've put them. They move while it listens. And I'm the guy who sits up with it, apparently. I'm always the guy who sits up with it.",
    "expr": "serious",
    "t": "say"
   },
@@ -210,7 +210,7 @@
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "What.",
    "expr": "neutral",
    "t": "say"
   },
@@ -222,7 +222,7 @@
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "Don't.",
    "expr": "neutral",
    "t": "say"
   },
@@ -240,13 +240,13 @@
   },
   {
    "char": "finn",
-   "text": "Lena held the piece up to her kitchen window. The face — the face turned toward the Starfish Nebula. The closed eyes did not open. The face turned its angle.",
+   "text": "Lena held it up to her kitchen window. The face turned toward the Starfish Nebula. The eyes didn't open. The face changed its angle.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I — Kai, the cedar is doing what the bowl is doing. Slow. Patient. Beyond the attention of a person who is not looking. Lena saw.",
+   "text": "It's doing what the bowl's doing, Kai. Slow. Patient. Too slow for anybody who isn't looking. Lena was looking.",
    "expr": "serious",
    "t": "say"
   },
@@ -256,43 +256,43 @@
   },
   {
    "char": "kai",
-   "text": "[beat:chill]Finn. The substrate has crossed the line.",
+   "text": "[beat:chill]Then it's crossed the line, Finn.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The substrate is not — the substrate is not waiting anymore for the slow-sticks to be the door. The substrate is making the wood do the moving.",
+   "text": "It's not waiting for the slow sticks to be the door anymore. It's making the wood move.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The substrate is — the substrate is operating on objects in the room. The substrate is in the room with us.",
+   "text": "It's working on things in the room. It's in the room with us.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The substrate has been in the room with us since the bowl on Tem's shelf went warm in July, and we have been figuring out at what speed the substrate is making things happen.",
+   "text": "It's been in the room with us since Tem's bowl went warm in July, and all we've been doing is clocking how fast it's going.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "And the speed today is — Finn, the speed today is faster than yesterday.",
+   "text": "And today it's going faster than yesterday. And tomorrow — I don't want to find out about tomorrow. I want one day where I don't find out about tomorrow.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]I know. You never get that day. None of us do.",
    "expr": "neutral",
    "t": "say"
   },
@@ -316,13 +316,13 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Ten.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]All right.",
+   "text": "[shot:closeup person_b]Fine. All right. Fine.",
    "expr": "neutral",
    "t": "say"
   },
@@ -334,19 +334,19 @@
   },
   {
    "char": "kai",
-   "text": "Yeah, Finn.",
+   "text": "What, Finn.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]The crow has been bringing me wood for nine months. Today is the day the crow finished. Today is the day the hexagon completes. Today is the day the cedar face is at the center.",
+   "text": "[shot:closeup finn]The crow's been bringing me wood for nine months. Today it finished. Today the hexagon's done. Today the face is in the middle.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Today is the day the crow speaks. The crow finishing — the crow finishing is the crow telling me the crow is done. The crow is — the crow has done what Brandon left it with me to do.",
+   "text": "Today it talks. I think it finishing is it telling me it's done. It did what Brandon left it with me to do.",
    "expr": "serious",
    "t": "say"
   },
@@ -358,19 +358,19 @@
   },
   {
    "char": "kai",
-   "text": "What's the crow going to do now.",
+   "text": "So what's it going to do now? Retire? Move to Florida?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I don't know. The crow is on the dashboard of the truck in your parking lot. I — I am going to take the crow with me to the cabin. I am going to see what the crow does when we get there.",
+   "text": "I don't know. Right now it's on the dashboard of my truck in your lot. I'm taking it up to the cabin. We'll see what it does when we get there.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]Sure. We'll see. We always 'see.'",
    "expr": "neutral",
    "t": "say"
   },
@@ -398,13 +398,13 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Thank you for driving down to Lena's first.",
+   "text": "[shot:closeup person]Thanks for going to Lena's first.",
    "expr": "neutral",
    "t": "say"
   },
@@ -416,13 +416,13 @@
   },
   {
    "char": "kai",
-   "text": "I know. Thank you for the order.",
+   "text": "I know. Thanks for the order. You always get the order right.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Somebody has to.",
    "expr": "neutral",
    "t": "say"
   },
@@ -449,7 +449,7 @@
    "t": "show"
   },
   {
-   "text": "He was at his apartment at eleven-fifteen.",
+   "text": "He was home a little after eleven.",
    "t": "narrate"
   },
   {
@@ -457,7 +457,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert hexagon]Finn took the canvas bag to the kitchen table. He took the hexagon out. He laid it on the cloth. The cedar face in the center was — by his read at this angle, in the light of the kitchen at noon — facing the kitchen window.",
+   "text": "[shot:insert hexagon]Finn took the bag to the kitchen table, laid the hexagon out on the cloth, and looked. The cedar face — at this angle, in the kitchen's noon light — was facing the window.",
    "t": "narrate"
   },
   {
@@ -474,7 +474,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]All right. We have until five.",
+   "text": "[shot:closeup person]All right. Five. We've got till five.",
    "expr": "neutral",
    "t": "say"
   },
@@ -483,7 +483,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:establish_b]Finn drank the rest of the water. He went into the bedroom. He lay down on the bed. He had not slept properly in three nights. He was going to need some part of the afternoon to rest. He set the alarm on the phone for three. He closed his eyes.",
+   "text": "[shot:establish_b]He finished the water, went into the bedroom, and lay down. He hadn't slept properly in three nights. He was going to need some of the afternoon. He set the phone for three and closed his eyes.",
    "t": "narrate"
   },
   {

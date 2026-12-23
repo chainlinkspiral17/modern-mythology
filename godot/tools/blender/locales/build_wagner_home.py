@@ -100,13 +100,17 @@ def build_shell():
     make_window("Win_S", (1.2, Y0 + 0.10, 1.45), width=2.2, height=1.40, room_dir=+1, see_through=True,
                 palette={"frame": COL_TRIM}, cross_mullion=True)
     make_box("Win_S_Glass", (1.2, Y0 + 0.02, 1.45), (2.2, 0.01, 1.40), COL_GLASS)
-    make_box("Win_S_Sill", (1.2, Y0 + 0.17, 0.74), (2.4, 0.14, 0.03), COL_TRIM)
-    make_cyl("Curtain_Rod", (1.2, Y0 + 0.16, 2.30), 0.015, 2.80, COL_DARK, segments=6, axis='X')
+    # (2026-12-21) the old hand-made sill (a board inside the frame's bottom
+    # rail, 3 cm over make_window's stool) is gone; the panels hung 5 to 13 cm
+    # off the wall and ran 5 cm past the sill through both ends of the stool
+    # (to y 0.25): the rod stands out on longer brackets now, the panels 1.5 cm
+    # clear of the stool's front edge
+    make_cyl("Curtain_Rod", (1.2, Y0 + 0.30, 2.30), 0.015, 2.80, COL_DARK, segments=6, axis='X')
     for k, bx in enumerate((-0.15, 2.55)):
-        make_box(f"Curtain_Rod_Bracket_{k}", (bx, Y0 + 0.135, 2.30), (0.03, 0.07, 0.03), COL_DARK)   # rod to the wall face
+        make_box(f"Curtain_Rod_Bracket_{k}", (bx, Y0 + 0.20, 2.30), (0.03, 0.20, 0.03), COL_DARK)   # rod to the wall face
     for k, (cx, w) in enumerate(((-0.10, 0.36), (2.50, 0.36))):
-        make_box(f"Curtain_{k}", (cx, Y0 + 0.19, 1.47), (w, 0.08, 1.64), (0.20, 0.16, 0.22, 1.0))
-        make_box(f"Curtain_{k}_Rod_Ring", (cx, Y0 + 0.16, 2.29), (0.06, 0.04, 0.04), COL_DARK)
+        make_box(f"Curtain_{k}", (cx, Y0 + 0.305, 1.47), (w, 0.08, 1.64), (0.20, 0.16, 0.22, 1.0))
+        make_box(f"Curtain_{k}_Rod_Ring", (cx, Y0 + 0.30, 2.29), (0.06, 0.04, 0.04), COL_DARK)
     # the front door, shut, and its deadbolt; the hall and kitchen casings
     # shut in the room's view and the morning; open for the proposition
     SHUT = "__wagner_home__wagner_porch_morning"
