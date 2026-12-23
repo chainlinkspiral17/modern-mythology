@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 838: the user's merge landed; the Tarot Gauntlet line came with it.**
+The Steam Machine's merge (merge_user_work.py) kept all 113 of the user's take
+changes and flagged 82 takes recorded against words that have changed since
+(REWRITTEN in the Voice Studio's 1c). The user's local branch was
+claude/tarot-gauntlet-playtest, so its 22 Tarot Gauntlet commits (another session's
+play-test work) are now on the working branch too. The full suite on the combined
+tree: only the accepted failures, after one fix — lambda_capture_check read three
+`score =` lines in TarotGauntletGame.gd's card picker as writes inside multi-line
+lambdas (they were the if-bodies after them); each lambda's answer is now a named
+bool first. Also: the user's checkout predated the voice_replaced/ ignore line, so
+336 archived takes (16.5 MB) were committed; left tracked on purpose (untracking
+them from here would delete them from the user's disk on the next pull).
+
 **2026-12-23 · pass 837: merge_user_work.py — the pull over the user's Voice Studio work.**
 The user's pull stopped: their Steam Machine had kept Voice Studio takes into 11
 vol 6 scene files and voice IDs into the voice map, which the branch had since
