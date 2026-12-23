@@ -1,0 +1,12 @@
+{
+  "_note": "Nobody in the books: a neutral adult to test the pipeline. Colours are sRGB 0..1.",
+  "sex": "female", "age": "young", "muscle": "average", "weight": "average", "height": 0.1,
+  "heritage": {"caucasian": 0.45, "african": 0.25, "asian": 0.30},
+  "sliders": {"head/head-oval": 0.4, "nose/nose-scale-horiz-decr": 0.3},
+  "skin": [0.80, 0.61, 0.50], "lips": [0.66, 0.36, 0.34], "brow": [0.17, 0.11, 0.08],
+  "hair": [0.23, 0.14, 0.09], "eyes": [0.36, 0.25, 0.14],
+  "hair_cut": {"length": 2.7, "ends": 6.45, "wave": 0.8, "part": 0.22},
+  "clothes": {"top": [0.33, 0.42, 0.36], "legs": [0.17, 0.21, 0.29], "shoes": [0.24, 0.17, 0.13],
+              "ease_top": 0.16, "ease_legs": 0.07},
+  "pose": {"head": [2, 6, 2], "neck01": [2, 3, 0]}
+}

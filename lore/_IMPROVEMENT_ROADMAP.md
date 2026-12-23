@@ -26999,6 +26999,24 @@ prompts. The leakage grep (commit/TODO/authored/playable/
 placeholder/scaffold — minus diegetic scaffolding) runs in every
 voice pass.
 
+## SPLAT SCENES + MADE FIGURES — draft 1 (2026-12-23)
+
+Andy asked about World Labs' Martel (backgrounds) and Humanoit (figures),
+then: "could you approximate something?" Draft 1 of each, both our own code:
+- `tools/splat/image_to_splat.py` + `SplatScene.gd` + `gauss_splat.gdshader`:
+  one painted background becomes a small 3D scene (Gaussian splats, or voxels)
+  in the Compatibility renderer, no plugin. Esther's street is the sample
+  (`assets/3d/splats/esther_street.splat.bin`, ~740k splats).
+- `tools/figure/make_figure.py`: a rigged figure with six face morphs from
+  MakeHuman's CC0 body; `Portrait3D` moves the face by mood and blinks
+  (models without morphs are untouched). `stand_in_figure` is nobody in the books.
+See them: `tools/SplatSceneTest.tscn`, `tools/FigureSheet.tscn` (commands in
+the scripts). NOT wired into any chapter. NOT measured on the Deck.
+NEXT (draft 2): Deck frame time first (SplatSceneTest live prints it); a
+Background3D preset kind for splats; whole objects behind the near ones; the
+open mouth's teeth, brows, looser clothes; a figure spec per character;
+`*.splat.bin` in export_presets' include_filter before any build.
+
 ## THE DRAFTING PROGRAM (standing · 2026-08-03 · read first)
 
 The user's verdict on the whole 2026-08 wave: **"first pass of all

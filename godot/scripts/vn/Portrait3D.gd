@@ -617,6 +617,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	_push_look(delta)
+	_move_face(delta)
 	# Continuous mood motion. We rebuild the camera transform every
 	# frame from rest + mood offset + time-driven animation, so the
 	# state stays clean (no drift accumulation across mood changes).
@@ -748,6 +749,7 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 		inst.reparent(wrap)
 		_current_character = wrap
 	_loaded_glb_path = glb_path
+	_find_face(_current_character)
 	# Auto-orient + auto-scale to the portrait's target framing
 	_orient_and_scale_character(_current_character)
 	_shading = _resolve_shading(glb_path)
@@ -887,6 +889,54 @@ func set_expression(expression: String) -> void:
 	_back.light_color  = bc
 	_back.light_energy = be * float(_roll.get("back_e", 1.0))
 	_compute_look()
+
+
+# ── A FACE THAT MOVES (draft 1, 2026-12-23) ──────────────────────
+# A model with morphs named as below (tools/figure/make_figure.py writes
+# them) acts its mood and blinks. The Meshy heroes have none: for them
+# this section finds nothing and does nothing.
+const FACE_MOODS := {
+	"happy":     {"smile": 0.85},
+	"sad":       {"sad": 0.9},
+	"tired":     {"sad": 0.35, "blink": 0.35},
+	"angry":     {"angry": 0.9},
+	"surprised": {"surprised": 0.8},
+	"nervous":   {"sad": 0.45, "surprised": 0.25},
+}
+const FACE_EASE := 7.0             # 1/s: a face changes in about a third of a second
+const BLINK_S := 0.16
+var _face: MeshInstance3D = null
+var _face_now: Dictionary = {}     # morph name -> weight on screen
+var _blink_t: float = 2.0          # seconds until the next blink; below 0, inside one
+
+
+func _find_face(root: Node3D) -> void:
+	_face = null
+	_face_now.clear()
+	for n: Node in _collect_mesh_instances(root):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi != null and mi.find_blend_shape_by_name(&"blink") >= 0:
+			_face = mi
+			for i in mi.get_blend_shape_count():
+				_face_now[String((mi.mesh as ArrayMesh).get_blend_shape_name(i))] = 0.0
+			return
+
+
+func _move_face(delta: float) -> void:
+	if _face == null or not is_instance_valid(_face):
+		return
+	var want: Dictionary = FACE_MOODS.get(_mood_id, {})
+	var k: float = 1.0 - exp(-FACE_EASE * delta)
+	_blink_t -= delta
+	var lid: float = 0.0
+	if _blink_t < 0.0:
+		lid = sin(clampf(-_blink_t / BLINK_S, 0.0, 1.0) * PI)
+		if _blink_t < -BLINK_S:
+			_blink_t = randf_range(2.4, 5.5)
+	for m: String in _face_now:
+		_face_now[m] = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
+		var w: float = maxf(float(_face_now[m]), lid) if m == "blink" else float(_face_now[m])
+		_face.set_blend_shape_value(_face.find_blend_shape_by_name(StringName(m)), w)
 
 
 ## The look the current mood + room ask for (eased toward in _process).
