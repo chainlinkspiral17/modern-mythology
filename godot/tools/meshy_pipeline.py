@@ -2582,10 +2582,14 @@ def build_prompt(roster, entry, view="front", provider=None):
 def _subject_text(roster, entry):
     """`subject: places` (2026-10-18: vol 7's plates kept drawing people the
     text only half describes, so they never matched the cast): the picture
-    is the place and its objects, with no people in it."""
-    if entry.get("subject") != "places":
+    is the place and its objects, with no people in it. Any other subject
+    reads style.subject_<name> — `crowd` (2026-12-23, Por Puesto: "full of
+    life in motion and interrupted"): anonymous, blurred life passes through,
+    and none of it is one of the story's people."""
+    subject = entry.get("subject") or ""
+    if not subject:
         return ""
-    return roster["style"].get("subject_places", "").strip()
+    return roster["style"].get("subject_" + subject, "").strip()
 
 
 def ref_entries(roster, entry):

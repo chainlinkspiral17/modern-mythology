@@ -140,7 +140,7 @@
     "art_short": "Flat straight-on image of {name}, the artwork alone filling the frame edge to edge, no wall, frame, room or perspective, true to its medium.",
     "scene2d": "A single full-screen still for a literary visual novel set in {setting}: {name}. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution — natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.",
     "scene2d_short": "Full-screen 16:9 still for a literary visual novel: {name}. Painted realism, natural light, real materials, depth; no retro or pixel-art look, no scanlines.",
-    "scene2d_bg": "This is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).",
+    "scene2d_bg": "This is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).",
     "scene2d_cg": "This is a CG — one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.",
     "plate": "The illustrated TITLE PAGE of one chapter of a literary visual novel set in {setting}: {name}. A single 16:9 picture, straight on, edge to edge: the chapter's lettering set large and clean in the middle third, in a typeface that suits the volume, and around and behind it a painted scene made from the imagery the description quotes, composed as one picture so the words stay readable. Painted realism at full modern resolution, real light and materials, the volume's palette; never a retro or pixel-art look, no scanlines, no CRT curve.",
     "plate_short": "Illustrated 16:9 chapter title page: {name}. The lettering large and clean in the middle; the chapter's imagery painted around it; modern painted realism.",
@@ -150,10 +150,11 @@
     "scene2d_sleeve": "This is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.",
     "scumm": "A single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in {setting}: {name}. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era — warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.",
     "scumm_short": "Full-screen 16:9 background, a 256-colour LucasArts/Sierra SVGA graphic adventure room of the early 1990s, set in {setting}: {name}. Dithered limited palette, crisp outlines, painterly pixel shading, warm practicals in indigo nights; uncanny, never a parody; no interface, no text box.",
-    "porpuesto": "A single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in {setting}: {name}. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) — seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples — the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) — with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography — saints, virgins, sacred hearts, ex-votos, candles, little shrines — watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal — Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. Shadows pool and lean the wrong way, proportions slip a little, the air is humid and close and everything glistens. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as haze, softness, grain, sepia or nostalgia. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.",
-    "porpuesto_short": "Full-screen 16:9 background, modern South American magical realism, set in {setting}: {name}. Today's city as a half-awake fever dream leaning to nightmare, with something lovely in it. Grungy and colourful: stained, peeling, wet surfaces in jungle greens, oranges, hot pinks, purples (poison-dart frog and macaw colours), never a yellow cast; creepy jungle masks and statues among saints and shrines; streets a maze, Las Ramblas on drugs; sharp painting, no haze or nostalgia.",
+    "porpuesto": "A single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in {setting}: {name}. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) — seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples — the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) — with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography — saints, virgins, sacred hearts, ex-votos, candles, little shrines — watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal — Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky — grill smoke, exhaust, incense and candle soot hanging in the light — humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.",
+    "porpuesto_short": "Full-screen 16:9 background, modern South American magical realism, set in {setting}: {name}. Today's city as a half-awake fever dream leaning to nightmare, with something lovely in it. Grungy and colourful: stained, peeling, wet surfaces in jungle greens, oranges, hot pinks, purples (poison-dart frog and macaw colours), never a yellow cast; creepy jungle masks and statues among saints and shrines; streets a maze, Las Ramblas on drugs; hazy, smoky air full of life in motion, interrupted; sharp painting, no nostalgic filter.",
     "scene2d_words": "No captions or labels about the picture, no watermark, no border. Words that belong in the world — signs, papers, pages, screens, spines, labels, packaging, posters, calendars — are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would — on its outside front, or a window sign that reads correctly from the street — never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
-    "scene2d_words_short": "Words in the world are real readable English, as much as the real thing carries, and make sense where they are. No sign naming the place inside itself: homes and rooms carry none; a business's name only on its outside front. No real brands or game titles."
+    "scene2d_words_short": "Words in the world are real readable English, as much as the real thing carries, and make sense where they are. No sign naming the place inside itself: homes and rooms carry none; a business's name only on its outside front. No real brands or game titles.",
+    "subject_crowd": "The story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion — passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know — and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own."
   },
   "entries": [
     {
@@ -74118,7 +74119,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch1_seat_paid",
         "vol9_ch2_six_bodies",
@@ -74179,7 +74180,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch17_books_for_a_blind_woman",
         "vol9_ch31_small_print",
@@ -74234,7 +74235,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch26_east_wind_1",
         "vol9_ch26_east_wind_2",
@@ -74297,7 +74298,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_1",
         "vol9_ch33_tree_comes_down_2",
@@ -74354,7 +74355,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch26_east_wind_12",
         "vol9_ch26_east_wind_13"
@@ -74407,7 +74408,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch4_low_nest_1",
         "vol9_ch4_low_nest_2",
@@ -74469,7 +74470,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch4_low_nest_5",
         "vol9_ch4_low_nest_6",
@@ -74523,7 +74524,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch4_low_nest_7",
         "vol9_ch14_glide_7",
@@ -74578,7 +74579,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch42_what_the_road_carries",
         "vol9_ch52_last_doll_b",
@@ -74637,7 +74638,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch42_what_the_road_carries_b",
         "vol9_ch52_last_doll",
@@ -74694,7 +74695,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch42_what_the_road_carries",
         "vol9_ch42_what_the_road_carries_b"
@@ -74747,7 +74748,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch8_touch",
         "vol9_ch17_books_for_a_blind_woman",
@@ -74805,7 +74806,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch8_touch",
         "vol9_ch66_two_seats_to_the_coast_b"
@@ -74858,7 +74859,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch12_accursed_fortnight",
         "vol9_ch46_night_ward_b",
@@ -74913,7 +74914,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch11_developer",
         "vol9_ch11_developer_b",
@@ -74974,7 +74975,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch19_unfinished",
         "vol9_ch70_seventh_fare"
@@ -75027,7 +75028,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_13",
         "vol9_ch47_everybody_stays_awake",
@@ -75082,7 +75083,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place",
         "vol9_ch55_la_tierra_de_leche_y",
@@ -75136,7 +75137,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place_b",
         "vol9_ch47_everybody_stays_awake_b",
@@ -75190,7 +75191,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch9_arrival",
         "vol9_ch18_never_bound",
@@ -75249,7 +75250,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust",
         "vol9_ch28_ledger",
@@ -75304,7 +75305,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust",
         "vol9_ch9_arrival",
@@ -75365,7 +75366,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust",
         "vol9_ch60_hotel_on_the_mountain"
@@ -75418,7 +75419,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch5_wrapper",
         "vol9_ch6_label_weight",
@@ -75476,7 +75477,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch12_accursed_fortnight",
         "vol9_ch30_barrier_line"
@@ -75529,7 +75530,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch7_grill",
         "vol9_ch23_reagent_b",
@@ -75588,7 +75589,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch12_accursed_fortnight",
         "vol9_ch38_road_through_the_green_c"
@@ -75641,7 +75642,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust",
         "vol9_ch9_arrival",
@@ -75695,7 +75696,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust",
         "vol9_ch70_seventh_fare"
@@ -75748,7 +75749,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch7_grill",
         "vol9_ch7_grill_b",
@@ -75804,7 +75805,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch7_grill",
         "vol9_ch29_los_planchados",
@@ -75858,7 +75859,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch20_three_hustles_and_a_parrot",
         "vol9_ch51_cage_5",
@@ -75917,7 +75918,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch19_unfinished_b",
         "vol9_ch28_ledger",
@@ -75977,7 +75978,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch56_apron_b",
         "vol9_ch57_ruta_99_1_one_night",
@@ -76043,7 +76044,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch64_fare_b",
         "vol9_ch65_back_row"
@@ -76096,7 +76097,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch7_grill",
         "vol9_ch10_queue",
@@ -76150,7 +76151,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch51_cage_12",
         "vol9_ch51_cage_13"
@@ -76203,7 +76204,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch12_accursed_fortnight",
         "vol9_ch50_who_paid_for_the_road_b"
@@ -76256,7 +76257,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch25_route",
         "vol9_ch25_route_b",
@@ -76310,7 +76311,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch10_queue",
@@ -76367,7 +76368,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch4_low_nest_2",
         "vol9_ch4_low_nest_4",
@@ -76424,7 +76425,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch8_touch",
@@ -76480,7 +76481,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch58_what_a_bird_sees_10",
         "vol9_ch58_what_a_bird_sees_11",
@@ -76537,7 +76538,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch62_morning_after_c",
         "vol9_ch64_fare"
@@ -76590,7 +76591,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch1_seat_paid",
         "vol9_ch2_six_bodies",
@@ -76644,7 +76645,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch63_next_payday_b",
         "vol9_ch63_next_payday_c"
@@ -76697,7 +76698,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch50_who_paid_for_the_road_c",
         "vol9_ch51_cage_1",
@@ -76753,7 +76754,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch16_dr_r_b",
@@ -76809,7 +76810,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch24_bar_with_no_name",
         "vol9_ch24_bar_with_no_name_b",
@@ -76863,7 +76864,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch16_dr_r_b",
         "vol9_ch23_reagent",
@@ -76918,7 +76919,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch1_seat_paid",
         "vol9_ch13_thousand_steps_b",
@@ -76973,7 +76974,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch23_reagent",
         "vol9_ch29_los_planchados",
@@ -77029,7 +77030,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch10_queue",
@@ -77079,7 +77080,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch10_queue",
@@ -77133,7 +77134,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper",
         "vol9_ch15_bumper_b"
@@ -77182,7 +77183,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch9_arrival",
         "vol9_ch9_arrival_b",
@@ -77238,7 +77239,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch49_last_delivery",
         "vol9_ch56_apron",
@@ -77294,7 +77295,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch51_cage_4",
         "vol9_ch58_what_a_bird_sees_9",
@@ -77350,7 +77351,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch56_apron",
         "vol9_ch56_apron_b",
@@ -77405,7 +77406,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain_c",
         "vol9_ch67_binding",
@@ -77462,7 +77463,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch58_what_a_bird_sees_1",
         "vol9_ch58_what_a_bird_sees_3",
@@ -77521,7 +77522,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch52_last_doll",
         "vol9_ch53_twenty_two",
@@ -77575,7 +77576,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch27_live_on_the_news",
         "vol9_ch27_live_on_the_news_b"
@@ -77628,7 +77629,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch54_barrio_espejo",
         "vol9_ch54_barrio_espejo_b",
@@ -77682,7 +77683,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch52_last_doll_b",
         "vol9_ch53_twenty_two_b",
@@ -77736,7 +77737,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch14_glide_2",
         "vol9_ch14_glide_3",
@@ -77790,7 +77791,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch31_small_print_b",
         "vol9_ch37_face_of_the_new_road"
@@ -77843,7 +77844,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch25_route",
         "vol9_ch66_two_seats_to_the_coast",
@@ -77897,7 +77898,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch10_queue",
         "vol9_ch16_dr_r_c",
@@ -77951,7 +77952,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch59_open",
         "vol9_ch59_open_b",
@@ -78005,7 +78006,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch68_east_1",
         "vol9_ch68_east_2",
@@ -78048,7 +78049,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch24_bar_with_no_name",
         "vol9_ch24_bar_with_no_name_b"
@@ -78097,7 +78098,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch6_label_weight",
         "vol9_ch8_touch"
@@ -78142,7 +78143,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch44_forty_c",
         "vol9_ch45_humboldt"
@@ -78195,7 +78196,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch37_face_of_the_new_road_b"
       ],
@@ -78243,7 +78244,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch34_cemetery_of_elevators_b"
       ],
@@ -78295,7 +78296,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_10",
         "vol9_ch35_la_hondonada"
@@ -78348,7 +78349,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch19_unfinished"
       ],
@@ -78400,7 +78401,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper",
         "vol9_ch44_forty"
@@ -78449,7 +78450,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch5_wrapper",
         "vol9_ch5_wrapper_b",
@@ -78503,7 +78504,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch52_last_doll"
       ],
@@ -78551,7 +78552,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch31_small_print_b",
         "vol9_ch37_face_of_the_new_road"
@@ -78592,7 +78593,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch68_east_7",
         "vol9_ch68_east_8",
@@ -78647,7 +78648,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch55_la_tierra_de_leche_y_b",
         "vol9_ch55_la_tierra_de_leche_y_c"
@@ -78700,7 +78701,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch17_books_for_a_blind_woman",
         "vol9_ch25_route_b"
@@ -78753,7 +78754,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch43_deepest_house_in_poblano_b",
         "vol9_ch48_receipts_b",
@@ -78807,7 +78808,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_8",
         "vol9_ch33_tree_comes_down_9"
@@ -78856,7 +78857,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place",
         "vol9_ch42_what_the_road_carries_b"
@@ -78897,7 +78898,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch9_arrival"
       ],
@@ -78945,7 +78946,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch22_three_tellings_b"
       ],
@@ -78993,7 +78994,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain_c"
       ],
@@ -79033,7 +79034,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch37_face_of_the_new_road"
       ],
@@ -79081,7 +79082,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch36_first_parade_b",
         "vol9_ch36_first_parade_c"
@@ -79130,7 +79131,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch54_barrio_espejo_b"
       ],
@@ -79174,7 +79175,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch58_what_a_bird_sees_5"
       ],
@@ -79214,7 +79215,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch62_morning_after"
       ],
@@ -79266,7 +79267,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch37_face_of_the_new_road"
       ],
@@ -79310,7 +79311,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch34_cemetery_of_elevators_b"
       ],
@@ -79358,7 +79359,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch54_barrio_espejo"
       ],
@@ -79406,7 +79407,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch8_touch"
       ],
@@ -79446,7 +79447,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch51_cage_4"
       ],
@@ -79494,7 +79495,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_12"
       ],
@@ -79542,7 +79543,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch46_night_ward_b"
       ],
@@ -79582,7 +79583,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch46_night_ward_b"
       ],
@@ -79630,7 +79631,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch37_face_of_the_new_road_b"
       ],
@@ -79682,7 +79683,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch50_who_paid_for_the_road_b"
       ],
@@ -79730,7 +79731,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch46_night_ward"
       ],
@@ -79782,7 +79783,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch16_dr_r"
       ],
@@ -79826,7 +79827,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch46_night_ward"
       ],
@@ -79866,7 +79867,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch46_night_ward"
       ],
@@ -79906,7 +79907,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch66_two_seats_to_the_coast"
       ],
@@ -79946,7 +79947,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch20_three_hustles_and_a_parrot_b"
       ],
@@ -79986,7 +79987,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place"
       ],
@@ -80034,7 +80035,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch48_receipts_b"
       ],
@@ -80078,7 +80079,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch36_first_parade"
       ],
@@ -80130,7 +80131,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
@@ -80170,7 +80171,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch38_road_through_the_green_b"
       ],
@@ -80222,7 +80223,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch58_what_a_bird_sees_2"
       ],
@@ -80262,7 +80263,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch62_morning_after_c"
       ],
@@ -80306,7 +80307,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch38_road_through_the_green"
       ],
@@ -80346,7 +80347,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch69_terminal_cielo_b"
       ],
@@ -80398,7 +80399,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain",
         "vol9_ch60_hotel_on_the_mountain_b",
@@ -80452,7 +80453,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch39_second_doll_b"
       ],
@@ -80500,7 +80501,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch62_morning_after_b"
       ],
@@ -80544,7 +80545,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch35_la_hondonada_b"
       ],
@@ -80596,7 +80597,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch33_tree_comes_down_11"
       ],
@@ -80636,7 +80637,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch20_three_hustles_and_a_parrot"
       ],
@@ -80672,7 +80673,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch24_bar_with_no_name"
       ],
@@ -80724,7 +80725,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch3_hand_in_the_dust"
       ],
@@ -80764,7 +80765,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch49_last_delivery_b"
       ],
@@ -80808,7 +80809,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch49_last_delivery_b"
       ],
@@ -80844,7 +80845,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper"
       ],
@@ -80880,7 +80881,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place"
       ],
@@ -80916,7 +80917,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch43_deepest_house_in_poblano"
       ],
@@ -80960,7 +80961,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch68_east_2"
       ],
@@ -81008,7 +81009,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch20_three_hustles_and_a_parrot"
       ],
@@ -81044,7 +81045,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch49_last_delivery"
       ],
@@ -81084,7 +81085,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch68_east_10",
         "vol9_ch68_east_11"
@@ -81129,7 +81130,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch69_terminal_cielo_c"
       ],
@@ -81169,7 +81170,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper_b"
       ],
@@ -81213,7 +81214,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch40_high_place"
       ],
@@ -81257,7 +81258,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
@@ -81301,7 +81302,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
@@ -81349,7 +81350,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch38_road_through_the_green_b"
       ],
@@ -81389,7 +81390,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch38_road_through_the_green"
       ],
@@ -81441,7 +81442,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch23_reagent_b"
       ],
@@ -81485,7 +81486,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch65_back_row_b"
       ],
@@ -81521,7 +81522,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch55_la_tierra_de_leche_y"
       ],
@@ -81565,7 +81566,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch13_thousand_steps"
       ],
@@ -81613,7 +81614,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch45_humboldt"
       ],
@@ -81657,7 +81658,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch43_deepest_house_in_poblano"
       ],
@@ -81701,7 +81702,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper_b"
       ],
@@ -81737,7 +81738,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch15_bumper_b"
       ],
@@ -81777,7 +81778,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch68_east_11",
         "vol9_ch68_east_12"
@@ -81822,7 +81823,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch42_what_the_road_carries_b"
       ],
@@ -81866,7 +81867,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch69_terminal_cielo_c"
       ],
@@ -81914,7 +81915,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch44_forty"
       ],
@@ -81966,7 +81967,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch9_arrival"
       ],
@@ -82014,7 +82015,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch38_road_through_the_green_c"
       ],
@@ -82050,7 +82051,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch63_next_payday_b"
       ],
@@ -82086,7 +82087,7 @@
       "role": "bg",
       "style": "porpuesto",
       "setting": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)",
-      "subject": "places",
+      "subject": "crowd",
       "scenes": [
         "vol9_ch34_cemetery_of_elevators"
       ],

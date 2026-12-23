@@ -78,6 +78,7 @@ def pictures(folder):
     used = where_used(vol)
     worlds = cfg.get("worlds", {})
     style = cfg.get("picture_style", "")
+    subject = cfg.get("picture_subject", "places")      # vol 9: "crowd" — life in motion, faceless
     out = []
     for slug, p in places.get("places", {}).items():
         if slug not in pics:
@@ -103,7 +104,7 @@ def pictures(folder):
             if setting:
                 e["setting"] = setting
             e.update({
-                "subject": "places",
+                "subject": subject,
                 "scenes": scenes,
                 # (2026-12-23) the name rides once, in the description's head, and
                 # the prompt does not repeat it: a name said three times came back
