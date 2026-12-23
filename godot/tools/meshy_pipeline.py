@@ -3974,10 +3974,14 @@ def make_handler(runner, roster_path):
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
                 try:
                     if p == "/api/voice/pending":
-                        rel = voice_recast.save_pending((q.get("scene") or [""])[0], int((q.get("index") or ["-1"])[0]),
-                                                        (q.get("ext") or ["mp3"])[0], self._body(),
-                                                        (q.get("text") or [None])[0])
-                        return self._json({"pending": rel, "pending_url": "/" + rel})
+                        # (2026-12-23) not `rel`: a local of that name shadowed the module's
+                        # rel() for the whole of do_POST, and every PICK (and upload) died
+                        # with UnboundLocalError — "not able to select images"
+                        pending = voice_recast.save_pending((q.get("scene") or [""])[0],
+                                                            int((q.get("index") or ["-1"])[0]),
+                                                            (q.get("ext") or ["mp3"])[0], self._body(),
+                                                            (q.get("text") or [None])[0])
+                        return self._json({"pending": pending, "pending_url": "/" + pending})
                     req = json.loads(self._body().decode("utf-8") or "{}")
                     if p == "/api/voice/keep":
                         done, bad = [], []
