@@ -1,0 +1,378 @@
+{
+ "id": "vol9_ch38_road_through_the_green",
+ "vol": 9,
+ "chapter": 38,
+ "type": "chapter",
+ "title": "The Road Through the Green",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch38_road_through_the_green.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Road Through the Green",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "RUTA 99. REGIONAL RUN. REVISED. El Peñón (road closed) / Cumbre (fever) / Tres Cruces (fever) / Agua Fría / La Toma / El Mirador / HOME. NOW."
+  },
+  {
+   "t": "narrate",
+   "text": "The fever reached the mountains on the seventh day, on the radio first."
+  },
+  {
+   "t": "narrate",
+   "text": "They heard it in Pie de Monte at breakfast, on the kitchen radio of the woman whose daughter’s wedding they had played the night before without a bride."
+  },
+  {
+   "t": "narrate",
+   "text": "Her name was Doña Herminia and she had paid them in advance, in cash, folded inside a hymn sheet, because she said she had learned the hard way that nobody in this family turned up for anything they hadn’t been paid for in advance."
+  },
+  {
+   "t": "narrate",
+   "text": "The daughter had gone at six the evening before, out of the bathroom window, in her dress, onto the back of a motorbike belonging to a man who sold phone covers at the bus station. The groom’s family had left at seven."
+  },
+  {
+   "t": "narrate",
+   "text": "The hall was booked till two. So Ruta 99 had played till two to Doña Herminia and her sisters and forty cousins and a priest who danced like a man putting out a fire with his feet,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they had played “Fourteen Days” three times because the aunts liked it, and Yaya had played a drum solo so long that one of the cousins had fallen asleep on the cake."
+  },
+  {
+   "t": "narrate",
+   "text": "Now it was morning, and the wedding cake was on the kitchen table under a dish towel, and Doña Herminia was cutting it for breakfast in slabs the size of roof tiles and putting a fried egg on each slab, and the radio on the shelf above the sink said the fever had [i]turned[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the word the announcer used, as if the city were milk. He said people were not going to work."
+  },
+  {
+   "t": "narrate",
+   "text": "He said there were reports of crowds in the old barrios in masks, at midday, with no carnival on, and that in La Hondonada the televisions had all, at once, turned up their own volume."
+  },
+  {
+   "t": "narrate",
+   "text": "He said the government asked citizens to remain calm and not to look at anything for too long."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he played a bolero, very scratchy, and Doña Herminia turned it off."
+  },
+  {
+   "t": "narrate",
+   "text": "“My daughter’s in the capital,” she said. “With the phone man.” She put an egg on Timtam’s cake. “She’ll be looking at everything. She always looks at everything for too long. That’s how she got the phone man.”"
+  },
+  {
+   "t": "narrate",
+   "text": "By noon the towns ahead were calling to cancel. El Peñón had closed its road. Cumbre had the fever and a priest on the church steps telling everyone to go home and cover their mirrors. Tres Cruces did not answer the phone at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya rang Agua Fría and a child answered and said that everyone was asleep, the grown-ups too, in the middle of the day, all of them, and that she was going to eat all the bread, and hung up."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "We go home."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody argued. Lázaro put the bass in its bin bag. Timtam put his mother’s guitar in its case, and on the case, without thinking about why, he stuck the beer mat from Los Caños with the half-finished lyric on the back."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Herminia gave them the rest of the cake for the road, in a cardboard box that had held the bride’s shoes, and stood in her doorway and watched them go, and did not wave, because she said waving was what got you into trouble in the first place."
+  },
+  {
+   "t": "narrate",
+   "text": "They took the old road. Not the highway, which had been closed below Pie de Monte by men in orange, but the old road over the shoulder of the mountain and down through the jungle on the far side,"
+  },
+  {
+   "t": "narrate",
+   "text": "the road the buses used to take before the tunnel, the one that Timtam’s father had driven every day for twenty years on the Ruta 99 when Timtam was a baby in the front seat."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The old road begins as if it had been expecting them."
+  },
+  {
+   "t": "narrate",
+   "text": "At the turning, where the orange cones of the closed highway stood in a row like a queue of men waiting to be told something, there was a shrine on a post, a little tin box with a glass front and a plastic saint inside it, and a jam jar of flowers so long dead they had turned to paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had stuck a Ruta 99 ticket to the glass. An old one. Pink."
+  },
+  {
+   "t": "narrate",
+   "text": "The kind his father used to tear off a roll with his thumb without looking, while he drove, and hand back over his shoulder, and say [i]keep that, it’s worth something[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at it through the window as they went by. Yaya looked at him in the mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your dad’s?” she said."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Everybody’s dad’s. There were a thousand of them a day."
+  },
+  {
+   "t": "narrate",
+   "text": "But he looked back until the shrine was gone round the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "They went up first, over the shoulder, on a road the width of a bus and a half, with a wall of rock on one side and nothing on the other but the sky and a long way down."
+  },
+  {
+   "t": "narrate",
+   "text": "The tarmac was old and grey and patched with newer tarmac in shapes like the countries on a map nobody had finished."
+  },
+  {
+   "t": "narrate",
+   "text": "Here and there the edge had gone, just gone, and someone had put a row of whitewashed stones where it used to be, as a suggestion."
+  },
+  {
+   "t": "narrate",
+   "text": "A dog came out of a farm gate and ran beside them for a kilometer, barking at the front wheel with great seriousness, and then stopped, satisfied, and went home."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy sat on a wall selling cheese wrapped in banana leaves, and Yaya slowed down without being asked, and Lázaro leaned out of the window and bought six without a word and handed one to each of them and kept three."
+  },
+  {
+   "t": "narrate",
+   "text": "His father had driven this every day. Twice a day."
+  },
+  {
+   "t": "narrate",
+   "text": "Up in the morning, down at night, with the bus full of people and their chickens and their shopping and their sick, and Timtam’s mother in the back seat singing to keep him awake, songs from home about rivers that ran dry half the year and men who drowned in them anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had been a baby in a basket on the front seat, his father had told him, strapped in with a seatbelt round the basket, the only passenger on the line who never paid."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You were the mascot,[/i] his father said once, under the hood of La Tia in the yard, with a spanner in his mouth. [i]The old women used to touch your head for luck before they got off. You had the luckiest head on the mountain.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Was it lucky?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]For them,[/i] said his father. [i]They all got off.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The jungle begins all at once."
+  },
+  {
+   "t": "narrate",
+   "text": "One moment you are on a bare shoulder of mountain with the grass bleached gold and the sky enormous."
+  },
+  {
+   "t": "narrate",
+   "text": "The next, the road turns, and drops, and you are inside something green and breathing, so dense that the light comes through it in pieces, like light coming through the water of a pool. The trees close over the road."
+  },
+  {
+   "t": "narrate",
+   "text": "Vines hang down and brush the roof of the bus. Everything drips. Somewhere, always, unseen, there is a bird calling the same three notes, rising."
+  },
+  {
+   "t": "narrate",
+   "text": "La Tia went down through it slowly, in low gear, her engine grumbling like an old woman on stairs. Yaya drove with both hands. Lázaro was awake for once, at the window, silent."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam sat at the front with the door open, the way he always rode, and the wet green air came in and lay on his skin."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been on this road as a baby. He did not remember it. He remembered it now."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the road. Something on the road. A shape in the green, seen from a front seat, from very low down, a long time ago, with his father’s hand on the gear stick and his mother singing in the back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Stop,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a gap in the trees on the left, where a landslip had taken the jungle off a slope and left it bare, raw red earth, with the rain running down it in little channels."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the slope, carved into it, or poured into it, or grown out of it, there was a curve."
+  },
+  {
+   "t": "narrate",
+   "text": "It was concrete. It had to be concrete."
+  },
+  {
+   "t": "narrate",
+   "text": "It was grey and smooth and very old, with moss in its seams and ferns growing from its lip, and it went down into the hillside in a long, perfect, sweeping bowl, deeper than the bus was long,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then curved up again on the far side into a lip, and then into a second bowl beyond it, and a third, a chain of them going down the hill into the green and out of sight."
+  },
+  {
+   "t": "narrate",
+   "text": "The rain ran down the inside of the first bowl in a thin white sheet, and the sound of it in the curve of the concrete was like milk being poured, and the sound of the insects all around it in the trees was like bees."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in the bus said anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“What is it?” said Lázaro, finally."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "An old water channel. From a dam they never built."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "It’s a skatepark."
+  },
+  {
+   "t": "narrate",
+   "text": "He got out. He walked to the lip of the first bowl, in the rain, and stood at the edge, and looked down into it. It was smooth. Smoother than anything he had ever seen poured in Por Puesto. Smooth as glass. Smooth as the inside of a shell."
+  },
+  {
+   "t": "narrate",
+   "text": "He crouched and put his hand flat on the lip. It was warm. Not warm like stone in the sun, because there was no sun, only rain and green. Warm like the hood of La Tia an hour after a gig. Warm like the top of a head."
+  },
+  {
+   "t": "narrate",
+   "text": "There were marks on it. Not graffiti. He knew graffiti; he knew every way a person could put themselves on a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "These were long grey lines, faint, curving down the inside of the bowl and up the far side and over the lip, crossing and recrossing, the way the lines cross on the palm of a hand. Wheel marks. Hundreds of them. Thousands."
+  },
+  {
+   "t": "narrate",
+   "text": "Laid down one over another over years, as if every skater who had ever told a story about this place in a bar at three in the morning had come here first, and ridden it, and left."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought of the old man in Los Caños, the owner of the bar with no name, who had laughed and poured his own rum and said he had met a skater once who had ridden it the night before it opened and never found it again."
+  },
+  {
+   "t": "narrate",
+   "text": "He took out his phone and photographed it. Three pictures. The bowl, the chain of bowls going down, the rain running in the curve."
+  },
+  {
+   "t": "narrate",
+   "text": "When he got back into the bus he looked at the pictures, and they were of a red landslip in the rain with nothing in it at all."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked out of the door. The bowl was still there. The rain was still running in it like milk."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed the phone to Yaya without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the screen and then out of the window and then at the screen again, and then she gave him back the phone and put both her hands on the wheel at ten and two, the way she sat at the kit before the count-in."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not getting out,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t have to get out.”"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Good. Because I’m not."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro was drawing it, in ballpoint, on the back of a set list, the first thing Timtam had ever seen him draw, with his tongue between his teeth like a child, and when he had finished he folded it in four and put it in the bin bag with his bass and never mentioned it again."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam tried one more thing before they left."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the stub of a marker out of his pocket, the fat silver one he used for tags, and leaned out of the door, and reached down, and drew on the lip of the first bowl a pineapple in sunglasses, small, the size of his palm."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the fastest one he had ever done. It was good."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya put the bus in gear without a word. They drove on down through the jungle. Timtam watched the bowl in the side mirror until the green closed over it, and in the mirror the lip was bare, grey, smooth, with the rain running over it, and no pineapple at all."
+  },
+  {
+   "t": "narrate",
+   "text": "The bird with the three rising notes followed them for a long time."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch38_road_through_the_green_b"
+  }
+ ]
+}

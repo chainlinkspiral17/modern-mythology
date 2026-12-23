@@ -1,0 +1,170 @@
+{
+ "id": "vol9_ch19_unfinished_b",
+ "vol": 9,
+ "chapter": 19,
+ "type": "chapter",
+ "title": "The Unfinished",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch19_unfinished.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She developed it at two in the morning, under the stairs, in the red light, with the house asleep above her."
+  },
+  {
+   "t": "narrate",
+   "text": "The avenue came up first. The streaming lights of the traffic laid down in long bright ribbons, red one way and white the other. The bus a smear. The vans two shorter smears."
+  },
+  {
+   "t": "narrate",
+   "text": "The donkey, moving so slowly that it had come out almost sharp, its ears up, a dark shape against the ribbons like a figure in an old engraving."
+  },
+  {
+   "t": "narrate",
+   "text": "The two small figures under La Costilla, the sitting one and the walking one, had come out as ghosts, the way slow-moving people do. Pale, transparent, with the lights of the avenue showing through them."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside them, very close beside them, close enough to touch the sitting boy’s head, there was a third."
+  },
+  {
+   "t": "narrate",
+   "text": "It had not moved at all. That was what made it terrible."
+  },
+  {
+   "t": "narrate",
+   "text": "Everything else in the frame was moving and smeared and ghostly, and the third figure stood absolutely still for the whole thirty seconds, so that it had come out sharper than anything else in the picture, sharper than the donkey, as sharp as a figure in a studio portrait."
+  },
+  {
+   "t": "narrate",
+   "text": "It wore a long coat. It held something in one hand, low, at its side, that might have been money."
+  },
+  {
+   "t": "narrate",
+   "text": "And it wore a parade mask, the old kind, the kind her mother had photographed in the seventies, smooth and pale and oval and entirely without features."
+  },
+  {
+   "t": "narrate",
+   "text": "It was facing the camera."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel stood in the red light with the print dripping in her fingers and did not breathe, and the timer on the shelf ticked, slightly fast, the way it always had, taking every photograph in this house a little bit in the future."
+  },
+  {
+   "t": "narrate",
+   "text": "When she could move, she did the only thing she knew how to do with fear, which was to make it into a procedure. She fixed the print for twice as long as it needed. She washed it."
+  },
+  {
+   "t": "narrate",
+   "text": "She put a loupe on it under the white light and went over it square by square, the way her mother had taught her to check a negative for dust, as though the figure might turn out to be a speck, a hair, a flaw in the emulsion that could be spotted out with a fine brush and a little ink."
+  },
+  {
+   "t": "narrate",
+   "text": "It was not a speck. Under the loupe the coat had buttons. The hand had a thumb. The fare, if it was a fare, was a folded note, and the light of the avenue had come through it and lit it from behind like a lantern."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the box. She took out number forty and laid it on the bench beside her print, in the white light."
+  },
+  {
+   "t": "narrate",
+   "text": "The same avenue, six years ago, from the same broken end. The same streaming ribbons, older traffic. No donkey. No children. Nobody under the end of La Costilla at all."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the edge of the road, where tonight the third figure stood, there was nothing on her mother’s print but a lamppost, and the lamppost was a little blurred, as though in thirty seconds it had moved."
+  },
+  {
+   "t": "narrate",
+   "text": "Lampposts do not move. Maribel looked at it for a long time. Then she put number forty back in its sleeve, and the sleeve back in its place, and closed the box, very gently, the way you close the door on someone sleeping."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning Mark was in the kitchen. He was making coffee badly in her mother’s pot, and when she came in he looked at her face and put the pot down."
+  },
+  {
+   "t": "narrate",
+   "text": "She gave him the print. She hadn’t decided to. Her hand did it."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at it for a long time. Then he went upstairs, two at a time, and came down with his notebook, and opened it to a page in the middle, and turned it around so she could see."
+  },
+  {
+   "t": "narrate",
+   "text": "He had written, in pencil, in a hand that got smaller and smaller as it went down the page:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]In the dark of the tunnel the seat beside me took a weight. Smooth. Pale. No features. Holding its fare.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel looked from the notebook to the print and back."
+  },
+  {
+   "t": "narrate",
+   "text": "“When did you write that?”"
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "The day I came. Before I met you."
+  },
+  {
+   "t": "narrate",
+   "text": "The coffee pot began to hiss on the stove, the way it always had, the way it had every morning of her childhood when her mother forgot it, which was every morning. Neither of them moved to take it off."
+  },
+  {
+   "t": "narrate",
+   "text": "It boiled over and put out the flame, and the kitchen filled with the smell of burnt coffee and gas, and Maribel reached past him and turned off the tap, and the small ordinary danger of it was a relief so large she had to hold on to the edge of the stove."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t tell my father,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I won’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Not yet,” she said, and heard her mother in it, and did not mind."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the print back upstairs and sat on the edge of the bed in the room that had been hers when she was a girl, and turned it over, and wrote on the back in pencil, in her mother’s slanting capitals, because that was the hand this house seemed to want:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 41. 30 sec. Three.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch20_three_hustles_and_a_parrot"
+  }
+ ]
+}

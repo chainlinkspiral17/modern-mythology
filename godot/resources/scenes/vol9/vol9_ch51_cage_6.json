@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch51_cage_6",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller has two hands, and the birds in his wall know them both."
+  },
+  {
+   "t": "narrate",
+   "text": "One hand is the morning hand. It comes in through the little wire doors with seed in it, and water in a bottle cap, and a slice of banana for the toucan. It smells of tobacco and coffee and the inside of a seed sack."
+  },
+  {
+   "t": "narrate",
+   "text": "It comes with the whistle, the three notes. It strokes the backs of the ones who will be sold that day so that they shine. Every bird in the wall loves the morning hand. They cannot help it. It is the hand that feeds."
+  },
+  {
+   "t": "narrate",
+   "text": "The other hand is the net hand. It comes up into the trees on a long pole, very patiently, while the man smiles. It smells of the same tobacco and the same coffee and the same seed."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the thing the caged birds never understand and the free birds never forget: it is the same hand."
+  },
+  {
+   "t": "narrate",
+   "text": "The one-eyed parrot sleeps on the man’s chest and knows both hands too, and has decided long ago that it does not matter which hand a bird loves, so long as the bird is fed."
+  },
+  {
+   "t": "narrate",
+   "text": "In its sleep it recites what the radio taught it, in the order the radio taught it, backward. [i]CITY HEALTHY A FOR. TOMORROW BUILDS ROAD THE.[/i] Its one eye moves under the lid while it talks, as if it were reading."
+  },
+  {
+   "t": "narrate",
+   "text": "The birds in the wall had learned the words from the parrot, and said them all day to the people at the market gate, and the people laughed and bought them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and took them home, and the birds said the words in their new houses, backward, for the rest of their lives, and nobody ever turned them the right way round."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_7"
+  }
+ ]
+}

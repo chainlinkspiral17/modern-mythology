@@ -1,0 +1,658 @@
+{
+ "id": "vol8_ch13_quiet_man",
+ "vol": 8,
+ "chapter": 13,
+ "type": "chapter",
+ "title": "The Quiet Man",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch13_quiet_man.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Quiet Man",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor Halasz had carried the key to the gate on a bootlace around his neck for thirty-one years, and in all that time he had never once put it in the lock, because nobody had told him to."
+  },
+  {
+   "t": "narrate",
+   "text": "It was an iron key the length of his hand, with a bow shaped like a clover and a bit with three teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "It hung against his breastbone under his shirt and his vest and his coat, and in winter he could feel it there like a second, colder heart. His wife Ruzena had tried to take it off him on their wedding night."
+  },
+  {
+   "t": "narrate",
+   "text": "He had caught her wrist, gently, and put her hand back on his chest over the top of it, and she had understood, and she had never tried again."
+  },
+  {
+   "t": "narrate",
+   "text": "He was the foreman. Nobody had appointed him. There was no paper. But when the whistle went at six and the men of Ravensway came out of their doors with their pails and walked up the hill, it was Gregor they walked behind,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when they reached the gate it was Gregor who stood closest to the bars, with the key under his shirt, and it was Gregor’s face they looked at sideways, all of them, every evening, waiting for him to say the word."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no word. He waited for it as much as they did. He stood at the bars with his pail and looked through at the yard, at the dead cranes and the long roof of the casting house and the seven stacks against the sky,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he waited for the order to come down from wherever orders came from, and at seven by the water-tower clock he turned, and the men turned behind him, and they all went home."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the job. He did it well. He had never in his life been late to the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time Gregor saw the quiet man in daylight the man was measuring the church that wasn’t there yet."
+  },
+  {
+   "t": "narrate",
+   "text": "This was in the third year, though nobody called it that. It was a morning in spring, and Gregor had walked out along the rail-yard road to look at the river, which he did on Sundays,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on the slope of Cinder Hill above the tracks there was a young man in a thin dark coat, walking very slowly in a straight line with his eyes on the ground, counting under his breath."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked twenty paces, stopped, and turned ninety degrees, and walked again. He was walking a rectangle."
+  },
+  {
+   "t": "narrate",
+   "text": "When he got back to where he’d started he stood looking at the bare hillside, the clinker and the thistle and the one dead hawthorn, the way a man looks at a house that has burned."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor knew who it was. Everyone did by then. The owner. The one who sat on the floor at night with the Varga girl and made the ravens go up. He had imagined, when he imagined him, someone older, someone with a watch chain. This one had white shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "He should have gone home. Instead he climbed the hill. He didn’t know why. He would think about that afterward, often. He took his cap off at the top and held it against his stomach."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Morning."
+  },
+  {
+   "t": "narrate",
+   "text": "The young man looked up as though he’d been woken. His eyes were red at the rims. He looked at Gregor for a long time, at the cap and the coat and the boots, and Gregor had the strange impression he was being checked against something, a list, a drawing."
+  },
+  {
+   "t": "say",
+   "char": "The Young Man",
+   "expr": "neutral",
+   "text": "You’re the foreman."
+  },
+  {
+   "t": "narrate",
+   "text": "“They walk behind me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” He seemed embarrassed by knowing. “I didn’t give you a name. What is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was an odd way to ask. Gregor told him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Gregor.” The young man tried it. “Halasz. That’s good. That’s better than what I would have done.” He looked back at the hillside. “Sorry. I’m being weird. I’ve been up for about thirty hours.”"
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "You’re the owner."
+  },
+  {
+   "t": "narrate",
+   "text": "He hadn’t meant to. It came out the way a cough does."
+  },
+  {
+   "t": "narrate",
+   "text": "The young man was quiet for a moment."
+  },
+  {
+   "t": "narrate",
+   "text": "“I guess I am,” he said. “Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor’s heart was going in his chest against the key. Thirty-one years. He held the cap tighter against his stomach and made himself say it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then when do we start?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man turned and looked at him, and Gregor saw something happen in his face, saw him understand what he’d been asked, and saw that it frightened him more than anything Gregor could have imagined frightening the owner of a mill."
+  },
+  {
+   "t": "narrate",
+   "text": "“Start what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The shift.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They talked on the hill for an hour. It was the most either of them would say to the other at one time in all the years that followed. Gregor told him about the gate, the walk up at six, the standing, the walk back at seven."
+  },
+  {
+   "t": "narrate",
+   "text": "He told him about the key. He took it out from under his shirt and showed it, on its bootlace, and the young man reached out and touched it with one finger, carefully, as if it might be hot."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’ve never opened it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody said.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And if somebody said?”"
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Then we’d go in. and we’d work."
+  },
+  {
+   "t": "narrate",
+   "text": "“Doing what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor opened his mouth and found that there was nothing in it. He stood on the hill in the spring wind with the key in his hand and tried to think what the work was. Pouring. Something was poured."
+  },
+  {
+   "t": "narrate",
+   "text": "There was iron, there were molds in the pit, there were the ladles on their rails. He could see the shape of the work as clearly as he could see his own hand, and there was nothing inside the shape."
+  },
+  {
+   "t": "narrate",
+   "text": "It was like reaching for a cup on a shelf in the dark and finding the shelf."
+  },
+  {
+   "t": "narrate",
+   "text": "“The work,” he said finally."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man nodded slowly. He looked down at the bare hillside again, at the rectangle he’d walked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said. “I never wrote that part either.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor didn’t tell the men. He didn’t tell Ruzena. He went home and sat at his table and ate his supper out of his pail, which was what he always did, though it was noon, and Ruzena watched him from the stove and didn’t ask."
+  },
+  {
+   "t": "narrate",
+   "text": "That evening at six he walked up the hill at the front of the men and stood at the bars, and for the first time in his life he did not look through them at the yard. He looked down at his hands on the iron."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the men beside him, Pavel Varga with his scar, the Mráz brothers who never spoke even to each other, old Benedek who had a cough that sounded like a door,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he saw them all looking through the bars at the yard with their faces lit up by waiting, and he could not stand it, and he could not look away."
+  },
+  {
+   "t": "narrate",
+   "text": "At seven he turned and they turned behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man came to the gate in the eleventh year."
+  },
+  {
+   "t": "narrate",
+   "text": "He came before six, which no one had ever done, and he stood in the road in front of the bars with his back to the yard, facing down the hill, so that when the men came up from Tannery Street with their pails they came up toward him."
+  },
+  {
+   "t": "narrate",
+   "text": "He was thinner. His coat was a different coat, still thin. He had his hands in his pockets, and Gregor, at the front of the men, saw that his hands were shaking in them."
+  },
+  {
+   "t": "narrate",
+   "text": "The men slowed. They had never had anyone in front of the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "They came up and stopped in a crowd a few yards short of him, all of them, and stood there with their pails, not looking at him, looking past him through the bars at the yard, the way they always did, as if he were a post."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "Hi."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody answered."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” he said. “Um. Okay.” He looked at Gregor. Gregor looked back. “I need to tell you all something. I should have told you a long time ago. There isn’t a shift.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The men went on looking through the bars."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s no shift,” the quiet man said, louder. “It closed. It closed before any of you. There’s no work in there. There’s nothing to pour. You don’t have to do this. You can stop. You can go home at six."
+  },
+  {
+   "t": "narrate",
+   "text": "You can, I don’t know, you can stay home. You can go to the river. You can do anything.” His voice cracked on anything. “I’m sorry. I’m so sorry. It’s my fault."
+  },
+  {
+   "t": "narrate",
+   "text": "I made a foundry because I wanted something that was hot and loud and full of people and then I couldn’t. I couldn’t make it go. I’m sorry. You don’t have to stand here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The whistle went."
+  },
+  {
+   "t": "narrate",
+   "text": "It came up out of the ground behind him, the long note sagging and climbing, so loud this close that the bars hummed. The quiet man flinched and turned and looked back at the casting house as if it had shouted at him."
+  },
+  {
+   "t": "narrate",
+   "text": "And when he turned back, the men had all shifted their eyes, and every one of them was looking not at the yard, and not at the quiet man, but at Gregor."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor understood that they had heard every word. He understood that they were waiting for him to say whether it was true."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought of the shelf in the dark. He thought of thirty-nine years of evenings with the key against his breastbone. He thought of what Ruzena’s face would do if he came home at six and sat at the table and did not go."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Then what are we for?"
+  },
+  {
+   "t": "narrate",
+   "text": "He hadn’t known he was going to say it. It was the only thing he had ever said at the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man looked at him. Gregor watched the question go into him. He watched it go all the way down. The quiet man’s mouth opened, and closed, and opened."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood there. All of them. The quiet man in front of the bars with his back to the yard and his hands shaking in his pockets, and sixty men in front of him with their pails, and the whistle’s echo going away down the river."
+  },
+  {
+   "t": "narrate",
+   "text": "At seven the water-tower clock struck. Gregor turned. The men turned behind him. They walked down the hill and left the owner standing in the road."
+  },
+  {
+   "t": "narrate",
+   "text": "The next evening at six they walked up again, and he was not there, and they stood at the bars, and it was exactly the same as it had always been, except that Gregor could feel the men behind him the whole hour, thinking."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never felt them think before. It was like standing in front of a stove."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back a month later, at night, to Gregor’s door."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruzena answered it. Gregor heard her voice in the hall, a sound she made only for priests and the dead, and went out and found her backed against the coat hooks with her hand over her mouth, and the quiet man on the step, in the rain, with no hat."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” he said. “I’m sorry it’s late. I wanted to ask you something.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor went out onto the step and pulled the door to behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t give you a shift,” the quiet man said. “I tried. I sat with it for a long time. I don’t know how to make the foundry go. I don’t know how to make anything be poured. It’s like. It’s like a word I can’t remember."
+  },
+  {
+   "t": "narrate",
+   "text": "But I can give you something to build.” He wiped the rain off his face. “Would that be something? Would that be enough?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Build what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A church.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor looked at him. Ravensway had no church. It had the stone with no dates in the yard behind the water tower, and Old Lutz to say the few words over people, and nothing else. He had never thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it now and found it was like the shelf in the dark, a shape with nothing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "“For which saint?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man laughed, which Gregor had never heard him do, a short, wet, startled sound."
+  },
+  {
+   "t": "narrate",
+   "text": "“For a girl,” he said. “She’s not born yet. She’s not born anywhere. I don’t even know if.” He stopped. “For a girl. That’s all. I want somewhere that’s hers, before she comes. So there’s somewhere waiting.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor stood on his own step in the rain with the door shut behind him and his wife on the other side of it with her hand over her mouth, and he felt the key under his shirt, and he felt, for the first time in his life, the order come."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t come from the quiet man. It came from somewhere behind him, or under him, or inside him, the way the whistle came out of the ground. It came the way water finds the low place."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "When do we start?"
+  },
+  {
+   "t": "narrate",
+   "text": "They built it at night."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the quiet man’s one condition, though he never said it was a condition. He simply came at night, after he had finished whatever he did on the floor with the Varga girl, and so they built at night."
+  },
+  {
+   "t": "narrate",
+   "text": "The men walked up to the gate at six and stood until seven and walked down, and then at ten they came out of their doors again, with their pails, and walked out along the rail-yard road to Cinder Hill, and Gregor walked in front, and there were lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "The stone came on the rail line."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time, Gregor didn’t believe it. They were standing on the hill in the dark, forty of them, with picks and shovels from somebody’s shed, waiting for the quiet man to tell them what to do with nothing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they heard it before they saw it: a long low grinding, iron on iron, coming down the grade from the north, from the bend in the river past which nobody in Ravensway had ever been."
+  },
+  {
+   "t": "narrate",
+   "text": "And then out of the dark came a string of flatcars, rolling slowly, no engine, no lamps, no man on the brake, a dozen cars stacked with dressed gray stone,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they came down the grade and into the yard and slowed and slowed and stopped, with a sigh of couplings, exactly level with the foot of the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man was standing beside Gregor. He was looking at a flat, glowing thing in his hand, lit blue, and he looked up from it at the cars and let out a breath."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” he said. “Okay. That worked.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The men looked at the stone. Then they looked at Gregor. Gregor walked down the hill to the first car and put his hand on the top block. It was cold, and rough, and real, and when he took his hand away there was gray dust on his palm."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Unload it."
+  },
+  {
+   "t": "narrate",
+   "text": "They unloaded it."
+  },
+  {
+   "t": "narrate",
+   "text": "It took them twelve years."
+  },
+  {
+   "t": "narrate",
+   "text": "He would remember them later as a single long night with the seasons going around it like the beam of a lamp. The cars kept coming, at no hour anybody could predict, out of the dark past the bend. Stone."
+  },
+  {
+   "t": "narrate",
+   "text": "Timber, already seasoned, smelling of a forest nobody had seen. Slate for the roof in crates stenciled with a word none of them could read. Lead for the windows."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, in the sixth year of building, a single car with nothing on it but a bell, wrapped in sacking, so big that eleven men couldn’t move it and they had to leave it in the yard on its car for a season while they built a winch."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man worked with them. Not often, and not well. He couldn’t lay stone. Gregor watched him try once, on the north wall, and the course came out so crooked that Benedek had to take it down while he wasn’t looking."
+  },
+  {
+   "t": "narrate",
+   "text": "He couldn’t carry much. He tired quickly and sat down on the blocks and breathed with his eyes closed."
+  },
+  {
+   "t": "narrate",
+   "text": "But he came, and he stayed until the lamps were burning low, and he handed things to people, and he held the end of the line when they were setting the corners, and the men got used to him the way they’d got used to the whistle."
+  },
+  {
+   "t": "narrate",
+   "text": "They stopped looking past him."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere in the fourth year of building Gregor noticed that Pavel Varga said “Mind your feet” to him on the scaffold, the same as he’d have said to anyone, and that the quiet man said “Thanks,” and that neither of them seemed to think it was strange."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why at night?” Gregor asked him once. They were sitting on the half-built steps, eating out of Gregor’s pail, because the quiet man never brought food."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s when I can get away.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“From what?”"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "Visiting hours end at nine. Then I drive home. Then I’m here."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor didn’t ask what visiting hours were. He didn’t need to. He had watched the quiet man’s face for four years by lamplight and he knew what it looked like when it had been sitting beside a bed."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruzena’s face had looked like that, the winter her mother went."
+  },
+  {
+   "t": "narrate",
+   "text": "“My dad built a deck,” the quiet man said. “On the back of our house. When I was ten. It took him four summers. Everybody on the street made fun of him. It was the worst deck. Every board was a different length.” He laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "“He was so proud of it. He’d sit out there in the evenings and look at it like it was a cathedral.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at the walls going up around them, the black shapes of them against the stars, the empty arches where the windows would go."
+  },
+  {
+   "t": "narrate",
+   "text": "“I keep thinking he’d like this,” he said. “And then I think he’d tell me the north wall’s crooked.”"
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "It was. Benedek fixed it."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man laughed until he had to put his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "He only got angry once."
+  },
+  {
+   "t": "narrate",
+   "text": "It was in the tenth year of building."
+  },
+  {
+   "t": "narrate",
+   "text": "The walls were up and the roof was on and they were starting on the inside, and Gregor’s son Tibor, who was sixteen and had good hands, had been set to carving the figures for the niches along the nave."
+  },
+  {
+   "t": "narrate",
+   "text": "There were to be seven of them. Seven girls, in robes, standing."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man had drawn them on brown paper, very roughly, the robes and the hands and the bare feet, and he’d drawn every face the same way, as an oval with nothing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor didn’t like it. Tibor had always wanted to finish things."
+  },
+  {
+   "t": "narrate",
+   "text": "He carved the first girl over a winter. Gregor watched him at it in the shed behind the house, in the evenings after the gate, his tongue between his teeth. The robe was very fine. The hands were folded."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the last night, without asking anyone, Tibor gave her a face. A girl’s face, round, with a small nose and eyes cut deep and a mouth just opening, as if she’d been about to say something and was waiting for you to go first."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the best thing Gregor had ever seen him make. He thought, looking at it, that his son might be the only person in Ravensway who had ever made anything at all."
+  },
+  {
+   "t": "narrate",
+   "text": "They set her in the first niche on a Thursday night. The quiet man came in late, through the unglazed doorway, and walked up the nave between the lamps, and stopped in front of her."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor saw his face. He would think about it for the rest of his life. It was not anger, at first. It was fear, pure and white, the face of a man who has opened a door in his own house and found someone standing behind it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who did this?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor stepped forward. He was proud. He didn’t know yet."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "Take it off."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sir?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Take it off. The face. Take it off.” His voice went up. “You can’t. She doesn’t have one yet. You don’t know what she looks like. I don’t know what she looks like. Nobody knows. You can’t just put one on her. That’s somebody."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s somebody’s face. Whose face is that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor was white. “Nobody’s. I made it up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You can’t make it up,” the quiet man said, and then he did a thing none of them would ever forget. He took the chisel out of Tibor’s hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He climbed onto the base of the niche in his thin coat and his white shoes and set the chisel against the girl’s forehead and struck it with the heel of his hand, and struck it again, and again,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stone came off in pieces and fell on the floor of the nave, and the face went, the round cheek and the small nose and the deep eyes and the mouth that was waiting for you to go first."
+  },
+  {
+   "t": "narrate",
+   "text": "He struck until there was an oval with nothing in it, rough, gouged, and his hand was bleeding from the chisel, and he was sobbing."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he got down. He gave Tibor back the chisel, handle first."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” he said. “I’m sorry. I’m sorry. It was beautiful. You’re so good. You’re so good, I didn’t know you’d be so good.” He was holding his bleeding hand against his chest. “She has to get to choose."
+  },
+  {
+   "t": "narrate",
+   "text": "She has to choose her own face. Do you understand? If I let you give her one, then she’s just. Then she’s just mine.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch13_quiet_man_b"
+  }
+ ]
+}

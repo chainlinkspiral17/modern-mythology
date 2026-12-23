@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch68_east_10",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "10.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "It was a long way up."
+  },
+  {
+   "t": "narrate",
+   "text": "The trees on the shoulder of the mountain were taller than the Mother’s Tree and older than the city and full of birds she did not know,"
+  },
+  {
+   "t": "narrate",
+   "text": "red ones and black ones and one with a beak as long as its body, who all stopped what they were doing to watch two small grey birds from the valley go up past them in the wind. Then the trees got shorter. Then they got wet."
+  },
+  {
+   "t": "narrate",
+   "text": "Then there was cloud."
+  },
+  {
+   "t": "narrate",
+   "text": "In the cloud there was nothing. No up, no down, no ground, no city. Only white, and cold, and her sister’s wingbeats somewhere to the left, and the east wind on her face, which was the only direction left."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird in cloud flies by the wind or not at all. She flew by the wind. She had been walking into it since she was a ball of down, and she knew its shape the way she knew the shape of her own song."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_11"
+  }
+ ]
+}

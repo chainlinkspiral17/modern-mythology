@@ -1,0 +1,668 @@
+{
+ "id": "vol8_ch27_visits",
+ "vol": 8,
+ "chapter": 27,
+ "type": "chapter",
+ "title": "Visits",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch27_visits.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Visits",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The first time her sister came back, Delia hit her."
+  },
+  {
+   "t": "narrate",
+   "text": "Not hard. Not the way Esther had hit her at eleven, across the mouth, with the whole arm."
+  },
+  {
+   "t": "narrate",
+   "text": "An open hand on the shoulder, a shove, really, in the kitchen doorway, the kind of thing you do to a sister at nine years old when she’s eaten the last of the Froot Loops."
+  },
+  {
+   "t": "narrate",
+   "text": "But Delia was forty-three, and it was the first time in her life she’d hit anybody, and she stood there afterward with her hand still up and her face burning and couldn’t believe it was hers."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the doorway with her hand on her shoulder where Delia had pushed it, in a yellow raincoat that was wet, really wet, with water running off the hem onto the linoleum in a city where it hadn’t rained in nine weeks, and she looked at her sister."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Okay."
+  },
+  {
+   "t": "narrate",
+   "text": "“Fourteen months.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t know. You don’t know anything. Fourteen months ago, Es. On a Thursday. In the morning. In that room.” Delia pointed down the hall. Her hand was shaking. “She asked for you. Did you know that?"
+  },
+  {
+   "t": "narrate",
+   "text": "She asked for you the whole last week. Every time she woke up. [i]Is Esther here.[/i] And I said no, Mama. And she said [i]let me know when she comes.[/i] And I said I will, Mama. Every time. Like a liar.” She stopped. “Where were you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther didn’t answer for a while. The water ran off the hem of her coat. She looked thirty-six, maybe. Delia did the arithmetic without meaning to, the way her mother would have: it had been twelve years."
+  },
+  {
+   "t": "narrate",
+   "text": "Twelve years since the door in the wall. And her sister looked four years older. Not twelve. Four."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a little gray at her part that hadn’t been there, and lines at her eyes, and she’d gotten thinner in the face, so the crooked nose stood out more. But four years."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I had a baby."
+  },
+  {
+   "t": "narrate",
+   "text": "She had a picture. In the pocket of the yellow coat, in a plastic sleeve, the kind you keep a bus pass in. She took it out and held it, and didn’t give it to Delia, and Delia didn’t reach for it."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in the kitchen of their parents’ house with the picture between them."
+  },
+  {
+   "t": "narrate",
+   "text": "A little girl. Two, maybe."
+  },
+  {
+   "t": "narrate",
+   "text": "Sitting in grass, very green grass, wet, with her legs out in front of her in a pair of red rubber boots too big for her, and a stick in her hand, a piece of driftwood, gray, and she was frowning at the camera. Freckles."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther’s crooked nose, on a face that small. And eyes that Delia couldn’t name the color of, gray, or green, or both, very steady, looking right out of the plastic sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "“Her name’s Aria.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia looked at the picture."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s not a name,” she said. “That’s a song.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know. He picked it."
+  },
+  {
+   "t": "narrate",
+   "text": "And there it was. The [i]he[/i]. Delia felt it go through her, the way it always had, since she was eleven and sitting on the step. [i]He.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is he here?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is he coming?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Esther. “He doesn’t come here anymore. He can’t.” She stopped, and tried again, the way you try a key that doesn’t fit. “It’s hard to explain, Dee. Where I live. It’s not the same. Time isn’t the same."
+  },
+  {
+   "t": "narrate",
+   "text": "I’ve been gone four years. For me. Four years and a little. I know it’s been more for you. I can see it on you.” She looked at Delia’s face. “I didn’t know it’d be this much. Nobody told me. I swear to God, Delia."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t know about Mama.” She stopped."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Twelve years. It’s been twelve years."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther closed her eyes."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "How do you get here?"
+  },
+  {
+   "t": "narrate",
+   "text": "“I go to sleep.” Esther opened her eyes. “In a chair. In a room in a glass house on the ocean. There’s a machine. It’s like a game, he says, like the Nintendo at the Fontenots’, remember? You put it in."
+  },
+  {
+   "t": "narrate",
+   "text": "And you go to sleep in the chair, and you wake up standing on the corner of Airline and Tidwell, by the botánica, with your coat wet. And you walk here.” She looked down at the water on the floor. “I’m sorry. About the floor.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You walked here from Airline.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t know if you’d let me in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Their father let her in. That was the thing Delia would never forgive her for, of all the things, and she knew it wasn’t fair and she couldn’t help it."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray was in his chair in the front room, seventy-eight years old, with his hands shaking on the arms of it, and Esther went in to him in the wet coat and knelt down on the carpet by his chair and put her head on his knee, and he put his shaking hand on her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say anything. He didn’t ask where she’d been. He didn’t ask anything. He just sat there with his hand on her head, and his eyes closed, and his face working, and after a long time he said, “There you are, mija."
+  },
+  {
+   "t": "narrate",
+   "text": "There you are.”"
+  },
+  {
+   "t": "narrate",
+   "text": "As if she’d been out in the yard. As if she’d gone round the tree a few times, and come in for water."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood in the doorway and watched. Fourteen months of washing him. Fourteen months of the pills in the little plastic days-of-the-week box, and the doctor on Wednesdays,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the night he fell in the bathroom and she couldn’t lift him and had to call Marcus to come over at two in the morning and the two of them got him up off the tile between them while he cried and said [i]don’t look at me, Dee, don’t look at me like this[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Twelve years before that of Sunday dinners and Thanksgiving and the dialysis, the plastic chair, the cartoon kidney on the sign."
+  },
+  {
+   "t": "narrate",
+   "text": "And her sister walked in from Airline with her coat wet and knelt down, and their father said [i]there you are[/i], and that was all it took."
+  },
+  {
+   "t": "narrate",
+   "text": "She went into the kitchen and did the dishes. There weren’t any dishes. She washed the clean ones in the drainer. She heard them talking, in the front room, low, her father and her sister, for an hour. She didn’t listen."
+  },
+  {
+   "t": "narrate",
+   "text": "She washed the dishes and dried them and put them away and took them out and washed them again."
+  },
+  {
+   "t": "narrate",
+   "text": "When Esther came back into the kitchen her coat was dry. Delia noticed that. The yellow coat was dry, and there was no water on the floor anymore where she’d stood, not even a mark."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I have to go."
+  },
+  {
+   "t": "narrate",
+   "text": "“Of course you do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Dee.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Go. Go back to your glass house. Go back to him. You’ve done it before.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not like that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then what’s it like?” Delia turned around from the sink. “Tell me what it’s like, Es. You’ve never told me one thing. Not one thing in your whole life."
+  },
+  {
+   "t": "narrate",
+   "text": "You went round and round that tree for a whole summer and I sat on the step and you never told me one thing. You stood in the hall with him and you never told me. You left a letter in French. In French, Esther."
+  },
+  {
+   "t": "narrate",
+   "text": "You knew I couldn’t read it. You knew. So what’s it like? Go ahead. I’m right here. I’ve been right here for forty-three years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s like being the only person awake in a house,” she said. “All the time. Even when he’s there. Even when the baby’s there."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s like I’m the only one awake and everybody else is a dream I’m having, and if I go to sleep it all goes away, and I can’t go to sleep. And then I come here and I’m the dream. I’m the one that goes away.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She put her hands in the pockets of the coat. “That’s what it’s like. You asked.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t say anything."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Did you read it? The letter."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther nodded. Something went across her face that Delia couldn’t read. Relief, or the opposite."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” she said. “That’s okay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she went out the front door, and down the steps, and across the yard in the dark, past the tree, and up Larkspur toward the freeway, toward Airline, with her hands in her pockets,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Delia stood at the window and watched her go until she couldn’t see the coat anymore, and then she went and stood in the empty room at the back of the house in front of the stain on the wall in the shape of a door, and put her hand on it, and it was wet."
+  },
+  {
+   "t": "narrate",
+   "text": "She never told her about the can."
+  },
+  {
+   "t": "narrate",
+   "text": "The second time, their father was dying."
+  },
+  {
+   "t": "narrate",
+   "text": "It was three years later. Delia was forty-six. She’d stopped going to the shop; she’d stopped doing most things."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d moved back into the house on Larkspur, into her own old room, with the trundle bed, and Marcus came over every evening after work at the dealership and they ate dinner at the kitchen table, the two of them and Ray when he could sit up, and there were still six places set."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever taken the other two away. Marisol, when she came, would sit at the end, in the sixth place, the baby’s place, and say [i]who’s this for again?[/i] and Delia would say [i]nobody, eat your rice.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray had had a stroke in March and another one in July. He couldn’t talk anymore, much. He could say [i]Dee[/i]. He could say [i]no[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "He could say [i]hot[/i], and he said it all the time, even in the middle of the night with the unit going full blast and Delia under two blankets in the chair by his bed. [i]Hot. Hot.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hot.[/i] And she’d get up and go and check the thermostat, which he’d taught her to read at six years old, and it would say sixty-eight, and she’d come back and put a wet washcloth on his forehead and say [i]I know, Daddy. I know.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m fixing it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther came on a Tuesday at noon."
+  },
+  {
+   "t": "narrate",
+   "text": "She came in through the kitchen door without knocking, in the yellow coat, wet, and she must have known somehow, because she didn’t stop in the kitchen and she didn’t say anything to Delia,"
+  },
+  {
+   "t": "narrate",
+   "text": "who was at the stove; she went straight down the hall to the front bedroom where Ray was, and Delia heard her stop in the doorway. And then a sound Delia had never heard her sister make. Not crying. Lower than that."
+  },
+  {
+   "t": "narrate",
+   "text": "By the time Delia got there with the spoon still in her hand Esther was in the bed. Not beside it. In it."
+  },
+  {
+   "t": "narrate",
+   "text": "Lying on top of the covers beside their father with her wet coat on, her arm across his chest, her face in his neck, the way she’d done when she was three and had a bad dream, the way Delia had forgotten she’d ever done."
+  },
+  {
+   "t": "narrate",
+   "text": "And Ray’s eyes were open, and he was looking at the ceiling. And his good hand had come up off the blanket and was on Esther’s back, on the wet yellow coat, patting it. Slowly. The way you pat a baby to get it to sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "“Es,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first time in four months he’d said anything but [i]Dee[/i] and [i]no[/i] and [i]hot[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m here, Daddy.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Es.” His mouth worked. His face was gray and the left side of it didn’t move. “Did. You. Find it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t understand. She stood in the doorway with the spoon."
+  },
+  {
+   "t": "narrate",
+   "text": "But Esther did. Esther lifted her head and looked at him, and her face was wet with rain or with something else, and she laughed. A real laugh. In that room."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah, Daddy,” she said. “I found it. There it was.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray closed his eyes. He kept patting her back."
+  },
+  {
+   "t": "narrate",
+   "text": "He died that night. At three in the morning. With both of them there, one on each side of the bed, Delia in the chair and Esther on the floor with her back against the wall and her knees up, the way she’d sat under the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther was supposed to go. Delia knew that; Esther had said so, in the kitchen, at six, standing at the stove where their mother had stood. [i]I can only stay a little while.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]An hour, for me, maybe two, and then I wake up whether I want to or not. I’m already over.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t go. Delia never knew how."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on the floor of their father’s room for fifteen hours, and at some point in the night Delia looked over and saw that Esther’s face had gone gray, a sick gray, sweating, the way people look on the second day of a flu, and her hands were shaking on her knees."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You need to go."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Es, you look like you’re dying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not the one dying,” said Esther, through her teeth. “Stop it. I’m staying. I’m staying this time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she stayed. Until three. Until the breath went out and out and didn’t come back."
+  },
+  {
+   "t": "narrate",
+   "text": "And Delia, who had done this already once, who knew how it went, who was the one who knew how everything went, sat in the chair with her father’s dead hand in hers and watched her sister get up off the floor, gray and shaking, and go to the window, and open it."
+  },
+  {
+   "t": "narrate",
+   "text": "And stand there in the hot wet night air of Houston in August with her eyes closed and her hands on the sill."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "There. Let it out."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she turned around and Delia saw her face and stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "Because her sister was going. Not out the door. Going. The edges of her."
+  },
+  {
+   "t": "narrate",
+   "text": "The yellow coat at the hem, first, and then her hands on the sill, going thin, like a picture on the television when the antenna’s wrong, like the door in the wall had gone, over two hours, into a stain. But fast. In seconds."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Dee. I’m sorry. I’m sorry. I stayed too long."
+  },
+  {
+   "t": "narrate",
+   "text": "And she wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a wet mark on the floor in front of the window, the shape of two feet, and the window was open, and the curtain was moving, and their father was dead in the bed. Delia stood in the room and didn’t scream."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d think about that later too. She didn’t scream. She closed the window. She sat back down in the chair and took her father’s hand again and held it until it was light out, and then she called Marcus."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t come for the funeral. Delia knew she wouldn’t. She wasn’t angry about that one; she’d seen her face."
+  },
+  {
+   "t": "narrate",
+   "text": "But the next time, two years later, three, Delia didn’t know anymore, the years had gone strange since her father, she was angry about everything else."
+  },
+  {
+   "t": "narrate",
+   "text": "“You stayed for him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Dee.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You stayed for him. You never stayed for her. You never stayed for me. Fifteen hours for him and you nearly killed yourself doing it and she asked for you for a week, Es, a whole week, and you couldn’t stay [i]one hour[/i] for her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t know. I told you, I didn’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You didn’t want to know!”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kitchen. Always the kitchen. Delia would think, later, that they’d had every fight of their lives in that kitchen, from the Froot Loops on: every one, at the table, at the stove, in the doorway,"
+  },
+  {
+   "t": "narrate",
+   "text": "with the window over the sink looking out on the carport and the old maroon bicycle, which was still there, which nobody had ever moved, which was rusted solid now, with its tires gone to cracked black rubber and a wasps’ nest in the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther stood at the stove. Delia stood at the sink. Six places on the table between them."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I’m forty-nine. Do you know that? I’m forty-nine years old. Look at me. Look at my hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I’m older than you now. Did you know that? Did you even think about that? You’re the big sister. You were always the big sister. You were born first."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You got the bike, you got the room with the window, you got the French, you got Joel, you got [i]him[/i]. And now look. I’m older than you. I’m your big sister now. I’ve got more gray than you. I’ve got bad knees."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I’ve got Mama’s feet, Es. I’m going to get Mama’s kidneys. And you come in here with your coat wet looking thirty-eight and you stand at her stove."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Thirty-nine."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m thirty-nine,” Esther said. “My birthday was last week. Aria made me a cake. She’s four. It was mostly frosting.” She looked at her sister across the table. “I’m sorry I’m not older, Dee. I’m sorry I’m not as old as you."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d give you every year I’ve got. You know I would. I’d give you every one of them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t keep count. That was the strange thing. She, who had sat on the step and counted, who’d counted the cars and the circles and the breaths, who was her mother’s daughter, didn’t keep count of the visits."
+  },
+  {
+   "t": "narrate",
+   "text": "She couldn’t have said afterward how many there were. A dozen. Fifteen. Twenty."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew they came about every three years; she knew that from Marisol’s children, who were born, and walked, and started school, and lost their teeth, between one yellow coat and the next. She knew the fights got shorter."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew she got older."
+  },
+  {
+   "t": "narrate",
+   "text": "One year Esther came and Delia was in the hospital, with her gallbladder, and Esther sat by the bed for an hour and Delia was asleep the whole time on the morphine and woke up to the wet chair."
+  },
+  {
+   "t": "narrate",
+   "text": "One year she came and said, very fast, standing in the kitchen doorway, that Aria was having dreams. About a hot place with one tree. A city with no end."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d draw it, in crayon, over and over, the freeway and the tree and a little stick figure going round and round it, and she’d say [i]that’s me[/i], and Esther would say [i]no, baby, that’s Mommy[/i], and Aria would say [i]no, it’s me, I’m going round so somebody can see me.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Bring her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why not?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He says not yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“[i]He says.[/i]” Delia slammed a cabinet. “He says. Forty years, Es. He says. He says it’s hot so you’ll want to leave. He says it’s a deadline. He says not yet. Has that man ever said one true thing to you in his life?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” she said. “Once.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "But she wouldn’t say. She went out the door. That was the year Delia was fifty-two. Esther was thirty-nine, still, or forty."
+  },
+  {
+   "t": "narrate",
+   "text": "One year Esther came at Christmas and there was the whole family, Marcus and Marisol and Marisol’s husband Gil and the two boys, and Esther sat at the end of the table in the sixth place, the baby’s place,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Marisol’s younger boy, Teo, who was four, climbed into her lap and asked her why her coat was wet, and she said [i]because I walked through the ocean to get here[/i], and he believed her."
+  },
+  {
+   "t": "narrate",
+   "text": "And then there was a year she came and Delia didn’t recognize her."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch27_visits_b"
+  }
+ ]
+}

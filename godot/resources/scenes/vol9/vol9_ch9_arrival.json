@@ -1,0 +1,384 @@
+{
+ "id": "vol9_ch9_arrival",
+ "vol": 9,
+ "chapter": 9,
+ "type": "chapter",
+ "title": "Arrival",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch9_arrival.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Arrival",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 1. Draft. Do not show anyone.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I came into Por Puesto on the first payday of the month by por puesto, which is the only way the city lets you in."
+  },
+  {
+   "t": "narrate",
+   "text": "The airport is not in the city. Nothing official is in the city."
+  },
+  {
+   "t": "narrate",
+   "text": "The airport is on the far side of the mountain, on a shelf of flat land by the sea, and between it and the valley there is a tunnel, and the tunnel is the city’s mouth. You go in through the teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: describe the terminal. Nobody ever describes the terminal.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The terminal: one long room with a roof like a folded newspaper. A baggage belt turning with nothing on it, and beside it a man asleep across three plastic chairs with his shoes set neatly under his head for a pillow."
+  },
+  {
+   "t": "narrate",
+   "text": "A shrine to the saint of lost luggage, with candles and one child’s sandal."
+  },
+  {
+   "t": "narrate",
+   "text": "A departures board on which every destination had been written in chalk and half of them washed out by rain coming through the roof, so that the flights went to [i]San—[/i] and [i]—ores[/i] and [i]Puerto[/i] and nowhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Four men selling telephone cards for networks that no longer existed. A dog that met every flight and inspected every passenger and chose, as far as I could tell, nobody."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman mopping the same square meter of floor, which did not get cleaner, and which she did not seem to expect to get cleaner. A carnival poster two years out of date, a girl in a sash smiling at something above the camera."
+  },
+  {
+   "t": "narrate",
+   "text": "A clock stopped at twenty past four. A second clock beside it, also stopped at twenty past four, as though the first had needed company."
+  },
+  {
+   "t": "narrate",
+   "text": "I wrote all of it down standing up, with my bag between my feet. I write everything down. It is what I am for."
+  },
+  {
+   "t": "narrate",
+   "text": "At the terminal the vans were lined up nose to tail with their sliding doors open and the girls hanging out of them singing places. I did not know any of the places."
+  },
+  {
+   "t": "narrate",
+   "text": "I chose the van whose girl sang the best, a thin child with a voice like a car alarm, and I paid her, and she looked at the money and then at me and said one word, [i]uno[/i], as if it were a question, and I said yes, one, just me, and she shrugged and let me in."
+  },
+  {
+   "t": "narrate",
+   "text": "We waited forty minutes for the van to fill. I learned later that this was nothing. I learned later that vans have waited days."
+  },
+  {
+   "t": "narrate",
+   "text": "The driver did not get out of his seat the whole forty minutes. He was an old man with a face like a closed hand, and in the mirror his eyes did not blink. I timed them. I gave up at four minutes."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard in front of him stood three plastic saints, a man with a staff, a Virgin in a blue cloak, and a third I could not name,"
+  },
+  {
+   "t": "narrate",
+   "text": "a small brown figure holding something that might have been a key or might have been a fish, and while we waited the third one turned, very slowly, the way a plant turns toward a window, until it was facing me."
+  },
+  {
+   "t": "narrate",
+   "text": "I told myself the van had settled on its springs. Then I wrote down that I had told myself that."
+  },
+  {
+   "t": "narrate",
+   "text": "The passengers, as they came: A woman in a wedding dress with a bouquet of plastic lilies, who told me without being asked that she was being married at eleven at San Judas and that the groom was very handsome and very late."
+  },
+  {
+   "t": "narrate",
+   "text": "A man asleep before he sat down, with a sample case open on his knees full of small white bottles."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy with a block of ice on his shoulder wrapped in a towel that stayed dry the whole way, who did not speak, and who got out in the tunnel, in the dark, at a place where there was no stop, and walked away along the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "One other I did not see well. I sat in the second row."
+  },
+  {
+   "t": "narrate",
+   "text": "And the seat beside me, which stayed empty, although the girl had counted six and taken six fares, and which I watched for the whole journey through the mountain the way you watch a dog you are not sure about."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I have counted the passengers in this paragraph four times and got a different number every time. Leave it. Leave it wrong. It was wrong in the van.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The tunnel is eleven kilometers long. In the middle of it the lights go out. Everyone in the van knew this would happen and nobody told me."
+  },
+  {
+   "t": "narrate",
+   "text": "For about a minute we drove in total dark, and the driver did not slow down, and the bride began quietly to pray, and in the dark I felt the seat beside me take a weight, the way a mattress takes a weight when someone sits on the edge of the bed."
+  },
+  {
+   "t": "narrate",
+   "text": "I did not look. There was nothing to look with."
+  },
+  {
+   "t": "narrate",
+   "text": "I took out the notebook and wrote on my knee without seeing the page, the way people talk in their sleep, and I felt the pencil go on longer than I meant it to, line after line, the letters getting smaller as if they were walking away from me."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside me something was holding out its hand. I knew it the way you know the sea is there at night. Not toward me."
+  },
+  {
+   "t": "narrate",
+   "text": "Past me, toward the front, toward the girl in the door, the way a passenger holds out a fare and waits for someone to take it."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody took it. The bride had stopped praying. The towel on the boy’s ice dripped nothing. Somewhere ahead in the dark the girl began to sing, very softly, not the names of places but a list of numbers, the way a child counts sheep, or money."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the lights came back on and the seat was empty and there was the valley."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: this is where the book starts. Not the airport. The valley.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I closed the notebook without reading what I had written in the dark. I have not read it since. It is in the inside pocket of my jacket as I write this, against my ribs, and it is heavier than paper has any right to be."
+  },
+  {
+   "t": "narrate",
+   "text": "Por Puesto fills a long valley under a jungle mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "From the mouth of the tunnel you see all of it at once, the way you see a face before you see its features: a bowl of light and smoke, hills furred with houses built on houses,"
+  },
+  {
+   "t": "narrate",
+   "text": "the broken arms of overpasses reaching across the gaps and stopping in the air, towers that were never finished standing with their insides open to the weather."
+  },
+  {
+   "t": "narrate",
+   "text": "Above it all the mountain, green-black, wearing a cloud on its head like a hat. And everywhere, threading through it all, the vans, white once, climbing."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 2.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The van let me off in Poblano at a corner where the shutters were painted with the names of dead bookbinders. I had a bag of books that were not mine and the address on a card. I had been carrying the card for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Poblano at noon on payday: candles burning in the windows in full daylight, for saints or for the dead or out of habit, nobody I asked could say which. The smell of hot glue and wax and something sweet frying two streets away."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy with a tray of tapers around his neck who sold me one I did not need because he looked at my bag of books and said, very seriously, [i]for reading in a blackout, señor, the lights go every payday[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "The shutters, rolled down and painted in old gilt and older black: HNOS. ARRIETA, ENCUADERNACIÓN, 1931–1977. VDA. DE QUIROGA, DORADOS A MANO. TALLER EL PLIEGO."
+  },
+  {
+   "t": "narrate",
+   "text": "Under one of them someone had added in chalk, in a child’s hand, [i]y su perro[/i], and his dog. Nobody had rubbed it out. I have since decided that in Poblano nobody rubs anything out. They only bind over it."
+  },
+  {
+   "t": "narrate",
+   "text": "A black cat with a white bib, like a priest’s, sat on the lid of a bin outside the bookbinders’ and watched me read the card."
+  },
+  {
+   "t": "narrate",
+   "text": "When I found the right street he got down and walked ahead of me to the door, tail straight up, as if I were a delivery he had been expecting, and sat on the step and washed one paw and left. I wrote him down."
+  },
+  {
+   "t": "narrate",
+   "text": "I write everything down."
+  },
+  {
+   "t": "narrate",
+   "text": "The yellow door had a brass hand on it, a woman’s hand, holding a small brass ball, and when I knocked, the sound went in a long way."
+  },
+  {
+   "t": "narrate",
+   "text": "The professor is a small man with ink on his fingers and an expression of permanent mild disappointment, as though the world were a manuscript with an error on every page. He read my card. He read it again. He looked at me for a long time over his glasses."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the one who writes,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "I had not told him that. I had not told anyone that."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: it was the ink. He saw the ink on my fingers. Write that it was the ink.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m looking for a book,” I said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Everyone who comes to this door is looking for a book.” He stepped back to let me in. “Most of them are looking for the same one. It isn’t here. You can stay anyway. There’s a room at the top of the house."
+  },
+  {
+   "t": "narrate",
+   "text": "You’ll pay me for it, in advance, and then you can stay until your work is complete.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I paid him. He wrote the amount in a ledger, in red ink, with a capital like a saint’s."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a black ledger, one of a row of identical black ledgers on the shelf behind him, and he blotted the entry and closed it and put it back in its place without looking, the way you put back a book you have put back ten thousand times."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: count the ledgers.[/i] I tried, later. I lost count at thirty, because the light on that shelf is bad, and because every time I reached the end of the row it seemed to have gone on a little further into the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The house is books. The walls are books. The stairs are books with planks laid over them."
+  },
+  {
+   "t": "narrate",
+   "text": "There are books in the bathroom, in the oven, in the empty fireplace, in a piano in the music room that nobody plays, its lid closed over a nest of paperbacks like a coffin over bones. The professor illuminates them."
+  },
+  {
+   "t": "narrate",
+   "text": "That is his work. He sits upstairs at a long table under a green lamp with pots of red and gold and a brush made of three hairs and he paints the first letters of other people’s sentences until they burn."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 3.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The room at the top of the house is narrow and white and has a slope in the ceiling that I have hit my head on four times since noon. A bed."
+  },
+  {
+   "t": "narrate",
+   "text": "A desk under the window, already stacked with somebody else’s books, which the professor said I could move but not reorder."
+  },
+  {
+   "t": "narrate",
+   "text": "The window looks out over the roofs of Poblano, the water tanks and the television aerials and the laundry, toward the mountain, and between here and the mountain three overpasses stand in the haze with their ends broken off in the air, like arms held out to someone who did not come."
+  },
+  {
+   "t": "narrate",
+   "text": "The professor gave me the rules on the stairs. Meals at nine and at nine. The ninth stair speaks, and I am not to take what it says personally. Nothing is to be read in the bath."
+  },
+  {
+   "t": "narrate",
+   "text": "Candles are to be blown out, never pinched, because pinched wicks smoke and smoke gets into the paper and the paper remembers."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who had the room before me?” I asked him."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped on the landing with his hand on the rail and thought about it longer than the question deserved."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody who finished,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: that is a good line. He knows it is a good line. Be careful of a man who knows his lines.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I am not going to write what I came for. Not yet. If I write it down it will be true, and then I will have to find it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "This afternoon, a woman arrived. The professor’s daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "She came in with a camera and a bag and a face like a closed door, and he called me down to meet her, and said [i]I’m not sure what brings her back[/i], and she did not laugh, and I did not laugh, and somewhere in the house something did."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 4. Later. Written in the dark, so this will slope.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I saw the bench. I want that on paper before I can talk myself out of it."
+  },
+  {
+   "t": "narrate",
+   "text": "I was in the doorway of the music room with the pencil behind my ear, because the professor had sent me to find her, and she was at the window with her back to me and her camera up, and the piano was behind her with its lid closed."
+  },
+  {
+   "t": "narrate",
+   "text": "The dust on the lid had slid off in one sheet onto the floor. The dust on the bench was pressed down in the shape of someone sitting. Not a handprint."
+  },
+  {
+   "t": "narrate",
+   "text": "A whole sitting, a narrow one, the weight of a person who keeps their knees together and their hands in their lap and does not want to take up room. Nobody was sitting there. The candle did not lean. And I knew the width of it."
+  },
+  {
+   "t": "narrate",
+   "text": "I had felt that width sit down beside me in the tunnel."
+  },
+  {
+   "t": "narrate",
+   "text": "I asked her if she saw it too."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not answer for a long time. She wound on her film, a small sound like a clock being set, and then she said that she had come back because she keeps seeing it."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not say what [i]it[/i] was. I did not ask. Neither of us wanted to be the one who gave it a shape."
+  },
+  {
+   "t": "narrate",
+   "text": "It is after midnight."
+  },
+  {
+   "t": "narrate",
+   "text": "I am lying on the bed in the room where nobody finished, writing on a page I cannot see, and the drums are still going in the street, and two floors down a brush is moving, and somewhere under that, if I hold my breath, a woman is running water in a small room under the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: she has it too.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch9_arrival_b"
+  }
+ ]
+}

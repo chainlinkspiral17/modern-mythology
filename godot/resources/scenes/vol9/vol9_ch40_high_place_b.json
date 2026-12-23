@@ -1,0 +1,112 @@
+{
+ "id": "vol9_ch40_high_place_b",
+ "vol": 9,
+ "chapter": 40,
+ "type": "chapter",
+ "title": "The High Place",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch40_high_place.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The bird landed just after dark."
+  },
+  {
+   "t": "narrate",
+   "text": "It came down out of the crown of the fallen tree, in a short clumsy glide, the way a leaf slides on a puddle, and landed on the concrete a meter away from him with a scrape of claws, and stood there, swaying, its wings half open as if it had forgotten how to put them away."
+  },
+  {
+   "t": "narrate",
+   "text": "It was small and grey. Young. It had a look Torso knew, the look of something that has been flying badly from roof to roof for two days and a night and has finally run out of roofs."
+  },
+  {
+   "t": "narrate",
+   "text": "It looked at him. He looked at it. Neither of them looked away."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "You too?"
+  },
+  {
+   "t": "narrate",
+   "text": "The bird did not answer. It walked to the edge of the deck beside him, a little stiffly, and looked out at the new road across the gap, at the milk-colored light on it going out, and then it sat down. Not like a bird sits."
+  },
+  {
+   "t": "narrate",
+   "text": "Like a person sits, at the end of a long day, beside someone they have decided to trust."
+  },
+  {
+   "t": "narrate",
+   "text": "He broke a piece off the second banana and put it on the concrete between them. The bird looked at it for a long time, as if it were a question. Then it ate it, all of it, in small furious stabs, and looked at him again, and he broke off another."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s the last of the shopping,” he told it. “After that we’re poor.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The bird ate that too."
+  },
+  {
+   "t": "narrate",
+   "text": "They stayed there all night, the boy and the bird, on the high place at the end of the road, with the fevered city humming below them and the gap in front of them and the wind from the east."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, deep in the night, he heard something in the crown of the tree behind them. Not a bird. Not the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "A slow sound, very regular, like water dripping from a tap into a sink in another room, one drop, and a long wait, and another."
+  },
+  {
+   "t": "narrate",
+   "text": "And with it a cold that came out of the leaves and lay along the deck for a while, the way the cold comes out of a fridge when you open it in the market at noon, and then went away. The bird lifted its head and looked toward it."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso did not look. He had decided, a long time ago, under the stalls, that there were things in Por Puesto you let pass without turning round, and that this was most of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Sometime before dawn the bird sang. It was only a few notes."
+  },
+  {
+   "t": "narrate",
+   "text": "Three of them, rising, each step a little higher than Torso thought it would go, and then a long held note at the top, and then a slide down, like a leaf on a puddle, like a board on smooth concrete, like something coming home."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had never heard it before. He knew it anyway. His feet would have known it, he thought, if he had any."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning, when the light came, there was a wet patch on the concrete behind them, at the edge of the leaves, the size of a hand, shaped like nothing at all, already drying at its edges in the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "He took out his cigarette carton and drew the deck, and the gap, and the new road going out across the valley, and the bird, and at the end of the new road, off the edge of the cardboard, he drew the arrow again, and this time he did not draw a question mark at all."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch41_binder"
+  }
+ ]
+}

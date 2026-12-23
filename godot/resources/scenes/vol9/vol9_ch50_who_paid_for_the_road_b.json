@@ -1,0 +1,230 @@
+{
+ "id": "vol9_ch50_who_paid_for_the_road_b",
+ "vol": 9,
+ "chapter": 50,
+ "type": "chapter",
+ "title": "Who Paid for the Road",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch50_who_paid_for_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The market at two in the morning is a different country. The stalls are shrouded in blue tarps tied down with rope, and the alleys are the bones of the place with the meat stripped off. Cats own it."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam started on the long wall behind the butchers’ row, where the city had already painted over his last mural, a pineapple in sunglasses smoking a cigar, which he had considered his best work."
+  },
+  {
+   "t": "narrate",
+   "text": "Primer first, a long white rectangle like a page. Then the names. He did them in the professor’s style, as near as he could, the capitals big and red and gold, the lower case in black. He did not hurry."
+  },
+  {
+   "t": "narrate",
+   "text": "Hurrying makes drips, and drips make people think you were scared."
+  },
+  {
+   "t": "narrate",
+   "text": "The capitals were the hard part."
+  },
+  {
+   "t": "narrate",
+   "text": "He had sat up with the prints in the TropiArepa kitchen until he could draw an R the way the professor drew an R, the leg of it kicking out like a man stepping off a curb, a little vine of gold curling inside the bowl."
+  },
+  {
+   "t": "narrate",
+   "text": "The professor had made his letters as if each one would be read by a king."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam made his as if each one would be read by a butcher on his way in at five with a side of pork on his shoulder, which was the same thing, if you thought about it, only more honest."
+  },
+  {
+   "t": "narrate",
+   "text": "The gold went on thin and he had to go over it three times before it would sit on the white. The red went on like it had been waiting for him. The black he did fast, small, the lower case, the amounts."
+  },
+  {
+   "t": "narrate",
+   "text": "The amounts were the worst of it. Not the names. Anyone can read a name and shrug. But a number in a column next to a name is a different animal."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted a figure with six zeroes next to the name of a man the city had named a school after, and a figure with seven zeroes next to a company that sold the city its bottled water, and beside the Parade Fund,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the top, he painted the number from the professor’s first page, the one the professor had illuminated in gold as if it were a saint’s feast day, and stepped back, and found he had to sit down on a crate for a minute."
+  },
+  {
+   "t": "narrate",
+   "text": "At a quarter to three the night watchman came down the row."
+  },
+  {
+   "t": "narrate",
+   "text": "Every market in Por Puesto has one, an old man paid by the stallholders’ association to walk the alleys with a flashlight and a machete wrapped in newspaper so nobody can see whether it is sharp."
+  },
+  {
+   "t": "narrate",
+   "text": "This one was called Fermín, and he had a glass eye that he took out at night and kept in his shirt pocket so that it would not get tired, and when he turned his flashlight on the wall he did it with the eye he had left, and read for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“That one,” he said finally, and put the beam on a name halfway down. “That’s my wife’s cousin. He bought her a refrigerator once. I always wondered.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He switched off the flashlight and went on down the row, and at the end of it, where Yaya was keeping watch, they heard him tell her that the alley behind the spice stall had a back way out under the tarp if anybody needed one,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that he was going to sit down in the fish market for an hour and close his good eye, because at his age a man has to rest the one he’s got."
+  },
+  {
+   "t": "narrate",
+   "text": "Under the names he wrote the chorus."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Who paid for the road, who paid for the road,\nwho paid for the concrete and who paid the toll,\nfourteen days and the money runs out,\ncarne, calle, valle, now say it out loud.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya kept lookout at the end of the row with her drumsticks in her back pocket, as if they would help. Lázaro did the second wall, the one behind the tomato women."
+  },
+  {
+   "t": "narrate",
+   "text": "The tomato women, who did not speak to each other, had each separately left a crate in the alley with a bottle of rum in it."
+  },
+  {
+   "t": "narrate",
+   "text": "They drank from neither."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had a rule about drinking before a show, which was that you drank after, and he had another rule about gifts from women who were not speaking to each other, which was that you did not choose between them."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood the two bottles side by side at the foot of Lázaro’s wall, unopened, like a pair of candles, and wrote the second verse above them while Lázaro finished the names."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The fund went out in a leather case,\ncame back as a road with a minister’s face,\nthey sold the river, they sold the hill,\nthey sold the sleep of the kids in the mill.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "What mill?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Doesn’t matter. It rhymes.” Timtam shook the can. “Every song has one line that’s only there to get you to the chorus. That’s that line.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The clinic was the dangerous one, and they did it fastest."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a flight of fourteen steps up to the Clínica del Puente from the road, poured concrete, painted white every year for the inspectors, with a blue handrail. They did not paint the walls."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a guard at the front gate who was asleep in his booth with his cap over his face and a radio on his chest, and they did not want to wake him by standing in his light. They painted the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "One name on each riser, in red and gold, so that anyone who climbed to the door in the morning would have to read the fund one step at a time on the way up, the way you climb a list."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya did the top step herself, on her knees, with her back to the door. The last name on the first page."
+  },
+  {
+   "t": "narrate",
+   "text": "When she stood up there was a light on in a window on the second floor, in the long room where the cots were, and a woman in a nurse’s cap was standing in it, looking down at them."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody moved."
+  },
+  {
+   "t": "narrate",
+   "text": "The nurse looked at the steps for a long time. Then she put her hand flat on the glass, the way you put your hand on the window of a bus that is leaving with someone on it, and took it away, and the light went out."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "Is she calling someone?"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "No. She’s been waiting for someone to call."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The pineapple took twenty minutes. He had painted it twice in his life, once on the TropiArepa shutter when he was nineteen and once on the butchers’ wall, and the city had painted out both."
+  },
+  {
+   "t": "narrate",
+   "text": "He did it again on the shutter, exactly where it had been, in sunglasses, with the cigar, the way the market remembered it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, because he could not help himself, he put a ledger in its hand, open, and a gold pen behind its leaf, and under its feet, very small, in the professor’s capitals: [i]ACCOUNTS RECEIVABLE.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He stood back. Yaya stood beside him with her sticks in her pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s your best work,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was my best work last time.”"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Now it’s got a job."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch50_who_paid_for_the_road_c"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "vol9_ch57_page_eight",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE EIGHT",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE EIGHT",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. SPLASH, NO BORDERS. THE CROWD COMES UP ONTO THE TRUCK. NOT VIOLENTLY. JOYFULLY."
+  },
+  {
+   "t": "narrate",
+   "text": "DOZENS OF THEM, CLIMBING THE SIDES, THE TAILGATE, THE CAB ROOF, IN MASKS, IN APRONS, A JAGUAR, A NUN, THREE SKELETON GIRLS, DEATH ON HIS STILTS LEANING DOWN TO OFFER THE FLAT SHIRT A SWEET."
+  },
+  {
+   "t": "narrate",
+   "text": "THE FLAT SHIRT DISAPPEARS IN THE MIDDLE OF THEM LIKE A STONE IN A RIVER. THE TRUCK IS SO FULL OF PEOPLE YOU CAN’T SEE THE TRUCK."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: no sound effects here. None. Just faces."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. SMALL. INSET. THE FLAT SHIRT, SOMEHOW, BACK ON THE STREET, ON HIS BOTTOM, WITH A CARNIVAL GARLAND OVER HIS HEAD AND A LOLLIPOP IN HIS MOUTH, LOOKING BAFFLED. HIS SHIRT HAS A CREASE IN IT FOR THE FIRST TIME IN HIS LIFE."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. SMALL. INSET. THE SECOND FLAT SHIRT, HALF A BLOCK BACK, WATCHING HIS PARTNER SIT IN THE ROAD WITH A SWEET IN HIS MOUTH. HE LOOKS DOWN AT HIS OWN SLEEVE. HE TAKES OFF HIS PIN. HE PUTS IT IN HIS POCKET."
+  },
+  {
+   "t": "narrate",
+   "text": "HE WALKS AWAY INTO THE CROWD AND WE NEVER SEE HIM AGAIN."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: that’s the one I think about."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. YAYA, ON TOP OF A STRANGER’S SHOULDERS, STICKS RAISED."
+  },
+  {
+   "t": "narrate",
+   "text": "YAYA: Four! Five! Six! Seven!"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. THE TRUCK, MOVING AGAIN, SLOWLY, UNDER ALL THOSE PEOPLE. A GRANDMOTHER IN A SEQUINED HEADDRESS HAS THE MICROPHONE AND IS SINGING “PLANCHADO BLUES” INTO IT IN A KEY THAT DOES NOT EXIST."
+  },
+  {
+   "t": "narrate",
+   "text": "WILMER HAS GIVEN ONE OF HIS COWBELLS TO A SKELETON GIRL AND THEY ARE PLAYING IT TOGETHER, ONE STICK EACH, PERFECTLY, IN TIME, FOR THE FIRST TIME ALL NIGHT."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 6. CLOSE ON TIMTAM, IN THE MIDDLE OF IT, NOT SINGING. LISTENING."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: People keep asking why we never play “Six Seats.”"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: I dreamed it. A van with six seats and one of them empty and everybody looking at the empty one. I woke up humming. I’ve had it since payday, tune and words, and I’m not singing it to anybody until I know who’s sitting there."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: you can’t draw a song you haven’t sung. Leave a gap in the panel border here. Just a small one. Like a door."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_nine"
+  }
+ ]
+}

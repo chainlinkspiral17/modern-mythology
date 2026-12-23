@@ -1,0 +1,150 @@
+{
+ "id": "vol9_ch7_grill_b",
+ "vol": 9,
+ "chapter": 7,
+ "type": "chapter",
+ "title": "Grill",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch7_grill.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]From the RUTA 99 zine, the page that goes in every issue, photocopied so many times the letters have gone furry:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[b]HOW TO BE IN RUTA 99[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Be back by payday. Nobody cares where you were.\n2. The bus stops anywhere. So do we. A church hall, a bar with no name, a wedding where the bride ran off, a fish market at five in the morning. If there are people and a wall, there is a gig."
+  },
+  {
+   "t": "narrate",
+   "text": "3. Yaya drives. Do not discuss this.\n4. Lázaro’s bass lives in a bin bag. Do not throw out the bin bag.\n5. Timtam writes the songs and the songs are not about anybody. (The songs are about everybody. He is lying.)"
+  },
+  {
+   "t": "narrate",
+   "text": "6. Get paid if you can. If you can’t, get fed. If you can’t get fed, get a story. A story is worth an arepa in any town in the valley and two on the coast.\n7. Never play the new one first."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya played the way she drove and drove the way she argued, hard and on the beat and slightly ahead of everyone else, and she had a laugh that went off like a dropped tray."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been the best drummer in their year at school and had been told by a music teacher that girls played the marimba, and had spent the fifteen years since proving him wrong on every bucket in the valley."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro was the opposite. Lázaro was long and slow and kind and never in a hurry, and played the bass the way a man walks home from a funeral,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he had a way of watching Yaya count the band in that everybody in the market had noticed and nobody mentioned, least of all Yaya, who had decided long ago that it was the most restful thing about him."
+  },
+  {
+   "t": "narrate",
+   "text": "They worked on the new one. It didn’t have words yet. It had a riff that went round and round like a van looking for a parking space, and a place in the middle where everything stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "The stop was the problem."
+  },
+  {
+   "t": "narrate",
+   "text": "They played up to it and stopped, and the silence sat in the kitchen with them among the stacked crates of plantains and the cold flat-top and the smell of old oil, and none of them could find the way out the other side."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya tried coming back in on the snare like a door slamming. Lázaro tried walking back in, low, one note at a time, like a man feeling for the light switch. Timtam tried nothing, which was worse."
+  },
+  {
+   "t": "narrate",
+   "text": "Each time, at the stop, he found himself listening, not to the silence but to something inside it, a sound just under hearing, like an engine idling three streets away, waiting for someone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Again,” said Yaya, and counted it in, and they went round, and stopped, and listened."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, the market had gone dark except for one bulb over the bratwurst stall."
+  },
+  {
+   "t": "narrate",
+   "text": "A por puesto went down the aisle road very slowly with its door open and nobody in it but the driver and a girl, and the girl was not singing, and Timtam, who was looking through the gap in the shutters, thought for a moment that she was looking back at him, counting."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "What’s it called?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Six Seats.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why six?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam didn’t know. He had dreamed it, a van with six seats and one of them empty, and he had woken up humming. He sang the first line that came, which was nonsense, and then the second, which was not."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Six seats and a sliding door,\nthe driver says he’s seen you before,\npay your fare and hold your ground,\nthe van don’t leave till the last one’s found.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya did not stop. She went round the riff twice more under the words, quieter, the brushes now instead of the sticks, as though the song were asleep and she did not want to wake it."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro stopped playing. “That’s dark, man.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a love song.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked out through the gap in the shutters at the pineapple on the wall in the streetlight, still wet, still his, for now. Across the aisle Stuttgart’s father was hosing down the bratwurst stall and Stuttgart himself was nowhere."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ask me after the tour,” he said."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch8_touch"
+  }
+ ]
+}

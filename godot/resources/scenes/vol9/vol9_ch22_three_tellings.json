@@ -1,0 +1,232 @@
+{
+ "id": "vol9_ch22_three_tellings",
+ "vol": 9,
+ "chapter": 22,
+ "type": "chapter",
+ "title": "Three Tellings",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch22_three_tellings.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Three Tellings",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "On the third night of the fortnight three people got into Don Ezequiel’s van one after another at three different stops, and each of them, before they got out, told La Colectora about La Tierra de Leche y Miel."
+  },
+  {
+   "t": "narrate",
+   "text": "None of them had been asked. That is how it works in a van."
+  },
+  {
+   "t": "narrate",
+   "text": "You put enough strangers knee to knee in the dark with their bags on their laps and the city sliding past, and sooner or later someone tells a story to fill the space, and once one story has been told the next person feels the space it left and fills that too."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried ten thousand stories that way. Most of them were about money or love or the government, which in Por Puesto is one story told three ways."
+  },
+  {
+   "t": "narrate",
+   "text": "These were about the skatepark, and we do not know why, except that something in the city that week had started to lean in that direction, the way a crowd leans before it moves."
+  },
+  {
+   "t": "narrate",
+   "text": "We could give you the others."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried the man who sold his shadow to a portrait studio in Barrio Espejo and rode home at noon leaving no mark on the road, and asked for his money back, and was refused, because a sale is a sale."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried a woman who won the lottery on three paydays running and lost it on three paydays running and swore to us it was the same money every time, she recognized the notes."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried a mariachi with no voice who mimed to a cassette, and a priest who confessed to the cassette, and a boy who saw the president buying cigarettes at a kiosk in La Hondonada in a year when there was no president."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried a coffin, once, on the roof rack, in the rain, with the mourners inside paying full fare and the deceased riding free, which La Colectora has never forgiven."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried the same three stories so many times that the seats have learned them and creak in the right places."
+  },
+  {
+   "t": "narrate",
+   "text": "The third night of the fortnight is the quietest."
+  },
+  {
+   "t": "narrate",
+   "text": "The money of payday has been drunk or sent home or stolen, the money of the next payday is eleven days away, and the city sits in between like a man between two meals, patient, a little light-headed, telling itself things."
+  },
+  {
+   "t": "narrate",
+   "text": "The bars on the overpass ramps are shut. The parades have gone back into their cupboards."
+  },
+  {
+   "t": "narrate",
+   "text": "The wind comes down off the mountain from the east, smelling of wet leaves and something burning a long way off, and the vans run nearly empty, and the people who do ride them sit very close to the windows, as if to be nearer the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller was aboard for all three, with his wardrobe of parrots on his knees taking up two seats, which he had paid for, in coins he counted out of the parrots’ water dish one at a time and wiped on his trouser leg."
+  },
+  {
+   "t": "narrate",
+   "text": "On top of the wardrobe, tied on with string, rode a small cage with nothing in it, its door propped open with a matchstick, the way you leave a door open for someone who is late."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sleeping Salesman was on the back bench with his sample case open, snoring. The case held two hundred small bottles in velvet rows, each with a smiling child on the label."
+  },
+  {
+   "t": "narrate",
+   "text": "He has been asleep on our back bench for as long as we have had a back bench. He gets on asleep and gets off asleep, and somewhere in between he sells, because at the stand each dawn his case is lighter."
+  },
+  {
+   "t": "narrate",
+   "text": "Neither of them said anything. The parrots said a great deal."
+  },
+  {
+   "t": "narrate",
+   "text": "They said [i]HEALTHY A FOR[/i] and [i]GATE AT PRESENT[/i] and, once, very clearly, in the voice of a woman calling a child in from a street, [i]TOO LATE NOW[/i], and then they sulked, because nobody laughed."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The grandmother got on at Escalones, at the bottom of the stairs, with a basket of washing on her head."
+  },
+  {
+   "t": "narrate",
+   "text": "Escalones at night is a wall of small lights going up into the cloud, one window above another, with the stairs between them lit by single bulbs on wires, so that the whole hill looks like a tall building with its front taken off."
+  },
+  {
+   "t": "narrate",
+   "text": "Washing hangs across the steps from house to house. Radios argue."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere at the top, a thousand steps up or three hundred and seventy-three, depending on who counted and what they were carrying, a dog barks at the van every night and has done so for nine years, and La Colectora barks back."
+  },
+  {
+   "t": "narrate",
+   "text": "The grandmother came down the last flight sideways, one hand on the rail and the basket steady on her head as a bell in a tower, and stepped off the bottom step into the van without stopping, the way people do who have been getting into vans since before there were doors."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat in the front row and arranged her skirt and said to nobody, to the windscreen, to the saints:"
+  },
+  {
+   "t": "narrate",
+   "text": "“La Tierra de Leche y Miel was a field. Before any of this.” She meant the city. “My grandmother’s grandmother kept goats there."
+  },
+  {
+   "t": "narrate",
+   "text": "It was up on the shoulder of the mountain where the cloud sits, and it was so green that the goats gave milk like cream and the bees made honey from the flowers in the cracks of the rocks,"
+  },
+  {
+   "t": "narrate",
+   "text": "and people walked up from the valley on feast days to drink the milk and eat the honey and lie in the grass and look at the sky. That’s all it was. A place to lie down."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the men came and said it was too good to waste on goats, and they put a road through it, and the road was never finished, and the goats were eaten, and the grass was poured over."
+  },
+  {
+   "t": "narrate",
+   "text": "And the people who used to go up there on feast days, they kept going, out of habit, to the end of the road, and stood there, and looked at where the field had been, and that’s why we say it."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s why when something’s lost we say it’s gone to Leche y Miel.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was quiet for two stops. The basket sat on her knees now, and her hands sat on the basket, brown and folded and enormous, the knuckles like the knots in a rope."
+  },
+  {
+   "t": "narrate",
+   "text": "“The goats had names,” she said. “The first one was called La Ministra, because she ate everything and gave nothing back."
+  },
+  {
+   "t": "narrate",
+   "text": "My grandmother’s grandmother used to take bread up on the feast of the Assumption, and the honey was so thick you couldn’t pour it, you had to cut it, and the children slept in the grass in the afternoon with their mouths open and the bees walked in and out and nobody was ever stung."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s what she told my grandmother. My grandmother told me. Now I’ve told you.” She looked at La Colectora for the first time. “So now it’s yours. Don’t lose it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She got off at Poblano. She did not pay. La Colectora did not ask her to."
+  },
+  {
+   "t": "narrate",
+   "text": "Women from the stairs do not pay for the ride down; that is older than the route and older than the van, and comes, they say, from the time when the stairs had a mule instead of us, and the mule would not take money, only bread."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Between Poblano and the Plaza the van ran with nobody talking."
+  },
+  {
+   "t": "narrate",
+   "text": "This is the stretch along the bottom of the avenue where the street lamps are on one side only, and the dark side belongs to the works: the hoardings with the road and the sun on them,"
+  },
+  {
+   "t": "narrate",
+   "text": "the stacked pipes, the yellow machines asleep with their buckets on the ground like dogs with their chins on their paws."
+  },
+  {
+   "t": "narrate",
+   "text": "In the headlights the orange flags along the fence lit one after another and went out, lit and went out, a long fuse burning toward La Costilla. Outside the clinic the queue had gone home. The floodlight was off."
+  },
+  {
+   "t": "narrate",
+   "text": "Paper cups were blowing along the gutter in the wind from the east, hundreds of them, small and white, rolling and stopping and rolling, as if the street were trying to count them and kept losing its place."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel drove with his wrists over the wheel. On the dashboard the three saints faced forward."
+  },
+  {
+   "t": "narrate",
+   "text": "They are plaster, a hand high, glued down with something from the hardware market that would hold a door to a wall, and they face forward when the road is only a road."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch22_three_tellings_b"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "vol9_ch13_thousand_steps_c",
+ "vol": 9,
+ "chapter": 13,
+ "type": "chapter",
+ "title": "A Thousand Steps",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch13_thousand_steps.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]From Torso’s map, second entry:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "PLAZA (skaters, liars). SWORD (rode it. Flaco combs instead of clapping). STAIRS (373, then gave up. Chispa cried. Not her fault). CAYETANO (bottle, 20 yrs). TOP (laundry. Not laundry)."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside LECHE Y MIEL, three arrows now, pointing three ways: UP. UNDER. ROAD."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_1"
+  }
+ ]
+}

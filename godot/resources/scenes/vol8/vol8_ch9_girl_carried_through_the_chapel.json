@@ -1,0 +1,638 @@
+{
+ "id": "vol8_ch9_girl_carried_through_the_chapel",
+ "vol": 8,
+ "chapter": 9,
+ "type": "chapter",
+ "title": "The Girl Carried Through the Chapel",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch9_girl_carried_through_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Girl Carried Through the Chapel",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Bea Lund’s father stopped singing the year the new bell went into the chapel, before she was born, and she grew up in a house where a man hummed under his breath at the sink and then caught himself and stopped, every night, like somebody stepping back from the edge of a pier."
+  },
+  {
+   "t": "narrate",
+   "text": "Tomas Lund had been the best voice in Small Wood. Everybody said so, the way they said the bell buoy rang and the tide came in."
+  },
+  {
+   "t": "narrate",
+   "text": "He had sung at the front of the chapel every Sunday since he was a boy, standing up beside the organ with his hands folded on his stomach, and the congregation had sung along behind him the way a boat goes along behind a tug."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the man in the glass house paid for a new bell."
+  },
+  {
+   "t": "narrate",
+   "text": "It went up into the tower in the eleventh year, a beautiful bell, bigger than the old one, and the first Sunday it rang Tomas Lund stood up beside the organ and opened his mouth and found that he couldn’t find the note."
+  },
+  {
+   "t": "narrate",
+   "text": "The bell was in a key that wasn’t there. Not a key he didn’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "A key that wasn’t, that went between the keys like a draft goes between the boards of a floor, and every hymn the old organist played sounded, under it, a little wrong,"
+  },
+  {
+   "t": "narrate",
+   "text": "like a picture hung a quarter inch off level, and Tomas Lund stood there with his mouth open and nothing coming out, and sat down, and never stood up to sing again."
+  },
+  {
+   "t": "narrate",
+   "text": "He started again in the end, a little, after the man left town. On the step of the glass house in the evenings, to Beatriz Ocampo, who wouldn’t marry him."
+  },
+  {
+   "t": "narrate",
+   "text": "He sang to her in a voice that was only ordinary, and Bea, who was a girl then, used to follow him up the north road and sit in the long grass by the crooked fence post and listen. He sang beautifully. He didn’t think so."
+  },
+  {
+   "t": "narrate",
+   "text": "He was singing in the old keys, the ones that were there, and the bell in the chapel tower would ring the hour while he sang and cut across him like a knife through string, and he’d stop, and wait, and start again."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why don’t you sing in its key?” Bea asked him once, on the way home in the dark. She was nine. “The bell’s?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her father laughed. It was the only bitter laugh she ever heard from him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because there isn’t one, Bea-bee,” he said. “That’s the trouble. It’s not a key. It’s a man.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She found it when she was fourteen."
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel was always open. It was the kind of chapel you could go into on a Tuesday afternoon with the light coming through the round window over the altar and nobody there, and sit in the back pew, and nobody would ask you why."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea went most afternoons. She went for the window. Everybody in Small Wood went for the window, by then, whether they would say so or not: the great round window of two hundred and fifty-six colors,"
+  },
+  {
+   "t": "narrate",
+   "text": "every one on Miss Halvorsen’s chart, and in the middle of it a girl in a yellow coat with blue hair, standing in a field of flowers or stars, with her face turned away. There were candles on the sill under her."
+  },
+  {
+   "t": "narrate",
+   "text": "A row of them, always lit. There were notes, folded small, tucked between the candles. [i]Come home. Come soon.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]We’ve been good.[/i] A woman from Bay Street came at six every morning and knelt in the aisle, though nobody knelt in that chapel, it wasn’t that kind of chapel, and the minister had asked her to stop and she wouldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea didn’t kneel. She didn’t pray. She didn’t know what you were supposed to pray to the girl for. She sat in the back pew and looked at the window and waited, the way you’d wait for somebody to turn around."
+  },
+  {
+   "t": "narrate",
+   "text": "That afternoon the old organist had left the loft unlocked. Bea went up. She had never been up before. It was a narrow stair behind the vestry, and a narrow loft with a rail, and the organ, which was older than anybody,"
+  },
+  {
+   "t": "narrate",
+   "text": "with three keyboards and a wall of stops with names on little ivory tags in a hand nobody could read anymore, and pipes going up into the dark under the roof like the ribs of something enormous lying on its back."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat down on the bench. She put her hands on the keys. She didn’t know how to play."
+  },
+  {
+   "t": "narrate",
+   "text": "She pressed one, and the chapel filled with a sound so big and so low that she felt it in her teeth, and she took her hand away, terrified, and the sound went on a moment after, the way a bell does, and then died."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the bell in the tower rang four o’clock."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard it the way her father heard it. The wrong key, the key that wasn’t, going between the notes like a draft."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on the organ bench in the loft with her hands in her lap and listened to the four strokes go out over the town and die, and in the silence after, without deciding to, she put her hand back on the keyboard. Not on a key."
+  },
+  {
+   "t": "narrate",
+   "text": "Between two keys. On the crack between a white one and the black one beside it, where there was nothing, where nobody had ever put a finger because there was nothing there to press."
+  },
+  {
+   "t": "narrate",
+   "text": "She pressed it."
+  },
+  {
+   "t": "narrate",
+   "text": "The organ played the bell."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the bell’s note. There was no note. The bell."
+  },
+  {
+   "t": "narrate",
+   "text": "The thing the bell was, the draft between the boards, the picture a quarter inch off level, came out of the pipes over her head into the empty chapel and filled it, and the light through the round window seemed to shift, very slightly, the way light shifts on water when a cloud moves,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the girl in the yellow coat stood in her field with her face turned away, and Bea Lund sat on the bench with her finger in the crack between two keys and her heart going and understood that she had found a door in a wall that everybody in Small Wood had been leaning on all their lives."
+  },
+  {
+   "t": "narrate",
+   "text": "She told her father that night. She played it for him, the next day, after the chapel had emptied. He stood at the rail of the loft and listened, with his hands folded on his stomach the way he used to stand to sing."
+  },
+  {
+   "t": "narrate",
+   "text": "When she stopped, he didn’t say anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do it again,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She did. And Tomas Lund, who had not sung in that chapel in twenty-eight years, opened his mouth, and sang. Into the crack. Into the key that wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice went into it the way water goes into the gap between two stones, and found the shape of it, and filled it, and it was the most beautiful thing Bea had ever heard in her life,"
+  },
+  {
+   "t": "narrate",
+   "text": "and her father stood at the rail of the loft with tears running down into his collar and sang the old hymn in the new key, the bell’s key, the man’s key, all the way to the end."
+  },
+  {
+   "t": "narrate",
+   "text": "“There,” he said, when it was done. He wiped his face. “There. Now I know where he put it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He lived fourteen more years. He sang every Sunday until he couldn’t, and Bea played, and the congregation tried to follow them and mostly couldn’t, because nobody else could find the key,"
+  },
+  {
+   "t": "narrate",
+   "text": "but they sat in the pews with their faces turned up and listened, and some of them cried, and the woman from Bay Street knelt in the aisle and the minister didn’t ask her to stop anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea was the organist for forty-one years. Nobody gave her the job. The old organist simply stopped coming one Sunday, and Bea was already in the loft, and that was that."
+  },
+  {
+   "t": "narrate",
+   "text": "She played in the bell’s key and nobody else could. That was her life. That and the window."
+  },
+  {
+   "t": "narrate",
+   "text": "She came every afternoon and sat in the back pew, and every morning at six she came and unlocked the loft and practiced, and the woman from Bay Street came at six too and knelt in the aisle,"
+  },
+  {
+   "t": "narrate",
+   "text": "and for forty years they were the only two people in the chapel at six in the morning, one up in the loft and one down on her knees, and they never said a word to each other."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman from Bay Street was named Hester Brandt."
+  },
+  {
+   "t": "narrate",
+   "text": "She was the granddaughter of the baker who had made the cake of sugar glass for the raising of the glass house, and the daughter of Greta Brandt, who had wanted to paint and had stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea knew that because everybody knew everything in Small Wood. She didn’t know why Hester knelt."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew that Hester had dark hair going gray at the temples and wore the same brown coat every morning, winter and summer, and that she knelt with her hands flat on the floor in front of her instead of folded, as if she were holding the floor down,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that once, in the ninth year Bea had been at the organ, Hester had looked up from the aisle at the loft, while Bea was playing, and their eyes had met, and Hester had looked back down so quickly it was like a door slammed in the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea thought about that look for thirty-two years."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t tell anybody. There was nobody to tell."
+  },
+  {
+   "t": "narrate",
+   "text": "She lived with her mother on Gull Lane in the house she was born in, and her mother got old, and Bea fed her and bathed her and read to her and played the hymns on the upright in the front room for her in the ordinary keys,"
+  },
+  {
+   "t": "narrate",
+   "text": "because her mother couldn’t stand the other one, and on Sundays Bea climbed the narrow stair to the loft and put her finger in the crack between the keys and the whole town turned its face up."
+  },
+  {
+   "t": "narrate",
+   "text": "The three strangers came in the seventy-fifth year. Everybody knows that part. The painter and the one with the beard and the one with the skateboard. They didn’t come to the chapel much."
+  },
+  {
+   "t": "narrate",
+   "text": "The painter came once, to paint it, and sat in the back pew for an afternoon with his easel in the aisle, talking, and when he looked up at the window his face did something that Bea, watching from the loft, couldn’t name and couldn’t forget."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he stopped talking. That was the only time anybody in Small Wood ever saw him stop talking without being asked."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the girl in the yellow coat for a long time with his brush in his hand, and then he packed up his easel and went out, and the painting he made of the chapel had the window in it very small, done in a few strokes, so you could barely see there was a girl in it at all."
+  },
+  {
+   "t": "narrate",
+   "text": "The one with the skateboard came once too."
+  },
+  {
+   "t": "narrate",
+   "text": "He came on a Sunday and sat in the back pew and listened to Bea play in the bell’s key, and afterward he came up the narrow stair to the loft, which nobody ever did, and stood at the rail, and said, “How’d you find that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Bea told him. The crack between the keys."
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. “Of course,” he said. “Of course it’s in the crack.” And then he looked at her for a long moment, and something in his face changed, and when he spoke again it wasn’t his voice. It was a woman’s."
+  },
+  {
+   "t": "narrate",
+   "text": "Low and tired and amused, the voice of somebody who has been up all night with a sick child."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’ve got a good ear, honey,” said the voice. “Better than his. He put that there without knowing he did. You’re the only one who heard it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Bea held very still on the bench."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who are you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Joan,” said the voice. “I’m just riding along.” The skateboard one’s face, which was not quite his face, looked down at the keys, at the crack, at Bea’s hands. “Listen to me. You’re going to play for her. Not now. Soon."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re going to bring her in, and you’re going to be up here, and you’re going to play the key, and everybody down there is going to want to go down on the floor. You stay on the bench. Whatever happens."
+  },
+  {
+   "t": "narrate",
+   "text": "You keep your hands on the keys and you stay up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Bring who in?”"
+  },
+  {
+   "t": "narrate",
+   "text": "But the skateboard one was blinking, and rubbing his eyes, and saying, “Sorry. Sorry, that happens. Did I say something weird?” in his own voice, and Bea said no, and he went back down the stair."
+  },
+  {
+   "t": "narrate",
+   "text": "They brought her in on a Sunday in the autumn of the eighty-first year."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea would remember the date for the rest of her life, though she would never again be able to see the calendar it was written on. It was the morning of the last Sunday before the three of them left."
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel was full, the way it was always full now, every pew, people standing at the back and along the walls under the windows. The candles were lit on the sill under the girl."
+  },
+  {
+   "t": "narrate",
+   "text": "Hester Brandt was in the aisle on her knees with her hands flat on the floor, because it was six o’clock, and the service wasn’t until ten, but people had come early, they had been coming earlier and earlier for years, the way people come early to see a boat come in."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea was in the loft. She had been practicing."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard them before she saw them, the way you hear rain before it reaches you: a sound coming up Front Street from the waterfront, a lot of feet, and under the feet a sound she didn’t know, a low sound, a hum, like a wire in the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the doors at the back of the chapel opened, both of them, all the way, and the morning came in, gray, and wet, and smelling of the bay, and the three strangers came in with it."
+  },
+  {
+   "t": "narrate",
+   "text": "They were carrying a door."
+  },
+  {
+   "t": "narrate",
+   "text": "It was an old wooden door, gray with weather, with a rusted latch, and Bea knew it a moment later from the loft, because everybody in Small Wood knew it: the door of the shed at the end of the pier, the Gaunt Man’s door, with the lock that had never worked."
+  },
+  {
+   "t": "narrate",
+   "text": "They had taken it off its hinges. They held it flat between them like a stretcher, the painter at the front and the bearded one and the skateboard one at the back, and they were wet. Soaked through."
+  },
+  {
+   "t": "narrate",
+   "text": "Their T-shirts stuck to them and their hair was plastered to their faces and water ran off them onto the floor of the aisle in long dark lines, and they walked slowly, very slowly, the way you walk carrying something you can’t afford to drop."
+  },
+  {
+   "t": "narrate",
+   "text": "On the door there was a girl."
+  },
+  {
+   "t": "narrate",
+   "text": "She was small. Nine or ten, maybe. She lay on her back on the gray boards of the Gaunt Man’s door with her arms at her sides, and she was wet too, wetter than they were, as if she had been in the water much longer,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she was wearing a yellow coat, and her hair, which was spread out over the boards around her head and hanging over the edge of the door and dripping on the floor, was blue."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea couldn’t see her face. The hair was over it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Gaunt Man was walking behind them. Bea had never seen him off the pier. Nobody had."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked behind the door with his long hands folded in front of him and his head bowed, in his long coat, and he was the only one in the procession who wasn’t wet, and he was the only one who wasn’t looking at the girl."
+  },
+  {
+   "t": "narrate",
+   "text": "He was looking at the floor. His lips were moving. Bea, in the loft, couldn’t hear what he was saying."
+  },
+  {
+   "t": "narrate",
+   "text": "Later, much later, a boy who had been standing at the end of a pew near the aisle told her that it was two words, over and over, under his breath, the whole length of the chapel: [i]Not yet. Not yet. Not yet.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel had gone completely silent. Hundreds of people, and not a sound but the water running off the three men onto the floor. Hester Brandt, in the aisle, had lifted her head. She was looking at the door coming toward her."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t move out of the way."
+  },
+  {
+   "t": "narrate",
+   "text": "The three men stopped in front of her, because they had to, and stood there with the door between them, dripping, and Hester looked up at the girl on the door, and the girl’s blue hair hung down over the edge of the boards a few inches from Hester’s face, dripping on her, and Hester didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the skateboard one looked up at the loft. At Bea."
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "neutral",
+   "text": "Play, honey."
+  },
+  {
+   "t": "narrate",
+   "text": "She played."
+  },
+  {
+   "t": "narrate",
+   "text": "She put her finger in the crack between the keys and pressed, and the bell’s key came out of the pipes and filled the chapel, the draft between the boards,"
+  },
+  {
+   "t": "narrate",
+   "text": "the picture off level, and the light through the round window moved the way it did when she played it, the way light moves on water, and then it did something it had never done."
+  },
+  {
+   "t": "narrate",
+   "text": "It came down."
+  },
+  {
+   "t": "narrate",
+   "text": "The two hundred and fifty-six colors of the window came down out of the glass in a long slanting column of light, through the dust, through the candle smoke, and lay across the aisle, and across the three men and the door between them, and across the girl."
+  },
+  {
+   "t": "narrate",
+   "text": "And the three men began to sing."
+  },
+  {
+   "t": "narrate",
+   "text": "Not in their voices. All three of them, at once, opening their mouths in the column of colored light with the water running off them, and what came out was one voice, a woman’s,"
+  },
+  {
+   "t": "narrate",
+   "text": "low and tired and huge, singing in the bell’s key, the man’s key, the key that wasn’t, singing with Bea’s organ as if they had practiced it together for years. There were no words."
+  },
+  {
+   "t": "narrate",
+   "text": "Or the words were in a language that wasn’t any language, the way the music on the white records at Sharp used to be. It was a lullaby. Bea knew it was a lullaby the way you know a knock is a knock."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the song you sing to a child when the child has had a bad dream and woken up in the dark and doesn’t know where she is."
+  },
+  {
+   "t": "narrate",
+   "text": "And the chapel went down."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all at once. Like grass in a wind, from the front. The people in the front pews first, sliding off the pews onto their knees in the aisle and between the rows, their faces turned up to the girl on the door. Then the next rows."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the ones along the walls. Bea watched it go from the loft. Hundreds of people going down on their knees in the colored light, and the sound of it, knees on the old wooden floor, like a long roll of thunder very far away,"
+  },
+  {
+   "t": "narrate",
+   "text": "and their hands coming up, their faces coming up, toward the girl, and their mouths open, singing too now, trying to, trying to find the key."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw Pearl Pruitt. Pearl was standing in the middle of the chapel by the end of a pew with everybody going down around her, and Pearl’s face was white, and her hands were in fists, and she was standing up. She was the only one."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the middle of the kneeling town like a post in a flood, with her little boy on her hip, and her eyes shut, and her mouth shut, and she didn’t go down."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea kept playing. Her finger in the crack. The column of light. The song."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the girl on the door turned her head."
+  },
+  {
+   "t": "narrate",
+   "text": "Just a little. The blue hair slid off her face. And Bea, from the loft, couldn’t see it, she was too high, the angle was wrong, she would be grateful for that angle for the rest of her life, but she saw Hester Brandt see it."
+  },
+  {
+   "t": "narrate",
+   "text": "Hester, in the aisle, a few inches from the girl’s face. Bea saw Hester’s face change as she looked."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw it go open, the way her father’s had gone open when he found the key, the way a face goes when somebody has waited a whole life for a thing and it is there, and it is more than they waited for, and it is looking at them."
+  },
+  {
+   "t": "narrate",
+   "text": "And then she saw Hester’s face go."
+  },
+  {
+   "t": "narrate",
+   "text": "Not hurt. Not torn. Go. The way the writing went off the little scrap of paper beside Miss Halvorsen’s chart, people said, a long time ago: not faded, gone, as if it had never been."
+  },
+  {
+   "t": "narrate",
+   "text": "Hester Brandt’s face went smooth, from the forehead down, like sand when a wave goes over it, and there was nothing there. A shape. The shape of a face, with the light on it. No eyes. No mouth. Nothing for the eye to hold."
+  },
+  {
+   "t": "narrate",
+   "text": "All over the chapel it was happening. Bea could see it. The kneelers in the front pews. The ones whose faces had come up highest, who had looked longest, who had wanted it most."
+  },
+  {
+   "t": "narrate",
+   "text": "One after another, their faces going smooth in the colored light, and none of them screaming, because they had nothing to scream with, and none of them seeming to know, still kneeling, still turned up toward the girl, singing without mouths."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You stay on the bench,[/i] Joan had said. [i]Whatever happens.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Bea Lund took her hands off the keys."
+  },
+  {
+   "t": "narrate",
+   "text": "The bell’s key stopped. The column of light shivered."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood up from the bench, and went to the rail of the loft, and looked down at the aisle, at Hester Brandt kneeling with no face in front of the dead girl on the Gaunt Man’s door,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the woman she had watched every morning for forty years and never said a word to, and Bea knew, the way you know a knock is a knock, that she was not going to let Hester be down there by herself."
+  },
+  {
+   "t": "narrate",
+   "text": "She went down the narrow stair. She went down the aisle, through the kneeling town, in the shivering light, to where Hester was. And she knelt down beside her on the wet floor, and put her hand flat on the floor next to Hester’s hand, and looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw the girl’s face."
+  },
+  {
+   "t": "narrate",
+   "text": "She has never been able to say what it was like. Nobody who saw it has. Not because they lost their mouths; they find ways to speak. Because there isn’t anything to say it with."
+  },
+  {
+   "t": "narrate",
+   "text": "The closest Bea ever came, years later, was to say that it was the face of somebody who had not decided yet what she looked like. That it was every face at once, and none, the way the bell’s key was every note and none."
+  },
+  {
+   "t": "narrate",
+   "text": "That it was looking at her."
+  },
+  {
+   "t": "narrate",
+   "text": "That it was a child’s face, and it was afraid, and it was kind, and that it saw her, Bea Lund, the organist, all of her, every afternoon in the back pew and every morning in the loft and every hymn played in the ordinary keys for her mother in the front room, and that it was sorry."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she couldn’t see anything at all, because she didn’t have anything to see with."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl went into the window. That’s what the ones who stood say, the few of them. Pearl Pruitt says it, when she says anything, which is almost never."
+  },
+  {
+   "t": "narrate",
+   "text": "The three men laid the door down on the floor in front of the altar, under the round window, and stepped back. And the girl got up."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood up off the door in her wet yellow coat with her blue hair hanging down her back, and turned around, and walked to the altar, and put her hand flat on the glass of the window where it came down nearest the floor, and was in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not through it. In it. The window was the window again, two hundred and fifty-six colors and a girl in a yellow coat in a field of flowers or stars with her face turned away. But there was seawater on the inside of the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "It ran down in long lines and pooled on the sill among the candles and put them out, one by one."
+  },
+  {
+   "t": "narrate",
+   "text": "The three men left town the next week. The skateboard one rode the seawall in the dark and walked out off the end of the pier, and the other two were waiting for him."
+  },
+  {
+   "t": "narrate",
+   "text": "Before they went, the painter came to the chapel and found Bea sitting in the back pew, where she sat now, every afternoon, because she couldn’t find the stair to the loft."
+  },
+  {
+   "t": "narrate",
+   "text": "Not because she couldn’t see it; she could see, somehow, the way you see in a dream, without eyes. Because when she looked at the stair, it didn’t look like anything she knew."
+  },
+  {
+   "t": "narrate",
+   "text": "The painter sat down beside her. He didn’t talk. He sat there for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“We were supposed to bring her back,” he said at last, very quietly. “That was the practice. You go down, and you find what’s there, and you bring it back up. We’ve been doing it every week for five years."
+  },
+  {
+   "t": "narrate",
+   "text": "We always came up with nothing.” He rubbed his face. “This time we came up with her. She was just there. Under the water, past the bar, where it’s thin. Like she’d been waiting for somebody to come and get her."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t think she was dead, exactly. I think she just hadn’t started yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Bea said nothing. She could speak; she had learned that within the hour, that she still had a voice, that it came out of the smooth place where her mouth had been and sounded the same as it always had. She just didn’t have anything to say."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s going to have a daughter,” the painter said. “Out there. Our friend. Not for a while. I think she heard about it."
+  },
+  {
+   "t": "narrate",
+   "text": "I think this whole town’s been praying her up out of the water for seventy years and she finally heard it and came up early to look.” He was quiet. “I’m sorry about your face.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch9_girl_carried_through_the_chapel_b"
+  }
+ ]
+}

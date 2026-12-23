@@ -1,0 +1,146 @@
+{
+ "id": "vol8_ch29_place_at_the_table_b",
+ "vol": 8,
+ "chapter": 29,
+ "type": "chapter",
+ "title": "The Place at the Table",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch29_place_at_the_table.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Teo found her in the morning. He came at seven, the way he did on Thursdays before the home health girl, to make her coffee, and he knew from the driveway."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d tell Ruthie later, and Ruthie would tell her own children, a long time later, at another table: he knew from the driveway, before he even got out of the van, because the house was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The unit in the back room was off."
+  },
+  {
+   "t": "narrate",
+   "text": "He went in through the kitchen door. The table was set. Six places."
+  },
+  {
+   "t": "narrate",
+   "text": "He went down the hall in the dark under the dead bulb, past the closet, to the back room, and the door was open, and the cold was gone, and the house rang with the quiet the way it had rung the day he was eighteen and turned the switch with his cousin’s hand on the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother was in the chair. A kitchen chair; she must have carried it down the hall herself, in the night, a step at a time, with both hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d set it in front of the stain, close, the way you’d set a chair in front of a window."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sitting in it in her housecoat with her hands in her lap and her head a little to one side, as if she were listening to something a long way off. Her face was calm. Her eyes were closed."
+  },
+  {
+   "t": "narrate",
+   "text": "On the windowsill beside her, where she’d put it, was the strip of masking tape off the switch, peeled up, folded once, with the faded pencil on it. [i]DO NOT.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Teo stood in the doorway."
+  },
+  {
+   "t": "narrate",
+   "text": "The wall in front of her was white. Just white. Eggshell, the same as the rest of the room, the paint Ray Moreau had put on it sixty years ago, three coats. There was no stain."
+  },
+  {
+   "t": "narrate",
+   "text": "No brown edges, no shape of a door, no rounded mark at the height of a hand where a knob had been. Just a wall. Dry. He went and put his hand on it. It was the temperature of a wall in a closed-up room in Houston in February."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing else."
+  },
+  {
+   "t": "narrate",
+   "text": "But on his grandmother’s cheeks, when he knelt down in front of her and put his hand on her face, there was salt. A fine dry crust of it, white, in two lines from the corners of her eyes down to her jaw."
+  },
+  {
+   "t": "narrate",
+   "text": "Like the dried track of something that had come in off the sea in the night and gone back out."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t cry then. He’d cry later. In the H-E-B, by the limes, for no reason he could find, the way she’d told him she once had."
+  },
+  {
+   "t": "narrate",
+   "text": "He knelt on the floor in front of her chair in the quiet house with his hand on her face, and he listened, the way she’d been listening. There was nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "The freeway at the end of the street, the long low sound that never stopped. A car going by. A mockingbird in the live oak in the front yard, doing somebody’s car alarm."
+  },
+  {
+   "t": "narrate",
+   "text": "That was all. Just Houston."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie set the table that Sunday, after the funeral, at Teo’s house in Spring Branch, where the family came to eat. There were a lot of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Marisol and her new husband, and Benny and his wife from Killeen, and Benny’s kids, and Gil, who’d come back for the funeral and stood in the back and nobody knew what to do with,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the home health girl, who’d asked if she could come, and Yesenia Castillo with no face, gray-haired now, who sat in the corner with a candle she didn’t light."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie counted. She counted everybody and got the plates down and counted them out, and then she stood at the end of the table with one more plate in her hand. And a fork. And a glass."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father was watching her from the kitchen door."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s that for?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie looked at the plate. She thought about it, seriously, the way her great-grandmother had taught her to do everything, the forks and the plates and the thumb from the edge."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know yet,” she said. “Somebody who’s not done.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she put it at the end, in the empty place, and lined the fork up with the bottom of the plate, and got it straight."
+  },
+  {
+   "t": "narrate",
+   "text": "/"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch30_new_inquiry"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "vol9_ch13_thousand_steps_b",
+ "vol": 9,
+ "chapter": 13,
+ "type": "chapter",
+ "title": "A Thousand Steps",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch13_thousand_steps.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Los Mil Escalones is a barrio made only of stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "No van can reach it. No car, no scooter, no ambulance."
+  },
+  {
+   "t": "narrate",
+   "text": "The houses are built on the hill one on top of the other like children climbing on a father, and the only way between them is the stairs, concrete and brick and old railway sleepers,"
+  },
+  {
+   "t": "narrate",
+   "text": "a thousand of them, people say, though everyone who has counted gets a different number, and the number depends, they say, on what you are carrying."
+  },
+  {
+   "t": "narrate",
+   "text": "Water goes up in plastic drums on men’s backs, a drum a trip, forty trips a day. Gas goes up in orange cylinders."
+  },
+  {
+   "t": "narrate",
+   "text": "Fridges go up, and wardrobes, and once, people say, a piano, which got as far as the six hundredth step and is still there, on a landing, with a family living around it, and the children play it on Sundays. The dead come down."
+  },
+  {
+   "t": "narrate",
+   "text": "There is no other way for them to go, and so on certain mornings you stand aside on the stairs while six men carry a coffin past you at a run,"
+  },
+  {
+   "t": "narrate",
+   "text": "shouting to each other the way furniture movers shout, [i]your side, your side, mind the step[/i], and the widow comes behind at the same speed holding her hat."
+  },
+  {
+   "t": "narrate",
+   "text": "Every house paints the number of its own step on its own step, but not every house counts from the bottom, so that step one hundred and twelve stands next to step six hundred and forty and three steps above that there is a step that only says [i]GOD KNOWS[/i] in green."
+  },
+  {
+   "t": "narrate",
+   "text": "There are shrines at the landings with saints in them made of soap. There are radios on every windowsill, all tuned to different stations, so that if you climb fast enough you hear one song made of a hundred."
+  },
+  {
+   "t": "narrate",
+   "text": "A man was coming down as they started up, with an empty gas cylinder on his shoulder and a full one coming up behind him on a boy. He looked at Torso and grinned with the four teeth he had."
+  },
+  {
+   "t": "narrate",
+   "text": "“Cayetano,” he said, tapping his chest, as if Torso had asked. “Twenty years I carry this same bottle up and down. Up full, down empty. One day I’ll get to the top with it and find out what it’s for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso was carrying himself. Chispa came with him. Chispa always came."
+  },
+  {
+   "t": "narrate",
+   "text": "They did the first hundred with Chispa pushing from behind and Torso hauling on his hands, step by step, the board strapped to his back like a turtle’s shell. They did the second hundred more slowly."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere in the fourth hundred, at step three hundred and seventy-three by Torso’s count, Chispa stopped pushing and simply sat down on a step and cried, quietly, not from sadness but from her legs, and Torso sat beside her and looked down at the city."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never seen it from above. It was enormous. It went on in every direction until it hit the mountains and then it went up the mountains too. He could see the market, a quilt of blue tarps."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see La Costilla, the broken highway, the rebar curling at the end like the fingers of somebody who let go. He could see the vans, white, climbing, everywhere, like ants on a cake."
+  },
+  {
+   "t": "narrate",
+   "text": "An old woman came down the steps with a basket of washing on her head and stopped beside them, and looked at Torso, and did not look away."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re going up,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“To La Tierra de Leche y Miel.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s your name, child?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Torso.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s not a name. That’s a cut of meat.” She looked at him with eyes as pale as rice water. “What did your mother call you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not answer. He had a name. He had always had a name."
+  },
+  {
+   "t": "narrate",
+   "text": "He kept it the way he kept coins, under his tongue, where nobody could take it without taking his whole mouth, and he had never once spent it, because the only person who had ever said it out loud had left him in the market on a plank with wheels."
+  },
+  {
+   "t": "narrate",
+   "text": "The old woman watched him not answer. Then she nodded, as if he had answered very well."
+  },
+  {
+   "t": "narrate",
+   "text": "She set the basket down. She sat."
+  },
+  {
+   "t": "narrate",
+   "text": "She told them, because old women in Por Puesto will always tell you, about the van that left the stand one payday with an empty seat and drove up into Los Mil Escalones, up where no van can go, and did not come down."
+  },
+  {
+   "t": "narrate",
+   "text": "She said her sister had gone up the steps to look for it. She said her sister had come down with her hair white."
+  },
+  {
+   "t": "narrate",
+   "text": "“What did she see?” said Chispa, who had stopped crying."
+  },
+  {
+   "t": "narrate",
+   "text": "“She never said. She only said it was still up there, driving, looking for its last fare.” The old woman picked up her basket. “Don’t go up alone, child. Never wait anywhere alone. Not on this hill.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso looked at Chispa. Chispa looked at Torso."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I’m not alone."
+  },
+  {
+   "t": "narrate",
+   "text": "They went down. It was getting dark, and it was a long way, and the old woman was right about the number of steps: going down, there were more."
+  },
+  {
+   "t": "narrate",
+   "text": "Halfway down, Chispa stopped and pointed."
+  },
+  {
+   "t": "narrate",
+   "text": "Up the hill, far above them, above the last of the houses, where the stairs went on into the cloud with nobody on them, something white stood on a landing. It was long and square-cornered and pale in the dusk, the size of a room."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Laundry."
+  },
+  {
+   "t": "say",
+   "char": "Chispa",
+   "expr": "neutral",
+   "text": "Laundry doesn’t have headlights."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked. The cloud came down off the mountain the way it does at that hour, all at once, like a sheet thrown over a cage, and the white thing was gone, and somewhere above them in the fog,"
+  },
+  {
+   "t": "narrate",
+   "text": "faint, wavering, a girl’s voice that was not quite a girl’s voice was singing the names of places, and the last place was one that neither of them knew."
+  },
+  {
+   "t": "narrate",
+   "text": "They went down the rest of the way faster than they had come up. Neither of them mentioned it to Lupe. Some things you do not bring to court."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch13_thousand_steps_c"
+  }
+ ]
+}

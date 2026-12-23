@@ -1,0 +1,146 @@
+{
+ "id": "vol9_ch15_bumper_b",
+ "vol": 9,
+ "chapter": 15,
+ "type": "chapter",
+ "title": "Bumper",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch15_bumper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "They went out of the city by the new road, the highway, because it was faster and because Yaya liked to drive La Tia on concrete the way some people like to wear a borrowed suit."
+  },
+  {
+   "t": "narrate",
+   "text": "It climbed out of the valley on tall grey legs, still pale from the forms, and for a while it ran beside the old Costilla, the unfinished rib, close enough that Timtam could see the cardboard under it and the smoke of a breakfast fire and nobody awake."
+  },
+  {
+   "t": "narrate",
+   "text": "Men in orange were walking the top of the new section with a tape. Somebody had stuck a line of orange flags along its edge, little stupid flames in the wind, pointing back toward the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "Below, at the foot of the overpass, outside a white clinic with a blue cross on the door, a queue of children was already forming at half past seven in the morning, holding each other’s shirts. FREE VITAMINS, said the banner."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam kept it, the way he kept everything, and then the highway curved, and the city fell away behind them into its bowl of smoke, and he forgot it, as a thing is forgotten that has only been seen and not yet been told."
+  },
+  {
+   "t": "narrate",
+   "text": "The road went up into the gold grass of the mountain shoulders, where the cloud sits. La Tia complained on the hills like an old woman on stairs. Yaya talked to her, not kindly."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro woke for the view and then went back to sleep in the middle of saying how beautiful it was."
+  },
+  {
+   "t": "narrate",
+   "text": "RUTA 99. SAN RAMÓN. CHURCH HALL. SET LIST [i](on the back of a hymn sheet; the priest asked for it back afterward, and was refused)[/i]:"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Fourteen Days\n2. Arepa Moon\n3. That Song About Your Sister (introduced, at the priest’s request, as That Song About Your Cousin)\n4. La Tia (instrumental, Yaya solo, short, because the priest was watching)"
+  },
+  {
+   "t": "narrate",
+   "text": "5. The Kid on the Bumper (one line. Not enough. Next town.)"
+  },
+  {
+   "t": "narrate",
+   "text": "San Ramón was a church and a square and a road through the square, and the church hall was where the town kept everything it did not know what to do with: the folding chairs, the Christmas crib, a wheelchair with one wheel, the band."
+  },
+  {
+   "t": "narrate",
+   "text": "Padre Anacleto had a hearing aid the color of chewing gum, and he switched it off, visibly, with a little bow, at the start of Yaya’s solo, and switched it on again at the end and clapped harder than anyone. Sixty people came."
+  },
+  {
+   "t": "narrate",
+   "text": "The women danced with each other and the men watched the women and the children ran between the chairs, and at the end an old couple asked for a bolero the band did not know, and Timtam played it anyway, wrong, and they danced to it wrong, and it was perfect."
+  },
+  {
+   "t": "narrate",
+   "text": "Afterward, as he had promised the boy, he asked."
+  },
+  {
+   "t": "narrate",
+   "text": "He asked the priest, who said, kindly, as if Timtam were simple, “Exodus, my son. Chapter three, verse eight. A land flowing with milk and honey. It is a promise, not an address.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He asked the woman who had made the coffee, who said her nephew had gone looking for it in the city and come home with his arm broken in two places and a smile he never lost again, and that she would rather he had kept the arm."
+  },
+  {
+   "t": "narrate",
+   "text": "He asked two boys sitting on the church wall with one bicycle between them, who said it was under the sea, and then that it was on the moon, and then, because he was a grown-up and a musician and therefore probably rich, that they would tell him the real answer for a thousand."
+  },
+  {
+   "t": "narrate",
+   "text": "He asked an old man playing dominoes alone under the square’s one streetlight, moving the tiles for both sides, who listened to the whole question without looking up and then laid down a double six and said: “Ask a Ruta 99 driver."
+  },
+  {
+   "t": "narrate",
+   "text": "The 99 men used to say there was a stop on the old road over the mountain that isn’t on any timetable.” He matched the six. “They said they never stopped at it. They said you could hear it, going past. Like water. Like bees.”"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "My father drove the 99."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man looked up then, for the first time, at Timtam, and then past him at La Tia standing in the square with her side painted, and looked at her for a long while, the way you look at a woman you knew when you were both young."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then he heard it,” said the old man, and went back to his game, and won it, against himself."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "That night Timtam lay on the front seat of La Tia in the square with his feet out of the open door and the church bell ticking above him as it cooled, and wrote by the light of his phone on the back of a postcard he had bought in the square for the price of a candle."
+  },
+  {
+   "t": "narrate",
+   "text": "It had a picture of the church on it, much grander than the church. He did not have a stamp. He did not, he realized when he had finished, have the slightest intention of buying one."
+  },
+  {
+   "t": "narrate",
+   "text": "He put it in the glovebox, with the maps nobody used and the cassette that had been jammed in the tape deck since before his father bought her, and turned over, and slept with the holed coin in his fist."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Postcard, never sent, found later in the glovebox of La Tia:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stuttgart. Left without saying. Sorry. Not sorry. You owe me 40 or I owe you 40, I lost track. There’s a kid with no legs who rides the bumper. Look out for him. Back by payday. T.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch16_dr_r"
+  }
+ ]
+}

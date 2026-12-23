@@ -1,0 +1,246 @@
+{
+ "id": "vol9_ch62_morning_after_c",
+ "vol": 9,
+ "chapter": 62,
+ "type": "chapter",
+ "title": "The Morning After",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch62_morning_after.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "At La Costilla the road was open."
+  },
+  {
+   "t": "narrate",
+   "text": "That is to say: the ribbon was down, in two pieces, in the gutter at the top of the on-ramp, and the barrier was up, and anyone could drive on it. Nobody had."
+  },
+  {
+   "t": "narrate",
+   "text": "Along the hard shoulder in letters a meter high, in white road paint, there were eighteen names with little white bird tracks walking through them, and at the top of the ramp, where the minister had stood,"
+  },
+  {
+   "t": "narrate",
+   "text": "seventeen children were asleep in a heap on the warm concrete, under one hammock, with an old woman sitting up beside them with a pot on her knees, awake, keeping watch, the way they had taught her."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy with no legs was not asleep. He was sitting on his board at the edge of the heap, with the wrapper in his strap and two grey birds on the guardrail beside him, looking down at us."
+  },
+  {
+   "t": "narrate",
+   "text": "He lifted his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel lifted his."
+  },
+  {
+   "t": "narrate",
+   "text": "The old woman lifted her ladle, a little, from the pot, the way you lift a glass across a room to someone you will speak to later. We have carried Doña Ofelia to every funeral in La Costilla for forty years."
+  },
+  {
+   "t": "narrate",
+   "text": "She always pays in beans. She always sits behind the driver and tells him he looks thin."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At Los Mil Escalones, the stop at the bottom of the three hundred and seventy-three steps, Sor Lotería was waiting with her tray."
+  },
+  {
+   "t": "narrate",
+   "text": "She got in and sat behind the driver, which she has never done, and held out one ticket. Not to a passenger. To Don Ezequiel."
+  },
+  {
+   "t": "narrate",
+   "text": "She sells tickets whose prizes are years of somebody else’s life. Everybody knows this. Most people won’t buy. The ones who do are mostly very old or very young, and she has never once told anyone whose years they were."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel looked at the ticket in the mirror. He has driven this route since the night of the old parade. He has not closed his eyes since. Fifty years. He did not take the ticket. He did not have to."
+  },
+  {
+   "t": "narrate",
+   "text": "She put it on the dashboard between the saints, face down, and said, “It’s only an hour. Somebody gave it up last night. They won’t be needing it.”"
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Who?"
+  },
+  {
+   "t": "narrate",
+   "text": "She has never asked. Nobody asks Sor Lotería who."
+  },
+  {
+   "t": "narrate",
+   "text": "Sor Lotería adjusted her wimple, which is made of old lottery tickets folded into pleats and starched with sugar water, and looked out of the window at the steps going up into the grey."
+  },
+  {
+   "t": "narrate",
+   "text": "“Someone who had more than they wanted,” she said. “It happens more than you would think. People are always asking for more time. Then they get it and they don’t know where to put it. They keep it in a drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "Last night somebody opened the drawer.” She stood. “He’s owed it. Fifty years of nights. One hour is a down payment. Tell him I said so, when he wakes up. Tell him the rest is on account.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she got out, and went back to her stop, and we sat there."
+  },
+  {
+   "t": "narrate",
+   "text": "And Don Ezequiel, for the first time in fifty years, with the engine running and the doors open and the city waking around him, closed his eyes, and slept."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you, now that he cannot hear us, why he stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the night of the old parade, and he was young, and we were nearly new, our white still white, and he was driving us home empty along the avenue after the last of the floats had gone up the hill. It was very late."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped at a red light at the corner by the hat shop, and he was tired, the way only the young are tired, all the way down, and he closed his eyes. Only for the light."
+  },
+  {
+   "t": "narrate",
+   "text": "And while his eyes were closed we felt a weight on the step, the way you feel a foot on a stair in the dark, and then not."
+  },
+  {
+   "t": "narrate",
+   "text": "Something had been about to get on. He did not see what."
+  },
+  {
+   "t": "narrate",
+   "text": "When he opened his eyes the light was still red and the step was empty and on every corner of the avenue, as far as he could see in both directions, everybody he knew was wearing a mask. Not carnival masks."
+  },
+  {
+   "t": "narrate",
+   "text": "Their own faces, but worn, the way you wear a mask: a little loose at the edges, as if they could come off."
+  },
+  {
+   "t": "narrate",
+   "text": "He drove home with his eyes open. He has kept them open ever since, because he did not want to miss it again, whatever it was, the next time it came to the step. That is what a driver is. Someone who does not want to miss the passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "That is our version. He tells it differently. Everybody does."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We did not move. La Colectora sat on the step with her pouch in her lap and kept the flies off him. The saints faced forward, all three, for the first time in a week. The front row was dry."
+  },
+  {
+   "t": "narrate",
+   "text": "Where the Ice Boy’s puddle had been there was only a pale mark on the seat, the shape of a boy sitting down, and a single drop on the edge of it that did not fall."
+  },
+  {
+   "t": "narrate",
+   "text": "The city woke around us while he slept. The first shutters went up on the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman came down all three hundred and seventy-three of them with a basket of bread on her head and did not look at us, because a van with its doors open and its driver asleep is a thing a woman of Los Mil Escalones has never seen and therefore does not believe."
+  },
+  {
+   "t": "narrate",
+   "text": "Two boys went by with a bucket and a brush and a roll of paper, putting up photographs on the lamp posts, very fast, and did not look at us either. A dog came and sat by our front wheel."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird we did not know landed on the roof rack and walked about for a while and left."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora hummed, very low, the song she sings over the Sleeping Salesman, and the Sleeping Salesman on our back bench, who had slept through fourteen days of the city, stirred for the first time and murmured something like a price, and then was still again."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He woke at a quarter past six. He looked at his hands on the wheel as if he had never seen them. He looked at the ticket on the dashboard, and turned it over, and it was blank on both sides now."
+  },
+  {
+   "t": "narrate",
+   "text": "“Was I asleep?” he said."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "An hour."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about this. He rubbed his face with both hands, slowly, the way a man rubs the face of someone else, to see if it is still there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did anyone get on?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said. “Not yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then he leaned across and spoke to La Colectora, and she stood up in the door with one hand on the rail and leaned out into the morning and sang,"
+  },
+  {
+   "t": "narrate",
+   "text": "for the whole street to hear, the thing she has sung at the start of every payday for fifty years, which we have never once heard her sing with such a smile:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stand’s open. Seven seats. All the way, all the way. Who’s going?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]End of Stopover 6.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch63_next_payday"
+  }
+ ]
+}

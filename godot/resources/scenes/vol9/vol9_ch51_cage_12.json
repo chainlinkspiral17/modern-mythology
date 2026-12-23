@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch51_cage_12",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "What happened next the market would tell for years."
+  },
+  {
+   "t": "narrate",
+   "text": "They say the stallholders were just arriving, the tomato women and the butchers and the fishmongers, pulling the tarps off, finding gold names on the walls of their alleys and standing in front of them with their mouths open."
+  },
+  {
+   "t": "narrate",
+   "text": "They say two men in very flat shirts were walking down the butchers’ row with buckets of white paint and a roller each, very fast, toward the walls. They say a man with half a crate stuck on his shoe was with them, limping."
+  },
+  {
+   "t": "narrate",
+   "text": "And they say that every bird in the market came down on those three men at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Not to hurt them. Birds are not like that, whatever the stories say."
+  },
+  {
+   "t": "narrate",
+   "text": "The birds came down because the men were between them and the gold walls, and gold is the color of seed and sun and a pillar warm at dawn, and the men were in the way."
+  },
+  {
+   "t": "narrate",
+   "text": "Finches and canaries and parakeets and thrushes and the pigeons that live under the gate and a cloud of grackles off the cathedral roof that nobody had freed at all and that came anyway, because a flock calls a flock, the way a van fills."
+  },
+  {
+   "t": "narrate",
+   "text": "The men dropped their buckets. The white paint ran down the butchers’ gutter like milk. The men put their arms over their faces and ran, and the birds did not chase them."
+  },
+  {
+   "t": "narrate",
+   "text": "The birds settled along the tops of the gold walls in a long bright row, shoulder to shoulder, and sat there, and the people of the market came and read the names under them."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody painted the walls that morning. You cannot paint a wall that has birds on it. Everyone knows that."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_13"
+  }
+ ]
+}

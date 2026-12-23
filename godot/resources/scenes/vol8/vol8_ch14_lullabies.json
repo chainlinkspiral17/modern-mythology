@@ -1,0 +1,652 @@
+{
+ "id": "vol8_ch14_lullabies",
+ "vol": 8,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Lullabies",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch14_lullabies.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Lullabies",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in Ravensway sang except to babies, and there were almost no babies, and so for most of her life Margit Szabo had never heard a song anywhere but through a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard them through the wall of the house next door when she was small, the Benedeks’ house, where there was an infant for one winter, the only winter she could remember the street having one."
+  },
+  {
+   "t": "narrate",
+   "text": "Mrs. Benedek sang to it at night in a low voice that came through the plaster as if through water. Margit lay with her ear against the wall in the dark and didn’t move. She didn’t know the words. There weren’t many."
+  },
+  {
+   "t": "narrate",
+   "text": "The tune went up three steps and came down four and then did it again, and every time it came down Margit felt something in her chest come down with it and settle, like a coat being laid over a chair."
+  },
+  {
+   "t": "narrate",
+   "text": "The baby died in the spring. Mrs. Benedek didn’t sing after that. Margit kept the tune in her mouth for years, humming it behind closed lips at the wash stones by the river, where nobody could hear but the river, and the river didn’t care."
+  },
+  {
+   "t": "narrate",
+   "text": "That was how the deacon found her."
+  },
+  {
+   "t": "narrate",
+   "text": "Abel Crane had made himself the deacon of a church that did not exist yet, and nobody had stopped him, because nobody in Ravensway stopped anyone from anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a tall dry man who had kept the books at the company store when there had been a company and had gone on keeping them afterward, columns of nothing in a careful hand."
+  },
+  {
+   "t": "narrate",
+   "text": "When the quiet man began bringing the stone down the rail line and the men began building on Cinder Hill at night, Crane started walking out to the hill every evening in a black coat buttoned to the throat, and standing at the edge of the lamplight with his hands folded, watching."
+  },
+  {
+   "t": "narrate",
+   "text": "After a year of that the men stopped noticing him. After two years he was handing them things."
+  },
+  {
+   "t": "narrate",
+   "text": "After three he had a key to the shed where the slate was kept, and the quiet man had said to him one night, Margit later heard, without looking up from his glowing slab, “Can you look after it? After?"
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody has to,” and Crane had taken that as ordination."
+  },
+  {
+   "t": "narrate",
+   "text": "He came down to the wash stones in the summer of the twenty-third year and stood behind her on the bank in his black coat. She didn’t know how long he had been there."
+  },
+  {
+   "t": "narrate",
+   "text": "She was wringing out a sheet and humming the Benedeks’ tune and she turned and he was standing there with his hands folded."
+  },
+  {
+   "t": "narrate",
+   "text": "“That,” he said. “What is that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped humming. Her face went hot."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing. A thing my neighbor used to sing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To whom?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To her baby.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Crane was quiet. He looked out at the river, the color of strong tea, moving slowly past the wash stones toward the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "“The church will be finished by winter,” he said. “It’s for a girl who hasn’t come. You know that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everyone knows.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It will need singing. I don’t know any songs.” He said it as if confessing a debt. “Nobody does. I’ve asked up and down Tannery Street. They look at me as if I’d asked them to fly.” He turned his narrow face back to her. “Except you, it seems.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know any songs either. Just the one. Just the tune.”"
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "Then make more."
+  },
+  {
+   "t": "narrate",
+   "text": "She tried to make a hymn."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat at her kitchen table for a week of evenings after the whistle with a stub of pencil and the backs of her mother’s old recipe cards, and she tried to write something that would go up into the roof of the new church and fill it."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought a hymn should praise. She had no idea what praise sounded like, but she supposed it would be large, and she wrote large words. Glory. Mighty. Throne."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at them on the card and they lay there like stones somebody had carried in from outside and set on her table, and she couldn’t make the tune go under them. It wouldn’t take their weight."
+  },
+  {
+   "t": "narrate",
+   "text": "Every time she sang them, under her breath, the tune slid out from under and went off on its own, up three steps and down four, and the words were left standing in the air with nothing holding them up."
+  },
+  {
+   "t": "narrate",
+   "text": "On the seventh night she gave up and put her head down on the table and sang the tune with no words at all, the way she had at the wash stones, and some words came. Not large ones."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Go to sleep, the river’s slow,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]the river doesn’t need you.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Go to sleep, the whistle’s low,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]the whistle doesn’t need you.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Somebody will keep the floor,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]somebody will mind the door,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]you don’t have to anymore.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Go to sleep, go to sleep.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She sat up and looked at what she’d written on the card. Her hand was shaking. It wasn’t a hymn. It was what Mrs. Benedek would have sung through the wall if she’d had words. It was the wrong thing."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew it was the wrong thing."
+  },
+  {
+   "t": "narrate",
+   "text": "She took it to Abel Crane the next evening anyway, at the church, where the doors still hadn’t come, and stood in the doorless doorway and sang it to him in a thin voice that went up into the dark of the nave and came back down off the beams like dust."
+  },
+  {
+   "t": "narrate",
+   "text": "Crane stood in the middle of the floor with his hands folded. When she finished he didn’t say anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s a lullaby,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s for putting a child to sleep.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I’m sorry. I tried the other kind. I can’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at the niches along the walls, where Gregor Halasz’s son had set the seven stone girls, six smooth-faced and the seventh gouged."
+  },
+  {
+   "t": "narrate",
+   "text": "“He told me once,” Crane said, slowly, “that he made this whole town while sitting up all night next to someone he loved who was dying. In a car. In a lot. That’s what he said.” His long face did something she’d never seen it do."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve thought about it a great deal. I’ve wondered what a person sings, when they’re sitting up all night like that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "No. Nor do I. But I don’t think it’s glory."
+  },
+  {
+   "t": "narrate",
+   "text": "The choir was six women and a boy."
+  },
+  {
+   "t": "narrate",
+   "text": "They came because Crane went to their doors and stood on their steps in his black coat and asked, and in Ravensway nobody had ever been asked for anything, and so nobody knew how to say no."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruzena Halasz came, the foreman’s wife, with her hand pressed to her chest as though to keep something in. The Mráz sisters came, who were married to the Mráz brothers and spoke as little as their husbands."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Mrs. Benedek came, the one from through the wall, white-haired now, and stood at the back and wouldn’t sing and wouldn’t leave."
+  },
+  {
+   "t": "narrate",
+   "text": "Two girls from Cinder Row came, cousins, who giggled at everything and then went quiet in the nave as if a hand had been put over their mouths."
+  },
+  {
+   "t": "narrate",
+   "text": "And the boy was Tibor Halasz, who was carving the stone girls and who sang, it turned out, the way he carved, very carefully and without being asked."
+  },
+  {
+   "t": "narrate",
+   "text": "She taught them the first one. It took four weeks. Nobody in Ravensway knew how to sing with another person. They sang over each other, under each other, too slow, too fast, each of them alone in the dark of their own mouths."
+  },
+  {
+   "t": "narrate",
+   "text": "Margit stood in front of them in the lamplight and didn’t know what to do with her hands."
+  },
+  {
+   "t": "narrate",
+   "text": "What she did, finally, without deciding to, was rock."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing in front of them trying to keep them together and she began, as she sang, to sway. Side to side."
+  },
+  {
+   "t": "narrate",
+   "text": "The way you sway when you’re holding something small against your shoulder and walking a floor at three in the morning. She didn’t know where she’d learned it. She’d never held anything small against her shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "But her body knew, and it swayed, and she saw Ruzena Halasz watching her, and then Ruzena began to sway too, the same way, and then the Mráz sisters,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then the two cousins from Cinder Row, and when they were all swaying together they were all singing together, because you can’t sway with someone and not keep their time."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Mrs. Benedek at the back began to cry. She didn’t sing. She swayed and cried and held her own elbows."
+  },
+  {
+   "t": "narrate",
+   "text": "The doors were hung in the spring of the twenty-fifth year by the foreman and his son, alone, at night. The first evensong was the Sunday after."
+  },
+  {
+   "t": "narrate",
+   "text": "Margit would think afterward that she had expected no one. The town didn’t do things. The town walked up to the gate at six and stood until seven and walked down. She thought the choir would sing to Abel Crane and the stone girls and the lamps, and go home."
+  },
+  {
+   "t": "narrate",
+   "text": "The church was full."
+  },
+  {
+   "t": "narrate",
+   "text": "They came up Cinder Hill in the dusk after the gate, after seven, the men still carrying their pails, the women in their dark shawls, children, the few there were, held by the hand."
+  },
+  {
+   "t": "narrate",
+   "text": "They came in through Gregor Halasz’s great oak doors and stood in the nave, because Crane hadn’t put in any kneelers and the pews weren’t enough, and they stood in the aisles and along the walls under the niches, and they waited, the way they waited at the gate, with their faces lit up by waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "Crane said very little."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood at the front in his black coat and told them that the church was for a girl who had not been born, and that the owner had built it so that there would be somewhere waiting for her, and that nobody knew when she would come, or what her face would be, and that it was not for them to know."
+  },
+  {
+   "t": "narrate",
+   "text": "He said that the owner had told him she must choose her own face. He said that they would keep the church for her as Hedda Varga kept the floor. That was all. He had no sermon. He sat down."
+  },
+  {
+   "t": "narrate",
+   "text": "Margit stood up with her six women and her boy and sang."
+  },
+  {
+   "t": "narrate",
+   "text": "They sang the first one, the river and the whistle and the floor and the door. And when they began to sway, the church swayed."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw it go out from the front like wind going over a field."
+  },
+  {
+   "t": "narrate",
+   "text": "The first pew, then the second, then the people standing in the aisles, then the people under the niches along the walls, all of them, the men with their pails, the old women,"
+  },
+  {
+   "t": "narrate",
+   "text": "the children held by the hand, swaying side to side, slowly, in time, the whole nave rocking like one body walking one floor at three in the morning with something small against its shoulder. Nobody had told them."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had shown them. It went through them the way the whistle went through the dogs."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept singing. Her voice was shaking. She looked over the heads of the congregation at the six smooth faces of the stone girls in their niches, and the lamplight was moving on them as the people moved,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it seemed to her that the shallow dishes of their eyes were filling and emptying, filling and emptying, as if they were very slowly blinking. As if they were very slowly falling asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "After that, she wrote them all the time."
+  },
+  {
+   "t": "narrate",
+   "text": "They came to her in the evenings. She would be sitting at her table after the whistle with her hands around a cup and a line would arrive, fully made, the way a cat arrives in a room."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned to keep a card and a pencil beside her always."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote them on the backs of her mother’s recipes until the recipes ran out, and then on the backs of the store’s old order slips, which Crane brought her by the box, and then on anything."
+  },
+  {
+   "t": "narrate",
+   "text": "They were all lullabies. She stopped trying to make them anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "They were about the river and the stacks and the cold of the floor and the ravens, about the gate and the long walk down at seven, about lamps and pails and onions in newspaper."
+  },
+  {
+   "t": "narrate",
+   "text": "They told a child that the things of Ravensway would keep without her. That she could rest. That somebody would watch."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought, sometimes, that they were less for the girl who hadn’t come than for the town, telling it what the town had never been told."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush, the stacks are tall and still,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]seven, standing on the hill.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush, the birds are counted twice,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]somebody says the number right.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Somebody keeps it, somebody knows.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush, my darling. Close.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Crane and she argued about them. It was the only arguing either of them had ever done, and they came to it clumsily, like two people trying a dance they’d only seen through a window."
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s coming to us,” Crane said. This was in the thirtieth year, in the vestry, with the lamp between them and a stack of order slips. “That’s what the owner told me. When she comes she’ll know what the work is. What we’re for. She’ll tell us.”"
+  },
+  {
+   "t": "say",
+   "char": "Margit",
+   "expr": "neutral",
+   "text": "She’ll be a baby."
+  },
+  {
+   "t": "narrate",
+   "text": "“We don’t know that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everybody comes as a baby. Everybody.” She heard her voice go up and couldn’t stop it. “You don’t wait for a baby to tell you what you’re for. A baby doesn’t tell you anything. You tell her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell her what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Margit looked at the lamp. She thought about the wall, and Mrs. Benedek’s voice coming through it like water, and the baby that died in the spring."
+  },
+  {
+   "t": "narrate",
+   "text": "“That it’s all right,” she said. “That’s all you ever tell them. Over and over. Until they believe it. Until you do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Crane didn’t answer. But the next Sunday, when he stood up at the front in his black coat to say his few words before the singing, he said, for the first time, “When she comes, she will be small,” and Margit, standing with her choir, had to look at the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The strange words began in the thirty-eighth year."
+  },
+  {
+   "t": "narrate",
+   "text": "She noticed the first one only after she’d sung it. She’d woken in the night with a line in her mouth and fumbled for the pencil in the dark and written it down by feel, and in the morning she read the slip at her table and didn’t understand it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush now, the fan goes round and round.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "There were no fans in Ravensway. She knew what the word meant, the way she knew a great many words whose things she had never seen. A fan was a thing that went round and moved air. Ladies had them."
+  },
+  {
+   "t": "narrate",
+   "text": "But this was not a lady’s fan; she could feel that in the line, the way you feel the weight of a coat before you put it on."
+  },
+  {
+   "t": "narrate",
+   "text": "This fan was large and slow and hung from a ceiling, and turned all night above a bed in a room that was too hot, and made a sound, a soft ticking at the top of every turn, that a child would fall asleep counting."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang it to the choir. Nobody asked. Nobody in Ravensway asked."
+  },
+  {
+   "t": "narrate",
+   "text": "More came."
+  },
+  {
+   "t": "narrate",
+   "text": "They came all that year and into the next, mixed in among the ordinary ones about the river and the stacks, and every one of them had a word or two in it that didn’t belong in Ravensway, words that arrived in her mouth already worn smooth by someone else’s use."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush, the freeway’s far away,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]hush, the trucks will go all night.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Somebody left the hall light on.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Somebody left the light.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know what a freeway was. She knew it was far, and wide, and loud, and that a child lying awake could hear it through a window and find it comforting, the way the river was comforting, because it was always there and always going and didn’t need you."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hush, the car seat, hush, the drive,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]hush, the radio’s down low.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mama’s singing with the song.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mama doesn’t know.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation swayed to them as they swayed to all the others. But Margit saw people’s faces change. The women especially."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw Ruzena Halasz, old now, stop swaying in the middle of the car seat song and stand quite still with her eyes wide open, looking at nothing,"
+  },
+  {
+   "t": "narrate",
+   "text": "at something very far away, and then begin to sway again, slower, with her lips moving, as if she were trying to learn the words to something she had once known."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "Where are you getting these?"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They’re not from here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was silent a long time, in the vestry, with his hands folded on the order slips."
+  },
+  {
+   "t": "narrate",
+   "text": "“Perhaps,” he said, “they’re from where she is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "On a Sunday evening in the fortieth year, during the third song, a baby cried in the loft."
+  },
+  {
+   "t": "narrate",
+   "text": "The loft was empty. It had always been empty. Gregor Halasz had built it over the doors for an organ that never came down the line, and the choir stood at the front under the stone girls, and nobody had climbed the ladder to the loft in fifteen years."
+  },
+  {
+   "t": "narrate",
+   "text": "It was one cry. Thin and high and new, the cry of something that has just discovered it has a voice and is furious about it. It came down out of the dark over the doors into the swaying nave, and Margit’s voice stopped in her throat."
+  },
+  {
+   "t": "narrate",
+   "text": "The choir stopped. Her six women and her boy, who was a grown man now, Tibor Halasz with his carver’s hands, stood with their mouths open."
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation did not stop."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing she would remember. That was the thing that she would lie awake over for the rest of her life, with her ear against the wall of her own empty house. The choir stopped and the congregation went on."
+  },
+  {
+   "t": "narrate",
+   "text": "All of them, in the pews and the aisles and along the walls, went on swaying, side to side, slowly, in time, and went on singing, the song she’d taught them, the car seat and the radio and Mama singing with the song."
+  },
+  {
+   "t": "narrate",
+   "text": "They sang it without her. They sang it perfectly."
+  },
+  {
+   "t": "narrate",
+   "text": "Their faces were turned up toward the loft and their eyes were closed and they were rocking the way you rock when the thing against your shoulder has just started to cry, and you know, the way your body knows, that the only thing to do is keep going."
+  },
+  {
+   "t": "narrate",
+   "text": "The cry came again, once, and then stopped, the way a baby’s cry stops when it has been picked up."
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation finished the song. Every lamp in the church was leaning the same way, north, as if a door had opened somewhere and a draft come through, though Gregor’s oak doors were closed. Then the flames straightened."
+  },
+  {
+   "t": "narrate",
+   "text": "Abel Crane climbed the ladder to the loft with a lamp, very slowly, his black coat catching on the rungs. Margit watched his light go up into the dark over the doors and move back and forth."
+  },
+  {
+   "t": "narrate",
+   "text": "When he came down his face was gray."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s nobody,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "That night he wrote in the parish book, in the careful hand that had kept the store’s columns of nothing, the only entry he would ever make in it that was not a name or a date. Margit saw it the next morning. It was one line."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She is born. Not here.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The church changed after that. It wasn’t anything anyone said. The lullabies stayed the same, and the swaying, and Crane’s few words before the singing."
+  },
+  {
+   "t": "narrate",
+   "text": "But the waiting was different, the way waiting for a letter is different once you know it’s been posted. They had been keeping the church for a girl who hadn’t come into the world."
+  },
+  {
+   "t": "narrate",
+   "text": "Now they were keeping it for a girl who was somewhere in the world and hadn’t come to them yet. Margit heard women at the pump talk about her, in the sideways Ravensway way, without saying anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Is she walking yet, they didn’t say. Does she sleep. Is someone singing to her."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch14_lullabies_b"
+  }
+ ]
+}

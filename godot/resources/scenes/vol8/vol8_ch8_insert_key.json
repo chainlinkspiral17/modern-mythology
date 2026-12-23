@@ -1,0 +1,318 @@
+{
+ "id": "vol8_ch8_insert_key",
+ "vol": 8,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Crab Claw Chaos — INSERT KEY",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "INSERT KEY",
+   "sub": "Crab Claw Chaos",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "He finished the game in the ninety-ninth year. He was twenty."
+  },
+  {
+   "t": "narrate",
+   "text": "It took him four years and something like eleven thousand quarters, most of them Toby Pell’s, because Toby was worried about him and paid for things when he was worried."
+  },
+  {
+   "t": "narrate",
+   "text": "He got the crab up the north hill in time to watch the man wave. He got it around the tree in the flat tan city until the tree dropped a single leaf."
+  },
+  {
+   "t": "narrate",
+   "text": "He got it past the long line of counting wings in the black brick town by going so slowly the wings never noticed."
+  },
+  {
+   "t": "narrate",
+   "text": "He got it into the great hall of shelves, and down between the rows of black cabinets, past the voice that said [i]query,[/i] which only said it once and then let you through, to the end."
+  },
+  {
+   "t": "narrate",
+   "text": "The end was the coast store."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the Pells’ store, blocky and square, with the big plaster crab over the door drawn in four colors, and the little red cartoon crab that was you walked up to the front of it on the screen and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "And the big crab looked down. And the screen went black, and words came up on it, white, in a blocky font, one line at a time:"
+  },
+  {
+   "t": "narrate",
+   "text": "THIS IS A KEY."
+  },
+  {
+   "t": "narrate",
+   "text": "IT GOES IN THE REAL ONE."
+  },
+  {
+   "t": "narrate",
+   "text": "UNDER THE LEFT CLAW."
+  },
+  {
+   "t": "narrate",
+   "text": "IT WAKES THE DOORS."
+  },
+  {
+   "t": "narrate",
+   "text": "IT IS NOT FOR YOU."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars sat on the stool in front of the black cabinet at four in the morning in the empty arcade under Sharp and read the last line over and over until the words went into the dark of his eyes and stayed there when he blinked."
+  },
+  {
+   "t": "narrate",
+   "text": "Then one more line came up."
+  },
+  {
+   "t": "narrate",
+   "text": "SORRY, KID. IT’S FOR HER. I’LL MAKE YOU ANOTHER ONE."
+  },
+  {
+   "t": "narrate",
+   "text": "And under it, three letters, glowing green."
+  },
+  {
+   "t": "narrate",
+   "text": "J A C."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the coast store the next morning at nine. He didn’t sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "He had the cartridge in the pocket of his father’s old jacket, which Pearl had kept in the room above the diner and given to him on his eighteenth birthday, and which was too big for him in the arms."
+  },
+  {
+   "t": "narrate",
+   "text": "Toby Pell was behind the counter in his father’s faded apron, which had been his grandfather’s faded apron, doing the books, worried. He looked up."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "You look awful."
+  },
+  {
+   "t": "narrate",
+   "text": "“Come outside.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in the street in front of the store and looked up at the crab. It was enormous, up close. Lars had walked under it ten thousand times and never looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was painted a faded, industrial red, and its claws were raised up over the door the way the cartoon crab’s were, like a boxer, and its eyes were two dull glass domes the color of a beer bottle, and under the left claw,"
+  },
+  {
+   "t": "narrate",
+   "text": "where nobody would ever look unless they had been told to, or unless they’d spent four years learning to look at things the way a crab would, there was a small dark cavity, just large enough for something thin and square to slide into."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars took the cartridge out of his pocket. It was clicking."
+  },
+  {
+   "t": "narrate",
+   "text": "Toby looked at it. Toby’s face went the color of the crab’s plaster belly."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "Where did you get that. Where did you—that’s the—my granddad used to tell me—"
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell you what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That there was a key. To something. In the crab. That it was a story. That his dad told him and he didn’t believe it either.” Toby swallowed. “He said it kept things in order. Whatever was in there."
+  },
+  {
+   "t": "narrate",
+   "text": "That if it ever woke up, something would—” He stopped. “He never said what. He was worried about it. He was worried about everything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lars stood under the crab with the cartridge in his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He had wanted it to be a door. That was the truth, and he had only let himself know it the night before, at four in the morning, reading the white words on the black screen."
+  },
+  {
+   "t": "narrate",
+   "text": "He had wanted it, since the day in the dumpster, since he saw [i]For L,[/i] to be a way out. To the end of the pier, where his father went. To wherever the phone had been ringing from."
+  },
+  {
+   "t": "narrate",
+   "text": "He had wanted to put it in the crab and have the crab’s eyes light up and the ground shake and a door open in the fog at the end of the pier, a door for him,"
+  },
+  {
+   "t": "narrate",
+   "text": "and walk through it, and come out on a Sunday, wherever it was Sunday, and find a man with a skateboard on a porch, reading, smoking, and say, [i]I found the bad spot.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t that. It woke the doors, the game said. But not that door. Not the one out. The doors between. The black brick town and the flat tan city and the hall of shelves."
+  },
+  {
+   "t": "narrate",
+   "text": "His father’s friend’s other places, wherever they were, whatever they were, waiting, the way the town had waited for the man who built it to come back, and he never had. The cartridge would open them. For somebody. Not for Lars."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]For her.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He knew who. Everybody in Small Wood knew who, the way everybody knew the things nobody said. She was in the window of the chapel with her face turned away. She was in the notes people folded small and left on the sills."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Come home.[/i] The woman from Bay Street knelt to her every morning at six. Lars had never knelt. His mother had taught him not to. [i]When they carry her through,[/i] his mother said, once, only once, when she was tired, [i]you stand up.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "Are you going to do it?"
+  },
+  {
+   "t": "narrate",
+   "text": "He sounded terrified. He sounded like every Pell who had ever lived."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars turned the cartridge over in his hand. [i]For L.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]When you’re ready. — J.[/i] Jacob, who had fed him schnitzel off his finger, who had a son of his own out there in a photograph, who had sat in the dark of the arcade for six years with the backs off the machines, seeing how he did it, and had beaten him."
+  },
+  {
+   "t": "narrate",
+   "text": "Had beaten the man who made the town at his own game, and then, instead of telling anybody, had hidden the proof in a dumpster for a baby to find when he was grown, because he knew the baby would need to know that it could be done."
+  },
+  {
+   "t": "narrate",
+   "text": "That the one who made you could be beaten. That his score wasn’t the top line forever."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the gift. Not the door. The top line."
+  },
+  {
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "narrate",
+   "text": "He went back to the alley behind the old fish market. Toby followed him, worried. The heat wave had broken years ago and the dumpster smelled like nothing now, like rust and rain."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars climbed up onto the edge of it and reached down inside, into the dark, among the collapsed crates and the newspaper gone to paste and the rotted crab pot, and he found the corner at the bottom, under the crate, and he put the cartridge back where he’d found it."
+  },
+  {
+   "t": "narrate",
+   "text": "Exactly where. Face up. So that the crab on the label, with its claws in the air like a boxer, was looking up at the light."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "Why there?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because that’s where it goes,” said Lars, climbing down. “That’s where you find it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s going to find it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lars wiped his hands on his father’s jacket."
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody who doesn’t mind putting their head in a dumpster,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "He ran the arcade under Sharp for forty years."
+  },
+  {
+   "t": "narrate",
+   "text": "He never told anybody about the cartridge but Toby Pell, and Toby never told anybody, because Toby was worried about what would happen if he did, and then Toby got old and forgot whether it had been a real thing or a story his granddad told,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then Toby’s son had the apron, and the worry, and none of the story at all, except a sense, standing in the door of the coast store in the mornings, looking up at the big crab, that it was waiting for something, and that he ought to be worried about what."
+  },
+  {
+   "t": "narrate",
+   "text": "The black cabinet in the corner of the arcade still shows the high score list when you put in a quarter. Ten lines of green. D N D, D N D, D N D, all the way down, the way it always has."
+  },
+  {
+   "t": "narrate",
+   "text": "All except the top line."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars took a screwdriver to the back of the cabinet the morning after he put the cartridge back, and did something in there for an hour with his tongue between his teeth, and when he was done the top line didn’t say J A C anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody but Lars knew it ever had. It said something else, and it still does, and nobody in Small Wood knows who it is, and kids stand in front of the cabinet and argue about it, and Lars,"
+  },
+  {
+   "t": "narrate",
+   "text": "when he was old, used to stand at the back of the arcade by the stairs with his hands in the pockets of a jacket that fit him now and listen to them argue, and not say."
+  },
+  {
+   "t": "narrate",
+   "text": "It says L A R."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside it, the number goes off the edge of the screen."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch9_girl_carried_through_the_chapel"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "id": "vol9_ch24_bar_with_no_name",
+ "vol": 9,
+ "chapter": 24,
+ "type": "chapter",
+ "title": "The Bar With No Name",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Bar With No Name",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]RUTA 99. LOS CAÑOS. BAR WITH NO NAME. SET LIST (written on a beer mat):[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Fourteen Days\n2. Arepa Moon\n3. La Tia (instrumental, Yaya solo, long)\n4. The Kid on the Bumper (NEW, half the words)\n5. That Song About Your Sister (still haven’t renamed it)"
+  },
+  {
+   "t": "narrate",
+   "text": "The road to Los Caños goes up the way a thought goes up when you can’t sleep, in loops, each one tighter than the last, each one coming back almost to where it started and a little higher."
+  },
+  {
+   "t": "narrate",
+   "text": "La Tia took it in second gear all afternoon. Yaya drove barefoot, as she always did on mountain roads, because she said you had to feel what the bus was thinking through the pedals,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at every hairpin she reached up without looking and flicked the little tin San Cristóbal that hung from the mirror, so that by the top of the pass he had spun so many times he seemed dizzy."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro slept across the back seat with his bass for a pillow."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro could sleep anywhere, through anything, on any surface, and woke from every sleep knowing the key of whatever was playing on the nearest radio, which he would announce, eyes still shut, [i]B flat, badly[/i], and go back under."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam sat at the front beside the door with his feet on the step and the door open, which was illegal, and watched the mountain go past close enough to touch."
+  },
+  {
+   "t": "narrate",
+   "text": "It was cloud forest up there. Trees with beards. Ferns as tall as a man growing out of the cliff on the inside of every bend."
+  },
+  {
+   "t": "narrate",
+   "text": "Water coming down everywhere, out of the rock, across the road, in thin white threads that the bus wheels broke and the water mended behind them."
+  },
+  {
+   "t": "narrate",
+   "text": "On the outside of the bends there was nothing at all, only white, the cloud filling the valley below so thickly that the road seemed to be running along the edge of a sheet of paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Every kilometer or so there was a little shrine at the edge of the drop, a tin box on a post with plastic flowers and a photograph and a candle in a jar, for a driver who had not made the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "Some of the photographs were so old they had gone blue. Some had buses in them."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed a truck lying on its side with its load of oranges spilled down the slope like a landslide of small suns, and the driver sitting on the cab door eating one, unhurt, waving them through."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed children selling white cheese wrapped in leaves, who ran alongside the bus for a hundred meters holding up the cheese and laughing and then gave up, all at once, as if a whistle had blown."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed a man walking a pig on a string."
+  },
+  {
+   "t": "narrate",
+   "text": "This was the old road. The road before the tunnel."
+  },
+  {
+   "t": "narrate",
+   "text": "His father had driven it every day for twenty years in this same bus, with Timtam in a basket on the seat where he was sitting now, and Timtam had no memory of it at all, and every bend felt like a memory."
+  },
+  {
+   "t": "narrate",
+   "text": "He had the sensation, all the way up, of being carried by something that knew the way better than he did, and that was not a sensation he was used to."
+  },
+  {
+   "t": "narrate",
+   "text": "The night before, in San Ramón, they had played the church hall to fourteen nuns and a christening party and been paid in tamales and a blessing. The nuns had liked “Arepa Moon.” The christening party had liked the bar next door."
+  },
+  {
+   "t": "narrate",
+   "text": "The baby had slept through the whole set in the front row with its mouth open, and afterward the mother had asked Timtam to hold it for a photograph,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he had held it, and it had opened its eyes and looked at him with such complete disinterest that he had felt, for the first time in years, entirely free."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Los Caños was a town of eight hundred people and one bar, high in the mountains on the road to the coast, in a fold of the hills so steep that the houses had been built clinging to each other, and the bar had no name because, the owner said, everyone knew where it was."
+  },
+  {
+   "t": "narrate",
+   "text": "The owner came out when they pulled in. He was old and bent and walked as if the street were tilted, which it was. He did not look at the band. He looked at the bus."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked all the way round La Tia, slowly, the way a man walks round a horse he has been told is for sale, and at the front he put his hand flat on her bumper and left it there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ruta 99,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "She was."
+  },
+  {
+   "t": "narrate",
+   "text": "“She stopped here. Every day, twice a day, for years. The driver had a mustache like a broom.” He looked at Timtam, for the first time, and something in his face shifted, the way a picture shifts when you turn your head."
+  },
+  {
+   "t": "narrate",
+   "text": "“He fixed my jukebox. Nineteen-ninety-something. With chicken wire. Wouldn’t take money. Took a rum and a plate of beans and went back to his bus and drove off with the whole town waving.” He took his hand off the bumper."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re his.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m his.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The owner nodded, as if that settled something that had been open a long time, and went back inside without another word, and Yaya, behind the wheel, said, very quietly, “Well, now we have to be good.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It had a stage the size of a door laid flat. It had a ceiling hung with fishing nets, although the sea was thirty kilometers away and two thousand meters down."
+  },
+  {
+   "t": "narrate",
+   "text": "It had a jukebox by the toilets, red and chrome, with its back panel held on by a neat rusted cage of chicken wire."
+  },
+  {
+   "t": "narrate",
+   "text": "It had forty people in it on a Tuesday night, which was five per cent of the town, and every one of them had paid, and every one of them danced, and Timtam played the best set of his life to them and did not know why."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew some of the reasons."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew it was partly the old woman in plastic sandals who danced every song with the owner’s dog, holding its front paws, the dog patient and upright and slightly embarrassed, the woman with her eyes shut."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew it was partly the cold, which came in through the open door off the mountain and made the room steam, and the rum, which was the owner’s own and tasted of smoke and burnt sugar and a little of the bottle."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew it was partly Yaya, who on the long instrumental of “La Tia” played the drum kit as if she were driving it up the mountain again, every hairpin, every flick of the saint."
+  },
+  {
+   "t": "narrate",
+   "text": "When they got to “The Kid on the Bumper,” with half the words, the room did not wait for the other half; a trucker at the bar sang a line about the toll booths at Pie de Monte, and a girl of about twelve sang a line about her uncle’s motorbike,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the old woman with the dog sang a line in a language from further up the mountain that nobody understood and everybody clapped, and the song came out longer than it had ever been and better, and none of the new lines would ever be sung again."
+  },
+  {
+   "t": "narrate",
+   "text": "But mostly, he thought afterward, it was that nobody in that room was owed anything. Not by him. He did not owe them; they had paid. They did not owe him; he had played."
+  },
+  {
+   "t": "narrate",
+   "text": "For an hour and a half, in a fold of a mountain under a ceiling of fishing nets, the account was square, and he had not known until he felt it how long it had been since anything in his life had been square."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch24_bar_with_no_name_b"
+  }
+ ]
+}

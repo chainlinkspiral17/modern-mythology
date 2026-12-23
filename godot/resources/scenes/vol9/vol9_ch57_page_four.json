@@ -1,0 +1,84 @@
+{
+ "id": "vol9_ch57_page_four",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE FOUR",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE FOUR",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. THE ROUTE. THE TRUCK PASSES THE MARKET. ON THE LONG WALL BEHIND THE BUTCHERS’ ROW, THE GOLD NAMES. ALONG THE TOP OF THE WALL, A ROW OF BIRDS, SHOULDER TO SHOULDER, THE WAY THEY HAVE SAT THERE SINCE YESTERDAY’S DAWN."
+  },
+  {
+   "t": "narrate",
+   "text": "(Lettering note: keep the birds. Every panel the wall is in, keep the birds.)"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Song two. “Planchado Blues.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. THE CROWD AT THE WALL. THEY ARE NOT WATCHING THE PARADE. THEY ARE WATCHING THE WALL AND SINGING. AN OLD WOMAN POINTS AT ONE OF THE NAMES WITH HER WALKING STICK."
+  },
+  {
+   "t": "narrate",
+   "text": "OLD WOMAN: That one. That one bought my street."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. THE TOMATO STALLS IN ROW C, AS WE GO BY. ALL THREE OF THEM EMPTY, TARPS DOWN, FOR THE FIRST TIME ANYONE CAN REMEMBER. A CARDBOARD SIGN PROPPED ON THE MIDDLE ONE IN AN OLD WOMAN’S CAPITALS: [i]CERRADO. ASUNTO DE FAMILIA.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Three sisters, one funeral, thirty years of selling the same tomato at three prices."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Tonight they’re across the avenue holding hands around my oldest friend. I didn’t know that yet. I’m telling you now because a comic can do that. It can put the ending in the corner of the page and dare you not to look."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. CLOSE ON TIMTAM, SINGING, EYES SHUT."
+  },
+  {
+   "t": "narrate",
+   "text": "LYRIC:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]his shirt is flat, his face is flat,\nhe weighs your kid and he tips his hat,\nhe never sweats, he never sleeps,\nhe don’t know what the city keeps.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. THE FLAT-SHIRTED MAN FROM PAGE THREE, CLOSER NOW, PUSHING THROUGH. A SECOND ONE BEHIND HIM."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_five"
+  }
+ ]
+}

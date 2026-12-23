@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch14_glide_4",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "She practiced."
+  },
+  {
+   "t": "narrate",
+   "text": "The roots of the Mother’s Tree came up out of the ground in great grey loops, like the backs of animals swimming in earth. Gris climbed the highest loop, which was about the height of a man’s knee, and stood at the top with her wings out, and jumped."
+  },
+  {
+   "t": "narrate",
+   "text": "She fell. Then she fell less."
+  },
+  {
+   "t": "narrate",
+   "text": "By the afternoon of the second day she could jump from the highest root and, for the length of one breath, not fall at all, only slide forward on the air the way a leaf slides on a puddle, and land three of her own lengths from where she had begun."
+  },
+  {
+   "t": "narrate",
+   "text": "On the way to less she fell into the puddle by the third root, twice, and into the road of the red ants once, and the ants took one of her small grey feathers and carried it away above their heads like a flag, in a long line, very proud, toward a hole in the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris watched it go. It was the first thing of hers that had ever gone anywhere without her."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora watched from three branches up and said nothing, which was praise."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_5"
+  }
+ ]
+}

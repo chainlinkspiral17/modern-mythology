@@ -1,0 +1,222 @@
+{
+ "id": "vol9_ch48_receipts_b",
+ "vol": 9,
+ "chapter": 48,
+ "type": "chapter",
+ "title": "Receipts",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch48_receipts.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Her father came down at one in the morning with two coffees. He did not come into the darkroom. He knocked twice on the frame of the door, the way he had knocked for her mother, and set the cups on the floor outside, and stood there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it going well?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s going slowly.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s the same thing, in that room.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She opened the door a crack. He was in his dressing gown with his reading glasses on his forehead."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked past her at the leaf on the wall, at his own young handwriting, the red and gold capitals he had done for men he had despised, for money he had needed, in a year when she did not exist."
+  },
+  {
+   "t": "narrate",
+   "text": "“I was proud of those capitals,” he said. “Isn’t that terrible? I sat up nights on them. I thought, whatever they’re for, the letters can be beautiful.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They are beautiful.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.” He took off his glasses and folded them. “That’s what’s terrible.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She wanted to ask him about the last page."
+  },
+  {
+   "t": "narrate",
+   "text": "She wanted to ask him why the six names would not come up in any light, and whether he knew them, and whether her mother had known them, and whether that was why her mother had died with a camera bag packed by the door."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t. He looked so old in the red light. She thought: he said ask me when it’s time to bind it. It isn’t time. Not yet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Drink your coffee,” he said, “before the room gets it.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: forty minutes. Leaf three.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the bottom right-hand corner of the third leaf, very small, in pencil, there was a tick. She had not seen it on the first two."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back and found it on both: a tiny pencil tick, the kind you make on a contact sheet beside the frames you mean to print, in the same corner of every leaf. Her mother’s."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody else in the world made a tick with that little hook at the start, like a bird’s foot."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had been here. Six years ago, seven, at night, in this room, hanging these same leaves on this same nail, perhaps, with the calendar moved aside, counting them as she went so as not to miss one."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel stood with the lens cap in her hand while the shutter was open and her own hands passed over her mother’s ticks like grey water over a stone, and she thought: I am not copying a ledger. I am copying a copy."
+  },
+  {
+   "t": "narrate",
+   "text": "I am the second exposure."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: forty minutes. Leaf seven.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the tail of the great red-and-gold D at the top of the seventh leaf, [i]Derivations of the Fund toward the Tunnel[/i], there was a thumbprint in the gold."
+  },
+  {
+   "t": "narrate",
+   "text": "Pressed in while the size was still tacky, fifty years ago, and sealed there when the leaf was burnished, every ridge of it."
+  },
+  {
+   "t": "narrate",
+   "text": "A young man’s thumb, a little greasy, a little careless, at three in the morning, in a room in Poblano, in a city he meant to leave at the end of the season."
+  },
+  {
+   "t": "narrate",
+   "text": "She held her own thumb up beside it in the lamplight. Hers was smaller. Of course it was."
+  },
+  {
+   "t": "narrate",
+   "text": "But the whorl at the center turned the same way, to the left, like water going down a drain on this side of the world, and she stood looking at the two of them for most of the forty minutes, and in the print, later, her hand came up as a grey ghost hovering over the D, close, closer, not touching."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: forty minutes. Leaf nine. Dawn, Day 10.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The ninth leaf was the tunnel and the lamps and the dark in the middle, and when it came up in the tray she had nothing left to print the tenth on."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "There was one shop in Por Puesto that still sold paper for the darkroom, and it was not a shop."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the back room of a stationer’s in the arcade behind the cathedral, where Don Fermín, who was eighty and wore two pairs of glasses at once, one on his nose and one on his forehead for emergencies, kept the boxes that nobody else wanted."
+  },
+  {
+   "t": "narrate",
+   "text": "Expired paper. Paper from companies that had gone out of business in countries that had changed their names."
+  },
+  {
+   "t": "narrate",
+   "text": "Paper so old the boxes had gone soft, that you bought by the shelf and tested sheet by sheet, because some of it had died in the box and some of it had only been waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew her before she spoke. He looked at her over the top pair of glasses and then, to be sure, through them."
+  },
+  {
+   "t": "narrate",
+   "text": "“The señora’s girl,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The señora’s account is open.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He took down a book from a shelf behind the counter, a cheap black ledger with a red spine, and opened it at a page he found without looking, and there was her mother’s name at the top in his shaky capitals, and under it, line after line, years of paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Fiber-based, glossy, eight by ten. Fiber-based, matte. A box of the Belgian. A box of the Belgian. A box of the Belgian."
+  },
+  {
+   "t": "narrate",
+   "text": "The last line was dated the March the calendar had stopped in, and had no figure beside it, only a little dash."
+  },
+  {
+   "t": "narrate",
+   "text": "“She came in for a box and I didn’t have it,” said Don Fermín. “I said, next week. She said, put it on the account, I’ll collect.” He wrote a new line under the dash, in red, slowly, with the tip of his tongue showing."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Two boxes, fiber, 8×10. Collected by the daughter.[/i] “Pay me when she does.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel carried the paper home through Poblano in the white mid-morning with the boxes against her chest, past the candle makers and the binders’ shutters and a two-meter poster,"
+  },
+  {
+   "t": "narrate",
+   "text": "freshly pasted on the side of the post office, of a face so beautiful or so terrible that people walking past it had begun, already, to cross to the other side of the street. THE FACE OF THE NEW ROAD."
+  },
+  {
+   "t": "narrate",
+   "text": "Underneath, the road and the sun. She did not stop. She had a darkroom to get back to."
+  },
+  {
+   "t": "narrate",
+   "text": "She noticed that she was walking faster than the people around her, and that she was the only one on the street looking at the face, and that it was looking back."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch48_receipts_c"
+  }
+ ]
+}

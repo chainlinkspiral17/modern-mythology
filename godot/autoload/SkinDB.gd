@@ -9,6 +9,8 @@ const VOL_TO_SKIN: Dictionary = {
 	5: "arcana",
 	6: "suburban",
 	7: "pastoral",
+	8: "scumm",
+	9: "caliente",
 }
 
 # ── Font paths ────────────────────────────────────────────────────────────────
@@ -306,5 +308,86 @@ func _build() -> void:
 		"ov_bg":      Color(0.016, 0.024, 0.008, 0.97),
 		"ov_border":  Color(0.471, 0.627, 0.235, 0.2),
 		"ov_txt":     Color(0.831, 0.878, 0.722),
+		"scanlines":  false, "halftone": false,
+	}
+
+	# (2026-12-23, draft 1) Andy: "scumm's visual novel look is 256 color
+	# lucasarts/sierra graphic adventure video game from the 1990s." The
+	# box is the adventure game's text window: VGA navy, a light double
+	# rule, VGA yellow nameplates, a cyan cursor. Body stays Literata (the
+	# reading face — 195,000 words); a pixel face for the plates and HUD is
+	# a draft-2 decision (lore/_VOL8_SCUMM.md).
+	skins["scumm"] = {
+		"variant":    DLG_STANDARD,
+		"scene_bg":   Color(0.0, 0.0, 0.0),
+		"dlg_bg":     Color(0.0, 0.0, 0.333, 0.96),
+		"dlg_border": Color(0.659, 0.659, 0.659, 0.85),
+		"dlg_min_h":  230.0,
+		"dlg_pad":    [26.0, 44.0, 22.0, 44.0],
+		"rule": [
+			[0.00, Color(0.333, 0.988, 0.988, 0.0)],
+			[0.05, Color(0.333, 0.988, 0.988, 0.6)],
+			[0.95, Color(0.333, 0.988, 0.988, 0.6)],
+			[1.00, Color(0.333, 0.988, 0.988, 0.0)],
+		],
+		"spk_font":   F_SPACEMONO, "spk_size": 14,
+		"spk_color":  Color(0.988, 0.988, 0.333),
+		"txt_font":   F_LITERATA, "txt_size": 20,
+		"txt_color":  Color(0.988, 0.988, 0.988),
+		"ch_font":    F_SPACEMONO, "ch_size": 18,
+		"ch_color":   Color(0.333, 0.988, 0.988),
+		"ch_border":  Color(0.659, 0.659, 0.659, 0.5),
+		"ch_bg":      Color(0.0, 0.0, 0.333, 0.6),
+		"ch_hborder": Color(0.988, 0.988, 0.333, 0.8),
+		"ch_hbg":     Color(0.0, 0.0, 0.659, 0.7),
+		"ch_hcolor":  Color(0.988, 0.988, 0.988),
+		"cursor_col": Color(0.333, 0.988, 0.988),
+		"hud_font":   F_SPACEMONO,
+		"hud_color":  Color(0.988, 0.988, 0.333, 0.85),
+		"hud_bg":     Color(0.0, 0.0, 0.333, 0.88),
+		"hud_border": Color(0.659, 0.659, 0.659, 0.6),
+		"ov_bg":      Color(0.0, 0.0, 0.2, 0.97),
+		"ov_border":  Color(0.659, 0.659, 0.659, 0.5),
+		"ov_txt":     Color(0.988, 0.988, 0.988),
+		"scanlines":  false, "halftone": false,
+	}
+
+	# (2026-12-23, draft 1) Andy: "por puesto is modern south american
+	# magickal realism." A warm night: coffee-dark box, a marigold rule
+	# running into bougainvillea, cream type, marigold plates. Modern —
+	# no period filter (the no-retro rule holds for this volume).
+	skins["caliente"] = {
+		"variant":    DLG_STANDARD,
+		"scene_bg":   Color(0.090, 0.051, 0.031),
+		"dlg_bg":     Color(0.071, 0.039, 0.024, 0.97),
+		"dlg_border": Color(0.910, 0.620, 0.180, 0.35),
+		"dlg_min_h":  260.0,
+		"dlg_pad":    [30.0, 56.0, 26.0, 56.0],
+		"rule": [
+			[0.00, Color(0.910, 0.620, 0.180, 0.0)],
+			[0.10, Color(0.910, 0.620, 0.180, 0.5)],
+			[0.50, Color(0.859, 0.247, 0.447, 0.7)],
+			[0.90, Color(0.910, 0.620, 0.180, 0.5)],
+			[1.00, Color(0.910, 0.620, 0.180, 0.0)],
+		],
+		"spk_font":   F_CINZEL, "spk_size": 12,
+		"spk_color":  Color(0.949, 0.690, 0.247),
+		"txt_font":   F_LITERATA, "txt_size": 20,
+		"txt_color":  Color(0.961, 0.902, 0.800),
+		"ch_font":    F_LITERATA, "ch_size": 22,
+		"ch_color":   Color(0.949, 0.690, 0.247),
+		"ch_border":  Color(0.910, 0.620, 0.180, 0.25),
+		"ch_bg":      Color(0.910, 0.620, 0.180, 0.05),
+		"ch_hborder": Color(0.859, 0.247, 0.447, 0.6),
+		"ch_hbg":     Color(0.859, 0.247, 0.447, 0.12),
+		"ch_hcolor":  Color(0.961, 0.902, 0.800),
+		"cursor_col": Color(0.859, 0.247, 0.447),
+		"hud_font":   F_CINZEL,
+		"hud_color":  Color(0.949, 0.690, 0.247, 0.8),
+		"hud_bg":     Color(0.090, 0.051, 0.031, 0.88),
+		"hud_border": Color(0.910, 0.620, 0.180, 0.3),
+		"ov_bg":      Color(0.051, 0.027, 0.016, 0.97),
+		"ov_border":  Color(0.910, 0.620, 0.180, 0.2),
+		"ov_txt":     Color(0.961, 0.902, 0.800),
 		"scanlines":  false, "halftone": false,
 	}

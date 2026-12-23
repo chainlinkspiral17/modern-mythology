@@ -1,0 +1,208 @@
+{
+ "id": "vol9_ch64_fare_b",
+ "vol": 9,
+ "chapter": 64,
+ "type": "chapter",
+ "title": "Fare",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch64_fare.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa did his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She had found a new inner tube in the skip behind the bicycle shop on the Calle Vidrio side, red, nearly unpatched, and she had cut it into strips in the night with the same razor she had stolen when she was five, the one she keeps in her sock and will not say where from."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat in front of him on the concrete and unwound the old strips from his palms, the black ones, which had been on him since before the trucks and smelled of drain water and gold paint and the fortnight, and she did not throw them away."
+  },
+  {
+   "t": "narrate",
+   "text": "She folded them into her pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she wrapped the new ones."
+  },
+  {
+   "t": "narrate",
+   "text": "Round and round, over the heel of the hand and between the thumb and the first finger and back, tight, the way she had done it the first time, when she was five and he was already the fastest thing at the corner of the market, and she had decided, without consulting anyone, that he was hers."
+  },
+  {
+   "t": "narrate",
+   "text": "She tied each one off with her teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "He slid the wrapper under the strap of his left hand. Then the four pills, flat, beside it, where they had been since the clinic cups."
+  },
+  {
+   "t": "narrate",
+   "text": "He had kept them for a reason, once. A pill you don’t swallow is a pill you can show someone. The pharmacist in Poblano had wanted one unswallowed. The men in flat shirts had wanted none left over."
+  },
+  {
+   "t": "narrate",
+   "text": "For ten days four small white things against his palm had been the only proof in the world that he had been awake. Now everyone knew. Everyone had seen. They were not proof of anything any more."
+  },
+  {
+   "t": "narrate",
+   "text": "They were just four pills, which is what they had been all along, and he did not know why he had put them back."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa watched him do it. She did not say anything. She pressed her thumb on the strap, once, over the place where the pills were, as if sealing a letter."
+  },
+  {
+   "t": "narrate",
+   "text": "“Lupe,” he said. “Was there a note?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe was holding a twin. She did not ask what he meant."
+  },
+  {
+   "t": "narrate",
+   "text": "“I made it up,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you want me to stop?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it. He looked at the eighteen names."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "It said FAST. It still says it."
+  },
+  {
+   "t": "narrate",
+   "text": "And she shifted the twin to her other hip and went to tell the Canary to stop singing at Teo’s grandmother, who was enjoying it far too much."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The van came up the avenue at a quarter past eleven, from the wrong direction, with Don Ezequiel at the wheel and his eyes, for the first time anyone could remember, looking slightly rested."
+  },
+  {
+   "t": "narrate",
+   "text": "It stopped at the foot of the on-ramp. La Colectora leaned out of the door with one hand on the rail."
+  },
+  {
+   "t": "narrate",
+   "text": "“La Costilla,” she sang. “Terminal Cielo. Seven seats.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia got there first. She went down the ramp ahead of all of them with a margarine tub in a plastic bag, and when Torso reached the bottom she put it in his lap without asking. Black beans. A spoon stuck upright in them."
+  },
+  {
+   "t": "narrate",
+   "text": "And on top, in a twist of newspaper, a slice of mango, cut the way she has cut it for him every payday since he was small enough to fit under her stall."
+  },
+  {
+   "t": "narrate",
+   "text": "“Eat,” she said. “You’ll have juice on your face. They’ll think you’re happy.”"
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I am."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then they’ll be right for once,” said Ofelia, and put her hand the size of a skillet on top of his head, and kept it there a moment, and took it away."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew carried him down. They didn’t have to. He could have paddled."
+  },
+  {
+   "t": "narrate",
+   "text": "But they wanted to, and so the whole crew of them came down the ramp in a crowd, the Marías and Ramoncito and Pelón and Teo from La Hondonada and the Canary singing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Lupe and Yoli with him on the board between them like a king on a litter, and Chispa behind, pushing, because there was nothing to push and she pushed anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "Two grey birds flew over them in short loops, low, and landed on the van’s roof rack, and sat."
+  },
+  {
+   "t": "narrate",
+   "text": "At the door he looked up at La Colectora."
+  },
+  {
+   "t": "narrate",
+   "text": "She was not old. He had always thought she was old."
+  },
+  {
+   "t": "narrate",
+   "text": "She was a girl, not much older than Lupe, with her hair in a scarf and a pencil behind her ear and a pouch of coins on her belt, and she looked at him the way she looks at everyone, which is as if she already knows exactly what they owe."
+  },
+  {
+   "t": "narrate",
+   "text": "He held up the wrapper."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is this enough?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She took it from him. She held it up against the sky, the way he had on the deck in the dark, and looked at it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took a stapler out of her pouch and leaned into the van and stapled it to the sun visor, above Don Ezequiel’s head, next to the picture of the Virgin, above the saints and the lottery nun’s ticket, which still lay blank on the dashboard where Sor Lotería had left it."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s a season ticket,” she said. “Good for any route, any day, any time. Whoever’s holding it rides free.” She looked past him at the crew. “That means all of you. Whenever you want. You just come to the stand and tell them Torso’s paid.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she wrote something in her exercise book, on the first of seven lines, and licked her pencil, and put it back behind her ear."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch64_fare_c"
+  }
+ ]
+}

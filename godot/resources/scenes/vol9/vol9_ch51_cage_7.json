@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch51_cage_7",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Cages in Por Puesto are not locked. Why would you lock a cage? A bird cannot work a latch."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller’s cages have little wire doors with little wire hooks, and the hooks drop into little wire loops, and the bird inside can look at the hook all day and never understand it."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird outside the cage is different. A bird outside the cage has spent four days on the shoulder of a boy who opens drain covers with his chin and lifts pills out of his own mouth with two fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird outside the cage has watched how things that look shut come open."
+  },
+  {
+   "t": "narrate",
+   "text": "She pulled the blanket off with her beak, the way she had seen the boy pull the cardboard back from the crew at dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "The parrot woke."
+  },
+  {
+   "t": "narrate",
+   "text": "The parrot has one eye, and it rolled the eye at her, and opened its beak to scream, and she looked at it, and the parrot, who has lived a long time in a market and knows when a thing is going to happen whether it screams or not, closed its beak again."
+  },
+  {
+   "t": "narrate",
+   "text": "It had given the boy back his wrapper once. It was not a bad parrot. It was a parrot who had made its peace."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird hooked her beak under the wire of the first door, and lifted."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_8"
+  }
+ ]
+}

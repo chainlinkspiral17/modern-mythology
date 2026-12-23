@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch26_east_wind_4",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora was not troubled by the fence. The Cantora flew over it twice a day, down to the city and back, and came home smelling of diesel and fried dough and something new, something sharp and clean like the inside of a white room."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang the east wind, three branches up, the song she sang every morning, only this time she sang it at Gris. The shape of it said that nobody leaves without it."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris did not want to leave. She said so, in the only way she could, which was by sitting very firmly in the low nest beside her mother."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora looked down at her with one eye and then the other, the way old birds do when they are deciding whether something is food."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sang the shortest song she knew, which has only two parts. The first part means nobody wants to leave. The second part means learn it anyway."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_5"
+  }
+ ]
+}

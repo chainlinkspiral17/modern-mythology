@@ -1,0 +1,118 @@
+{
+ "id": "vol8_ch2_coil_b",
+ "vol": 8,
+ "chapter": 2,
+ "type": "chapter",
+ "title": "The Coil",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch2_coil.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She tried to write it again a dozen times over the years. It wouldn’t stay. In the end she let it be."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s ours,” she said. “It doesn’t need to be on anything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The gull stands on the corner post of the sculptor’s fence. It’s stood there for more than a hundred years."
+  },
+  {
+   "t": "narrate",
+   "text": "The town calls it the Lame Gull and children leave bread for it, though everybody knows it’s bronze, because a child will leave bread for anything that looks hungry enough."
+  },
+  {
+   "t": "narrate",
+   "text": "Visitors, when there are visitors, walk right past it to look at the coil."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy left Small Wood. He came back, and left, and came back, and then he left for good, and the glass house on the north hill went dark, and the town got richer and emptier and stranger,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Agnes Halvorsen taught the second grade for forty-one years and then retired and then, one Tuesday in the fifty-third year, didn’t answer her door. The sculptor buried her on the bluff behind the chapel with her chart."
+  },
+  {
+   "t": "narrate",
+   "text": "They had argued about that with the minister. The sculptor had won."
+  },
+  {
+   "t": "narrate",
+   "text": "The chart went into the ground rolled in oilcloth with its two hundred and fifty-six squares, and the little violet-gold scrap with no name stayed on the wall of the house on Gull Lane, where the sculptor still goes on Tuesdays to sit in the front room and not talk."
+  },
+  {
+   "t": "narrate",
+   "text": "They are very old now. They don’t know how old. They have outlived everybody who remembers them being young, which is one way of saying they may never have been. They still keep the ledgers in the bread box."
+  },
+  {
+   "t": "narrate",
+   "text": "There are fourteen now. The coil went quiet after he left, for more than ninety years: not the whisper, the whisper never stopped, but the words."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor wrote down the date and the hour and the wind on every southwest night anyway, out of habit, and then a dash, for nothing, five whole ledgers of dashes."
+  },
+  {
+   "t": "narrate",
+   "text": "Then in the hundred and twelfth year, on a night in October with the wind steady out of the southwest, they were standing in the yard with their ear to the metal out of nothing more than habit, the way you check a door you know is locked, and the coil spoke."
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t his voice."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a child’s. Very small, and very far away, and somehow very close, the way a voice is close when it’s coming through a wall you’ve got your cheek against. A little girl. Three, maybe. Four."
+  },
+  {
+   "t": "narrate",
+   "text": "She said a single word, the way a child says it in the dark when she’s woken from a bad dream and isn’t sure yet where she is, and wants someone, anyone, to answer."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor stood in the yard with their ear against the cold bronze until the sky over the Theater went the color Agnes called Almost Dusk, though it was the wrong end of the night for it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they went inside and got the ledger out of the bread box, and wrote the date, and the hour, and the wind, and under it, in pencil, carefully, so the hand that wrote it wouldn’t shake:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Dad?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t know whose child it was. They didn’t know what it meant."
+  },
+  {
+   "t": "narrate",
+   "text": "They only knew that for the first time in their very long life, they had heard the coil say something that was not the boy talking to himself, and that whoever she was, she was asking for him, and nobody had answered her."
+  },
+  {
+   "t": "narrate",
+   "text": "They stayed up the rest of that night, and every southwest night after, so that if she ever asked again, somebody would be standing there."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch3_glass_house"
+  }
+ ]
+}

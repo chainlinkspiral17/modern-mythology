@@ -1,0 +1,244 @@
+{
+ "id": "vol8_ch23_man_at_the_whataburger_b",
+ "vol": 8,
+ "chapter": 23,
+ "type": "chapter",
+ "title": "The Man at the Whataburger",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch23_man_at_the_whataburger.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re lying. You’re lying to me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve never lied to you,” he said. “I’ve never once. I couldn’t. You lie to me. You do. Every night in that booth, you tell me you’re happy here."
+  },
+  {
+   "t": "narrate",
+   "text": "You tell me you like the overnight and the woman in the bathrobe and the cops and the freeway. You tell me you’re fine. And it’s a lie. I know it’s a lie. I know because I made you so it would be a lie."
+  },
+  {
+   "t": "narrate",
+   "text": "I made you so you’d want to go.” His voice broke. “I’m sorry. I know how that sounds. I know exactly how that sounds.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked at him in the dark of the car. At his young face, his still face, that hadn’t moved in four years. At the hands on the wheel without a single scar."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the devil,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know she was going to say it. It came out of her the way the slap had come out of her at twelve, in her shaken-up room, with the diary in her lap and the red thread around her neck with nothing on it."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out of the place where the list had been, on her knees, every night, [i]please, please, please let me go somewhere[/i]. It came out of whatever had been listening."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say anything. He sat very still behind the wheel of the car in the dark lot. Then he put his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She got out."
+  },
+  {
+   "t": "narrate",
+   "text": "She shut the door of the Volvo, quietly, the way you shut a door on somebody sleeping, and walked across the dark lot past the buzzing light and out onto Airline,"
+  },
+  {
+   "t": "narrate",
+   "text": "and down Airline in the heat at midnight, two miles, all the way home, past the bus stop in front of the Fiesta and the library and the pool, and he didn’t follow her."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the Volvo start behind her once, a long way back, and then not move, and then stop."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t come back."
+  },
+  {
+   "t": "narrate",
+   "text": "Not that week. Not that month. Not that summer."
+  },
+  {
+   "t": "narrate",
+   "text": "Ten past one came and went in booth six, four nights a week, and the booth was empty, or a cop sat in it, or the woman in the bathrobe on a Thursday when it rained and she couldn’t eat in her car. Esther worked her shifts."
+  },
+  {
+   "t": "narrate",
+   "text": "She poured the waters. She went home at seven in the morning and slept in the cold air from the unit her father had fixed and got up at three in the afternoon and did the French. She was on the third time through the book."
+  },
+  {
+   "t": "narrate",
+   "text": "She had never once been asked a question by a Frenchman."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped praying. She didn’t decide to. She just found, one night, that she’d got into bed without getting down on her knees, and then the next night, and then it had been a month."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d lie there in the dark instead with the list in her head, the old list, [i]please let Daddy’s van not break, please let Mama’s feet stop hurting,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]please let Delia not be mad at me[/i], and she’d stop before she got to the end, before the last thing on it, the thing she’d asked for every night since she was six. Because she knew now who was listening."
+  },
+  {
+   "t": "narrate",
+   "text": "And for the first time in her life, lying there, she could feel that he wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "It was so quiet. That was what she’d remember about that summer. Not the heat or the overnight or the woman in the bathrobe. How quiet it was, inside, at the end of the list. Like a room somebody had moved out of."
+  },
+  {
+   "t": "narrate",
+   "text": "In August a man came in at seven in the morning at the end of her shift and ordered a taquito with potato and egg and a large coffee and stood at the counter and read her name tag."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ester,” he said. Like the chemical. Like it was spelled without the H."
+  },
+  {
+   "t": "narrate",
+   "text": "“Esther,” she said. “There’s an H.”"
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Second letter.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He leaned in and squinted at the crooked plastic."
+  },
+  {
+   "t": "narrate",
+   "text": "He smelled of gasoline and sweat and something sharp, a solvent, and he had grease in the creases of his knuckles that hadn’t come out in the shower and a scar through his lower lip and a work shirt with a name on the pocket in red stitching,"
+  },
+  {
+   "t": "narrate",
+   "text": "JOEL, and he was so tired his eyes were going in different directions."
+  },
+  {
+   "t": "narrate",
+   "text": "“I see it,” he said. “Sorry. I’m dead. I just did a double.” He straightened up. “That’s a nice name. Like in the Bible. The queen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You read the Bible?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“My grandma did. At me.” He grinned. He had a chipped front tooth. “She’d have liked you. You look like you don’t take any crap.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t.”"
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Good. Me neither. Except all day, from everybody."
+  },
+  {
+   "t": "narrate",
+   "text": "She laughed. She didn’t mean to. She put her hand over her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "He took his taquito and his coffee to booth six, because it was open, and sat down in it with his back to the window and ate like a starving man,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when he was done he balled up the foil and shot it at the trash can by the door and missed by a yard and said “Damn,” loud enough that the whole place heard, and got up and picked it up and put it in, and waved at her on the way out."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back the next morning. And the next."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t love him the way she’d thought you were supposed to love someone. She would know that later, and know that it didn’t matter, and know that it was the best thing about him. He didn’t know anything about her."
+  },
+  {
+   "t": "narrate",
+   "text": "Not one thing. He didn’t know what she dreamed or what she prayed for. He didn’t know about the French. He mispronounced her name for a week."
+  },
+  {
+   "t": "narrate",
+   "text": "When she told him, a month later, over coffee in booth six at seven in the morning, that she’d always wanted to go somewhere, he said, “Like where? Like Austin?”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she laughed so hard she cried, and he looked hurt, and she had to tell him it wasn’t him, it was just that nobody had ever asked her the question as if it had an easy answer."
+  },
+  {
+   "t": "narrate",
+   "text": "“Austin’s nice,” Joel said, wounded. “They got hills.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know. I know. I’m sorry. Austin’s nice."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked him out to his truck."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a white Silverado with a cracked windshield and a sticker on the back window for a tire shop on the north side, ALVARADO TIRE & BRAKE, where he’d just started as a tech, where her mother did the books."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know that yet. She didn’t tell him."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood by the truck in the heat at seven-thirty in the morning with the freeway roaring at the end of the lot and the orange A-frame behind her, and he leaned out the window and said, “Same time tomorrow?” and she said yes."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked back once, from the glass doors, at booth six. It was empty. Ten past one was hours ago."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back in and took off her visor and her name tag with the crooked T, and put them in her bag, and clocked out, and went home and slept in the cold, and didn’t dream about anything at all."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch24_first_husband"
+  }
+ ]
+}

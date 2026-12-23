@@ -1,0 +1,104 @@
+{
+ "id": "vol9_ch64_fare_c",
+ "vol": 9,
+ "chapter": 64,
+ "type": "chapter",
+ "title": "Fare",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch64_fare.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "They lifted him in. The front seat, the one beside Don Ezequiel, where nobody ever sits because it is the driver’s and the saints’."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora put him there, and his board under the seat, and his four pills she took out of his strap and threw out of the window into the gutter, without a word, as if she had always known they were there."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched them go. Four white specks in the gutter water, turning, and then a pigeon came and looked at them and decided against it, which he thought was the most sensible thing he had seen a grown creature do in two weeks."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat up very straight. He could see out of the windscreen. He had never seen the city from the front of anything before, only from below, from the height of a dog."
+  },
+  {
+   "t": "narrate",
+   "text": "From the front seat the dashboard was at the height of his eyes. He had seen the saints from the pavement, through the windscreen, a hundred times, three small plastic figures with their backs to him."
+  },
+  {
+   "t": "narrate",
+   "text": "Now they were close enough to touch. San Cristóbal with the child on his shoulder, his paint worn off at the knees. The Virgin of the Valley, in a blue gone almost white from fifty years of sun."
+  },
+  {
+   "t": "narrate",
+   "text": "And the third one, the one nobody could name, a small brown man holding something that might have been a key and might have been a fish. Up close it was both."
+  },
+  {
+   "t": "narrate",
+   "text": "Someone had carved a fish, once, and someone else, later, had cut teeth into its tail."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Who’s that one?"
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel looked at the saint for a long moment, as if he had not been asked in fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody knows,” he said. His voice was rough from not using it. “He’s the one for the ones that don’t have one.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso looked at the small brown man. The small brown man looked out of the windscreen at the road."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew stood on the pavement. Nobody said goodbye, because the crew does not say goodbye, it says [i]see you at the drain[/i] or [i]see you at Ofelia’s,[/i] and today there was nowhere to say they would see him."
+  },
+  {
+   "t": "narrate",
+   "text": "So nobody said anything, and that was worse, and then Pelón fired a piece of gravel very precisely at the van’s back window, where it went [i]tink,[/i] and everyone laughed, and that was better."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso turned round in his seat and looked at them through the back window, all of them, Lupe with her hand up and the twins still asleep and Chispa with both fists in the air and the map flapping on the guardrail above them."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel reached up without a word and turned the wing mirror on Torso’s side a few degrees, toward the pavement, and left it there."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he turned back to the front, and put his chin up, and looked at the road. In the corner of his eye, in the little square of mirror, small and getting smaller, Chispa was still pushing at nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mercado,” sang La Colectora, and the van pulled away."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch65_back_row"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch14_glide_3",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Gris went back down to the river, to stand near the one who had been found."
+  },
+  {
+   "t": "narrate",
+   "text": "It took her the whole morning. The grove went down to the water in steps of root and stone, and each step was a cliff."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom the noise of the water was so large that it was not a noise but a place, and the air in it was cold and wet and smelled of the inside of the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister stood on her stone. Gris stood on the bank. Between them the brown water went past with leaves in it, and a plastic bottle, and once a whole branch with a nest still in it, empty, turning slowly, going down to the city."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris tried to be still the way her sister was still. She stood on one leg, because that seemed to be part of it. She looked at the water."
+  },
+  {
+   "t": "narrate",
+   "text": "The water went past and past and did not stop being water, and nothing came up out of it, and her leg hurt, and a fly walked across her eye, and she understood that she would never be a river bird,"
+  },
+  {
+   "t": "narrate",
+   "text": "because a river bird has to believe that the next thing the water brings will be the thing, and Gris already knew that what the water brought was mostly bottles."
+  },
+  {
+   "t": "narrate",
+   "text": "When she left, her sister did not turn. That was how Gris knew her sister had seen her go."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_4"
+  }
+ ]
+}

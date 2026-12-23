@@ -1,0 +1,310 @@
+{
+ "id": "vol9_ch7_grill",
+ "vol": 9,
+ "chapter": 7,
+ "type": "chapter",
+ "title": "Grill",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch7_grill.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Grill",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "RUTA 99. REHEARSAL. BACK OF TROPIAREPA. AFTER CLOSE. Working titles: Fourteen Days / Arepa Moon / Six Seats (no words yet) / That Song About Your Sister (rename)"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam’s mother named him after a biscuit."
+  },
+  {
+   "t": "narrate",
+   "text": "She would tell you this herself, if you met her, which you might, because she ran the laundromat on Calle Vidrio and talked to everybody who came in with a bag of sheets."
+  },
+  {
+   "t": "narrate",
+   "text": "She had come from Australia at twenty-two on a boat with a guitar and a boyfriend and left the boy on the boat and kept the guitar."
+  },
+  {
+   "t": "narrate",
+   "text": "She married a bus mechanic from Poblano who could fix anything with chicken wire and two-by-fours, and when their son was born she was homesick, and the thing she missed most from home was a chocolate biscuit, and so."
+  },
+  {
+   "t": "narrate",
+   "text": "“It could have been worse,” she said. “I also missed Vegemite.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went by the laundromat that morning on his way to the grill, the way he went by every payday, with a bin bag of stage shirts over his shoulder that smelled of three towns and a wedding."
+  },
+  {
+   "t": "narrate",
+   "text": "The laundromat was called LAVANDERÍA SYDNEY in letters that had been red and had been sun-bleached to a sort of shy pink, and it had eight machines in a row with round glass doors like the portholes of the boat his mother had come on,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on payday all eight were turning at once, full of the whole barrio’s sheets, so that walking in was like walking into a room full of slowly rolling eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother sat at the back behind the counter with her feet up on a box of soap powder and her glasses on her head, doing the crossword from a newspaper three weeks old, in English, which she had sent from home in bundles and rationed like chocolate."
+  },
+  {
+   "t": "narrate",
+   "text": "“You smell like a tour,” she said, without looking up."
+  },
+  {
+   "t": "narrate",
+   "text": "“I smell like a wedding.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Same thing. Somebody always cries and somebody always doesn’t get paid.” She held out her hand for the bag without looking and he put it in her hand. She weighed it, as if she could tell the gigs from the weight."
+  },
+  {
+   "t": "narrate",
+   "text": "“Eleven towns,” she said. “Fourteen days. Back by payday.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Back by payday.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Your father used to say that.” She filled in a word. It was the wrong word, he could see from upside down, but it fit, and she would not change it. “He was back by payday for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Then his back went and the only road he had left was the one from the kitchen to the yard.” She put the pen down. “Eat something on the road that isn’t from a petrol station."
+  },
+  {
+   "t": "narrate",
+   "text": "And phone me from somewhere with a church, so I know you’re not dead.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why a church?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because that’s where you’ll be if you are.” She looked up at him, finally, over the crossword, her Australian eyes in her Por Puesto face, freckles gone into creases. “Go on. Go and set fire to the cheese.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He flipped grill food at the TropiArepa fast food joint five days a week and on paydays six, because on paydays the whole market ate like it was the last day of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "By noon the line went out past the pineapple sign and into the aisle. By two the flat-top was so hot the air above it shook like a curtain."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam worked it with a spatula in one hand and a pen in the other, and between orders he drew. Order pads, napkins, the backs of receipts. Faces from the line. The man in the ironed shirt who came every day and ordered nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "A legless boy he’d seen paddle past on a board, fast as a rumor."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re burning the cheese,” said Nena from the register, which was where she managed the place from, the way a captain manages a ship from the wheel."
+  },
+  {
+   "t": "narrate",
+   "text": "“The cheese is fine. The cheese is singing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The cheese is screaming.” She took the order pad out of his hand and looked at the drawing. It was Stuttgart, eating an arepa at his father’s stall across the aisle, drawn in three lines and a smudge. “You two still fighting?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“We’re not fighting. We’re accounting.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They had been accounting for twelve years. Twelve years ago Timtam had lent Stuttgart the money for a scooter, the scooter Stuttgart still rode, the scooter that paid Stuttgart’s rent,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Stuttgart had paid it back in pieces on the first and the fifteenth, and somewhere along the way the pieces had stopped adding up to the same number in their two heads. It wasn’t the money. They both knew it wasn’t the money."
+  },
+  {
+   "t": "narrate",
+   "text": "By Timtam’s count Stuttgart still owed him forty. By Stuttgart’s count he had overpaid by forty. The money was just the only thing they had ever found that was the right size to argue about."
+  },
+  {
+   "t": "narrate",
+   "text": "At one o’clock the man in the ironed shirt came and stood at the end of the counter."
+  },
+  {
+   "t": "narrate",
+   "text": "He came every day at one. He stood in the same place, by the napkin dispenser, where he could see the whole market aisle in both directions and the TropiArepa line and the bratwurst stall opposite, and he did not order."
+  },
+  {
+   "t": "narrate",
+   "text": "Nena had stopped asking. The line went round him the way a river goes round a post. Timtam, sweating, with three arepas on the go and a fourth in his head, looked at the shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "It was pale blue and pressed so flat that it seemed to have been painted on the man by someone who had not seen a man in a shirt before, only heard them described. Not a crease at the elbow. Not a crease at the belly."
+  },
+  {
+   "t": "narrate",
+   "text": "On payday, at one, at the hottest grill in the market."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "What can I get you."
+  },
+  {
+   "t": "narrate",
+   "text": "The man turned his head. He had a face like a receipt, a face with all the information in it and nothing else."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Nothing."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "We’re out of that. Had a run on it this morning."
+  },
+  {
+   "t": "narrate",
+   "text": "Nena, at the register, closed her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "The man looked at Timtam for a while longer, not at his face, at his hands, at the pen behind his ear and the order pad with the drawings on it, and then he took out a small notebook of his own, and wrote something in it, and put it away, and went back to watching the aisle."
+  },
+  {
+   "t": "narrate",
+   "text": "At ten past one he left. The space he left by the napkins stayed empty for a long time after, as though the line had got into the habit of going round it."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam drew him that afternoon on the back of a receipt, from memory, and could not get the face right. Every time he drew it, it came out as nothing in particular."
+  },
+  {
+   "t": "narrate",
+   "text": "In the end he drew the shirt, very carefully, every flat inch of it, and left the face blank, and that was right."
+  },
+  {
+   "t": "narrate",
+   "text": "At five the grill went cold and the market started packing itself into tarps, and Timtam went out to the long wall behind the butchers’ row with a bag of spray cans and began a pineapple."
+  },
+  {
+   "t": "narrate",
+   "text": "He had painted the one on the TropiArepa roof too, years ago, and Nena had paid him for it in arepas, and he was still not sure who had come out ahead."
+  },
+  {
+   "t": "narrate",
+   "text": "Not just a pineapple."
+  },
+  {
+   "t": "narrate",
+   "text": "A pineapple in sunglasses, smoking a cigar, leaning on a lamppost as though it owned the street, with the whole valley behind it, the mountain and the broken overpasses and the vans going up the hillsides like ants."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been planning it for weeks. He did street art the way other people prayed, without permission, at odd hours, alone. The city would paint over it. The city always painted over it. That was not a reason not to do it."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the reason."
+  },
+  {
+   "t": "narrate",
+   "text": "He worked from the bottom up, the way his father had taught him to rebuild an engine, the heavy things first. The mountain in three greens. The overpasses in grey, with their broken ends hanging over nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "The vans in a white so thick it stood off the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "The market emptied around him as he painted, the tarps coming down and the crates going onto the handcarts and the porters going home with their sacks folded under their arms like flags, and the three tomato women at the end of the row,"
+  },
+  {
+   "t": "narrate",
+   "text": "who had not spoken to one another since a funeral nobody in the market would name, packed their stalls in silence side by side and each of them, separately,"
+  },
+  {
+   "t": "narrate",
+   "text": "without looking at the others, stopped on her way out and watched him paint for exactly as long as the others did, and then went home by three different streets. A dog came and sat by the cans."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy from the stairs barrios came and sat by the dog."
+  },
+  {
+   "t": "narrate",
+   "text": "When Timtam ran out of yellow for the sun the boy went away and came back twenty minutes later with half a can of yellow that he would not say where he had got, and Timtam paid him for it in arepas, and both of them felt they had come out ahead, which is how you know a fair price."
+  },
+  {
+   "t": "narrate",
+   "text": "The pineapple came last, because the pineapple was the point. He gave it the sunglasses of a man who has seen everything twice and is not impressed the second time. He gave it the cigar."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave it a lamppost to lean on, and a long evening shadow running away from it down the wall toward the corner of the butchers’ row,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when he stood back in the streetlight with his hands yellow to the wrist it looked, he thought, like the only creature in Por Puesto who had ever been paid in full."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya found him there at seven with her drumsticks in her back pocket. Lázaro came at half past with his bass in a bin bag because the case had been stolen in a town on the coast and the bin bag, he said, was a better disguise."
+  },
+  {
+   "t": "narrate",
+   "text": "They rehearsed in the TropiArepa kitchen with the shutters down, the way they always did, Yaya on upturned paint buckets and a cymbal she’d taken off a wrecked car,"
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro on the bin-bag bass through an amp the size of a lunchbox, Timtam on his mother’s guitar, which still had a sticker on it from a port in Western Australia."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruta 99 was the name of the bus route his father had driven before he was a mechanic."
+  },
+  {
+   "t": "narrate",
+   "text": "It was also the number of the bus that went to every town in the region and back, which was the band’s whole plan for a career: get on it, play, get off, get on."
+  },
+  {
+   "t": "narrate",
+   "text": "They were always traveling. They were leaving again in two days. Eleven towns in fourteen days, back by the next payday, which was the only rule."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch7_grill_b"
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "id": "vol8_ch34_forty_one_seconds",
+ "vol": 8,
+ "chapter": 34,
+ "type": "chapter",
+ "title": "Forty-One Seconds",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch34_forty_one_seconds.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Forty-One Seconds",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector had a card for every day the Old Player came, and on the last day it took the drawer out of the cabinet and counted them, because it could not think of anything else to do with its hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty-six thousand, five hundred and twelve. One hundred years, give or take; give, the Collector thought, mostly give."
+  },
+  {
+   "t": "narrate",
+   "text": "Cards in its small square hand, one to a day, the date and the hour he came and the hour he went and the score at the end of the last run and, under that, one line, whatever had seemed worth a line. Most of the lines were nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Came. Played. Went.[/i] Some of them weren’t."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 51. Coughed. First time.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 63. The Partition up. He walked through the gap without seeing it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 80. Lost. Laughed. See: ONE POINT.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 95. Did not come.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 95. Did not come.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 95. Did not come.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty cards in a row like that, in the ninety-fifth year. The Collector remembered writing them."
+  },
+  {
+   "t": "narrate",
+   "text": "It remembered going down to the farthest hall every day for thirty days and finding the stool empty and the Dreamer on the floor beside it with its knees drawn up and its arms around them and its face hidden,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the Collector had not asked, because it did not need to ask; every screen in every hall had gone dark on the first of those days for one second and a half,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was longer than the flicker at the birth, and in the stacks, on the shelf that ran no direction, beside the empty sleeve that said [i]Born[/i],"
+  },
+  {
+   "t": "narrate",
+   "text": "there had been a second sleeve with nothing in it, and a word on it in the other hand, so badly written that the Collector had needed the Analyst to read it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Esther.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Just the name. Not [i]died[/i]. Not anything. He hadn’t been able to write anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "And then on the thirty-first day he came back, and sat down, and played, and the Collector wrote [i]Came. Played. Went.[/i] and nothing else, and they went on."
+  },
+  {
+   "t": "narrate",
+   "text": "He came for fifty-five more years after that, and in those years the Collector watched him become what the order had always said he was."
+  },
+  {
+   "t": "narrate",
+   "text": "He had always looked old in Arcadeum. Everyone said so; the girl had said so the first time. [i]He looks old in here.[/i] But in the beginning it had been the kind of old you could see through, like a costume, or a coat that was too big."
+  },
+  {
+   "t": "narrate",
+   "text": "A man of forty in the body of a man of eighty. The hands had given it away. When they moved they were young."
+  },
+  {
+   "t": "narrate",
+   "text": "After the ninety-fifth year they stopped giving it away."
+  },
+  {
+   "t": "narrate",
+   "text": "He came more slowly. The Collector timed it, from the moment the screens in the hundred-and-first hall flickered, which was how the order always knew he had come in, to the moment he reached the stool."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a long way, from wherever he came in to the farthest hall, and in the fiftieth year he had made it in what the Analyst said was eleven minutes of his. By the hundred-and-twentieth it was twenty."
+  },
+  {
+   "t": "narrate",
+   "text": "By the hundred-and-fortieth it was most of an hour, and the Dreamer had begun to go and meet him."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had known where he came in. That was one of the order’s great questions, one of the ones the Analyst wouldn’t answer; the Collector suspected the Analyst didn’t know either."
+  },
+  {
+   "t": "narrate",
+   "text": "He was never seen in the concourse or the great halls or the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "He was simply in the hundred-and-first hall, among the four-color cabinets, walking, already walking, toward the farthest hall, as if he had been walking for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "And then in the hundred-and-forty-first year the Dreamer began to go and find him there, and walk with him. It took his arm. He let it."
+  },
+  {
+   "t": "narrate",
+   "text": "They came down the long dark halls together, the old man in the cardigan with his white sneakers shuffling and the Dreamer at his elbow, slowly, past the cabinets with two colors and then one,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the readers of the order who were in the old halls that day stood aside in the aisles and turned their backs, row by row, so that he walked between them the way the girl had walked between them, once, in a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t seem to notice. He never seemed to notice anything but the walk, and the stool at the end of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer helped him onto the stool. Every day."
+  },
+  {
+   "t": "narrate",
+   "text": "Put a hand under his elbow and the other at his back and lifted, a little, not much, the way you’d help somebody into a boat, and he would sit, and get his breath, and his spotted hands would find the controls, and shake, and then stop shaking, and move."
+  },
+  {
+   "t": "narrate",
+   "text": "And the crab would go across the tide pool."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector came down most days now. It didn’t know why. It hadn’t for decades; it had left the farthest hall to the Dreamer and the old man, the way you leave a room to two people who are talking."
+  },
+  {
+   "t": "narrate",
+   "text": "But after the hundred-and-fortieth year it came, and stood at the end of the aisle with the cart, and listened to the [i]bip[/i], and wrote the card, and went back."
+  },
+  {
+   "t": "narrate",
+   "text": "It thought, later, that it had known. Not what. Only that the drawer was getting full."
+  },
+  {
+   "t": "narrate",
+   "text": "On the last day he came in at the usual hour, and the screens in the hundred-and-first hall flickered, and the Dreamer went to meet him."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector was in the stacks, at the shelf. It went there sometimes before he came, to look at the sleeves. There were five now."
+  },
+  {
+   "t": "narrate",
+   "text": "SMALL WOOD, RAVENSWAY, HTOWN, the three in his hand from the beginning, and the two empty ones, [i]Born[/i] and [i]Esther[/i], side by side."
+  },
+  {
+   "t": "narrate",
+   "text": "And under them the card tacked to the shelf edge with the fourth word torn out of it, which the Analyst had told the Collector long ago, in confidence,"
+  },
+  {
+   "t": "narrate",
+   "text": "was the word ARCADEUM, which he had written and then torn out the day he made the place, because, the Analyst said, he had not wanted it to be one of the worlds. He had wanted it to be where the worlds were kept."
+  },
+  {
+   "t": "narrate",
+   "text": "The sleeve for SMALL WOOD was soft and gray and old, very old, the waxed paper gone brittle at the folds."
+  },
+  {
+   "t": "narrate",
+   "text": "The one for RAVENSWAY had gone quiet; the Collector couldn’t have said how, only that it had once been heavy in the hand and now was light, the way a house is light after a long illness is over."
+  },
+  {
+   "t": "narrate",
+   "text": "HTOWN was the newest of the three and the warmest, and smelled, when you lifted it, of rice."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stood at the shelf and looked at them and felt the screens flicker, far off, through the floor. And then it went to the farthest hall, with the cart, because it was the last day, though it didn’t know it yet; it only knew that it wanted to go."
+  },
+  {
+   "t": "narrate",
+   "text": "It took him an hour and a quarter to get there. The Collector was there before him, at the end of the aisle."
+  },
+  {
+   "t": "narrate",
+   "text": "It watched them come down the hall out of the dark, the two of them, the old man and the Dreamer at his elbow, the white sneakers shuffling on the floor that nobody else’s feet had worn. He was smaller than he had ever been."
+  },
+  {
+   "t": "narrate",
+   "text": "The cardigan hung off him. His hair was nearly gone. He was breathing in a way the Collector had not heard before, short, and with a sound at the top of each breath like a hinge."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped once, halfway down the last hall, and stood with his hand on a cabinet, and the Dreamer stood with him, and waited. Then they went on."
+  },
+  {
+   "t": "narrate",
+   "text": "At the stool the Dreamer lifted him, and he sat. He got his breath. It took a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer stayed standing, with a hand on his back, until his breathing slowed, and then it lowered itself to the floor in its place, with its back against the next cabinet over, and drew up its knees."
+  },
+  {
+   "t": "narrate",
+   "text": "The Old Player looked at the screen."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top, the two lines. 999,999 . . . E S M. 999,998 . . . D N D. The same for seventy years."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at them for a while. His shoulders came down."
+  },
+  {
+   "t": "narrate",
+   "text": "Then his hands found the controls, and shook, and stopped shaking, and he pressed the red button, and the tide pool came up clean, the score at zero, and the crab came out from under its rock, and the stars began to fall."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector would try to write it down afterward, exactly, and find it couldn’t, and write it down anyway, because that was what it was for."
+  },
+  {
+   "t": "narrate",
+   "text": "He played for a long time. Longer than he had in years; the Collector would work it out later from the cards, an hour and a half of his time, the longest run since the eightieth year. He played well."
+  },
+  {
+   "t": "narrate",
+   "text": "Not like a boy, not the way he had played the day of the one point, jamming the stick and laughing; he played the way the Collector had seen him play for most of a hundred years,"
+  },
+  {
+   "t": "narrate",
+   "text": "carefully, the crab across the tide pool and back, dodging, with a rhythm to it that the Collector had come to hear in its sleep, if it had slept. [i]Bip. Bip.[/i] His breath with the hinge in it. The Dreamer on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The green light on all three of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The score climbed. Three hundred thousand. Four. It was a good run."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector found that it had moved the cart aside and was standing at the end of the aisle with its ink-stained hands clasped in front of it like a reader in the Long Reading Room. Five hundred thousand."
+  },
+  {
+   "t": "narrate",
+   "text": "And then his breath changed."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector heard it. The Dreamer heard it; the Collector saw the Dreamer’s head come up off its knees. The sound at the top of the breath, the hinge, went longer. And then there was a space. And then a breath. And then a longer space."
+  },
+  {
+   "t": "narrate",
+   "text": "His hands didn’t stop. That was the thing. His hands kept moving on the controls, and the crab kept going across the tide pool, dodging, and the stars fell and missed. [i]Bip. Bip.[/i] As if his hands didn’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "As if his hands had been doing this for so long they would go on doing it whatever the rest of him did."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer got up off the floor. Slowly. It stood beside the stool, close, and put its hand on the old man’s back, between the shoulder blades, flat, on the cardigan, and kept it there."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector didn’t move. It didn’t know what to do. It had a card for everything, it had a drawer for every day, it had eleven million drawers and a broom, and it stood at the end of the aisle with its hands clasped and did not know what to do."
+  },
+  {
+   "t": "narrate",
+   "text": "A breath. A long space."
+  },
+  {
+   "t": "narrate",
+   "text": "A breath."
+  },
+  {
+   "t": "narrate",
+   "text": "The space went on."
+  },
+  {
+   "t": "narrate",
+   "text": "Out there, the Analyst would say afterward, reading the log, it was ten minutes past four in the morning in a room in a glass house on a hill over the ocean, and a man in a chair had one of his gray boxes in his lap with a stick in it and the band on his forehead,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his eyes were closed, and he was sixty-two years old and had been sick for two years with something in his lungs that the doctors in Newport had stopped naming, and there was nobody else in the house. The window was open."
+  },
+  {
+   "t": "narrate",
+   "text": "You could hear the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a slip of green ledger paper on the table beside the chair, old and soft, rolled the way it had once been rolled round a bundle of twenties, with one line on it in a dead woman’s pencil, and his hand had been resting on it, and had slid off."
+  },
+  {
+   "t": "narrate",
+   "text": "The log stopped there. It didn’t stop the way it stopped when he quit to the menu. It stopped the way a sentence stops in the middle when the person writing it is called away."
+  },
+  {
+   "t": "narrate",
+   "text": "In the farthest hall the old man’s hands came off the controls."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t lift off. They slid. The Collector watched them slide off the joystick and the red button and down, slowly, to his knees, and lie there, palms up, open. The Dreamer’s hand stayed flat on his back."
+  },
+  {
+   "t": "narrate",
+   "text": "His head went down a little, forward, toward the screen, as if he were leaning in to see something small."
+  },
+  {
+   "t": "narrate",
+   "text": "And the crab kept going."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what the Collector would never be able to explain, and what the order would argue about for the rest of its existence, and what the Analyst, when asked, would only say [i]observation[/i] about and then fall silent."
+  },
+  {
+   "t": "narrate",
+   "text": "The stick was still. The button was still. Nobody’s hands were on them. And on the screen, in two colors, in the tide pool, the crab went on dodging the stars."
+  },
+  {
+   "t": "narrate",
+   "text": "It went left. It went right. It went under its rock and out again. A star fell toward it and it moved, just in time, the way it moved when he played it, the exact way, the same rhythm. [i]Bip. Bip.[/i] The score climbed."
+  },
+  {
+   "t": "narrate",
+   "text": "Five hundred and ten thousand. Five hundred and twenty. The stars fell faster, the way they did at the end of a long run, and the crab went faster to meet them, and missed them, and missed them, across the tide pool and back,"
+  },
+  {
+   "t": "narrate",
+   "text": "with no hands on the stick, the way it had moved for a hundred years under the hands of a man who had once, at nineteen, on a sticky floor, stopped one point short."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector counted. It couldn’t help it. It counted the way the people in the house on Larkspur in the Htown ledger had counted between breaths at the end, without meaning to, the way you count between lightning and thunder."
+  },
+  {
+   "t": "narrate",
+   "text": "Ten. Twenty. The crab went across the tide pool."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty. Under its rock, and out."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "At forty-one a star fell, and the crab didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t die. That was the other thing. The star fell on it and the crab didn’t flash and go out, the way it had a hundred thousand times. The star stopped. In the air. A square of light, green, an inch above the crab, hanging."
+  },
+  {
+   "t": "narrate",
+   "text": "And the crab stood in the tide pool under it with its claws up, the way it stood on the marquee, the cartoon crab with its claws in the air, and the score stopped at five hundred and thirty-one thousand and some, and everything on the screen held still."
+  },
+  {
+   "t": "narrate",
+   "text": "And then every screen in Arcadeum went dark."
+  },
+  {
+   "t": "narrate",
+   "text": "All of them. At once. The Collector felt it go through the floor and through itself: every cabinet in every hall,"
+  },
+  {
+   "t": "narrate",
+   "text": "the farthest and the oldest and the great famous ones in the halls nearest the concourse and the dead ones in the Partition and the eleven million in between, ten million attract modes, all of the light and all of the sound, gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The low ceaseless noise that had been under everything since the first day, the noise like a city breathing, stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "The halls were black and silent for the first time since a man had said [i]index everything[/i] and pushed back his chair."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stood in the dark with its hands clasped and counted. It couldn’t help that either."
+  },
+  {
+   "t": "narrate",
+   "text": "The dark lasted forty-one seconds."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst would check it later against every record in Arcadeum and every log in the old world, and it was exact. Forty-one seconds. Not forty, not forty-two. As long as the crab had gone on alone."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the screens came back."
+  },
+  {
+   "t": "narrate",
+   "text": "All of them, all at once, the light and the sound flooding back into the halls like water into a lock, and the noise came back under everything, and somewhere very far off, in the concourse, the Collector heard readers screaming,"
+  },
+  {
+   "t": "narrate",
+   "text": "and some of them singing, and some of them, it would learn later, the Turned, saying [i]good game, good game[/i], to one another, in the dark, over and over, before the light came back, as if they had been waiting a hundred years to say it to someone."
+  },
+  {
+   "t": "narrate",
+   "text": "In the farthest hall the green light came back on the oldest cabinet."
+  },
+  {
+   "t": "narrate",
+   "text": "The stool was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer was standing beside it with its hand out, flat, in the air, at the height of a man’s back, holding nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood there a long time. The Collector didn’t go to it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stood at the end of the aisle and looked at the screen of the oldest cabinet in the farthest hall, which was not showing the tide pool, and not showing the attract mode, and not showing the high score table with its two lines."
+  },
+  {
+   "t": "narrate",
+   "text": "It was showing three words, in square green letters, in the middle of a black screen, and under them a cursor that didn’t blink."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR"
+  },
+  {
+   "t": "narrate",
+   "text": "And then the line ran out. The screen was forty characters wide, and the words were in the middle, and there was room for the rest of the sentence, and the rest of the sentence wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR"
+  },
+  {
+   "t": "narrate",
+   "text": "The cursor sat after it, square and green and still."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector catalogued it. It had to. It took a card out of the deep pocket of its coat, and its pen, and stood in the farthest hall with the Dreamer beside the empty stool with its hand in the air, and wrote, in its small square hand:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Year 150. Came. Played. Score at end five hundred and thirty-one thousand and[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It couldn’t read the rest of the score. It had been watching the crab."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Did not go.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then it stopped, because it did not know what else to write, and it had never in a hundred and fifty years not known what to write."
+  },
+  {
+   "t": "narrate",
+   "text": "It looked at the card. It looked at the screen. THANK YOU FOR."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it went back to the stacks. It didn’t take the cart. It left the cart in the farthest hall, at the end of the aisle, where the girl had once helped it find it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it walked the length of the halls back to the hundred-and-ninth and through the open door into the stacks and down the aisle that ran no direction to the shelf, because it knew there would be something on the shelf, and there was."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a sleeve. The Collector had expected a sleeve. A third empty sleeve beside [i]Born[/i] and [i]Esther[/i], with a word on it. There wasn’t one."
+  },
+  {
+   "t": "narrate",
+   "text": "Instead the three old sleeves were different. SMALL WOOD, RAVENSWAY, HTOWN. They were still on the shelf, in the same places, gray in their waxed paper. But the handwriting on them had changed."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector looked at it a long time before it understood. The names were the same. The letters were the same."
+  },
+  {
+   "t": "narrate",
+   "text": "But the hand that had written them, the other hand, the hand that had labeled everything in the stacks that the Collector hadn’t, was gone off them; they were in the Collector’s own hand now, small and square, as if the Collector had written them itself, which it had not."
+  },
+  {
+   "t": "narrate",
+   "text": "And under each name, very small, in a hand the Collector didn’t know at all, a hand nobody in Arcadeum had ever seen, round and quick and a little crooked, the hand of somebody who had learned to write at a kitchen table: two letters."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A. M.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It went to find the last game."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the part the order never believed, afterward."
+  },
+  {
+   "t": "narrate",
+   "text": "That the Collector, who had catalogued every cabinet and every stick and every day for a hundred and fifty years, who had eleven million drawers and a card for a broom, went looking for the last game the Old Player had made and could not find it."
+  },
+  {
+   "t": "narrate",
+   "text": "It knew there was one. Everybody knew. The Analyst had said so in the Long Reading Room for forty years, as a fact, from the log: that out there, in the glass house, in the years after the ninety-fifth,"
+  },
+  {
+   "t": "narrate",
+   "text": "he had been making something, at night, at a desk, in the hours when he wasn’t sitting on the stool, something small, and that it was finished, or nearly. That he would bring it in, one day. That it would be shelved."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector went through the halls. All of them. It went through the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "It went through the hall of unfinished games, cabinet by cabinet, past the frame of the girl on the beach that the Dreamer had once sat in front of, past FERRY in the Partition with its empty boat, past the lighthouse with no light and the city with no streets."
+  },
+  {
+   "t": "narrate",
+   "text": "It took eleven days. It looked at every cabinet that had appeared in the last fifty years and checked its card, and every one had a card, and every card was in its own small square hand, and every one was in its proper place."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the eleventh day it went back to the first hall, to the first cabinet of the catalogue, to the first drawer, under the broom, and there was a card in the drawer that it had not written."
+  },
+  {
+   "t": "narrate",
+   "text": "It was in its own hand. Small and square. The Collector would have sworn on everything it had that it had not written it. It said:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Item: last. Shelved.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And nothing else. No hall. No aisle. No date. The space on the card where the location went, the space the Collector had filled in eleven million times, was blank."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst came and found it there, in the first hall, standing at the first drawer with the card in its hand."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Observation. You can’t find it."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’ve looked everywhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’ve never not found anything.”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "No. Not once. Not since the broom."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst took the card from it, gently, and read it, and was quiet for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Query,” it said finally. “Does the Dreamer know?”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch34_forty_one_seconds_b"
+  }
+ ]
+}

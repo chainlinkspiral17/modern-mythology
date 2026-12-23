@@ -1,0 +1,164 @@
+{
+ "id": "vol8_ch31_schism_b",
+ "vol": 8,
+ "chapter": 31,
+ "type": "chapter",
+ "title": "The Schism",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch31_schism.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Once, when Ellery was on her own at the Partition, the girl came back through the gap and stopped. She was twelve or thirteen then."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the wall of dead cabinets, at the three hundred title screens flickering, for a long time, as if she’d just seen it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she walked along it, slowly, reading the titles. Ellery watched her. She stopped in front of FERRY."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s this one?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery didn’t know who she was asking. There was nobody else there. She heard herself answer."
+  },
+  {
+   "t": "narrate",
+   "text": "“A girl rows people across a river,” she said. “At night. She takes them to the far bank and leaves them there. Then she goes back for the next one. That’s all. It isn’t finished.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at the screen. At the empty boat rocking on the river."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s on the far bank?”"
+  },
+  {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "neutral",
+   "text": "Nobody knows. The person who made it didn’t decide."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl thought about that, with great seriousness, her head on one side."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then she’s the only one who knows,” she said. “The girl in the boat. She’s been there. She’s seen it every time. She just never got to look.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She glanced at Ellery, quickly, and away again, the way they’d all learned to, the way the girl had learned too: a glance and a turn. “I bet it’s nice,” she said. “I bet somebody meets you. I bet somebody always does.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she walked on down the Partition toward the eastern halls and the stacks and the little door, with her hood up, and Ellery stood at the wall with her raw hands at her sides and her mouth open, because that was one of her lines, the fifth one, and nobody had ever said it back."
+  },
+  {
+   "t": "narrate",
+   "text": "When she was very old, and nearly round, and the schism had gone on so long that most of the order had never known Arcadeum without it, Ellery Voss went through the gap at the end of the Partition one last time and walked to the farthest hall."
+  },
+  {
+   "t": "narrate",
+   "text": "It took her a long time. Her knees were bad; nobody had known, when they came out of the cabinets, that they would get bad knees eventually, but they did, all of them, in the end. Oro had walked her to the gap."
+  },
+  {
+   "t": "narrate",
+   "text": "He couldn’t run anymore, but he still kept his time: every night, the concourse to the Partition, at a walk. He held her token for her while she squeezed through. She told him she’d be back."
+  },
+  {
+   "t": "narrate",
+   "text": "The farthest hall was dark and green and very quiet. The Old Player was on his stool. He was older than ever."
+  },
+  {
+   "t": "narrate",
+   "text": "His back was bent nearly double now, and his hands shook so badly that the Dreamer, on the floor beside him, sometimes reached up and steadied his wrist on the joystick, and he let it. The crab went across the tide pool."
+  },
+  {
+   "t": "narrate",
+   "text": "The stars fell. [i]Bip. Bip.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery stood at the end of the aisle and looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "She had believed for forty years that this was God. She had wept at a wall about it. She had not spoken to the person she loved for six years because of it."
+  },
+  {
+   "t": "narrate",
+   "text": "And she stood in the farthest hall and looked at an old man in a cardigan with a hole in the elbow, in white sneakers, playing a two-color game about a crab, and she didn’t feel anything she had expected to feel."
+  },
+  {
+   "t": "narrate",
+   "text": "She felt sorry for him. That was all. He looked so tired."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked like someone who has been rowing a boat across a river at night for a very long time, back and forth, saying the same few lines, and has never once got to see the far bank."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer looked up from the floor and saw her. It smiled. It didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery didn’t kneel. She had never knelt; the Singular didn’t, whatever the Plural said about them. She stood at the end of the aisle for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, slowly, on her bad knees, the way the oldest readers did it, so smoothly you hardly saw her move, she turned her back on him."
+  },
+  {
+   "t": "narrate",
+   "text": "Not out of courtesy. She understood that, standing there. Not as a sign. She turned her back on him the way you turn your back on someone at the end of a long night when they have finally fallen asleep: so as not to wake them."
+  },
+  {
+   "t": "narrate",
+   "text": "So as not to be one more thing they have to carry."
+  },
+  {
+   "t": "narrate",
+   "text": "“Go on,” she said. Not loudly. To the dark in front of her, with him behind her. The sixth line. “Don’t look back at me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, the crab went across the tide pool. [i]Bip.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she walked back up the long hall toward the Partition, where Oro would be waiting at the gap with her token in his hand, because he always was."
+  },
+  {
+   "t": "narrate",
+   "text": "“Next,” she said, to nobody, and almost laughed."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch32_index_of_lives"
+  }
+ ]
+}

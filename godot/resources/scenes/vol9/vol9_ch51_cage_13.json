@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch51_cage_13",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "13.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "From the top of a wall, the people are small and they all look up."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the first thing the birds saw, sitting along the gold in a long row: faces. Faces turned up, all of them, with their mouths a little open, the way a nest of chicks looks up when a shadow crosses it."
+  },
+  {
+   "t": "narrate",
+   "text": "The butchers with their aprons still clean. The tomato women, three of them, standing apart from each other in a line like birds on a wire that has room for more. The fish women with ice on their hands."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy on his father’s shoulders, pointing."
+  },
+  {
+   "t": "narrate",
+   "text": "The birds did not read the names. Birds do not read. But a bird on a wall knows when the people below are reading, because reading is the only time people are as still as birds."
+  },
+  {
+   "t": "narrate",
+   "text": "The pigeons said the people were waiting to be fed. The grackles said the people were deciding whether to throw something."
+  },
+  {
+   "t": "narrate",
+   "text": "The canaries, who had lived in cages all their lives and knew more about people than any free bird, said the people were doing what a bird does in a cage when it first sees the door open: looking at a thing that was always there and finding out for the first time what it was for."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman lifted a small girl up, under the arms, high, so that the girl’s face was level with the bottom row of names, and the girl read them out loud, one by one,"
+  },
+  {
+   "t": "narrate",
+   "text": "slowly, the way you read a word you have never seen before and will never forget, and the birds above her shifted their feet along the top of the wall and did not fly."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_14"
+  }
+ ]
+}

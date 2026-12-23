@@ -1,0 +1,656 @@
+{
+ "id": "vol8_ch19_her_actual_face",
+ "vol": 8,
+ "chapter": 19,
+ "type": "chapter",
+ "title": "Her Actual Face",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch19_her_actual_face.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Her Actual Face",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "When the river went down, the church had a new back wall."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa Halasz found it on the eleventh morning, the first morning you could walk up Cinder Hill without the mud taking your boots. She went up alone with the baby tied to her front in a shawl, because she had to see."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been the choir mistress for four years by then, since old Zsuzsa Mráz’s voice went, and the church was hers the way the floor had been her great-grandmother Katarin’s and the gate had been the foreman’s."
+  },
+  {
+   "t": "narrate",
+   "text": "She had lain awake ten nights in the upstairs room on Tannery Street listening to the water in the kitchen below and thinking about the church on the hill. Whether it stood. Whether the girls in the niches were still standing."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood. Gregor Halasz’s great oak doors had held. The flood had come halfway up them and gone down and left a line on the wood, brown, perfectly level, like a mark on a measuring stick. She pushed one leaf open on its pins and went in."
+  },
+  {
+   "t": "narrate",
+   "text": "The pews were wrecked. The floor was a skin of drying silt that cracked under her boots. The six smooth girls stood in their niches along the nave with brown water-lines across their stone knees, and the seventh, the gouged one,"
+  },
+  {
+   "t": "narrate",
+   "text": "the one whose forehead had been worn smooth again by a hundred years of women’s fingers, stood in the first niche with a long strand of river weed hanging off her folded hands like a rosary."
+  },
+  {
+   "t": "narrate",
+   "text": "And behind the altar, where there had always been a plain plastered wall, there wasn’t one."
+  },
+  {
+   "t": "narrate",
+   "text": "The river had taken the plaster. It had soaked it and loosened it and pulled it down in great slabs that lay across the altar steps in heaps, and behind where it had been there was something else. Not stone. Not brick."
+  },
+  {
+   "t": "narrate",
+   "text": "A flat gray surface, smooth, slightly shining, like the inside of a shell. And on it, pinned in rows, from the floor nearly to the beams, were pictures."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa stood in the silt with the baby against her chest and looked at them for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "They were each the size of a door. Painted, or printed; she couldn’t tell. Bright, some of them, brighter than anything in Ravensway, so bright her eyes watered. Each one was a place."
+  },
+  {
+   "t": "narrate",
+   "text": "A town on a gray sea with a pier and a tall shape like a twisted horn of rock above it, and a lighthouse. A flat endless city under a white sky with roads stacked on roads and one green tree."
+  },
+  {
+   "t": "narrate",
+   "text": "A vast building of shelves that went up and up into a gold light, with tiny figures on ladders. And others, dozens, places she had no words for. Mountains. A frozen lake."
+  },
+  {
+   "t": "narrate",
+   "text": "A street of shops at night with a sign that said something in a language she didn’t have."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the bottom row, at the left, a picture of Ravensway."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew it at once. The seven stacks. The river the color of tea. The long roof of the casting house and the church on its hill. Tannery Street going up the slope with its little coins of lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "It was drawn the way it had been before the pour, dark, almost black, a picture of a place at three in the morning. Across the top in tall thin letters, the color of iron cooling, was the town’s name."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the corner, in pencil, small, in a hand like a tired man’s, someone had written something. Rosa couldn’t read it. She had her great-great-grandmother Hedda’s eyes, the ones that went in the end."
+  },
+  {
+   "t": "narrate",
+   "text": "She leaned close, the way Hedda Varga used to lean to the dials, until her nose was nearly on the shining wall."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]for when I can’t sleep. D.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She told no one at first. That was the Ravensway in her. The other side of her, her grandmother Ines’s side, the side that asked questions and wrote things down in a book, wanted to run down the hill shouting. She didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She went home and sat at the table in the kitchen where the water had been to the edge of the wood and put her hands flat on it and thought."
+  },
+  {
+   "t": "narrate",
+   "text": "The table was empty now. That was the other thing the river had done."
+  },
+  {
+   "t": "narrate",
+   "text": "For the whole of her life there had been a chair at that table nobody sat in but the old cold man, her great-great-grandfather Pavel, who had come home from the night shift every dawn for a hundred years and folded his hands beside a plate."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d been afraid of him as a girl and then fond of him and then she’d stopped seeing him, the way you stop seeing a clock."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the morning after the flood started, when she came down the stairs with the baby in her arms and the water at her knees, the chair was empty and floating on its side."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t seen him go. She didn’t know where he’d gone. Nobody in Ravensway asked where the dead went; you’d only have been told [i]the river[/i], and now the river had come and taken the last of them, and the town was clean."
+  },
+  {
+   "t": "narrate",
+   "text": "Clean was the word everyone used. The women at the pump, standing in the mud. [i]It’s clean now.[/i] Not saying what it had been before. The air smelled different."
+  },
+  {
+   "t": "narrate",
+   "text": "The river, when it went down, was not the color of tea anymore but something greener, clearer, you could see the stones on the bottom near the wash stones."
+  },
+  {
+   "t": "narrate",
+   "text": "The lamps on Tannery Street, which her grandmother had raised a hair at a time for forty years, were bright in a way they’d never been, a clear white light that made faces look like faces."
+  },
+  {
+   "t": "narrate",
+   "text": "The seven stacks stood up against a sky that was, for the first time anybody could remember, blue."
+  },
+  {
+   "t": "narrate",
+   "text": "And the ravens were fewer."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Lutz, who was the oldest man in Ravensway and had been the oldest man in Ravensway for as long as there had been a Ravensway, sat on his bucket on the roof of the pattern shop on the first dry morning with his chalk and counted,"
+  },
+  {
+   "t": "narrate",
+   "text": "and came down the iron stair afterward, which he never did, and walked to the pump in his slow settled way and stood there among the women."
+  },
+  {
+   "t": "narrate",
+   "text": "“Thirty-one,” he said, to nobody. “It was always forty when he came. Always. Now it’s going the other way.” He looked at his chalky fingers. “I don’t know what it means when it goes the other way.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The shoes were on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "It was Rosa’s cousin Benedek who found them, a foundryman, on his first shift back, in the casting house with the silt a foot deep over the floor plates and the furnaces cold again for the first time since the pour."
+  },
+  {
+   "t": "narrate",
+   "text": "He found them on the top step, where the old stories said the owner had sat. A pair of small black leather shoes with a strap and a button, side by side, toes to the furnace, straps tucked in, dry. Bone dry."
+  },
+  {
+   "t": "narrate",
+   "text": "In a building that had been full of river to the rails."
+  },
+  {
+   "t": "narrate",
+   "text": "He brought them to Rosa, because she was the choir mistress and because nobody else would know what to do with them."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew what they were. Everyone on Tannery Street had grown up on the story, though nobody had ever told it out loud. The girl on Cinder Row with the changing eyes who went into the crack in the foundry wall."
+  },
+  {
+   "t": "narrate",
+   "text": "The shoes she left behind. The woman with the lamp. The lamp itself, which still moved at night through the dead buildings at the back of the yard, low to the ground. Rosa had seen it from her window as a child."
+  },
+  {
+   "t": "narrate",
+   "text": "She had seen it every night of her life until the flood. She went to the window that night after Benedek left, and looked, and it wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the shoes up to the church in the morning. She cleaned the silt off the altar with her own hands and laid a cloth on it and set them on the cloth, side by side, toes to the wall of bright pictures, straps tucked in."
+  },
+  {
+   "t": "narrate",
+   "text": "Where the old deacon had kept them, her grandmother said, for thirty-seven years, before he gave them away."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went and found the others. The women of the choir, and the old men, and the foundrymen, and Lutz, and anybody who would come. She brought them up the hill. She stood them in the silt in front of the altar and let them look."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody said anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“He made it,” said Zsuzsa Mráz finally. She was very old. Her voice had gone thin and high. “That’s what that is. He made it. Like a man makes a shed. He drew it first and then he made it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“We knew he made it,” someone said. “He was the owner.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Zsuzsa. “We knew he owned it. That’s different. You can own a thing somebody else made.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at the wall, at all the bright places pinned there, the gray sea and the flat white city and the gold room of shelves. “He made all of these. He made us the way you’d make one of them. One of a lot."
+  },
+  {
+   "t": "narrate",
+   "text": "For when he couldn’t sleep.” She turned away from the wall and her face was terrible. “We’re something he did at night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl came in the hundred and thirty-eighth year, on a Sunday, at evensong, in the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "The church was mended by then. The men had rebuilt the pews out of timber that came down the rail line the old way, rolling slowly out of the dark past the bend with no engine, which it had not done since the iron."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d swept out the silt. They had not put the plaster back. Nobody had suggested it. The wall of bright places stood behind the altar every Sunday now with the lamps lit under it, and the congregation sat facing it and swayed,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Rosa stood in front of it with her choir and sang the old lullabies that her great-grandmother had taught her mother and her mother had taught her, and the shoes sat on the altar between them and the wall, side by side, with the straps tucked in."
+  },
+  {
+   "t": "narrate",
+   "text": "They were halfway through the first song when the doors opened."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa saw it over the heads of the congregation. One of Gregor’s great oak leaves swung inward a foot, two feet, and stopped, and someone came in out of the rain and stood at the back of the nave by the last pew. A woman. Young."
+  },
+  {
+   "t": "narrate",
+   "text": "Younger than Rosa. In a long coat the yellow of an egg yolk, a stiff shining coat with the hood up and water running off it in strings onto the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman pushed the hood back."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa’s voice went on. That was what she would remember, later. Her voice went on without her, the way the congregation’s had once gone on without old Margit Szabo, the night a baby cried in the empty loft, in the story."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Go to sleep, the river’s slow, the river doesn’t need you.[/i] Her mouth singing it. Her body swaying. And her eyes on the woman at the back of the church in the yellow coat, who had a face."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a face like anyone’s. That was the thing. Everyone in Ravensway had a face like someone’s. You could see your grandmother in your face and your cousin in hers. This woman’s face was like no one’s."
+  },
+  {
+   "t": "narrate",
+   "text": "It was long, and pale under a dusting of brown freckles across the bridge of the nose, and the nose was a little crooked, as if it had been broken once and set by someone in a hurry. Her mouth was wide and not quite even."
+  },
+  {
+   "t": "narrate",
+   "text": "Her hair was dark and wet and stuck to her forehead. Her eyes were one color, and the color stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa looked for it to change, the way the old stories said the Cinder Row girl’s had changed for whoever was looking, and it didn’t. They were gray-green, like the river now. Like the river after the flood."
+  },
+  {
+   "t": "narrate",
+   "text": "They were just her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all at once. Rosa watched it go back through the pews from the front like wind backward over a field. Heads turning."
+  },
+  {
+   "t": "narrate",
+   "text": "Bodies still swaying, side to side, but the faces turning to the back of the church, to the woman in the yellow coat by the door. And Rosa saw on every one of them the look the town had worn at the gate for a hundred years."
+  },
+  {
+   "t": "narrate",
+   "text": "The look of waiting, and of the waiting being over."
+  },
+  {
+   "t": "narrate",
+   "text": "The song ended. Nobody started another."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman in the yellow coat stood dripping at the back of the nave with a hundred people looking at her, and Rosa saw her swallow."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi,” she said. “Sorry. Sorry, don’t stop. I just wanted to hear.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her name was Aria. She told Rosa that after the service, in the vestry, with the door shut, with the lamp between them on the table and the rain on the window and her yellow coat dripping on a hook."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, the congregation had not gone home. Rosa could feel them out there in the nave, in the pews, standing in the aisles, waiting, the way the men had stood at the gate."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "A woman named Ines gave it to me. The stick. Two years ago. She said she’d been in here a long time and she couldn’t come back anymore. She said there was a church in here with my name on it and I should come and see it before somebody did something stupid."
+  },
+  {
+   "t": "say",
+   "char": "Rosa",
+   "expr": "neutral",
+   "text": "Ines was my grandmother."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria looked at her. “Oh,” she said. “Oh, wow. Okay.” She put both hands over her face and laughed into them, a short wet laugh. “Sorry. This is a lot. I’ve been working up to it. I put it off for two years. My dad’s sick."
+  },
+  {
+   "t": "narrate",
+   "text": "I’ve been busy with that.” She took her hands down. “Also I didn’t want to. Honestly. The last time I went into one of his I was sixteen."
+  },
+  {
+   "t": "narrate",
+   "text": "Before that, in his first one, a woman knelt down in front of me in the street and her face came off, and after sixteen I didn’t go into any of them for years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa didn’t know what to say. She had been raised on lullabies to this woman. She had sung them every Sunday of her life to a girl who had not come, and here the girl was, in her vestry, with freckles, saying [i]honestly[/i], saying [i]wow[/i]."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Is it true? That the church is for me?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He built it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He paid for it. The foreman built it. My great-grandfather carved the girls.” Rosa looked toward the door, toward the nave and the niches. “Without faces. He wouldn’t let them have faces. He said you had to choose your own.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria closed her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” she said. “That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.” She opened her eyes and they were wet."
+  },
+  {
+   "t": "narrate",
+   "text": "“He made a whole world where I didn’t have a choice about being prayed to, so that I’d have a choice about my face. That’s so him I can’t even.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Professor Vane was waiting for her in the rain at the bottom of Cinder Hill."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa walked down with her, because the congregation had come out of the church behind them and was following, all of them, a hundred people at a distance of twenty yards, silent, in the dark, with lamps, and Rosa didn’t want the girl to walk down through that alone."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the bottom of the hill, by the rail yard, under the one lamp there, there was the Professor with his box camera on its tripod and his head under the black cloth."
+  },
+  {
+   "t": "narrate",
+   "text": "He came out from under it. He saw her."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa had known him all her life, the giggling man, the town’s harmless madman, who’d been young when her grandmother came and was young still, thin as a rail in his slick dark coat and white shoes, and she had never seen his face do what it did then."
+  },
+  {
+   "t": "narrate",
+   "text": "It went still. All of it. The darting eyes stopped. The giggle stopped. He stood under the lamp in the rain and looked at the woman in the yellow coat and his face, his young tired face, the one the old stories said was the owner’s own, came open like a door."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stopped dead."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh my God,” she said. “Oh my God. You’re him.”"
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "neutral",
+   "text": "Hi."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re him. You’re him at, what, twenty-five? I’ve seen pictures. There’s one on the fridge. There’s one in the hall at the studio. Oh my God. Oh my God, you’re so young.” She took a step toward him and stopped. “Are you? Are you him? Do you know who I am?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He giggled. Just once. It sounded like it hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re her,” he said. “You came. She said you’d come when you were big.” His bright wet eyes went over her face and her yellow coat and her wet hair. “She said, You’ll see. She’ll come and see you. When she’s big.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed, helplessly, and wiped his face with his sleeve. “Look at you. You’re so big.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who said?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The girl. The one in the shoes.” He waved a thin hand up the hill, toward the church, toward the altar. “She held my hand. When I was still gray. She said she was going to go be you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood very still in the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she walked up to him, close, too close, the way the old stories said he always walked up to people, and put her arms around him. Rosa saw him go rigid."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she saw him put his thin arms around her, slowly, the way you’d put your arms around something you were afraid might break or might not be there, and stand like that under the lamp with his face in the shoulder of the yellow coat."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind them, at a distance of twenty yards, the whole congregation of Ravensway stood in the rain and watched, with their lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re not him,” Aria said into his shoulder. “You’re not, are you. You’re just some of him.”"
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "neutral",
+   "text": "The happy bit."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He’s not happy. He’s in a bed. He’s in a bed and he can’t really talk anymore and he keeps asking for my mom."
+  },
+  {
+   "t": "narrate",
+   "text": "Vane didn’t say anything. He just held on."
+  },
+  {
+   "t": "narrate",
+   "text": "She came back four more times that year. Rosa didn’t know how much time that was outside."
+  },
+  {
+   "t": "narrate",
+   "text": "Her grandmother had tried to explain it once and Rosa hadn’t understood; it was one of the things you didn’t ask, in Ravensway, even after you’d learned how."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria came on Sundays, always, at evensong, always in the yellow coat, and stood at the back by the last pew."
+  },
+  {
+   "t": "narrate",
+   "text": "And the church sang to her."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what the church had decided. Nobody had said it. Nobody in Ravensway said things."
+  },
+  {
+   "t": "narrate",
+   "text": "But on the second Sunday when Rosa stood up in front of the bright wall with her choir and looked out at the congregation, she saw that they had all turned around in the pews to face the back, to face the door, to face the woman in the yellow coat, and that they were waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "And she understood what they wanted."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened her mouth and began the first one, and the congregation swayed, all of them, side to side, a hundred people facing backward in their pews and rocking toward one young woman by the door as if she were something small against their shoulder at three in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood it for one song. Rosa watched her face. She watched her bite her lip and look at the floor and look at the ceiling and look anywhere but at the hundred faces turned to her, rocking."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the song she said, quietly, “Please stop.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t hear her. Or they heard her and couldn’t. Rosa started the second song, because her mouth started it, because her body had started swaying and once you were swaying you couldn’t not sing, and the congregation came in with her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Please stop,” Aria said again, louder. “Please. I’m sorry. I’m not. I’m not a baby. I’m twenty-four. I’m not. You don’t have to.” Her voice cracked. “I’m sorry. I’m really sorry. I know you’ve been. I know. But I’m not."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m not what you’ve been singing to. I’m just a person.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation swayed. They sang. Their faces were turned up to her, and their eyes were wet, and they rocked."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria turned and went out into the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "She came back once more, the fourth time, and that time she didn’t stand at the back."
+  },
+  {
+   "t": "narrate",
+   "text": "She came in before the service, before anyone, and went up the nave alone in the empty church to the altar, and Rosa, who had come early to light the lamps, found her standing there in front of the bright wall with the shoes in her hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She was holding them very carefully, one in each hand. Turning them over. Looking at the soles, the straps, the little buttons."
+  },
+  {
+   "t": "narrate",
+   "text": "“I had a pair like this,” she said, without turning around. “Exactly like this. When I was six. My mom found them on our front step one morning. In Houston. Just sitting there. Side by side, with the straps tucked in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She turned them over again. “Nobody knew whose they were. She asked up and down the street. I wore them anyway. I wore them till my toes came through.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at the wall, at the picture of the flat white city with its one green tree. “I loved them. I don’t know why. I used to sleep with them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa stood in the aisle with the taper in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“There was a girl here,” she said. “On Cinder Row. Before I was born. She left them at the crack in the foundry wall. She said she was going to go be somebody else.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria turned around. Her face had gone very white under the freckles."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” she said. “Yeah. I know. I used to dream about it.” She put the shoes down on the altar, very gently, side by side, and tucked in the straps."
+  },
+  {
+   "t": "narrate",
+   "text": "“I used to dream I lived somewhere cold and dark and there were men who went up a hill every night and stood at a gate. And there was a man on some steps who held my hand. And then I stopped dreaming it. When I was about seven."
+  },
+  {
+   "t": "narrate",
+   "text": "Because I found out I could go in for real. Into his. My dad’s. The first one.” She laughed, and wiped her face. “I thought it was just a dream. I thought for years it was just a dream I had.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The church was full that night. Fuller than Rosa had ever seen it."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d come from the whole of Ravensway, from Tannery Street and Cinder Row and the new houses past the rail yard that her grandmother’s iron had built, and they stood in the pews and the aisles and along the walls under the seven stone girls, and they faced the back of the nave, and waited."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria didn’t stand at the back. She sat in the front pew. Alone. With her yellow coat folded on her lap. Facing the altar, and the shoes, and the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa didn’t sing. She couldn’t. She stood in front of the wall with her choir behind her and the whole church waiting and she couldn’t open her mouth, because the girl had said please stop,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Rosa had heard her, and her body knew how to sway and her mouth knew how to sing and for the first time in her life she made them both be still."
+  },
+  {
+   "t": "narrate",
+   "text": "The silence went on. The Ravensway silence. The whole church not knowing what to do."
+  },
+  {
+   "t": "narrate",
+   "text": "And then somebody in the congregation started to kneel."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa saw it at the edge of her eye. Halfway back, on the left, an old man, she never afterward could say who, beginning to go down. One knee bending. A hand going out to the end of the pew to steady himself."
+  },
+  {
+   "t": "narrate",
+   "text": "And she saw, behind him, beside him, all across the church, others beginning to move the same way."
+  },
+  {
+   "t": "narrate",
+   "text": "A hundred people who had been raised on lullabies to a girl who hadn’t come, and the girl had come, and had asked them to stop singing, and they didn’t know what else to do with what was in them. They had nothing else."
+  },
+  {
+   "t": "narrate",
+   "text": "They had only ever had the swaying and the waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "And now there was nothing to wait for, and they had been told not to sway, and the only thing left in them to do was the thing her great-grandfather Tibor had been told never to carve, the thing the owner had built the church without, no kneelers, no low place, nothing to go down onto."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch19_her_actual_face_b"
+  }
+ ]
+}

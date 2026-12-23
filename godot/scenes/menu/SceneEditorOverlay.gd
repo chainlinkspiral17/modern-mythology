@@ -203,7 +203,8 @@ func _refresh_vol_list() -> void:
 		[1, "Modern Mythology"],    [2, "Small Wood Volumes"],
 		[3, "Earthman Chronicles"], [4, "#/Sharp"],
 		[5, "Major Arcana"],        [6, "Planned Community"],
-		[7, "Land of Milk & Honey"],
+		[7, "Land of Milk & Honey"], [8, "SCUMM"],
+		[9, "Por Puesto"],
 	]
 	for vm: Array in vol_meta:
 		var vol: int    = vm[0]

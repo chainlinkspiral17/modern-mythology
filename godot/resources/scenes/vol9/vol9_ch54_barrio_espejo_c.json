@@ -1,0 +1,182 @@
+{
+ "id": "vol9_ch54_barrio_espejo_c",
+ "vol": 9,
+ "chapter": 54,
+ "type": "chapter",
+ "title": "Barrio Espejo",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch54_barrio_espejo.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "I am not going to describe what I saw. I have spent four years making sure I would never have to, and I will not do it now, for you. I will tell you what happened in the street."
+  },
+  {
+   "t": "narrate",
+   "text": "The children did not look away."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them, a little girl in a green dress with no shoes, stood up from her doorstep and came across the glass road to me, and looked up at my face from very close, the way the girl from the highway had looked at it on the clinic stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "Not as if it were a sum. As if it were a picture in a book she had been told about and had finally been allowed to open."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the lady from the billboard,” she said. Everyone says that. “Why are you crying?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I did not know I was. In the glass all around us a hundred women in long dresses with a mask in their hands were crying, and a hundred little girls were looking at them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and none of the hundred women was the worst thing in the street, because the street was full of things, it was carnival, there was a man on the corner with his head on backwards and a wolf in a wedding dress."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because I’m going to have to describe it,” I said."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about that. She had glass dust on the soles of her feet, which is what the children of Barrio Espejo have instead of shoes, so that when she shifted from one foot to the other in the lamplight her heels glittered."
+  },
+  {
+   "t": "narrate",
+   "text": "She said her name was Nieves. She said she was six and three quarters. She pointed at the mask in my hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Can I?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I gave it to her."
+  },
+  {
+   "t": "narrate",
+   "text": "She put it on, and it covered her whole head and came down to her shoulders, and she turned to the nearest pane of glass and looked at herself, a small girl with a moon for a head and a green dress and bare glittering feet, and laughed, a real laugh, a child’s laugh, from the stomach."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s too big,” she said, and gave it back."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was made for someone else.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everything is,” said Nieves, the way children in Barrio Espejo say things, as if reading them off the glass. “You can come back. Everybody comes back here. You don’t have to wear it next time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went back across the glass road to her doorstep and sat down, and watched me go, and in a hundred panes a hundred small girls in green watched a hundred women walk away with their faces bare to the lamps."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "I got home after dark. Miriam was where I had left her. She did not ask."
+  },
+  {
+   "t": "narrate",
+   "text": "She held out her hands, and I put my face into them, the way I do every morning, and she read it, slowly, every new bone, and I said, while she read, everything I had seen in the glass. All of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The jaw and the cheeks and the eyes that are not the eyes I was born with, the mouth that is somebody’s idea of a mouth, the skin. It took a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "I began at the jaw, because that is where Dr. Celestino began. I went up the left side and then the right, because that is the order in which he did them, three months apart."
+  },
+  {
+   "t": "narrate",
+   "text": "I said what I had seen, plainly, the way you read a list of damages to an insurer. Miriam’s fingers followed my words."
+  },
+  {
+   "t": "narrate",
+   "text": "Where I said a thing her thumb found it a moment after, and rested there, and moved on, so that it was like being read aloud and read with the hand at the same time, the way the blind read music."
+  },
+  {
+   "t": "narrate",
+   "text": "Twice she stopped me."
+  },
+  {
+   "t": "narrate",
+   "text": "Once at the left cheekbone. “Darker or lighter than the rest?” she said. I told her. She nodded as if I had confirmed a rumor."
+  },
+  {
+   "t": "narrate",
+   "text": "Once at the eyes. She did not ask anything at the eyes. She only held her two thumbs very lightly on my eyelids, the way you hold the shutter release when you are waiting for a cloud to pass, and waited, and I waited, and then she said, “Go on.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I went on. I said everything. There is nothing in the glass that I did not say to her. I will not say it to you. That is the difference between you and her, and it is the only difference I have left that is mine to make."
+  },
+  {
+   "t": "narrate",
+   "text": "When I had finished she took her hands away and was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is that all?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s all.”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Well. I’ve heard worse. I’ve photographed worse. I’ve been married to worse."
+  },
+  {
+   "t": "narrate",
+   "text": "And she laughed, the dry laugh she uses at funerals, and after a moment, to my own surprise, so did I."
+  },
+  {
+   "t": "narrate",
+   "text": "On my way to the stairs I pulled the pillowcase off the big mirror in the hall, without stopping, the way you pull off a plaster, and did not look."
+  },
+  {
+   "t": "narrate",
+   "text": "In the bathroom upstairs, the towel was over the mirror where I had left it this morning, and the morning before, and every morning for four years. I stood in front of it with the moon mask in my hand."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the towel down, and folded it, and put it on the shelf."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I brushed my teeth, and went to bed, and did not look, and did not need to."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch55_la_tierra_de_leche_y"
+  }
+ ]
+}

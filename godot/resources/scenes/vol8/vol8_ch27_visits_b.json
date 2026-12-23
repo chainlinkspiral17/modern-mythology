@@ -1,0 +1,338 @@
+{
+ "id": "vol8_ch27_visits_b",
+ "vol": 8,
+ "chapter": 27,
+ "type": "chapter",
+ "title": "Visits",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch27_visits.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia was seventy-six. She was alone in the house on Larkspur by then; Marcus was gone, two years gone, a heart attack in the carport at seventy-three, with his hands in a transmission he was rebuilding for Teo."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t cried at the funeral."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d cried in the H-E-B a month later, by the limes, for no reason she could find, until a girl from the deli came and got her and sat her down on a stack of bottled water and brought her a cup of ice."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t go out much after that. Marisol came on Sundays. Teo came on Wednesdays, grown, with his own baby on his hip, and fixed whatever was broken."
+  },
+  {
+   "t": "narrate",
+   "text": "The unit in the back room ran all day and all night, behind the stain, cooling an empty room. She’d stopped asking why. She paid the electric."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a knock at the kitchen door. Nobody knocked at the kitchen door."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened it, and there was a woman standing there in a yellow raincoat, wet, with a scarf tied over her head. A thin woman. Very thin. With a gray face and big dark eyes and no eyebrows. A crooked nose."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Hi, Dee."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood in the doorway in her housecoat, holding on to the frame."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh, Es,” she said. “Oh, honey. Oh no.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was the year they didn’t fight."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther was forty-seven. She said so."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it was in her breast first and then her liver and now it was everywhere, and the doctors out there had stopped saying the word [i]treatment[/i] and started saying the word [i]comfort[/i], and she’d lost all her hair twice and it wasn’t coming back this time."
+  },
+  {
+   "t": "narrate",
+   "text": "She said Aria was thirteen, and taller than her, and angry all the time, and wonderful, and she drew all day, and she wouldn’t let Esther brush her hair anymore. She said he was there, in the glass house, most of the time now."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat by her bed at night. He was getting older too. Out there."
+  },
+  {
+   "t": "narrate",
+   "text": "He was getting old, out there, slow, and he hated it, and he was kind to her now in a way he’d never been, kind the way people are when it’s too late to be anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "She said all this sitting at the kitchen table in the sixth place, the baby’s place, with her coat still on and her hands around a glass of water she didn’t drink. Delia sat across from her. Not in her own chair. In Esther’s old one, by the window."
+  },
+  {
+   "t": "narrate",
+   "text": "They were quiet for a while."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m so tired, Dee."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m so tired. You don’t know. Out there I can’t sleep, I hurt too much, and then I come here and it’s the only time I don’t hurt, it’s the only place, I don’t know why. In here.” She looked at her hands. “In here I’m just tired."
+  },
+  {
+   "t": "narrate",
+   "text": "Like after a long day. Like after the overnight at the Fiesta. I come in here to rest.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia got up. Her knees hurt. She went round the table and stood behind her sister’s chair, and put her hands on Esther’s shoulders, on the wet yellow coat, and then, slowly, as if she were afraid something would break, she untied the scarf."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister’s head was bare. Smooth and pale and blue-veined, like an egg. Like a baby’s."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia put her old hand on it. Flat. The way their father had put his hand on Esther’s hair, kneeling by his chair, [i]there you are, mija[/i]. The way their mother used to put her hand on their foreheads to feel for a fever."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther closed her eyes and leaned her head back against her sister’s stomach."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You used to braid my hair. Remember? When you were little. You’d sit behind me on the bed and braid it. You were so bad at it. You’d pull."
+  },
+  {
+   "t": "narrate",
+   "text": "“I remember.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I never told you to stop.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood there with her hand on her sister’s bare head, in the kitchen, in the house on Larkspur Drive,"
+  },
+  {
+   "t": "narrate",
+   "text": "with the window unit running in the empty room at the back and the freeway going at the end of the street, and the six places set, and didn’t say anything at all, because there wasn’t anything to say. She was seventy-six."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister was forty-seven. She was the big sister now. She’d been the big sister, she understood, standing there, her whole life. Since the step. Since the carpet. Since the dark hall. She’d been the big sister the whole time."
+  },
+  {
+   "t": "narrate",
+   "text": "The last time was in the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew it was the last time. She didn’t know how. She was eighty-four and she knew things the way her mother had known things, without counting."
+  },
+  {
+   "t": "narrate",
+   "text": "It was evening, in September, and she was on the front steps where she’d sat at eleven, in the strip of shade, though there was no shade at that hour, and she was waiting. She had been waiting all day."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been waiting, maybe, all three years since the last time."
+  },
+  {
+   "t": "narrate",
+   "text": "And her sister came up Larkspur from the freeway end, very slowly, in the yellow coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She was walking with a cane. A hospital cane, aluminum, with four little rubber feet. She was so thin the coat hung off her like a sheet off a chair."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped at the end of the walk and looked at Delia on the step, and Delia looked at her, and neither of them said anything for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I want to sit under the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "It took them ten minutes to get there. Twenty feet. Delia’s knees and Esther’s cane."
+  },
+  {
+   "t": "narrate",
+   "text": "They got down into the dirt together under the live oak, in the old ring, which was still there, faint, after seventy years, a ring of packed earth where the grass never grew right,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they sat with their backs against the trunk, side by side, and their legs out in front of them, two old women, though one of them was fifty."
+  },
+  {
+   "t": "narrate",
+   "text": "The oak was huge now. It had always been huge."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only tree on the street that had come through the storm, and every storm since, and its roots had pushed the sidewalk up in a long slow wave that people tripped on, and the city had come twice to cut it and both times something had happened to the paperwork."
+  },
+  {
+   "t": "narrate",
+   "text": "Its leaves moved over them. Delia could hear the freeway. She could hear the window unit, faintly, from the back of the house."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m sorry I hit you."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia turned her head."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "When we were little. The key. I’m sorry I hit you. I knew you didn’t take it. I knew the second I did it. I knew it before. I hit you because I couldn’t hit him. Because he wasn’t there to hit. You were the only one there. You were always the only one there."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No. I need to say it. I need to say it in English.” Esther’s voice was very thin. “I wrote it in the letter. In French. I wrote it, [i]pardon pour la clé, pardon pour ta bouche[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "I wrote it in French because I couldn’t say it to you in English, because if I said it in English you’d hear it, and I was a coward. I was a coward my whole life, Dee."
+  },
+  {
+   "t": "narrate",
+   "text": "I went round and round that tree saying things to nobody in a language nobody could understand because I was too scared to say anything to anybody in a language they could.” She was crying now. Barely."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t have the strength for more than that. “I’m sorry I hit you. I’m sorry I never said. I’m sorry I left without saying goodbye.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t say anything for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“You put it under my pillow,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I was awake.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther turned her head and looked at her."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I was awake. I heard you come in. I felt you put it under. I felt your hand. You put your hand on my head, after. You stood there by the bed with your hand on my head for a long time. And I kept my eyes shut. I didn’t turn over."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I could have turned over and said [i]Es[/i]. I didn’t. Because if I didn’t turn over, you couldn’t say goodbye. For fifty-three years I’ve told myself I couldn’t remember if I was awake. I remember. I never told anybody."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I’ve let everybody think you just left."
+  },
+  {
+   "t": "narrate",
+   "text": "They sat in the dirt."
+  },
+  {
+   "t": "narrate",
+   "text": "After a long time Esther laughed. A small laugh. A cough, almost."
+  },
+  {
+   "t": "narrate",
+   "text": "“We’re a pair,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "We’re a pair."
+  },
+  {
+   "t": "narrate",
+   "text": "And Esther leaned over, slowly, and put her bare head on her little sister’s shoulder, and Delia put her arm around her, and they sat under the tree in the ring the bicycle had worn when one of them was twelve and the other was eleven,"
+  },
+  {
+   "t": "narrate",
+   "text": "while the light went orange and then red and then blue over the freeway, over the city that had no end, and the streetlights came on down Larkspur one by one, and the window unit ran in the back of the house, and neither of them said goodbye, because they didn’t have to anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d said everything else."
+  },
+  {
+   "t": "narrate",
+   "text": "When Delia woke up it was dark, and she was alone under the tree, and the dirt beside her was wet, the way the floor was always wet, in the shape of a woman sitting with her knees up."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat there until morning."
+  },
+  {
+   "t": "narrate",
+   "text": "Three years later, she set the table on Sunday the way she always did, six places, and nobody came up Larkspur from the freeway in a yellow coat. Nor the next Sunday. Nor the one after. She knew. She’d known under the tree. She kept setting the place."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch28_niece"
+  }
+ ]
+}

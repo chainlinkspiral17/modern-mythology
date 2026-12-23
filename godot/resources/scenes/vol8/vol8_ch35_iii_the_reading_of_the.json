@@ -1,0 +1,108 @@
+{
+ "id": "vol8_ch35_iii_the_reading_of_the",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — III. The Reading of the Plural",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "III. The Reading of the Plural",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Read from the lectern by Quillon Fairweather, of the makers’ wing, reader of the names, in the hundred-and-fiftieth year, on the twelfth day after the dark.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I am going to say a sentence, and I want every reader of the Singular in this room to hear me say it, all the way to the end, because I am going to finish it, which is more than the text does."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR PLAYING."
+  },
+  {
+   "t": "narrate",
+   "text": "There. That is the sentence. I have read it, in my life, on the end screens of eleven thousand cabinets in the makers’ wing."
+  },
+  {
+   "t": "narrate",
+   "text": "I have read it at the end of games about war and games about cooking and games about a dog looking for its owner in the rain. It is the commonest sentence in Arcadeum."
+  },
+  {
+   "t": "narrate",
+   "text": "It is what a maker writes on the last screen when there is nothing left to show you. It is a courtesy. It is a man holding the door."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a maker. That is what the Plural have always said, and it is not an insult; it is the highest thing we know how to say."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a maker like the eleven thousand on the walls of my wing, and on the last day he did what makers do, at the end. He thanked the player. He started to type it."
+  },
+  {
+   "t": "narrate",
+   "text": "Out there, in the glass house, with his hands on a machine, or in here, with his hands on the cabinet, it doesn’t matter. He got as far as FOR. And his breath ran out before PLAYING. That is all."
+  },
+  {
+   "t": "narrate",
+   "text": "A man died in the middle of a common courtesy. It is the saddest thing I have ever heard, and it is not holy, and the Singular should leave it alone."
+  },
+  {
+   "t": "narrate",
+   "text": "As for the forty-one seconds. I have watched attract modes for a hundred years. Every cabinet in the halls plays itself when nobody is at the controls."
+  },
+  {
+   "t": "narrate",
+   "text": "That is what an attract mode is: the game showing you how it is played, by itself, to make you want to put in a coin. The crab went on because the cabinet did what every cabinet does when the hands come off. It played itself."
+  },
+  {
+   "t": "narrate",
+   "text": "For forty-one seconds. And then the screens went dark because the man who made the halls had died, and the halls noticed, as a house notices when the furnace goes off."
+  },
+  {
+   "t": "narrate",
+   "text": "I say the Last Game is a game. Somewhere in the halls there is a cabinet he made at the end, at night, at a desk, which the Analyst has spoken of. The Collector knows where it is."
+  },
+  {
+   "t": "narrate",
+   "text": "It should be found and shelved with the others, in the makers’ wing, under his name, which is three letters, beside the names of the eleven thousand others who also made things and also died."
+  },
+  {
+   "t": "narrate",
+   "text": "And we should read his name aloud in the evening with theirs. No more and no less. That is what he deserves. That is what anyone deserves."
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a Singular hand: He says PLAYING. Count it.][/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in the same hand, lower: Nobody has counted it.][/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_iv_a_reading_by_number"
+  }
+ ]
+}

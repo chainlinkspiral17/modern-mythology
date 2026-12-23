@@ -1,0 +1,120 @@
+{
+ "id": "vol9_ch57_page_five",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE FIVE",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE FIVE",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. THE PARADE TURNING OFF THE MARKET ROAD ONTO THE LAST STRETCH OF THE AVENUE."
+  },
+  {
+   "t": "narrate",
+   "text": "IN THE FOREGROUND, PASSING THE TRUCK THE OTHER WAY, THE DEVIL ON HIS POLES: HORNS, THE ROAD-AND-SUN BADGE, AND AT HIS FEET THE TWO LITTLE CHAINED PAPIER-MÂCHÉ MEN IN PRESSED SHIRTS."
+  },
+  {
+   "t": "narrate",
+   "text": "DIRECTLY BEHIND THE MASK, IN THE CROWD, MATCHING THEM CREASE FOR CREASE, THE TWO REAL FLAT SHIRTS."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: draw them exactly the same. Same shirts, same faces, same walk. Let the reader work out which ones are made of paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. THE PILLARS OF LA COSTILLA, CLOSER."
+  },
+  {
+   "t": "narrate",
+   "text": "AT THE FOOT OF PILLAR FIVE, AT THE HEIGHT OF A DOG, TORSO’S GOLD ARROW AND THE WORDS UNDER IT: [i]LA TIERRA DE LECHE Y MIEL, THIS WAY.[/i] A LITTLE GIRL IN A SUN MASK HAS STOPPED TO READ IT, HOLDING HER FATHER’S HAND, POINTING UP."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Everything I painted that night was a list of who owes who."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: The only thing on the whole route that was a promise, a kid wrote at knee height with a can I gave him."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. TIMTAM ON THE TRUCK, LOOKING DOWN AT THE ARROW AS THEY PASS. HE IS STILL PLAYING. HIS FACE IS DOING SOMETHING HE WOULDN’T LIKE YOU TO SEE."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: My old man drove the 99 for twenty years, the real one, the bus, every town in the region and back. He said a bus route is a sentence that never gets to its full stop. You just keep saying it."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Then his back went and he spent the rest of his life fixing other people’s sentences with chicken wire."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. IN THE CROWD, WALKING AGAINST THE FLOW OF IT, TWO WOMEN ARM IN ARM. ONE OLD, IN DARK GLASSES AND A MOTH-EATEN BLACK COAT, HER HEAD TILTED TO LISTEN. THE OTHER WITH HER FACE BARE. A JAGUAR STEPS ASIDE FOR THEM."
+  },
+  {
+   "t": "narrate",
+   "text": "A MOON STEPS ASIDE FOR THEM. NOBODY IS STARING."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: draw her face. Draw it exactly. You won’t be able to. Draw it anyway, and then let the blacks go, and then let the colorist go, and then leave it."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Tonight everyone’s a monster. That’s what carnival’s for. It gives the rest of us a night off from being looked at."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. LOOKING UP FROM THE TRUCK AS WE PASS TROPIAREPA. THE ROOF. A TRIPOD ON THE PARAPET WEIGHED DOWN WITH CRATES OF SODA BOTTLES. A WOMAN STANDING BESIDE IT NOT MOVING."
+  },
+  {
+   "t": "narrate",
+   "text": "AN OLD MAN IN A FOLDING CHAIR WITH HIS HANDS ON HIS KNEES. AND ON THE WATER TANK BEHIND THEM, FADED BY TEN YEARS OF SUN, MY FIRST PINEAPPLE, IN ITS SUNGLASSES, WAVING."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Maribel’s doing a two-hour photograph. She says anything that moves won’t be in it."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: So I’m not in it. That’s fine. I’m in everything else."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 6. TIMTAM, PLAYING, LIFTING HIS CHIN AT THE ROOF. ON THE ROOF, NOBODY MOVES. THAT’S THE JOKE. THAT’S THE WHOLE JOKE OF THE PANEL. THE ONLY ONE WHO WAVES BACK IS THE PINEAPPLE."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: Nena paid me for that pineapple in arepas. I make it about four hundred arepas, over ten years. She makes it about forty. Everybody in this city is owed forty."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_six"
+  }
+ ]
+}

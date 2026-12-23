@@ -1,0 +1,84 @@
+{
+ "id": "vol9_ch4_low_nest_6",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Then it was the hour when the grove comes home."
+  },
+  {
+   "t": "narrate",
+   "text": "They came in from every side, the flocks, the pairs, the old ones alone, dropping out of the orange air into the branches and quarreling over the same perches they had quarreled over the night before, and the noise of it went up out of the canopy like steam out of a pot."
+  },
+  {
+   "t": "narrate",
+   "text": "The ultraviolet patterns lay across the treetops in great slow wheels."
+  },
+  {
+   "t": "narrate",
+   "text": "Below them the young ones who could not yet fly ran about among the roots, hunting the things that come out at dusk, the soft things, the slow things, the things that had died in the heat of the day and been left in the shade to ripen."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris ate a moth that was already mostly wings. She ate half a worm somebody else had dropped."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate something that had been a beetle once and was now a kind of sweet black paste in a shell, and it was the best thing she had ever eaten, and she went back to the place where she had found it for a long time afterwards in case there was another."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the wind turned."
+  },
+  {
+   "t": "narrate",
+   "text": "It came up the hill from the east, from behind the mountain, from the side of the world where the Cantora never went, and it was not like the valley wind. It did not smell of diesel or dough."
+  },
+  {
+   "t": "narrate",
+   "text": "It smelled of salt, and of a great distance, and of something very large lying flat and breathing in its sleep. Every bird in the grove stopped quarreling at once. Every head turned the same way."
+  },
+  {
+   "t": "narrate",
+   "text": "For the space of three breaths nobody sang."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the wind dropped, and the noise came back, and the birds went on fighting over their branches as if nothing had happened, and Gris stood at the foot of the root with her beak a little open, tasting the place where the smell had been."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no song for it. Gris could tell that there was no song for it from the way the old birds had stopped. Or there was a song and nobody in the grove would sing it, which was the same thing, at her age."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_7"
+  }
+ ]
+}

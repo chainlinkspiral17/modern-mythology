@@ -1,0 +1,136 @@
+{
+ "id": "vol8_ch36_dreamer_kneels_b",
+ "vol": 8,
+ "chapter": 36,
+ "type": "chapter",
+ "title": "The Dreamer Kneels",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch36_dreamer_kneels.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer sits with that for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "The screen hums. THANK YOU FOR. The square of green after it doesn’t move. It is very peaceful in the farthest hall."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer can hear, far off, the halls breathing, the low ceaseless sound of ten million attract modes, and under it, nearer, the breath of the two people sitting on either side of it in their long gray coats, and nothing else."
+  },
+  {
+   "t": "narrate",
+   "text": "“Was it worth it?” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "Neither of them answers right away."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know what I had,” says the Dreamer. “So I don’t know what I gave. You’ve told me, and I believe you, but it’s like being told about a house I used to live in. It sounds like a good house. I’m glad I lived there."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t miss it. I don’t know how.” It touches its smooth face again. “So I can’t tell if it was worth it. You’ll have to tell me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector looks at the stool for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“She went to the beach,” it says finally. “Four days ago. When she left here. Not out. Further in. To the hall of unfinished games. To the cabinet you came out of, in the eleventh year. The one with the frame on it."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl on the beach at evening with her back turned. The one that repeats forever.” It stops. “I’d checked every cabinet that had appeared in fifty years. That one was older. That one was the first thing in the hall."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d never thought to look. It was the place you came from.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And?”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "And it wasn’t repeating anymore. The frame. When she got there. For the first time since the eleventh year, the girl in it had turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer sits very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“The Analyst was there,” says the Collector. “It watched her read it. It’ll tell you, if you like. It’s a long letter. I didn’t read it. I didn’t think I should.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It puts its ink-stained hand flat on the warm floor, beside the Dreamer’s, not touching. “But it was worth it. If you need someone to say. It was worth it. I’m saying.”"
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "All right."
+  },
+  {
+   "t": "narrate",
+   "text": "It looks at the screen. THANK YOU FOR. It looks at the empty stool. It doesn’t know who sat there. It doesn’t know who the girl was, with the coat, who held its hands."
+  },
+  {
+   "t": "narrate",
+   "text": "It doesn’t know what it dreamed for a hundred and fifty years, or why it came, or why it stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "It knows that it is sitting on a floor, in a warm place, between two people who love it, in front of a box with a crab on it, and that something is finished."
+  },
+  {
+   "t": "narrate",
+   "text": "It finds that it doesn’t need to know any more than that."
+  },
+  {
+   "t": "narrate",
+   "text": "“Will you stay a while?” it says. “Both of you. I don’t know why I’m asking. It just seems like the kind of place where someone should stay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector makes the sound, the small one. But it doesn’t put its hand over its mouth this time. It just sits."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes. We’ll stay."
+  },
+  {
+   "t": "narrate",
+   "text": "And the three of them sit on the floor of the farthest hall in the green light, the Collector and the Analyst and the one who used to dream, with their backs against the humming cabinets, beside an empty stool, keeping the place warm, for no one, for a long time."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch37_letter"
+  }
+ ]
+}

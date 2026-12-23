@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch26_east_wind_10",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "10.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The man with the net looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at Gris on the far side of the fence, and at the low nest behind her in the crook of the roots, and at her mother rising in it with her wings open, and he smiled the way the Minister smiled, and he made a note of the place."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he picked up his wardrobe of birds and went away down the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "The small cage on top swung as he walked, empty, its door open, and went on swinging all the way down until the trees closed over it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_11"
+  }
+ ]
+}

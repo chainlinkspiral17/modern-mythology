@@ -1,0 +1,224 @@
+{
+ "id": "vol9_ch36_first_parade",
+ "vol": 9,
+ "chapter": 36,
+ "type": "chapter",
+ "title": "The First Parade",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch36_first_parade.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The First Parade",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 74. Draft. I did not plan to write this. It came out of the pen.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the beginning the valley was a lake, and the lake had no name, because there was no one to be thirsty for it."
+  },
+  {
+   "t": "narrate",
+   "text": "It lay in the bowl of the mountains the way milk lies in a saucer put out for a cat that has not come yet. White in the mornings with mist. Green at noon. At night so black that the stars went into it and did not come out."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing drank from it. Nothing fell into it but rain and the feathers of birds, and the feathers floated for a day and then sank and lay on the bottom in drifts, and that is why,"
+  },
+  {
+   "t": "narrate",
+   "text": "when they dig the foundations for a new tower in Por Puesto, the men sometimes come up out of the hole white to the knees, and shake themselves, and do not talk about it."
+  },
+  {
+   "t": "narrate",
+   "text": "On the shore of the lake, on the shoulder of the mountain where the cloud sits, there grew a single tree. It was the first tree."
+  },
+  {
+   "t": "narrate",
+   "text": "Its roots went down past the bottom of the lake into the place where the old walkers lay, the great clawed ones who came before birds, and drank from their bones. Its branches went up into the cloud."
+  },
+  {
+   "t": "narrate",
+   "text": "Birds lived in it before there were birds anywhere else; they were the tree’s thoughts, and it sent them out across the water every morning and they came back every evening and told it what they had seen."
+  },
+  {
+   "t": "narrate",
+   "text": "They had seen nothing. There was nothing to see. That was the beginning."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the people came."
+  },
+  {
+   "t": "narrate",
+   "text": "They came over the mountains from the east, walking, the way people came to everything then. There were six of them."
+  },
+  {
+   "t": "narrate",
+   "text": "They were tired and hungry and had walked a very long way from a place they did not speak about, and when they came over the last ridge and saw the lake below them and the tree on the shore, they sat down in the grass and wept."
+  },
+  {
+   "t": "narrate",
+   "text": "I know them. I do not know how I know them. I will set them down in the order they came over the ridge."
+  },
+  {
+   "t": "narrate",
+   "text": "The first was a child who had been carried most of the way and had walked the last of it, and who held something in his fist, a scrap, a nothing, that he would not open his hand to show anyone, and had not opened it since the walk began."
+  },
+  {
+   "t": "narrate",
+   "text": "The second and the third were two men who had grown up in the same house and owed each other, though by the end of the walk neither could have said what;"
+  },
+  {
+   "t": "narrate",
+   "text": "they had been settling it across every river and every pass, and they came over the ridge side by side still arguing, and stopped arguing only when they saw the water."
+  },
+  {
+   "t": "narrate",
+   "text": "The fourth was a woman who could not see. She walked in front. The blind do not mind what is ahead, and the others had learned that if they followed her they did not fall."
+  },
+  {
+   "t": "narrate",
+   "text": "The fifth was a woman whose face the cold of the high passes had taken and given back changed, so that the others walked behind her or beside her but never in front, because in front they would have had to look."
+  },
+  {
+   "t": "narrate",
+   "text": "The sixth kept the count."
+  },
+  {
+   "t": "narrate",
+   "text": "She had tied a knot in a cord for every day they had walked, and the cord was wound around her waist forty times, and she never once in the whole walk closed her eyes for longer than a blink, because if she did she might miss a day, and then nobody would know how far they had come."
+  },
+  {
+   "t": "narrate",
+   "text": "The tree looked at them, through its birds."
+  },
+  {
+   "t": "narrate",
+   "text": "The six people said: [i]We would like to stay.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The tree said: [i]There are seven places at my roots. Six are yours. The seventh is mine. Pay for it, and you can stay, and your children, and their children, until the last place is filled.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The people said: [i]With what?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And the tree said: [i]With a face.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The people did not understand. So the tree showed them."
+  },
+  {
+   "t": "narrate",
+   "text": "It dropped seven seeds into the grass, and from each seed grew a gourd, and the people cut the gourds in half and dried them in the sun, and painted them, and found that they had made masks. A jaguar, for strength."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird, for sight. A snake, for knowing. A moon, for the dark. A mirror, for the one who looks back. And a mountain, for the one who stays."
+  },
+  {
+   "t": "narrate",
+   "text": "They quarreled over them, the way people do. The two who owed each other both wanted the jaguar, and settled it by trading, and then traded back, and in the end nobody could remember which of them had paid."
+  },
+  {
+   "t": "narrate",
+   "text": "The blind woman chose the bird, and the others laughed, and she said that was exactly why. The woman with the changed face took the mirror, so that whoever looked at her would see only themselves and be satisfied."
+  },
+  {
+   "t": "narrate",
+   "text": "The child took the snake and would not say why. The one who kept the count took the mountain, because someone had to."
+  },
+  {
+   "t": "narrate",
+   "text": "The seventh gourd they did not paint. They could not think what to paint on it. It sat in the grass, pale and smooth and oval and without features, and when they picked it up it was heavier than the others, as if something were already inside it."
+  },
+  {
+   "t": "narrate",
+   "text": "The people put on their six masks and danced around the tree. That was the first parade."
+  },
+  {
+   "t": "narrate",
+   "text": "They had no drum, so they beat on the shell of a tortoise that had died on the shore, and they had no music, so the birds made it, coming down out of the tree in a long grey ribbon and going round and round the dancers, low, so close their wings brushed the gourds."
+  },
+  {
+   "t": "narrate",
+   "text": "The lake held the whole thing upside down in its black water, the six masks and the birds and the tree, so that there were two parades, one above and one below, and the one below was the slower."
+  },
+  {
+   "t": "narrate",
+   "text": "They danced all night, under the cloud, by the shore of the lake, and at dawn they took off their masks and found that they had forgotten where they came from, and did not mind."
+  },
+  {
+   "t": "narrate",
+   "text": "The seventh mask they left at the roots of the tree, on the seventh place. [i]For the passenger,[/i] they said, though none of them knew what the word meant, and none of them could remember afterwards who had said it first."
+  },
+  {
+   "t": "narrate",
+   "text": "The tree took the mask down into its roots."
+  },
+  {
+   "t": "narrate",
+   "text": "Then each of them paid what they had. The child opened his fist at last, and what was in it went into the ground, and none of the others saw what it was."
+  },
+  {
+   "t": "narrate",
+   "text": "The two who owed each other paid together, one coin between them, held by both. The blind woman gave the roots her dark glasses, which in those days were two discs of smoked river shell on a string."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the changed face gave a long look at her own reflection in the lake, the first she had allowed herself since the passes, and the lake kept it."
+  },
+  {
+   "t": "narrate",
+   "text": "And the one who kept the count untied the cord from her waist, all forty turns of it, and laid it on the roots, and the tree took it down with the mask, and that is why, they say, there has always been someone in this valley who remembers what is owed."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the bargain. The people stayed. They had children, and their children had children, and the lake drained, and the valley filled, one house at a time, one fare at a time, the way a van is filled, until it was a city."
+  },
+  {
+   "t": "narrate",
+   "text": "And every year, on the feast day, the people put on the masks again and danced the parade, to pay for their places. And every year the seventh place stayed empty, and the tree kept the passenger in its roots, waiting for its turn."
+  },
+  {
+   "t": "narrate",
+   "text": "The birds, who were the tree’s thoughts, flew out over the water every morning as they always had, and came back every evening, and told no one what the passenger was waiting for, because no one ever asked."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I do not know where this came from. I have never heard it. Nobody in Por Puesto has told me this story. I wrote it in one sitting at four in the morning and I cannot remember the last hour.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: the last two pages are in my hand. I am sure of that. But the ink is paler on them, as if the pen had been running dry, or as if I had been writing much more slowly than I am able to write. I have filled the pen since. It writes black.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch36_first_parade_b"
+  }
+ ]
+}

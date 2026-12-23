@@ -1,0 +1,436 @@
+{
+ "id": "vol9_ch3_hand_in_the_dust",
+ "vol": 9,
+ "chapter": 3,
+ "type": "chapter",
+ "title": "The Hand in the Dust",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch3_hand_in_the_dust.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 1: Payday",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "The Hand in the Dust",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: as long as she could hold it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The night was a greyscale in the pall of Poblano. Maribel held the camera up to the piano and depressed the shutter for as long as she could."
+  },
+  {
+   "t": "narrate",
+   "text": "Between the dusty wind coming through the western window and the candle left out to drip over photographs, she was sure she had a keeper. Her father’s home, filled up with strangers and that defiant act of egress."
+  },
+  {
+   "t": "narrate",
+   "text": "He mostly kept up in his office, illuminating tomes and entertaining alumni who bestowed upon him presents and kisses."
+  },
+  {
+   "t": "narrate",
+   "text": "The parades continued below, streets filled with revelry and cheer. The music at current speed bled through batik and wall to wall vidfeed. The dust or churn or fever that gripped the city meant payday. Once every two weeks."
+  },
+  {
+   "t": "narrate",
+   "text": "The accursed fortnight, overpass highways left broken by inebriated chaos and overt violence, functioning folk avoided those on-ramps and shortcuts, pared down by instinctual survival alone."
+  },
+  {
+   "t": "narrate",
+   "text": "The street vendors signaled to cab drivers to leave stacks of distributables in ramshackle caravans of diesel burning transport buses held together by chicken wire and two-by-fours, to marinate and perhaps further distribute at length and at leisure."
+  },
+  {
+   "t": "narrate",
+   "text": "Leisure, that common currency, what one could afford to lose and account for by all keeping. Carnival, carne calle valle. The valley, the street, of meat and meet and beat and heat and peat. Born to live and laid to rest."
+  },
+  {
+   "t": "narrate",
+   "text": "(escape for a moment from them astral projections made flesh)"
+  },
+  {
+   "t": "narrate",
+   "text": "Length, the oh so comfortable sprawl & stretch. Between life and death, freedom and slavery, one vast corporate nationstate to another. Allegiance to where you land in a given moment and where you’ve come before."
+  },
+  {
+   "t": "narrate",
+   "text": "Familial, Fatima of the falls, an ancient other voice inviting you to stay."
+  },
+  {
+   "t": "narrate",
+   "text": "She was summoned back to meet the stranger who’d come looking for books and whom her father had bade to stay. Father demurred to introduce them, slighting to sunlight."
+  },
+  {
+   "t": "narrate",
+   "text": "“Maribel, this is Mark. He’s going to be living here until his work is complete. Mark, this is Maribel, my kid. I’m not sure what brings her back, but here she is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "There is quiet laughter, maybe of disbelief and a shuffling of expectation."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Mark had a handshake like a man testing whether a floorboard would hold."
+  },
+  {
+   "t": "narrate",
+   "text": "His fingers were stained at the tips, not with nicotine but with something blue-black and permanent, and when he let go of her hand he looked at his own palm for a second, as if he expected to find something written there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your father says you take photographs,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“My father says a lot of things to people who come for books.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t come for books. I came for one book.” He smiled. “He says he doesn’t have it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you’ll be leaving.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” her father said, already turning back toward the stairs, toward his office and its lamp and its pots of red and gold, “he’ll be staying. He’s going to help me with the cataloguing. God knows you never would.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first wound of the night and he did not even look back to see where it landed."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew where. She had always known."
+  },
+  {
+   "t": "narrate",
+   "text": "When she was nine he had let her sew a signature for the first time, eight leaves folded once, and she had pulled the thread too tight and the spine had puckered like a mouth, and he had cut it out without a word and done it again himself, beautifully, while she watched."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the whole of her apprenticeship."
+  },
+  {
+   "t": "narrate",
+   "text": "After that the binding room was his and the darkroom was her mother’s and Maribel lived in the hall between them, and when her mother died the hall was all that was left of her that he could still find his way around."
+  },
+  {
+   "t": "narrate",
+   "text": "Mark had not moved. He held up what was in his hand, an old iron key on a loop of red thread, the kind her father tied to everything he did not want to lose."
+  },
+  {
+   "t": "narrate",
+   "text": "“He gave me this the moment I paid him,” he said. “I think he wants somebody in the house who isn’t family.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everybody in this house isn’t family,” Maribel said, and heard her mother’s voice come out of her own mouth, dry as a page, and saw from the way Mark’s eyes moved that he had heard something too, and was the kind of man who would write it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back to the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "The piano had been her mother’s. Nobody had played it in six years, not since the funeral, and the dust on the lid had grown thick enough to hold the shape of a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what Maribel had been photographing when she was summoned. Not the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "The shape of a hand in the dust, which was not hers and was not her father’s, and which had not been there when she arrived at the yellow door that afternoon with her bag and her camera and no explanation she was prepared to give."
+  },
+  {
+   "t": "narrate",
+   "text": "She checked the camera, which she had set on the music stand when she was summoned, its eye on the lid. The shutter was still open. It had stayed open the whole time she was in the hall. She had not meant it to."
+  },
+  {
+   "t": "narrate",
+   "text": "She must have locked the release with her thumb as she put it down, out of habit, out of the stubbornness her mother called the family disease."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: four minutes and some seconds. Subject: piano, hand, candle, window, the parade bleeding in through the batik, and whatever walked through the room while I was shaking a stranger’s hand.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote it down on the back of her wrist in ballpoint. She would copy it into the notebook later. Her mother had taught her that: write the exposure down before you know whether it matters, because by the time you know, you will have forgotten."
+  },
+  {
+   "t": "narrate",
+   "text": "She had come up from the coast bus at four that afternoon, through the old streets, the long way, past the shop that sold only saints and the bookbinders’ shutters and the candle-maker on the corner of Calle de los Pabilos,"
+  },
+  {
+   "t": "narrate",
+   "text": "who was dipping wicks into a vat in his doorway and who looked up as she passed and said her name, her whole name, as if he had been expecting her since breakfast. Don Aurelio. He had been old when she was a child."
+  },
+  {
+   "t": "narrate",
+   "text": "He was not any older."
+  },
+  {
+   "t": "narrate",
+   "text": "He had wax to the elbow and a payday carnation behind his ear and he did not ask where she had been, which was the first kindness she had been shown in Por Puesto and very nearly made her turn round and go back to the bus."
+  },
+  {
+   "t": "narrate",
+   "text": "The yellow door had been painted since the funeral."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the same yellow, the yellow of yolk, of warning, of the dress in the old song about the van, but it was a new coat, and the brass hand on it, the woman’s hand holding its small brass ball, had been polished until the fingers shone."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in front of it for a long time with her bag on her shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she knocked, three times, and the sound went in a long way, down the hall, past the stairs, into the house of books, and somewhere at the end of it her father said [i]coming[/i] in the voice he used for deliveries."
+  },
+  {
+   "t": "narrate",
+   "text": "He opened the door with his glasses pushed up on his forehead and a brush in his hand. Red."
+  },
+  {
+   "t": "narrate",
+   "text": "There was red on his fingers and a small red mark on his cheek where he had touched it, thinking, the way he always touched it, as though there were a word written there he was trying to remember."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her. He did not say [i]six years[/i]. He did not say [i]you didn’t answer my letters[/i] or [i]you didn’t come for the stone[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her bag and at her camera and at her face, in that order, like a man checking a parcel against a docket, and then he said, “Your room has books in it,” and stepped aside."
+  },
+  {
+   "t": "narrate",
+   "text": "It did. It had always had books in it, but now it was books, floor to ceiling, so that the bed stood in a narrow canyon of spines, and the window had become a slot of grey light between an encyclopedia and a run of law reports."
+  },
+  {
+   "t": "narrate",
+   "text": "On the pillow somebody had left a clean towel, folded square, and a candle, and a box of matches with a saint on it. She sat on the bed. She did not unpack."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the towel for a long time and wondered who had folded it, because her father had never folded anything in his life but paper."
+  },
+  {
+   "t": "narrate",
+   "text": "On the way down she had passed the cupboard under the stairs, her mother’s darkroom, the old coal hole, and put her hand flat on the door, and felt it cool, and taken her hand away again. Not yet."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a smell coming through the keyhole of vinegar and silver and something sweeter underneath."
+  },
+  {
+   "t": "narrate",
+   "text": "She had gone into the music room instead, because it was the only room in the house without a lock, and there was the piano, and there was the dust on the lid,"
+  },
+  {
+   "t": "narrate",
+   "text": "thick and grey and unbroken as a sheet laid over furniture in a house that is being closed up, and she had lifted one finger to write her name in it the way she used to, and had not. The hand came later."
+  },
+  {
+   "t": "narrate",
+   "text": "The hand came while she was upstairs looking at the towel."
+  },
+  {
+   "t": "narrate",
+   "text": "Downstairs the front door opened again and the noise of the street came in like water, horns and drums and a woman somewhere laughing in a way that was very nearly screaming,"
+  },
+  {
+   "t": "narrate",
+   "text": "and with it came three of her father’s former students, now grown, now professors themselves or lawyers or something in a ministry, carrying wine and a cake shaped like a book. They kissed her father on both cheeks on the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them, a woman with a laugh like a cash register, called him [i]maestro[/i] and pressed a small wrapped box into his hand. Inés. Maribel remembered her."
+  },
+  {
+   "t": "narrate",
+   "text": "Inés had once spent an entire summer in this house, when Maribel was eleven, and her mother had not spoken that whole summer except to the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "What Maribel remembered of that summer was a list, and she had kept it the way you keep a splinter, under the skin, where it is no longer quite pain."
+  },
+  {
+   "t": "narrate",
+   "text": "Inés at the long table upstairs with her sleeves rolled to the shoulder, learning to pare leather, the knife going away from her in long pale curls. Inés laughing on the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "Inés’s sandals by the front door, red, one on its side."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother at the piano every evening playing the same eleven bars and stopping, and playing them again, and stopping, as though the piece had a door in it that would not open."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father carrying cups of coffee up to the binding room, two at a time."
+  },
+  {
+   "t": "narrate",
+   "text": "And the darkroom, and the stopwatch, and the one word that had passed between Maribel and her mother all August, [i]now[/i], [i]now[/i], and then in September Inés had gone back to the university with a bound book under her arm that her father had made for her as a gift,"
+  },
+  {
+   "t": "narrate",
+   "text": "and her mother had come out of the cupboard under the stairs and made dinner and talked about the price of onions as though nothing had happened, and nothing ever had, officially, in that house, to this day."
+  },
+  {
+   "t": "narrate",
+   "text": "They did not see Maribel in the dark of the music room. That was all right. She had learned young how to be furniture."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood at the western window with the dust coming through it and looked down at the street. Payday in Poblano. The bookbinders’ shutters rolled down and painted with dead men’s names."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had set up a speaker on a car roof and a crowd was dancing under it, half of them in masks left over from the last carnival, a goat and a jaguar and a moon and something with no features at all."
+  },
+  {
+   "t": "narrate",
+   "text": "A por puesto van went past very slowly, the old kind, white once, its sliding door open and a girl leaning out of it singing a list of places as if they were the names of saints,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Maribel lifted the camera without thinking and held the shutter open as the van went by, so that when she developed it later she would have a long smear of white light with a voice somewhere inside it."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the street the saint-seller had put his whole stock out on the pavement for payday, rows of plaster virgins and plaster martyrs with their price tags tied round their necks, San Roque with his dog, the Virgin of the Valley in her blue,"
+  },
+  {
+   "t": "narrate",
+   "text": "a dozen identical San Cristóbals carrying a dozen identical children across a dozen identical rivers, and in the dancing light from the car roof they all seemed to be turning their heads very slightly to follow the crowd."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy in a jaguar mask stole a candle off Don Aurelio’s step and Don Aurelio let him."
+  },
+  {
+   "t": "narrate",
+   "text": "Two women were fighting over a man in the doorway of the closed binder’s opposite, not with their hands, with their earrings, which they had taken off and were shaking at each other like dice."
+  },
+  {
+   "t": "narrate",
+   "text": "The smell of the street came up through the window, frying oil and diesel and wax and the cheap sweet rum of payday, and under it, always, the smell of Poblano itself, which was the smell of old paper going slowly back to wood."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been seeing it for a year."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing she had not told anyone, not the man she had left in the city with the trams, not the gallery, not the doctor who had looked into her eyes with a little light and found nothing wrong with them."
+  },
+  {
+   "t": "narrate",
+   "text": "In every long exposure she made, sooner or later, at the edge of the frame, there was a place where the light went soft. A smear the height of a person. Never in the middle."
+  },
+  {
+   "t": "narrate",
+   "text": "Always at the edge, as if whoever it was had stepped in from the side to see what she was looking at and stepped away again before the shutter closed."
+  },
+  {
+   "t": "narrate",
+   "text": "She had photographed a station, a market, a bridge in fog, the inside of her own empty flat for six hours while she slept, and it was in all of them, and it was closer each time, and three weeks ago, in the flat, it had been standing at the foot of her bed."
+  },
+  {
+   "t": "narrate",
+   "text": "She had packed that night. She had not let herself think why she was coming here, of all places, to the one house in the world where her mother had kept the same habit of leaving the shutter open, except that it seemed to her,"
+  },
+  {
+   "t": "narrate",
+   "text": "on the coast bus coming up the mountain with the jungle pressing at the windows, that if the thing at the edge of her pictures was following her, she might as well bring it home and see whether it knew the way."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her someone sat down at the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not turn around. She knew, the way you know in a dream, that if she turned around the bench would be empty. She listened instead. Nobody played."
+  },
+  {
+   "t": "narrate",
+   "text": "Whoever it was only lifted the lid, carefully, and the dust slid off it in one soft sheet, and the hand print went with it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the lid closed again."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood with her back to it and her camera against her chest and felt the room change its weight. That was the only way she could think of it afterwards."
+  },
+  {
+   "t": "narrate",
+   "text": "As though the floor had taken on something that had not been there, the way a boat takes on a passenger and sits lower in the water."
+  },
+  {
+   "t": "narrate",
+   "text": "The candle on the photographs leaned over sideways, toward the bench, and stayed leaning, its flame long and thin and perfectly still, as if somebody very close to it were holding their breath. Outside the drums went on."
+  },
+  {
+   "t": "narrate",
+   "text": "Upstairs Inés laughed. And in the music room, for perhaps a minute, Maribel had the feeling she had had on every platform and every bridge for a year, the feeling of being counted."
+  },
+  {
+   "t": "narrate",
+   "text": "When she did turn, Mark was standing in the doorway with a pencil behind his ear and his notebook open, and he was not looking at her. He was looking at the piano bench, where the dust was disturbed in the shape of somebody sitting down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you see that too,” he said. It was not quite a question."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel looked at him for a long time. Then she wound the film on, the little ratcheting sound loud in the room, and said the first true thing she had said since she came home."
+  },
+  {
+   "t": "narrate",
+   "text": "“I came back because I keep seeing it.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_1"
+  }
+ ]
+}

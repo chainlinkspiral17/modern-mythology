@@ -1,0 +1,48 @@
+{
+ "id": "vol9_ch51_cage_14",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "14.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird and her sister did not sit on the walls."
+  },
+  {
+   "t": "narrate",
+   "text": "They flew back over the tarps and the gate and the bus turn, two of them, side by side, toward a boy at the foot of a pillar who was holding up his flat hand with a crumb on it, and then holding up the other hand, the one with no crumb, because he had seen there were two."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a song for that. Every bird knows it. It has no words, and it is ever sweet."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch52_last_doll"
+  }
+ ]
+}

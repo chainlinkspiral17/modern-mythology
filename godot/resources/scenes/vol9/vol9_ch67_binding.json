@@ -1,0 +1,266 @@
+{
+ "id": "vol9_ch67_binding",
+ "vol": 9,
+ "chapter": 67,
+ "type": "chapter",
+ "title": "Binding",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch67_binding.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Binding",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]Exposure: none. For once she did not open the shutter. She only watched.[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "She had printed it in the night, under the stairs, in the coal hole that was her mother’s darkroom."
+  },
+  {
+   "t": "narrate",
+   "text": "It took until six. The negative was so dense from the two hours at f/64 that the first test strip came up black, and the second, and she had to stand at the enlarger with the lamp burning for four minutes, then six, then nine,"
+  },
+  {
+   "t": "narrate",
+   "text": "her hand in the light shaping it, holding back the sky so the road would come up out of it, the way her mother used to do with a piece of card on a wire, the way you hold back a child from the edge of a platform."
+  },
+  {
+   "t": "narrate",
+   "text": "The timer ran fast. It had always run fast. Her mother used to say every photograph in this house was taken a little bit in the future."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not look at the middle of the frame until it was in the fix."
+  },
+  {
+   "t": "narrate",
+   "text": "That was her mother’s rule too, though her mother had never said it out loud. Maribel had learned it from the other side of the door."
+  },
+  {
+   "t": "narrate",
+   "text": "As a child she used to sit on the bottom stair with her back against the darkroom door and listen to her mother working: the click of the enlarger, the soft slosh of a tray being rocked, the long silences in between that were the image coming up, and her mother not breathing during them."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, always, the same sound, the paper going into the last tray, and only after that, her mother’s breath let out, long, as if she had been underwater. You do not look while it is still becoming. You let it finish."
+  },
+  {
+   "t": "narrate",
+   "text": "If you look too soon it hears you, and stops."
+  },
+  {
+   "t": "narrate",
+   "text": "At six she let her breath out and looked."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sat on the stool under the red bulb for a long time with her hands in her lap, still wet to the wrists, and the apron on the hook behind the door moving very slightly in the draft from the stairs, and the bottles on the shelf in her mother’s grease-pencil capitals, [i]fixer,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]stop, do not drink this Anselmo,[/i] and did not wash the print, and did not hang it, and did not cry, quite, and at a quarter to eight she rinsed it and blotted it and carried it up the stairs to show him, still damp, flat on both palms, the way you carry something that will spill."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Her father had been at his workbench all night."
+  },
+  {
+   "t": "narrate",
+   "text": "She found him there at eight, when she came up from the darkroom with the print. The library smelled of hide glue and beeswax and the hot iron he uses to set the tooling."
+  },
+  {
+   "t": "narrate",
+   "text": "The long table under the window was covered with the things a binder uses and nobody else would recognize: bone folders, a lying press, a sewing frame strung with linen cords,"
+  },
+  {
+   "t": "narrate",
+   "text": "a pot of paste with a brush standing in it, a stack of boards cut to size, and a skin of dark red leather, soft as a glove, which she had never seen before and which he must have kept somewhere for fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "The ledger leaves were on the sewing frame. Twenty-two of them, folded, gathered, each one pierced at the fold and sewn on to the cords with a waxed thread, the way his master had taught him in the grey country of rain."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind them, sewn in as a last gathering, were eleven rolls of negatives in glassine sleeves, folded flat, Miriam’s, and behind those, a single print: her mother’s, the one from the Humboldt, the piano and the candle and the faceless figure on the bench."
+  },
+  {
+   "t": "narrate",
+   "text": "“Receipts,” said her father, without looking up. “A ledger should have its receipts.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She put her own print on the end of the table, face down, and sat on the stool and watched him work."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "She had never watched him bind. It was the one thing in the house she had not been allowed to watch, as a child; he did it at night, with the door shut, the way her mother had printed."
+  },
+  {
+   "t": "narrate",
+   "text": "She had imagined it as something like surgery. It was more like music."
+  },
+  {
+   "t": "narrate",
+   "text": "He did everything slowly and in a set order and without hesitation, and every so often he would stop and lay his hand flat on the book and wait, for no reason she could see, and then go on."
+  },
+  {
+   "t": "narrate",
+   "text": "He finished the sewing first."
+  },
+  {
+   "t": "narrate",
+   "text": "The needle went in at the head of each fold and along the inside and out at the tail, and at the end of every fold he made a small knot that caught the fold below it, a loop and a pull, the same movement every time, so quick she could not follow it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Kettle stitch,” he said, without being asked. “It ties each one to the one before. So that none of them can come out alone.” He pulled the thread through. “My master used to say a book is just a row of people holding each other’s wrists.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What was he like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her father thought about it, which he does not always do before he answers."
+  },
+  {
+   "t": "narrate",
+   "text": "“Wet,” he said. “Everything there was wet. His hands were always cold, so he worked fast, so his stitches were the best in the country, because he wanted to get his hands back in his pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "He never once said a kind word to me in two years. When I left he gave me his second-best bone folder, wrapped in a page of the newspaper with the weather forecast on it. Rain.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He held up the folder he was using, a smooth yellow blade of bone worn to the shape of a thumb. “This one. I wrote to him every month for three years. He wrote back twice. Both times about the weather.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you ever think of going back?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Every day for five years,” he said. “Then every week. Then I met your mother properly, and then I thought about it on my birthday. Then I forgot to.” He bent to the frame. “You don’t decide to stay somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "You just keep not leaving until it’s the same thing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He cut the cords. He took the sewn block off the frame and knocked it square on the bench, head and spine, and the sound it made was not the sound of paper, it was heavier, like a door in a house a long way off."
+  },
+  {
+   "t": "narrate",
+   "text": "He glued up the spine and rounded it with a hammer, small, patient taps, until it curved like a shell."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he took two short lengths of silk, one red and one gold, and wound them round and round a core of cord, over and under, red and gold, red and gold,"
+  },
+  {
+   "t": "narrate",
+   "text": "and sewed them on at the head and the tail of the spine, so that when the book was closed there would be a little band of red and gold showing at the top, like the edge of a sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody sees those,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "Everybody sees those. Nobody notices them. That’s different."
+  },
+  {
+   "t": "narrate",
+   "text": "He laced the cords into the boards. He pared the red leather at the edges with a knife so thin that light came through it."
+  },
+  {
+   "t": "narrate",
+   "text": "He pasted it and laid the book in it and drew the leather over the boards and turned it in at the edges with his thumbs, the way you tuck a child into bed."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he did something he had not done all morning. He held the thread out to her."
+  },
+  {
+   "t": "narrate",
+   "text": "There was one end still loose, at the tail, where the last kettle stitch had not been tied off. A short length of waxed linen sticking out of the spine like a hair from a sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "“A binder doesn’t tie the last knot on his own book,” he said. “That was the only rule my master ever told me I could tell anyone. Somebody else has to close it. Otherwise it’s not finished, it’s only stopped.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the thread. She looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know how.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Loop. Under the one before. Pull.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She did it badly. Her fingers still smelled of fixer."
+  },
+  {
+   "t": "narrate",
+   "text": "The thread caught on itself and she had to undo it and do it again, and he did not help her, and did not sigh, and did not look at her hands, he looked out of the window at Poblano,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the candles burnt down in every window from last night, as if what she was doing were none of his business, which was the kindest thing he could have done."
+  },
+  {
+   "t": "narrate",
+   "text": "The second time it held."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the scissors and cut the end close. Then he tapped the spine three times with two fingers, two soft and one hard, the way he used to tap the top of her head when she was small, and she had to look at the bookshelves for a while."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch67_binding_b"
+  }
+ ]
+}

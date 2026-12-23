@@ -1,0 +1,80 @@
+{
+ "id": "vol9_ch68_east_4",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the old quarter of candles it took one more."
+  },
+  {
+   "t": "narrate",
+   "text": "The candles were out. They had burned all night in every window for the procession and now they stood in their saucers in pools of their own wax, hundreds, cold, and the street smelled of them the way a church smells on a weekday."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the bookbinders, on the lid of a bin, a black tomcat with a white bib was washing his face."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird knew him. Every bird of the grove knew him. He had come up the hill at dusk on the first day of her life and sat at the edge of the roots and watched the low nest the way a man watches a field he means to buy,"
+  },
+  {
+   "t": "narrate",
+   "text": "and her mother had risen up and made a sound from the time of the great clawed walkers, and he had sat down, and washed a paw, and gone away, and come back."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped washing. He looked up at the roof rack with his yellow eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked down at him."
+  },
+  {
+   "t": "narrate",
+   "text": "He was very close. He could have jumped. A cat can reach a roof rack from a bin lid if the van is standing still and the cat is the Minister. She felt her sister go flat beside her. She did not go flat."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood on the third bar in the Cantora’s scratches and looked at him the way she had looked at a one-eyed parrot over a wall of cages, as a bird who knows a thing is going to happen whether anyone screams or not."
+  },
+  {
+   "t": "narrate",
+   "text": "The Minister considered her for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he lowered his head and went back to washing his face, carefully, behind the ears, as if there had never been any bird, and the van moved off."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_5"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "id": "vol9_ch52_last_doll",
+ "vol": 9,
+ "chapter": 52,
+ "type": "chapter",
+ "title": "The Last Doll",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch52_last_doll.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Last Doll",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "We ran the first route of Day 12 the way we have run it for fifty years: out of the depot under the cathedral at first light, down the avenue that has no name,"
+  },
+  {
+   "t": "narrate",
+   "text": "up toward the market, the saints swaying on the dashboard, Don Ezequiel’s eyes open, La Colectora in the door with one hand on the rail, singing the stops."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mercado, Vidrio, Poblano, La Costilla, Escalones, all the way, all the way.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Before the first route there is always the reading of the book. You will not have seen it. Nobody is awake to see it but us."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora sits on the step of the sliding door in the cellar with her school exercise book open on her knees, the one with a cartoon parrot on the cover and her name written inside in three different years of handwriting, and she licks the end of her pencil and reads out what is owed."
+  },
+  {
+   "t": "narrate",
+   "text": "Not to anyone. To the van."
+  },
+  {
+   "t": "narrate",
+   "text": "To Don Ezequiel, who listens with his eyes open and a thermos of coffee between his knees that he has been drinking from since before she was born and that has never, as far as we can tell, been refilled."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The man with the goat. Half a fare since the eighth. The widow’s nephew. One fare, Tuesday last. The boy with the radio. Two fares and an apology. The lady who sings in the back. Nothing. She paid twice by mistake on the third and I owe her.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "That is how she does it. She keeps the debts both ways. She has never once forgotten one, and she has never once asked anyone to pay, and in our experience nobody in Por Puesto has ever died owing La Colectora a fare, because sooner or later they all get in."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning she read the book and then she turned to the last page she had written on, and looked at it for a long time, and did not read it out. We know what was on it. Six lines and a seventh, ruled with a ruler, empty."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she closed the book and stood up in the door and Don Ezequiel put the thermos down and we went up the ramp into Day 12."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the first stop, the market, nobody got in."
+  },
+  {
+   "t": "narrate",
+   "text": "This has never happened. There is always someone at the market stop at that hour. A butcher’s boy. A woman with a crate of mangoes. A drunk who has not yet decided where he lives."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning there were forty people at the stop and none of them got in, because none of them were waiting for us. They were standing with their backs to the road, reading the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "We waited. A van waits; it is what we are for. La Colectora sang the stop twice and then a third time and then stopped singing and leaned out of the door with one hand on the rail to see what they were reading, and nobody turned round."
+  },
+  {
+   "t": "narrate",
+   "text": "The butcher’s boy was there, with a tray of tripe on his head that he had forgotten."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the mangoes had set her crate down on the pavement and was reading with her lips moving and one finger following the line in the air, as if the wall were a hymn sheet."
+  },
+  {
+   "t": "narrate",
+   "text": "A man in a suit stood at the back with his briefcase held against his chest like a shield."
+  },
+  {
+   "t": "narrate",
+   "text": "The drunk who has not yet decided where he lives had decided, for the moment, that he lived here, in front of this wall, and was reading the names out loud in the wrong order, and every time he got one wrong three people corrected him at once."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]That one bought the water,[/i] someone said. [i]That one bought the hill behind my mother’s house. That one is my landlord. That one is my landlord’s landlord. That one I voted for.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody laughed at the last one. That is how we knew it was serious."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We read it too. We have read every wall in this city. We read the first one, before there were walls, when the city was a lake and a tree and six people walking."
+  },
+  {
+   "t": "narrate",
+   "text": "We have read the posters for every minister and the posters for every minister’s enemy and the posters that went up over both of them. We read slowly, at the speed of a van in traffic, which is the speed this city has always read."
+  },
+  {
+   "t": "narrate",
+   "text": "The names were gold. Above them, in a long row, birds."
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you what we saw in the names, since the people at the stop were still reading and the people at the stops after that were still asleep and somebody has to say it in one place."
+  },
+  {
+   "t": "narrate",
+   "text": "The first doll was a pill. A child swallows something under a highway and sleeps."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried that child."
+  },
+  {
+   "t": "narrate",
+   "text": "We carried a girl from La Costilla once, on a payday, the only fare she ever paid us, three stops to the clinic queue with the coins hot in her fist, because the banner said FREE and a girl from La Costilla does not believe in free unless she has paid to get there."
+  },
+  {
+   "t": "narrate",
+   "text": "On the way back she fell asleep against our window with her mouth open, and La Colectora let her ride to the end of the line and back again so that she would not have to be woken, and wrote nothing in the book."
+  },
+  {
+   "t": "narrate",
+   "text": "The second doll was a clinic. The pill comes from a pharmacy, the pharmacy sells to a clinic, the clinic weighs the children and is paid by the kilo."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried the clinic too. A nurse from the day shift rode with us to work every morning for three years, always the same seat, second row, by the window, and counted on her fingers the whole way, and moved her lips,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when La Colectora asked her once what she was counting she said [i]beds,[/i] and then, after a stop, [i]no, kilos,[/i] and then did not ride with us again for a month. She was on the route this morning, as it happens, on her way in."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not get in either. She was standing at the back of the crowd at the market wall in her cap, with her hand over her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "The third doll was a road. The clinic is paid by the consortium that builds the highway, so that the barrios under it are quiet and asleep when it opens. The road and the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "And we have carried the road. A surveyor from the consortium rode with us for a week the year they poured the first pillars, a young man with a yellow tape, and on the last day, before he got out, he measured us. Our wheelbase."
+  },
+  {
+   "t": "narrate",
+   "text": "Our width at the mirrors. The height from the floor to the roof rack. He wrote it all down in a notebook with the road and the sun on the cover, and when La Colectora asked him what for, he said, [i]so we know what we’re replacing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And the third doll was paid for out of a fund that was raised for a parade fifty years ago, and never spent on a parade, and never closed,"
+  },
+  {
+   "t": "narrate",
+   "text": "and carried from ledger to ledger in red and gold capitals until it was large enough to buy a ministry, and then another, and then the roads, and then the mountain, and then the names of the streets."
+  },
+  {
+   "t": "narrate",
+   "text": "Open the last doll and there is nothing inside. That is how you know it is the last. It is hollow. It is a country."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the country on the maps. The other one."
+  },
+  {
+   "t": "narrate",
+   "text": "The one that has its own security with pressed shirts and its own clinics and its own anthem, which is the jingle at the end of the Vialsol advertisements, the one every child in Por Puesto can hum. Its border is the highway."
+  },
+  {
+   "t": "narrate",
+   "text": "Its citizens are the men in the ledger. Its subjects are everyone else, and its taxes are paid in sleep, and its flag is a road going into a sun."
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried a great many passengers who lived in that country without knowing it. We carried the men whose names were on the wall. Some of them sat where you are sitting. Some of them tipped."
+  },
+  {
+   "t": "narrate",
+   "text": "One paid with a note so large that La Colectora had to go into three shops for change, and he waited for every coin of it, and counted it, and gave none of it back."
+  },
+  {
+   "t": "narrate",
+   "text": "One rode with us every Sunday to his mother’s grave on the Escalones and wept the whole way and was, the barrios say, the kindest man they ever had for a minister, and his name is on the wall in gold beside a figure with seven zeroes."
+  },
+  {
+   "t": "narrate",
+   "text": "One got in on the night before the old parade, fifty years ago, a young man in a good coat, and asked Don Ezequiel how many seats a van like this one had, and Don Ezequiel told him, six, and the young man wrote it down."
+  },
+  {
+   "t": "narrate",
+   "text": "That is all he did. He wrote it down, and got out at the next stop, and did not pay, and Don Ezequiel, who kept the fares himself in those years, wrote the debt in pencil on the back of the route board, and it is still there."
+  },
+  {
+   "t": "narrate",
+   "text": "We could tell you his name. It is on the pillars of La Costilla now. You can read it yourself."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch52_last_doll_b"
+  }
+ ]
+}

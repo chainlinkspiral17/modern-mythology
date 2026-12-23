@@ -1,0 +1,188 @@
+{
+ "id": "vol8_ch8_phone",
+ "vol": 8,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Crab Claw Chaos — THE PHONE",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "THE PHONE",
+   "sub": "Crab Claw Chaos",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The phone in the booth at the back of the Missing Link had rung every Thursday at eight o’clock for six years, before Lars could remember, and then it had stopped, and in the fourteen years since it had never rung again, and his mother had never taken it out."
+  },
+  {
+   "t": "narrate",
+   "text": "It rang on a Thursday at eight in the ninety-seventh year."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars was at the counter. He was eighteen."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a ginger beer from the case under the counter that nobody drank but him, and a slice of marionberry, and the dinner people were finishing their pie, and the phone rang, and the whole diner jumped."
+  },
+  {
+   "t": "narrate",
+   "text": "Not one of the dinner people had ever heard it ring. Some of them had been coming to the Missing Link their whole lives and never known it was a phone. They looked at the booth as if a dog had started to sing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother was behind the counter with the pot. She didn’t move. Lars looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never seen that look on her face before, and he would never see it again, and he never forgot it, the look of a woman hearing a door open overhead that she had stopped waiting for."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mom,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Go on,” she said. Very quietly. “It’s not for me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went back to the booth. He pulled the folding door half closed, the way he’d been told his father used to. He picked up the receiver. It was heavy and cold."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hello?”"
+  },
+  {
+   "t": "narrate",
+   "text": "There was a sound on the line. Wind, or traffic, or a long way of empty wire. Then a voice. A man’s. Warm, a little rough, uncertain, the voice of somebody who has dialed a number he doesn’t expect to work."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hey,” said the voice. “Is this—” And stopped. “Sorry. I don’t—I don’t know who I’m—”"
+  },
+  {
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "It’s Lars."
+  },
+  {
+   "t": "narrate",
+   "text": "The line was silent for so long he thought it had gone dead. He could hear his own heart. He could hear, faintly, through the folding door, the dinner people starting to talk again, uneasily, and the clink of his mother putting down the pot."
+  },
+  {
+   "t": "narrate",
+   "text": "“Lars,” said the voice."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How old are you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Eighteen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "A sound on the line like somebody sitting down hard. Then a breath, a long one, the kind you take before you step off the end of a pier."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s been three years here,” said the voice. “Three. I didn’t—I couldn’t—I tried a bunch of times, it didn’t go through, it just rang out, I thought maybe it was gone. I thought maybe you were all—” The voice broke and came back. “Eighteen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lars didn’t say anything. He had planned, his whole life, what he would say. He had said it to the painting over the booth a hundred times. He had said it to the seawall."
+  },
+  {
+   "t": "narrate",
+   "text": "He had said it into the dark of the arcade to the black cabinet. He had a whole speech. He couldn’t find a word of it."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Did you find it?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Find what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The bad spot. On the wall.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lars closed his eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said. “Past the bench. There’s a lip.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You fell off it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Like a hundred times.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His father laughed. It was a terrible sound and the best one Lars had ever heard. “Good,” said his father. “Good. That’s good. That’s the only way.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And then, before Lars could say anything else, before he could ask any of it, [i]where are you, what is it like, why did you, do you have other, does she know, are you coming,[/i] the line filled with a sound like a long wave going back out over gravel,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his father said something Lars couldn’t hear, three words, maybe four, and then the wire was empty, and stayed empty, and Lars stood in the booth with the receiver against his ear for a long time listening to nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "He never found out what the words were. He decided, later, depending on the day, that they were [i]I love you, kid,[/i] or [i]tell your mom,[/i] or [i]be home later.[/i] Some days he decided it was the last one and he was glad."
+  },
+  {
+   "t": "narrate",
+   "text": "Some days he decided it was the last one and he couldn’t breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "When he came out of the booth his mother was behind the counter with her hands flat on it on either side of the register, the way her great-grandmother had once stood with her hands on either side of two bronze ones,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she didn’t ask him anything, and he didn’t tell her anything, and the painting over the booth by the window said, very gently, in the voice it saved for him, [i]sit down, honey,[/i] and he sat."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch8_insert_key"
+  }
+ ]
+}

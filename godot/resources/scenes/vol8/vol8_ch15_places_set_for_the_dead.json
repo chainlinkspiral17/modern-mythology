@@ -1,0 +1,665 @@
+{
+ "id": "vol8_ch15_places_set_for_the_dead",
+ "vol": 8,
+ "chapter": 15,
+ "type": "chapter",
+ "title": "Places Set for the Dead",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch15_places_set_for_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Places Set for the Dead",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Her father died in the thirty-fifth year, in the week of the first snow, in his sleep, with his hand flat on his chest, and the next evening at six he got up out of the ground behind the water tower and walked up the hill to the gate with the other men."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin saw it from the window. She was thirteen."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing at the glass in the front room with her forehead against it, because the house was full of women from Tannery Street sitting in chairs along the walls with their hands in their laps,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she couldn’t stand the sound they made, which was no sound, the particular Ravensway quiet of people who have come to grieve and have no idea how it’s done. Her mother was in the kitchen packing a pail."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin had watched her do it. Two slices of rye, the lard, the onion in newspaper. One onion. Hedda had stood a long time with the second onion in her hand and then put it back in the bin."
+  },
+  {
+   "t": "narrate",
+   "text": "The whistle went. The dogs lay down."
+  },
+  {
+   "t": "narrate",
+   "text": "Up and down the street the doors opened and the men came out with their pails and their caps, and walked up the hill in their one cloud of breath, and Katarin watched them go the way she had watched them every evening of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father was in the middle of them."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew his walk before she knew anything else. Broad in the shoulder, short in the leg, the slight hitch on the left side from a knee he never complained about. His cap."
+  },
+  {
+   "t": "narrate",
+   "text": "His good coat, the one they’d buried him in, buttoned wrong, the way her mother had buttoned it because her hands were shaking. He was carrying a pail. She didn’t know where he’d got a pail."
+  },
+  {
+   "t": "narrate",
+   "text": "His own was in the kitchen in her mother’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t look at the house. He walked up the hill with the men, in step, and the men walked with him, and not one of them turned his head."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin didn’t scream. She would wonder about that later, often. She was a girl who had been born on a foundry floor with a lamp in her fist, and she had grown up in a town where nobody said anything about anything,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it turned out that when your dead father walked past your window with his coat buttoned wrong you did exactly what the town had taught you, which was to stand very still and watch, and wait for someone else to say what it was."
+  },
+  {
+   "t": "narrate",
+   "text": "She went into the kitchen. Her mother was standing at the table with the pail."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "Mama."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda looked up. And Katarin saw, in her mother’s face, that she already knew. That she had known before the whistle went. That she had stood at that table with the second onion in her hand, deciding."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Go to bed. I’m going to work."
+  },
+  {
+   "t": "narrate",
+   "text": "He came home at dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin heard the door. She had not slept."
+  },
+  {
+   "t": "narrate",
+   "text": "She had lain under the quilts in the cold with her eyes open and listened to the whole night go by, the creak of the house, the river, the far-off sound of the open gate swinging an inch in the wind on its pins."
+  },
+  {
+   "t": "narrate",
+   "text": "And at first light she heard the street door, and boots in the hall, and a chair scrape in the kitchen."
+  },
+  {
+   "t": "narrate",
+   "text": "She went down in her nightgown."
+  },
+  {
+   "t": "narrate",
+   "text": "He was sitting in his place at the table, with his cap on the table beside him and his pail beside that, and his hands folded on the wood. He was very pale. It wasn’t the pale of sickness."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the gray-white of the casting house floor, of the iron when the frost was on it, and his lips had no color in them, and when she came closer she smelled him, not rot, nothing like rot, but iron, cold iron, the way her mother’s hands smelled when she came in from the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her. His eyes were his eyes. The scar through his eyebrow made his face a question, the way it always had."
+  },
+  {
+   "t": "narrate",
+   "text": "“Papa,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer. He took one hand off the table and laid it flat against his chest, over the coat, and held it there. Then he put it back."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother came in a little after, with the lamp, from the north side of the fence. She stopped in the kitchen doorway and looked at him a long time with the lamp still burning in her hand, crooked, more light on the left than the right."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she put the lamp down on the stove and went to the cupboard and took down a plate, and a cup, and a fork, and set them in front of him, the way she had every morning for sixteen years. She poured tea into the cup. She cut bread onto the plate."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t eat it. He sat with his hands folded beside the plate and the steam went up from the cup and stopped, and the bread went stale,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at ten o’clock in the morning he got up and went upstairs and lay down on his side of the bed with his boots on and closed his eyes, and lay there, not breathing, until the whistle."
+  },
+  {
+   "t": "narrate",
+   "text": "That was how it was for the rest of his life, if it was a life. Katarin didn’t know what else to call it."
+  },
+  {
+   "t": "narrate",
+   "text": "At six he got up and went out with the others to the gate. At dawn he came home. In between, she learned, he went in."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing that frightened the town more than his walking. Not that he was dead. Ravensway had always been a place where you didn’t ask what things were."
+  },
+  {
+   "t": "narrate",
+   "text": "But for ten years, since the night the foreman unlocked it, the gate had stood open, and every evening the men had walked up to it and stopped on the line where it would have shut and stood there with their pails, looking in, and not one of them had crossed."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the first evening after his burial Pavel Varga, who had once stood on that line with his toes on it and stepped back, walked up the hill in the middle of the men,"
+  },
+  {
+   "t": "narrate",
+   "text": "and through the crowd of them, and over the line, and on into the yard, alone, without stopping, past the dead cranes, all the way down to the casting house, and in."
+  },
+  {
+   "t": "narrate",
+   "text": "The men watched him go. Katarin heard it from the Mráz brothers’ wives at the pump, said the Ravensway way, in pieces, with long gaps where the words should have been. [i]Just walked in. Like it was nothing. Like somebody’d told him.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother told her the rest, years later, when Katarin was keeping the floor herself. He went to the pit. He climbed down the ladder at the northwest corner the way the gray ones did."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked along the rows, the hundreds of smooth gray shapes facing north, and he stopped beside one in the third row, and stood beside it. And then he wasn’t beside it. Hedda didn’t know how else to say it."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been watching with the lamp from the rim and she didn’t see him step anywhere. He was beside it and then there was only the one, and it had his face."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "His face."
+  },
+  {
+   "t": "narrate",
+   "text": "“On the smooth one. Where there wasn’t one before.” Her mother looked at her hands. “And at four, when it’s time, before the light, it comes up the ladder. Him. With his face. And the smooth one’s still standing in the row without one. And he walks home.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was the first. He wasn’t the last."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Benedek died in the spring, coughing like a door, and on the second evening after they buried him he got up and went to the gate with the others, and through it, and in,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at dawn he came home to his daughter’s house on Cinder Row and sat at the table, and his daughter, who was older than he’d been when Katarin was born, set a place."
+  },
+  {
+   "t": "narrate",
+   "text": "Then one of the Mráz brothers, the elder, who had never spoken, and who was no quieter dead than alive. Then Ruzena Halasz’s cousin from Cinder Row."
+  },
+  {
+   "t": "narrate",
+   "text": "Then a child, a boy of nine, the Cerny boy, who had gone through the ice on the river at the wash stones, and that was the worst one, because he wasn’t a foundryman, he had never been a foundryman, he had never in his short life walked up to the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second evening after they buried him the Cerny boy came out of the ground in his Sunday clothes and walked up the hill with the men, very small among them, carrying no pail, and through the gate and in."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother followed him to the line in the road and stopped there and stood there until dawn, with her arms around herself, and at first light he came out again past her, without looking at her, and walked home, and sat at the table, and she set a place."
+  },
+  {
+   "t": "narrate",
+   "text": "That was when Katarin understood that it wasn’t the foundry that was calling them. It was the night shift."
+  },
+  {
+   "t": "narrate",
+   "text": "Whatever the owner had left behind in the casting house, that cold hollow in the shape of work, it wanted filling, and the living wouldn’t go, and so the dead did."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody said that. Nobody said anything. But in every house where somebody had died, there was a place set at the table, and nobody touched it, and the bread on it went stale, and was cleared, and was set again."
+  },
+  {
+   "t": "narrate",
+   "text": "She grew up with him at breakfast."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the thing the outside of it couldn’t tell you, she thought later, if anyone ever came from outside to ask. How ordinary it became. A dead man at a table."
+  },
+  {
+   "t": "narrate",
+   "text": "He was there every morning when she came down, pale as the floor, smelling of iron, with his hands folded beside a plate he would never touch, and after the first month she stopped flinching, and after the first year she stopped looking, and after five years she found that she talked to him."
+  },
+  {
+   "t": "narrate",
+   "text": "Not much. Things a girl says. [i]It’s cold out. The river’s up. Margit wants me to take the low part on Sunday.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Tibor Halasz walked me home from the wash stones and didn’t say a word the whole way and then at the door he said, You have your father’s walk.[/i] She would say these things while she ate her bread,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he would sit with his hands folded and his face a question, and sometimes, not often, he would take one hand off the table and lay it flat on his chest, and hold it there, and put it back."
+  },
+  {
+   "t": "narrate",
+   "text": "She came to think of it as his answer to everything. She came to think it meant yes."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t age. That was the other thing. She was thirteen when he died and he was fifty-one, and he stayed fifty-one, and she went on. Fifteen. Twenty."
+  },
+  {
+   "t": "narrate",
+   "text": "Twenty-five, and singing Margit’s low parts on Sunday with a voice the dogs lay down for. Thirty."
+  },
+  {
+   "t": "narrate",
+   "text": "And one morning, buttering bread at the table across from him, she looked up and saw him in the gray light, his face with the scar, his hair still dark at the temples, the skin of his hands unspotted, and she thought, very clearly, [i]I’m going to be older than my father.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She put down the knife."
+  },
+  {
+   "t": "narrate",
+   "text": "“Papa,” she said. “Do you know who I am?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her. The question in his eyebrow."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought for a long time he wasn’t going to move. Then the hand came up off the table, slowly, and laid itself flat on his chest, and held there."
+  },
+  {
+   "t": "narrate",
+   "text": "She married Tibor Halasz in the forty-eighth year, in the church, under the six smooth girls and the one gouged, because Ravensway had a church now and had for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "He was forty-three and she was twenty-six and the old women said it was too much between them and then said, more quietly, that it was right, because he had carved the girls and she had sung to them."
+  },
+  {
+   "t": "narrate",
+   "text": "He had good hands. Everyone always said so. He still looked at the bend in the river sometimes, at dusk, standing at the end of the rail-yard road with his hands in his pockets, and she let him."
+  },
+  {
+   "t": "narrate",
+   "text": "She had married a man who had walked out of the world five times and come back in from the other side, and she had decided before she said yes that she would never ask him to stop looking."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father came to the wedding."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t known he would. It was an evening wedding, after the gate, after seven, and the dead didn’t come home till dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "But when Tibor and she turned at the front of the nave after Abel Crane had said his few words, she saw him in the last pew, alone, pale, with his good coat buttoned wrong and his cap on his knee."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come out of the foundry in the middle of his shift. No one had ever seen one of them do that."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t sway when the choir sang. He was the only person in the church who didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat in the last pew with his hands on his cap and watched her, and when Margit’s women came to the end of the last song and Katarin, who was meant to be only a bride that evening,"
+  },
+  {
+   "t": "narrate",
+   "text": "couldn’t stop herself and took the low note and held it, held it, the sag in the middle and the climb, her father stood up in the last pew and laid his hand on his chest and held it there until the note was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he walked out, back up the hill, back through the gate, back to work."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil was born in the fifty-eighth year, in her bed, in the ordinary way, with Margit Szabo and two of the Mráz sisters and no lamp in his fist. He was small and loud and his whole face was there at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin cried when she saw him, and Tibor, who had held a chisel steady for forty years, couldn’t hold his son for the first hour because his hands wouldn’t stop."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father sat at the table every morning while Emil grew. The boy climbed on him. Katarin stopped him, the first time, with her heart in her mouth, and then didn’t, the second time, because she saw her father’s face."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat with the boy on his knee, very still, with his cold hands not touching him, held a little away in the air, the way you hold your hands when they’re wet and you don’t want to get anything dirty."
+  },
+  {
+   "t": "narrate",
+   "text": "And Emil, who was two and had never been told anything about anything, put his small warm palm flat against his grandfather’s chest, over the coat, the way he’d seen it done every morning of his life, and held it there."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "Cold."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "Why’s Grandpa cold?",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "The whole kitchen waited. Her mother at the stove. Tibor in the doorway with his coffee. Her father, with the boy on his knee and his hands held up off him in the air."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "Because he works nights."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother kept the floor until the sixty-fourth year, when her eyes went."
+  },
+  {
+   "t": "narrate",
+   "text": "They went slowly and then all at once, the way the lamps on the street had been going for forty years, and one night she came home at dawn and sat down at the table across from her dead husband and said, “I couldn’t read the dials,” and put her face in her hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She was eighty-five."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin had been walking the floor with her for months by then, three nights a week, carrying the second lamp, the cheap tin one from the company store, reading the zeros out loud when her mother squinted and paused."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Take it."
+  },
+  {
+   "t": "narrate",
+   "text": "She meant the brass lamp, her father’s lamp, sooted on one side. She pushed it across the table at Katarin with both hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Take it. You were born holding it. Everybody says.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So Katarin took it. She went the next night around the north side, past the slag, through the place where the fence stopped, and lit it in the gap out of the wind, and went in,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the cold of the floor came up through her boots the way it always had, the cold of a place that had been very hot for a very long time and had stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "It was not empty now."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what she hadn’t let herself understand, those nights walking behind her mother. The floor was full. They were everywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead men of Ravensway, forty, fifty of them by then, in their good coats and their work clothes and the Cerny boy in his Sunday suit, standing at the dead furnaces with their hands on the cold iron, or walking the rails up in the dark with their arms out for balance,"
+  },
+  {
+   "t": "narrate",
+   "text": "or kneeling at the edges of the pit and looking down into it, or going up and down the iron ladders at the corners, climbing down to their gray ones in the rows and stepping into them and climbing out again with their own faces on, going through the motions of a work that had no inside."
+  },
+  {
+   "t": "narrate",
+   "text": "They lifted nothing. They poured nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood at their places and their hands moved, and she could see, in the way their hands moved, the shape of the work, the way you can see the shape of a word in the mouth of someone who has forgotten it."
+  },
+  {
+   "t": "narrate",
+   "text": "And none of them spoke."
+  },
+  {
+   "t": "narrate",
+   "text": "She did her rounds. Number one, number two, number three."
+  },
+  {
+   "t": "narrate",
+   "text": "She held the brass lamp to the dials and read the zeros out loud, the way her mother had, the way her grandfather had, and the dead men at the furnaces turned their heads toward her voice, every one, slowly, and watched her read."
+  },
+  {
+   "t": "narrate",
+   "text": "At number two the man on the steps was sitting where he had always sat."
+  },
+  {
+   "t": "narrate",
+   "text": "He was the only one that wasn’t theirs. Her mother’s log said so every night, on the line above her signature, and now Katarin’s did. [i]One man on the steps.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Not ours.[/i] He sat with his elbows on his knees and his face turned to the gate and her grandfather’s old coat around his shoulders, gone to rags. She had grown up with him the way she’d grown up with her father at the table."
+  },
+  {
+   "t": "narrate",
+   "text": "She had played at his feet. She had once, at four, climbed into his lap, and been lifted out of it by her mother so fast it hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "But she saw now, with the lamp held close for the first time in years, that he wasn’t gray anymore. Not all over."
+  },
+  {
+   "t": "narrate",
+   "text": "His shoes were white."
+  },
+  {
+   "t": "narrate",
+   "text": "Not bright white. A dull white, the white of old bone, of a tooth. But white, where for forty years they’d been the color of wet cement. She knelt and held the lamp to them. She could see the stitching."
+  },
+  {
+   "t": "narrate",
+   "text": "She could see a little mark on the side of each one, a curved stroke, like a check made by a careless clerk."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat back on her heels and looked up at him. At the smooth gray face turned toward the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "And she thought she saw, at the very edge of it, where the jaw met the ear, the faintest flush, the faintest tint, as if something were coming up from far down under the surface of a pond."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother died in the sixty-sixth year, in winter, in the big bed, with Katarin holding one hand and nobody holding the other, because the other was the side of the bed where her father lay all day with his boots on and his eyes closed, and you couldn’t hold his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda died at noon. Pavel lay beside her the whole time, cold, not breathing, and didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "They buried her behind the water tower beside the stone with her parents’ names and no dates, and the snow came down on the box while the men lowered it, and Abel Crane, who was so old by then he had to be held up by Tibor on one side and Emil, who was eight, on the other, said his few words."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Katarin sang."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t meant to."
+  },
+  {
+   "t": "narrate",
+   "text": "Margit was too old by then to stand at a grave in the snow, and there was no one else, and the silence after Crane’s words went on, the Ravensway silence, the silence of a whole town with no idea what you do next, and Katarin couldn’t stand it."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened her mouth and sang the first one. The river and the whistle. The floor and the door. [i]Somebody will keep the floor.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You don’t have to anymore.[/i] And at the end of it she took the low note and held it, the sag and the climb, held it out over the snow and the yard and the river until her breath was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The whistle answered."
+  },
+  {
+   "t": "narrate",
+   "text": "At noon. In the middle of the day. It came up out of the foundry like a root being pulled from the ground and went over the town and the river and the whole of Ravensway, sagging in the middle and climbing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it was the first time in the life of anyone standing in that yard that it had sounded at any hour but six, and every dog in the town lay down in the snow."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody said anything. Abel Crane closed his eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "That night she went to the floor. She didn’t know what she’d find. She knew what she’d find."
+  },
+  {
+   "t": "narrate",
+   "text": "She lit the lamp in the gap and went in through the small door, and the cold came up through her boots, and the dead men were at their furnaces and on their rails and at the edges of the pit, and she did number one, and read out the zero, and went on toward number two."
+  },
+  {
+   "t": "narrate",
+   "text": "There was someone ahead of her in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "A small figure, very small, walking slowly between the furnaces with no lamp. It stopped at number two. It leaned close to the dial, very close, the way someone does whose eyes have gone, and said, in a voice like paper, “Zero.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin stood with the lamp."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother went on to number three. She didn’t turn around. She leaned close to the dial in the dark and said, “Zero,” and went on to number four."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin followed her, at a distance, with the brass lamp held out, and the light went ahead of her and fell on her mother’s back, on her mother’s good coat that they’d buried her in, and her mother didn’t seem to need it."
+  },
+  {
+   "t": "narrate",
+   "text": "She read the dials by leaning close and feeling the glass with the tips of her fingers, and she said the zeros, and at number five she reached up for the log on its string, and took down the pencil, and Katarin saw, with the lamp, that she wasn’t writing."
+  },
+  {
+   "t": "narrate",
+   "text": "She was moving the pencil over the page a quarter inch above the paper, signing the column in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Hedda turned. She looked at Katarin, at the lamp in Katarin’s hand, and her face, which was pale as the floor now, did something it had done only a few times in Katarin’s whole life."
+  },
+  {
+   "t": "narrate",
+   "text": "She smiled."
+  },
+  {
+   "t": "narrate",
+   "text": "At dawn they walked home together, the living one with the lamp and the dead one without, around the north side and through the gap,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Katarin went into the kitchen and took down two plates, and two cups, and two forks, and set them at the table, one in front of her father and one in front of the empty chair beside him. Her mother sat down in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father turned his head and looked at her. Then he lifted his hand and laid it flat on his chest and held it there, and after a long time her mother lifted hers and did the same."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil came down in his nightshirt, rubbing his eyes, and stopped in the doorway."
+  },
+  {
+   "t": "narrate",
+   "text": "“Grandma,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin poured the tea."
+  },
+  {
+   "t": "narrate",
+   "text": "By the seventieth year there were more places set in Ravensway than there were people to eat at them."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted once, the way her mother had counted the gray ones in the pit, walking the streets with the lamp before dawn and looking through windows at tables."
+  },
+  {
+   "t": "narrate",
+   "text": "Tannery Street, Cinder Row, the houses along the rail yard, the narrow ones up by the church. In house after house, the plates, the cups, the stale bread. In some houses one. In the Mráz house three."
+  },
+  {
+   "t": "narrate",
+   "text": "In the Cernys’ the small one, at the corner, with the chair built up on a crate. She stood at the end of Tannery Street at first light and did the sum and the sum came out the wrong way."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead of Ravensway outnumbered the living by eleven."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch15_places_set_for_the_dead_b"
+  }
+ ]
+}

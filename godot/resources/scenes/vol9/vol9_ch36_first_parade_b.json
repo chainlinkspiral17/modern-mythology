@@ -1,0 +1,254 @@
+{
+ "id": "vol9_ch36_first_parade_b",
+ "vol": 9,
+ "chapter": 36,
+ "type": "chapter",
+ "title": "The First Parade",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch36_first_parade.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 75. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The professor found me at the kitchen table at seven with the pages spread out in front of me and ink on my hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, the eighth day of the fortnight was coming up grey. The fever had not broken in the night. It had settled."
+  },
+  {
+   "t": "narrate",
+   "text": "Poblano was very quiet, the kind of quiet a room has when everybody in it is holding a breath, and somewhere down the street a man was hosing the pavement in front of his shutters, around and around the same square meter, and had been doing it, by the sound, since before I sat down."
+  },
+  {
+   "t": "narrate",
+   "text": "He read them standing up, with his coffee going cold. I watched him read. He reads the way he binds, every word held up to the light and turned and set down."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, halfway through, he reached across and took the pencil from behind my ear and held it over a word for a long moment, and then gave the pencil back to me without touching the page."
+  },
+  {
+   "t": "narrate",
+   "text": "When he finished the last page he put it down on the others and squared the edges with his fingers and stood there with his hand on the pile."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where did you hear this?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he said. “I don’t suppose you did.” He sat down across from me. He looked very old. “The tree came down yesterday. Did you know? The one in the grove above the highway. The oldest in the valley. They cut it for the last section of the road.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I had heard it fall. Everyone in the city had heard it fall. I had been on the stairs, at dawn, coming down for water, and the whole house had leaned. I mean that exactly."
+  },
+  {
+   "t": "narrate",
+   "text": "Every book in the hall, on every shelf going up into the dark, tipped a centimeter toward the east, all at once, with a sound like a congregation sitting down, and stayed there. They are still leaning."
+  },
+  {
+   "t": "narrate",
+   "text": "I have not straightened them. I do not think I am supposed to. I had not known what it was."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "My wife used to say. that if anyone cut that tree, the passenger would get out."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is this her story?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.” He touched the top page with one finger. “Hers came from the old woman who sold candles at the bottom of this street, who had it from her grandmother. In theirs there were no seeds and no gourds."
+  },
+  {
+   "t": "narrate",
+   "text": "The tree simply asked, and the people paid, and nobody ever said with what.” He looked at me over his glasses, the way he looks at a word he is not sure is spelled right. “Yours is better made. That is what I don’t like about it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "We sat for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I told him the truth, because the pages were on the table and there was nothing left to hide behind. I told him I was writing everyone. Him. Maribel. Miriam and the girl with the face. The delivery boy. The boy on the board."
+  },
+  {
+   "t": "narrate",
+   "text": "The singer on the bus. Everyone in this house and everyone who comes to its door and everyone I see from its windows. Everything they do. Everything they say. No omissions. A fortnight."
+  },
+  {
+   "t": "narrate",
+   "text": "I told him about the letters on the hall table that I do not remember anyone delivering, and the editor I have never met whose envelopes come with a stamp that does not print the name of its city."
+  },
+  {
+   "t": "narrate",
+   "text": "I told him that I had agreed to all of this somewhere, with someone, and could not remember the room."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not seem surprised. He nodded, slowly, the way you nod at a weather forecast you already knew."
+  },
+  {
+   "t": "narrate",
+   "text": "“And when it’s finished?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I do,” said the professor. He stood up and picked up his cold coffee and looked down at me with an expression I had not seen on him before, a kind of terrible pity. “When it’s finished, someone will bind it. And then everybody in it has to get off.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the window and stood there with his back to me, looking up toward the hill. From the kitchen you can see the top of the grove, or could."
+  },
+  {
+   "t": "narrate",
+   "text": "Now there is a raw place in the sky where the tree was, and the cloud that always sat on it has nowhere to sit, and is moving about over the hill like a dog that has lost the house."
+  },
+  {
+   "t": "narrate",
+   "text": "“Write that down too,” he said, without turning round. “The cloud. Somebody should.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 76. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I went out at noon, because I could not stay in the house with the books leaning."
+  },
+  {
+   "t": "narrate",
+   "text": "The street of the bookbinders goes down from the yellow door in a long curve to the square, and every shutter on it is painted with a name: the binders who worked behind it, in a list that runs from the bottom of the shutter to the top, the dead at the bottom and the last living name at eye level."
+  },
+  {
+   "t": "narrate",
+   "text": "Most of the shutters are full. On the fever days nobody opens them."
+  },
+  {
+   "t": "narrate",
+   "text": "I walked down between the lists of the dead with my notebook in my pocket and my hand on the notebook, and I passed people standing in their doorways with their eyes open and not seeing,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way you stand in a doorway when you have forgotten why you came to it, and a woman sitting on her step putting on lipstick without a mirror, carefully, over and over, a little more each time, until her mouth was enormous."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom, by the square, there is a shop that sells candles. I had passed it every day. I had not gone in."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman who keeps it is very old and very small, and the shop is very dark, and from its ceiling, among the bundles of white candles hanging by their wicks, hang strings of dried gourds,"
+  },
+  {
+   "t": "narrate",
+   "text": "hundreds of them, painted for the children of Poblano to wear in the parade: jaguars and birds and snakes and moons, and little mirrors glued into the faces of some, and mountains painted green and white."
+  },
+  {
+   "t": "narrate",
+   "text": "They knock together when the door opens with a sound like rain on a tin roof."
+  },
+  {
+   "t": "narrate",
+   "text": "She sells them in sixes. I asked her why."
+  },
+  {
+   "t": "narrate",
+   "text": "“A set is six,” she said, as if I had asked why a week is seven days."
+  },
+  {
+   "t": "narrate",
+   "text": "On the shelf behind the counter, alone, on a folded cloth, there was one more gourd. Cut and dried and smooth, the same as the others. Not painted."
+  },
+  {
+   "t": "narrate",
+   "text": "“And that one?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That one’s not for sale.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who is it for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at me for a long moment. She had the eyes that very old people in this city have, as if they have been watching the same street for so long that anything new in it is a small, tiresome surprise."
+  },
+  {
+   "t": "narrate",
+   "text": "“For whoever comes late,” she said. “There’s always somebody late.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who taught you to keep it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody teaches that.” She wrapped the candle I had bought, one, white, in a sheet of newspaper from a year I could not read. “You’d paint it, and then where would they sit?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She gave me my change exactly, coin by coin, counted twice into my palm."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took a small exercise book from under the counter, the kind children use at school, and wrote something in it with a pencil, and I leaned over before I could stop myself and read it upside down: the date, and [i]the writer, one candle,[/i] and in the next column, [i]paid[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I did not tell her my story. She told me hers, which is the same story with the furniture moved.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: everyone in this city keeps accounts. The professor in red ink. The girl who sings the route in the door of the van, who they say forgets no fare. The candle woman. The Fund, in leather, with locks.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I keep mine in pencil, which is the coward’s ink, because it can be rubbed out. I have not rubbed anything out yet.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch36_first_parade_c"
+  }
+ ]
+}

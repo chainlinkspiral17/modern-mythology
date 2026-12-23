@@ -1,0 +1,176 @@
+{
+ "id": "vol9_ch11_developer_b",
+ "vol": 9,
+ "chapter": 11,
+ "type": "chapter",
+ "title": "Developer",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch11_developer.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Print 2. The street, from the west window. The van going by. Approx. 20 sec.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "A long white streak where the van had been, the sliding door a darker rectangle traveling inside it. In the rectangle, smeared but clear enough, a girl leaning out, mouth open, singing."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, inside the van, a row of pale smudges, faces, she supposed, passengers, the way you see the faces in a train at night going past a crossing."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted them. She did not know why she counted them."
+  },
+  {
+   "t": "narrate",
+   "text": "Five smudges. Then a dark place. Then one more."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted again. Seven places, in a van that had six seats behind the driver. She told herself it was the long exposure, a face caught twice as it turned, and she did not believe herself, and she wrote the number on her wrist under the other one."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "While the prints washed she made a contact sheet of the rest of the roll, because her mother had always said you should look at the whole day before you decide which part of it was the photograph."
+  },
+  {
+   "t": "narrate",
+   "text": "Most of it was nothing. The airport, the tunnel mouth from the window of a taxi, the river of tin roofs coming down into Poblano. A dog asleep on the steps of San Judas."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the yellow door, from across the street, with the brass hand on it. Then, frame twenty-one, her father."
+  },
+  {
+   "t": "narrate",
+   "text": "She had not known she had taken it. She must have pressed the shutter when the door opened, out of nerves, out of habit, the camera at her chest the way other people hold a bag in front of them."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the moment before he saw that it was her, or the moment just after, before he had arranged his face into the one he used for students and visitors and his daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "In the little square on the contact sheet, under the loupe, his face was entirely undefended. He looked like a man who has opened the door to a telegram."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked old, and afraid, and so glad that it was hard to look at, and she looked at it for a long time and then turned the sheet face down on the bench, the way you turn over a letter you are not ready to finish."
+  },
+  {
+   "t": "narrate",
+   "text": "At three in the morning the party had ended and the house had gone quiet, and her father came down the stairs in his slippers with a glass of water, and saw the red light under the cupboard door, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard him stop. She heard him stand there a long time. When he knocked, it was the knock he had used when she was small, two soft and one hard, and she opened the door and the red light fell on him and made him look older and younger at once."
+  },
+  {
+   "t": "narrate",
+   "text": "“I thought,” he said, and did not finish."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.” He looked past her at the line, the negatives hanging like long dark ribbons, the two prints pinned and dripping. He put on his glasses."
+  },
+  {
+   "t": "narrate",
+   "text": "He stepped into the little room, which was too small for both of them, which had always been too small for both of them, and looked at the print of the piano for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not ask what it was. That was the strange thing. He did not ask."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the second print longer than the first. The white streak of the van, the door, the singing girl, the row of pale smudges. His lips moved."
+  },
+  {
+   "t": "narrate",
+   "text": "It took her a moment to understand that he was counting too, and that when he reached the end of the row he started again from the beginning, the way you check a sum that has come out wrong in a way you were afraid it would."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he turned his head and saw her mother’s calendar on the back of the door, the waterfall gone black in the red light, and touched one corner of it with two fingers, the way you touch the sleeve of somebody sleeping whom you do not want to wake."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your mother took a photograph like this once,” he said at last. “In this house. Before you were born.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I put it somewhere safe.” He took off his glasses and folded them and held them, as if they were the thing he needed to put somewhere safe. “She said the house keeps its own pictures."
+  },
+  {
+   "t": "narrate",
+   "text": "She said if you hold the shutter open long enough it shows you what it’s been keeping.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who is it, Papa?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her, and for a moment, in the red light, she thought he would tell her. He opened his mouth. Upstairs, at the top of the house, a floorboard creaked, the long slow creak of a man getting out of bed, and her father’s mouth closed."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mark is a light sleeper,” he said. “Fix your prints. The hypo’s old. They’ll fade.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went back up the stairs with his glass of water. She heard him pass his own door and keep going, up, toward the green lamp and the pots of red and gold, and she knew he would not sleep tonight either."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat down on the darkroom floor with her back against the cupboard wall, under the dripping prints, and ate the slice of cake off the napkin with her fingers. It was very sweet and slightly stale."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate the whole of it, the page and the icing and the word, and licked the chocolate off her thumb, and felt, absurdly, a little better, as though she had taken something out of circulation."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote on the back of print 1, in pencil, in her mother’s slanting capitals, because her own handwriting suddenly looked like a child’s:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 4 min. Subject: unknown. Keeper.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch12_accursed_fortnight"
+  }
+ ]
+}

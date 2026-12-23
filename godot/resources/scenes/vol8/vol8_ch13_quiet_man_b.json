@@ -1,0 +1,400 @@
+{
+ "id": "vol8_ch13_quiet_man_b",
+ "vol": 8,
+ "chapter": 13,
+ "type": "chapter",
+ "title": "The Quiet Man",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch13_quiet_man.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "He walked out of the church. He didn’t come back for two months."
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor carved the other six. He carved them smooth."
+  },
+  {
+   "t": "narrate",
+   "text": "They were very beautiful, the robes and the folded hands and the bare feet, and over the faces there was a soft rise for the nose and two shallow dishes for the eyes and a fold for a mouth that hadn’t been cut,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when they were set in their niches and the lamps were lit beneath them they looked, Gregor thought, like the girls were standing just under the surface of a pond. Like they were coming up."
+  },
+  {
+   "t": "narrate",
+   "text": "The first one, the one with the gouged face, they left in the first niche. Nobody suggested moving her. In later years the women would touch the rough place on her forehead on their way in, for luck, until it was worn as smooth as the others."
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor tried to leave in the twelfth year of building."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t tell anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "He packed his tools and two loaves in a sack and walked out of Ravensway one morning on the river road, south, toward the bend where the river turned out of sight behind the bluffs and where the rail line came from."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in Ravensway had ever been past the bend. It was simply where things stopped, the way the fence along the north side of the foundry stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever thought of walking there, any more than they’d have thought of walking into the river."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruzena found his bed empty and his tools gone and stood in the kitchen with her hands at her sides, not crying, just standing, as if she were waiting for the whistle."
+  },
+  {
+   "t": "narrate",
+   "text": "At noon Tibor came walking into Ravensway from the north."
+  },
+  {
+   "t": "narrate",
+   "text": "He came down the Tannery Street hill from the top, from the direction of the foundry gate, with his sack on his shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "He was walking fast and his face was set and he walked right past his own house without seeing it, and Gregor ran out into the street and caught him by the arm."
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor looked at him. He looked at the house. He looked up and down the street, at the pump, the doors, the water tower. He looked, Gregor would say later, the way a man looks who has rowed all night across a lake and come in at dawn to the dock he left from."
+  },
+  {
+   "t": "say",
+   "char": "Tibor",
+   "expr": "neutral",
+   "text": "I went south. I went south, Dad. I didn’t turn. I kept the river on my left the whole way. I went round the bend. I went round it."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“This,” Tibor said, and started to shake."
+  },
+  {
+   "t": "narrate",
+   "text": "He tried four more times."
+  },
+  {
+   "t": "narrate",
+   "text": "Once south by the river, once east across the slag fields, once west over the bluffs where there wasn’t even a path, and once, the last time, north up the rail line itself, walking the ties, toward wherever the stone came from."
+  },
+  {
+   "t": "narrate",
+   "text": "Every time he came back into Ravensway from the other side. Every time it took him exactly as long as you’d expect it to take a man to walk to the bend and back."
+  },
+  {
+   "t": "narrate",
+   "text": "The last time, Gregor went to the quiet man."
+  },
+  {
+   "t": "narrate",
+   "text": "He found him in the church, near midnight, sitting in the front row of the new pews with his coat around him, looking at the gouged girl in the first niche. Gregor sat down beside him and told him. All of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The river road, the bluffs, the rail ties, his son coming down Tannery Street from the top with his face set like someone else’s face."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man listened without moving. When Gregor finished, he was quiet for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s nothing past the bend,” he said. “I’m sorry. I didn’t build past the bend. I didn’t think anybody would want to go.”"
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "He’s good. You said it yourself. He’s so good. There’s nothing for him here. There’s a church, and then there’s nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then take him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man turned and looked at him."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Wherever you go. At night. After. You go somewhere. You come from somewhere. Take him. He’ll go where he’s led. He’ll carry things. He’s got good hands."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched the quiet man’s face. He watched him want to say yes. He watched it so clearly that for a moment Gregor believed it, and his heart went up in his chest against the key."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t,” the quiet man said. “Gregor. I’m sorry. I can’t. He’s not. He can’t come with me. There isn’t a door. I’m not even really. When I go, I’m not walking anywhere. I’m just stopping.” He put his face in his bandaged hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t take anybody. I can’t take my dad. I can’t even take myself, half the time. I just sit in a car in a parking lot and wait to come back here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor sat in the front pew of the church he’d built with his son’s six smooth girls looking down at him from the dark, and the seventh with her face gouged out, and he understood that the owner of the mill was the poorest man he had ever met."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Then build him something past the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t do that either. Not anymore. I’m so tired, Gregor. I don’t have it. I can barely keep this going.” He looked up at the roof, the dark beams, the slate he’d sent down a line from nowhere. “This is all I’ve got left."
+  },
+  {
+   "t": "narrate",
+   "text": "This is it. This is the last thing I’m building here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The doors were the last of it."
+  },
+  {
+   "t": "narrate",
+   "text": "They came on the rail line in the twenty-third year, two great oak leaves with iron straps, on a car of their own."
+  },
+  {
+   "t": "narrate",
+   "text": "The men unloaded them and stood them against the front of the church under a tarpaulin, and the quiet man said they’d hang them next time, when he came back."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t come up the hill again. He came once more to the floor of the casting house, Hedda Varga said afterward, late in the next autumn, and sat on the steps of number two, and went, and that was all."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor waited. The whole town waited, without saying so. Old Lutz stopped calling his numbers down from the roof. The lamps on the street came on dimmer every night, by so little that nobody spoke of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The men walked up to the gate at six and stood until seven and walked down, and at ten some of them, out of habit,"
+  },
+  {
+   "t": "narrate",
+   "text": "came out again with their pails and walked out the rail-yard road to Cinder Hill and stood in front of the church in the dark, in front of the doors under their tarpaulin, and then walked home. Gregor went with them."
+  },
+  {
+   "t": "narrate",
+   "text": "He couldn’t not."
+  },
+  {
+   "t": "narrate",
+   "text": "Autumn came and went. Snow came. The doors stood under their tarpaulin with snow on top of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The church had no doors and the wind went in and out of it at night and moaned in the nave and moved the lamp flames in front of the six smooth girls, so that their faces seemed to change, the dishes of their eyes filling and emptying with shadow."
+  },
+  {
+   "t": "narrate",
+   "text": "In the spring Gregor went up alone."
+  },
+  {
+   "t": "narrate",
+   "text": "He was sixty-three years old by Ruzena’s reckoning. It was the spring after the quiet man’s last night. His back was bad."
+  },
+  {
+   "t": "narrate",
+   "text": "He took Tibor, who was twenty now and still had good hands and had never stopped looking at the bend, and the two of them built a gin out of the scaffold poles and rigged it with the winch from the bell, and they hung the doors."
+  },
+  {
+   "t": "narrate",
+   "text": "It took them a week of nights. Nobody helped. Nobody was asked."
+  },
+  {
+   "t": "narrate",
+   "text": "On the last night they swung the second leaf on its pins and it closed against the first with a sound that went down the hill and out over the rail yard and across the river like the end of something, and Gregor stood back on the steps and looked at it."
+  },
+  {
+   "t": "say",
+   "char": "Tibor",
+   "expr": "neutral",
+   "text": "He should’ve seen that."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You think he’ll come back?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked home along the rail-yard road with Tibor at two in the morning. The town was dark. The stacks were black against a sky that was barely less black."
+  },
+  {
+   "t": "narrate",
+   "text": "The lamps on Tannery Street were burning so low you could have looked straight into them. And as they came up past the foot of the foundry hill, Gregor stopped, and stood, and Tibor stopped beside him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Dad?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor reached under his shirt and took out the key."
+  },
+  {
+   "t": "narrate",
+   "text": "He hadn’t known he would. He stood in the road and looked at it on its bootlace in his palm, the clover bow, the three teeth, and it was cold, and it had been cold against his chest for fifty-three years."
+  },
+  {
+   "t": "narrate",
+   "text": "“Go and get them,” he said to his son. “All of them. The gate men.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Now?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Now.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor went. Gregor heard him knocking, down Tannery Street, door after door, and heard the doors open. He didn’t wait."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked up the hill alone in the dark, and stood at the bars, and looked through them at the yard, and for the first time he didn’t wait for anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He put the key in the lock."
+  },
+  {
+   "t": "narrate",
+   "text": "It went in as if it had been oiled the night before. He turned it. Three teeth, three clicks, one, two, three."
+  },
+  {
+   "t": "narrate",
+   "text": "The chain fell off the bars all at once, the whole heavy length of it slithering through the iron and dropping on the road with a sound like a sack of coal, and the gate swung inward on its own weight, slowly, a foot, two feet, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind him he heard them coming up the hill. Not a crowd."
+  },
+  {
+   "t": "narrate",
+   "text": "Single men, then pairs, half-dressed, coats over their nightshirts, some of them still carrying their pails out of nothing but habit, Pavel Varga and the Mráz brothers and Benedek coughing like a door and young ones whose names Gregor knew only from their fathers."
+  },
+  {
+   "t": "narrate",
+   "text": "They came up the hill in the dark and stopped where they always stopped, and they saw the gate open, and the chain on the road, and Gregor standing beside it with the key in his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“There,” Gregor said. “It’s open. Go in. Go on. Go in, if you want. Or don’t. Go to the river. Go wherever you want.” His voice did something he didn’t recognize. “Nobody’s going to tell us.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They stood there."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched them. Sixty men, in the dark, at the open gate of the foundry they had walked up to every evening of their lives. He watched their faces."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw them look through the open gate at the yard, at the dead cranes and the long roof of the casting house and the seven stacks, exactly as they had looked through the bars. He saw them not move. Nobody went in."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody went home."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in a crowd in front of the open gate with their pails and their coats over their nightshirts and they looked through the gap where the bars had been, and waited, the way men wait who have never been told what the waiting is for and have lived all their lives on not knowing."
+  },
+  {
+   "t": "narrate",
+   "text": "After a long time, Pavel Varga took a step forward. One step. He stopped on the threshold, the line in the road where the gate would have shut. He stood there with his toes on it and looked down at it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he looked back at Gregor, with the scar in his eyebrow making his face a question, and Gregor understood that he was waiting for the word,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that it didn’t matter that the gate was open, it would never matter, and that he, Gregor, did not have the word, and had never had it, and the man who might have had it was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Pavel stepped back into the crowd."
+  },
+  {
+   "t": "narrate",
+   "text": "Gregor stood beside the open gate until the light came. The men stood with him."
+  },
+  {
+   "t": "narrate",
+   "text": "At some point Hedda Varga came around the north side of the fence with her lamp, going home from the floor, and stopped in the road and looked at them all, at the open gate and the chain, and Gregor saw her understand it faster than any of them had."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say anything. She came and stood at the back of the crowd with the lamp, burning crooked, until it was day."
+  },
+  {
+   "t": "narrate",
+   "text": "At six that evening the whistle went, a minute and a half late."
+  },
+  {
+   "t": "narrate",
+   "text": "The men came out of their doors and walked up the hill behind Gregor, and when they reached the gate they stopped in front of it, and stood, though it was open, and at seven they turned and went home."
+  },
+  {
+   "t": "narrate",
+   "text": "He never closed it. Nobody did."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood open for the rest of his life, and on the road in front of it the chain rusted where it had fallen, and grass grew up through the links, and every evening the men of Ravensway walked up to the open gate and stood in front of it for an hour, looking in."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch14_lullabies"
+  }
+ ]
+}

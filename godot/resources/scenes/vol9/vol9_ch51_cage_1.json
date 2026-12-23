@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch51_cage_1",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Cage",
+   "sub": "Stopover 5: Nesting Dolls · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The boy with no legs had come down the fallen tree in the dark, and the young grey bird had come down with him on his shoulder, because his shoulder was warm and the wind on the high road was not."
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of the fifth pillar he painted a gold arrow. The bird did not understand the arrow. She understood that it pointed up, which is the only direction worth pointing, and she approved."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the man with paint to his elbows sat down on the curb and stopped making his hissing noises, and the sky behind the mountain turned the color of a pigeon’s throat, and the bird felt the east wind come over the ridge and lean on the city like a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew that wind. The Cantora had sung it over the nest every morning of her life. It said: [i]now.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_2"
+  }
+ ]
+}

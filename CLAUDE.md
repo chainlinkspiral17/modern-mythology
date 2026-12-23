@@ -77,6 +77,14 @@ touching code:
 10. If working on a specific volume, the relevant `lore/_VOL{N}_WIKI.md`
    and, for vol 7, the scene JSONs at `godot/resources/scenes/vol7/`
    (the prose is the authority; the wiki is downstream).
+   Vols 8 and 9 (2026-12-23): `lore/_VOL8_SCUMM.md` and
+   `lore/_VOL9_POR_PUESTO.md`. Their text is Andy's manuscripts, kept in
+   `lore/manuscripts/<volume>/` (ingested from the Drive by
+   `manuscript_ingest.py`) and turned into scenes by `manuscript_vn.py`
+   (`--check` proves every word is in a node). SCUMM's look is Andy's
+   deliberate exception to the no-retro rule: "256 color lucasarts/sierra
+   graphic adventure video game from the 1990s." Por Puesto is "modern
+   south american magickal realism" — modern, the rule holds.
 11. If planning NEW slowsticks or building the deferred early
    ones, `lore/_SLOWSTICK_CATALOG_ROADMAP.md` — full plans for
    Estuary 1 + 2 and six imagined sticks, plus the canon lattice

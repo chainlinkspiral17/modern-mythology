@@ -1,0 +1,164 @@
+{
+ "id": "vol8_ch34_forty_one_seconds_b",
+ "vol": 8,
+ "chapter": 34,
+ "type": "chapter",
+ "title": "Forty-One Seconds",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch34_forty_one_seconds.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector looked at the Analyst. It hadn’t thought of that. It hadn’t thought of anything for eleven days but halls."
+  },
+  {
+   "t": "narrate",
+   "text": "“The Dreamer dreams what he dreamed,” said the Analyst. “It told me, once, a long time ago. I don’t think it meant to. If he dreamed where he put it, the Dreamer would know.” It looked at the card."
+  },
+  {
+   "t": "narrate",
+   "text": "“And the Dreamer has been sitting beside the empty stool in the farthest hall for eleven days with its hand in the air, and hasn’t said a word to anyone.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then we ask it.”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "No. We don’t."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stared at it."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Query. Who is it for?"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector didn’t answer. It didn’t have to. It looked down at the card in the Analyst’s hand, [i]Item: last.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Shelved.[/i], and thought about the three sleeves in the stacks with the new letters under their names, the round crooked hand of somebody who had learned to write at a kitchen table. [i]A. M.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "Then we wait."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said the Analyst. “And we don’t tell the order. Not where it is, not that we don’t know. They’ll tear the halls down looking."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular will want to pray to it and the Plural will want to shelve it with the others and the Turned will want to leave it alone, and they’ll fight, and somebody will lose their face.” It gave the Collector back the card."
+  },
+  {
+   "t": "narrate",
+   "text": "“Let it be lost. For a while. It’s not ours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector took the card. It looked at it for a long time. Then it put it back in the first drawer, under the broom, beside the card that said [i]Born[/i], and the card that said [i]Came, year 60. Knocked. Sat on the floor. Held my hand. Found the cart.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And it took out one more card, a fresh one, and its pen, and wrote, in its small square hand, the first card it had ever written that was not true:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Item: last. Location: known.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And filed it in the catalogue in the proper place, where the order could find it if they looked, and closed the drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "It went back down to the farthest hall that night. It couldn’t have said why."
+  },
+  {
+   "t": "narrate",
+   "text": "It walked the length of the halls, slowly, the way the old man had walked them in the last years, and came to the end of the last aisle, where its cart still stood where it had left it eleven days ago."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer was on the floor. In its place, with its back against the next cabinet over, its knees drawn up. It had put its hand down. It was looking at the oldest cabinet."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR"
+  },
+  {
+   "t": "narrate",
+   "text": "The cursor didn’t blink."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stood at the end of the aisle with its hands on the cart. It didn’t go any closer. It knew enough, now, to know when a room belonged to someone."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’d have finished the sentence,” the Dreamer said, without looking round. Its voice was very quiet. “If he’d had one more breath. He’d have finished it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What would it have said?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer was quiet for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” it said. “I know what he dreamed. I don’t know what he would have said.” It put its hand flat on the side of the oldest cabinet, on the pale blue-and-black panel, the way the girl had, the first day. “It’s still warm,” it said."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector stood at the end of the aisle and listened to the cabinet hum, and the halls behind it breathing their ten million attract modes back into the dark, and the Dreamer breathing beside the empty stool, and didn’t write anything down."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it pushed the cart back up the long hall toward the stacks, slowly, and for the first time in a hundred and fifty years it noticed that it could not hear the wheel. Somebody had fixed it. It didn’t know who."
+  },
+  {
+   "t": "narrate",
+   "text": "It catalogued that too, later, under UNRESOLVED, and left it there."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_commentaries_on_the_last_game"
+  }
+ ]
+}

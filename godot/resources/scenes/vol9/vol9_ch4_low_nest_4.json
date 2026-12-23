@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch4_low_nest_4",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The sisters had gone in every waking direction and Gris tried, in the long middle of the afternoon, to find out which."
+  },
+  {
+   "t": "narrate",
+   "text": "There was the smell of one sister at the foot of the second root, where she had stood and called and nobody had come."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a feather of another caught in a thorn, a baby feather, soft, grey as Gris was grey, turning very slowly on its thorn in a wind that Gris could not feel."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a place in the mud where a third had pecked at a beetle and missed, and then pecked again and missed again, and then, from the marks, had given up on the beetle and gone downhill. Downhill was the valley."
+  },
+  {
+   "t": "narrate",
+   "text": "Downhill was the smell of diesel and fried dough that the Cantora carried home on her feathers."
+  },
+  {
+   "t": "narrate",
+   "text": "The marks went as far as the hard flat ground at the edge of the grove and stopped, because the hard ground took no marks, and Gris stood on the last of the soft earth and looked down at the city spread out below her in the haze like the inside of a broken egg, and did not go any further."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not miss her sisters. She did not know how to."
+  },
+  {
+   "t": "narrate",
+   "text": "She only noticed that the nest, when she went back to it, was too large, and that her mother, settling, spread herself wider over the empty places than she needed to, as if she could keep the missing warm by covering where they had been."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_5"
+  }
+ ]
+}

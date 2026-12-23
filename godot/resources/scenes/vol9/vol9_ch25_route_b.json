@@ -1,0 +1,220 @@
+{
+ "id": "vol9_ch25_route_b",
+ "vol": 9,
+ "chapter": 25,
+ "type": "chapter",
+ "title": "The Route",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch25_route.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "“I photographed this street,” she says, at the corner where the bookbinders’ quarter begins. “Every carnival for twenty years. I used to stand just here. On that step. Is the step still there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s a step. It’s broken.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It was always broken.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She lets go of my arm and finds the step with her foot, and stands on it, and turns her face up the avenue, toward where the parade will come down, and for a moment I see her the way she must have been, small and furious with a camera at her eye."
+  },
+  {
+   "t": "narrate",
+   "text": "“This is where I shot the pageant girls when they came down on the floats. Your queens. Every year."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d come down this street on the backs of trucks dressed as fruit and saints and the Republic, and they’d look at me, because they knew who I was, and I’d make them immortal.” She laughs. “For a week."
+  },
+  {
+   "t": "narrate",
+   "text": "Until the magazine was thrown away.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She lifts her hands to her face, as if there were still a camera in them. Her fingers know where the focus ring was."
+  },
+  {
+   "t": "narrate",
+   "text": "“You had to be fast,” she says. “The trucks didn’t stop. You had the length of a lamppost."
+  },
+  {
+   "t": "narrate",
+   "text": "You’d hear the band first, then the engine, then the girls, and you’d count the lampposts, and at the third one you’d shoot, and you had one chance, because by the time you’d wound on she was gone, and the next one was already coming, smiling at somebody else.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her hands come down. “I never missed. Not once in twenty years. I used to dream about it afterward. The lampposts. Counting.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you photograph me?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You were too young. I photographed the girls before you. I photographed the girls who went to Celestino before you.” She steps down. Her hand finds my arm again. “He came to every parade. Him and his partner, the quiet one."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d stand at the back and watch the floats go by the way a farmer watches cattle. They’d pick girls."
+  },
+  {
+   "t": "narrate",
+   "text": "Then a month later the girls would be in his clinic on the coast, and then six months after that they’d be on the floats again, and they wouldn’t look like anyone.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t say anything. I feel my face under the scarf, the way you feel a bruise."
+  },
+  {
+   "t": "narrate",
+   "text": "I was Miss Carnival at fifteen, at Playa de las Reinas, on a float shaped like a shell."
+  },
+  {
+   "t": "narrate",
+   "text": "My mother sat up three nights sewing the sequins on by hand at the kitchen table, under the bare bulb, with the sea coming and going outside and her mouth full of pins,"
+  },
+  {
+   "t": "narrate",
+   "text": "and every hour or so she would look up and tell me to stand and turn, and I would stand and turn in the half-finished dress in my bare feet on the cold tiles while she squinted at me as if I were a sum."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Smile with the back teeth,[/i] she said. [i]It reads better from the street.[/i] On the night of the parade the lights on the float were so hot that the glue on the sequins softened and they slid,"
+  },
+  {
+   "t": "narrate",
+   "text": "a few at a time, down the front of the dress, and I could feel them going, like scales, and I smiled with my back teeth the whole length of the beach road."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember the crowd as one thing, moving. Everyone dancing, everyone shouting, the whole beach road a single wave."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the back of it, I remember now, as I stand on the avenue with Miriam’s hand on my arm, two men who were not moving at all. Standing under a palm tree in the dark beyond the lights. Watching the float come."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them had the kindest face I have ever seen."
+  },
+  {
+   "t": "narrate",
+   "text": "I did not know, then, that I had been seen. You never know. That is what being seen is."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Ramos. The partner. I could never get a good picture of him. He always moved."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We walk on. The avenue goes down toward the market and the valley floor, and the sound of the city gets louder, and at the bottom of it, where the route turns,"
+  },
+  {
+   "t": "narrate",
+   "text": "you can see the end of La Costilla sticking out over the road with its rebar curling, and beyond it the new section of highway on its tall grey legs, almost finished, with men on it in orange and the flags along the edge."
+  },
+  {
+   "t": "narrate",
+   "text": "“The professor says he’s sorry about the other thing,” I say. “He told me to tell you, when I got the Humboldt. I forgot.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She stops walking."
+  },
+  {
+   "t": "narrate",
+   "text": "She stands in the middle of the pavement with people going around her on both sides like water around a stone, and she does not move for so long that I put my hand on her back to see if she is all right."
+  },
+  {
+   "t": "narrate",
+   "text": "“The other thing,” she says."
+  },
+  {
+   "t": "narrate",
+   "text": "“He said you’d know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” Her mouth is a thin line under the dark glasses. “He means the negatives. The parade. The big one, in the seventies, the year they showed it on the television."
+  },
+  {
+   "t": "narrate",
+   "text": "I shot the whole night, every float, every mask, eleven rolls. I gave them to him to keep. He was the only person I knew with a house deep enough to hide things in. There were men asking about them. Men in very clean shirts.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She turns her face toward me. “I never got them back. I kept meaning to ask, for thirty years, and then I couldn’t see, and it seemed better not to. I thought it was the last kind thing he did for me. Keeping them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "A bus goes past, very close, and the wind of it lifts the edge of my scarf, and I hold it down."
+  },
+  {
+   "t": "narrate",
+   "text": "“I changed the last roll in a doorway,” Miriam says. “By feel. In the dark, with the drums going so loud that the film canister was shaking in my hand. I remember thinking, this is the night."
+  },
+  {
+   "t": "narrate",
+   "text": "This is the one they’ll remember me for. Thirty-six frames. I shot the last float with the last frame.” She is quiet. “And then the next morning nobody remembered the night at all. Not even the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "My editor said, [i]what parade?[/i] and laughed, and two days later the men in the shirts came to the paper and asked him for my rolls, and he didn’t laugh. That was when I took them to Anselmo.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What was the last float?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam opens her mouth. Closes it."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t remember,” she says, slowly, as if she is surprised to hear herself say it. “Isn’t that strange. I remember every lamppost on this street. I don’t remember what I shot with the last frame.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And now?”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Now he’s sorry. Which means he looked at them."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch25_route_c"
+  }
+ ]
+}

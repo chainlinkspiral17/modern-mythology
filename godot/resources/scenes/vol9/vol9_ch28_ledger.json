@@ -1,0 +1,318 @@
+{
+ "id": "vol9_ch28_ledger",
+ "vol": 9,
+ "chapter": 28,
+ "type": "chapter",
+ "title": "Ledger",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch28_ledger.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Ledger",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 58. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I watched where he looked."
+  },
+  {
+   "t": "narrate",
+   "text": "For three days I watched him the way the letter told me to, and this is what I learned: the professor of Poblano, illuminator of books, looks at three things in his house more often than at anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "He looks at the stairs, up, toward the room where I sleep. He looks at the closed door of the music room, where the piano is."
+  },
+  {
+   "t": "narrate",
+   "text": "And he looks, every time he passes it, at the bottom shelf of the long case in the hall, on the left, where the ledgers are."
+  },
+  {
+   "t": "narrate",
+   "text": "I will give the evidence, because a man who claims to have watched something should be able to say what he saw."
+  },
+  {
+   "t": "narrate",
+   "text": "At breakfast he cuts his bread into exact squares with a bookbinder’s knife, and between the third square and the fourth his eyes go up the stairs, every morning, and come back down, as if he were checking that the stairs were still attached to the house."
+  },
+  {
+   "t": "narrate",
+   "text": "When the brass hand on the front door knocked by itself on the second evening, as it does, he did not go to the door."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the music room and put his palm flat against its door, not on the handle, on the wood, and held it there for the length of a breath."
+  },
+  {
+   "t": "narrate",
+   "text": "He touched it the way you touch the forehead of a sick child to see if the fever has come back."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the third night, at a little after one, I came down for water in my socks and found him in the hall in his, in the dark, with his back to me."
+  },
+  {
+   "t": "narrate",
+   "text": "He was crouched in front of the bottom shelf with one hand out, running his fingertips along the spines of the ledgers from left to right, one by one, not taking any out, the way a man tells a rosary or counts sheep in a pen."
+  },
+  {
+   "t": "narrate",
+   "text": "When he reached the end he went back to one near the left and rested his finger on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he stood up, with the small grunt of a man whose knees have been binding books for fifty years, and went upstairs past the place where I was standing against the wall, so close I could smell the glue on him, and did not see me."
+  },
+  {
+   "t": "narrate",
+   "text": "Or did, and let me be furniture."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I am not sure that is true. I am not sure he did not see me. Keep it in anyway. In this house it is the kind of thing that is true either way.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The ledgers are the only books in the house he did not bind himself."
+  },
+  {
+   "t": "narrate",
+   "text": "They are cheap, black, the kind you buy in a stationer’s for keeping accounts, with red spines and marbled edges, fifty of them, one for every year since he came to Por Puesto,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in them, in red ink, with capitals like saints, he has written down every peso that has come into this house and every peso that has gone out. My rent is in the latest one. Day one. [i]Mark. Room at top of house.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Until his work is complete.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I read them. I am not proud of it. I read them at three in the morning with a candle, the way his wife must have read them once, because some of the earlier pages have her handwriting in the margins, a slanting woman’s hand, adding things up."
+  },
+  {
+   "t": "narrate",
+   "text": "Here is some of what I found. I set it down without comment, because it needs none, and because I have noticed that the more I comment in this book the less anyone in it says."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Gold leaf, 23 carat, one book, sixty leaves. Too dear. Bought.[/i] And in the margin, in her hand: [i]Again, A.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Glue, bone, one sack. Glue, hide, one sack. Thread, linen, waxed, four skeins.[/i] For pages. For years. The same three lines, like a prayer said at the start of every month."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Received of Dra. Benavides, Poblano: for the binding of her late father’s notes, cloth, quarter leather, initials in gold. Paid in lollipops and one bottle of rum.[/i] He has written the lollipops in as currency, at a rate, carefully."
+  },
+  {
+   "t": "narrate",
+   "text": "I laughed out loud at that, at three in the morning, and put my hand over the candle."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]One cot, secondhand, from the widow Ortiz. Repainted white.[/i] That is the year his daughter was born. Under it, in the woman’s hand: [i]And a mobile of paper birds, made by me, free.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Piano tuner. Paid.[/i] Every year, in the same month, for more than forty years. Then, six years ago, in the same month: [i]Piano tuner. Not called.[/i] And every year since: [i]Not called. Not called.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Not called.[/i] As if not calling him were a payment too, and had to be entered."
+  },
+  {
+   "t": "narrate",
+   "text": "The year his wife died the entries go very small. [i]Flowers. Flowers. Flowers. Flowers.[/i] Down most of a page. Then [i]Stone.[/i] Then nothing at all for three weeks, the only gap in fifty years of accounts, a white column like a road that stops in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Fare, one, one way. Given, not lent.[/i] That is the year his daughter left the city. Under it, smaller, in the same red, as if he had come back to the page later to add it: [i]Not to be asked for.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I would find those four words once more before morning."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: a man’s whole life in what he paid for. I came here looking for a book with everyone in it, and the most honest book in the house is the one that only has money in it. Do not tell him I said that. Do not tell anyone.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the ledger for the year of the big parade, there is an entry I have copied out exactly:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Received of the Parade Fund, by hand of Sr. V.: for the binding of one ledger, folio, full leather, blind-tooled, with locks. Paid in full. To be held until called for.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Two lines above it, in the same month, in the same red: [i]Lent to Don Fermín, saints, next door: one brush, sable, three hairs. Not to be asked for.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "There is no entry for its delivery. There is no entry for it being called for. In fifty years of the most careful accounts I have ever seen, it is the only thing that came into this house and never went out."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 59. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I told Maribel."
+  },
+  {
+   "t": "narrate",
+   "text": "We were in the kitchen."
+  },
+  {
+   "t": "narrate",
+   "text": "She had come down from his office with a face like a developed print, all the color fixed into it, and she sat at the table and did not speak for a long time, and then she said, “He says it’s in the book he never bound,” and I knew which book she meant, because it was the one I came here for."
+  },
+  {
+   "t": "narrate",
+   "text": "I made coffee in her mother’s pot. I make it badly. She let me. She held the cup in both hands without drinking it, the way people hold cups at funerals, for the warmth and for something to hold."
+  },
+  {
+   "t": "narrate",
+   "text": "So I told her everything. The card with the address on it, that I cannot remember being given. The van through the tunnel, the seat that took a weight in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The book with everyone in it, every passenger who has ever paid a seat, that I was told I could find here. The professor on the stairs saying [i]a book that’s bound is finished, and then everybody in it has to get off[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "And the ledger. The Parade Fund. Sr. V. The leather folio with locks, paid in full, never delivered."
+  },
+  {
+   "t": "narrate",
+   "text": "She listened the way she takes photographs, without moving, for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Vialsol,” she said at last."
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Sr. V. The road with the sun. It’s on every hoarding along the highway. They’re the ones finishing the Costilla.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She got up and went to the window and looked out at the street, at the shutters painted with dead bookbinders’ names, at nothing. “My mother used to say the Parade Fund built half this city. The overpasses. The tunnel."
+  },
+  {
+   "t": "narrate",
+   "text": "The first sections of the highway, in the seventies. All paid for out of the carnival money, she said, and nobody ever saw the accounts.” She turned round. “She photographed every overpass they built. Every one they didn’t finish."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty of them. She called it [i]The Unfinished[/i]. I always thought it was about the city.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she put the cup down and went out of the kitchen without a word, and I heard her go down the steps under the stairs into the darkroom, and come back up slowly, and she came in carrying a grey archival box in both arms like a child too big to be carried."
+  },
+  {
+   "t": "narrate",
+   "text": "She laid them out on the kitchen table. Forty prints, ten by eight, black and white. The table was not big enough."
+  },
+  {
+   "t": "narrate",
+   "text": "They went onto the chairs, the dresser, the floor, the top of the stove, which was cold, until the kitchen was paved with broken roads, each one shot from its broken end looking back at the lights of the city, each one stopping in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "“Turn them over,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "On the back of each one, in pencil, in the slanting hand I knew now from the ledger margins, her mother had written three lines. The place. The date and the exposure. And a third line, always beginning the same way."
+  },
+  {
+   "t": "narrate",
+   "text": "I read them aloud. She asked me to. I think she could not."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Meant to join: La Hondonada to the market.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Meant to join: Los Mil Escalones to the Cementerio de Ascensores.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Meant to join: the Cerro del Ojo to the coast road.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Meant to join: Barrio Espejo to itself, across the ravine.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Meant to join: Poblano to the sea.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Forty of them."
+  },
+  {
+   "t": "narrate",
+   "text": "I read all forty, kneeling on the floor among them, and by the twentieth my voice had gone strange, the way a voice goes strange when you read a list of names at a memorial and realize halfway down that you are going to have to read every one."
+  },
+  {
+   "t": "narrate",
+   "text": "When I had finished she was sitting on the floor too, with her back against the dresser, and the prints all round us like the pieces of a road that had been dropped from a great height."
+  },
+  {
+   "t": "narrate",
+   "text": "“And now?” I said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Now I think it was an inventory.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: she did not cry. I want to write that she did. It would be easier to write. She did not.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch28_ledger_b"
+  }
+ ]
+}

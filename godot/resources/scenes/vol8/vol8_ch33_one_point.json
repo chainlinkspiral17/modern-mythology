@@ -1,0 +1,646 @@
+{
+ "id": "vol8_ch33_one_point",
+ "vol": 8,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "One Point",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch33_one_point.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "One Point",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer dreamed what he dreamed. That was all it was, and it had known it from the first night, though it had never told the Collector, who would have catalogued it, or the Analyst, who would have asked why."
+  },
+  {
+   "t": "narrate",
+   "text": "It had come into Arcadeum on a night in the eleventh year when he had dreamed of a girl on a beach."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the Dreamer’s first memory: not a voice and not a broom, but a beach at evening, wet sand, a black rock out in the shallows with a hole worn through it that the sea went in and out of, and a girl standing at the edge of the water with her back turned, in a coat that was too big for her."
+  },
+  {
+   "t": "narrate",
+   "text": "And a feeling. The Dreamer would spend sixty-nine years trying to say what the feeling was and never get closer than this: it was the feeling of standing behind someone you love,"
+  },
+  {
+   "t": "narrate",
+   "text": "very close, and not being able to make them turn around, and not wanting them to, because if they turned around you’d have to be someone."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the dream ended, because he woke, out there, in the glass house on the hill, and the Dreamer was sitting on the floor of the hall of unfinished games in front of a cabinet that showed the same beach, the same girl, the same frame forever."
+  },
+  {
+   "t": "narrate",
+   "text": "And it had been sitting there, it felt, for a long time. And a tall thing with ink on its hands came down the aisle with a squeaking cart and looked at it, and the Dreamer looked up and said the first thing that came into it,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was [i]another ripple in the deep stream[/i], and smiled, because it didn’t know yet what it was, and that seemed like a good thing to be."
+  },
+  {
+   "t": "narrate",
+   "text": "It dreamed every night he dreamed. It didn’t sleep; none of them slept."
+  },
+  {
+   "t": "narrate",
+   "text": "But at the hours when he slept, out there, the Dreamer would find itself somewhere else for a while, in whatever he was seeing, and it would come back with its hands smelling of it. Salt. Diesel. Bread. A woman’s hair."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, for a whole year, the inside of a hospital."
+  },
+  {
+   "t": "narrate",
+   "text": "It knew him better than anything in Arcadeum knew anything. It knew what he was afraid of and what he wanted and what he did at four in the morning when he couldn’t sleep, which was come here. Into Arcadeum."
+  },
+  {
+   "t": "narrate",
+   "text": "Into the farthest hall, to the oldest cabinet, to play the first game he had ever been sure he was good at. And it knew that when he sat down on the stool he did not want to be spoken to, or looked at, or worshipped, or studied."
+  },
+  {
+   "t": "narrate",
+   "text": "He wanted to be next to something."
+  },
+  {
+   "t": "narrate",
+   "text": "So the Dreamer sat next to him. On the floor, with its back against the next cabinet over, from the first night he came in the fiftieth year. And did not speak. For thirty years."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a word in the old language of the readers, the one made out of scraps of a hundred games’ worth of text, for what the Dreamer did."
+  },
+  {
+   "t": "narrate",
+   "text": "The order used it with some embarrassment, the way you use a word for something that ought to have been yours. It meant [i]the one who keeps the place warm.[/i] It was the same word they used for a save point."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer didn’t mind. It liked being a save point. It liked the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "It liked the green light and the [i]bip[/i] and the way the old man’s spotted hands went still and young on the controls, and the way, sometimes, at the very end of a long run,"
+  },
+  {
+   "t": "narrate",
+   "text": "when the crab had gone across the tide pool four hundred times and the stars were falling so fast the screen was almost white with them, his shoulders came down. That was all. A small movement."
+  },
+  {
+   "t": "narrate",
+   "text": "His shoulders came down from around his ears, and his breath went out, and for a moment, playing, he was not afraid of anything."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer lived for that. It would have said so, if anyone had asked. Nobody did."
+  },
+  {
+   "t": "narrate",
+   "text": "And then in the sixtieth year the girl came through the door in the stacks and walked all the way to the farthest hall and sat down in the Dreamer’s place, and the Dreamer let her."
+  },
+  {
+   "t": "narrate",
+   "text": "It had known she would. It had dreamed her for fifty years. It had stood behind her on that beach so many nights it knew the back of her coat better than it knew its own hands."
+  },
+  {
+   "t": "narrate",
+   "text": "When she came down the aisle with the compass and stopped at the stool and said [i]that’s my dad[/i], the Dreamer had felt something in itself go very quiet, the way a room goes quiet when someone comes in who has more right to it than you do."
+  },
+  {
+   "t": "narrate",
+   "text": "And when she sat, it stood. It stood behind the Collector in the dark and made a small sound and didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It never sat in its place again when she was there. When she wasn’t, it did. That was the arrangement; nobody had made it."
+  },
+  {
+   "t": "narrate",
+   "text": "For twenty years, every visit, she would come down the long aisle and the Dreamer would get up off the floor and go and stand at the end of the row, and she would sit where it had been, cross-legged, in the warm place, beside her father, and watch him play."
+  },
+  {
+   "t": "narrate",
+   "text": "And she would look up at the Dreamer, sometimes, quickly, and away, the way they all did now, and once, when she was ten, she said [i]sorry[/i], and the Dreamer had said [i]no[/i], and meant it, and she had looked at it as if she knew exactly how much it meant it, and how much it didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She was thirteen the day of the one point."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother was dying."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer knew that before she did, because he knew it, out there, and he dreamed about it every night now: a hospital room in Newport with the blinds half down and a woman with no hair in the bed and a man in a chair beside it,"
+  },
+  {
+   "t": "narrate",
+   "text": "not asleep, watching her breathe, the way the people in her aunt’s house in Houston had once counted between breaths. The Dreamer came back from those dreams with its hands smelling of hospital soap and couldn’t get it off."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl came into the farthest hall that day and didn’t sit down."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood at the end of the aisle in the yellow coat, which fit her now, almost. The sleeves rolled once. Her hair long and dark and not blue."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there and looked at her father on the stool with his spotted hands on the controls and the crab going across the tide pool and the stars falling, and the Dreamer, who was on the floor because she hadn’t been there a moment before, began to get up, and she said:"
+  },
+  {
+   "t": "narrate",
+   "text": "“No. Stay there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl walked down the aisle. She didn’t sit. She stood beside the stool, on the other side from the Dreamer, close, and looked at the screen. At the score climbing in its square green numbers."
+  },
+  {
+   "t": "narrate",
+   "text": "At the line at the top, by itself, the oldest number in the catalogue."
+  },
+  {
+   "t": "narrate",
+   "text": "999,998. D N D."
+  },
+  {
+   "t": "narrate",
+   "text": "“I want to play,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it to him. Not to the Dreamer, not over her shoulder to the dark. To him. To the side of his face, lit green. It was the first time in twenty years of visits that she had spoken to him directly in Arcadeum."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer knew; it had been there for all of them."
+  },
+  {
+   "t": "narrate",
+   "text": "His hands didn’t stop. The crab dodged. [i]Bip.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Dad,” she said. “I want to play.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing. The stars fell."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl stood there with her hands in her coat pockets and her jaw set, and the Dreamer saw her face, which it was not supposed to look at, which nobody in the order looked at, and it looked anyway, because it had been looking at the back of her for sixty-nine years and it could not help it."
+  },
+  {
+   "t": "narrate",
+   "text": "She was trying not to cry. She was thirteen and her mother was dying in a hospital in Newport and her father was here, at four in the morning, playing a two-color game about a crab, and she wanted him to look at her."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer said, without meaning to, from the floor:"
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s never been asked.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked down at it."
+  },
+  {
+   "t": "narrate",
+   "text": "“In thirty years,” said the Dreamer. “Nobody has ever asked him for anything in here. Not once. They worship him or they argue about him or they leave him alone. Nobody’s ever asked him if they could play.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It looked at the cabinet. At the control panel, worn to the bare metal, the one joystick, the one red button. And beside the red button, on the left, a smaller one, square, white once, yellowed now, that nobody had ever pressed."
+  },
+  {
+   "t": "narrate",
+   "text": "2 PLAYERS. “It takes two,” the Dreamer said. “That one. It’s an old game. You take turns.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at the button."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took her hand out of her pocket, and there was a token in it."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d been carrying it for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector had given it to her on her first visit, the way every reader in the order got one: a brass token with a hole in the middle and a crab stamped on one side and nothing on the other, worth nothing, never spent."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d carried it in the coat pocket. The Dreamer had seen her turn it over in her fingers on the floor beside the stool, for hours, watching."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the slot. At the faded sticker over it. 25¢."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer knew what had happened to the boy. Everybody did. The boy from the Singular who had run to the farthest hall in a single night and put his token in the slot, and the slot had given it back with a small sad clink."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl put the token in."
+  },
+  {
+   "t": "narrate",
+   "text": "It went in. There was a sound like a breath. The token dropped through the mechanism, [i]clack, clack,[/i] all the way down, into the box, and stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the bottom of the screen, under the crab and the tide pool and the falling stars, square green letters came up that the Dreamer had never seen in thirty years, that nobody in Arcadeum had ever seen."
+  },
+  {
+   "t": "narrate",
+   "text": "CREDITS 1."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man’s hands stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t look at her. Not yet. His hands came off the controls and lay on his knees and the crab on the screen sat still in the tide pool with a star falling toward it, and the game didn’t end, the star didn’t fall. It hung."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole cabinet hung. Waiting. The way a room waits."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl reached past him and pressed the white button."
+  },
+  {
+   "t": "narrate",
+   "text": "2 PLAYERS. The screen went black, and then the tide pool again, new, clean, the score at zero, and at the top in green, two lines now, flashing in turn. PLAYER 1. PLAYER 2."
+  },
+  {
+   "t": "narrate",
+   "text": "PLAYER 1, it said, and blinked. READY."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man put his hands back on the controls."
+  },
+  {
+   "t": "narrate",
+   "text": "And played. The Dreamer watched him play."
+  },
+  {
+   "t": "narrate",
+   "text": "It had watched him play every day for thirty years and it had never seen him play like this: fast, and stupid, and joyful, like a boy, jamming the stick so hard the cabinet rocked, taking stars he should have dodged, dying, dying again, on the third life, in less than a minute."
+  },
+  {
+   "t": "narrate",
+   "text": "PLAYER 2, said the screen. READY."
+  },
+  {
+   "t": "narrate",
+   "text": "He took his hands off the controls and held them up, a little, palms out, the way you hand something over. He still didn’t look at her. He looked at the screen. His mouth was doing something."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl put her hands on the stick and the button. She was standing; there was only one stool."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood beside her father’s stool at the oldest cabinet in the farthest hall with her hands where his had been, and the stick was warm, the Dreamer could see her feel it, and she played."
+  },
+  {
+   "t": "narrate",
+   "text": "She was bad at first. Of course she was. She’d never touched it. The crab went the wrong way, and a star hit it, and the screen flashed, and the old man made a sound. A small one. Under his breath. The Dreamer didn’t know, for a moment, what it was."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the second life, and the crab dodged one star, and another, and then the girl frowned, the way she frowned at everything, with her head on one side, and the Dreamer watched her see it. The pattern."
+  },
+  {
+   "t": "narrate",
+   "text": "The game was old and simple and the stars fell in a pattern, there was a rhythm to it under the noise, like the beat in the music in the club in entry one, a heart, and she found it."
+  },
+  {
+   "t": "narrate",
+   "text": "She found it the way she had found the slot under the crab’s claw in Small Wood and the door in Gull Lane and the little door in the stacks. Her shoulders came down."
+  },
+  {
+   "t": "narrate",
+   "text": "The crab went across the tide pool. [i]Bip. Bip.[/i] And back."
+  },
+  {
+   "t": "narrate",
+   "text": "And the old man made the sound again, and this time the Dreamer knew what it was. He was laughing. Under his breath. With his hands on his knees and his eyes on the screen and his mouth closed, his shoulders shaking."
+  },
+  {
+   "t": "narrate",
+   "text": "Laughing like a man trying not to laugh in church."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer had never heard him make a sound. Thirty years."
+  },
+  {
+   "t": "narrate",
+   "text": "They played for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "The halls kept no clock. The Analyst afterward worked it out from the log, out there: three hours and fifty-one minutes of his time, at four in the morning, in a chair in a hospital in Newport beside a bed,"
+  },
+  {
+   "t": "narrate",
+   "text": "with one of his gray boxes on his lap and a stick in it and the band on his forehead and his eyes closed and a nurse coming in twice to check the woman in the bed and not waking him because he looked, she would say later, like he was dreaming something good."
+  },
+  {
+   "t": "narrate",
+   "text": "In Arcadeum that was most of a week."
+  },
+  {
+   "t": "narrate",
+   "text": "They took turns. PLAYER 1. PLAYER 2. He died fast every time, on purpose or not, the Dreamer couldn’t tell. She got better. Her score climbed. A hundred thousand. Two hundred thousand. Readers came."
+  },
+  {
+   "t": "narrate",
+   "text": "Word went down the halls the way it always did, through the Partition and the gap at the end of it and up into the eastern halls and across to the concourse, and the readers came in their gray coats,"
+  },
+  {
+   "t": "narrate",
+   "text": "Singular and Plural and Turned, and stood at the far end of the farthest hall in the dark, a long way back, in rows, and turned their backs, all of them, and listened. You could hear it from the end of the hall. [i]Bip.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Bip.[/i] And a man laughing under his breath."
+  },
+  {
+   "t": "narrate",
+   "text": "Five hundred thousand. Six. The Dreamer stayed on the floor. It didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been told to stay, and it stayed, and it watched her hands, and his, and the score, and at some point it realized it was crying, which it had not known it could do, and didn’t stop."
+  },
+  {
+   "t": "narrate",
+   "text": "Eight hundred thousand. Nine."
+  },
+  {
+   "t": "narrate",
+   "text": "At nine hundred and ninety thousand the readers at the end of the hall stopped breathing. You could hear them stop."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl’s crab went across the tide pool. [i]Bip.[/i] A star. Another. Her score in the square green numbers at the top of the screen, under the high score, climbing toward it. 999,990. 999,994. 999,996."
+  },
+  {
+   "t": "narrate",
+   "text": "999,998."
+  },
+  {
+   "t": "narrate",
+   "text": "The two lines sat on the screen one above the other. HIGH SCORE: 999,998. PLAYER 2: 999,998. The same. The numbers lined up exactly, every digit, the old one and the new one, like a reflection."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl’s hands were steady on the stick."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer knew this game. It had sat beside it for thirty years. It knew what happened at the end of the numbers, the thing almost nobody who played old games knew, because almost nobody had ever got there."
+  },
+  {
+   "t": "narrate",
+   "text": "The score had six places. It could hold nine hundred and ninety-nine thousand, nine hundred and ninety-nine, and no more. One point past that and the counter didn’t stop. It went round. Back to nothing. All six places at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Zero."
+  },
+  {
+   "t": "narrate",
+   "text": "He had stopped at 999,998. Twenty-nine years ago, out there, in a lounge at a college in the old world, at two in the morning, with a sticky floor,"
+  },
+  {
+   "t": "narrate",
+   "text": "the Dreamer had dreamed it a hundred times: a boy with his hair already thinning, nineteen, at a cabinet in the corner of a student lounge, with one point to go, taking his hands off the controls. Letting the crab die."
+  },
+  {
+   "t": "narrate",
+   "text": "Not because he couldn’t. Because he’d seen where the numbers went after that, and he’d rather have almost than nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl’s crab took one star."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Bip.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "999,999."
+  },
+  {
+   "t": "narrate",
+   "text": "And her hands came off the controls."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood back from the cabinet. She put her hands in her coat pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "On the screen the crab sat in the tide pool, alive, with all its lives, and the stars fell around it and missed, and missed, and then one didn’t, and the crab flashed and went out, and again, and again, three lives, and the screen went black."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the green letters."
+  },
+  {
+   "t": "narrate",
+   "text": "NEW HIGH SCORE."
+  },
+  {
+   "t": "narrate",
+   "text": "999,999."
+  },
+  {
+   "t": "narrate",
+   "text": "ENTER YOUR INITIALS."
+  },
+  {
+   "t": "narrate",
+   "text": "A cursor blinked. Three spaces."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at it for a long time. The whole farthest hall looked at it, with its back turned, listening. The Dreamer on the floor looked at it through whatever was in its eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the old man turned his head on the stool and looked at his daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer saw it. The only one who did."
+  },
+  {
+   "t": "narrate",
+   "text": "The readers at the end of the hall had their backs turned, and the girl was looking at the screen, and the Dreamer was on the floor below the stool, looking up, as it had looked up at him for thirty years, at the side of his face lit green."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned his face from the screen and looked at her. At her face. Directly. His old spotted face with the thin white hair and the eyes that were very tired and very young."
+  },
+  {
+   "t": "narrate",
+   "text": "He was smiling."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good game,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice was hoarse. It hadn’t been used in here in thirty years. It cracked in the middle. [i]Good game.[/i] Two words, like a boy says them at the end of a match on a sticky floor, to the kid who beat him, meaning it."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl turned and looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer held its breath. They all knew the rule. Nobody looked at her face. Not in Small Wood, not in Ravensway, not in Houston. Whoever looked at her face too long, and wanted, and bent, lost theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "The order had built its whole life around not looking. And her father turned on the stool and looked her in the face, for a long time, and did not kneel, and did not want her to be anything, and his face stayed. Every line of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Old and tired and laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "Because he wasn’t asking for anything. The Dreamer understood it, on the floor, all at once, the way you understand a rule only when somebody finally keeps it. He wasn’t asking her to be the girl in the window."
+  },
+  {
+   "t": "narrate",
+   "text": "He wasn’t asking her to save him. He was a man who’d lost a game to his kid, and was glad."
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "Good game, Dad."
+  },
+  {
+   "t": "narrate",
+   "text": "She was crying. She didn’t seem to notice. She turned back to the screen and put her hand on the stick, and the old man watched her, smiling, as she moved the first letter. A. B. C. Down the alphabet."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer watched her stop and go back, and stop, and go forward."
+  },
+  {
+   "t": "narrate",
+   "text": "She entered three letters."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took her hand off the stick, and the screen went to its attract mode, the crab scuttling by itself, demonstrating, and up at the top, where for as long as there had been halls there had been one line, there were two."
+  },
+  {
+   "t": "narrate",
+   "text": "999,999 . . . E S M"
+  },
+  {
+   "t": "narrate",
+   "text": "999,998 . . . D N D"
+  },
+  {
+   "t": "narrate",
+   "text": "The old man looked at the screen for a long time. At the letters. His daughter’s initials were not there."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the three letters she had put there instead, and the Dreamer, which dreamed what he dreamed, felt him understand them, and felt the thing that went through him, and had no word for it, and never would."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther S. Moreau."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d put her mother at the top."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat on the stool with his hands on his knees and looked at the screen, and his shoulders came down, all the way down, the way the Dreamer had seen them come down a thousand times at the end of a long run,"
+  },
+  {
+   "t": "narrate",
+   "text": "but further, further than it had ever seen, as if something had been lifted off them that had been there since he was nineteen."
+  },
+  {
+   "t": "narrate",
+   "text": "And then he wasn’t there. The stool was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "In a hospital room in Newport, the Analyst would say afterward, reading the log, a man in a chair beside a bed opened his eyes at eight in the morning and took the band off his forehead and sat for a long time,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then reached over and took the hand of the woman in the bed, who was awake, and told her something, and she laughed. The Analyst could see in the log that she laughed. It was in the readings from the machine on her finger."
+  },
+  {
+   "t": "narrate",
+   "text": "Her heart did something."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch33_one_point_b"
+  }
+ ]
+}

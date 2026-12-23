@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_6",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The people’s threads were not all the same, either."
+  },
+  {
+   "t": "narrate",
+   "text": "The dancers who came up out of the sunken barrio, the ones in the old clothes, had threads that did not run back to houses."
+  },
+  {
+   "t": "narrate",
+   "text": "They ran back into their own street and round it and out again and round it, a loop fifty years long, worn so deep it had almost become a groove, the way the Chariot’s cart wears a circle in the avenue every year and never arrives."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight, at the foot of the ramp, the loops had stopped going round. They stood with their threads lying slack on the ground behind them like dropped reins."
+  },
+  {
+   "t": "narrate",
+   "text": "Three women in the market ring had threads that had been apart for a long time. She could see where they had been apart."
+  },
+  {
+   "t": "narrate",
+   "text": "Each ran back to a different house by a different street, and where they came near each other they bent away, the way water bends from oil."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight, under the drums, the three threads had found each other at last, and twisted, and were braiding, badly, the way a young bird builds its first nest, too low and too loose and holding anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "The man with the scissors, at the top of the ramp, had a thread that ran back to a long black car, and from the car to a tall building, and in the tall building it divided, and divided again,"
+  },
+  {
+   "t": "narrate",
+   "text": "and went out into the whole city in hundreds of fine bright strands, each one tied to something: a pillar, a street sign, a pressed shirt, a clinic, a pharmacy, a market wall."
+  },
+  {
+   "t": "narrate",
+   "text": "He held them all, in his one thin thread, the way a puppeteer holds the bar. He did not look happy. Nobody who holds that many strings looks happy. Every one of them was pulling."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_7"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+# Vol 8 · SCUMM — the visual novel
+
+Started 2026-12-23. Andy: "go ahead and look at the latest rough drafts of
+scumm and por puesto on the drive and begin building out the basic text
+version of their visual novels leaving room for all the features and
+improvements we currently have." Then: "scumm's visual novel look is 256 color
+lucasarts/sierra graphic adventure video game from the 1990s."
+
+Status: **VN text draft 1** (every word of the manuscript is in a scene).
+Nothing here is done; draft 2's targets are at the bottom.
+
+## The source (CANON = THE TEXT)
+
+The manuscript is Andy's four-part draft on the Drive, folder **SCUMM**
+(the copies in its **Drafts** subfolder are the older Dec 19, 5:24 PM snapshot):
+
+| Part | Drive doc | Repo copy | Words |
+|---|---|---|---|
+| I · Small Wood (ch 1–11) | `1Uvh6o-3-tRbgTngOFWQxLLHinurY5aUxZVGaeBv09oU` | `lore/manuscripts/vol8_scumm/part1_small_wood.md` | 52,614 |
+| II · Ravensway (ch 12–20) | `1oBW8yu2LQzcY9lYzlTwXHtjUDQh9claewJlXV4liOpg` | `…/part2_ravensway.md` | 49,431 |
+| III · Htown (ch 21–29) | `1aEGL8dnOdXcLKdTduzYLGT3bARmI1_gVGi4PZsgLeBY` | `…/part3_htown.md` | 41,821 |
+| IV · Arcadeum (ch 30–39) | `1aP5j0ozU0lWVRLNkJUx6QWrC8mpz6qYg_eqnoxtPp8A` | `…/part4_arcadeum.md` | 50,954 |
+
+"SCUMM: the whole story" (`1uaej2R7efoIuAJFvlvQlSgYbJ1J6Wb7rc08q726wC4g`) is a
+PLAN, not the text — the timeline of worlds, the players, the per-part tone,
+the 39 stories and who tells each. It is useful for direction (tone per part,
+"told by") but where it and the manuscript disagree the manuscript wins (e.g.
+the plan has Ines Rocha in Ravensway in 2019; the text has the stick come to
+her in the winter of 2027).
+
+The repo copies were read through the Docs **HTML** export (the plain-text
+export drops the italics: the coil's whispered log, the signs, the remembered
+voices) by `godot/tools/manuscript_ingest.py`, and match the Drive's words
+exactly (checked word for word against the plain-text export). When Andy
+revises a part on the Drive: export it again, ingest it over the repo copy,
+and re-run the converter (below) — scenes nobody has touched are rebuilt;
+edited ones are left alone and named.
+
+## How the text became scenes (`godot/tools/manuscript_vn.py`)
+
+    python3 godot/tools/manuscript_vn.py lore/manuscripts/vol8_scumm [--dry-run|--check]
+
+- `# Part` → a part card; `## Chapter` → a chapter card; a bold section line
+  ("The first winter", "THE DUMPSTER") or a `###` heading → a new scene with
+  its card; the author's `* * *` → a short card, or a new scene once the
+  current one has 40 lines. 39 chapters → **88 scenes**, chained by `jump`, in
+  index.json `"8"` in reading order; the book flows on from vol 7 (Tem's
+  submission at 0:01 → vol 8, per the master timeline) and on into vol 9.
+- Prose → `narrate` pages at sentence boundaries (page_split's rule, ~230
+  visible characters a page; abbreviations like "Mrs." never end a page).
+  Italics are `[i]…[/i]`, bold `[b]…[/b]`, a lineated block keeps its breaks.
+- Dialogue → `say` **only where the text names the speaker** ("“It’s not
+  much,” Doll said." → Doll: "It’s not much."). The bare tag becomes the
+  nameplate; nothing else is ever dropped. A descriptor the text uses as the
+  name ("said the sculptor", "said his grandmother", Htown's "the man") is the
+  nameplate as written — the voice map's `scene_aliases` can cast it later. 12
+  lines carry `"speaker_guess"` (a "he said" inside a man-and-woman exchange;
+  an untagged line in a two-person back-and-forth) for the next pass to check.
+- Everything else with speech in it stays prose, quotes and all: **1,426
+  narrate pages still hold dialogue** (434 lines are `say`). That is the
+  honest draft-1 cut — a wrong nameplate is worse than a quoted line.
+- **Chapter 1 is staged** as the pilot: its 20 unnamed lines ("“I don’t need
+  much.”", "“How long,” he said.") have their speakers filed in vn.json
+  `"speakers"`, so the Room Above the Diner reads Doll / Dickens / June
+  throughout. Its 17 mixed paragraphs (speech woven with narration) stay
+  prose until Andy rules on them (draft 2, target 1).
+- `--check` proves coverage: 194,745 manuscript words, the only ones not in a
+  node are the 891 words of bare speech tags.
+- One placeholder `bg` per chapter, each naming a picture still to be made
+  (`assets/backgrounds/vol8_ch<N>_<slug>.jpg` — vn_story_audit lists them as
+  missing assets, not a gate). **Not the vol 2 SCUMM chapter's VGA pictures**
+  (`vol2_scumm_*_vga.jpg`): draft 1 first put chapter 1 on vol 2's Missing
+  Link, and Andy: "no, don't use that, I don't think I liked that, for scumm."
+  Vol 8's pictures are new.
+- The cast tables (display names, genders for the pronoun rule, chapter
+  descriptors) and the staging calls live in
+  `lore/manuscripts/vol8_scumm/vn.json`, not in the scenes, so they survive a
+  re-ingest.
+
+## The look (Andy, 2026-12-23)
+
+"256 color lucasarts/sierra graphic adventure video game from the 1990s."
+This is the deliberate exception to the project's no-retro-cosplay rule
+(`_PSYCHEDELIC_DESIGN_BIBLE.md`, `_SLOWSTICK_AESTHETIC_BIBLE.md`): the text
+itself makes Small Wood "a coastal town of 256 colors" with Miss Halvorsen's
+chart of them running out over two hundred years. Draft 1 has:
+
+- the `scumm` skin (SkinDB): the adventure game's text window — VGA navy box,
+  light rule, VGA yellow plates in Space Mono, cyan cursor; Literata body (it
+  is 195,000 words of reading);
+- no pictures yet (see the backgrounds note above).
+
+## Open knots (flag, don't fix — the author's call)
+
+1. Dean's year: the text sends him "away to college in the fall of 1997"; the
+   ratified spine has Dean b. 1978 (14 in Oct '92), which reads class of '96.
+   A year apart.
+2. Aria's birth year: the text has "her name’s Aria, she’s going to be born in
+   May" (Arthur's chapter); the plan dates the birth 2013; the master timeline
+   has Aria Dean b. ~2001 (12 in the 2013 tower portrait) and holds "the two
+   Arias" RESERVED (Knot 7). Nothing changed on either side.
+
+## Draft 2 targets
+
+1. **Stage the dialogue.** The 1,426 prose pages with speech: give each line its
+   speaker from the scene (an agent or a reader per chapter, the words kept,
+   `--check` after), filing the calls in vn.json `"speakers"` (first 60
+   characters of the paragraph → name) so a re-ingest keeps them, as chapter
+   1's pilot does. Check the 12 `speaker_guess` lines.
+   **RULED (Andy, 2026-12-23): a tag that carries manner stays narration.**
+   Asked whether "“That’s awful,” said the boy, delighted." should be the boy
+   speaking with the delight left to his expression, or kept as narration:
+   "Keep it as narration." So a paragraph becomes `say` only when the words
+   around the speech are a bare tag (or whole sentences after it, kept as
+   narration); every mixed paragraph stays prose, every word kept.
+2. **Places.** One background per location, not per chapter: the Missing Link
+   and the room upstairs, the coast store under the plaster crab, the Theater,
+   the glass house on the hill, the pier and seawall, the chapel, Gull Lane,
+   Jacob's arcade, the Marit; Ravensway's foundry floor, Cinder Row, the church,
+   Tannery Street, the tea-colored river; Htown's house on Larkspur Drive, the
+   pool, the bus stop, the Whataburger, the tire shop, the freeways;
+   Arcadeum's halls, the stacks, the oldest cabinet in the farthest hall. New
+   pictures — not the vol 2 VGA set (Andy didn't like it for SCUMM). The list
+   goes to Andy to generate (Hero Studio); Claude does not generate.
+3. **The 256-color look everywhere.** A screen-space palette pass for vol 8
+   (quantize to a 256-color VGA palette at a 320×200-ish pixel scale, per
+   `_SHADER_VISUALS_PLAYBOOK.md` — post-process only), so every picture reads
+   as VGA; per-part palettes (Small Wood bright; Ravensway black and tea;
+   Htown sodium heat; Arcadeum cabinet glow); a pixel face for the plates and
+   HUD (Andy picks the font).
+4. **Music.** The FM/AdLib register; direction.json entries per part. (Vol 2's
+   `vol2_scumm_adlib` exists, but after the pictures ask Andy before reusing
+   anything from vol 2's SCUMM chapter.)
+5. **Voices.** No line has a take. Narration plays as `_narrator_vol8`; the plan
+   names a teller per story (Doll, the sculptor, Nils, …) — a per-chapter
+   narrator voice is Andy's call. Cast keys come from the nameplates above.
+6. **Direction.** [mood:] / [shot:] / [air:] / [sfx:] cues, the LOOK, portraits.
+
+## Lessons
+
+- A Docs plain-text export loses italics; read the HTML export.
+- Convert with a tool, not by hand, when the book is 195,000 words: the tool
+  makes every word provable (`--check`) and the run repeatable when the
+  manuscript changes. Keep the tool's judgment calls (cast, staging) beside the
+  manuscript, not in the scenes.
+- Name a speaker only when the text does. Pronoun and turn-taking guesses
+  looked right in samples and were wrong about one time in four (the quiet
+  man's lines given to Pavel, a child's to the Analyst) — narration calls
+  people by descriptors a name table cannot see.

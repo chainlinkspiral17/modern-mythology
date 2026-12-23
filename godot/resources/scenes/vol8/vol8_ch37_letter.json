@@ -1,0 +1,648 @@
+{
+ "id": "vol8_ch37_letter",
+ "vol": 8,
+ "chapter": 37,
+ "type": "chapter",
+ "title": "The Letter",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch37_letter.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Letter",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "She asked it to come."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the part the Analyst would keep turning over afterward, in the tumbler, until it was smooth. Not that she let the Dreamer kneel."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the light going out of the Dreamer’s hands into hers, or the smell of salt in the farthest hall, where nothing had ever smelled of anything but warm dust and old wiring."
+  },
+  {
+   "t": "narrate",
+   "text": "Those things had happened in front of it, and it had seen them, and it could put them down."
+  },
+  {
+   "t": "narrate",
+   "text": "What it could not put down was that when it was over, and the Dreamer had gone back to its place on the floor beside the stool and sat with its knees drawn up and looked at the screen as if it had never seen one before,"
+  },
+  {
+   "t": "narrate",
+   "text": "she had wiped her face with the heel of her hand, both cheeks, like a child, and turned to the Analyst, and said, “Will you come with me?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever asked it to come anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been asked eleven hundred thousand questions, and every one of them had been a question about something: about the halls, about the order, about the Old Player and whether he was God."
+  },
+  {
+   "t": "narrate",
+   "text": "Never once a question about the Analyst. Never once [i]will you.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where?” it said, because it could not help it."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” she said. “It’s a beach. You know where the beach is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It did. Everybody in Arcadeum knew where the beach was. It was the first thing in the hall of unfinished games."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’d like somebody with me,” she said. “I don’t want to read it by myself. You can turn around. I won’t mind.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had answered every question it had ever been asked. This one it found it had answered before she finished asking it."
+  },
+  {
+   "t": "narrate",
+   "text": "The hall of unfinished games was not far from the farthest hall, because in Arcadeum nothing was far from anything that mattered to it. It was simply further in."
+  },
+  {
+   "t": "narrate",
+   "text": "You went to the end of the farthest hall, past the last of the great cabinets, and the floor changed under you from the worn smooth trough of a hundred years of feet to a floor nobody walked on, gritty, and the ceiling came down a little,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the light went from the steady glow of games being played to the thin, uncertain light of games that had never been finished, which flickered, which hesitated, which seemed always to be on the point of saying something and then not."
+  },
+  {
+   "t": "narrate",
+   "text": "The readers did not come here. They had not come since the Partition. The Singular held that an unfinished game was not yet holy and should not be looked at, the way you don’t look at a body before it’s washed."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plural held that every unfinished game was a soul in waiting and should be left alone so as not to frighten it."
+  },
+  {
+   "t": "narrate",
+   "text": "They agreed on nothing else in a hundred years, and they agreed on this, and so the hall of unfinished games was the only place in Arcadeum where nobody turned their back on her, because there was nobody there to turn."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked ahead. The Analyst walked behind, at the distance it judged polite, which was four cabinets. It watched the back of her coat. Her mother’s coat."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been a child’s coat once, on her, too big in the shoulders, the sleeves turned back twice. Now it fit. She had grown into it the way you grow into a name."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed the cabinets with a title screen and nothing behind it. They passed the cabinets with a first level and then a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed one the Analyst knew: a plain cabinet, low, with a little pencil drawing of a boat on the side, and on the screen a gray sea and a dock and a figure waiting on the dock, and the words PRESS START, which had never worked."
+  },
+  {
+   "t": "narrate",
+   "text": "FERRY. Ellery Voss had come out of it, a long time ago, with seven lines and nowhere to go, and had become the best reader the order ever had,"
+  },
+  {
+   "t": "narrate",
+   "text": "and had died nine years ago in the eastern halls, a year after the Old Player, sitting the way she had sat every day for ninety years, with her back to the farthest hall."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had been leaving tokens on FERRY’s control panel. The Analyst had not known. There were dozens of them, set flat on the panel in rows, unspent, the way the order kept them. Dust on the oldest. None on the newest."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody came here, then. Somebody had been coming, for nine years, through a hall nobody walked in, to leave a token for Ellery that they would never spend."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stopped. She looked at the tokens for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who does that?” she said."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "“I bet you could find out.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said the Analyst. It thought about it. “I don’t think I will.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked back at it over her shoulder, and the Analyst lowered its eyes before her face came round, because that was the courtesy, and it heard her laugh, very softly, the way her father had laughed once at a token going into a slot."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said. “Don’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The beach was the first cabinet in the hall. The Collector had said so to the Dreamer, four days later, as if it were a thing that should have been obvious, and the Analyst had let it say so, because it was the kind of thing that is only obvious afterward."
+  },
+  {
+   "t": "narrate",
+   "text": "It was not a fine cabinet. It had no marquee and no name. It was plain wood, painted once a very dark blue and never painted again, chipped at the corners where something had knocked it, and the side art was not printed but drawn,"
+  },
+  {
+   "t": "narrate",
+   "text": "in pencil, by hand: waves, a line of them, not very well done, the way a man draws waves who has looked at the sea his whole life and never once tried to draw it. There was a coin slot, and one stick, and one button."
+  },
+  {
+   "t": "narrate",
+   "text": "Two players, the panel said, in letters that had been stenciled on and had mostly come off."
+  },
+  {
+   "t": "narrate",
+   "text": "For a hundred and thirty-nine years the screen had shown one frame. A beach at evening. Wet sand. A black rock out in the shallows with a hole worn through it."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl at the edge of the water with her back turned, in a coat too big for her. The order had made a thousand pictures from it. The Dreamer had sat in front of it for thirty-nine years before it ever went to sit beside the stool."
+  },
+  {
+   "t": "narrate",
+   "text": "Now the girl had turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst saw that much from four cabinets away, before it understood what it was seeing, and it stopped where it was and turned its back, the whole of itself, at once, the way you pull your hand from a stove."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s all right,” said Aria, somewhere behind it. Her voice was strange. “It’s me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know,” said the Analyst, to the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "“I was eight.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It had not decided how it would watch."
+  },
+  {
+   "t": "narrate",
+   "text": "It had thought, on the walk, that it would not watch at all; that it would stand with its back to her and the cabinet and listen, and that whatever she read would be hers, and the Analyst would hear only what she chose to say aloud."
+  },
+  {
+   "t": "narrate",
+   "text": "That would be correct. The Analyst had a strong feeling, which it had not been able to reduce, that the letter was addressed, and that a thing that is addressed should be read only by the one it is addressed to."
+  },
+  {
+   "t": "narrate",
+   "text": "But it was standing, now, with its back turned, facing a dead cabinet across the aisle. Some game that had never got past its boot screen and had gone black a century ago."
+  },
+  {
+   "t": "narrate",
+   "text": "And the dead glass of that cabinet was dark, and smooth, and a little curved, and in it, small and backward, the Analyst could see the screen behind it."
+  },
+  {
+   "t": "narrate",
+   "text": "It could have closed its eyes. It thought about that afterward, too."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t. It stood in front of the dead glass and looked at the reflection and found that everything in it was reversed, the beach running the wrong way,"
+  },
+  {
+   "t": "narrate",
+   "text": "the rock on the wrong side, and that if there were words they would be backward, and would have to be turned round one letter at a time before they meant anything. It would be slow. It would always be behind her."
+  },
+  {
+   "t": "narrate",
+   "text": "Whatever she read, she would read first, and the Analyst would come to it later, a line behind, like someone reading over a shoulder in a mirror. That seemed to it an acceptable distance."
+  },
+  {
+   "t": "narrate",
+   "text": "That seemed to it, after a long time thinking about it, almost exactly right."
+  },
+  {
+   "t": "narrate",
+   "text": "In the reflection, the girl in the frame was a smudge of pale. The Analyst did not look at the smudge."
+  },
+  {
+   "t": "narrate",
+   "text": "It found that it could look at the beach and the rock and the edge of the water and leave one small place in the glass unlooked at, the way the eye leaves a blind spot, and that this was not hard, once you decided to."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the frame moved."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the attract mode. The Analyst understood that before anything else. Every cabinet in Arcadeum had one: the loop a machine plays when nobody is playing it, to show you what it’s like and wait. A little demonstration."
+  },
+  {
+   "t": "narrate",
+   "text": "A ghost at the controls."
+  },
+  {
+   "t": "narrate",
+   "text": "This one began with the frame, the girl turned toward you, and then the picture pulled back, slowly, the way a camera pulls back in an old film, until the girl was very small at the water’s edge, and there was someone else on the sand behind her."
+  },
+  {
+   "t": "narrate",
+   "text": "Tall. Narrow. Stooped a little at the shoulders. Standing a few steps back, not touching her, with his hands in his pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the girl turned back toward the sea, and the tall one came up beside her, and they began to walk. Up the beach, toward the rock with the hole in it. Not fast. The sea went in and out of the hole."
+  },
+  {
+   "t": "narrate",
+   "text": "They walked for a while, the two small figures, side by side, along the wet edge of the sand, and the rock did not get any closer."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst watched carefully, and measured, and it was true: they walked, and the rock stayed exactly where it was, the same size, the same distance, the sea going in and out of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the picture went dark, and words came up."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst began on the first line, backward, letter by letter, reversing each in the tumbler before it could set it down. Forty columns. Capitals only; the font had no small letters, like most of the old ones."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind it, before it had finished the first line, it heard Aria make a sound, very small, like someone who has put her hand on a stove she was told was cold."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on reading. One line behind."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Aria.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s about four in the morning and my lungs sound like the coffee maker. I’ve got the window open so I can hear the water. I’m sitting at the desk you used to do your homework at. It still has your name on it in pen. You thought I didn’t notice.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m putting this in the attract mode because I never could make anybody play anything. You either want to or you don’t. All a machine can do is show you what it’s like and wait.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You know most of what I’m going to say. You found most of it yourself. You were always better at finding than I was at hiding. I’m going to say it anyway, because I’m a list person and I’m dying, and those two together make a man write lists.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I made the town with the bridge when I was nineteen and too sad to go to class. I left a door in it for you before I knew you’d be anybody.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I made the rain town the year my father died. I left a little girl in it with no shoes. I didn’t know who she was until I met you. I’m sorry.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I made Houston out of your mother’s house because I couldn’t watch her grow up, and I wanted to. I took her key out of it. I needed it somewhere else. I told her aunt that on a curb once, and it was true, and it didn’t help.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I made this place to hold the others, and it got away from me and started praying, and I let it. It was nice to be prayed to by people who’d never met me. That’s the whole secret of it. Don’t let them tell you different.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The page held, and then the screen went dark, and the beach came back. The girl at the water. The tall one behind her. The walk. The rock that did not get closer."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst stood in front of the dead glass with the words it had reversed going round in it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Don’t let them tell you different.[/i] It had told them different for a hundred and fifty years, from the lectern, in the Long Reading Room. Query: what is the nature of this current iteration."
+  },
+  {
+   "t": "narrate",
+   "text": "It had built a whole order of reading on the question of what he meant, and here he was, at four in the morning, with the window open, saying it had been nice."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind it, Aria said, “Oh, Dad.” That was all. Not to the Analyst."
+  },
+  {
+   "t": "narrate",
+   "text": "The page came up again. It was the next one. The machine did not repeat a page; it went on, and waited, and went on."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst understood then that the letter was long, and that it would take as long as it took, and that between every page the two small figures would walk again toward the rock and not arrive, and that there was nothing to be done about this, and that he had meant it that way."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Everybody in all of them has my face underneath. I only had the one. I’m sorry about that too. It’s a poor face to hand out to that many people.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]And when they looked at you that way, and wanted, it went back to that. I built it like that. I’d like to tell you I did it to keep you safe. Some of it was that. Most of it was that I couldn’t stand them loving you out loud, the way I couldn’t.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m a bad dad and that’s why I’m here, that’s why you’re here. I don’t know how to be a good dad. All I’ve ever done is lie to the ones I’ve loved.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Your mother knew that about me before anybody. She called me the devil once, in a car, in a dark parking lot. She was a little bit right. She said a lot of things that were a little bit right.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You’ve got that from her, and the shoulders, and the way you stand at the stove.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I used to put a line in at the start of everything I made. I’ve included a tutorial. I suggest you complete it before venturing out on your own. I never made you one. You did it anyway.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You went out on your own at eight with a compass a friend of mine gave you, and you never once asked me how anything worked. You just walked in.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Dark. The beach. The walk."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the Analyst there was no sound at all for a while, and then the sound of someone sitting down on a gritty floor, and of a coat settling. The Analyst did not turn."
+  },
+  {
+   "t": "narrate",
+   "text": "In the glass, small and backward, the cabinet’s light lay on the floor in a long pale shape, and in the shape there was the shadow of someone sitting with her knees drawn up and her arms around them. The way the Dreamer sat."
+  },
+  {
+   "t": "narrate",
+   "text": "The way the Dreamer had sat in this very place for thirty-nine years, before it ever went to the stool."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst thought: it was waiting here for her. Not for him. All that time. And then it went and sat beside him, because he was the one who was going, and she wasn’t coming yet."
+  },
+  {
+   "t": "narrate",
+   "text": "It did not know how it knew that. It set it down."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Here’s one I never told anybody.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The girl on the beach. The frame. I dreamed her when your mother was three months along and wouldn’t take my calls. I got up and made the frame the next morning, and I couldn’t finish it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]To finish it I’d have had to turn her around, and I didn’t know your face.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Then I knew it, and I still couldn’t.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You were eight. Your mother drove you up to meet me and you got out of the car and walked straight past me and down the steps to the water. You stood there an hour in her coat with your back to me.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I stood behind you the whole hour. I thought: if she turns around I’ll have to be someone. You didn’t turn around. You were kind to me. You’ve been kind to me your whole life with your back.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I finished it tonight. I turned you around. It took me twenty-eight years and about an hour.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You look the way you looked when you finally did turn, at the top of the steps, and said, are you coming or what.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Behind it, sitting on the floor, she laughed. It was not much of a laugh. It came out of her wet and sideways."
+  },
+  {
+   "t": "narrate",
+   "text": "But it was a laugh, and the Analyst, standing with its back to her, found that it had closed its eyes after all, just for a moment, at the sound, the way you close them at a light that is too warm."
+  },
+  {
+   "t": "narrate",
+   "text": "“I did say that,” she said. To the dark, or to the screen, or to the tall one walking. “I did. I said are you coming or what.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst opened its eyes. The beach. The walk. The rock that would not get closer."
+  },
+  {
+   "t": "narrate",
+   "text": "It thought that it understood the rock now. It thought it would not need to be told."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Now the part that matters, because you’re going to want to.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Don’t put a coin in.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]This is the last one. It’s the beach and the rock with the hole in it and the two of us. You can walk as far as you like, and the rock never gets any closer. I made sure of that.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Once you get to a thing it’s over, and I never could stand anything being over. Ask anybody.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]If you put a coin in, the tall one is me. Not a picture of me. What’s left. I put it in here tonight, the part of me that played. I couldn’t stand it going out with the rest. He’ll be so glad to see you. He’ll be funny.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He’ll be better than I was. He won’t cough. And he will never once ask you to go home, because I made him, and I never could.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You’d stay. You’ve got your mother’s patience and my weakness for a nice place that doesn’t end.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]So don’t. Go home. Leave him in the attract mode, walking. He’ll be all right. That’s all he ever wanted, honestly. To walk next to you and not have to talk.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Dark. The beach. The walk."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst watched the tall figure in the reversed glass."
+  },
+  {
+   "t": "narrate",
+   "text": "It watched him go up the beach on the wrong side of the girl, his hands in his pockets, his shoulders a little stooped, and it measured the cabinet’s draw without meaning to,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way it measured everything: the hum in the floor, the warmth coming off the dark-blue wood, the faint click of the stick in its housing as something that was not a hand moved it. A cabinet in attract mode is cool."
+  },
+  {
+   "t": "narrate",
+   "text": "It shows you a ghost and draws almost nothing. This one was warm. This one was as warm as TIDE POOL had been for a hundred years under his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Query: is he in there."
+  },
+  {
+   "t": "narrate",
+   "text": "It had the answer before the question finished. It did not say it."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind it, very quietly, Aria said, “Is he? Really?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was not asking the screen. The Analyst knew the difference; it had been asked eleven hundred thousand questions and it knew when one was for it."
+  },
+  {
+   "t": "narrate",
+   "text": "It thought of the drawer under the lectern. Eleven hundred thousand slips, and something written on the back of every one, and almost none of it, it had come to believe in these last ten years, true, exactly. Not decidable."
+  },
+  {
+   "t": "narrate",
+   "text": "Not decidable from inside the hall. I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "It had said I don’t know to her, at eleven, in its own room, with her back against the drawers, and it had said it to everyone since, and it had thought that this was what it had become: a thing that no longer knew anything, and was humbler for it, and worse at its work."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” it said. “The cabinet’s warm.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Silence behind it."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Like his was. At the end of the farthest hall. When he was playing."
+  },
+  {
+   "t": "narrate",
+   "text": "It waited for her to stand up. It waited for the sound of a token. It did not know what it would do if it heard one. It thought it would do nothing, and that this was the hardest thing it would ever do, and that it would do it."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t stand up."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” she said, after a while. “Thank you for telling me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Last things.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The can money was your grandmother’s and she was right about me. Spend it on something that doesn’t end.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]When you’re done with the sticks, leave them where somebody can find them. Somebody always does.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Say goodbye to them in there, if you want to. Don’t kneel to anybody. Don’t let anybody kneel to you. Turn your back. It’s the nicest thing I ever invented. It’s the only thing I invented that I’m sure about.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Somebody said a thing to me once, a long time ago, when I was too young to deserve it. I’ve been trying to say it back to somebody ever since. I’m going to try now. Don’t laugh. My head’s bad tonight and the words keep sliding off.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst waited for the beach. The beach did not come."
+  },
+  {
+   "t": "narrate",
+   "text": "Instead the screen stayed dark, and then, slowly, a page came up that was nearly empty. Forty columns. Twenty rows. And on the middle row, nothing at all, except a square of green light, blinking, at the twelfth column from the left."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst reversed it in the glass, though there was nothing to reverse. Twelfth from the left. It counted twice. Eleven spaces of nothing and then the cursor, waiting, the way a cursor waits for a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "It knew that column. Every reader in the order knew that column."
+  },
+  {
+   "t": "narrate",
+   "text": "Pell Ostrander had counted it, ten years ago, on the screen of TIDE POOL at the end of the farthest hall, where the words THANK YOU FOR had come up after the forty-one seconds of dark and stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "The T in the twelfth column of forty."
+  },
+  {
+   "t": "narrate",
+   "text": "A line centered on a screen forty wide that began in the twelfth column could only be eighteen letters long, spaces counted, and THANK YOU FOR was thirteen, and so there was a space, and then four more letters, that had never come."
+  },
+  {
+   "t": "narrate",
+   "text": "Pell had made a list of them. LOVE. HOME. BOTH. THIS. DONE. EVER. ARIA. The commentaries had argued over the list for ten years."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had read every one of them and written one of its own, unsigned, which said only that it was the last line of a letter, and that it was addressed, and that the order had no business finishing it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch37_letter_b"
+  }
+ ]
+}

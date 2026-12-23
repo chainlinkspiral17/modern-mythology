@@ -1,0 +1,234 @@
+{
+ "id": "vol9_ch18_never_bound_b",
+ "vol": 9,
+ "chapter": 18,
+ "type": "chapter",
+ "title": "Never Bound",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch18_never_bound.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 33. Draft. Do not show anyone.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "After she left I asked him."
+  },
+  {
+   "t": "narrate",
+   "text": "I had not meant to ask yet. I had meant to wait until I knew the house, until I had found the shelves he didn’t want me to find, until I could ask him in a way that sounded like I already knew the answer."
+  },
+  {
+   "t": "narrate",
+   "text": "But the door had knocked by itself, and he was standing in the hall with his ink-stained hands at his sides, and I was tired of pretending to catalogue."
+  },
+  {
+   "t": "narrate",
+   "text": "I said: There is a book. In this city. It has everyone in it. Every passenger who has ever paid a seat. I was told that if you find it, you can read your own name and know where you are going."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not laugh. He did not look surprised. He took his glasses down off his forehead and put them on and looked at me through them, the way you look at a word you are not sure is spelled right."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who told you that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t answer. I couldn’t. I don’t remember. That is the truth, and it frightens me more than anything else I have written in this city. I remember the card with the address. I remember the seat on the van through the tunnel."
+  },
+  {
+   "t": "narrate",
+   "text": "I do not remember who gave me the card."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was never bound,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The book you’re looking for. It was never bound. I was supposed to bind it. A long time ago. I had the pages. I had the boards cut and the thread waxed. And then I didn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why not?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up the stairs, toward the room at the top of the house where I sleep, and then down the hall, toward the music room where the piano is, where his daughter saw the hand in the dust, and then at me."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because a book that’s bound is finished,” he said. “And then everybody in it has to get off.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went back upstairs to his lamp."
+  },
+  {
+   "t": "narrate",
+   "text": "I sat on the bottom step for an hour, and then I came up here and wrote this, and now I am going to read it back, and I already know, before I do, that the professor’s last sentence is the only one on these three pages that is any good."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: he looked at three places before he answered. Up. Along. At me. Remember the order.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 34. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The books in my bag are not mine."
+  },
+  {
+   "t": "narrate",
+   "text": "I have known that since the airport and not written it down, because writing it down would make it a fact, and I have enough facts I cannot account for."
+  },
+  {
+   "t": "narrate",
+   "text": "But it is three in the morning and the house is ticking around me like a cooling engine, and I have taken them out and laid them on the bed in a row, and I am going to describe them, the way a policeman describes the contents of a dead man’s pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "There are six."
+  },
+  {
+   "t": "narrate",
+   "text": "A grammar of a language I do not speak, with a cracked spine and a name on the flyleaf in pencil that has been rubbed out so thoroughly the paper has gone thin as skin there, and you can see the lamp through it."
+  },
+  {
+   "t": "narrate",
+   "text": "A railway timetable for a country I have never been to, forty years out of date, with one train circled in ink, the last one of the night."
+  },
+  {
+   "t": "narrate",
+   "text": "A novel with no cover and no title page, which begins on page nine, in the middle of a sentence, with a woman getting into a car."
+  },
+  {
+   "t": "narrate",
+   "text": "A field guide to the birds of a valley, illustrated in hand-colored plates, the colors gone strange with age, the greys gone green. Someone has pressed a feather between two of the plates. It is small and grey."
+  },
+  {
+   "t": "narrate",
+   "text": "I do not know what bird it is from. The guide does not tell me, because the page it is pressed against is the page for a bird whose picture has been cut out with a razor, very neatly, leaving a bird-shaped window in the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "A book of photographs of roads, with no text at all, every one of them empty."
+  },
+  {
+   "t": "narrate",
+   "text": "And a notebook like this one, the same make, the same ruled lines, completely blank, except that on the inside of the front cover, in my own handwriting, which I would know anywhere, someone has written: [i]Page 1.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Each of them has a bookmark in it. In each of them the bookmark is a ticket. Not the same ticket. Six tickets, for six different kinds of transport, a tram, a ferry, a bus, a train, a cable car, a van."
+  },
+  {
+   "t": "narrate",
+   "text": "In each of the five books with words in them, the ticket marks the page where somebody gets into a vehicle and sits down. In the blank notebook it marks nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "It is pressed between the first page and the second, and it is a van ticket, a por puesto ticket, of the kind the girls in the doors tear off their pads, and printed on it in faded blue is a route I did not know when I left home and know now by heart."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Poblano. Mercado. Puente. Escalones. Cielo.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I have put them back in the bag. I have not put the bag back under the bed. It is on the chair by the door, and I am sitting up in the bed looking at it the way I looked at the empty seat in the tunnel."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: six books. Six tickets. Six seats. Stop it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I can’t stop it.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 35. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "From the window of my room you can see the whole of Poblano going down to the market and the market going down to the valley floor, and at night the city is a tray of embers somebody has been blowing on."
+  },
+  {
+   "t": "narrate",
+   "text": "The parades from payday have stopped but the drums have not, quite. There is always one drum, somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight it is very far off, in the direction of the stairs barrios, slow, on its own, the way a dog barks on its own in a village long after the others have given up. The vans are still running."
+  },
+  {
+   "t": "narrate",
+   "text": "You can follow them up the hills by their headlights, white, climbing, and at the top of each hill they go out, not because they stop, I think, but because they go over."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the street, in the window of the candle shop, someone has left one candle burning among a hundred unlit ones, and the light of it comes up through the glass and lies on my ceiling, trembling, the shape of a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "It has been burning since the night I arrived. I have checked. It has not got any shorter."
+  },
+  {
+   "t": "narrate",
+   "text": "I am trying to remember my editor’s face. I have one letter from him, the one that was waiting on the hall table the night I came, in a hand I know, about a book I agreed to write, everyone, everything, no omissions."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember agreeing. I remember the room I agreed in, a high room with a long table and a window I could not see out of. I cannot remember who was in it with me."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: this is not a page. Do not number it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: too late. Leave it. He said no omissions.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch18_never_bound_c"
+  }
+ ]
+}

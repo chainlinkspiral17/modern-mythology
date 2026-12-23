@@ -1,0 +1,390 @@
+{
+ "id": "vol9_ch41_binder",
+ "vol": 9,
+ "chapter": 41,
+ "type": "chapter",
+ "title": "The Binder",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch41_binder.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Binder",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: one night, no camera.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She did not take a photograph that night. It was the first night since she came home that she did not, and she understood afterwards that this was because she was finally being shown something directly, and did not need the camera to see it for her."
+  },
+  {
+   "t": "narrate",
+   "text": "She had spent the evening in the darkroom with the print from La Hondonada, the three-hour square, washing it."
+  },
+  {
+   "t": "narrate",
+   "text": "A print from a negative that dense has to be washed for a long time or the fixer stays in the paper and eats the picture from the inside over years, slowly, the way damp eats a wall. Her mother had taught her that."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had taught her that every picture is still happening in the paper long after you have stopped looking at it, and that the only question is how slowly."
+  },
+  {
+   "t": "narrate",
+   "text": "So Maribel stood at the sink under the red light with the tap running and her hand in the cold water, turning the print over and over in the tray, the old parade going under and coming up, under and up,"
+  },
+  {
+   "t": "narrate",
+   "text": "and every time it came up she looked at the figure at the front, nearest the lens, and every time she thought it had come a little nearer still, and every time she told herself that this was the water."
+  },
+  {
+   "t": "narrate",
+   "text": "On the wall above the enlarger her mother’s calendar was still hanging, open at the month she died. Six years. Maribel had not taken it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She had not been able to decide whether leaving it up was a kind of grief or a kind of laziness, and in this house, she had begun to think, there was no difference."
+  },
+  {
+   "t": "narrate",
+   "text": "At eleven she hung the print to dry and turned off the red light and went up to bed and lay there in the dark with her hand still cold from the water."
+  },
+  {
+   "t": "narrate",
+   "text": "He came to her room at midnight. He had never come to her room, not since she was a child. He stood in the door in his slippers with no glass of water and no reason, and he said, “Come and sit with me,” and she went."
+  },
+  {
+   "t": "narrate",
+   "text": "Not to his office. To the music room. To the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat on the bench. Her mother’s bench, where the passenger had sat in the first print, where the dust had been disturbed in the shape of somebody listening. He sat on it carefully, at one end, as if leaving room."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel sat on the floor with her back against the piano’s leg, the way she used to when her mother played."
+  },
+  {
+   "t": "narrate",
+   "text": "The house was quiet. Even the parade outside was quiet tonight. The fever had gone inward; the city was lying very still, with its eyes open, like a man in a hospital bed."
+  },
+  {
+   "t": "narrate",
+   "text": "For a long time he did not speak."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat with his hands on his knees and looked at the window, where the batik hung over the glass with the street light behind it, so that its pattern of birds stood out dark on a field of dull gold, and she watched him look at it and waited."
+  },
+  {
+   "t": "narrate",
+   "text": "She had learned to wait from photographs. She had learned to wait from him, if she was honest, from a childhood of standing in the door of his office while he finished a stroke."
+  },
+  {
+   "t": "narrate",
+   "text": "“I was apprenticed in a grey country of rain,” said her father, “where nothing had ever happened. I swept my master’s floor for two years before he let me touch a needle."
+  },
+  {
+   "t": "narrate",
+   "text": "He taught me to letter and to illuminate and to bind the old way, by hand, with thread and leather and paste.” He smiled a little. “I was twenty-three when the letter came. A commission from a city on the other side of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "My master was too old to travel, so he sent me. I thought I would stay a season.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She said nothing. She had learned that from Mark. If you say nothing, people go on."
+  },
+  {
+   "t": "narrate",
+   "text": "“His workshop was under a skylight,” said her father."
+  },
+  {
+   "t": "narrate",
+   "text": "“It rained on the skylight every day of the year, or that is how I remember it, so that we worked in a grey light that came down through moving water, and everything in that room looked as if it were at the bottom of a pond."
+  },
+  {
+   "t": "narrate",
+   "text": "The paste pots. The presses. My master’s hands. He was very old. He had bound books for people who had been dead a hundred years by the time I swept his floor, and he talked about them as if they had just left the room."
+  },
+  {
+   "t": "narrate",
+   "text": "He used to say that a book is the only thing a man can make that is finished and still goes on happening.” He turned his hands over. “Your mother said something like that once, about prints."
+  },
+  {
+   "t": "narrate",
+   "text": "I never told her where I had heard it first.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What was his name?”"
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "I don’t say it. Not here. He was a careful man. He wouldn’t have wanted to be in this."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, somewhere toward the market, a dog barked twice and stopped, as if it had been told."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was the year of the big parade. A man met me off the coast bus. A very rich man, in a very clean shirt. I won’t say his name either."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave me a room in Poblano and a trunk of loose accounts, and he wanted them written out fair, every line by hand, the capitals in red and gold, and bound in full leather, blind-tooled, with locks. The Parade Fund."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the biggest job I had ever been given, and I did all of it.” He looked down at his hands, which had done it. “You cannot letter a book without reading it."
+  },
+  {
+   "t": "narrate",
+   "text": "You cannot bind one without knowing where the weight is, where the spine will bend. So I read it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What was in it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The city.” He said it simply. “Every road. Every overpass. The tunnel. The first sections of the highway. The grove on the hill. La Hondonada. La Costilla."
+  },
+  {
+   "t": "narrate",
+   "text": "Every place in Por Puesto that the Parade Fund was going to pour concrete on, for the next fifty years. And next to every place, who would be paid, and how much, and who would pay.” He breathed out. “The carnival paid for it."
+  },
+  {
+   "t": "narrate",
+   "text": "Every peso people spent on the parade, every mask, every float, every drink on every payday, the Fund took a share, and that share built the roads, and the roads made the men in clean shirts very rich. That was all."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the whole secret. The city was paying to be poured over and it didn’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That doesn’t sound like enough to hide for fifty years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.” He was quiet for a long time. “There was a last page.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, very far away, a van went past, slowly, and its headlights moved across the ceiling of the music room and were gone."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "The last page was already written when the accounts came to me. Not in my hand. In a smaller hand, older than mine, older than the Fund, in an ink like grey dust. Seven lines. Like seats."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "Six had names in them, or the shapes of names. I could never read them, not by any lamp. The seventh was empty, but it had been paid for. The amount was in the margin, in the same grey hand, and it wasn’t money."
+  },
+  {
+   "t": "narrate",
+   "text": "“What was it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It said: [i]one face.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel felt the leg of the piano against her spine, cold."
+  },
+  {
+   "t": "narrate",
+   "text": "“I asked the man in the clean shirt about it,” said her father. “I was twenty-three and I thought a question was a thing you could ask. He looked at the page for a long time. He had very good manners."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he said that it was an old leaf from an older book, that it had always been kept with the Fund’s accounts, that the Fund was a very old fund, older than its name, and that it was to be bound in at the back, exactly where it was, and not touched."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Not lettered. Not cleaned. Not read.[/i] He said that the last page was the most important page in the book, and that I was being paid, chiefly, to put a cover over it.” He smiled, not happily."
+  },
+  {
+   "t": "narrate",
+   "text": "“I remember thinking that I had never been paid so much to do so little to a single leaf.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you bind it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I bound all of it. I sat in this house, in the room upstairs where the writer sleeps, with the parade going by under the window every night for a week,"
+  },
+  {
+   "t": "narrate",
+   "text": "and I sewed every gathering and laced every cord and pared the leather until the light came through it, and on the last night I tipped in the last page, the grey one, and closed the boards over it, and put on the locks.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was silent. “And that night the parade was on the television, and in the parade, at minute nine, there was the figure you’ve seen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You saw it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I was in a bar on the corner. Everybody in the bar saw it. I was the only one who had just closed a book on its page.” He put his hand flat on the piano lid beside him, the way he lays his hand on a book while the paste sets."
+  },
+  {
+   "t": "narrate",
+   "text": "“The next morning nobody in the bar could remember it. I could. I have never been able not to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And then?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And the next day the man in the clean shirt came for the ledger, and I told him it wasn’t finished. And the day after, he came again. And I kept telling him it wasn’t finished. I took the pages out of the binding. I hid them."
+  },
+  {
+   "t": "narrate",
+   "text": "And then I hid Miriam’s negatives with them, because she gave them to me, and then your mother’s photograph, because your mother took it. Everything that had seen it. All in one place.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He just let you? A man like that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He stood outside this house,” said her father, “every evening for a year. Across the street, under the lamp. In the clean shirt. Not doing anything. Then a different man stood there, for another year, in the same shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "Then another. They never came in. They never broke a window. They simply stood, and waited for me to finish, the way you wait outside a shop that has a sign on it saying back in five minutes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked toward the window, toward the street, the batik birds dark on their gold. “After a few years I stopped looking to see if they were there. Sometimes I think the worst thing they ever did to me was that."
+  },
+  {
+   "t": "narrate",
+   "text": "They taught me not to look.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why didn’t you just give it to them? Or burn it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because a bound book can be delivered,” said her father. “And whoever receives it can call the passenger to its seat. That’s what the Fund wanted. That’s what they still want. To fill the last place. To finish.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He shook his head slowly. “And a book that’s burned is gone, and everything in it with it, and there would be no record anywhere of who paid for this city or what with. I am a binder. I couldn’t do either."
+  },
+  {
+   "t": "narrate",
+   "text": "So I did the only thing a binder can do that isn’t binding. I waited.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at him. In the dark he was only a shape on the bench, an old man sitting at one end, leaving room."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s why you never left,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I never went home,” said her father, “because the book can’t leave. And the book can’t leave because I’m the only one who knows where it is.” He turned his hands over on his knees, the way he turned a page."
+  },
+  {
+   "t": "narrate",
+   "text": "“The rain stopped writing to me after a few years. I let it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And Mama?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was silent for so long that she thought he was not going to answer, and she heard the house around them, the ticking of the stairs, the books on their shelves in the hall still leaning, all of them, very slightly east, the way they had leaned since the tree came down."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he said, very quietly, in a voice she had not heard since she was four: “Your mother knew. She found it, the second winter we were married, long before you were born."
+  },
+  {
+   "t": "narrate",
+   "text": "I came down one night and there was a light under the door of this room. She had the pages on the piano, on this lid, under a candle, and her camera on its legs over them, and the shutter open."
+  },
+  {
+   "t": "narrate",
+   "text": "She photographed it, page by page, with the shutter open, for hours, at night, in this room. She said if she held it open long enough, she’d see who the six names belonged to. And she did.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel remembered, from somewhere very low down, from the height of a child in pajamas on a staircase, a line of yellow light under the music room door, and the smell of hot candle wax, and her mother’s voice inside saying [i]not yet, not yet,[/i] to nobody."
+  },
+  {
+   "t": "narrate",
+   "text": "She had thought all her life that it was a dream. She had thought her mother was talking to the piano. [i]Long before you were born,[/i] he had said. So her mother had gone back to it. Later. More than once."
+  },
+  {
+   "t": "narrate",
+   "text": "For years, perhaps, on nights when the house was asleep, holding the shutter open over the same seven lines, to read them again."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He got up from the bench. He put his hand on her head, the way he had when she was small, two soft and one hard."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ask me when it’s time to bind it,” he said. “It’s nearly time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went out. She sat on the floor of the music room until dawn, with her back against the piano, and nobody played, and nobody came, and the place on the bench beside where he had been sitting stayed empty all night, and she did not look at it once."
+  },
+  {
+   "t": "narrate",
+   "text": "At first light she went to the window and lifted the corner of the batik, and looked across the street at the lamp post, which was only a lamp post, with nobody under it, and the lamp still burning in the grey morning because nobody had come to put it out."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch42_what_the_road_carries"
+  }
+ ]
+}

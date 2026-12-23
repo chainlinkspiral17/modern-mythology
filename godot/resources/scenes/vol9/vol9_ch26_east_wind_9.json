@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch26_east_wind_9",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "9.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Gris saw her sister."
+  },
+  {
+   "t": "narrate",
+   "text": "She was on the floor of the cage, in a corner, small and grey among all that green and blue and yellow, with her head down. She was not talking. She was the only bird in the cage that was not talking. Gris knew her the way you know your own foot."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris ran to the fence. She put her face to the wire. She sang the only thing she had, which was the east wind, badly, the first step and the second and not quite the third."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister lifted her head."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris looked past her, at every corner of the cage, at every grey shape among the bright ones, for the third sister, the one nobody had seen. She was not there. Gris did not know whether that was the worse thing or the better one."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept looking until she was sure, and then she was sure, and it was not better."
+  },
+  {
+   "t": "narrate",
+   "text": "In the cage, a green parrot with one eye turned and looked at Gris through the bars and the diamonds, two fences between them, and made the flat noise of a man reading from a form, the noise men make when a thing may not be given away:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]NOT TRANSFERABLE.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_10"
+  }
+ ]
+}

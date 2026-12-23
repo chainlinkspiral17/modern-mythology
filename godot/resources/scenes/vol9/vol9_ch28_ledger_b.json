@@ -1,0 +1,96 @@
+{
+ "id": "vol9_ch28_ledger_b",
+ "vol": 9,
+ "chapter": 28,
+ "type": "chapter",
+ "title": "Ledger",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch28_ledger.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 60. Draft. Do not show anyone. Especially not her.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Here is what I believe, at three in the morning, writing by the light of a candle in a house made of books."
+  },
+  {
+   "t": "narrate",
+   "text": "I believe that fifty years ago the Parade Fund paid the professor to bind a ledger, and that the ledger was the true account of who paid for the roads of Por Puesto and who was paid, and with what."
+  },
+  {
+   "t": "narrate",
+   "text": "I believe the professor bound it, and then read it, because he is a man who cannot bind a book without reading it, and then did not deliver it. I believe that the men in pressed shirts came asking, then, as they are asking now."
+  },
+  {
+   "t": "narrate",
+   "text": "I believe he hid the ledger in the house, and hid Miriam’s negatives of the parade with it, and his wife’s photograph of the passenger at the piano. All the evidence in one place. A book with everyone in it."
+  },
+  {
+   "t": "narrate",
+   "text": "And I believe he left it unbound, all these years, loose pages in a hiding place, on purpose. Because a bound book can be delivered. A bound book can be called for."
+  },
+  {
+   "t": "narrate",
+   "text": "What I do not understand is why I am here. Why I was sent, by someone I cannot remember, to find it now. In this fortnight."
+  },
+  {
+   "t": "narrate",
+   "text": "With the road about to be finished and the parade coming and a faceless thing standing at the edge of every photograph, holding its fare."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight, before I wrote this, I tried to write down the name of whoever gave me the card. I thought if I wrote fast enough, without thinking, the hand might know what the head did not. I filled a page."
+  },
+  {
+   "t": "narrate",
+   "text": "Names of men, names of women, a waiter, an aunt, a man I once shared a taxi with, a teacher, an editor, a friend I have not spoken to in years. I read them all back by the candle. None of them is right."
+  },
+  {
+   "t": "narrate",
+   "text": "I know that the way you know a wrong note. And at the bottom of the page, in my own hand, smaller than the rest, there was a word I do not remember writing."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Paid.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: maybe that is the wrong question. Maybe the question is who paid my seat.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table at dawn:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. Good. Now you know what you’re looking for. Don’t look in the piano. Everyone looks in the piano.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch29_los_planchados"
+  }
+ ]
+}

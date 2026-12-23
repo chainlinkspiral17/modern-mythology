@@ -1,0 +1,80 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_11",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "11.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The white line was warm."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been painted the day before and the sun had been on it all afternoon, and it smelled of the same thing the walls had smelled of when the men in flat shirts came with their buckets, so that for a moment she did not trust it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she understood that it was the same paint the children had used for their names along the edge of the road, and that the names had her own tracks walking through them, and her sister’s, and she trusted it."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked on it. It went straight. A path that went straight. She had never seen such a thing. In the canopy every path bent, around a branch, around a storm, around the place where a hawk had once sat."
+  },
+  {
+   "t": "narrate",
+   "text": "This one did not bend for anything. It went up the hill from the city toward the mountain like the east-wind song goes up its three steps, and did not come back down, and did not need to."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her the boy’s crew had gone quiet, all of them, the small ones and the loud ones, the way the grove goes quiet when the oldest bird lands."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister tried the east-wind song, there on the line. She had not sung it since the net. The first step came out. The second came out crooked, the way a wing comes out of a molt."
+  },
+  {
+   "t": "narrate",
+   "text": "On the third she stopped, and sang instead the little three-note thing the Bird Seller whistled in the mornings, the song for seed and sit still, and then stopped that too, halfway, as if she had heard herself."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird did not sing it for her. She had learned that at the cage door."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked a little way up the line and waited, and her sister walked after her, and tried the first step again, and got it, and the second, and got it, crooked, and was quiet, and that was enough for one evening."
+  },
+  {
+   "t": "narrate",
+   "text": "Some songs you get back a step at a time, the way you get back a road."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_12"
+  }
+ ]
+}

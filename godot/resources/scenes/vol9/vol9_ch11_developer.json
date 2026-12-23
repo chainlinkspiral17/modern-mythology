@@ -1,0 +1,234 @@
+{
+ "id": "vol9_ch11_developer",
+ "vol": 9,
+ "chapter": 11,
+ "type": "chapter",
+ "title": "Developer",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch11_developer.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Developer",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: three hours in red light.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother’s darkroom was under the stairs, in a cupboard that had been a coal hole when the house still burned coal, and it smelled the way it had always smelled, of vinegar and silver and something sweeter underneath that Maribel had decided as a child was the smell of time passing."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had touched it in six years. The bottles were where her mother had left them, labeled in her mother’s slanting capitals. DEV. STOP. FIX. The red bulb still worked. The enlarger still worked."
+  },
+  {
+   "t": "narrate",
+   "text": "The timer still ticked, slightly fast, the way it always had, so that her mother used to say every photograph in this house was taken a little bit in the future."
+  },
+  {
+   "t": "narrate",
+   "text": "On the back of the door hung a calendar from a tire shop in Poblano, still on the month her mother died. A waterfall somewhere in the south, too blue, and under it the grid of days with nothing written in any of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had written everything on calendars, dentists and deadlines and the phases of the moon and who owed whom for what, and in her last month she had written nothing at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel had never understood whether that meant there had been nothing left to do or too much to begin. She did not take it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned on the red bulb and the waterfall went black and the white of the empty days glowed faintly, like teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel mixed the chemicals by memory, by smell, by the burn on the back of her throat. Upstairs the party was still going. Her father’s students had found the cake shaped like a book and were eating it page by page."
+  },
+  {
+   "t": "narrate",
+   "text": "Someone was playing the guitar badly. Inés laughed like a cash register at something her father said, and Maribel, in the red dark, with her hands in the developer, felt the old summer come up in her like a tide."
+  },
+  {
+   "t": "narrate",
+   "text": "That summer her mother had played the same piece every afternoon for three months, something slow in a minor key with a place near the end where the left hand went down and down and did not come back up,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Maribel had lain under the piano on the cool tiles with her eyes shut and felt the notes come through the wood into her shoulder blades. Her mother did not speak at dinner. Her father talked enough for three."
+  },
+  {
+   "t": "narrate",
+   "text": "Inés sat at the kitchen table in Maribel’s chair, with her shoes off and her feet tucked under her, and called her mother [i]señora[/i] in a voice like a smile."
+  },
+  {
+   "t": "narrate",
+   "text": "In September Inés went back to wherever she had come from, and her mother closed the piano and opened the darkroom and did not come out, it seemed to Maribel, until Christmas. Nobody explained anything."
+  },
+  {
+   "t": "narrate",
+   "text": "In this family nobody explained anything. They developed it, slowly, in the dark, and hung it up to dry, and you were expected to read it for yourself."
+  },
+  {
+   "t": "narrate",
+   "text": "She checked the developer against the inside of her wrist, the way her mother had, because her mother’s thermometer had cracked in the year of the floods and had never been replaced. Twenty degrees, or near enough. Warm as a mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "She developed the roll in the tank by feel."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty seconds of turning, then ten seconds every minute, counting the way her mother had taught her, [i]one-por-puesto, two-por-puesto[/i], because a second in Por Puesto was exactly as long as it took to say the name of the van that would not leave without you."
+  },
+  {
+   "t": "narrate",
+   "text": "She hung the negatives to dry on the line where her mother’s negatives had hung. She waited, and while she waited she read the back of her wrist."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: four minutes and some seconds. Subject: piano, hand, candle, window, the parade bleeding in through the batik, and whatever walked through the room while I was shaking a stranger’s hand.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The ballpoint had run a little in the sweat of the evening. [i]Whatever[/i] had become a blue smear."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody knocked on the darkroom door. Not her father’s knock. Three quick ones, polite, the knock of a guest looking for the bathroom."
+  },
+  {
+   "t": "narrate",
+   "text": "“Maribel?” Inés. Her voice came through the wood a little blurred, the way voices do through water. “Your father said you were down here.”"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "The light’s on. I can’t open the door."
+  },
+  {
+   "t": "narrate",
+   "text": "“No. Of course not.” A pause. Above them the guitar stopped and started again, worse. “Your mother used to shut herself in there too. That summer. I used to think she was hiding from me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel said nothing. In the tray beside her the fix gave off its thin sour breath."
+  },
+  {
+   "t": "narrate",
+   "text": "“She was, a little,” said Inés. “Mostly she was working. I didn’t understand that then. I understand it now.” Another pause, longer. “I didn’t come to the funeral. I want you to know that I wanted to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Thank you,” said Maribel, because it was the only thing that could be said through a door."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard Inés stand there a while longer. Then a small sound on the floor outside, a plate set down, and footsteps going back up toward the party, slower than they had come."
+  },
+  {
+   "t": "narrate",
+   "text": "When she opened the door an hour later there was a slice of the book-shaped cake on a paper napkin on the bottom stair, cut from the very end, and on its square of white icing someone had piped, in chocolate, in looping letters, the word FIN."
+  },
+  {
+   "t": "narrate",
+   "text": "While the negatives dried she let herself think, as she had promised herself on the plane she would not, about the north."
+  },
+  {
+   "t": "narrate",
+   "text": "For six years she had lived in a city far to the north where it snowed in April, and photographed other people’s weddings and passports for money, and at night, for herself, long exposures of empty places."
+  },
+  {
+   "t": "narrate",
+   "text": "Platforms after the last train. A laundromat with its machines stopped. A church at four in the morning with the candles guttering. In four of those photographs, over six years, there had been something at the edge of the frame."
+  },
+  {
+   "t": "narrate",
+   "text": "A smear where nobody stood. She had printed the first one large, the second small, the third the size of a stamp, and the fourth not at all. She had told no one."
+  },
+  {
+   "t": "narrate",
+   "text": "The fourth had been in her own kitchen, in March, with the kettle on the stove and her coat over the chair, and two days later she had bought the ticket home."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Print 1. The piano. 4 min.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "At first it was only what she had seen. The piano lid, the dust, the hand print in the dust. The candle a white explosion. The window a grey square with the batik breathing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, as the image came up out of the white paper in the tray like a face coming up out of water, she saw the bench."
+  },
+  {
+   "t": "narrate",
+   "text": "There was someone on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a figure. A blur where nobody stood. The shape of a weight."
+  },
+  {
+   "t": "narrate",
+   "text": "A darkness on the bench the size of a sitting person, translucent, smeared at the edges the way moving things smear in a long exposure, but at the center almost still, as though whoever it was had sat very quietly for most of four minutes, listening to the piano that nobody played."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped the print. She fixed it. She held it up to the red bulb and looked for the face."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no face. Where the face would be there was a pale oval with nothing on it, smooth as an egg."
+  },
+  {
+   "t": "narrate",
+   "text": "She went through the explanations the way her mother had taught her to go through a failed print, one by one, out loud, under her breath. Light leak: no, the edges were clean. Double exposure: no, the frame counter had moved once."
+  },
+  {
+   "t": "narrate",
+   "text": "Chemistry: no, the blacks were black and the whites were white. Camera shake: no, the candle flame stood up straight as a finger. That left the last one on her mother’s list, the one her mother had always said with a little smile."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Movement. Something moved. A long exposure tells you only one thing for certain, and it is that something was there long enough to count.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch11_developer_b"
+  }
+ ]
+}

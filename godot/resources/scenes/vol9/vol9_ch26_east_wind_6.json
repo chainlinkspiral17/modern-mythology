@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch26_east_wind_6",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The east wind song goes like this. It cannot be written down. It can only be described."
+  },
+  {
+   "t": "narrate",
+   "text": "It starts low, in the chest, where the old walkers kept their songs, the great clawed ones who came before birds and who did not sing at all but only made a sound like a door. Then it rises."
+  },
+  {
+   "t": "narrate",
+   "text": "It goes up in three steps, each step a little higher than you think it will go, the way the hills go up around the valley. At the top it holds, for as long as you can hold it, which at first is not long."
+  },
+  {
+   "t": "narrate",
+   "text": "And then it falls, not all at once but in a long slide, the way a leaf slides on a puddle, the way Gris slid on the air off the highest root."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang it. Gris sang it back. It came out wrong. The Cantora sang it again."
+  },
+  {
+   "t": "narrate",
+   "text": "They did this all afternoon."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris put her head on one side, which is how a bird asks why, and then on the other side, which is how a bird asks why east."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora answered with the walking song, the one the grove sings over every chick that leaves the nest on foot. East was where Gris had been going, the song said, before her mother came stomping after her. Her feet had known before she did."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_7"
+  }
+ ]
+}

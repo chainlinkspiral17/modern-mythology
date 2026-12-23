@@ -1,0 +1,156 @@
+{
+ "id": "vol9_ch31_small_print_b",
+ "vol": 9,
+ "chapter": 31,
+ "type": "chapter",
+ "title": "The Small Print",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch31_small_print.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "We go home in the dark, in the van, and Miriam does not name the barrios. She holds my wrist the whole way, two fingers on the inside of it, where the pulse is, the way a doctor would, and I let her,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at the stop on Calle Vidrio La Colectora leans in and says [i]mi reina[/i], and then, quietly, under the noise of the engine, so that only I hear it, [i]you looked at them[/i]. I do not know if it is a question."
+  },
+  {
+   "t": "narrate",
+   "text": "She has already turned back to her book."
+  },
+  {
+   "t": "narrate",
+   "text": "That night, at home, with the mirrors all wearing their pillowcases, I go round the house as I do every night before bed and check them."
+  },
+  {
+   "t": "narrate",
+   "text": "There are eleven mirrors and one silver tray. I know them the way a nun knows the stations. The long one in the hall. The round one over the kitchen sink, with a crack across it like a hair."
+  },
+  {
+   "t": "narrate",
+   "text": "Three in the bathroom, because whoever built the bathroom loved himself. One in Miriam’s room inside the wardrobe door, which she has not opened in nineteen years."
+  },
+  {
+   "t": "narrate",
+   "text": "Two on the stairs, small, in gilt frames, that I think were her mother’s. One in the room that was a darkroom once and is now full of boxes. Two in my own room, which I do not count as mine."
+  },
+  {
+   "t": "narrate",
+   "text": "And the silver tray, on the sideboard in the dining room, which I covered with a tea towel the first week, because I could see a woman in it every time I carried in the soup, a woman made of fog, leaning toward me."
+  },
+  {
+   "t": "narrate",
+   "text": "In the dark, in their pillowcases, they look like people."
+  },
+  {
+   "t": "narrate",
+   "text": "They look like a household of tall narrow people standing very still against the walls with their faces covered, the way the women of my grandmother’s village stood at a wake. Some nights I say goodnight to them."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight I touch each one through the cotton as I pass, and the glass under the cloth is cold, colder than the night, the way a face is cold when you kiss it in a coffin."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I sit on the edge of Miriam’s bed and let her read my face, and when her fingers reach my jaw I say it."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m going back in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The clinic. As a patient. Celestino still sends me flowers on the date of the operation. Four years, four bouquets, white, with a card that has nothing on it but a telephone number in his own hand. He’ll want to see his work."
+  },
+  {
+   "t": "narrate",
+   "text": "He’ll let me in.” I take her hand away from my face and hold it. “And then I’ll see what they’re doing with the children.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam is quiet for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“You know what they’ll want,” she says. “They’ll want to finish it. Men like that never think anything is finished.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And Ramos will want you to count.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I hold her hand very tightly. I have not told her. I have never told anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "“They all counted,” says Miriam, very gently. “Every girl. I used to hear them tell each other, on the beach, the year after. Backwards from ten. Not one of them ever remembered getting past seven.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her fingers find my mouth and rest there. “When he tells you to count, start at three.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I do not know what that means. I think it means: don’t give him the door."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Then take the pillowcase off the mirror in the hall. before you go. Look at yourself once. So you know what you’re taking in there. So you know what to bring back out."
+  },
+  {
+   "t": "narrate",
+   "text": "I go into the hall. I stand in front of the mirror in its pillowcase for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "The cotton is the cheap white kind from the market, washed so many times it has gone thin, and if the light were on I think I would be able to see through it, a little, the way you can see the shape of the moon through a cloud."
+  },
+  {
+   "t": "narrate",
+   "text": "I do not turn the light on."
+  },
+  {
+   "t": "narrate",
+   "text": "I put my palm flat against the middle of the pillowcase, where a face would be, and hold it there, and under the cloth the glass is cold, and somewhere very deep in it, or very deep in me, something is holding its palm up flat against mine from the other side."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t take it off."
+  },
+  {
+   "t": "narrate",
+   "text": "Not yet."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch32_middle_of_the_fortnight"
+  }
+ ]
+}

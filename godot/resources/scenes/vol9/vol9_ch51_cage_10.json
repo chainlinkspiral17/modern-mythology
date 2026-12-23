@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch51_cage_10",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "10.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister did not come out."
+  },
+  {
+   "t": "narrate",
+   "text": "This happens. Ask anyone who has ever opened a cage. The bird inside looks at the open door the way the bird outside looked at the hook: as something that does not make sense. The sky is very large. The cage is the size of a bird. Seed comes in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird sat in the open door with the east wind ruffling her from behind and did not sing. She had sung enough. She sat, and was a bird, and let her sister look at her."
+  },
+  {
+   "t": "narrate",
+   "text": "Feathers gone soft at the edges. A crooked tail from the net. One flight feather snapped and growing back. A smear of gold on the breast from the pillar. Her sister looked for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then her sister hopped once, onto the sill beside her, and pressed against her the way they had in the nest, and the place above the keel stopped aching."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_11"
+  }
+ ]
+}

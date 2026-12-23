@@ -1,0 +1,92 @@
+{
+ "id": "vol9_ch68_east_2",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The van went through the city and stopped and started and stopped. At each stop it grew heavier. Birds know weight; they live by it. A bird that misjudges a branch by the weight of one seed is a bird on the ground with the cats."
+  },
+  {
+   "t": "narrate",
+   "text": "At the market it took two more, and the roof rack sank by the width of a feather."
+  },
+  {
+   "t": "narrate",
+   "text": "The market from a roof rack is a field of blue. The tarps over the stalls go on in every direction like water, patched and puddled and sagging, and through the gaps between them come the smells, one at a time,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way the colors of a flower come one at a time to a bee: fried dough, and blood from the butchers’ row, and the green smell of cut plantain, and under everything the sweet rot of a million crushed petals from the night before."
+  },
+  {
+   "t": "narrate",
+   "text": "The walls of the market were white. The men with the rollers had been at them since before light, and to the people in the aisles below they were white walls, blank, the way walls are supposed to be."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird saw the names."
+  },
+  {
+   "t": "narrate",
+   "text": "The paint was white in the colors people see."
+  },
+  {
+   "t": "narrate",
+   "text": "In the color beyond violet, the one that has no name in any human language, it was thin as mist, and through it the gold names showed the way the veins show in the back of a leaf held up to the sun. Every one."
+  },
+  {
+   "t": "narrate",
+   "text": "Along the whole of the butchers’ wall and the wall behind the fish and the long wall where the man with paint to his elbows had made the pineapple. The men had painted over them in the only colors they could see."
+  },
+  {
+   "t": "narrate",
+   "text": "They had not known there were others."
+  },
+  {
+   "t": "narrate",
+   "text": "At the far end of the market, by the gate where the buses turn, there was a corner with nothing in it. A square of concrete, cleaner than the concrete round it, the shape of a wall of cages that had stood there for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "A few seed husks. A feather, green, from a parakeet who was somewhere else now."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird’s sister looked at the corner and made a small noise, three notes, the little song the Bird Seller whistled in the mornings when he fed them, the one that meant [i]seed[/i] and [i]sit still[/i] and [i]you are mine.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she stopped, in the middle of the third note, as if she had bitten it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_3"
+  }
+ ]
+}

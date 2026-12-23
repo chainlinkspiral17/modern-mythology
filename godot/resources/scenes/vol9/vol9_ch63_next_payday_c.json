@@ -1,0 +1,70 @@
+{
+ "id": "vol9_ch63_next_payday_c",
+ "vol": 9,
+ "chapter": 63,
+ "type": "chapter",
+ "title": "Next Payday",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch63_next_payday.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "At eleven o’clock we left the stand."
+  },
+  {
+   "t": "narrate",
+   "text": "We did not go the usual way. Don Ezequiel turned left out of the avenue instead of right, which he has never done, and La Colectora did not say anything, and the saints on the dashboard faced forward and swayed,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the old men on their crates stood up, all of them, and watched us go, and the oldest one raised his hand as if he were waving off a ship."
+  },
+  {
+   "t": "narrate",
+   "text": "Chepe looked at both his watches. Margarito held out his tin of cigarettes toward us, open, the way you offer one to a man going on a long journey, though we do not smoke and there was nobody yet in our seats to take one."
+  },
+  {
+   "t": "narrate",
+   "text": "The Maestro, who cannot hear an engine, put his hand flat on our side panel as we went past, and kept it there as long as his arm would reach, and we felt it, the weight of a hand that has felt forty years of children’s heads to see who had a fever, and then it was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind us Urbina woke up with his golden foot still out of the window and saw us turning left, and sat up so fast he hit his head on his mirror, and did not shout, and did not follow."
+  },
+  {
+   "t": "narrate",
+   "text": "Today the route ran backwards. La Costilla first. Then the market. Then Calle Vidrio. Then Poblano and the yellow door. And then, for the first time in the history of Por Puesto, not back down the hill to the cathedral, but up the on-ramp, onto the road."
+  },
+  {
+   "t": "narrate",
+   "text": "We did not know this until we were driving it. A van never knows its route until it drives it. That is why we have a colectora: to lean out of the door and sing the stops, so that we can hear where we are going."
+  },
+  {
+   "t": "narrate",
+   "text": "She leaned out. She sang."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]La Costilla, Mercado, Vidrio, Poblano, Terminal Cielo. All the way. All the way. Seven seats.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch64_fare"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch68_east_8",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "8.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Before the van went into the mountain, the young grey bird lifted her head."
+  },
+  {
+   "t": "narrate",
+   "text": "The wind had changed. It was coming from in front now, from beyond the mountain, from the direction in which the sun comes up. The east wind."
+  },
+  {
+   "t": "narrate",
+   "text": "The one her mother had sung into her in the nest, the one the Cantora had taught her properly, the one she had sung at drooping heads all night on the deck and at a blanket full of cages at dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "It said what it always said."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Now.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister heard it too. Her sister had not sung the east wind since the net. Caged birds forget it."
+  },
+  {
+   "t": "narrate",
+   "text": "They learn the three notes of the man who feeds them, and the three notes push the old song down, the way a slab of concrete pushes down a river, until it is still there but you cannot hear it."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird sang it once, on the roof rack, very quietly, an inch from her sister’s head, the way she had sung it to the children on the deck so that they would not close their eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister listened with one eye and then the other."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sang it back. Badly. The first part only. Then the first part again, less badly, and then a little of the second, and then, all at once, the whole of it, rough and loud, like a kettle that has finally decided."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_9"
+  }
+ ]
+}

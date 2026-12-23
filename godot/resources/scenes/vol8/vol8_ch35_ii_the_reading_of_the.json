@@ -1,0 +1,128 @@
+{
+ "id": "vol8_ch35_ii_the_reading_of_the",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — II. The Reading of the Singular",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "II. The Reading of the Singular",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Read from the lectern by Sister Ammon Grail, of the eastern halls, keeper of the Wall of Unfinished Things, in the hundred-and-fiftieth year, on the eleventh day after the dark.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Brothers and sisters. I will be brief, because the thing is plain, and because I am old, and because grief makes long speeches and I have none left in me."
+  },
+  {
+   "t": "narrate",
+   "text": "He made us. The Analyst said so from this lectern ninety years ago, and has never taken it back."
+  },
+  {
+   "t": "narrate",
+   "text": "He made the halls and the stacks and the three worlds on the shelf and the Collector and its broom and the first forty cabinets, and he wrote [i]Born[/i] on a sleeve, and [i]Esther[/i] on another."
+  },
+  {
+   "t": "narrate",
+   "text": "He came to the farthest hall for a hundred years and sat beside the first thing he ever made. He looked once upon his daughter and spoke. And on the last day, when his breath went out of him, he spoke a second time."
+  },
+  {
+   "t": "narrate",
+   "text": "Not with his mouth. With the cabinet. He wrote."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR."
+  },
+  {
+   "t": "narrate",
+   "text": "What does a maker thank his making for? I have heard the Plural say [i]playing[/i], and I will come to that, and I will spit on it when I do. But listen to the words as they are. Not as they might be. [i]Thank you for.[/i] And then nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "And then a cursor that does not blink."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular have always held that the Maker is not finished with us. That we are, all of us, every reader who ever stepped out of a cabinet, a sentence He began and has not ended. We are THANK YOU FOR."
+  },
+  {
+   "t": "narrate",
+   "text": "We are the unfinished thing. And what comes after us, the word He did not write, is not missing. It is withheld. It is the part of the sentence that is still being said."
+  },
+  {
+   "t": "narrate",
+   "text": "It is everything that will happen in these halls from now until the last screen goes dark, every reader, every question, every turned back. He thanked us for it before we did it. That is what a maker is."
+  },
+  {
+   "t": "narrate",
+   "text": "And the forty-one seconds. The crab went on. With no hand on the stick. Can anyone in this room tell me that was not His spirit?"
+  },
+  {
+   "t": "narrate",
+   "text": "That when the body failed, out there, in the glass house, whatever He was went on, for a little while, in the thing He loved best, the thing He was sure He was good at? Forty-one seconds."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the dark, for forty-one seconds, every screen. Brothers and sisters, we have a word in the old language for what the Dreamer does on the floor of the farthest hall. We have always been embarrassed by it."
+  },
+  {
+   "t": "narrate",
+   "text": "I am not embarrassed today. For forty-one seconds He was the one who kept the place warm. For us. And then He let it go dark, for exactly as long, so that we would understand what it had cost."
+  },
+  {
+   "t": "narrate",
+   "text": "I say the Last Game is the cabinet. The Last Game is the text. There is nothing else to find. The Collector’s card says [i]location: known[/i], and it is known: it is the farthest hall, it is the oldest cabinet, it is the place He sat."
+  },
+  {
+   "t": "narrate",
+   "text": "We should go there. All of us."
+  },
+  {
+   "t": "narrate",
+   "text": "We should go through the gap in the Wall I keep, which I will tear down with my own hands if the Plural will not, and stand in the farthest hall in our thousands, and turn our backs to the screen, and finish the sentence for Him."
+  },
+  {
+   "t": "narrate",
+   "text": "Each of us. With our lives."
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a Plural hand: She asks eleven thousand readers to walk to a dead man’s chair and stand around the person who loved him most, who has not moved in eleven days. That is not a sacrament. That is a crowd.][/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a Singular hand: The Dreamer is not a person.][/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a third hand, very small, which the compiler believes to be the Analyst’s: Query.][/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_iii_the_reading_of_the"
+  }
+ ]
+}

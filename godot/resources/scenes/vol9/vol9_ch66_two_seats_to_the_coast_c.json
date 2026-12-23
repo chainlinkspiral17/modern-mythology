@@ -1,0 +1,160 @@
+{
+ "id": "vol9_ch66_two_seats_to_the_coast_c",
+ "vol": 9,
+ "chapter": 66,
+ "type": "chapter",
+ "title": "Two Seats to the Coast",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch66_two_seats_to_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The van came up Calle Vidrio a little before noon, with the boy from the highway in the front seat and the two from the market in the back, and stopped outside our door, and the girl in the doorway sang, [i]Vidrio, Terminal Cielo,[/i] and held out her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "I had money. Miriam put her hand on my wrist."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said. “Let me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She took something out of her coat pocket and held it out to the girl. It was a strip of negative. The last one. Six frames, cut from the end of the eleventh roll, which she had kept back from the professor."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora took it and held it up to the light."
+  },
+  {
+   "t": "narrate",
+   "text": "I could see it from the step. Six small dark frames of the old parade, upside down the way negatives are, people standing on their heads in the night. And in the last frame, at the edge, under a lamp post, a figure in a long coat with no face."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "The one picture I never printed. That’s my fare. And hers."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at the strip for a long time. Then she put it carefully in her pouch, not with the coins, in a separate pocket, the way you put away something that you will need to show to someone else."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote in her exercise book. Two lines. Over her shoulder I saw that there were seven, and the first three were taken, and she wrote on the fourth and fifth, and what she wrote was not our names."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The eyes.[/i] And: [i]The face.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "I sat by the window. I did not wear the scarf. I did not wear the sunglasses."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy in the front turned round and looked at me, the way he looked at me once across the market on the first payday, through a forest of legs, from the height of the fruit stalls, when I smiled at him and he didn’t flinch."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t flinch now either. He had a lollipop in his cheek. He took it out to look at me properly, and put it back."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind us, in the back row, the German’s boy cleared his throat. I knew the sound. I have heard it on the doorstep every fortnight for three years, the sound of a man about to hold out a parcel and look at the doorframe."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not look at the doorframe. He leaned forward and held out, over the back of our seat, half of an arepa in a twist of paper, with mustard on it."
+  },
+  {
+   "t": "narrate",
+   "text": "“For Miriam,” he said. “From my father. For 1981.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam took it in both hands. She held it under her nose for a long time, the way she holds a print up to the window when she wants me to think she can see it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell the German,” she said, “that this does not cover the interest.” And she ate it, all of it, in the back of a van, in her good coat, with mustard on her chin, which I wiped off with my thumb, and which I will remember, I think, longer than the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Miriam took my arm and said, “Now. Tell me everything. All of it. From the beginning. Start with the street.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And I did. The van went up through the city and I described it to her, every corner, every shop, every face in every doorway looking up at the van as it passed,"
+  },
+  {
+   "t": "narrate",
+   "text": "the white walls with the ghosts of gold under them, the photographs on every lamp post, the laundromat window behind us, where an Australian woman still stood with her hand on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "I described it to her the way you describe a place you are leaving, which is to say, more carefully than you ever looked at it while you lived there."
+  },
+  {
+   "t": "narrate",
+   "text": "A man in a vest on a balcony, shaving, with a towel round his neck, who stopped with the razor at his throat and watched us go by and then raised it like a glass."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman at the corner of Vidrio and the steps who sells single cigarettes and has sold them there since before I came, sitting on her stool with her hands in her lap and nothing to sell, because everyone had bought everything last night."
+  },
+  {
+   "t": "narrate",
+   "text": "A dog asleep on the strips of the peeled billboard by the clinic, the face of the new road in long torn ribbons under it, my face, the one they made, with a dog asleep on it, which made Miriam laugh so much she had to take her glasses off."
+  },
+  {
+   "t": "narrate",
+   "text": "The clinic doors standing open. The small shoes on the steps, still there, in pairs, neater than anyone had ever arranged anything in that building. A boy on a roof with a kite made of a ministry poster. Bunting in the gutters."
+  },
+  {
+   "t": "narrate",
+   "text": "A man sweeping up rose petals into a dustpan and tipping them very carefully into a carrier bag, as if he meant to take them home and plant them."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Slower. You’re rushing the dog."
+  },
+  {
+   "t": "narrate",
+   "text": "So I went back to the dog."
+  },
+  {
+   "t": "narrate",
+   "text": "She listened with her face turned to the window, as if the light on it were the sea."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch67_binding"
+  }
+ ]
+}

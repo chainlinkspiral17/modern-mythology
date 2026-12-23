@@ -1,0 +1,484 @@
+{
+ "id": "vol9_ch44_forty",
+ "vol": 9,
+ "chapter": 44,
+ "type": "chapter",
+ "title": "Forty",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch44_forty.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Forty",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "RUTA 99. HOMECOMING SHOW. CANCELLED. (Reason: fever. Also: life.)"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart’s text came at noon on the ninth day, while Timtam was asleep across the back seat of La Tia in the yard behind the laundromat with his mother’s guitar on his chest. It had a full stop at the end, like a man signing for a parcel."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Yellow door, Poblano. Brass hand. Come alone. Bring nothing you’d mind losing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He read it three times. Then he got up and went into the laundromat, where his mother was folding sheets with the radio on, and kissed her on the top of the head, and asked her whether two men in white shirts had been back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Every day,” she said. “Very punctual. I’ve started leaving them a chair.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the window."
+  },
+  {
+   "t": "narrate",
+   "text": "On the pavement opposite, against the wall of the shuttered locksmith’s, there was a folding chair from the laundromat, the green one with the split seat that customers sat on to wait for the spin, and on the chair, with a saucer over it against the flies, a glass of water."
+  },
+  {
+   "t": "narrate",
+   "text": "“They don’t sit,” said his mother, shaking out a sheet with a crack like a sail. “Two days now. They stand next to it. But at about eleven one of them lifts the saucer and drinks the water and puts the saucer back. Every day."
+  },
+  {
+   "t": "narrate",
+   "text": "I find the glass empty when I bring it in.” She folded the sheet in half, and half again, corners to corners, the way she had folded sheets for thirty years in a city where nobody else folded anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“You have to be polite to people who are trying to frighten you, darling. It’s the one thing they can’t stand. It makes them feel like customers.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Ma.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” She put the sheet on the pile. She did not look at him. “I know. Go and see your friend.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He had been home a day and a half. The tour had died on the old road through the green, the fever coming up the mountain after them town by town until there was nowhere left to play that wasn’t lying down,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Yaya had turned La Tia round at a place where the jungle came right down over the asphalt like a hand over a mouth and driven them back to the city without stopping, eleven hours, while Lázaro slept and Timtam sat in the door with the guitar and watched the green go past."
+  },
+  {
+   "t": "narrate",
+   "text": "They had seen things on that road he had not told anyone. Concrete bowls in the forest, a chain of them going down the hill, one full of something white and one full of bees. He had taken photographs."
+  },
+  {
+   "t": "narrate",
+   "text": "The bowls were not in the photographs. He had decided, somewhere around the ninth hour, that he would tell nobody about the bowls until he knew which song they belonged in."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come home to a city with its eyes too bright and his mother leaving water out for the men who were watching her, and twelve unanswered calls in his phone, all of them his own."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Bring nothing you’d mind losing, so he brought nothing, except that he could not leave the house without a can in his jacket any more than his mother could leave it without a peg in her pocket, so he brought a can of red, three-quarters full, which rattled when he walked."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked. It was twenty minutes from Calle Vidrio to Poblano through the market quarter, and he took the way that went past his walls, because he always did, the way some men take the way that goes past the houses of women they used to love."
+  },
+  {
+   "t": "narrate",
+   "text": "He passed them in order. Behind the butchers’ row, the pineapple in sunglasses smoking a cigar: white now, a long white rectangle, the city’s primer so fresh it still smelled."
+  },
+  {
+   "t": "narrate",
+   "text": "On the side of the electricity substation at the bottom of Calle Sebo, a jaguar in a bus conductor’s cap punching tickets for a queue of skeletons: grey,"
+  },
+  {
+   "t": "narrate",
+   "text": "painted out in municipal grey two years ago, though if you stood at the right angle in the late afternoon you could still see the jaguar’s cap coming up through the grey like a bruise."
+  },
+  {
+   "t": "narrate",
+   "text": "On the back of the bus shelter by the money changers, the words NOBODY SLEEPS ON PAYDAY in letters made of sleeping dogs: gone, not painted but scraped, someone had taken the trouble to scrape it."
+  },
+  {
+   "t": "narrate",
+   "text": "On the long wall of the old cigarette factory, his biggest, eleven meters of mermaids in hairnets rolling cigars on their thighs: white, and over the white somebody else, some kid, had already started a tag, a single blue letter like the first word of an answer."
+  },
+  {
+   "t": "narrate",
+   "text": "On the steps of the Plaza of the Liberators, on the risers, one word on each of forty steps so that you could only read it walking up: painted over in forty different colors, because the city had run out of grey that week and used whatever was in the depot."
+  },
+  {
+   "t": "narrate",
+   "text": "That was his whole career, if you laid it end to end. A street of white rectangles. A gallery nobody could see."
+  },
+  {
+   "t": "narrate",
+   "text": "And every one of them was still there, he believed, under the white, the way a word you have crossed out is still there, the way a debt you have paid is still there in the book with a line through it."
+  },
+  {
+   "t": "narrate",
+   "text": "So they have to, he had said to a kid on a bumper. He had meant it. He was less sure, this morning, who [i]they[/i] were."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The professor’s house was dark inside and smelled of glue and candle smoke and old paper. The woman who let him in had ink on her fingers and the look of someone who had not slept since payday. She did not tell him her name."
+  },
+  {
+   "t": "narrate",
+   "text": "She took him down a hall of books into a kitchen where a pot of coffee was going on the stove, and a foreigner with a pencil behind his ear was writing in a notebook at the table without looking up,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Stuttgart was sitting with his back to the wall and a satchel strapped across his chest, looking exactly as he had looked at nine years old when they were both caught on the ironmonger’s roof."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at each other."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "You didn’t call back."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I was in Kalb’s office in the dark. Committing a crime."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Twelve times.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I counted.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam sat down across from him. The foreigner wrote something. Timtam looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s writing everyone down,” said the woman, pouring coffee. “It’s what he does. You get used to it.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart told it from the beginning. The boxes that weighed too much. The queue of children. Dra. Benavides and the reagent the color of the orange flags. The boy on the board who kept his pill in his strap."
+  },
+  {
+   "t": "narrate",
+   "text": "The swept ground under La Costilla. Kalb’s green folder: [i]community stabilization prior to clearance. Payment per kilo.[/i] The white business cards."
+  },
+  {
+   "t": "narrate",
+   "text": "He laid the phone on the table and swiped through the photographs, page after page, the Vialsol logo at the top of every one."
+  },
+  {
+   "t": "narrate",
+   "text": "He told it badly. He told it the way he wrote his logs, in short lines with the times in, and no adjectives, so that the worst things came out flattest. [i]Sixty children. One pill each.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Watched swallowing.[/i] Timtam found he had stopped breathing at the part about the queue, and had to start again on purpose, like a swimmer."
+  },
+  {
+   "t": "narrate",
+   "text": "At the part about the boy on the board, he put his cup down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Torso,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“No legs. Wrapped hands. Chin out like he’s about to bite the weather.” Timtam held his hand flat above the table at the height of a skateboard. “He rode my bumper. Day three."
+  },
+  {
+   "t": "narrate",
+   "text": "Six blocks down Calle Vidrio at forty, holding on with one hand, the happiest thing I ever saw. He asked me about the place. La Tierra de Leche y Miel. He made me promise to ask in eleven towns.” He swallowed. “I asked in four."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the fever.”"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He made me promise too. That was his price. For the pill."
+  },
+  {
+   "t": "narrate",
+   "text": "“He charges everybody.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He charges everybody the same thing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at each other across the table, two men who had both been hired by the same boy for the same wage, and neither of them had been paid, and neither of them had asked to be."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart swiped to the next photograph. [i]Payment: per kilo.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at it for a long time. He was thinking of his mother’s scale. Not the kitchen one."
+  },
+  {
+   "t": "narrate",
+   "text": "The big one in the laundromat, by the door, flat and steel and dented, on which every bag of washing that came into the shop on Calle Vidrio was set down and weighed before it was taken,"
+  },
+  {
+   "t": "narrate",
+   "text": "because a service wash was charged by the kilo, it always had been, it was on the sign in his mother’s handwriting with a little drawing of a sock. He had grown up sitting on that scale."
+  },
+  {
+   "t": "narrate",
+   "text": "When he was four she used to weigh him on it every payday and write it on the wall by the door, in pencil, with the date, until the wall was a column of small numbers going up, and when the landlord made her paint it she had cried, and then made him stand against the fresh white and started again."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody, somewhere in this city, had a column of small numbers too."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who signs it,” he said. His voice came out strange. “Who signs for the kilos.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Ramos. The doctor. Dr. R.” Stuttgart turned the phone face up so that it lay between them like a plate. “And Kalb supplies. And I carried. Every box. I carried every one of them up that hill on the back of my scooter."
+  },
+  {
+   "t": "narrate",
+   "text": "Your scooter.” He said it very flat, like a weight read off a dial. “Twelve years of fortnights paying you back for the thing I carried them on.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody said anything. At the stove the woman stood very still with the coffee pot in her hand. At the end of the table the foreigner had stopped writing, and then, as if he could not help it, started again."
+  },
+  {
+   "t": "narrate",
+   "text": "After that Timtam did not speak until Stuttgart had finished. Outside, very faintly, from somewhere down in the city, there came the sound of drums, though there was no parade."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "What do you want from me."
+  },
+  {
+   "t": "narrate",
+   "text": "“Walls.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody will print this,” said Stuttgart. “The newspapers belong to people who belong to Vialsol. The radio belongs to the ministry."
+  },
+  {
+   "t": "narrate",
+   "text": "If I give it to the police, the police will give it to the men with the business cards, and they’ll give me a bed at the clinic.” He turned the phone face down. “But there isn’t a wall in the market quarter you haven’t painted."
+  },
+  {
+   "t": "narrate",
+   "text": "And every time the city paints over you, you paint again. You said it to me once, when we were fifteen. [i]So they have to.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I said it to a kid on a bumper last week.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then it’s still true.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It was true about a pineapple.” Timtam pushed his chair back on two legs, the way he had in school when a teacher asked him something he could answer. “A pineapple is a misdemeanor, man."
+  },
+  {
+   "t": "narrate",
+   "text": "A pineapple costs you a night in the cells and a speech from the sergeant about public order. This isn’t a pineapple. This is names.” He let the chair down. “They’re outside my mother’s shop. Every day. She’s leaving them water.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m the reason they’re there.” Stuttgart did not look away. “I told you that in Los Caños and you hung up on me. They’re there already. They’ll be there whether you paint or not."
+  },
+  {
+   "t": "narrate",
+   "text": "The only question is whether they’re standing outside a laundromat because of something nobody knows, or because of something everybody knows.” He turned the phone over again, face down. “Men like that are brave about secrets."
+  },
+  {
+   "t": "narrate",
+   "text": "They are not brave about walls.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at the face-down phone. He thought of the chair on the pavement with the saucer on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought of his mother folding a sheet corner to corner, saying [i]you have to be polite to people who are trying to frighten you[/i], and knew, the way you know the next chord, that she would say yes."
+  },
+  {
+   "t": "narrate",
+   "text": "She would say it before he finished asking. She had left a boy on a boat once because he was boring. She had never in her life been frightened of anything that wore a collar."
+  },
+  {
+   "t": "narrate",
+   "text": "“If I paint it,” he said, “it has to be all of them. Not one wall. Not a statement. You do one wall, they paint it out by lunch and nobody remembers. You do every wall in the city in one night, they can’t paint fast enough."
+  },
+  {
+   "t": "narrate",
+   "text": "They run out of grey. They have to use whatever’s in the depot.” He was talking faster now, the way he did when a song was coming. “And it can’t be in my writing. Everybody knows my writing. It has to be in theirs.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s what I said.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You said walls. I’m saying a tour.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam drank his coffee. It was terrible coffee. It was the best coffee he had ever had."
+  },
+  {
+   "t": "narrate",
+   "text": "“Forty,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart blinked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Forty,” said Timtam again. “That’s my price. The forty you owe me. Or I owe you. Whichever it is.” He set the cup down. “I’ve been carrying that forty for twelve years. Pay me the forty and I’ll paint every wall in Por Puesto.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked at him for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he reached into his pocket and took out his wallet, which was very thin, because it was the ninth day of the fortnight and it was always very thin on the ninth day, and counted out the notes. Twenty. Ten. Five. Five coins."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "He laid them on the table between them, in a little pile, beside the face-down phone."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at the pile."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he picked it up and folded it in half and put it into the pocket of Stuttgart’s shirt, the left one, over his heart, and buttoned the pocket closed with two fingers, the way you’d button a child’s coat."
+  },
+  {
+   "t": "narrate",
+   "text": "“Keep it,” he said. “I don’t want to be square with you. If we’re square we’ll have nothing to talk about.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put his hand over the pocket. For a moment, Timtam thought he was going to cry, and was terrified, because in twenty years he had never seen it and did not know what he would do."
+  },
+  {
+   "t": "narrate",
+   "text": "But Stuttgart only breathed out, long, the way his father breathed out after closing the grill for the night."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing you give is a gift,” said Stuttgart, very quietly."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s right,” said Timtam. “It’s a loan. You owe me.” He stood up. “Now get me something to paint from. I’m not painting phone screenshots. Nobody reads phone screenshots. They have to look like the real thing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The woman at the stove turned round."
+  },
+  {
+   "t": "narrate",
+   "text": "“They will,” she said. “Give me two nights and a darkroom.”"
+  },
+  {
+   "t": "narrate",
+   "text": "At the table the foreigner stopped writing for the first time and looked up at all three of them, and Timtam saw on the page in front of him, in pencil, under a date, the words: [i]Two seats. Settled.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch44_forty_b"
+  }
+ ]
+}

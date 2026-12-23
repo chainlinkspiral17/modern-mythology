@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch57_page_seven",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE SEVEN",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE SEVEN",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. BIG PANEL. THE FLAT SHIRT CLIMBS UP ONTO THE FLATBED. YAYA STOPS DRUMMING. LÁZARO STOPS. THE MUSIC DIES. THE CROWD AROUND THE TRUCK GOES SILENT AND STARES."
+  },
+  {
+   "t": "narrate",
+   "text": "FLAT SHIRT: Get off the truck."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. TIMTAM DOESN’T MOVE. HE LOOKS AT THE MAN. HE LOOKS AT THE CROWD."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Here is the thing nobody tells you about a crowd."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: It’s waiting for someone to tell it what it is."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. CLOSE ON THE FLAT SHIRT’S FACE. NOT CRUEL. WORSE. BORED. A MAN DOING A JOB HE HAS DONE IN A HUNDRED STREETS. THERE IS A LITTLE ROAD-AND-SUN PIN ON HIS COLLAR, AND A PIECE OF THE MARKET’S GOLD PAINT ON HIS SHOE THAT HE DOESN’T KNOW ABOUT."
+  },
+  {
+   "t": "narrate",
+   "text": "FLAT SHIRT: (small, almost kind) Nobody’s listening to you, son. They’re listening to the drums."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. TIMTAM TURNS TO THE CROWD AND HOLDS THE GUITAR OUT AWAY FROM HIM, BY THE NECK, LIKE A MAN HOLDING UP A FISH HE HAS CAUGHT."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: He wants us off the truck!"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. THE CROWD. A BEAT. EVERY FACE IN CARNIVAL PAINT LOOKING AT THE FLAT SHIRT."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_eight"
+  }
+ ]
+}

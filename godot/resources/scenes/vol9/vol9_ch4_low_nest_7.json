@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch4_low_nest_7",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "After dark a man came up the path with a lamp and a long yellow tape, and measured the distance from the edge of the grove to the trunk of the Mother’s Tree, and wrote it down, and went away."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris watched him. She did not know what measuring was. She knew it was the opposite of singing."
+  },
+  {
+   "t": "narrate",
+   "text": "Far below, in the valley, the drums of the parade kept on and on, and the city lights lay in the dark like spilled seed, and somewhere among them, the Cantora had sung, a van was waiting for its sixth fare."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris put her head under her mother’s wing, where it smelled of dust and old feathers and something older than both, and slept, and did not dream, because birds of her age do not yet know that there is anything to dream about."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch5_wrapper"
+  }
+ ]
+}

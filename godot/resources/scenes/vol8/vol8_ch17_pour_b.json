@@ -1,0 +1,561 @@
+{
+ "id": "vol8_ch17_pour_b",
+ "vol": 8,
+ "chapter": 17,
+ "type": "chapter",
+ "title": "The Pour",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch17_pour.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "Then who’ll do the work?",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "“The dead are doing it.”"
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "The dead can’t lift anything. You’ve seen. Their hands go through."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "I know. That’s the last part. I’m still writing the last part."
+  },
+  {
+   "t": "narrate",
+   "text": "The last part was a word."
+  },
+  {
+   "t": "narrate",
+   "text": "She found it in the log. She’d been reading it on the nights she couldn’t write, sitting on the steps of number two with the brass lamp beside her while Katarin did her rounds,"
+  },
+  {
+   "t": "narrate",
+   "text": "the whole log from the board cover forward, all the columns of zeros in the same hand, Hedda Varga’s hand, and later Katarin’s, and the lines above the signatures. [i]One man on the steps. Not ours.[/i] Hundreds of pages of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Thousands. And somewhere in the middle, in Hedda’s hand, a line Ines read and then read again."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He said: I never wrote that part either.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She closed the log. She thought about the foreman, Gregor, whom she’d never met, who had stood at the bars every evening of his life with a key on a bootlace waiting for an order that never came."
+  },
+  {
+   "t": "narrate",
+   "text": "Who had opened the gate himself, finally, with his own hand, and stood beside it all night, and found that the men still wouldn’t cross, because he didn’t have the word. Because nobody had given him the word to give."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened the notebook to a clean page and wrote it. One word, in the engine’s script, under the gate, where the order would have been."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went and stood at the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "It was six o’clock. The whistle went, up out of the ground behind her, and every dog in Ravensway lay down. The doors opened on Tannery Street."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men came up the hill with their pails, old men, most of them, and a few young ones who’d been raised to it, Emil among them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the dead walked in their midst, and they all came up to the open gate in their one cloud of breath and stopped on the line in the road where the bars would have shut."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines stood on the other side of the line. Inside. In the yard. With the notebook in her hand and the cars of ore and coke behind her and the long dark roof of the casting house and the seven stacks against the sky."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the men."
+  },
+  {
+   "t": "narrate",
+   "text": "“Come in,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the word. That was all it was. Nobody had ever said it. A hundred years of men walking up to a gate every evening of their lives and standing there, and nobody had ever stood on the other side and said it. Not the owner."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the foreman with his key. They had all stood on the outside with the men, looking in, waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "The men looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Emil Halasz stepped over the line."
+  },
+  {
+   "t": "narrate",
+   "text": "He did it the way his grandfather Pavel had tried to, nearly seventy years before, with his toes on it, and then not stopping. He stepped over and stood in the yard beside her."
+  },
+  {
+   "t": "narrate",
+   "text": "And behind him old Gyula Mráz, who was eighty and had stood at that gate since he was a boy, put one boot over the line, and stood there swaying, and then the other. And then the rest of them."
+  },
+  {
+   "t": "narrate",
+   "text": "They came in. All of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men of Ravensway with their pails, over the line and into the yard, past her, down between the dead cranes, toward the casting house where the dead had gone every night for nearly sixty years ahead of them."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t run. They walked the way they always walked, in step, in one cloud of breath. But they walked in."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines stood at the gate and watched them go and didn’t know until Emil came back and took her arm that she was shaking."
+  },
+  {
+   "t": "narrate",
+   "text": "They lit number two first."
+  },
+  {
+   "t": "narrate",
+   "text": "She had chosen it. She hadn’t told anyone why. It was the furnace on whose steps the owner had sat, the one he’d asked about on the first night, Katarin said her mother had told her. [i]Is it on? I wanted something to be warm.[/i] So they lit number two."
+  },
+  {
+   "t": "narrate",
+   "text": "It took the living men and the dead men together. That was the thing she’d written in the last part, under the word, the thing she hadn’t been sure would work. The living couldn’t do it alone; they’d never learned."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead couldn’t do it alone; their hands went through."
+  },
+  {
+   "t": "narrate",
+   "text": "But a living man standing where a dead man stood, putting his hands where the dead man’s hands were, doing what the dead man’s hands did, a quarter of a beat behind, the way you follow someone dancing, could lift. Could tip."
+  },
+  {
+   "t": "narrate",
+   "text": "Could turn the wheel. Ines watched it happen and had to sit down on the floor plates."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil at the charging door with his dead grandfather Pavel beside him, the old man pale as the floor with his neck straight and his face a question, Emil’s hands following his, the shovel coming up full, going in."
+  },
+  {
+   "t": "narrate",
+   "text": "Gyula Mráz at the blower with his dead brother. The Cerny boy in his Sunday suit, nine years old forever, standing on a crate beside his own grandnephew, showing him how to watch the color through the peephole."
+  },
+  {
+   "t": "narrate",
+   "text": "Number two caught at midnight."
+  },
+  {
+   "t": "narrate",
+   "text": "She would remember the sound most. Not the roar, though it roared. A deep breath. A long low intake, like the furnace had been holding its breath for a hundred years and had finally let it go and taken another. And then the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "It came across the floor and hit her in the face and she put her arm up, and the cold of the floor, the cold that had come up through the boots of three generations of Vargas, the cold of a place that had been hot and stopped, went out of the plates under her like water out of a drain."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin Varga stood at number five with the brass lamp in her hand and the log on its string beside her and her face lit orange from the side. She was crying."
+  },
+  {
+   "t": "narrate",
+   "text": "She held the lamp up to the dial on number two, though she didn’t need to, though the whole shed was bright as noon now, and the needle had lifted off its pin and was climbing, and she read it out loud in her low voice with the sag in it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Six hundred,” she said. “Seven hundred. Eight.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote it in the log. The first number in it that wasn’t zero."
+  },
+  {
+   "t": "narrate",
+   "text": "The pour was at four in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "They tapped number two into the big ladle on the rail and ran the ladle down the length of the shed on its wheels, slowly, the living and the dead walking under it together, to the pit. The pit where the gray men stood."
+  },
+  {
+   "t": "narrate",
+   "text": "Hundreds of them, in their rows, facing north. Facing the gate. Ines had done the sums the way Hedda Varga had once done them on the back page of the log."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been turning their heads a notch every evening for more than ninety years. They had passed the gate long ago. They had been looking at the town for decades."
+  },
+  {
+   "t": "narrate",
+   "text": "She had wondered all along what would happen to them. She had not written it. She had decided, after many nights sitting on the rim with the notebook in her lap, that it wasn’t hers to write."
+  },
+  {
+   "t": "narrate",
+   "text": "The ladle stopped over the pit. Emil and his grandfather were at the wheel."
+  },
+  {
+   "t": "narrate",
+   "text": "The light of the iron in the ladle came up over the rim and fell into the pit on the gray men’s smooth faces, all of them, all at once, and every one of them, all the hundreds, turned its head toward the light."
+  },
+  {
+   "t": "narrate",
+   "text": "The way a sunflower turns."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "Pour."
+  },
+  {
+   "t": "narrate",
+   "text": "They turned the wheel. The ladle tipped."
+  },
+  {
+   "t": "narrate",
+   "text": "The iron came out over the lip in a thick bright rope, white at the center and orange at the edges, the color of nothing in Ravensway, the color of the inside of the sun, and fell into the runner, and ran, and found the first mold."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead men let go."
+  },
+  {
+   "t": "narrate",
+   "text": "All of them. At once. The ones at the wheel, the ones at the blower, the ones on the rails, the Cerny boy on his crate. Ines saw it go through them the way the swaying went through the church. They stopped. Their hands stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood up straight in the light of the pour, every dead man in the casting house, and looked at their hands, as if they had just noticed them."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they laid down whatever they had been holding, the shovels and the hooks and the nothing, gently, on the floor plates."
+  },
+  {
+   "t": "narrate",
+   "text": "And then they walked out."
+  },
+  {
+   "t": "narrate",
+   "text": "They walked past her toward the great doors at the end of the shed, in their good coats and their work clothes and the boy in his Sunday suit, not hurrying, the way men walk at the end of a shift, and the living men stood at their places in the blaze and watched them go."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody called after them. Nobody said anything. It was Ravensway."
+  },
+  {
+   "t": "narrate",
+   "text": "They went out through the doors into the yard, and through the yard, and through the open gate, and down the hill, and Ines ran to the doors and stood in them with the heat on her back and watched them go down Tannery Street in the gray before dawn,"
+  },
+  {
+   "t": "narrate",
+   "text": "past the houses where their places were set, past the pump, across the rail yard, and down the bank to the river, and into it."
+  },
+  {
+   "t": "narrate",
+   "text": "They walked into the river. The tea-colored river. They walked in up to their knees, their waists, their shoulders, and went on walking, slowly, toward the bend, and the river closed over them one by one without a ripple, and was the river."
+  },
+  {
+   "t": "narrate",
+   "text": "In the pit behind her the gray men stood in the light of the pour with their faces turned up. They were smooth again. All of them. Every face that had been worn on one of them was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in their rows, hundreds of them, as finished as they had ever been, which was not at all, and the iron ran in the runners between them, and they didn’t burn. They watched it go by."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all the dead went. One stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines found that out at dawn, walking back to Cinder Row through a town where the lamps were bright and the air was warm for the first time in anyone’s memory and smelled like a struck match, like a church after the candles go out."
+  },
+  {
+   "t": "narrate",
+   "text": "She passed Katarin’s house on Tannery Street. The window was lit. She looked in."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin was at the table with her hands around a cup. Emil was in the doorway with soot on his face."
+  },
+  {
+   "t": "narrate",
+   "text": "And across from Katarin, in his chair, with his hands folded on the wood beside a plate he would never touch, sat Pavel Varga, pale as the floor, with his face a question."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines went in. She didn’t knock. Nobody in Ravensway knocked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why didn’t he go?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin looked up at her. She had stopped crying. She looked very old and very tired and very calm."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” she said. “He came in an hour ago. He sat down. Mama went. I saw her go, she went with the others, she went in the river. She didn’t look back. He came home.” She looked across the table at her father."
+  },
+  {
+   "t": "narrate",
+   "text": "“He was the first. Maybe he wants to be the last.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Pavel Varga lifted one hand off the table and laid it flat on his chest and held it there."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped the whistle in the ninety-fifth year."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no reason for it after the pour. The foundry ran now."
+  },
+  {
+   "t": "narrate",
+   "text": "It ran on shifts, real ones, with living men, days and nights, and they came and went by the water-tower clock, and the whistle went off at six every evening in the middle of everything for no reason at all, and the dogs lay down in the middle of the street with carts coming."
+  },
+  {
+   "t": "narrate",
+   "text": "She climbed up to it one afternoon on the iron ladder on the side of the boiler house and found it in the notebook, a single line in the engine’s script, Dean’s oldest line, written before anything else in Ravensway, before the river or the stacks or the men."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]At six, call them.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at it for a long time. Then she drew a line through it."
+  },
+  {
+   "t": "narrate",
+   "text": "That evening at six the whistle didn’t go, and the dogs of Ravensway stood up in the street and looked around, puzzled, wagging, as if somebody had called them and then changed their mind."
+  },
+  {
+   "t": "narrate",
+   "text": "She married Emil Halasz that summer, in the church, under the six smooth girls and the one whose face had been gouged out and worn smooth again by a century of women’s fingers. Katarin sang. The congregation swayed."
+  },
+  {
+   "t": "narrate",
+   "text": "Pavel Varga sat in the last pew, alone, and when Katarin took the low note at the end and held it, he stood up, and laid his hand on his chest, and held it there until the note was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "She had made a choice the first night, the same night she made the body sleep when she left. She had written it in the notebook before she knew why. [i]The builder’s body ages with theirs.[/i] Dean had never done it."
+  },
+  {
+   "t": "narrate",
+   "text": "Vane had told her so, giggling, on the riverbank. [i]He never got older in here. Not one day. He didn’t want to stay.[/i] She had wanted to stay. She hadn’t known that until she wrote it."
+  },
+  {
+   "t": "narrate",
+   "text": "She was thirty-three when she came in."
+  },
+  {
+   "t": "narrate",
+   "text": "In the hundred and fifth year of Ravensway she was fifty by her body and the town’s calendar, and outside, on Division Street, in the rain, she was thirty-seven, and her mother in Fall River called every Sunday and asked why she sounded so tired."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister’s name was Graça. Ines had never said it in Ravensway."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it to Emil in the hundred and tenth year, at night, in the bed in the narrow room on Cinder Row, which had become their room, with the tin lamp on its hook by the door that nobody touched and the other light,"
+  },
+  {
+   "t": "narrate",
+   "text": "the searching one, moving low through the dead buildings across the yard where it had moved every night for twenty-four years and still moved, though the foundry ran and the dead were gone."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "She was seven. I was twelve. It was a spring when the river came up. The Taunton. We weren’t supposed to go near it. We went to see. She went too close. That’s all. That’s the whole story. It doesn’t take long."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil didn’t say anything. He was a Ravensway man; he knew how to not say anything. He put his hand flat on her chest and held it there."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "I keep thinking about the woman with the lamp. Marta. Your mother told me. I keep thinking about her going in there every night for nineteen years. And her lamp still going. I could stop it, you know. I found it in the notebook."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "It’s three lines. I could stop it in a minute."
+  },
+  {
+   "t": "narrate",
+   "text": "“Will you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ines looked at the dark ceiling."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said. “My mother still sets a place. Did I tell you that? Every Easter. In Fall River. A plate, a glass. Twenty-six years.” She laughed, and it hurt. “I used to think it was the saddest thing in the world."
+  },
+  {
+   "t": "narrate",
+   "text": "Now I’m in here. Now I think it’s just what people do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She logged out the last time in the hundred and thirtieth year."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t decide to. It was Emil’s death that decided it, the winter before, in the bed in the narrow room, quietly, with his hand on her chest. He did not get up out of the ground behind the water tower. Nobody did, anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had since the pour."
+  },
+  {
+   "t": "narrate",
+   "text": "She buried him, and stood at the grave with Katarin’s grandchildren and her own, and the choir sang, a new choir, young women who had never known a time when the dead sat at tables, and they swayed, and she swayed with them, seventy-four years old, and she thought: [i]I can’t do this one again.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I can’t stay for this one.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Pavel Varga was still at the table on Tannery Street. He would be, she thought, a long time yet."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the casting house on her last night. It was running."
+  },
+  {
+   "t": "narrate",
+   "text": "Number two was roaring, and number four, and the living men were at the charging doors and the blowers in the heat and the noise with their own hands, a night shift, a real one, the first the place had ever had that wasn’t a vigil."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody looked at her. She was an old woman with a notebook. She walked down the floor past the furnaces to the steps of number two and sat on them, where the owner had sat with his thermos,"
+  },
+  {
+   "t": "narrate",
+   "text": "where Vane had sat for half a century as a gray man made of what the owner left, where Hedda Varga had sat with her lamp eating an onion out of newspaper, waiting for the light."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened the notebook. She turned to the twenty pages, the pour, the letter she’d written in English in her own hand to someone who’d never seen it and never would. She tore them out, very carefully, along the spine."
+  },
+  {
+   "t": "narrate",
+   "text": "She folded them and put them inside her coat."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she closed her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened them on Division Street, in the dark, in the rain, in a chair, with the band still on her forehead and the gray box warm on the desk and a mug of tea gone cold on the desk beside her, and her phone buzzing on the floor where it had slid off her lap."
+  },
+  {
+   "t": "narrate",
+   "text": "She was forty-three years old. It was a Tuesday in 2037. She had been gone, the clock on the stove said, for six hours."
+  },
+  {
+   "t": "narrate",
+   "text": "She picked up the phone. It was the pharmacy. A refill. They needed to confirm her number."
+  },
+  {
+   "t": "narrate",
+   "text": "“Can you give me the number on the account?” said the voice."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines opened her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat in the dark with the phone to her ear and the rain on the window and she reached for it, her own number, the one she’d had since she was nineteen, and found the shelf."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ma’am?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” she said. “Give me a second.” Her voice was an old woman’s voice. She heard it. She cleared her throat."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the dark window, at her own reflection in it, a woman of forty-three with a face that had been seventy-five five minutes ago and a husband in the ground behind a water tower in a town that ran on the end of a gray stick in a drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” she said again. “I’ve been away. I’ve been away a long time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The folded pages were not in her coat. She had known they wouldn’t be."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat for a long time with the phone in her lap after the pharmacy hung up, and then she got up and found a pen, and sat at the kitchen table, and began, from memory, in English, in her own hand, to write them out again. A pour."
+  },
+  {
+   "t": "narrate",
+   "text": "A river that comes up in the spring. A girl who goes too close. A woman with a lamp who looks for her every night and will not stop."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know yet that it would take her nine years, or that it would have a number on the end of it and a credit line with Dean’s name in it, small, after hers. She only knew that it was the inside of something, and that somebody had to write it down."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch18_last_ghost"
+  }
+ ]
+}

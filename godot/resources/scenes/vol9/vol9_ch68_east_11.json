@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch68_east_11",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "11.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "This is the direction she first walked."
+  },
+  {
+   "t": "narrate",
+   "text": "When she was too small to fly, when she was a ball of grey down at the foot of the Mother’s Tree, before the boy and the highway and the cage and the parade, she had walked. Everybody forgets that about birds."
+  },
+  {
+   "t": "narrate",
+   "text": "Before they fly, they walk, and the first direction a young bird walks is always the direction the wind comes from, because she is trying to get her face into it."
+  },
+  {
+   "t": "narrate",
+   "text": "She had walked east."
+  },
+  {
+   "t": "narrate",
+   "text": "East had always turned out to be a fence. She had gone east and east and east as a chick and come back, every time, to the low nest, because there was always something in the way, a fence, a road, a man with a yellow tape."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora had gone west. Everyone in the grove went west in the end, or down, or into the leaves. Nobody went east."
+  },
+  {
+   "t": "narrate",
+   "text": "East was where the people in the first song had come from, walking, over the mountain, to sit down by the lake and weep."
+  },
+  {
+   "t": "narrate",
+   "text": "She flew east now, up over the green shoulder of the mountain, through cloud, out into the light on the other side, where there was a slope of jungle going down and down, and at the bottom of it,"
+  },
+  {
+   "t": "narrate",
+   "text": "flat and blue and endless and moving, something she had never seen in her life and recognized at once, because every bird has it inside her already, in the place above the keel, waiting."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_12"
+  }
+ ]
+}

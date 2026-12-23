@@ -1,0 +1,88 @@
+{
+ "id": "vol9_ch4_low_nest_3",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the afternoon the Cantora came back from the city."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora was the oldest bird in the grove and the only one who went down into the valley on purpose. She came back smelling of diesel and fried dough."
+  },
+  {
+   "t": "narrate",
+   "text": "She landed three branches up and sang what she had seen, the way the old ones do, so that the young would know the world before they had to meet it."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang a white van at a stand with saints on its dashboard. She sang a girl leaning out of a door, singing places."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang a boy who moved on his hands, and a woman whose face made the pigeons lift, and a man carrying books that were not his. She sang the word [i]payday[/i], which meant nothing to birds, and the word [i]fortnight[/i], which meant less."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris did not understand any of it. She listened anyway. It was the first song she had ever heard that was about people, and she noticed that it had a hole in it, a place where the Cantora stopped and started again, like a nest with one egg missing."
+  },
+  {
+   "t": "narrate",
+   "text": "When the Cantora sang, her throat swelled and the feathers along it lifted and caught the light, and in the light Gris saw colors that had no names,"
+  },
+  {
+   "t": "narrate",
+   "text": "the colors the treetops made when the flocks crossed over them, and the colors ran out of the old bird’s throat and down the trunk and out along the branches like water finding the cracks in a stone. They went somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris did not know where. She followed one of them with her eye as far as the edge of the grove, where it turned downhill, toward the valley and the smoke, and thinned, and was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang a long road that stopped in the air. She sang a market under blue skins."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang a white box with a line of small people outside it, and the line went round the box like a snake round an egg, and here the Cantora’s song went flat and hard for a moment, the way it went flat for the Minister, and then went on."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang a man in a shirt so smooth that no wind could find a fold in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sang the van again, from the beginning, because that is how the old ones end, by going back to where they started."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_4"
+  }
+ ]
+}

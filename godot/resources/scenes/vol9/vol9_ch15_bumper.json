@@ -1,0 +1,362 @@
+{
+ "id": "vol9_ch15_bumper",
+ "vol": 9,
+ "chapter": 15,
+ "type": "chapter",
+ "title": "Bumper",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch15_bumper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Bumper",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "RUTA 99. REGIONAL RUN. ELEVEN TOWNS, FOURTEEN DAYS."
+  },
+  {
+   "t": "narrate",
+   "text": "San Ramón (church hall) / Los Caños (bar with no name) / Pie de Monte (wedding, cancelled, play anyway) / Puerto Sal (the fish market at 5am, don’t ask) / El Peñón / Cumbre / Tres Cruces / Agua Fría / La Toma / El Mirador (if the road’s open) / HOME BY PAYDAY"
+  },
+  {
+   "t": "narrate",
+   "text": "The bus was called La Tia, the Auntie, because she was old and loud and nobody could remember a time she hadn’t been around."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been a Ruta 99 bus once, the regional line that Timtam’s father had driven for twenty years before his back went and he became a mechanic."
+  },
+  {
+   "t": "narrate",
+   "text": "When the line retired her his father had bought her for the price of her tires and spent four years rebuilding her in the yard behind the laundromat, with chicken wire and two-by-fours and parts from eleven other buses and, Timtam’s mother swore, a washing machine."
+  },
+  {
+   "t": "narrate",
+   "text": "Now she was the band’s."
+  },
+  {
+   "t": "narrate",
+   "text": "She had six rows of seats and a drum kit bolted to the floor where the seventh row had been, and painted along her side in Timtam’s hand, in letters as tall as a child: RUTA 99, and under that, smaller, WE STOP ANYWHERE."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside, taped to the ceiling above the driver’s seat, where a van would have kept its saints, there was a sheet of photocopied paper gone soft as cloth from nine years of tours:"
+  },
+  {
+   "t": "narrate",
+   "text": "LA TIA. HOUSE RULES. [i](Back cover of RUTA 99 ZINE #4, which sold eleven copies, one of them to Timtam’s mother.)[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Back by payday. Not for love, not for money, not for a wedding.\n2. Yaya drives. Anybody else touches the wheel, Yaya touches them.\n3. Nobody sleeps on the drum kit. (Lázaro.)\n4. If a town doesn’t clap, play the next song louder.\n5. No passengers."
+  },
+  {
+   "t": "narrate",
+   "text": "6. You pay your own beer and your own fare. The road you pay with songs. [i](T., four in the morning, Puerto Sal, the year the fish market caught fire.)[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "They loaded her in the yard before it was light."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam’s father came out in his vest with one hand pressed to the small of his back, the way he walked everywhere now, as though he were holding a door shut behind himself, and went round the bus tapping each tire with a spanner, the way a doctor taps a chest."
+  },
+  {
+   "t": "narrate",
+   "text": "At the front he stopped. He laid his palm flat on the grille, between the headlights, and told her the towns."
+  },
+  {
+   "t": "narrate",
+   "text": "All eleven, in order, in the low voice he had used every morning for twenty years on the Ruta 99, before the first passenger climbed aboard."
+  },
+  {
+   "t": "narrate",
+   "text": "“A bus that doesn’t know where it’s going,” he said, when he saw Timtam watching, “takes you where it wants.” He had said it a hundred times. Timtam had heard it a hundred times. He still stopped what he was doing to listen."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother came out of the back door of the laundromat with a thermos and a carrier bag of his shirts, washed and folded so square you could have built a wall with them, smelling of the soap she bought by the drum, which smelled so hard of nothing that it had become a smell."
+  },
+  {
+   "t": "narrate",
+   "text": "She put the bag on the front seat."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took his hand and turned it over and pressed something into the palm and closed his fingers on it, and when he opened them it was a coin, an old one, the kind with a hole in the middle that the city had stopped making when he was small."
+  },
+  {
+   "t": "narrate",
+   "text": "“For the fare home,” she said. “In case she breaks down.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She won’t break down,” said his father, offended on the bus’s behalf."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother looked at La Tia, at the chicken wire and the two-by-fours and the drum kit and the washing machine that might or might not be somewhere in her engine, and said nothing in the Australian way, which is louder than speaking."
+  },
+  {
+   "t": "narrate",
+   "text": "They left at seven in the morning on the third day of the fortnight, which was late for a tour and early for a band. Yaya drove."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya always drove, because Yaya was the only one of them who had a license, and because she drove the way she drummed, hard and on the beat and slightly faster than the song."
+  },
+  {
+   "t": "narrate",
+   "text": "She drove barefoot, with her sandals hung by their straps from the mirror, so that she could feel the road come up through the pedals, and she counted the gears under her breath in fours."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro slept across the back seat with his bass in its bin bag for a pillow. He talked in his sleep, always had, and what he said was notes: [i]E[/i], very softly, and then a long time later [i]A[/i], the way other men say the names of women."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam sat at the front beside the door with his mother’s guitar on his knees and the window open and the city going past, the shutters coming up, the vans pulling out of the stands, the smell of coffee and diesel and last night."
+  },
+  {
+   "t": "narrate",
+   "text": "The third morning of a fortnight always looked like that. A man hosing the pavement in front of a bakery so that the water ran down the gutter carrying a single red carnation, from somebody’s payday, toward the drain."
+  },
+  {
+   "t": "narrate",
+   "text": "Schoolgirls in white blouses walking three abreast with their arms linked, taking up the whole sidewalk on purpose. A goat mask from the carnival lying face up on the steps of a bank."
+  },
+  {
+   "t": "narrate",
+   "text": "A shoeshine man setting out his box and his little stool and his one chair for the customer, and sitting in the customer’s chair himself, because it was early, and his."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam drew all of it with his eyes, in three lines and a smudge each, and kept the drawings where he kept everything he hadn’t had time to paint."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not told Stuttgart he was leaving."
+  },
+  {
+   "t": "narrate",
+   "text": "He could have. Stuttgart would have been at the stall at half past seven, eating his father’s bratwurst arepa with that face of his, the face of a man reading the small print on a contract nobody had asked him to sign."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam could have walked across the aisle yesterday at closing and said [i]eleven towns, back by payday[/i], and Stuttgart would have nodded, and then one of them would have said the number. Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "It was always waiting at the bottom of every conversation they had, like a stone in a shoe, and you could walk for a long time on a stone if you didn’t look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "The summer they were nine he had taught Stuttgart to cross the market quarter by the roofs."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had stopped at every gap between the tin to measure it, with his eyes and then with his hands and once, unforgivably, with a piece of string, and Timtam had jumped them all without looking,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they had been caught together on the ironmonger’s roof by the ironmonger, and Stuttgart had apologized to the man for twenty minutes, in detail, while Timtam ate the man’s mangoes. That was the whole of it, really."
+  },
+  {
+   "t": "narrate",
+   "text": "Twenty years. One of them measured the gap and the other one jumped it, and both of them got caught."
+  },
+  {
+   "t": "narrate",
+   "text": "They were six blocks from the market when Yaya said, “There’s a kid on the bumper.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam leaned out of the door."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a kid on the bumper. Not on it, exactly. Behind it. A boy with no legs on a skateboard, holding on to the rear bumper of La Tia with one wrapped hand and steering with his weight,"
+  },
+  {
+   "t": "narrate",
+   "text": "being towed through the morning traffic at forty kilometers an hour with his chin up and his eyes half closed and an expression of such complete happiness that Timtam, who had been about to shout, didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew the boy. He had drawn him, on the back of an order pad, in three lines and a smudge. The boy who paddled past the TropiArepa line every morning as fast as a rumor."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Do I stop?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "No. God, no. Look at him."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya looked in her mirror. She was quiet for one block. Then she took the corner at the bottom of Calle Vidrio very wide and very smooth, the way you’d take it if you were carrying a cake, and did not touch the brake once."
+  },
+  {
+   "t": "narrate",
+   "text": "They went six blocks like that. Past the laundromat, where Timtam’s mother was putting out the sign and saw the bus and saw the boy and put her hand over her mouth and then, slowly, took it away and waved."
+  },
+  {
+   "t": "narrate",
+   "text": "Past the bratwurst stall at the edge of the market, where Stuttgart’s father was lighting the grill and did not look up. The scooter was not chained to the stall’s leg."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart was already out, then, with his tower of parcels, somewhere in the city doing his careful work, and Timtam felt two things at once about that and decided to feel neither of them until Puerto Sal."
+  },
+  {
+   "t": "narrate",
+   "text": "Past a por puesto van at a stop with a girl hanging out of its door who turned her head and sang at them, sang at the boy on the bumper, the whole route, Poblano Mercado Puente Escalones Cielo, as if he were a passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy heard her. Timtam saw him hear her."
+  },
+  {
+   "t": "narrate",
+   "text": "He lifted his free hand off the road for one second, the way you lift a hand to a neighbor, and the girl in the door of the van lifted hers back, and the van pulled away up the hill with its sliding door open and three small saints on its dashboard all facing straight ahead."
+  },
+  {
+   "t": "narrate",
+   "text": "At the market entrance Yaya pulled in to the curb, slowly, and the boy let go of the bumper, and rolled, and spun once on his board, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam got out. He crouched down so his face was level with the boy’s."
+  },
+  {
+   "t": "narrate",
+   "text": "“That was illegal,” he said."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "So’s your mural."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam laughed. He couldn’t help it. “You saw the pineapple?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everybody saw the pineapple. They’re going to paint it over.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They always paint it over.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then why do you do it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam thought about it. He thought about it more seriously than he had ever thought about it, here, on the curb, with the band waiting and the engine ticking and the first customers starting to queue at TropiArepa behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "“So they have to,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "It was only as he said it that he heard it, and knew he had said it before."
+  },
+  {
+   "t": "narrate",
+   "text": "At fifteen, on the flat roof of the bus depot, with a can of red in his hand and Stuttgart below him in the yard keeping watch and asking, in that patient voice, why he bothered when the depot men would only paint it out on Monday."
+  },
+  {
+   "t": "narrate",
+   "text": "He had said it as a joke then, a line from a film, and Stuttgart had not laughed, and had taken out the little notebook he already carried at fifteen and written it down. Timtam had forgotten that until this second."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a feeling, crouching on the curb with the boy’s clear eyes on him, that Stuttgart had not."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy considered this. Then he held up his left hand, the one with the inner-tube strapping, and very carefully, with the fingers of his right hand, slid something out from under the rubber and unfolded it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a lollipop wrapper. Waxed paper, a bull in sunglasses. And on the inside, in small gold letters, something printed that Timtam read twice."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Do you know where it is?"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had heard of it. Everybody had heard of it. He had played in towns where people swore it was just over the next hill, and in towns where people swore it had been bulldozed in the eighties, and once,"
+  },
+  {
+   "t": "narrate",
+   "text": "at three in the morning at a bar in Los Caños, he had met an old man who said he had skated it the night before it opened and never been able to find it again."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he said honestly. “But I’m going to eleven towns. I’ll ask.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy nodded, as if this were a contract. He folded the wrapper back into its square and slid it under the rubber and was gone, slap slap slap, into the market, before Timtam could ask his name."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam got back on the bus. Yaya pulled out. Lázaro, who had been asleep the whole time, sat up and said, “Did I miss something?”"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "A passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "“We don’t take passengers. It’s on the ceiling.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He didn’t take a seat,” said Yaya, and put her bare foot down."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam picked up the guitar. He wrote, on the inside of his wrist, [i]ask about Leche y Miel[/i], and then, under it, after a moment, because it was the first line of a song and he could feel it: [i]the kid on the bumper don’t pay no fare[/i]."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch15_bumper_b"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch4_low_nest_1",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Low Nest",
+   "sub": "Stopover 1: Payday · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Gris was four or so dozen days old and already off exploring the ground around her Mother’s Tree. Mom had tried to mother-hen Gris and her sisters, in her dinosaur senility, built this nest too damn low to the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "Maybe Mom was getting up there in years, because maybe she’d trusted this newest clutch of hers to Newtonian physics, having given herself over to the weight of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "And soon they’d humiliated her foresight, clawed and beaked their way down and scattered in every waking direction to the roots firmly planted underneath within."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris lacked the purpose of her sisters as she waddled off a couple full sprints due east to pick at nearby dirt and grass and rock and puddle, not yet feeling any magnetic urges that could destroy her world."
+  },
+  {
+   "t": "narrate",
+   "text": "Most babies were hunting imaginary things. Eating pained dead rotten things and loving it."
+  },
+  {
+   "t": "narrate",
+   "text": "A sharp shriek and Gris froze in place to the sounds of a world loud and peaked of birds and giants and mystery outside her tiny being."
+  },
+  {
+   "t": "narrate",
+   "text": "She was but a stunned audience to the ultraviolet patterns that coursed across the treetop canopy, collided, swooped together in flight. Their elder songs of learned things and whimsy instinct."
+  },
+  {
+   "t": "narrate",
+   "text": "After a time, Gris croaked and cawed and cried and then she heard her mother came stomping, half landed in flight, angry but pleased."
+  },
+  {
+   "t": "narrate",
+   "text": "A bird’s life is unsubtle and mean and their song is ever sweet."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_2"
+  }
+ ]
+}

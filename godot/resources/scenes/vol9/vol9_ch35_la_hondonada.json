@@ -1,0 +1,264 @@
+{
+ "id": "vol9_ch35_la_hondonada",
+ "vol": 9,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "La Hondonada",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch35_la_hondonada.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "La Hondonada",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: the whole afternoon.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The fever came up out of the valley floor on the seventh day like heat off a road."
+  },
+  {
+   "t": "narrate",
+   "text": "That is how her mother would have said it. Her mother had a theory about the fever, the one the city got every fortnight, the dust or churn or fever that gripped Por Puesto. She said it was not drink and not money, or not only."
+  },
+  {
+   "t": "narrate",
+   "text": "She said the valley had been a lake once, before the city, and that the lake was still down there under the concrete and the buried river and the foundations, and that every two weeks, when the city emptied its pockets, the lake came up through the cracks to see what it had lost."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel had thought that was a story for children."
+  },
+  {
+   "t": "narrate",
+   "text": "On the seventh day she walked out of the yellow door into the street and the air was wet and warm and smelled of standing water, and the light was wrong, and everyone she passed looked as if they had been crying or were about to start."
+  },
+  {
+   "t": "narrate",
+   "text": "She had woken at five to a sound she did not know and then knew: the oldest tree in the valley coming down, somewhere above the city, a long groan and a crash that went on and on, and then the dogs of Poblano, all of them, from every roof, and then nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "She had lain in her old bed under the slope of the ceiling with her heart going and thought, absurdly, of her mother saying [i]that tree is older than God and twice as stubborn[/i], and then she had got up and gone down through the house in the grey light."
+  },
+  {
+   "t": "narrate",
+   "text": "The door of the room at the top was shut, and behind it she could hear the foreigner’s pen."
+  },
+  {
+   "t": "narrate",
+   "text": "In the office on the middle floor her father was sitting at his worktable under the green lamp with a brush in his hand and nothing on the paper in front of him, looking at the window, and he did not hear her on the stairs, or pretended not to, which in her father had always been the same."
+  },
+  {
+   "t": "narrate",
+   "text": "She had come back to Por Puesto to stop minding things."
+  },
+  {
+   "t": "narrate",
+   "text": "She had told herself so on the long ride home, with her camera bag on her knees: that she would sort her mother’s negatives and sell the piano and sit with her father through one fortnight, and go back to the cold city with nothing left over."
+  },
+  {
+   "t": "narrate",
+   "text": "Seven days in, she minded the dust on the piano and the hand print in it. She minded the calendar in the darkroom that still said March."
+  },
+  {
+   "t": "narrate",
+   "text": "She minded the way her father lifted prints by the edges as if they were the leaves of a book he was afraid of."
+  },
+  {
+   "t": "narrate",
+   "text": "She minded, more than anything, the way the city had begun to look at her, the way a dog looks at you when it has recognized your smell from somewhere and has not yet decided what you are to it."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the camera. She went down."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Poblano was wrong all the way down. The candle shops had their shutters half up and nobody behind the counters."
+  },
+  {
+   "t": "narrate",
+   "text": "On the corner where the bookbinders’ shutters are painted with dead men’s names, a woman in a housecoat stood reading the names aloud, one after another, in a level voice, as if calling a register."
+  },
+  {
+   "t": "narrate",
+   "text": "At the saint shop beside Dra. Benavides’s pharmacy, every plaster saint in the window had been turned by somebody in the night to face the street,"
+  },
+  {
+   "t": "narrate",
+   "text": "so that a whole shelf of virgins and bleeding hearts and San Cristóbals with their staffs looked out through the glass at Maribel as she passed, and she raised the camera, and lowered it, and did not take them, because it felt like photographing a crowd that had come out to see her."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 1/125. Subject: none. Shutter not released.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The market was open and nobody was buying. People stood at the stalls holding things, mangoes, a fish, a pair of sandals, and turning them over in their hands as though trying to remember what they were for."
+  },
+  {
+   "t": "narrate",
+   "text": "A butcher had stopped in the middle of the butchers’ row with his cleaver raised and was looking up at the tin roof, listening, and the cleaver stayed up."
+  },
+  {
+   "t": "narrate",
+   "text": "The radios were all tuned to the same station and the station was playing nothing, a long low hiss, the sound of a lake."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother’s theory had a second part, which Maribel had forgotten until now, walking through it. Her mother said that when the lake came up, people remembered things that had happened to other people. Not much. A smell."
+  },
+  {
+   "t": "narrate",
+   "text": "A word in another family’s kitchen. The face of a man they had never met, in a doorway, in a year before they were born."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]That’s what the fever is[/i], her mother had said once, in the darkroom, in the red light, rocking a tray of developer with two fingers, [i]the city getting its memories mixed up in the wash.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "La Hondonada is a sunken barrio at the bottom of the valley, below the market, below the level of the streets around it, as though the ground there had sighed once and never breathed back in."
+  },
+  {
+   "t": "narrate",
+   "text": "You reach it by a stairway that goes down instead of up. The houses are old, older than Poblano, with wooden balconies leaning over the lanes."
+  },
+  {
+   "t": "narrate",
+   "text": "And in every window of every house, day and night, a television is on, and every television is showing the same thing."
+  },
+  {
+   "t": "narrate",
+   "text": "The parade. The big one. The night it was on the news."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in La Hondonada will tell you why. Some say the barrio’s antenna was struck by lightning that night and never received another signal. Some say the people of La Hondonada loved the parade so much they refused to let it end."
+  },
+  {
+   "t": "narrate",
+   "text": "Some say they are not watching it at all; that it is watching them."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had photographed it once, not for [i]The Unfinished[/i], which was only overpasses, but for herself, and had written on the back in her slanting capitals: [i]A barrio that stopped.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel went down the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "There were sixty-four of them, steep, worn into dips in the middle by fifty years of feet going down and, apparently, fewer coming up. She counted them."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had counted everything: steps, seconds, the paces from a tripod to a wall, the breaths of a sleeping child."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]One Poblano, two Poblano[/i], under her breath, for the long exposures, because she said the name of her barrio was exactly one second long if you said it like you loved it. Maribel had not said it in six years."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it now, on the stairs, without meaning to, [i]thirty-one Poblano, thirty-two[/i], and at the bottom of the stairs the air was ten degrees warmer and smelled of wet stone and old cooking oil and something sweet underneath, like a church after the flowers have been left too long."
+  },
+  {
+   "t": "narrate",
+   "text": "The lanes were narrow and dim and full of the sound of the old broadcast, coming out of every window at once, slightly out of step, the drums and the screaming and the announcer’s voice, so that walking through La Hondonada was like walking through the inside of a single enormous radio."
+  },
+  {
+   "t": "narrate",
+   "text": "Old men sat in doorways in clothes fifty years out of fashion. Children played in the lanes in masks: jaguars, birds, snakes, the old art deco kind, gold and black and chrome."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman hung washing from a balcony and sang along with the brass band on the television."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody looked at Maribel. Or rather, they looked at her the way you look at someone arriving late to a party that has been going on for fifty years: with mild surprise that anyone would bother."
+  },
+  {
+   "t": "narrate",
+   "text": "One old woman did more than look. She was sitting on a kitchen chair in the open doorway of a pink house, with three televisions behind her on a sideboard, all showing the parade,"
+  },
+  {
+   "t": "narrate",
+   "text": "one of them in black and white, and she had a cup of coffee in her hands and another on the step beside her, untouched, as if she had been expecting someone."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the photographer’s girl,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“She came down once. Before you.” The old woman nodded at the step, at the second cup. “She sat there. She drank my coffee. She said it was the worst coffee in the city and she was right.” She held the cup out. “Go on. It’s cold. It was cold for her too.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel sat on the step and drank the coffee, which was cold and terrible, and the old woman, whose name was Doña Eulalia and who had been sixteen on the night of the parade,"
+  },
+  {
+   "t": "narrate",
+   "text": "told her without being asked that she had watched it every night since, ten thousand times, perhaps more, and that she knew every float and every drummer and every face in the crowd, and that it was always exactly the same."
+  },
+  {
+   "t": "narrate",
+   "text": "“Always the same,” she said, and drank. “Except.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Except what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The one at the edge.” Doña Eulalia did not turn round to the televisions. She did not need to. “Under the lamppost. At minute nine. When I was a girl you could hardly see it. Now it’s half a step nearer. Every year, half a step.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She put the cup down on the step between them, very carefully, in the exact ring it had left there. “Your mother asked me the same thing. I told her the same. She wrote it down.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch35_la_hondonada_b"
+  }
+ ]
+}

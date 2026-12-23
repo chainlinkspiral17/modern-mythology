@@ -1,0 +1,56 @@
+{
+ "vol": 9,
+ "title": "Por Puesto",
+ "files": [
+  "part1_prologue_to_stopover3.md",
+  "part2_stopover4_to_terminus.md"
+ ],
+ "skip_parts": [
+  "Por Puesto"
+ ],
+ "skip_lines": [
+  "Modern Mythology, Volume IX",
+  "Part one of two: the Prologue to Stopover 3",
+  "Part two of two: Stopover 4 to the Terminus"
+ ],
+ "names": {
+  "Don Ezequiel": "Ezequiel",
+  "Dra. Benavides": "Dra. Benavides",
+  "Colectora": "La Colectora"
+ },
+ "gender": {
+  "Torso": "m",
+  "Stuttgart": "m",
+  "Miriam": "f",
+  "Timtam": "m",
+  "La Colectora": "f",
+  "Gris": "f",
+  "Maribel": "f",
+  "Cantora": "f",
+  "Lupe": "f",
+  "Yaya": "f",
+  "Kalb": "m",
+  "Ezequiel": "m",
+  "Lázaro": "m",
+  "Ofelia": "f",
+  "Mark": "m",
+  "Nena": "f",
+  "Dra. Benavides": "f",
+  "Chupa": "f",
+  "Yoli": "f",
+  "Pelón": "m",
+  "Ramoncito": "m",
+  "Celestino": "m",
+  "Cirilo": "m",
+  "Margarito": "m",
+  "Chepe": "m",
+  "Nando": "m",
+  "Rosalía": "f",
+  "The Minister": "m",
+  "The Bird Seller": "m",
+  "Ice Boy": "m",
+  "The Canary": "m",
+  "Padre Anacleto": "m"
+ },
+ "descriptors": {}
+}

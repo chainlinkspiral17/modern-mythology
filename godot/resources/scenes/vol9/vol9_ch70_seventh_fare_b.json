@@ -1,0 +1,80 @@
+{
+ "id": "vol9_ch70_seventh_fare_b",
+ "vol": 9,
+ "chapter": 70,
+ "type": "chapter",
+ "title": "The Seventh Fare",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch70_seventh_fare.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, in my hand, left on the hall table for the post, addressed to a city whose name I find I can no longer spell:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You asked what happens to the people in the van. They get off. That is what people in a van do. They go where they paid to go and they get off, and what they do after that is theirs, and not ours to write.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A boy will teach children on a road. Two men will argue on a bench. A woman will stand in a gallery in front of a photograph and say[/i] a passenger [i]and not laugh.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I know because the city told me, the way it tells everything, from the wrong end. The book is nearly finished. Don’t wait for me. The seat is paid.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 1. Final. Show everyone.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "So. The light is going."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the street the vans are lining up nose to tail for the next payday, their engines ticking, and the colectoras are leaning out of the doors and singing the routes as if the routes were the names of saints."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere up the hillside a boy is teaching a crew of children to ride a road that nobody told them was theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere on the coast a blind woman is having the sea described to her by the only person in the world whose face she knows by heart."
+  },
+  {
+   "t": "narrate",
+   "text": "I pick up the pen."
+  },
+  {
+   "t": "narrate",
+   "text": "I write the first line, and it is not mine, it was never mine, it belongs to the city and to whoever tells it next at the stand on Avenida Sin Nombre in the hour when the streetlights have given up:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]They say in Por Puesto that the city was not founded but filled, the way a van is filled, one fare at a time, and that it will not leave until the last seat is paid.[/i]"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch33_tree_comes_down_7",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "This is the part the grove still tells."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris ran to the root that hummed and climbed it, claw over claw, beak over beak, the way her sisters had climbed down. She climbed past the low nest where her mother sat."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother looked at her and saw her, really saw her, for the first time in days, and did something that mothers in that family had not done since the walkers: she stood up and pushed."
+  },
+  {
+   "t": "narrate",
+   "text": "It was not a peck. It was not the tap on the back of the head, the one you give a clock."
+  },
+  {
+   "t": "narrate",
+   "text": "It was her whole body, chest and wings and the old reptile weight of her, against the whole of Gris, once, hard, toward the open air on the side of the root where the ground fell away down the hill toward the city."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_8"
+  }
+ ]
+}

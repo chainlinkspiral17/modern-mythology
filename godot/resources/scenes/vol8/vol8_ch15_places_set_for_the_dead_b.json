@@ -1,0 +1,152 @@
+{
+ "id": "vol8_ch15_places_set_for_the_dead_b",
+ "vol": 8,
+ "chapter": 15,
+ "type": "chapter",
+ "title": "Places Set for the Dead",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch15_places_set_for_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The lamps on the street were almost out by then. You could look straight at them."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Lutz on the pattern-shop roof chalked numbers no one called back to him, and the numbers were low, nineteen, sixteen, and once a morning with only four, four ravens on seven stacks, and that morning the mothers who were left kept their children in."
+  },
+  {
+   "t": "narrate",
+   "text": "The gate stood open. The living men walked up to it at six and stood on the line until seven and walked down, fewer every year, old men now, the young ones’ fathers. The dead walked through them and in."
+  },
+  {
+   "t": "narrate",
+   "text": "And the man on the steps of number two was nearly finished."
+  },
+  {
+   "t": "narrate",
+   "text": "She watched it happen over those years the way you watch a bruise come out."
+  },
+  {
+   "t": "narrate",
+   "text": "The shoes first, and then the trousers, some kind of dark blue cloth worn pale at the knees, and then his hands, which went from gray to a color like candle wax to a color like her own."
+  },
+  {
+   "t": "narrate",
+   "text": "The slick dark coat came up out of the gray like a photograph in a tray, with the white writing on the sleeve in letters she still couldn’t read. His hair came last but one, dark, thin at the front. And his face."
+  },
+  {
+   "t": "narrate",
+   "text": "His face came last of all, slowly, over two years of nights, the nose sharpening and the eyes deepening out of their dishes and the mouth unfolding, until one night in the seventy-second year she came up the floor with the lamp and the man on the steps of number two was a man."
+  },
+  {
+   "t": "narrate",
+   "text": "A young man. Younger than her by twenty years. With marks under his eyes like thumbprints in soft clay."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew who he was. She had never seen him in her life and she knew. She had been born into his hands on this floor."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had told her about the steps and the thermos and the coffee that hurt, and the man who said [i]You were born on Tuesday[/i], and the man who said [i]I didn’t put her in[/i]. The owner. The quiet man."
+  },
+  {
+   "t": "narrate",
+   "text": "He wasn’t quiet. That was the first wrong thing."
+  },
+  {
+   "t": "narrate",
+   "text": "He was laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "Not loudly. A high, breathy giggle, under his breath, on and on, the way a child laughs at something it’s not supposed to find funny."
+  },
+  {
+   "t": "narrate",
+   "text": "He was sitting with his elbows on his knees in her grandfather’s rags, looking at the gate, and giggling, and his eyes were wet and bright and moving all the time, darting, as if he were watching something fly back and forth very fast in front of him."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "Hello."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned his head. His eyes found the lamp and went bright."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh,” he said. “Oh, look at that. Look at that. That’s so good. You’ve got the lamp.” He giggled. “I love that. You can’t even tell. Can you tell? I can’t tell.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up. Her grandfather’s coat slid off his shoulders onto the steps. He was taller than she’d thought, thin as a rail, in his slick dark coat with the white writing, and he swayed a little on his white shoes, like a man who hasn’t stood in a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“That it’s not real,” he said, and laughed, and walked past her, close, too close, so that she smelled him, cigarette smoke and wet wool and something sharp, like a pharmacy."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked down the floor between the furnaces toward the small door, and the dead men at their places turned their heads and watched him go, all of them, every one, and he waved to them as he went, little waves, with just his fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi. Hi. Hi. Good job. Hi.”"
+  },
+  {
+   "t": "narrate",
+   "text": "At the small door he stopped and looked back at her with his bright wet eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is there a camera?” he said. “In town? Does anybody have a camera? I want to get the stacks. With the birds. I bet they’re so good at night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then he went out."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin stood on the floor with the lamp. The dead men turned back to their furnaces. The thread of water from the roof at the north end came down in its one place and tapped its nail."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to number five and took down the log and the pencil that was always sharp, and found her column of zeros, and above the line where she would sign, where for nearly fifty years her mother had written one thing and she had written it after her, she stopped with the pencil on the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she wrote what she saw."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The man on the steps is gone. He was never ours. He is out in the town.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch16_ilse"
+  }
+ ]
+}

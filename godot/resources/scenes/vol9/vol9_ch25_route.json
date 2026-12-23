@@ -1,0 +1,226 @@
+{
+ "id": "vol9_ch25_route",
+ "vol": 9,
+ "chapter": 25,
+ "type": "chapter",
+ "title": "The Route",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch25_route.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Route",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Describe it."
+  },
+  {
+   "t": "narrate",
+   "text": "We are standing at the top of Avenida Sin Nombre, where the parade route begins, at ten in the morning on the fifth day of the fortnight. Miriam has her hand through my arm."
+  },
+  {
+   "t": "narrate",
+   "text": "She is wearing her good coat, the black one with the moth holes, and dark glasses she does not need, and she has asked me to walk her down the whole route, from the top of the avenue to the foot of the new highway, the way the parade will go in eight days."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a street,” I say."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t be lazy. You have a voice. Use it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So I describe it. The bunting already strung across the avenue between the lampposts, red and gold, sun-bleached at the edges from last year. The stands of folding chairs chained to the railings."
+  },
+  {
+   "t": "narrate",
+   "text": "The empty plinths where the old statues stood before they were taken down and not replaced. A man on a ladder painting a lamppost green. Pigeons. A dog asleep in the exact middle of the road while the traffic goes around it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Red and gold,” says Miriam. “It used to be green and white. Then one year it was red and gold, and nobody voted for it, and nobody asked, and it’s been red and gold ever since.” She tilts her head. “What are the plinths like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Empty.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know they’re empty. What are they like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“There are bolts sticking out of the top. Four each. Rusted. Somebody has put a geranium in a tin on one of them.”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Better. Go on."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "This morning, before we came out, she read my face."
+  },
+  {
+   "t": "narrate",
+   "text": "She does it every day."
+  },
+  {
+   "t": "narrate",
+   "text": "She did it the first day, the day I came to her house with a reference from the agency and my scarf wound up to my eyes, and she has done it every morning since, at the kitchen table, after the coffee and before anything else, the way other people read the newspaper."
+  },
+  {
+   "t": "narrate",
+   "text": "I sit on the low stool. She stands over me. She puts her two hands on my face, the fingertips first, very light, at the hairline, and then she reads downward, slowly, as if the lines were in a language she has to sound out."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody else touches my face. I wash it in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "I put on the cream the surgeons gave me with my eyes shut and my back to the covered mirror over the basin, and I do not let my hands stay longer than they need to, because my hands are the one part of me that has an opinion about what they find."
+  },
+  {
+   "t": "narrate",
+   "text": "For four years the only touch my face has had that was not my own has been Miriam’s, at the kitchen table, every morning, and she touches it as if it were any face. As if it were a map of somewhere she used to live."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re tired,” she said this morning. “The left side’s tired. You were thinking all night with the left side.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t sleep.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I heard you walk past the hall mirror at three.” Her thumbs rested on my cheekbones. “The pillowcase came off it in the night. Did you know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I had known."
+  },
+  {
+   "t": "narrate",
+   "text": "I had come down the hall in the dark for water and felt the air change, the way the air changes in front of an open window, and I had stopped, and shut my eyes, and stood very still in front of the bare glass with my heart going like something trapped in a box."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I had walked forward with my eyes shut, counting the steps from the doorframe, and found the pillowcase on the floor with my foot, and put it back over the mirror by touch, the way you would put a hood back on a falcon."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You didn’t look."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“One day you will,” she said, and let go of my face, and asked for more sugar."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We walk. I keep my eyes off the shop windows. A city is a house with a thousand mirrors that nobody has covered, and every pane of glass on the avenue is waiting for me to forget."
+  },
+  {
+   "t": "narrate",
+   "text": "The jeweler’s on the corner of the Calle de las Velas is the worst."
+  },
+  {
+   "t": "narrate",
+   "text": "They line their windows with black velvet, to make the gold look like more gold, and black velvet behind clean glass is a perfect mirror; I learned that my first week in the city, and I have walked on the other side of the street from it ever since."
+  },
+  {
+   "t": "narrate",
+   "text": "Today a truck is parked on the other side. We have to pass close."
+  },
+  {
+   "t": "narrate",
+   "text": "I fix my eyes on the curb, on a bottle cap, on Miriam’s shoes, and at the edge of my sight something moves in the glass, tall and dark, in a wide hat and a long scarf, like a widow in a telenovela walking an old woman to her own funeral, and I turn my head away so fast that my neck clicks."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam feels it through my arm."
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing. A window.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Ah,” says Miriam, and does not say anything else, and walks a little faster, which is how I know she understands."
+  },
+  {
+   "t": "narrate",
+   "text": "People look at us. I have my scarf and my hat and my sunglasses, but people look anyway, because they see Miriam on my arm, an old blind woman in a moth-eaten coat walking with a monster down the parade route,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it is the kind of thing that people in Por Puesto stop to watch, the way they stop for a funeral or a fire."
+  },
+  {
+   "t": "narrate",
+   "text": "A man selling raspados from a cart crosses himself as we pass, quickly, the way you would brush away a fly."
+  },
+  {
+   "t": "narrate",
+   "text": "A dog that has been trotting along beside us sits down suddenly on the pavement, the way dogs do around me, and watches us go with its ears flat. A little boy on his father’s shoulders waves. I do not wave back."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I do, because he is still waving, and he laughs and hides his face in his father’s hair."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam does not care. Miriam has not cared about being looked at for nineteen years."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch25_route_b"
+  }
+ ]
+}

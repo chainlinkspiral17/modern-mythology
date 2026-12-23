@@ -1,0 +1,412 @@
+{
+ "id": "vol9_ch8_touch",
+ "vol": 9,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Touch",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch8_touch.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Touch",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam wakes at five because she says the dark is quieter then, and I wake at five because Miriam does."
+  },
+  {
+   "t": "narrate",
+   "text": "At five the house is a well. The street has not started. The pigeons on the ledge outside the kitchen have not started."
+  },
+  {
+   "t": "narrate",
+   "text": "The only sounds are the refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn, and the clock in the hall, and Miriam breathing through the wall,"
+  },
+  {
+   "t": "narrate",
+   "text": "and under them the boxes, which make no sound at all and which I can hear anyway, the way you can hear a crowd in a photograph if you look at it long enough."
+  },
+  {
+   "t": "narrate",
+   "text": "I dress in the dark. I learned to the first month, the way Miriam learned it nineteen years ago, by bruises. I know where the chair is, and the sink, and the corner of the rug that curls up like a tongue."
+  },
+  {
+   "t": "narrate",
+   "text": "I wash my face with my eyes closed and dry it with my eyes closed and I touch it no more than I have to, because my fingers are not as kind as hers."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I go down the stairs counting, fourteen, and at the bottom I put my palm flat on the pillowcase over the hall mirror, the way you put your hand on the neck of a horse, to make sure it is still asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "I am a live-in housekeeper for a blind woman named Miriam. That is the whole of my job description and none of it. I make the coffee strong enough to stand a spoon in."
+  },
+  {
+   "t": "narrate",
+   "text": "I read her the newspaper and skip the horoscopes, which she says are for people with nothing to lose. I sweep. I keep the pillowcases on the mirrors. I sit on the edge of her bed in the morning and let her read my face."
+  },
+  {
+   "t": "narrate",
+   "text": "She does it every day. She says faces change in the night and she likes to know who she is having breakfast with. Her fingers are cool and dry and very slow."
+  },
+  {
+   "t": "narrate",
+   "text": "They start at my hairline and move down like rain down a window, over the brow the surgeons lifted, the cheekbones they carved and filled, the nose they broke and set and broke again because the first one was, Dr. Celestino said, “merely perfect.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She lingers at the jaw. She always lingers at the jaw."
+  },
+  {
+   "t": "narrate",
+   "text": "“He did beautiful work,” she says, the way you might say [i]he was a beautiful liar[/i]. “I’ll give him that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You knew him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I photographed his girls. Before.” Her fingers stop at my mouth. “You’re frowning. Stop. It’s the only part of your face that’s still yours, don’t waste it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She takes her hands away and wipes them on the front of her nightdress, a small brisk gesture, like a baker’s. “You dreamed about the sea again,” she says. “Your left eye is swollen. You always sleep on that side when you dream about the sea.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She is right. I did. I was nine and standing on a stage in the sand, and the tide came in over my feet and up the legs of the stage and nobody in the audience moved, because they were all waiting to see what I would look like wet."
+  },
+  {
+   "t": "narrate",
+   "text": "The house on Calle Vidrio is narrow and tall and full of boxes, and every mirror in it wears a pillowcase, the way the mirrors in my grandmother’s house were covered for nine days when somebody died, so that the soul would not get lost in the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody has died here. I keep them covered anyway. In this house the soul that might get lost is mine."
+  },
+  {
+   "t": "narrate",
+   "text": "When my grandfather died I was seven, and my grandmother covered every mirror with a sheet, and on the fourth night I could not stand it and got out of bed and lifted the corner of the one in the hall, to see if he was in there."
+  },
+  {
+   "t": "narrate",
+   "text": "He was not. There was only a girl in a nightdress with her mouth open, a girl with a round brown face like everyone’s face, a face you would forget on a bus. I remember being disappointed. I remember thinking, [i]is that all[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "I would give a great deal to be disappointed like that again."
+  },
+  {
+   "t": "narrate",
+   "text": "I have not seen my face in four years. I want to say that plainly, because people do not believe it."
+  },
+  {
+   "t": "narrate",
+   "text": "When they took off the last of the bandages, in the clinic on the coast with the sea going white against the windows, a nurse held up a hand mirror for me, smiling the way they are trained to smile, and I shut my eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "I heard her look. I know how that sounds. I heard her look, a small intake of breath like a door opening onto cold, and then the mirror hit the tiles, and my grandmother’s voice said in my head [i]seven years[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "I have kept my eyes shut at the right moments ever since. It is easier than you would think. You only have to know where the glass is."
+  },
+  {
+   "t": "narrate",
+   "text": "Mirrors are the easy part. A mirror at least admits what it is. It is the other things that wait for you. The belly of the kettle."
+  },
+  {
+   "t": "narrate",
+   "text": "The backs of spoons, which give you back your face upside down and very small, as if from the bottom of a well. The black screen of the television Miriam keeps for the news."
+  },
+  {
+   "t": "narrate",
+   "text": "The window over the sink after six o’clock, when the light goes and the glass turns its coat. I have bought wooden spoons. I have bought a kettle the color of a brick."
+  },
+  {
+   "t": "narrate",
+   "text": "I keep a dish towel over the television, which Miriam says makes it look like a parrot put to bed."
+  },
+  {
+   "t": "narrate",
+   "text": "At six I draw the curtains, every curtain, before the street lamps come on, and if I am late, if the bus was slow or the market was crowded, I go through the house with my eyes on the floor and my hands out in front of me, pulling them shut by feel, like a woman putting out fires."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam was a photographer once, a famous one, the kind whose name was printed under the pictures in the magazines my mother bought at the beach to see what the pageant girls were wearing in the city."
+  },
+  {
+   "t": "narrate",
+   "text": "Now the boxes are full of photographs she cannot see and will not throw away. Contact sheets. Prints in envelopes. Negatives in long paper sleeves, thousands of tiny people standing on their heads in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Sometimes she has me hold one up to the window and describe it. I describe it badly, and she corrects me from memory, and she is always right."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning, after the coffee, she asks for the box by the window marked BODAS, weddings, and I take out a sleeve without choosing and hold the strip up to the grey light coming in over the sink."
+  },
+  {
+   "t": "narrate",
+   "text": "“Church steps,” I say. “A bride. She’s on the top step, by herself. Lilies.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How many steps?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I count the little reversed steps, white where they should be dark. “Seven.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“San Judas.” Miriam sets down her cup. “Look to her left. Is there a space? Where nobody in the crowd is standing?”"
+  },
+  {
+   "t": "narrate",
+   "text": "There is. The guests stand in a half-moon below her, aunts and children and a priest with his hand raised as if to stop traffic, and on her left there is a gap the width of one man, as clean as a pulled tooth."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s a space.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I left it,” says Miriam. “Every time. Seven weddings, seven times I shot her from the bottom of those steps, and every time I left room in the frame for him, in case he came while the shutter was open.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She holds out her hand and I give her the strip, and she runs her thumb along it as if she could read the grain. “People think a photograph is what you put in it. It isn’t. It’s what you leave room for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "There is one box she never asks for. It is on the top shelf of the hall cupboard, taped shut, and on the tape someone has written a year from the seventies and the single word DESFILE. Parade."
+  },
+  {
+   "t": "narrate",
+   "text": "I dust around it. I have stood under it on the stepladder with the cloth in my hand and felt it above me the way you feel somebody standing too close behind you in a queue. Once, in my first month, I put my fingers on the tape."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam was in the kitchen, two rooms away, with the radio on, and she said without raising her voice, “Not that one, Chupa,” and I took my hand back as if the box were hot. I never asked how she knew."
+  },
+  {
+   "t": "narrate",
+   "text": "In this house it is better not to ask how she knows things. She knows the milk has turned by the sound it makes going into the cup. She knows it will rain by the way the boxes smell."
+  },
+  {
+   "t": "narrate",
+   "text": "She knows, she says, when a photograph in one of them has started to fade, because the house gets very slightly lighter."
+  },
+  {
+   "t": "narrate",
+   "text": "At nine the doorbell rings. It is the German’s son with Miriam’s eye drops, the delivery boy from the pharmacy, a long serious young man with a scooter and a satchel and a face that has learned to expect nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "I open the door in my scarf and sunglasses and I do not look at him. Not because of him. Because of me. If I look at people they look back, and then I have to watch it happen, the thing that happens."
+  },
+  {
+   "t": "narrate",
+   "text": "He holds out the parcel and looks at the doorframe. I take it and look at the street. It is the most polite exchange I have had in years."
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell the German’s boy his father still owes me a sausage from 1981,” Miriam calls from the kitchen, and I tell him, and for a moment I hear him nearly laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "He has a careful face, the little I let myself see of it, the face of a man who checks the stove twice before he leaves the house."
+  },
+  {
+   "t": "narrate",
+   "text": "He stands on the step with his weight on his heels, the way people stand at the edge of a platform when the train is coming in. When I close the door he does not go at once."
+  },
+  {
+   "t": "narrate",
+   "text": "I hear him wait on the step, and a small dry sound like a pencil, as if he were writing down what had happened, although nothing had."
+  },
+  {
+   "t": "narrate",
+   "text": "At eleven Miriam sends me to the market for mangoes and I take the bus."
+  },
+  {
+   "t": "narrate",
+   "text": "The bus is the bad part of every day. I could walk. Miriam says walking is for people with no imagination."
+  },
+  {
+   "t": "narrate",
+   "text": "The stop is outside the laundromat."
+  },
+  {
+   "t": "narrate",
+   "text": "The Australian woman who runs it props the door open with a brick from seven in the morning and sings along to her machines in English, songs about rivers I have never heard of, and the smell of hot cotton comes out onto the pavement and stands there beside me while I wait."
+  },
+  {
+   "t": "narrate",
+   "text": "She has never once looked away from me. I think it is because she spends all day watching things go round behind glass and has stopped expecting them to be anything but laundry."
+  },
+  {
+   "t": "narrate",
+   "text": "“Morning, love,” she says, every day, in a voice like a hinge, and I say [i]buenos días[/i], and she says it back in an accent so bad it is a kind of generosity, and that is the whole of our friendship, and it is one of the best things I own."
+  },
+  {
+   "t": "narrate",
+   "text": "So I stand at the stop on Calle Vidrio in my green scarf and my wide hat, like a widow in a telenovela, and when the bus comes I get on and pay and I find a seat, and then it starts."
+  },
+  {
+   "t": "narrate",
+   "text": "It starts with the child. It is always a child first, because children have not yet learned to pretend."
+  },
+  {
+   "t": "narrate",
+   "text": "A small boy across the aisle in a school uniform turns in his mother’s lap and looks up under the brim of my hat and his face goes still, the way the surface of a pond goes still before something comes up out of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then his mother looks, to see what he is looking at. Then the man beside her. Then the woman behind. It moves down the bus like a wave moves down a beach, and I sit at the end of it with the water coming in."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of Calle Vidrio the bus goes under the overpass, and for the length of its shadow the window beside me turns black and full. I feel her arrive in it."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman in the glass, the one I have never met, who has been riding beside me on the outside of every window for four years, waiting for me to turn my head. I close my eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "I count the way my mother taught me to count between lightning and thunder, [i]one Playa, two Playa, three[/i], and on [i]eleven[/i] the light comes back pink through my eyelids,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when I open them the window is only a window again, full of shutters and wires and a man selling brooms, and the boy is still looking."
+  },
+  {
+   "t": "narrate",
+   "text": "They see me as an alien walking among them. That is the polite version. The other version is that they see something they want, and are ashamed of wanting it, and hate me for the shame."
+  },
+  {
+   "t": "narrate",
+   "text": "Dr. Celestino made me too impossibly beautiful and/or hideous to imagine, and the [i]and/or[/i] is the whole trick, because nobody can decide which, and not deciding makes people angry, and angry people stare."
+  },
+  {
+   "t": "narrate",
+   "text": "I used to look at my lap. Then for a while I looked out of the window. This year, the fourth since the surgeons, I have started to do something else. I don’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "I take off my sunglasses, and I stare back."
+  },
+  {
+   "t": "narrate",
+   "text": "The little boy holds it. He is braver than all of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The others drop their eyes one by one, the mother, the man, the woman behind, all of them suddenly fascinated by their phones and their shopping and the backs of their hands, and only the boy keeps looking, and after a while, very slowly, he smiles at me."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know what he sees. I will never know. But I think it might be the face that is still mine, the one Miriam says not to waste."
+  },
+  {
+   "t": "narrate",
+   "text": "I smile back with it."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a strange thing to feel from the inside."
+  },
+  {
+   "t": "narrate",
+   "text": "Something moves in my face that has not moved in four years, a small muscle at the corner of the mouth that the surgeons did not reach or did not think worth reaching, and it moves stiffly, like a key turning in a lock that has been painted over, and then all at once it gives."
+  },
+  {
+   "t": "narrate",
+   "text": "I feel the paint crack. I do not know what the boy sees when it happens. I know that for the length of three stops I forget to count the windows."
+  },
+  {
+   "t": "narrate",
+   "text": "At the next stop the man beside the mother stands up and gives me his seat, although I already have a seat, and gets off, although I can see from his bag and his shoes that his stop is miles away. I let him go. I put my sunglasses back on. I buy the mangoes."
+  },
+  {
+   "t": "narrate",
+   "text": "The mango man at the bottom of the market is called Abilio, and he has sold me mangoes for four years without once lifting his eyes above my hands. I used to think this was kindness. Now I think he simply prefers fruit."
+  },
+  {
+   "t": "narrate",
+   "text": "He holds each mango to his nose before it goes in the bag, and tells me its age and its temper and the day it will be ready, the way a midwife talks about babies. “This one Thursday. This one tonight."
+  },
+  {
+   "t": "narrate",
+   "text": "This one is a liar, take it anyway, it’s sweet.” Today, when he hands me the bag, he looks up. Only as far as my chin. Only for a moment."
+  },
+  {
+   "t": "narrate",
+   "text": "Then down again, fast, at his scale, the way you look away from the sun and see it afterward on everything."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re different today,” he tells the mangoes."
+  },
+  {
+   "t": "narrate",
+   "text": "I do not ask him what he means. I count my change twice, which I never do, and walk back up the hill with the bag against my chest, warm, heavy, smelling of the coast."
+  },
+  {
+   "t": "narrate",
+   "text": "When I get home Miriam reads my face again, the way she always does after the bus, to see what the city has done to it."
+  },
+  {
+   "t": "narrate",
+   "text": "Her fingers go everywhere they went this morning. The brow. The cheek. The bridge of the nose where the second break is, which aches before rain."
+  },
+  {
+   "t": "narrate",
+   "text": "They go slower this time, as though the road had changed since she last walked it, and they stop at the corner of my mouth, which I can feel is still turned up a little, the way a page stays bent where somebody has folded it to keep their place."
+  },
+  {
+   "t": "narrate",
+   "text": "“Something happened,” she says."
+  },
+  {
+   "t": "narrate",
+   "text": "“A boy smiled at me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She is quiet for a long time, her fingertips resting on my mouth like a seal on a letter."
+  },
+  {
+   "t": "narrate",
+   "text": "“Well,” she says at last. “That’s how it starts.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch9_arrival"
+  }
+ ]
+}

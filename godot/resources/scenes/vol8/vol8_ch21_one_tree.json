@@ -1,0 +1,658 @@
+{
+ "id": "vol8_ch21_one_tree",
+ "vol": 8,
+ "chapter": 21,
+ "type": "chapter",
+ "title": "The One Tree",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch21_one_tree.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Part III: Htown",
+   "sub": "SCUMM",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "The One Tree",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The summer Delia Moreau was eleven it was a hundred and three degrees for thirty-one days in a row, and her sister rode a bicycle in a circle around the only tree on Larkspur Drive for all of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia counted. Somebody had to. She sat on the front step in the strip of shade the porch roof made between ten and two, with a Bomb Pop melting down her wrist faster than she could eat it, and watched Esther go round."
+  },
+  {
+   "t": "narrate",
+   "text": "The bike was a man’s ten-speed, maroon, with the paint flaking off the crossbar and the seat cranked all the way down, that their dad had pulled out of a customer’s garage in Spring Branch when the customer said take it, I’m not hauling it to Goodwill."
+  },
+  {
+   "t": "narrate",
+   "text": "It was too big for Esther. It had been too big for her when she was four and it was too big for her at twelve and Delia thought it would probably be too big for her when she was thirty. Esther rode it anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "She rode it around the trunk of the live oak in the front yard, slowly, in the dust where the St. Augustine had died the first summer they lived there and never come back, around and around,"
+  },
+  {
+   "t": "narrate",
+   "text": "close enough to the trunk that the low branches brushed her hair, and the tires had worn a ring into the dirt that you could see from the street, a perfect brown circle three inches deep, like the tree was standing in the middle of a record."
+  },
+  {
+   "t": "narrate",
+   "text": "“How many,” Esther said, coming past the step."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two hundred and six.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Liar.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Two hundred and seven,” said Delia, because she’d gone round again."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only tree on the street. Delia didn’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "The houses on Larkspur Drive were all the same house, one story, brick on the front and siding on the sides, with a carport and a window unit humming in the back bedroom and a chain-link fence,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the developer had bulldozed every tree on the land when he built them, their dad said, except this one, because it was too big to bulldoze, or because somebody forgot it."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood in their front yard and shaded their roof and dropped little hard acorns on the carport all fall that pinged on the hood of the van like hail. It was the only shade for four blocks. Dogs came and lay under it."
+  },
+  {
+   "t": "narrate",
+   "text": "The mailman stopped under it to drink from a jug."
+  },
+  {
+   "t": "narrate",
+   "text": "From the overpass on the feeder road you could look out over the whole flat neighborhood, roofs and roofs and roofs to the edge of the world, and it was the only green thing you could see."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why do you do it?” Delia had asked her, at the beginning of the summer."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther had stopped the bike with one foot down in the ring and looked at her. Esther was a year older."
+  },
+  {
+   "t": "narrate",
+   "text": "She was short, like everybody in their mother’s family, and broad in the shoulders, like everybody in their father’s, with a round face and dark hair she wore pulled back so tight it made her eyebrows go up."
+  },
+  {
+   "t": "narrate",
+   "text": "She had a way of looking at you when you asked her something that made you feel like you’d asked the wrong question in the wrong language."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m practicing."
+  },
+  {
+   "t": "narrate",
+   "text": "“For what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For going somewhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re going in a circle.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You have to start somewhere,” said Esther, and pushed off again."
+  },
+  {
+   "t": "narrate",
+   "text": "The French workbook lived in the basket on the handlebars."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a fat paperback with a cracked spine that Esther had bought for a quarter at the library sale in March, [i]Le Français Facile, Première Année[/i],"
+  },
+  {
+   "t": "narrate",
+   "text": "with somebody else’s name crossed out on the inside cover and somebody else’s answers in pencil in the first four chapters, erased, so that you could still see the ghosts of them under Esther’s. She’d done the whole thing by June."
+  },
+  {
+   "t": "narrate",
+   "text": "She was doing it again. She rode the circle with it open in the basket in front of her, held flat with one hand, steering with the other, and said the sentences out loud to the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "“Je m’appelle Esther. J’ai douze ans. J’habite à Houston. Il fait très chaud.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t know what it meant. She learned it anyway, from the step, the way you learn the words to a song you hate from hearing it through a wall. By July she could have said the whole first chapter. She never did. She’d have died first."
+  },
+  {
+   "t": "narrate",
+   "text": "“Où est la gare?” said Esther, going round. “Où est la gare. Où est la gare.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s that one?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s the train station.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s no train station.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther didn’t answer. She rode."
+  },
+  {
+   "t": "narrate",
+   "text": "Where’s the train station, round and round the only tree on Larkspur Drive, in a heat so heavy that the air over the street wobbled like water and the tar in the cracks in the road went soft and took your flip-flop if you stood still."
+  },
+  {
+   "t": "narrate",
+   "text": "Où est la gare."
+  },
+  {
+   "t": "narrate",
+   "text": "Their father came home at six in the van."
+  },
+  {
+   "t": "narrate",
+   "text": "You heard it before you saw it."
+  },
+  {
+   "t": "narrate",
+   "text": "The van was white, a Ford, with MOREAU HEATING & AIR painted on the side in blue letters their mother had picked out of a catalog, and the muffler had a hole in it the size of a quarter that their father had been meaning to patch for four years."
+  },
+  {
+   "t": "narrate",
+   "text": "It came up Larkspur Drive from the feeder road with a sound like somebody tearing a long sheet of paper, and turned into the carport, and stopped, and ticked."
+  },
+  {
+   "t": "narrate",
+   "text": "Their father got out slowly. He always did in summer. He’d been in attics since six in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "In July in Houston an attic was a hundred and forty degrees and he went into ten of them a day, on his knees on the joists with a flashlight in his teeth, and came out each time gray in the face and soaked through and went into the next one."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a big man, broad in the shoulder like Esther, with a belly and a mustache and forearms covered in little white scars from fins,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he smelled when he came home of sweat and fiberglass and the sweet chemical smell of the refrigerant he carried in green and white cylinders in the back of the van, which Delia had loved since she could remember and couldn’t have said why."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood in the carport and took off his cap and looked at Esther going round the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "“How many, Dee?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Four hundred and twelve.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Lord.” He wiped his face with the cap. “Es. Baby. Come in. You’re going to get heatstroke.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Six more."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why six?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because then it’s four hundred and eighteen and that’s a good number.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Their father looked at Delia. Delia shrugged. He put his cap back on and went in through the kitchen door, and they heard the screen bang, and their mother’s voice say something, and his voice answer, low, tired."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther went round six more times."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she stopped the bike in the ring and put her foot down and sat there with her head bowed over the handlebars and the French workbook in the basket, breathing hard, her shirt dark with sweat, the leaves of the live oak moving over her a little in no wind."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia watched her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where are you going to go?” she said. “Really.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther didn’t lift her head."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know yet,” she said. “Somewhere with more than one tree.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Their mother did the books for Alvarado Tire & Brake on the feeder road, and the books came home with her."
+  },
+  {
+   "t": "narrate",
+   "text": "She worked the counter there four days a week, nine to five, in a blue work shirt with RUTH stitched in red over the pocket, and the other days, and every night, she sat at the kitchen table with the ledgers."
+  },
+  {
+   "t": "narrate",
+   "text": "Big green ones, cloth-covered, with columns. Mr. Alvarado didn’t trust computers. Their mother didn’t either, much."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat at the table under the fluorescent ring with her reading glasses on the end of her nose and a mechanical pencil and a calculator with a paper roll that chattered when she hit the total, and she added up other people’s tires."
+  },
+  {
+   "t": "narrate",
+   "text": "She was from Lafayette. Her people were Creole, she said, which meant a lot of things depending on who you asked, and her grandmother had come from Vietnam on a boat in a year she never said,"
+  },
+  {
+   "t": "narrate",
+   "text": "and married a man from Opelousas, and somewhere back in there, their mother said, rolling her eyes, there was a Czech man nobody would talk about."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your daddy’s from Laredo,” she’d say, “and I’m from all over, and y’all are from here. That’s all anybody needs to know.” Here meant Houston. Here meant Larkspur Drive. Delia used to think it meant the whole world."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther’s birthday was in April. Their mother gave her the diary then."
+  },
+  {
+   "t": "narrate",
+   "text": "It came from the Eckerd’s on Westheimer and it was the nicest thing either of them had ever been given, a small fat book with a cover like red leather that wasn’t,"
+  },
+  {
+   "t": "narrate",
+   "text": "and gold edges on the pages, and a strap across the front that buckled into a little brass lock, and a key the size of Delia’s smallest fingernail on a red thread."
+  },
+  {
+   "t": "narrate",
+   "text": "“For your secrets,” their mother had said, at the table, after the cake. “Every girl ought to have somewhere to put them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had been jealous for one day. Then she’d stopped, because she saw her sister’s face. Esther had held the diary in both hands like it might fly off."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d taken it to her room and shut the door, and every night after that, all spring and into summer, Delia heard her through the wall, writing. The scratch of the pen. A long scratch and a stop."
+  },
+  {
+   "t": "narrate",
+   "text": "And a little click at the end of it, every night, the key turning in the brass lock."
+  },
+  {
+   "t": "narrate",
+   "text": "On Saturdays their mother took them to the botánica on Airline."
+  },
+  {
+   "t": "narrate",
+   "text": "It was between a washateria and a place that cashed checks, in a strip center with half its letters out, and it was the only place in Houston Delia had ever been that was colder than outside without being air-conditioned."
+  },
+  {
+   "t": "narrate",
+   "text": "Their mother went for the candles."
+  },
+  {
+   "t": "narrate",
+   "text": "Tall glass ones, a foot high, with saints on the side in colors that came off on your fingers, San Martín and the Virgen and San Judas with his little flame on his head, and plain white ones for nothing in particular, which were the ones she bought."
+  },
+  {
+   "t": "narrate",
+   "text": "She lit them on the windowsill over the kitchen sink, one at a time, for her mother in Lafayette and her brother in the Army and once, for a whole month, for the van’s transmission."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Chela ran it. She was very old and very small and sat behind the glass counter on a stool with her feet not reaching the floor, and she knew everybody’s business on Airline Drive and some of their grandmothers’."
+  },
+  {
+   "t": "narrate",
+   "text": "She called their mother [i]mija[/i] and Esther [i]la mayor[/i] and Delia [i]la chiquita[/i], and she gave them each a butterscotch out of a jar that never seemed to empty."
+  },
+  {
+   "t": "narrate",
+   "text": "That summer there was a new candle on the top shelf behind her. A whole row of them. They were white, like the plain ones, but on the glass where the saint would go there was a picture of a girl. Just a girl."
+  },
+  {
+   "t": "narrate",
+   "text": "Standing, in a long robe, with her hands folded and her feet bare, and where her face should have been the printer had left the glass clear, so that you could see the wax through it, and the wick, and when it was lit, the flame."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther saw them first. She stood at the counter with her butterscotch and looked up at the row of them."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Chela didn’t turn around to look. She knew what Esther meant."
+  },
+  {
+   "t": "narrate",
+   "text": "“La niña que viene,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The girl who’s coming.” Doña Chela unwrapped her own butterscotch, slowly, with her twisted fingers. “Everybody wants one this summer. I can’t keep them. The ladies come in, the men too, they say Chela, give me one for the girl."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know who started it. Nobody knows.” She put the candy in her mouth. “That’s how it is with the good ones.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Coming from where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“From wherever they come from, mija.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why doesn’t she have a face?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Chela looked at Esther for a long time. She looked at her the way the old women at church sometimes looked at her, Delia had noticed, a long look, as if they were checking her against something."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because nobody knows it yet,” she said. “When she comes, she’ll bring it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Their mother bought a white one, the plain kind, and paid, and hurried them out to the car into the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "But Delia saw, on the way out, that Esther had turned at the door and was looking back up at the top shelf, at the row of girls with their clear glass faces, and that her own face had gone very still, the way it went when she was doing the French."
+  },
+  {
+   "t": "narrate",
+   "text": "The key went missing on the twentieth of July."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia knew the date because it was the twentieth day of the hundred-degree days and she’d been keeping track of those too, on the back of her hand in ballpoint, a row of little lines."
+  },
+  {
+   "t": "narrate",
+   "text": "She was in the bathtub at nine at night with the water as cold as she could make it, which in July wasn’t very cold, when she heard Esther’s door bang open and Esther’s voice, high and strange, a voice she’d never heard her sister use, say, “Where is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then drawers. Then the closet door. Then the mattress, dragged half off the frame and dropped back. Then things hitting the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia got out of the tub and wrapped a towel around herself and went and stood in the hall. Esther’s room looked like somebody had picked it up and shaken it. The drawers were out of the dresser and upside down on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The sheets were off the bed. The French workbook was face down in the middle of the carpet with its spine broken."
+  },
+  {
+   "t": "narrate",
+   "text": "And Esther was on her knees by the bed in the middle of it, with the diary in her lap, locked, the strap buckled, the little brass lock shut, and the red thread around her neck, with nothing on it."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Where is it."
+  },
+  {
+   "t": "narrate",
+   "text": "She wasn’t asking anyone. She was saying it to the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked up. Her face was blotched and wet and furious."
+  },
+  {
+   "t": "narrate",
+   "text": "“You took it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Took what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The key. You took the key. It was on my neck. It’s always on my neck. I took it off to take a shower and I put it on the sink and I came back and it was gone.” She stood up. She was shaking all over."
+  },
+  {
+   "t": "narrate",
+   "text": "“You were the only one in here. You were the only one. You took it.”"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I didn’t. Es. I didn’t. I was in the bathtub. I didn’t even—"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther hit her."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only time. In their whole lives."
+  },
+  {
+   "t": "narrate",
+   "text": "Even later, when they were grown and fought in kitchens and on phones and on the porch in the heat with the freeway roaring at the end of the street, it was the only time either of them ever put a hand on the other."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther hit her open-handed across the mouth, hard, a sound like a book dropped flat on a floor, and Delia’s lip split on her own tooth, and she tasted blood, and sat down on the carpet in her towel from pure surprise."
+  },
+  {
+   "t": "narrate",
+   "text": "Their mother came running. Then their father, in his undershirt, with the television still going behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "And there was a great deal of shouting, and Esther crying and saying [i]she took it, she took it, she’s always in my things[/i], and Delia sitting on the floor with blood coming down her chin into the towel, not crying."
+  },
+  {
+   "t": "narrate",
+   "text": "She would think about that later. That she didn’t cry. That even at eleven she had sat on that carpet and understood, very clearly, as if somebody were explaining it to her in a calm voice, that it didn’t matter what she said."
+  },
+  {
+   "t": "say",
+   "char": "Their Father",
+   "expr": "neutral",
+   "text": "Give it back to her, Dee."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t have it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Delia Marie.”"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I don’t have it. I didn’t take it. I was in the bathtub. You can look. You can look everywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked everywhere. Their father took the drain trap off the bathroom sink with a wrench and shone his flashlight down the pipe."
+  },
+  {
+   "t": "narrate",
+   "text": "Their mother went through Delia’s room, every drawer, the pockets of every pair of shorts, the shoebox under the bed with the shells from Galveston in it. They looked in the car and the van and the carport and under the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t find it."
+  },
+  {
+   "t": "narrate",
+   "text": "Afterward, nobody said Delia was lying. But nobody said she wasn’t. Their mother put ice on her lip in the kitchen and didn’t look at her. Their father went back to the television."
+  },
+  {
+   "t": "narrate",
+   "text": "And Esther went into her room with the locked diary and shut the door and didn’t come out the next day, or the next, and when she came out on the third day she walked past Delia in the hall as if she were a piece of furniture."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia went out to the tree that night at two in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "She couldn’t sleep. Her lip throbbed. The window unit in her room had died at midnight with a clunk and the house was an oven."
+  },
+  {
+   "t": "narrate",
+   "text": "She went out the kitchen door in her nightgown in bare feet and across the carport, the concrete still warm from the day, and into the front yard, and sat down in the dirt in the ring under the live oak, in the groove the bike had worn, with her back against the trunk."
+  },
+  {
+   "t": "narrate",
+   "text": "It was cooler there. Not cool. Nothing in Houston in July was cool. But cooler. The leaves moved a little overhead. Somewhere a dog barked and another one answered."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the street, past the last of the same houses, past the feeder road, the freeway went on all night, a long low sound that never stopped, like breathing, like the ocean must sound to people who live by it. Trucks."
+  },
+  {
+   "t": "narrate",
+   "text": "Their lights went across the underside of the overpass in long pale sweeps. Delia had grown up with that sound. She couldn’t sleep without it."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, on a trip to their grandmother’s in Lafayette, she’d lain awake all night in a room so quiet she could hear her own blood and thought she was dying."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at the house."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther’s window was lit. The blind was up. And Esther was in it, standing at the glass in her nightgown, with the diary held against her chest in both arms, locked, looking out. Not at the tree. Not at Delia. Past them."
+  },
+  {
+   "t": "narrate",
+   "text": "Out over the roofs, toward the freeway, toward the overpass and the trucks and the long pale sweeps of light and whatever was on the other side of them."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there a long time. Delia watched her. She didn’t move. If Esther saw her down there in the dark in the dirt under the tree, she didn’t show it."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia thought: [i]I didn’t take it.[/i] She thought it so hard it was almost out loud. [i]I didn’t take it. I wouldn’t. I wouldn’t ever. Whatever’s in there, I’d never.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then she thought, for the first time, the thing she would go on thinking for the rest of her life, in different words, at different ages, in kitchens and hospital hallways and on the porch in the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t have the words for it yet at eleven. What she had was a feeling, very clear, sitting in the groove her sister had made going round and round the only tree on the street. It was the feeling that Esther was already gone."
+  },
+  {
+   "t": "narrate",
+   "text": "That she had been leaving the whole time."
+  },
+  {
+   "t": "narrate",
+   "text": "That every circle around the tree had been one more lap of a track that was going somewhere Delia couldn’t see, and Delia was sitting in the middle of it, in the dirt, and was always going to be."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the bike out at dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d never ridden it. It was Esther’s. Nobody had ever said so but nobody had to."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had her own bike, a purple one with a white basket and streamers that she’d grown out of two summers ago and that sat in the carport with flat tires. She went past it."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the maroon ten-speed off its kickstand from where Esther had leaned it against the tree, and walked it to the edge of the ring, and got on."
+  },
+  {
+   "t": "narrate",
+   "text": "It was much too big for her. Her feet barely reached the pedals at the bottom of the stroke. She wobbled. She put one foot down in the groove."
+  },
+  {
+   "t": "narrate",
+   "text": "She pushed off again and wobbled again and nearly went into the trunk and got her balance at the last second, and then she was riding. Badly. In the ring. Around the tree."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch21_one_tree_b"
+  }
+ ]
+}

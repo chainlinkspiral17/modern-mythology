@@ -1,0 +1,236 @@
+{
+ "id": "vol9_ch45_humboldt_b",
+ "vol": 9,
+ "chapter": 45,
+ "type": "chapter",
+ "title": "The Humboldt",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch45_humboldt.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 93. Draft. Copied out exactly, by candle, because I could not bear to only describe it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The folio leaves are the ledger. The Parade Fund. Full leather, blind-tooled, with locks: the professor unbound it and kept only the pages, because a bound book can be delivered."
+  },
+  {
+   "t": "narrate",
+   "text": "Here is the first line of the first page, in the professor’s own hand, decades younger, the capitals done in red and gold and the rest in ink gone brown:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Accounts of the Parade Fund of the City, held in trust by Sr. A. Valdés, for the building of the Roads.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And under it, page after page, the city. Every overpass, every on-ramp, the tunnel through the mountain, the first sections of La Costilla."
+  },
+  {
+   "t": "narrate",
+   "text": "The grove on the hill: [i]to be cleared when the last section is joined.[/i] La Hondonada: [i]to be filled.[/i] And next to every one, who paid, and how much, and who was paid. Ministers. Companies. Banks."
+  },
+  {
+   "t": "narrate",
+   "text": "Some of the companies have become ministries since. Some of the ministers have become companies."
+  },
+  {
+   "t": "narrate",
+   "text": "I copied some of them exactly. I could not stop. Here:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The overpass at Cerro Tostado, joining the hill to nothing: begun. Paid to Constructora Albarrán by the Ministry of Public Works, out of the Fund. Not to be finished until further sums are voted.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The tunnel through the mountain, eleven kilometers, to be lit throughout, save the middle, where the lamps would cost more than the dark.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The Thousand Steps: to be left. It is cheaper that they climb.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Calle Vidrio and the glassworks: the furnaces to be closed and the glass bought abroad, the street to keep its name.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The cable car to the Cerro del Ojo: for the hotel. The hotel: for guests.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The market of below: to be moved, when convenient, and then moved back.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Avenida —: to be named when the last section is joined.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "There is a blank in the professor’s young hand where the avenue’s name should be, a little gap left between the dash and the colon, ruled and waiting, the way you leave room in a ledger for a figure you expect to arrive."
+  },
+  {
+   "t": "narrate",
+   "text": "It has been waiting fifty years. Everyone in this city calls it the avenue with no name, and I had thought that was poetry."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: it isn’t poetry. It’s bookkeeping. Everything I have taken for magic in this city has turned out, when you open the boards, to be somebody’s accounts.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: not everything.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And at the bottom of every page, in the same tall hand, the same three words: [i]carried to Vialsol.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Vialsol. Valdés. Roads and sunshine. The Fund did not end. It changed its shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the third doll. The highway they are finishing in four days is being paid for with the carnival money of fifty years ago. The children are being put to sleep under it with the carnival money of now."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a last page. The professor told his daughter about it, and she told me. It is in a different hand, smaller, older, in an ink that is not brown but grey, like dust. Seven lines, like seats."
+  },
+  {
+   "t": "narrate",
+   "text": "Six have names written in them, and I cannot read the names. I have held them to the candle and to the window and to the light of Miriam’s bare bulb, and they will not come up. The ink is there. The names are not."
+  },
+  {
+   "t": "narrate",
+   "text": "As if they have not yet been decided."
+  },
+  {
+   "t": "narrate",
+   "text": "The seventh line is empty. In the margin beside it, in the grey hand:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Paid. One face.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I counted the lines four times by the candle. I keep getting seven. I keep wanting six.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The photograph was the last thing in the board. A print, eight by ten, curled at the corners. A piano in a music room, the lid shut, a candle, a window with a batik over it."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the bench, sitting very still at one end, leaving room, a figure with a smooth pale oval for a face."
+  },
+  {
+   "t": "narrate",
+   "text": "On the back, in a woman’s slanting capitals: [i]Exposure: one hour. The house keeps its own pictures. Keeper.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Describe it."
+  },
+  {
+   "t": "narrate",
+   "text": "I did. The piano. The candle, burnt out into a white flare. The batik in the window. The bench."
+  },
+  {
+   "t": "narrate",
+   "text": "And at one end of the bench, leaving room, the figure: the coat, the hands in its lap, the smooth oval where the face should be, so sharp that you could see the grain of the paper through the highlight on it,"
+  },
+  {
+   "t": "narrate",
+   "text": "sharper than the candlestick, sharper than anything else in that room, because it was the only thing in the room that had not moved for an hour."
+  },
+  {
+   "t": "narrate",
+   "text": "I had seen it before. I did not tell her that. I had seen it in the dark of the tunnel with my hand on the seat beside me, and I had written it down before I knew I would see it again."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Keeper. She wrote Keeper."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She used to bring me her contact sheets. The professor’s wife. Before I lost the last of the light."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d sit where you’re sitting and hold them up to that window and I’d look until I couldn’t, and tell her what was wrong with them.” Her mouth moved. “Nothing was wrong with them. She was better than me."
+  },
+  {
+   "t": "narrate",
+   "text": "She was the only one of all of them who ever held the shutter open long enough. The rest of us were in a hurry. We wanted the moment. She wanted what was standing behind the moment, waiting for it to get out of the way.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She turned her face toward the window, toward the light she could not see. “Keeper is what she called the house. Not the man. The house. She said it kept things the way a person keeps a secret, by standing in front of it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I am going to have to give this photograph to her daughter. I am going to have to watch her look at it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I put everything back in the waxed paper. Miriam held out her hands, and I gave her the negatives, and she held them against her chest for a long time like a woman holding a baby that is not breathing, waiting for it to breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "“Take the rest to his daughter,” she said. “She can see. I can’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table when I got back. I was gone three hours. The door was locked.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. Now the names. Hold it open.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: The door was locked. The professor was at his lamp, his daughter in the darkroom, and neither of them heard the post. Nobody in this house ever hears the post. The stamp is from a city whose name it does not print.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I have stopped asking who delivers them. I have started asking who in this city is paid to.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch46_night_ward"
+  }
+ ]
+}

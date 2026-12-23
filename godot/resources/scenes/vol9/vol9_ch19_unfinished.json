@@ -1,0 +1,276 @@
+{
+ "id": "vol9_ch19_unfinished",
+ "vol": 9,
+ "chapter": 19,
+ "type": "chapter",
+ "title": "The Unfinished",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch19_unfinished.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Unfinished",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 30 seconds, f/16, tripod on a broken railing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The overpasses of Por Puesto were built to join the hills to each other, and most of them never did."
+  },
+  {
+   "t": "narrate",
+   "text": "They stopped in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first thing anyone from outside noticed and the last thing anyone from inside thought about: the great grey arms of concrete reaching out from one barrio toward the next and ending, mid-gesture, over nothing, the rebar curling out of the broken ends."
+  },
+  {
+   "t": "narrate",
+   "text": "Some had been abandoned when the money ran out. Some had been blown up in one of the troubles, nobody remembered which."
+  },
+  {
+   "t": "narrate",
+   "text": "Some, people said, had been finished once and had simply forgotten how to be finished, and fallen back into themselves like a sentence trailing off."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel’s mother had photographed all of them. That had been her mother’s great project in the years before she got sick: [i]The Unfinished[/i], forty overpasses at dusk, every one shot from its broken end looking back toward the city."
+  },
+  {
+   "t": "narrate",
+   "text": "The prints were in a box in the darkroom. Maribel had looked at them every night since she came home."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at them again that afternoon, the second of the fortnight, sitting on the darkroom floor with the door open for the light and the box on her knees."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a grey archive box with a lid that had gone soft at the corners from her mother’s thumbs."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside, the prints lay in their sleeves in order, one to forty, and on the back of each one, in pencil, in the slanting capitals, her mother had written what she always wrote and nothing else. A number. An exposure. A single word."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 3. 1/8 sec. Dogs.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 11. 2 sec. Rain coming.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 17. 1/15 sec. A boy flying a kite off the end of it. He let it go.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 22. 8 sec. Nobody.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 29. 4 sec. A wedding party walking out to the edge. Bride took off her shoes. They threw rice into the air over nothing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. 34. 15 sec. Nobody, again. But the dust moved.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel had always read the words as captions. Her mother’s little jokes, her private weather. This afternoon, for the first time, she read them in a row, one after another, and they did not sound like jokes. They sounded like a woman keeping a count."
+  },
+  {
+   "t": "narrate",
+   "text": "On the wall above the enlarger her mother’s calendar still hung where it had hung for six years, a free one from the bakery on the corner, a picture of a mountain, stopped in March. Maribel had not taken it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She had told herself it was because the nail was rusted in. It was not because the nail was rusted in."
+  },
+  {
+   "t": "narrate",
+   "text": "Number forty had no word on the back at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Only [i]No. 40[/i] and [i]30 sec.[/i] and then, under it, in a hand that was still her mother’s but had begun to shake, a line drawn very carefully across the paper, the way you rule off the bottom of a column of figures before you add them up."
+  },
+  {
+   "t": "narrate",
+   "text": "On the evening of the second day she went to the one her mother had shot last."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "It rose out of the hillside above La Costilla and ran out over Avenida Sin Nombre for two hundred meters and stopped, and you could walk out along it if you didn’t mind the gaps where the slabs had cracked, and the boys who sold glue from a bucket at the on-ramp, and the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t mind any of it. She had been minding things for six years, and she had come back to this city, she was beginning to understand, to stop."
+  },
+  {
+   "t": "narrate",
+   "text": "The boys at the on-ramp minded her."
+  },
+  {
+   "t": "narrate",
+   "text": "There were four of them, sitting on the crash barrier with the bucket between their feet, and the oldest stood up as she came, a young man really, nineteen or twenty, all elbows, with a plastic bag in his fist and a gold tooth he kept touching with his tongue as though checking it was still there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Toll,” he said. “To walk on the bridge.”"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "It isn’t a bridge. It doesn’t go anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s why it’s a toll and not a fare.” He grinned, gold. Then he looked at the tripod on her shoulder and the camera bag and her face, and the grin went slowly out, like a tide. “You’re her girl.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She did not ask whose. She found she could not."
+  },
+  {
+   "t": "narrate",
+   "text": "“She came every evening,” said the boy. “Six, seven years ago. I was small. She paid me to sit on her bag so nobody would take it while she was at the end. Two coins a night. She always paid before. Never after.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He touched the gold tooth with his tongue. “She said if you pay after, it’s a debt. If you pay before, it’s a seat.” He sat back down on the barrier. “Go on. No toll. Tell her Nando said.”"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "She’s dead."
+  },
+  {
+   "t": "say",
+   "char": "Nando",
+   "expr": "neutral",
+   "text": "I know. Tell her anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked out along the deck."
+  },
+  {
+   "t": "narrate",
+   "text": "The wind came up off the valley floor in warm pushes that smelled of burning tires and frying oil and the sweet rot of the market’s end-of-day fruit, and under that, very faint, something green from the mountain, rain that had not arrived."
+  },
+  {
+   "t": "narrate",
+   "text": "The slabs had shifted against each other over the years, so that every few meters there was a step up or a step down, and a crack you could put your hand into,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in the cracks things grew, grass, a little fig tree no taller than her shin with three leaves on it, a plastic flower someone had planted on purpose. The noise of the city came up through the concrete into her feet. Horns."
+  },
+  {
+   "t": "narrate",
+   "text": "A radio playing a cumbia, then a bolero, then the news. The great low hum that the valley makes at dusk, which is the sound of a million people all going home at once."
+  },
+  {
+   "t": "narrate",
+   "text": "She set up at the end. The tripod’s legs on the cracked deck, one of them braced against a stub of railing. Below her, the avenue."
+  },
+  {
+   "t": "narrate",
+   "text": "To the left, the long rib of La Costilla where the highway stopped in the air, its underside dark, a few small fires burning where the children lived."
+  },
+  {
+   "t": "narrate",
+   "text": "Straight ahead, the whole valley going blue, and the lights coming on in the hills, and the vans."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood where her mother had stood. She knew it was the place because of the scratches."
+  },
+  {
+   "t": "narrate",
+   "text": "At the very end of the deck, where the rebar curled out of the edge like fingers, someone had scratched into the concrete, with a key or a coin, forty small marks in rows of ten, the way prisoners count days on a wall, and the fortieth had a line through it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 30 seconds, f/16. Subject: Avenida Sin Nombre at dusk, looking back toward Poblano. Traffic.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She opened the shutter."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty seconds is a long time to stand still on a broken bridge. She counted it the way her mother taught her, [i]one-por-puesto, two-por-puesto[/i], and while she counted she watched the avenue. Headlights streaming. A bus. Two vans."
+  },
+  {
+   "t": "narrate",
+   "text": "A man on a donkey, which was illegal and which nobody would ever stop."
+  },
+  {
+   "t": "narrate",
+   "text": "At the edge of the road under the end of La Costilla, two small figures coming down out of the dark of the hillside, slowly, one of them very low to the ground, as if he were sitting, and the other walking behind him with a hand on his shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "The walking one was limping. Maribel saw that, through the viewfinder, small as an ant: a child walking like someone at the end of a day that has had too many stairs in it."
+  },
+  {
+   "t": "narrate",
+   "text": "The sitting one stopped, and waited, and the walking one caught up, and put her hand back on his shoulder, and they went on."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Twenty-eight-por-puesto. Twenty-nine.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She closed the shutter. She did not see anything else. She was sure of that later. There had been nothing else to see."
+  },
+  {
+   "t": "narrate",
+   "text": "She folded the tripod in the dark. When she walked back along the deck the four boys on the crash barrier were looking at the sky over the mountain, and none of them looked at her, and Nando, as she passed, said without turning his head, “Did it come?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did what come?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not answer. He was looking very hard at the sky. Behind her, at the end of the deck, the wind made a sound in the curled rebar like someone trying a door."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch19_unfinished_b"
+  }
+ ]
+}

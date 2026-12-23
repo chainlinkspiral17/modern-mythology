@@ -1,0 +1,220 @@
+{
+ "id": "vol9_ch62_morning_after",
+ "vol": 9,
+ "chapter": 62,
+ "type": "chapter",
+ "title": "The Morning After",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch62_morning_after.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Morning After",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "A city after carnival smells of the same three things everywhere: wet ash, spilled rum, and the sweet rot of a million crushed petals."
+  },
+  {
+   "t": "narrate",
+   "text": "We drove through it at five in the morning of Day 14, the fourteenth day, payday, slowly, because the avenue was paved with it, and because the people asleep in the gutters had earned the right not to be woken by a van."
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you what we saw, and what the passengers told each other. That is all a van can do. We were not on the road last night."
+  },
+  {
+   "t": "narrate",
+   "text": "We were at the foot of it, parked by the stump of the Mother’s Tree, with our engine off and our doors open, and the saints watching the ribbon fall."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We saw some of the night. Not much. A van sees what passes its doors."
+  },
+  {
+   "t": "narrate",
+   "text": "We saw the parade come apart, after, the way a parade does, not all at once but in pieces, like a loaf torn up at a table. The bands went first, because bands are always going somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "The masks went last, because the masks are heavy and the men inside them were drunk."
+  },
+  {
+   "t": "narrate",
+   "text": "Death went by us on his stilts at midnight with his bone face pushed up on top of his head like a welder’s mask, and underneath it he was a boy from Los Mil Escalones with a cold sore, crying, for no reason he could give, and his friends held the stilts steady while he cried, and nobody laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "We saw the minister’s car."
+  },
+  {
+   "t": "narrate",
+   "text": "It came down the ramp very slowly at about one in the morning with its lights off, as if it did not want to be seen leaving a party it had given, and stopped beside us at the stump for the length of a red light, though there was no light."
+  },
+  {
+   "t": "narrate",
+   "text": "In the back seat the minister sat with the scissors still in his lap. He looked at the candles round the stump. He looked at us."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he looked at the saints on our dashboard, which were not looking at him, which were turned the way they had been turned all week, toward the empty sixth seat in our back, and he leaned forward and said something to his driver, and the car went on."
+  },
+  {
+   "t": "narrate",
+   "text": "At two o’clock the parents came."
+  },
+  {
+   "t": "narrate",
+   "text": "They came past us on foot, up the avenue from the barrios, from every direction at once, not running. In ones and twos at first, and then in dozens. A man from La Torre Hueca with a crowbar he did not need."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman from the market still in her fish apron with her sleeves rolled. Two grandmothers from Barrio Espejo who had put their masks back on for courage, a moon and a mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "A father carrying a folded blanket under each arm, a blue one and a pink one, because he had twins and did not know which. They had seen the broadcast. Or their neighbor had."
+  },
+  {
+   "t": "narrate",
+   "text": "Or a boy on a bicycle had come down their street shouting the name of the clinic."
+  },
+  {
+   "t": "narrate",
+   "text": "They walked past the stump toward the Clínica del Puente with their faces set the way faces set on a payday when the money is not enough and you go in to ask for it anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them stopped at our door. A young woman, very thin, with a baby on her hip that was not the child she was going for."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it this way?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora pointed. She did not sing it. Some stops you do not sing."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman nodded and went on. We did not see her come back."
+  },
+  {
+   "t": "narrate",
+   "text": "The passengers told us the rest in the morning, the way passengers tell everything, all at once and contradicting each other, and we put it together the way we put together any route, one stop at a time."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At the cathedral the masks were back on their hooks. Twenty-two. The committee men had carried them down the ramp at three in the morning, drunk, singing, and hung them up, and gone home. The twenty-third hook was still empty."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had brought anything back for it."
+  },
+  {
+   "t": "narrate",
+   "text": "One committee man had not gone home. He was asleep on the cellar ramp with the World’s wreath round his neck like a horse collar and his sash over his eyes, and as we went by the cellar mouth he said, very clearly, in his sleep, [i]seven[/i], and turned over."
+  },
+  {
+   "t": "narrate",
+   "text": "On the avenue the Tower lay where it had burned, a black square of cardboard ash with a fire hose curled beside it like a sleeping snake. Somebody had put Death’s stilts against a lamp post."
+  },
+  {
+   "t": "narrate",
+   "text": "The Chariot’s cart was on its side in a doorway. One of the horse heads was gone. Nobody would ever find it."
+  },
+  {
+   "t": "narrate",
+   "text": "The gold names were still on the walls. The birds were not. They had gone at dawn, all at once, toward the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of the cathedral steps Los Gemelos Calavera were waiting for us, in their skull masks, in their capes, with their arms folded the same way."
+  },
+  {
+   "t": "narrate",
+   "text": "They have never once been seen without the masks, not in the ring and not out of it, and the city long ago stopped wondering whether there is anything under them, the way it stopped wondering about the Ice Boy’s ice."
+  },
+  {
+   "t": "narrate",
+   "text": "They got in and sat in the back row and took up all of it, as they always do, and paid with one coin, as they always do, and La Colectora let them, as she always does, because they are two and they are also, somehow, one."
+  },
+  {
+   "t": "say",
+   "char": "The Left One",
+   "expr": "neutral",
+   "text": "The clinic."
+  },
+  {
+   "t": "narrate",
+   "text": "The right one nodded."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "You were there?"
+  },
+  {
+   "t": "narrate",
+   "text": "“All night.” The left one flexed his hands. There was paint on them, white, from somewhere. “Somebody had to hold the doors. Doors in a place like that, they change their minds."
+  },
+  {
+   "t": "narrate",
+   "text": "You open them and you turn your back and they’ve shut themselves again and you never know who did it.” He looked at his brother. “So we held them. One each. From two until the sky.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did the little ones get home?” said the right one, which was the first time anyone in Por Puesto had ever heard him speak, and his voice was high and soft, like a boy’s."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora looked at him for a long moment in the mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "“The twins are on the ramp,” she said. “With Doña Ofelia. Asleep.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The right one nodded, and nodded again, and put his masked face in his big hands, and his brother put an arm round him and looked out of the window at the burned Tower going by,"
+  },
+  {
+   "t": "narrate",
+   "text": "and neither of them said anything else until the market, where they got out, and walked away into the stalls side by side with their capes moving, two skulls among the tomatoes."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch62_morning_after_b"
+  }
+ ]
+}

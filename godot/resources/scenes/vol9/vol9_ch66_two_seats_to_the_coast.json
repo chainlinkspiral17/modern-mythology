@@ -1,0 +1,242 @@
+{
+ "id": "vol9_ch66_two_seats_to_the_coast",
+ "vol": 9,
+ "chapter": 66,
+ "type": "chapter",
+ "title": "Two Seats to the Coast",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch66_two_seats_to_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Two Seats to the Coast",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam decided in the night."
+  },
+  {
+   "t": "narrate",
+   "text": "I woke at four because the house was quiet in the wrong way. A house full of boxes is never quiet. It ticks. It settles."
+  },
+  {
+   "t": "narrate",
+   "text": "The photographs in their envelopes shift against each other in the heat like sleepers turning over, and the pillowcases on the mirrors stir when a door opens anywhere in the house, so that the whole place breathes very faintly, all night, like a ward."
+  },
+  {
+   "t": "narrate",
+   "text": "That night it was holding its breath. I lay on my back in the dark and listened to it not breathe, and I thought, the way you think at four in the morning, with no one to stop you: she has died."
+  },
+  {
+   "t": "narrate",
+   "text": "She has died in the night, and the house knows, and is waiting for me to come down and find her."
+  },
+  {
+   "t": "narrate",
+   "text": "I went down. She was sitting at the kitchen table in her coat in the dark, with the DESFILE box in front of her and her hands flat on the lid, the way she sits when she is about to tell me something I won’t like."
+  },
+  {
+   "t": "narrate",
+   "text": "“We’re going to the coast,” she said. “To your mother’s.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“My mother won’t see me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I had gone home once. Four years ago, eight weeks after the last operation, when the bandages were off and the swelling had gone down and the face had set, the way plaster sets, into whatever it was going to be."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the coast bus with my scarf over my mouth and walked up from the beach past the old pageant stages rusting in the sand, and knocked. My mother opened the door the width of the chain."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw the scarf and the hat and the glasses and she said, through the gap, [i]mi reina, take those off,[/i] in the voice she used to use backstage, and I did."
+  },
+  {
+   "t": "narrate",
+   "text": "She closed her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not close the door. I want to be fair to her. She stood there with her eyes shut and her hand on the frame and talked to me for an hour through the gap with her eyes shut. About the neighbors. About the price of fish."
+  },
+  {
+   "t": "narrate",
+   "text": "About the glass case in the front room, where my sashes still were, Miss Coast and Miss Carnival and Miss Tropical Commerce, which was a shampoo, and how she dusted them every Sunday."
+  },
+  {
+   "t": "narrate",
+   "text": "When I left she said, [i]come back when,[/i] and did not finish, and I have spent four years deciding which word she meant to put after it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your mother hasn’t seen you. That’s not the same.” She turned her face toward me. “I photographed your mother once. Did you know that? 1979. Miss Playa de las Reinas."
+  },
+  {
+   "t": "narrate",
+   "text": "She was nineteen and she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh. I was at that pageant. I was at every pageant. I took the picture they put on the sash.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was quiet for a moment. “I’d like to hear the sea. I haven’t heard it in nineteen years. I’d like you to describe it to me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I sat down across from her. The house ticked."
+  },
+  {
+   "t": "narrate",
+   "text": "“You never told me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You never asked whose daughter you were,” said Miriam. “For four years you’ve only told me whose patient.” She moved her hands on the lid of the box, a little, the way you smooth a sheet. “She had a gap here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She touched her own front tooth. “She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched her the whole night the way he watched all of them, and at the end he went up to her mother and gave her his card, and your grandmother tore it in half in front of him and dropped it in the sand. I got that too."
+  },
+  {
+   "t": "narrate",
+   "text": "I was very fast in those days.” She smiled. “Your grandmother had excellent judgment. Your mother, less. But she never let him near her teeth.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I put my hand up to my own mouth before I could stop it. Miriam heard it. She hears everything."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s hers,” she said. “The mouth. I knew it the first morning. They left the mouth. I thought, well, somebody on that coast still has some say.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How do you know the van’s going that way?”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I don’t. But the writer says it’s going past the end of the road, and the road goes through the mountain, and on the other side of the mountain is the sea. Everyone knows that. It’s the only thing everyone in this city has ever agreed on."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The negatives were not in the DESFILE box any more. She had already done that."
+  },
+  {
+   "t": "narrate",
+   "text": "At eleven o’clock the night before, while I was asleep, she had walked by herself to the yellow door in Poblano, which she has not done in nineteen years, with eleven rolls of film in a paper bag, and knocked, and given them to the professor."
+  },
+  {
+   "t": "narrate",
+   "text": "She told me how she went. She told it the way she tells everything, as if she were reading it off a contact sheet. Out of the door and left. Forty-one steps to the corner, where the gutter has a lip that catches the stick."
+  },
+  {
+   "t": "narrate",
+   "text": "The laundromat, which you can hear before you reach it, the machines going, and the Australian woman singing over them to the radio, always half a beat behind."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the long downhill, and the smell of the bakery shut for carnival, sugar going stale in the dark. Then Poblano, which you know by the candles. Not the light."
+  },
+  {
+   "t": "narrate",
+   "text": "The smell of them, hundreds, in every window, and the wax underfoot on the cobbles where they’d dripped from the procession, so that the stick slipped and she nearly fell twice and was not afraid either time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the shutters with the dead men’s names. She counted them by touching them. The yellow door is the ninth."
+  },
+  {
+   "t": "narrate",
+   "text": "“The brass hand was cold,” she said. “I let it fall once. He opened it before the knock had finished going in. As if he’d been standing behind it for fifty years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For the binding,” she told me. “He’s doing it today. He says there’s room in the back of the book for pictures. He says a ledger that’s finished should have its receipts.” She smiled. “He cried. I could hear it. He’s a very sentimental man for a bookbinder.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What did you say to him?”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I said I’m sorry about the other thing. And he said, so am I."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At five she read my face."
+  },
+  {
+   "t": "narrate",
+   "text": "She does it every morning."
+  },
+  {
+   "t": "narrate",
+   "text": "She has done it every morning for four years, sitting on the edge of her bed, her fingers starting at my hairline and coming down like rain down a window, over the brow they lifted and the cheekbones they carved and the nose they broke and set and broke again, lingering at the jaw."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning she did it at the kitchen table, in the dark, because neither of us could see anyway, and it did not matter."
+  },
+  {
+   "t": "narrate",
+   "text": "She went slower than usual. At the end her fingertips rested on my mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "“There,” she said. “I’ve got it now. I’ll know you anywhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You always knew me.”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I knew you in this house. This house is very small and full of boxes. I wanted to be sure I could find you on a beach."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch66_two_seats_to_the_coast_b"
+  }
+ ]
+}

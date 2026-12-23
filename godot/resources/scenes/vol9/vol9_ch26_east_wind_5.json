@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch26_east_wind_5",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang other songs that day too, the ones she brought back from the city. She brought one back every evening. They were not songs for learning."
+  },
+  {
+   "t": "narrate",
+   "text": "They were songs for telling, which is what old birds do with what they have seen, so that the young do not have to go and see it."
+  },
+  {
+   "t": "narrate",
+   "text": "In the evening song there was a road that stopped in the air. There were small ones underneath it, many, more than the birds of the grove, without feathers, in a long line under a light as white as the inside of an egg."
+  },
+  {
+   "t": "narrate",
+   "text": "Someone at the front of the line fed them, one at a time, from small white cups. And after they were fed they did not fly, or run, or fight over the crumbs, the way small ones do."
+  },
+  {
+   "t": "narrate",
+   "text": "They went back under the road and lay down where they stood, and did not get up, even when the light went out."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang it twice. The second time she sang it lower."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris did not understand the song. She understood that the white room smell was in it, and that the Cantora had flown over the line of small ones more than once to be sure, and that she had come home tired."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_6"
+  }
+ ]
+}

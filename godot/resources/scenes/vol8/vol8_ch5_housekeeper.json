@@ -1,0 +1,648 @@
+{
+ "id": "vol8_ch5_housekeeper",
+ "vol": 8,
+ "chapter": 5,
+ "type": "chapter",
+ "title": "The Housekeeper",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch5_housekeeper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Housekeeper",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The Ocampos were the only family in Small Wood who spoke Spanish at the dinner table, and Beatriz was eight before it occurred to her to wonder why."
+  },
+  {
+   "t": "narrate",
+   "text": "It occurred to her because of him."
+  },
+  {
+   "t": "narrate",
+   "text": "He came into her mother’s kitchen the first winter he was in town, the winter he went around asking everybody the question nobody had ever asked them, and her mother was at the stove, and she turned around with the spoon in her hand and said, [i]¿Y tú quién eres,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]mijo?[/i] the way she said it to any boy who came to the back door, and he stood in the doorway with his hair wet from the rain and his mouth open and his eyes filling,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he said, in a Spanish better than Beatriz’s own, with an accent she had never heard, an accent from somewhere hot and loud and far away:"
+  },
+  {
+   "t": "narrate",
+   "text": "“Perdón, señora. Es que usted habla como alguien que conocí.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Forgive me. You talk like someone I used to know."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother fed him. That was what her mother did with people who cried in her kitchen."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat him down at the table with a plate of arepas and a cup of the coffee she made too sweet for anybody but herself, and she asked him who he used to know, and he told her about a woman named Carmen who had looked after him when he was small,"
+  },
+  {
+   "t": "narrate",
+   "text": "in a city called Caracas, in an apartment with a balcony over a street so loud you couldn’t hear the television, while his father was at the office and his mother was in bed."
+  },
+  {
+   "t": "narrate",
+   "text": "Carmen had called him [i]mijo.[/i] Carmen had made arepas on Saturdays."
+  },
+  {
+   "t": "narrate",
+   "text": "Carmen had smelled of Maja soap and frying oil and had sung under her breath when she ironed, and when his family left Caracas for Oregon he had been eleven and had not been allowed to say goodbye to her properly, because his father said it was better not to make a scene."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz sat on the stairs and listened to all of it through the banisters."
+  },
+  {
+   "t": "say",
+   "char": "Her Mother",
+   "expr": "neutral",
+   "text": "And what happened to her?"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” he said. “I never found out. I think about it all the time.” He looked at his plate. “I think maybe that’s why you’re here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother didn’t understand that, and neither did Beatriz, then. But her mother patted his hand and said [i]bueno, ahora ya sabes dónde estamos,[/i] now you know where we are, and he laughed through his tears, and that was the beginning of everything."
+  },
+  {
+   "t": "narrate",
+   "text": "She followed him all that first winter. She couldn’t have said why. He was the most interesting thing that had ever happened in Small Wood, and she was eight, and those were reasons enough."
+  },
+  {
+   "t": "narrate",
+   "text": "He let her. He seemed to like it. He would come out of the Missing Link in the morning and find her waiting on the bench outside in her red rubber boots, and he would say [i]ready?[/i] as if they had arranged it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and off they’d go, down Front Street and along the waterfront and up the hill and back, all day, while he asked people things."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave her things to hold. That was her job. He called it her inventory. A gull feather from the breakwater. A key off the hook at the hardware store that the hardware man said didn’t open anything."
+  },
+  {
+   "t": "narrate",
+   "text": "A matchbook from the Theater that wouldn’t strike. A marble with a twist of green in it, from the gutter outside the school."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept them in the pockets of her coat, and when the pockets were full, in a cigar box he gave her, and he would stop sometimes in the middle of the street and say [i]Beatriz,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]do we still have the feather?[/i] and she would produce it, and he would look at it and nod and say [i]good, good, hang on to that, you never know,[/i] and walk on."
+  },
+  {
+   "t": "narrate",
+   "text": "And sometimes, you did know. That was the strange part."
+  },
+  {
+   "t": "narrate",
+   "text": "The matchbook that wouldn’t strike, he asked for in February, outside the coast store under the big plaster crab, and he struck it on the crab’s plaster claw, and it lit, and the man in the store, who had been worried his whole life,"
+  },
+  {
+   "t": "narrate",
+   "text": "came out onto his step with his apron in his hands and looked at the little flame for a long time, and said, [i]my wife used to light the stove like that,[/i] and went back inside and lit his stove for the first time in years."
+  },
+  {
+   "t": "narrate",
+   "text": "The key that didn’t open anything opened the gate to the empty lot on the north hill, the gate on the crooked fence post that had no fence, which nobody had ever thought to try, because why would you lock a gate that wasn’t attached to anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He opened it and walked through it and closed it behind him and stood on the other side looking at the lot, and Beatriz, outside, said [i]you could have just walked around,[/i] and he said [i]I know, but I wanted to see if it worked.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She asked him once, sitting on the seawall in March eating a piece of taffy from the coast store, what the inventory was for."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s how you get through,” he said. “In the games I used to play. You pick up everything. You don’t know why. And then you’re stuck, and you go through your pockets, and you try everything on everything. And something works.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is this a game?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her for a long time. He had taffy on his teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” he said. “What do you think?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it. She was eight and she thought about it seriously, swinging her red boots against the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "“I think if it was a game,” she said finally, “I’d be winning.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed so hard he nearly fell off the seawall, and the wind turned, and she felt it turn, and she was proud of herself for weeks."
+  },
+  {
+   "t": "narrate",
+   "text": "She started keeping his house the year she turned fourteen, the summer after the glass house was finished and Per Sorensen was buried."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody asked her to."
+  },
+  {
+   "t": "narrate",
+   "text": "She went up the north road one morning with her mother’s broom over her shoulder because she had heard in town that he hadn’t come down in nine days, and she let herself in through the front door, which was not locked, and found the house full of dust."
+  },
+  {
+   "t": "narrate",
+   "text": "Not ordinary dust. The glass house had never had any dust. That was the first thing everybody said about it."
+  },
+  {
+   "t": "narrate",
+   "text": "This was a fine gray powder that lay on every surface like ash after a fire, on the long desk and the floor and the stairs and the rims of the cups,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when she drew her finger through it, it left a line that glowed for a moment, faintly, blue, like the light people had seen on the hill the night after the funeral."
+  },
+  {
+   "t": "narrate",
+   "text": "He was asleep on the floor of the study with his back against the glass. She had never seen him asleep. She didn’t think anybody had. She stood in the doorway with the broom and looked at him, and he looked about eight years old."
+  },
+  {
+   "t": "narrate",
+   "text": "She swept. She swept for three days. The gray dust went into the dustpan and out the back door and she watched it blow off the hill on the wind and go out over the bay, glinting, and she never saw where it came down."
+  },
+  {
+   "t": "narrate",
+   "text": "When she was done he was awake, sitting at the long desk with his face in his hands, and he looked up at her through his fingers and said, “How much do I owe you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A dollar a day,” she said, because it was the number her mother had told her to say."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid her a hundred, in the green bills with the crowned woman. She came back the next week, and the week after, and she never stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "By the time she was nineteen there was hardly anybody in Small Wood he didn’t pay for something, and she was the only person who knew that he didn’t sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "He had opened Sharp at the end of Front Street, the club with the sign shaped like a number sign. Beatriz had been there the night he did it."
+  },
+  {
+   "t": "narrate",
+   "text": "He had walked down the street on a Friday with a key she’d been carrying in her inventory since she was nine, a big brass key that had come out of the drawer of the bookstore’s cash register, and opened the door,"
+  },
+  {
+   "t": "narrate",
+   "text": "and turned on the lights, and there had been dance floors inside, three of them, and a bowling alley, and an arcade downstairs, as if it had all been waiting in there all along for someone to come in with the right thing in their pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "He had brought the library into the present screaming, as Miss Halvorsen put it, which she meant as a compliment and didn’t. He had put new seats in the Theater and a new bell in the chapel. People called him the mayor."
+  },
+  {
+   "t": "narrate",
+   "text": "He hated it. They kept doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "The town loved him. Beatriz had worked out, in eleven years of watching, that the town loved him the way you love weather that’s turned good: gratefully, and a little afraid of the day it turns back."
+  },
+  {
+   "t": "narrate",
+   "text": "And under the love, the way there’s sand under the sea, there was something else."
+  },
+  {
+   "t": "narrate",
+   "text": "Greta Brandt, the baker’s daughter, had wanted to paint."
+  },
+  {
+   "t": "narrate",
+   "text": "She had painted all through school, gulls and boats and the copper fish on the breakwater, in watercolors from a tin her grandmother had given her, and she had been good, everybody said so, better every year."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he painted the mural on the side of the Theater, the one of the whole town seen from the bay at dusk, every house and every window and every person in it, with the sky over it in a blue that Miss Halvorsen said was exactly Almost Dusk,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Greta Brandt went to look at it with her tin of watercolors under her arm and stood in front of it for an afternoon, and went home, and put the tin in a drawer, and went to work in her mother’s bakery."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Hennessey at the bookstore had written a history of Small Wood for thirty years. He had filled eleven ledgers."
+  },
+  {
+   "t": "narrate",
+   "text": "Dickens read it in a night and loved it and stayed up the next six nights writing a history of his own, a better one, a history that knew things Hennessey had never known, about the bell buoy and the first sculptor and the year the bay froze, and he gave it to Hennessey as a present, with a card."
+  },
+  {
+   "t": "narrate",
+   "text": "And Hennessey read it, and put his own eleven ledgers into the stove at the back of the bookstore, one at a time, over an afternoon, and nobody could stop him, and he never wrote another word."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody blamed Dickens Dean. That was the strangest part."
+  },
+  {
+   "t": "narrate",
+   "text": "He was so good at everything that every failure in the town was measured against him, and every one of them was the failure’s own fault, and the failures piled up quietly in the corners of people’s lives like the drifts of sand behind the dunes."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz told him. She was the only one who would. She told him one night at four in the morning in the study of the glass house, sitting on the floor with her back against the glass and her knees up and a cup of tea going cold,"
+  },
+  {
+   "t": "narrate",
+   "text": "while he sat at the long desk with his screen lit blue and his face close to it, his hand moving on the desk in small movements like a hand on a tiller in a light chop."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re killing them,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not like Per,” she said. “Slower. Greta doesn’t paint anymore. Mr. Hennessey burned his books. Tomas Lund doesn’t sing at the chapel since you fixed the bell."
+  },
+  {
+   "t": "narrate",
+   "text": "The harbormaster won’t tell anybody about the tide because you know more about it than he does. Everybody you’re good at something better than, they stop.” She looked at her tea. “You’re better than everybody at everything."
+  },
+  {
+   "t": "narrate",
+   "text": "So everybody’s stopping.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say anything for a long time. Then he did something she would remember all her life, which was that he got up from the desk and came and sat down on the floor beside her with his back against the glass, and put his face on his knees."
+  },
+  {
+   "t": "narrate",
+   "text": "“What do I do,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You always know.”"
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "I’m nineteen. I don’t know anything."
+  },
+  {
+   "t": "narrate",
+   "text": "What he did, in the end, was try to be bad at things. It was the only thing he could think of, and it was the worst idea he ever had, and Beatriz watched him do it with a feeling like watching a man try to put out a fire by standing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "He entered the pie contest at the summer fair with a marionberry pie he had deliberately burned, and it was the best burned pie anybody in Small Wood had ever tasted, a pie with a crust like caramel and a bitterness in it that made old women weep, and he won."
+  },
+  {
+   "t": "narrate",
+   "text": "He sang at the chapel, off-key, on purpose, and the off-key was in the key of the new bell, which nobody else could find, and the congregation sat in silence for a long time afterward and then the organist got up and walked out."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted a picture of a gull, badly, on purpose, crooked, with one leg shorter than the other and its beak open, and hung it in the window of the Missing Link with a sign saying [i]I did this,[/i] and the sculptor came down the hill,"
+  },
+  {
+   "t": "narrate",
+   "text": "white-faced, and took it out of the window and broke it over their knee in the street, and went back up the hill without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped after that. He sat in the study with his face in his hands and Beatriz swept around him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t even fail right,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "No. You can’t."
+  },
+  {
+   "t": "narrate",
+   "text": "That was how she learned he wanted to build a woman."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it just like that, one night that winter, to the screen. Not to her."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I want to build a woman.[/i] And then he heard himself and turned around in his chair and saw her sitting on the floor against the glass, and laughed, embarrassed, and said it wasn’t what it sounded like."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "What does it sound like?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Like I’m a creep.” He rubbed his face. “It’s—everybody I’ve ever asked has said no. Out there. Back home. I tell them what I want and they think I’m a lunatic, and they’re right, I guess."
+  },
+  {
+   "t": "narrate",
+   "text": "So I thought I’d build somewhere she could grow up. A city. Hot. A city of freeways. Somewhere with nothing I’m good at. Not the sea, not the coast, not a town like this, a town I can fix. Somewhere broken."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere I’d be bad at. And she’d grow up there, the right way, on her own, and nobody would be better than her at anything because I wouldn’t be there. And when she was ready I’d go and meet her. And maybe she’d say yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz thought about that for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“You could ask somebody here,” she said finally."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned back to the screen. “No,” he said gently. “I couldn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t ask why. She was nineteen and not a fool. She knew what she was, or near enough. She had known since she was eight and he had cried at her mother’s kitchen table about a woman in Caracas who smelled of Maja soap."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew what Doll Pruitt was to him, too, and what Doll Pruitt would never be."
+  },
+  {
+   "t": "narrate",
+   "text": "Whatever he was looking for, he would never find it in a place he had made himself, because he would always know that it was there because he had put it there."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Will you make her like my mother? Like Carmen?"
+  },
+  {
+   "t": "narrate",
+   "text": "He was quiet for a moment."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he said. “I’m not going to make her like anybody. That’s the point. I’m going to make the city and let the city make her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What if she doesn’t like you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then she won’t,” he said. “Then at least it’ll be real.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That spring the window went into the chapel."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid for it. He drew it, too, though he told the glassmaker he hadn’t, and the glassmaker pretended to believe him."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a great round window of colored glass over the altar, two hundred and fifty-six colors, every one in Miss Halvorsen’s chart, and in the middle of it a girl."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl in a yellow coat, standing in a field of what might have been flowers or might have been stars, with blue hair, and her face turned away so you couldn’t see it."
+  },
+  {
+   "t": "narrate",
+   "text": "The town filled the pews to see it unveiled. The organist wept."
+  },
+  {
+   "t": "narrate",
+   "text": "People started to come on Sundays who had never come before, and to sit and look up at the girl with her face turned away, and some of them started to pray to her, though they couldn’t have told you what for."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz asked him who she was."
+  },
+  {
+   "t": "narrate",
+   "text": "“My daughter,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t have a daughter.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Not yet,” he said, and smiled, and it was the happiest she ever saw him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is she the woman’s? The one in the hot city?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I hope so.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why can’t we see her face?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at the window for a long time, standing in the aisle of the empty chapel with the light coming through the girl and falling on the floor between them in two hundred and fifty-six colors."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because I haven’t met her,” he said. “I don’t know what she looks like. I don’t get to know. She gets to decide.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only time Beatriz ever heard him say there was something he didn’t get to decide, and she thought about it for the rest of her life, and she was never sure whether it was the humblest thing he ever said or the proudest."
+  },
+  {
+   "t": "narrate",
+   "text": "He left in the eighteenth year. He told her the night before, in the study, the way he told her everything, at four in the morning, to the screen."
+  },
+  {
+   "t": "narrate",
+   "text": "“I need you to keep the house,” he said. “Don’t let anybody change anything. Don’t let them put in the last pane. Don’t let them move the desk.”"
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "What do I do?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Keep house,” he said, and smiled. “What you always do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He gave her a ring of keys. Brass, heavy, on a loop of wire, every key in the glass house. She had never had them before. She had never needed them. Nothing in the glass house was ever locked."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the study with the ring in her two hands, and she counted them, because she was a housekeeper and that was what you did with keys, and there were thirty-one."
+  },
+  {
+   "t": "narrate",
+   "text": "There were thirty doors."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted the doors twice that week, after he had gone, going through the whole house room by room in the gray light with the ring in her hand, trying every key in every lock, and every key fit something, and every door had a key, and when she was done there was one key left over."
+  },
+  {
+   "t": "narrate",
+   "text": "A small one. Old, plain, with a worn bow, the kind of key that opens a drawer or a diary or a box. She tried it on everything."
+  },
+  {
+   "t": "narrate",
+   "text": "She tried it on the desk and the cupboards and the hatch to the roof and the cellar door and the tin she kept the tea in. It didn’t fit anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept it on the ring. You never know, she told herself, in his voice, and laughed, and then sat down on the stairs of the empty house and cried for the first time since she was eight."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept the house for seventy years."
+  },
+  {
+   "t": "narrate",
+   "text": "She never married."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a man, once, in the thirties, a quiet man named Tomas Lund, whose wife had sent him out of the house on Gull Lane years before, who had stopped singing in the chapel the year the new bell went in and started again the year after Dickens left."
+  },
+  {
+   "t": "narrate",
+   "text": "He sang to her on the front step of the glass house in the evenings, in a voice that was only ordinary, and asked her twice to marry him, and she said no twice, kindly, because she couldn’t leave the house and he couldn’t live in it."
+  },
+  {
+   "t": "narrate",
+   "text": "The house didn’t like him. Every time he came inside the rooms went cold and the long room went too long to cross."
+  },
+  {
+   "t": "narrate",
+   "text": "He died in the fifty-fourth year and she went to the funeral and sat in the back of the chapel under the girl with her face turned away and didn’t pray to anything."
+  },
+  {
+   "t": "narrate",
+   "text": "The town prayed. It started small and got bigger. A candle on the windowsill under the girl, then a row of them."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman from Bay Street who came every morning at six and knelt in the aisle, though nobody knelt in that chapel, it wasn’t that kind of chapel, and the minister asked her to stop and she wouldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "People started leaving things for the girl, the way they left things in the bronze hands at the Missing Link: shells, buttons, notes folded small. [i]Come home,[/i] the notes said. [i]Come soon.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]We’ve been good.[/i] Beatriz read some of them when she dusted the sills, because she dusted the chapel too now, nobody had asked her, and she put them back where she found them and said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t pray to the girl. She was the only person in Small Wood who had stood in that chapel and heard the man who made the window say that he didn’t know what the girl looked like."
+  },
+  {
+   "t": "narrate",
+   "text": "You couldn’t pray to somebody whose father hadn’t met her yet. It seemed to Beatriz like praying to a letter that hadn’t been written."
+  },
+  {
+   "t": "narrate",
+   "text": "The glass house stayed as he left it. She made sure of that. The desk where it was. The empty frame at the high corner of the long west wall. His cup on the desk, washed, upside down on a cloth."
+  },
+  {
+   "t": "narrate",
+   "text": "The screen, under the rag she had folded over it in the twenty-sixth year, which she never lifted."
+  },
+  {
+   "t": "narrate",
+   "text": "The rooms changed for her. She had expected that. He had always said the rooms became what you wanted them to be, and for the first twenty years she had wanted them to stay what he wanted, and they had."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, somewhere in the forties, without her deciding anything, she noticed that the small room at the top of the stairs, the one that had been a closet, was not a closet anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "It had a window, a round one, and a narrow bed, and a chair by the window, and a shelf with a cigar box on it, and in the cigar box there was a gull feather and a marble with a twist of green and a matchbook that wouldn’t strike."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t put them there. She hadn’t known she still had them. She stood in the doorway a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "She slept in that room for the rest of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only room in the glass house that had ever been hers, and the house had made it for her because she had wanted it without knowing, the way it did, and she was grateful, and she was angry, and she never told anybody either."
+  },
+  {
+   "t": "narrate",
+   "text": "In the twenty-sixth year, eight years after he left, the screen came on."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch5_housekeeper_b"
+  }
+ ]
+}

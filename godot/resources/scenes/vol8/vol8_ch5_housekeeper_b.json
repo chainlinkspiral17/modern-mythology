@@ -1,0 +1,114 @@
+{
+ "id": "vol8_ch5_housekeeper_b",
+ "vol": 8,
+ "chapter": 5,
+ "type": "chapter",
+ "title": "The Housekeeper",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch5_housekeeper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She was dusting. She drew the soft rag across it the way she had every week for eight years, and under the rag the black glass went gray, and then white, a white like heat, and she stepped back with the rag in her hand and her heart going."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a city. She was looking down at it from very high up, the way a gull would see it, higher than a gull. It was flat."
+  },
+  {
+   "t": "narrate",
+   "text": "It was flatter than anything she had ever seen, flat as a griddle, flat as the bay on the stillest morning of the year, and it went on to every edge of the screen, gray and tan and white under a white sky,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it was crossed with long gray lines, roads, more roads than she had ever imagined there were roads in the world, roads that went over each other and under each other in great slow loops like ribbons dropped on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "Freeways. She had heard him say the word. She had never known what it meant."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the middle of it, very small, there was one tree."
+  },
+  {
+   "t": "narrate",
+   "text": "The screen went in closer, by itself, the way a gull goes down. She saw a street. A row of low houses with flat roofs, and cars in front of them, and a chain-link fence. A yard with no grass."
+  },
+  {
+   "t": "narrate",
+   "text": "And under the one tree, on a bicycle too big for her, a little girl of three or four years old, with dark hair pulled back,"
+  },
+  {
+   "t": "narrate",
+   "text": "going around and around the trunk of the tree in circles in the heat, very slowly, with her tongue between her teeth, concentrating so hard on not falling that she didn’t see the screen at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz Ocampo sat down in his chair. She was thirty-four. She had kept his house for twenty years, and she had never sat in his chair."
+  },
+  {
+   "t": "narrate",
+   "text": "She watched the girl go around the tree for a long time. Around, and around, wobbling, the front wheel going this way and that."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman came out of the house onto the step, a heavy, tired woman in a uniform shirt with a name sewn on the pocket, and called something Beatriz couldn’t hear, and the girl looked up, and wobbled, and nearly fell, and didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "And smiled. A wide mouth, a smile that didn’t look like it came easily, and came anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz watched it. Then she reached out and touched the screen with one finger, very lightly, right on the girl’s face, the way you’d touch a child’s cheek to see if she had a fever."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she took her hand back, and folded the rag, and put it over the screen."
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t hers to watch. She knew that the way she knew the count of the keys on the ring. He had said the girl would grow up on her own, the right way, with nobody better than her at anything, and nobody watching."
+  },
+  {
+   "t": "narrate",
+   "text": "He had said [i]then at least it’ll be real.[/i] And if he couldn’t keep himself from watching, and she knew he couldn’t, wherever he was, then somebody had to not watch."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had to let one person in all the worlds he made grow up without being looked at."
+  },
+  {
+   "t": "narrate",
+   "text": "She left the rag on the screen. Under it, faintly, through the cloth, she could see the white of the heat, and the slow movement of something going around and around in a circle, and she didn’t look."
+  },
+  {
+   "t": "narrate",
+   "text": "She went upstairs to her room with the round window and the cigar box, and took the ring of keys out of her apron pocket, and held up the small one, the thirty-first, the one that didn’t fit anything. She turned it in the light from the window."
+  },
+  {
+   "t": "narrate",
+   "text": "She had a feeling, for the first time in eight years, that she knew who it was for."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch6_six_years"
+  }
+ ]
+}

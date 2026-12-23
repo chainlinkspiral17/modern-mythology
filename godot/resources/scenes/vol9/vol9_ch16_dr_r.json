@@ -1,0 +1,216 @@
+{
+ "id": "vol9_ch16_dr_r",
+ "vol": 9,
+ "chapter": 16,
+ "type": "chapter",
+ "title": "Dr. R.",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch16_dr_r.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Dr. R.",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 2. 07:30. 11 parcels. 2 for Clínica del Puente. Both 2 kg on the label. 07:31. Weighed both on Papa’s scale before leaving. 3.4 kg. 3.4 kg."
+  },
+  {
+   "t": "narrate",
+   "text": "His father was splitting sausages when Stuttgart came down the butchers’ row with the two parcels under his arm, and did not stop splitting them. The knife went down the length of each one with a sound like a zip."
+  },
+  {
+   "t": "narrate",
+   "text": "The grill was not lit yet. The market around them was the market on the second morning of a fortnight, which is a market with a headache: the shutters going up slowly,"
+  },
+  {
+   "t": "narrate",
+   "text": "the women at the fish counters talking in low voices, a drunk asleep on a sack of onions with his shoes placed neatly beside his head as though he were in a hotel."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put the first parcel in the brass pan. The needle swung, wavered, settled. He took it out and put in the second. The needle went to exactly the same place, as if it had been waiting there."
+  },
+  {
+   "t": "narrate",
+   "text": "His father finished the sausage he was on and laid the knife down flat on the board and wiped his hands, and looked at the dial, and looked at his son."
+  },
+  {
+   "t": "narrate",
+   "text": "For less than a second his eyes went to the shelf under the counter, where he kept his accounts, the way they had the night before. Then they came back."
+  },
+  {
+   "t": "narrate",
+   "text": "“In the north, where I come from,” he said, “there is a word for a man who weighs what isn’t his.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What word?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I forget it,” said his father. “That is the point of coming here.” He picked up the knife again. “Go. You will be late, and Kalb will ring me to complain, and I will have to pretend to understand his Spanish.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "There is a board in the lobby of every clinic in Por Puesto with the names of the doctors on it, in white plastic letters pushed into black felt, the kind of board that churches use for hymn numbers. It is the law."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had never once read one. Today he read this one twice."
+  },
+  {
+   "t": "narrate",
+   "text": "Dra. Alvarado, pediatrics. Dr. Guzmán, general practice. Dr. Sosa, radiology. Dra. Paredes, nutrition. A gap where a name had been and the letters had fallen out, leaving only a pale ghost of felt. Dr. Ugarte, administrative director."
+  },
+  {
+   "t": "narrate",
+   "text": "No R."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood there with his satchel on his hip and the two parcels under his arm, and a woman with a baby waiting behind him said [i]ay, joven, are you reading or praying[/i], and he apologized and stepped aside."
+  },
+  {
+   "t": "narrate",
+   "text": "In the gap where the name had fallen out, if you tilted your head, you could just make out the shape of where the letters had pressed the felt. It might have been an R. It might have been anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never been inside the front of the clinic before. He had only ever been to the side door, where the deliveries went. The lobby was cold. That was the first thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, at nine in the morning, the street under the overpass was already giving back yesterday’s heat, and in here the air was the temperature of a fridge, and smelled of floor polish and something sweet under it, like a sweet shop that had been closed for the weekend."
+  },
+  {
+   "t": "narrate",
+   "text": "The chairs were molded blue plastic, bolted together in rows on steel rails, so that a mother who wanted to move her chair had to move six chairs, and nobody did, and everyone sat facing the same way, toward the reception window, like passengers."
+  },
+  {
+   "t": "narrate",
+   "text": "On a television high in one corner a telenovela played with the sound off, a woman weeping in a white bedroom, a man in a white suit standing over her saying something that could not be heard."
+  },
+  {
+   "t": "narrate",
+   "text": "On the wall under it was a poster of a sleeping child with its cheek on its hands like a child in a prayer card, and under the child, in round friendly letters: UN NIÑO QUE DUERME BIEN CRECE BIEN."
+  },
+  {
+   "t": "narrate",
+   "text": "A child who sleeps well grows well."
+  },
+  {
+   "t": "narrate",
+   "text": "In the third row a girl of five or six lay across two of the blue chairs, asleep, at nine in the morning, with one shoe fallen off onto the floor. Nobody had picked it up."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother sat beside her filling in a form and did not look at her, as if the girl were a thing going exactly as she had been told it would."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart picked up the shoe. He put it on the chair by the girl’s foot. The mother looked at him then, for the first time, with an expression he could not read, and he went out to the side door with the parcels, because that was where he belonged."
+  },
+  {
+   "t": "narrate",
+   "text": "The nurse at the side door signed for both parcels. [i]Dr. R.[/i], in the looping hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is he in today?” said Stuttgart, as if it were nothing, as if it were the weather."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s always in,” said the nurse, and shut the door."
+  },
+  {
+   "t": "narrate",
+   "text": "In the second before it shut he saw past her shoulder into the corridor behind."
+  },
+  {
+   "t": "narrate",
+   "text": "It was long, and painted the green that hospitals were painted when his mother was a girl, and the cold came down it toward him like water down a pipe,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it smelled the way the lobby smelled, only more so: disinfectant, and cut flowers, and the sweetness under both of them, like fruit left in a room with the windows shut."
+  },
+  {
+   "t": "narrate",
+   "text": "At the far end there was a pair of doors with round windows in them, and through the round windows, very small, the shape of a ward. Rows of something low and pale."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the door was shut, and the delivery door of the Clínica del Puente was what it had always been, a grey steel door with a buzzer and no handle on the outside."
+  },
+  {
+   "t": "narrate",
+   "text": "09:05. Clínica del Puente. 2 parcels. Signed “Dr. R.” Lobby board: no Dr. R. One name missing (fallen letters). 09:06. Note: child asleep in lobby. Shoe off. Note: corridor cold. Ward at end (?)."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He did the morning round the way he always did it, in the order the city had taught him, and the city on the second day of a fortnight did not care what was in his satchel."
+  },
+  {
+   "t": "narrate",
+   "text": "09:40. Sr. Cardona. La Torre Hueca, floor 19. Insulin. Lift dead (since 1998, per Sr. Cardona). Stairs. 10:05. Floor 19, again. Sr. Cardona forgot to pay. Has a parrot that says my name. Have never told him my name. 10:30."
+  },
+  {
+   "t": "narrate",
+   "text": "Floristería Los Lirios, Poblano. 1 tube burn cream. Florist burned. Did not ask. 11:10. Seminario San Judas. 1 box, Father Ignacio. Signed with a cross. Asked if I was confirmed. Said yes. 11:11. Was not. 11:45."
+  },
+  {
+   "t": "narrate",
+   "text": "Calle de los Plateros, Poblano. Eye ointment, Sra. Lugo. Every window in her house had a sheet over it. Like Sra. Miriam’s mirrors. Did not ask."
+  },
+  {
+   "t": "narrate",
+   "text": "He rode it the long way, between drops, past the overpasses. On the second morning they were quiet, the way a man is quiet the morning after a fight he does not remember starting."
+  },
+  {
+   "t": "narrate",
+   "text": "Broken bottles in the gutters of the on-ramps, glittering. A burnt-out motorcycle under the end of one span, still warm."
+  },
+  {
+   "t": "narrate",
+   "text": "A mask on the road from the payday parades, a jaguar, run over so many times it had gone flat as a playing card, and still grinning."
+  },
+  {
+   "t": "narrate",
+   "text": "On the hoardings along the highway works the little road ran into the little sun, over and over, every fifty meters, like a word somebody was trying to teach the city."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch16_dr_r_b"
+  }
+ ]
+}

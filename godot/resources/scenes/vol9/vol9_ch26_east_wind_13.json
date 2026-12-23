@@ -1,0 +1,44 @@
+{
+ "id": "vol9_ch26_east_wind_13",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "13.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "That night Gris sang the east wind song three hundred times. On the three hundred and first, in the dark, with her mother asleep and the orange flags moving along the fence like a row of small fires, she reached the top of the third step and held it."
+  },
+  {
+   "t": "narrate",
+   "text": "Three branches up, the Cantora said nothing at all, which was praise."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch27_live_on_the_news"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "vol8_ch19_her_actual_face_b",
+ "vol": 8,
+ "chapter": 19,
+ "type": "chapter",
+ "title": "Her Actual Face",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch19_her_actual_face.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "They were going to kneel. All of them. And Rosa knew, from what the girl had told her in the vestry, what happened when you knelt to her. The woman in the street in her father’s other town. The face coming off like a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She did the only thing she could think of. She went first."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked out from in front of the choir, down off the altar step, past the shoes on their cloth, to the front pew where Aria sat with her yellow coat folded in her lap."
+  },
+  {
+   "t": "narrate",
+   "text": "And she got down on her knees on the stone floor in front of her, so that she was below her, so that she was looking up into the girl’s face, her actual face, the crooked nose and the freckles and the uneven mouth and the gray-green eyes that stayed the color they were."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the church stop. Behind her. Every half-bent knee, every hand on the end of a pew, stopped where it was. They were watching her. They were waiting to see what happened to her before they did it."
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa looked up at Aria."
+  },
+  {
+   "t": "say",
+   "char": "Rosa",
+   "expr": "neutral",
+   "text": "It’s all right. It’s all right. You don’t have to be anything. It’s all right."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only thing she had ever been taught to say. It was what all the lullabies said, every one of them, Margit Szabo’s and her own. [i]That it’s all right. That’s all you ever tell them. Over and over. Until they believe it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She felt it begin at her edges."
+  },
+  {
+   "t": "narrate",
+   "text": "At her temples. Her jaw. The backs of her ears. Something going out of her, softly, the way color goes out of a cloth left in the sun. It didn’t hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing she would tell people afterward, the few who asked, though in Ravensway almost no one asked. It didn’t hurt. It was like taking off a coat that you had worn so long you’d forgotten it was a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She felt her nose soften. She felt her eyes settle back into two shallow places."
+  },
+  {
+   "t": "narrate",
+   "text": "She felt her mouth fold closed into a mouth that had never been cut, and she could still breathe, somehow, and she could still see, somehow, through the shallow places, and what she saw was Aria’s face over her, her actual face, crumpling."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "No. No, no, no. Don’t. Oh God. Don’t."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the girl did something nobody in Ravensway had ever seen anyone do."
+  },
+  {
+   "t": "narrate",
+   "text": "She got down too."
+  },
+  {
+   "t": "narrate",
+   "text": "She slid off the front pew onto her knees on the stone floor, in front of Rosa, so that they were level, the two of them, kneeling face to face at the front of the church with the yellow coat fallen on the floor between them."
+  },
+  {
+   "t": "narrate",
+   "text": "And she put her hands on either side of Rosa’s smooth gray face and held it."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” Aria said. She was crying. “I’m sorry. I’m sorry. I can’t fix it. I don’t know how to fix it. I’m sorry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Rosa couldn’t answer. She had no mouth to answer with."
+  },
+  {
+   "t": "narrate",
+   "text": "So she lifted one hand, slowly, the way her great-great-grandfather Pavel had lifted his every morning at the table in front of a plate he would never touch, and laid it flat on her own chest, and held it there."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m in here,[/i] it meant."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody else knelt."
+  },
+  {
+   "t": "narrate",
+   "text": "The church stood up behind them. Rosa heard it, through whatever she heard through now. The half-bent knees straightening. The hands coming off the ends of the pews."
+  },
+  {
+   "t": "narrate",
+   "text": "A hundred people standing up in the silence and staying standing, because they had seen what it cost, and because the girl had got down on the floor with the one who knelt and held her face,"
+  },
+  {
+   "t": "narrate",
+   "text": "and nobody in that church had ever seen a god do that, and nobody knew what it meant, and so they stood, the way they had always stood, and waited to find out."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria didn’t come back after that."
+  },
+  {
+   "t": "narrate",
+   "text": "She told Rosa she wouldn’t, at the door, in the rain, with her yellow coat on and the hood up. Rosa stood in the doorway with her smooth face."
+  },
+  {
+   "t": "narrate",
+   "text": "Her daughter, the baby from the flood, five years old now, was on her hip, and had touched her face with her small hot hands when Rosa came to pick her up from her cousin’s, and had felt the smoothness, and had not cried."
+  },
+  {
+   "t": "narrate",
+   "text": "She had put her palm flat on her mother’s chest and held it there. [i]Mama.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s better,” Aria said. “If I’m not here. You don’t need me. You never needed me. You needed somebody to tell you it was okay to stop waiting. I’m sorry it was me. I’m sorry it cost you that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked past Rosa into the church, at the bright wall, at the picture of the dark town with its name across the top and the pencil in the corner. [i]for when I can’t sleep.[/i] “I’m going to go sit with him. He’s not got long."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m going to go sit with him and hold his hand.” She laughed, a little. “I think he’d like that. I think he’s been waiting for somebody to do that for about thirty years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She went down Cinder Hill in the rain in her yellow coat."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom, under the one lamp by the rail yard, Professor Vane was waiting with his tripod folded under his arm, and she stopped, and said something to him that Rosa couldn’t hear, and he nodded, and she walked on, and he didn’t follow her."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood under the lamp and watched her go along the rail-yard road toward the bend, until the yellow of her coat was the only bright thing in the dark, and then was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning, on the roof of the pattern shop, Old Lutz counted twenty-four."
+  },
+  {
+   "t": "narrate",
+   "text": "He called it down, to nobody. Rosa heard it from the street, on her way to the pump with her bucket and her smooth face and her daughter on her hip. Nobody called it back."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped, and turned, and looked up at him on his bucket against the blue sky, and found that she could still make a sound, a low one, a hum, from somewhere behind the place where her mouth had been. She hummed it up to him."
+  },
+  {
+   "t": "narrate",
+   "text": "Two notes. The second lower. The way you’d say a number back."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked down at her for a long time with his big wet eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Twenty-four,” he said again, gently, as if it were the beginning of something, and went back to his chalk."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch20_count"
+  }
+ ]
+}

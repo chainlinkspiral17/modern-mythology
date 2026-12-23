@@ -1,0 +1,246 @@
+{
+ "id": "vol9_ch34_cemetery_of_elevators",
+ "vol": 9,
+ "chapter": 34,
+ "type": "chapter",
+ "title": "The Cemetery of Elevators",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch34_cemetery_of_elevators.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Cemetery of Elevators",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The trucks came under La Costilla an hour before dawn on the seventh day, with their lights off."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso heard them before anything. He had not slept."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not slept properly in two nights, since the men with the measuring tape, and he was lying on his board with his hand on Chispa’s chest when the ground began to shake very gently, the way a table shakes when someone sets a heavy bag down on the other end of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Four trucks. Long flat ones, the kind that carry pipes. Men in orange climbing down from them. And with the men, walking among them with his hands in his pockets as if he were out for a stroll, a man in a white shirt so pressed it glowed in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The men in orange began, without hurry, to pick up the cardboard."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso slapped Chispa. Not hard. Then hard. Chispa’s head rolled and her mouth opened and she breathed out, slow, and did not wake. Torso pinched her. He shouted into her ear. Nothing. Chispa slept the way stones sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso paddled to Lupe. Lupe lay on her crate with her arm hanging down, and he grabbed her wrist and bit it."
+  },
+  {
+   "t": "narrate",
+   "text": "She woke. Not all the way, not like a person waking, but like a person coming up from the bottom of a river, slowly, with weeds on her. Her eyes opened and could not find anything. Then they found him."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Trucks. Lupe. Trucks. Get the twins."
+  },
+  {
+   "t": "narrate",
+   "text": "To her credit, to her great and permanent credit, which Torso would tell people about for the rest of his life, Lupe did not ask a single question. She rolled off the crate. She fell. She got up."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the twins, who lay in each other’s arms like one animal, and kicked them both in the backside until they made a sound, and hauled them upright by their collars, and stood them against a pillar, and they slid down it, and she stood them up again."
+  },
+  {
+   "t": "narrate",
+   "text": "Further along the road, others were waking. Not many. The ones who had swallowed late, or spat half, or were too stubborn to sleep properly even drugged."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón came up off his cardboard with his slingshot already loaded, the way he always woke, as though the world were a bottle on a wall, and stood swaying, and fired one stone at the nearest headlamp, and missed, and ran."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli went past at a stagger with her little sister still tied to her back in the shawl, both of them with their eyes half shut, like one sleepwalker with two heads."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary went last, up the on-ramp on his hands and knees, singing under his breath to keep himself awake, the tourist song about the girl from the coast, all the words wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso watched them go up the ramp into the grey and did not call after them. You do not call after someone who is running. It is the one rule older than Lupe’s."
+  },
+  {
+   "t": "narrate",
+   "text": "The men in orange were three pillars away. The cardboard was going into the trucks. The stolen hammock, which nobody had the right to, went into the trucks. The blankets went into the trucks."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere further down, under the dark of the road, Torso heard a small child crying, and the man in the white shirt saying in his mild pleasant voice, “Shh. Shh. You’re going to a clinic. You’ll have a bed.”"
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Go. Lupe. The other way. Go."
+  },
+  {
+   "t": "narrate",
+   "text": "She went, with a twin under each arm, the way the old woman on the stairs had carried her washing. She did not look back. She knew, as Torso knew, that looking behind you is a confession."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso stayed. He could not lift Chispa. Chispa was seven and small for it, but asleep she weighed what sleeping children weigh, which is everything, and Torso had no legs to lift with. So he did the only thing he could."
+  },
+  {
+   "t": "narrate",
+   "text": "He lay down flat on his board beside Chispa and wrapped both arms around her and rolled, the two of them together, off the edge of the slab and into the storm drain that ran along the foot of the pillars,"
+  },
+  {
+   "t": "narrate",
+   "text": "a concrete gutter half a meter deep and full of dry leaves and plastic bags, where nobody in orange would ever think to shine a light."
+  },
+  {
+   "t": "narrate",
+   "text": "They lay there while the trucks were loaded. They lay there while the men in orange walked past above them, close enough that Torso could have touched their boots."
+  },
+  {
+   "t": "narrate",
+   "text": "They lay there while the man in the white shirt stood at the edge of the drain, directly over them, and lit a cigarette, and smoked it, and dropped the end, which fell on Torso’s back and burned there for a long time, and Torso did not move."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not move because of Cirilo."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]If the face is happy, the hand is innocent.[/i] He had no way to make his face happy in the bottom of a drain with a cigarette burning through his shirt, so he did the next thing, which was to make his back innocent."
+  },
+  {
+   "t": "narrate",
+   "text": "A back is a face too. A back that flinches is a back with somebody under it."
+  },
+  {
+   "t": "narrate",
+   "text": "He lay with his cheek on the dry leaves and his mouth against Chispa’s hair, and the burn was a small red coin pressed into him, getting hotter, and he thought about the coin Cirilo had put in his palm and taken away again, and where it had gone,"
+  },
+  {
+   "t": "narrate",
+   "text": "and how it had come back, and he counted Chispa’s breaths into her hair, one, two, the slow clock of her, eleven, twelve, and somewhere around forty the coin on his back stopped getting hotter and only stayed, the way pain stays when it has decided to move in."
+  },
+  {
+   "t": "narrate",
+   "text": "Above him the man in the white shirt finished his cigarette. Torso heard him breathe out the last of the smoke, a long patient breath, the breath of a man at the end of a good meal. Then the clean shoes went away along the edge of the drain, and did not hurry."
+  },
+  {
+   "t": "narrate",
+   "text": "And up on the hill above the city, as the sky turned the grey of a dirty plate, they heard the oldest tree in the valley come down."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a sound Torso had never heard before and would never hear again, a long low creaking groan like a ship at its moorings, like the whole hill clearing its throat, and then a crash that went on for a long time, branch after branch, and then silence."
+  },
+  {
+   "t": "narrate",
+   "text": "The men in orange stopped, and looked up toward the hill. The man in the white shirt did not."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The trucks went. The light came. Torso lay in the drain and waited for the light to bring something worse, and instead it brought a cart."
+  },
+  {
+   "t": "narrate",
+   "text": "He heard it before he saw it, the way he heard everything: two iron wheels on the gravel, unoiled, and a voice talking to them."
+  },
+  {
+   "t": "narrate",
+   "text": "The voice was saying, quite tenderly, [i]come on, Rosalía, come on, my queen, one more, nearly there, they’ve left us the good pipe[/i]. A face looked over the edge of the drain."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a man’s face, very old and very brown and very creased, so creased that it looked to Torso like a map of a city with too many streets, and it had a cap on top of it that said, in faded letters, a brand of motor oil that had stopped existing before Torso was born."
+  },
+  {
+   "t": "narrate",
+   "text": "The man looked down at the boy with no legs and the sleeping girl in the leaves for a long time, the way a man looks at a piece of scrap he was not expecting."
+  },
+  {
+   "t": "narrate",
+   "text": "“Well, Rosalía,” he said, not to Torso, to the cart. “Look what the road left.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His name was Don Wilmer, and he was a chatarrero, a scrap man, and he had been following the Vialsol trucks for three years at a distance of exactly one hour, collecting whatever fell off them, which was a great deal."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not ask Torso a single question. He did not ask anything at all."
+  },
+  {
+   "t": "narrate",
+   "text": "He only reached down into the drain with arms like two lengths of knotted rope and lifted Chispa out, the way you lift a sack of something that might break, and laid her in the cart on a bed of old electrical cable,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then lifted Torso out, board and all, and set him beside her, and then, after a moment’s thought, covered both of them with a sheet of corrugated iron, propped on two paint tins so that it made a roof."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody looks in a scrap cart,” he told the cart, wheeling them out from under the end of La Costilla into the morning. “Not police. Not priests. Not the shirts. God doesn’t look in a scrap cart, Rosalía. That’s why He made us.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They went across the city like that, for the whole of the morning, under the iron, in the clang and the smell of hot metal,"
+  },
+  {
+   "t": "narrate",
+   "text": "and through the crack between the iron and the side of the cart Torso watched Por Puesto go past at the speed of an old man walking: the swept ground under the road with the marks of the brooms in the dust,"
+  },
+  {
+   "t": "narrate",
+   "text": "a fence going up with men unrolling it, the avenue, the market waking up with its eyes too bright, a woman in a doorway in a mask who was not wearing a mask when he looked again, a stall of plaster saints all turned to face the street, the stadium wall with its peeling footballers."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Wilmer talked to Rosalía the whole way. He told her about his wife, who had left him for a bus driver in 1981, and about the stadium, which had once held a hundred thousand people and a pope, and about the price of copper."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso, under the iron, with Chispa’s head on his arm and the burn on his back going cold and hard as a scab, decided that Don Wilmer was the best liar he had ever heard, and then, somewhere around the stadium, that he was not lying at all."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch34_cemetery_of_elevators_b"
+  }
+ ]
+}

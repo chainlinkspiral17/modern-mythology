@@ -1,0 +1,96 @@
+{
+ "id": "vol8_ch1_second_year",
+ "vol": 8,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "The Room Above the Diner — The second year",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The second year",
+   "sub": "The Room Above the Diner",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the spring he went up the hill to the sculptor’s yard and didn’t come back down for supper, and after that he was up there every day, and came home at night with his hands black to the wrist and burns on his forearms like a cook’s, and slept like a dropped coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She was jealous. She was surprised to find it in herself and a little proud of it, the way you’re proud of a bruise."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor was nobody’s idea of competition: a long, stooped person in a red bandana who wore a rag in their back pocket the way other people wore a wallet, who came into the Missing Link twice a year for a slice of pie and ate it standing up."
+  },
+  {
+   "t": "narrate",
+   "text": "But he talked about them the way he had talked about Lars that first winter, with his whole face. [i]They don’t know how good they are,[/i] he said. [i]They’ve never had anybody to tell them.[/i] She knew what that felt like from the inside."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t like hearing it from the outside."
+  },
+  {
+   "t": "narrate",
+   "text": "In July he came down the hill at six in the morning with something wrapped in a moving blanket in his arms, and set it on the counter in front of her, and stood back."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a pair of hands. Bronze, life-size, cupped together as if they held water. They were hers."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew them before she’d got the blanket off, the chapped knuckles and the burn scar across the back of the left from the fryer, the year Lars had been sick and she’d worked the line alone, and the ring finger with no ring on it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and a thing she hadn’t known about her own hands until she saw it in metal, which was that the left thumb turned in a little toward the palm, protective, the way a person stands in front of a child."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood with her real hands flat on the counter on either side of them. The harbormaster came in and sat down and saw them and didn’t say [i]tide’s coming in.[/i] He didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "After a while Doll went into the kitchen and stood in the walk-in, in the cold, with the door shut, among the eggs and the butter and the marionberries, until the lunch rush."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept them on the shelf behind the register for forty years. People put things in them. Nobody told them to. A button, the first week. A gull feather."
+  },
+  {
+   "t": "narrate",
+   "text": "A note folded small that said [i]Kelly Lund loves somebody,[/i] in a child’s hand, with the name scratched out so hard it went through. A wedding ring, once, that nobody ever came back for, and Doll left it there."
+  },
+  {
+   "t": "narrate",
+   "text": "By the time June’s granddaughter was old enough to reach the shelf the hands were so full of things that they couldn’t be seen, and somebody had to take everything out once a year,"
+  },
+  {
+   "t": "narrate",
+   "text": "at New Year, and lay it all on the counter, and the whole diner would come and look to see whose secrets were whose, and then they’d put it all back."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch1_fourth_year"
+  }
+ ]
+}

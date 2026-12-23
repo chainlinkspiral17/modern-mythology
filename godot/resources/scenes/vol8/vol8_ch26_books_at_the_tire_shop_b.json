@@ -1,0 +1,240 @@
+{
+ "id": "vol8_ch26_books_at_the_tire_shop_b",
+ "vol": 8,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "The Books at the Tire Shop",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch26_books_at_the_tire.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "He told me. He told me he took it. He said he was sorry."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth looked at her for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“When?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The spring before she went. On the curb across the street.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Well,” said Ruth. “Well.” And she was quiet for a while. “That’s something,” she said. “I’ll give him that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "There was the letter."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth asked for it on the second-to-last night. She’d known about it, of course. She’d seen Delia take the book down the hall, that afternoon, the day of the stain, and she’d seen her daughter’s face. She’d never asked. Eleven years she’d never asked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Bring me the French book,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia was in the chair by the bed. She didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama.”"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I’m not going to tell you what it says. I know you don’t want to know. I know why. I’m your mother; I know why. I’m not going to say one word about it. I just want to see it."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia brought it. She drove home to the apartment over the tire shop at eleven at night and got the book out of the drawer from under the Bible and drove back and put it in her mother’s hands,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then she went out of the room and shut the door, and sat in the kitchen with the light off for an hour, at the table, at her sister’s place by the window, with her face in her hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth read it."
+  },
+  {
+   "t": "narrate",
+   "text": "She read it in the lamp by the bed with her reading glasses and the book open on her chest, slowly, with her lips moving, the way she added. It took a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother’s French was clean and stiff and old-fashioned and Ruth had heard it for eighteen years through the kitchen doorway and never spoken one sentence, and this was not her mother’s French. It was not her father’s either."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a girl’s French, a workbook French, spelled like a workbook, with the accents in the wrong places and the verbs in the wrong tenses, [i]le Français facile[/i], and under it, under all of it, so that Ruth had to read some lines three times, four times, to get it, something else."
+  },
+  {
+   "t": "narrate",
+   "text": "Something that was nobody’s. That came from somewhere Ruth had never been."
+  },
+  {
+   "t": "narrate",
+   "text": "She read both sides."
+  },
+  {
+   "t": "narrate",
+   "text": "When Delia came back in at midnight her mother was lying with the book closed on her chest and her glasses in her hand and her eyes open, looking at the ceiling, the way the baby had looked at the ceiling, at three weeks, in the bassinet in the front room, with the bill on the table."
+  },
+  {
+   "t": "narrate",
+   "text": "Listening."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth didn’t look at her."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Her accents are all wrong. All of them. Every one."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I never taught her,” said Ruth. “I could have taught her. I could have sat at the table with her that summer and taught her. I had it. I had all of it, in my head, my whole life. My mother and father’s whole marriage."
+  },
+  {
+   "t": "narrate",
+   "text": "I could have given her that. And I let her get it out of a book somebody else had written their name in.” She closed her eyes. “Her accents are all wrong, Dee, and it’s my fault, and it’s the most beautiful thing I ever read.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She gave the book back. She never said another word about it. Delia put it back in the drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "She died on a Thursday. In the morning. Not at the clinic; at home, in the bed, in the room on Larkspur Drive with the window onto the front yard and the live oak and the street."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray was there, and Delia, and Marcus in the hall, and Marisol on the way from school. It was not a hard death. It was not an easy one."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the kind that takes a long time, the breath going out and out and not coming back for longer and longer, and everybody in the room counting without meaning to, between the breaths, the way you count between lightning and thunder."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth counted too. Delia could see her doing it. Her lips moving."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end she opened her eyes and looked at Ray. Forty-nine years."
+  },
+  {
+   "t": "narrate",
+   "text": "He was holding her hand, the one that hummed, and he was seventy-seven years old and his own hands were shaking now all the time, not just at night, and his face was gray and wet and very still."
+  },
+  {
+   "t": "narrate",
+   "text": "She said something to him."
+  },
+  {
+   "t": "narrate",
+   "text": "In French."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia heard it. It was soft and short, five or six words, and it was not her sister’s French, the workbook French with the accents wrong. It was her grandmother’s."
+  },
+  {
+   "t": "narrate",
+   "text": "The old stiff clean French of a convent school in Hue, the French of a church dance with a tin roof in Lafayette. Ray didn’t understand a word of it. He didn’t have to. He nodded. He held her hand. He said, “I know, baby. I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she counted one more, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "The coffee can was on the top shelf of the hall closet behind the Christmas decorations. A Maxwell House can, the old kind, metal, the blue gone gray. Delia found it the week after the funeral."
+  },
+  {
+   "t": "narrate",
+   "text": "Nine thousand three hundred and sixty dollars in twenties, in rubber bands, in bundles of a hundred dollars each, with a slip of green ledger paper rolled around each bundle with the date in her mother’s pencil."
+  },
+  {
+   "t": "narrate",
+   "text": "Nine years of Sundays. Nine years of grocery money."
+  },
+  {
+   "t": "narrate",
+   "text": "And on top, folded, the hospital bill. Itemized. The long envelope with the window. PAID IN FULL in red, crooked. [i]Cash. Friend of the family.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And clipped to the bill, a slip of green ledger paper, one line in the twelve-column grid, in her mother’s pencil, the wrist held off the paper, the numbers small and square:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Esther. Owed: $2,186.40. Paid back: $9,360.00. Balance: let him come and get it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood in the hall with the can in her hands. She didn’t laugh. She would, later. Years later."
+  },
+  {
+   "t": "narrate",
+   "text": "Telling it at a kitchen table to a girl in a yellow coat who had her sister’s crooked nose, she would laugh until she couldn’t breathe. But not then."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she stood in the hall of her parents’ house with the can, in the dark, because the bulb was still out, and her father asleep in his chair in the front room and the window unit running in the empty room behind the stain,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she understood that her mother had kept the books for forty-one years so that one thing in her life would come out, and that it never had, not this one, and that it never would."
+  },
+  {
+   "t": "narrate",
+   "text": "She put the can back on the shelf. Behind the Christmas decorations. She didn’t touch the money."
+  },
+  {
+   "t": "narrate",
+   "text": "Let him come and get it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch27_visits"
+  }
+ ]
+}

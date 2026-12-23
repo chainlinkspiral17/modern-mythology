@@ -1,0 +1,104 @@
+{
+ "id": "vol9_ch57_page_nine",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE NINE",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE NINE",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. THE TRUCK REACHES THE FOOT OF THE ON-RAMP. ACROSS THE AVENUE, A RING OF MARKET PEOPLE WITH LINKED ARMS AROUND A MAN IN A BRATWURST APRON. HE IS TALKING TO A TELEVISION CAMERA. WE DON’T HEAR WHAT."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: 18:31."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Across the avenue my oldest friend was saying all the names out loud on channel 8."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: I owed him forty. He owed me forty. That’s the economy of this city."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. FLASHBACK BORDER AGAIN. A SCHOOLYARD, CONCRETE, A BASKETBALL HOOP WITH NO NET. TWO BOYS OF ABOUT NINE SITTING ON A WALL. ONE IS BLOND AND SERIOUS AND HAS A LUNCHBOX WITH A GERMAN CASTLE ON IT. THE OTHER IS DRAWING ON THE BLOND ONE’S ARM IN BALLPOINT."
+  },
+  {
+   "t": "narrate",
+   "text": "YOUNG STUTTGART: You have to give it back."
+  },
+  {
+   "t": "narrate",
+   "text": "YOUNG TIMTAM: I’m only borrowing your arm."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Public school. Grade four. He was the only kid whose dad shouted at the TV in a language the TV didn’t speak. I was the only kid named after a biscuit. That was enough to be going on with for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. BACK TO NOW. STUTTGART, SMALL, FAR, IN THE RING. JUST FOR A MOMENT HE LOOKS UP FROM THE CAMERA AND STRAIGHT AT THE TRUCK. AT TIMTAM."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. TIMTAM, SEEING HIM. A NOD."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: the nod is the whole page. If the nod doesn’t work, burn the page."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. TIMTAM TURNS BACK TO THE BAND."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: Song five."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: We skipped four."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: Four was “Six Seats.” Save it."
+  },
+  {
+   "t": "narrate",
+   "text": "WILMER: What about the cowbell?"
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: Wilmer. This is the cowbell song. This has always been the cowbell song."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_ten"
+  }
+ ]
+}

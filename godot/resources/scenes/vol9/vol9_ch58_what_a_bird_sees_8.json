@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_8",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "8.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "There was a seventh thread."
+  },
+  {
+   "t": "narrate",
+   "text": "It did not start in a person. It started at the edge of the crowd, in a place where there was a long coat and a pale oval and nothing inside, and it was not the color that has no name."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the other color, the one under red, that birds see when they look at a hawk that is not moving."
+  },
+  {
+   "t": "narrate",
+   "text": "It ran up the road with the six. It ran alongside them."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird looked for the person it belonged to."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a man at the edge of the crowd with a notebook. He was writing without looking down. He had a short thread, very short, the shortest in the parade. It ran back to a door in Poblano and stopped. It did not go anywhere else. It did not go up the road."
+  },
+  {
+   "t": "narrate",
+   "text": "But the seventh thread lay very close to him. It lay along the ground at his feet, as close as a shadow, the way a dog lies at the feet of someone it is waiting to follow."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_9"
+  }
+ ]
+}

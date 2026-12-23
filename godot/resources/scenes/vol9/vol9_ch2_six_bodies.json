@@ -1,0 +1,298 @@
+{
+ "id": "vol9_ch2_six_bodies",
+ "vol": 9,
+ "chapter": 2,
+ "type": "chapter",
+ "title": "Six Bodies",
+ "part": "Prologue: Seat Paid",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch2_six_bodies.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Six Bodies",
+   "sub": "Prologue: Seat Paid",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "We know them already, the six, the way the city knows everyone eventually, from the wrong end."
+  },
+  {
+   "t": "narrate",
+   "text": "This is not a gift. It is upholstery. A seat that has been sat in for fifty years learns things, the way a pillow learns a head."
+  },
+  {
+   "t": "narrate",
+   "text": "Every passenger leaves something behind in the red vinyl: a hair, a coin slipped down the crack, the warmth of a thigh, a smell of fried dough or hospital or rain, a sorrow pressed in so hard it takes a week to fade."
+  },
+  {
+   "t": "narrate",
+   "text": "We read them the way the blind read. We read them backward, from what is left over to what it was left over from."
+  },
+  {
+   "t": "narrate",
+   "text": "So we always know the end of a person before we know the person, and the beginning only at the very last, when they finally sit down."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the girl with the camera at forty-one, standing in a gallery in a cold city that has never heard of Por Puesto, in front of a photograph so long in the exposure that the people who look at it say they can smell diesel and candle wax and fried dough."
+  },
+  {
+   "t": "narrate",
+   "text": "A man asks her who the figure at the edge of the frame is, the one in the mask with no face painted on it, and she says [i]a passenger[/i], and he laughs, and she does not."
+  },
+  {
+   "t": "narrate",
+   "text": "We know her at eleven, too, the summer her mother stopped speaking to anyone but the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "She is sitting on the floor of a cupboard under the stairs in the red dark with her knees up, holding a stopwatch for a woman whose hands are in the developer, and the woman says [i]now[/i],"
+  },
+  {
+   "t": "narrate",
+   "text": "and she says [i]now[/i], and the word is the only thing that passes between them all August, and it is enough, and later she will not remember that it was enough."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the boy who moves on his hands at twenty-six, teaching children on a road that was never meant for them. He has a scar across one palm shaped like a gold arrow."
+  },
+  {
+   "t": "narrate",
+   "text": "He tells them a skatepark is not a place, it is a night, and they do not believe him, and that is correct, because he did not believe it either until he was there."
+  },
+  {
+   "t": "narrate",
+   "text": "We know him at four, on the floor of a market whose name he will never learn, looking up for the first time on purpose. A woman is standing over him with a mango in her hand, deciding. He lifts his chin. He makes his eyes clear."
+  },
+  {
+   "t": "narrate",
+   "text": "She gives him the mango, and then, without meaning to, she gives him the knife too, to cut it, and walks away, and he sits there with the fruit in one hand and the blade in the other and understands the whole of his trade at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody taught him. The city teaches what it wants taught."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the two men from the market at seventy, sitting on a bench outside a pharmacy with a different name, arguing about a scooter that was sold before either of their grandchildren was born. Neither will say who owes whom."
+  },
+  {
+   "t": "narrate",
+   "text": "When one of them dies the other pays for the funeral and then, out of habit, writes the amount on a napkin and leaves it on the grave."
+  },
+  {
+   "t": "narrate",
+   "text": "We know them at seventeen, on the back seat of a school bus that is taking the whole class to see a dam, sharing one cigarette and one pair of headphones, one earpiece each, so that each of them is hearing exactly half of the same song."
+  },
+  {
+   "t": "narrate",
+   "text": "They are agreeing about nothing. They are perfectly happy."
+  },
+  {
+   "t": "narrate",
+   "text": "Between them on the seat is a pocketknife with a German word on the handle that belongs to one of them and that the other will borrow for twelve years and never give back, and neither of them will ever count it in the accounts."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the woman whose face makes the pigeons lift at nine years old, in a sash that says MISS LITTLE CORAL, standing on a rusting stage at Playa de las Reinas while a man in a white coat applauds from the back row, slowly, as if he were measuring the applause."
+  },
+  {
+   "t": "narrate",
+   "text": "We know her at twenty-two, before the surgeons had finished, lying on a bed in a white room with her face wrapped in gauze like a parcel, listening to two men in the corridor discuss her in the voices men use to discuss the weather or a horse."
+  },
+  {
+   "t": "narrate",
+   "text": "She cannot see them. She can hear the drip beside the bed."
+  },
+  {
+   "t": "narrate",
+   "text": "She is counting the drops, because the nurse told her that if she counted to a thousand the pain would be less, and she has reached six hundred and something, and the pain is the same, and she keeps counting anyway, because it is the only thing in the room that belongs to her."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the old woman who cannot see at twenty-four, with her eye pressed to a viewfinder on the night of the great parade of nineteen seventy-something, the year varies with the teller,"
+  },
+  {
+   "t": "narrate",
+   "text": "and we know what she photographed that night, and we know she never printed it, and we know she has never told anyone, not even the woman whose face she reads with her fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "We know her at fifty-five, on the morning she understood that the dark was not going to lift, sitting on the edge of a bath in a narrow house with a towel in her hands, deciding, very calmly, which of her senses would have to do the work now."
+  },
+  {
+   "t": "narrate",
+   "text": "She chose touch. She has never told anyone that it was a choice. She dried her hands and went downstairs and found the coffee by its smell, and drank it, and has had it strong enough to stand a spoon in ever since."
+  },
+  {
+   "t": "narrate",
+   "text": "We know the man carrying books that are not his, though we know him least. We know him from a letter that has not been written yet, from a city whose name no stamp prints. We know he will pay a fare and not sit down."
+  },
+  {
+   "t": "narrate",
+   "text": "We have been waiting for him the way a seat waits."
+  },
+  {
+   "t": "narrate",
+   "text": "What we know of him is a shape. A man at a kitchen table in a city with no hills, writing on the back of a used envelope at three in the morning, crossing out, writing again."
+  },
+  {
+   "t": "narrate",
+   "text": "A man in a library who does not take any book down but stands in front of the shelves with his hands in his pockets for an hour, reading the spines like gravestones."
+  },
+  {
+   "t": "narrate",
+   "text": "A man on a ferry, on a train, at the counter of an airport with a card in his hand that he has carried so long the corners have gone soft as cloth. He has an address on the card. We know that much."
+  },
+  {
+   "t": "narrate",
+   "text": "We know that he will sit in our second row one day and not be sitting there."
+  },
+  {
+   "t": "narrate",
+   "text": "And we know the ones who will not take seats at all and ride with us anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "The Ice Boy, who is walking up the avenue right now with a block of ice on his shoulder that has not melted in eleven years, and who will step aboard at the second stop and step off at the fourth and leave the floor where he stood perfectly dry, which is how we know what kind of ice it is."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sleeping Salesman on the back bench with his sample case open, whose snoring La Colectora has learned to sing over. The Widow of Seven Weddings, who is already dressed."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller, with his cages stacked on his back like the floors of a building and a parrot on his shoulder that has one eye and uses it to watch the passengers’ hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Sor Lotería with her tray, who pays her fare every time in someone else’s minutes and has never once been short."
+  },
+  {
+   "t": "narrate",
+   "text": "Los Gemelos Calavera, the wrestling twins from the Arena del Puente, who travel in their masks because without them nobody would believe they are brothers, who sit in the back row with their knees up to their chins and settle every argument on the van by looking at it until it stops."
+  },
+  {
+   "t": "narrate",
+   "text": "We do not count them. They do not count. Or rather they have been counted so long ago, in a book so old, that their fares come out of the account by themselves, like the dues of the dead."
+  },
+  {
+   "t": "narrate",
+   "text": "This is how a van fills in Por Puesto. Not with people but with their whole lives, front to back, the beginning and the end of them shoved into the same small space and asked to share an armrest."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel says that is why the van is always heavier than it looks. He says he can feel it in the steering, every fare, the weight of every year a person has left and every year they have already spent."
+  },
+  {
+   "t": "narrate",
+   "text": "He says on the night of the parade, the old one, the van was so heavy it could hardly climb Escalones, and when he looked in the mirror every seat was full of masks."
+  },
+  {
+   "t": "narrate",
+   "text": "He says the weight is not the same for everybody. A child weighs almost nothing, a feather in the wheel, because a child has spent so little and has so much left that the two cancel out."
+  },
+  {
+   "t": "narrate",
+   "text": "The very old weigh almost nothing either, for the opposite reason. It is the ones in the middle who are heavy, the ones who have spent half and owe half, and heaviest of all are the ones who are waiting for something,"
+  },
+  {
+   "t": "narrate",
+   "text": "because waiting, he says, is the heaviest thing a body can carry, heavier than money, heavier than grief, which at least has the decency to get lighter over time."
+  },
+  {
+   "t": "narrate",
+   "text": "On some nights he can tell from the steering alone that a passenger is going to die within the year. He never says so. He gives them a little extra change."
+  },
+  {
+   "t": "narrate",
+   "text": "He says a lot of things. He has not slept in fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "The sky over the mountain goes from black to the grey of a dirty plate. The streetlights click off along the avenue one by one, as though somebody were walking ahead of the dawn putting them out with his fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "On the flat roofs of Poblano the roosters begin, one, then a dozen, then every rooster in the valley at once, each one convinced he is the first. A radio comes on in a kitchen with the news already half over."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Cleta unscrews the lid of her thermos and the steam goes up into the almond trees. El Gordo Anís blows his whistle at nothing, to clear it."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere down the avenue a metal shutter goes up with the sound of a long sentence being taken back, and the first smell of fried dough comes up the street ahead of the first customer, and the dogs under the vans lift their heads."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora stops counting and looks up."
+  },
+  {
+   "t": "narrate",
+   "text": "Something small and grey drops out of the dark, out of the direction of the grove where the trees are still standing, and lands on the roof rack of Don Ezequiel’s van with a scrape of claws on rusted metal."
+  },
+  {
+   "t": "narrate",
+   "text": "It is an old bird, grey as the dawn, with a singer’s thick throat."
+  },
+  {
+   "t": "narrate",
+   "text": "It has flown down from the grove above the city, where the oldest tree in the valley stands, and where somewhere among the roots a chick a few dozen days old is about to walk out of a nest built too low."
+  },
+  {
+   "t": "narrate",
+   "text": "The old bird does not look at the people. It looks down the avenue, the way La Colectora does, counting."
+  },
+  {
+   "t": "narrate",
+   "text": "The dogs do not bark at it. Doña Cleta, who throws water at pigeons, puts the lid back on her thermos and leaves it be. It is not the first time."
+  },
+  {
+   "t": "narrate",
+   "text": "The old women of the stand say this bird has been coming down from the grove since before the avenue had a name to lose, and that it rides the roof racks of the vans the way other birds ride the backs of cattle,"
+  },
+  {
+   "t": "narrate",
+   "text": "picking the city off them, a fare here and a fare there, and carrying it all back up the hill at night to sing to the young. Its feathers are worn thin at the shoulders. One claw is missing a nail."
+  },
+  {
+   "t": "narrate",
+   "text": "It shifts its weight on the rack, and the whole van, all fifty years of it, settles a fraction on its springs, as if something far heavier than a bird had climbed aboard."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard the three saints turn their heads, slowly, all together, and look up through the roof."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "That one doesn’t pay."
+  },
+  {
+   "t": "narrate",
+   "text": "“That one never pays,” says Don Ezequiel, and for the first time in fifty years he almost closes his eyes."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch3_hand_in_the_dust"
+  }
+ ]
+}

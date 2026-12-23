@@ -1,0 +1,212 @@
+{
+ "id": "vol9_ch67_binding_b",
+ "vol": 9,
+ "chapter": 67,
+ "type": "chapter",
+ "title": "Binding",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch67_binding.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "At ten Mark came to the library door with two cups of coffee and did not come in."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood on the threshold in his socks with his notebook in his shirt pocket and his pencil behind his ear and looked at the red book under her father’s hand,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his face did something she had seen it do only once before, on the first night, when he stood in the doorway of the music room and looked at the dust on the piano bench."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the face of a man who has been told the end of a story he is in."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t write this part,” her father said, without turning round."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I have to."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then write it slowly.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Mark put the coffees down on the floor outside the door, the way her father used to leave them outside the darkroom for her mother, and went away up the stairs. They heard his door close."
+  },
+  {
+   "t": "narrate",
+   "text": "A little later they heard the pencil, through the ceiling, if you can hear a pencil, which in that house you can."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At a quarter past eleven he stopped, and took his glasses off, and turned to the last page."
+  },
+  {
+   "t": "narrate",
+   "text": "“Look,” he said."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The last page of the Parade Fund. The seven lines, like seats. The grey ink, older than the rest of the ledger, older perhaps than the city."
+  },
+  {
+   "t": "narrate",
+   "text": "Since the leaves came out of the Humboldt she had held that page to every light she had. The window, the bare bulb, the copy lamp, the safelight, a candle. Six of the lines held names in grey ink that would not come up."
+  },
+  {
+   "t": "narrate",
+   "text": "She had photographed them at forty minutes and at four hours, and they had come out as six grey smudges, like the six smudges in her print of the van on the first night."
+  },
+  {
+   "t": "narrate",
+   "text": "They were coming up now."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all at once. Like a print in the developer: first a shadow, then an edge, then a letter. The first line had already come. It did not say a name. It said, in the small old grey hand, [i]the one who kept the ticket.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She watched for most of an hour. She did not move from the stool. She did what her mother did at the trays: she stopped breathing in the long places in between."
+  },
+  {
+   "t": "narrate",
+   "text": "At half past, the second and third, together, the letters arriving one by one as she watched: [i]the two who owed each other.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "A little before noon, so close together she could not have said which came first: the fourth, [i]the eyes that stayed open.[/i] The fifth, [i]the face nobody could look at.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The sixth was still grey. A smudge. She held her breath and watched it, and it did not move."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "It’s waiting. It comes up when the fare is paid. The others are on the van already. Somebody’s been paying them all the way across the city."
+  },
+  {
+   "t": "narrate",
+   "text": "The seventh line said what it had always said. [i]Paid. One face.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "“You knew,” she said. “You knew whose they’d be. All along.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.” He put his glasses back on. “Your mother knew. She saw this page the week I came."
+  },
+  {
+   "t": "narrate",
+   "text": "She was eighteen and she had no business in my room and she came up the stairs over the bookbinder’s anyway, with her camera, and looked over my shoulder while I was lettering,"
+  },
+  {
+   "t": "narrate",
+   "text": "and before I could cover it she had the shutter open on it by candlelight, an hour, two, sitting on my bed with her chin on her knees, telling me to keep still. She read it in the print, the way you read things in yours."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it was six people who didn’t know each other yet, and one who’d been waiting since the lake. She said someday the city would fill the van and the passenger would go home and the Fund would have nothing left to buy."
+  },
+  {
+   "t": "narrate",
+   "text": "And she said one of the six would be ours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel looked at the sixth line."
+  },
+  {
+   "t": "narrate",
+   "text": "“She said that? Ours?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She said, Anselmo, one of them is going to be our daughter, and you’ll have to let her get in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed, very quietly, the laugh he had used on the first night when he introduced her to the writer, with a shuffling of expectation. “I said, we don’t have a daughter. She said, not yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You hadn’t even—”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I had known her two days. I had been in the country four.” He turned the bone folder over in his fingers. “She was always a long way ahead of the picture."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I hid the leaves, and she let me hide them, and she never asked where for forty years. She had her own work. She had you."
+  },
+  {
+   "t": "narrate",
+   "text": "The year before she got sick she found them again, in the Humboldt, and photographed every page, all night, in the music room, with the shutter open. I think she wanted to be sure she had been right.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the seventh line. “She had. She always was. It was very tiring.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He closed the ledger."
+  },
+  {
+   "t": "narrate",
+   "text": "It shut with a soft, final sound. The red leather settled over the boards. He laid his hand on it, flat, and waited, the way he had been waiting all morning."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was never bound,” he said. “Because a book that’s bound is finished, and everybody in it has to get off.” He lifted his hand from the cover. “Now it’s bound.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch67_binding_c"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "vol9_ch5_wrapper_b",
+ "vol": 9,
+ "chapter": 5,
+ "type": "chapter",
+ "title": "The Wrapper",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch5_wrapper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]From Torso’s map, first entry, drawn in ballpoint on the inside of a cigarette carton:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "LA COSTILLA (home). MERCADO (work). OFELIA (mango, safe). KIOSK (bull). And at the edge of the carton, with an arrow pointing off the cardboard into nothing: LECHE Y MIEL, and a question mark he scratched out, and then drew again."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch6_label_weight"
+  }
+ ]
+}

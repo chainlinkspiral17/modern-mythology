@@ -1,0 +1,646 @@
+{
+ "id": "vol8_ch11_ariaster",
+ "vol": 8,
+ "chapter": 11,
+ "type": "chapter",
+ "title": "Ariaster",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch11_ariaster.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Ariaster",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "She came in at nine in the morning, in the fog, on a Saturday, and the first thing Arthur Finch thought when he saw her was that she was wearing the wrong size raincoat."
+  },
+  {
+   "t": "narrate",
+   "text": "It was yellow. Of course it was yellow."
+  },
+  {
+   "t": "narrate",
+   "text": "He had stood at the end of this pier for fourteen years of his own life and seventy-some years of the town’s, and every night for most of those years he had looked back down the long planks toward the chapel with its round window and thought about a girl in a yellow coat,"
+  },
+  {
+   "t": "narrate",
+   "text": "and here she was, coming up the pier out of the fog from the wrong end, from the sea end, where nobody came from, in a yellow raincoat so big for her that the sleeves were rolled four times at the wrists and the hem hit her at the shins."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody’s old coat. An adult’s. She had the hood up."
+  },
+  {
+   "t": "narrate",
+   "text": "Under it, he could see a fringe of dark hair cut blunt, with one stripe of blue in it, the bright chemical blue of a kid’s hair dye from a drugstore, done badly, at home, at the kitchen sink."
+  },
+  {
+   "t": "narrate",
+   "text": "She was seven. Maybe eight. She had a backpack on with a cartoon cat on it. She was walking the way kids walk when they’ve decided to be brave: very upright, very fast, looking at everything."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped about ten feet from him. He was at the rail, the way he always was, with a piece of plain wood in each hand, the way he always was. He had been in for forty minutes."
+  },
+  {
+   "t": "narrate",
+   "text": "Out there it was 3:12 on a Saturday morning in the back office of the Driftwood Motel, with the vacancy sign buzzing and a three-legged dog asleep on his foot, and Todd’s coffee going cold in a paper cup on the desk."
+  },
+  {
+   "t": "narrate",
+   "text": "In here it was a gray morning in the hundred and twenty-second year, and the gulls were on the rail, and a child was looking at him."
+  },
+  {
+   "t": "narrate",
+   "text": "She was looking at his face. That was the thing. Nobody in Small Wood looked at his face. They looked at the coat, the height, the wood, the shape the town had for him; they looked at him the way you look at a lighthouse."
+  },
+  {
+   "t": "narrate",
+   "text": "This kid was looking at his face as if it were the most interesting thing on the pier, with her head on one side, frowning a little, the way you look at a word you know you’ve seen before."
+  },
+  {
+   "t": "narrate",
+   "text": "He had rehearsed this. That was the embarrassing part. He had rehearsed it for fourteen years, at the rail, in the fog, at three in the morning in two places at once. He had a whole speech."
+  },
+  {
+   "t": "narrate",
+   "text": "He had, God help him, a voice for it, a dry, raspy, oracular voice he had worked up over a decade of children bringing him driftwood, the voice the town expected from the Gaunt Man at the end of the pier,"
+  },
+  {
+   "t": "narrate",
+   "text": "a voice that was mostly Jay’s and partly every mysterious old man in every adventure game he had played in his parents’ basement in 1991. He had written lines. He had [i]revised[/i] lines. He was a professional."
+  },
+  {
+   "t": "narrate",
+   "text": "He opened his mouth and the first one came out, in the voice, before he could stop it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Another one washed ashore, I see.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kid’s frown deepened."
+  },
+  {
+   "t": "narrate",
+   "text": "“Always more flotsam in the current,” said Arthur, helplessly."
+  },
+  {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "What’s flotsam?"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her. She looked at him. A gull on the rail between them shifted its weight and looked at both of them."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s junk,” said Arthur, in his own voice. “Floating junk. It’s a fancy word for junk.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you calling me junk?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No. God. No. It’s a line. It’s a—I had a whole—” He stopped. He put down one of the pieces of wood on the rail, very carefully, and rubbed his face with his free hand. “Sorry. I’ve been waiting a long time to meet you. I think I got nervous.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kid thought about that. She seemed to think it was reasonable."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m Ariaster,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not expected that. He didn’t know what he had expected."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known, the way the town knew things, that her name was Aria; he had known it from the way the chapel’s painting went quiet when you said it, and from the notes the Smooth still left on the sill,"
+  },
+  {
+   "t": "narrate",
+   "text": "and from Dean, once, at this rail, thirty-some years ago by the town’s count and seven by his own, saying it with a face Arthur had never seen on him: [i]her name’s Aria, she’s going to be born in May.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Ariaster."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s my player name. You’re supposed to have a player name. My dad says.” She hitched the backpack up on her shoulders. “Aria’s my real name but I’m not supposed to say it in here. Because people get weird.”"
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "They do. That’s good advice."
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you an NPC?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. He couldn’t help it. It went out over the bay, and the gulls lifted off the rail all at once and went up crying, and the kid watched them go, delighted."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he said. “I’m a player too. Same as you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know,” said the kid. “I can tell. You’ve got a face.” She pointed at him. “They don’t, really. Not like that. They’ve got the kind of face that’s on a box.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "The chest was in the shed where it had always been. The cat was on it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a different cat now, the great-grandchild of the bookstore cat Jay had brought out to the pier in the twenty-ninth year, gray, enormous, contemptuous, and it opened one eye when the kid came in and closed it again, which was, for that cat, a standing ovation."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the doorway and looked at everything. The wood banked around the chest, hundreds of pieces, plain and gray and brown, stacked like a library."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man’s coat on the back of the door, which Arthur wore and had never once thought of as his."
+  },
+  {
+   "t": "narrate",
+   "text": "The newsprint strip on the wall over the chest, held up on its rusted nail, turned face to the wall, with a crab drawn on the back of it in pencil and two initials."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at that the longest."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why’s it backwards?”"
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Because somebody I knew used to read it. to remember things. And he’s not here anymore. And I don’t need it to remember."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid nodded as if that made perfect sense. Then she looked down at the chest."
+  },
+  {
+   "t": "narrate",
+   "text": "The barnacles had grown over everything."
+  },
+  {
+   "t": "narrate",
+   "text": "Over the lid and the sides and the seam where the lid met the box, and over the iron bands, and over the hasp, so that the whole chest looked less like a chest than like a rock the sea had decided to keep."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur had tried it, in the first year, before he understood. He had tried it with a pry bar and a hammer and, on one bad night out of a bad week, with his bare hands until they bled. It didn’t open."
+  },
+  {
+   "t": "narrate",
+   "text": "Dean had said not to, and it didn’t, and after a while Arthur had stopped trying and started banking the wood around it like a fire."
+  },
+  {
+   "t": "narrate",
+   "text": "Only the latch was clean. That was the strange thing about it, the thing the children who brought him wood always noticed."
+  },
+  {
+   "t": "narrate",
+   "text": "In the middle of all those barnacles the latch was smooth brass, untarnished, cool, as if somebody polished it every morning. Nobody did."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a spiral etched in the middle of it, very fine, the kind that winds in tight at the center and loosens outward."
+  },
+  {
+   "t": "narrate",
+   "text": "He said the line. He couldn’t help that one either. He had worked on it longest."
+  },
+  {
+   "t": "narrate",
+   "text": "“This old thing,” he said, in the voice, “holds potential. Always potential. Its hinges are stiff, but sometimes a bit of faith, or perhaps just the right touch, is all it takes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kid looked up at him from under the yellow hood."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re doing the voice again,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I’m sorry. I’m going to stop.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s okay,” said the kid generously. “It’s a good voice.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she crouched down in front of the chest and put one finger on the spiral."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t push. She didn’t try to turn it. She just put her finger on it, at the center, where it wound in tight, the way you’d put your finger on a map to say [i]we’re here.[/i] And the spiral lit."
+  },
+  {
+   "t": "narrate",
+   "text": "It flared, a soft gold light, and went out over the barnacles like a match flame going along a fuse, and the latch made a small clean click,"
+  },
+  {
+   "t": "narrate",
+   "text": "the sound of something that had been waiting a hundred and four years to make it, and the lid of the chest came up by itself, slowly, an inch, two, with a long low hum like a cello string, and stood open."
+  },
+  {
+   "t": "narrate",
+   "text": "The cat got off it. It was the only time anybody ever saw that cat move for anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside there was nothing but dark. Not shadow."
+  },
+  {
+   "t": "narrate",
+   "text": "Dark, the way the sky is dark past the edge of the fog on a moonless night, dark that went down further than the chest did, dark that moved a little, slowly, the way ink moves in water."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the middle of it, lying on it as if the dark were a velvet cushion, there was a compass."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur had never seen it. Jay had never seen it."
+  },
+  {
+   "t": "narrate",
+   "text": "Dean had put it in there the night he left for good, a hundred and four years ago, five years of Arthur’s own life before Dean had walked into Heceta Frame & Matting with a crab out of a dream journal."
+  },
+  {
+   "t": "narrate",
+   "text": "Brass, old, the size of a pocket watch, with a glass face. The brass of it was wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur looked at it and his eyes slid; it was square at the edges, faintly, the way things are square when you get too close to them on a screen, little steps where the curve should be. The needle wasn’t pointing anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "It was twitching. Back and forth, back and forth, like a dog dreaming."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid reached in and picked it up."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t hesitate. That was the thing he would remember. She didn’t look at him for permission."
+  },
+  {
+   "t": "narrate",
+   "text": "She reached into the dark of the chest the way you’d reach into your own coat pocket, and took it out, and held it in both hands, and the needle stopped twitching and swung, all at once, hard, and pointed at her."
+  },
+  {
+   "t": "narrate",
+   "text": "Not north. Not at anything. At her chest. At the yellow raincoat over her heart."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh,” said the kid softly."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked her down the pier. It seemed like the thing to do. She went ahead of him with the compass held out in front of her in both hands like a kid with a sparkler, and he followed with his two sticks, and the fog came and went around them."
+  },
+  {
+   "t": "narrate",
+   "text": "The needle wouldn’t stay on her. It swung off, now that she was walking, and twitched, and settled on things, briefly, and moved on. On the Gaunt Man’s shed behind them."
+  },
+  {
+   "t": "narrate",
+   "text": "On the end of the breakwater, where the copper fish turned in the wind. On a place on the seawall past the bench, where Arthur happened to know there was a lip you couldn’t see."
+  },
+  {
+   "t": "narrate",
+   "text": "On the north hill, where the glass house stood dark with its one empty frame at the high corner."
+  },
+  {
+   "t": "narrate",
+   "text": "“What does it point at?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about the line. He had one for this too. [i]It points to echoes, not directions.[/i] He thought about saying it in the voice. He decided he could say it in his own."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I think it points at the places where he didn’t finish. Your dad. The thin places. Where you can see through."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid stopped walking. She held the compass up close to her face, the way kids hold things close, and frowned at it, and as she frowned the needle spun, all the way around, twice, and the compass crackled."
+  },
+  {
+   "t": "narrate",
+   "text": "A sound like static on an old radio, sharp and dry. And the fog went wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "It was only for a second."
+  },
+  {
+   "t": "narrate",
+   "text": "The fog in front of them on the pier, between them and the town, shimmered, the colors in it bleeding, the gray going green and purple and white at the edges, and for a second, in the middle of it, like a picture on a sheet hung up in the wind, there was a room."
+  },
+  {
+   "t": "narrate",
+   "text": "A small room. An office. A desk with a lamp on it and a paper cup and a small gray box with a cord running up out of it, and a window with a buzzing sign outside it, red, half the letters dead."
+  },
+  {
+   "t": "narrate",
+   "text": "A dog on the floor, asleep, a wiry three-legged dog with one ear up and one ear down."
+  },
+  {
+   "t": "narrate",
+   "text": "And a man in the chair behind the desk, leaned back in a flannel shirt with a soft gray band across his forehead, a thin man, gaunt, with three days of stubble and dark circles under his eyes, not moving, his eyes closed, his hands loose in his lap as if he had fallen asleep there."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it snapped back. The fog was the fog. The pier was the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid turned around and looked up at Arthur."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s you,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a line for this."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a whole speech, actually, worked out over a year of three in the mornings: something about how some things were better left unglimpsed, how the architects of these loops rarely appreciated scrutiny, especially from within the construct."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been proud of [i]within the construct.[/i] He looked down at the seven-year-old in the yellow raincoat with the drugstore blue in her hair and the compass in her hands, and he thought about saying it, and he felt about as ridiculous as he had ever felt in either of his lives."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said. “That’s me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You look tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I am tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is that your dog?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s Barnaby. Barnaby the second. The first one died.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kid’s face changed. She looked at him for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the guy who draws the dog,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur stood very still on the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "“My dad has the book,” said the kid. “The big one with the dog on the cover and the beach. The paintings. He reads it to me. He says he knew you in school.” She thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "“He cries at the one where the old dog gets carried. On the beach. He always says he’s not crying, it’s allergies, but there’s no allergies in the house, we don’t have a cat.” She looked at the compass, and then back up at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is the three-legged one real? In real life?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said Arthur. His voice wasn’t working right. “He’s real. He’s asleep on my foot right now. Out there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Cool,” said the kid, and turned around, and walked on down the pier toward the town."
+  },
+  {
+   "t": "narrate",
+   "text": "She came back. Not every day; not every month. She came the way kids come back to a game, in bursts, a whole summer of it and then nothing for a year."
+  },
+  {
+   "t": "narrate",
+   "text": "She came for nine years by her own count and something like twenty-five by the town’s, and Arthur, who was at the rail when she came and at the rail when she went,"
+  },
+  {
+   "t": "narrate",
+   "text": "watched her solve Small Wood the way you’d watch somebody do a jigsaw puzzle you had been staring at for most of your life without ever being able to find the edge pieces."
+  },
+  {
+   "t": "narrate",
+   "text": "She found the cartridge in the dumpster behind the old fish market, in a heat wave, because a Pell boy told her she wouldn’t put her head in. She put it in the slot under the crab’s left claw. The whole town heard the crab hum."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur heard it from the end of the pier, a long low mechanical note like a ship’s horn in fog, and saw, all the way down the waterfront,"
+  },
+  {
+   "t": "narrate",
+   "text": "the crab’s two beer-bottle eyes come on red for the first time since anybody could remember, and the young Pell in his great-grandfather’s apron came running out of the store with his hands in the air shouting [i]Blimey![/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]What in the blazes was that?[/i] in a voice so exactly like every Pell before him that Arthur, at the rail, had to sit down."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Lars Pruitt was at the arcade under Sharp, fifty years old, and Arthur heard later that he came up the stairs into the street in his slippers and stood in the middle of Front Street with tears running down his face,"
+  },
+  {
+   "t": "narrate",
+   "text": "looking toward the crab, and that when someone asked him what was wrong, he said, [i]nothing, nothing, it’s just somebody finally put their head in.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She found the sculptor on the hill, the very old one, the one nobody remembered being young, and stood at the fence, and the sculptor wiped their hands on the rag and said, [i]Lost, are we?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Or just admiring the local artistry?[/i] and the kid said, [i]I’m looking for the coil.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]My dad said there’s a coil that talks.[/i] And the sculptor stood there for a long time with the rag in their hand, and then they let her in, and the kid put her ear to the cold bronze on a southwest night and heard it say, very small,"
+  },
+  {
+   "t": "narrate",
+   "text": "very far away, in her own voice when she was three, [i]Dad?[/i] And the sculptor wrote it down in the ledger anyway, out of habit, the date and the hour and the wind, and under it, for the first time in a hundred years, an answer."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid said it. Into the coil. With her mouth against the metal. [i]I’m here.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She found the door on Gull Lane. The weathered wooden one between the Victorian house and the concrete block that nobody in Small Wood had ever noticed was there, the one with the spiral on it that matched the one on her compass."
+  },
+  {
+   "t": "narrate",
+   "text": "She found it because the needle pointed at it and wouldn’t stop, and she knocked, with the heavy knocker, once, and the door filled up with a purple light around the frame,"
+  },
+  {
+   "t": "narrate",
+   "text": "and opened, and inside there were shelves that went up past the top of anything Arthur could imagine, and a voice that said [i]Query.[/i] She went in."
+  },
+  {
+   "t": "narrate",
+   "text": "She came out six hours later, by the town’s clock, with her eyes very wide and her hands shaking, and walked straight down Front Street and out along the pier to the rail and stood next to Arthur and didn’t say anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s a library,” she said finally. “Of everything he ever made. Of me. There’s a whole room about me. They think I’m—” She stopped. “They’ve got a book of all the people I’m going to be.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur didn’t say anything. He didn’t have a line for that one, and he was glad."
+  },
+  {
+   "t": "narrate",
+   "text": "The town wanted her. That was the hardest part to watch, and he watched all of it."
+  },
+  {
+   "t": "narrate",
+   "text": "They knew who she was. Of course they did. They had been praying her up out of the water for a hundred years."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl in a yellow coat with a stripe of blue in her hair walks up Front Street out of the fog with a compass in her hands, in a town with her picture over the altar, and the town knows. The old ones knew first. Then everybody."
+  },
+  {
+   "t": "narrate",
+   "text": "They came out of the houses when she walked by. They stood in the doorways of the Missing Link and the Theater and the coast store and looked at her, and Arthur, at the rail, could see it go through them like wind through grass,"
+  },
+  {
+   "t": "narrate",
+   "text": "the wanting, the slow beginning of the thing that had happened in the chapel when the three men carried the girl on his shed door. People started to lower their eyes when she passed. Their knees started to bend."
+  },
+  {
+   "t": "narrate",
+   "text": "The first summer, she didn’t know. She thought they were being friendly. Then on the third visit a woman knelt. Right in the street."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman Arthur didn’t know, young, from Bay Street, who went down on her knees on the wet asphalt in front of the Missing Link as the kid walked by and put her face up, and her mouth open, and Arthur, from the end of the pier, a quarter mile away, saw it start to happen."
+  },
+  {
+   "t": "narrate",
+   "text": "Saw the woman’s face begin to go smooth from the forehead down, like sand when a wave goes over it."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid saw it too."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped. She looked at the woman on her knees. And Arthur watched her understand, all at once, the way you understand a rule in a game only when it kills you: that it was her. That she was doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "That standing there being looked at, being who they wanted, was taking this woman’s face away."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned her back on the woman, right there in the middle of Front Street, and stood with her face turned away, toward the bay, toward the pier, toward Arthur, in her yellow coat with her hood up, exactly the way the girl stood in the chapel window, and Arthur saw the woman’s face stop going."
+  },
+  {
+   "t": "narrate",
+   "text": "Half of it was gone. The forehead and the eyes, smooth. The nose and the mouth still there, open, gasping."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid stood with her back to her until the woman got up off her knees and stumbled away down the street, and then the kid walked all the way out to the end of the pier without turning around once, and came and stood next to Arthur at the rail, and cried."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t mean to,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I was just walking.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why do they do that?”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch11_ariaster_b"
+  }
+ ]
+}

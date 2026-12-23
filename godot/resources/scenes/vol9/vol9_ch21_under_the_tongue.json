@@ -1,0 +1,390 @@
+{
+ "id": "vol9_ch21_under_the_tongue",
+ "vol": 9,
+ "chapter": 21,
+ "type": "chapter",
+ "title": "Under the Tongue",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch21_under_the_tongue.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Under the Tongue",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The boy did not answer the question. He looked at Stuttgart the way the market women looked at a man who asked the price of something before he had touched it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a good question. Stuttgart realized he did not have a good answer, or rather that he had a true one and it was too large to say on a scooter seat at the top of a hill. So he said the part that was small enough."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because I carry them,” he said. “The boxes. To the clinic. And the boxes weigh too much.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He had been looking all day. He had not admitted it to himself until the boy’s hand closed on his rack, but it was true: between every drop since half past seven he had been looking at children."
+  },
+  {
+   "t": "narrate",
+   "text": "At the school gate at the foot of the stairs barrios he had asked a girl in a white blouse whether she had been to the clinic for the free vitamins, and whether she had swallowed hers, and her mother had come across the road at him with an umbrella,"
+  },
+  {
+   "t": "narrate",
+   "text": "shouting, and he had not been able to explain, in the time it takes a mother to cross a road, that a man in a pharmacy shirt asking a child about pills was trying to be the opposite of what he looked like."
+  },
+  {
+   "t": "narrate",
+   "text": "At the soup kitchen behind San Judas a nun had told him the children who came there swallowed everything, God help them, and asked whether he had any vitamins to spare."
+  },
+  {
+   "t": "narrate",
+   "text": "Under the end of an overpass in the east of the city, a different one, a dead one, he had found three boys sharing a cigarette who told him, very reasonably, that for five thousand they would swallow anything he liked."
+  },
+  {
+   "t": "narrate",
+   "text": "He had ridden away from all of them with his log full of nothing. And then, at the bottom of the last hill, there had been a weight on his rack, and he had looked round, and it was the face from the queue."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy thought about what he had said. Behind him, under the broken end of the highway, in the long shade of La Costilla, the crew was asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "It was four in the afternoon. Stuttgart had grown up poor in a poor city and he knew what children looked like asleep in the afternoon, after a night of working the bars, curled on cardboard in the shade with their mouths open."
+  },
+  {
+   "t": "narrate",
+   "text": "This was not that. These children were asleep the way people are asleep in hospitals. Flat. Heavy."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl of about eleven, tall for it, lay on her back on a crate with one arm hanging down and her fingers touching the concrete, and did not move when a fly walked across her eyelid."
+  },
+  {
+   "t": "narrate",
+   "text": "Two smaller boys, twins by the look of them, lay in each other’s arms like a single animal."
+  },
+  {
+   "t": "narrate",
+   "text": "A little girl, seven at most, the one Stuttgart had seen with her hand on this boy’s shoulder in the queue, was sleeping sitting up against a pillar, with her chin on her chest, breathing very slow, the way a clock runs when nobody has wound it."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew that breathing. That was the worst of it. He had not expected to know it, here, under a road, and it came up into him from the concrete through the soles of his shoes before he could stop it."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother in the last month, in the bed by the window in the flat they had all lived in then, on the pills that kept her heart going a little longer every week, and a little slower."
+  },
+  {
+   "t": "narrate",
+   "text": "His father in the chair by the bed in his apron, because he had come straight from the stall and would go straight back, asleep with his chin on his chest."
+  },
+  {
+   "t": "narrate",
+   "text": "And Stuttgart at twenty-three on the floor between them with a delivery log he had not yet been given, counting. Counting her breaths."
+  },
+  {
+   "t": "narrate",
+   "text": "Counting the long gap between one and the next, and the longer gap, and telling himself each time that if he counted right, if he did not lose his place, the next one would come."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not lost his place. It had not mattered."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "How long have they been like that?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Since the cups. Two nights.” The boy did not look round. “They take the vitamins at night and then they sleep all day. Every day. Lupe used to work. Now she sleeps. Chispa sleeps."
+  },
+  {
+   "t": "narrate",
+   "text": "They wake up hungry and they don’t remember the day. Every day they wake up later.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The camp was very tidy. Stuttgart noticed that, as a careful man notices it in others. The cardboard was laid in overlapping squares, like tiles, so that no one slept on the bare concrete."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a crate for a table and on it a jam jar with a plastic flower in it and a candle stub and a comb."
+  },
+  {
+   "t": "narrate",
+   "text": "A hammock, a good one, too good, the kind sold in the tourist shops by the cathedral, was strung between two pillars, and nobody was in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had chalked lines on the concrete around the edge of the camp, a big rough rectangle, like the walls of a house drawn by a child, with a gap in one side for a door. Inside the lines it was swept."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside them were the bottles and the broken glass and the rest of the city. On the nearest pillar, at the height of a sitting boy, someone had scratched a list of names and crossed none of them out."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put down the stand of the scooter and got off and, without quite deciding to, went inside the chalk lines, through the door, the way you would in a house, and crouched beside the little girl against the pillar."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not touch her. He watched her chest. He counted, under his breath, from long habit. One. And a long way off, two."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t wake her,” said the boy, behind him. Not a warning. A request. “She cries when you wake her. She doesn’t know where she is. And then she sleeps again anyway.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I wasn’t going to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You were counting.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart stood up. “Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy looked at him for a while, at his face and his satchel and the pharmacy shirt with KALB embroidered over the pocket, and something in the boy’s face moved slightly, the way the needle of a scale moves before it settles."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Who do you carry for?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Farmacia Kalb.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s Kalb?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A fat man with a phone,” said Stuttgart, and the boy almost smiled."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who does the fat man carry for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart heard Benavides in it, the same question in the same order, from a boy who had never met her, and felt the hair stand up on his arms. “I don’t know,” he said. “That’s what I’m trying to find out.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy opened his mouth, and lifted his tongue with one finger, and showed him."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing there. Then the boy reached up under the strap of black inner tube on his left palm, not where the wrapper was, Stuttgart noticed, but the other side,"
+  },
+  {
+   "t": "narrate",
+   "text": "and took out a twist of waxed paper the size of a fingernail, and unfolded it, and on it lay a small white pill, slightly melted at one edge, pressed with a tiny stamp of a road running into a sun."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Chispa taught me. You hold the coins under your tongue so nobody can take them. You can hold anything under your tongue. The nurse watches you swallow. She doesn’t watch your tongue."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it quickly, a little too smoothly, the way the market boys said the price of a thing they had stolen, and his eyes went once, very fast, to the little girl against the pillar, and came back."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had the feeling, which he would have again and again in the next eleven days, that he had been told the truth, and that it was not the whole truth, and that the part he had not been told was being kept for him, like change."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked at the pill for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about Dra. Benavides setting her glasses down on the counter beside the jar of lollipops as if they might go off."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about Señor Kalb’s photograph, the minister and the ribbon and the scissors, and the little logo behind them, out of focus, a road running into a sun."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about his father saying [i]vitamins don’t weigh that much, lies weigh that much[/i], and about the honest voice his father would need, and about the man in the pressed shirt who had stood at the end of the fish aisle that morning, not looking at fish."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he thought about what Benavides had said last. [i]And then you’ll have to decide whether you wish you didn’t know.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Can I have it?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“What for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To find out what it is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy closed his fingers over the pill."
+  },
+  {
+   "t": "narrate",
+   "text": "He was nine or ten, perhaps, it was hard to say, small for it, with a face that the street had made older and something else had kept young, and he looked at Stuttgart with his chin out and his eyes clear, the way he had looked up at the banner under the floodlight."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart did not know. He said so."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy seemed to like that better than an answer. He thought for a moment more. Then he said, “Do you know where La Tierra de Leche y Miel is?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The skatepark? It’s a story.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everything’s a story,” said the boy, with enormous contempt. “Do you know where it is?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You deliver everywhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nearly everywhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you’ll look.” The boy opened his hand. “That’s the price. You look. Every delivery. Every street. You ask.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart reached into his satchel, into the main pocket, not the zipped one, and took out the paper twist his father had put on the counter that morning, a bratwurst arepa gone cold and soft, which he had not had time to eat. He held it out."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t want paying,” said the boy, insulted."
+  },
+  {
+   "t": "narrate",
+   "text": "“It isn’t pay. It’s lunch.” Stuttgart did not lower his hand. “For her. For when she wakes up hungry and doesn’t remember the day.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy looked at the arepa, and at Stuttgart, and at the little girl against the pillar, for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he took it, and did not eat it, and put it on the crate beside the jam jar with the plastic flower, inside the chalk lines, where she would see it first."
+  },
+  {
+   "t": "narrate",
+   "text": "“The price is still the price,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart took the pill. It weighed nothing at all."
+  },
+  {
+   "t": "narrate",
+   "text": "He folded it back into its twist of paper and put it in the inside pocket of his satchel, the one with the zip, beside his delivery log, and zipped it shut, and felt it there against his side like a second heart."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s your name?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Torso.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s not a name.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Neither’s Stuttgart,” said Torso, and turned on his board and paddled back into the shade, where his crew lay sleeping on the cardboard under the end of the road, and lay down beside the little one against the pillar, and put a hand on her chest, to feel her breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart stood by the scooter at the top of the hill a while longer."
+  },
+  {
+   "t": "narrate",
+   "text": "Below him the city lay flat under the long heat of the afternoon, every tin roof in the valley giving the sun back at once, so that the whole bowl shimmered like a thing seen through water, like something that had been paid for and not yet delivered."
+  },
+  {
+   "t": "narrate",
+   "text": "Down at the foot of the overpass, under the floodlight that would not come on for hours, a nurse in a blue mask came out of the clinic’s side door and looked up at the sky, the way you check the weather, and went back in."
+  },
+  {
+   "t": "narrate",
+   "text": "He got on the scooter. He did not start it at once. He took out the log and the pen and wrote standing up, with the log on the seat, in the careful hand, the truth."
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 3. 16:12. La Costilla. Not a delivery. Collected: 1 vitamin, unswallowed. From: Torso. 16:13. Price: look for La Tierra de Leche y Miel. Every delivery. 16:14. Agreed."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch22_three_tellings"
+  }
+ ]
+}

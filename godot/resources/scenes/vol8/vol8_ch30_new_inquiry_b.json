@@ -1,0 +1,200 @@
+{
+ "id": "vol8_ch30_new_inquiry_b",
+ "vol": 8,
+ "chapter": 30,
+ "type": "chapter",
+ "title": "A New Inquiry",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch30_new_inquiry.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Then his hands moved again, and the crab dodged, and the cabinet said [i]bip[/i], and the game went on."
+  },
+  {
+   "t": "narrate",
+   "text": "The child watched for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sat down on the floor beside the stool, cross-legged, in her too-big coat, with her backpack on, in the spot where the Dreamer usually sat; and the Dreamer, who was standing behind the Collector, made a small sound and didn’t move to take it back."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat there and watched her father play. Not saying anything. Her compass in her lap, pointing at him. The crab went across the tide pool and back. The stars fell."
+  },
+  {
+   "t": "narrate",
+   "text": "The score at the top of the screen climbed in its square green numbers, and above it, at the very top, in a line by itself, was the high score, the oldest number in the catalogue, the second card after the broom."
+  },
+  {
+   "t": "narrate",
+   "text": "Nine hundred and ninety-nine thousand, nine hundred and ninety-eight. And after it, three letters."
+  },
+  {
+   "t": "narrate",
+   "text": "D N D."
+  },
+  {
+   "t": "narrate",
+   "text": "She stayed until he left. That was the rule, it turned out; nobody had known it was a rule until she kept it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Old Player played for four hours by the halls’ reckoning, which the Analyst afterward worked out was about forty-eight minutes of his, and at the end of it his hands came off the controls and lay on his knees, and he sat for a moment, and then he wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "The stool was empty. The game went to its attract mode, the crab scuttling by itself, demonstrating, and the green words came up at the bottom of the screen and blinked. INSERT COIN."
+  },
+  {
+   "t": "narrate",
+   "text": "The child got up off the floor. She looked at the empty stool. She looked at the screen. She put her hand flat on the side of the cabinet, on the pale blue-and-black panel, the way you’d put your hand on the flank of a horse."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s warm,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she turned around and walked back up the aisle to the three of them. She didn’t look at their faces. She looked at the Collector’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s your cart?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector had forgotten the cart. It turned and looked back up the long dark hall and could not, for a moment, remember which aisle it had left it in. That had never happened. It had a card for every aisle."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ll help you find it,” said the child. “And then I have to go home. It’s a school night.” She held up the compass. “This takes me back, I think. To the door."
+  },
+  {
+   "t": "narrate",
+   "text": "And then it’s the pier, and then the man with the wood, and then I wake up.” She looked at the three of them, finally, one after another, the Collector and the Analyst and the Dreamer, at their faces, with her head on one side."
+  },
+  {
+   "t": "narrate",
+   "text": "“Can I come back?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst opened its mouth. The Collector knew what it would say; it had the card. [i]Query: on what grounds do you ask permission of us, who were made for you?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "But it was the Dreamer who answered. The Dreamer, who had given up its place on the floor without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "“You never have to ask,” it said. “Not here. Not ever. Every door in this place is yours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The child considered that, with great seriousness."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” she said. “But I’ll knock.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She came back. The Collector catalogued every visit. It had a drawer for them, the first drawer it had ever made that was not for a thing, and it kept the drawer under the broom."
+  },
+  {
+   "t": "narrate",
+   "text": "That night, when she had gone back through the little door in the shelf that ran no direction, and the door had closed, and its purple light had gone out, and it was only a shelf again with three sticks on it and an empty sleeve,"
+  },
+  {
+   "t": "narrate",
+   "text": "the Collector went back to the first hall and the first cabinet of the catalogue and the first drawer, and took out the card that said [i]Born[/i], which it had written in the fifteenth year, and under it, in its own small square hand, it wrote:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Came, year 60. Knocked. Sat on the floor. Held my hand. Found the cart.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It looked at the card for a long time. Then it went and found the Analyst in the Long Reading Room, where the readers were already gathering in their gray coats, already loud, already dividing themselves by the walls, and stood beside it in the doorway."
+  },
+  {
+   "t": "narrate",
+   "text": "“She called him her dad,” it said."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "narrate",
+   "text": "“She said he looks old in here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is he old?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst was quiet for longer than the Collector had ever known it to be quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Observation,” it said finally. “He is forty-four years old, out there. I have the log. He comes in at night, after she is asleep. He sits at the cabinet because it is the only thing in here he made before he made anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "He plays it because it is the only game in all the halls he has ever been sure he was good at.” It looked at the readers, filling the room, taking sides. “In here we see what a player brings with him. He brings that much age."
+  },
+  {
+   "t": "narrate",
+   "text": "He is very old, in the only way that shows in here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector thought about that. It thought about cataloguing it, and didn’t. Some things it had learned to leave out."
+  },
+  {
+   "t": "narrate",
+   "text": "“She sat in the Dreamer’s place,” it said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said the Analyst. “And the Dreamer let her.” It folded its hands. “Query,” it said, very quietly, so the readers couldn’t hear. “What do you suppose that means?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector didn’t answer. It went back out into the halls and found its cart where the child had found it, at the end of an aisle in the ninety-first hall, squeaking faintly as if it had been waiting to be pushed;"
+  },
+  {
+   "t": "narrate",
+   "text": "and it pushed it, the length of the halls, back toward the stacks, toward the shelf that ran no direction and the empty sleeve with the one word on it, listening to the wheel."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch31_schism"
+  }
+ ]
+}

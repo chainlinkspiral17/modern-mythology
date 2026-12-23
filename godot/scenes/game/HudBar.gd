@@ -12,6 +12,8 @@ const VOL_TITLES: Dictionary = {
 	5: "Major Arcana",
 	6: "Planned Community",
 	7: "Land of Milk & Honey",
+	8: "SCUMM",
+	9: "Por Puesto",
 }
 
 var _dot_rects: Dictionary = {}

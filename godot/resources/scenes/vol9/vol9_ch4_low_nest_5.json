@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch4_low_nest_5",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "At dusk the Minister came."
+  },
+  {
+   "t": "narrate",
+   "text": "The Minister was a tomcat, black with a white bib like a priest, who lived in the bins behind the bookbinders in Poblano and climbed the hill to the grove every evening to inspect it, as if it belonged to him."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked the roots with his tail straight up. He paused at every nest that was low enough. He paused at theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris’s mother rose up in the nest and opened her wings and her beak and made a sound that had not been made in the grove since before there were trees, a sound from the time of the great clawed walkers, and the Minister sat down, washed one paw thoughtfully, and left."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris’s mother settled again. She was shaking. Gris did not know birds could shake."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_6"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch33_tree_comes_down_10",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "10.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "On the first afternoon, before she had learned anything, she flew over a hollow in the bottom of the valley where every window was lit the same color."
+  },
+  {
+   "t": "narrate",
+   "text": "All the windows were showing the same thing. Gris could not tell what. Birds cannot see what is on a television; it is only light to them, flickering, too fast and too slow at once."
+  },
+  {
+   "t": "narrate",
+   "text": "But she could see that every window was flickering at the same moment, in the same rhythm, all through the hollow, like a field of the small green insects that light up together on summer nights to find each other."
+  },
+  {
+   "t": "narrate",
+   "text": "And she could see that the people in the lanes below were standing still and turning, every one of them, at the same moment, toward the light."
+  },
+  {
+   "t": "narrate",
+   "text": "In the middle of the hollow there was a square, and in the square there was nothing, a dry fountain, a church with its door shut, a woman sitting on the rim of the fountain beside a thing on three thin legs."
+  },
+  {
+   "t": "narrate",
+   "text": "The threads of the air did not cross the square."
+  },
+  {
+   "t": "narrate",
+   "text": "They went round it on every side, carefully, the way the birds of the grove had gone round the Mother’s Tree once it was leaning, and Gris went round with them, and did not know why, and did not want to know."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_11"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch51_cage_2",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Birds do not think about their sisters. Birds think about seeds and cats and the angle of the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "But there is a place under a bird’s breastbone, just above the keel, where the flock lives, and when part of the flock is missing the place aches the way a wing aches after a bad landing."
+  },
+  {
+   "t": "narrate",
+   "text": "The ache had been there since the Bird Seller’s net. It was there all the nights on the highway. It was there every time the boy fed her a crumb and she ate it and part of her thought: [i]two crumbs.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the east wind the ache turned into a direction."
+  },
+  {
+   "t": "narrate",
+   "text": "She left the boy’s shoulder. He made a noise after her, the one he made when he wanted her to come back. She did not come back."
+  },
+  {
+   "t": "narrate",
+   "text": "She flew low over the market roofs, badly at first and then not badly, and the tarps beneath her were blue and the wet walls were gold."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_3"
+  }
+ ]
+}

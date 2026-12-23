@@ -1,0 +1,84 @@
+{
+ "id": "vol9_ch33_tree_comes_down_12",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "On the second day she flew badly from roof to roof across the valley, the way a stone skips across a pond, a little lower every time."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned the roofs. Tin roofs, which burn your feet by noon and tick like insects when the sun goes in. Tile roofs, which are old and full of moss and have the bones of other birds in their gutters."
+  },
+  {
+   "t": "narrate",
+   "text": "Flat concrete roofs with water tanks on them, black, in rows, like a herd of something asleep. Roofs with washing. Roofs with dogs, which are the worst roofs."
+  },
+  {
+   "t": "narrate",
+   "text": "Roofs where children were flying kites made of plastic bags, which were the strangest, because the kites had no song and no fear and no hunger and flew better than she did."
+  },
+  {
+   "t": "narrate",
+   "text": "A roof painted with a great yellow fruit wearing dark glasses, which she landed on and fell off, because she did not trust it."
+  },
+  {
+   "t": "narrate",
+   "text": "She flew over the market."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked down into it from above, through the gaps in the tarps, into a river of heads and hands and smoke, and the threads of the air ran down into it from every side and tangled there, a great bright knot of roads, as if every road in the city came to the market to argue."
+  },
+  {
+   "t": "narrate",
+   "text": "And on a corner of it, by a row of sacks of spice the colors of the sunset, there was a tall wooden box on the ground made of feathers with a little wood in between, green and blue and yellow,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Gris went round over it three times as low as she dared, and on the third time round, through the bars, in the corner, a small grey head came up and turned one eye to the sky."
+  },
+  {
+   "t": "narrate",
+   "text": "She could not land. There were too many hands."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang down into the market, the east wind, the first step and the second and the third, the whole of it, held at the top, and the place under her breastbone opened like a beak, and in the box of feathers all the bright birds stopped talking at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Then a hawk came out of the white sky over the market, and Gris went low and fast over the roofs with her heart in her throat, and lost it among the water tanks, and lost the market, and lost her way."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_13"
+  }
+ ]
+}

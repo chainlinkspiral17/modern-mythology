@@ -1,0 +1,330 @@
+{
+ "id": "vol9_ch1_seat_paid",
+ "vol": 9,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "Seat Paid",
+ "part": "Prologue: Seat Paid",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch1_seat_paid.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Prologue: Seat Paid",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "Seat Paid",
+   "sub": "Prologue: Seat Paid",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "They say in Por Puesto that the city was not founded but filled, the way a van is filled, one fare at a time, and that it will not leave until the last seat is paid."
+  },
+  {
+   "t": "narrate",
+   "text": "We tell it like this, at the stand on Avenida Sin Nombre, at the hour when the streetlights have given up and the sun has not yet agreed to anything. The vans line up nose to tail with their engines ticking."
+  },
+  {
+   "t": "narrate",
+   "text": "The colectoras lean out of the doors and sing the routes as if the routes were the names of saints. [i]Poblano, Mercado, Puente, Escalones, Cielo. Poblano, Mercado, Puente, Escalones, Cielo.[/i] Nobody listens to the order."
+  },
+  {
+   "t": "narrate",
+   "text": "Everyone knows the order. The order is older than the streets."
+  },
+  {
+   "t": "narrate",
+   "text": "The stand is not a building. It was never a building. It is a length of curb on the east side of the avenue, under a row of almond trees that drop their leaves on the roofs of the vans all year round as if they had been paid to,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on the curb, in yellow paint worn down to a rumor, are the numbers of the bays, one to eleven, though there are fourteen vans and on payday nineteen."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Cleta sells coffee there from a thermos the size of a child, and she charges by how tired you look, so that the same small cup costs the drunk on his way home one coin and the nurse on her way to work nothing at all."
+  },
+  {
+   "t": "narrate",
+   "text": "El Gordo Anís is the dispatcher. He has a whistle and a clipboard and no authority whatsoever, and he blows the whistle every time a van leaves, after it has left, so that it will know."
+  },
+  {
+   "t": "narrate",
+   "text": "And under the vans, in the warm shadow of the engines, sleep the dogs of the stand, who belong to nobody, and who know every van by the drip of its oil and move from one shadow to the next a minute before the driver turns the key."
+  },
+  {
+   "t": "narrate",
+   "text": "The oldest van at the stand belongs to Don Ezequiel. It was white once, the way milk is white before it touches the coffee."
+  },
+  {
+   "t": "narrate",
+   "text": "Now it is the color of every wall it has scraped against for fifty years, and on its dashboard stands a row of plastic saints, San Cristóbal and the Virgin of the Valley and a third saint that nobody can name, a small brown man holding what might be a key or might be a fish."
+  },
+  {
+   "t": "narrate",
+   "text": "When the van turns toward trouble the saints turn with it. When trouble turns toward the van the saints turn first."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside, the van is the same as every van in the valley and like no other."
+  },
+  {
+   "t": "narrate",
+   "text": "Six seats behind the driver, in three rows of two, upholstered in a red vinyl that has been mended with so many colors of tape that the seats look stitched together out of flags."
+  },
+  {
+   "t": "narrate",
+   "text": "A seventh seat in front, beside the driver, where nobody sits, because it is where Don Ezequiel keeps his thermos and his change tin and his opinions. A rosary of bottle caps swinging from the mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "A sticker on the ceiling, put there by some colectora long before this one, that says EL QUE PAGA MANDA, he who pays gives the orders, which every passenger reads lying back with their mouth open on the bad road up to Escalones, and which no passenger has ever believed."
+  },
+  {
+   "t": "narrate",
+   "text": "The sliding door does not slide. It must be lifted and walked, like a drunk friend, along its rail."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel has not slept since the night of the parade in nineteen seventy-something, the year varies with the teller."
+  },
+  {
+   "t": "narrate",
+   "text": "He says he closed his eyes once at a red light on the night they showed the parade on television, and when he opened them the light was still red and everyone he knew was wearing a mask. He has kept them open since, to be safe."
+  },
+  {
+   "t": "narrate",
+   "text": "The doctors of three governments have looked at him. One gave him pills, which he gave to the dogs, who slept for a week. One gave him a lecture."
+  },
+  {
+   "t": "narrate",
+   "text": "The third sat in the front seat for a whole day with a notebook and rode the route with him, Poblano, Mercado, Puente, Escalones, Cielo,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at the end of the day got out at the stand and walked away without a word, and nobody has seen him since, though there is a man selling lottery tickets in the market who has the same moustache."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel’s eyes have gone the color of weak tea. They water in the wind and in the heat they do not water at all."
+  },
+  {
+   "t": "narrate",
+   "text": "When it rains, he says, he can see the drops coming from far off, each one by itself, like fares walking down the avenue toward the stand."
+  },
+  {
+   "t": "narrate",
+   "text": "Sor Lotería, who sells the unused years of other people’s lives from a tray of numbered tickets, has offered him an hour of sleep many times, at cost, out of the goodness of whatever she has instead of a heart."
+  },
+  {
+   "t": "narrate",
+   "text": "He always thanks her. He always says the same thing."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Here is the rule of the por puesto, and it is the only rule the city has ever kept. The van has six seats behind the driver. The van does not leave until all six are paid. You can pay for one seat or for two."
+  },
+  {
+   "t": "narrate",
+   "text": "You cannot pay for the empty air beside you. You cannot pay for your grandmother who is coming, or the friend who is late, or the child who is still in the bakery."
+  },
+  {
+   "t": "narrate",
+   "text": "Six fares, six bodies, or the van waits, and the van has waited for a day and a night and a day again, while the city went past it on foot and on donkey and on the backs of motorcycles, and Don Ezequiel sat with his eyes open and his saints facing forward, and did not leave."
+  },
+  {
+   "t": "narrate",
+   "text": "People have tried. Of course they have tried. A widower once came to the stand with two fares in his fist and told the colectora of that year that the second was for his wife, who had always sat by the window,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the colectora took his coin and gave the other one back into his palm and closed his fingers over it, gently, the way you close the eyes of the dead."
+  },
+  {
+   "t": "narrate",
+   "text": "A schoolboy tried to pay for his shadow, on the grounds that it went everywhere he went and should have a seat of its own, and the whole van laughed, and the van did not move, and after an hour the boy got out and walked to school, and his shadow, they say, stayed on the seat until noon."
+  },
+  {
+   "t": "narrate",
+   "text": "In the bad fortnights, when the money runs out on the fifth day the way it always does, the colectoras have taken a mango for a fare, and a cigarette, and a song sung all the way through,"
+  },
+  {
+   "t": "narrate",
+   "text": "and once a gold tooth, which is still in Don Ezequiel’s change tin, and which he says has never been spent because nobody has ever needed to go that far. But a fare must be a fare."
+  },
+  {
+   "t": "narrate",
+   "text": "It must come out of a living hand and go into another. That is the rule. The van is not interested in promises."
+  },
+  {
+   "t": "narrate",
+   "text": "And everything owed is written down. La Colectora keeps a school exercise book with a cartoon cow on the cover, and in it, in pencil, in a hand that gets smaller toward the bottom of every page to save paper,"
+  },
+  {
+   "t": "narrate",
+   "text": "is every fare that was ever not paid on this van: the drunk who had nothing on Tuesday, the nurse who owed half, the priest who said he would pray for it. She has never collected a debt by force. She has never once forgotten one."
+  },
+  {
+   "t": "narrate",
+   "text": "When you owe Don Ezequiel’s van she simply sings your name in among the stops, [i]Poblano, Mercado, Fermín the shoemaker, Puente, Escalones[/i], every time she passes your door, until you come out with the money, or move."
+  },
+  {
+   "t": "narrate",
+   "text": "There was one time, they say, when a van left with a seat empty."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a payday. It is always a payday in these stories, because on payday the city is drunk on its own money and does things it will not remember."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman paid two fares, one for herself and one for the man she was meeting, and the man did not come, and the colectora was young and wanted to go home, and the driver was not Don Ezequiel but some cousin of his with a weak heart and a strong opinion."
+  },
+  {
+   "t": "narrate",
+   "text": "And the van left with five bodies and one paid seat, and it drove up toward Escalones where the road becomes stairs, and it did not come down."
+  },
+  {
+   "t": "narrate",
+   "text": "We know some things about that van and we will tell you the ones that do not change. The woman wore a yellow dress, the color of a door."
+  },
+  {
+   "t": "narrate",
+   "text": "She held the second fare in her hand all the way up the avenue, because she had already paid it and did not want to be paid back."
+  },
+  {
+   "t": "narrate",
+   "text": "The cousin with the weak heart drove with one hand and crossed himself with the other at every corner where somebody had died, which in those days was most of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The young colectora sang the route only as far as Puente and then stopped singing, and the passengers noticed, and said nothing, because when the singing stops in a por puesto you do not ask why."
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of Escalones the cousin changed down into first. The dogs of the stand, a whole valley away, all stood up at once out of the shadows of the engines and looked east."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody saw it crash. Nobody saw it stop. The woman’s sister went up the thousand steps looking for it and came back down with her hair white, and she would not say what she had seen, only that the van was still up there,"
+  },
+  {
+   "t": "narrate",
+   "text": "still driving, still looking for the sixth fare, and that it would take anyone who stood alone at a stop with money in their hand and nobody beside them."
+  },
+  {
+   "t": "narrate",
+   "text": "That is why in Por Puesto you never wait for a van alone. That is why mothers hold their children’s hands at the stand, not to keep them from the traffic but to make them two. That is why the drunks on payday sing in pairs."
+  },
+  {
+   "t": "narrate",
+   "text": "That is why lovers who have quarreled at the stand keep hold of each other’s wrists until the van is full, furious, not speaking, and let go only once they are sitting down."
+  },
+  {
+   "t": "narrate",
+   "text": "That is why in the market there is an old man called Ponciano who, for one coin, will come and stand beside you at a stop until your van arrives, saying nothing, smelling faintly of oranges, and why in forty years nobody has ever seen Ponciano get into a van himself."
+  },
+  {
+   "t": "narrate",
+   "text": "He says he is waiting for the right one. He says it the way you would say it about a woman."
+  },
+  {
+   "t": "narrate",
+   "text": "We have heard other endings. In one the van reaches Terminal Cielo, past the end of every road, and the five passengers get out into a field of white light and the empty seat drives back alone."
+  },
+  {
+   "t": "narrate",
+   "text": "In one the man who did not come was the devil, or a government man, which is the same thing on a Tuesday."
+  },
+  {
+   "t": "narrate",
+   "text": "In one the empty seat was never empty, and the woman was sitting beside herself the whole time, and that is the oldest story in the city and the one we tell least."
+  },
+  {
+   "t": "narrate",
+   "text": "In another, the van is still driving, but only on paydays, and only after midnight, and you can hear it from your bed if you live high enough on the hill, changing down for the corners."
+  },
+  {
+   "t": "narrate",
+   "text": "In another, the woman’s sister did not go up the steps at all but stayed at the stand for the rest of her life with her hand out, and that is where the first colectora came from."
+  },
+  {
+   "t": "narrate",
+   "text": "In another, the van went up the stairs and became the stairs, and every one of the thousand steps is a fare that somebody owed."
+  },
+  {
+   "t": "narrate",
+   "text": "In another, it did not happen on a payday but on the night of a parade, and the man who did not come was wearing a mask, and the mask had no face painted on it, and that is the version the old women tell when they are drunk and the young ones are asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "There are as many endings as there are tellers, and every teller swears that hers is the true one because she heard it from her mother, and her mother heard it from the colectora herself, who is always somebody’s great-aunt, and always dead."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning, on the first payday of the fortnight, Don Ezequiel’s van stands at the head of the line with its sliding door open."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora is twelve or thirteen, nobody has asked, with a voice like a car alarm and a memory like a ledger. She has not yet sung the route. She is looking down the avenue at the dark, counting."
+  },
+  {
+   "t": "narrate",
+   "text": "She came to the van the way colectoras come, which is to say nobody remembers."
+  },
+  {
+   "t": "narrate",
+   "text": "One payday she was not there and the next she was hanging from the door, barefoot, with the exercise book down the front of her shirt and the route already in her mouth, and Don Ezequiel moved over on his seat a little to make room for her voice and did not ask where it had come from."
+  },
+  {
+   "t": "narrate",
+   "text": "She sleeps, when she sleeps, on the back bench with her head on the wheel arch. She eats what passengers give her."
+  },
+  {
+   "t": "narrate",
+   "text": "She can make change for any bill in the valley without looking down, and she can tell from the sound of a footstep on the avenue whether it belongs to a fare or to somebody who is only walking past, and she is almost never wrong, and when she is wrong she writes it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She counts a girl with a camera who does not know yet that she is coming. A boy who moves on his hands. Two men from the market who are not speaking. A woman whose face makes the pigeons lift. An old woman who cannot see and does not need to."
+  },
+  {
+   "t": "narrate",
+   "text": "She counts six."
+  },
+  {
+   "t": "narrate",
+   "text": "She does not yet count the seventh, a man carrying books that are not his, because the seventh has paid and will not sit, and she will not understand that until the fortnight has run all the way round to the next payday."
+  },
+  {
+   "t": "narrate",
+   "text": "“Poblano,” she sings, “Mercado, Puente, Escalones, Cielo,” and the saints on the dashboard turn, all three of them, to look down the avenue at what is coming."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch2_six_bodies"
+  }
+ ]
+}

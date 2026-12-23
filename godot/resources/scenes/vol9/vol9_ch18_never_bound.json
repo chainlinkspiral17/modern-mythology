@@ -1,0 +1,226 @@
+{
+ "id": "vol9_ch18_never_bound",
+ "vol": 9,
+ "chapter": 18,
+ "type": "chapter",
+ "title": "Never Bound",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch18_never_bound.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Never Bound",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 31. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She came for the Humboldt."
+  },
+  {
+   "t": "narrate",
+   "text": "I am going to call her Chupa because that is what Miriam calls her, and Miriam is the only person in this city who seems to have the right to call her anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the hall with her hat in her hand and the books going up the walls around her into the dark, and she did not look at them. She looked at me."
+  },
+  {
+   "t": "narrate",
+   "text": "She was waiting for me to do the thing that everyone does, and I did not do it, and I watched her not know what to do with that."
+  },
+  {
+   "t": "narrate",
+   "text": "I am trying to describe her face and I cannot. I have written six sentences and crossed out six. Every word I put down is either too much or too little, and the page will not hold still under it. This is not her fault."
+  },
+  {
+   "t": "narrate",
+   "text": "It is not the surgeon’s fault, either, whatever she believes. It is the fault of language, which was built by people with ordinary faces to describe ordinary faces, and has nowhere to put her."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: the six, for the record, so I can see what I keep doing wrong:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her face was like the moment before a word is spoken.[/i] (Too pretty. A moment is not a face.)"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her face had been made, the way a road is made.[/i] (True, and cruel, and not mine to say.)"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She was the most beautiful woman I have ever seen.[/i] (Then why did I want to look away from the page.)"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She was not beautiful.[/i] (Then why could I not look away from her.)"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her face was a question the city had asked and could not answer.[/i] (The city is not interested in her. That is the problem.)"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She looked like[/i] (Nothing. She looked like nothing. Every comparison I reach for slides off her like rain off a window, and I am left holding the frame.)"
+  },
+  {
+   "t": "narrate",
+   "text": "So I will describe what she did instead, which is what I should have done in the first place."
+  },
+  {
+   "t": "narrate",
+   "text": "She took off her sunglasses, as if to make me stop looking. I did not stop. She put them back on. She said, “The professor owes Miriam the Humboldt.” Then she said, without changing her voice, “Most people can’t do what you’re doing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What am I doing?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Looking.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I said I was a writer, and that it was my job. She said it was nobody’s job. Then she asked me what I was writing, and I told her the truth, which is that I am writing everyone down, and she said, “Am I in it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Yes, I said. You are on page thirty-one."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: she laughed. I did not expect that. Write the laugh.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I can’t write the laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "I can write what it did."
+  },
+  {
+   "t": "narrate",
+   "text": "It went up the stairwell, past the first landing and the second, and somewhere at the top of the house, in my room, I heard a book fall over on its shelf, the way books do when a lorry goes by in the street, except that no lorry went by."
+  },
+  {
+   "t": "narrate",
+   "text": "And she put her hand over her mouth, quickly, as if covering a mirror, and took it away again, and looked at her own palm, as if she expected the laugh to have left something on it."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 32. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The professor came down the stairs while she was waiting, with ink on his fingers and his glasses pushed up on his forehead, and when he saw her he stopped, and something went across his face very fast, the way a bird goes across a window."
+  },
+  {
+   "t": "narrate",
+   "text": "“Miriam’s girl,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“She says you owe her the Humboldt.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Miriam has been saying that since 1979.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not go to the library. I want to get this right, because I think it matters, though I do not know yet why."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the long case in the hall, the one beside the front door, where the black ledgers are, and he knelt down in front of the bottom shelf, on the left, with some difficulty, the way old men kneel in church, one knee and then the other."
+  },
+  {
+   "t": "narrate",
+   "text": "And he stayed there. He did not take anything down."
+  },
+  {
+   "t": "narrate",
+   "text": "He knelt with his back to us and one hand resting flat on the spine of a fat book, for a length of time I measured afterward on my watch by remembering it, and which came out at something over two minutes. In a hall. In silence."
+  },
+  {
+   "t": "narrate",
+   "text": "With a woman waiting whose face makes the pigeons lift."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he took the book down and stood up, and came back, and gave it to her with both hands."
+  },
+  {
+   "t": "narrate",
+   "text": "It was bound in a green cloth so old the cloth had gone soft as skin."
+  },
+  {
+   "t": "narrate",
+   "text": "She took it with both hands, as he had given it, and her arms dipped a little, at the elbows, the way your arms dip when someone hands you a baby, or a bag of something that is heavier than it looks. She noticed. I saw her notice."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked down at the book and then up at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell her she can keep it,” he said. “Tell her I’m sorry about the other thing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What other thing?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She’ll know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Chupa looked at him the way she had looked at me, waiting. He did not do the thing either. He had known her face before, I think. Not this face. The one under it. I think he had seen it in a photograph."
+  },
+  {
+   "t": "narrate",
+   "text": "She left. The brass hand on the door knocked once, by itself, as the door swung shut."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: two minutes on his knees. Find out what he was saying to the book.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: or to whoever was in it.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch18_never_bound_b"
+  }
+ ]
+}

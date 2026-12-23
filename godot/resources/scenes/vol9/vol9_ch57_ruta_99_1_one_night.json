@@ -1,0 +1,40 @@
+{
+ "id": "vol9_ch57_ruta_99_1_one_night",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only)",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "RUTA 99 #1 (One Night Only)",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Written by Timtam on the back of eleven TropiArepa receipts, for a comic he never drew. Lettering notes in his hand. Panel descriptions in capitals.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_one"
+  }
+ ]
+}

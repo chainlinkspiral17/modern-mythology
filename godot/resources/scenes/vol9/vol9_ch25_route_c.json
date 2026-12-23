@@ -1,0 +1,66 @@
+{
+ "id": "vol9_ch25_route_c",
+ "vol": 9,
+ "chapter": 25,
+ "type": "chapter",
+ "title": "The Route",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch25_route.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "We go home the long way. On Calle Vidrio, outside the Australian woman’s laundromat, two men in pressed white shirts are standing, looking at nothing, and as we pass Miriam’s hand tightens on my arm, although she cannot possibly see them."
+  },
+  {
+   "t": "narrate",
+   "text": "They do not look at me. That is the first thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Everyone looks at me, and they do not; they look at the laundromat window, at the machines turning behind the steam, and at the Australian woman inside folding a sheet into smaller and smaller squares with her back very straight, and their faces are as smooth as the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "I walk past them close enough to touch their sleeves. I could. I think about it."
+  },
+  {
+   "t": "narrate",
+   "text": "I think about lifting my sunglasses and my scarf, here, on Calle Vidrio, in front of the laundromat, and making them look, and seeing what their smooth faces would do. My hand goes up to the scarf."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam’s fingers close on my wrist."
+  },
+  {
+   "t": "narrate",
+   "text": "“Starch,” she says, very low. “Can you smell it? Like the inside of a hotel. Nobody irons like that for themselves.”"
+  },
+  {
+   "t": "narrate",
+   "text": "We keep walking. Behind us, the machines go round."
+  },
+  {
+   "t": "narrate",
+   "text": "“Same shirts,” she says, under her breath. “Fifty years. Same shirts.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_1"
+  }
+ ]
+}

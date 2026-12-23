@@ -1,0 +1,310 @@
+{
+ "id": "vol9_ch64_fare",
+ "vol": 9,
+ "chapter": 64,
+ "type": "chapter",
+ "title": "Fare",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch64_fare.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Fare",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The map, final version. [i]Pinned to the guardrail at the top of the on-ramp with a lollipop stick, so the crew can keep it.[/i] Everything is on it now."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plaza of the Liberators, Los Mil Escalones and its three hundred and seventy-three steps, the drain where Chispa went down, the clinic with a cross through it, the market and its gold walls, the stump."
+  },
+  {
+   "t": "narrate",
+   "text": "OFELIA, in the same place as on the first carton, with [i]mango, beans, safe, always[/i] beside it in letters that get smaller as they run out of room. The fallen tree, drawn as a ladder."
+  },
+  {
+   "t": "narrate",
+   "text": "The chair, rubbed out so hard with a spat-on thumb that the paper has gone thin as skin there, and you can see the guardrail through it. The road, all of it, no gap, running off the edge of the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top, in capitals, a new word where UP used to be: HOME. And beside it, smaller, in Lupe’s handwriting, because Torso asked her to write it and couldn’t watch while she did: [i]T. went this way.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He had not slept. That was not new. What was new was that nobody had needed him to stay awake."
+  },
+  {
+   "t": "narrate",
+   "text": "All night the crew had lain in a heap on the warm concrete at the top of the ramp, under the one stolen hammock that nobody had the right to, seventeen of them breathing in seventeen rhythms, and for the first time since the trucks came there had been no rule about it."
+  },
+  {
+   "t": "narrate",
+   "text": "No two watching. No bird hopping along the guardrail to sing in a drooping ear."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia sat up beside them with her pot on her knees and her eyes open, and every hour or so she said, to nobody, [i]still here,[/i] the way a night watchman says it, and went back to watching."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso sat on his board at the edge of the heap and counted them. Eighteen names on the hard shoulder in letters a meter high. Seventeen sleeping. One awake."
+  },
+  {
+   "t": "narrate",
+   "text": "The sum came out right every time and he kept doing it anyway, the way you keep touching a tooth that has stopped hurting to make sure."
+  },
+  {
+   "t": "narrate",
+   "text": "Today was the next payday."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known it since the ribbon fell."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known it before that, if he was honest, since the first morning of the fortnight, when Lupe gave him back the wrapper slowly, the way Ofelia gives back change, and held on to it one second longer than she needed to."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]If you don’t find it by next payday, we sell it.[/i] Fourteen days. He had found it. It had been here, last night, under the wheels. Lupe had said so."
+  },
+  {
+   "t": "narrate",
+   "text": "And now it was morning, and the place he had found was only a road with paint on it and a heap of sleeping children, and he did not know what a ticket was for once you had already been."
+  },
+  {
+   "t": "narrate",
+   "text": "The two grey birds slept on the guardrail with their heads under their wings. The wind came over the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "Below, the city was waking in the wrong order, the way it does after carnival: the dogs first, then the pigeons, then the women with brooms, and last of all, hours later, the men."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The first mother came up the ramp at seven."
+  },
+  {
+   "t": "narrate",
+   "text": "She came from Los Mil Escalones, you could tell from her calves, in a market apron with a towel still over one shoulder as if she had run out of the house in the middle of drying something."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped at the top of the ramp and looked at the heap and said a name, not loud, the way you say a name in a church."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy of five sat up out of the middle of the crowd, one of the little ones who had come up the fallen tree holding hands and would not say what they were called until they had eaten. He was called Nelson. Now everyone knew."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not run to her. He looked at Torso first."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso nodded. Nelson went."
+  },
+  {
+   "t": "narrate",
+   "text": "After that they came all morning, in ones and twos, up the ramp on foot, a father in a security guard’s uniform with the cap in his hand,"
+  },
+  {
+   "t": "narrate",
+   "text": "two sisters who had walked from La Torre Hueca, a grandmother who had to be helped the last ten meters by the Canary and who slapped him for it and then kissed him. They had watched the four minutes on channel 8."
+  },
+  {
+   "t": "narrate",
+   "text": "They had gone to the clinic in the night and found the cots full of other people’s children and the shoes on the steps and not their child, and somebody had said [i]the highway,[/i] and they had come."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia stood at the top of the ramp like a woman at a till and counted them out. A name, a face, a nod."
+  },
+  {
+   "t": "narrate",
+   "text": "She would not let anyone go with anyone until the child had looked at Torso and Torso had nodded, and nobody argued with her, because she was holding a pot of beans the size of a drum and a ladle like a club."
+  },
+  {
+   "t": "narrate",
+   "text": "By ten o’clock there were thirteen of them left on the deck, counting Torso. The ones whose parents were nobody knew where, or were the reason they were under the highway in the first place, or were the crew."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo’s grandmother came last. She came up out of La Hondonada in a pillbox hat and a coat with shoulders like a wardrobe, fifty years out of fashion, and stopped at the foot of the ramp and would not come up it."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the road for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she called up, very politely, to nobody in particular, [i]We’ve seen this before,[/i] and Teo called back down, [i]Not this bit, Abuela,[/i] and she thought about that and sat down on the curb to wait for him, with her handbag on her knees."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "I’ll go after. After the van. Somebody has to tell them how it ended. They’ve only ever seen the start."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The crew had argued about it all morning, the way the crew argues about everything, which is loudly and with Pelón threatening people with his slingshot."
+  },
+  {
+   "t": "say",
+   "char": "Yoli",
+   "expr": "neutral",
+   "text": "You said all of us or nobody."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I said I’d hold the door."
+  },
+  {
+   "t": "say",
+   "char": "The Canary",
+   "expr": "neutral",
+   "text": "You said you’d hold the door with your head. and we’d all go through."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then I’ll hold it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And then what? You stay on the step of a van for the rest of your life with your head in the door?”"
+  },
+  {
+   "t": "say",
+   "char": "Ramoncito",
+   "expr": "neutral",
+   "text": "He’d be good at it. He’s got the head for it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Shut up, Ramoncito.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a compliment.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The two Marías, who do everything together and have never once agreed about anything, said at the same time that they were going and that they were staying, and then looked at each other with fury and swapped."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón said that a van was a kind of cage with wheels and that he’d spent enough of the fortnight being put in things."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli said she couldn’t go anywhere her sister couldn’t reach the step, and her sister, who is four, tried to reach the guardrail to prove she could reach anything, and fell over, and everyone had to stop arguing while she was picked up and examined and declared fine."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe settled it."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe always settles it, because Lupe is eleven and the oldest and has carried the twins on her hip since she was seven, and when Lupe says a thing in a certain voice everyone remembers that she was the one who wanted to sell the ticket and keep them fed, and that she was right."
+  },
+  {
+   "t": "narrate",
+   "text": "“We’re not going,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "They all looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“We’ve got the road,” she said. “Look at it. It’s ours. We had it first. Nobody’s going to put anybody under it again, because everybody saw us on the television on top of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia says the parents are taking the little ones home. The ones who haven’t got parents, she says they can come to her. She’s got a whole hammock.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe looked at the twins, who were asleep against Ofelia’s knees, and at Chispa, who was awake and wasn’t going to let anyone forget it. “Somebody has to stay and push.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa nodded, hugely."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "It’s payday. You said. If I didn’t find it by next payday, we sell it."
+  },
+  {
+   "t": "narrate",
+   "text": "“You found it.” Lupe did not look away from him. “It was last night. I was there. I was lying on my back on it. It doesn’t mean we can sell it now. It means it’s the van’s turn.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And you,” said Lupe to Torso, “have to go. Because you’ve wanted to since before I knew you. Because you’re the only one of us who ever kept the ticket. Because if you don’t, it’s just a wrapper.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso did not say anything. He took the wrapper out of his strap and smoothed it on his knee."
+  },
+  {
+   "t": "narrate",
+   "text": "In the daylight you could see, for the first time, that there was printing on it after all, very faint, worn almost away by the warmth of his palm: a field, a bowl, a bee, and some words in a language none of them could read."
+  },
+  {
+   "t": "narrate",
+   "text": "They all leaned in. Teo said it was the language they wrote on the bottoms of the old parade floats, which nobody at home could read either. The Canary said it was the language of the bull in sunglasses."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón turned it upside down, which made no difference, and handed it back, and wiped his fingers on his shorts as if it had been hot."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch64_fare_b"
+  }
+ ]
+}

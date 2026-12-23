@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch33_tree_comes_down_2",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Mother’s Tree stood at the center of the grove the way the mountain stood at the center of the sky. It was old enough to remember when the valley was a lake."
+  },
+  {
+   "t": "narrate",
+   "text": "Its roots went down past the bones of the birds before birds, the great clawed walkers whose blood still ran in every sparrow, and when Gris put her feet on those roots she felt them hum."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had built the nest too low. Everyone in the grove said so. The Cantora said so, the old grey singer who lived three branches up and sang the east wind in the mornings. Gris’s mother was getting up there in years."
+  },
+  {
+   "t": "narrate",
+   "text": "Some days she forgot which clutch was which and fed the wrong mouths."
+  },
+  {
+   "t": "narrate",
+   "text": "Some days she sat on the empty nest for hours, warming nothing, with the long slow stare of her dinosaur ancestors, who had also waited for something that did not come."
+  },
+  {
+   "t": "narrate",
+   "text": "That morning she was not staring. That morning she was awake all the way through, as Gris had not seen her since the eggs."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat up very high in the nest with her neck long and her feathers flat, and she turned her head to follow the lamps of the machines as they came, one eye and then the other,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the hum came up out of the root under the nest and through her, and through Gris pressed against her side, so that the two of them shook a little together, like two leaves on one stem."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_3"
+  }
+ ]
+}

@@ -1,0 +1,678 @@
+{
+ "id": "vol8_ch25_door",
+ "vol": 8,
+ "chapter": 25,
+ "type": "chapter",
+ "title": "The Door",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch25_door.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Door",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The night her sister left, Delia Ruiz was on her knees on the bathroom floor of her parents’ house at eleven o’clock with her arm in the tub up to the elbow, trying to get a four-year-old to let go of a rubber duck, and that was where she was when she heard the man’s voice in the hall."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mari. Baby. Let go. We’ll get it tomorrow.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s bedtime. The duck’s tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Ducks don’t get tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“This one does. Look at him. He’s been swimming all day.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Marisol looked at the duck. She was four and furious and pink from the bath, with her father’s round face and her own enormous opinions, and she held the duck under the water with both hands as if it had done something to her."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had been at it for ten minutes. Her knees hurt on the tile. Her back hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother was asleep down the hall and her father was in the front room with the television on low, the news, a fire at a chemical plant in Pasadena, and Marcus was working a double at the dealership in Katy,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she had come over after dinner because her mother’s feet were bad again and somebody had to do the dishes and the bath and the ten thousand things, and she was the one who came over. She was always the one."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the voice in the hall. A man’s voice. Low. Not her father’s."
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you happy?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stopped. Her arm was in the bathwater. Marisol was still holding the duck under."
+  },
+  {
+   "t": "narrate",
+   "text": "The bathroom door was open a crack, the way she always left it with Marisol in the tub, and the hall beyond it was dark, because the bulb in the hall fixture had been out for a month and her father kept saying he’d get to it."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister’s voice. In the dark hall. Close. Right outside the door."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther had been living at home for three years. Since the divorce. Since Joel."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d moved back into her old room with the window unit their father had fixed and the bicycle still in the carport and the French book on the nightstand with its spine held together with packing tape,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she’d gone back to the counter at Alvarado’s, and she’d come home every night at six and eaten dinner with their parents at the kitchen table and gone to her room and shut the door. Thirty-two years old."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia would come over with Marisol on Sundays and find her sister in the front yard at dusk, sitting in the dirt under the live oak in the old ring the bike had worn, with her back against the trunk and her knees up, looking at the street."
+  },
+  {
+   "t": "narrate",
+   "text": "“What are you doing?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing,” Esther would say. “Waiting for it to get cool.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not going to get cool. It’s Houston.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know. I know."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d been waiting for something. Delia knew. Their father knew. Their mother, Delia thought, had known since Esther was twelve. Nobody said. In their family you didn’t say."
+  },
+  {
+   "t": "narrate",
+   "text": "You did the dishes and you gave the baby a bath and you watched the news about a fire in Pasadena with the sound turned low, and you didn’t say what you all knew, which was that your sister had been waiting her whole life for a man who didn’t get older to come back and get her."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come back. That was the thing. Delia knew that too. She’d seen him. At St. Rose, the Christmas before last, in the lot, by a green Volvo, saying something to Esther in French across the cold."
+  },
+  {
+   "t": "narrate",
+   "text": "And once in the H-E-B by the limes. And once, in the spring, sitting on the curb across the street from the house, at dusk, looking at the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "He was the same. He was exactly the same."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had been sixteen when the storm came and her father came home from somewhere at one in the morning in the van with his hands shaking and sat in the carport for an hour without coming in. She was thirty-one now."
+  },
+  {
+   "t": "narrate",
+   "text": "She had a child and a husband and a mortgage application in at the credit union and a gray hair she’d found that morning in the mirror and pulled out."
+  },
+  {
+   "t": "narrate",
+   "text": "And the man on the curb across the street was twenty-five, maybe, tired, with thin hair at the front and white sneakers. The same."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d crossed the street to him. In the spring. She hadn’t known she was going to."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d been taking the trash out to the curb and she saw him sitting there and she put the bag down and walked across Larkspur Drive in her flip-flops with her heart going, and stood in front of him."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Leave her alone."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at her. He had very tired eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi, Delia,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She hated that he knew her name. She hated it so much it took her breath."
+  },
+  {
+   "t": "narrate",
+   "text": "“Leave her alone. She’s been through enough. You’ve wrecked her whole life. She can’t. She doesn’t do anything. She sits in the yard. She’s thirty-one years old and she sits in the dirt under a tree waiting for you."
+  },
+  {
+   "t": "narrate",
+   "text": "Leave her alone. Go wherever you go. Don’t come back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry about the key,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood there."
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The key. To her diary. When you were eleven. I’m sorry. That wasn’t you. You didn’t take it. Everybody thought you did. I’m sorry.” He looked down at his hands. “I took it. I needed it somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t think about what it would do to you. I didn’t think about you at all. I’m sorry. I’m sorry I didn’t think about you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She had walked back across the street."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d picked up the trash bag and put it in the can and gone inside and sat on the edge of the tub in the bathroom with the door locked and her hand over her mouth for twenty minutes, so nobody would hear. Twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Twenty years since her sister hit her across the mouth on the carpet in a shaken-up room."
+  },
+  {
+   "t": "narrate",
+   "text": "Twenty years of [i]Delia took it[/i], said and not said, at every Thanksgiving and every birthday, in the way her mother looked at her when anything was missing. And he’d just said it. Sitting on a curb."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m sorry I didn’t think about you.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t told anyone. Who would she tell?"
+  },
+  {
+   "t": "narrate",
+   "text": "“You called me the devil,” the man said, in the dark hall, “when we were alone together. Do you still mean that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia knelt on the bathroom floor with her arm in the water. Marisol had let go of the duck. She was looking at her mother, and then at the crack of the door, with her eyes very wide, the way children look at a sound they can tell is a grown-up sound."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "narrate",
+   "text": "Her voice was shaking. Delia could hear it. She could hear, too, that her sister had moved. Closer to him. The way you can hear it in a voice."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "What if I have a confession to make. Would you believe me? Remember when I told you, you lie to me, in the car in that dark lot."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Yes.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I know you’re going to find this hard to believe. But I created you."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stopped breathing."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "When you were praying to God. which I gave you, that belief, it was one of those things I really find attractive but can’t really understand. When you were praying to God, you were praying to me. Those wishes you were making."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I was able to hear them. And I was calling out to you with all my being."
+  },
+  {
+   "t": "narrate",
+   "text": "A silence. In the hall. In the house. In the front room the news had gone to a commercial, a man shouting about trucks. Delia could hear the window unit in Esther’s room, through the wall, the one their father had fixed. She could hear her own heart."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "And you lied to me."
+  },
+  {
+   "t": "narrate",
+   "text": "“In my mind, I’ve created you as the perfect woman.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not perfect.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes. Of course you aren’t. But you’re perfect for me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What does that even mean.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s just a feeling,” the man said. His voice cracked. Delia heard it. “If you still don’t feel it, after all these years. I’ll just keep trying. I’ll just disappear and come back when you least expect it.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You are the devil."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "No. Yes. Maybe. I’m mostly good. But with you I’ll never play fair."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "That scares me.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "“Good,” said the man. “Life should be scary. I’m terrified of everything and I’m the happiest guy I know, but I can live with my fear and enjoy the experience of just living.” He stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "When he spoke again his voice had gone very low and very strange, the voice of someone at the edge of something, someone standing at the top of a ladder. “My animal body is starting to shake. On a fundamental level."
+  },
+  {
+   "t": "narrate",
+   "text": "I think I must kiss you now.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And then nothing. Nothing at all. A long nothing, in the dark hall, outside the bathroom door, that went on and on."
+  },
+  {
+   "t": "narrate",
+   "text": "Marisol said, “Mama?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia put her wet hand over her daughter’s mouth, gently, and held it there, and shook her head."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t go out. She would think about that for the rest of her life. In kitchens and hospital hallways, on the porch in the heat, at three in the morning with her husband asleep beside her. She could have gone out."
+  },
+  {
+   "t": "narrate",
+   "text": "She could have stood up off the tile and opened the bathroom door the rest of the way and stepped into the dark hall and said [i]Esther[/i]. Just her name. She could have turned on the light. The bulb was out."
+  },
+  {
+   "t": "narrate",
+   "text": "She could have gone and got a new one from the hall closet and stood on a chair in front of them both and screwed it in, and the light would have come on, and they’d have had to look at each other in it, the three of them, and maybe that would have been enough."
+  },
+  {
+   "t": "narrate",
+   "text": "Maybe it would have broken whatever it was. People don’t do things in the light that they’ll do in a dark hall."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She knelt on the bathroom floor with her wet hand over her daughter’s mouth and listened to the nothing outside the door and didn’t move, the way she’d sat on the carpet at eleven with the blood coming down her chin and not cried."
+  },
+  {
+   "t": "narrate",
+   "text": "Because she understood, kneeling there, very clearly, as if somebody were explaining it to her in a calm voice, that it didn’t matter what she did. That it was already done."
+  },
+  {
+   "t": "narrate",
+   "text": "That it had been done for twenty years, since a summer of a hundred and three degrees and a girl going round and round a tree saying [i]où est la gare[/i] to nobody, and Delia had been sitting on the step watching it the whole time."
+  },
+  {
+   "t": "narrate",
+   "text": "After a long while she heard footsteps. Two sets. Down the hall, away from her, toward Esther’s room. Esther’s door. It opened. It closed."
+  },
+  {
+   "t": "narrate",
+   "text": "The window unit went on running behind it."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia took her hand off her daughter’s mouth."
+  },
+  {
+   "t": "say",
+   "char": "Marisol",
+   "expr": "neutral",
+   "text": "Who was that?"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Nobody. Get out of the tub. You’re a prune."
+  },
+  {
+   "t": "narrate",
+   "text": "She put Marisol to bed in the back bedroom, her own old room, in the trundle bed their father had built that summer she was eleven, and lay down beside her on top of the covers until she was asleep. It didn’t take long."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she lay there in the dark with her eyes open."
+  },
+  {
+   "t": "narrate",
+   "text": "She could hear the house. She knew every sound in it. The refrigerator in the kitchen, cycling."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father in the front room, the television off now, and his weight in his chair, and the creak of it as he got up, and his slow steps going down the hall to the bedroom where her mother was asleep, past Esther’s door."
+  },
+  {
+   "t": "narrate",
+   "text": "Did he stop? She listened. She thought he stopped. For a second. Then went on. Their bedroom door. The click."
+  },
+  {
+   "t": "narrate",
+   "text": "The freeway. At the end of the street. The long low sound that never stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "And Esther’s window unit, through the wall. Running."
+  },
+  {
+   "t": "narrate",
+   "text": "She lay there for hours. She didn’t sleep. She didn’t think she would ever sleep again."
+  },
+  {
+   "t": "narrate",
+   "text": "She lay on her back on top of the covers of her old bed in her parents’ house with her daughter breathing beside her, and listened to the window unit run through the wall, and tried not to listen for anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "At three in the morning it stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the way it stopped when it broke. Not with a clunk. It just stopped. Like somebody had turned it off. Like somebody had turned it off and opened a window."
+  },
+  {
+   "t": "narrate",
+   "text": "And through the wall, under the door, along the floor of the hall, came the cold."
+  },
+  {
+   "t": "narrate",
+   "text": "She got up."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t decide to. She was standing in the hall in her bare feet before she knew she’d moved. The hall was dark. The bulb was out."
+  },
+  {
+   "t": "narrate",
+   "text": "But there was light at the end of it, under Esther’s door, a thin gray line along the floor, and it was not the light of a lamp. It was gray. It was the gray of very early morning somewhere it rains."
+  },
+  {
+   "t": "narrate",
+   "text": "And the cold was coming out from under the door with it, along the floor, around her ankles, a cold she had never felt in Houston in her life. Not the cold of air conditioning. A wet cold. A cold with salt in it."
+  },
+  {
+   "t": "narrate",
+   "text": "She could smell it. Salt and rain and something green, something like cut grass, or seaweed, and under it, very faint, coffee. Somebody’s coffee. Somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia put her hand on the knob of her sister’s door. It was cold. She opened it."
+  },
+  {
+   "t": "narrate",
+   "text": "The room was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "The bed was made. That was the first thing she saw. Esther’s bed, which Esther had never once in her life made without being told, was made, the sheet pulled tight and the pillow square at the top, the way their mother made beds."
+  },
+  {
+   "t": "narrate",
+   "text": "The window unit was off, its little green light dark. The closet door was open and half the hangers were bare. The nightstand was bare."
+  },
+  {
+   "t": "narrate",
+   "text": "The French book was gone, and the old red diary that had sat locked on the nightstand for twenty years, the diary she’d hit Delia over, was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the wall on the far side of the bed, the wall that backed onto nothing, onto the side yard and the chain-link fence and the Fontenots’ carport, the wall where there had never been anything but a poster of a city she’d cut out of a magazine at fifteen, there was a door."
+  },
+  {
+   "t": "narrate",
+   "text": "A real door. White. Painted, with the paint a little thick on the panels the way it gets in old houses. A brass knob, worn. It stood open about a foot."
+  },
+  {
+   "t": "narrate",
+   "text": "And through the foot of it came the gray light and the cold and the salt and the faint coffee, and the sound, very far off, of something Delia had never heard in her life except on television."
+  },
+  {
+   "t": "narrate",
+   "text": "A long slow crash, and a hiss, and another crash. Water. A lot of water. Moving."
+  },
+  {
+   "t": "narrate",
+   "text": "The sea."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood at the end of her sister’s made bed and looked at the door in the wall. She didn’t go any closer. She wanted to. She wanted to so badly that her whole body leaned toward it."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there with her hands at her sides in her nightgown and the cold coming around her ankles and her eyes stinging from the salt, and she looked through the foot of gray light at what she could see, which was almost nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "A wet stone step. A strip of grass, very green. The edge of something tall and shining that might have been glass. Rain."
+  },
+  {
+   "t": "narrate",
+   "text": "“Es,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say it loud. She didn’t know if she wanted to be heard."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody answered. The sea went on beyond the door, crashing and hissing, far off. And then, very slowly, as if someone on the other side had heard her after all and was being careful, as if someone were closing a door on a sleeping child, the door swung shut."
+  },
+  {
+   "t": "narrate",
+   "text": "It closed with a soft click. The gray light went out. The cold stopped coming in."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood in her sister’s room in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Their father found her there at five."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t hear him come."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sitting on the edge of Esther’s made bed with her hands in her lap, looking at the wall, and then he was in the doorway in his undershirt and boxers, with his hair standing up, big and gray in the dark, and he didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her. He looked at the bed. He looked at the open closet with the bare hangers and the bare nightstand and the window unit with its light off."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he looked at the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no door. Delia had watched it go, sitting there. Over two hours, slowly, the way a bruise fades, so slowly you couldn’t see it happening but could only see that it had happened. The white paint going gray."
+  },
+  {
+   "t": "narrate",
+   "text": "The brass knob going dull, and flat, and then not a knob but a shadow of one. The panels sinking into the wall until they were only a slight unevenness in the plaster, like something under a sheet."
+  },
+  {
+   "t": "narrate",
+   "text": "What was left was a stain. A water stain, on the wall, the shape of a door. Brown at the edges, the way a ceiling stains when a pipe has leaked above it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Seven feet tall and three feet wide, with a rounded mark at the height of a hand where the knob had been."
+  },
+  {
+   "t": "narrate",
+   "text": "Their father stood in the doorway and looked at it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he came in and sat down on the bed beside her. The mattress went down under him and she tipped against his shoulder and stayed there."
+  },
+  {
+   "t": "narrate",
+   "text": "He smelled of sleep and of the sweet chemical smell of the refrigerant that never came out of his skin, that she had loved since she could remember."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "She went somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He nodded slowly. He put his hand out and laid it flat on the wall, on the stain, at the height where the knob had been. Delia watched his scarred hand on the plaster."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s wet,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s cold.” He kept his hand there. “It’s cold, Dee.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know, Daddy.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He took his hand away and looked at it. There was water on his palm. He looked at it for a long time, the way he’d look at a gauge, at a reading he didn’t like and couldn’t argue with. Then he put the palm to his mouth, and tasted it, and closed his eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Salt,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say goodbye."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what Delia would say, for the rest of her life, when she said anything. To Marcus that morning, on the phone, standing in the kitchen in her nightgown with the cord wound round her fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "To their mother at seven when she got up and came down the hall on her bad feet and saw the stain and sat down on the floor of the hall in her housecoat. To the police, who came at noon because their mother called them,"
+  },
+  {
+   "t": "narrate",
+   "text": "a young officer and an older one who stood in Esther’s room with their hats in their hands and looked at the stain on the wall and wrote [i]voluntary[/i] in a little notebook and said there wasn’t much they could do about a grown woman who’d packed a bag."
+  },
+  {
+   "t": "narrate",
+   "text": "To Joel, years later, in the bay at Alvarado’s. To everybody."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch25_door_b"
+  }
+ ]
+}

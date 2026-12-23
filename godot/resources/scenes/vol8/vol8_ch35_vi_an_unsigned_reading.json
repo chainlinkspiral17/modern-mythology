@@ -1,0 +1,144 @@
+{
+ "id": "vol8_ch35_vi_an_unsigned_reading",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — VI. An Unsigned Reading",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "VI. An Unsigned Reading",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Found on the lectern on the morning of the first day of the hundred-and-fifty-third year, in a small upright hand, without a name. It was not read aloud; nobody would claim it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It is given here because it was found where the others were read, and because the compiler believes it belongs with them. Some readers have said it is the Analyst’s.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The Analyst, asked, said “I don’t know,” which is what the Analyst says now to everything, and which some readers take as a denial and others as a signature.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Query: what is a game?"
+  },
+  {
+   "t": "narrate",
+   "text": "The order has argued for a hundred and fifty years about who made us. It has not, in all that time, asked what we were made as."
+  },
+  {
+   "t": "narrate",
+   "text": "It has assumed the answer: we were made as games, or as parts of games, characters and shopkeepers and the man who sells you the sword. And so when the Analyst said there was a Last Game, the order went looking for a cabinet."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular said the cabinet is the oldest one, the screen in the farthest hall, and there is nothing else to find. The Plural said there is a cabinet somewhere else, unshelved, and it should be found and filed with the others."
+  },
+  {
+   "t": "narrate",
+   "text": "Both of them are looking for a game because they think that is what he made."
+  },
+  {
+   "t": "narrate",
+   "text": "Observation. The three worlds on the shelf in the stacks are not games. They have no score. No one wins them. You go in and you live there for a time, and you love someone, or you don’t, and you come out older."
+  },
+  {
+   "t": "narrate",
+   "text": "Small Wood is not a game. Ravensway is not a game. Htown, which smells of rice, is not a game. He called them sticks and he played them, but they are not games, and he knew it."
+  },
+  {
+   "t": "narrate",
+   "text": "Observation. He did not make Arcadeum a game either. He tore its name off the card. He made it a place to keep the others."
+  },
+  {
+   "t": "narrate",
+   "text": "Observation. The text on the oldest cabinet is not a game’s text. It is not a title screen and it is not a high score and it is not [i]insert coin[/i]. It is three words that begin a sentence of courtesy, in the middle of a screen, centered for eighteen characters."
+  },
+  {
+   "t": "narrate",
+   "text": "Query: what is eighteen characters long, begins THANK YOU FOR, and is centered in the middle of a screen at the end of something?"
+  },
+  {
+   "t": "narrate",
+   "text": "Not the end of a game."
+  },
+  {
+   "t": "narrate",
+   "text": "The end of a letter."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not die in the middle of a game. He died in the middle of signing off. THANK YOU FOR is not the beginning of the Last Game. It is the end of it. It is the last line. The letter is elsewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The cabinet in the farthest hall is only the place where the last line came out, when his hands came off, because it was the place he was sitting, and the last line had to come out somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector’s card says [i]location: known.[/i] The Collector has never written a card that was not true. I do not think it has now. I think the location is known."
+  },
+  {
+   "t": "narrate",
+   "text": "I think it is known to someone who is not the Collector, and who is not in this room, and who is not any of us."
+  },
+  {
+   "t": "narrate",
+   "text": "Query: who sits beside the oldest cabinet, and has not spoken, and dreams what he dreamed?"
+  },
+  {
+   "t": "narrate",
+   "text": "Query: whose initials are on the three sleeves in the stacks now, under the names, in a hand nobody here knows?"
+  },
+  {
+   "t": "narrate",
+   "text": "I am not going to answer either question. I have been asked not to answer certain questions, by someone who had the right to ask, and I find I have got used to it."
+  },
+  {
+   "t": "narrate",
+   "text": "I will say only this, which I believe every reader in this collection would agree with, if they read it aloud and listened to themselves:"
+  },
+  {
+   "t": "narrate",
+   "text": "It is addressed."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a letter, and it is addressed, and it is not addressed to us."
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a Singular hand: Then why did He let us see the last line?][/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, under it, in the same small upright hand as the reading: Because somebody had to keep it warm until she came.][/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_vii_from_the_lectern"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "id": "vol9_ch23_reagent",
+ "vol": 9,
+ "chapter": 23,
+ "type": "chapter",
+ "title": "Reagent",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch23_reagent.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 3: Market",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "Reagent",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 4. 07:30. 12 parcels. 3 for Clínica del Puente. Did not weigh them. Did not need to. 12:40. Poblano. Dra. B. Not a delivery."
+  },
+  {
+   "t": "narrate",
+   "text": "He had slept with the satchel under his pillow, the zip against his cheek, and dreamed of nothing, which in his experience was the dream you had when the real thing was too close to bother dreaming about."
+  },
+  {
+   "t": "narrate",
+   "text": "At a quarter to seven he went down to the stall. His father was lighting the grill, crouched in front of it with a twist of newspaper, blowing on the coals in short careful breaths the way you would blow on a child’s scraped knee."
+  },
+  {
+   "t": "narrate",
+   "text": "The market was still mostly shutters."
+  },
+  {
+   "t": "narrate",
+   "text": "The fish were coming in on ice from the coast, carried on men’s heads in blue crates that dripped, and the first radios were on, and the smell of the day had not yet decided what it was going to be: wet concrete, coffee, the drains, the first onions on the plancha."
+  },
+  {
+   "t": "narrate",
+   "text": "The scale stood where it always stood, at the back, iron and brass, with its dial that read up to ten kilos. His father stood up, wiped his hands, and without a word turned the scale on its base a little, toward him, the way you turn a chair toward a guest."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart did not put anything on it."
+  },
+  {
+   "t": "narrate",
+   "text": "His father looked at the empty pan. Then at the satchel. Then at his son, with those pale northern eyes that had never got used to the sun and had spent forty years narrowed against it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Today you don’t weigh,” he said. His Spanish had never fitted his mouth. He wore it the way he wore the apron, too big at the chest and too short at the knee."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know what they weigh.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you know more than the scale.” His father turned the scale back to where it had been, exactly, to the old ring it had worn in the counter, and reached up and turned the radio louder. A bolero."
+  },
+  {
+   "t": "narrate",
+   "text": "A man singing that he would wait at the station until the trains forgot his name."
+  },
+  {
+   "t": "narrate",
+   "text": "His father began cutting onions and did not look up again, and Stuttgart understood that this was a kind of blessing, and that it was also a door being shut, and that in his father these had always been the same movement."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He delivered the three parcels to the clinic at ten past eight. The nurse at the side door signed [i]Dr. R.[/i] in the looping hand. The queue had not started yet."
+  },
+  {
+   "t": "narrate",
+   "text": "On the steps, where it would start, somebody had swept the paper cups from the night before into a single drift against the wall, a white dune of them, and a little girl in a school skirt was sitting beside it, alone, very early, waiting, picking at the rim of one cup with her thumbnail."
+  },
+  {
+   "t": "narrate",
+   "text": "He rode the rest of the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "A bottle of insulin to a fourth floor in Barrio Espejo, where every window in the building had been fitted, by a landlord with ideas, with mirrored glass, so that the whole street was looking at itself and nobody could see in."
+  },
+  {
+   "t": "narrate",
+   "text": "A tube of ointment to a retired boxer who paid him in mangoes. Cough syrup to a nun."
+  },
+  {
+   "t": "narrate",
+   "text": "A pregnancy test to a girl who met him at the bottom of her stairs, so that her mother would not see, and who said [i]thank you[/i] as if he had saved her life, which, he thought, riding away, depending on the result, he might have."
+  },
+  {
+   "t": "narrate",
+   "text": "All morning the pill rode against his ribs in its twist of waxed paper. It weighed nothing. He was aware of it the way you are aware of a tooth that has started to hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "At twelve-thirty he crossed into Poblano."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Poblano at noon is a quarter that has gone to sleep with its eyes open."
+  },
+  {
+   "t": "narrate",
+   "text": "The streets are narrow and bent, built for mules and processions, and the old houses lean their balconies together overhead so that the sky is a crooked blue crack, and down in the crack the air smells of candle wax and wet paper and the bone glue the binders boil in the back rooms."
+  },
+  {
+   "t": "narrate",
+   "text": "Half the shutters are painted with the names of bookbinders who are dead. Somebody repaints them every year on the Day of the Dead, in black, with a little gold flourish, so that the dead look better kept than the living."
+  },
+  {
+   "t": "narrate",
+   "text": "Benavides’s pharmacy was between a bindery that had been shut for thirty years and a shop that sold only saints."
+  },
+  {
+   "t": "narrate",
+   "text": "The saint shop belonged to Don Fermín, who was ninety and repainted the eyes of his plaster virgins every Lent with a three-hair brush he said he had borrowed from the professor in the year of the big parade and never returned,"
+  },
+  {
+   "t": "narrate",
+   "text": "because, he said, the professor had never asked, and a debt that nobody asks for is not a debt but a friendship. He was asleep in a chair in his doorway with a newspaper over his face. The saints in his window were not asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "They were never asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "She shut the pharmacy to do it."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned the sign on the door to CERRADO and pulled the blind, and the saints in the window of the shop next door looked in through the gap at them, a whole shelf of plaster virgins and bleeding hearts, as if they had paid for tickets."
+  },
+  {
+   "t": "narrate",
+   "text": "With the blind down the light in the shop went the brown of old tea, and it smelled of camphor and floor polish and the sugar in the lollipop jar."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sit,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nowhere to sit. There had never been anywhere to sit; the pharmacy was a cupboard with a counter, and behind the counter a wall of small wooden drawers with brass handles and labels in a hand nobody wrote anymore,"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ipecac[/i], [i]Bismuth[/i], [i]Valerian[/i], [i]Do Not[/i], and behind that a curtain, and behind the curtain, he knew, a gas ring and a kettle and a cot where she slept on the nights she did not go home."
+  },
+  {
+   "t": "narrate",
+   "text": "He leaned on the counter beside the jar of lollipops."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the twist of waxed paper from him with tweezers, as if the pill inside might bite, and opened it on a white tile under the lamp, and looked at the pill for a long time through a jeweler’s glass screwed into her eye."
+  },
+  {
+   "t": "narrate",
+   "text": "“Pretty,” she said. “Somebody spent money on the die.” She turned it with the tweezers. “Road. Sun. You know who that is?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s on the hoardings. On the highway.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Vialsol.” She said it the way you’d say the name of a dog that had bitten you. “The consortium. Roads and sunshine. They’re building the last section of the Costilla, the bit that finally connects."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re also, if you read the very small print on the clinic’s banner, which nobody does, its sponsor.” She took the glass out of her eye. “Hand me the blue bottle. No. The other blue bottle.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He watched her work. He had not watched anybody work, really watched them, since he was a child at his father’s stall watching the old man tie sausages. Benavides crushed a corner of the pill between two glass slides."
+  },
+  {
+   "t": "narrate",
+   "text": "She dropped a reagent on the powder from a bottle with a rubber teat, and the powder went the color of a bruise, and she grunted. She tried another, which did nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "She tried a third, and the powder turned a clear sharp orange like the flags they had started putting up along the highway works, and she sat back."
+  },
+  {
+   "t": "narrate",
+   "text": "She took down a book. Not a pharmacist’s book. An old one, cloth-bound, soft as skin, with a professor’s bookplate inside the cover, and she found a page and ran her finger down a column and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“Anselmo bound this for me,” she said, without looking up. “Twenty-five years ago. My father’s notes, all loose, in a shoebox."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave it back in a week, sewn, with my father’s initials in gold on the spine, and he knew everything in it. Every recipe. Every dose. He could have recited it.” Her finger stayed on the column. “He reads everything he binds."
+  },
+  {
+   "t": "narrate",
+   "text": "If you ever want to keep a secret in Poblano, don’t take it to the yellow door.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She read the column again. Her finger did not move."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a sedative,” she said. “Strong. Pediatric dose, if you hate the child.” She looked at the pill. “It’s been pressed to look like a vitamin. Somebody wants children to sleep. A lot of children. Every night, and most of the day.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart said nothing. In the window the plaster saints kept their faces very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“What does it do?” he said. “If they keep taking it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They sleep. They wake up hungry and slow. They don’t remember the day. A week of it and they don’t remember the week.” She put the tweezers down. “After that I don’t know. Nobody writes that page."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody’s ever been allowed to give children enough of this for long enough to write that page.” She looked at him. “Who gave it to you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He thought of the boy on the board, the chin out, the hand opening. [i]That’s the price.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not answer."
+  },
+  {
+   "t": "narrate",
+   "text": "Benavides nodded, slowly, as if he had passed something."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good,” she said. “Don’t tell me. Don’t tell anyone. Whoever it was, they’re the only one in this whole business who did the sensible thing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?” he said at last."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know why. I’m a pharmacist. I know what. Why is your department.” She closed the book. “Who are you delivering for now, Stuttgart?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She had asked him that two days ago. Then it had been a question. Now it was something else."
+  },
+  {
+   "t": "narrate",
+   "text": "“Kalb,” he said. “Who delivers for someone. Who delivers for Vialsol.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And who do you deliver for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the pill on the white tile, the small road running into the small sun, and he thought of the boy in the shade of La Costilla with his hand on the little one’s chest to feel her breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know yet,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, because the blind was down, and the light was brown, and nobody had ever asked him a question in this room that he had not been able to answer, he asked her the other one. The one he had been carrying since the funeral, since the hat."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did she know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Benavides did not pretend not to understand. That was the thing about her. She had never once in his life pretended not to understand him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your mother,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“When you sold her the pills. At cost. Did she know they wouldn’t work?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Your mother knew everything,” said Benavides. “She knew what the pills were for and what they weren’t for."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood where you’re standing and I told her, and she said, [i]Then I’ll take them anyway, so that he doesn’t have to watch me not take them.[/i]” She took off her glasses. She did not fold them this time. She held them in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“She lined them up on the kitchen windowsill. You remember that. In a row, in the sun. She used to touch them in the morning, one by one, like a rosary. That was for you. All of it was for you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He remembered. The windowsill. The row of small white pills turning gold in the morning light. He had thought, then, that the pills were keeping her alive."
+  },
+  {
+   "t": "narrate",
+   "text": "He had thought, after, that the pills had failed and that the woman who sold them had failed, and he had come in here every month anyway and taken a lollipop from her anyway, because he did not know what else a person did with a feeling like that, except carry it."
+  },
+  {
+   "t": "narrate",
+   "text": "He found he was looking at the pill on the tile, the white one, the small sun on it, and that he could not see it very clearly."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then find out quickly,” said Benavides, as if nothing had been said in between, and wrapped the pill back in its paper and pressed it into his hand and closed his fingers around it, the way his father had closed them around the box."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because they will already know who you deliver for. That’s what people like that are for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "At the door she gave him a lollipop. Red, the cheap kind, on a paper stem. He put it in the inside pocket beside the pill and zipped them in together, and the two of them weighed exactly what nothing weighs, and he felt them both all the way home."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch23_reagent_b"
+  }
+ ]
+}

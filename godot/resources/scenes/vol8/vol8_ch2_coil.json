@@ -1,0 +1,652 @@
+{
+ "id": "vol8_ch2_coil",
+ "vol": 8,
+ "chapter": 2,
+ "type": "chapter",
+ "title": "The Coil",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch2_coil.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Coil",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor kept the ledgers in the bread box, because the bread box was the one place in the house the damp didn’t get."
+  },
+  {
+   "t": "narrate",
+   "text": "There were nine of them by the spring the boy came to the fence, green clothbound account books from the stationer on Front Street, the kind with red ruled columns for debit and credit that the sculptor ignored entirely."
+  },
+  {
+   "t": "narrate",
+   "text": "They wrote across the columns in pencil. They wrote the date, and the hour, and the direction of the wind, and then whatever the coil had said."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t say much. It didn’t say anything most days. The coil stood in the middle of the side yard on its iron foot, a tall bronze spiral wound tight at the center and loosening outward like a fern that had decided against it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when the wind came up the hill off the bay it went through the turns and made a sound, low and thin, a breath through teeth. That was the whisper. Everybody in Small Wood knew the whisper."
+  },
+  {
+   "t": "narrate",
+   "text": "Children dared each other to stand under it at dusk. Tourists, when there were tourists, which there almost never were, stood at the fence and said [i]oh listen[/i] and then went away."
+  },
+  {
+   "t": "narrate",
+   "text": "But if you stood close, very close, with your ear almost to the metal, on certain nights, with the wind out of the southwest and steady, the breath sometimes turned into words."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor had first heard it as a child, or what they remembered as a child, and had told nobody. They had started writing it down at some point they couldn’t recall, which was true of most of the important things in their life. The entries ran like this:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]March. 11 at night. SW, steady.[/i] No. Left. Further left."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]March. Same night, later.[/i] There. Okay."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]June. Near 3. W, gusting.[/i] — the light’s wrong on the water, it’s too—"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]October. 4 in the morning. SW.[/i] Mom, I’m busy. I said I’m busy."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]October. Same.[/i] Okay. Save."
+  },
+  {
+   "t": "narrate",
+   "text": "There were hundreds of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor had read them over so many times that they had the feel of scripture, the way any words do if you read them enough in a cold kitchen at night: mysterious, a little stupid, impossible to put down. [i]Left.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Further left.[/i] Who was being moved? [i]The light’s wrong.[/i] What light? [i]Okay. Save.[/i] Save what? Save whom?"
+  },
+  {
+   "t": "narrate",
+   "text": "They had a theory, for a while, that the coil was a kind of radio and caught the voices of ships out past the bar, and they built a second, smaller coil to test it, and the second coil sat in the yard for six years whispering nothing at all, and they melted it down for a heron."
+  },
+  {
+   "t": "narrate",
+   "text": "On Tuesdays the sculptor went down the hill to have supper with Agnes Halvorsen, who taught the second grade."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been having supper on Tuesdays for longer than either of them could say. It had started over a chart."
+  },
+  {
+   "t": "narrate",
+   "text": "Agnes had come up the hill one autumn with a long roll of butcher paper under her arm and asked whether the sculptor knew the names of colors, all of them,"
+  },
+  {
+   "t": "narrate",
+   "text": "because she was making a chart for her class and the box of crayons from the supply catalog ran out at sixty-four, and Small Wood had more colors than that, anyone could see it."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor said they knew the names of the colors of metal. Agnes said that was a start."
+  },
+  {
+   "t": "narrate",
+   "text": "They worked on it all winter at her kitchen table on Gull Lane. Agnes painted the squares and the sculptor argued about them."
+  },
+  {
+   "t": "narrate",
+   "text": "They argued about the difference between the green of the bay in January and the green of the bay in March, and whether the inside of a mussel shell was one color or four, and what to call the gray of the sky over the breakwater at eleven in the morning when it hadn’t made up its mind."
+  },
+  {
+   "t": "narrate",
+   "text": "By spring the chart had two hundred and fifty-six squares, in sixteen rows of sixteen, and there wasn’t room for a single one more, and they both knew without saying that there weren’t any more. They had found them all."
+  },
+  {
+   "t": "narrate",
+   "text": "Agnes named the last one Almost Dusk, the blue of the sky above the Theater in the five minutes before the streetlights, and she lettered it at the bottom right corner in her careful schoolteacher’s hand,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then she put down her brush and cried, and the sculptor, who did not know what to do with crying, made her a cup of tea and held it out to her until she took it."
+  },
+  {
+   "t": "narrate",
+   "text": "They were not married. They had never been anything you could say out loud on Front Street."
+  },
+  {
+   "t": "narrate",
+   "text": "On Tuesdays they ate fish and potatoes and talked about the children in her class and the commissions on the hill, and afterward they sat in her front room with the chart pinned up on the wall over the sofa and didn’t talk at all, and at ten the sculptor walked back up the hill alone."
+  },
+  {
+   "t": "narrate",
+   "text": "Agnes called them Hill, because they lived on one. Nobody else called them anything."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the life. A long life, made of metal and Tuesdays and the ledgers in the bread box. The sculptor had never thought to want anything else, in the same way they had never thought to wonder where the hill came from."
+  },
+  {
+   "t": "narrate",
+   "text": "Then in the spring of the year after the boy came to Small Wood, he came to the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor knew who he was. Everybody knew."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been living above the Missing Link since November, and he had done things to the town that winter that people talked about in the post office with their voices low, as though he might be listening through the brass mailboxes."
+  },
+  {
+   "t": "narrate",
+   "text": "He had asked the harbormaster where the tide went. He had asked the man under the crab what he was worried about. He had made Mr. Abernathy at the Theater cry in the middle of a cartoon."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor had been bracing for him for months. They had a line ready. It was the line they used on everybody who came to the fence, because it worked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Lost, are we?” they said. “Or just admiring the local artistry?”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was a joke, mostly, and a way of making people go away, mostly. He didn’t go away. He leaned his arms on the fence and looked at the coil, and the wind came up the hill through it, and it breathed."
+  },
+  {
+   "t": "narrate",
+   "text": "“What do you call that one?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor wiped their hands on the rag that never left them and looked at the coil, as if they’d forgotten it was there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh, this old thing?” they said. “Just a little piece I call the Whispering Coil. It’s not for sale, mind you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t want to buy it,” he said. “I want to learn how you made it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever asked them that. People asked how much, and was it heavy, and what was it supposed to be. Nobody had asked how."
+  },
+  {
+   "t": "narrate",
+   "text": "And the sculptor, who had made the coil and every piece in the yard and the iron heron on the post office roof and the copper fish that turned on the end of the breakwater, stood with the rag in their hand and found, to their own astonishment, that they didn’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "They had made it. They were sure of that. They couldn’t remember doing it. When they reached back for the making of it there was only the having made it, smooth and finished, like a stone worn round by water."
+  },
+  {
+   "t": "narrate",
+   "text": "They let him in. They told themselves it was to find out."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a terrible student for exactly one week. He talked too much. He touched everything."
+  },
+  {
+   "t": "narrate",
+   "text": "He picked up the good chisels and put them down in the wrong drawer and asked questions in the middle of a pour, when the sculptor couldn’t answer without losing the metal, and once,"
+  },
+  {
+   "t": "narrate",
+   "text": "while they were bent over the crucible with their face full of heat, he said [i]do you ever think about what the bronze wants,[/i] and they told him to shut up, and he laughed, and the wind turned. They felt it."
+  },
+  {
+   "t": "narrate",
+   "text": "They had lived on the hill all their life and knew the wind the way you know the step in your own house that creaks, and it turned, right then, from west to southwest, when he laughed, as if it had been waiting for permission."
+  },
+  {
+   "t": "narrate",
+   "text": "After the first week he stopped talking. That was worse."
+  },
+  {
+   "t": "narrate",
+   "text": "He learned to sweat a joint and pour a mold and build up a form in wax over a wire armature, and he learned it faster than the sculptor had ever seen anybody learn anything,"
+  },
+  {
+   "t": "narrate",
+   "text": "faster than the sculptor themselves could remember learning, which, they were beginning to understand, was not saying a great deal. By May he was better than them at the wax. By June, at the pour."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a way of looking at a piece he was making as if it were already finished and he was only uncovering it, the way you’d brush sand off something buried on the beach."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor watched him with a feeling they didn’t have a word for, and tried several out at Agnes’s table on Tuesday nights. Envy, which was close. Wonder, which was closer. Agnes listened with her chin on her hand."
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "There’s a third thing. Underneath."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s it like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "They thought about it. They looked up at the chart on the wall over the sofa, all two hundred and fifty-six squares of it, as if the feeling might be on there somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "“Like the cold through your feet,” they said. “On a stone floor. When you didn’t know you’d taken your shoes off.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Agnes didn’t say anything for a while. Then she said, “He came to my class.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Last week. I didn’t ask him to. He just came in at the end of the day and sat in the back on one of the little chairs with his knees up by his ears, and watched me do the colors with them.” She turned her cup on its saucer."
+  },
+  {
+   "t": "narrate",
+   "text": "“And after, when they’d gone, he stood in front of the chart a long time. And he said I’d got them all. Every one. He said he didn’t think anybody would ever find them all. He said—” She stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“What.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He said, ‘I only gave you two hundred and fifty-six.’”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor walked home up the hill that night in the dark and stood in the yard by the coil for an hour, and it said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "In July he made the hands. Everybody in Small Wood has heard about the hands, Doll Pruitt’s two hands in bronze, cupped together as if they held water, that he set on the counter of the Missing Link one morning without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "What nobody has heard is that the sculptor cleaned up after him the night he finished the wax, and found a thing that they didn’t tell anyone, not even Agnes, for thirty-one years."
+  },
+  {
+   "t": "narrate",
+   "text": "The wax he’d worked had no fingerprints in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Every piece of wax the sculptor had ever touched carried their prints the way wet sand carries a gull’s. You couldn’t help it. It was the nature of wax and the nature of hands."
+  },
+  {
+   "t": "narrate",
+   "text": "They had a drawer of scraps going back decades, and every scrap of it whorled and looped with the ridges of their fingers, so that sometimes, idly, they took one out and looked at it as if it were a letter from themselves."
+  },
+  {
+   "t": "narrate",
+   "text": "They turned his scraps over under the lamp and over again. Smooth as glass. As if he’d worked it with gloves on. As if he’d worked it with his hands from somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t ask him about it. They were a coward about some things, and they knew that about themselves. Instead, in August, on a night when the wind was out of the southwest and steady, they did something else."
+  },
+  {
+   "t": "narrate",
+   "text": "They took the ledgers out of the bread box, all nine of them, and put them on the workbench under the lamp, and when he came up the hill in the morning to start the day they were waiting for him with the first one open."
+  },
+  {
+   "t": "narrate",
+   "text": "“Read that,” they said."
+  },
+  {
+   "t": "narrate",
+   "text": "He read it."
+  },
+  {
+   "t": "narrate",
+   "text": "He read standing up, at first, with a cup of their terrible coffee in one hand, smiling a little, the way he smiled at everything in Small Wood, as if the whole town were a joke he’d been told and liked so much he couldn’t stop retelling it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No. Left. Further left.[/i] He turned the page. [i]There. Okay.[/i] He turned another. [i]The light’s wrong on the water.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The smile went."
+  },
+  {
+   "t": "narrate",
+   "text": "He put the coffee down on the bench without looking at it, and it went over, and neither of them moved to stop it, and the coffee ran across the bench and under the ledger and soaked into the bottom edge of the pages, a brown tide coming in."
+  },
+  {
+   "t": "narrate",
+   "text": "He kept reading. He sat down on the sculptor’s stool, which nobody sat on, and read the first ledger through to the end and opened the second,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the sculptor stood across the bench from him and watched his face, and saw it happen, the thing they had been waiting all summer to see, which was that he recognized the words."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mom, I’m busy. I said I’m busy.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He put his hand flat over that one, as if he could keep it from being read."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where did you get these,” he said. His voice was strange."
+  },
+  {
+   "t": "narrate",
+   "text": "“The coil.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "“It talks,” the sculptor said. “Not often. With the wind in the southwest. You have to be close. I’ve been writing it down since I was a child, or since whatever I was before I was this.” They pointed at the ledger under his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s you. Isn’t it. That voice. That’s you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say anything for a long time. Outside, the wind came up the hill and went through the coil, and it breathed, and they both listened, and it was only breath."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t know it was keeping them,” he said finally. “I didn’t know anything was keeping them. That’s what I said when I was—” He stopped. He put both hands over his face and rubbed it hard, the way a man does to wake up."
+  },
+  {
+   "t": "narrate",
+   "text": "“When I was working. Late. I talk to myself. Everybody says so. My mom used to come to the door and I’d—” He took his hands away and looked at the coffee soaking into the page. “I guess it heard me."
+  },
+  {
+   "t": "narrate",
+   "text": "I guess it’s the only thing here that heard me.”"
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "Do you know how I made it? The coil?"
+  },
+  {
+   "t": "narrate",
+   "text": "He was quiet a long while."
+  },
+  {
+   "t": "narrate",
+   "text": "“I think I did,” he said. “I think I made it. A long time ago. I’m sorry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor went inside the house and shut the door."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t come out for two days. They sat at the kitchen table with the bread box open and empty in front of them and thought about everything they had ever made, and tried, one by one, to remember making it."
+  },
+  {
+   "t": "narrate",
+   "text": "The heron on the post office roof. The copper fish on the breakwater. The weathervane on the chapel shaped like a man holding his hat on in a wind. The iron gate of the yard itself, with its pattern of kelp."
+  },
+  {
+   "t": "narrate",
+   "text": "They remembered having made all of them. They remembered the commissions, the arguments over price, the afternoons of grinding, the burns."
+  },
+  {
+   "t": "narrate",
+   "text": "They could not remember once, ever, the moment when a thing that wasn’t there became a thing that was."
+  },
+  {
+   "t": "narrate",
+   "text": "On the first night Agnes came up the hill with a covered dish and knocked, and the sculptor didn’t answer, and Agnes left the dish on the step and went away, and came back on the second night with another, and this time she didn’t knock."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat down on the step outside the door with her back against it. The sculptor could hear her through the wood. She sat there a long time without saying anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she said, “Hill. I know what he told you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor put their forehead down on the kitchen table."
+  },
+  {
+   "t": "narrate",
+   "text": "“He told me too,” Agnes said through the door. “About the chart. I went home and stood in front of it for an hour, and I thought, he’s right, there aren’t any more. I didn’t find them. They were the only ones there were."
+  },
+  {
+   "t": "narrate",
+   "text": "He put them there and I wrote down what he put there and I thought I was—” Her voice caught. “I thought it was the best thing I ever did.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It was,” said the sculptor, into the table."
+  },
+  {
+   "t": "narrate",
+   "text": "“Was it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor didn’t answer."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "I’ll tell you what I decided. I decided I don’t care. I decided I found them. He made them, all right. But I’m the one who sat at my kitchen table in the winter with you, arguing about the inside of a mussel shell. He wasn’t there for that. That’s ours."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor lifted their head."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "Come out. You’ve let the potatoes go cold twice."
+  },
+  {
+   "t": "narrate",
+   "text": "They came out."
+  },
+  {
+   "t": "narrate",
+   "text": "They ate the cold potatoes on the step side by side in the dark with the town spread out below them, the lights of Front Street and the Theater marquee and the blue neon in the window of the Missing Link, and the bay black beyond it, and the bell buoy ringing."
+  },
+  {
+   "t": "narrate",
+   "text": "And when they’d finished, the sculptor got up and went into the yard and stood in front of the coil, with the rag in their hand, and the wind came up off the water and went through it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it breathed, low and thin, the way it always had, and they understood that it would have breathed exactly the same if they had never been born."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they began, slowly, to polish it. Because it was theirs, whoever had made it. Because they were the one who kept it."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy didn’t come up the hill again for two weeks. When he did, he stood at the fence the way he had on the first day and didn’t ask to come in, and the sculptor let him stand there, and went on working."
+  },
+  {
+   "t": "narrate",
+   "text": "They were making something. They hadn’t told anybody, not even Agnes. It sat on the bench under an oilcloth, and it wasn’t going well, and it wasn’t supposed to."
+  },
+  {
+   "t": "narrate",
+   "text": "What they had decided, on the second night at the kitchen table, before Agnes came, with their forehead down on the wood, was this: that if they couldn’t remember making anything, then they would make something they would remember."
+  },
+  {
+   "t": "narrate",
+   "text": "And to be sure they would remember it, they would make it badly."
+  },
+  {
+   "t": "narrate",
+   "text": "They would make it slowly, and wrongly, and over, and every mistake would be a thing that had happened to them, here, on this bench, in this year, that they could point to afterward."
+  },
+  {
+   "t": "narrate",
+   "text": "They would make a thing that he could not have dreamed, because he would never have dreamed anything this clumsy."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a gull. Or it was meant to be. It stood about as high as a boot. The sculptor had started it four times."
+  },
+  {
+   "t": "narrate",
+   "text": "They had pulled the wax apart and started over and pulled it apart again, and burned their thumb on the third pour badly enough that the blister was still there,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they had poured it at last on a wet afternoon without enough heat, so that the metal went into the mold sluggish and the bird came out of it pitted down one side like a beach after a storm. One leg was shorter than the other."
+  },
+  {
+   "t": "narrate",
+   "text": "It leaned. Its beak was open, though the sculptor had meant it closed, because the wax had slumped while they were arguing with themselves about the eye."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the ugliest thing they had ever made, and they loved it the way you love a dog that bites."
+  },
+  {
+   "t": "narrate",
+   "text": "“Can I see?” the boy said, from the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor thought about it. Then they lifted the oilcloth."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the gull for a long time. He didn’t laugh. They had braced for him to laugh, and he didn’t, and that was its own kind of hard."
+  },
+  {
+   "t": "narrate",
+   "text": "“I wouldn’t have done that,” he said at last, quietly. “The leg.”"
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "No. You wouldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’d have fixed the leg.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was quiet. Then he said, “What color is that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The sculptor looked. They hadn’t looked, really, at the patina. They had poured it so badly and in such a temper that they hadn’t noticed what the bronze had done as it cooled in the wet air. It had gone a color."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the brown of new bronze or the green of old."
+  },
+  {
+   "t": "narrate",
+   "text": "Down the pitted side, where the metal had gone in sluggish, it had flushed a kind of bruised violet, shot through with something gold, the color of the inside of your eyelids when you shut them facing the sun."
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "They took it down the hill that Tuesday, wrapped in a towel, and set it on Agnes Halvorsen’s kitchen table, and Agnes put on her glasses, and then took them off, and then went and stood in front of the chart on the wall over the sofa,"
+  },
+  {
+   "t": "narrate",
+   "text": "and went along it square by square with her finger, all sixteen rows, the way she had a thousand times, and came to the end, to Almost Dusk in the bottom right corner, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not on here,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She went along it again. The sculptor watched her do it. Her finger was shaking by the end."
+  },
+  {
+   "t": "narrate",
+   "text": "“It isn’t on here, Hill.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She named it that night."
+  },
+  {
+   "t": "narrate",
+   "text": "She painted a square of it, as near as she could get with her paints, which wasn’t very near, on a scrap of the old butcher paper, and pinned it to the wall beside the chart, outside the sixteen rows, in the white space past the corner, by itself."
+  },
+  {
+   "t": "narrate",
+   "text": "And she lettered a name underneath in her careful hand, and the sculptor watched her letter it, and has never been able to say what the name was. They saw it written. They remember the shape of her hand moving."
+  },
+  {
+   "t": "narrate",
+   "text": "But in the morning, when they looked, the ink had gone. Not faded."
+  },
+  {
+   "t": "narrate",
+   "text": "Gone, as if the paper had never been touched, and the little square of violet-gold sat beside the chart with nothing under it at all, and stayed that way for the rest of Agnes Halvorsen’s life."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch2_coil_b"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_3",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Not the walls. The gold on the walls was gold to her as it was gold to the people, warm, like seed. Not the masks, which were only paper and paint and glue and the smell of camphor."
+  },
+  {
+   "t": "narrate",
+   "text": "The people."
+  },
+  {
+   "t": "narrate",
+   "text": "From high up, over the avenue, in the long light before dark, every person in the parade had a faint mark on them in the color that has no name. A thread. A track."
+  },
+  {
+   "t": "narrate",
+   "text": "As if each of them had walked through something on the way here and carried a little of it on their feet."
+  },
+  {
+   "t": "narrate",
+   "text": "Most of the threads were short and ran back to houses in the barrios, to kitchens, to beds. Some ran back further, to the coast or the mountain or the bus station."
+  },
+  {
+   "t": "narrate",
+   "text": "A few ran back so far she could not see their ends, and those people walked a little differently, and looked up more."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_4"
+  }
+ ]
+}

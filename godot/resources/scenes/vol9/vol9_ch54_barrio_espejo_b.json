@@ -1,0 +1,236 @@
+{
+ "id": "vol9_ch54_barrio_espejo_b",
+ "vol": 9,
+ "chapter": 54,
+ "type": "chapter",
+ "title": "Barrio Espejo",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch54_barrio_espejo.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "First I took the girl back to her road."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe had been in the house since the night I walked her out of the clinic, sleeping in the room with the boxes, eating everything, asking about every photograph on every wall and getting Miriam to tell her the names of girls who are grandmothers now."
+  },
+  {
+   "t": "narrate",
+   "text": "All day she had been at the window. At five she put on her shoes without being told. She did not ask me to come."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the hall with her hands at her sides and waited, the way the children under the highway wait for a light to change, as if it were not up to her."
+  },
+  {
+   "t": "narrate",
+   "text": "I put on the scarf and the hat and the sunglasses, and carried the mask in a carrier bag, and we went out into the street."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the old walk. The stares. A man on a moped who wobbled and nearly went into a lamp post. A woman who pulled her son behind her skirt. A boy who laughed, and then stopped laughing, and then started to cry."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe walked beside me through all of it holding my hand, and did not look at any of them, and halfway down Calle Vidrio she said, without looking up, “They do it to Torso too. Not the same. But they do it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What does he do?”"
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "He looks back. Up. With his chin out. Like it’s their problem."
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of the on-ramp under La Costilla the dusk was coming down blue and the carnival lamps were coming on in strings along the avenue,"
+  },
+  {
+   "t": "narrate",
+   "text": "and an old woman was sitting on an upturned bucket with a pot on her knees and a small girl asleep against her side and a hammock strung between two pillars with something small and double in it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and up above us, very high, on the trunk of the fallen tree that leaned against the deck, there were children. Lupe let go of my hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Thank you for the bed,” she said. “And the eggs. And the stuff about the pageant girls. Tell Miriam I’ll come back and she can tell me the rest.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she looked up at my face, through the sunglasses, the way she looks at everything, as if it owed her money."
+  },
+  {
+   "t": "narrate",
+   "text": "“You should take those off,” she said. “It’s carnival. Nobody’s the worst thing in the street at carnival.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she ran. Arms out like a plane, across the swept ground toward the tree, and I heard them shout her name from the top of it, all of them, the way a flock calls."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood at the foot of the ramp for a long time. Then I took off the hat and the sunglasses and the scarf and folded them into the carrier bag, and took out the moon, and put it on."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "I walked to Barrio Espejo in the mask at dusk. I walked straight, not the long way. The streets were already full: it was Day 12, the eve, and the barrios were rehearsing. On every corner someone was trying on a face."
+  },
+  {
+   "t": "narrate",
+   "text": "A man with the head of a goat argued with his wife about the price of goat heads. Three girls in skeleton paint practiced a dance that was half cumbia and half a fit."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy with antlers sold me a lollipop, and I could not eat it, because of the mask, and I kept it."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody stared."
+  },
+  {
+   "t": "narrate",
+   "text": "I cannot tell you what that is like. Nobody can, who has not been stared at for four years. It is like putting down a suitcase you have carried so long you forgot it was not part of your arm."
+  },
+  {
+   "t": "narrate",
+   "text": "It is like the first breath after you come up from under a wave. The man with the goat’s head stepped aside for me on the pavement and said [i]buenas, Luna,[/i] and went on arguing, and I stood on the pavement shaking."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I turned into the glass street."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "There were a hundred of me."
+  },
+  {
+   "t": "narrate",
+   "text": "A hundred moons in a long black dress, walking toward me and away from me and beside me, small and large, bent where the glass was bent, cut in half where one pane met the next."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind them a hundred goat-men and skeleton girls and antlered boys, the whole carnival doubled and redoubled, the mountain upside down in the high windows, the sky going violet. And none of us was the most anything."
+  },
+  {
+   "t": "narrate",
+   "text": "We were the same as each other. We were all lies with faces on."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a billboard on the scaffold beside the clinic now, thirty meters high, that I have walked past with my eyes down since the day it went up. THE FACE OF THE NEW ROAD."
+  },
+  {
+   "t": "narrate",
+   "text": "A drawing of my face made from photographs, the way you would draw a saint, smiling at the traffic over a road that runs into a sun. Dr. Celestino chose the photographs himself, years ago, in the white room on the coast."
+  },
+  {
+   "t": "narrate",
+   "text": "He held my jaw in his hand and turned it a quarter inch toward the window, and a quarter inch back, and said [i]there,[/i] as if he were hanging a picture, and the man with the camera took it."
+  },
+  {
+   "t": "narrate",
+   "text": "I have thought, every time I passed under the scaffold, that it was the only mirror in the city I could not cover. In Barrio Espejo, in the moon, I thought of it and did not mind. Let them have that one."
+  },
+  {
+   "t": "narrate",
+   "text": "Here there were a hundred, and not one of them was smiling, because the moon does not smile. Its mouth is open on something it has decided not to say."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood in the middle of the street for a long time. The calm children of Barrio Espejo sat on their glass doorsteps and watched me, the way they watch everyone, without fear, because they have seen everything from every angle and nothing surprises them."
+  },
+  {
+   "t": "narrate",
+   "text": "The lamps came on."
+  },
+  {
+   "t": "narrate",
+   "text": "All down the glass street, one by one, the old iron lamps the rich man put in, and the light ran into the panes and doubled and doubled again until the street was lit from every side and from below, and I did what I have never done there."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood still. I did not blink."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind me in the glass, behind the moon, a little to the left, at the height of my heart, there was a girl."
+  },
+  {
+   "t": "narrate",
+   "text": "Nine years old. A sash across her chest that I could not read backward but did not need to. A face."
+  },
+  {
+   "t": "narrate",
+   "text": "The face I was born with, which I have not seen in four years, not since I turned the last photograph of it to the wall on my mother’s dresser, and which I would have told you I had forgotten. Round. Ordinary."
+  },
+  {
+   "t": "narrate",
+   "text": "A little gap between the front teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "She was looking at the back of my head with an expression I knew from the inside, the one you wear on a stage in the sand when a man in a white coat is applauding from the back row, slowly, as if he is measuring it."
+  },
+  {
+   "t": "narrate",
+   "text": "It is always someone you have buried. They are right about that."
+  },
+  {
+   "t": "narrate",
+   "text": "I did not turn round. You must not turn round. Everybody knows that."
+  },
+  {
+   "t": "narrate",
+   "text": "I looked at her in the glass for as long as she stayed, which was the time it takes a lamp to warm from orange to white, and then the light changed and she was not there, and there was only the moon, and a hundred moons, and the children on the doorsteps watching me."
+  },
+  {
+   "t": "narrate",
+   "text": "I said goodbye to her. Not out loud. You do not say things out loud in a mask; the mask hears them first."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I did the thing I came to do."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the mask off."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch54_barrio_espejo_c"
+  }
+ ]
+}

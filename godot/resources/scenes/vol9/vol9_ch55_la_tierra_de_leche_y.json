@@ -1,0 +1,230 @@
+{
+ "id": "vol9_ch55_la_tierra_de_leche_y",
+ "vol": 9,
+ "chapter": 55,
+ "type": "chapter",
+ "title": "La Tierra de Leche y Miel",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch55_la_tierra_de_leche.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "La Tierra de Leche y Miel",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The map, as of the night of Day 12. [i]The gap is crossed out.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Where it was, Torso has drawn a line straight on, all the way to the edge of the paper, and then over the edge onto the back, where the rules are, and then off the back too, onto his own wrist in gold paint.[/i] Under the line, in capitals: THIS WAY."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Day 12 on the deck was long and hot and hungry, and nobody slept, because those were the rules."
+  },
+  {
+   "t": "narrate",
+   "text": "You do not know a road until you have lived on one in the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "The concrete drank the morning and gave it back at noon so that you could not sit on it without a piece of cardboard, and the rebar at the broken edge got too hot to touch,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the only shade was under the crown of the fallen tree, where its leaves had gone brown and papery in four days and rattled when the wind came over, like a crowd that has heard a rumor."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew lay in the shade in a heap with their eyes open. Two watching. Two watching the watchers. The bird hopping from head to head."
+  },
+  {
+   "t": "narrate",
+   "text": "Food was a business, and Torso ran it the way he ran the corner by the money-changers."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary went down the trunk at nine with clean hands and a clean face, which took most of the water, and walked to the Plaza of the Liberators and sang for the tourists until his voice cracked, and came back at one with a bag of day-old bread and a story about a German woman who had cried."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón went down at ten and came back at two with a bunch of bananas that he said had fallen off a truck, and Torso did not ask which truck, because on the corner by the money-changers you learn early not to ask questions you already know the answer to."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli went down with her sister to Doña Ofelia’s stall and came back with mangoes and a message, which was that Ofelia would be at the foot of the ramp at dusk with Chispa and the black beans,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that if anyone up there ate anything a man in a pressed shirt gave them she would personally come up the tree, at her age, and throw them off it."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso divided it all. That was his job. Nobody had given it to him."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat on his board in the middle of the deck with the food in front of him and the crew around him and split it with his hands into fourteen piles and one small one, for the birds, and nobody argued, because in all the years under La Costilla nobody had ever once caught him taking more."
+  },
+  {
+   "t": "narrate",
+   "text": "They ate looking at the chair."
+  },
+  {
+   "t": "narrate",
+   "text": "It sat where it had sat since Day 10, on the far side of the gap, on the new section, facing them. In daylight it was smaller. It was a school chair."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the kind of chair Lupe had sat on until last year and the rest of them had seen through school windows, a plain wooden seat and four legs and a hole in the back for lifting, and there was nothing frightening about it at all, and nobody turned their back on it once all day."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The trucks came at four in the afternoon with the last section on their backs, Section 14, which the drawings call Leche y Miel because some engineer forty years ago thought he was funny, or thought he wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Fourteen children and two birds watched from the trunk of the fallen tree, keeping each other awake, as a crane lifted a slab of grey concrete the length of a bus into the sky and swung it, slowly, over the gap."
+  },
+  {
+   "t": "narrate",
+   "text": "The crane driver saw them."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso watched him see them: a man in a glass cab high on the yellow arm, with a towel round his neck and a saint swinging from his mirror, who looked up from his levers at the children in the tree and stopped the slab dead in the air with the whole weight of it swaying over the gap."
+  },
+  {
+   "t": "narrate",
+   "text": "For a long moment nothing moved. The men in orange shouted up at him. The men in pressed shirts looked at their watches."
+  },
+  {
+   "t": "narrate",
+   "text": "And the crane driver, still looking at the tree, lifted one hand off the levers and put a finger to his lips, the way you do to a child at a funeral,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then put the hand back and brought the slab down so slowly that it took a whole minute to travel the last meter, as if he were laying it on something asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "It came down with a sound like a door closing in a very large house."
+  },
+  {
+   "t": "narrate",
+   "text": "The men in orange checked it with levels. The men in pressed shirts checked the men in orange. Somebody from the consortium cut a strip of red tape and stuck it across the join and took a photograph of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they all got back in their trucks and drove away down the ramp, because the opening was tomorrow, and the minister would want to be the first."
+  },
+  {
+   "t": "narrate",
+   "text": "They left the chair."
+  },
+  {
+   "t": "narrate",
+   "text": "It was still there on the far side, on the new section, facing back toward the city. Plain wood, a school chair, the kind with a hole in the back for lifting. The men in orange had walked round it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not one of them had looked at it. Torso had watched them not look at it, the way people don’t look at Chupa, and he understood that it was not their chair to move."
+  },
+  {
+   "t": "narrate",
+   "text": "When they had gone the crane driver’s cab was empty, and on the guardrail at the near end of the new slab, where the gap had been, there was a paper bag with six bread rolls in it and a bottle of orange soda, still cold, with the cap loosened so a child could open it."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso divided it into fourteen pieces. He gave the birds the crumbs."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe says he was born on the board. She says it the way she says everything, as if she were there."
+  },
+  {
+   "t": "narrate",
+   "text": "He wasn’t born on it. He was five, or near it, when Don Plácido made it, the old man who fixed bicycles in the lean-to behind the fish market and slept under his own workbench with a cat called Herminia."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had been living then on a blanket by the market gate, moving by pulling himself along the ground on his forearms, and Don Plácido had watched him do that for a whole summer without saying anything,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then one morning had come out of his lean-to with a cupboard door sawn short and four wheels off a child’s roller skates screwed to the bottom of it and an old belt nailed across the top to hold him on."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It isn’t a gift,[/i] Don Plácido said. [i]Gifts make people owe. This is a loan. You bring it back every payday so I can see it’s still going.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "So Torso had brought it back. Every payday for four years."
+  },
+  {
+   "t": "narrate",
+   "text": "He would paddle into the lean-to and Don Plácido would turn the board over on his knees and spin each wheel with a thumb and listen to it, the way a doctor listens to a chest,"
+  },
+  {
+   "t": "narrate",
+   "text": "and put a drop of oil in the bearings from a can with a long thin spout, and turn it back over, and say [i]still going,[/i] and that was the whole visit."
+  },
+  {
+   "t": "narrate",
+   "text": "When the old man went back to his village up the mountain, he left the oil can on the workbench with Torso’s name scratched on it, which was the first time Torso had ever seen his name written down by somebody else."
+  },
+  {
+   "t": "narrate",
+   "text": "He still has the can. There is not much oil in it. He has been saving it for a road worth the bearings."
+  },
+  {
+   "t": "narrate",
+   "text": "He oiled the wheels at dusk, on the deck, with the last of it, one drop each, the way Don Plácido did, and spun them, and listened."
+  },
+  {
+   "t": "narrate",
+   "text": "Still going."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch55_la_tierra_de_leche_y_b"
+  }
+ ]
+}

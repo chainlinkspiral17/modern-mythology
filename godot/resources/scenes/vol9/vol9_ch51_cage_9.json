@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch51_cage_9",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "9.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Minister came at the eighth door."
+  },
+  {
+   "t": "narrate",
+   "text": "He came along the top of the market wall from the direction of Poblano, as he does every dawn, black with a white bib, tail straight up, inspecting. He had heard the finches go up. Every cat in the market had heard it."
+  },
+  {
+   "t": "narrate",
+   "text": "A cat can hear a cage door open from three streets away, the way a man can hear his own name."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on the Bird Seller’s awning, six feet above the young grey bird, and looked."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a story the cats tell, and the Minister knows all of it. In the story the cage door opens and the birds come out and the cat is waiting. That is how every story about cages ends, for a cat. The Minister had been waiting for this story his whole life."
+  },
+  {
+   "t": "narrate",
+   "text": "But the young grey bird did not stop. The ninth door, and a pair of finches. The tenth, and three canaries at once. The eleventh, and the toucan, beating heavy past the awning so close that the Minister flattened his ears."
+  },
+  {
+   "t": "narrate",
+   "text": "The air was full of birds going in every direction, up and over and away, yellow and green and red, more birds than there are in any story, and the Minister looked from one to another to another, and his head went left and right and left, and his tail began to twitch."
+  },
+  {
+   "t": "narrate",
+   "text": "A cat that cannot choose catches nothing. Every bird knows that. It is the only thing birds know about cats that cats do not know about themselves."
+  },
+  {
+   "t": "narrate",
+   "text": "So the Minister did not pounce. He sat on the awning and looked at the one door left, at the bottom, under four empty cages, where one small grey bird sat in an open doorway beside another small grey bird who would not come out."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a patient cat. He could wait for the one that stays."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_10"
+  }
+ ]
+}

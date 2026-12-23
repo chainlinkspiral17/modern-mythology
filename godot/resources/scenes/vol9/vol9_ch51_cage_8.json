@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch51_cage_8",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "8.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "She did not open her sister’s cage first. Her sister’s cage was at the bottom, under four others, and the young grey bird could not reach it. So she started at the top, and worked down, the way the city had been built, and the way it would come apart."
+  },
+  {
+   "t": "narrate",
+   "text": "The finches went first, in a burst, like a handful of thrown seeds. Then the canaries, yellow, shrieking, straight up into the pigeon-throat sky."
+  },
+  {
+   "t": "narrate",
+   "text": "A thrush that had not flown in a year and fell, and fluttered, and fell, and then caught the east wind under it and was gone. The parakeets in a green cloud that circled the gate twice, arguing."
+  },
+  {
+   "t": "narrate",
+   "text": "The toucan, who bit her, and then flew away in a straight heavy line toward the mountain as if it had always known where it was going and had only been waiting for a door."
+  },
+  {
+   "t": "narrate",
+   "text": "She opened eleven doors. Her beak bled at the corner. The Bird Seller turned over in his hammock and said a word in his sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "The twelfth door was her sister’s."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_9"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "vol9_ch38_road_through_the_green_b",
+ "vol": 9,
+ "chapter": 38,
+ "type": "chapter",
+ "title": "The Road Through the Green",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch38_road_through_the_green.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "When they came out on the far side, at dusk, on the edge of the valley, with the whole fevered city spread out below them in its bowl of lights, Timtam took the beer mat off the guitar case and found that the next line of the lyric had written itself while he was looking the other way."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]who pays for the seat, who pays for the road,\nwho pays for the friend when the friend’s in the hole,\nthe kid on the bumper don’t pay no fare,\nthe road that he’s looking for isn’t there.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He read it three times. It was in his handwriting. He did not remember holding the pen."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Isn’t there.[/i] He looked at the phone with its three pictures of red mud. He thought it might be the truest thing he had ever written, and the most wrong, and that the song would have to decide which."
+  },
+  {
+   "t": "narrate",
+   "text": "He called Stuttgart. Nobody answered. He called again."
+  },
+  {
+   "t": "narrate",
+   "text": "He called twelve times, all the way down the mountain and into the lit streets, and nobody answered, and he did not leave a message, not once, because every message he started in his head was the wrong one."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. I’m sorry about Los Caños.[/i] Wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. My mother says the shirts came back.[/i] Wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. There’s a road out here that isn’t there.[/i] Wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. You still owe me forty.[/i] True, and wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. I still owe you forty.[/i] True, and more wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s me. Pick up, you German idiot, the city’s gone mad and I’m coming home and I need to know you’re in it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "That one was right. He did not say it. He let it ring out, and called again, and let that ring out too."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the mountain the old road came out under the end of the closed highway, and there were men in orange there too, at a barrier, with torches,"
+  },
+  {
+   "t": "narrate",
+   "text": "turning the traffic back toward the city, and as La Tia came down the last bend toward them one of the men raised his torch and looked at the bus,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the letters as tall as a child along her side, RUTA 99, WE STOP ANYWHERE, and lowered the torch, and lifted the barrier without being asked, and stood back to let her through the way you stand back for a hearse."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya did not slow down."
+  },
+  {
+   "t": "narrate",
+   "text": "They came into the city at nine. The streets were full and silent."
+  },
+  {
+   "t": "narrate",
+   "text": "On Calle Vidrio his mother’s laundromat was lit and open, the only lit thing on the street, the machines going round and round in their windows like a row of moons,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his mother was standing in the doorway with a basket of folded sheets against her hip, watching the corner, the way she used to watch it on the nights his father drove the late run."
+  },
+  {
+   "t": "narrate",
+   "text": "When she saw the bus she did not wave either. She put the basket down on the step, very carefully, the way you put down something you have been carrying for a long time, and went in to put the kettle on."
+  },
+  {
+   "t": "narrate",
+   "text": "The bird with the three rising notes had stopped following them somewhere in the green."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch39_second_doll"
+  }
+ ]
+}

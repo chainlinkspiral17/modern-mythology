@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch33_tree_comes_down_8",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "8.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Gris fell."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole tree was falling now, slowly, with a sound like the city clearing its throat, and Gris fell beside it, faster than it, out of its shadow, and the air did a thing it had never done before. It held her."
+  },
+  {
+   "t": "narrate",
+   "text": "It came up under her like a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Her wings, which had only ever been arms for an argument, opened, and the ultraviolet patterns of the canopy, the paths that the older birds flew and that only birds can see, lit up around her like streets."
+  },
+  {
+   "t": "narrate",
+   "text": "They were not where she had thought they would be. She had always thought they were up in the canopy, in the high branches, where the older birds went. They were everywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "They ran down the hill in long bright threads like water finding its way. They ran along the fence, and through it, as if the diamonds of wire were nothing, which to a road in the air they were."
+  },
+  {
+   "t": "narrate",
+   "text": "They ran down toward the valley and the roofs and the smoke and the sea of lights going out in the dawn, and out over the end of the broken highway, and on,"
+  },
+  {
+   "t": "narrate",
+   "text": "across the empty gap where nothing was built yet, as if the road of the air had been finished a long time ago and only the road of the ground was late."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_9"
+  }
+ ]
+}

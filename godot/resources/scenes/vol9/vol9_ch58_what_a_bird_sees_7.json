@@ -1,0 +1,104 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_7",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Six of the threads were different."
+  },
+  {
+   "t": "narrate",
+   "text": "They were brighter, and they went the same way. Not back. Forward."
+  },
+  {
+   "t": "narrate",
+   "text": "Each one ran out of a person in the crowd and up the avenue toward the on-ramp and onto the new road and along it, past the ribbon, past the place where the chair had been, all the way up toward the mountain and the tunnel and the blue country beyond, where they went too far to follow."
+  },
+  {
+   "t": "narrate",
+   "text": "She found them one at a time, circling."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy, far up the road at the end of the empty deck, waiting with the crew around him. His thread started in his palm, where the wrapper was."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew’s threads were short and many and all tied to each other in a great untidy knot, and the knot was tied in turn to an old woman sitting at the foot of the ramp with a pot on her knees, so that if any one child ran, the whole knot moved, and the old woman felt it."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy’s thread came out of that knot and went on alone up the road. It did not pull free. It went on, and the knot let it."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the face, walking slowly up the avenue with the blind woman on her arm. Her thread started at her mouth, which was moving, describing."
+  },
+  {
+   "t": "narrate",
+   "text": "The blind woman. Her thread was very old and grey and had been lying on the ground for a long time, and tonight it had lifted, and was trembling."
+  },
+  {
+   "t": "narrate",
+   "text": "The delivery boy in the apron, inside a ring of people, talking at a black box with one glass eye. His thread was knotted in two places and in each knot was a scale."
+  },
+  {
+   "t": "narrate",
+   "text": "The painter on the truck, singing. His thread and the delivery boy’s thread crossed over and under each other the whole length of the road, like two vines that have grown up the same pillar."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman on the roof with the camera. Her thread did not start in her. It started in the camera, and went from the camera into her, and from her up the road."
+  },
+  {
+   "t": "narrate",
+   "text": "And from the camera a second thread ran the other way, very faint, not up the road at all but down into the roof itself, into the tar, into some older afternoon underneath this one, where it ended at the place where another woman had once stood, holding the same camera still."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside her, in a folding chair, sat an old man whose thread did not go up the road."
+  },
+  {
+   "t": "narrate",
+   "text": "It ran the other way, a long way, over the mountain and the sea to some grey place where it had rained on it for years, and from there back here, to this roof,"
+  },
+  {
+   "t": "narrate",
+   "text": "and here it stopped and wound round and round on itself in a tight neat coil, like thread on a spool that a careful person has put away in a drawer until it is wanted. It was not bright. It was not dim."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the color of a thing that has made up its mind to stay."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_8"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch51_cage_11",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "11.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "They went up together, the two of them, straight up, the way the canaries had gone, and the Minister jumped."
+  },
+  {
+   "t": "narrate",
+   "text": "He was too late by the length of a tail."
+  },
+  {
+   "t": "narrate",
+   "text": "He came off the awning at the open doorway where they had been sitting, the bottom one, the one that had been her sister’s, and his head went through it, and his shoulders, and a cat is a liquid when it wants to be,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the rest of him went through after, and he landed inside, in the seed husks, and the little wire door swung shut behind him and the little wire hook dropped into its little wire loop."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird looked down from the gutter of the fishmonger’s roof. Her sister looked down beside her."
+  },
+  {
+   "t": "narrate",
+   "text": "The Minister looked up at them through the bars. Then he licked one paw, slowly, and washed his face with it, as if this were exactly where he had meant to be, and as if a cage were a very good place for a cat to sit and think about the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "The hook would come undone in time. Hooks do, when a cat leans on them."
+  },
+  {
+   "t": "narrate",
+   "text": "But not before the first stallholders had come round the corner and seen the Minister in the bird cage, washing, and laughed until they had to sit down, and the Minister would never again walk the top of that wall with his tail quite so straight."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_12"
+  }
+ ]
+}

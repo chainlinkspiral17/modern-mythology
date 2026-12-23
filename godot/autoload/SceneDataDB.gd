@@ -82,7 +82,8 @@ func get_next_scene_id(scene_id: String) -> String:
 	# UIs need to be brought up to 5-7 standard"): vols 1-4 used to stop at
 	# their last scene and drop to the menu; now every volume runs into the
 	# next, as 5 -> 6 -> 7 always did.
-	var flow_vols: Array[String] = ["1", "2", "3", "4", "5", "6", "7"]
+	# (2026-12-23) SCUMM and Por Puesto follow on, draft 1 of their text.
+	var flow_vols: Array[String] = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
 	for vi in range(flow_vols.size()):
 		var vk: String = flow_vols[vi]
 		if not _vol_index.has(vk):
