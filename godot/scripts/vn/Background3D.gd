@@ -11138,7 +11138,21 @@ func load_location(preset_id: String) -> bool:
 		last_load_error = "unknown preset"
 		_unload_for_missing(preset_id, "unknown preset")
 		return false
-	var spec: Dictionary = CAMERA_PRESETS[preset_id]
+	return load_spec(preset_id, CAMERA_PRESETS[preset_id])
+
+
+# (2026-12-23) THE GAUNTLET'S ROOMS IN THE VN'S LOOK. A spec shaped like a
+# CAMERA_PRESETS entry ({scene, requires_glb, suppress_input, env, strip,
+# recolor, style_pack, camera_*}) loads through every pass load_location
+# runs (glass, hero art, void, rain, water, surface kit, preset env, the
+# locale's PostProcess), so a room with no VN preset still reads like the
+# VN. preset_id names it for the per-preset lights and markers; an id that
+# isn't a CAMERA_PRESETS key keeps only the set's untagged lights.
+func load_spec(preset_id: String, spec: Dictionary) -> bool:
+	_ensure_nodes()
+	_pending_preset = ""
+	if preset_id == _loaded_preset and _location_instance != null:
+		return true
 	# Pre-check the required GLB BEFORE asking Godot to parse the
 	# .tscn — locale .glb files are build artifacts (not committed),
 	# so a fresh checkout that hasn't run the Blender builders yet
@@ -11484,7 +11498,19 @@ func get_viewport_texture() -> Texture2D:
 # was loaded once via load_location("diner_interior"), then this
 # method gets called per space change without re-instantiating
 # anything.
+# A host that loads a set before this node enters the tree (the gauntlet
+# builds its board inside its own _ready) gets the @onready nodes now.
+func _ensure_nodes() -> void:
+	if _viewport == null:
+		_viewport = get_node_or_null("SubViewport") as SubViewport
+	if _anchor == null:
+		_anchor = get_node_or_null("SubViewport/LocationAnchor") as Node3D
+	if _camera == null:
+		_camera = get_node_or_null("SubViewport/Camera3D") as Camera3D
+
+
 func set_camera_vantage(origin: Vector3, rotation: Vector3, fov: float) -> void:
+	_ensure_nodes()
 	if _camera == null or not is_instance_valid(_camera):
 		return
 	_stop_camera_track()
@@ -11546,6 +11572,7 @@ func _start_camera_track(spec: Dictionary) -> void:
 # "vn_shot"; VnDirector cuts the SubViewport camera between them.
 
 func get_camera() -> Camera3D:
+	_ensure_nodes()
 	return _camera
 
 

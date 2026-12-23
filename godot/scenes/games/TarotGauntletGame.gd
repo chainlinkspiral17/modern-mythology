@@ -924,17 +924,45 @@ func _art_path_visitor_face(vid: String) -> String:
 # Deterministic by vid → the same visitor always wears the same face.
 const _VISITOR_BUST := preload("res://scripts/vn/VnBustPortrait.gd")
 func _visitor_face_texture(vid: String) -> Texture2D:
+	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var png: Texture2D = _load_texture_silent(_art_path_visitor_face(vid))
 	if png != null:
+		# the VN's order: a character's 3D model comes before any 2D art
+		# (CharLayer PRIORITY 1); the painted face shows until it renders
+		if not bool(vdef.get("stationary", false)):
+			var p3png: Texture2D = _portraits().texture_for(vid, vdef, png)
+			if p3png != null:
+				return p3png
 		return png
-	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var accent: Color = Color(String(vdef.get("accent", "#c8a268")))
 	# A thing (a letter, a dish, a phone on the bar) wears a card face,
 	# not a human bust.
 	if bool(vdef.get("stationary", false)):
 		return _object_card_icon(vid, accent)
 	var mood: String = String(vdef.get("mood", "neutral"))
-	return _VISITOR_BUST.texture(vid, mood, accent, "open", _derive_visitor_look(vid, vdef))
+	var bust: Texture2D = _VISITOR_BUST.texture(vid, mood, accent, "open", _derive_visitor_look(vid, vdef))
+	# (2026-12-23) the visual novel's 3D face when the character has a
+	# model: the VN's Portrait3D renders it once, into this same texture
+	var p3: Texture2D = _portraits().texture_for(vid, vdef, bust)
+	return p3 if p3 != null else bust
+
+
+const _PORTRAITS_SCRIPT := preload("res://scenes/games/GauntletPortraits.gd")
+const _SLOTS_SCRIPT := preload("res://scenes/games/GauntletCastSlots.gd")
+var _fp_slots: Control = null
+func _fp_slots_node() -> Control:
+	if _fp_slots == null or not is_instance_valid(_fp_slots) or _fp_slots.get_parent() != _board_content:
+		_fp_slots = _SLOTS_SCRIPT.new()
+		_fp_slots.name = "fp_cast_slots"
+		_board_content.add_child(_fp_slots)
+	return _fp_slots
+var _portraits_node: Node = null
+func _portraits() -> Node:
+	if _portraits_node == null or not is_instance_valid(_portraits_node):
+		_portraits_node = _PORTRAITS_SCRIPT.new()
+		_portraits_node.name = "gauntlet_portraits"
+		add_child(_portraits_node)
+	return _portraits_node
 
 
 # A small upright card in the visitor's accent colour with a diamond pip:
@@ -3927,11 +3955,20 @@ func _ensure_subviewport_environment(vp: SubViewport, locale_root: Node) -> void
 
 
 const _BACKGROUND_3D_SCENE = preload("res://scenes/vn/Background3D.tscn")
-const _LOCATION_TO_BG_PRESET := {
+const _BG3D_SCENE := preload("res://scenes/vn/Background3D.tscn")
+# Gauntlet location → the visual novel's Background3D preset for the same
+# set (its env, lights and markers). A location not listed loads its own
+# scene through the same Background3D passes (load_spec).
+const _LOCATION_VN_PRESET := {
 	"dambrosios":         "diner_interior",
-	"cathedral_of_rust":  "diner_interior",       # TODO add cathedral preset
-	"bungalow":           "diner_interior",       # TODO add bungalow preset
-	"riverboat_interior": "diner_interior",       # TODO add riverboat preset
+	"cathedral":          "cathedral_interior",
+	"elicia_bungalow":    "bungalow_interior",
+	"riverboat_interior": "riverboat_interior",
+	"roadside_chapel":    "chapel_exterior",
+	"carnival_lot":       "carnival_lot",
+	"courthouse_chamber": "courthouse_chamber",
+	"parish_cemetery":    "parish_cemetery",
+	"simon_apartment":    "simon_apartment",
 }
 var _gauntlet_bg3d: Node = null   # cached Background3D instance
 
@@ -3980,7 +4017,7 @@ func _render_fp_3d(cam_spec: Dictionary, standalone_scene) -> void:
 			var cnm: String = c.name
 			if cnm == "player_meeple" or cnm.begins_with("visitor_") or cnm.begins_with("threat_"):
 				continue
-			if c == _cached_fp_vc:
+			if c == _cached_fp_vc or c == _fp_slots:
 				continue
 			c.queue_free()
 
@@ -4003,7 +4040,10 @@ func _render_fp_3d(cam_spec: Dictionary, standalone_scene) -> void:
 func _update_fp_cast(cam_spec: Dictionary) -> void:
 	if _fp_cast == null or not is_instance_valid(_fp_cast):
 		return
-	var entries: Array = []
+	# (2026-12-23) the visual novel's way: the room is the set, and the
+	# people stand over it as Portrait3D busts (GauntletCastSlots); no
+	# bodies in the 3D room. The cast node keeps only the held prop.
+	var slot_entries: Array = []
 	for vid: String in _visitors_state:
 		var st: Dictionary = _visitors_state[vid]
 		if not st.get("arrived", false) or st.get("consumed", false):
@@ -4015,18 +4055,21 @@ func _update_fp_cast(cam_spec: Dictionary) -> void:
 			continue
 		if not _fp_cast_faces.has(vid):
 			_fp_cast_faces[vid] = _visitor_face_texture(vid)
-		var remote: bool = _CAST_SCRIPT.is_remote(vid, vd)
-		entries.append({
+		slot_entries.append({
 			"vid": vid,
-			"hero": "" if remote else _fp_cast.hero_path_for(vid, vd),
+			"glb": _PORTRAITS_SCRIPT.glb_for(vid, vd),
 			"face": _fp_cast_faces[vid],
 			"connected": bool(st.get("connected", false)),
-			"remote": remote,
+			"remote": _CAST_SCRIPT.is_remote(vid, vd),
 		})
+	# unconnected first: the person the turn is about
+	slot_entries.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
+		return (not bool(a["connected"])) and bool(b["connected"]))
+	_fp_slots_node().sync(slot_entries)
 	var fh: float = NAN
 	if cam_spec.has("floor_y"):
 		fh = float(cam_spec["floor_y"])
-	_fp_cast.sync(_cached_fp_cam, entries, fh)
+	_fp_cast.sync(_cached_fp_cam, [], fh)
 	_fp_cast.sync_held_prop(_cached_fp_cam, _held_prop_path())
 
 
@@ -4155,57 +4198,70 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 	floor_rect.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	floor_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_board_content.add_child(floor_rect)
-	# SubViewportContainer + SubViewport
-	var vc := SubViewportContainer.new()
-	vc.name = "fp_3d_container"
-	vc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	vc.stretch = true
-	vc.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_board_content.add_child(vc)
-	var vp := SubViewport.new()
-	vp.name = "fp_viewport"
-	vp.own_world_3d = (standalone_scene != null)
-	# Fixed 1280×720 internal render size — matches Background3D.tscn
-	# exactly (the only proven-working SubViewport pipeline in this
-	# project). Letting stretch=true auto-size against the gauntlet
-	# panel's potentially-zero-initial layout was producing 0×0
-	# SubViewports → no first render, then gray cached texture
-	# committed BEFORE the panel laid out. Fixed size dodges that
-	# whole race.
-	vp.size = Vector2i(1280, 720)
-	vp.handle_input_locally = true
-	vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
-	vc.add_child(vp)
-	# stretch_shrink ensures the SubViewport texture scales down to
-	# the container size on display — combined with the fixed
-	# internal size, we always render at 1280×720 and downscale to
-	# whatever the panel ends up being.
-	vc.stretch_shrink = 1
-	# Standalone mode — load the locale into the SubViewport's own world
+	var vc: SubViewportContainer = null
+	var vp: SubViewport = null
+	var cam: Camera3D = null
+	# (2026-12-23, Andy: "Use the most up to date versions of scenes and
+	# backgrounds from the visual novel") STANDALONE rooms load through the
+	# VN's own Background3D: the VN's preset for the place where it has one
+	# (its env, lights, hero art, surface kit, glass, water, rain, the
+	# locale's PostProcess mood), else the room's scene through the same
+	# passes. One pipeline, one look.
 	if standalone_scene != null and standalone_scene != "":
-		var ps: PackedScene = load(standalone_scene) as PackedScene
-		if ps == null:
+		var bg: SubViewportContainer = _BG3D_SCENE.instantiate() as SubViewportContainer
+		bg.name = "fp_3d_container"
+		bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_board_content.add_child(bg)
+		bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		var ok: bool = false
+		var preset: String = String(_LOCATION_VN_PRESET.get(_location_id, ""))
+		if preset != "":
+			ok = bool(bg.call("load_location", preset))
+		if not ok:
+			ok = bool(bg.call("load_spec", "gauntlet_" + _location_id,
+				{"scene": standalone_scene, "suppress_input": true}))
+		if not ok:
 			push_warning("[Gauntlet FP] Failed to load %s — falling back to top-down map" % standalone_scene)
-			vc.queue_free()
+			bg.queue_free()
 			_render_topdown_map()
 			return
-		var inst: Node = ps.instantiate()
-		_strip_locale_runtime_nodes(inst)
-		vp.add_child(inst)
-		print("[Gauntlet FP] cache built — loaded %s, %d nodes" %
-			[standalone_scene, _count_descendants(inst)])
-		_ensure_subviewport_environment(vp, inst)
+		vc = bg
+		vp = bg.get_node("SubViewport") as SubViewport
+		cam = bg.call("get_camera") as Camera3D
+		bg.call("set_camera_vantage", cam_spec.get("origin", Vector3.ZERO),
+			cam_spec.get("rotation", Vector3.ZERO), float(cam_spec.get("fov", 62.0)))
+		cam.near = 0.05
+		_gauntlet_bg3d = bg
 		_cached_fp_standalone_loaded = true
-	# Camera
-	var cam := Camera3D.new()
-	cam.name = "fp_camera"
-	cam.position = cam_spec.get("origin", Vector3.ZERO)
-	cam.rotation = cam_spec.get("rotation", Vector3.ZERO)
-	cam.fov = float(cam_spec.get("fov", 62.0))
-	cam.near = 0.05
-	cam.far = 200.0
-	cam.current = true
-	vp.add_child(cam)
+		print("[Gauntlet FP] cache built — %s via the VN's Background3D (%s)" %
+			[standalone_scene, preset if preset != "" else "own scene"])
+	else:
+		# HOST mode: a SubViewport sharing the walkable locale's World3D.
+		vc = SubViewportContainer.new()
+		vc.name = "fp_3d_container"
+		vc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		vc.stretch = true
+		vc.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_board_content.add_child(vc)
+		vp = SubViewport.new()
+		vp.name = "fp_viewport"
+		vp.own_world_3d = false
+		# Fixed 1280×720 internal render size (a 0×0 first layout gave a
+		# grey first frame).
+		vp.size = Vector2i(1280, 720)
+		vp.handle_input_locally = true
+		vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+		vc.add_child(vp)
+		vc.stretch_shrink = 1
+		cam = Camera3D.new()
+		cam.name = "fp_camera"
+		cam.position = cam_spec.get("origin", Vector3.ZERO)
+		cam.rotation = cam_spec.get("rotation", Vector3.ZERO)
+		cam.fov = float(cam_spec.get("fov", 62.0))
+		cam.near = 0.05
+		cam.far = 200.0
+		cam.current = true
+		vp.add_child(cam)
 	# The cast — figures for the visitors at the player's space.
 	var cast: Node3D = _CAST_SCRIPT.new()
 	cast.name = "fp_cast"
@@ -4265,7 +4321,13 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 	var trip_l: Node = get_node_or_null("/root/TripSync")
 	if trip_l != null and trip_l.has_method("attach"):
 		add_to_group("trip_local")
-		trip_l.call("attach", vc)
+		var tm_v: Variant = trip_l.call("attach", vc)
+		# the VN's treatment of its 3D set: the trip paints under the
+		# painted pass and steps back over pictures (GameEngine._apply_bg_3d)
+		if tm_v is ShaderMaterial and "TRIP_PAINT_UNDER" in vc:
+			var tm: ShaderMaterial = tm_v as ShaderMaterial
+			tm.set_shader_parameter("paint_under", float(vc.get("TRIP_PAINT_UNDER")))
+			tm.set_shader_parameter("art_aware", true)
 	print("[Gauntlet FP] cache built — vp=%s container=%s" % [vp.size, vc.size])
 	# Warm the cache. First render after a cold build is reliably
 	# grey (locale _ready cascade still committing materials + light

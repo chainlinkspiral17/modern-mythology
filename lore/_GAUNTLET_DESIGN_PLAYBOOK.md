@@ -174,6 +174,28 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-23 (later) · the rooms and faces come from the visual novel
+
+- **Andy's call:** "Use the most up to date versions of scenes and
+  backgrounds from the visual novel" and "Portraits should be the 3D,
+  using the style of the visual novel as well."
+- **Rooms load through the VN's Background3D.** Where the VN has a preset
+  for the place (`_LOCATION_VN_PRESET`: diner, cathedral_interior,
+  bungalow_interior, riverboat_interior, chapel_exterior, carnival_lot,
+  courthouse_chamber, parish_cemetery, simon_apartment), the gauntlet
+  loads that preset, with its env, lights and post stack. Other rooms go
+  through `Background3D.load_spec()` with their own scene, so they still
+  get the VN's passes. The per-space `fp_cameras` retarget the same
+  camera. Fix a room's look in its VN preset, not in the gauntlet.
+- **Faces are VN portraits.** `GauntletPortraits.gd` renders each model
+  once per session with the VN's Portrait3D (one alive at a time) and
+  paints it into the texture the 2D face already fills; headless runs
+  keep the 2D face. `GauntletCastSlots.gd` stands up to two people at your
+  space as live Portrait3D busts over the room, the way the VN stages a
+  scene. A visitor with no model keeps their 2D face.
+- **Medium is tightened a little (Andy's call):** the bot now peaks near
+  45% on medium, 31% on easy and 59% on hard.
+
 ### 2026-12-23 · the bot plays to win, and "hard" gets measured
 
 - **The bot is the difficulty gauge.** `GauntletPlaytest --runs 3 --seed 1`
