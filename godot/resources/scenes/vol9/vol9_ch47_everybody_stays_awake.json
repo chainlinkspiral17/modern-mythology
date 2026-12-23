@@ -67,12 +67,16 @@
    "text": "At first light Torso held out his hand, flat, with a crumb of arepa on it from his pocket, and she came and sat on his wrist, and her claws pricked him through the strap."
   },
   {
-   "t": "narrate",
-   "text": "“I need you to find them,” he said. “The ones who were under the highway with me. Pelón and Yoli and the Canary and the little ones. They’re all over now. They ran when the trucks came. Some of them are on the rooftops."
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "I need you to find them. The ones who were under the highway with me. Pelón and Yoli and the Canary and the little ones. They’re all over now. They ran when the trucks came. Some of them are on the rooftops."
   },
   {
-   "t": "narrate",
-   "text": "Some are in the market. You fly better than you did. Go and sing that song at them.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "Some are in the market. You fly better than you did. Go and sing that song at them."
   },
   {
    "t": "narrate",
@@ -235,7 +239,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "What girl?"
   },
   {
@@ -243,20 +247,36 @@
    "text": "The boy looked at him. He had very large eyes in a thin face and the bracelet still on his wrist, a plastic one with a number on it, which he kept turning round and round with his other hand."
   },
   {
-   "t": "narrate",
-   "text": "“Tall,” he said. “Too long for the cot. Her arm hung down.”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Tall. Too long for the cot. Her arm hung down."
   },
   {
    "t": "narrate",
    "text": "Torso did not say anything for a while. Lupe’s arm always hung down. She slept like that under La Costilla, with her arm off the crate and her fingers on the concrete, as if she were keeping a hand on the ground in case it went somewhere."
   },
   {
-   "t": "narrate",
-   "text": "“Who took her?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "worried",
+   "text": "Who took her?"
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "worried",
+   "text": "I don’t know. I only saw her face. The lady’s."
   },
   {
    "t": "narrate",
-   "text": "“I don’t know,” said the boy. “I only saw her face. The lady’s.” He turned the bracelet. “I’m not going to tell you about it.”"
+   "text": "He turned the bracelet."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "serious",
+   "text": "I’m not going to tell you about it."
   },
   {
    "t": "narrate",

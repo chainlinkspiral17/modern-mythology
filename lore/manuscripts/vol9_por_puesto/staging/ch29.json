@@ -1,0 +1,60 @@
+{
+ "He’s in the mountains.|He notices from the mountains, said Nena. That boy notices f": [
+  [
+   "say",
+   "Nena",
+   "He notices from the mountains. That boy notices from the moon.",
+   "warm"
+  ]
+ ],
+ "I know.|The sisters are speaking to each other. Two of them. In numb": [
+  [
+   "say",
+   "Nena",
+   "The sisters are speaking to each other. Two of them. In numbers, but still.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took a cloth off her shoulder and wiped the steel where the man had put his hands, slowly, all of it, and then looked at the cloth as if she expected to find something on it, and threw it in the bin."
+  ],
+  [
+   "say",
+   "Nena",
+   "I don’t want to know. Keep the apron. Bring it back clean. He’ll notice.",
+   "serious"
+  ]
+ ],
+ "One of them asked Nena the price of an a|He’s new, Nena said. He’s terrible. You want cheese?": [
+  [
+   "say",
+   "Nena",
+   "He’s new. He’s terrible. You want cheese?",
+   "neutral"
+  ]
+ ],
+ "Stuttgart kept scraping the grill until |Your father’s flooded the whole row, she said. Abelardo’s ic": [
+  [
+   "say",
+   "Nena",
+   "Your father’s flooded the whole row. Abelardo’s ice is floating.",
+   "neutral"
+  ]
+ ],
+ "The sisters are speaking to each other. |He’s in the mountains.": [
+  [
+   "say",
+   "Stuttgart",
+   "He’s in the mountains.",
+   "neutral"
+  ]
+ ],
+ "Your father’s flooded the whole row, she|I know.": [
+  [
+   "say",
+   "Stuttgart",
+   "I know.",
+   "neutral"
+  ]
+ ]
+}

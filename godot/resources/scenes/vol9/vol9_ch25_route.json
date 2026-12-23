@@ -47,8 +47,10 @@
    "text": "“It’s a street,” I say."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t be lazy. You have a voice. Use it.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Don’t be lazy. You have a voice. Use it."
   },
   {
    "t": "narrate",
@@ -59,16 +61,30 @@
    "text": "The empty plinths where the old statues stood before they were taken down and not replaced. A man on a ladder painting a lamppost green. Pigeons. A dog asleep in the exact middle of the road while the traffic goes around it."
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Red and gold. It used to be green and white. Then one year it was red and gold, and nobody voted for it, and nobody asked, and it’s been red and gold ever since."
+  },
+  {
    "t": "narrate",
-   "text": "“Red and gold,” says Miriam. “It used to be green and white. Then one year it was red and gold, and nobody voted for it, and nobody asked, and it’s been red and gold ever since.” She tilts her head. “What are the plinths like?”"
+   "text": "She tilts her head."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "What are the plinths like?"
   },
   {
    "t": "narrate",
    "text": "“Empty.”"
   },
   {
-   "t": "narrate",
-   "text": "“I know they’re empty. What are they like?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I know they’re empty. What are they like?"
   },
   {
    "t": "narrate",
@@ -115,16 +131,30 @@
    "text": "For four years the only touch my face has had that was not my own has been Miriam’s, at the kitchen table, every morning, and she touches it as if it were any face. As if it were a map of somewhere she used to live."
   },
   {
-   "t": "narrate",
-   "text": "“You’re tired,” she said this morning. “The left side’s tired. You were thinking all night with the left side.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You’re tired. The left side’s tired. You were thinking all night with the left side."
   },
   {
    "t": "narrate",
    "text": "“I didn’t sleep.”"
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I know. I heard you walk past the hall mirror at three."
+  },
+  {
    "t": "narrate",
-   "text": "“I know. I heard you walk past the hall mirror at three.” Her thumbs rested on my cheekbones. “The pillowcase came off it in the night. Did you know?”"
+   "text": "Her thumbs rested on my cheekbones."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "The pillowcase came off it in the night. Did you know?"
   },
   {
    "t": "narrate",
@@ -149,8 +179,14 @@
    "text": "“No.”"
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "One day you will."
+  },
+  {
    "t": "narrate",
-   "text": "“One day you will,” she said, and let go of my face, and asked for more sugar."
+   "text": "She let go of my face, and asked for more sugar."
   },
   {
    "t": "interlude",
@@ -183,16 +219,24 @@
    "text": "Miriam feels it through my arm."
   },
   {
-   "t": "narrate",
-   "text": "“What?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "What?"
   },
   {
    "t": "narrate",
    "text": "“Nothing. A window.”"
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Ah."
+  },
+  {
    "t": "narrate",
-   "text": "“Ah,” says Miriam, and does not say anything else, and walks a little faster, which is how I know she understands."
+   "text": "She does not say anything else, and walks a little faster, which is how I know she understands."
   },
   {
    "t": "narrate",

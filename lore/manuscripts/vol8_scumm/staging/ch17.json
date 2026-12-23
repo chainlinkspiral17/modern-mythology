@@ -1,0 +1,618 @@
+{
+ "Are you the owner?|Ines thought about it. No, she said. He sent me.": [
+  [
+   "narrate",
+   "Ines thought about it."
+  ],
+  [
+   "say",
+   "Ines",
+   "No. He sent me.",
+   "neutral"
+  ]
+ ],
+ "Emil didn’t say anything. He was a Raven|I keep thinking about the woman with the lamp, Ines said. Ma": [
+  [
+   "say",
+   "Ines",
+   "I keep thinking about the woman with the lamp. Marta. Your mother told me. I keep thinking about her going in there every night for nineteen years. And her lamp still going. I could stop it, you know. I found it in the notebook. It’s three lines. I could stop it in a minute.",
+   "thinking"
+  ]
+ ],
+ "Emil looked up at the furnace. He looked|My grandfather said that, Emil said. Gregor. The foreman. My": [
+  [
+   "say",
+   "Emil",
+   "My grandfather said that. Gregor. The foreman. My father told me. He said when you reached for the work it was like reaching for a cup in the dark and finding the shelf.",
+   "thinking"
+  ]
+ ],
+ "He ducked back under the black cloth.|Hold still, he said from under it. Hold still, lady. I want ": [
+  [
+   "say",
+   "Vane",
+   "Hold still. Hold still, lady. I want you in front of the birds.",
+   "happy"
+  ]
+ ],
+ "He stopped giggling. For one moment the |I’m what he left on the step, Vane said. Every time he went.": [
+  [
+   "say",
+   "Vane",
+   "I’m what he left on the step. Every time he went. A little bit. Every night for six years. He’d sit down and he’d be so sad and then he’d go and there’d be a little bit of sad left on the step.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He looked at the stacks."
+  ],
+  [
+   "say",
+   "Vane",
+   "Most of them went down into the pit with the others. The last one didn’t. The last one just sat.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He shrugged his thin shoulders."
+  ],
+  [
+   "say",
+   "Vane",
+   "So I sat. For a long time. And then I got colors. And then I got up.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "His eyes started darting again, and the giggle came back, high, helpless."
+  ],
+  [
+   "say",
+   "Vane",
+   "And I’m not sad anymore! Isn’t that funny? I’m the only bit of him that isn’t.",
+   "happy"
+  ]
+ ],
+ "He thought about it. He looked at the ca|That’s not your name.": [
+  [
+   "say",
+   "Ines",
+   "That’s not your name.",
+   "serious"
+  ]
+ ],
+ "Her sister’s name was Graça. Ines had ne|She was seven, Ines said. I was twelve. It was a spring when": [
+  [
+   "say",
+   "Ines",
+   "She was seven. I was twelve. It was a spring when the river came up. The Taunton. We weren’t supposed to go near it. We went to see. She went too close. That’s all. That’s the whole story. It doesn’t take long.",
+   "sad"
+  ]
+ ],
+ "I don’t know, she said. I’ve never had t|The dead know, Emil said.": [
+  [
+   "say",
+   "Emil",
+   "The dead know.",
+   "serious"
+  ]
+ ],
+ "I keep thinking about the woman with the|Will you?": [
+  [
+   "say",
+   "Emil",
+   "Will you?",
+   "neutral"
+  ]
+ ],
+ "I know, said Ines.|Then who’ll do the work?": [
+  [
+   "say",
+   "Emil",
+   "Then who’ll do the work?",
+   "worried"
+  ]
+ ],
+ "I made this in a bad year, Dickens Dean |Left them how?": [
+  [
+   "say",
+   "Ines",
+   "Left them how?",
+   "neutral"
+  ]
+ ],
+ "Ines looked at the dark ceiling.|No, she said. My mother still sets a place. Did I tell you t": [
+  [
+   "say",
+   "Ines",
+   "No. My mother still sets a place. Did I tell you that? Every Easter. In Fall River. A plate, a glass. Twenty-six years.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She laughed, and it hurt."
+  ],
+  [
+   "say",
+   "Ines",
+   "I used to think it was the saddest thing in the world. Now I’m in here. Now I think it’s just what people do.",
+   "softening"
+  ]
+ ],
+ "Ines sat down on the steps of number two|Okay, she said, to nobody, the way Dean used to. Okay.": [
+  [
+   "say",
+   "Ines",
+   "Okay.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She said it to nobody, the way Dean used to."
+  ],
+  [
+   "say",
+   "Ines",
+   "Okay.",
+   "thinking"
+  ]
+ ],
+ "Ines turned the sleeve over. It was the |What’s it called?": [
+  [
+   "say",
+   "Ines",
+   "What’s it called?",
+   "neutral"
+  ]
+ ],
+ "Ines went in. She didn’t knock. Nobody i|Why didn’t he go? she said.": [
+  [
+   "say",
+   "Ines",
+   "Why didn’t he go?",
+   "surprised"
+  ]
+ ],
+ "I’m Emil, he said. Katarin’s son. She sa|I’m looking for the inside, Ines said.": [
+  [
+   "say",
+   "Ines",
+   "I’m looking for the inside.",
+   "neutral"
+  ]
+ ],
+ "I’m looking for the inside, Ines said.|Of the furnace?": [
+  [
+   "say",
+   "Emil",
+   "Of the furnace?",
+   "thinking"
+  ]
+ ],
+ "I’m sorry, she said. Give me a second. H|I’m sorry, she said again. I’ve been away. I’ve been away a ": [
+  [
+   "say",
+   "Ines",
+   "I’m sorry. I’ve been away. I’ve been away a long time.",
+   "tired"
+  ]
+ ],
+ "Katarin Varga stood at number five with |Six hundred, she said. Seven hundred. Eight.": [
+  [
+   "say",
+   "Katarin",
+   "Six hundred. Seven hundred. Eight.",
+   "happy"
+  ]
+ ],
+ "Katarin looked up at her. She had stoppe|I don’t know, she said. He came in an hour ago. He sat down.": [
+  [
+   "say",
+   "Katarin",
+   "I don’t know. He came in an hour ago. He sat down. Mama went. I saw her go, she went with the others, she went in the river. She didn’t look back. He came home.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "She looked across the table at her father."
+  ],
+  [
+   "say",
+   "Katarin",
+   "He was the first. Maybe he wants to be the last.",
+   "softening"
+  ]
+ ],
+ "Katarin was quiet for a long time. Then |Zero.": [
+  [
+   "say",
+   "Katarin",
+   "Zero.",
+   "neutral"
+  ]
+ ],
+ "Left them how?|Without anything to do. He looked at the stick, not at her. ": [
+  [
+   "say",
+   "Dickens",
+   "Without anything to do.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked at the stick, not at her."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I went in every night for six years and then I couldn’t, and I stopped, and I never went back. I started it twenty-two years ago, out here. In there it’s been, I don’t know. A long time. It’s slow. It’s a slow one.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He rubbed his eyes."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I’ve had it in a drawer since 2011. I think about them every day.",
+   "tired"
+  ]
+ ],
+ "Ma’am?|I’m sorry, she said. Give me a second. Her voice was an old ": [
+  [
+   "say",
+   "Ines",
+   "I’m sorry. Give me a second.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "Her voice was an old woman’s voice. She heard it. She cleared her throat. She looked at the dark window, at her own reflection in it, a woman of forty-three with a face that had been seventy-five five minutes ago and a husband in the ground behind a water tower in a town that ran on the end of a gray stick in a drawer."
+  ]
+ ],
+ "My grandfather said that, Emil said. Gre|Yes, Ines said. That’s exactly it.": [
+  [
+   "say",
+   "Ines",
+   "Yes. That’s exactly it.",
+   "surprised"
+  ]
+ ],
+ "No, he agreed happily. And Ines isn’t yo|What are you? she said.": [
+  [
+   "say",
+   "Ines",
+   "What are you?",
+   "worried"
+  ]
+ ],
+ "Not the face from the drawer at the stud|Oh, he said. Oh, hi. You’re new. You’re so new. Look at you.": [
+  [
+   "say",
+   "Vane",
+   "Oh. Oh, hi. You’re new. You’re so new. Look at you.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He giggled."
+  ],
+  [
+   "say",
+   "Vane",
+   "Do you want to be in one? I’m getting the birds. They’re so good at night. Nobody ever looks up.",
+   "happy"
+  ]
+ ],
+ "Of the furnace?|Of all of it. She held up the notebook. It’s all outside. He": [
+  [
+   "say",
+   "Ines",
+   "Of all of it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She held up the notebook."
+  ],
+  [
+   "say",
+   "Ines",
+   "It’s all outside. He built all the outsides. The furnaces, the ladles, the rails, the pit. The molds. All of it, perfect. And then there’s nothing inside any of it. He never wrote what happens. He never wrote the work.",
+   "serious"
+  ]
+ ],
+ "Oh, he said. Oh, hi. You’re new. You’re |Who are you? said Ines.": [
+  [
+   "say",
+   "Ines",
+   "Who are you?",
+   "worried"
+  ]
+ ],
+ "She knew him from the photograph. Everyb|I made this in a bad year, Dickens Dean said. Two bad years.": [
+  [
+   "say",
+   "Dickens",
+   "I made this in a bad year. Two bad years. More. My dad was dying. I made it sitting in a hospital parking lot with the engine running.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He took his hand off the sleeve."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I left people in it.",
+   "sad"
+  ]
+ ],
+ "She looked at him. Nobody in Ravensway h|I don’t know, she said. I’ve never had to make the inside of": [
+  [
+   "say",
+   "Ines",
+   "I don’t know. I’ve never had to make the inside of something before. I always just fixed outsides.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She looked down at the notebook."
+  ],
+  [
+   "say",
+   "Ines",
+   "I don’t know what iron is. Not really. Not the way it would have to be, in here. I don’t know what it smells like when it pours. I don’t know how hot. I don’t know what the men did with their hands.",
+   "thinking"
+  ]
+ ],
+ "She looked at the men.|Come in, she said.": [
+  [
+   "say",
+   "Ines",
+   "Come in.",
+   "serious"
+  ]
+ ],
+ "She picked up the phone. It was the phar|Can you give me the number on the account? said the voice.": [
+  [
+   "say",
+   "The Voice",
+   "Can you give me the number on the account?",
+   "neutral"
+  ]
+ ],
+ "She pulled her arm out. A young man was |I’m Emil, he said. Katarin’s son. She said you’d be here.": [
+  [
+   "say",
+   "Emil",
+   "I’m Emil. Katarin’s son. She said you’d be here.",
+   "neutral"
+  ]
+ ],
+ "She sat in the dark with the phone to he|Ma’am?": [
+  [
+   "say",
+   "The Voice",
+   "Ma’am?",
+   "neutral"
+  ]
+ ],
+ "She stared at him.|They do it every night, he said. Look. And he lifted the bra": [
+  [
+   "say",
+   "Emil",
+   "They do it every night. Look.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "And he lifted the brass lamp and turned, and the light swung out across the floor, and there they were, the dead men of Ravensway, at their furnaces, on their rails, at the edges of the pit, their pale hands moving in the dark. Lifting nothing. Tipping nothing. Turning wheels that weren’t there. Ines had watched them for twenty nights as she’d have watched an animation loop with no asset attached, and written *fill behavior* in her notebook, and never once really looked."
+  ]
+ ],
+ "She walked on to number three. Ines walk|Who? said Ines.": [
+  [
+   "say",
+   "Ines",
+   "Who?",
+   "neutral"
+  ]
+ ],
+ "She was standing on the steps of number |What are you doing?": [
+  [
+   "say",
+   "Emil",
+   "What are you doing?",
+   "serious"
+  ]
+ ],
+ "That’s not your name.|No, he agreed happily. And Ines isn’t yours. Not in here. In": [
+  [
+   "say",
+   "Vane",
+   "No. And Ines isn’t yours. Not in here. In here you’re just the lady with the notebook.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "His eyes went to her coat pocket and back."
+  ],
+  [
+   "say",
+   "Vane",
+   "He’s got one too, you know. Had one. A little light one. Blue. He used to look at it and press it and go, Okay. Okay. That worked.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He did the voice exactly. It was Dean’s voice, Dean’s tired cracked midnight voice from every demo she’d ever sat in on, and Ines felt the fog go cold on the back of her neck."
+  ]
+ ],
+ "The dead are doing it.|The dead can’t lift anything, Emil said. You’ve seen. Their ": [
+  [
+   "say",
+   "Emil",
+   "The dead can’t lift anything. You’ve seen. Their hands go through.",
+   "worried"
+  ]
+ ],
+ "The dead can’t lift anything, Emil said.|I know, Ines said. That’s the last part. I’m still writing t": [
+  [
+   "say",
+   "Ines",
+   "I know. That’s the last part. I’m still writing the last part.",
+   "thinking"
+  ]
+ ],
+ "The ladle stopped over the pit. Emil and|Pour, Ines said.": [
+  [
+   "say",
+   "Ines",
+   "Pour.",
+   "serious"
+  ]
+ ],
+ "The old man looked down at her. He had b|Four, he said, to nobody. It sounded like a disappointment.": [
+  [
+   "say",
+   "Lutz",
+   "Four.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It sounded like a disappointment."
+  ]
+ ],
+ "The ore came on the rail line. She wrote|They won’t come in, Emil said. They’ve never come in. My gra": [
+  [
+   "say",
+   "Emil",
+   "They won’t come in. They’ve never come in. My grandfather opened it and stood there all night and they wouldn’t.",
+   "worried"
+  ]
+ ],
+ "Then who’ll do the work?|The dead are doing it.": [
+  [
+   "say",
+   "Ines",
+   "The dead are doing it.",
+   "neutral"
+  ]
+ ],
+ "They looked at each other. All around th|You came on the line, Katarin said. Lutz said. A woman on th": [
+  [
+   "say",
+   "Katarin",
+   "You came on the line. Lutz said. A woman on the stone car.",
+   "neutral"
+  ]
+ ],
+ "They won’t come in, Emil said. They’ve n|I know, said Ines.": [
+  [
+   "say",
+   "Ines",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "What’s it called?|Ravensway, he said. Play it at night. It’s darker at night. ": [
+  [
+   "say",
+   "Dickens",
+   "Ravensway. Play it at night. It’s darker at night. I mean the light’s better.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I don’t know what I mean. Play it at night.",
+   "tired"
+  ]
+ ],
+ "Who are you? said Ines.|He thought about it. He looked at the camera, at the wooden ": [
+  [
+   "narrate",
+   "He thought about it. He looked at the camera, at the wooden tripod, at a little brass plate screwed to one leg of it, and read off it, slowly."
+  ],
+  [
+   "say",
+   "Vane",
+   "Vane. That’s me. Like on a roof. Like a weathervane. I point wherever the wind’s going.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He giggled."
+  ],
+  [
+   "say",
+   "Vane",
+   "Professor Vane. That’s what they call me. Because of the camera. I’ve never taught anybody anything.",
+   "happy"
+  ]
+ ],
+ "Who? said Ines.|You’ll meet him, Katarin said. He likes new people.": [
+  [
+   "say",
+   "Katarin",
+   "You’ll meet him. He likes new people.",
+   "neutral"
+  ]
+ ],
+ "Why me?|Because you fix things, he said. I’ve watched you. You come ": [
+  [
+   "say",
+   "Dickens",
+   "Because you fix things. I’ve watched you. You come in on Monday and somebody’s level’s broken and you don’t make a speech about it. You just sit down and fix it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He tried to smile."
+  ],
+  [
+   "say",
+   "Dickens",
+   "And because you don’t need anything from them. I needed everything from them. I made them need me back. That’s what’s wrong with it.",
+   "sad"
+  ]
+ ],
+ "Without anything to do. He looked at the|Why me?": [
+  [
+   "say",
+   "Ines",
+   "Why me?",
+   "neutral"
+  ]
+ ],
+ "Yes, Ines said. That’s exactly it.|Can you put the cup on the shelf?": [
+  [
+   "say",
+   "Emil",
+   "Can you put the cup on the shelf?",
+   "neutral"
+  ]
+ ],
+ "Yes.|Are you the owner?": [
+  [
+   "say",
+   "Katarin",
+   "Are you the owner?",
+   "serious"
+  ]
+ ],
+ "You came on the line, Katarin said. Lutz|Yes.": [
+  [
+   "say",
+   "Ines",
+   "Yes.",
+   "neutral"
+  ]
+ ]
+}

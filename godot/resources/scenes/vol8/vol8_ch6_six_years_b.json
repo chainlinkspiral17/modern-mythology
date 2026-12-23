@@ -23,6 +23,94 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "We’re practicing, you know. Dying."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl stood in the middle of Front Street with the empty cup in her hand."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "He thought this would be a good place for it. Our friend. Safe. Somewhere you could try it and not stay tried. One of us is going to have to do it. Out there. For real. Pretty soon, I think. I think it’s me."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "Wagner thinks it’s him, he won’t say so. Jacob won’t talk about it at all, because of the boy."
+  },
+  {
+   "t": "narrate",
+   "text": "He put a dab of white in the corner of the window, where the light hit the glass."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "So we’re practicing. So it won’t be the first time. So we’ll know the way."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "How do you practice dying?"
+  },
+  {
+   "t": "narrate",
+   "text": "Faust turned around then, with the brush in his hand, and looked at her with his kind, tired, enormous face, and she saw that he was afraid. She had never seen it on him before. He was so busy talking that you never saw anything else."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "warm",
+   "text": "No spoilers."
+  },
+  {
+   "t": "narrate",
+   "text": "He smiled, and turned back to the canvas."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw them do it a week later."
+  },
+  {
+   "t": "narrate",
+   "text": "It was at dusk, the sky over the Theater going the color Miss Halvorsen’s chart used to call Almost Dusk, before the colors started going wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "She was walking home along the waterfront and she saw them out at the end of the pier, past the Gaunt Man’s shed, the three of them standing at the very end where the rail stopped, in their T-shirts, with the things over their ears."
+  },
+  {
+   "t": "narrate",
+   "text": "She had seen those before."
+  },
+  {
+   "t": "narrate",
+   "text": "They were small and black and they wore them all the time, and sometimes when she was close to Wagner she could hear a voice in his, very faint, tinny, a woman’s voice, saying things she couldn’t make out."
+  },
+  {
+   "t": "narrate",
+   "text": "They were holding hands. Faust in the middle. And as she watched, they stepped off."
+  },
+  {
+   "t": "narrate",
+   "text": "She ran. She was halfway down the pier before she knew she was running, and old Kelly Lund was up off her bench behind her shouting,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the Gaunt Man had come out of his shed and was standing at the rail looking down, and Pearl got to the end of the pier and looked over, and the water was black and moving and there was nothing on it. Nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a hand, not a head. The water closed over where they’d gone the way a door closes in a house where everybody’s asleep."
+  },
+  {
    "t": "narrate",
    "text": "She stood at the end of the pier and screamed Wagner’s name."
   },
@@ -47,16 +135,40 @@
    "text": "They swam in. They came up the ladder at the slip one after the other, streaming, and sat down on the planks with their backs against the pilings, and nobody said anything. Pearl stood over Wagner."
   },
   {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "worried",
+   "text": "What was it like."
+  },
+  {
    "t": "narrate",
-   "text": "“What was it like,” she said. Her voice was shaking. “What’s it like?”"
+   "text": "Her voice was shaking."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "worried",
+   "text": "What’s it like?"
   },
   {
    "t": "narrate",
    "text": "Wagner looked up at her. Water was running out of his ear from the black thing in it."
   },
   {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "tired",
+   "text": "It’s quiet. And then it isn’t."
+  },
+  {
    "t": "narrate",
-   "text": "“It’s quiet,” he said. “And then it isn’t.” He coughed. “And somebody says, [i]again.[/i]”"
+   "text": "He coughed."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "tired",
+   "text": "And somebody says, [i]again.[/i]"
   },
   {
    "t": "narrate",
@@ -79,24 +191,42 @@
    "text": "It came out of Wagner’s mouth, and Wagner’s face moved with it, but the face wasn’t his either, quite. Something behind it was turned toward Pearl, the way you turn toward a person in a dark room when you hear them wake."
   },
   {
-   "t": "narrate",
-   "text": "“Hello, honey,” said the voice."
+   "t": "say",
+   "char": "Joan",
+   "expr": "warm",
+   "text": "Hello, honey."
   },
   {
    "t": "narrate",
    "text": "Pearl lay very still."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t be scared,” the voice said. “I’m just riding along. I’m in all three of them. They have to share me. It’s not very comfortable, frankly, and the tall one never stops thinking, but it’s what we’ve got.”"
+   "t": "say",
+   "char": "Joan",
+   "expr": "warm",
+   "text": "Don’t be scared. I’m just riding along. I’m in all three of them. They have to share me. It’s not very comfortable, frankly, and the tall one never stops thinking, but it’s what we’ve got."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "worried",
+   "text": "Who are you?"
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "neutral",
+   "text": "Joan."
   },
   {
    "t": "narrate",
-   "text": "“Who are you?”"
+   "text": "A laugh."
   },
   {
-   "t": "narrate",
-   "text": "“Joan.” A laugh. “Just Joan. I’m the one who says [i]again.[/i]”"
+   "t": "say",
+   "char": "Joan",
+   "expr": "happy",
+   "text": "Just Joan. I’m the one who says [i]again.[/i]"
   },
   {
    "t": "narrate",
@@ -109,12 +239,20 @@
    "text": "Is this a dream?"
   },
   {
-   "t": "narrate",
-   "text": "“No,” said Joan, very gently. “This isn’t a dream, honey. I wish I could tell you it was. It’d be easier for everybody.” The face that was Wagner’s and wasn’t looked at her in the dark. “He loves you. You know that."
+   "t": "say",
+   "char": "Joan",
+   "expr": "softening",
+   "text": "No. This isn’t a dream, honey. I wish I could tell you it was. It’d be easier for everybody."
   },
   {
    "t": "narrate",
-   "text": "He’d never say it. He thinks he doesn’t get to.”"
+   "text": "The face that was Wagner’s and wasn’t looked at her in the dark."
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "softening",
+   "text": "He loves you. You know that. He’d never say it. He thinks he doesn’t get to."
   },
   {
    "t": "say",
@@ -123,16 +261,26 @@
    "text": "He doesn’t."
   },
   {
-   "t": "narrate",
-   "text": "“No,” said Joan. “Probably not.” A pause. “Listen. I’m going to tell you something, and you’re going to forget I told you, and then one day you’re going to remember. In the last year. When they carry her through."
+   "t": "say",
+   "char": "Joan",
+   "expr": "neutral",
+   "text": "No. Probably not."
   },
   {
    "t": "narrate",
-   "text": "When you hear the singing, don’t kneel. Whatever anybody else does. You stand up.”"
+   "text": "A pause."
   },
   {
-   "t": "narrate",
-   "text": "“Carry who?”"
+   "t": "say",
+   "char": "Joan",
+   "expr": "serious",
+   "text": "Listen. I’m going to tell you something, and you’re going to forget I told you, and then one day you’re going to remember. In the last year. When they carry her through. When you hear the singing, don’t kneel. Whatever anybody else does. You stand up."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Carry who?"
   },
   {
    "t": "narrate",
@@ -175,28 +323,50 @@
    "text": "Wagner knew it best. He sat in the window of the room above the diner every night for the first weeks with the boy asleep on his chest, looking out at the harbor, at the [i]Marit[/i] on her mooring, at the end of the pier where the fog came in."
   },
   {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Could I take him?"
+  },
+  {
    "t": "narrate",
-   "text": "“Could I take him?” he said to her once. Very quietly. Not to her, really. To the window. “If I carried him. Off the end of the pier. If I held on.”"
+   "text": "Very quietly. Not to her, really. To the window."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "If I carried him. Off the end of the pier. If I held on."
   },
   {
    "t": "narrate",
    "text": "Pearl was lying in the bed. She had been waiting for him to ask it for nine months."
   },
   {
-   "t": "narrate",
-   "text": "“What would happen?” she said."
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "What would happen?"
   },
   {
    "t": "narrate",
    "text": "Wagner was silent a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I asked him,” he said. “Our friend. Before we came. I asked what happens if you try to bring something out. Anything. A stone off the beach. He said you get to the end of the pier and you’re holding nothing."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "sad",
+   "text": "I asked him. Our friend. Before we came. I asked what happens if you try to bring something out. Anything. A stone off the beach. He said you get to the end of the pier and you’re holding nothing. Not that you dropped it. That you were never holding anything."
   },
   {
    "t": "narrate",
-   "text": "Not that you dropped it. That you were never holding anything.” He looked down at the boy asleep on his chest. “I couldn’t—I wouldn’t—Pearl, I wouldn’t find out. I wouldn’t try to find out.”"
+   "text": "He looked down at the boy asleep on his chest."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "sad",
+   "text": "I couldn’t—I wouldn’t—Pearl, I wouldn’t find out. I wouldn’t try to find out."
   },
   {
    "t": "say",
@@ -207,8 +377,8 @@
   {
    "t": "say",
    "char": "Wagner",
-   "expr": "neutral",
-   "text": "I’d be holding nothing. and I’d have been holding nothing the whole time."
+   "expr": "sad",
+   "text": "I’d be holding nothing, and I’d have been holding nothing the whole time."
   },
   {
    "t": "narrate",
@@ -299,25 +469,55 @@
    "text": "Then he gave him back to Pearl."
   },
   {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "You’re a better man than he is."
+  },
+  {
    "t": "narrate",
-   "text": "“You’re a better man than he is,” Pearl said. She didn’t know she was going to say it until she did. “Than your friend. You know that. You’re a better man than him. You never lied to anybody.”"
+   "text": "She didn’t know she was going to say it until she did."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Than your friend. You know that. You’re a better man than him. You never lied to anybody."
   },
   {
    "t": "narrate",
    "text": "Wagner shook his head."
   },
   {
-   "t": "narrate",
-   "text": "“I lied to her,” he said. “Just now. Every week.” He wiped his face with the back of his wrist. “I never said I was out with the boys and a girl at a diner, and the girl’s got my kid. I said I was keeping them out of trouble.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "hurt",
+   "text": "I lied to her. Just now. Every week."
   },
   {
    "t": "narrate",
-   "text": "He laughed, a terrible laugh. “Who was keeping me out of trouble, Pearl?”"
+   "text": "He wiped his face with the back of his wrist."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "hurt",
+   "text": "I never said I was out with the boys and a girl at a diner, and the girl’s got my kid. I said I was keeping them out of trouble."
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed, a terrible laugh."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "hurt",
+   "text": "Who was keeping me out of trouble, Pearl?"
   },
   {
    "t": "say",
    "char": "Pearl",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "Nobody. That was the trouble."
   },
   {

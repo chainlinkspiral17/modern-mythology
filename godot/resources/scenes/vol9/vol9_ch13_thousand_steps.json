@@ -51,17 +51,21 @@
    "text": "She sat on an upturned crate with the wrapper held up to the light between two fingers, the gold letters catching the sun, and she read it out again for the twins, who could not read and did not believe anyone who could."
   },
   {
-   "t": "narrate",
-   "text": "“[i]This ticket admits one. No expiry. Not transferable. Present at gate.[/i]”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "[i]This ticket admits one. No expiry. Not transferable. Present at gate.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“What’s transferable,” said one twin."
+   "t": "say",
+   "char": "The Twin",
+   "expr": "neutral",
+   "text": "What’s transferable."
   },
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "It means you can’t sell it."
   },
   {
@@ -105,8 +109,14 @@
    "text": "That’s not a vote."
   },
   {
+   "t": "say",
+   "char": "The Marías",
+   "expr": "neutral",
+   "text": "It’s better than a vote."
+  },
+  {
    "t": "narrate",
-   "text": "“It’s better than a vote,” said the Marías together, and went back to sleep against each other like a pair of shoes."
+   "text": "They went back to sleep against each other like a pair of shoes."
   },
   {
    "t": "narrate",
@@ -129,8 +139,10 @@
    "text": "Lupe looked at Chispa for a long time. Then she looked at Torso."
   },
   {
-   "t": "narrate",
-   "text": "“Where is it, then,” she said. “Your Land of Milk and Honey.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "Where is it, then. Your Land of Milk and Honey."
   },
   {
    "t": "narrate",
@@ -141,8 +153,10 @@
    "text": "Lupe gave the wrapper back. She did it slowly, the way Doña Ofelia gave back change when she thought you’d been rude, and when Torso took it she held on for one second longer than she needed to."
   },
   {
-   "t": "narrate",
-   "text": "“If you don’t find it by next payday,” she said, “we sell it.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "If you don’t find it by next payday, we sell it."
   },
   {
    "t": "narrate",
@@ -171,8 +185,20 @@
    "text": "and they were older than Torso and had legs and treated him the way big dogs treat a small one, which is to say with a mixture of contempt and wary respect. He showed them nothing. He asked a question, and nobody answered it."
   },
   {
+   "t": "say",
+   "char": "Flaco",
+   "expr": "cold",
+   "text": "Questions cost."
+  },
+  {
    "t": "narrate",
-   "text": "“Questions cost,” said the king of the plaza, a long boy called Flaco who was eighteen and had a moustache that he combed. He did not get off his board to say it. He did not need to. “What have you got?”"
+   "text": "The king of the plaza was a long boy called Flaco who was eighteen and had a moustache that he combed. He did not get off his board to say it. He did not need to."
+  },
+  {
+   "t": "say",
+   "char": "Flaco",
+   "expr": "cold",
+   "text": "What have you got?"
   },
   {
    "t": "narrate",
@@ -193,8 +219,8 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
-   "text": "If I ride the Sword. you answer."
+   "expr": "serious",
+   "text": "If I ride the Sword, you answer."
   },
   {
    "t": "narrate",
@@ -237,28 +263,68 @@
    "text": "Flaco looked at him for a long time. Then he took the comb out of his pocket and combed his moustache, which was what he did instead of applauding."
   },
   {
-   "t": "narrate",
-   "text": "“Ask,” he said."
+   "t": "say",
+   "char": "Flaco",
+   "expr": "neutral",
+   "text": "Ask."
+  },
+  {
+   "t": "say",
+   "char": "The Boy With A Broken Tooth",
+   "expr": "neutral",
+   "text": "La Tierra de Leche y Miel."
   },
   {
    "t": "narrate",
-   "text": "“La Tierra de Leche y Miel,” said a boy with a broken tooth and a deck covered in stickers for bands that had never been famous. “My cousin’s been.”"
+   "text": "It was a boy with a broken tooth and a deck covered in stickers for bands that had never been famous."
+  },
+  {
+   "t": "say",
+   "char": "The Boy With A Broken Tooth",
+   "expr": "neutral",
+   "text": "My cousin’s been."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
+   "t": "say",
+   "char": "The Boy With A Broken Tooth",
+   "expr": "neutral",
+   "text": "Up."
   },
   {
    "t": "narrate",
-   "text": "“Where?”"
+   "text": "The boy pointed with his chin at the mountain."
+  },
+  {
+   "t": "say",
+   "char": "The Boy With A Broken Tooth",
+   "expr": "happy",
+   "text": "Past the stairs. It’s carved into the hill, man. Full pipe. Concrete like glass."
+  },
+  {
+   "t": "say",
+   "char": "The Girl With A Shaved Head",
+   "expr": "neutral",
+   "text": "It’s not up, it’s under. It’s in the drains. The old drains, before the river was buried."
   },
   {
    "t": "narrate",
-   "text": "“Up.” The boy pointed with his chin at the mountain. “Past the stairs. It’s carved into the hill, man. Full pipe. Concrete like glass.”"
+   "text": "It was a girl with a shaved head."
   },
   {
    "t": "narrate",
-   "text": "A girl with a shaved head said, “It’s not up, it’s under. It’s in the drains. The old drains, before the river was buried.”"
+   "text": "An old man on a bench, who had been a skater in the seventies and still wore the shoes, did not look up from his newspaper."
   },
   {
-   "t": "narrate",
-   "text": "An old man on a bench, who had been a skater in the seventies and still wore the shoes, said without looking up from his newspaper: “It’s on the road. Wherever they finish a road, for one night, before the cars, that’s where it is.”"
+   "t": "say",
+   "char": "The Old Man On A Bench",
+   "expr": "neutral",
+   "text": "It’s on the road. Wherever they finish a road, for one night, before the cars, that’s where it is."
   },
   {
    "t": "narrate",

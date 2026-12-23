@@ -24,6 +24,56 @@
   },
   {
    "t": "narrate",
+   "text": "[i]Print 1. The piano. 4 min.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "At first it was only what she had seen. The piano lid, the dust, the hand print in the dust. The candle a white explosion. The window a grey square with the batik breathing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, as the image came up out of the white paper in the tray like a face coming up out of water, she saw the bench."
+  },
+  {
+   "t": "narrate",
+   "text": "There was someone on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a figure. A blur where nobody stood. The shape of a weight."
+  },
+  {
+   "t": "narrate",
+   "text": "A darkness on the bench the size of a sitting person, translucent, smeared at the edges the way moving things smear in a long exposure, but at the center almost still, as though whoever it was had sat very quietly for most of four minutes, listening to the piano that nobody played."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped the print. She fixed it. She held it up to the red bulb and looked for the face."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no face. Where the face would be there was a pale oval with nothing on it, smooth as an egg."
+  },
+  {
+   "t": "narrate",
+   "text": "She went through the explanations the way her mother had taught her to go through a failed print, one by one, out loud, under her breath. Light leak: no, the edges were clean. Double exposure: no, the frame counter had moved once."
+  },
+  {
+   "t": "narrate",
+   "text": "Chemistry: no, the blacks were black and the whites were white. Camera shake: no, the candle flame stood up straight as a finger. That left the last one on her mother’s list, the one her mother had always said with a little smile."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Movement. Something moved. A long exposure tells you only one thing for certain, and it is that something was there long enough to count.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "[i]Print 2. The street, from the west window. The van going by. Approx. 20 sec.[/i]"
   },
   {
@@ -89,16 +139,30 @@
    "text": "She heard him stop. She heard him stand there a long time. When he knocked, it was the knock he had used when she was small, two soft and one hard, and she opened the door and the red light fell on him and made him look older and younger at once."
   },
   {
-   "t": "narrate",
-   "text": "“I thought,” he said, and did not finish."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "worried",
+   "text": "I thought—"
   },
   {
    "t": "narrate",
-   "text": "“It’s me.”"
+   "text": "He did not finish."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "It’s me."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
    "t": "narrate",
-   "text": "“Yes.” He looked past her at the line, the negatives hanging like long dark ribbons, the two prints pinned and dripping. He put on his glasses."
+   "text": "He looked past her at the line, the negatives hanging like long dark ribbons, the two prints pinned and dripping. He put on his glasses."
   },
   {
    "t": "narrate",
@@ -121,32 +185,48 @@
    "text": "Then he turned his head and saw her mother’s calendar on the back of the door, the waterfall gone black in the red light, and touched one corner of it with two fingers, the way you touch the sleeve of somebody sleeping whom you do not want to wake."
   },
   {
-   "t": "narrate",
-   "text": "“Your mother took a photograph like this once,” he said at last. “In this house. Before you were born.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Your mother took a photograph like this once. In this house. Before you were born."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Where is it?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "I put it somewhere safe."
   },
   {
    "t": "narrate",
-   "text": "“Where is it?”"
+   "text": "He took off his glasses and folded them and held them, as if they were the thing he needed to put somewhere safe."
   },
   {
-   "t": "narrate",
-   "text": "“I put it somewhere safe.” He took off his glasses and folded them and held them, as if they were the thing he needed to put somewhere safe. “She said the house keeps its own pictures."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "She said the house keeps its own pictures. She said if you hold the shutter open long enough it shows you what it’s been keeping."
   },
   {
-   "t": "narrate",
-   "text": "She said if you hold the shutter open long enough it shows you what it’s been keeping.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Who is it, Papa?”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "worried",
+   "text": "Who is it, Papa?"
   },
   {
    "t": "narrate",
    "text": "He looked at her, and for a moment, in the red light, she thought he would tell her. He opened his mouth. Upstairs, at the top of the house, a floorboard creaked, the long slow creak of a man getting out of bed, and her father’s mouth closed."
   },
   {
-   "t": "narrate",
-   "text": "“Mark is a light sleeper,” he said. “Fix your prints. The hypo’s old. They’ll fade.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Mark is a light sleeper. Fix your prints. The hypo’s old. They’ll fade."
   },
   {
    "t": "narrate",

@@ -49,19 +49,19 @@
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Observation. Someone is coming who will. I don’t know when."
   },
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I have a log of the old world, and the log says she is twenty-seven years old, and lives in a city in the rain, and draws for a living, and has not been in Arcadeum since she was sixteen, and her father is dead, and his house on the hill is empty, and the sticks are hers."
   },
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "That is what can be known. Whether she comes is not."
   },
   {
@@ -73,16 +73,26 @@
    "text": "The Analyst was quiet for a long time. The compiler, who was on the middle bench, turned around to look, and saw that the Analyst had its hands flat on the lectern made out of a control panel that nobody can identify, and was looking down at them."
   },
   {
-   "t": "narrate",
-   "text": "“Leave it lit,” it said finally. “Don’t touch it. Don’t count the columns again; Pell’s already done it, and Pell is right. Don’t go to the farthest hall in crowds."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "tired",
+   "text": "Leave it lit. Don’t touch it. Don’t count the columns again; Pell’s already done it, and Pell is right. Don’t go to the farthest hall in crowds."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "tired",
+   "text": "If you have to go, go alone, and stand at the end of the aisle, and don’t go any closer than that, because there’s someone on the floor there who loved him, and it hasn’t moved in five years, and it’s tired."
   },
   {
    "t": "narrate",
-   "text": "If you have to go, go alone, and stand at the end of the aisle, and don’t go any closer than that, because there’s someone on the floor there who loved him, and it hasn’t moved in five years, and it’s tired.”"
+   "text": "The Analyst lifted its hands from the lectern."
   },
   {
-   "t": "narrate",
-   "text": "The Analyst lifted its hands from the lectern. “And when she comes, if she comes, turn around. All of you. Every reader in every hall. Turn your backs and let her walk. Don’t ask her what it says.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "And when she comes, if she comes, turn around. All of you. Every reader in every hall. Turn your backs and let her walk. Don’t ask her what it says."
   },
   {
    "t": "narrate",
@@ -91,7 +101,7 @@
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "Then you’ll know. And it’ll be hers that she told you. Which is a different thing from it being ours."
   },
   {

@@ -1,0 +1,250 @@
+{
+ "At the foot of the on-ramp under La Cost|Thank you for the bed, she said. And the eggs. And the stuff": [
+  [
+   "say",
+   "Lupe",
+   "Thank you for the bed. And the eggs. And the stuff about the pageant girls. Tell Miriam I’ll come back and she can tell me the rest.",
+   "warm"
+  ]
+ ],
+ "Go and see, said Miriam.|See what?": [
+  [
+   "say",
+   "Chupa",
+   "See what?",
+   "worried"
+  ]
+ ],
+ "I did not know I was. In the glass all a|Because I’m going to have to describe it, I said.": [
+  [
+   "say",
+   "Chupa",
+   "Because I’m going to have to describe it.",
+   "sad"
+  ]
+ ],
+ "I gave it to her. She put it on, and it |It’s too big, she said, and gave it back.": [
+  [
+   "say",
+   "Nieves",
+   "It’s too big.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She gave it back."
+  ]
+ ],
+ "I put on the scarf and the hat and the s|It was the old walk. The stares. A man on a moped who wobble": [
+  [
+   "narrate",
+   "It was the old walk. The stares. A man on a moped who wobbled and nearly went into a lamp post. A woman who pulled her son behind her skirt. A boy who laughed, and then stopped laughing, and then started to cry. Lupe walked beside me through all of it holding my hand, and did not look at any of them, and halfway down Calle Vidrio she spoke, without looking up."
+  ],
+  [
+   "say",
+   "Lupe",
+   "They do it to Torso too. Not the same. But they do it.",
+   "serious"
+  ]
+ ],
+ "Is that all? she said.|That’s all.": [
+  [
+   "say",
+   "Chupa",
+   "That’s all.",
+   "tired"
+  ]
+ ],
+ "It came out of the DESFILE box in her ha|I wore it in 1971, she said. The year before. I was a moon. ": [
+  [
+   "say",
+   "Miriam",
+   "I wore it in 1971. The year before. I was a moon.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She ran her thumb along the edge of it, where the papier-mâché had gone soft."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Everyone is a monster at a parade. That’s the point of a parade. For one night nobody is the most anything.",
+   "warm"
+  ]
+ ],
+ "It was a moon with a face. Silver, gone |Go and see, said Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Go and see.",
+   "serious"
+  ]
+ ],
+ "It was made for someone else.|Everything is, said Nieves, the way children in Barrio Espej": [
+  [
+   "say",
+   "Nieves",
+   "Everything is.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She spoke the way children in Barrio Espejo say things, as if reading them off the glass."
+  ],
+  [
+   "say",
+   "Nieves",
+   "You can come back. Everybody comes back here. You don’t have to wear it next time.",
+   "warm"
+  ]
+ ],
+ "It was the old walk. The stares. A man o|What does he do?": [
+  [
+   "say",
+   "Chupa",
+   "What does he do?",
+   "neutral"
+  ]
+ ],
+ "It’s too big, she said, and gave it back|It was made for someone else.": [
+  [
+   "say",
+   "Chupa",
+   "It was made for someone else.",
+   "softening"
+  ]
+ ],
+ "Once at the left cheekbone. Darker or li|Once at the eyes. She did not ask anything at the eyes. She ": [
+  [
+   "narrate",
+   "Once at the eyes. She did not ask anything at the eyes. She only held her two thumbs very lightly on my eyelids, the way you hold the shutter release when you are waiting for a cloud to pass, and waited, and I waited."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Go on.",
+   "softening"
+  ]
+ ],
+ "One of them, a little girl in a green dr|You’re the lady from the billboard, she said. Everyone says ": [
+  [
+   "say",
+   "Nieves",
+   "You’re the lady from the billboard.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Everyone says that."
+  ],
+  [
+   "say",
+   "Nieves",
+   "Why are you crying?",
+   "surprised"
+  ]
+ ],
+ "See what?|You know what. Go to Barrio Espejo. I’ll be here. She turned": [
+  [
+   "say",
+   "Miriam",
+   "You know what. Go to Barrio Espejo. I’ll be here.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She turned her blind face to the window."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I want you to tell me what you look like. Nobody has told me in four years. You won’t.",
+   "softening"
+  ]
+ ],
+ "She thought about that. She had glass du|Can I?": [
+  [
+   "say",
+   "Nieves",
+   "Can I?",
+   "happy"
+  ]
+ ],
+ "She told me about it while I held the ma|The next year I went back with a camera, she said. That was ": [
+  [
+   "say",
+   "Miriam",
+   "The next year I went back with a camera. That was my mistake. You can be in a parade or you can photograph it. You can’t do both. I chose wrong, and I have been looking at it ever since, with my eyes shut.",
+   "sad"
+  ]
+ ],
+ "That’s all.|Well, said Miriam. I’ve heard worse. I’ve photographed worse": [
+  [
+   "say",
+   "Miriam",
+   "Well. I’ve heard worse. I’ve photographed worse. I’ve been married to worse.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She laughed, the dry laugh she uses at funerals, and after a moment, to my own surprise, so did I."
+  ]
+ ],
+ "Then she looked up at my face, through t|You should take those off, she said. It’s carnival. Nobody’s": [
+  [
+   "say",
+   "Lupe",
+   "You should take those off. It’s carnival. Nobody’s the worst thing in the street at carnival.",
+   "serious"
+  ]
+ ],
+ "Twice she stopped me.|Once at the left cheekbone. Darker or lighter than the rest?": [
+  [
+   "narrate",
+   "Once at the left cheekbone."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Darker or lighter than the rest?",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "I told her. She nodded as if I had confirmed a rumor."
+  ]
+ ],
+ "Under the mask, at the bottom of the box|Whose is the ribbon? I said.": [
+  [
+   "say",
+   "Chupa",
+   "Whose is the ribbon?",
+   "neutral"
+  ]
+ ],
+ "What does he do?|He looks back, said Lupe. Up. With his chin out. Like it’s t": [
+  [
+   "say",
+   "Lupe",
+   "He looks back. Up. With his chin out. Like it’s their problem.",
+   "serious"
+  ]
+ ],
+ "When I had finished she took her hands a|Is that all? she said.": [
+  [
+   "say",
+   "Miriam",
+   "Is that all?",
+   "neutral"
+  ]
+ ],
+ "Whose is the ribbon? I said.|Somebody’s, said Miriam. Leave it. It’s waiting too.": [
+  [
+   "say",
+   "Miriam",
+   "Somebody’s. Leave it. It’s waiting too.",
+   "serious"
+  ]
+ ]
+}

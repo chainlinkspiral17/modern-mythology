@@ -51,16 +51,32 @@
    "text": "When he finished the last page he put it down on the others and squared the edges with his fingers and stood there with his hand on the pile."
   },
   {
-   "t": "narrate",
-   "text": "“Where did you hear this?”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Where did you hear this?"
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I didn’t."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "No. I don’t suppose you did."
   },
   {
    "t": "narrate",
-   "text": "“I didn’t.”"
+   "text": "He sat down across from me. He looked very old."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said. “I don’t suppose you did.” He sat down across from me. He looked very old. “The tree came down yesterday. Did you know? The one in the grove above the highway. The oldest in the valley. They cut it for the last section of the road.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "tired",
+   "text": "The tree came down yesterday. Did you know? The one in the grove above the highway. The oldest in the valley. They cut it for the last section of the road."
   },
   {
    "t": "narrate",
@@ -77,20 +93,40 @@
   {
    "t": "say",
    "char": "The Professor",
+   "expr": "serious",
+   "text": "My wife used to say that if anyone cut that tree, the passenger would get out."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
    "expr": "neutral",
-   "text": "My wife used to say. that if anyone cut that tree, the passenger would get out."
+   "text": "Is this her story?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "narrate",
-   "text": "“Is this her story?”"
+   "text": "He touched the top page with one finger."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Hers came from the old woman who sold candles at the bottom of this street, who had it from her grandmother. In theirs there were no seeds and no gourds. The tree simply asked, and the people paid, and nobody ever said with what."
   },
   {
    "t": "narrate",
-   "text": "“No.” He touched the top page with one finger. “Hers came from the old woman who sold candles at the bottom of this street, who had it from her grandmother. In theirs there were no seeds and no gourds."
+   "text": "He looked at me over his glasses, the way he looks at a word he is not sure is spelled right."
   },
   {
-   "t": "narrate",
-   "text": "The tree simply asked, and the people paid, and nobody ever said with what.” He looked at me over his glasses, the way he looks at a word he is not sure is spelled right. “Yours is better made. That is what I don’t like about it.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "worried",
+   "text": "Yours is better made. That is what I don’t like about it."
   },
   {
    "t": "narrate",
@@ -117,16 +153,32 @@
    "text": "He did not seem surprised. He nodded, slowly, the way you nod at a weather forecast you already knew."
   },
   {
-   "t": "narrate",
-   "text": "“And when it’s finished?” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "And when it’s finished?"
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "I do."
   },
   {
    "t": "narrate",
-   "text": "“I don’t know.”"
+   "text": "He stood up and picked up his cold coffee and looked down at me with an expression I had not seen on him before, a kind of terrible pity."
   },
   {
-   "t": "narrate",
-   "text": "“I do,” said the professor. He stood up and picked up his cold coffee and looked down at me with an expression I had not seen on him before, a kind of terrible pity. “When it’s finished, someone will bind it. And then everybody in it has to get off.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "When it’s finished, someone will bind it. And then everybody in it has to get off."
   },
   {
    "t": "narrate",
@@ -137,8 +189,10 @@
    "text": "Now there is a raw place in the sky where the tree was, and the cloud that always sat on it has nowhere to sit, and is moving about over the hill like a dog that has lost the house."
   },
   {
-   "t": "narrate",
-   "text": "“Write that down too,” he said, without turning round. “The cloud. Somebody should.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Write that down too. The cloud. Somebody should."
   },
   {
    "t": "interlude",
@@ -199,32 +253,54 @@
    "text": "On the shelf behind the counter, alone, on a folded cloth, there was one more gourd. Cut and dried and smooth, the same as the others. Not painted."
   },
   {
-   "t": "narrate",
-   "text": "“And that one?”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "And that one?"
   },
   {
-   "t": "narrate",
-   "text": "“That one’s not for sale.”"
+   "t": "say",
+   "char": "The Candle Woman",
+   "expr": "neutral",
+   "text": "That one’s not for sale."
   },
   {
-   "t": "narrate",
-   "text": "“Who is it for?”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Who is it for?"
   },
   {
    "t": "narrate",
    "text": "She looked at me for a long moment. She had the eyes that very old people in this city have, as if they have been watching the same street for so long that anything new in it is a small, tiresome surprise."
   },
   {
-   "t": "narrate",
-   "text": "“For whoever comes late,” she said. “There’s always somebody late.”"
+   "t": "say",
+   "char": "The Candle Woman",
+   "expr": "neutral",
+   "text": "For whoever comes late. There’s always somebody late."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Who taught you to keep it?"
+  },
+  {
+   "t": "say",
+   "char": "The Candle Woman",
+   "expr": "neutral",
+   "text": "Nobody teaches that."
   },
   {
    "t": "narrate",
-   "text": "“Who taught you to keep it?”"
+   "text": "She wrapped the candle I had bought, one, white, in a sheet of newspaper from a year I could not read."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody teaches that.” She wrapped the candle I had bought, one, white, in a sheet of newspaper from a year I could not read. “You’d paint it, and then where would they sit?”"
+   "t": "say",
+   "char": "The Candle Woman",
+   "expr": "neutral",
+   "text": "You’d paint it, and then where would they sit?"
   },
   {
    "t": "narrate",

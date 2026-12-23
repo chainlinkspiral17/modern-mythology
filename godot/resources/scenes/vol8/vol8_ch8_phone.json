@@ -57,28 +57,46 @@
    "text": "He had never seen that look on her face before, and he would never see it again, and he never forgot it, the look of a woman hearing a door open overhead that she had stopped waiting for."
   },
   {
-   "t": "narrate",
-   "text": "“Mom,” he said."
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Mom."
   },
   {
-   "t": "narrate",
-   "text": "“Go on,” she said. Very quietly. “It’s not for me.”"
+   "t": "say",
+   "char": "Pearl",
+   "expr": "softening",
+   "text": "Go on. It’s not for me."
   },
   {
    "t": "narrate",
    "text": "He went back to the booth. He pulled the folding door half closed, the way he’d been told his father used to. He picked up the receiver. It was heavy and cold."
   },
   {
-   "t": "narrate",
-   "text": "“Hello?”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Hello?"
   },
   {
    "t": "narrate",
    "text": "There was a sound on the line. Wind, or traffic, or a long way of empty wire. Then a voice. A man’s. Warm, a little rough, uncertain, the voice of somebody who has dialed a number he doesn’t expect to work."
   },
   {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Hey. Is this—"
+  },
+  {
    "t": "narrate",
-   "text": "“Hey,” said the voice. “Is this—” And stopped. “Sorry. I don’t—I don’t know who I’m—”"
+   "text": "And stopped."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Sorry. I don’t—I don’t know who I’m—"
   },
   {
    "t": "say",
@@ -91,28 +109,48 @@
    "text": "The line was silent for so long he thought it had gone dead. He could hear his own heart. He could hear, faintly, through the folding door, the dinner people starting to talk again, uneasily, and the clink of his mother putting down the pot."
   },
   {
-   "t": "narrate",
-   "text": "“Lars,” said the voice."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Lars."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Yeah."
   },
   {
-   "t": "narrate",
-   "text": "“How old are you?”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "How old are you?"
   },
   {
-   "t": "narrate",
-   "text": "“Eighteen.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Eighteen."
   },
   {
    "t": "narrate",
    "text": "A sound on the line like somebody sitting down hard. Then a breath, a long one, the kind you take before you step off the end of a pier."
   },
   {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "hurt",
+   "text": "It’s been three years here. Three. I didn’t—I couldn’t—I tried a bunch of times, it didn’t go through, it just rang out, I thought maybe it was gone. I thought maybe you were all—"
+  },
+  {
    "t": "narrate",
-   "text": "“It’s been three years here,” said the voice. “Three. I didn’t—I couldn’t—I tried a bunch of times, it didn’t go through, it just rang out, I thought maybe it was gone. I thought maybe you were all—” The voice broke and came back. “Eighteen.”"
+   "text": "The voice broke and came back."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "hurt",
+   "text": "Eighteen."
   },
   {
    "t": "narrate",
@@ -124,37 +162,53 @@
   },
   {
    "t": "say",
-   "char": "His Father",
+   "char": "Wagner",
    "expr": "neutral",
    "text": "Did you find it?"
   },
   {
-   "t": "narrate",
-   "text": "“Find what?”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Find what?"
   },
   {
-   "t": "narrate",
-   "text": "“The bad spot. On the wall.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "The bad spot. On the wall."
   },
   {
    "t": "narrate",
    "text": "Lars closed his eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said. “Past the bench. There’s a lip.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Yeah. Past the bench. There’s a lip."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "You fell off it."
+  },
+  {
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Like a hundred times."
   },
   {
    "t": "narrate",
-   "text": "“You fell off it.”"
+   "text": "His father laughed. It was a terrible sound and the best one Lars had ever heard."
   },
   {
-   "t": "narrate",
-   "text": "“Like a hundred times.”"
-  },
-  {
-   "t": "narrate",
-   "text": "His father laughed. It was a terrible sound and the best one Lars had ever heard. “Good,” said his father. “Good. That’s good. That’s the only way.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "happy",
+   "text": "Good. Good. That’s good. That’s the only way."
   },
   {
    "t": "narrate",

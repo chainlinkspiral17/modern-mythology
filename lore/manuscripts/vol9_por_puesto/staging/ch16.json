@@ -1,0 +1,218 @@
+{
+ "A children’s one. A box of them. Say a b|Then it weighs two kilos, she said. Give or take the cardboa": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Then it weighs two kilos. Give or take the cardboard. Maybe two point one.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was quiet for a moment."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Why?",
+   "thinking"
+  ]
+ ],
+ "A customer, he said.|He’s not on the clinic board.": [
+  [
+   "say",
+   "Stuttgart",
+   "He’s not on the clinic board.",
+   "neutral"
+  ]
+ ],
+ "Behind her, in the window of the saint s|If you were going to put something else in a box of children": [
+  [
+   "say",
+   "Stuttgart",
+   "If you were going to put something else in a box of children’s vitamins, so that it weighed more. What would it be?",
+   "thinking"
+  ]
+ ],
+ "Dra. Benavides took off her glasses. She|More pills, she said. Different pills. Pressed to look the s": [
+  [
+   "say",
+   "Dra. Benavides",
+   "More pills. Different pills. Pressed to look the same. That’s what I’d do, if I were a criminal and not a pharmacist.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She looked at him for a long time."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Who are you delivering for, Stuttgart?",
+   "serious"
+  ]
+ ],
+ "For less than a second his eyes went to |In the north, where I come from, he said, there is a word fo": [
+  [
+   "say",
+   "His Father",
+   "In the north, where I come from, there is a word for a man who weighs what isn’t his.",
+   "serious"
+  ]
+ ],
+ "He did not dial at once. He held the pho|You look tired, he said. Don’t get tired, Stuttgart. Tired m": [
+  [
+   "say",
+   "Señor Kalb",
+   "You look tired. Don’t get tired, Stuttgart. Tired men start counting things. And then they can’t stop, and they count everything, and they find that it never adds up, and they become very unhappy, and I have to find somebody new.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He smiled."
+  ],
+  [
+   "say",
+   "Señor Kalb",
+   "And you are so good at the stairs at La Torre Hueca.",
+   "happy"
+  ]
+ ],
+ "He didn’t know. That was the honest answ|Bring me one, she said. Don’t open a box. Don’t steal anythi": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Bring me one. Don’t open a box. Don’t steal anything. Find a child who’s been given one and hasn’t swallowed it. Children never swallow anything they’re told to. Bring me one, and I’ll tell you what it is.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She put her glasses back on, and was a pharmacist again."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "And then you’ll have to decide whether you wish you didn’t know.",
+   "serious"
+  ]
+ ],
+ "He’s not on the clinic board.|Then he’s a private customer. Kalb picked the phone up again": [
+  [
+   "say",
+   "Señor Kalb",
+   "Then he’s a private customer.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Kalb picked the phone up again, although nobody had called."
+  ],
+  [
+   "say",
+   "Señor Kalb",
+   "You deliver, Stuttgart. You don’t read. That’s why I like you. Your father reads. Look where it got him. Sausages.",
+   "warm"
+  ]
+ ],
+ "In the north, where I come from, he said|What word?": [
+  [
+   "say",
+   "Stuttgart",
+   "What word?",
+   "neutral"
+  ]
+ ],
+ "Is he in today? said Stuttgart, as if it|He’s always in, said the nurse, and shut the door.": [
+  [
+   "say",
+   "The Nurse",
+   "He’s always in.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She shut the door."
+  ]
+ ],
+ "Kalb looked at him the way a man looks a|A customer, he said.": [
+  [
+   "say",
+   "Señor Kalb",
+   "A customer.",
+   "neutral"
+  ]
+ ],
+ "Kalb.|And who is Kalb delivering for?": [
+  [
+   "say",
+   "Dra. Benavides",
+   "And who is Kalb delivering for?",
+   "serious"
+  ]
+ ],
+ "More pills, she said. Different pills. P|Kalb.": [
+  [
+   "say",
+   "Stuttgart",
+   "Kalb.",
+   "neutral"
+  ]
+ ],
+ "She gave him one now. A red one, the che|What does a vitamin weigh, he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "What does a vitamin weigh.",
+   "neutral"
+  ]
+ ],
+ "She looked at him over her glasses. Whic|A children’s one. A box of them. Say a box that says two kil": [
+  [
+   "say",
+   "Stuttgart",
+   "A children’s one. A box of them. Say a box that says two kilos.",
+   "neutral"
+  ]
+ ],
+ "The nurse at the side door signed for bo|Is he in today? said Stuttgart, as if it were nothing, as if": [
+  [
+   "say",
+   "Stuttgart",
+   "Is he in today?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He said it as if it were nothing, as if it were the weather."
+  ]
+ ],
+ "What does a vitamin weigh, he said.|She looked at him over her glasses. Which vitamin?": [
+  [
+   "narrate",
+   "She looked at him over her glasses."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Which vitamin?",
+   "neutral"
+  ]
+ ],
+ "What word?|I forget it, said his father. That is the point of coming he": [
+  [
+   "say",
+   "His Father",
+   "I forget it. That is the point of coming here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He picked up the knife again."
+  ],
+  [
+   "say",
+   "His Father",
+   "Go. You will be late, and Kalb will ring me to complain, and I will have to pretend to understand his Spanish.",
+   "neutral"
+  ]
+ ]
+}

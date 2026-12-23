@@ -85,49 +85,85 @@
    "text": "She was wringing out a sheet and humming the Benedeks’ tune and she turned and he was standing there with his hands folded."
   },
   {
-   "t": "narrate",
-   "text": "“That,” he said. “What is that?”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "thinking",
+   "text": "That. What is that?"
   },
   {
    "t": "narrate",
    "text": "She stopped humming. Her face went hot."
   },
   {
-   "t": "narrate",
-   "text": "“Nothing. A thing my neighbor used to sing.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "worried",
+   "text": "Nothing. A thing my neighbor used to sing."
   },
   {
-   "t": "narrate",
-   "text": "“To whom?”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "To whom?"
   },
   {
-   "t": "narrate",
-   "text": "“To her baby.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "neutral",
+   "text": "To her baby."
   },
   {
    "t": "narrate",
    "text": "Crane was quiet. He looked out at the river, the color of strong tea, moving slowly past the wash stones toward the bend."
   },
   {
-   "t": "narrate",
-   "text": "“The church will be finished by winter,” he said. “It’s for a girl who hasn’t come. You know that.”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "The church will be finished by winter. It’s for a girl who hasn’t come. You know that."
+  },
+  {
+   "t": "say",
+   "char": "Margit",
+   "expr": "neutral",
+   "text": "Everyone knows."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "It will need singing. I don’t know any songs."
   },
   {
    "t": "narrate",
-   "text": "“Everyone knows.”"
+   "text": "He said it as if confessing a debt."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "Nobody does. I’ve asked up and down Tannery Street. They look at me as if I’d asked them to fly."
   },
   {
    "t": "narrate",
-   "text": "“It will need singing. I don’t know any songs.” He said it as if confessing a debt. “Nobody does. I’ve asked up and down Tannery Street. They look at me as if I’d asked them to fly.” He turned his narrow face back to her. “Except you, it seems.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know any songs either. Just the one. Just the tune.”"
+   "text": "He turned his narrow face back to her."
   },
   {
    "t": "say",
    "char": "Crane",
    "expr": "neutral",
+   "text": "Except you, it seems."
+  },
+  {
+   "t": "say",
+   "char": "Margit",
+   "expr": "worried",
+   "text": "I don’t know any songs either. Just the one. Just the tune."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
    "text": "Then make more."
   },
   {
@@ -203,41 +239,59 @@
    "text": "Crane stood in the middle of the floor with his hands folded. When she finished he didn’t say anything for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“That’s a lullaby,” he said."
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "That’s a lullaby."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "sad",
+   "text": "I know."
   },
   {
-   "t": "narrate",
-   "text": "“It’s for putting a child to sleep.”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "It’s for putting a child to sleep."
   },
   {
-   "t": "narrate",
-   "text": "“I know. I’m sorry. I tried the other kind. I can’t.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "sad",
+   "text": "I know. I’m sorry. I tried the other kind. I can’t."
   },
   {
    "t": "narrate",
    "text": "He looked up at the niches along the walls, where Gregor Halasz’s son had set the seven stone girls, six smooth-faced and the seventh gouged."
   },
   {
-   "t": "narrate",
-   "text": "“He told me once,” Crane said, slowly, “that he made this whole town while sitting up all night next to someone he loved who was dying. In a car. In a lot. That’s what he said.” His long face did something she’d never seen it do."
+   "t": "say",
+   "char": "Crane",
+   "expr": "thinking",
+   "text": "He told me once that he made this whole town while sitting up all night next to someone he loved who was dying. In a car. In a lot. That’s what he said."
   },
   {
    "t": "narrate",
-   "text": "“I’ve thought about it a great deal. I’ve wondered what a person sings, when they’re sitting up all night like that.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know.”"
+   "text": "His long face did something she’d never seen it do."
   },
   {
    "t": "say",
    "char": "Crane",
+   "expr": "thinking",
+   "text": "I’ve thought about it a great deal. I’ve wondered what a person sings, when they’re sitting up all night like that."
+  },
+  {
+   "t": "say",
+   "char": "Margit",
    "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "softening",
    "text": "No. Nor do I. But I don’t think it’s glory."
   },
   {
@@ -421,8 +475,20 @@
    "text": "Crane and she argued about them. It was the only arguing either of them had ever done, and they came to it clumsily, like two people trying a dance they’d only seen through a window."
   },
   {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "She’s coming to us."
+  },
+  {
    "t": "narrate",
-   "text": "“She’s coming to us,” Crane said. This was in the thirtieth year, in the vestry, with the lamp between them and a stack of order slips. “That’s what the owner told me. When she comes she’ll know what the work is. What we’re for. She’ll tell us.”"
+   "text": "This was in the thirtieth year, in the vestry, with the lamp between them and a stack of order slips."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "That’s what the owner told me. When she comes she’ll know what the work is. What we’re for. She’ll tell us."
   },
   {
    "t": "say",
@@ -431,24 +497,42 @@
    "text": "She’ll be a baby."
   },
   {
-   "t": "narrate",
-   "text": "“We don’t know that.”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "We don’t know that."
+  },
+  {
+   "t": "say",
+   "char": "Margit",
+   "expr": "angry",
+   "text": "Everybody comes as a baby. Everybody."
   },
   {
    "t": "narrate",
-   "text": "“Everybody comes as a baby. Everybody.” She heard her voice go up and couldn’t stop it. “You don’t wait for a baby to tell you what you’re for. A baby doesn’t tell you anything. You tell her.”"
+   "text": "She heard her voice go up and couldn’t stop it."
   },
   {
-   "t": "narrate",
-   "text": "“Tell her what?”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "angry",
+   "text": "You don’t wait for a baby to tell you what you’re for. A baby doesn’t tell you anything. You tell her."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "Tell her what?"
   },
   {
    "t": "narrate",
    "text": "Margit looked at the lamp. She thought about the wall, and Mrs. Benedek’s voice coming through it like water, and the baby that died in the spring."
   },
   {
-   "t": "narrate",
-   "text": "“That it’s all right,” she said. “That’s all you ever tell them. Over and over. Until they believe it. Until you do.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "softening",
+   "text": "That it’s all right. That’s all you ever tell them. Over and over. Until they believe it. Until you do."
   },
   {
    "t": "narrate",
@@ -541,28 +625,36 @@
   {
    "t": "say",
    "char": "Crane",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Where are you getting these?"
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "neutral",
+   "text": "I don’t know."
   },
   {
-   "t": "narrate",
-   "text": "“They’re not from here.”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
+   "text": "They’re not from here."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
    "text": "He was silent a long time, in the vestry, with his hands folded on the order slips."
   },
   {
-   "t": "narrate",
-   "text": "“Perhaps,” he said, “they’re from where she is.”"
+   "t": "say",
+   "char": "Crane",
+   "expr": "thinking",
+   "text": "Perhaps they’re from where she is."
   },
   {
    "t": "narrate",
@@ -599,50 +691,6 @@
   {
    "t": "narrate",
    "text": "Their faces were turned up toward the loft and their eyes were closed and they were rocking the way you rock when the thing against your shoulder has just started to cry, and you know, the way your body knows, that the only thing to do is keep going."
-  },
-  {
-   "t": "narrate",
-   "text": "The cry came again, once, and then stopped, the way a baby’s cry stops when it has been picked up."
-  },
-  {
-   "t": "narrate",
-   "text": "The congregation finished the song. Every lamp in the church was leaning the same way, north, as if a door had opened somewhere and a draft come through, though Gregor’s oak doors were closed. Then the flames straightened."
-  },
-  {
-   "t": "narrate",
-   "text": "Abel Crane climbed the ladder to the loft with a lamp, very slowly, his black coat catching on the rungs. Margit watched his light go up into the dark over the doors and move back and forth."
-  },
-  {
-   "t": "narrate",
-   "text": "When he came down his face was gray."
-  },
-  {
-   "t": "narrate",
-   "text": "“There’s nobody,” he said."
-  },
-  {
-   "t": "narrate",
-   "text": "That night he wrote in the parish book, in the careful hand that had kept the store’s columns of nothing, the only entry he would ever make in it that was not a name or a date. Margit saw it the next morning. It was one line."
-  },
-  {
-   "t": "narrate",
-   "text": "[i]She is born. Not here.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "The church changed after that. It wasn’t anything anyone said. The lullabies stayed the same, and the swaying, and Crane’s few words before the singing."
-  },
-  {
-   "t": "narrate",
-   "text": "But the waiting was different, the way waiting for a letter is different once you know it’s been posted. They had been keeping the church for a girl who hadn’t come into the world."
-  },
-  {
-   "t": "narrate",
-   "text": "Now they were keeping it for a girl who was somewhere in the world and hadn’t come to them yet. Margit heard women at the pump talk about her, in the sideways Ravensway way, without saying anything."
-  },
-  {
-   "t": "narrate",
-   "text": "Is she walking yet, they didn’t say. Does she sleep. Is someone singing to her."
   },
   {
    "t": "jump",

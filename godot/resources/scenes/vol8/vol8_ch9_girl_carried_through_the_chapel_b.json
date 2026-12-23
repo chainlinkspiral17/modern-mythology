@@ -23,6 +23,46 @@
    "pos": "right"
   },
   {
+   "t": "narrate",
+   "text": "The painter sat down beside her. He didn’t talk. He sat there for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "sad",
+   "text": "We were supposed to bring her back. That was the practice. You go down, and you find what’s there, and you bring it back up. We’ve been doing it every week for five years. We always came up with nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "He rubbed his face."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "sad",
+   "text": "This time we came up with her. She was just there. Under the water, past the bar, where it’s thin. Like she’d been waiting for somebody to come and get her. I don’t think she was dead, exactly. I think she just hadn’t started yet."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea said nothing. She could speak; she had learned that within the hour, that she still had a voice, that it came out of the smooth place where her mouth had been and sounded the same as it always had. She just didn’t have anything to say."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "He’s going to have a daughter. Out there. Our friend. Not for a while. I think she heard about it. I think this whole town’s been praying her up out of the water for seventy years and she finally heard it and came up early to look."
+  },
+  {
+   "t": "narrate",
+   "text": "He was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "sad",
+   "text": "I’m sorry about your face."
+  },
+  {
    "t": "say",
    "char": "Bea",
    "expr": "neutral",
@@ -65,16 +105,30 @@
    "text": "They know each other’s voices and the way each of them breathes in her sleep, and the sound of Hester’s brown coat going on in the hall at a quarter to six in the morning, out of habit, before she remembers that she doesn’t go to the chapel anymore, and takes it off again, and comes back to bed."
   },
   {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "Why did you kneel?"
+  },
+  {
    "t": "narrate",
-   "text": "“Why did you kneel?” Bea asked her once, in the dark. “All those years. Every morning.”"
+   "text": "In the dark."
+  },
+  {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "All those years. Every morning."
   },
   {
    "t": "narrate",
    "text": "Hester was quiet a long time. Her hand was in Bea’s."
   },
   {
-   "t": "narrate",
-   "text": "“So I wouldn’t look up at the loft,” she said."
+   "t": "say",
+   "char": "Hester",
+   "expr": "neutral",
+   "text": "So I wouldn’t look up at the loft."
   },
   {
    "t": "narrate",

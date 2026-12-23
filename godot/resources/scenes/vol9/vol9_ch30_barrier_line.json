@@ -249,24 +249,42 @@
    "text": "The light went over Torso. He did not move. He kept his eyes shut and his breathing slow, and through his eyelids the light was red, and then it was gone."
   },
   {
-   "t": "narrate",
-   "text": "“Section fourteen,” said one of the orange men. “All of it to the barrier line.”"
+   "t": "say",
+   "char": "One of the Orange Men",
+   "expr": "neutral",
+   "text": "Section fourteen. All of it to the barrier line."
+  },
+  {
+   "t": "say",
+   "char": "Another Orange Man",
+   "expr": "neutral",
+   "text": "Before the opening?"
+  },
+  {
+   "t": "say",
+   "char": "The Man in the White Shirt",
+   "expr": "neutral",
+   "text": "Before the opening."
   },
   {
    "t": "narrate",
-   "text": "“Before the opening?” said another."
+   "text": "His voice was mild and pleasant and had no expression in it at all, the way a pressed shirt has no expression."
   },
   {
-   "t": "narrate",
-   "text": "“Before the opening,” said the man in the white shirt. His voice was mild and pleasant and had no expression in it at all, the way a pressed shirt has no expression. “The minister doesn’t want them in the pictures.”"
+   "t": "say",
+   "char": "The Man in the White Shirt",
+   "expr": "cold",
+   "text": "The minister doesn’t want them in the pictures."
   },
   {
    "t": "narrate",
    "text": "“They’ll wake up.”"
   },
   {
-   "t": "narrate",
-   "text": "“They won’t,” said the man in the white shirt. “That’s what the clinic is for.”"
+   "t": "say",
+   "char": "The Man in the White Shirt",
+   "expr": "cold",
+   "text": "They won’t. That’s what the clinic is for."
   },
   {
    "t": "narrate",

@@ -1,0 +1,222 @@
+{
+ "By the door there was a chair. A kitchen|You owe him forty, she said.": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "You owe him forty.",
+   "neutral"
+  ]
+ ],
+ "He didn’t take it. He looked at it in my|You look like your mother, he said.": [
+  [
+   "say",
+   "Papa",
+   "You look like your mother.",
+   "softening"
+  ]
+ ],
+ "He laughed. I hadn’t heard him laugh bef|Good, he said, and put the lollipop in his cheek, and folded": [
+  [
+   "say",
+   "Torso",
+   "Good.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He put the lollipop in his cheek, and folded the plain wrapper into a square the size of a stamp, and put it away anyway."
+  ]
+ ],
+ "He owes me.|I know. She has a voice like a radio from very far away, fla": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "I know.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She has a voice like a radio from very far away, flat and bright, with the Australian under it like a second station."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "I’ve been listening to the two of you count it for twelve years. In my shop. On my machines. Thursdays.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She folded her arms."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "Keep counting. If you ever stop I’ll know something’s wrong.",
+   "warm"
+  ]
+ ],
+ "I parked the scooter in front of her. Th|You walk in from Barrio Cañaveral, I said. Two hours. I’ve s": [
+  [
+   "say",
+   "Stuttgart",
+   "You walk in from Barrio Cañaveral. Two hours. I’ve seen you.",
+   "neutral"
+  ]
+ ],
+ "I’ll write it down, she said.|Don’t.": [
+  [
+   "say",
+   "Stuttgart",
+   "Don’t.",
+   "warm"
+  ]
+ ],
+ "Kid on the bumper, he said.|Painter, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "Painter.",
+   "neutral"
+  ]
+ ],
+ "La Colectora wrote it in her exercise bo|Timtam: So that’s it. We’re square.": [
+  [
+   "say",
+   "Timtam",
+   "So that’s it. We’re square.",
+   "neutral"
+  ]
+ ],
+ "Painter, said Torso.|You never paid me for that ride. Forty kilometers an hour on": [
+  [
+   "say",
+   "Timtam",
+   "You never paid me for that ride. Forty kilometers an hour on La Tia’s bumper through the morning traffic. I’ve been meaning to send you a bill.",
+   "happy"
+  ]
+ ],
+ "She looked at the key.|I’ll write it down, she said.": [
+  [
+   "say",
+   "The Third Sister",
+   "I’ll write it down.",
+   "neutral"
+  ]
+ ],
+ "Stuttgart: An arepa and a tomato.|Timtam: Whose?": [
+  [
+   "say",
+   "Timtam",
+   "Whose?",
+   "neutral"
+  ]
+ ],
+ "Stuttgart: Mine.|Timtam: Half?": [
+  [
+   "say",
+   "Timtam",
+   "Half?",
+   "happy"
+  ]
+ ],
+ "Stuttgart: We were never square.|Timtam: That’s what I said.": [
+  [
+   "say",
+   "Timtam",
+   "That’s what I said.",
+   "happy"
+  ]
+ ],
+ "Timtam leaned forward between the seats.|Kid on the bumper, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Kid on the bumper.",
+   "warm"
+  ]
+ ],
+ "Timtam: Half?|Stuttgart: That’s forty you owe me.": [
+  [
+   "say",
+   "Stuttgart",
+   "That’s forty you owe me.",
+   "warm"
+  ]
+ ],
+ "Timtam: So that’s it. We’re square.|Stuttgart: We were never square.": [
+  [
+   "say",
+   "Stuttgart",
+   "We were never square.",
+   "neutral"
+  ]
+ ],
+ "Timtam: That’s what I said.|Timtam: What’s in the bag?": [
+  [
+   "say",
+   "Timtam",
+   "What’s in the bag?",
+   "neutral"
+  ]
+ ],
+ "Timtam: What’s in the bag?|Stuttgart: An arepa and a tomato.": [
+  [
+   "say",
+   "Stuttgart",
+   "An arepa and a tomato.",
+   "neutral"
+  ]
+ ],
+ "Timtam: Whose?|Stuttgart: Mine.": [
+  [
+   "say",
+   "Stuttgart",
+   "Mine.",
+   "neutral"
+  ]
+ ],
+ "Torso pointed up at the sun visor withou|Timtam looked at the wrapper for a long time. Then he sat ba": [
+  [
+   "narrate",
+   "Timtam looked at the wrapper for a long time. Then he sat back."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Fair.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "It is a word I have never once heard him use about anything."
+  ]
+ ],
+ "We got in at the market. Timtam had a gu|Two, she said.": [
+  [
+   "say",
+   "La Colectora",
+   "Two.",
+   "neutral"
+  ]
+ ],
+ "You never paid me for that ride. Forty k|Torso pointed up at the sun visor without looking at it. Sea": [
+  [
+   "narrate",
+   "Torso pointed up at the sun visor without looking at it."
+  ],
+  [
+   "say",
+   "Torso",
+   "Season ticket.",
+   "neutral"
+  ]
+ ],
+ "You owe him forty, she said.|He owes me.": [
+  [
+   "say",
+   "Stuttgart",
+   "He owes me.",
+   "neutral"
+  ]
+ ]
+}

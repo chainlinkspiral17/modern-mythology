@@ -51,8 +51,20 @@
    "text": "Don Fermín had woken up. He took the newspaper off his face and looked at them from his chair the way old men in Poblano look at anything new, which is to say as though it had already happened once, in 1958, and been worse."
   },
   {
+   "t": "say",
+   "char": "The One with the Pen",
+   "expr": "neutral",
+   "text": "San Cristóbal."
+  },
+  {
    "t": "narrate",
-   "text": "“San Cristóbal,” said the one with the pen. He pointed through the glass. “The big one. How much?”"
+   "text": "He pointed through the glass."
+  },
+  {
+   "t": "say",
+   "char": "The One with the Pen",
+   "expr": "neutral",
+   "text": "The big one. How much?"
   },
   {
    "t": "narrate",

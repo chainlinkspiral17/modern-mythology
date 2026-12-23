@@ -1,0 +1,186 @@
+{
+ "And some say, said Don Anacleto, that it|You said that one last payday, said Margarito.": [
+  [
+   "say",
+   "Margarito",
+   "You said that one last payday.",
+   "neutral"
+  ]
+ ],
+ "At half past nine the drunk came back.|We did not know him. A drunk on a payday night and the same ": [
+  [
+   "narrate",
+   "We did not know him. A drunk on a payday night and the same man sober on a payday morning are two different passengers and should pay two different fares. He was a big man in a clean shirt with his hair wet from the tap and the expression of someone who has been told what he did by his wife, and he came up to the door at the stand and held out a coin, a real one, current."
+  ],
+  [
+   "say",
+   "The Drunk",
+   "I believe I owe you.",
+   "neutral"
+  ]
+ ],
+ "Don Anacleto did not answer. He looked u|Look at the board, he said.": [
+  [
+   "say",
+   "Don Anacleto",
+   "Look at the board.",
+   "surprised"
+  ]
+ ],
+ "He stood on the pavement for a moment in|What day is it?": [
+  [
+   "say",
+   "The Sleeping Salesman",
+   "What day is it?",
+   "surprised"
+  ]
+ ],
+ "He was telling it when we pulled in. He |And some say, said Don Anacleto, that it is still up there, ": [
+  [
+   "say",
+   "Don Anacleto",
+   "And some say that it is still up there, driving, looking for the sixth fare. And some say the man who never came was the devil, or a government man, which is the same thing on a Tuesday. And some say,",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He looked at the sky, which was going from the grey of a dirty plate to the blue of a clean one."
+  ],
+  [
+   "say",
+   "Don Anacleto",
+   "that it got where it was going. That it went past the end of every road and the five got out into a field of white light, and the empty seat came home alone.",
+   "warm"
+  ]
+ ],
+ "I say it when I feel like it.|You only say that one when you’ve won something.": [
+  [
+   "say",
+   "Margarito",
+   "You only say that one when you’ve won something.",
+   "happy"
+  ]
+ ],
+ "It’s been in there with all that money, |It’s been in there with everybody’s, said La Colectora.": [
+  [
+   "say",
+   "La Colectora",
+   "It’s been in there with everybody’s.",
+   "warm"
+  ]
+ ],
+ "La Colectora looked in her book. She loo|You gave us a button, she said.": [
+  [
+   "say",
+   "La Colectora",
+   "You gave us a button.",
+   "neutral"
+  ]
+ ],
+ "La Colectora put her hand in her pouch, |It’s been in there with all that money, he said.": [
+  [
+   "say",
+   "The Drunk",
+   "It’s been in there with all that money.",
+   "surprised"
+  ]
+ ],
+ "Payday, said La Colectora.|He nodded, as if this were the answer he had been afraid of ": [
+  [
+   "narrate",
+   "He nodded, as if this were the answer he had been afraid of and also the one he wanted, and felt in his jacket, and found nothing, and felt in the other side, and found nothing."
+  ],
+  [
+   "say",
+   "La Colectora",
+   "You’re paid up.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She has never said it to anyone, and he walked away into the market without his case, with his hands in his empty pockets, looking at everything."
+  ]
+ ],
+ "Remigio’s been dead since the devaluatio|I know whose hand it is. I watched him do every board on thi": [
+  [
+   "say",
+   "Chepe",
+   "I know whose hand it is. I watched him do every board on this stand. He had a way with a C. He started it at the bottom, not the top, like a man drawing a horseshoe. Look at the C.",
+   "serious"
+  ]
+ ],
+ "The old man at the stand looked at it fo|So it’s today, he said.": [
+  [
+   "say",
+   "Don Anacleto",
+   "So it’s today.",
+   "serious"
+  ]
+ ],
+ "The old men got up off their crates, whi|That’s Remigio’s hand, said Chepe.": [
+  [
+   "say",
+   "Chepe",
+   "That’s Remigio’s hand.",
+   "surprised"
+  ]
+ ],
+ "The other riders came, as they do on pay|The Widow of Seven Weddings got in at the stand in her dress": [
+  [
+   "narrate",
+   "The Widow of Seven Weddings got in at the stand in her dress, which was grey with ash from the Tower, and asked for the church of San Judas, and sat in the second row with her bouquet on her knees. At the church she did not get off. She sat looking at its doors, and then she took off her veil and folded it and put it in her handbag."
+  ],
+  [
+   "say",
+   "The Widow of Seven Weddings",
+   "Take me home, please. I’ve changed my mind.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She paid the fare both ways. Nobody had ever seen her go home."
+  ]
+ ],
+ "They looked at the C. It started at the |He always left that one faint, said Margarito. On every boar": [
+  [
+   "say",
+   "Margarito",
+   "He always left that one faint. On every board he did. The last stop. I asked him once. He said you don’t paint a stop nobody’s reached. He said it’s like carving a man’s name on his grave while he’s still eating his breakfast. You leave it faint. You leave it room.",
+   "thinking"
+  ]
+ ],
+ "What day is it?|Payday, said La Colectora.": [
+  [
+   "say",
+   "La Colectora",
+   "Payday.",
+   "neutral"
+  ]
+ ],
+ "You gave us a button, she said.|I know. He went red. It was off my good jacket. She’s been o": [
+  [
+   "say",
+   "The Drunk",
+   "I know.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He went red."
+  ],
+  [
+   "say",
+   "The Drunk",
+   "It was off my good jacket. She’s been on at me all morning. Is there any chance…",
+   "worried"
+  ]
+ ],
+ "You said that one last payday, said Marg|I say it when I feel like it.": [
+  [
+   "say",
+   "Don Anacleto",
+   "I say it when I feel like it.",
+   "neutral"
+  ]
+ ]
+}

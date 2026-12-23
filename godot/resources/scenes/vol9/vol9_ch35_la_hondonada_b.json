@@ -51,8 +51,10 @@
    "text": "A boy in a jaguar mask came and stood in front of the lens almost at once, very close, the mask a hand’s breadth from the glass, looking down the barrel of it as though there were something to see in there."
   },
   {
-   "t": "narrate",
-   "text": "“What are you taking?”"
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "What are you taking?"
   },
   {
    "t": "say",
@@ -62,7 +64,17 @@
   },
   {
    "t": "narrate",
-   "text": "The boy thought about this. “Then you need longer,” he said, and went away."
+   "text": "The boy thought about this."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Then you need longer."
+  },
+  {
+   "t": "narrate",
+   "text": "He went away."
   },
   {
    "t": "narrate",

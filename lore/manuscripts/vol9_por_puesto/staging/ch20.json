@@ -1,0 +1,106 @@
+{
+ "Chispa. She meant Chispa. Everyone in th|Sleeping.": [
+  [
+   "say",
+   "Torso",
+   "Sleeping.",
+   "neutral"
+  ]
+ ],
+ "Doña Ofelia saw him from behind her pyra|Where’s your engine? she said.": [
+  [
+   "say",
+   "Doña Ofelia",
+   "Where’s your engine?",
+   "neutral"
+  ]
+ ],
+ "He took the wrapper out from under the s|Hey, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "Hey.",
+   "surprised"
+  ]
+ ],
+ "Hey, said Torso.|WRAPPER, said the parrot. GATE AT PRESENT.": [
+  [
+   "say",
+   "The Parrot",
+   "WRAPPER. GATE AT PRESENT.",
+   "neutral"
+  ]
+ ],
+ "In the end Torso gave him ten dollars an|Not transferable, said the parrot, perfectly clearly, as Tor": [
+  [
+   "say",
+   "The Parrot",
+   "Not transferable.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Torso rolled away."
+  ],
+  [
+   "say",
+   "The Parrot",
+   "NOT TRANSFERABLE.",
+   "neutral"
+  ]
+ ],
+ "She read it to him, there, in the aisle,|Yes, said Torso. Silky smooth. For all types.": [
+  [
+   "say",
+   "Torso",
+   "Yes. Silky smooth. For all types.",
+   "happy"
+  ]
+ ],
+ "She was standing in the middle of the ma|He rolled up to her and looked up. She looked down. She did ": [
+  [
+   "narrate",
+   "He rolled up to her and looked up. She looked down. She did the thing, the quick sad softening, and reached for her purse. Torso spoke in his best English, which he had learned entirely from the labels on imported shampoo."
+  ],
+  [
+   "say",
+   "Torso",
+   "No money. You want see La Tierra de Leche y Miel?",
+   "happy"
+  ]
+ ],
+ "Sleeping.|At this hour? The sun’s been up three hours. Ofelia looked a": [
+  [
+   "say",
+   "Doña Ofelia",
+   "At this hour? The sun’s been up three hours.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "Ofelia looked at him, and then up the hill toward La Costilla, and then at the knife in her hand, as though the knife had said something. She dropped him a slice of mango without looking, the way she always did."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "Tell her I asked. Tell Lupe too. Tell them Ofelia says nobody sleeps in the daytime unless they’re dead or rich.",
+   "worried"
+  ]
+ ],
+ "The Bird Seller turned. He looked down a|That’s a parrot’s property now, he said. Law of the market.": [
+  [
+   "say",
+   "The Bird Seller",
+   "That’s a parrot’s property now. Law of the market.",
+   "cold"
+  ]
+ ],
+ "When they reached the top, under the bro|My name’s Stuttgart, he said. Did you swallow the vitamin?": [
+  [
+   "say",
+   "Stuttgart",
+   "My name’s Stuttgart. Did you swallow the vitamin?",
+   "serious"
+  ]
+ ]
+}

@@ -245,8 +245,10 @@
    "text": "In Poblano you did not see a man come down off a roof. It was not done. It was like seeing a man come out of a confessional: you looked at your work until he had gone."
   },
   {
-   "t": "narrate",
-   "text": "“Morning, Don Severiano.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Morning, Don Severiano."
   },
   {
    "t": "narrate",
@@ -269,110 +271,200 @@
    "text": "She took one look at him and put the lollipop in her pocket."
   },
   {
-   "t": "narrate",
-   "text": "“They came to your flat,” she said. Not a question."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "They came to your flat."
   },
   {
    "t": "narrate",
-   "text": "“How did you know?”"
+   "text": "Not a question."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "surprised",
+   "text": "How did you know?"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Because they came here first."
   },
   {
    "t": "narrate",
-   "text": "“Because they came here first.” She glanced past him, up at the roofs. “Last night. Two of them. They wanted to buy a reagent kit. I told them I’d run out. They looked at my bottles for a long time.”"
+   "text": "She glanced past him, up at the roofs."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Last night. Two of them. They wanted to buy a reagent kit. I told them I’d run out. They looked at my bottles for a long time."
   },
   {
    "t": "narrate",
-   "text": "She pulled him inside, into the dark among the shelves, and shut the door. “You can’t stay here. This is the first place they’ll look. They’ve already looked.”"
+   "text": "She pulled him inside, into the dark among the shelves, and shut the door."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "worried",
+   "text": "You can’t stay here. This is the first place they’ll look. They’ve already looked."
   },
   {
    "t": "narrate",
    "text": "In the brown light of the shop he saw what she meant. Every bottle on the top shelf, the reagents, the blue ones and the other blue ones, had been turned to face the wall, so that only their bare backs showed, a row of glass shoulders."
   },
   {
-   "t": "narrate",
-   "text": "“I did that,” she said, following his eyes. “Before they came. So they couldn’t read the labels.” She snorted. “They read them anyway."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "I did that."
   },
   {
    "t": "narrate",
-   "text": "They took them down one at a time and turned them round and read them and put them back facing the wall again, the way I’d had them. Very considerate. Men like that can read anything backwards. It’s the only way they ever read.”"
+   "text": "She followed his eyes."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Before they came. So they couldn’t read the labels."
+  },
+  {
+   "t": "narrate",
+   "text": "She snorted."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "cold",
+   "text": "They read them anyway. They took them down one at a time and turned them round and read them and put them back facing the wall again, the way I’d had them. Very considerate. Men like that can read anything backwards. It’s the only way they ever read."
   },
   {
    "t": "narrate",
    "text": "She went behind the counter and came back with half a bread roll on a saucer and a glass of water with a spoon of sugar stirred into it, the thing she gave to old women who fainted in the queue."
   },
   {
-   "t": "narrate",
-   "text": "“Eat that.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Eat that."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "tired",
+   "text": "I’m not hungry."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "You’re white as a Dolorosa. Eat it."
   },
   {
    "t": "narrate",
-   "text": "“I’m not hungry.”"
+   "text": "She watched him eat it the way she watched a child take a dose."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "They asked about you. Not by name. They don’t use names. They asked whether I had a regular delivery boy. Tall. Serious. A German father. They asked whether he ever brought me anything he hadn’t been asked to bring."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "worried",
+   "text": "What did you say?"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "I said every boy who has ever worked for Kalb has brought me something he wasn’t asked to bring, because Kalb never remembers to send the insulin."
   },
   {
    "t": "narrate",
-   "text": "“You’re white as a Dolorosa. Eat it.” She watched him eat it the way she watched a child take a dose. “They asked about you,” she said. “Not by name. They don’t use names. They asked whether I had a regular delivery boy. Tall."
+   "text": "She took the empty saucer."
   },
   {
-   "t": "narrate",
-   "text": "Serious. A German father. They asked whether he ever brought me anything he hadn’t been asked to bring.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "thinking",
+   "text": "Which is true. You learn that, in a pharmacy. The safest lie is a true thing told at the wrong size."
   },
   {
-   "t": "narrate",
-   "text": "“What did you say?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I said every boy who has ever worked for Kalb has brought me something he wasn’t asked to bring, because Kalb never remembers to send the insulin.” She took the empty saucer. “Which is true. You learn that, in a pharmacy."
-  },
-  {
-   "t": "narrate",
-   "text": "The safest lie is a true thing told at the wrong size.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Where, then?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Where, then?"
   },
   {
    "t": "narrate",
    "text": "She thought about it for the length of a breath."
   },
   {
-   "t": "narrate",
-   "text": "“The professor’s,” she said. “The yellow door with the brass hand. Three streets from here. It’s the deepest house in Poblano. Your mother used to say you could hide a cathedral in it and lose it again by Tuesday.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "thinking",
+   "text": "The professor’s. The yellow door with the brass hand. Three streets from here. It’s the deepest house in Poblano. Your mother used to say you could hide a cathedral in it and lose it again by Tuesday."
   },
   {
    "t": "narrate",
-   "text": "She took off her glasses and looked at him with her naked tired eyes. “He’s hidden worse than you. Go. Tell him I sent you. Tell him it’s the delivery boy. He’ll understand.”"
+   "text": "She took off her glasses and looked at him with her naked tired eyes."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "tired",
+   "text": "He’s hidden worse than you. Go. Tell him I sent you. Tell him it’s the delivery boy. He’ll understand."
   },
   {
    "t": "narrate",
    "text": "At the door, with her hand already on the bolt, she stopped, and took the lollipop back out of her dressing gown pocket, and put it in the breast pocket of his shirt, behind the pen he did not have."
   },
   {
-   "t": "narrate",
-   "text": "“You were four,” she said. “The first time. Your mother brought you in for something for your ears and you bit my finger and I gave you a lollipop so you’d let go. You’ve been coming back for the lollipop ever since."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "warm",
+   "text": "You were four. The first time. Your mother brought you in for something for your ears and you bit my finger and I gave you a lollipop so you’d let go. You’ve been coming back for the lollipop ever since. Twenty-five years. I should have charged you."
   },
   {
-   "t": "narrate",
-   "text": "Twenty-five years. I should have charged you.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Put it on my account.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You don’t have an account. Your mother paid cash.” She drew the bolt. Her eyes went up the courtyard wall to the roofs, and down to the gate, and to him. “Go the long way. Not the long way you think. The long way they think. Stuttgart. Don’t run.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“My father says running is a confession.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "warm",
+   "text": "Put it on my account."
   },
   {
    "t": "say",
    "char": "Dra. Benavides",
+   "expr": "warm",
+   "text": "You don’t have an account. Your mother paid cash."
+  },
+  {
+   "t": "narrate",
+   "text": "She drew the bolt. Her eyes went up the courtyard wall to the roofs, and down to the gate, and to him."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Go the long way. Not the long way you think. The long way they think. Stuttgart. Don’t run."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
    "expr": "neutral",
-   "text": "Your father. is the only honest man in that market and the worst liar in the city. Don’t run."
+   "text": "My father says running is a confession."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Your father is the only honest man in that market and the worst liar in the city. Don’t run."
   },
   {
    "t": "jump",

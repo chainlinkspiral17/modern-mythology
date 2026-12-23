@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 841: vols 8–9 draft 2 — the speech to the speakers; the vol 6 audio checked.**
+Andy: "if a speaker is speaking, give it over to a character, talk out the he saids
+and such." Eight staging readers (four per book, the brief in
+lore/manuscripts/STAGING_BRIEF.md) read every paragraph with speech (2,747) in
+context; their calls, checked word for word (24 that dropped more than a tag stay
+prose), are filed in lore/manuscripts/<vol>/staging/ch<N>.json, which
+manuscript_vn.py applies (keyed by the paragraph and the one before it, so a
+re-ingest keeps them). SCUMM: 2,112 say lines, 70 nameplates; Por Puesto: 1,282,
+93. And the user's vol 6 takes, after their SAVE: chapters 0–18 are re-voiced
+(every keyed line's file is on the Drive, one line still says old words —
+vol6_ch18_letter #9), chapter 19 is part-way (184 lines still old words, 42
+never voiced); 12 Sam lines in vol6_ch15_kwik_stop name new .mp3 takes the Drive
+doesn't have (it has the older .ogg). Graciela's two answer lines in
+vol6_ch7_safehouse carried "who" (which the engine never reads) instead of
+"char": they showed no nameplate and could not be voiced; fixed (validate_scenes
+back to 0 errors).
+
 **2026-12-23 · pass 840: did the takes make it into the game? (voice_in_game.py) · Andy's narration ruling.**
 The user: "much of the audio for vol 6 updated, up to ch 19. double check it made
 it into the game." Nothing had reached the branch or the Drive yet (no SAVE since
@@ -3845,8 +3862,10 @@ still say old words, and which are broken (a key naming a missing file; a file
 newer than its Godot import), and whether the exported build predates the newest
 take. SAVE now also commits voice_rewrites.json and voice_levels.json (KEEP edits
 both; left out, they went stale on the branch and could block a later pull).
-And Andy's ruling for the vol 8/9 staging: a speech tag that carries manner ("said
-the boy, delighted") stays narration — "Keep it as narration."
+And Andy's ruling for the vol 8/9 staging, given then revised the same day: first
+"Keep it as narration", then "if a speaker is speaking, give it over to a
+character, talk out the he saids and such" — every spoken line to its speaker,
+the tags gone (pass 841).
 
 **2026-12-23 · pass 839: vols 8 and 9 — the text, draft 1 (SCUMM, Por Puesto).**
 Andy: "look at the latest rough drafts of scumm and por puesto on the drive and

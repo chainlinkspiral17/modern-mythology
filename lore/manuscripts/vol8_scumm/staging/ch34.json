@@ -1,0 +1,186 @@
+{
+ "For her.|Yes, said the Analyst. And we don’t tell the order. Not wher": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. And we don’t tell the order. Not where it is, not that we don’t know. They’ll tear the halls down looking. The Singular will want to pray to it and the Plural will want to shelve it with the others and the Turned will want to leave it alone, and they’ll fight, and somebody will lose their face.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It gave the Collector back the card."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Let it be lost. For a while. It’s not ours.",
+   "softening"
+  ]
+ ],
+ "He’d have finished the sentence, the Dre|What would it have said?": [
+  [
+   "say",
+   "The Collector",
+   "What would it have said?",
+   "neutral"
+  ]
+ ],
+ "No.|You’ve looked everywhere.": [
+  [
+   "say",
+   "The Analyst",
+   "You’ve looked everywhere.",
+   "neutral"
+  ]
+ ],
+ "Observation, said the Analyst. You can’t|No.": [
+  [
+   "say",
+   "The Collector",
+   "No.",
+   "tired"
+  ]
+ ],
+ "The Analyst came and found it there, in |Observation, said the Analyst. You can’t find it.": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. You can’t find it.",
+   "neutral"
+  ]
+ ],
+ "The Analyst took the card from it, gentl|Query, it said finally. Does the Dreamer know?": [
+  [
+   "say",
+   "The Analyst",
+   "Query. Does the Dreamer know?",
+   "thinking"
+  ]
+ ],
+ "The Collector didn’t answer. It didn’t h|Then we wait, said the Collector.": [
+  [
+   "say",
+   "The Collector",
+   "Then we wait.",
+   "serious"
+  ]
+ ],
+ "The Collector looked at the Analyst. It |The Dreamer dreams what he dreamed, said the Analyst. It tol": [
+  [
+   "say",
+   "The Analyst",
+   "The Dreamer dreams what he dreamed. It told me, once, a long time ago. I don’t think it meant to. If he dreamed where he put it, the Dreamer would know.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "It looked at the card."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "And the Dreamer has been sitting beside the empty stool in the farthest hall for eleven days with its hand in the air, and hasn’t said a word to anyone.",
+   "sad"
+  ]
+ ],
+ "The Collector stared at it.|Query, said the Analyst. Who is it for?": [
+  [
+   "say",
+   "The Analyst",
+   "Query. Who is it for?",
+   "thinking"
+  ]
+ ],
+ "The Collector stood at the end of the ai|He’d have finished the sentence, the Dreamer said, without l": [
+  [
+   "say",
+   "The Dreamer",
+   "He’d have finished the sentence.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It spoke without looking round. Its voice was very quiet."
+  ],
+  [
+   "say",
+   "The Dreamer",
+   "If he’d had one more breath. He’d have finished it.",
+   "sad"
+  ]
+ ],
+ "The Dreamer dreams what he dreamed, said|Then we ask it.": [
+  [
+   "say",
+   "The Collector",
+   "Then we ask it.",
+   "neutral"
+  ]
+ ],
+ "The Dreamer was quiet for a long time.|I don’t know, it said. I know what he dreamed. I don’t know ": [
+  [
+   "say",
+   "The Dreamer",
+   "I don’t know. I know what he dreamed. I don’t know what he would have said.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It put its hand flat on the side of the oldest cabinet, on the pale blue-and-black panel, the way the girl had, the first day."
+  ],
+  [
+   "say",
+   "The Dreamer",
+   "It’s still warm.",
+   "softening"
+  ]
+ ],
+ "Then we ask it.|No, said the Analyst. We don’t.": [
+  [
+   "say",
+   "The Analyst",
+   "No. We don’t.",
+   "serious"
+  ]
+ ],
+ "Then we wait, said the Collector.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Yes.|For her.": [
+  [
+   "say",
+   "The Collector",
+   "For her.",
+   "softening"
+  ]
+ ],
+ "Yes.|You’ve never not found anything.": [
+  [
+   "say",
+   "The Analyst",
+   "You’ve never not found anything.",
+   "neutral"
+  ]
+ ],
+ "You’ve looked everywhere.|Yes.": [
+  [
+   "say",
+   "The Collector",
+   "Yes.",
+   "tired"
+  ]
+ ],
+ "You’ve never not found anything.|No, said the Collector. Not once. Not since the broom.": [
+  [
+   "say",
+   "The Collector",
+   "No. Not once. Not since the broom.",
+   "tired"
+  ]
+ ]
+}

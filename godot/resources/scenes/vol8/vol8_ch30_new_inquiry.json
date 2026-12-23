@@ -303,20 +303,26 @@
    "text": "It was the Collector who spoke first. It was always the Collector who spoke first. It heard itself say it, and didn’t know until it was said that it was the thing it had been waiting forty-five years to say."
   },
   {
-   "t": "narrate",
-   "text": "“A new inquiry,” it said. “So soon after the last transition.”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "serious",
+   "text": "A new inquiry. So soon after the last transition."
   },
   {
-   "t": "narrate",
-   "text": "“Query,” said the Analyst, at once, very softly. “What is the nature of this current iteration?”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query. What is the nature of this current iteration?"
   },
   {
    "t": "narrate",
    "text": "The Dreamer laughed. A small, glad sound."
   },
   {
-   "t": "narrate",
-   "text": "“Another ripple in the deep stream,” it said. “A familiar pattern, perhaps. With a fresh variable.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "happy",
+   "text": "Another ripple in the deep stream. A familiar pattern, perhaps. With a fresh variable."
   },
   {
    "t": "narrate",
@@ -327,8 +333,10 @@
    "text": "at the dim glow coming in through the far door from the halls and the low ceaseless sound that came with it, a sound like a city breathing, made of ten million cabinets all playing their attract modes at once."
   },
   {
-   "t": "narrate",
-   "text": "“What in the world is this place?” she said. “It’s like a library. But alive.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "What in the world is this place? It’s like a library. But alive."
   },
   {
    "t": "narrate",
@@ -339,8 +347,10 @@
    "text": "So they let her ask. And she did. She came through the door into the stacks in her too-big coat with the compass held out in front of her and walked down the aisle between the three of them, looking at everything, and asked."
   },
   {
-   "t": "narrate",
-   "text": "“Are those games?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Are those games?"
   },
   {
    "t": "say",
@@ -349,8 +359,10 @@
    "text": "Worlds. Each sleeve contains a world. The games are in the halls."
   },
   {
-   "t": "narrate",
-   "text": "“Who made them?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Who made them?"
   },
   {
    "t": "say",
@@ -359,22 +371,26 @@
    "text": "Many people."
   },
   {
-   "t": "narrate",
-   "text": "“One person,” said the Dreamer, at the same moment."
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "One person."
   },
   {
    "t": "narrate",
    "text": "The child looked from one to the other."
   },
   {
-   "t": "narrate",
-   "text": "“Which is it?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Which is it?"
   },
   {
    "t": "say",
    "char": "The Analyst",
    "expr": "neutral",
-   "text": "That. is the question the order has been asking for forty years. There will shortly be a schism about it. You may wish to avoid the Long Reading Room for some time."
+   "text": "That is the question the order has been asking for forty years. There will shortly be a schism about it. You may wish to avoid the Long Reading Room for some time."
   },
   {
    "t": "narrate",
@@ -389,8 +405,10 @@
    "text": "She read it. Her lips moved."
   },
   {
-   "t": "narrate",
-   "text": "“Born,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "Born."
   },
   {
    "t": "narrate",
@@ -398,7 +416,7 @@
   },
   {
    "t": "say",
-   "char": "The Child",
+   "char": "Aria",
    "expr": "neutral",
    "text": "That’s my dad’s writing."
   },
@@ -415,8 +433,10 @@
    "text": "The child stopped in front of it. The needle had swung to it and stayed."
   },
   {
-   "t": "narrate",
-   "text": "“What’s in there?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What’s in there?"
   },
   {
    "t": "say",
@@ -425,8 +445,10 @@
    "text": "An index."
   },
   {
-   "t": "narrate",
-   "text": "“Of what?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Of what?"
   },
   {
    "t": "narrate",
@@ -435,7 +457,7 @@
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Of you. Of the people you have been and are going to be. In the other worlds. It is a long index. It is not finished."
   },
   {
@@ -443,12 +465,26 @@
    "text": "The child looked at the gray door for a long time with the compass pointing at it."
   },
   {
-   "t": "narrate",
-   "text": "“Can I see?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Can I see?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Not today."
   },
   {
    "t": "narrate",
-   "text": "“Not today,” said the Analyst, and then, because it could not help itself, because it was the Analyst: “Query. Would you want to?”"
+   "text": "And then, because it could not help itself, because it was the Analyst, it went on."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query. Would you want to?"
   },
   {
    "t": "narrate",
@@ -487,8 +523,20 @@
    "text": "The Collector saw a reader in the hundred-and-sixth hall go white and put a hand on a cabinet to steady itself. It saw another begin to lower its eyes. It saw the knees."
   },
   {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Do not."
+  },
+  {
    "t": "narrate",
-   "text": "“Do not,” said the Analyst, very quietly, without turning its head, in a voice that carried the length of the hall. “Do not kneel. You know the rule. Whoever kneels is not forgiven by me.”"
+   "text": "It spoke very quietly, without turning its head, in a voice that carried the length of the hall."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Do not kneel. You know the rule. Whoever kneels is not forgiven by me."
   },
   {
    "t": "narrate",
@@ -603,16 +651,20 @@
    "text": "She looked at his face for a long time. In profile, lit green."
   },
   {
-   "t": "narrate",
-   "text": "“That’s my dad,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "That’s my dad."
   },
   {
    "t": "narrate",
    "text": "She didn’t say it to him. She said it to the three of them, over her shoulder, the way a child at the zoo says [i]that’s a tiger[/i]. Matter-of-fact. As if it explained something."
   },
   {
-   "t": "narrate",
-   "text": "“He looks old in here,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He looks old in here."
   },
   {
    "t": "narrate",
@@ -629,26 +681,6 @@
   {
    "t": "narrate",
    "text": "The Dreamer had been sitting with the Old Player for ten years by then, every day, on the floor beside his stool, with its back against the next cabinet over, not speaking, just keeping him company, and it knew things about him that it didn’t put in the catalogue."
-  },
-  {
-   "t": "narrate",
-   "text": "But the Collector was there, and it saw."
-  },
-  {
-   "t": "narrate",
-   "text": "His hands stopped."
-  },
-  {
-   "t": "narrate",
-   "text": "Only for a second. Less."
-  },
-  {
-   "t": "narrate",
-   "text": "A crab on a green screen in a two-color tide pool hung motionless for less than a second with a star falling toward it, and the old man’s spotted hands held still on the controls, and something went across his face in the green light, from the forehead down, the way wind goes across water."
-  },
-  {
-   "t": "narrate",
-   "text": "His eyes didn’t move from the screen. His mouth didn’t open."
   },
   {
    "t": "jump",

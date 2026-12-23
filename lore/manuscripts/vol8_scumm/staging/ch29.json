@@ -1,0 +1,616 @@
+{
+ "After dinner Delia sent Ruthie out to th|Go try the ants, she said.": [
+  [
+   "say",
+   "Delia",
+   "Go try the ants.",
+   "neutral"
+  ]
+ ],
+ "Aria almost smiled.|He gave it to me, she said. That night. He said it was for s": [
+  [
+   "say",
+   "Aria",
+   "He gave it to me. That night. He said it was for school. He said Ruth Moreau would want the books to come out right, and the only way they could come out right was if it went to the baby. He said that’s what she’d been saving it for. Not for him. For the baby. He said she just didn’t know it yet.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Aria looked down the table at the empty places."
+  ],
+  [
+   "say",
+   "Aria",
+   "So. Your mom’s paying for art school.",
+   "happy"
+  ]
+ ],
+ "Aria looked at the book. She didn’t touc|Mom taught me, she said. Her French. From this. From the one": [
+  [
+   "say",
+   "Aria",
+   "Mom taught me. Her French. From this. From the one at home, she had a copy, she bought it again out there, the same one, the same edition, at a used bookstore in Newport when I was little. She taught me out of it. At the kitchen table. With the accents all wrong.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked up."
+  ],
+  [
+   "say",
+   "Aria",
+   "I can read it, Tía.",
+   "neutral"
+  ]
+ ],
+ "Aria looked up.|Oh, said Delia again. Oh, Es. She put her old hand down on t": [
+  [
+   "say",
+   "Delia",
+   "Oh. Oh, Es.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put her old hand down on the table, flat, on top of her niece’s hand on the letter."
+  ],
+  [
+   "say",
+   "Delia",
+   "I’m not his.",
+   "neutral"
+  ]
+ ],
+ "Aria sat down at the end. In the sixth p|It fits now, she said.": [
+  [
+   "say",
+   "Aria",
+   "It fits now.",
+   "softening"
+  ]
+ ],
+ "Au revoir, baby, she said. And she said |You said it right, she said.": [
+  [
+   "say",
+   "Aria",
+   "You said it right.",
+   "surprised"
+  ]
+ ],
+ "Because I’m stubborn, she said. Because |Done with what?": [
+  [
+   "say",
+   "Ruthie",
+   "Done with what?",
+   "neutral"
+  ]
+ ],
+ "Can you still do it?|I don’t know, said Aria. I haven’t tried in a long time.": [
+  [
+   "say",
+   "Aria",
+   "I don’t know. I haven’t tried in a long time.",
+   "neutral"
+  ]
+ ],
+ "Delia didn’t get up. She couldn’t get up|You came back, she said.": [
+  [
+   "say",
+   "Delia",
+   "You came back.",
+   "surprised"
+  ]
+ ],
+ "Delia had looked at the table.|Because I’m stubborn, she said. Because my mother was stubbo": [
+  [
+   "say",
+   "Delia",
+   "Because I’m stubborn. Because my mother was stubborn. Because I’m not done.",
+   "neutral"
+  ]
+ ],
+ "Delia laughed. She hadn’t meant to. It c|Oh, Mama, she said, through her hand. Oh, Mama. Let him come": [
+  [
+   "say",
+   "Delia",
+   "Oh, Mama. Oh, Mama. Let him come and get it.",
+   "happy"
+  ]
+ ],
+ "Delia looked at her from the chair by th|Au revoir, baby, she said. And she said it right, every soun": [
+  [
+   "say",
+   "Delia",
+   "Au revoir, baby.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "And she said it right, every sound of it, the way she’d heard it four thousand times from the step the summer she was eleven, with the accent exactly where it went. Aria’s mouth opened."
+  ]
+ ],
+ "Delia looked at her hands on the tablecl|Good, she said.": [
+  [
+   "say",
+   "Delia",
+   "Good.",
+   "neutral"
+  ]
+ ],
+ "Delia put her own fork down.|I gave it to him, Aria said. The day I got back. I walked in": [
+  [
+   "say",
+   "Aria",
+   "I gave it to him. The day I got back. I walked in with it in my backpack, all the way from where you come out, on the beach, and he was in the room with Mom, by the bed, where he always was by then. And I took it out and put it on the bed. On the blanket. And I said, *This is from Ruth Moreau. She kept the books. She says it came out.*",
+   "neutral"
+  ]
+ ],
+ "Delia waited. Ruthie, for once in her li|He sat down on the floor, said Aria. Right there by the bed.": [
+  [
+   "say",
+   "Aria",
+   "He sat down on the floor. Right there by the bed. With the can in his lap. And he took it all out. All the money. All the bundles. And he counted it. Every twenty. He counted it all, twice, out loud, on the floor, and it took him almost an hour, and Mom and I just watched him. And when he was done he put it back in the bundles with the little green papers round them the way they’d been, exactly the way, and he put it back in the can, and he put the lid on, and he sat there holding it. And he said, *She’s right. It came out.* And then he cried. I’d never seen him cry. Not once. Not even when Mom got sick. He sat on the floor and held the coffee can and cried like a little kid.",
+   "neutral"
+  ]
+ ],
+ "Done with what?|I don’t know yet, said Delia. I’ll tell you when I am.": [
+  [
+   "say",
+   "Delia",
+   "I don’t know yet. I’ll tell you when I am.",
+   "neutral"
+  ]
+ ],
+ "Go try the ants, she said.|Grandma, there aren’t any ants.": [
+  [
+   "say",
+   "Ruthie",
+   "Grandma, there aren’t any ants.",
+   "neutral"
+  ]
+ ],
+ "Good, she said.|Tía.": [
+  [
+   "say",
+   "Aria",
+   "Tía.",
+   "neutral"
+  ]
+ ],
+ "Good.|I’m going to say au revoir. Mom said it’s not the same. She ": [
+  [
+   "say",
+   "Aria",
+   "I’m going to say *au revoir*. Mom said it’s not the same. She said it means until I see you again. She said it’s what you say when you’re not done.",
+   "neutral"
+  ]
+ ],
+ "Grandma, there aren’t any ants.|There are always ants. Go look.": [
+  [
+   "say",
+   "Delia",
+   "There are always ants. Go look.",
+   "neutral"
+  ]
+ ],
+ "He didn’t come, said Aria. I brought it.|I know, baby, said Delia, wiping her eyes. I know. That’s ho": [
+  [
+   "say",
+   "Delia",
+   "I know, baby.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was wiping her eyes."
+  ],
+  [
+   "say",
+   "Delia",
+   "I know. That’s how she’d have wanted it. She’d have wanted him to have to send somebody.",
+   "warm"
+  ]
+ ],
+ "Her father was watching her from the kit|Who’s that for? he said.": [
+  [
+   "say",
+   "Teo",
+   "Who’s that for?",
+   "neutral"
+  ]
+ ],
+ "I don’t know, said Aria. I haven’t tried|Sit down, said Delia. Both of you. The rice is going to burn": [
+  [
+   "say",
+   "Delia",
+   "Sit down. Both of you. The rice is going to burn.",
+   "neutral"
+  ]
+ ],
+ "I gave it to him, Aria said. The day I g|What did he do?": [
+  [
+   "say",
+   "Delia",
+   "What did he do?",
+   "neutral"
+  ]
+ ],
+ "I know, said Aria. She told me. She said|I know I don’t have to, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "I know I don’t have to.",
+   "neutral"
+  ]
+ ],
+ "I said you wouldn’t. I told Teo. I said |It was, said Aria. I’m not a kid now.": [
+  [
+   "say",
+   "Aria",
+   "It was. I’m not a kid now.",
+   "neutral"
+  ]
+ ],
+ "I was never his. She knew. She always kn|Yes.": [
+  [
+   "say",
+   "Aria",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "It was, said Aria. I’m not a kid now.|No, said Delia. No, you’re not. She looked at the black dres": [
+  [
+   "say",
+   "Delia",
+   "No. No, you’re not.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the black dress. She looked at it for a long time."
+  ],
+  [
+   "say",
+   "Delia",
+   "I know, baby. I know. I knew under the tree. You didn’t have to come all this way to tell me.",
+   "sad"
+  ]
+ ],
+ "I’m not going to say goodbye, she said.|Good.": [
+  [
+   "say",
+   "Delia",
+   "Good.",
+   "neutral"
+  ]
+ ],
+ "Mom taught me, she said. Her French. Fro|There’s a letter inside the cover.": [
+  [
+   "say",
+   "Delia",
+   "There’s a letter inside the cover.",
+   "neutral"
+  ]
+ ],
+ "No, said Delia. No, you’re not. She look|I didn’t come to tell you, said Aria. I came to sit down.": [
+  [
+   "say",
+   "Aria",
+   "I didn’t come to tell you. I came to sit down.",
+   "neutral"
+  ]
+ ],
+ "No.|I was never his. She knew. She always knew.": [
+  [
+   "say",
+   "Delia",
+   "I was never his. She knew. She always knew.",
+   "neutral"
+  ]
+ ],
+ "Oh my God, she said. You’re Ruthie. You |What? said Ruthie.": [
+  [
+   "say",
+   "Ruthie",
+   "What?",
+   "neutral"
+  ]
+ ],
+ "Oh, Mama, she said, through her hand. Oh|He didn’t come, said Aria. I brought it.": [
+  [
+   "say",
+   "Aria",
+   "He didn’t come. I brought it.",
+   "neutral"
+  ]
+ ],
+ "Oh, said Delia again. Oh, Es. She put he|No.": [
+  [
+   "say",
+   "Aria",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Ruthie brought the rice. And the chicken|Ruthie, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "Ruthie.",
+   "serious"
+  ]
+ ],
+ "Ruthie didn’t know who she was. Ruthie h|Oh my God, she said. You’re Ruthie. You were asleep in my ch": [
+  [
+   "say",
+   "Aria",
+   "Oh my God. You’re Ruthie. You were asleep in my chair.",
+   "happy"
+  ]
+ ],
+ "Ruthie hadn’t drawn it. Ruthie’s hands w|Oh, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "Oh.",
+   "surprised"
+  ]
+ ],
+ "Ruthie looked at Delia.|This is your cousin, said Delia. Your father’s cousin. Aria.": [
+  [
+   "say",
+   "Delia",
+   "This is your cousin. Your father’s cousin. Aria. My sister’s girl.",
+   "neutral"
+  ]
+ ],
+ "Ruthie looked at the plate. She thought |I don’t know yet, she said. Somebody who’s not done.": [
+  [
+   "say",
+   "Ruthie",
+   "I don’t know yet. Somebody who’s not done.",
+   "thinking"
+  ]
+ ],
+ "Ruthie was seventeen. She came on Sunday|Why do you still do six? Ruthie asked once, when she was thi": [
+  [
+   "say",
+   "Ruthie",
+   "Why do you still do six?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "That was when she was thirteen and asking why about everything."
+  ],
+  [
+   "say",
+   "Ruthie",
+   "It’s literally just us.",
+   "neutral"
+  ]
+ ],
+ "Ruthie, said Delia.|What? Dad says.": [
+  [
+   "say",
+   "Ruthie",
+   "What? Dad says.",
+   "neutral"
+  ]
+ ],
+ "She put it on the table in front of the |Do you read French? she said.": [
+  [
+   "say",
+   "Delia",
+   "Do you read French?",
+   "neutral"
+  ]
+ ],
+ "She sat down. Across from her niece. Not|I’m ninety-one years old, she said. I’m done. I told Ruthie ": [
+  [
+   "say",
+   "Delia",
+   "I’m ninety-one years old. I’m done. I told Ruthie I’d tell her when I was done. I’m done, baby. Read it to me.",
+   "serious"
+  ]
+ ],
+ "She stood in the doorway with the water |Hi, Tía, she said.": [
+  [
+   "say",
+   "Aria",
+   "Hi, Tía.",
+   "neutral"
+  ]
+ ],
+ "She stood in the kitchen doorway in her |I’m not going to say goodbye, she said.": [
+  [
+   "say",
+   "Aria",
+   "I’m not going to say goodbye.",
+   "neutral"
+  ]
+ ],
+ "The one with the coat, said Ruthie slowl|Yeah, said Aria. When I was six.": [
+  [
+   "say",
+   "Aria",
+   "Yeah. When I was six.",
+   "neutral"
+  ]
+ ],
+ "Then she got up, slowly. It took her a m|Stay there, she said. Stay in that chair.": [
+  [
+   "say",
+   "Delia",
+   "Stay there. Stay in that chair.",
+   "neutral"
+  ]
+ ],
+ "There’s a letter inside the cover.|I know, said Aria. She told me. She said she left it for you": [
+  [
+   "say",
+   "Aria",
+   "I know. She told me. She said she left it for you. She said you’d never read it. She said that was okay.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Aria’s hands were flat on the table on either side of the book."
+  ],
+  [
+   "say",
+   "Aria",
+   "Tía, she said that was okay. She said you didn’t have to.",
+   "neutral"
+  ]
+ ],
+ "This is your cousin, said Delia. Your fa|The one with the coat, said Ruthie slowly. The one who. She ": [
+  [
+   "say",
+   "Ruthie",
+   "The one with the coat. The one who.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She stopped. She looked at Aria’s face. Delia watched her look at it, and held her breath, the way she’d held it at the window twenty-four years ago watching Yesenia Castillo on the sidewalk. But Ruthie only looked. She didn’t kneel. Ruthie had never knelt to anything in her life; she’d been raised by Teo, who’d seen what kneeling did. She looked at her father’s cousin’s face with her own face, which stayed."
+  ],
+  [
+   "say",
+   "Ruthie",
+   "Dad says you made ants go in a circle.",
+   "neutral"
+  ]
+ ],
+ "Tía.|No. Good. I’m glad. Somebody should have cried about it. My ": [
+  [
+   "say",
+   "Delia",
+   "No. Good. I’m glad. Somebody should have cried about it. My mother never did. She just added it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Delia looked up."
+  ],
+  [
+   "say",
+   "Delia",
+   "What did he do with it?",
+   "neutral"
+  ]
+ ],
+ "What did he do?|He didn’t know what it was, said Aria. For a long time. He j": [
+  [
+   "say",
+   "Aria",
+   "He didn’t know what it was. For a long time. He just looked at it. A coffee can. On Mom’s bed. And Mom was awake, she was having a good day, and she laughed. She knew. She said, *Oh, Mama,* and she laughed so hard it hurt her, she had to hold her side. And he opened it. And he saw the bill. And he read the slip.",
+   "neutral"
+  ]
+ ],
+ "What? Dad says.|Your dad says a lot of things.": [
+  [
+   "say",
+   "Delia",
+   "Your dad says a lot of things.",
+   "neutral"
+  ]
+ ],
+ "What? said Ruthie.|You fell asleep in my chair. At the end. With your face on t": [
+  [
+   "say",
+   "Aria",
+   "You fell asleep in my chair. At the end. With your face on the tablecloth. You were like five.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Aria wiped her face with the back of her wrist."
+  ],
+  [
+   "say",
+   "Aria",
+   "You were keeping it warm.",
+   "warm"
+  ]
+ ],
+ "Yeah, said Aria. When I was six.|Can you still do it?": [
+  [
+   "say",
+   "Ruthie",
+   "Can you still do it?",
+   "neutral"
+  ]
+ ],
+ "Yeah.|I said you wouldn’t. I told Teo. I said that was the last ti": [
+  [
+   "say",
+   "Delia",
+   "I said you wouldn’t. I told Teo. I said that was the last time you were a kid here.",
+   "neutral"
+  ]
+ ],
+ "Yes.|I sat on that step, said Delia, for ninety years, baby. I th": [
+  [
+   "say",
+   "Delia",
+   "I sat on that step, for ninety years, baby. I thought I was waiting. I thought I was waiting for her to come back, I thought I was waiting for him to come and get it, I thought I was waiting to be done. I wasn’t waiting.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the window. At the carport. At the bike. At the great-granddaughter of Ray Moreau squatting in the dust with her phone, watching ants go round in a circle nobody had drawn."
+  ],
+  [
+   "say",
+   "Delia",
+   "I was watching. That’s all. Somebody had to watch.",
+   "neutral"
+  ]
+ ],
+ "You came back, she said.|Yeah.": [
+  [
+   "say",
+   "Aria",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "You said it right, she said.|I always could, said Delia. I just never did.": [
+  [
+   "say",
+   "Delia",
+   "I always could. I just never did.",
+   "neutral"
+  ]
+ ],
+ "Your dad says a lot of things.|It’s okay, said Aria. She put her fork down. He was, she sai": [
+  [
+   "say",
+   "Aria",
+   "It’s okay.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put her fork down."
+  ],
+  [
+   "say",
+   "Aria",
+   "He was. He was kind of a lot of things. He still is. He’s not dead. He’s old. He sits.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the plate."
+  ],
+  [
+   "say",
+   "Aria",
+   "He’s the one who sent me. He said I should come. He said you’d want to know about the can.",
+   "neutral"
+  ]
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "A second later his grandmother was in th|Did it stop? she said. Teo. Did it stop?": [
+  [
+   "say",
+   "Delia",
+   "Did it stop? Teo. Did it stop?",
+   "worried"
+  ]
+ ],
+ "And it was his cousin, alone, in the big|She can’t come, Aria said. She’s in the hospital again. She ": [
+  [
+   "say",
+   "Aria",
+   "She can’t come. She’s in the hospital again. She can’t get out of bed this time. So she sent me.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "She dropped the backpack on the floor."
+  ],
+  [
+   "say",
+   "Aria",
+   "She made me promise. She made me promise I’d come and sit at the table and eat whatever you made and say hi from her. So. Hi from her.",
+   "angry"
+  ]
+ ],
+ "And they couldn’t stop. The two of them.|When it was over his grandmother wiped her eyes with a napki": [
+  [
+   "narrate",
+   "When it was over his grandmother wiped her eyes with a napkin."
+  ],
+  [
+   "say",
+   "Delia",
+   "It’s still there.",
+   "neutral"
+  ]
+ ],
+ "Aria came out of the hall.|Mija, no, said his grandmother. Stay back.": [
+  [
+   "say",
+   "Delia",
+   "Mija, no. Stay back.",
+   "worried"
+  ]
+ ],
+ "Aria cried. A long time. Ruthie came ove|It’s okay, Ruthie said. It’s okay. We have a place for you. ": [
+  [
+   "say",
+   "Ruthie",
+   "It’s okay. It’s okay. We have a place for you. It’s at the end.",
+   "serious"
+  ]
+ ],
+ "Aria looked at her.|You were in her, his grandmother said. When she went. Throug": [
+  [
+   "say",
+   "Delia",
+   "You were in her. When she went. Through that door. My mother saw. My mother set a place for you that Sunday. You’ve been coming out of this house your whole life, baby. You can take a coffee can.",
+   "warm"
+  ]
+ ],
+ "Aria looked at the unit for a long time.|Turn it off, she said.": [
+  [
+   "say",
+   "Aria",
+   "Turn it off.",
+   "serious"
+  ]
+ ],
+ "Aria put her hands on the can.|Will it work? she said. Can I take things out? I don’t know ": [
+  [
+   "say",
+   "Aria",
+   "Will it work? Can I take things out? I don’t know if you can take things out.",
+   "worried"
+  ]
+ ],
+ "Aria smiled. It was the first time Teo h|Bye, Tía.": [
+  [
+   "say",
+   "Aria",
+   "Bye, Tía.",
+   "neutral"
+  ]
+ ],
+ "Aria was crying on the step.|Stop it, she said. Stop it. Stop it. Get up. Please get up. ": [
+  [
+   "say",
+   "Aria",
+   "Stop it. Stop it. Stop it. Get up. Please get up. I didn’t do anything. Please don’t look at me.",
+   "worried"
+  ]
+ ],
+ "Aria was quiet for a while.|He can’t come, she said. He’s sick too. Not like Mom. Differ": [
+  [
+   "say",
+   "Aria",
+   "He can’t come. He’s sick too. Not like Mom. Different. He’s old, out there. He just sits. He sits in the glass house all day by her bed and doesn’t say anything. He used to talk all the time. Now he just sits.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She looked at her hands on the tablecloth."
+  ],
+  [
+   "say",
+   "Aria",
+   "He doesn’t make anything anymore. He used to make everything. Now he just sits there and watches her sleep.",
+   "sad"
+  ]
+ ],
+ "Aria.|You got big.": [
+  [
+   "say",
+   "Aria",
+   "You got big.",
+   "neutral"
+  ]
+ ],
+ "At the six places.|Hi, Dee, his great-aunt said, over his head.": [
+  [
+   "say",
+   "Esther",
+   "Hi, Dee.",
+   "neutral"
+  ]
+ ],
+ "Bye, Tía.|Don’t say that.": [
+  [
+   "say",
+   "Delia",
+   "Don’t say that.",
+   "neutral"
+  ]
+ ],
+ "Come here, baby, she said.|I don’t want to.": [
+  [
+   "say",
+   "Aria",
+   "I don’t want to.",
+   "hurt"
+  ]
+ ],
+ "Did it stop? she said. Teo. Did it stop?|No, Grandma, he said. It’s fine. It’s still going.": [
+  [
+   "say",
+   "Teo",
+   "No, Grandma. It’s fine. It’s still going.",
+   "neutral"
+  ]
+ ],
+ "Don’t say that.|Okay, said Aria. Okay. I won’t.": [
+  [
+   "say",
+   "Aria",
+   "Okay. Okay. I won’t.",
+   "neutral"
+  ]
+ ],
+ "Grandma.|I know, mijo.": [
+  [
+   "say",
+   "Delia",
+   "I know, mijo.",
+   "neutral"
+  ]
+ ],
+ "He looked at his great-aunt. She was sta|It’s okay, his great-aunt said. It’s okay, mija. You can sit": [
+  [
+   "say",
+   "Esther",
+   "It’s okay. It’s okay, mija. You can sit there.",
+   "softening"
+  ]
+ ],
+ "He looked at the stain. Aria was looking|That’s the ocean, she said. That’s what she hears. That’s wh": [
+  [
+   "say",
+   "Aria",
+   "That’s the ocean. That’s what she hears. That’s what Tía Dee’s been keeping out. Every night. Thirty-six years.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took her hand off the wall and looked at her palm. It was wet."
+  ],
+  [
+   "say",
+   "Aria",
+   "She doesn’t want to hear it, because if she hears it she’ll go through. She thinks. She thinks she’ll go through after my mom. So she keeps it running.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She wiped her hand on her jeans."
+  ],
+  [
+   "say",
+   "Aria",
+   "Turn it back on. She’s coming.",
+   "worried"
+  ]
+ ],
+ "He never knew how they found out. Somebo|What do they want? Teo said.": [
+  [
+   "say",
+   "Teo",
+   "What do they want?",
+   "neutral"
+  ]
+ ],
+ "He picked Ruthie up out of the sixth cha|Do you want me to clear? he said.": [
+  [
+   "say",
+   "Teo",
+   "Do you want me to clear?",
+   "neutral"
+  ]
+ ],
+ "He said I could.|He said.": [
+  [
+   "say",
+   "Delia",
+   "*He said.*",
+   "cold"
+  ]
+ ],
+ "He said.|Dee. Please. Not today.": [
+  [
+   "say",
+   "Esther",
+   "Dee. Please. Not today.",
+   "tired"
+  ]
+ ],
+ "He was at his grandmother’s that Sunday |You’re doing it wrong.": [
+  [
+   "say",
+   "Aria",
+   "You’re doing it wrong.",
+   "neutral"
+  ]
+ ],
+ "He was at the front window. His grandmot|Her, said his grandmother.": [
+  [
+   "say",
+   "Delia",
+   "Her.",
+   "neutral"
+  ]
+ ],
+ "Her, said his grandmother.|Why?": [
+  [
+   "say",
+   "Teo",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "He’s old, she said. He lives in a glass |Made what?": [
+  [
+   "say",
+   "Teo",
+   "Made what?",
+   "neutral"
+  ]
+ ],
+ "Hi, baby, said his grandmother, very sof|Hi, said the girl.": [
+  [
+   "say",
+   "Aria",
+   "Hi.",
+   "neutral"
+  ]
+ ],
+ "Hi, said the girl.|I’m your Tía Dee.": [
+  [
+   "say",
+   "Delia",
+   "I’m your Tía Dee.",
+   "warm"
+  ]
+ ],
+ "His grandmother didn’t answer. She was l|Because they’ve been praying for her for sixty years, his gr": [
+  [
+   "say",
+   "Delia",
+   "Because they’ve been praying for her for sixty years. Since before your mother was born. Since before I was. *La niña que viene.* Doña Chela used to sell those candles to women who couldn’t have babies. Women whose babies died. Women who wanted something to come. I don’t know where she got it. Nobody knew. She said a man came into the shop once and told her what to put on the glass.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She was quiet."
+  ],
+  [
+   "say",
+   "Delia",
+   "And now she’s come. And they know it. I don’t know how. They just know it.",
+   "neutral"
+  ]
+ ],
+ "His grandmother didn’t read it out loud.|Give him that, she said. Tell him it’s from Ruth Moreau. Tel": [
+  [
+   "say",
+   "Delia",
+   "Give him that. Tell him it’s from Ruth Moreau. Tell him she kept the books. Tell him it came out.",
+   "serious"
+  ]
+ ],
+ "His grandmother looked at her for a long|Then you take it to him, she said.": [
+  [
+   "say",
+   "Delia",
+   "Then you take it to him.",
+   "neutral"
+  ]
+ ],
+ "His grandmother looked at the girl. The |Hi, baby, said his grandmother, very softly, the way she tal": [
+  [
+   "say",
+   "Delia",
+   "Hi, baby.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "It was the way she talked to the cat."
+  ],
+  [
+   "say",
+   "Delia",
+   "Hi, Aria.",
+   "softening"
+  ]
+ ],
+ "His grandmother looked at the table.|Leave it, she said. Leave it set.": [
+  [
+   "say",
+   "Delia",
+   "Leave it. Leave it set.",
+   "neutral"
+  ]
+ ],
+ "His grandmother was at the stove. She’d |You brought her, his grandmother said.": [
+  [
+   "say",
+   "Delia",
+   "You brought her.",
+   "surprised"
+  ]
+ ],
+ "His grandmother was at the table. She’d |Come here, baby, she said.": [
+  [
+   "say",
+   "Delia",
+   "Come here, baby.",
+   "warm"
+  ]
+ ],
+ "His grandmother went out on the step. Sh|I know, mija, Teo heard her say. I know. I know. It’s all ri": [
+  [
+   "say",
+   "Delia",
+   "I know, mija. I know. I know. It’s all right. Come inside. Come inside and sit down. I’ll make you something.",
+   "warm"
+  ]
+ ],
+ "His grandmother wiped her face with the |That one’s for you, baby, she said. That’s been for you a lo": [
+  [
+   "say",
+   "Delia",
+   "That one’s for you, baby. That’s been for you a long time.",
+   "warm"
+  ]
+ ],
+ "How do you know?|I’ve touched it from the other side, she said.": [
+  [
+   "say",
+   "Aria",
+   "I’ve touched it from the other side.",
+   "neutral"
+  ]
+ ],
+ "How’d you do that?|I don’t know, said the girl. It just happens. Everything goe": [
+  [
+   "say",
+   "Aria",
+   "I don’t know. It just happens. Everything goes round when I’m here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked up at him. Her eyes were a color he didn’t have a crayon for."
+  ],
+  [
+   "say",
+   "Aria",
+   "It’s because of my mommy. She went round the tree. So now everything goes round when I come. That’s what my daddy says.",
+   "neutral"
+  ]
+ ],
+ "I can’t.|Teo. Turn it off. I’m here. It’s okay if I’m here.": [
+  [
+   "say",
+   "Aria",
+   "Teo. Turn it off. I’m here. It’s okay if I’m here.",
+   "serious"
+  ]
+ ],
+ "I don’t know, said the girl. It just hap|Who’s your daddy?": [
+  [
+   "say",
+   "Teo",
+   "Who’s your daddy?",
+   "neutral"
+  ]
+ ],
+ "I don’t want to.|I know. Come here anyway.": [
+  [
+   "say",
+   "Delia",
+   "I know. Come here anyway.",
+   "warm"
+  ]
+ ],
+ "I know, mijo.|She’s not coming back.": [
+  [
+   "say",
+   "Teo",
+   "She’s not coming back.",
+   "neutral"
+  ]
+ ],
+ "It only works for me, the girl said. Sor|That’s okay, said Teo. And it was. He didn’t hate her anymor": [
+  [
+   "say",
+   "Teo",
+   "That’s okay.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And it was. He didn’t hate her anymore. He’d stopped hating her somewhere around the second time the ants went round, and he would never quite start again, in thirty years, though there were times he’d try."
+  ]
+ ],
+ "I’m your Tía Dee.|I know, said the girl. You’re the one on the step.": [
+  [
+   "say",
+   "Aria",
+   "I know. You’re the one on the step.",
+   "neutral"
+  ]
+ ],
+ "I’ve touched it from the other side, she|She was right; he was doing it wrong. She didn’t know anythi": [
+  [
+   "narrate",
+   "She was right; he was doing it wrong. She didn’t know anything about compressors. But she sat down on the floor next to him with her knees up and watched him for ten minutes."
+  ],
+  [
+   "say",
+   "Aria",
+   "Why don’t you just turn it off?",
+   "neutral"
+  ],
+  [
+   "say",
+   "Teo",
+   "Because Grandma won’t let anybody turn it off.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Aria",
+   "Why?",
+   "neutral"
+  ],
+  [
+   "say",
+   "Teo",
+   "I don’t know. Because of your mom. Because of the door. Because it’s been running since your mom left and she thinks if it stops something bad happens.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Aria",
+   "What?",
+   "neutral"
+  ]
+ ],
+ "Not his chair. He didn’t have a chair. B|That’s my chair, Teo said.": [
+  [
+   "say",
+   "Teo",
+   "That’s my chair.",
+   "angry"
+  ]
+ ],
+ "Nothing happened.|It only works for me, the girl said. Sorry.": [
+  [
+   "say",
+   "Aria",
+   "It only works for me. Sorry.",
+   "neutral"
+  ]
+ ],
+ "She left at dark. She put the can in the|She’s in my seat, Aria said.": [
+  [
+   "say",
+   "Aria",
+   "She’s in my seat.",
+   "neutral"
+  ]
+ ],
+ "She looked at him then. It’s been four y|How do you know?": [
+  [
+   "say",
+   "Teo",
+   "How do you know?",
+   "neutral"
+  ]
+ ],
+ "She was right; he was doing it wrong. Sh|I don’t know. She doesn’t know.": [
+  [
+   "say",
+   "Teo",
+   "I don’t know. She doesn’t know.",
+   "neutral"
+  ]
+ ],
+ "She waved her hand. The carport. The bik|This, she said. Houston.": [
+  [
+   "say",
+   "Aria",
+   "This. Houston.",
+   "neutral"
+  ]
+ ],
+ "She’s in my seat, Aria said.|She’s keeping it warm, said his grandmother.": [
+  [
+   "say",
+   "Delia",
+   "She’s keeping it warm.",
+   "warm"
+  ]
+ ],
+ "She’s not coming back.|No, said his grandmother. I don’t think she is. She looked a": [
+  [
+   "say",
+   "Delia",
+   "No. I don’t think she is.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She looked at the ring on the tablecloth."
+  ],
+  [
+   "say",
+   "Delia",
+   "I think she’s grown up now. I think that was the last time she was a kid here.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She smoothed the cloth with her hand, round the wet ring, carefully, the way you’d smooth a child’s hair."
+  ],
+  [
+   "say",
+   "Delia",
+   "Go get your daughter. She’ll get a crick in her neck.",
+   "neutral"
+  ]
+ ],
+ "So he hated her. He sat across from her,|This is the real one, she said.": [
+  [
+   "say",
+   "Aria",
+   "This is the real one.",
+   "neutral"
+  ]
+ ],
+ "Teo didn’t know what she was talking abo|You’re weird, he said.": [
+  [
+   "say",
+   "Teo",
+   "You’re weird.",
+   "neutral"
+  ]
+ ],
+ "Teo had never heard it. He’d been in tha|His grandmother told it straight, at first. The way you’d te": [
+  [
+   "narrate",
+   "His grandmother told it straight, at first. The way you’d tell about a death. And then she got to the last line, the slip of green ledger paper, *let him come and get it*, and she said it in her mother’s voice, flat, Louisiana, the voice of a woman adding a column, and Aria looked up from her plate."
+  ],
+  [
+   "say",
+   "Aria",
+   "*What?*",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "His grandmother said it again, *let him come and get it*, and Aria started to laugh."
+  ]
+ ],
+ "Teo stared.|How’d you do that?": [
+  [
+   "say",
+   "Teo",
+   "How’d you do that?",
+   "surprised"
+  ]
+ ],
+ "That’s my chair, Teo said.|No it’s not, said the girl. It’s my mommy’s.": [
+  [
+   "say",
+   "Aria",
+   "No it’s not. It’s my mommy’s.",
+   "neutral"
+  ]
+ ],
+ "The can?|The can. The money. All of it. Nine thousand three hundred a": [
+  [
+   "say",
+   "Delia",
+   "The can. The money. All of it. Nine thousand three hundred and sixty dollars. I never touched it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She folded the napkin."
+  ],
+  [
+   "say",
+   "Delia",
+   "Nobody ever came.",
+   "sad"
+  ]
+ ],
+ "The girl looked at it. Then she walked b|Okay, she said. Now I sat in it.": [
+  [
+   "say",
+   "Aria",
+   "Okay. Now I sat in it.",
+   "serious"
+  ]
+ ],
+ "The girl thought about it.|He’s old, she said. He lives in a glass house. He made all t": [
+  [
+   "say",
+   "Aria",
+   "He’s old. He lives in a glass house. He made all this.",
+   "thinking"
+  ]
+ ],
+ "The girl took him out there by the hand.|Watch, she said.": [
+  [
+   "say",
+   "Aria",
+   "Watch.",
+   "neutral"
+  ]
+ ],
+ "The real table. I’ve seen it. I’ve seen |I know, baby.": [
+  [
+   "say",
+   "Esther",
+   "I know, baby.",
+   "neutral"
+  ]
+ ],
+ "The real what? said Teo.|The real table. I’ve seen it. I’ve seen it in my sleep. But ": [
+  [
+   "say",
+   "Aria",
+   "The real table. I’ve seen it. I’ve seen it in my sleep. But this is the real one.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She touched the plate."
+  ],
+  [
+   "say",
+   "Aria",
+   "Mommy, it’s the real one.",
+   "happy"
+  ]
+ ],
+ "The smooth place where Yesenia’s face ha|What else was I going to give her? she said.": [
+  [
+   "say",
+   "Yesenia",
+   "What else was I going to give her?",
+   "neutral"
+  ]
+ ],
+ "Then Aria crossed the kitchen and knelt |There you are, said his grandmother. There you are.": [
+  [
+   "say",
+   "Delia",
+   "There you are. There you are.",
+   "warm"
+  ]
+ ],
+ "There was a girl in the doorway. Ten, el|You’re Teo, she said, still looking at the wall.": [
+  [
+   "say",
+   "Aria",
+   "You’re Teo.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was still looking at the wall."
+  ]
+ ],
+ "They stayed two hours. Then the girl’s m|Who’s that one for?": [
+  [
+   "say",
+   "Aria",
+   "Who’s that one for?",
+   "neutral"
+  ]
+ ],
+ "This is the real one, she said.|The real what? said Teo.": [
+  [
+   "say",
+   "Teo",
+   "The real what?",
+   "neutral"
+  ]
+ ],
+ "Turn it off, she said.|I can’t.": [
+  [
+   "say",
+   "Teo",
+   "I can’t.",
+   "neutral"
+  ]
+ ],
+ "When he went back in, his grandmother wa|Grandma.": [
+  [
+   "say",
+   "Teo",
+   "Grandma.",
+   "neutral"
+  ]
+ ],
+ "Will it work? she said. Can I take thing|Your mother took a French book, said his grandmother. And a ": [
+  [
+   "say",
+   "Delia",
+   "Your mother took a French book. And a diary. And you.",
+   "neutral"
+  ]
+ ],
+ "Yeah. You didn’t.|She looked at him then. It’s been four years, she said. For ": [
+  [
+   "narrate",
+   "She looked at him then."
+  ],
+  [
+   "say",
+   "Aria",
+   "It’s been four years. For me.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She came into the room and stood in front of the stain, close, her nose almost touching it."
+  ],
+  [
+   "say",
+   "Aria",
+   "It’s been twelve for you. Mom says three to one. She says that’s the rate. Like money.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put her hand up flat on the stain, at the height where the knob would have been, the way Teo had seen his grandmother do a hundred times."
+  ],
+  [
+   "say",
+   "Aria",
+   "It’s cold. It’s always cold. It’s the ocean. It’s the other side. My side.",
+   "neutral"
+  ]
+ ],
+ "Yesenia never got it back. Her face. She|Worth your face? Teo said.": [
+  [
+   "say",
+   "Teo",
+   "Worth your face?",
+   "neutral"
+  ]
+ ],
+ "You brought her, his grandmother said.|He said I could.": [
+  [
+   "say",
+   "Esther",
+   "He said I could.",
+   "neutral"
+  ]
+ ],
+ "You got big.|Yeah. You didn’t.": [
+  [
+   "say",
+   "Teo",
+   "Yeah. You didn’t.",
+   "neutral"
+  ]
+ ],
+ "You’re Teo, she said, still looking at t|Aria.": [
+  [
+   "say",
+   "Teo",
+   "Aria.",
+   "surprised"
+  ]
+ ],
+ "You’re weird, he said.|I know, said the girl. Do you want to see the ants?": [
+  [
+   "say",
+   "Aria",
+   "I know. Do you want to see the ants?",
+   "neutral"
+  ]
+ ]
+}

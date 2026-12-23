@@ -1,0 +1,110 @@
+{
+ "id": "vol9_ch60_hotel_on_the_mountain_c",
+ "vol": 9,
+ "chapter": 60,
+ "type": "chapter",
+ "title": "The Hotel on the Mountain",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch60_hotel_on_the_mountain.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 144. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I do not remember going back down."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember the bell on the reception desk ringing once, behind me, and turning, and seeing that a key was missing from one of the pigeonholes, and that the boy in the football shirt was gone from his chair."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the handbag was still there. She lifted one hand from the clasp, a little, the way you wave to someone on a platform when the train has already started."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember the car, and the bulb, and the dent in the cushion opposite, which was empty now, and the city coming up to meet me with all its lights."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom the turnstile turned for me without a coin."
+  },
+  {
+   "t": "narrate",
+   "text": "The van with the footballer on the back window was waiting at the last stop with its engine off and the girl with the braces asleep across the front seat, and I did not wake her. I walked."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a long way from the foot of the Ojo to Poblano, and I walked all of it, through barrios where the drums had stopped trying and found the beat,"
+  },
+  {
+   "t": "narrate",
+   "text": "and people were dancing in the street at three in the morning in half their costumes, a man with a jaguar’s head and no shirt, a girl in a gold card sun holding her mother’s hand, asleep on her feet."
+  },
+  {
+   "t": "narrate",
+   "text": "I stopped and looked at the girl for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother looked at me as if I might be dangerous, and I suppose I was, a stranger staring at a child at three in the morning with his notebook open, and I said [i]she’s beautiful[/i], and the mother softened, and said [i]her grandmother made it[/i], and I went on before I could say anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "When I got back to the house in Poblano it was nearly dawn and the professor was awake in the library, sitting at his workbench with a stack of loose folio leaves in front of him and a needle and a waxed thread in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a smell in the room I did not know, sharp and animal and old, and on the end of the bench, folded over itself like a sleeping cat, lay a skin of dark red leather, so soft that the lamplight went into it instead of off it."
+  },
+  {
+   "t": "narrate",
+   "text": "I had taken that library apart shelf by shelf and I had never seen it. He must have kept it somewhere I did not look. There are a great many places in that house where I did not look. I am beginning to think he arranged them."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not look up."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Is it time?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Nearly. Go to bed. You’ve got a parade to write down."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table. Same hand. Last one, I think.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. Good. Write it all down. Don’t get in.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch61_ribbon"
+  }
+ ]
+}

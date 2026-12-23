@@ -1,0 +1,572 @@
+{
+ "Could be undercharged. Could be the mete|She’d put her hand on the suction line, the fat one, the way": [
+  [
+   "narrate",
+   "She’d put her hand on the suction line, the fat one, the way he’d showed her."
+  ],
+  [
+   "say",
+   "Esther",
+   "Cold. Not cold enough. Sweating, but not a lot.",
+   "thinking"
+  ]
+ ],
+ "Esther came out on the porch in a T-shir|Daddy?": [
+  [
+   "say",
+   "Esther",
+   "Daddy?",
+   "neutral"
+  ]
+ ],
+ "First I couldn’t, he said. I didn’t have|That’s sad, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "That’s sad.",
+   "sad"
+  ]
+ ],
+ "He didn’t turn around. He stood with his|You were out late, he said.": [
+  [
+   "say",
+   "Ray",
+   "You were out late.",
+   "neutral"
+  ]
+ ],
+ "He drove.|Laredo, he said. Every day. Every single day for twenty year": [
+  [
+   "say",
+   "Ray",
+   "Laredo. Every day. Every single day for twenty years. I’d wake up and the first thing I’d think was, I could go back. I could put everything in the van and drive down 59 and be there by dinner. I could see my mother.",
+   "neutral"
+  ]
+ ],
+ "He got out and walked across the lot wit|Who was that?": [
+  [
+   "say",
+   "Ray",
+   "Who was that?",
+   "neutral"
+  ]
+ ],
+ "He let her braze it. He held the torch s|Daddy, she said, on the fifth day, in the van, on the feeder": [
+  [
+   "say",
+   "Esther",
+   "Daddy.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the fifth day, in the van, on the feeder road, with the power starting to come back in patches across the city, a street of lights here and a dark street there, like a board somebody was filling in."
+  ],
+  [
+   "say",
+   "Esther",
+   "Did you ever want to live somewhere else?",
+   "thinking"
+  ]
+ ],
+ "He nodded. He knew it was a lie. He knew|You want to come with me today? he said. I’ve got eleven hou": [
+  [
+   "say",
+   "Ray",
+   "You want to come with me today? I’ve got eleven houses. I could use somebody to hold the light.",
+   "neutral"
+  ]
+ ],
+ "He thought about it.|First I couldn’t, he said. I didn’t have the money. Then I m": [
+  [
+   "say",
+   "Ray",
+   "First I couldn’t. I didn’t have the money. Then I met your mom. Then I had the business. Then I had you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked at her across the seat."
+  ],
+  [
+   "say",
+   "Ray",
+   "Then one morning I woke up and the first thing I thought wasn’t Laredo. It was, I wonder if the Fontenots’ compressor’s going to make it through August. And I lay there in bed and I thought, well. I guess that’s that.",
+   "neutral"
+  ]
+ ],
+ "He took the flashlight out of his teeth.|Go back to sleep, baby, he said. It died. I fixed it. It’ll ": [
+  [
+   "say",
+   "Ray",
+   "Go back to sleep, baby. It died. I fixed it. It’ll be cold in a minute.",
+   "warm"
+  ]
+ ],
+ "He wanted to hit him. He’d never hit any|Stay away from her, Ray said.": [
+  [
+   "say",
+   "Ray",
+   "Stay away from her.",
+   "cold"
+  ]
+ ],
+ "He watched her paint it on the joints wi|There it is, Ray said.": [
+  [
+   "say",
+   "Ray",
+   "There it is.",
+   "warm"
+  ]
+ ],
+ "How does it look?|Like I’m some guy hanging around your kid.": [
+  [
+   "say",
+   "The Man",
+   "Like I’m some guy hanging around your kid.",
+   "neutral"
+  ]
+ ],
+ "How old are you? said Ray.|Older than I look, the man said. Younger than you. He rubbed": [
+  [
+   "say",
+   "The Man",
+   "Older than I look. Younger than you.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He rubbed his face with both hands."
+  ],
+  [
+   "say",
+   "The Man",
+   "I’m sorry. I know how this looks.",
+   "tired"
+  ]
+ ],
+ "I know. I’m sorry. It’s the only answer |Made what?": [
+  [
+   "say",
+   "Ray",
+   "Made what?",
+   "neutral"
+  ]
+ ],
+ "I meant to, said Ray.|Then it’s sad, said Esther, and turned on the radio.": [
+  [
+   "say",
+   "Esther",
+   "Then it’s sad.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She turned on the radio."
+  ]
+ ],
+ "In this?|She went at two. Before it started.": [
+  [
+   "say",
+   "Ruth",
+   "She went at two. Before it started.",
+   "neutral"
+  ]
+ ],
+ "It came on. A hum. Then the fan. Then th|Daddy?": [
+  [
+   "say",
+   "Esther",
+   "Daddy?",
+   "neutral"
+  ]
+ ],
+ "It’s sad if you meant to go, she said. I|I meant to, said Ray.": [
+  [
+   "say",
+   "Ray",
+   "I meant to.",
+   "neutral"
+  ]
+ ],
+ "I’m not going to hurt her, the man said.|That’s not what I asked.": [
+  [
+   "say",
+   "Ray",
+   "That’s not what I asked.",
+   "cold"
+  ]
+ ],
+ "Laredo, he said. Every day. Every single|Why didn’t you?": [
+  [
+   "say",
+   "Esther",
+   "Why didn’t you?",
+   "neutral"
+  ]
+ ],
+ "Like I’m some guy hanging around your ki|Aren’t you?": [
+  [
+   "say",
+   "Ray",
+   "Aren’t you?",
+   "cold"
+  ]
+ ],
+ "Nobody, said Esther. Some guy. He was as|To where?": [
+  [
+   "say",
+   "Ray",
+   "To where?",
+   "neutral"
+  ]
+ ],
+ "Older than I look, the man said. Younger|How does it look?": [
+  [
+   "say",
+   "Ray",
+   "How does it look?",
+   "cold"
+  ]
+ ],
+ "Ray came closer. He stood in his own hea|How old are you? said Ray.": [
+  [
+   "say",
+   "Ray",
+   "How old are you?",
+   "neutral"
+  ]
+ ],
+ "Ray knelt on the carpet with the screwdr|Who says? he said.": [
+  [
+   "say",
+   "Ray",
+   "Who says?",
+   "worried"
+  ]
+ ],
+ "Ruth didn’t look up. Work.|In this?": [
+  [
+   "say",
+   "Ray",
+   "In this?",
+   "surprised"
+  ]
+ ],
+ "Ruth looked up then. Over the reading gl|She took the bus, Ruth said.": [
+  [
+   "say",
+   "Ruth",
+   "She took the bus.",
+   "neutral"
+  ]
+ ],
+ "She didn’t answer. Her eyes were closing|It’ll be cold in a minute, Ray said again.": [
+  [
+   "say",
+   "Ray",
+   "It’ll be cold in a minute.",
+   "softening"
+  ]
+ ],
+ "She didn’t answer. She was looking out t|It’s sad if you meant to go, she said. It’s not sad if you d": [
+  [
+   "say",
+   "Esther",
+   "It’s sad if you meant to go. It’s not sad if you didn’t.",
+   "neutral"
+  ]
+ ],
+ "She looked at him. That look of hers. Th|I don’t know, Daddy, she said. Somewhere else.": [
+  [
+   "say",
+   "Esther",
+   "I don’t know, Daddy. Somewhere else.",
+   "neutral"
+  ]
+ ],
+ "She looked at him. Then she got up and w|He watched her paint it on the joints with the little brush,": [
+  [
+   "narrate",
+   "He watched her paint it on the joints with the little brush, one after another, slowly, the way he’d taught her that morning, kneeling in the dirt behind somebody’s house in Oak Forest with her face six inches from the coil, and when she found it, the little froth of bubbles growing and shrinking on a brazed joint like something breathing, she sat back on her heels and looked at it."
+  ],
+  [
+   "say",
+   "Esther",
+   "Oh.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "It was a voice he’d never heard her use. A voice like she’d found something she’d lost."
+  ]
+ ],
+ "She looked at the unit, at the little gr|He says it’s never going to be cold here, she said. Her voic": [
+  [
+   "say",
+   "Esther",
+   "He says it’s never going to be cold here.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "Her voice was thick with sleep."
+  ],
+  [
+   "say",
+   "Esther",
+   "He says he made it so it would always be hot, because he wanted me to want to leave.",
+   "tired"
+  ]
+ ],
+ "She went at two. Before it started.|Somebody drive her?": [
+  [
+   "say",
+   "Ray",
+   "Somebody drive her?",
+   "worried"
+  ]
+ ],
+ "She’d put her hand on the suction line, |So?": [
+  [
+   "say",
+   "Ray",
+   "So?",
+   "neutral"
+  ]
+ ],
+ "Sixty-eight on the low, she’d say, kneel|Could be undercharged. Could be the metering device. What’s ": [
+  [
+   "say",
+   "Ray",
+   "Could be undercharged. Could be the metering device. What’s the line feel like?",
+   "neutral"
+  ]
+ ],
+ "So it’s undercharged, Esther said. There|Where?": [
+  [
+   "say",
+   "Ray",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "So what’s the point? the apprentices alw|Point is the baby sleeps, Ray said. For a while.": [
+  [
+   "say",
+   "Ray",
+   "Point is the baby sleeps. For a while.",
+   "neutral"
+  ]
+ ],
+ "So?|So it’s undercharged, Esther said. There’s a leak.": [
+  [
+   "say",
+   "Esther",
+   "So it’s undercharged. There’s a leak.",
+   "neutral"
+  ]
+ ],
+ "That was the part he’d think about for t|Sixty-eight on the low, she’d say, kneeling by the condenser": [
+  [
+   "say",
+   "Esther",
+   "Sixty-eight on the low.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She knelt by the condenser in somebody’s backyard with the sweat running into her eyes."
+  ],
+  [
+   "say",
+   "Esther",
+   "Two-twenty on the high. That’s low, right? It’s undercharged?",
+   "thinking"
+  ]
+ ],
+ "That’s not what I asked.|I know. I’m sorry. It’s the only answer I’ve got that’s true": [
+  [
+   "say",
+   "The Man",
+   "I know. I’m sorry. It’s the only answer I’ve got that’s true.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked away, up, at the stars."
+  ],
+  [
+   "say",
+   "The Man",
+   "I didn’t think it would be like this. I thought I’d come and she’d see me and she’d know. That’s stupid. I know that’s stupid. I made it so she’d grow up and she’s growing up and she doesn’t know anything. Why would she. Why would she know anything.",
+   "sad"
+  ]
+ ],
+ "That’s sad, said Esther.|Is it?": [
+  [
+   "say",
+   "Ray",
+   "Is it?",
+   "neutral"
+  ]
+ ],
+ "The boy. On the curb.|Nobody, said Esther. Some guy. He was asking for directions.": [
+  [
+   "say",
+   "Esther",
+   "Nobody. Some guy. He was asking for directions.",
+   "neutral"
+  ]
+ ],
+ "The house was dry. He built it up on blo|Where’s Es?": [
+  [
+   "say",
+   "Ray",
+   "Where’s Es?",
+   "neutral"
+  ]
+ ],
+ "The man didn’t answer. He sat on the ben|I turned it, he said, after a while, very quietly. The storm": [
+  [
+   "say",
+   "The Man",
+   "I turned it. The storm. It was going to come in over Freeport and go right over this street. Right over your house. I turned it a little. I couldn’t stop it. I’m not. I can’t do much anymore, I’m so tired. But I turned it a little. So the tree would stay up.",
+   "tired"
+  ]
+ ],
+ "The man didn’t move. He sat on the bench|Where’s my daughter? Ray said.": [
+  [
+   "say",
+   "Ray",
+   "Where’s my daughter?",
+   "angry"
+  ]
+ ],
+ "The man laughed. It wasn’t a good laugh.|Yeah, he said. I guess I am.": [
+  [
+   "say",
+   "The Man",
+   "Yeah. I guess I am.",
+   "tired"
+  ]
+ ],
+ "The man looked at him for a long time. T|How would you know that?": [
+  [
+   "say",
+   "Ray",
+   "How would you know that?",
+   "cold"
+  ]
+ ],
+ "The man looked at him. And Ray saw that |I can’t, the man said. I’m sorry. That’s the one thing I can": [
+  [
+   "say",
+   "The Man",
+   "I can’t. I’m sorry. That’s the one thing I can’t.",
+   "sad"
+  ]
+ ],
+ "The man looked up at him. He had tired e|I’m not going to hurt her, the man said.": [
+  [
+   "say",
+   "The Man",
+   "I’m not going to hurt her.",
+   "serious"
+  ]
+ ],
+ "Then it’s sad, said Esther, and turned o|She didn’t come with him again. The power came back on the f": [
+  [
+   "narrate",
+   "She didn’t come with him again. The power came back on the fourteenth day, all at once, at four in the afternoon, and every window unit on Larkspur Drive kicked on at the same moment with a sound like a hundred people sighing, and that night Esther went to work at the Whataburger on the feeder road and didn’t come home till two, and the next morning Ray asked if she wanted to hold the light."
+  ],
+  [
+   "say",
+   "Esther",
+   "I’m tired, Daddy.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "She went back to bed."
+  ]
+ ],
+ "There it is, Ray said.|There it is, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "There it is.",
+   "warm"
+  ]
+ ],
+ "Where’s Es?|Ruth didn’t look up. Work.": [
+  [
+   "narrate",
+   "Ruth didn’t look up."
+  ],
+  [
+   "say",
+   "Ruth",
+   "Work.",
+   "neutral"
+  ]
+ ],
+ "Where’s my daughter? Ray said.|The man looked at him for a long time. Then he said, Home. S": [
+  [
+   "narrate",
+   "The man looked at him for a long time."
+  ],
+  [
+   "say",
+   "The Man",
+   "Home. She’s home. She got home an hour ago. She’s asleep.",
+   "tired"
+  ]
+ ],
+ "Who was that?|Who? Esther took the sack.": [
+  [
+   "say",
+   "Esther",
+   "Who?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Esther took the sack."
+  ]
+ ],
+ "Who? Esther took the sack.|The boy. On the curb.": [
+  [
+   "say",
+   "Ray",
+   "The boy. On the curb.",
+   "neutral"
+  ]
+ ],
+ "Yeah, he said. I guess I am.|I’ve seen you three summers, Ray said. At the pool. Here. No": [
+  [
+   "say",
+   "Ray",
+   "I’ve seen you three summers. At the pool. Here. Now. Three summers. You haven’t changed your shirt.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "His voice did something he didn’t expect."
+  ],
+  [
+   "say",
+   "Ray",
+   "You haven’t changed your face. You haven’t got one day older. What is that? What are you?",
+   "worried"
+  ]
+ ],
+ "You were out late, he said.|I was at Krystal’s. Her mom has a generator.": [
+  [
+   "say",
+   "Esther",
+   "I was at Krystal’s. Her mom has a generator.",
+   "neutral"
+  ]
+ ]
+}

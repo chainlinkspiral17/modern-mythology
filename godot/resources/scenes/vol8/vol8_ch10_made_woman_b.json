@@ -1,0 +1,42 @@
+{
+ "id": "vol8_ch10_made_woman_b",
+ "vol": 8,
+ "chapter": 10,
+ "type": "chapter",
+ "title": "The Made Woman",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch10_made_woman.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz Ocampo died that summer, in the room at the top of the stairs with the round window, with the cigar box on the shelf and the brass key in it, among the gull feather and the green marble and the matchbook that wouldn’t strike."
+  },
+  {
+   "t": "narrate",
+   "text": "Her grand-niece Lucia found her. Lucia keeps the house now. She dusts the rooms nobody visits."
+  },
+  {
+   "t": "narrate",
+   "text": "She doesn’t know what the little key is for, and she’s never tried it in anything, because her great-aunt told her once, near the end, that it didn’t open anything in Small Wood, and that was the point of it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch11_ariaster"
+  }
+ ]
+}

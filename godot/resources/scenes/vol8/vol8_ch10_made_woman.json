@@ -105,13 +105,15 @@
    "text": "He had never, Beatriz thought, had to see it on somebody he had left a child."
   },
   {
-   "t": "narrate",
-   "text": "“Beatriz,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Beatriz."
   },
   {
    "t": "say",
    "char": "Beatriz",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "You’re late. The pie’s been in since six."
   },
   {
@@ -175,8 +177,10 @@
    "text": "Then she looked at Beatriz, and Beatriz saw her see the apron and the white hair and the hands, and her face changed again, and softened, and she put out her own hand."
   },
   {
-   "t": "narrate",
-   "text": "“Esther,” she said. “Hi. You must be the one who kept it all clean. I’m so sorry about him.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "Esther. Hi. You must be the one who kept it all clean. I’m so sorry about him."
   },
   {
    "t": "narrate",
@@ -227,36 +231,62 @@
    "text": "Esther cooked like somebody who had never once cooked for an audience. Fast, messy, with the radio on, tasting off the spoon and making faces."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t make that,” he said, into his hands. “The faces. I made the window. I didn’t make that.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "hurt",
+   "text": "I didn’t make that. The faces. I made the window. I didn’t make that."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You made the window."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I didn’t make them kneel."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You made a window of a little girl and put it over an altar in a town that never had anything to want."
   },
   {
    "t": "narrate",
-   "text": "“You made the window,” said Esther, at the stove."
+   "text": "She turned around with the spoon."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t make them kneel.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You made a window of a little girl and put it over an altar in a town that never had anything to want.” She turned around with the spoon. “And then you left for seventy years. What did you think they were going to do, Dickens? Dust it?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "And then you left for seventy years. What did you think they were going to do, Dickens? Dust it?"
   },
   {
    "t": "narrate",
    "text": "He didn’t answer."
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "It does it by itself. In here. Anything that wants too hard. It starts to look like the thing it wants. And if the thing it wants doesn’t have a face yet—"
+  },
+  {
    "t": "narrate",
-   "text": "“It does it by itself,” he said finally. “In here. Anything that wants too hard. It starts to look like the thing it wants. And if the thing it wants doesn’t have a face yet—” He stopped."
+   "text": "He stopped."
   },
   {
    "t": "narrate",
    "text": "Esther looked at him for a long moment. Then she put the spoon down, and came around the table, and stood behind his chair, and put both her hands on his shoulders, the way you’d steady a man on a ladder."
   },
   {
-   "t": "narrate",
-   "text": "“That’s you,” she said quietly. “You know that, right? That’s not a rule. That’s you. That’s just what you’re like.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "softening",
+   "text": "That’s you. You know that, right? That’s not a rule. That’s you. That’s just what you’re like."
   },
   {
    "t": "narrate",
@@ -273,7 +303,7 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "You too?"
   },
   {
@@ -283,12 +313,30 @@
    "text": "My mother. And hers. We were the only ones. He put us here. I think he wanted somebody to talk to the way he talked when he was small."
   },
   {
-   "t": "narrate",
-   "text": "“Huh,” said Esther. She turned the burner down. “My dad’s from Laredo. My mom’s people are Creole from Louisiana, and her grandmother was from Vietnam, and somewhere in there there’s a Czech guy nobody talks about.” She laughed."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Huh."
   },
   {
    "t": "narrate",
-   "text": "“He put a lot of people into me. I used to think that was just Houston.”"
+   "text": "She turned the burner down."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "My dad’s from Laredo. My mom’s people are Creole from Louisiana, and her grandmother was from Vietnam, and somewhere in there there’s a Czech guy nobody talks about."
+  },
+  {
+   "t": "narrate",
+   "text": "She laughed."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "happy",
+   "text": "He put a lot of people into me. I used to think that was just Houston."
   },
   {
    "t": "narrate",
@@ -303,32 +351,60 @@
    "text": "pregnant, into a world she had been told her whole life was the only one, to find it was one of several, and she talked about it at the stove the way other women talk about where their grandparents came from."
   },
   {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Does it frighten you?"
+  },
+  {
    "t": "narrate",
-   "text": "“Does it frighten you?” Beatriz asked her. In Spanish. On the fourth day. “Knowing.”"
+   "text": "In Spanish. On the fourth day."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Knowing."
   },
   {
    "t": "narrate",
    "text": "Esther thought about it. She was cutting onions. She cut the whole onion before she answered."
   },
   {
-   "t": "narrate",
-   "text": "“It used to,” she said. “It used to make me so angry I couldn’t breathe. That he heard me. When I was a little girl, in bed, praying. That it was him. All of it.” She swept the onion into the pan. “And then my sister had a baby."
+   "t": "say",
+   "char": "Esther",
+   "expr": "thinking",
+   "text": "It used to. It used to make me so angry I couldn’t breathe. That he heard me. When I was a little girl, in bed, praying. That it was him. All of it."
   },
   {
    "t": "narrate",
-   "text": "Delia. My little sister. And I held the baby, and I thought, well. Somebody made this one too. Delia and Marcus made her in a bedroom over a tire shop, and she didn’t ask for it, and she’s still hers.”"
+   "text": "She swept the onion into the pan."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "softening",
+   "text": "And then my sister had a baby. Delia. My little sister. And I held the baby, and I thought, well. Somebody made this one too. Delia and Marcus made her in a bedroom over a tire shop, and she didn’t ask for it, and she’s still hers."
   },
   {
    "t": "narrate",
-   "text": "She wiped her eyes on her wrist, from the onion. “I don’t know. You get made. Everybody gets made. Then you’re here, and it’s yours.”"
+   "text": "She wiped her eyes on her wrist, from the onion."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "softening",
+   "text": "I don’t know. You get made. Everybody gets made. Then you’re here, and it’s yours."
   },
   {
    "t": "narrate",
    "text": "Beatriz sat in her chair by the window with her hands in her lap."
   },
   {
-   "t": "narrate",
-   "text": "“I saw you once,” she said. “On a bicycle. Going around a tree.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "I saw you once. On a bicycle. Going around a tree."
   },
   {
    "t": "narrate",
@@ -351,24 +427,38 @@
    "text": "Esther turned around. She had the spoon in her hand. Her face was very still."
   },
   {
-   "t": "narrate",
-   "text": "“That was the only tree on our street,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "surprised",
+   "text": "That was the only tree on our street."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "How long did you watch?"
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "A minute. Maybe two. Then I put a cloth over it."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "She looked at her hands."
   },
   {
-   "t": "narrate",
-   "text": "“How long did you watch?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“A minute,” said Beatriz. “Maybe two. Then I put a cloth over it.” She looked at her hands. “It’s still there. The cloth. I never took it off. It wasn’t mine to see."
-  },
-  {
-   "t": "narrate",
-   "text": "He said you were supposed to grow up on your own, with nobody watching. I knew he wouldn’t stop. So somebody had to.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "It’s still there. The cloth. I never took it off. It wasn’t mine to see. He said you were supposed to grow up on your own, with nobody watching. I knew he wouldn’t stop. So somebody had to."
   },
   {
    "t": "narrate",
@@ -377,7 +467,7 @@
   {
    "t": "say",
    "char": "Beatriz",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Don’t. Don’t kneel. Please. Not in here. You don’t know what it does."
   },
   {
@@ -385,8 +475,10 @@
    "text": "Esther looked up at her. She had a perfectly ordinary face, round and tired and a little crooked at the nose, and it stayed on her."
   },
   {
-   "t": "narrate",
-   "text": "“I’m not kneeling [i]to[/i] you, honey,” she said. “My back hurts. I’m kneeling to get down to where you are.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "I’m not kneeling [i]to[/i] you, honey. My back hurts. I’m kneeling to get down to where you are."
   },
   {
    "t": "narrate",
@@ -417,8 +509,10 @@
    "text": "She took it off the ring at the kitchen table after supper, while he was in the study with the door shut, and held it out across the table."
   },
   {
-   "t": "narrate",
-   "text": "“This was on his ring,” she said. “When he left. Thirty-one keys and thirty doors. I’ve tried it in everything in this house. I think it’s yours.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "This was on his ring. When he left. Thirty-one keys and thirty doors. I’ve tried it in everything in this house. I think it’s yours."
   },
   {
    "t": "narrate",
@@ -437,24 +531,36 @@
    "text": "It had a little brass hasp across the edge of the pages, and a little brass lock."
   },
   {
-   "t": "narrate",
-   "text": "“I got it for my twelfth birthday,” said Esther. “From my mom. I wrote in it every night for a year. Everything. All of it. Who I liked. What I wanted. What I prayed for.” She turned it over in her hands. “And then I lost the key."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I got it for my twelfth birthday. From my mom. I wrote in it every night for a year. Everything. All of it. Who I liked. What I wanted. What I prayed for."
   },
   {
    "t": "narrate",
-   "text": "I tore my whole room apart. I thought Delia took it. I hit her. I never forgave her for it. I’ve carried this around for twenty years locked. I brought it out with me, through the—the door, the whole—I don’t even know why."
+   "text": "She turned it over in her hands."
   },
   {
-   "t": "narrate",
-   "text": "I can’t read it. I just couldn’t leave it.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "And then I lost the key. I tore my whole room apart. I thought Delia took it. I hit her. I never forgave her for it. I’ve carried this around for twenty years locked."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I brought it out with me, through the—the door, the whole—I don’t even know why. I can’t read it. I just couldn’t leave it."
   },
   {
    "t": "narrate",
    "text": "She looked up at Beatriz."
   },
   {
-   "t": "narrate",
-   "text": "“Delia never took it,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "serious",
+   "text": "Delia never took it."
   },
   {
    "t": "say",
@@ -467,24 +573,30 @@
    "text": "Esther picked up the key off the table. She held it a long time. Beatriz watched her hand. It was shaking, a little, the way Beatriz’s own hands shook now."
   },
   {
-   "t": "narrate",
-   "text": "“Did he read it?” Esther said. Very quietly. “Is that why he had it? Did he read it?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "hurt",
+   "text": "Did he read it? Is that why he had it? Did he read it?"
   },
   {
    "t": "narrate",
    "text": "Beatriz thought about lying. She was ninety-eight, and she had kept his secrets for ninety years, and she found that she didn’t have the strength left to keep one from this woman."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t think so,” she said. “I think he wanted to have it and not use it. I think that’s the kind of thing he does. He keeps the key on the ring. He keeps it with all the doors. So he knows he could.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "I don’t think so. I think he wanted to have it and not use it. I think that’s the kind of thing he does. He keeps the key on the ring. He keeps it with all the doors. So he knows he could."
   },
   {
    "t": "narrate",
    "text": "Esther laughed. It wasn’t a happy laugh."
   },
   {
-   "t": "narrate",
-   "text": "“That’s worse,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "That’s worse."
   },
   {
    "t": "say",
@@ -505,20 +617,40 @@
    "text": "She closed it again. She snapped the hasp shut. She turned the key the other way, and took it out, and held it out across the table to Beatriz."
   },
   {
-   "t": "narrate",
-   "text": "“You keep it,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You keep it."
   },
   {
    "t": "narrate",
    "text": "Beatriz stared at her."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t need to read it,” said Esther. “I was there. I know what’s in it.” She pushed the key into Beatriz’s hand and closed the old fingers over it with her own. “I just needed to know I could."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I don’t need to read it. I was there. I know what’s in it."
   },
   {
    "t": "narrate",
-   "text": "And I needed it not to be on his ring.” She smiled. “You’re the only person in any of his places who didn’t look. You keep it.”"
+   "text": "She pushed the key into Beatriz’s hand and closed the old fingers over it with her own."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I just needed to know I could. And I needed it not to be on his ring."
+  },
+  {
+   "t": "narrate",
+   "text": "She smiled."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "You’re the only person in any of his places who didn’t look. You keep it."
   },
   {
    "t": "narrate",
@@ -589,20 +721,8 @@
    "text": "Somewhere out past the end of the pier, in a city on a real coast, under a real roof, a short woman with a crooked nose had her hand on her belly, and the letter was inside her, being written, a little more every day, in a hand nobody in Small Wood would ever be able to read."
   },
   {
-   "t": "narrate",
-   "text": "Beatriz Ocampo died that summer, in the room at the top of the stairs with the round window, with the cigar box on the shelf and the brass key in it, among the gull feather and the green marble and the matchbook that wouldn’t strike."
-  },
-  {
-   "t": "narrate",
-   "text": "Her grand-niece Lucia found her. Lucia keeps the house now. She dusts the rooms nobody visits."
-  },
-  {
-   "t": "narrate",
-   "text": "She doesn’t know what the little key is for, and she’s never tried it in anything, because her great-aunt told her once, near the end, that it didn’t open anything in Small Wood, and that was the point of it."
-  },
-  {
    "t": "jump",
-   "scene": "vol8_ch11_ariaster"
+   "scene": "vol8_ch10_made_woman_b"
   }
  ]
 }

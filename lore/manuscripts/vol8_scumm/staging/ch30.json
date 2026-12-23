@@ -1,0 +1,352 @@
+{
+ "A new inquiry, it said. So soon after th|Query, said the Analyst, at once, very softly. What is the n": [
+  [
+   "say",
+   "The Analyst",
+   "Query. What is the nature of this current iteration?",
+   "thinking"
+  ]
+ ],
+ "An index, said the Analyst.|Of what?": [
+  [
+   "say",
+   "Aria",
+   "Of what?",
+   "neutral"
+  ]
+ ],
+ "Are those games?|Worlds, said the Analyst. Each sleeve contains a world. The ": [
+  [
+   "say",
+   "The Analyst",
+   "Worlds. Each sleeve contains a world. The games are in the halls.",
+   "neutral"
+  ]
+ ],
+ "But it was the Dreamer who answered. The|You never have to ask, it said. Not here. Not ever. Every do": [
+  [
+   "say",
+   "The Dreamer",
+   "You never have to ask. Not here. Not ever. Every door in this place is yours.",
+   "warm"
+  ]
+ ],
+ "Can I see?|Not today, said the Analyst, and then, because it could not ": [
+  [
+   "say",
+   "The Analyst",
+   "Not today.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And then, because it could not help itself, because it was the Analyst, it went on."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Query. Would you want to?",
+   "thinking"
+  ]
+ ],
+ "It looked at the card for a long time. T|She called him her dad, it said.": [
+  [
+   "say",
+   "The Collector",
+   "She called him her dad.",
+   "neutral"
+  ]
+ ],
+ "It was the Collector who spoke first. It|A new inquiry, it said. So soon after the last transition.": [
+  [
+   "say",
+   "The Collector",
+   "A new inquiry. So soon after the last transition.",
+   "serious"
+  ]
+ ],
+ "Many people, said the Collector.|One person, said the Dreamer, at the same moment.": [
+  [
+   "say",
+   "The Dreamer",
+   "One person.",
+   "neutral"
+  ]
+ ],
+ "On the way out of the stacks they passed|What’s in there?": [
+  [
+   "say",
+   "Aria",
+   "What’s in there?",
+   "neutral"
+  ]
+ ],
+ "She called him her dad, it said.|Yes, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "She didn’t say it to him. She said it to|He looks old in here, she said.": [
+  [
+   "say",
+   "Aria",
+   "He looks old in here.",
+   "neutral"
+  ]
+ ],
+ "She looked at his face for a long time. |That’s my dad, she said.": [
+  [
+   "say",
+   "Aria",
+   "That’s my dad.",
+   "neutral"
+  ]
+ ],
+ "She read it. Her lips moved.|Born, she said.": [
+  [
+   "say",
+   "Aria",
+   "Born.",
+   "thinking"
+  ]
+ ],
+ "She said he looks old in here.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "She sat in the Dreamer’s place, it said.|Yes, said the Analyst. And the Dreamer let her. It folded it": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. And the Dreamer let her.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It folded its hands."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Query.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "It spoke very quietly, so the readers couldn’t hear."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "What do you suppose that means?",
+   "thinking"
+  ]
+ ],
+ "So they let her ask. And she did. She ca|Are those games?": [
+  [
+   "say",
+   "Aria",
+   "Are those games?",
+   "neutral"
+  ]
+ ],
+ "The Analyst looked at the Collector. The|Of you, said the Analyst. Of the people you have been and ar": [
+  [
+   "say",
+   "The Analyst",
+   "Of you. Of the people you have been and are going to be. In the other worlds. It is a long index. It is not finished.",
+   "serious"
+  ]
+ ],
+ "The Analyst was quiet for longer than th|Observation, it said finally. He is forty-four years old, ou": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. He is forty-four years old, out there. I have the log. He comes in at night, after she is asleep. He sits at the cabinet because it is the only thing in here he made before he made anything else. He plays it because it is the only game in all the halls he has ever been sure he was good at.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It looked at the readers, filling the room, taking sides."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "In here we see what a player brings with him. He brings that much age. He is very old, in the only way that shows in here.",
+   "serious"
+  ]
+ ],
+ "The Collector had forgotten the cart. It|I’ll help you find it, said the child. And then I have to go": [
+  [
+   "say",
+   "Aria",
+   "I’ll help you find it. And then I have to go home. It’s a school night.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She held up the compass."
+  ],
+  [
+   "say",
+   "Aria",
+   "This takes me back, I think. To the door. And then it’s the pier, and then the man with the wood, and then I wake up.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the three of them, finally, one after another, the Collector and the Analyst and the Dreamer, at their faces, with her head on one side."
+  ],
+  [
+   "say",
+   "Aria",
+   "Can I come back?",
+   "neutral"
+  ]
+ ],
+ "The Collector said nothing. Beside it th|That’s my dad’s writing, said the child.": [
+  [
+   "say",
+   "Aria",
+   "That’s my dad’s writing.",
+   "neutral"
+  ]
+ ],
+ "The Collector saw a reader in the hundre|Do not, said the Analyst, very quietly, without turning its ": [
+  [
+   "say",
+   "The Analyst",
+   "Do not.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It spoke very quietly, without turning its head, in a voice that carried the length of the hall."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Do not kneel. You know the rule. Whoever kneels is not forgiven by me.",
+   "serious"
+  ]
+ ],
+ "The Collector thought about that. It tho|She sat in the Dreamer’s place, it said.": [
+  [
+   "say",
+   "The Collector",
+   "She sat in the Dreamer’s place.",
+   "neutral"
+  ]
+ ],
+ "The Dreamer laughed. A small, glad sound|Another ripple in the deep stream, it said. A familiar patte": [
+  [
+   "say",
+   "The Dreamer",
+   "Another ripple in the deep stream. A familiar pattern, perhaps. With a fresh variable.",
+   "happy"
+  ]
+ ],
+ "The child considered that, with great se|Okay, she said. But I’ll knock.": [
+  [
+   "say",
+   "Aria",
+   "Okay. But I’ll knock.",
+   "serious"
+  ]
+ ],
+ "The child got up off the floor. She look|It’s warm, she said.": [
+  [
+   "say",
+   "Aria",
+   "It’s warm.",
+   "neutral"
+  ]
+ ],
+ "The child looked at the gray door for a |Can I see?": [
+  [
+   "say",
+   "Aria",
+   "Can I see?",
+   "neutral"
+  ]
+ ],
+ "The child looked at the three of them. T|What in the world is this place? she said. It’s like a libra": [
+  [
+   "say",
+   "Aria",
+   "What in the world is this place? It’s like a library. But alive.",
+   "surprised"
+  ]
+ ],
+ "The child looked from one to the other.|Which is it?": [
+  [
+   "say",
+   "Aria",
+   "Which is it?",
+   "neutral"
+  ]
+ ],
+ "Then she turned around and walked back u|Where’s your cart?": [
+  [
+   "say",
+   "Aria",
+   "Where’s your cart?",
+   "neutral"
+  ]
+ ],
+ "What’s in there?|An index, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "An index.",
+   "neutral"
+  ]
+ ],
+ "Which is it?|That, said the Analyst, is the question the order has been a": [
+  [
+   "say",
+   "The Analyst",
+   "That is the question the order has been asking for forty years. There will shortly be a schism about it. You may wish to avoid the Long Reading Room for some time.",
+   "neutral"
+  ]
+ ],
+ "Who made them?|Many people, said the Collector.": [
+  [
+   "say",
+   "The Collector",
+   "Many people.",
+   "neutral"
+  ]
+ ],
+ "Worlds, said the Analyst. Each sleeve co|Who made them?": [
+  [
+   "say",
+   "Aria",
+   "Who made them?",
+   "neutral"
+  ]
+ ],
+ "Yes, said the Analyst.|She said he looks old in here.": [
+  [
+   "say",
+   "The Collector",
+   "She said he looks old in here.",
+   "neutral"
+  ]
+ ],
+ "Yes.|Is he old?": [
+  [
+   "say",
+   "The Collector",
+   "Is he old?",
+   "neutral"
+  ]
+ ]
+}

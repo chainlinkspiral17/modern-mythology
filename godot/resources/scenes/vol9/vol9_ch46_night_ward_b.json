@@ -47,8 +47,10 @@
    "text": "That is the thing about the people who work in places like this. They bring thermoses. They do the crossword. They are somebody’s aunt."
   },
   {
-   "t": "narrate",
-   "text": "“I’m taking one,” I said. “You won’t remember which.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "cold",
+   "text": "I’m taking one. You won’t remember which."
   },
   {
    "t": "narrate",
@@ -129,28 +131,54 @@
    "text": "She looked at my face from very close, closer than anyone has looked in four years except Miriam’s fingers, and she frowned the way children frown at a sum."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the lady on the billboard,” she said."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "You’re the lady on the billboard."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "You look different up close."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Worse?"
   },
   {
    "t": "narrate",
-   "text": "“Yes.”"
+   "text": "She thought about it."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "No. Just more."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "worried",
+   "text": "The twins are still in there."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "I know. I can only carry one. Someone else is coming for them."
   },
   {
    "t": "narrate",
-   "text": "“You look different up close.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Worse?”"
-  },
-  {
-   "t": "narrate",
-   "text": "She thought about it. “No,” she said. “Just more.” And then: “The twins are still in there.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I know. I can only carry one. Someone else is coming for them.” I did not know if this was true. I said it the way you put a coin under a pillow."
+   "text": "I did not know if this was true. I said it the way you put a coin under a pillow."
   },
   {
    "t": "narrate",
@@ -191,36 +219,56 @@
    "text": "Then, because he was drunk and honest and could not decide, he crossed himself again, the other way, and went back to his song."
   },
   {
-   "t": "narrate",
-   "text": "“Are you a ghost?” said Lupe, against my neck."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "worried",
+   "text": "Are you a ghost?"
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "The nurse thought you were."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "The nurse is very tired."
   },
   {
    "t": "narrate",
-   "text": "“No.”"
+   "text": "She thought about that for half a block."
   },
   {
-   "t": "narrate",
-   "text": "“The nurse thought you were.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "Where are we going?"
   },
   {
-   "t": "narrate",
-   "text": "“The nurse is very tired.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "To a blind woman’s house."
   },
   {
-   "t": "narrate",
-   "text": "She thought about that for half a block. “Where are we going?”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "Does she have food?"
   },
   {
-   "t": "narrate",
-   "text": "“To a blind woman’s house.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Does she have food?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“She has everything,” I said. “In boxes.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "warm",
+   "text": "She has everything. In boxes."
   },
   {
    "t": "narrate",
@@ -239,12 +287,16 @@
    "text": "Miriam was in the doorway before I knocked, in her moth-eaten coat, holding a strip of negatives against her chest like a crucifix."
   },
   {
-   "t": "narrate",
-   "text": "“Two heartbeats,” she said. “Who’s the other one?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "surprised",
+   "text": "Two heartbeats. Who’s the other one?"
   },
   {
-   "t": "narrate",
-   "text": "“A girl from under the highway. And sixty-one folders.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "tired",
+   "text": "A girl from under the highway. And sixty-one folders."
   },
   {
    "t": "narrate",
@@ -259,28 +311,46 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I’m checking who I’m having breakfast with. Faces change in the night."
   },
   {
-   "t": "narrate",
-   "text": "“You’re blind.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "You’re blind."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Since before you were born."
   },
   {
    "t": "narrate",
-   "text": "“Since before you were born.”"
+   "text": "Lupe looked from Miriam to me, and back."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "Then how do you know what she looks like?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I don’t. I know what she feels like. It’s better. It lies less."
   },
   {
    "t": "narrate",
-   "text": "Lupe looked from Miriam to me, and back. “Then how do you know what she looks like?”"
+   "text": "Her fingers stopped at the girl’s chin."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t,” said Miriam. “I know what she feels like. It’s better. It lies less.” Her fingers stopped at the girl’s chin. “You’re hungry. You’re very thin."
-  },
-  {
-   "t": "narrate",
-   "text": "You’ve been carrying something heavy for a long time, two somethings, I can feel it in your shoulders. Come in. Chupa, the bread. And warm the milk.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "You’re hungry. You’re very thin. You’ve been carrying something heavy for a long time, two somethings, I can feel it in your shoulders. Come in. Chupa, the bread. And warm the milk."
   },
   {
    "t": "narrate",
@@ -295,8 +365,10 @@
    "text": "Lupe held the cup in both hands and looked at it."
   },
   {
-   "t": "narrate",
-   "text": "“Milk and honey,” she said."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "Milk and honey."
   },
   {
    "t": "narrate",
@@ -309,7 +381,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Nobody sleeps. Not in this house. Not tonight."
   },
   {
@@ -317,8 +389,20 @@
    "text": "Then Miriam found the pillowcase, and the weight of the paper in it, and her mouth set into the line it makes when she is about to be very brave about something."
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "The writer was here. He took the ledger to the professor’s girl. He left me these."
+  },
+  {
    "t": "narrate",
-   "text": "“The writer was here,” she said. “He took the ledger to the professor’s girl. He left me these.” She pressed the negatives against her coat. “So now there are three piles of paper in this city that could knock it down. And one of them is a child.”"
+   "text": "She pressed the negatives against her coat."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "So now there are three piles of paper in this city that could knock it down. And one of them is a child."
   },
   {
    "t": "narrate",
@@ -333,8 +417,10 @@
    "text": "Exactly where it was, with the year on the tape facing out."
   },
   {
-   "t": "narrate",
-   "text": "“Where they look first is where they’ve already looked,” she said. “Fifty years, and nobody ever opened it but me.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "Where they look first is where they’ve already looked. Fifty years, and nobody ever opened it but me."
   },
   {
    "t": "narrate",

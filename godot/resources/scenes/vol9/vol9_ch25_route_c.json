@@ -47,16 +47,20 @@
    "text": "Miriam’s fingers close on my wrist."
   },
   {
-   "t": "narrate",
-   "text": "“Starch,” she says, very low. “Can you smell it? Like the inside of a hotel. Nobody irons like that for themselves.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Starch. Can you smell it? Like the inside of a hotel. Nobody irons like that for themselves."
   },
   {
    "t": "narrate",
    "text": "We keep walking. Behind us, the machines go round."
   },
   {
-   "t": "narrate",
-   "text": "“Same shirts,” she says, under her breath. “Fifty years. Same shirts.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "cold",
+   "text": "Same shirts. Fifty years. Same shirts."
   },
   {
    "t": "jump",

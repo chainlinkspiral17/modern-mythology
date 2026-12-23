@@ -33,24 +33,34 @@
    "text": "The night her sister left, Delia Ruiz was on her knees on the bathroom floor of her parents’ house at eleven o’clock with her arm in the tub up to the elbow, trying to get a four-year-old to let go of a rubber duck, and that was where she was when she heard the man’s voice in the hall."
   },
   {
-   "t": "narrate",
-   "text": "“Mari. Baby. Let go. We’ll get it tomorrow.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "tired",
+   "text": "Mari. Baby. Let go. We’ll get it tomorrow."
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "Marisol",
+   "expr": "angry",
+   "text": "No."
   },
   {
-   "t": "narrate",
-   "text": "“It’s bedtime. The duck’s tired.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "It’s bedtime. The duck’s tired."
   },
   {
-   "t": "narrate",
-   "text": "“Ducks don’t get tired.”"
+   "t": "say",
+   "char": "Marisol",
+   "expr": "angry",
+   "text": "Ducks don’t get tired."
   },
   {
-   "t": "narrate",
-   "text": "“This one does. Look at him. He’s been swimming all day.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "This one does. Look at him. He’s been swimming all day."
   },
   {
    "t": "narrate",
@@ -73,8 +83,10 @@
    "text": "Then the voice in the hall. A man’s voice. Low. Not her father’s."
   },
   {
-   "t": "narrate",
-   "text": "“Are you happy?”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Are you happy?"
   },
   {
    "t": "narrate",
@@ -111,21 +123,27 @@
    "text": "Delia would come over with Marisol on Sundays and find her sister in the front yard at dusk, sitting in the dirt under the live oak in the old ring the bike had worn, with her back against the trunk and her knees up, looking at the street."
   },
   {
-   "t": "narrate",
-   "text": "“What are you doing?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Nothing,” Esther would say. “Waiting for it to get cool.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“It’s not going to get cool. It’s Houston.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What are you doing?"
   },
   {
    "t": "say",
    "char": "Esther",
    "expr": "neutral",
+   "text": "Nothing. Waiting for it to get cool."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "It’s not going to get cool. It’s Houston."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
    "text": "I know. I know."
   },
   {
@@ -171,7 +189,7 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "Leave her alone."
   },
   {
@@ -179,44 +197,62 @@
    "text": "He looked up at her. He had very tired eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Hi, Delia,” he said."
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "Hi, Delia."
   },
   {
    "t": "narrate",
    "text": "She hated that he knew her name. She hated it so much it took her breath."
   },
   {
-   "t": "narrate",
-   "text": "“Leave her alone. She’s been through enough. You’ve wrecked her whole life. She can’t. She doesn’t do anything. She sits in the yard. She’s thirty-one years old and she sits in the dirt under a tree waiting for you."
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Leave her alone. She’s been through enough. You’ve wrecked her whole life. She can’t. She doesn’t do anything. She sits in the yard. She’s thirty-one years old and she sits in the dirt under a tree waiting for you."
   },
   {
-   "t": "narrate",
-   "text": "Leave her alone. Go wherever you go. Don’t come back.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Leave her alone. Go wherever you go. Don’t come back."
   },
   {
    "t": "narrate",
    "text": "He looked at her for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry about the key,” he said."
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "I’m sorry about the key."
   },
   {
    "t": "narrate",
    "text": "Delia stood there."
   },
   {
-   "t": "narrate",
-   "text": "“What?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "surprised",
+   "text": "What?"
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "The key. To her diary. When you were eleven. I’m sorry. That wasn’t you. You didn’t take it. Everybody thought you did. I’m sorry."
   },
   {
    "t": "narrate",
-   "text": "“The key. To her diary. When you were eleven. I’m sorry. That wasn’t you. You didn’t take it. Everybody thought you did. I’m sorry.” He looked down at his hands. “I took it. I needed it somewhere else."
+   "text": "He looked down at his hands."
   },
   {
-   "t": "narrate",
-   "text": "I didn’t think about what it would do to you. I didn’t think about you at all. I’m sorry. I’m sorry I didn’t think about you.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "I took it. I needed it somewhere else. I didn’t think about what it would do to you. I didn’t think about you at all. I’m sorry. I’m sorry I didn’t think about you."
   },
   {
    "t": "narrate",
@@ -243,8 +279,14 @@
    "text": "She hadn’t told anyone. Who would she tell?"
   },
   {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "You called me the devil, when we were alone together. Do you still mean that?"
+  },
+  {
    "t": "narrate",
-   "text": "“You called me the devil,” the man said, in the dark hall, “when we were alone together. Do you still mean that?”"
+   "text": "He was in the dark hall."
   },
   {
    "t": "narrate",
@@ -253,7 +295,7 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Yes."
   },
   {
@@ -270,13 +312,12 @@
    "t": "say",
    "char": "Esther",
    "expr": "neutral",
-   "text": "Yes.",
-   "speaker_guess": "turn"
+   "text": "Yes."
   },
   {
    "t": "say",
    "char": "The Man",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I know you’re going to find this hard to believe. But I created you."
   },
   {
@@ -287,7 +328,7 @@
    "t": "say",
    "char": "The Man",
    "expr": "neutral",
-   "text": "When you were praying to God. which I gave you, that belief, it was one of those things I really find attractive but can’t really understand. When you were praying to God, you were praying to me. Those wishes you were making."
+   "text": "When you were praying to God, which I gave you, that belief, it was one of those things I really find attractive but can’t really understand. When you were praying to God, you were praying to me. Those wishes you were making."
   },
   {
    "t": "say",
@@ -302,28 +343,48 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "hurt",
    "text": "And you lied to me."
   },
   {
-   "t": "narrate",
-   "text": "“In my mind, I’ve created you as the perfect woman.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "In my mind, I’ve created you as the perfect woman."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m not perfect."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "warm",
+   "text": "Yes. Of course you aren’t. But you’re perfect for me."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "What does that even mean."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "It’s just a feeling."
   },
   {
    "t": "narrate",
-   "text": "“I’m not perfect.”"
+   "text": "His voice cracked. Delia heard it."
   },
   {
-   "t": "narrate",
-   "text": "“Yes. Of course you aren’t. But you’re perfect for me.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What does that even mean.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“It’s just a feeling,” the man said. His voice cracked. Delia heard it. “If you still don’t feel it, after all these years. I’ll just keep trying. I’ll just disappear and come back when you least expect it.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "If you still don’t feel it, after all these years. I’ll just keep trying. I’ll just disappear and come back when you least expect it."
   },
   {
    "t": "say",
@@ -340,29 +401,34 @@
   {
    "t": "say",
    "char": "Esther",
+   "expr": "worried",
+   "text": "That scares me."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
    "expr": "neutral",
-   "text": "That scares me.",
-   "speaker_guess": "turn"
+   "text": "Good. Life should be scary. I’m terrified of everything and I’m the happiest guy I know, but I can live with my fear and enjoy the experience of just living."
   },
   {
    "t": "narrate",
-   "text": "“Good,” said the man. “Life should be scary. I’m terrified of everything and I’m the happiest guy I know, but I can live with my fear and enjoy the experience of just living.” He stopped."
+   "text": "He stopped. When he spoke again his voice had gone very low and very strange, the voice of someone at the edge of something, someone standing at the top of a ladder."
   },
   {
-   "t": "narrate",
-   "text": "When he spoke again his voice had gone very low and very strange, the voice of someone at the edge of something, someone standing at the top of a ladder. “My animal body is starting to shake. On a fundamental level."
-  },
-  {
-   "t": "narrate",
-   "text": "I think I must kiss you now.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "My animal body is starting to shake. On a fundamental level. I think I must kiss you now."
   },
   {
    "t": "narrate",
    "text": "And then nothing. Nothing at all. A long nothing, in the dark hall, outside the bathroom door, that went on and on."
   },
   {
-   "t": "narrate",
-   "text": "Marisol said, “Mama?”"
+   "t": "say",
+   "char": "Marisol",
+   "expr": "worried",
+   "text": "Mama?"
   },
   {
    "t": "narrate",
@@ -545,8 +611,10 @@
    "text": "A wet stone step. A strip of grass, very green. The edge of something tall and shining that might have been glass. Rain."
   },
   {
-   "t": "narrate",
-   "text": "“Es,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "Es."
   },
   {
    "t": "narrate",
@@ -619,56 +687,42 @@
    "text": "She went somewhere."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
    "t": "narrate",
    "text": "He nodded slowly. He put his hand out and laid it flat on the wall, on the stain, at the height where the knob had been. Delia watched his scarred hand on the plaster."
   },
   {
-   "t": "narrate",
-   "text": "“It’s wet,” he said."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "It’s wet."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "It’s cold."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "He kept his hand there."
   },
   {
-   "t": "narrate",
-   "text": "“It’s cold.” He kept his hand there. “It’s cold, Dee.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I know, Daddy.”"
-  },
-  {
-   "t": "narrate",
-   "text": "He took his hand away and looked at it. There was water on his palm. He looked at it for a long time, the way he’d look at a gauge, at a reading he didn’t like and couldn’t argue with. Then he put the palm to his mouth, and tasted it, and closed his eyes."
-  },
-  {
-   "t": "narrate",
-   "text": "“Salt,” he said."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t say goodbye."
-  },
-  {
-   "t": "narrate",
-   "text": "That was what Delia would say, for the rest of her life, when she said anything. To Marcus that morning, on the phone, standing in the kitchen in her nightgown with the cord wound round her fingers."
-  },
-  {
-   "t": "narrate",
-   "text": "To their mother at seven when she got up and came down the hall on her bad feet and saw the stain and sat down on the floor of the hall in her housecoat. To the police, who came at noon because their mother called them,"
-  },
-  {
-   "t": "narrate",
-   "text": "a young officer and an older one who stood in Esther’s room with their hats in their hands and looked at the stain on the wall and wrote [i]voluntary[/i] in a little notebook and said there wasn’t much they could do about a grown woman who’d packed a bag."
-  },
-  {
-   "t": "narrate",
-   "text": "To Joel, years later, in the bay at Alvarado’s. To everybody."
+   "t": "say",
+   "char": "Ray",
+   "expr": "sad",
+   "text": "It’s cold, Dee."
   },
   {
    "t": "jump",

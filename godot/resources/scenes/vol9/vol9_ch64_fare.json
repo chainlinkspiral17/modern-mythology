@@ -175,7 +175,7 @@
   {
    "t": "say",
    "char": "Teo",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I’ll go after. After the van. Somebody has to tell them how it ended. They’ve only ever seen the start."
   },
   {
@@ -191,24 +191,26 @@
   {
    "t": "say",
    "char": "Yoli",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "You said all of us or nobody."
   },
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I said I’d hold the door."
   },
   {
    "t": "say",
    "char": "The Canary",
    "expr": "neutral",
-   "text": "You said you’d hold the door with your head. and we’d all go through."
+   "text": "You said you’d hold the door with your head, and we’d all go through."
   },
   {
-   "t": "narrate",
-   "text": "“Then I’ll hold it.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "Then I’ll hold it."
   },
   {
    "t": "narrate",
@@ -217,7 +219,7 @@
   {
    "t": "say",
    "char": "Ramoncito",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "He’d be good at it. He’s got the head for it."
   },
   {
@@ -225,8 +227,10 @@
    "text": "“Shut up, Ramoncito.”"
   },
   {
-   "t": "narrate",
-   "text": "“It’s a compliment.”"
+   "t": "say",
+   "char": "Ramoncito",
+   "expr": "neutral",
+   "text": "It’s a compliment."
   },
   {
    "t": "narrate",
@@ -249,24 +253,36 @@
    "text": "Lupe always settles it, because Lupe is eleven and the oldest and has carried the twins on her hip since she was seven, and when Lupe says a thing in a certain voice everyone remembers that she was the one who wanted to sell the ticket and keep them fed, and that she was right."
   },
   {
-   "t": "narrate",
-   "text": "“We’re not going,” she said."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "We’re not going."
   },
   {
    "t": "narrate",
    "text": "They all looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“We’ve got the road,” she said. “Look at it. It’s ours. We had it first. Nobody’s going to put anybody under it again, because everybody saw us on the television on top of it."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "We’ve got the road. Look at it. It’s ours. We had it first. Nobody’s going to put anybody under it again, because everybody saw us on the television on top of it. Doña Ofelia says the parents are taking the little ones home."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "The ones who haven’t got parents, she says they can come to her. She’s got a whole hammock."
   },
   {
    "t": "narrate",
-   "text": "Doña Ofelia says the parents are taking the little ones home. The ones who haven’t got parents, she says they can come to her. She’s got a whole hammock.”"
+   "text": "Lupe looked at the twins, who were asleep against Ofelia’s knees, and at Chispa, who was awake and wasn’t going to let anyone forget it."
   },
   {
-   "t": "narrate",
-   "text": "Lupe looked at the twins, who were asleep against Ofelia’s knees, and at Chispa, who was awake and wasn’t going to let anyone forget it. “Somebody has to stay and push.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "warm",
+   "text": "Somebody has to stay and push."
   },
   {
    "t": "narrate",
@@ -275,16 +291,30 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "It’s payday. You said. If I didn’t find it by next payday, we sell it."
   },
   {
-   "t": "narrate",
-   "text": "“You found it.” Lupe did not look away from him. “It was last night. I was there. I was lying on my back on it. It doesn’t mean we can sell it now. It means it’s the van’s turn.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "You found it."
   },
   {
    "t": "narrate",
-   "text": "“And you,” said Lupe to Torso, “have to go. Because you’ve wanted to since before I knew you. Because you’re the only one of us who ever kept the ticket. Because if you don’t, it’s just a wrapper.”"
+   "text": "Lupe did not look away from him."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "It was last night. I was there. I was lying on my back on it. It doesn’t mean we can sell it now. It means it’s the van’s turn."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "warm",
+   "text": "And you have to go. Because you’ve wanted to since before I knew you. Because you’re the only one of us who ever kept the ticket. Because if you don’t, it’s just a wrapper."
   },
   {
    "t": "narrate",

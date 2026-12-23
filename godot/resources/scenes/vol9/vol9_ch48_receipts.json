@@ -53,8 +53,10 @@
    "text": "He carried it into the kitchen and laid it on the table, on the oilcloth with the lemons on it, and stepped back, and put his hands in his pockets as if to keep them from doing anything else."
   },
   {
-   "t": "narrate",
-   "text": "“Miriam kept the negatives,” he said. “She said you can see.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "serious",
+   "text": "Miriam kept the negatives. She said you can see."
   },
   {
    "t": "narrate",
@@ -113,24 +115,42 @@
    "text": "She stood at the kitchen table with her mother’s photograph in her hand and felt something go through her that was not grief, or not only, something cleaner, the way a fixer goes through a print and stops it from changing any more."
   },
   {
-   "t": "narrate",
-   "text": "“She held it open for an hour,” said Mark. “In there.” He nodded toward the music room. “With that sitting on the bench.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "serious",
+   "text": "She held it open for an hour. In there."
   },
   {
    "t": "narrate",
-   "text": "“Yes.”"
+   "text": "He nodded toward the music room."
   },
   {
-   "t": "narrate",
-   "text": "“Would you have?”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "worried",
+   "text": "With that sitting on the bench."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Would you have?"
   },
   {
    "t": "narrate",
    "text": "Maribel put the photograph down beside the leaves, square to them, the way her father squared things."
   },
   {
-   "t": "narrate",
-   "text": "“I’m going to,” she said. “Twenty-two times.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "I’m going to. Twenty-two times."
   },
   {
    "t": "interlude",

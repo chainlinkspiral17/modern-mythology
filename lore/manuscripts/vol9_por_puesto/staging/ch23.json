@@ -1,0 +1,286 @@
+{
+ "And then, because the blind was down, an|Did she know?": [
+  [
+   "say",
+   "Stuttgart",
+   "Did she know?",
+   "hurt"
+  ]
+ ],
+ "Benavides did not pretend not to underst|Your mother, she said.": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Your mother.",
+   "neutral"
+  ]
+ ],
+ "Benavides nodded, slowly, as if he had p|Good, she said. Don’t tell me. Don’t tell anyone. Whoever it": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Good. Don’t tell me. Don’t tell anyone. Whoever it was, they’re the only one in this whole business who did the sensible thing.",
+   "neutral"
+  ]
+ ],
+ "Don Fermín had woken up. He took the new|San Cristóbal, said the one with the pen. He pointed through": [
+  [
+   "say",
+   "The One with the Pen",
+   "San Cristóbal.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He pointed through the glass."
+  ],
+  [
+   "say",
+   "The One with the Pen",
+   "The big one. How much?",
+   "neutral"
+  ]
+ ],
+ "Good, she said. Don’t tell me. Don’t tel|Why? he said at last.": [
+  [
+   "say",
+   "Stuttgart",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "He looked at the pill on the white tile,|I don’t know yet, he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "I don’t know yet.",
+   "thinking"
+  ]
+ ],
+ "His father looked at the empty pan. Then|Today you don’t weigh, he said. His Spanish had never fitted": [
+  [
+   "say",
+   "His Father",
+   "Today you don’t weigh.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His Spanish had never fitted his mouth. He wore it the way he wore the apron, too big at the chest and too short at the knee."
+  ]
+ ],
+ "I know what they weigh.|Then you know more than the scale. His father turned the sca": [
+  [
+   "say",
+   "His Father",
+   "Then you know more than the scale.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His father turned the scale back to where it had been, exactly, to the old ring it had worn in the counter, and reached up and turned the radio louder. A bolero. A man singing that he would wait at the station until the trains forgot his name. His father began cutting onions and did not look up again, and Stuttgart understood that this was a kind of blessing, and that it was also a door being shut, and that in his father these had always been the same movement."
+  ]
+ ],
+ "It’s on the hoardings. On the highway.|Vialsol. She said it the way you’d say the name of a dog tha": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Vialsol.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She said it the way you’d say the name of a dog that had bitten you."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "The consortium. Roads and sunshine. They’re building the last section of the Costilla, the bit that finally connects. They’re also, if you read the very small print on the clinic’s banner, which nobody does, its sponsor.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took the glass out of her eye."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Hand me the blue bottle. No. The other blue bottle.",
+   "neutral"
+  ]
+ ],
+ "Kalb, he said. Who delivers for someone.|And who do you deliver for?": [
+  [
+   "say",
+   "Dra. Benavides",
+   "And who do you deliver for?",
+   "neutral"
+  ]
+ ],
+ "Pretty, she said. Somebody spent money o|It’s on the hoardings. On the highway.": [
+  [
+   "say",
+   "Stuttgart",
+   "It’s on the hoardings. On the highway.",
+   "neutral"
+  ]
+ ],
+ "She had asked him that two days ago. The|Kalb, he said. Who delivers for someone. Who delivers for Vi": [
+  [
+   "say",
+   "Stuttgart",
+   "Kalb. Who delivers for someone. Who delivers for Vialsol.",
+   "neutral"
+  ]
+ ],
+ "She read the column again. Her finger di|It’s a sedative, she said. Strong. Pediatric dose, if you ha": [
+  [
+   "say",
+   "Dra. Benavides",
+   "It’s a sedative. Strong. Pediatric dose, if you hate the child.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She looked at the pill."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "It’s been pressed to look like a vitamin. Somebody wants children to sleep. A lot of children. Every night, and most of the day.",
+   "serious"
+  ]
+ ],
+ "She shut the pharmacy to do it. She turn|Sit, she said.": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Sit.",
+   "neutral"
+  ]
+ ],
+ "She took down a book. Not a pharmacist’s|Anselmo bound this for me, she said, without looking up. Twe": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Anselmo bound this for me. Twenty-five years ago. My father’s notes, all loose, in a shoebox. He gave it back in a week, sewn, with my father’s initials in gold on the spine, and he knew everything in it. Every recipe. Every dose. He could have recited it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her finger stayed on the column."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "He reads everything he binds. If you ever want to keep a secret in Poblano, don’t take it to the yellow door.",
+   "serious"
+  ]
+ ],
+ "Stuttgart said nothing. In the window th|What does it do? he said. If they keep taking it.": [
+  [
+   "say",
+   "Stuttgart",
+   "What does it do? If they keep taking it.",
+   "neutral"
+  ]
+ ],
+ "There was nowhere to sit. There had neve|Pretty, she said. Somebody spent money on the die. She turne": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Pretty. Somebody spent money on the die.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned it with the tweezers."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Road. Sun. You know who that is?",
+   "thinking"
+  ]
+ ],
+ "Today you don’t weigh, he said. His Span|I know what they weigh.": [
+  [
+   "say",
+   "Stuttgart",
+   "I know what they weigh.",
+   "neutral"
+  ]
+ ],
+ "What does it do? he said. If they keep t|They sleep. They wake up hungry and slow. They don’t remembe": [
+  [
+   "say",
+   "Dra. Benavides",
+   "They sleep. They wake up hungry and slow. They don’t remember the day. A week of it and they don’t remember the week.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She put the tweezers down."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "After that I don’t know. Nobody writes that page. Nobody’s ever been allowed to give children enough of this for long enough to write that page.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at him."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Who gave it to you?",
+   "neutral"
+  ]
+ ],
+ "When you sold her the pills. At cost. Di|Your mother knew everything, said Benavides. She knew what t": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Your mother knew everything. She knew what the pills were for and what they weren’t for. She stood where you’re standing and I told her, and she said, *Then I’ll take them anyway, so that he doesn’t have to watch me not take them.*",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She took off her glasses. She did not fold them this time. She held them in her hand."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "She lined them up on the kitchen windowsill. You remember that. In a row, in the sun. She used to touch them in the morning, one by one, like a rosary. That was for you. All of it was for you.",
+   "warm"
+  ]
+ ],
+ "Why? he said at last.|I don’t know why. I’m a pharmacist. I know what. Why is your": [
+  [
+   "say",
+   "Dra. Benavides",
+   "I don’t know why. I’m a pharmacist. I know what. Why is your department.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She closed the book."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Who are you delivering for now, Stuttgart?",
+   "serious"
+  ]
+ ],
+ "Your mother, she said.|When you sold her the pills. At cost. Did she know they woul": [
+  [
+   "say",
+   "Stuttgart",
+   "When you sold her the pills. At cost. Did she know they wouldn’t work?",
+   "hurt"
+  ]
+ ]
+}

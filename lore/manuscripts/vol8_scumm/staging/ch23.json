@@ -1,0 +1,730 @@
+{
+ "And once at St. Rose, two pews behind, n|And once, the last time before the Whataburger, in the dark,": [
+  [
+   "narrate",
+   "And once, the last time before the Whataburger, in the dark, after the storm, when the whole city had no power and she’d walked home from Krystal’s at one in the morning down the feeder road with no lights anywhere and the sky so full of stars it made her dizzy, and he’d been walking the other way, and they’d stopped in the road and looked at each other in the starlight."
+  ],
+  [
+   "say",
+   "The Man",
+   "Your dad’s looking for you.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Esther",
+   "I know.",
+   "neutral"
+  ],
+  [
+   "say",
+   "The Man",
+   "Go home.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She had."
+  ]
+ ],
+ "Austin’s nice, Joel said, wounded. They |I know, said Esther. I know. I’m sorry. Austin’s nice.": [
+  [
+   "say",
+   "Esther",
+   "I know. I know. I’m sorry. Austin’s nice.",
+   "warm"
+  ]
+ ],
+ "Come where? said Esther.|Out, said Dickens. With me. Out of here.": [
+  [
+   "say",
+   "Dickens",
+   "Out. With me. Out of here.",
+   "neutral"
+  ]
+ ],
+ "Ester, he said. Like the chemical. Like |Esther, she said. There’s an H.": [
+  [
+   "say",
+   "Esther",
+   "Esther. There’s an H.",
+   "neutral"
+  ]
+ ],
+ "Esther looked at him in the dark of the |You’re the devil, she said.": [
+  [
+   "say",
+   "Esther",
+   "You’re the devil.",
+   "cold"
+  ]
+ ],
+ "Esther, she said. There’s an H.|Where?": [
+  [
+   "say",
+   "Joel",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "He asked her things. Not the things he a|To go somewhere, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "To go somewhere.",
+   "neutral"
+  ]
+ ],
+ "He came back the next morning. And the n|She didn’t love him the way she’d thought you were supposed ": [
+  [
+   "narrate",
+   "She didn’t love him the way she’d thought you were supposed to love someone. She would know that later, and know that it didn’t matter, and know that it was the best thing about him. He didn’t know anything about her. Not one thing. He didn’t know what she dreamed or what she prayed for. He didn’t know about the French. He mispronounced her name for a week. She told him, a month later, over coffee in booth six at seven in the morning, that she’d always wanted to go somewhere."
+  ],
+  [
+   "say",
+   "Joel",
+   "Like where? Like Austin?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And she laughed so hard she cried, and he looked hurt, and she had to tell him it wasn’t him, it was just that nobody had ever asked her the question as if it had an easy answer."
+  ]
+ ],
+ "He didn’t answer for a long time.|I made it go on, he said. So you wouldn’t be able to see the": [
+  [
+   "say",
+   "Dickens",
+   "I made it go on. So you wouldn’t be able to see the end of it. So you’d want to know.",
+   "serious"
+  ]
+ ],
+ "He didn’t answer. He looked out the wind|Can I tell you later? he said. Not tonight. I’ll tell you. I": [
+  [
+   "say",
+   "The Man",
+   "Can I tell you later? Not tonight. I’ll tell you. I promise. I just. Can I sit here first? For a while? Can I just sit here and you sit there and we just talk like people?",
+   "tired"
+  ]
+ ],
+ "He drove the freeways. That was what the|Look, he said, one night. He’d driven them up onto the highe": [
+  [
+   "say",
+   "Dickens",
+   "Look.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "One night, he’d driven them up onto the highest of the interchanges, the big one where five freeways came together in ramps stacked six high, looping over each other in the dark like somebody had dropped a handful of ribbons from the sky. He pulled onto the shoulder at the very top of the highest ramp and stopped and put on the hazards, which you were absolutely not supposed to do, and they sat there with the trucks roaring past and looked."
+  ]
+ ],
+ "He got worse after that. More anxious. M|I’ve never seen the sea, Esther said. Not really. Galveston.": [
+  [
+   "say",
+   "Esther",
+   "I’ve never seen the sea. Not really. Galveston. That’s not the sea. That’s brown.",
+   "neutral"
+  ]
+ ],
+ "He leaned in and squinted at the crooked|I see it, he said. Sorry. I’m dead. I just did a double. He ": [
+  [
+   "say",
+   "Joel",
+   "I see it. Sorry. I’m dead. I just did a double.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He straightened up."
+  ],
+  [
+   "say",
+   "Joel",
+   "That’s a nice name. Like in the Bible. The queen.",
+   "neutral"
+  ]
+ ],
+ "He looked at her across the table.|Hi, he said.": [
+  [
+   "say",
+   "The Man",
+   "Hi.",
+   "neutral"
+  ]
+ ],
+ "He looked at her like she’d asked how he|Because I made you to, he said.": [
+  [
+   "say",
+   "Dickens",
+   "Because I made you to.",
+   "neutral"
+  ]
+ ],
+ "He looked up at her. He had very tired e|I’m sorry, he said. I shouldn’t have said that. That was. I’": [
+  [
+   "say",
+   "The Man",
+   "I’m sorry. I shouldn’t have said that. That was. I’m sorry.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "And he got up and went down the steps past her, and she smelled nothing, nothing at all, as he went by, not sweat, not soap, nothing, in July."
+  ]
+ ],
+ "He nodded slowly. He didn’t look at her.|There should be one, he said. A train station. Somewhere you": [
+  [
+   "say",
+   "The Man",
+   "There should be one. A train station. Somewhere you could leave from.",
+   "serious"
+  ]
+ ],
+ "He told her.|That’s a weird name.": [
+  [
+   "say",
+   "Esther",
+   "That’s a weird name.",
+   "neutral"
+  ]
+ ],
+ "He turned and looked at her, and she saw|It slows down, he said. Everything. Where I’m from. It’s slo": [
+  [
+   "say",
+   "Dickens",
+   "It slows down. Everything. Where I’m from. It’s slowing down, and it’s going to keep slowing, and I’m going to be able to come less and less, and one day I’ll come and you’ll be thirty, and then forty, and I’ll still be this, and then one day I’ll come and you’ll be gone. Or I won’t be able to come at all.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He was gripping the wheel."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I need you to come with me. Not now. I know not now. But soon. Before I can’t. There’s a deadline here. I’m sorry. I didn’t make that part. That’s the one part I didn’t make.",
+   "worried"
+  ]
+ ],
+ "He’d come in once before, the autumn aft|Water, he said, at the counter. Just a water. Is that okay?": [
+  [
+   "say",
+   "The Man",
+   "Water.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was at the counter."
+  ],
+  [
+   "say",
+   "The Man",
+   "Just a water. Is that okay?",
+   "neutral"
+  ]
+ ],
+ "Hi, he said.|Hi, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Hi.",
+   "neutral"
+  ]
+ ],
+ "Hi, said Esther.|I’m sorry about the library. And the bus stop.": [
+  [
+   "say",
+   "The Man",
+   "I’m sorry about the library. And the bus stop.",
+   "neutral"
+  ]
+ ],
+ "I don’t.|Good, said Joel. Me neither. Except all day, from everybody.": [
+  [
+   "say",
+   "Joel",
+   "Good. Me neither. Except all day, from everybody.",
+   "happy"
+  ]
+ ],
+ "I know, said Esther. I know. I’m sorry. |She walked him out to his truck. It was a white Silverado wi": [
+  [
+   "narrate",
+   "She walked him out to his truck. It was a white Silverado with a cracked windshield and a sticker on the back window for a tire shop on the north side, ALVARADO TIRE & BRAKE, where he’d just started as a tech, where her mother did the books. He didn’t know that yet. She didn’t tell him. She stood by the truck in the heat at seven-thirty in the morning with the freeway roaring at the end of the lot and the orange A-frame behind her, and he leaned out the window."
+  ],
+  [
+   "say",
+   "Joel",
+   "Same time tomorrow?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She said yes."
+  ]
+ ],
+ "I see it, he said. Sorry. I’m dead. I ju|You read the Bible?": [
+  [
+   "say",
+   "Esther",
+   "You read the Bible?",
+   "neutral"
+  ]
+ ],
+ "In August a man came in at seven in the |Ester, he said. Like the chemical. Like it was spelled witho": [
+  [
+   "say",
+   "Joel",
+   "Ester.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Like the chemical. Like it was spelled without the H."
+  ]
+ ],
+ "It’s not. It was creepy. I know it was c|You’re not a guy in a booth, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "You’re not a guy in a booth.",
+   "neutral"
+  ]
+ ],
+ "It’s okay.|It’s not. It was creepy. I know it was creepy. I didn’t. I’m": [
+  [
+   "say",
+   "The Man",
+   "It’s not. It was creepy. I know it was creepy. I didn’t. I’m not very good at this. I don’t know how to talk to you without it being creepy, because I know all this stuff I shouldn’t, and I don’t know how to not know it.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He turned the water cup around in his hands."
+  ],
+  [
+   "say",
+   "The Man",
+   "I’m trying to just. Be a guy in a booth.",
+   "neutral"
+  ]
+ ],
+ "I’m sorry about the library. And the bus|It’s okay.": [
+  [
+   "say",
+   "Esther",
+   "It’s okay.",
+   "neutral"
+  ]
+ ],
+ "I’m sorry, Esther said.|Yeah, said Dickens. Me too.": [
+  [
+   "say",
+   "Dickens",
+   "Yeah. Me too.",
+   "sad"
+  ]
+ ],
+ "I’ve never seen the sea, Esther said. No|This one’s gray, he said. It’s so gray. It’s the most beauti": [
+  [
+   "say",
+   "Dickens",
+   "This one’s gray. It’s so gray. It’s the most beautiful thing. You’ll see.",
+   "happy"
+  ]
+ ],
+ "My grandma did. At me. He grinned. He ha|I don’t.": [
+  [
+   "say",
+   "Esther",
+   "I don’t.",
+   "neutral"
+  ]
+ ],
+ "No.|What are you?": [
+  [
+   "say",
+   "Esther",
+   "What are you?",
+   "neutral"
+  ]
+ ],
+ "No.|You’re lying. You’re lying to me.": [
+  [
+   "say",
+   "Esther",
+   "You’re lying. You’re lying to me.",
+   "angry"
+  ]
+ ],
+ "Not one you’d want. She wiped her eyes. |Where to?": [
+  [
+   "say",
+   "The Man",
+   "Where to?",
+   "neutral"
+  ]
+ ],
+ "Nothing, Esther said. Nothing. Sorry. Th|There isn’t a train station?": [
+  [
+   "say",
+   "The Man",
+   "There isn’t a train station?",
+   "neutral"
+  ]
+ ],
+ "She did. She dreamed about a house made |The library steps, when she was seventeen. Before the storm.": [
+  [
+   "narrate",
+   "The library steps, when she was seventeen. Before the storm. He was sitting on the top step with a book he wasn’t reading. She came out with her arms full."
+  ],
+  [
+   "say",
+   "The Man",
+   "Are you still praying?",
+   "neutral"
+  ],
+  [
+   "say",
+   "Esther",
+   "What?",
+   "surprised"
+  ],
+  [
+   "say",
+   "The Man",
+   "At night. You used to pray every night. On your knees by the bed. You used to make a list.",
+   "neutral"
+  ]
+ ],
+ "She didn’t love him the way she’d though|Austin’s nice, Joel said, wounded. They got hills.": [
+  [
+   "say",
+   "Joel",
+   "Austin’s nice. They got hills.",
+   "hurt"
+  ]
+ ],
+ "She had. She did. Every night since she |Who are you? she said, on the library steps, at seventeen.": [
+  [
+   "say",
+   "Esther",
+   "Who are you?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "It was on the library steps, at seventeen."
+  ]
+ ],
+ "She laughed. She didn’t mean to. She put|He took his taquito and his coffee to booth six, because it ": [
+  [
+   "narrate",
+   "He took his taquito and his coffee to booth six, because it was open, and sat down in it with his back to the window and ate like a starving man, and when he was done he balled up the foil and shot it at the trash can by the door and missed by a yard."
+  ],
+  [
+   "say",
+   "Joel",
+   "Damn.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was loud enough that the whole place heard. He got up and picked it up and put it in, and waved at her on the way out."
+  ]
+ ],
+ "She looked at him for a long time. At hi|What’s your name? she said.": [
+  [
+   "say",
+   "Esther",
+   "What’s your name?",
+   "neutral"
+  ]
+ ],
+ "She looked at him.|That’s the thing, he said. That’s the thing I said I’d tell ": [
+  [
+   "say",
+   "Dickens",
+   "That’s the thing. That’s the thing I said I’d tell you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He had his hands on the wheel and he was looking straight ahead through the windshield, not at her."
+  ],
+  [
+   "say",
+   "Dickens",
+   "Not tonight. I’m sorry. I keep saying not tonight. I’m scared to. I’m scared of what your face will do.",
+   "worried"
+  ]
+ ],
+ "She saw him six more times before she wa|The bus stop on Airline in front of the Fiesta, at dusk, whe": [
+  [
+   "narrate",
+   "The bus stop on Airline in front of the Fiesta, at dusk, when she was sixteen, coming home from school. He was on the bench. She sat down on the other end of it and waited for the 44 and neither of them said anything for ten minutes."
+  ],
+  [
+   "say",
+   "The Man",
+   "You dream about a house made of glass.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She got up and walked home, two miles, in the heat, rather than sit there."
+  ]
+ ],
+ "She’d been sitting on the curb by the ga|Then he’d said, Excuse me. Do you know where the train stati": [
+  [
+   "say",
+   "The Man",
+   "Excuse me. Do you know where the train station is?",
+   "neutral"
+  ]
+ ],
+ "She’d laughed. She couldn’t help it. She|What? he said. He was smiling a little, like he knew.": [
+  [
+   "say",
+   "The Man",
+   "What?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was smiling a little, like he knew."
+  ]
+ ],
+ "Somewhere with more than one tree.|He looked at her across the table for a long time. Then he s": [
+  [
+   "narrate",
+   "He looked at her across the table for a long time."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I’m sorry about the tree.",
+   "sad"
+  ]
+ ],
+ "Soon. He took a breath. It has to be soo|Time for what?": [
+  [
+   "say",
+   "Esther",
+   "Time for what?",
+   "neutral"
+  ]
+ ],
+ "Tell me.|Soon. He took a breath. It has to be soon. That’s the other ": [
+  [
+   "say",
+   "Dickens",
+   "Soon.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He took a breath."
+  ],
+  [
+   "say",
+   "Dickens",
+   "It has to be soon. That’s the other thing. There’s not a lot of time.",
+   "worried"
+  ]
+ ],
+ "That was all it was, at first, and it wa|I’m sorry, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "I’m sorry.",
+   "sad"
+  ]
+ ],
+ "That’s a weird name.|I know, said Dickens. My mom liked books.": [
+  [
+   "say",
+   "Dickens",
+   "I know. My mom liked books.",
+   "neutral"
+  ]
+ ],
+ "That’s the thing, he said. That’s the th|Tell me.": [
+  [
+   "say",
+   "Esther",
+   "Tell me.",
+   "serious"
+  ]
+ ],
+ "The city went out in every direction. Fl|Does it go on? said Esther. Really? Does it ever stop?": [
+  [
+   "say",
+   "Esther",
+   "Does it go on? Really? Does it ever stop?",
+   "neutral"
+  ]
+ ],
+ "The lot was empty. One light on a pole a|Tell me, Esther said. Now. Tonight. Tell me or don’t come ba": [
+  [
+   "say",
+   "Esther",
+   "Tell me. Now. Tonight. Tell me or don’t come back.",
+   "serious"
+  ]
+ ],
+ "The trucks went past them on the ramp. T|Come where? said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Come where?",
+   "neutral"
+  ]
+ ],
+ "There isn’t a train station?|Not one you’d want. She wiped her eyes. There’s Amtrak downt": [
+  [
+   "say",
+   "Esther",
+   "Not one you’d want.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She wiped her eyes."
+  ],
+  [
+   "say",
+   "Esther",
+   "There’s Amtrak downtown, I think. Once a day. Nobody takes it. Nobody takes trains here. You drive.",
+   "neutral"
+  ]
+ ],
+ "This one’s gray, he said. It’s so gray. |How do you know I’ll love it?": [
+  [
+   "say",
+   "Esther",
+   "How do you know I’ll love it?",
+   "neutral"
+  ]
+ ],
+ "To go somewhere, Esther said.|Where?": [
+  [
+   "say",
+   "Dickens",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "Water, he said, at the counter. Just a w|Sure, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Sure.",
+   "neutral"
+  ]
+ ],
+ "What? he said. He was smiling a little, |Nothing, Esther said. Nothing. Sorry. There isn’t one.": [
+  [
+   "say",
+   "Esther",
+   "Nothing. Nothing. Sorry. There isn’t one.",
+   "happy"
+  ]
+ ],
+ "When he was finished, the light at the e|You’re lying, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "You’re lying.",
+   "angry"
+  ]
+ ],
+ "Where to?|Anywhere. Everywhere. It’s all here. She waved her hand at t": [
+  [
+   "say",
+   "Esther",
+   "Anywhere. Everywhere. It’s all here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She waved her hand at the parking lot, the library, Airline, the heat coming up off all of it."
+  ],
+  [
+   "say",
+   "Esther",
+   "You just drive around in it.",
+   "neutral"
+  ]
+ ],
+ "Where?|Second letter.": [
+  [
+   "say",
+   "Esther",
+   "Second letter.",
+   "neutral"
+  ]
+ ],
+ "Where?|Somewhere with more than one tree.": [
+  [
+   "say",
+   "Esther",
+   "Somewhere with more than one tree.",
+   "neutral"
+  ]
+ ],
+ "You read the Bible?|My grandma did. At me. He grinned. He had a chipped front to": [
+  [
+   "say",
+   "Joel",
+   "My grandma did. At me.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He grinned. He had a chipped front tooth."
+  ],
+  [
+   "say",
+   "Joel",
+   "She’d have liked you. You look like you don’t take any crap.",
+   "happy"
+  ]
+ ],
+ "You’re lying, Esther said.|No.": [
+  [
+   "say",
+   "Dickens",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "You’re lying. You’re lying to me.|I’ve never lied to you, he said. I’ve never once. I couldn’t": [
+  [
+   "say",
+   "Dickens",
+   "I’ve never lied to you. I’ve never once. I couldn’t. You lie to me. You do. Every night in that booth, you tell me you’re happy here. You tell me you like the overnight and the woman in the bathrobe and the cops and the freeway. You tell me you’re fine. And it’s a lie. I know it’s a lie. I know because I made you so it would be a lie. I made you so you’d want to go.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "His voice broke."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I’m sorry. I know how that sounds. I know exactly how that sounds.",
+   "sad"
+  ]
+ ],
+ "You’re not a guy in a booth, Esther said|No.": [
+  [
+   "say",
+   "The Man",
+   "No.",
+   "neutral"
+  ]
+ ]
+}

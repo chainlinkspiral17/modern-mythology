@@ -34,11 +34,19 @@
   },
   {
    "t": "narrate",
-   "text": "Dr. Ramos noticed on the first morning. He noticed it the way a man notices a stain on a tablecloth he has paid for. “You’ll have to look at yourself eventually,” he said. “You’re our best work.”"
+   "text": "Dr. Ramos noticed on the first morning. He noticed it the way a man notices a stain on a tablecloth he has paid for."
   },
   {
-   "t": "narrate",
-   "text": "I said, “I know what I look like. I’ve seen it in other people for four years.”"
+   "t": "say",
+   "char": "Dr. Ramos",
+   "expr": "cold",
+   "text": "You’ll have to look at yourself eventually. You’re our best work."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "cold",
+   "text": "I know what I look like. I’ve seen it in other people for four years."
   },
   {
    "t": "narrate",
@@ -81,8 +89,10 @@
    "text": "He writes the numbers in a little black book with a pencil he licks, and frowns at them, and then they are the same as yesterday and he smiles, the way a man smiles at a clock that has kept good time."
   },
   {
-   "t": "narrate",
-   "text": "“Still holding,” he says. “Still holding.”"
+   "t": "say",
+   "char": "Celestino",
+   "expr": "happy",
+   "text": "Still holding. Still holding."
   },
   {
    "t": "narrate",
@@ -98,15 +108,23 @@
   },
   {
    "t": "narrate",
-   "text": "The minister took my hand. His hand was damp and very soft and wore a ring with a little road and a little sun on it in gold. He looked at my collarbone. He said to my collarbone, “An honor.”"
+   "text": "The minister took my hand. His hand was damp and very soft and wore a ring with a little road and a little sun on it in gold. He looked at my collarbone. He spoke to my collarbone."
+  },
+  {
+   "t": "say",
+   "char": "The Minister",
+   "expr": "neutral",
+   "text": "An honor."
+  },
+  {
+   "t": "say",
+   "char": "The Minister",
+   "expr": "neutral",
+   "text": "The city will never forget this face."
   },
   {
    "t": "narrate",
-   "text": "He said, “The city will never forget this face,” and he did not raise his eyes once, and when the photographer called [i]one more, Minister, look at her, look at her[/i],"
-  },
-  {
-   "t": "narrate",
-   "text": "he looked at my ear, and the flash went, and in the newspaper the next day it looks as if he is whispering something to me that I am too beautiful to hear."
+   "text": "He did not raise his eyes once, and when the photographer called [i]one more, Minister, look at her, look at her[/i], he looked at my ear, and the flash went, and in the newspaper the next day it looks as if he is whispering something to me that I am too beautiful to hear."
   },
   {
    "t": "narrate",

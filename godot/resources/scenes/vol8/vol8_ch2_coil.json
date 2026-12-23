@@ -173,28 +173,36 @@
    "text": "The sculptor had been bracing for him for months. They had a line ready. It was the line they used on everybody who came to the fence, because it worked."
   },
   {
-   "t": "narrate",
-   "text": "“Lost, are we?” they said. “Or just admiring the local artistry?”"
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "Lost, are we? Or just admiring the local artistry?"
   },
   {
    "t": "narrate",
    "text": "It was a joke, mostly, and a way of making people go away, mostly. He didn’t go away. He leaned his arms on the fence and looked at the coil, and the wind came up the hill through it, and it breathed."
   },
   {
-   "t": "narrate",
-   "text": "“What do you call that one?” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "What do you call that one?"
   },
   {
    "t": "narrate",
    "text": "The sculptor wiped their hands on the rag that never left them and looked at the coil, as if they’d forgotten it was there."
   },
   {
-   "t": "narrate",
-   "text": "“Oh, this old thing?” they said. “Just a little piece I call the Whispering Coil. It’s not for sale, mind you.”"
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "Oh, this old thing? Just a little piece I call the Whispering Coil. It’s not for sale, mind you."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t want to buy it,” he said. “I want to learn how you made it.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I don’t want to buy it. I want to learn how you made it."
   },
   {
    "t": "narrate",
@@ -251,44 +259,70 @@
   {
    "t": "say",
    "char": "The Sculptor",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "There’s a third thing. Underneath."
   },
   {
-   "t": "narrate",
-   "text": "“What’s it like?”"
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "What’s it like?"
   },
   {
    "t": "narrate",
    "text": "They thought about it. They looked up at the chart on the wall over the sofa, all two hundred and fifty-six squares of it, as if the feeling might be on there somewhere."
   },
   {
-   "t": "narrate",
-   "text": "“Like the cold through your feet,” they said. “On a stone floor. When you didn’t know you’d taken your shoes off.”"
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "thinking",
+   "text": "Like the cold through your feet. On a stone floor. When you didn’t know you’d taken your shoes off."
   },
   {
    "t": "narrate",
-   "text": "Agnes didn’t say anything for a while. Then she said, “He came to my class.”"
+   "text": "Agnes didn’t say anything for a while."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "He came to my class."
   },
   {
    "t": "narrate",
    "text": "The sculptor looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“Last week. I didn’t ask him to. He just came in at the end of the day and sat in the back on one of the little chairs with his knees up by his ears, and watched me do the colors with them.” She turned her cup on its saucer."
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "Last week. I didn’t ask him to. He just came in at the end of the day and sat in the back on one of the little chairs with his knees up by his ears, and watched me do the colors with them."
   },
   {
    "t": "narrate",
-   "text": "“And after, when they’d gone, he stood in front of the chart a long time. And he said I’d got them all. Every one. He said he didn’t think anybody would ever find them all. He said—” She stopped."
+   "text": "She turned her cup on its saucer."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "And after, when they’d gone, he stood in front of the chart a long time. And he said I’d got them all. Every one. He said he didn’t think anybody would ever find them all. He said—"
   },
   {
    "t": "narrate",
-   "text": "“What.”"
+   "text": "She stopped."
   },
   {
-   "t": "narrate",
-   "text": "“He said, ‘I only gave you two hundred and fifty-six.’”"
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "What."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "hurt",
+   "text": "He said, ‘I only gave you two hundred and fifty-six.’"
   },
   {
    "t": "narrate",
@@ -327,8 +361,10 @@
    "text": "They took the ledgers out of the bread box, all nine of them, and put them on the workbench under the lamp, and when he came up the hill in the morning to start the day they were waiting for him with the first one open."
   },
   {
-   "t": "narrate",
-   "text": "“Read that,” they said."
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "serious",
+   "text": "Read that."
   },
   {
    "t": "narrate",
@@ -367,40 +403,70 @@
    "text": "He put his hand flat over that one, as if he could keep it from being read."
   },
   {
-   "t": "narrate",
-   "text": "“Where did you get these,” he said. His voice was strange."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "surprised",
+   "text": "Where did you get these."
   },
   {
    "t": "narrate",
-   "text": "“The coil.”"
+   "text": "His voice was strange."
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "The coil."
   },
   {
    "t": "narrate",
    "text": "He looked up."
   },
   {
-   "t": "narrate",
-   "text": "“It talks,” the sculptor said. “Not often. With the wind in the southwest. You have to be close. I’ve been writing it down since I was a child, or since whatever I was before I was this.” They pointed at the ledger under his hand."
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "serious",
+   "text": "It talks. Not often. With the wind in the southwest. You have to be close. I’ve been writing it down since I was a child, or since whatever I was before I was this."
   },
   {
    "t": "narrate",
-   "text": "“That’s you. Isn’t it. That voice. That’s you.”"
+   "text": "They pointed at the ledger under his hand."
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "serious",
+   "text": "That’s you. Isn’t it. That voice. That’s you."
   },
   {
    "t": "narrate",
    "text": "He didn’t say anything for a long time. Outside, the wind came up the hill and went through the coil, and it breathed, and they both listened, and it was only breath."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t know it was keeping them,” he said finally. “I didn’t know anything was keeping them. That’s what I said when I was—” He stopped. He put both hands over his face and rubbed it hard, the way a man does to wake up."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I didn’t know it was keeping them. I didn’t know anything was keeping them. That’s what I said when I was—"
   },
   {
    "t": "narrate",
-   "text": "“When I was working. Late. I talk to myself. Everybody says so. My mom used to come to the door and I’d—” He took his hands away and looked at the coffee soaking into the page. “I guess it heard me."
+   "text": "He stopped. He put both hands over his face and rubbed it hard, the way a man does to wake up."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "When I was working. Late. I talk to myself. Everybody says so. My mom used to come to the door and I’d—"
   },
   {
    "t": "narrate",
-   "text": "I guess it’s the only thing here that heard me.”"
+   "text": "He took his hands away and looked at the coffee soaking into the page."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I guess it heard me. I guess it’s the only thing here that heard me."
   },
   {
    "t": "say",
@@ -413,8 +479,10 @@
    "text": "He was quiet a long while."
   },
   {
-   "t": "narrate",
-   "text": "“I think I did,” he said. “I think I made it. A long time ago. I’m sorry.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I think I did. I think I made it. A long time ago. I’m sorry."
   },
   {
    "t": "narrate",
@@ -445,28 +513,48 @@
    "text": "She sat down on the step outside the door with her back against it. The sculptor could hear her through the wood. She sat there a long time without saying anything."
   },
   {
-   "t": "narrate",
-   "text": "Then she said, “Hill. I know what he told you.”"
+   "t": "say",
+   "char": "Agnes",
+   "expr": "softening",
+   "text": "Hill. I know what he told you."
   },
   {
    "t": "narrate",
    "text": "The sculptor put their forehead down on the kitchen table."
   },
   {
-   "t": "narrate",
-   "text": "“He told me too,” Agnes said through the door. “About the chart. I went home and stood in front of it for an hour, and I thought, he’s right, there aren’t any more. I didn’t find them. They were the only ones there were."
+   "t": "say",
+   "char": "Agnes",
+   "expr": "hurt",
+   "text": "He told me too. About the chart. I went home and stood in front of it for an hour, and I thought, he’s right, there aren’t any more. I didn’t find them. They were the only ones there were."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "hurt",
+   "text": "He put them there and I wrote down what he put there and I thought I was—"
   },
   {
    "t": "narrate",
-   "text": "He put them there and I wrote down what he put there and I thought I was—” Her voice caught. “I thought it was the best thing I ever did.”"
+   "text": "Her voice caught."
   },
   {
-   "t": "narrate",
-   "text": "“It was,” said the sculptor, into the table."
+   "t": "say",
+   "char": "Agnes",
+   "expr": "hurt",
+   "text": "I thought it was the best thing I ever did."
   },
   {
-   "t": "narrate",
-   "text": "“Was it?”"
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "sad",
+   "text": "It was."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "neutral",
+   "text": "Was it?"
   },
   {
    "t": "narrate",
@@ -475,7 +563,7 @@
   {
    "t": "say",
    "char": "Agnes",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I’ll tell you what I decided. I decided I don’t care. I decided I found them. He made them, all right. But I’m the one who sat at my kitchen table in the winter with you, arguing about the inside of a mussel shell. He wasn’t there for that. That’s ours."
   },
   {
@@ -485,7 +573,7 @@
   {
    "t": "say",
    "char": "Agnes",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Come out. You’ve let the potatoes go cold twice."
   },
   {
@@ -553,8 +641,10 @@
    "text": "It was the ugliest thing they had ever made, and they loved it the way you love a dog that bites."
   },
   {
-   "t": "narrate",
-   "text": "“Can I see?” the boy said, from the fence."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Can I see?"
   },
   {
    "t": "narrate",
@@ -565,8 +655,10 @@
    "text": "He looked at the gull for a long time. He didn’t laugh. They had braced for him to laugh, and he didn’t, and that was its own kind of hard."
   },
   {
-   "t": "narrate",
-   "text": "“I wouldn’t have done that,” he said at last, quietly. “The leg.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "softening",
+   "text": "I wouldn’t have done that. The leg."
   },
   {
    "t": "say",
@@ -575,16 +667,26 @@
    "text": "No. You wouldn’t."
   },
   {
-   "t": "narrate",
-   "text": "“I’d have fixed the leg.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I’d have fixed the leg."
+  },
+  {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "He was quiet."
   },
   {
-   "t": "narrate",
-   "text": "He was quiet. Then he said, “What color is that?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "What color is that?"
   },
   {
    "t": "narrate",
@@ -597,52 +699,6 @@
   {
    "t": "narrate",
    "text": "Down the pitted side, where the metal had gone in sluggish, it had flushed a kind of bruised violet, shot through with something gold, the color of the inside of your eyelids when you shut them facing the sun."
-  },
-  {
-   "t": "say",
-   "char": "The Sculptor",
-   "expr": "neutral",
-   "text": "I don’t know."
-  },
-  {
-   "t": "narrate",
-   "text": "They took it down the hill that Tuesday, wrapped in a towel, and set it on Agnes Halvorsen’s kitchen table, and Agnes put on her glasses, and then took them off, and then went and stood in front of the chart on the wall over the sofa,"
-  },
-  {
-   "t": "narrate",
-   "text": "and went along it square by square with her finger, all sixteen rows, the way she had a thousand times, and came to the end, to Almost Dusk in the bottom right corner, and stopped."
-  },
-  {
-   "t": "narrate",
-   "text": "“It’s not on here,” she said."
-  },
-  {
-   "t": "narrate",
-   "text": "She went along it again. The sculptor watched her do it. Her finger was shaking by the end."
-  },
-  {
-   "t": "narrate",
-   "text": "“It isn’t on here, Hill.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She named it that night."
-  },
-  {
-   "t": "narrate",
-   "text": "She painted a square of it, as near as she could get with her paints, which wasn’t very near, on a scrap of the old butcher paper, and pinned it to the wall beside the chart, outside the sixteen rows, in the white space past the corner, by itself."
-  },
-  {
-   "t": "narrate",
-   "text": "And she lettered a name underneath in her careful hand, and the sculptor watched her letter it, and has never been able to say what the name was. They saw it written. They remember the shape of her hand moving."
-  },
-  {
-   "t": "narrate",
-   "text": "But in the morning, when they looked, the ink had gone. Not faded."
-  },
-  {
-   "t": "narrate",
-   "text": "Gone, as if the paper had never been touched, and the little square of violet-gold sat beside the chart with nothing under it at all, and stayed that way for the rest of Agnes Halvorsen’s life."
   },
   {
    "t": "jump",

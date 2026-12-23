@@ -1,0 +1,98 @@
+{
+ "id": "vol9_ch22_three_tellings_c",
+ "vol": 9,
+ "chapter": 22,
+ "type": "chapter",
+ "title": "Three Tellings",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch22_three_tellings.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "So that is three. A field that was poured over. A pipe in a mountain you can only find by accident. A road that is smoothest on the night before it opens."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora, who is thirteen or near it and afraid of nothing and remembers every fare anyone has ever owed, wrote them down that night in the back of the notebook where she keeps the debts, under a heading she underlined twice: WHERE IT IS."
+  },
+  {
+   "t": "narrate",
+   "text": "The notebook is a school exercise book with a cartoon astronaut on the cover, gone soft at the corners from her back pocket. The front is fares, in columns, in pencil, in a hand that slopes uphill. The back is headings."
+  },
+  {
+   "t": "narrate",
+   "text": "There are not many. WHO OWES. WHO IS OWED. WHO GOT OFF AND CAME BACK. WHO DID NOT GET OFF. Under each one there are lines, some of them very old, some crossed out, some crossed out and then written in again. WHERE IT IS was new."
+  },
+  {
+   "t": "narrate",
+   "text": "Under it she wrote:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]1. A field. Poured over. (Grandmother, Escalones. Did not pay. Correct.)[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]2. A pipe. In the mountain. Only by accident. (Skater, Plaza. Paid in coins, one of them foreign.)[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]3. A road. The night before. (Engineer, Puente. Coin on the seat. Gone.)[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then, after a long time, with the pencil held very upright, the way children hold it when they are about to write something they will be asked about:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]4.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "and left the line empty."
+  },
+  {
+   "t": "narrate",
+   "text": "She does not believe any of them. She believes all of them. On a van, those are the same thing."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard the saints face forward. In the back the Sleeping Salesman snores."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller has got off at the market with his wardrobe on his back, the little cage on top still empty, its matchstick still holding the door."
+  },
+  {
+   "t": "narrate",
+   "text": "On the floor by the sliding door, where the Ice Boy stood for two stops on the way up with his block on his shoulder, the metal is cold enough to ache, and perfectly dry. His ice has not melted in eleven years."
+  },
+  {
+   "t": "narrate",
+   "text": "We have stopped expecting it to."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]End of Stopover 2.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch23_reagent"
+  }
+ ]
+}

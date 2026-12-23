@@ -23,24 +23,110 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I can’t tell you."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "angry",
+   "text": "You can’t tell me."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I can’t. I’m sorry. You wouldn’t believe me. Nobody would. I don’t believe me."
+  },
+  {
+   "t": "narrate",
+   "text": "That was when he hit the wall. Once. With his right hand, his torquing hand, closed, next to the door, by her head but not near it, a foot away, and the drywall went in around his knuckles like paper and he felt two of them go,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he stood there with his hand in the wall and the white dust coming down on his boots and her standing in the doorway not moving, not even flinching, looking at him with that face."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "hurt",
+   "text": "Do you love him?"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I don’t know. I think I was made to."
+  },
+  {
+   "t": "narrate",
+   "text": "She moved back to Larkspur Drive in April. Into her old room, with the window unit her father had fixed. Joel stayed at the Fountain Terrace."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to work with his hand in a splint and changed tires left-handed for six weeks, slow, seven minutes, eight, and Mr. Alvarado didn’t say anything, and Marcus didn’t say anything,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Delia came down from the apartment over the shop every day at noon with two plates of whatever she’d made and sat on the tailgate of his truck with him in the shade of the building and didn’t say anything either."
+  },
+  {
+   "t": "narrate",
+   "text": "Marisol on her hip. Then on the tailgate between them, eating rice with her fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth stopped coming to the shop. Her feet, she said. Joel knew it wasn’t her feet."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray came by the Fountain Terrace once, in May. He stood at the door with his tool bag. Joel let him in."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray went into the bedroom and looked at the hole in the wall by the door, the shape of a fist, and set down his tool bag, and took out a putty knife and a tub of compound and a square of mesh, and patched it. Didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Feathered it out, three coats, waited between them, sat on the edge of the bed while it dried. Sanded it. Joel stood in the door and watched him."
+  },
+  {
    "t": "narrate",
    "text": "When it was done, Ray stood back and looked at it. You couldn’t tell. You couldn’t tell there’d ever been anything there."
   },
   {
-   "t": "narrate",
-   "text": "“It’s not you,” Ray said, to the wall."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "It’s not you."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "I’m telling you anyway. It’s not you. You were the best thing that ever happened to her. You were the only thing in her whole life she ever picked that was just. Here."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "He put the putty knife back in his bag."
   },
   {
-   "t": "narrate",
-   "text": "“I’m telling you anyway. It’s not you. You were the best thing that ever happened to her. You were the only thing in her whole life she ever picked that was just. Here.” He put the putty knife back in his bag. “I hoped."
-  },
-  {
-   "t": "narrate",
-   "text": "When she married you. I thought, okay. Okay. She picked somebody who’s here. Maybe that’s it. Maybe she’s staying.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "sad",
+   "text": "I hoped. When she married you. I thought, okay. Okay. She picked somebody who’s here. Maybe that’s it. Maybe she’s staying."
   },
   {
    "t": "narrate",
@@ -51,8 +137,20 @@
    "text": "Ray picked up his tool bag. At the door he stopped, and put his scarred hand on Joel’s shoulder, once, hard, and took it away."
   },
   {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "I told you. At the church. Don’t let her go alone."
+  },
+  {
    "t": "narrate",
-   "text": "“I told you,” he said. “At the church. Don’t let her go alone.” He looked at the patched wall. “I don’t think that was something anybody could do.”"
+   "text": "He looked at the patched wall."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "sad",
+   "text": "I don’t think that was something anybody could do."
   },
   {
    "t": "narrate",
@@ -96,16 +194,22 @@
   },
   {
    "t": "narrate",
-   "text": "She was heavier and grayer and she had three kids now and the youngest was in the back seat of the minivan in a car seat, kicking,"
+   "text": "She was heavier and grayer and she had three kids now and the youngest was in the back seat of the minivan in a car seat, kicking, and she came into the bay herself to tell him it was pulling to the left."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Front left, inner tie rod."
   },
   {
    "t": "narrate",
-   "text": "and she came into the bay herself to tell him it was pulling to the left and he said, before she finished, “Front left, inner tie rod,” and she stopped and looked at him."
+   "text": "That was before she finished. She stopped and looked at him."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "She used to do that."
   },
   {
@@ -119,36 +223,62 @@
    "text": "They stood in the bay in the heat with the impact guns going and the radio playing something he didn’t know, something new, and neither of them said anything for a while."
   },
   {
-   "t": "narrate",
-   "text": "“How is she?” Joel said finally."
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "How is she?"
   },
   {
    "t": "narrate",
    "text": "Delia looked out the bay door at the lot, at the feeder road, at the freeway going on and on at the end of it."
   },
   {
-   "t": "narrate",
-   "text": "“She’s gone,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "She’s gone."
   },
   {
    "t": "narrate",
-   "text": "Joel’s heart stopped. “Gone. Like.”"
+   "text": "Joel’s heart stopped."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "worried",
+   "text": "Gone. Like."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "No. Not like that. Gone. She left."
   },
   {
    "t": "narrate",
-   "text": "“No. Not like that. Gone. She left.” Delia’s face did something. “A long time ago now. A couple of years after you. She went with him.”"
+   "text": "Delia’s face did something."
   },
   {
-   "t": "narrate",
-   "text": "“Went where?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "A long time ago now. A couple of years after you. She went with him."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Went where?"
   },
   {
    "t": "narrate",
    "text": "Delia didn’t answer for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Out,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "Out."
   },
   {
    "t": "narrate",
@@ -159,8 +289,10 @@
    "text": "He thought about Esther at their kitchen table at midnight saying [i]I would like a ticket to Paris, please[/i] to nobody, and himself in the shower afterward with his eyes shut, feeling the draft from a door left open somewhere in the apartment that he couldn’t find."
   },
   {
-   "t": "narrate",
-   "text": "“Austin?” he said."
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Austin?"
   },
   {
    "t": "narrate",
@@ -175,8 +307,20 @@
    "text": "And Joel laughed too, and then he had to turn around and put his hand flat on the hood of the minivan and stand there for a minute with his back to her."
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
    "t": "narrate",
-   "text": "“Yeah,” Delia said, behind him, wiping her eyes. “Yeah. Austin. They got hills.”"
+   "text": "She was behind him, wiping her eyes."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "warm",
+   "text": "Yeah. Austin. They got hills."
   },
   {
    "t": "narrate",

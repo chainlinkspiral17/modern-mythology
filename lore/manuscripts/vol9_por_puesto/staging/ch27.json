@@ -1,0 +1,168 @@
+{
+ "Everyone in the city saw that, he said. |I remember it now.": [
+  [
+   "say",
+   "Maribel",
+   "I remember it now.",
+   "neutral"
+  ]
+ ],
+ "He looked at the avenue, the streaming l|Where was this?": [
+  [
+   "say",
+   "The Professor",
+   "Where was this?",
+   "neutral"
+  ]
+ ],
+ "Her father switched off the projector. H|Everyone in the city saw that, he said. Everyone who had a t": [
+  [
+   "say",
+   "The Professor",
+   "Everyone in the city saw that. Everyone who had a television. It was live. Your mother saw it. Miriam was in the crowd with her camera; she’s in the shot at minute four, if you know where to look. Don Ezequiel was stopped at a red light with it playing on a set in a shop window. Half the city saw that figure, that night, at minute nine, for two seconds. And the next morning nobody could remember it.",
+   "serious"
+  ]
+ ],
+ "His hand found her wrist in the dark. Hi|Not in this house, he said.": [
+  [
+   "say",
+   "The Professor",
+   "Not in this house.",
+   "serious"
+  ]
+ ],
+ "I don’t know who it is, he said. I know |Where?": [
+  [
+   "say",
+   "Maribel",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "I remember it now.|Yes. He breathed out. That’s what happens. When it comes bac": [
+  [
+   "say",
+   "The Professor",
+   "Yes.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He breathed out."
+  ],
+  [
+   "say",
+   "The Professor",
+   "That’s what happens. When it comes back.",
+   "tired"
+  ]
+ ],
+ "It was a sixteen-millimeter projector, g|The television station threw this away in 1983, he said in t": [
+  [
+   "say",
+   "The Professor",
+   "The television station threw this away in 1983. I bought it from a man in the market for the price of a sausage. It’s the news. The night of the parade. The big one.",
+   "neutral"
+  ]
+ ],
+ "Mama’s last overpass. Above the Costilla|Of course, he said, very quietly. Of course it was.": [
+  [
+   "say",
+   "The Professor",
+   "Of course. Of course it was.",
+   "sad"
+  ]
+ ],
+ "No.|I want to put the camera on it. She was already reaching for": [
+  [
+   "say",
+   "Maribel",
+   "I want to put the camera on it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was already reaching for the bag at her feet."
+  ],
+  [
+   "say",
+   "Maribel",
+   "On the wall. Eleven minutes, shutter open, the whole reel in one frame. Every float on top of every other float. Everything that moved goes to smoke, and whatever stood still is the only thing left.",
+   "neutral"
+  ]
+ ],
+ "Not in this house, he said.|Why?": [
+  [
+   "say",
+   "Maribel",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "Run it again, she said.|No.": [
+  [
+   "say",
+   "The Professor",
+   "No.",
+   "serious"
+  ]
+ ],
+ "She let the bag go. He let her wrist go.|Who is it, Papa?": [
+  [
+   "say",
+   "Maribel",
+   "Who is it, Papa?",
+   "neutral"
+  ]
+ ],
+ "She sat with her hands between her knees|Run it again, she said.": [
+  [
+   "say",
+   "Maribel",
+   "Run it again.",
+   "neutral"
+  ]
+ ],
+ "This time he did not stop.|I don’t know who it is, he said. I know what it’s for. It’s ": [
+  [
+   "say",
+   "The Professor",
+   "I don’t know who it is. I know what it’s for. It’s a passenger. It’s been waiting fifty years for a seat. And your mother took its photograph in this house, in the music room, at the piano, before you were born. I put that photograph with Miriam’s negatives. In the same place. Where no one will find them.",
+   "serious"
+  ]
+ ],
+ "Where was this?|Mama’s last overpass. Above the Costilla. Two nights ago.": [
+  [
+   "say",
+   "Maribel",
+   "Mama’s last overpass. Above the Costilla. Two nights ago.",
+   "neutral"
+  ]
+ ],
+ "Where?|In the book, said her father, that I never bound.": [
+  [
+   "say",
+   "The Professor",
+   "In the book that I never bound.",
+   "neutral"
+  ]
+ ],
+ "Why?|Because it notices. He did not let go. When you look at it l": [
+  [
+   "say",
+   "The Professor",
+   "Because it notices.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He did not let go."
+  ],
+  [
+   "say",
+   "The Professor",
+   "When you look at it long enough, it notices. Your mother looked at it long enough. That’s all I am going to say about that tonight.",
+   "sad"
+  ]
+ ]
+}

@@ -90,19 +90,41 @@
   },
   {
    "t": "narrate",
-   "text": "She took off her sunglasses, as if to make me stop looking. I did not stop. She put them back on. She said, “The professor owes Miriam the Humboldt.” Then she said, without changing her voice, “Most people can’t do what you’re doing.”"
+   "text": "She took off her sunglasses, as if to make me stop looking. I did not stop. She put them back on."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "The professor owes Miriam the Humboldt."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Most people can’t do what you’re doing."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "What am I doing?"
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Looking."
   },
   {
    "t": "narrate",
-   "text": "“What am I doing?”"
+   "text": "I said I was a writer, and that it was my job. She said it was nobody’s job. Then she asked me what I was writing, and I told her the truth, which is that I am writing everyone down."
   },
   {
-   "t": "narrate",
-   "text": "“Looking.”"
-  },
-  {
-   "t": "narrate",
-   "text": "I said I was a writer, and that it was my job. She said it was nobody’s job. Then she asked me what I was writing, and I told her the truth, which is that I am writing everyone down, and she said, “Am I in it?”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Am I in it?"
   },
   {
    "t": "narrate",
@@ -143,16 +165,22 @@
    "text": "The professor came down the stairs while she was waiting, with ink on his fingers and his glasses pushed up on his forehead, and when he saw her he stopped, and something went across his face very fast, the way a bird goes across a window."
   },
   {
-   "t": "narrate",
-   "text": "“Miriam’s girl,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "surprised",
+   "text": "Miriam’s girl."
   },
   {
-   "t": "narrate",
-   "text": "“She says you owe her the Humboldt.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "She says you owe her the Humboldt."
   },
   {
-   "t": "narrate",
-   "text": "“Miriam has been saying that since 1979.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Miriam has been saying that since 1979."
   },
   {
    "t": "narrate",
@@ -191,16 +219,22 @@
    "text": "She looked down at the book and then up at him."
   },
   {
-   "t": "narrate",
-   "text": "“Tell her she can keep it,” he said. “Tell her I’m sorry about the other thing.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "Tell her she can keep it. Tell her I’m sorry about the other thing."
   },
   {
-   "t": "narrate",
-   "text": "“What other thing?”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "What other thing?"
   },
   {
-   "t": "narrate",
-   "text": "“She’ll know.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "She’ll know."
   },
   {
    "t": "narrate",

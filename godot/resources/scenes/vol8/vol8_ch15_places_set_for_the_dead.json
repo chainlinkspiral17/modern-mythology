@@ -91,7 +91,7 @@
   {
    "t": "say",
    "char": "Katarin",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Mama."
   },
   {
@@ -101,7 +101,7 @@
   {
    "t": "say",
    "char": "Hedda",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "Go to bed. I’m going to work."
   },
   {
@@ -137,8 +137,10 @@
    "text": "He looked at her. His eyes were his eyes. The scar through his eyebrow made his face a question, the way it always had."
   },
   {
-   "t": "narrate",
-   "text": "“Papa,” she said."
+   "t": "say",
+   "char": "Katarin",
+   "expr": "surprised",
+   "text": "Papa."
   },
   {
    "t": "narrate",
@@ -203,12 +205,24 @@
   {
    "t": "say",
    "char": "Katarin",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "His face."
   },
   {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "serious",
+   "text": "On the smooth one. Where there wasn’t one before."
+  },
+  {
    "t": "narrate",
-   "text": "“On the smooth one. Where there wasn’t one before.” Her mother looked at her hands. “And at four, when it’s time, before the light, it comes up the ladder. Him. With his face. And the smooth one’s still standing in the row without one. And he walks home.”"
+   "text": "Her mother looked at her hands."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "serious",
+   "text": "And at four, when it’s time, before the light, it comes up the ladder. Him. With his face. And the smooth one’s still standing in the row without one. And he walks home."
   },
   {
    "t": "narrate",
@@ -295,8 +309,10 @@
    "text": "She put down the knife."
   },
   {
-   "t": "narrate",
-   "text": "“Papa,” she said. “Do you know who I am?”"
+   "t": "say",
+   "char": "Katarin",
+   "expr": "worried",
+   "text": "Papa. Do you know who I am?"
   },
   {
    "t": "narrate",
@@ -389,9 +405,8 @@
   {
    "t": "say",
    "char": "Emil",
-   "expr": "neutral",
-   "text": "Why’s Grandpa cold?",
-   "speaker_guess": "turn"
+   "expr": "thinking",
+   "text": "Why’s Grandpa cold?"
   },
   {
    "t": "narrate",
@@ -400,7 +415,7 @@
   {
    "t": "say",
    "char": "Katarin",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Because he works nights."
   },
   {
@@ -409,11 +424,17 @@
   },
   {
    "t": "narrate",
-   "text": "They went slowly and then all at once, the way the lamps on the street had been going for forty years, and one night she came home at dawn and sat down at the table across from her dead husband and said, “I couldn’t read the dials,” and put her face in her hands."
+   "text": "They went slowly and then all at once, the way the lamps on the street had been going for forty years, and one night she came home at dawn and sat down at the table across from her dead husband."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "sad",
+   "text": "I couldn’t read the dials."
   },
   {
    "t": "narrate",
-   "text": "She was eighty-five."
+   "text": "She put her face in her hands. She was eighty-five."
   },
   {
    "t": "narrate",
@@ -422,7 +443,7 @@
   {
    "t": "say",
    "char": "Hedda",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Take it."
   },
   {
@@ -430,12 +451,16 @@
    "text": "She meant the brass lamp, her father’s lamp, sooted on one side. She pushed it across the table at Katarin with both hands."
   },
   {
-   "t": "narrate",
-   "text": "“Mama.”"
+   "t": "say",
+   "char": "Katarin",
+   "expr": "sad",
+   "text": "Mama."
   },
   {
-   "t": "narrate",
-   "text": "“Take it. You were born holding it. Everybody says.”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "serious",
+   "text": "Take it. You were born holding it. Everybody says."
   },
   {
    "t": "narrate",
@@ -591,7 +616,17 @@
   },
   {
    "t": "narrate",
-   "text": "Her mother went on to number three. She didn’t turn around. She leaned close to the dial in the dark and said, “Zero,” and went on to number four."
+   "text": "Her mother went on to number three. She didn’t turn around. She leaned close to the dial in the dark."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Zero."
+  },
+  {
+   "t": "narrate",
+   "text": "She went on to number four."
   },
   {
    "t": "narrate",
@@ -624,38 +659,6 @@
   {
    "t": "narrate",
    "text": "Her father turned his head and looked at her. Then he lifted his hand and laid it flat on his chest and held it there, and after a long time her mother lifted hers and did the same."
-  },
-  {
-   "t": "narrate",
-   "text": "Emil came down in his nightshirt, rubbing his eyes, and stopped in the doorway."
-  },
-  {
-   "t": "narrate",
-   "text": "“Grandma,” he said."
-  },
-  {
-   "t": "narrate",
-   "text": "Katarin poured the tea."
-  },
-  {
-   "t": "narrate",
-   "text": "By the seventieth year there were more places set in Ravensway than there were people to eat at them."
-  },
-  {
-   "t": "narrate",
-   "text": "She counted once, the way her mother had counted the gray ones in the pit, walking the streets with the lamp before dawn and looking through windows at tables."
-  },
-  {
-   "t": "narrate",
-   "text": "Tannery Street, Cinder Row, the houses along the rail yard, the narrow ones up by the church. In house after house, the plates, the cups, the stale bread. In some houses one. In the Mráz house three."
-  },
-  {
-   "t": "narrate",
-   "text": "In the Cernys’ the small one, at the corner, with the chair built up on a crate. She stood at the end of Tannery Street at first light and did the sum and the sum came out the wrong way."
-  },
-  {
-   "t": "narrate",
-   "text": "The dead of Ravensway outnumbered the living by eleven."
   },
   {
    "t": "jump",

@@ -1,0 +1,560 @@
+{
+ "And then the key, said Ruth. And she hit|Mama, it doesn’t matter.": [
+  [
+   "say",
+   "Delia",
+   "Mama, it doesn’t matter.",
+   "neutral"
+  ]
+ ],
+ "And then the key.|And then the key, said Ruth. And she hit you. And I let her.": [
+  [
+   "say",
+   "Ruth",
+   "And then the key. And she hit you. And I let her. I let everybody think you took it.",
+   "sad"
+  ]
+ ],
+ "And three weeks later the bill came, PAI|You should have told, said Delia. You should have told someb": [
+  [
+   "say",
+   "Delia",
+   "You should have told. You should have told somebody.",
+   "neutral"
+  ]
+ ],
+ "Because I’m going to die, said Ruth.|Mama.": [
+  [
+   "say",
+   "Delia",
+   "Mama.",
+   "hurt"
+  ]
+ ],
+ "Cash. Friend of the family.|I called them, Ruth said.": [
+  [
+   "say",
+   "Ruth",
+   "I called them.",
+   "neutral"
+  ]
+ ],
+ "Daddy.|And what would your father have done? said Ruth. He’d have g": [
+  [
+   "say",
+   "Ruth",
+   "And what would your father have done? He’d have gone out looking for him. With a tire iron. He’d have driven every street in Houston. And he’d have found him, Dee. Your father finds things. And then what?",
+   "neutral"
+  ]
+ ],
+ "Delia didn’t answer. Ruth watched her da|I gave her the diary, said Ruth.": [
+  [
+   "say",
+   "Ruth",
+   "I gave her the diary.",
+   "neutral"
+  ]
+ ],
+ "Delia didn’t say anything. She looked at|I never told your father, said Ruth. About the bill. I told ": [
+  [
+   "say",
+   "Ruth",
+   "I never told your father. About the bill. I told him I’d worked out a payment plan with them. Twenty a week. I took twenty a week out of the grocery money for nine years, Dee, and I put it in the coffee can, and I told him it was going to the hospital. Nine years. Do you know how much that is?",
+   "neutral"
+  ]
+ ],
+ "Delia was crying now. Quietly. The way s|He told me, said Delia. He told me he took it. He said he wa": [
+  [
+   "say",
+   "Delia",
+   "He told me. He told me he took it. He said he was sorry.",
+   "sad"
+  ]
+ ],
+ "Delia was in the chair by the bed. She d|Mama.": [
+  [
+   "say",
+   "Delia",
+   "Mama.",
+   "neutral"
+  ]
+ ],
+ "Doing what?|You’re adding. You’re moving your lips.": [
+  [
+   "say",
+   "Delia",
+   "You’re adding. You’re moving your lips.",
+   "neutral"
+  ]
+ ],
+ "Her accents are all wrong, Ruth said. Al|Okay.": [
+  [
+   "say",
+   "Delia",
+   "Okay.",
+   "neutral"
+  ]
+ ],
+ "He’d looked at her. He’d looked at her f|The one at the end, he said. With no name yet.": [
+  [
+   "say",
+   "The Man",
+   "The one at the end. With no name yet.",
+   "sad"
+  ]
+ ],
+ "I called them, Ruth said.|Who?": [
+  [
+   "say",
+   "Delia",
+   "Who?",
+   "neutral"
+  ]
+ ],
+ "I gave her the diary, said Ruth.|I know.": [
+  [
+   "say",
+   "Delia",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "I know Angie does it.|So you don’t have to.": [
+  [
+   "say",
+   "Rudy",
+   "So you don’t have to.",
+   "neutral"
+  ]
+ ],
+ "I know.|No. You don’t know. Listen to me. Ruth turned her head on th": [
+  [
+   "say",
+   "Ruth",
+   "No. You don’t know. Listen to me.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Ruth turned her head on the pillow. It was hard now, turning her head."
+  ],
+  [
+   "say",
+   "Ruth",
+   "I gave her the diary when she was twelve because I heard her at night. Talking. In French. To somebody. Praying. I’d stand in the hall and listen to my daughter praying in my mother’s French to somebody, and it wasn’t God. I knew how you prayed to God in French, Dee, I’d heard it every night of my life till I was eighteen, my mother on her knees on the floor of her bedroom saying the *Je vous salue Marie*. This wasn’t that. This was *tu*. You don’t say *tu* to God. You say *tu* to a boy.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She stopped. Her breath was short."
+  ],
+  [
+   "say",
+   "Ruth",
+   "I thought, she needs somewhere to put it. Somewhere that isn’t him. So I bought her a diary. With a lock. I thought if she had a place to put it down, a place that was only hers, she wouldn’t have to say it to him every night.",
+   "tired"
+  ]
+ ],
+ "I never told your father, said Ruth. Abo|Mama.": [
+  [
+   "say",
+   "Delia",
+   "Mama.",
+   "neutral"
+  ]
+ ],
+ "I wasn’t adding.|You were. You were adding Gladys’s lines on the machine. I w": [
+  [
+   "say",
+   "Delia",
+   "You were. You were adding Gladys’s lines on the machine. I watched you.",
+   "neutral"
+  ]
+ ],
+ "If it’s right.|The computer does it right.": [
+  [
+   "say",
+   "Rudy",
+   "The computer does it right.",
+   "neutral"
+  ]
+ ],
+ "In French.|Delia heard it. It was soft and short, five or six words, an": [
+  [
+   "narrate",
+   "Delia heard it. It was soft and short, five or six words, and it was not her sister’s French, the workbook French with the accents wrong. It was her grandmother’s. The old stiff clean French of a convent school in Hue, the French of a church dance with a tin roof in Lafayette. Ray didn’t understand a word of it. He didn’t have to. He nodded. He held her hand."
+  ],
+  [
+   "say",
+   "Ray",
+   "I know, baby. I know.",
+   "sad"
+  ]
+ ],
+ "In French.|Mama, said Delia. Mama. You’re doing it again.": [
+  [
+   "say",
+   "Delia",
+   "Mama. Mama. You’re doing it again.",
+   "neutral"
+  ]
+ ],
+ "It was a Wednesday. Ruth was in the recl|Why are you telling me this, Mama?": [
+  [
+   "say",
+   "Delia",
+   "Why are you telling me this, Mama?",
+   "worried"
+  ]
+ ],
+ "Know what, Miss Ruth?|If it’s right.": [
+  [
+   "say",
+   "Ruth",
+   "If it’s right.",
+   "neutral"
+  ]
+ ],
+ "Mama, it doesn’t matter.|It does matter. It matters to me. I’m adding it up. Ruth’s h": [
+  [
+   "say",
+   "Ruth",
+   "It does matter. It matters to me. I’m adding it up.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Ruth’s hand moved on the blanket, the hand with the fistula, the hand that hummed."
+  ],
+  [
+   "say",
+   "Ruth",
+   "I let everybody think you took it because I knew you didn’t, and I knew who did, and I couldn’t say who did without saying all of it. So I let you carry it. Twenty years. That’s in the column too. That’s on me.",
+   "sad"
+  ]
+ ],
+ "Mama, said Delia. Mama. You’re doing it |Doing what?": [
+  [
+   "say",
+   "Ruth",
+   "Doing what?",
+   "neutral"
+  ]
+ ],
+ "Mama.|Don’t Mama me. I’m seventy-four and my kidneys are gone and ": [
+  [
+   "say",
+   "Ruth",
+   "Don’t Mama me. I’m seventy-four and my kidneys are gone and the doctor said on Monday what she said, and you were there. You heard her. We don’t have to pretend.",
+   "serious"
+  ]
+ ],
+ "Mama.|I’m just saying.": [
+  [
+   "say",
+   "Ruth",
+   "I’m just saying.",
+   "neutral"
+  ]
+ ],
+ "Mama.|I’m not going to tell you what it says, said Ruth. I know yo": [
+  [
+   "say",
+   "Ruth",
+   "I’m not going to tell you what it says. I know you don’t want to know. I know why. I’m your mother; I know why. I’m not going to say one word about it. I just want to see it.",
+   "neutral"
+  ]
+ ],
+ "Mama.|Nine thousand three hundred and sixty dollars. I know. I add": [
+  [
+   "say",
+   "Ruth",
+   "Nine thousand three hundred and sixty dollars. I know. I added it.",
+   "neutral"
+  ]
+ ],
+ "Nine thousand three hundred and sixty do|Where is it?": [
+  [
+   "say",
+   "Delia",
+   "Where is it?",
+   "neutral"
+  ]
+ ],
+ "No. You don’t know. Listen to me. Ruth t|And then the key.": [
+  [
+   "say",
+   "Delia",
+   "And then the key.",
+   "neutral"
+  ]
+ ],
+ "Nobody asked her why. Rudy had asked onc|So I’ll know, she said.": [
+  [
+   "say",
+   "Ruth",
+   "So I’ll know.",
+   "neutral"
+  ]
+ ],
+ "Okay.|I never taught her, said Ruth. I could have taught her. I co": [
+  [
+   "say",
+   "Ruth",
+   "I never taught her. I could have taught her. I could have sat at the table with her that summer and taught her. I had it. I had all of it, in my head, my whole life. My mother and father’s whole marriage. I could have given her that. And I let her get it out of a book somebody else had written their name in.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She closed her eyes."
+  ],
+  [
+   "say",
+   "Ruth",
+   "Her accents are all wrong, Dee, and it’s my fault, and it’s the most beautiful thing I ever read.",
+   "sad"
+  ]
+ ],
+ "Ruth Moreau kept the books for Alvarado |You don’t have to come in, Miss Ruth, said Rudy Alvarado. He": [
+  [
+   "say",
+   "Rudy",
+   "You don’t have to come in, Miss Ruth.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He said it every Tuesday. He was the son. He was fifty-four years old and she had known him since he was in diapers in a playpen behind the counter, and he still called her Miss Ruth, and he still couldn’t look at her arm."
+  ],
+  [
+   "say",
+   "Rudy",
+   "It’s all on the computer. Angie does it. You know Angie does it.",
+   "neutral"
+  ]
+ ],
+ "Ruth asked for it on the second-to-last |Bring me the French book, she said.": [
+  [
+   "say",
+   "Ruth",
+   "Bring me the French book.",
+   "neutral"
+  ]
+ ],
+ "Ruth didn’t look at her.|Her accents are all wrong, Ruth said. All of them. Every one": [
+  [
+   "say",
+   "Ruth",
+   "Her accents are all wrong. All of them. Every one.",
+   "neutral"
+  ]
+ ],
+ "Ruth looked at her for a long time.|When?": [
+  [
+   "say",
+   "Ruth",
+   "When?",
+   "surprised"
+  ]
+ ],
+ "Ruth looked at the machine beside the ne|She’s going to be done before me, Ruth said. She came in aft": [
+  [
+   "say",
+   "Ruth",
+   "She’s going to be done before me. She came in after me.",
+   "neutral"
+  ]
+ ],
+ "Ruth looked. At the corner. At the pink |That one’s mine, she said.": [
+  [
+   "say",
+   "Ruth",
+   "That one’s mine.",
+   "neutral"
+  ]
+ ],
+ "She was always the one.|You don’t have to come, Dee.": [
+  [
+   "say",
+   "Ruth",
+   "You don’t have to come, Dee.",
+   "neutral"
+  ]
+ ],
+ "She was in the recliner. It was Friday. |I wasn’t adding.": [
+  [
+   "say",
+   "Ruth",
+   "I wasn’t adding.",
+   "neutral"
+  ]
+ ],
+ "She’d thought he was a father. That was |Which one’s yours, honey? she’d said.": [
+  [
+   "say",
+   "Ruth",
+   "Which one’s yours, honey?",
+   "warm"
+  ]
+ ],
+ "She’s going to be done before me, Ruth s|Mama.": [
+  [
+   "say",
+   "Delia",
+   "Mama.",
+   "neutral"
+  ]
+ ],
+ "So I’ll know, she said.|Know what, Miss Ruth?": [
+  [
+   "say",
+   "Rudy",
+   "Know what, Miss Ruth?",
+   "neutral"
+  ]
+ ],
+ "So you don’t have to.|I know I don’t have to, said Ruth, and sat down at the desk ": [
+  [
+   "say",
+   "Ruth",
+   "I know I don’t have to.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She sat down at the desk in the office behind the counter, where she had sat since before he could walk, and opened the ledger."
+  ]
+ ],
+ "That one’s mine, she said.|Yes, he said. I know. I’m sorry.": [
+  [
+   "say",
+   "The Man",
+   "Yes. I know. I’m sorry.",
+   "sad"
+  ]
+ ],
+ "The computer does it right.|Then it won’t take me long, she said.": [
+  [
+   "say",
+   "Ruth",
+   "Then it won’t take me long.",
+   "neutral"
+  ]
+ ],
+ "The hospital. That afternoon. I called t|What gentleman?": [
+  [
+   "say",
+   "Delia",
+   "What gentleman?",
+   "neutral"
+  ]
+ ],
+ "The spring before she went. On the curb |Well, said Ruth. Well. And she was quiet for a while. That’s": [
+  [
+   "say",
+   "Ruth",
+   "Well. Well.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And she was quiet for a while."
+  ],
+  [
+   "say",
+   "Ruth",
+   "That’s something. I’ll give him that.",
+   "softening"
+  ]
+ ],
+ "What gentleman?|That’s what I said, said Ruth. What gentleman. And she said ": [
+  [
+   "say",
+   "Ruth",
+   "That’s what I said. What gentleman. And she said she didn’t know, ma’am, she wasn’t there, but it says friend of the family. And I said what did he look like. And she laughed. She said ma’am, I don’t know, I’m in billing.",
+   "neutral"
+  ]
+ ],
+ "When Delia came back in at midnight her |Mama?": [
+  [
+   "say",
+   "Delia",
+   "Mama?",
+   "neutral"
+  ]
+ ],
+ "When?|The spring before she went. On the curb across the street.": [
+  [
+   "say",
+   "Delia",
+   "The spring before she went. On the curb across the street.",
+   "neutral"
+  ]
+ ],
+ "Where is it?|In the can, said Ruth. Where do you think? I never spent it.": [
+  [
+   "say",
+   "Ruth",
+   "In the can. Where do you think? I never spent it. I never knew who to give it to.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She closed her eyes."
+  ],
+  [
+   "say",
+   "Ruth",
+   "I wanted to pay him back. I always wanted to pay him back. You can’t owe somebody for a baby. You can’t. It’s not right. I’ve carried it forty-three years, Delia. That number. Two thousand one hundred and eighty-six dollars and forty cents. I’ve added it to every column I ever wrote.",
+   "tired"
+  ]
+ ],
+ "Who?|Daddy.": [
+  [
+   "say",
+   "Delia",
+   "Daddy.",
+   "neutral"
+  ]
+ ],
+ "Who?|The hospital. That afternoon. I called the billing office. I": [
+  [
+   "say",
+   "Ruth",
+   "The hospital. That afternoon. I called the billing office. I sat on the floor in the hall with the phone, because the cord didn’t reach the kitchen, and the baby on a blanket next to me, and I called them. And I said there’s a mistake, I have a bill here that says it’s paid, and nobody paid it. And the woman went away and came back and said no, ma’am, it was paid. In cash. At the window. The day you were discharged. By a gentleman.",
+   "neutral"
+  ]
+ ],
+ "Why are you telling me this, Mama?|Because I’m going to die, said Ruth.": [
+  [
+   "say",
+   "Ruth",
+   "Because I’m going to die.",
+   "serious"
+  ]
+ ],
+ "You don’t have to come in, Miss Ruth, sa|I know Angie does it.": [
+  [
+   "say",
+   "Ruth",
+   "I know Angie does it.",
+   "neutral"
+  ]
+ ],
+ "You don’t have to come, Dee.|I know I don’t have to, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "I know I don’t have to.",
+   "tired"
+  ]
+ ],
+ "You should have told, said Delia. You sh|Who?": [
+  [
+   "say",
+   "Ruth",
+   "Who?",
+   "neutral"
+  ]
+ ]
+}

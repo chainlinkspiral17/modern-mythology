@@ -24,6 +24,94 @@
   },
   {
    "t": "narrate",
+   "text": "At noon he went to his father’s stall, because it was noon and that was where he went at noon, and because he did not know where else to put himself."
+  },
+  {
+   "t": "narrate",
+   "text": "His father was at the grill in his apron, turning the sausages with his fingers, the way he had always done, because he said tongs were for people who were afraid of their food. The market around him had the fever."
+  },
+  {
+   "t": "narrate",
+   "text": "The butchers’ row was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The tomato sisters sat each at her own end of their stall not speaking, which was normal, but they were also not selling, which was not; they were simply looking at their tomatoes, all three of them, as if the tomatoes might at any moment explain something."
+  },
+  {
+   "t": "narrate",
+   "text": "A man went past with a goat on a string and a cardboard mask of the Moon on his head and sat down on an upturned crate and began, very quietly, to cry."
+  },
+  {
+   "t": "narrate",
+   "text": "His father put an arepa on the counter in front of him without being asked, split, with the sausage folded inside it, and a line of mustard down the middle as straight as a ruler."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart did not eat it."
+  },
+  {
+   "t": "narrate",
+   "text": "His father looked at the arepa. Then he looked at his son. He had a way of looking that Stuttgart had spent most of his childhood trying to get out from under, a heavy, patient, northern look, like a cloud that has decided to stay over one field."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "You weigh it before you don’t eat it. Then you know how much you didn’t eat."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the kind of thing his father said. It was meant to be a joke."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart heard, under it, the old scale behind the counter, the brass one with the weights his father had brought in a suitcase forty years ago from a country so flat you could see the rain coming three days off, and his mother, years ago,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the kitchen table, counting her heart pills into a saucer every Sunday, seven, one for each day, and his father weighing the bottle afterward on the brass scale without saying anything, to see how many were left, because his mother would not tell him."
+  },
+  {
+   "t": "narrate",
+   "text": "The pills had come from Dra. Benavides. They had been the right pills. They had not been enough."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "thinking",
+   "text": "Papa. If you knew something was wrong. With a weight. And you told someone, and they didn’t believe you."
+  },
+  {
+   "t": "narrate",
+   "text": "His father turned a sausage."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "Then I weigh it again. In front of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart ate the arepa. It was very good. It was always very good."
+  },
+  {
+   "t": "narrate",
+   "text": "His father watched him eat all of it, and then took the paper and folded it and dropped it in the bin, and turned back to the grill, and said, to the sausages, in Spanish, in the slow careful voice he kept for customers: “Go and do your deliveries.”"
+  },
+  {
+   "t": "narrate",
+   "text": "12:10. Papa. 1 arepa. Paid (not by me). 12:30–20:45. Deliveries. 9. Nobody looked at anybody."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "Señor Kalb left the pharmacy at six every evening to drink in a bar on the coast road, and he had given Stuttgart a key to the back door six years ago so he could load his parcels before opening, and had never asked for it back, because Kalb never thought about anything he had already signed."
   },
   {

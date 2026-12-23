@@ -85,8 +85,10 @@
    "text": "Lázaro counted the paint. Eleven cans. Four gold, three red, three black, one green that nobody had asked for. He counted them twice and then a third time, moving his lips, which is what he does instead of praying."
   },
   {
-   "t": "narrate",
-   "text": "“Where did the primer come from?” he said."
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "Where did the primer come from?"
   },
   {
    "t": "say",
@@ -95,12 +97,20 @@
    "text": "Church."
   },
   {
-   "t": "narrate",
-   "text": "“Which church?”"
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "Which church?"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "The one with the door."
   },
   {
    "t": "narrate",
-   "text": "“The one with the door.” She sat on the edge of the sink with her drumsticks crossed in her lap."
+   "text": "She sat on the edge of the sink with her drumsticks crossed in her lap."
   },
   {
    "t": "narrate",
@@ -111,20 +121,22 @@
    "text": "and he had looked at her a long while and then gone back to sweeping, and he had swept, she noticed, very carefully away from the vestry door, which was open, and from the bucket just inside it."
   },
   {
-   "t": "narrate",
-   "text": "“He didn’t give it to me,” she said. “He just didn’t sweep in front of it. That’s different. You can’t go to hell for not sweeping.”"
+   "t": "say",
+   "char": "Yaya",
+   "expr": "happy",
+   "text": "He didn’t give it to me. He just didn’t sweep in front of it. That’s different. You can’t go to hell for not sweeping."
   },
   {
    "t": "say",
    "char": "Lázaro",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "You can go to hell for anything."
   },
   {
    "t": "say",
    "char": "Yaya",
-   "expr": "neutral",
-   "text": "Then we’ll all go together. and we’ll need a drummer."
+   "expr": "happy",
+   "text": "Then we’ll all go together, and we’ll need a drummer."
   },
   {
    "t": "narrate",
@@ -189,16 +201,34 @@
   {
    "t": "say",
    "char": "Timtam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "All of them."
   },
   {
    "t": "narrate",
-   "text": "Lázaro looked at the eleven cans. “There are more walls than paint.”"
+   "text": "Lázaro looked at the eleven cans."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "worried",
+   "text": "There are more walls than paint."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "Then we do the ones people walk past on the way to work. The market. The clinic. The pillars."
   },
   {
    "t": "narrate",
-   "text": "“Then we do the ones people walk past on the way to work. The market. The clinic. The pillars.” Timtam squared the prints into a pile and slid them back into the bag. “And the pineapple.”"
+   "text": "Timtam squared the prints into a pile and slid them back into the bag."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "And the pineapple."
   },
   {
    "t": "narrate",
@@ -207,7 +237,7 @@
   {
    "t": "say",
    "char": "Timtam",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court."
   },
   {

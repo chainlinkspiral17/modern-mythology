@@ -59,20 +59,42 @@
    "text": "Okay."
   },
   {
-   "t": "narrate",
-   "text": "“Fourteen months.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Fourteen months."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "You don’t know. You don’t know anything. Fourteen months ago, Es. On a Thursday. In the morning. In that room."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "Delia pointed down the hall. Her hand was shaking."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "hurt",
+   "text": "She asked for you. Did you know that? She asked for you the whole last week. Every time she woke up. [i]Is Esther here.[/i] And I said no, Mama. And she said [i]let me know when she comes.[/i] And I said I will, Mama. Every time. Like a liar."
   },
   {
    "t": "narrate",
-   "text": "“You don’t know. You don’t know anything. Fourteen months ago, Es. On a Thursday. In the morning. In that room.” Delia pointed down the hall. Her hand was shaking. “She asked for you. Did you know that?"
+   "text": "She stopped."
   },
   {
-   "t": "narrate",
-   "text": "She asked for you the whole last week. Every time she woke up. [i]Is Esther here.[/i] And I said no, Mama. And she said [i]let me know when she comes.[/i] And I said I will, Mama. Every time. Like a liar.” She stopped. “Where were you?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "hurt",
+   "text": "Where were you?"
   },
   {
    "t": "narrate",
@@ -113,16 +135,20 @@
    "text": "Esther’s crooked nose, on a face that small. And eyes that Delia couldn’t name the color of, gray, or green, or both, very steady, looking right out of the plastic sleeve."
   },
   {
-   "t": "narrate",
-   "text": "“Her name’s Aria.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Her name’s Aria."
   },
   {
    "t": "narrate",
    "text": "Delia looked at the picture."
   },
   {
-   "t": "narrate",
-   "text": "“That’s not a name,” she said. “That’s a song.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "That’s not a name. That’s a song."
   },
   {
    "t": "say",
@@ -135,33 +161,57 @@
    "text": "And there it was. The [i]he[/i]. Delia felt it go through her, the way it always had, since she was eleven and sitting on the step. [i]He.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“Is he here?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Is he here?"
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Is he coming?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“No,” said Esther. “He doesn’t come here anymore. He can’t.” She stopped, and tried again, the way you try a key that doesn’t fit. “It’s hard to explain, Dee. Where I live. It’s not the same. Time isn’t the same."
-  },
-  {
-   "t": "narrate",
-   "text": "I’ve been gone four years. For me. Four years and a little. I know it’s been more for you. I can see it on you.” She looked at Delia’s face. “I didn’t know it’d be this much. Nobody told me. I swear to God, Delia."
-  },
-  {
-   "t": "narrate",
-   "text": "I didn’t know about Mama.” She stopped."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "say",
    "char": "Delia",
    "expr": "neutral",
+   "text": "Is he coming?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "No. He doesn’t come here anymore. He can’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped, and tried again, the way you try a key that doesn’t fit."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "It’s hard to explain, Dee. Where I live. It’s not the same. Time isn’t the same. I’ve been gone four years. For me. Four years and a little. I know it’s been more for you. I can see it on you."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at Delia’s face."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I didn’t know it’d be this much. Nobody told me. I swear to God, Delia. I didn’t know about Mama."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "hurt",
    "text": "Twelve years. It’s been twelve years."
   },
   {
@@ -175,20 +225,48 @@
    "text": "How do you get here?"
   },
   {
-   "t": "narrate",
-   "text": "“I go to sleep.” Esther opened her eyes. “In a chair. In a room in a glass house on the ocean. There’s a machine. It’s like a game, he says, like the Nintendo at the Fontenots’, remember? You put it in."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I go to sleep."
   },
   {
    "t": "narrate",
-   "text": "And you go to sleep in the chair, and you wake up standing on the corner of Airline and Tidwell, by the botánica, with your coat wet. And you walk here.” She looked down at the water on the floor. “I’m sorry. About the floor.”"
+   "text": "Esther opened her eyes."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "In a chair. In a room in a glass house on the ocean. There’s a machine. It’s like a game, he says, like the Nintendo at the Fontenots’, remember? You put it in."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "And you go to sleep in the chair, and you wake up standing on the corner of Airline and Tidwell, by the botánica, with your coat wet. And you walk here."
   },
   {
    "t": "narrate",
-   "text": "“You walked here from Airline.”"
+   "text": "She looked down at the water on the floor."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t know if you’d let me in.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m sorry. About the floor."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You walked here from Airline."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I didn’t know if you’d let me in."
   },
   {
    "t": "narrate",
@@ -200,11 +278,13 @@
   },
   {
    "t": "narrate",
-   "text": "He didn’t say anything. He didn’t ask where she’d been. He didn’t ask anything. He just sat there with his hand on her head, and his eyes closed, and his face working, and after a long time he said, “There you are, mija."
+   "text": "He didn’t say anything. He didn’t ask where she’d been. He didn’t ask anything. He just sat there with his hand on her head, and his eyes closed, and his face working."
   },
   {
-   "t": "narrate",
-   "text": "There you are.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "warm",
+   "text": "There you are, mija. There you are."
   },
   {
    "t": "narrate",
@@ -245,48 +325,76 @@
    "text": "I have to go."
   },
   {
-   "t": "narrate",
-   "text": "“Of course you do.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "cold",
+   "text": "Of course you do."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Dee."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Go. Go back to your glass house. Go back to him. You’ve done it before."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "It’s not like that."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Then what’s it like?"
   },
   {
    "t": "narrate",
-   "text": "“Dee.”"
+   "text": "Delia turned around from the sink."
   },
   {
-   "t": "narrate",
-   "text": "“Go. Go back to your glass house. Go back to him. You’ve done it before.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "Tell me what it’s like, Es. You’ve never told me one thing. Not one thing in your whole life. You went round and round that tree for a whole summer and I sat on the step and you never told me one thing."
   },
   {
-   "t": "narrate",
-   "text": "“It’s not like that.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Then what’s it like?” Delia turned around from the sink. “Tell me what it’s like, Es. You’ve never told me one thing. Not one thing in your whole life."
-  },
-  {
-   "t": "narrate",
-   "text": "You went round and round that tree for a whole summer and I sat on the step and you never told me one thing. You stood in the hall with him and you never told me. You left a letter in French. In French, Esther."
-  },
-  {
-   "t": "narrate",
-   "text": "You knew I couldn’t read it. You knew. So what’s it like? Go ahead. I’m right here. I’ve been right here for forty-three years.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "You stood in the hall with him and you never told me. You left a letter in French. In French, Esther. You knew I couldn’t read it. You knew. So what’s it like? Go ahead. I’m right here. I’ve been right here for forty-three years."
   },
   {
    "t": "narrate",
    "text": "Esther looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“It’s like being the only person awake in a house,” she said. “All the time. Even when he’s there. Even when the baby’s there."
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "It’s like being the only person awake in a house. All the time. Even when he’s there. Even when the baby’s there."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "It’s like I’m the only one awake and everybody else is a dream I’m having, and if I go to sleep it all goes away, and I can’t go to sleep. And then I come here and I’m the dream. I’m the one that goes away."
   },
   {
    "t": "narrate",
-   "text": "It’s like I’m the only one awake and everybody else is a dream I’m having, and if I go to sleep it all goes away, and I can’t go to sleep. And then I come here and I’m the dream. I’m the one that goes away.”"
+   "text": "She put her hands in the pockets of the coat."
   },
   {
-   "t": "narrate",
-   "text": "She put her hands in the pockets of the coat. “That’s what it’s like. You asked.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "That’s what it’s like. You asked."
   },
   {
    "t": "narrate",
@@ -299,16 +407,20 @@
    "text": "Did you read it? The letter."
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "narrate",
    "text": "Esther nodded. Something went across her face that Delia couldn’t read. Relief, or the opposite."
   },
   {
-   "t": "narrate",
-   "text": "“Okay,” she said. “That’s okay.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Okay. That’s okay."
   },
   {
    "t": "narrate",
@@ -379,20 +491,36 @@
    "text": "And Ray’s eyes were open, and he was looking at the ceiling. And his good hand had come up off the blanket and was on Esther’s back, on the wet yellow coat, patting it. Slowly. The way you pat a baby to get it to sleep."
   },
   {
-   "t": "narrate",
-   "text": "“Es,” he said."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Es."
   },
   {
    "t": "narrate",
    "text": "It was the first time in four months he’d said anything but [i]Dee[/i] and [i]no[/i] and [i]hot[/i]."
   },
   {
-   "t": "narrate",
-   "text": "“I’m here, Daddy.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m here, Daddy."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Es."
   },
   {
    "t": "narrate",
-   "text": "“Es.” His mouth worked. His face was gray and the left side of it didn’t move. “Did. You. Find it.”"
+   "text": "His mouth worked. His face was gray and the left side of it didn’t move."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Did. You. Find it."
   },
   {
    "t": "narrate",
@@ -403,8 +531,10 @@
    "text": "But Esther did. Esther lifted her head and looked at him, and her face was wet with rain or with something else, and she laughed. A real laugh. In that room."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah, Daddy,” she said. “I found it. There it was.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "happy",
+   "text": "Yeah, Daddy. I found it. There it was."
   },
   {
    "t": "narrate",
@@ -433,20 +563,26 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "You need to go."
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "No."
   },
   {
-   "t": "narrate",
-   "text": "“Es, you look like you’re dying.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "worried",
+   "text": "Es, you look like you’re dying."
   },
   {
-   "t": "narrate",
-   "text": "“I’m not the one dying,” said Esther, through her teeth. “Stop it. I’m staying. I’m staying this time.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "I’m not the one dying. Stop it. I’m staying. I’m staying this time."
   },
   {
    "t": "narrate",
@@ -481,7 +617,7 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "Dee. I’m sorry. I’m sorry. I stayed too long."
   },
   {
@@ -505,24 +641,34 @@
    "text": "But the next time, two years later, three, Delia didn’t know anymore, the years had gone strange since her father, she was angry about everything else."
   },
   {
-   "t": "narrate",
-   "text": "“You stayed for him.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "You stayed for him."
   },
   {
-   "t": "narrate",
-   "text": "“Dee.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Dee."
   },
   {
-   "t": "narrate",
-   "text": "“You stayed for him. You never stayed for her. You never stayed for me. Fifteen hours for him and you nearly killed yourself doing it and she asked for you for a week, Es, a whole week, and you couldn’t stay [i]one hour[/i] for her.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "You stayed for him. You never stayed for her. You never stayed for me. Fifteen hours for him and you nearly killed yourself doing it and she asked for you for a week, Es, a whole week, and you couldn’t stay [i]one hour[/i] for her."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t know. I told you, I didn’t know.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "hurt",
+   "text": "I didn’t know. I told you, I didn’t know."
   },
   {
-   "t": "narrate",
-   "text": "“You didn’t want to know!”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "You didn’t want to know!"
   },
   {
    "t": "narrate",
@@ -539,7 +685,7 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "I’m forty-nine. Do you know that? I’m forty-nine years old. Look at me. Look at my hands."
   },
   {
@@ -549,19 +695,19 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "I’m older than you now. Did you know that? Did you even think about that? You’re the big sister. You were always the big sister. You were born first."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "You got the bike, you got the room with the window, you got the French, you got Joel, you got [i]him[/i]. And now look. I’m older than you. I’m your big sister now. I’ve got more gray than you. I’ve got bad knees."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "I’ve got Mama’s feet, Es. I’m going to get Mama’s kidneys. And you come in here with your coat wet looking thirty-eight and you stand at her stove."
   },
   {
@@ -575,12 +721,20 @@
    "text": "Delia stopped."
   },
   {
-   "t": "narrate",
-   "text": "“I’m thirty-nine,” Esther said. “My birthday was last week. Aria made me a cake. She’s four. It was mostly frosting.” She looked at her sister across the table. “I’m sorry I’m not older, Dee. I’m sorry I’m not as old as you."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I’m thirty-nine. My birthday was last week. Aria made me a cake. She’s four. It was mostly frosting."
   },
   {
    "t": "narrate",
-   "text": "I’d give you every year I’ve got. You know I would. I’d give you every one of them.”"
+   "text": "She looked at her sister across the table."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I’m sorry I’m not older, Dee. I’m sorry I’m not as old as you. I’d give you every year I’ve got. You know I would. I’d give you every one of them."
   },
   {
    "t": "narrate",
@@ -597,68 +751,6 @@
   {
    "t": "narrate",
    "text": "She knew she got older."
-  },
-  {
-   "t": "narrate",
-   "text": "One year Esther came and Delia was in the hospital, with her gallbladder, and Esther sat by the bed for an hour and Delia was asleep the whole time on the morphine and woke up to the wet chair."
-  },
-  {
-   "t": "narrate",
-   "text": "One year she came and said, very fast, standing in the kitchen doorway, that Aria was having dreams. About a hot place with one tree. A city with no end."
-  },
-  {
-   "t": "narrate",
-   "text": "She’d draw it, in crayon, over and over, the freeway and the tree and a little stick figure going round and round it, and she’d say [i]that’s me[/i], and Esther would say [i]no, baby, that’s Mommy[/i], and Aria would say [i]no, it’s me, I’m going round so somebody can see me.[/i]"
-  },
-  {
-   "t": "say",
-   "char": "Delia",
-   "expr": "neutral",
-   "text": "Bring her."
-  },
-  {
-   "t": "narrate",
-   "text": "“Not yet.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Why not?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“He says not yet.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“[i]He says.[/i]” Delia slammed a cabinet. “He says. Forty years, Es. He says. He says it’s hot so you’ll want to leave. He says it’s a deadline. He says not yet. Has that man ever said one true thing to you in his life?”"
-  },
-  {
-   "t": "narrate",
-   "text": "Esther was quiet."
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes,” she said. “Once.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What?”"
-  },
-  {
-   "t": "narrate",
-   "text": "But she wouldn’t say. She went out the door. That was the year Delia was fifty-two. Esther was thirty-nine, still, or forty."
-  },
-  {
-   "t": "narrate",
-   "text": "One year Esther came at Christmas and there was the whole family, Marcus and Marisol and Marisol’s husband Gil and the two boys, and Esther sat at the end of the table in the sixth place, the baby’s place,"
-  },
-  {
-   "t": "narrate",
-   "text": "and Marisol’s younger boy, Teo, who was four, climbed into her lap and asked her why her coat was wet, and she said [i]because I walked through the ocean to get here[/i], and he believed her."
-  },
-  {
-   "t": "narrate",
-   "text": "And then there was a year she came and Delia didn’t recognize her."
   },
   {
    "t": "jump",

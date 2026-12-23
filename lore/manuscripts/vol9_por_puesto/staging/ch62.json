@@ -1,0 +1,214 @@
+{
+ "All night. The left one flexed his hands|Did the little ones get home? said the right one, which was ": [
+  [
+   "say",
+   "The Right One",
+   "Did the little ones get home?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "It was the first time anyone in Por Puesto had ever heard him speak, and his voice was high and soft, like a boy’s."
+  ]
+ ],
+ "At the foot of the cathedral steps Los G|The clinic, said the left one. The right one nodded.": [
+  [
+   "say",
+   "The Left One",
+   "The clinic.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The right one nodded."
+  ]
+ ],
+ "Did anyone get on?|No, she said. Not yet.": [
+  [
+   "say",
+   "La Colectora",
+   "No. Not yet.",
+   "warm"
+  ]
+ ],
+ "Don Ezequiel looked at the ticket in the|Who? said La Colectora. She has never asked. Nobody asks Sor": [
+  [
+   "say",
+   "La Colectora",
+   "Who?",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "She has never asked. Nobody asks Sor Lotería who."
+  ]
+ ],
+ "Four minutes is enough, said the woman b|It was three and a half, said a man in the back, a spice sel": [
+  [
+   "say",
+   "The Spice Seller",
+   "It was three and a half.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A man in the back, a spice seller, had been at the front of the ring."
+  ],
+  [
+   "say",
+   "The Spice Seller",
+   "I was counting. My cousin is in the control room. He says the director had his hand on the switch the whole time and didn’t pull it. He says the director stood there with his hand on the switch, sweating, for three and a half minutes, listening, and then a phone rang, and he pulled it, and then he went out to the parking lot and was sick.",
+   "neutral"
+  ]
+ ],
+ "Four, said the butcher’s boy.|Three and a half.": [
+  [
+   "say",
+   "The Spice Seller",
+   "Three and a half.",
+   "neutral"
+  ]
+ ],
+ "He thought about this. He rubbed his fac|Did anyone get on?": [
+  [
+   "say",
+   "Don Ezequiel",
+   "Did anyone get on?",
+   "worried"
+  ]
+ ],
+ "He woke at a quarter past six. He looked|Was I asleep? he said.": [
+  [
+   "say",
+   "Don Ezequiel",
+   "Was I asleep?",
+   "surprised"
+  ]
+ ],
+ "It was three and a half, said a man in t|Four, said the butcher’s boy.": [
+  [
+   "say",
+   "The Butcher’s Boy",
+   "Four.",
+   "neutral"
+  ]
+ ],
+ "La Colectora looked at him for a long mo|The twins are on the ramp, she said. With Doña Ofelia. Aslee": [
+  [
+   "say",
+   "La Colectora",
+   "The twins are on the ramp. With Doña Ofelia. Asleep.",
+   "warm"
+  ]
+ ],
+ "One of them stopped at our door. A young|Is it this way? she said.": [
+  [
+   "say",
+   "The Young Woman",
+   "Is it this way?",
+   "worried"
+  ]
+ ],
+ "She sells tickets whose prizes are years|Don Ezequiel looked at the ticket in the mirror. He has driv": [
+  [
+   "narrate",
+   "Don Ezequiel looked at the ticket in the mirror. He has driven this route since the night of the old parade. He has not closed his eyes since. Fifty years. He did not take the ticket. He did not have to. She put it on the dashboard between the saints, face down."
+  ],
+  [
+   "say",
+   "Sor Lotería",
+   "It’s only an hour. Somebody gave it up last night. They won’t be needing it.",
+   "neutral"
+  ]
+ ],
+ "Sor Lotería adjusted her wimple, which i|Someone who had more than they wanted, she said. It happens ": [
+  [
+   "say",
+   "Sor Lotería",
+   "Someone who had more than they wanted. It happens more than you would think. People are always asking for more time. Then they get it and they don’t know where to put it. They keep it in a drawer. Last night somebody opened the drawer.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She stood."
+  ],
+  [
+   "say",
+   "Sor Lotería",
+   "He’s owed it. Fifty years of nights. One hour is a down payment. Tell him I said so, when he wakes up. Tell him the rest is on account.",
+   "warm"
+  ]
+ ],
+ "The butcher’s boy told the woman beside |Four minutes is enough, said the woman beside him. My mother": [
+  [
+   "say",
+   "The Woman Beside Him",
+   "Four minutes is enough. My mother had a stroke in four minutes. It changed everything.",
+   "serious"
+  ]
+ ],
+ "The clinic, said the left one. The right|You were there? said La Colectora.": [
+  [
+   "say",
+   "La Colectora",
+   "You were there?",
+   "neutral"
+  ]
+ ],
+ "The nurse opened her other hand. In it w|For this one, the nurse said. I don’t know whose it is. Nobo": [
+  [
+   "say",
+   "The Nurse",
+   "For this one. I don’t know whose it is. Nobody came for it.",
+   "sad"
+  ]
+ ],
+ "Three and a half.|Four, said La Colectora, from the door, without turning roun": [
+  [
+   "say",
+   "La Colectora",
+   "Four.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She spoke from the door, without turning round, and they both stopped, because she remembers everything, and she had been watching it on the little television in the window of the cigarette kiosk across from the stump, with the sound turned down, the whole time, counting."
+  ]
+ ],
+ "Was I asleep? he said.|An hour, said La Colectora.": [
+  [
+   "say",
+   "La Colectora",
+   "An hour.",
+   "warm"
+  ]
+ ],
+ "You were there? said La Colectora.|All night. The left one flexed his hands. There was paint on": [
+  [
+   "say",
+   "The Left One",
+   "All night.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "The left one flexed his hands. There was paint on them, white, from somewhere."
+  ],
+  [
+   "say",
+   "The Left One",
+   "Somebody had to hold the doors. Doors in a place like that, they change their minds. You open them and you turn your back and they’ve shut themselves again and you never know who did it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked at his brother."
+  ],
+  [
+   "say",
+   "The Left One",
+   "So we held them. One each. From two until the sky.",
+   "tired"
+  ]
+ ]
+}

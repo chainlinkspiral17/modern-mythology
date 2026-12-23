@@ -1,0 +1,136 @@
+{
+ "Chispa did not want to be left. Chispa w|Where’s Lupe, she said. Where are the twins.": [
+  [
+   "say",
+   "Chispa",
+   "Where’s Lupe. Where are the twins.",
+   "worried"
+  ]
+ ],
+ "Chispa looked at him for a long time wit|You can’t climb a tree, she said. You haven’t got anything t": [
+  [
+   "say",
+   "Chispa",
+   "You can’t climb a tree. You haven’t got anything to climb with.",
+   "thinking"
+  ]
+ ],
+ "He broke a piece off the second banana a|That’s the last of the shopping, he told it. After that we’r": [
+  [
+   "say",
+   "Torso",
+   "That’s the last of the shopping. After that we’re poor.",
+   "warm"
+  ]
+ ],
+ "I always push you.|Not up a tree.": [
+  [
+   "say",
+   "Torso",
+   "Not up a tree.",
+   "neutral"
+  ]
+ ],
+ "It looked at him. He looked at it. Neith|You too? said Torso.": [
+  [
+   "say",
+   "Torso",
+   "You too?",
+   "neutral"
+  ]
+ ],
+ "I’ve got these. He held up his hands in |They’re for the road.": [
+  [
+   "say",
+   "Chispa",
+   "They’re for the road.",
+   "neutral"
+  ]
+ ],
+ "Ofelia did not ask which man, or which s|Then you watch your back, she said, on top of everything els": [
+  [
+   "say",
+   "Ofelia",
+   "Then you watch your back, on top of everything else.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "That was the end of the medicine."
+  ]
+ ],
+ "Ofelia had sat him on the edge of the ca|Who did that? she said.": [
+  [
+   "say",
+   "Ofelia",
+   "Who did that?",
+   "angry"
+  ]
+ ],
+ "Then she put a hand the size of a skille|She stays with me, she said. She can sell mangoes. She has t": [
+  [
+   "say",
+   "Ofelia",
+   "She stays with me. She can sell mangoes. She has the face for it.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She looked down at Torso."
+  ],
+  [
+   "say",
+   "Ofelia",
+   "Where are you going?",
+   "neutral"
+  ]
+ ],
+ "They’re for the road.|Everything’s for the road, said Torso, which was a thing Lup": [
+  [
+   "say",
+   "Torso",
+   "Everything’s for the road.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It was a thing Lupe said, and which he had never understood until he heard himself saying it."
+  ]
+ ],
+ "Torso did not know. Lupe had run the oth|I always push you.": [
+  [
+   "say",
+   "Chispa",
+   "I always push you.",
+   "hurt"
+  ]
+ ],
+ "Torso looked up the avenue to where the |Up, he said.": [
+  [
+   "say",
+   "Torso",
+   "Up.",
+   "serious"
+  ]
+ ],
+ "Who did that? she said.|A man with a shirt.": [
+  [
+   "say",
+   "Torso",
+   "A man with a shirt.",
+   "neutral"
+  ]
+ ],
+ "You can’t climb a tree, she said. You ha|I’ve got these. He held up his hands in their black rubber.": [
+  [
+   "say",
+   "Torso",
+   "I’ve got these.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He held up his hands in their black rubber."
+  ]
+ ]
+}

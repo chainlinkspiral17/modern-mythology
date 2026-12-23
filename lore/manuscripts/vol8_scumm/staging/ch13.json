@@ -1,0 +1,670 @@
+{
+ "And if somebody said?|Then we’d go in, Gregor said, and we’d work.": [
+  [
+   "say",
+   "Gregor",
+   "Then we’d go in, and we’d work.",
+   "serious"
+  ]
+ ],
+ "Behind him he heard them coming up the h|There, Gregor said. It’s open. Go in. Go on. Go in, if you w": [
+  [
+   "say",
+   "Gregor",
+   "There. It’s open. Go in. Go on. Go in, if you want. Or don’t. Go to the river. Go wherever you want.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "His voice did something he didn’t recognize."
+  ],
+  [
+   "say",
+   "Gregor",
+   "Nobody’s going to tell us.",
+   "softening"
+  ]
+ ],
+ "Build what?|A church.": [
+  [
+   "say",
+   "The Quiet Man",
+   "A church.",
+   "neutral"
+  ]
+ ],
+ "From what?|Visiting hours end at nine, the quiet man said. Then I drive": [
+  [
+   "say",
+   "The Quiet Man",
+   "Visiting hours end at nine. Then I drive home. Then I’m here.",
+   "tired"
+  ]
+ ],
+ "Go and get them, he said to his son. All|Now?": [
+  [
+   "say",
+   "Tibor",
+   "Now?",
+   "surprised"
+  ]
+ ],
+ "Gregor didn’t ask what visiting hours we|My dad built a deck, the quiet man said. On the back of our ": [
+  [
+   "say",
+   "The Quiet Man",
+   "My dad built a deck. On the back of our house. When I was ten. It took him four summers. Everybody on the street made fun of him. It was the worst deck. Every board was a different length.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He laughed."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "He was so proud of it. He’d sit out there in the evenings and look at it like it was a cathedral.",
+   "warm"
+  ]
+ ],
+ "Gregor looked at him. Ravensway had no c|For which saint?": [
+  [
+   "say",
+   "Gregor",
+   "For which saint?",
+   "thinking"
+  ]
+ ],
+ "Gregor opened his mouth and found that t|The work, he said finally.": [
+  [
+   "say",
+   "Gregor",
+   "The work.",
+   "thinking"
+  ]
+ ],
+ "Gregor sat in the front pew of the churc|Then build him something past the bend, Gregor said.": [
+  [
+   "say",
+   "Gregor",
+   "Then build him something past the bend.",
+   "serious"
+  ]
+ ],
+ "Gregor saw his face. He would think abou|Who did this?": [
+  [
+   "say",
+   "The Quiet Man",
+   "Who did this?",
+   "worried"
+  ]
+ ],
+ "Gregor went out onto the step and pulled|I can’t give you a shift, the quiet man said. I tried. I sat": [
+  [
+   "say",
+   "The Quiet Man",
+   "I can’t give you a shift. I tried. I sat with it for a long time. I don’t know how to make the foundry go. I don’t know how to make anything be poured. It’s like. It’s like a word I can’t remember. But I can give you something to build.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He wiped the rain off his face."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Would that be something? Would that be enough?",
+   "worried"
+  ]
+ ],
+ "Gregor. The young man tried it. Halasz. |You’re the owner, Gregor said. He hadn’t meant to. It came o": [
+  [
+   "say",
+   "Gregor",
+   "You’re the owner.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "He hadn’t meant to. It came out the way a cough does."
+  ]
+ ],
+ "Gregor’s heart was going in his chest ag|Then when do we start?": [
+  [
+   "say",
+   "Gregor",
+   "Then when do we start?",
+   "serious"
+  ]
+ ],
+ "He hadn’t known he would. He stood in th|Go and get them, he said to his son. All of them. The gate m": [
+  [
+   "say",
+   "Gregor",
+   "Go and get them. All of them. The gate men.",
+   "serious"
+  ]
+ ],
+ "He looked up at the walls going up aroun|I keep thinking he’d like this, he said. And then I think he": [
+  [
+   "say",
+   "The Quiet Man",
+   "I keep thinking he’d like this. And then I think he’d tell me the north wall’s crooked.",
+   "warm"
+  ]
+ ],
+ "He should have gone home. Instead he cli|Morning, Gregor said.": [
+  [
+   "say",
+   "Gregor",
+   "Morning.",
+   "neutral"
+  ]
+ ],
+ "He should’ve seen that, Tibor said.|Yes.": [
+  [
+   "say",
+   "Gregor",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "He thought of the shelf in the dark. He |Then what are we for? Gregor said.": [
+  [
+   "say",
+   "Gregor",
+   "Then what are we for?",
+   "serious"
+  ]
+ ],
+ "He walked home along the rail-yard road |Dad?": [
+  [
+   "say",
+   "Tibor",
+   "Dad?",
+   "worried"
+  ]
+ ],
+ "He was sixty-three years old by Ruzena’s|He should’ve seen that, Tibor said.": [
+  [
+   "say",
+   "Tibor",
+   "He should’ve seen that.",
+   "sad"
+  ]
+ ],
+ "He watched the quiet man’s face. He watc|I can’t, the quiet man said. Gregor. I’m sorry. I can’t. He’": [
+  [
+   "say",
+   "The Quiet Man",
+   "I can’t. Gregor. I’m sorry. I can’t. He’s not. He can’t come with me. There isn’t a door. I’m not even really. When I go, I’m not walking anywhere. I’m just stopping.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He put his face in his bandaged hand."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I can’t take anybody. I can’t take my dad. I can’t even take myself, half the time. I just sit in a car in a parking lot and wait to come back here.",
+   "hurt"
+  ]
+ ],
+ "He’s good, Gregor said. You said it your|I know.": [
+  [
+   "say",
+   "The Quiet Man",
+   "I know.",
+   "sad"
+  ]
+ ],
+ "I can’t give you a shift, the quiet man |Build what?": [
+  [
+   "say",
+   "Gregor",
+   "Build what?",
+   "neutral"
+  ]
+ ],
+ "I keep thinking he’d like this, he said.|It was, Gregor said. Benedek fixed it.": [
+  [
+   "say",
+   "Gregor",
+   "It was. Benedek fixed it.",
+   "neutral"
+  ]
+ ],
+ "I know.|Then take him.": [
+  [
+   "say",
+   "Gregor",
+   "Then take him.",
+   "serious"
+  ]
+ ],
+ "I went south, Tibor said. I went south, |What’s there?": [
+  [
+   "say",
+   "Gregor",
+   "What’s there?",
+   "worried"
+  ]
+ ],
+ "It didn’t come from the quiet man. It ca|When do we start? Gregor said.": [
+  [
+   "say",
+   "Gregor",
+   "When do we start?",
+   "serious"
+  ]
+ ],
+ "It was an odd way to ask. Gregor told hi|Gregor. The young man tried it. Halasz. That’s good. That’s ": [
+  [
+   "say",
+   "The Quiet Man",
+   "Gregor.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "The young man tried it."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Halasz. That’s good. That’s better than what I would have done.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He looked back at the hillside."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Sorry. I’m being weird. I’ve been up for about thirty hours.",
+   "tired"
+  ]
+ ],
+ "It’s when I can get away.|From what?": [
+  [
+   "say",
+   "Gregor",
+   "From what?",
+   "neutral"
+  ]
+ ],
+ "Nobody answered.|Okay, he said. Um. Okay. He looked at Gregor. Gregor looked ": [
+  [
+   "say",
+   "The Quiet Man",
+   "Okay. Um. Okay.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He looked at Gregor. Gregor looked back."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I need to tell you all something. I should have told you a long time ago. There isn’t a shift.",
+   "serious"
+  ]
+ ],
+ "Nobody said.|And if somebody said?": [
+  [
+   "say",
+   "The Quiet Man",
+   "And if somebody said?",
+   "neutral"
+  ]
+ ],
+ "Now?|Now.": [
+  [
+   "say",
+   "Gregor",
+   "Now.",
+   "serious"
+  ]
+ ],
+ "Ruzena answered it. Gregor heard her voi|I’m sorry, he said. I’m sorry it’s late. I wanted to ask you": [
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sorry. I’m sorry it’s late. I wanted to ask you something.",
+   "tired"
+  ]
+ ],
+ "Sir?|Take it off. The face. Take it off. His voice went up. You c": [
+  [
+   "say",
+   "The Quiet Man",
+   "Take it off. The face. Take it off.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "His voice went up."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "You can’t. She doesn’t have one yet. You don’t know what she looks like. I don’t know what she looks like. Nobody knows. You can’t just put one on her. That’s somebody. That’s somebody’s face. Whose face is that?",
+   "angry"
+  ]
+ ],
+ "Start what?|The shift.": [
+  [
+   "say",
+   "Gregor",
+   "The shift.",
+   "serious"
+  ]
+ ],
+ "Take it off, the quiet man said.|Sir?": [
+  [
+   "say",
+   "Tibor",
+   "Sir?",
+   "surprised"
+  ]
+ ],
+ "Take it off. The face. Take it off. His |Tibor was white. Nobody’s. I made it up.": [
+  [
+   "narrate",
+   "Tibor was white."
+  ],
+  [
+   "say",
+   "Tibor",
+   "Nobody’s. I made it up.",
+   "worried"
+  ]
+ ],
+ "The men looked at the stone. Then they l|Unload it, Gregor said.": [
+  [
+   "say",
+   "Gregor",
+   "Unload it.",
+   "serious"
+  ]
+ ],
+ "The men slowed. They had never had anyon|Hi, the quiet man said.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Hi.",
+   "worried"
+  ]
+ ],
+ "The men went on looking through the bars|There’s no shift, the quiet man said, louder. It closed. It ": [
+  [
+   "say",
+   "The Quiet Man",
+   "There’s no shift.",
+   "serious"
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "It closed. It closed before any of you. There’s no work in there. There’s nothing to pour. You don’t have to do this. You can stop. You can go home at six. You can, I don’t know, you can stay home. You can go to the river. You can do anything.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "His voice cracked on anything."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sorry. I’m so sorry. It’s my fault. I made a foundry because I wanted something that was hot and loud and full of people and then I couldn’t. I couldn’t make it go. I’m sorry. You don’t have to stand here.",
+   "hurt"
+  ]
+ ],
+ "The quiet man laughed, which Gregor had |For a girl, he said. She’s not born yet. She’s not born anyw": [
+  [
+   "say",
+   "The Quiet Man",
+   "For a girl. She’s not born yet. She’s not born anywhere. I don’t even know if.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "For a girl. That’s all. I want somewhere that’s hers, before she comes. So there’s somewhere waiting.",
+   "softening"
+  ]
+ ],
+ "The quiet man listened without moving. W|There’s nothing past the bend, he said. I’m sorry. I didn’t ": [
+  [
+   "say",
+   "The Quiet Man",
+   "There’s nothing past the bend. I’m sorry. I didn’t build past the bend. I didn’t think anybody would want to go.",
+   "sad"
+  ]
+ ],
+ "The quiet man looked at him. Gregor watc|I don’t know, he said.": [
+  [
+   "say",
+   "The Quiet Man",
+   "I don’t know.",
+   "sad"
+  ]
+ ],
+ "The quiet man nodded slowly. He looked d|Yeah, he said. I never wrote that part either.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Yeah. I never wrote that part either.",
+   "sad"
+  ]
+ ],
+ "The quiet man turned and looked at him, |Start what?": [
+  [
+   "say",
+   "The Quiet Man",
+   "Start what?",
+   "worried"
+  ]
+ ],
+ "The quiet man turned and looked at him.|Wherever you go, Gregor said. At night. After. You go somewh": [
+  [
+   "say",
+   "Gregor",
+   "Wherever you go. At night. After. You go somewhere. You come from somewhere. Take him. He’ll go where he’s led. He’ll carry things. He’s got good hands.",
+   "serious"
+  ]
+ ],
+ "The quiet man was standing beside Gregor|Okay, he said. Okay. That worked.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Okay. Okay. That worked.",
+   "surprised"
+  ]
+ ],
+ "The quiet man worked with them. Not ofte|Why at night? Gregor asked him once. They were sitting on th": [
+  [
+   "say",
+   "Gregor",
+   "Why at night?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "They were sitting on the half-built steps, eating out of Gregor’s pail, because the quiet man never brought food."
+  ]
+ ],
+ "The young man looked up as though he’d b|You’re the foreman, the young man said.": [
+  [
+   "say",
+   "The Quiet Man",
+   "You’re the foreman.",
+   "neutral"
+  ]
+ ],
+ "The young man was quiet for a moment.|I guess I am, he said. Yeah.": [
+  [
+   "say",
+   "The Quiet Man",
+   "I guess I am. Yeah.",
+   "thinking"
+  ]
+ ],
+ "Then build him something past the bend, |I can’t do that either. Not anymore. I’m so tired, Gregor. I": [
+  [
+   "say",
+   "The Quiet Man",
+   "I can’t do that either. Not anymore. I’m so tired, Gregor. I don’t have it. I can barely keep this going.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He looked up at the roof, the dark beams, the slate he’d sent down a line from nowhere."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "This is all I’ve got left. This is it. This is the last thing I’m building here.",
+   "tired"
+  ]
+ ],
+ "Then he got down. He gave Tibor back the|I’m sorry, he said. I’m sorry. I’m sorry. It was beautiful. ": [
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sorry. I’m sorry. I’m sorry. It was beautiful. You’re so good. You’re so good, I didn’t know you’d be so good.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He was holding his bleeding hand against his chest."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "She has to get to choose. She has to choose her own face. Do you understand? If I let you give her one, then she’s just. Then she’s just mine.",
+   "hurt"
+  ]
+ ],
+ "Then we’d go in, Gregor said, and we’d w|Doing what?": [
+  [
+   "say",
+   "The Quiet Man",
+   "Doing what?",
+   "neutral"
+  ]
+ ],
+ "There’s nothing past the bend, he said. |He’s good, Gregor said. You said it yourself. He’s so good. ": [
+  [
+   "say",
+   "Gregor",
+   "He’s good. You said it yourself. He’s so good. There’s nothing for him here. There’s a church, and then there’s nothing.",
+   "serious"
+  ]
+ ],
+ "They talked on the hill for an hour. It |You’ve never opened it?": [
+  [
+   "say",
+   "The Quiet Man",
+   "You’ve never opened it?",
+   "surprised"
+  ]
+ ],
+ "They walk behind me.|I know. He seemed embarrassed by knowing. I didn’t give you ": [
+  [
+   "say",
+   "The Quiet Man",
+   "I know.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He seemed embarrassed by knowing."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I didn’t give you a name. What is it?",
+   "neutral"
+  ]
+ ],
+ "Tibor looked at him. He looked at the ho|I went south, Tibor said. I went south, Dad. I didn’t turn. ": [
+  [
+   "say",
+   "Tibor",
+   "I went south. I went south, Dad. I didn’t turn. I kept the river on my left the whole way. I went round the bend. I went round it.",
+   "worried"
+  ]
+ ],
+ "Tibor stepped forward. He was proud. He |Take it off, the quiet man said.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Take it off.",
+   "angry"
+  ]
+ ],
+ "Tibor was white. Nobody’s. I made it up.|You can’t make it up, the quiet man said, and then he did a ": [
+  [
+   "say",
+   "The Quiet Man",
+   "You can’t make it up.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "And then he did a thing none of them would ever forget. He took the chisel out of Tibor’s hand. He climbed onto the base of the niche in his thin coat and his white shoes and set the chisel against the girl’s forehead and struck it with the heel of his hand, and struck it again, and again, and stone came off in pieces and fell on the floor of the nave, and the face went, the round cheek and the small nose and the deep eyes and the mouth that was waiting for you to go first. He struck until there was an oval with nothing in it, rough, gouged, and his hand was bleeding from the chisel, and he was sobbing."
+  ]
+ ],
+ "What’s there?|This, Tibor said, and started to shake.": [
+  [
+   "say",
+   "Tibor",
+   "This.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He started to shake."
+  ]
+ ],
+ "Why at night? Gregor asked him once. The|It’s when I can get away.": [
+  [
+   "say",
+   "The Quiet Man",
+   "It’s when I can get away.",
+   "tired"
+  ]
+ ],
+ "Yes.|You think he’ll come back?": [
+  [
+   "say",
+   "Tibor",
+   "You think he’ll come back?",
+   "neutral"
+  ]
+ ],
+ "You’re the foreman, the young man said.|They walk behind me.": [
+  [
+   "say",
+   "Gregor",
+   "They walk behind me.",
+   "neutral"
+  ]
+ ],
+ "You’ve never opened it?|Nobody said.": [
+  [
+   "say",
+   "Gregor",
+   "Nobody said.",
+   "neutral"
+  ]
+ ]
+}

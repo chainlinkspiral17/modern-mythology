@@ -181,12 +181,16 @@
    "text": "She’d typed it up overnight on the machine in her cupboard. A page and a half. The reagent test from Day 4, what the pill was and what it does to a body that weighs three kilos or thirty. Her name and her license number at the bottom. Signed."
   },
   {
-   "t": "narrate",
-   "text": "“They’ll take my license,” she said, “if I’m lucky.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "They’ll take my license, if I’m lucky."
   },
   {
-   "t": "narrate",
-   "text": "“And if you’re not?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "worried",
+   "text": "And if you’re not?"
   },
   {
    "t": "narrate",
@@ -205,8 +209,10 @@
    "text": "She’s been there forty years. She knew my mother before I did. She was the one who sat with her, at the end, in the back room of the stand, and held her wrist and counted, and then stopped counting."
   },
   {
-   "t": "narrate",
-   "text": "“Read it,” she said. “Before you take it. I want you to know what you’re carrying.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Read it. Before you take it. I want you to know what you’re carrying."
   },
   {
    "t": "narrate",
@@ -219,34 +225,52 @@
   {
    "t": "say",
    "char": "Dra. Benavides",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "That’s the sentence. The rest is just to stop them saying I don’t know my business."
   },
   {
-   "t": "narrate",
-   "text": "“They’ll say you’re lying.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "worried",
+   "text": "They’ll say you’re lying."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "They can say I’m lying. They can’t say I didn’t sign it."
   },
   {
    "t": "narrate",
-   "text": "“They can say I’m lying. They can’t say I didn’t sign it.” She closed the jar. “Your mother used to come in here and buy her pills and tell me about you. Every week. What you ate. What you broke."
+   "text": "She closed the jar."
   },
   {
-   "t": "narrate",
-   "text": "That you were going to be something careful. A surveyor. An accountant. She thought it was a compliment. I always told her, careful isn’t a job. Careful is what you do while you’re waiting for the job to find you.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "warm",
+   "text": "Your mother used to come in here and buy her pills and tell me about you. Every week. What you ate. What you broke. That you were going to be something careful. A surveyor. An accountant. She thought it was a compliment."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "warm",
+   "text": "I always told her, careful isn’t a job. Careful is what you do while you’re waiting for the job to find you."
   },
   {
    "t": "narrate",
    "text": "I put the letter in my pocket. I put the lollipop in the other one."
   },
   {
-   "t": "narrate",
-   "text": "“It found me,” I said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "It found me."
   },
   {
    "t": "say",
    "char": "Dra. Benavides",
-   "expr": "neutral",
-   "text": "It found you. on a holiday, when you were tired. It always does. Go on. I’m opening."
+   "expr": "warm",
+   "text": "It found you, on a holiday, when you were tired. It always does. Go on. I’m opening."
   },
   {
    "t": "narrate",
@@ -270,15 +294,25 @@
   },
   {
    "t": "narrate",
-   "text": "Then the third one, the one who does the books, took off her reading glasses and said, “Your father gave us credit for nine years when the market fire took our stock. Nine years. He never wrote it down.”"
+   "text": "Then the third one, the one who does the books, took off her reading glasses."
   },
   {
-   "t": "narrate",
-   "text": "“He wrote everything down.”"
+   "t": "say",
+   "char": "The Third Sister",
+   "expr": "serious",
+   "text": "Your father gave us credit for nine years when the market fire took our stock. Nine years. He never wrote it down."
   },
   {
-   "t": "narrate",
-   "text": "“Not that,” she said. “He wrote nothing down about us. That’s how we knew he meant it.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He wrote everything down."
+  },
+  {
+   "t": "say",
+   "char": "The Third Sister",
+   "expr": "warm",
+   "text": "Not that. He wrote nothing down about us. That’s how we knew he meant it."
   },
   {
    "t": "narrate",
@@ -287,16 +321,20 @@
   {
    "t": "say",
    "char": "The Eldest",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "How many people?"
   },
   {
-   "t": "narrate",
-   "text": "“As many as you can.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "As many as you can."
   },
   {
-   "t": "narrate",
-   "text": "“We can do the whole of Row C,” she said. “And the butchers. The butchers owe us.”"
+   "t": "say",
+   "char": "The Eldest",
+   "expr": "neutral",
+   "text": "We can do the whole of Row C. And the butchers. The butchers owe us."
   },
   {
    "t": "narrate",
@@ -321,13 +359,13 @@
   {
    "t": "say",
    "char": "The Middle Sister",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "It was hard for nine years."
   },
   {
    "t": "say",
    "char": "The Eldest",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "He never asked once."
   },
   {
@@ -339,18 +377,30 @@
    "text": "But I saw her open her bag and take out a lump of something wrapped in a handkerchief and put it on the counter between the tomatoes, and unwrap it, and it was the fist of melted coins, silver and copper, all run together, and she pushed it across the counter to me without a word."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t take that.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "surprised",
+   "text": "I can’t take that."
   },
   {
    "t": "say",
    "char": "The Third Sister",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "It’s not for you. Give it to him. Tell him it’s the first payment. Tell him it’s not hard any more."
   },
   {
    "t": "narrate",
-   "text": "The man who sells padlocks, Don Ulises, who had been listening from the next stall with a key in his teeth, took the key out and said, “The padlocks are in,” and went to tell the spice row."
+   "text": "The man who sells padlocks, Don Ulises, who had been listening from the next stall with a key in his teeth, took the key out."
+  },
+  {
+   "t": "say",
+   "char": "Don Ulises",
+   "expr": "neutral",
+   "text": "The padlocks are in."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to tell the spice row."
   },
   {
    "t": "jump",

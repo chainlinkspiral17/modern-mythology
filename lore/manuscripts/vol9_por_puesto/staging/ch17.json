@@ -1,0 +1,130 @@
+{
+ "And don’t let him show you round, she sa|What does that mean?": [
+  [
+   "say",
+   "Chupa",
+   "What does that mean?",
+   "neutral"
+  ]
+ ],
+ "He does not stop.|You must be from Miriam, he says. His Spanish is careful and": [
+  [
+   "say",
+   "Mark",
+   "You must be from Miriam.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His Spanish is careful and strange."
+  ],
+  [
+   "say",
+   "Mark",
+   "The professor said someone might come. I’m Mark. I’m staying here until my work is complete.",
+   "neutral"
+  ]
+ ],
+ "He smiles, and it fits.|I’m writing everyone down, he says, and steps back to let me": [
+  [
+   "say",
+   "Mark",
+   "I’m writing everyone down.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He steps back to let me into the dark of the hall, where the professor’s books go up the walls into the ceiling and every one of them, I think, has a face pressed shut inside it."
+  ]
+ ],
+ "In Miriam’s house every mirror wears a p|It isn’t for me, I told her.": [
+  [
+   "say",
+   "Chupa",
+   "It isn’t for me.",
+   "neutral"
+  ]
+ ],
+ "It isn’t for me, I told her.|I know who it’s for, she said.": [
+  [
+   "say",
+   "Miriam",
+   "I know who it’s for.",
+   "neutral"
+  ]
+ ],
+ "It means take the book and come home. Sh|What would I tell him?": [
+  [
+   "say",
+   "Chupa",
+   "What would I tell him?",
+   "neutral"
+  ]
+ ],
+ "Professor Anselmo’s house, in Poblano, s|You can’t read them, I say.": [
+  [
+   "say",
+   "Chupa",
+   "You can’t read them.",
+   "neutral"
+  ]
+ ],
+ "She is sitting at the kitchen table in h|And don’t let him show you round, she says. Anselmo will wan": [
+  [
+   "say",
+   "Miriam",
+   "And don’t let him show you round. Anselmo will want to show you round. He shows everybody round. Everybody who goes into that house comes out a page lighter.",
+   "serious"
+  ]
+ ],
+ "Today she wants books.|Professor Anselmo’s house, in Poblano, she says. The yellow ": [
+  [
+   "say",
+   "Miriam",
+   "Professor Anselmo’s house, in Poblano. The yellow door with the brass hand on it. Tell him Miriam sent you and that he owes me the Humboldt. He’ll pretend not to know what you mean. Wait him out.",
+   "neutral"
+  ]
+ ],
+ "What does that mean?|It means take the book and come home. She drinks. He’ll have": [
+  [
+   "say",
+   "Miriam",
+   "It means take the book and come home.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She drinks."
+  ],
+  [
+   "say",
+   "Miriam",
+   "He’ll have a lodger. He always has a lodger. Some foreigner looking for something. Don’t tell the lodger anything.",
+   "serious"
+  ]
+ ],
+ "What would I tell him?|You’d be surprised, says Miriam, what people tell a man who ": [
+  [
+   "say",
+   "Miriam",
+   "You’d be surprised what people tell a man who is writing things down.",
+   "neutral"
+  ]
+ ],
+ "You can’t read them, I say.|You’ll read them to me. You have a good voice. It’s the only": [
+  [
+   "say",
+   "Miriam",
+   "You’ll read them to me. You have a good voice. It’s the only thing they left alone.",
+   "warm"
+  ]
+ ],
+ "You must be from Miriam, he says. His Sp|What work?": [
+  [
+   "say",
+   "Chupa",
+   "What work?",
+   "neutral"
+  ]
+ ]
+}

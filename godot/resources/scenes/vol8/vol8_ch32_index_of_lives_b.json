@@ -23,6 +23,36 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "To the bird. The ravens are your father. Every time he went in. They gather on the rooftops and wait for him to leave."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Why?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "sad",
+   "text": "I think because he was sad when he went there. And sadness in his worlds becomes something you can count."
+  },
+  {
+   "t": "narrate",
+   "text": "It showed her the crab cartridge in the Collector’s catalogue, the one she had put in the slot under the claw in Small Wood, shelved in Arcadeum in the hall of unfinished games under a date that hadn’t happened yet."
+  },
+  {
+   "t": "narrate",
+   "text": "It showed her the frame from the hall, the girl on the beach at evening with her back turned, that the Dreamer had been sitting in front of when it first came, and she looked at it for a long time and said, “That’s the beach by our house."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s the rock with the hole in it,” and the Analyst wrote that down later, after she’d gone, because she had asked it to stop, and it had stopped, but she hadn’t said for how long."
+  },
+  {
    "t": "narrate",
    "text": "And then it showed her the seventh drawer."
   },
@@ -43,34 +73,60 @@
    "text": "The girl looked at it from the floor. Then she got up and came and looked into the drawer, standing beside the Analyst, closer than any reader in the order had ever stood to it."
   },
   {
-   "t": "narrate",
-   "text": "“What’s that one?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What’s that one?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "worried",
+   "text": "I don’t know. That is the problem."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Then why’s it there?"
   },
   {
    "t": "say",
    "char": "The Analyst",
    "expr": "neutral",
-   "text": "I don’t know. That is the problem."
+   "text": "Because the pattern has a place for it."
   },
   {
    "t": "narrate",
-   "text": "“Then why’s it there?”"
+   "text": "The Analyst touched the edge of the drawer."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Observation. The entries go in pairs. Entry one and two: a woman who is not a child and a child who is not yet born. Both in other makers’ worlds. Both stopped before the end."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Three and four: a girl carried in, and a girl who walks in. Both into a wall, or a window. Five and six: the one who knocks, and the one who is real. One inside, one outside."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Each pair is a life of yours from one side and from the other."
   },
   {
    "t": "narrate",
-   "text": "“Because the pattern has a place for it.” The Analyst touched the edge of the drawer. “Observation. The entries go in pairs. Entry one and two: a woman who is not a child and a child who is not yet born."
+   "text": "It was quiet for a moment."
   },
   {
-   "t": "narrate",
-   "text": "Both in other makers’ worlds. Both stopped before the end. Three and four: a girl carried in, and a girl who walks in. Both into a wall, or a window. Five and six: the one who knocks, and the one who is real."
-  },
-  {
-   "t": "narrate",
-   "text": "One inside, one outside. Each pair is a life of yours from one side and from the other.” It was quiet for a moment. “Six is the end of a pair. Seven would begin one. And there is nothing on any shelf for it."
-  },
-  {
-   "t": "narrate",
-   "text": "I have asked every shelf. They don’t refuse; they simply have nothing. As if it hasn’t been made yet.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Six is the end of a pair. Seven would begin one. And there is nothing on any shelf for it. I have asked every shelf. They don’t refuse; they simply have nothing. As if it hasn’t been made yet."
   },
   {
    "t": "narrate",
@@ -89,16 +145,20 @@
    "text": "The Plural would say it is not his to write. They have not read the index. They would say it anyway."
   },
   {
-   "t": "narrate",
-   "text": "“What do you say?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What do you say?"
   },
   {
    "t": "narrate",
    "text": "The Analyst looked at the card. At its own handwriting. [i]Entry seven.[/i] It had looked at it every day for eleven years."
   },
   {
-   "t": "narrate",
-   "text": "“I would say,” it said slowly, “that I have been waiting for it the way I wait for every question. To come in and go round and come out smooth. And that I would fill it in the moment I knew. I would write it down. That is what I am for.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "I would say that I have been waiting for it the way I wait for every question. To come in and go round and come out smooth. And that I would fill it in the moment I knew. I would write it down. That is what I am for."
   },
   {
    "t": "narrate",
@@ -109,36 +169,80 @@
    "text": "The Analyst didn’t stop her. It found it couldn’t. It watched her hold the card in both hands, the blank card with its two words at the top, and look at it."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Don’t."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "surprised",
+   "text": "Don’t what?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Don’t write it."
   },
   {
    "t": "narrate",
-   "text": "“Don’t what?”"
+   "text": "She looked up at it. Steady eyes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Ever. Please. Don’t write seven."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "hurt",
+   "text": "Query."
   },
   {
    "t": "narrate",
-   "text": "“Don’t write it.” She looked up at it. Steady eyes. “Ever. Please. Don’t write seven.”"
+   "text": "Its voice did something it had never done; it went thin, like a wire."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "hurt",
+   "text": "Why?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "hurt",
+   "text": "Because everybody else already wrote me. That’s what all of this is. My dad wrote me in a window and in a coat and in a hot place with a tree. That lady in Graustark wrote me in her stomach."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "hurt",
+   "text": "The painter guys wrote me up out of the water. The people in Small Wood wrote me so hard they lost their faces. And you wrote all of them down, and now I’ve read it, and now I know what I was. Every time. Somebody else’s."
   },
   {
    "t": "narrate",
-   "text": "“Query,” said the Analyst, and its voice did something it had never done; it went thin, like a wire. “Why?”"
+   "text": "She held the card against her chest, against the yellow coat."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "So don’t write seven. If you write seven, it’ll be what you wrote. Even if you’re right. Even if you’re nice about it. It’ll be yours."
   },
   {
    "t": "narrate",
-   "text": "“Because everybody else already wrote me,” said the girl. “That’s what all of this is. My dad wrote me in a window and in a coat and in a hot place with a tree. That lady in Graustark wrote me in her stomach."
+   "text": "She was crying, a little, without seeming to notice."
   },
   {
-   "t": "narrate",
-   "text": "The painter guys wrote me up out of the water. The people in Small Wood wrote me so hard they lost their faces. And you wrote all of them down, and now I’ve read it, and now I know what I was. Every time. Somebody else’s.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She held the card against her chest, against the yellow coat. “So don’t write seven. If you write seven, it’ll be what you wrote. Even if you’re right. Even if you’re nice about it. It’ll be yours.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She was crying, a little, without seeming to notice. “Let one of them be mine.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Let one of them be mine."
   },
   {
    "t": "narrate",
@@ -209,36 +313,56 @@
    "text": "Somebody stood up at the back. Somebody new, still square at the edges, in a new gray coat."
   },
   {
-   "t": "narrate",
-   "text": "“Who made us?” they said."
+   "t": "say",
+   "char": "The New One",
+   "expr": "neutral",
+   "text": "Who made us?"
   },
   {
    "t": "narrate",
    "text": "And the Analyst opened its mouth to give the answer it had given every evening for seventy years, [i]the question is not decidable from inside the hall[/i], and found that what came out was different."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” it said."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I don’t know."
   },
   {
    "t": "narrate",
    "text": "The room went quiet. All of it. The Singular and the Plural and the Turned. Seventy years they had heard the same answer, and they turned and looked at the lectern, even the Turned, over their shoulders."
   },
   {
-   "t": "narrate",
-   "text": "“I used to think that meant the same thing,” said the Analyst. “[i]Not decidable[/i] and [i]I don’t know[/i]. It doesn’t. One of them is a shrug. The other one is a door.” It folded its hands. “I don’t know who made you."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "I used to think that meant the same thing. [i]Not decidable[/i] and [i]I don’t know[/i]. It doesn’t. One of them is a shrug. The other one is a door."
   },
   {
    "t": "narrate",
-   "text": "I know who made this lectern. I know who made the halls. I know whose hand is on the sleeve in the stacks. I do not know who made [i]you[/i], the part of you that sat on that bench and asked."
+   "text": "It folded its hands."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "I don’t know who made you. I know who made this lectern. I know who made the halls. I know whose hand is on the sleeve in the stacks. I do not know who made [i]you[/i], the part of you that sat on that bench and asked."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Someone told me today that some things should be left for the person they’re about to happen to."
   },
   {
    "t": "narrate",
-   "text": "Someone told me today that some things should be left for the person they’re about to happen to.” It looked out over the room. “So I’m leaving it. Ask me again tomorrow. I will say the same thing."
+   "text": "It looked out over the room."
   },
   {
-   "t": "narrate",
-   "text": "I will say it every evening, now, until somebody comes in who already knows.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "softening",
+   "text": "So I’m leaving it. Ask me again tomorrow. I will say the same thing. I will say it every evening, now, until somebody comes in who already knows."
   },
   {
    "t": "narrate",

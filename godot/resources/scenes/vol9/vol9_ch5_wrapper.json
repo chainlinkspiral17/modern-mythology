@@ -213,8 +213,30 @@
    "text": "By the time the patrol truck noses into the corner the crew has scattered like spilled rice, and Torso has paddled under a fruit stall where Doña Ofelia stands with her feet apart over him like a church."
   },
   {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "cold",
+   "text": "They cleanse the city of color."
+  },
+  {
    "t": "narrate",
-   "text": "“They cleanse the city of color,” she says to nobody, slicing a mango. “Every payday. Like washing a shirt.” She drops a slice down to him without looking. “Eat. You have juice on your face. They’ll think you’re happy.”"
+   "text": "She is slicing a mango."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "cold",
+   "text": "Every payday. Like washing a shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "She drops a slice down to him without looking."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "warm",
+   "text": "Eat. You have juice on your face. They’ll think you’re happy."
   },
   {
    "t": "narrate",
@@ -229,28 +251,64 @@
    "text": "From under her skirts he can see the boots of the policemen going past, slowly, and stopping, and turning, and he can see the polished shoes of the man in the flat shirt walking beside them and pointing, here, there, the way a man points at furniture in a shop."
   },
   {
-   "t": "narrate",
-   "text": "“Who is he,” Torso says, with his mouth full."
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Who is he."
   },
   {
    "t": "narrate",
-   "text": "“Nobody.” She cuts another slice. “That’s his job. Being nobody very carefully.” The knife goes through the mango and into the plank and stays there. “There’s more of them this fortnight. Last payday, one."
+   "text": "His mouth is full."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "serious",
+   "text": "Nobody."
   },
   {
    "t": "narrate",
-   "text": "This payday, I’ve counted four. They don’t buy, they don’t sell, they don’t sweat, and they iron their shirts so you can’t see where they’ve been sitting.” She pulls the knife out."
+   "text": "She cuts another slice."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "serious",
+   "text": "That’s his job. Being nobody very carefully."
   },
   {
    "t": "narrate",
-   "text": "“When a man’s shirt is that flat, mijo, it means somebody else is doing his living for him.”"
+   "text": "The knife goes through the mango and into the plank and stays there."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "serious",
+   "text": "There’s more of them this fortnight. Last payday, one. This payday, I’ve counted four. They don’t buy, they don’t sell, they don’t sweat, and they iron their shirts so you can’t see where they’ve been sitting."
   },
   {
    "t": "narrate",
-   "text": "The boots go away. The polished shoes stand for a long moment in front of Doña Ofelia’s crates, and Torso sees one of them turn a little toward her skirts, toward him,"
+   "text": "She pulls the knife out."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "serious",
+   "text": "When a man’s shirt is that flat, mijo, it means somebody else is doing his living for him."
   },
   {
    "t": "narrate",
-   "text": "as if it can smell mango juice, and then Doña Ofelia says, very loudly, “Two for one, señor, today only, for a healthy city,” and the shoes go away too."
+   "text": "The boots go away. The polished shoes stand for a long moment in front of Doña Ofelia’s crates, and Torso sees one of them turn a little toward her skirts, toward him, as if it can smell mango juice."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "neutral",
+   "text": "Two for one, señor, today only, for a healthy city."
+  },
+  {
+   "t": "narrate",
+   "text": "The shoes go away too."
   },
   {
    "t": "narrate",
@@ -269,16 +327,26 @@
    "text": "He counts change out loud on his fingers even when it is only one coin. He takes the four coins out of Torso’s palm one at a time, wet from his mouth, and dries each on his sleeve without comment, because he is a professional."
   },
   {
-   "t": "narrate",
-   "text": "“Red or green,” he says."
+   "t": "say",
+   "char": "Don Chepe",
+   "expr": "neutral",
+   "text": "Red or green."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Which is better?"
+  },
+  {
+   "t": "say",
+   "char": "Don Chepe",
+   "expr": "neutral",
+   "text": "Neither. Red’s luckier."
   },
   {
    "t": "narrate",
-   "text": "“Which is better?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Neither. Red’s luckier.” He fishes in the jar with two fingers like tongs."
+   "text": "He fishes in the jar with two fingers like tongs."
   },
   {
    "t": "narrate",
@@ -286,7 +354,17 @@
   },
   {
    "t": "narrate",
-   "text": "He holds the lollipop up to the light through the hatch, frowning at it, the way he frowns at a note that might be false. “That one’s been waiting,” he says, to himself, and gives it to Torso anyway."
+   "text": "He holds the lollipop up to the light through the hatch, frowning at it, the way he frowns at a note that might be false."
+  },
+  {
+   "t": "say",
+   "char": "Don Chepe",
+   "expr": "thinking",
+   "text": "That one’s been waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "He gives it to Torso anyway."
   },
   {
    "t": "narrate",
@@ -361,32 +439,50 @@
    "text": "When the crew finds him Lupe holds out her hand for the coins and he gives her fifteen, and then he shows her the wrapper. She reads it. Her face does two things at once, the first wanting to laugh and the second not laughing."
   },
   {
-   "t": "narrate",
-   "text": "“How much do you think somebody would pay for that,” she says."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "thinking",
+   "text": "How much do you think somebody would pay for that."
   },
   {
    "t": "narrate",
    "text": "Torso takes it back out of her fingers. He does it gently, the way you take a coin off the eye of a sleeping drunk, so that she does not notice until it is gone."
   },
   {
-   "t": "narrate",
-   "text": "“It says not transferable,” he says."
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "It says not transferable."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "It says a lot of things."
   },
   {
    "t": "narrate",
-   "text": "“It says a lot of things.” Lupe shifts a twin to her other hip."
+   "text": "Lupe shifts a twin to her other hip. The twin is asleep, with its mouth open, and the other twin is pulling at Lupe’s hair to wake it, and Lupe, without looking, untangles one twin from the other and goes on."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "The saint at the cathedral says [i]I am the way[/i]. Doesn’t mean she gives directions."
   },
   {
    "t": "narrate",
-   "text": "The twin is asleep, with its mouth open, and the other twin is pulling at Lupe’s hair to wake it, and Lupe, without looking, untangles one twin from the other and goes on. “The saint at the cathedral says [i]I am the way[/i]."
+   "text": "She looks at the wrapper in his hand, and then at him, and something in her face that has been eleven years old for a long time goes briefly older."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "Don’t lose it. Whatever it is. If it’s money, it’s the crew’s money. If it’s not money—"
   },
   {
    "t": "narrate",
-   "text": "Doesn’t mean she gives directions.” She looks at the wrapper in his hand, and then at him, and something in her face that has been eleven years old for a long time goes briefly older. “Don’t lose it,” she says. “Whatever it is."
-  },
-  {
-   "t": "narrate",
-   "text": "If it’s money, it’s the crew’s money. If it’s not money,” and she stops, and hitches the twin up again, and does not say what it is if it is not money, and walks off toward the drain with Chispa trotting behind."
+   "text": "She stops, and hitches the twin up again, and does not say what it is if it is not money, and walks off toward the drain with Chispa trotting behind."
   },
   {
    "t": "jump",

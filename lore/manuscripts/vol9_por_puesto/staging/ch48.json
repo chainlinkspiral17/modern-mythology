@@ -1,0 +1,230 @@
+{
+ "Do you now?|No, said Stuttgart. But I’ve started writing it down.": [
+  [
+   "say",
+   "Stuttgart",
+   "No. But I’ve started writing it down.",
+   "neutral"
+  ]
+ ],
+ "He did not take the bag straight away. H|That’s you, he said. In all of them.": [
+  [
+   "say",
+   "Stuttgart",
+   "That’s you. In all of them.",
+   "surprised"
+  ]
+ ],
+ "He knew her before she spoke. He looked |The señora’s girl, he said.": [
+  [
+   "say",
+   "Don Fermín",
+   "The señora’s girl.",
+   "surprised"
+  ]
+ ],
+ "He nodded slowly, the way he had nodded |My mother kept the books for a hardware merchant, he said. T": [
+  [
+   "say",
+   "Stuttgart",
+   "My mother kept the books for a hardware merchant. Thirty years. She used to say a column of figures is a kind of photograph. Of where the money stood still long enough to be counted.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He put the helmet on. His voice came out of it a little muffled, a little further away."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "I never knew what she meant.",
+   "sad"
+  ]
+ ],
+ "Her father came down at one in the morni|Is it going well?": [
+  [
+   "say",
+   "The Professor",
+   "Is it going well?",
+   "warm"
+  ]
+ ],
+ "I was proud of those capitals, he said. |They are beautiful.": [
+  [
+   "say",
+   "Maribel",
+   "They are beautiful.",
+   "softening"
+  ]
+ ],
+ "If you get caught, she said, you’re deli|I’m always delivering arepas, said Stuttgart. That’s the who": [
+  [
+   "say",
+   "Stuttgart",
+   "I’m always delivering arepas. That’s the whole trick.",
+   "happy"
+  ]
+ ],
+ "Is it going well?|It’s going slowly.": [
+  [
+   "say",
+   "Maribel",
+   "It’s going slowly.",
+   "tired"
+  ]
+ ],
+ "It’s going slowly.|That’s the same thing, in that room.": [
+  [
+   "say",
+   "The Professor",
+   "That’s the same thing, in that room.",
+   "warm"
+  ]
+ ],
+ "Maribel put the photograph down beside t|I’m going to, she said. Twenty-two times.": [
+  [
+   "say",
+   "Maribel",
+   "I’m going to. Twenty-two times.",
+   "serious"
+  ]
+ ],
+ "Mark brought the leaves at dusk. He came|Miriam kept the negatives, he said. She said you can see.": [
+  [
+   "say",
+   "Mark",
+   "Miriam kept the negatives. She said you can see.",
+   "serious"
+  ]
+ ],
+ "My mother kept the books for a hardware |Do you now?": [
+  [
+   "say",
+   "Maribel",
+   "Do you now?",
+   "neutral"
+  ]
+ ],
+ "No, said Stuttgart. But I’ve started wri|If you get caught, she said, you’re delivering arepas.": [
+  [
+   "say",
+   "Maribel",
+   "If you get caught, you’re delivering arepas.",
+   "serious"
+  ]
+ ],
+ "She did not cry. She was surprised by th|She held it open for an hour, said Mark. In there. He nodded": [
+  [
+   "say",
+   "Mark",
+   "She held it open for an hour. In there.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He nodded toward the music room."
+  ],
+  [
+   "say",
+   "Mark",
+   "With that sitting on the bench.",
+   "worried"
+  ]
+ ],
+ "She held it open for an hour, said Mark.|Yes.": [
+  [
+   "say",
+   "Maribel",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "She opened the door a crack. He was in h|I was proud of those capitals, he said. Isn’t that terrible?": [
+  [
+   "say",
+   "The Professor",
+   "I was proud of those capitals. Isn’t that terrible? I sat up nights on them. I thought, whatever they’re for, the letters can be beautiful.",
+   "sad"
+  ]
+ ],
+ "She wanted to ask him about the last pag|Drink your coffee, he said, before the room gets it.": [
+  [
+   "say",
+   "The Professor",
+   "Drink your coffee, before the room gets it.",
+   "warm"
+  ]
+ ],
+ "That’s you, he said. In all of them.|That’s the point.": [
+  [
+   "say",
+   "Maribel",
+   "That’s the point.",
+   "neutral"
+  ]
+ ],
+ "The señora’s account is open. He took do|She came in for a box and I didn’t have it, said Don Fermín.": [
+  [
+   "say",
+   "Don Fermín",
+   "She came in for a box and I didn’t have it. I said, next week. She said, put it on the account, I’ll collect.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He wrote a new line under the dash, in red, slowly, with the tip of his tongue showing. *Two boxes, fiber, 8×10. Collected by the daughter.*"
+  ],
+  [
+   "say",
+   "Don Fermín",
+   "Pay me when she does.",
+   "warm"
+  ]
+ ],
+ "The señora’s girl, he said.|Yes.": [
+  [
+   "say",
+   "Maribel",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "They are beautiful.|Yes. He took off his glasses and folded them. That’s what’s ": [
+  [
+   "say",
+   "The Professor",
+   "Yes.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He took off his glasses and folded them."
+  ],
+  [
+   "say",
+   "The Professor",
+   "That’s what’s terrible.",
+   "sad"
+  ]
+ ],
+ "Yes.|The señora’s account is open. He took down a book from a she": [
+  [
+   "say",
+   "Don Fermín",
+   "The señora’s account is open.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He took down a book from a shelf behind the counter, a cheap black ledger with a red spine, and opened it at a page he found without looking, and there was her mother’s name at the top in his shaky capitals, and under it, line after line, years of paper. Fiber-based, glossy, eight by ten. Fiber-based, matte. A box of the Belgian. A box of the Belgian. A box of the Belgian. The last line was dated the March the calendar had stopped in, and had no figure beside it, only a little dash."
+  ]
+ ],
+ "Yes.|Would you have?": [
+  [
+   "say",
+   "Mark",
+   "Would you have?",
+   "neutral"
+  ]
+ ]
+}

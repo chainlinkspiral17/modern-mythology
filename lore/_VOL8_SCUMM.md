@@ -6,8 +6,9 @@ version of their visual novels leaving room for all the features and
 improvements we currently have." Then: "scumm's visual novel look is 256 color
 lucasarts/sierra graphic adventure video game from the 1990s."
 
-Status: **VN text draft 1** (every word of the manuscript is in a scene).
-Nothing here is done; draft 2's targets are at the bottom.
+Status: **VN text draft 2** — every word of the manuscript is in a scene, and
+the speech is the speakers' (2,112 `say` lines, 70 nameplates). Nothing here is
+done; the next drafts' targets are at the bottom.
 
 ## The source (CANON = THE TEXT)
 
@@ -77,6 +78,29 @@ edited ones are left alone and named.
   `lore/manuscripts/vol8_scumm/vn.json`, not in the scenes, so they survive a
   re-ingest.
 
+## Draft 2 — the speech to the speakers (2026-12-23)
+
+Andy: "if a speaker is speaking, give it over to a character, talk out the he
+saids and such." Every paragraph with speech in it (1,707 in this book) was read
+in context by a staging pass (four readers, one per part, on the brief in
+`lore/manuscripts/STAGING_BRIEF.md`) and filed in
+`lore/manuscripts/vol8_scumm/staging/ch<N>.json`: the spoken words go to the
+speaker as `say`; the tags are gone ("he said", "said the boy, delighted" — the
+manner word becomes the `expr`); what a speaker does stays `narrate`, with the
+smallest fix where a dropped tag leaves a fragment ("and laughed" → "He
+laughed"). Each call was checked word for word against its paragraph; the few
+that dropped more than a tag's worth of narration (a manner clause like "in his
+dry, polite voice") were refused and stay prose. Quotes that aren't speech (signs,
+song titles, habitual speech inside a sentence) stay prose: 30 pages.
+
+Nameplates follow the chapter's own narration: Dickens is "Dickens" in Small
+Wood and Htown's last chapters, "The Quiet Man" in Ravensway, "The Man" in
+Htown until he is named; Aria is "The Kid" in the Gaunt Man's chapter and "Aria"
+elsewhere; the Arcadeum's keepers are The Collector, The Analyst and The Dreamer.
+Unnamed people keep the text's words (The Harbormaster, The Sculptor, Her
+Father). For voices, each nameplate is a key (`scene_aliases` in the voice map
+can fold "The Quiet Man" / "The Man" into Dickens's voice — Andy's call).
+
 ## The look (Andy, 2026-12-23)
 
 "256 color lucasarts/sierra graphic adventure video game from the 1990s."
@@ -107,12 +131,18 @@ chart of them running out over two hundred years. Draft 1 has:
    `--check` after), filing the calls in vn.json `"speakers"` (first 60
    characters of the paragraph → name) so a re-ingest keeps them, as chapter
    1's pilot does. Check the 12 `speaker_guess` lines.
-   **RULED (Andy, 2026-12-23): a tag that carries manner stays narration.**
-   Asked whether "“That’s awful,” said the boy, delighted." should be the boy
-   speaking with the delight left to his expression, or kept as narration:
-   "Keep it as narration." So a paragraph becomes `say` only when the words
-   around the speech are a bare tag (or whole sentences after it, kept as
-   narration); every mixed paragraph stays prose, every word kept.
+   **RULED (Andy, 2026-12-23), then RE-RULED the same day.** First, asked
+   whether "“That’s awful,” said the boy, delighted." should be the boy
+   speaking or kept as narration: "Keep it as narration." Then: **"Oh, if a
+   speaker is speaking, give it over to a character, talk out the he saids and
+   such. take out"** — the rule now: every line spoken in a scene is the
+   speaker's `say`; the speech tags go ("he said", "said the boy, delighted" —
+   a manner word becomes the `expr` where one fits); narration that is more
+   than a tag (action beats, what a speaker does) stays as `narrate`, with only
+   the smallest fix where dropping the tag leaves a fragment ("and laughed" →
+   "He laughed"). Quotes that aren't speech (signs, titles, habitual speech
+   inside a sentence) stay prose. The calls are filed in
+   `lore/manuscripts/<vol>/staging/ch<N>.json`.
 2. **Places.** One background per location, not per chapter: the Missing Link
    and the room upstairs, the coast store under the plaster crab, the Theater,
    the glass house on the hill, the pier and seawall, the chapel, Gull Lane,

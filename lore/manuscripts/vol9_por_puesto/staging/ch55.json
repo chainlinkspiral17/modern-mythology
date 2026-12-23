@@ -1,0 +1,194 @@
+{
+ "Because tonight there’s nothing to be sc|The Planchados, said Ramoncito.": [
+  [
+   "say",
+   "Ramoncito",
+   "The Planchados.",
+   "worried"
+  ]
+ ],
+ "He sat in front of it for a while on his|Lupe, he said, without turning round. You were right. We sho": [
+  [
+   "say",
+   "Torso",
+   "Lupe. You were right. We should have sold it.",
+   "sad"
+  ]
+ ],
+ "He thought about that. He looked at the |It’s only tonight, he said.": [
+  [
+   "say",
+   "Torso",
+   "It’s only tonight.",
+   "softening"
+  ]
+ ],
+ "If anybody falls off, said one María.|Everybody stops, said the other.": [
+  [
+   "say",
+   "María",
+   "Everybody stops.",
+   "serious"
+  ]
+ ],
+ "It’s a wrapper. They’d have given us not|That’s why we shouldn’t. Lupe sat up. Torso. This is it. Isn": [
+  [
+   "say",
+   "Lupe",
+   "That’s why we shouldn’t.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Lupe sat up."
+  ],
+  [
+   "say",
+   "Lupe",
+   "Torso. This is it. Isn’t it? This is the place. The skaters said up, under, road. The grandmother said a field. The engineer said Section 14. This is all of them. This is the land of milk and honey. It’s tonight.",
+   "happy"
+  ]
+ ],
+ "It’s only tonight, he said.|So? said Lupe. So is everything.": [
+  [
+   "say",
+   "Lupe",
+   "So? So is everything.",
+   "warm"
+  ]
+ ],
+ "Lupe, he said, without turning round. Yo|No, said Lupe. We shouldn’t.": [
+  [
+   "say",
+   "Lupe",
+   "No. We shouldn’t.",
+   "serious"
+  ]
+ ],
+ "No, said Lupe. We shouldn’t.|It’s a wrapper. They’d have given us nothing.": [
+  [
+   "say",
+   "Torso",
+   "It’s a wrapper. They’d have given us nothing.",
+   "tired"
+  ]
+ ],
+ "Rule five, he said, through the wrapper.|Why? said Yoli.": [
+  [
+   "say",
+   "Yoli",
+   "Why?",
+   "surprised"
+  ]
+ ],
+ "Teo did not ride at all. He stood at the|The Hermit, he shouted, as Torso went past the first lamp po": [
+  [
+   "say",
+   "Teo",
+   "The Hermit.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "As Torso went past the first lamp post."
+  ],
+  [
+   "say",
+   "Teo",
+   "The Wheel of Fortune.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "As Chispa came after, pushing nothing, running for the joy of it."
+  ],
+  [
+   "say",
+   "Teo",
+   "Justice.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "As the twins went by doing their dance."
+  ],
+  [
+   "say",
+   "Teo",
+   "The Hanged Man.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "As Ramoncito went past on his cardboard, spinning, upside down as near as made no difference."
+  ],
+  [
+   "say",
+   "Teo",
+   "Death!",
+   "happy"
+  ],
+  [
+   "narrate",
+   "And the crew shouted back, *Death has the best sweets!* because every child in Por Puesto knows that, the way they know the van that went up the steps."
+  ]
+ ],
+ "That got a laugh. Then the two Marías, w|If anybody falls off, said one María.": [
+  [
+   "say",
+   "María",
+   "If anybody falls off.",
+   "serious"
+  ]
+ ],
+ "The Planchados are down there. Torso poi|That got a laugh. Then the two Marías, who do everything tog": [
+  [
+   "narrate",
+   "That got a laugh. Then the two Marías, who do everything together and decide everything together and had not said a word all day, spoke together."
+  ],
+  [
+   "say",
+   "The Two Marías",
+   "Rule six.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Everybody looked at them."
+  ]
+ ],
+ "The Planchados, said Ramoncito.|The Planchados are down there. Torso pointed with his chin a": [
+  [
+   "say",
+   "Torso",
+   "The Planchados are down there.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Torso pointed with his chin at the city, at the drums."
+  ],
+  [
+   "say",
+   "Torso",
+   "Every one of them. Tomorrow’s the opening. Tonight they’re ironing their shirts.",
+   "happy"
+  ]
+ ],
+ "Torso looked at it for a long time. Then|Rule five, he said, through the wrapper. Tonight nobody has ": [
+  [
+   "say",
+   "Torso",
+   "Rule five. Tonight nobody has to stay awake.",
+   "warm"
+  ]
+ ],
+ "Why? said Yoli.|Because tonight there’s nothing to be scared of. Tonight it’": [
+  [
+   "say",
+   "Torso",
+   "Because tonight there’s nothing to be scared of. Tonight it’s ours.",
+   "happy"
+  ]
+ ]
+}

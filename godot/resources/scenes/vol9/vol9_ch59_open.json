@@ -38,7 +38,13 @@
   },
   {
    "t": "narrate",
-   "text": "Nena, who manages the shop and wants a cut of everything, had let Maribel up there for nothing. “For the walls,” Nena said. “Get the walls in. I want people to see we were on the route.”"
+   "text": "Nena, who manages the shop and wants a cut of everything, had let Maribel up there for nothing."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "For the walls. Get the walls in. I want people to see we were on the route."
   },
   {
    "t": "narrate",
@@ -49,24 +55,42 @@
    "text": "Nena had looked at the camera case and the tripod and the crate of film holders and then at Maribel, for a long moment, the way she looked at a delivery that had come in short."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the professor’s girl.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "thinking",
+   "text": "You’re the professor’s girl."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Your mother used to come in here. Before it was here. When it was Ferreira’s, the hat shop. My aunt had the counter."
   },
   {
    "t": "narrate",
-   "text": "“Yes.”"
+   "text": "Nena wiped her hands on her apron."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "softening",
+   "text": "She bought one hat in ten years, my aunt said, and came up on the roof every carnival until she had a child to hold up. Old Ferreira let her. He said she was the only person in Poblano who ever asked."
   },
   {
    "t": "narrate",
-   "text": "“Your mother used to come in here. Before it was here. When it was Ferreira’s, the hat shop. My aunt had the counter.” Nena wiped her hands on her apron."
+   "text": "She jerked her head at the iron ladder in the corner of the storeroom."
   },
   {
-   "t": "narrate",
-   "text": "“She bought one hat in ten years, my aunt said, and came up on the roof every carnival until she had a child to hold up. Old Ferreira let her. He said she was the only person in Poblano who ever asked.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She jerked her head at the iron ladder in the corner of the storeroom. “Don’t fall off. If you fall off, you were never here.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Don’t fall off. If you fall off, you were never here."
   },
   {
    "t": "narrate",
@@ -157,20 +181,32 @@
    "text": "He unfolded the chair beside the tripod and sat in it and put his hands on his knees."
   },
   {
-   "t": "narrate",
-   "text": "“You’ve opened it,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "You’ve opened it."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "At the first drum."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Your mother did that. For The Unfinished. She’d open it and walk away and come back hours later, and I’d say, what if someone walks off with the camera, and she’d say, then that will be in the picture too."
   },
   {
    "t": "narrate",
-   "text": "“At the first drum.”"
+   "text": "He laughed a little."
   },
   {
-   "t": "narrate",
-   "text": "“Your mother did that. For The Unfinished. She’d open it and walk away and come back hours later, and I’d say, what if someone walks off with the camera, and she’d say, then that will be in the picture too.” He laughed a little."
-  },
-  {
-   "t": "narrate",
-   "text": "“Nobody ever walked off with the camera.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Nobody ever walked off with the camera."
   },
   {
    "t": "narrate",
@@ -190,17 +226,21 @@
   },
   {
    "t": "say",
-   "char": "Her Father",
-   "expr": "neutral",
+   "char": "The Professor",
+   "expr": "thinking",
    "text": "They’ll be in it. The birds. If anyone holds one still."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody holds anything still at a parade.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Nobody holds anything still at a parade."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said. “That’s why I stopped coming.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "No. That’s why I stopped coming."
   },
   {
    "t": "jump",

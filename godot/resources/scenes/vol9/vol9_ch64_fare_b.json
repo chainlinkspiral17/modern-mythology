@@ -71,37 +71,47 @@
    "text": "Chispa watched him do it. She did not say anything. She pressed her thumb on the strap, once, over the place where the pills were, as if sealing a letter."
   },
   {
-   "t": "narrate",
-   "text": "“Lupe,” he said. “Was there a note?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "thinking",
+   "text": "Lupe. Was there a note?"
   },
   {
    "t": "narrate",
    "text": "Lupe was holding a twin. She did not ask what he meant."
   },
   {
-   "t": "narrate",
-   "text": "“I made it up,” she said."
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "I made it up."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "softening",
+   "text": "I know."
   },
   {
-   "t": "narrate",
-   "text": "“Do you want me to stop?”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "Do you want me to stop?"
   },
   {
    "t": "narrate",
    "text": "He thought about it. He looked at the eighteen names."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "softening",
+   "text": "No."
   },
   {
    "t": "say",
    "char": "Lupe",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "It said FAST. It still says it."
   },
   {
@@ -123,8 +133,10 @@
    "text": "It stopped at the foot of the on-ramp. La Colectora leaned out of the door with one hand on the rail."
   },
   {
-   "t": "narrate",
-   "text": "“La Costilla,” she sang. “Terminal Cielo. Seven seats.”"
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "La Costilla. Terminal Cielo. Seven seats."
   },
   {
    "t": "narrate",
@@ -135,18 +147,26 @@
    "text": "And on top, in a twist of newspaper, a slice of mango, cut the way she has cut it for him every payday since he was small enough to fit under her stall."
   },
   {
-   "t": "narrate",
-   "text": "“Eat,” she said. “You’ll have juice on your face. They’ll think you’re happy.”"
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "warm",
+   "text": "Eat. You’ll have juice on your face. They’ll think you’re happy."
   },
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "I am."
   },
   {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "warm",
+   "text": "Then they’ll be right for once."
+  },
+  {
    "t": "narrate",
-   "text": "“Then they’ll be right for once,” said Ofelia, and put her hand the size of a skillet on top of his head, and kept it there a moment, and took it away."
+   "text": "She put her hand the size of a skillet on top of his head, and kept it there a moment, and took it away."
   },
   {
    "t": "narrate",
@@ -181,8 +201,10 @@
    "text": "He held up the wrapper."
   },
   {
-   "t": "narrate",
-   "text": "“Is this enough?” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "worried",
+   "text": "Is this enough?"
   },
   {
    "t": "narrate",
@@ -193,8 +215,20 @@
    "text": "Then she took a stapler out of her pouch and leaned into the van and stapled it to the sun visor, above Don Ezequiel’s head, next to the picture of the Virgin, above the saints and the lottery nun’s ticket, which still lay blank on the dashboard where Sor Lotería had left it."
   },
   {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "warm",
+   "text": "That’s a season ticket. Good for any route, any day, any time. Whoever’s holding it rides free."
+  },
+  {
    "t": "narrate",
-   "text": "“That’s a season ticket,” she said. “Good for any route, any day, any time. Whoever’s holding it rides free.” She looked past him at the crew. “That means all of you. Whenever you want. You just come to the stand and tell them Torso’s paid.”"
+   "text": "She looked past him at the crew."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "warm",
+   "text": "That means all of you. Whenever you want. You just come to the stand and tell them Torso’s paid."
   },
   {
    "t": "narrate",

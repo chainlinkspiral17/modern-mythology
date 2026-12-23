@@ -24,6 +24,74 @@
   },
   {
    "t": "narrate",
+   "text": "Arthur played it for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Not every night. He tried not to."
+  },
+  {
+   "t": "narrate",
+   "text": "He told himself every time that it was the last time, and every time, at three in the morning, in the moldering garage apartment, and later at the front desk of the Driftwood Motel on the graveyard shift with the vacancy sign buzzing,"
+  },
+  {
+   "t": "narrate",
+   "text": "he took the stick out of its waxed paper sleeve and slid it into the gray box and put the band on, and chose CONTINUE from the menu, and he was standing at the end of the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "It was slow. Dean had told him the truth. An hour out here was a season in there. A night was a year, nearly."
+  },
+  {
+   "t": "narrate",
+   "text": "He would come out of it at five in the morning with his eyes burning and Barnaby asleep on his foot and the strip for that day not drawn, and sit there with his hands shaking,"
+  },
+  {
+   "t": "narrate",
+   "text": "having lived a year on the end of a pier in a town that wasn’t his, and then he would draw the strip in forty minutes, and it would be the best one he had done that month, and he would hate it."
+  },
+  {
+   "t": "narrate",
+   "text": "And while he was out, he was still there."
+  },
+  {
+   "t": "narrate",
+   "text": "That took him a long time to understand. When he quit to the menu and took the band off, he didn’t vanish from the pier. The town told him so, when he came back. [i]You stood at the rail all winter,[/i] they said. [i]You didn’t move.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The gulls sat on your shoulders.[/i] He was a shape the town kept for him while he was gone, the way Doll Pruitt’s great-granddaughter kept a room."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood at the rail in his overcoat and looked at the fog, and the fog came and went, and the children dared each other to touch his sleeve, and when he came back,"
+  },
+  {
+   "t": "narrate",
+   "text": "from three in the morning in Oregon, it was like waking up standing, with salt in his collar and a stiffness in his knees that took him a day to walk off, a day that was an hour of his life."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man stopped being there in the sixtieth year."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur came in on a night in 2009, out of a bad week, the week the framing shop cut his hours and his father’s first test came back wrong, and the shed was empty. The cat was there, on the chest."
+  },
+  {
+   "t": "narrate",
+   "text": "The wood was there, every piece, banked around it. The strip was on the wall on its nail. The old man’s coat was hanging on the back of the door, as if he had just stepped out of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur walked the whole length of the pier and the whole length of the beach and asked at the Missing Link and the coast store under the crab and the bookstore, and nobody could remember when they had last seen him."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at Arthur when he asked, puzzled, and polite, and said, [i]but you’re right here.[/i]"
+  },
+  {
+   "t": "narrate",
    "text": "They thought he was the same man. That was the thing. They had never been able to tell them apart. A tall thin man in a long coat at the end of the pier, holding a stick. The town had a shape for that. It didn’t much care who filled it."
   },
   {
@@ -99,16 +167,20 @@
    "text": "She found him at the rail with a stick of wood in his hands, the ugliest she had ever seen, a splintered length of two-by-four with a strip of tar paper stapled to it. She stood beside him a while. He didn’t look at her."
   },
   {
-   "t": "narrate",
-   "text": "“There’s a piece of the marionberry pie in there,” she said. “It’s my grandmother’s. I never gave anybody the recipe. I’m giving it to you. It’s on a card under the pie.”"
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "neutral",
+   "text": "There’s a piece of the marionberry pie in there. It’s my grandmother’s. I never gave anybody the recipe. I’m giving it to you. It’s on a card under the pie."
   },
   {
    "t": "narrate",
    "text": "He said thank you. He had very good manners. Everybody in Small Wood said so."
   },
   {
-   "t": "narrate",
-   "text": "“Do you know who I am?” she said."
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "neutral",
+   "text": "Do you know who I am?"
   },
   {
    "t": "narrate",
@@ -129,8 +201,10 @@
    "text": "She started to cry."
   },
   {
-   "t": "narrate",
-   "text": "“Jay,” she said."
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "sad",
+   "text": "Jay."
   },
   {
    "t": "narrate",
@@ -155,7 +229,7 @@
   {
    "t": "say",
    "char": "Kelly Lund",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "That was you. Jay. That was your name. It was you."
   },
   {
@@ -163,8 +237,10 @@
    "text": "Arthur turned the two-by-four over in his hands."
   },
   {
-   "t": "narrate",
-   "text": "“It’s a good name,” he said at last. “I can tell. It’s plain.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "softening",
+   "text": "It’s a good name. I can tell. It’s plain."
   },
   {
    "t": "narrate",

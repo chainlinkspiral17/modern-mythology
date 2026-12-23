@@ -159,24 +159,38 @@
    "text": "Delia was on the floor of the front room with her math homework spread around her and the television going."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s Es?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Where’s Es?"
   },
   {
    "t": "narrate",
-   "text": "Ruth didn’t look up. “Work.”"
+   "text": "Ruth didn’t look up."
   },
   {
-   "t": "narrate",
-   "text": "“In this?”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Work."
   },
   {
-   "t": "narrate",
-   "text": "“She went at two. Before it started.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "surprised",
+   "text": "In this?"
   },
   {
-   "t": "narrate",
-   "text": "“Somebody drive her?”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "She went at two. Before it started."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "worried",
+   "text": "Somebody drive her?"
   },
   {
    "t": "narrate",
@@ -241,16 +255,26 @@
    "text": "He got out and walked across the lot with the sack. By the time he got to the gate the young man was gone."
   },
   {
-   "t": "narrate",
-   "text": "“Who was that?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Who was that?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Who?"
   },
   {
    "t": "narrate",
-   "text": "“Who?” Esther took the sack."
+   "text": "Esther took the sack."
   },
   {
-   "t": "narrate",
-   "text": "“The boy. On the curb.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "The boy. On the curb."
   },
   {
    "t": "say",
@@ -259,16 +283,20 @@
    "text": "Nobody. Some guy. He was asking for directions."
   },
   {
-   "t": "narrate",
-   "text": "“To where?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "To where?"
   },
   {
    "t": "narrate",
    "text": "She looked at him. That look of hers. The wrong question in the wrong language."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know, Daddy,” she said. “Somewhere else.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I don’t know, Daddy. Somewhere else."
   },
   {
    "t": "narrate",
@@ -405,16 +433,24 @@
   {
    "t": "say",
    "char": "Ray",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "Where’s my daughter?"
   },
   {
    "t": "narrate",
-   "text": "The man looked at him for a long time. Then he said, “Home. She’s home. She got home an hour ago. She’s asleep.”"
+   "text": "The man looked at him for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“How would you know that?”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "Home. She’s home. She got home an hour ago. She’s asleep."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "cold",
+   "text": "How would you know that?"
   },
   {
    "t": "narrate",
@@ -439,32 +475,64 @@
    "text": "How old are you?"
   },
   {
-   "t": "narrate",
-   "text": "“Older than I look,” the man said. “Younger than you.” He rubbed his face with both hands. “I’m sorry. I know how this looks.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "Older than I look. Younger than you."
   },
   {
    "t": "narrate",
-   "text": "“How does it look?”"
+   "text": "He rubbed his face with both hands."
   },
   {
-   "t": "narrate",
-   "text": "“Like I’m some guy hanging around your kid.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "I’m sorry. I know how this looks."
   },
   {
-   "t": "narrate",
-   "text": "“Aren’t you?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "cold",
+   "text": "How does it look?"
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Like I’m some guy hanging around your kid."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "cold",
+   "text": "Aren’t you?"
   },
   {
    "t": "narrate",
    "text": "The man laughed. It wasn’t a good laugh. It was the laugh of somebody who hasn’t slept in a long time either."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said. “I guess I am.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "Yeah. I guess I am."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "angry",
+   "text": "I’ve seen you three summers. At the pool. Here. Now. Three summers. You haven’t changed your shirt."
   },
   {
    "t": "narrate",
-   "text": "“I’ve seen you three summers,” Ray said. “At the pool. Here. Now. Three summers. You haven’t changed your shirt.” His voice did something he didn’t expect. “You haven’t changed your face. You haven’t got one day older. What is that? What are you?”"
+   "text": "His voice did something he didn’t expect."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "worried",
+   "text": "You haven’t changed your face. You haven’t got one day older. What is that? What are you?"
   },
   {
    "t": "narrate",
@@ -473,36 +541,46 @@
   {
    "t": "say",
    "char": "The Man",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I’m not going to hurt her."
   },
   {
-   "t": "narrate",
-   "text": "“That’s not what I asked.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "cold",
+   "text": "That’s not what I asked."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "I know. I’m sorry. It’s the only answer I’ve got that’s true."
   },
   {
    "t": "narrate",
-   "text": "“I know. I’m sorry. It’s the only answer I’ve got that’s true.” He looked away, up, at the stars. “I didn’t think it would be like this. I thought I’d come and she’d see me and she’d know. That’s stupid. I know that’s stupid."
+   "text": "He looked away, up, at the stars."
   },
   {
-   "t": "narrate",
-   "text": "I made it so she’d grow up and she’s growing up and she doesn’t know anything. Why would she. Why would she know anything.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "I didn’t think it would be like this. I thought I’d come and she’d see me and she’d know. That’s stupid. I know that’s stupid. I made it so she’d grow up and she’s growing up and she doesn’t know anything. Why would she. Why would she know anything."
   },
   {
-   "t": "narrate",
-   "text": "“Made what?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Made what?"
   },
   {
    "t": "narrate",
    "text": "The man didn’t answer. He sat on the bench in the headlights and looked up at the sky."
   },
   {
-   "t": "narrate",
-   "text": "“I turned it,” he said, after a while, very quietly. “The storm. It was going to come in over Freeport and go right over this street. Right over your house. I turned it a little. I couldn’t stop it. I’m not."
-  },
-  {
-   "t": "narrate",
-   "text": "I can’t do much anymore, I’m so tired. But I turned it a little. So the tree would stay up.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "I turned it. The storm. It was going to come in over Freeport and go right over this street. Right over your house. I turned it a little. I couldn’t stop it. I’m not. I can’t do much anymore, I’m so tired. But I turned it a little. So the tree would stay up."
   },
   {
    "t": "narrate",
@@ -527,7 +605,7 @@
   {
    "t": "say",
    "char": "Ray",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "Stay away from her."
   },
   {
@@ -537,7 +615,7 @@
   {
    "t": "say",
    "char": "The Man",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "I can’t. I’m sorry. That’s the one thing I can’t."
   },
   {
@@ -573,28 +651,36 @@
    "text": "Esther came out on the porch in a T-shirt, barefoot, with her hair down, which she never wore down."
   },
   {
-   "t": "narrate",
-   "text": "“Daddy?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Daddy?"
   },
   {
    "t": "narrate",
    "text": "He didn’t turn around. He stood with his hand on the trunk."
   },
   {
-   "t": "narrate",
-   "text": "“You were out late,” he said."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "You were out late."
   },
   {
-   "t": "narrate",
-   "text": "“I was at Krystal’s. Her mom has a generator.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I was at Krystal’s. Her mom has a generator."
   },
   {
    "t": "narrate",
    "text": "He nodded. He knew it was a lie. He knew, the way he knew where a leak was before he found it with the soap, by the sound the system made. He didn’t say anything. He took his hand off the tree."
   },
   {
-   "t": "narrate",
-   "text": "“You want to come with me today?” he said. “I’ve got eleven houses. I could use somebody to hold the light.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "You want to come with me today? I’ve got eleven houses. I could use somebody to hold the light."
   },
   {
    "t": "narrate",
@@ -619,34 +705,6 @@
   {
    "t": "narrate",
    "text": "by the third day, was hooking them up herself, the blue to the low side and the red to the high, and reading the pressures out to him before he asked."
-  },
-  {
-   "t": "narrate",
-   "text": "“Sixty-eight on the low,” she’d say, kneeling by the condenser in somebody’s backyard with the sweat running into her eyes. “Two-twenty on the high. That’s low, right? It’s undercharged?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Could be undercharged. Could be the metering device. What’s the line feel like?”"
-  },
-  {
-   "t": "narrate",
-   "text": "She’d put her hand on the suction line, the fat one, the way he’d showed her. “Cold. Not cold enough. Sweating, but not a lot.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“So?”"
-  },
-  {
-   "t": "say",
-   "char": "Esther",
-   "expr": "neutral",
-   "text": "So it’s undercharged. There’s a leak."
-  },
-  {
-   "t": "say",
-   "char": "Doll",
-   "expr": "neutral",
-   "text": "Where?"
   },
   {
    "t": "jump",

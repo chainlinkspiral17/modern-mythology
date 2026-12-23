@@ -23,26 +23,127 @@
    "pos": "right"
   },
   {
+   "t": "narrate",
+   "text": "Ines sat down on the steps of number two."
+  },
+  {
    "t": "say",
-   "char": "Emil",
-   "expr": "neutral",
-   "text": "Then who’ll do the work?",
-   "speaker_guess": "turn"
+   "char": "Ines",
+   "expr": "thinking",
+   "text": "Okay."
   },
   {
    "t": "narrate",
-   "text": "“The dead are doing it.”"
+   "text": "She said it to nobody, the way Dean used to."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "thinking",
+   "text": "Okay."
+  },
+  {
+   "t": "narrate",
+   "text": "It took her six years of theirs. A year and a half of her own."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned iron."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned it in the outside world at night before she went in, reading on her phone in bed, foundry manuals and old union oral histories and a dissertation on a Pennsylvania mill town that a graduate student had put online in 2009 and that nobody had cited since."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what a cupola was and what a tuyere was and why you skimmed and what the color of the pour told you about the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what it smelled like, from the oral histories: like a struck match, like blood, like a burned pan, like a church after the candles go out. She learned the men’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "And then she went in and stood in the casting house with the notebook and watched the dead men’s hands, the same motions, exactly the same, and wrote down what she saw."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Write what you see,[/i] Katarin had told her, on the third night, as if it were the only instruction there had ever been."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote the inside of the work. Not in the engine’s script; that came later."
+  },
+  {
+   "t": "narrate",
+   "text": "First in English, in her own hand, a description of a pour, a long one, twenty pages of the notebook, everything she had learned outside and everything the dead showed her inside,"
+  },
+  {
+   "t": "narrate",
+   "text": "what the heat did and what the men did and the sound and the color and the smell, as if she were writing it for someone who had never seen it and never would."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote it the way you would write a letter to a person you loved, explaining something you were afraid they’d never understand. And then she translated it, line by line, into the script the engine read."
+  },
+  {
+   "t": "narrate",
+   "text": "That part took the longest."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil worked beside her. He couldn’t read the script. He couldn’t see what she saw when she looked at the notebook."
+  },
+  {
+   "t": "narrate",
+   "text": "But he could carry, and he could lift, and he could tell her when the dead men’s hands did something she’d missed, and on the nights she was out,"
+  },
+  {
+   "t": "narrate",
+   "text": "sleeping in the narrow room on Cinder Row that Katarin had found for her, the room where a widow had lived, he stood in the casting house with the brass lamp and watched the dead, and in the morning he told her."
+  },
+  {
+   "t": "narrate",
+   "text": "The ore came on the rail line. She wrote it in and it came, the way the stone had come for the church, a string of cars rolling down the grade from the north with no engine, stacked with red rock. The coke came after."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men of Ravensway stood on the line in the road at six o’clock and watched the cars come into the yard and stop, and didn’t move, and at seven they walked home."
   },
   {
    "t": "say",
    "char": "Emil",
-   "expr": "neutral",
-   "text": "The dead can’t lift anything. You’ve seen. Their hands go through."
+   "expr": "worried",
+   "text": "They won’t come in. They’ve never come in. My grandfather opened it and stood there all night and they wouldn’t."
   },
   {
    "t": "say",
    "char": "Ines",
    "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "worried",
+   "text": "Then who’ll do the work?"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "The dead are doing it."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "worried",
+   "text": "The dead can’t lift anything. You’ve seen. Their hands go through."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "thinking",
    "text": "I know. That’s the last part. I’m still writing the last part."
   },
   {
@@ -102,8 +203,10 @@
    "text": "She looked at the men."
   },
   {
-   "t": "narrate",
-   "text": "“Come in,” she said."
+   "t": "say",
+   "char": "Ines",
+   "expr": "serious",
+   "text": "Come in."
   },
   {
    "t": "narrate",
@@ -198,8 +301,10 @@
    "text": "She held the lamp up to the dial on number two, though she didn’t need to, though the whole shed was bright as noon now, and the needle had lifted off its pin and was climbing, and she read it out loud in her low voice with the sag in it."
   },
   {
-   "t": "narrate",
-   "text": "“Six hundred,” she said. “Seven hundred. Eight.”"
+   "t": "say",
+   "char": "Katarin",
+   "expr": "happy",
+   "text": "Six hundred. Seven hundred. Eight."
   },
   {
    "t": "narrate",
@@ -240,7 +345,7 @@
   {
    "t": "say",
    "char": "Ines",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Pour."
   },
   {
@@ -324,20 +429,30 @@
    "text": "Ines went in. She didn’t knock. Nobody in Ravensway knocked."
   },
   {
-   "t": "narrate",
-   "text": "“Why didn’t he go?” she said."
+   "t": "say",
+   "char": "Ines",
+   "expr": "surprised",
+   "text": "Why didn’t he go?"
   },
   {
    "t": "narrate",
    "text": "Katarin looked up at her. She had stopped crying. She looked very old and very tired and very calm."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” she said. “He came in an hour ago. He sat down. Mama went. I saw her go, she went with the others, she went in the river. She didn’t look back. He came home.” She looked across the table at her father."
+   "t": "say",
+   "char": "Katarin",
+   "expr": "tired",
+   "text": "I don’t know. He came in an hour ago. He sat down. Mama went. I saw her go, she went with the others, she went in the river. She didn’t look back. He came home."
   },
   {
    "t": "narrate",
-   "text": "“He was the first. Maybe he wants to be the last.”"
+   "text": "She looked across the table at her father."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "softening",
+   "text": "He was the first. Maybe he wants to be the last."
   },
   {
    "t": "narrate",
@@ -410,7 +525,7 @@
   {
    "t": "say",
    "char": "Ines",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "She was seven. I was twelve. It was a spring when the river came up. The Taunton. We weren’t supposed to go near it. We went to see. She went too close. That’s all. That’s the whole story. It doesn’t take long."
   },
   {
@@ -420,30 +535,40 @@
   {
    "t": "say",
    "char": "Ines",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "I keep thinking about the woman with the lamp. Marta. Your mother told me. I keep thinking about her going in there every night for nineteen years. And her lamp still going. I could stop it, you know. I found it in the notebook."
   },
   {
    "t": "say",
    "char": "Ines",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "It’s three lines. I could stop it in a minute."
   },
   {
-   "t": "narrate",
-   "text": "“Will you?”"
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "Will you?"
   },
   {
    "t": "narrate",
    "text": "Ines looked at the dark ceiling."
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said. “My mother still sets a place. Did I tell you that? Every Easter. In Fall River. A plate, a glass. Twenty-six years.” She laughed, and it hurt. “I used to think it was the saddest thing in the world."
+   "t": "say",
+   "char": "Ines",
+   "expr": "sad",
+   "text": "No. My mother still sets a place. Did I tell you that? Every Easter. In Fall River. A plate, a glass. Twenty-six years."
   },
   {
    "t": "narrate",
-   "text": "Now I’m in here. Now I think it’s just what people do.”"
+   "text": "She laughed, and it hurt."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "softening",
+   "text": "I used to think it was the saddest thing in the world. Now I’m in here. Now I think it’s just what people do."
   },
   {
    "t": "narrate",
@@ -510,8 +635,10 @@
    "text": "She picked up the phone. It was the pharmacy. A refill. They needed to confirm her number."
   },
   {
-   "t": "narrate",
-   "text": "“Can you give me the number on the account?” said the voice."
+   "t": "say",
+   "char": "The Voice",
+   "expr": "neutral",
+   "text": "Can you give me the number on the account?"
   },
   {
    "t": "narrate",
@@ -522,40 +649,28 @@
    "text": "She sat in the dark with the phone to her ear and the rain on the window and she reached for it, her own number, the one she’d had since she was nineteen, and found the shelf."
   },
   {
-   "t": "narrate",
-   "text": "“Ma’am?”"
+   "t": "say",
+   "char": "The Voice",
+   "expr": "neutral",
+   "text": "Ma’am?"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "tired",
+   "text": "I’m sorry. Give me a second."
   },
   {
    "t": "narrate",
-   "text": "“I’m sorry,” she said. “Give me a second.” Her voice was an old woman’s voice. She heard it. She cleared her throat."
+   "text": "Her voice was an old woman’s voice. She heard it. She cleared her throat."
   },
   {
    "t": "narrate",
    "text": "She looked at the dark window, at her own reflection in it, a woman of forty-three with a face that had been seventy-five five minutes ago and a husband in the ground behind a water tower in a town that ran on the end of a gray stick in a drawer."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry,” she said again. “I’ve been away. I’ve been away a long time.”"
-  },
-  {
-   "t": "narrate",
-   "text": "The folded pages were not in her coat. She had known they wouldn’t be."
-  },
-  {
-   "t": "narrate",
-   "text": "She sat for a long time with the phone in her lap after the pharmacy hung up, and then she got up and found a pen, and sat at the kitchen table, and began, from memory, in English, in her own hand, to write them out again. A pour."
-  },
-  {
-   "t": "narrate",
-   "text": "A river that comes up in the spring. A girl who goes too close. A woman with a lamp who looks for her every night and will not stop."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t know yet that it would take her nine years, or that it would have a number on the end of it and a credit line with Dean’s name in it, small, after hers. She only knew that it was the inside of something, and that somebody had to write it down."
-  },
-  {
    "t": "jump",
-   "scene": "vol8_ch18_last_ghost"
+   "scene": "vol8_ch17_pour_c"
   }
  ]
 }

@@ -63,7 +63,7 @@
   {
    "t": "say",
    "char": "Marta",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "No."
   },
   {
@@ -71,12 +71,16 @@
    "text": "He looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said again, louder. “You fell off a ladder. You were stupid and you fell off a ladder, I told you not to go up there in the wet and you went, and you fell off, and you’re dead, and I’m not doing it."
+   "t": "say",
+   "char": "Marta",
+   "expr": "angry",
+   "text": "No. You fell off a ladder. You were stupid and you fell off a ladder, I told you not to go up there in the wet and you went, and you fell off, and you’re dead, and I’m not doing it. I’m not putting out a plate for a dead man."
   },
   {
-   "t": "narrate",
-   "text": "I’m not putting out a plate for a dead man. Go back. Go back to the ground. Go back to the shift. Get out of my kitchen.”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "angry",
+   "text": "Go back. Go back to the ground. Go back to the shift. Get out of my kitchen."
   },
   {
    "t": "narrate",
@@ -119,8 +123,10 @@
    "text": "She banged it on the table in front of him. She banged down the cup and the fork. She sawed at the bread with the knife like it had insulted her, and threw a slice on the plate, and poured tea into the cup until it ran over into the saucer and onto the wood."
   },
   {
-   "t": "narrate",
-   "text": "“There,” she said. “There. Happy?”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "angry",
+   "text": "There. There. Happy?"
   },
   {
    "t": "narrate",
@@ -155,8 +161,10 @@
    "text": "She sat on the edge of the bed one night with her hands on her belly and Andras lying beside her with his boots on and his eyes closed, not breathing, a year dead, and she said it out loud to the dark, because there was nobody else to say it to."
   },
   {
-   "t": "narrate",
-   "text": "“I haven’t,” she said. “With anybody. I haven’t.”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "I haven’t. With anybody. I haven’t."
   },
   {
    "t": "narrate",
@@ -181,12 +189,22 @@
   {
    "t": "say",
    "char": "Marta",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "Get off me."
   },
   {
    "t": "narrate",
-   "text": "Mrs. Cerny took her fingers away. “It’s her,” she said, and went back across the row."
+   "text": "Mrs. Cerny took her fingers away."
+  },
+  {
+   "t": "say",
+   "char": "Mrs. Cerny",
+   "expr": "serious",
+   "text": "It’s her."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back across the row."
   },
   {
    "t": "narrate",
@@ -277,49 +295,69 @@
    "text": "And Ilse asked all of it, in her small high voice that was not a Ravensway voice either, she’d got her mother’s throat, it went through walls."
   },
   {
-   "t": "narrate",
-   "text": "“Why does Papa sit there?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Because he’s dead.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Why doesn’t he eat?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Because he’s dead.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Why doesn’t he stay in the ground?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Who made the ground?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Who made the river? Who made the whistle? Why do the men stand at the gate? Why don’t they go in? Why does Papa go in? Why does the lady with the lamp go round the side instead? Why are there birds on the chimneys?"
-  },
-  {
-   "t": "narrate",
-   "text": "Who counts them? Why does he count them? What happens if he stops?”"
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Why does Papa sit there?"
   },
   {
    "t": "say",
    "char": "Marta",
    "expr": "neutral",
+   "text": "Because he’s dead."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Why doesn’t he eat?"
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "Because he’s dead."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Why doesn’t he stay in the ground?"
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Who made the ground?"
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Who made the river? Who made the whistle? Why do the men stand at the gate? Why don’t they go in? Why does Papa go in? Why does the lady with the lamp go round the side instead? Why are there birds on the chimneys?"
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Who counts them? Why does he count them? What happens if he stops?"
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "tired",
    "text": "I don’t know. I don’t know. I don’t know."
   },
   {
@@ -331,24 +369,36 @@
    "text": "She said [i]I don’t know[/i] until her throat was raw, and Ilse would look up at her with her brown eyes, Marta’s eyes, and nod, very seriously, as if [i]I don’t know[/i] were a real answer and she was filing it away."
   },
   {
-   "t": "narrate",
-   "text": "“Somebody knows,” Ilse said once. She was four, and looked seven."
+   "t": "say",
+   "char": "Ilse",
+   "expr": "serious",
+   "text": "Somebody knows."
   },
   {
    "t": "narrate",
-   "text": "“Maybe.”"
+   "text": "She was four, and looked seven."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "Maybe."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "serious",
+   "text": "Somebody made it. It doesn’t just come out of the ground."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "happy",
+   "text": "Lots of things come out of the ground here."
   },
   {
    "t": "narrate",
-   "text": "“Somebody made it. It doesn’t just come out of the ground.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Lots of things come out of the ground here,” Marta said, and Ilse laughed, a big laugh, a laugh you could hear at the end of the row, and Marta laughed with her,"
-  },
-  {
-   "t": "narrate",
-   "text": "and across the table Andras turned his head on his wrong neck and looked at the girl, and her eyes went gray, and then he did a thing he had never done in six years at that table."
+   "text": "Ilse laughed, a big laugh, a laugh you could hear at the end of the row, and Marta laughed with her, and across the table Andras turned his head on his wrong neck and looked at the girl, and her eyes went gray, and then he did a thing he had never done in six years at that table."
   },
   {
    "t": "narrate",
@@ -393,21 +443,45 @@
   {
    "t": "say",
    "char": "Marta",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "She can’t come. Whatever you want. She can’t."
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t want anything,” Crane said. His voice was a whisper. “I’ve waited sixty-two years. I wanted to look at her.” His long face was wet. “She has a face. Look. She has her own face.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Of course she has a face. Everyone has a face.”"
   },
   {
    "t": "say",
    "char": "Crane",
+   "expr": "softening",
+   "text": "I don’t want anything."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice was a whisper."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "softening",
+   "text": "I’ve waited sixty-two years. I wanted to look at her."
+  },
+  {
+   "t": "narrate",
+   "text": "His long face was wet."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "softening",
+   "text": "She has a face. Look. She has her own face."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
    "expr": "neutral",
+   "text": "Of course she has a face. Everyone has a face."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "serious",
    "text": "No. Not everyone. Not here."
   },
   {
@@ -419,12 +493,20 @@
    "text": "They were small. A child’s shoes, for a child of about six, of black leather gone soft with age and very carefully kept, with a strap across each and a button, and the soles were hardly marked. He held them out to Marta in both his hands."
   },
   {
-   "t": "narrate",
-   "text": "“Benedek’s brother made them,” Crane said. “The cobbler. In the twenty-fifth year. The week the doors were hung. He made them for her. For the girl. So that when she came she’d have something."
+   "t": "say",
+   "char": "Crane",
+   "expr": "warm",
+   "text": "Benedek’s brother made them. The cobbler. In the twenty-fifth year. The week the doors were hung. He made them for her. For the girl. So that when she came she’d have something. They’ve been on the altar under a cloth for thirty-seven years."
   },
   {
    "t": "narrate",
-   "text": "They’ve been on the altar under a cloth for thirty-seven years.” He was still holding them out. “She’ll need them. Soon. She’s growing.”"
+   "text": "He was still holding them out."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "warm",
+   "text": "She’ll need them. Soon. She’s growing."
   },
   {
    "t": "narrate",
@@ -471,20 +553,28 @@
    "text": "Marta would wake at three with the cold coming in from the open door and run out into Cinder Row in her stockings, screaming the girl’s name, and every time Ilse would be walking back down the row toward her out of the dark, calm, with her hands in her pockets."
   },
   {
-   "t": "narrate",
-   "text": "“Where were you?”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "Where were you?"
   },
   {
-   "t": "narrate",
-   "text": "“Visiting.”"
+   "t": "say",
+   "char": "Ilse",
+   "expr": "neutral",
+   "text": "Visiting."
   },
   {
-   "t": "narrate",
-   "text": "“Who?”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "Who?"
   },
   {
-   "t": "narrate",
-   "text": "“A friend.”"
+   "t": "say",
+   "char": "Ilse",
+   "expr": "neutral",
+   "text": "A friend."
   },
   {
    "t": "narrate",
@@ -535,16 +625,30 @@
    "text": "Marta crept closer through the dark. She could hear her."
   },
   {
-   "t": "narrate",
-   "text": "“...and she’s got a bicycle,” Ilse was saying, “and she rides it round and round under the tree. There’s only one tree. It’s very flat and it’s very hot. Hotter than anything."
+   "t": "say",
+   "char": "Ilse",
+   "expr": "happy",
+   "text": "...and she’s got a bicycle, and she rides it round and round under the tree. There’s only one tree. It’s very flat and it’s very hot. Hotter than anything. And there’s a lady, and the lady rides it too, sometimes, with her hair up. And there’s a fan."
   },
   {
    "t": "narrate",
-   "text": "And there’s a lady, and the lady rides it too, sometimes, with her hair up. And there’s a fan.” Ilse swung her feet. “And she’s asleep a lot. The girl. She’s asleep a lot and when she’s asleep I’m here. That’s how it works."
+   "text": "Ilse swung her feet."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "And she’s asleep a lot. The girl. She’s asleep a lot and when she’s asleep I’m here. That’s how it works. I think that’s how it works."
   },
   {
    "t": "narrate",
-   "text": "I think that’s how it works.” She looked up at the gray man’s smooth face. “Is that how it works?”"
+   "text": "She looked up at the gray man’s smooth face."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "Is that how it works?"
   },
   {
    "t": "narrate",
@@ -575,70 +679,34 @@
    "text": "She didn’t stop it because it was the only time she ever saw the girl look like she was where she was meant to be. And because Ilse talked, on the step, about the other girl. And Marta wanted to hear."
   },
   {
-   "t": "narrate",
-   "text": "“She’s getting bigger,” Ilse said. This was in the sixty-sixth year. She was six, and looked eleven. “She doesn’t sleep as much. She stays up. She has a light by her bed now, a little one, shaped like a moon."
+   "t": "say",
+   "char": "Ilse",
+   "expr": "thinking",
+   "text": "She’s getting bigger."
   },
   {
    "t": "narrate",
-   "text": "And her mama sings to her but she says, I’m too big, Mama. I’m fine. You can go.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And then what happens to you?” said Marta from the floor. She hadn’t meant to speak."
-  },
-  {
-   "t": "narrate",
-   "text": "Ilse turned and looked at her mother over her shoulder. Her eyes, for Marta, were brown."
+   "text": "This was in the sixty-sixth year. She was six, and looked eleven."
   },
   {
    "t": "say",
    "char": "Ilse",
-   "expr": "neutral",
-   "text": "I don’t know."
+   "expr": "thinking",
+   "text": "She doesn’t sleep as much. She stays up. She has a light by her bed now, a little one, shaped like a moon. And her mama sings to her but she says, I’m too big, Mama. I’m fine. You can go."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "And then what happens to you?"
   },
   {
    "t": "narrate",
-   "text": "In the sixty-seventh year, at six o’clock on an evening in late autumn, Ilse walked up the hill with the men."
+   "text": "She hadn’t meant to speak."
   },
   {
    "t": "narrate",
-   "text": "Marta was at the stove. She heard the whistle and the doors and the boots and turned and the chair was under the bolt and the bolt was back and the street door was open and the girl was gone. She ran out into Cinder Row."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t scream. She would remember that. For the first time in her life her voice wouldn’t come."
-  },
-  {
-   "t": "narrate",
-   "text": "She ran down the row and across the rail yard and up Tannery Street in her apron in the dusk, and she saw them ahead of her going up the hill, the living men with their pails and the dead men walking among them,"
-  },
-  {
-   "t": "narrate",
-   "text": "and in the middle of them, small, smaller than any of them, no pail, in a gray wool dress and a pair of black leather shoes with a strap and a button, her daughter."
-  },
-  {
-   "t": "narrate",
-   "text": "The living men stopped at the line in the road, the way they always did. The dead walked on through."
-  },
-  {
-   "t": "narrate",
-   "text": "Ilse walked on through with the dead."
-  },
-  {
-   "t": "narrate",
-   "text": "Marta reached the gate. She pushed through the old men at the line."
-  },
-  {
-   "t": "narrate",
-   "text": "One of them, she never knew who, put out his arm to stop her, and she hit it out of the way and went over the line, and into the yard, the first living person to cross it since the foundry closed."
-  },
-  {
-   "t": "narrate",
-   "text": "She ran down the yard between the dead cranes and her daughter was ahead of her, walking, calm, with the dead men around her, toward the casting house."
-  },
-  {
-   "t": "narrate",
-   "text": "“Ilse,” Marta said. It came out at last. “Ilse!”"
+   "text": "Ilse turned and looked at her mother over her shoulder. Her eyes, for Marta, were brown."
   },
   {
    "t": "jump",

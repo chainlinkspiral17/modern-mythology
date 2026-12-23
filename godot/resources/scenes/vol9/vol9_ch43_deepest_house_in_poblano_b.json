@@ -56,15 +56,33 @@
   },
   {
    "t": "narrate",
-   "text": "He did not turn round. He bought a white candle from a girl on a step with a baby asleep in a box beside her, for the dead, and paid her, and she looked at the coin and then at him and said,"
+   "text": "He did not turn round. He bought a white candle from a girl on a step with a baby asleep in a box beside her, for the dead, and paid her, and she looked at the coin and then at him."
+  },
+  {
+   "t": "say",
+   "char": "The Candle Girl",
+   "expr": "neutral",
+   "text": "For who?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "sad",
+   "text": "For my mother."
   },
   {
    "t": "narrate",
-   "text": "“For who?” and he said, “For my mother,” because it was the first thing, and she nodded and wrote nothing down, because candle girls in Poblano keep the names in their heads. When he walked on, the shirt stopped at her step."
+   "text": "It was the first thing. She nodded and wrote nothing down, because candle girls in Poblano keep the names in their heads. When he walked on, the shirt stopped at her step. He heard it ask her something."
   },
   {
    "t": "narrate",
-   "text": "He heard it ask her something. He heard her say, very clearly, the way the tomato women in the market said prices, “Candles are for the dead, señor. Are you dead?”"
+   "text": "He heard her, very clearly, the way the tomato women in the market said prices."
+  },
+  {
+   "t": "say",
+   "char": "The Candle Girl",
+   "expr": "cold",
+   "text": "Candles are for the dead, señor. Are you dead?"
   },
   {
    "t": "narrate",
@@ -101,8 +119,10 @@
    "text": "She did not ask who he was. She stepped back, the way you step back to let someone into a van."
   },
   {
-   "t": "narrate",
-   "text": "“In,” she said."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "In."
   },
   {
    "t": "narrate",
@@ -119,28 +139,44 @@
   {
    "t": "say",
    "char": "Stuttgart",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "Dra. Benavides sent me. She said to tell you it’s the delivery boy."
   },
   {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Yes, I know who you are. Your father owes Miriam a sausage from 1981."
+  },
+  {
    "t": "narrate",
-   "text": "“Yes,” said the professor, “I know who you are. Your father owes Miriam a sausage from 1981.” He came down the last stair. “What are you carrying?”"
+   "text": "He came down the last stair."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "What are you carrying?"
   },
   {
    "t": "narrate",
    "text": "Stuttgart put his hand flat on the satchel, over the zipped pocket, over the photographs and the pill and the log, and found that his hand was shaking, and could not make it stop."
   },
   {
-   "t": "narrate",
-   "text": "“The second doll,” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "worried",
+   "text": "The second doll."
   },
   {
    "t": "narrate",
    "text": "The professor looked at him for a long time. Then he looked at his daughter, and something passed between them that Stuttgart could not read."
   },
   {
-   "t": "narrate",
-   "text": "“Put the kettle on, Maribel,” he said. “He’ll want to open the third.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Put the kettle on, Maribel. He’ll want to open the third."
   },
   {
    "t": "interlude",
@@ -194,25 +230,41 @@
   },
   {
    "t": "say",
-   "char": "The Daughter",
+   "char": "Maribel",
    "expr": "neutral",
    "text": "Our lodger. He writes things down."
   },
   {
-   "t": "narrate",
-   "text": "“So do I.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "So do I."
   },
   {
-   "t": "narrate",
-   "text": "“Then you’ll have a lot to talk about,” she said, “if either of you ever talks.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "happy",
+   "text": "Then you’ll have a lot to talk about, if either of you ever talks."
   },
   {
    "t": "narrate",
    "text": "The professor reached the last page. He closed the book. He set it down on the table, square to the edge, and put the flat of his hand on it, as if he were swearing on it, or keeping it shut."
   },
   {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "Short lines. No adjectives. Every weight written down."
+  },
+  {
    "t": "narrate",
-   "text": "“Short lines,” he said. “No adjectives. Every weight written down.” He looked at Stuttgart over his glasses. “You keep a good book, young man. That’s the most dangerous thing a person can do in this city. I should know.”"
+   "text": "He looked at Stuttgart over his glasses."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "You keep a good book, young man. That’s the most dangerous thing a person can do in this city. I should know."
   },
   {
    "t": "narrate",

@@ -1,0 +1,460 @@
+{
+ "After that Timtam did not speak until St|What do you want from me, Timtam said.": [
+  [
+   "say",
+   "Timtam",
+   "What do you want from me.",
+   "serious"
+  ]
+ ],
+ "At the part about the boy on the board, |Torso, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Torso.",
+   "surprised"
+  ]
+ ],
+ "He charges everybody.|He charges everybody the same thing.": [
+  [
+   "say",
+   "Stuttgart",
+   "He charges everybody the same thing.",
+   "neutral"
+  ]
+ ],
+ "He made me promise too, said Stuttgart. |He charges everybody.": [
+  [
+   "say",
+   "Timtam",
+   "He charges everybody.",
+   "neutral"
+  ]
+ ],
+ "He read it three times. Then he got up a|Every day, she said. Very punctual. I’ve started leaving the": [
+  [
+   "say",
+   "His Mother",
+   "Every day. Very punctual. I’ve started leaving them a chair.",
+   "happy"
+  ]
+ ],
+ "He waved back.|Neither of the Planchados moved. They stood one on each side": [
+  [
+   "narrate",
+   "Neither of the Planchados moved. They stood one on each side of him like the two thieves, and the street went past, and the vans went up the hill singing, and after the length of a song, a long one, with a bridge, Timtam stood up."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Thanks for keeping my seat.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He went in to help her fold."
+  ]
+ ],
+ "He went to the window. On the pavement o|They don’t sit, said his mother, shaking out a sheet with a ": [
+  [
+   "say",
+   "His Mother",
+   "They don’t sit.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She shook out a sheet with a crack like a sail."
+  ],
+  [
+   "say",
+   "His Mother",
+   "Two days now. They stand next to it. But at about eleven one of them lifts the saucer and drinks the water and puts the saucer back. Every day. I find the glass empty when I bring it in.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She folded the sheet in half, and half again, corners to corners, the way she had folded sheets for thirty years in a city where nobody else folded anything."
+  ],
+  [
+   "say",
+   "His Mother",
+   "You have to be polite to people who are trying to frighten you, darling. It’s the one thing they can’t stand. It makes them feel like customers.",
+   "warm"
+  ]
+ ],
+ "I know.|You know.": [
+  [
+   "say",
+   "Timtam",
+   "You know.",
+   "angry"
+  ]
+ ],
+ "I said it to a kid on a bumper last week|Then it’s still true.": [
+  [
+   "say",
+   "Stuttgart",
+   "Then it’s still true.",
+   "neutral"
+  ]
+ ],
+ "I was in Kalb’s office in the dark, said|Twelve times.": [
+  [
+   "say",
+   "Timtam",
+   "Twelve times.",
+   "hurt"
+  ]
+ ],
+ "If I paint it, he said, it has to be all|That’s what I said.": [
+  [
+   "say",
+   "Stuttgart",
+   "That’s what I said.",
+   "neutral"
+  ]
+ ],
+ "It was true about a pineapple. Timtam pu|I know.": [
+  [
+   "say",
+   "Stuttgart",
+   "I know.",
+   "serious"
+  ]
+ ],
+ "Ma.|I know. She put the sheet on the pile. She did not look at h": [
+  [
+   "say",
+   "His Mother",
+   "I know.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She put the sheet on the pile. She did not look at him."
+  ],
+  [
+   "say",
+   "His Mother",
+   "I know. Go and see your friend.",
+   "sad"
+  ]
+ ],
+ "No legs. Wrapped hands. Chin out like he|He made me promise too, said Stuttgart. That was his price. ": [
+  [
+   "say",
+   "Stuttgart",
+   "He made me promise too. That was his price. For the pill.",
+   "serious"
+  ]
+ ],
+ "Nobody will print this, said Stuttgart. |I said it to a kid on a bumper last week.": [
+  [
+   "say",
+   "Timtam",
+   "I said it to a kid on a bumper last week.",
+   "neutral"
+  ]
+ ],
+ "Nothing you give is a gift, said Stuttga|That’s right, said Timtam. It’s a loan. You owe me. He stood": [
+  [
+   "say",
+   "Timtam",
+   "That’s right. It’s a loan. You owe me.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He stood up."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Now get me something to paint from. I’m not painting phone screenshots. Nobody reads phone screenshots. They have to look like the real thing.",
+   "serious"
+  ]
+ ],
+ "Somebody, somewhere in this city, had a |Who signs it, he said. His voice came out strange. Who signs": [
+  [
+   "say",
+   "Timtam",
+   "Who signs it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "His voice came out strange."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Who signs for the kilos.",
+   "angry"
+  ]
+ ],
+ "Stuttgart blinked.|Forty, said Timtam again. That’s my price. The forty you owe": [
+  [
+   "say",
+   "Timtam",
+   "Forty. That’s my price. The forty you owe me. Or I owe you. Whichever it is.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He set the cup down."
+  ],
+  [
+   "say",
+   "Timtam",
+   "I’ve been carrying that forty for twelve years. Pay me the forty and I’ll paint every wall in Por Puesto.",
+   "serious"
+  ]
+ ],
+ "Stuttgart looked at him.|No legs. Wrapped hands. Chin out like he’s about to bite the": [
+  [
+   "say",
+   "Timtam",
+   "No legs. Wrapped hands. Chin out like he’s about to bite the weather.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "Timtam held his hand flat above the table at the height of a skateboard."
+  ],
+  [
+   "say",
+   "Timtam",
+   "He rode my bumper. Day three. Six blocks down Calle Vidrio at forty, holding on with one hand, the happiest thing I ever saw. He asked me about the place. La Tierra de Leche y Miel. He made me promise to ask in eleven towns.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He swallowed."
+  ],
+  [
+   "say",
+   "Timtam",
+   "I asked in four. Then the fever.",
+   "sad"
+  ]
+ ],
+ "Stuttgart put his hand over the pocket. |Nothing you give is a gift, said Stuttgart, very quietly.": [
+  [
+   "say",
+   "Stuttgart",
+   "Nothing you give is a gift.",
+   "softening"
+  ]
+ ],
+ "That’s what I said.|You said walls. I’m saying a tour.": [
+  [
+   "say",
+   "Timtam",
+   "You said walls. I’m saying a tour.",
+   "happy"
+  ]
+ ],
+ "The woman at the stove turned round.|They will, she said. Give me two nights and a darkroom.": [
+  [
+   "say",
+   "Maribel",
+   "They will. Give me two nights and a darkroom.",
+   "serious"
+  ]
+ ],
+ "Then he picked it up and folded it in ha|Keep it, he said. I don’t want to be square with you. If we’": [
+  [
+   "say",
+   "Timtam",
+   "Keep it. I don’t want to be square with you. If we’re square we’ll have nothing to talk about.",
+   "warm"
+  ]
+ ],
+ "Then it’s still true.|It was true about a pineapple. Timtam pushed his chair back ": [
+  [
+   "say",
+   "Timtam",
+   "It was true about a pineapple.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "Timtam pushed his chair back on two legs, the way he had in school when a teacher asked him something he could answer."
+  ],
+  [
+   "say",
+   "Timtam",
+   "A pineapple is a misdemeanor, man. A pineapple costs you a night in the cells and a speech from the sergeant about public order. This isn’t a pineapple. This is names.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He let the chair down."
+  ],
+  [
+   "say",
+   "Timtam",
+   "They’re outside my mother’s shop. Every day. She’s leaving them water.",
+   "angry"
+  ]
+ ],
+ "They don’t sit, said his mother, shaking|Ma.": [
+  [
+   "say",
+   "Timtam",
+   "Ma.",
+   "worried"
+  ]
+ ],
+ "They looked at each other.|You didn’t call back, said Timtam.": [
+  [
+   "say",
+   "Timtam",
+   "You didn’t call back.",
+   "hurt"
+  ]
+ ],
+ "Timtam drank his coffee. It was terrible|Forty, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Forty.",
+   "serious"
+  ]
+ ],
+ "Timtam looked at him.|Nobody will print this, said Stuttgart. The newspapers belon": [
+  [
+   "say",
+   "Stuttgart",
+   "Nobody will print this. The newspapers belong to people who belong to Vialsol. The radio belongs to the ministry. If I give it to the police, the police will give it to the men with the business cards, and they’ll give me a bed at the clinic.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He turned the phone face down."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "But there isn’t a wall in the market quarter you haven’t painted. And every time the city paints over you, you paint again. You said it to me once, when we were fifteen. *So they have to.*",
+   "serious"
+  ]
+ ],
+ "Timtam looked at the face-down phone. He|If I paint it, he said, it has to be all of them. Not one wa": [
+  [
+   "say",
+   "Timtam",
+   "If I paint it, it has to be all of them. Not one wall. Not a statement. You do one wall, they paint it out by lunch and nobody remembers. You do every wall in the city in one night, they can’t paint fast enough. They run out of grey. They have to use whatever’s in the depot.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He was talking faster now, the way he did when a song was coming."
+  ],
+  [
+   "say",
+   "Timtam",
+   "And it can’t be in my writing. Everybody knows my writing. It has to be in theirs.",
+   "thinking"
+  ]
+ ],
+ "Timtam sat down across from him. The for|He’s writing everyone down, said the woman, pouring coffee. ": [
+  [
+   "say",
+   "Maribel",
+   "He’s writing everyone down.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She poured coffee."
+  ],
+  [
+   "say",
+   "Maribel",
+   "It’s what he does. You get used to it.",
+   "neutral"
+  ]
+ ],
+ "Twelve times.|I counted.": [
+  [
+   "say",
+   "Stuttgart",
+   "I counted.",
+   "neutral"
+  ]
+ ],
+ "What do you want from me, Timtam said.|Walls.": [
+  [
+   "say",
+   "Stuttgart",
+   "Walls.",
+   "serious"
+  ]
+ ],
+ "Who signs it, he said. His voice came ou|Ramos. The doctor. Dr. R. Stuttgart turned the phone face up": [
+  [
+   "say",
+   "Stuttgart",
+   "Ramos. The doctor. Dr. R.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Stuttgart turned the phone face up so that it lay between them like a plate."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "And Kalb supplies. And I carried. Every box. I carried every one of them up that hill on the back of my scooter. Your scooter.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "He said it very flat, like a weight read off a dial."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "Twelve years of fortnights paying you back for the thing I carried them on.",
+   "hurt"
+  ]
+ ],
+ "You didn’t call back, said Timtam.|I was in Kalb’s office in the dark, said Stuttgart. Committi": [
+  [
+   "say",
+   "Stuttgart",
+   "I was in Kalb’s office in the dark. Committing a crime.",
+   "tired"
+  ]
+ ],
+ "You know.|I’m the reason they’re there. Stuttgart did not look away. I": [
+  [
+   "say",
+   "Stuttgart",
+   "I’m the reason they’re there.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Stuttgart did not look away."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "I told you that in Los Caños and you hung up on me. They’re there already. They’ll be there whether you paint or not. The only question is whether they’re standing outside a laundromat because of something nobody knows, or because of something everybody knows.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He turned the phone over again, face down."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "Men like that are brave about secrets. They are not brave about walls.",
+   "serious"
+  ]
+ ]
+}

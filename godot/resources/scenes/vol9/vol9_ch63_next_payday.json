@@ -99,16 +99,20 @@
    "text": "This morning he had got to the van that left with a seat empty and went up the steps and never came down, and to the sister who climbed after it and came back with white hair, and he had come to the part where he chooses."
   },
   {
-   "t": "narrate",
-   "text": "“And some say,” said Don Anacleto, “that it is still up there, driving, looking for the sixth fare. And some say the man who never came was the devil, or a government man, which is the same thing on a Tuesday."
+   "t": "say",
+   "char": "Don Anacleto",
+   "expr": "thinking",
+   "text": "And some say that it is still up there, driving, looking for the sixth fare. And some say the man who never came was the devil, or a government man, which is the same thing on a Tuesday. And some say,"
   },
   {
    "t": "narrate",
-   "text": "And some say,” and he looked at the sky, which was going from the grey of a dirty plate to the blue of a clean one, “that it got where it was going."
+   "text": "He looked at the sky, which was going from the grey of a dirty plate to the blue of a clean one."
   },
   {
-   "t": "narrate",
-   "text": "That it went past the end of every road and the five got out into a field of white light, and the empty seat came home alone.”"
+   "t": "say",
+   "char": "Don Anacleto",
+   "expr": "warm",
+   "text": "that it got where it was going. That it went past the end of every road and the five got out into a field of white light, and the empty seat came home alone."
   },
   {
    "t": "say",
@@ -117,20 +121,26 @@
    "text": "You said that one last payday."
   },
   {
-   "t": "narrate",
-   "text": "“I say it when I feel like it.”"
+   "t": "say",
+   "char": "Don Anacleto",
+   "expr": "neutral",
+   "text": "I say it when I feel like it."
   },
   {
-   "t": "narrate",
-   "text": "“You only say that one when you’ve won something.”"
+   "t": "say",
+   "char": "Margarito",
+   "expr": "happy",
+   "text": "You only say that one when you’ve won something."
   },
   {
    "t": "narrate",
    "text": "Don Anacleto did not answer. He looked up at us as we pulled in, and then looked again, and took his cigarette out of his mouth."
   },
   {
-   "t": "narrate",
-   "text": "“Look at the board,” he said."
+   "t": "say",
+   "char": "Don Anacleto",
+   "expr": "surprised",
+   "text": "Look at the board."
   },
   {
    "t": "interlude",
@@ -168,8 +178,8 @@
   },
   {
    "t": "say",
-   "char": "Chepe",
-   "expr": "neutral",
+   "char": "Don Chepe",
+   "expr": "surprised",
    "text": "That’s Remigio’s hand."
   },
   {
@@ -177,8 +187,10 @@
    "text": "“Remigio’s been dead since the devaluation.”"
   },
   {
-   "t": "narrate",
-   "text": "“I know whose hand it is. I watched him do every board on this stand. He had a way with a C. He started it at the bottom, not the top, like a man drawing a horseshoe. Look at the C.”"
+   "t": "say",
+   "char": "Don Chepe",
+   "expr": "serious",
+   "text": "I know whose hand it is. I watched him do every board on this stand. He had a way with a C. He started it at the bottom, not the top, like a man drawing a horseshoe. Look at the C."
   },
   {
    "t": "narrate",
@@ -187,13 +199,13 @@
   {
    "t": "say",
    "char": "Margarito",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "He always left that one faint. On every board he did. The last stop. I asked him once. He said you don’t paint a stop nobody’s reached. He said it’s like carving a man’s name on his grave while he’s still eating his breakfast."
   },
   {
    "t": "say",
    "char": "Margarito",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "You leave it faint. You leave it room."
   },
   {
@@ -209,8 +221,10 @@
    "text": "The old man at the stand looked at it for a long time. Then he put his cigarette back in his mouth."
   },
   {
-   "t": "narrate",
-   "text": "“So it’s today,” he said."
+   "t": "say",
+   "char": "Don Anacleto",
+   "expr": "serious",
+   "text": "So it’s today."
   },
   {
    "t": "jump",

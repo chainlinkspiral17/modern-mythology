@@ -1,0 +1,36 @@
+{
+ "Her lottery is not the state lottery. He|Who wants a year? she says, standing in the aisle while the ": [
+  [
+   "say",
+   "Sor Lotería",
+   "Who wants a year?",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She is standing in the aisle while the van sways, holding up a ticket printed with a number and a saint."
+  ],
+  [
+   "say",
+   "Sor Lotería",
+   "A good year. Fresh. One careful owner. Who wants to win a year?",
+   "happy"
+  ]
+ ],
+ "Settled, says the black skull.|Settled, says the white.": [
+  [
+   "say",
+   "The White Skull",
+   "Settled.",
+   "neutral"
+  ]
+ ],
+ "They do not fight. They never fight on t|Settled, says the black skull.": [
+  [
+   "say",
+   "The Black Skull",
+   "Settled.",
+   "neutral"
+  ]
+ ]
+}

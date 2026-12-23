@@ -1,0 +1,394 @@
+{
+ "And he talked to Doll. That was the thin|What would you say instead? he asked her. If you could say a": [
+  [
+   "say",
+   "Dickens",
+   "What would you say instead? If you could say anything.",
+   "neutral"
+  ]
+ ],
+ "And on a Tuesday morning in that fourth |He came through the kitchen door in his socks, with his hair": [
+  [
+   "narrate",
+   "He came through the kitchen door in his socks, with his hair sticking up on one side, yawning."
+  ],
+  [
+   "say",
+   "Dickens",
+   "Sorry, sorry, I slept like the dead, is there still coffee—",
+   "neutral"
+  ]
+ ],
+ "He didn’t answer for a long time. The ne|She will be, he said finally. As real as you. She knew he me": [
+  [
+   "say",
+   "Dickens",
+   "She will be. As real as you.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She knew he meant it as the kindest thing he had, and she knew that it was, and she knew also that it was the cruelest thing anybody had ever said to her, and that he would never understand why."
+  ]
+ ],
+ "He fixed the coffee machine. He fixed th|He makes it a game, she said. Like there’s a door, and the n": [
+  [
+   "say",
+   "June",
+   "He makes it a game. Like there’s a door, and the number is the key, and if you get it wrong you just try another key. You don’t lose anything. You just stand there and try keys.",
+   "neutral"
+  ]
+ ],
+ "He had said it every morning for as long|The next morning the boy came down at six in his socks and s": [
+  [
+   "narrate",
+   "The next morning the boy came down at six in his socks and sat on the stool next to the harbormaster’s cap."
+  ],
+  [
+   "say",
+   "The Harbormaster",
+   "Tide’s coming in.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Dickens",
+   "Where’s it been?",
+   "neutral"
+  ]
+ ],
+ "He looked at her over his cup.|That’s better, he said. Say that.": [
+  [
+   "say",
+   "Dickens",
+   "That’s better. Say that.",
+   "warm"
+  ]
+ ],
+ "He looked at her.|I’m the woman who waited, said Doll Pruitt. That’s what I am": [
+  [
+   "say",
+   "Doll",
+   "I’m the woman who waited. That’s what I am. I don’t care who made it. I did it.",
+   "serious"
+  ]
+ ],
+ "He looked up at her. His eyes were wet.|Show me now, he said.": [
+  [
+   "say",
+   "Dickens",
+   "Show me now.",
+   "softening"
+  ]
+ ],
+ "He sat down on the bottom step of the ba|It was a month, Dickens said through his hands. For me. It w": [
+  [
+   "say",
+   "Dickens",
+   "It was a month. For me. It was one month. I had—there was stuff at home, my dad, I had to—it was one month, Doll.",
+   "hurt"
+  ]
+ ],
+ "He thought about it a long time. He turn|Here, he said. Sort of. A place a lot like here.": [
+  [
+   "say",
+   "Dickens",
+   "Here. Sort of. A place a lot like here.",
+   "thinking"
+  ]
+ ],
+ "He was seventeen, maybe. Eighteen. All e|It’s not much, Doll said.": [
+  [
+   "say",
+   "Doll",
+   "It’s not much.",
+   "neutral"
+  ]
+ ],
+ "He was the same. That was the first thin|How long, he said.": [
+  [
+   "say",
+   "Dickens",
+   "How long.",
+   "serious"
+  ]
+ ],
+ "He went very still.|I saw your book, she said. Years ago. You left it open. She ": [
+  [
+   "say",
+   "Doll",
+   "I saw your book. Years ago. You left it open.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was surprised how steady her voice was."
+  ],
+  [
+   "say",
+   "Doll",
+   "She’s pretty. She doesn’t smile much.",
+   "neutral"
+  ]
+ ],
+ "Here, he said. Sort of. A place a lot li|Where?": [
+  [
+   "say",
+   "Doll",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "How long, he said.|Four years.": [
+  [
+   "say",
+   "Doll",
+   "Four years.",
+   "neutral"
+  ]
+ ],
+ "I don’t know, baby.|Mr. Abernathy cried at the Theater. In the middle of the car": [
+  [
+   "say",
+   "June",
+   "Mr. Abernathy cried at the Theater. In the middle of the cartoon. Kelly Lund said it was because Dickens asked him what his favorite movie was and he couldn’t remember ever seeing one.",
+   "neutral"
+  ]
+ ],
+ "I don’t need much.|It’s twenty a week.": [
+  [
+   "say",
+   "Doll",
+   "It’s twenty a week.",
+   "neutral"
+  ]
+ ],
+ "I saw your book, she said. Years ago. Yo|No, he said. She doesn’t. Not yet.": [
+  [
+   "say",
+   "Dickens",
+   "No. She doesn’t. Not yet.",
+   "neutral"
+  ]
+ ],
+ "Is that good? June asked her that night,|I don’t know, baby.": [
+  [
+   "say",
+   "Doll",
+   "I don’t know, baby.",
+   "warm"
+  ]
+ ],
+ "It went on like that all winter. He talk|Is that good? June asked her that night, in bed, with the ra": [
+  [
+   "say",
+   "June",
+   "Is that good?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "In bed, with the rain on the roof."
+  ],
+  [
+   "say",
+   "June",
+   "When he does that? To people?",
+   "worried"
+  ]
+ ],
+ "It’s not much, Doll said.|I don’t need much.": [
+  [
+   "say",
+   "Dickens",
+   "I don’t need much.",
+   "neutral"
+  ]
+ ],
+ "It’s your room, Doll.|It’s yours, she said. It always was. I was just keeping it f": [
+  [
+   "say",
+   "Doll",
+   "It’s yours. It always was. I was just keeping it for somebody.",
+   "warm"
+  ]
+ ],
+ "June got up off her stool. She was talle|I did long division, June said. By myself. All of it. I got ": [
+  [
+   "say",
+   "June",
+   "I did long division. By myself. All of it. I got a hundred on the test and there wasn’t anybody to show.",
+   "hurt"
+  ]
+ ],
+ "No, he said. She doesn’t. Not yet.|Is she real?": [
+  [
+   "say",
+   "Doll",
+   "Is she real?",
+   "neutral"
+  ]
+ ],
+ "She came around the counter. She didn’t |Well, she said. It was four years here.": [
+  [
+   "say",
+   "Doll",
+   "Well. It was four years here.",
+   "warm"
+  ]
+ ],
+ "She nodded. She had known that about him|Then keep the room, she said.": [
+  [
+   "say",
+   "Doll",
+   "Then keep the room.",
+   "neutral"
+  ]
+ ],
+ "She reached across the counter and took |I know what I am, honey, she said.": [
+  [
+   "say",
+   "Doll",
+   "I know what I am, honey.",
+   "warm"
+  ]
+ ],
+ "She thought about it. She wiped the same|Sit down, she said finally. I’d say, sit down, I’ve got you.": [
+  [
+   "say",
+   "Doll",
+   "Sit down. I’d say, sit down, I’ve got you.",
+   "softening"
+  ]
+ ],
+ "She will be, he said finally. As real as|Will you come back?": [
+  [
+   "say",
+   "Doll",
+   "Will you come back?",
+   "neutral"
+  ]
+ ],
+ "That’s awful, said the boy, delighted.|She was an awful woman, said the harbormaster, and laughed, ": [
+  [
+   "say",
+   "The Harbormaster",
+   "She was an awful woman.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He laughed, a sound nobody in the Missing Link had ever heard him make, and then he picked up his cap and put it on his head and left without finishing his coffee, and Doll stood holding the pot and felt the hair go up along her arms."
+  ]
+ ],
+ "That’s better, he said. Say that.|She tried it the next morning, on the harbormaster, and he s": [
+  [
+   "narrate",
+   "She tried it the next morning, on the harbormaster, and he sat down so heavily the stool groaned, and ordered the eggs he had ordered every morning for fourteen years."
+  ],
+  [
+   "say",
+   "The Harbormaster",
+   "No. Wait. The pancakes.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He ate them as if somebody might take them away."
+  ]
+ ],
+ "The harbormaster opened his mouth. Doll,|That’s awful, said the boy, delighted.": [
+  [
+   "say",
+   "Dickens",
+   "That’s awful.",
+   "happy"
+  ]
+ ],
+ "The next morning the boy came down at si|The harbormaster opened his mouth. Doll, with the pot in her": [
+  [
+   "narrate",
+   "The harbormaster opened his mouth. Doll, with the pot in her hand, watched him do it. He opened his mouth and nothing came out of it for a long moment, and then he spoke, slowly, like a man feeling for a step in the dark."
+  ],
+  [
+   "say",
+   "The Harbormaster",
+   "Well. Out. I suppose. Out past the bar. I never thought about it.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He looked down into his coffee."
+  ],
+  [
+   "say",
+   "The Harbormaster",
+   "My mother used to say it went to visit the people it drowned.",
+   "thinking"
+  ]
+ ],
+ "Then in November a boy came in out of th|She never did find out who told him. Nobody in Small Wood ha": [
+  [
+   "narrate",
+   "She never did find out who told him. Nobody in Small Wood had talked about that room in eight years. But he stood dripping on the mat with a duffel bag over one shoulder and a black notebook with a marbled cover clamped under his arm to keep it dry, and he said it the way you’d ask after somebody’s health."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I heard you had a room you weren’t using.",
+   "neutral"
+  ]
+ ],
+ "Then keep the room, she said.|It’s your room, Doll.": [
+  [
+   "say",
+   "Dickens",
+   "It’s your room, Doll.",
+   "neutral"
+  ]
+ ],
+ "When he was done he told her he was goin|With one tree, said Doll.": [
+  [
+   "say",
+   "Doll",
+   "With one tree.",
+   "serious"
+  ]
+ ],
+ "Where?|Up the coast. Down the coast. He laughed. It’s hard to expla": [
+  [
+   "say",
+   "Dickens",
+   "Up the coast. Down the coast.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He laughed."
+  ],
+  [
+   "say",
+   "Dickens",
+   "It’s hard to explain. It’s my first time outside Small Wood.",
+   "happy"
+  ]
+ ],
+ "Will you come back?|I don’t know. He wiped his face with the heel of his hand. I": [
+  [
+   "say",
+   "Dickens",
+   "I don’t know.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He wiped his face with the heel of his hand."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I don’t think I’ll be able to stay away. I never could.",
+   "sad"
+  ]
+ ]
+}

@@ -269,8 +269,10 @@
    "text": "He does not slow down."
   },
   {
-   "t": "narrate",
-   "text": "“Not yet,” he says. “That one rides at the end.”"
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "serious",
+   "text": "Not yet. That one rides at the end."
   },
   {
    "t": "narrate",

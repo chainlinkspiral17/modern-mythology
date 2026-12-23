@@ -157,16 +157,20 @@
    "text": "A banner across the front of the building: FREE VITAMINS FOR A HEALTHY CITY, and a little picture of a road running into a sun."
   },
   {
-   "t": "narrate",
-   "text": "“What’s under the slogan?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "What’s under the slogan?"
   },
   {
    "t": "narrate",
    "text": "“Small writing.”"
   },
   {
-   "t": "narrate",
-   "text": "“Read it.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Read it."
   },
   {
    "t": "narrate",
@@ -211,7 +215,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "Celestino and Ramos. Forty years. Different building. Same names."
   },
   {
@@ -219,16 +223,30 @@
    "text": "“They’re doctors. They do clinics.”"
   },
   {
-   "t": "narrate",
-   "text": "“They did a clinic on the coast. For pageant girls.” She turns her face toward the queue, toward the sound of it, the shuffling, the small coughs, the nurse saying [i]drink, drink it all, good[/i]."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "They did a clinic on the coast. For pageant girls."
   },
   {
    "t": "narrate",
-   "text": "“They used to say they were making the girls beautiful. What they were making was the girls quiet. That was what Ramos was for. The quiet one. He did the anesthetics. He did them very well."
+   "text": "She turns her face toward the queue, toward the sound of it, the shuffling, the small coughs, the nurse saying [i]drink, drink it all, good[/i]."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "They used to say they were making the girls beautiful. What they were making was the girls quiet. That was what Ramos was for. The quiet one. He did the anesthetics. He did them very well. Some of the girls stayed under for days."
   },
   {
    "t": "narrate",
-   "text": "Some of the girls stayed under for days.” Her hand finds my wrist. “Did you stay under for days?”"
+   "text": "Her hand finds my wrist."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "worried",
+   "text": "Did you stay under for days?"
   },
   {
    "t": "narrate",
@@ -257,7 +275,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "They’re doing it to the children. I don’t know why. I don’t need to know why. I know the smell of it. The whole street smells of it. It smells like the coast."
   },
   {
@@ -293,8 +311,10 @@
    "text": "“How do you know?”"
   },
   {
-   "t": "narrate",
-   "text": "“Because you’ve stopped breathing.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Because you’ve stopped breathing."
   },
   {
    "t": "narrate",

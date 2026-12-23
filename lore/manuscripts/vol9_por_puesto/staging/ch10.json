@@ -1,0 +1,122 @@
+{
+ "A woman near the corner touched his slee|You’re the German’s boy, she said. From Kalb’s.": [
+  [
+   "say",
+   "The Woman",
+   "You’re the German’s boy. From Kalb’s.",
+   "neutral"
+  ]
+ ],
+ "His father looked at the dial and then a|Vitamins don’t weigh that much, he said. Lies weigh that muc": [
+  [
+   "say",
+   "His Father",
+   "Vitamins don’t weigh that much. Lies weigh that much.",
+   "serious"
+  ]
+ ],
+ "It’s sealed.|So is a coffin. The old man took the parcel out of the pan a": [
+  [
+   "say",
+   "His Father",
+   "So is a coffin.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "The old man took the parcel out of the pan and put it into Stuttgart’s hands and closed Stuttgart’s fingers around it with his own greasy ones."
+  ],
+  [
+   "say",
+   "His Father",
+   "Deliver it. Don’t open it. And then come home and tell me nothing, so that when they ask me I can say nothing in a very honest voice.",
+   "serious"
+  ]
+ ],
+ "Nothing? said his father.|Nothing, said Stuttgart, in a very honest voice.": [
+  [
+   "say",
+   "Stuttgart",
+   "Nothing.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He said it in a very honest voice."
+  ]
+ ],
+ "Stuttgart looked down at the box in his |I only carry them, he said, and heard how it sounded, and wi": [
+  [
+   "say",
+   "Stuttgart",
+   "I only carry them.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He heard how it sounded, and wished he had said anything else."
+  ]
+ ],
+ "Stuttgart rode home through the parades |Nothing? said his father.": [
+  [
+   "say",
+   "His Father",
+   "Nothing?",
+   "neutral"
+  ]
+ ],
+ "Three kilos and four hundred grams.|What is it? said his father, wiping his hands.": [
+  [
+   "say",
+   "His Father",
+   "What is it?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was wiping his hands."
+  ]
+ ],
+ "Vitamins don’t weigh that much, he said.|It’s sealed.": [
+  [
+   "say",
+   "Stuttgart",
+   "It’s sealed.",
+   "neutral"
+  ]
+ ],
+ "What is it? said his father, wiping his |Vitamins.": [
+  [
+   "say",
+   "Stuttgart",
+   "Vitamins.",
+   "neutral"
+  ]
+ ],
+ "Yes.|Are they good? She nodded at the door, at the cups. The vita": [
+  [
+   "say",
+   "The Woman",
+   "Are they good?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "She nodded at the door, at the cups."
+  ],
+  [
+   "say",
+   "The Woman",
+   "The vitamins. You bring them. Are they good?",
+   "worried"
+  ]
+ ],
+ "You’re the German’s boy, she said. From |Yes.": [
+  [
+   "say",
+   "Stuttgart",
+   "Yes.",
+   "neutral"
+  ]
+ ]
+}

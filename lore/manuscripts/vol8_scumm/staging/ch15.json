@@ -1,0 +1,220 @@
+{
+ "At the small door he stopped and looked |Is there a camera? he said. In town? Does anybody have a cam": [
+  [
+   "say",
+   "The Quiet Man",
+   "Is there a camera? In town? Does anybody have a camera? I want to get the stacks. With the birds. I bet they’re so good at night.",
+   "happy"
+  ]
+ ],
+ "Cold, Emil said.|Yes, Katarin said.": [
+  [
+   "say",
+   "Katarin",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Emil came down in his nightshirt, rubbin|Grandma, he said.": [
+  [
+   "say",
+   "Emil",
+   "Grandma.",
+   "surprised"
+  ]
+ ],
+ "He looked at her. His eyes were his eyes|Papa, she said.": [
+  [
+   "say",
+   "Katarin",
+   "Papa.",
+   "surprised"
+  ]
+ ],
+ "He stood up. Her grandfather’s coat slid|That it’s not real, he said, and laughed, and walked past he": [
+  [
+   "say",
+   "The Quiet Man",
+   "That it’s not real.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He laughed, and walked past her, close, too close, so that she smelled him, cigarette smoke and wet wool and something sharp, like a pharmacy. He walked down the floor between the furnaces toward the small door, and the dead men at their places turned their heads and watched him go, all of them, every one, and he waved to them as he went, little waves, with just his fingers."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Hi. Hi. Hi. Good job. Hi.",
+   "happy"
+  ]
+ ],
+ "He turned his head. His eyes found the l|Oh, he said. Oh, look at that. Look at that. That’s so good.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Oh. Oh, look at that. Look at that. That’s so good. You’ve got the lamp.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He giggled."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I love that. You can’t even tell. Can you tell? I can’t tell.",
+   "happy"
+  ]
+ ],
+ "Hedda looked up. And Katarin saw, in her|Go to bed, Hedda said. I’m going to work.": [
+  [
+   "say",
+   "Hedda",
+   "Go to bed. I’m going to work.",
+   "tired"
+  ]
+ ],
+ "Her father sat at the table every mornin|Cold, Emil said.": [
+  [
+   "say",
+   "Emil",
+   "Cold.",
+   "neutral"
+  ]
+ ],
+ "Her mother kept the floor until the sixt|They went slowly and then all at once, the way the lamps on ": [
+  [
+   "narrate",
+   "They went slowly and then all at once, the way the lamps on the street had been going for forty years, and one night she came home at dawn and sat down at the table across from her dead husband."
+  ],
+  [
+   "say",
+   "Hedda",
+   "I couldn’t read the dials.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She put her face in her hands. She was eighty-five. Katarin had been walking the floor with her for months by then, three nights a week, carrying the second lamp, the cheap tin one from the company store, reading the zeros out loud when her mother squinted and paused."
+  ]
+ ],
+ "Her mother told her the rest, years late|His face, Katarin said.": [
+  [
+   "say",
+   "Katarin",
+   "His face.",
+   "surprised"
+  ]
+ ],
+ "His face, Katarin said.|On the smooth one. Where there wasn’t one before. Her mother": [
+  [
+   "say",
+   "Hedda",
+   "On the smooth one. Where there wasn’t one before.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Her mother looked at her hands."
+  ],
+  [
+   "say",
+   "Hedda",
+   "And at four, when it’s time, before the light, it comes up the ladder. Him. With his face. And the smooth one’s still standing in the row without one. And he walks home.",
+   "serious"
+  ]
+ ],
+ "Katarin stood with the lamp.|Her mother went on to number three. She didn’t turn around. ": [
+  [
+   "narrate",
+   "Her mother went on to number three. She didn’t turn around. She leaned close to the dial in the dark."
+  ],
+  [
+   "say",
+   "Hedda",
+   "Zero.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She went on to number four. Katarin followed her, at a distance, with the brass lamp held out, and the light went ahead of her and fell on her mother’s back, on her mother’s good coat that they’d buried her in, and her mother didn’t seem to need it. She read the dials by leaning close and feeling the glass with the tips of her fingers, and she said the zeros, and at number five she reached up for the log on its string, and took down the pencil, and Katarin saw, with the lamp, that she wasn’t writing. She was moving the pencil over the page a quarter inch above the paper, signing the column in the air."
+  ]
+ ],
+ "Mama.|Take it. You were born holding it. Everybody says.": [
+  [
+   "say",
+   "Hedda",
+   "Take it. You were born holding it. Everybody says.",
+   "serious"
+  ]
+ ],
+ "Not loudly. A high, breathy giggle, unde|Hello, Katarin said.": [
+  [
+   "say",
+   "Katarin",
+   "Hello.",
+   "neutral"
+  ]
+ ],
+ "Oh, he said. Oh, look at that. Look at t|Tell what?": [
+  [
+   "say",
+   "Katarin",
+   "Tell what?",
+   "worried"
+  ]
+ ],
+ "She put down the knife.|Papa, she said. Do you know who I am?": [
+  [
+   "say",
+   "Katarin",
+   "Papa. Do you know who I am?",
+   "worried"
+  ]
+ ],
+ "She went into the kitchen. Her mother wa|Mama, Katarin said.": [
+  [
+   "say",
+   "Katarin",
+   "Mama.",
+   "worried"
+  ]
+ ],
+ "Take it, Hedda said. She meant the brass|Mama.": [
+  [
+   "say",
+   "Katarin",
+   "Mama.",
+   "sad"
+  ]
+ ],
+ "The whole kitchen waited. Her mother at |Because he works nights, Katarin said.": [
+  [
+   "say",
+   "Katarin",
+   "Because he works nights.",
+   "warm"
+  ]
+ ],
+ "They went slowly and then all at once, t|Take it, Hedda said. She meant the brass lamp, her father’s ": [
+  [
+   "say",
+   "Hedda",
+   "Take it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She meant the brass lamp, her father’s lamp, sooted on one side. She pushed it across the table at Katarin with both hands."
+  ]
+ ],
+ "Yes, Katarin said.|Why’s Grandpa cold?": [
+  [
+   "say",
+   "Emil",
+   "Why’s Grandpa cold?",
+   "thinking"
+  ]
+ ]
+}

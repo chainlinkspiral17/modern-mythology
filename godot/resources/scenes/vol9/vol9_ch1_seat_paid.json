@@ -139,8 +139,10 @@
    "text": "He always thanks her. He always says the same thing."
   },
   {
-   "t": "narrate",
-   "text": "“Not yet.”"
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "neutral",
+   "text": "Not yet."
   },
   {
    "t": "narrate",
@@ -319,8 +321,14 @@
    "text": "She does not yet count the seventh, a man carrying books that are not his, because the seventh has paid and will not sit, and she will not understand that until the fortnight has run all the way round to the next payday."
   },
   {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Poblano, Mercado, Puente, Escalones, Cielo."
+  },
+  {
    "t": "narrate",
-   "text": "“Poblano,” she sings, “Mercado, Puente, Escalones, Cielo,” and the saints on the dashboard turn, all three of them, to look down the avenue at what is coming."
+   "text": "The saints on the dashboard turn, all three of them, to look down the avenue at what is coming."
   },
   {
    "t": "jump",

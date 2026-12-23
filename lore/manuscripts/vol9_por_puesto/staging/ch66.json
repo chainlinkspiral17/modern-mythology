@@ -1,0 +1,336 @@
+{
+ "A man in a vest on a balcony, shaving, w|Slower, said Miriam. You’re rushing the dog.": [
+  [
+   "say",
+   "Miriam",
+   "Slower. You’re rushing the dog.",
+   "happy"
+  ]
+ ],
+ "An old woman in a moth-eaten black coat |Two women, I said. Going to the seaside.": [
+  [
+   "say",
+   "Chupa",
+   "Two women. Going to the seaside.",
+   "softening"
+  ]
+ ],
+ "At ten I took the key two doors down to |You’re Miriam’s girl, she said.": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "You’re Miriam’s girl.",
+   "neutral"
+  ]
+ ],
+ "For the binding, she told me. He’s doing|What did you say to him?": [
+  [
+   "say",
+   "Chupa",
+   "What did you say to him?",
+   "neutral"
+  ]
+ ],
+ "He did not look at the doorframe. He lea|For Miriam, he said. From my father. For 1981.": [
+  [
+   "say",
+   "Stuttgart",
+   "For Miriam. From my father. For 1981.",
+   "neutral"
+  ]
+ ],
+ "How do you know the van’s going that way|I don’t, said Miriam. But the writer says it’s going past th": [
+  [
+   "say",
+   "Miriam",
+   "I don’t. But the writer says it’s going past the end of the road, and the road goes through the mountain, and on the other side of the mountain is the sea. Everyone knows that. It’s the only thing everyone in this city has ever agreed on.",
+   "neutral"
+  ]
+ ],
+ "I could see it from the step. Six small |The one picture I never printed, said Miriam. That’s my fare": [
+  [
+   "say",
+   "Miriam",
+   "The one picture I never printed. That’s my fare. And hers.",
+   "serious"
+  ]
+ ],
+ "I had money. Miriam put her hand on my w|No, she said. Let me.": [
+  [
+   "say",
+   "Miriam",
+   "No. Let me.",
+   "serious"
+  ]
+ ],
+ "I put my hand up to my own mouth before |That’s hers, she said. The mouth. I knew it the first mornin": [
+  [
+   "say",
+   "Miriam",
+   "That’s hers. The mouth. I knew it the first morning. They left the mouth. I thought, well, somebody on that coast still has some say.",
+   "warm"
+  ]
+ ],
+ "I sat down across from her. The house ti|You never told me.": [
+  [
+   "say",
+   "Chupa",
+   "You never told me.",
+   "surprised"
+  ]
+ ],
+ "I went down. She was sitting at the kitc|We’re going to the coast, she said. To your mother’s.": [
+  [
+   "say",
+   "Miriam",
+   "We’re going to the coast. To your mother’s.",
+   "serious"
+  ]
+ ],
+ "In the hall, on the way out, Miriam stop|Is it showing? said Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Is it showing?",
+   "neutral"
+  ]
+ ],
+ "Is it showing? said Miriam.|Yes.": [
+  [
+   "say",
+   "Chupa",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Miriam heard me doing it. She did not sa|It’s brighter in here, she said. I can feel it on my cheek.": [
+  [
+   "say",
+   "Miriam",
+   "It’s brighter in here. I can feel it on my cheek.",
+   "happy"
+  ]
+ ],
+ "Miriam took it in both hands. She held i|Tell the German, she said, that this does not cover the inte": [
+  [
+   "say",
+   "Miriam",
+   "Tell the German that this does not cover the interest.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "And she ate it, all of it, in the back of a van, in her good coat, with mustard on her chin, which I wiped off with my thumb, and which I will remember, I think, longer than the sea."
+  ]
+ ],
+ "She did not close the door. I want to be|Your mother hasn’t seen you. That’s not the same. She turned": [
+  [
+   "say",
+   "Miriam",
+   "Your mother hasn’t seen you. That’s not the same.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She turned her face toward me."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I photographed your mother once. Did you know that? 1979. Miss Playa de las Reinas. She was nineteen and she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh. I was at that pageant. I was at every pageant. I took the picture they put on the sash.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She was quiet for a moment."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I’d like to hear the sea. I haven’t heard it in nineteen years. I’d like you to describe it to me.",
+   "softening"
+  ]
+ ],
+ "She told me how she went. She told it th|The brass hand was cold, she said. I let it fall once. He op": [
+  [
+   "say",
+   "Miriam",
+   "The brass hand was cold. I let it fall once. He opened it before the knock had finished going in. As if he’d been standing behind it for fifty years.",
+   "thinking"
+  ]
+ ],
+ "She took the key and put it in her apron|My son’s going today too, she said. On the van. With the Ger": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "My son’s going today too. On the van. With the German’s boy.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She went back to her scissors, and for a moment I thought that was all."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "If he talks to you, let him. He’ll talk your ear off. But he’ll look at you while he does it. He’s always looked at people. I could never get him to stop.",
+   "warm"
+  ]
+ ],
+ "She went slower than usual. At the end h|There, she said. I’ve got it now. I’ll know you anywhere.": [
+  [
+   "say",
+   "Miriam",
+   "There. I’ve got it now. I’ll know you anywhere.",
+   "warm"
+  ]
+ ],
+ "Tell the German, she said, that this doe|Then Miriam took my arm and said, Now. Tell me everything. A": [
+  [
+   "narrate",
+   "Then Miriam took my arm."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Now. Tell me everything. All of it. From the beginning. Start with the street.",
+   "warm"
+  ]
+ ],
+ "That’s hers, she said. The mouth. I knew|How do you know the van’s going that way?": [
+  [
+   "say",
+   "Chupa",
+   "How do you know the van’s going that way?",
+   "thinking"
+  ]
+ ],
+ "The brass hand was cold, she said. I let|For the binding, she told me. He’s doing it today. He says t": [
+  [
+   "say",
+   "Miriam",
+   "For the binding. He’s doing it today. He says there’s room in the back of the book for pictures. He says a ledger that’s finished should have its receipts.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She smiled."
+  ],
+  [
+   "say",
+   "Miriam",
+   "He cried. I could hear it. He’s a very sentimental man for a bookbinder.",
+   "warm"
+  ]
+ ],
+ "There, she said. I’ve got it now. I’ll k|You always knew me.": [
+  [
+   "say",
+   "Chupa",
+   "You always knew me.",
+   "softening"
+  ]
+ ],
+ "There’s a plant?|There’s a plant on the roof. She’s never seen it. I’ve kept ": [
+  [
+   "say",
+   "Chupa",
+   "There’s a plant on the roof. She’s never seen it. I’ve kept it alive for four years out of spite.",
+   "neutral"
+  ]
+ ],
+ "Two women, I said. Going to the seaside.|Good, said Miriam. That’s what I thought.": [
+  [
+   "say",
+   "Miriam",
+   "Good. That’s what I thought.",
+   "warm"
+  ]
+ ],
+ "We’re going away. Could you keep the key|There’s a plant?": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "There’s a plant?",
+   "surprised"
+  ]
+ ],
+ "We’re going to the coast, she said. To y|My mother won’t see me.": [
+  [
+   "say",
+   "Chupa",
+   "My mother won’t see me.",
+   "hurt"
+  ]
+ ],
+ "What did you say to him?|I said I’m sorry about the other thing, said Miriam. And he ": [
+  [
+   "say",
+   "Miriam",
+   "I said I’m sorry about the other thing. And he said, so am I.",
+   "softening"
+  ]
+ ],
+ "Yes.|What’s in it?": [
+  [
+   "say",
+   "Miriam",
+   "What’s in it?",
+   "neutral"
+  ]
+ ],
+ "You always knew me.|I knew you in this house, said Miriam. This house is very sm": [
+  [
+   "say",
+   "Miriam",
+   "I knew you in this house. This house is very small and full of boxes. I wanted to be sure I could find you on a beach.",
+   "warm"
+  ]
+ ],
+ "You never told me.|You never asked whose daughter you were, said Miriam. For fo": [
+  [
+   "say",
+   "Miriam",
+   "You never asked whose daughter you were. For four years you’ve only told me whose patient.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She moved her hands on the lid of the box, a little, the way you smooth a sheet."
+  ],
+  [
+   "say",
+   "Miriam",
+   "She had a gap here.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She touched her own front tooth."
+  ],
+  [
+   "say",
+   "Miriam",
+   "She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one. He watched her the whole night the way he watched all of them, and at the end he went up to her mother and gave her his card, and your grandmother tore it in half in front of him and dropped it in the sand. I got that too. I was very fast in those days.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She smiled."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Your grandmother had excellent judgment. Your mother, less. But she never let him near her teeth.",
+   "happy"
+  ]
+ ],
+ "You’re Miriam’s girl, she said.|We’re going away. Could you keep the key? Somebody should wa": [
+  [
+   "say",
+   "Chupa",
+   "We’re going away. Could you keep the key? Somebody should water the plant.",
+   "neutral"
+  ]
+ ]
+}

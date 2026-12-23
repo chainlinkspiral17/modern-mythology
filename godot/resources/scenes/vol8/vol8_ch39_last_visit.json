@@ -105,8 +105,20 @@
    "text": "He thought about it for a long time with his two sticks of plain wood in his hands."
   },
   {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "thinking",
+   "text": "I think it’s a seat. I think he made seats. The sculptor, the shopkeeper, the woman at the diner. And whoever sits in one gets the cushion warm from the last one."
+  },
+  {
    "t": "narrate",
-   "text": "“I think it’s a seat,” he said. “I think he made seats. The sculptor, the shopkeeper, the woman at the diner. And whoever sits in one gets the cushion warm from the last one.” He looked at me. “I think you’ve got a very old cushion, Wren.”"
+   "text": "He looked at me."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "warm",
+   "text": "I think you’ve got a very old cushion, Wren."
   },
   {
    "t": "narrate",
@@ -145,8 +157,10 @@
    "text": "and the girl who works the counter there now, whose name is also Doll, the fourth one, stood out on the sidewalk in her apron looking up at the awning with her hands on her hips."
   },
   {
-   "t": "narrate",
-   "text": "“Well,” she said, “that’s annoying.”"
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Well, that’s annoying."
   },
   {
    "t": "narrate",
@@ -189,12 +203,26 @@
    "text": "He came back at dusk with half a tank used and said he’d passed the crab a hundred and twelve times and it had said the same thing to him every time."
   },
   {
-   "t": "narrate",
-   "text": "“What did it say?” I asked him."
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "What did it say?"
+  },
+  {
+   "t": "say",
+   "char": "The Pell Boy",
+   "expr": "neutral",
+   "text": "Nothing. It’s a crab."
   },
   {
    "t": "narrate",
-   "text": "“Nothing. It’s a crab.” He looked at me. “It looked worried, though. Every time. You’d think after a hundred times it’d stop being surprised.”"
+   "text": "He looked at me."
+  },
+  {
+   "t": "say",
+   "char": "The Pell Boy",
+   "expr": "neutral",
+   "text": "It looked worried, though. Every time. You’d think after a hundred times it’d stop being surprised."
   },
   {
    "t": "narrate",
@@ -337,48 +365,84 @@
    "text": "You get so you can tell. When he’s out, the eyes are all right, but nobody’s behind them. They look at the water. When he’s in, they look at you."
   },
   {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "sad",
+   "text": "He died in the glass house. The real one. Up at Yachats. At four in the morning, playing a video game. Which is about right."
+  },
+  {
    "t": "narrate",
-   "text": "“He died in the glass house,” Arthur said. “The real one. Up at Yachats. At four in the morning, playing a video game. Which is about right.” He turned the wood in his hands. “His daughter found him. Aria. You remember.”"
+   "text": "He turned the wood in his hands."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "sad",
+   "text": "His daughter found him. Aria. You remember."
   },
   {
    "t": "narrate",
    "text": "I said I remembered. The whole town remembered then. That was before it started forgetting."
   },
   {
-   "t": "narrate",
-   "text": "“I went up after,” Arthur said. “To help clear it. She asked me. There wasn’t anybody else, really. Some cousins in Houston she wasn’t sure he’d ever met. We packed up the house for a week. You wouldn’t believe what was in there."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I went up after. To help clear it. She asked me. There wasn’t anybody else, really. Some cousins in Houston she wasn’t sure he’d ever met. We packed up the house for a week. You wouldn’t believe what was in there. Sticks."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Drawers of them, in waxed paper. And the boxes, the first ones, that he soldered in a garage the year he made this town. He gave them to his friends first, then to the people at his company. They sell a plastic one now."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Every kid in Newport wants one for Christmas. Notebooks back to when he was fourteen. A crab he drew in tenth grade that I framed for him in 2007, which is how I got into all this, which I think he planned."
   },
   {
    "t": "narrate",
-   "text": "Sticks. Drawers of them, in waxed paper. And the boxes, the first ones, that he soldered in a garage the year he made this town. He gave them to his friends first, then to the people at his company. They sell a plastic one now."
+   "text": "He was quiet."
   },
   {
-   "t": "narrate",
-   "text": "Every kid in Newport wants one for Christmas. Notebooks back to when he was fourteen. A crab he drew in tenth grade that I framed for him in 2007, which is how I got into all this, which I think he planned.” He was quiet."
-  },
-  {
-   "t": "narrate",
-   "text": "“The front door. You know about the front door?”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "The front door. You know about the front door?"
   },
   {
    "t": "narrate",
    "text": "I didn’t."
   },
   {
-   "t": "narrate",
-   "text": "“It’s driftwood. The real house."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "warm",
+   "text": "It’s driftwood. The real house."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "Arthur",
+   "expr": "warm",
    "text": "The front door’s one slab of old-growth cedar that he and I hauled up off the beach below it the year he built it, because he said a glass house ought to have one thing in it you couldn’t see through. It took us all day."
   },
   {
-   "t": "narrate",
-   "text": "I threw my back out. He laughed so hard he had to sit down in the sand.” Arthur smiled. “And when he built this town, the copy on the north hill, he gave it the same door. Rendered. The way everything here is."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "warm",
+   "text": "I threw my back out. He laughed so hard he had to sit down in the sand."
   },
   {
    "t": "narrate",
-   "text": "I never thought about it.”"
+   "text": "Arthur smiled."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "thinking",
+   "text": "And when he built this town, the copy on the north hill, he gave it the same door. Rendered. The way everything here is. I never thought about it."
   },
   {
    "t": "narrate",
@@ -389,16 +453,26 @@
    "text": "A splinter. Gray. As long as my finger, and thin, and soft at the edges where it had been handled."
   },
   {
-   "t": "narrate",
-   "text": "“The door on the hill split,” he said. “Last winter. When the panes started going. I went up before the road started looping. And it had split down the middle, the whole door, from the top, like a log does when it’s dried wrong."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "serious",
+   "text": "The door on the hill split. Last winter. When the panes started going. I went up before the road started looping. And it had split down the middle, the whole door, from the top, like a log does when it’s dried wrong."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "serious",
+   "text": "And inside it, in the middle, all the way through, there was this."
   },
   {
    "t": "narrate",
-   "text": "And inside it, in the middle, all the way through, there was this.” He turned it in the flat light. “Plain. Real. The only plain wood I have ever found inside anything he made."
+   "text": "He turned it in the flat light."
   },
   {
-   "t": "narrate",
-   "text": "He put a piece of the real door in the middle of the fake one. So it would hold, I guess. So there’d be one true thing in the house.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "softening",
+   "text": "Plain. Real. The only plain wood I have ever found inside anything he made. He put a piece of the real door in the middle of the fake one. So it would hold, I guess. So there’d be one true thing in the house."
   },
   {
    "t": "narrate",
@@ -423,32 +497,42 @@
    "text": "I asked him once, around then, what it was like out there. Getting old with a stick. He laughed."
   },
   {
-   "t": "narrate",
-   "text": "“It gets hot,” he said. “The box. The one he made me. That’s how I know it’s old. It’s older than anything I own. When I turn it on, now, it gets so hot I have to put it in front of a fan. A little desk fan."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "tired",
+   "text": "It gets hot. The box. The one he made me. That’s how I know it’s old. It’s older than anything I own. When I turn it on, now, it gets so hot I have to put it in front of a fan. A little desk fan. I’ve got it on a dish towel so it doesn’t scratch the table."
   },
   {
    "t": "narrate",
-   "text": "I’ve got it on a dish towel so it doesn’t scratch the table.” He shook his head. “That’s why everything’s slow in here. Did you know that? It’s slowing down. It’s not you. It’s the stick. It’s like an old man walking."
+   "text": "He shook his head."
   },
   {
-   "t": "narrate",
-   "text": "It still gets there. It just stops more.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "tired",
+   "text": "That’s why everything’s slow in here. Did you know that? It’s slowing down. It’s not you. It’s the stick. It’s like an old man walking. It still gets there. It just stops more."
   },
   {
-   "t": "narrate",
-   "text": "“Is it going to stop?”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "worried",
+   "text": "Is it going to stop?"
   },
   {
    "t": "narrate",
    "text": "He looked at the water for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said. “Someday. Everything does. He never made anything that didn’t.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "sad",
+   "text": "Yeah. Someday. Everything does. He never made anything that didn’t."
   },
   {
-   "t": "narrate",
-   "text": "Then he said, “Tell me my name, Wren.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "tired",
+   "text": "Tell me my name, Wren."
   },
   {
    "t": "narrate",
@@ -463,12 +547,16 @@
    "text": "He said it helped. But sometimes he’d come in at dawn and stand at the rail for a long time with the eyes looking at you, and then he’d say it. [i]Tell me my name.[/i] And I would. And he’d nod, and say, [i]right, plain,[/i] and be all right."
   },
   {
-   "t": "narrate",
-   "text": "“Arthur,” I said."
+   "t": "say",
+   "char": "Wren",
+   "expr": "warm",
+   "text": "Arthur."
   },
   {
-   "t": "narrate",
-   "text": "“Right,” he said. “Plain.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Right. Plain."
   },
   {
    "t": "narrate",
@@ -605,38 +693,6 @@
   {
    "t": "narrate",
    "text": "under J A C, under L A R, and she went down the stairs and stood in front of that cabinet with her hands in her coat pockets for a long time and didn’t put anything in."
-  },
-  {
-   "t": "narrate",
-   "text": "She went round the loop. At the north end, where Front Street turns into itself, she stopped and put her hand out flat in the air at the place where the road starts over, as if there were a wall there. Felt along it."
-  },
-  {
-   "t": "narrate",
-   "text": "Then she shook her head, the way you shake your head at an old dog that’s done something it always does, and turned and walked back the other way."
-  },
-  {
-   "t": "narrate",
-   "text": "She went to the home behind the chapel."
-  },
-  {
-   "t": "narrate",
-   "text": "I didn’t go in. I stood at the window, the side one, the one that looks into the sun room. The four of them were there in their chairs in the flat light, with their faces. His faces. Hester Brandt’s great-niece and the others."
-  },
-  {
-   "t": "narrate",
-   "text": "And Aria came in and stood in the middle of the room and looked at them, all four, and I saw her see it. I saw her see whose face it was."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t turn around."
-  },
-  {
-   "t": "narrate",
-   "text": "She went to Hester Brandt’s great-niece, the oldest, and knelt down beside the chair, not like that, not the chapel way, the way you’d kneel beside a chair to be the same height as someone, and put her hand on the old woman’s cheek."
-  },
-  {
-   "t": "narrate",
-   "text": "On his cheek. The thin, tired cheek, with the stubble that wasn’t there, that you could almost see."
   },
   {
    "t": "jump",

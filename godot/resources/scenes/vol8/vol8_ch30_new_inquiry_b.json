@@ -24,6 +24,26 @@
   },
   {
    "t": "narrate",
+   "text": "But the Collector was there, and it saw."
+  },
+  {
+   "t": "narrate",
+   "text": "His hands stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Only for a second. Less."
+  },
+  {
+   "t": "narrate",
+   "text": "A crab on a green screen in a two-color tide pool hung motionless for less than a second with a star falling toward it, and the old man’s spotted hands held still on the controls, and something went across his face in the green light, from the forehead down, the way wind goes across water."
+  },
+  {
+   "t": "narrate",
+   "text": "His eyes didn’t move from the screen. His mouth didn’t open."
+  },
+  {
+   "t": "narrate",
    "text": "Then his hands moved again, and the crab dodged, and the cabinet said [i]bip[/i], and the game went on."
   },
   {
@@ -67,32 +87,50 @@
    "text": "The child got up off the floor. She looked at the empty stool. She looked at the screen. She put her hand flat on the side of the cabinet, on the pale blue-and-black panel, the way you’d put your hand on the flank of a horse."
   },
   {
-   "t": "narrate",
-   "text": "“It’s warm,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s warm."
   },
   {
    "t": "narrate",
    "text": "Then she turned around and walked back up the aisle to the three of them. She didn’t look at their faces. She looked at the Collector’s hands."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s your cart?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Where’s your cart?"
   },
   {
    "t": "narrate",
    "text": "The Collector had forgotten the cart. It turned and looked back up the long dark hall and could not, for a moment, remember which aisle it had left it in. That had never happened. It had a card for every aisle."
   },
   {
-   "t": "narrate",
-   "text": "“I’ll help you find it,” said the child. “And then I have to go home. It’s a school night.” She held up the compass. “This takes me back, I think. To the door."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’ll help you find it. And then I have to go home. It’s a school night."
   },
   {
    "t": "narrate",
-   "text": "And then it’s the pier, and then the man with the wood, and then I wake up.” She looked at the three of them, finally, one after another, the Collector and the Analyst and the Dreamer, at their faces, with her head on one side."
+   "text": "She held up the compass."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "This takes me back, I think. To the door. And then it’s the pier, and then the man with the wood, and then I wake up."
   },
   {
    "t": "narrate",
-   "text": "“Can I come back?”"
+   "text": "She looked at the three of them, finally, one after another, the Collector and the Analyst and the Dreamer, at their faces, with her head on one side."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Can I come back?"
   },
   {
    "t": "narrate",
@@ -103,16 +141,20 @@
    "text": "But it was the Dreamer who answered. The Dreamer, who had given up its place on the floor without a word."
   },
   {
-   "t": "narrate",
-   "text": "“You never have to ask,” it said. “Not here. Not ever. Every door in this place is yours.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "warm",
+   "text": "You never have to ask. Not here. Not ever. Every door in this place is yours."
   },
   {
    "t": "narrate",
    "text": "The child considered that, with great seriousness."
   },
   {
-   "t": "narrate",
-   "text": "“Okay,” she said. “But I’ll knock.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Okay. But I’ll knock."
   },
   {
    "t": "narrate",
@@ -135,8 +177,10 @@
    "text": "It looked at the card for a long time. Then it went and found the Analyst in the Long Reading Room, where the readers were already gathering in their gray coats, already loud, already dividing themselves by the walls, and stood beside it in the doorway."
   },
   {
-   "t": "narrate",
-   "text": "“She called him her dad,” it said."
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She called him her dad."
   },
   {
    "t": "say",
@@ -145,44 +189,84 @@
    "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“She said he looks old in here.”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She said he looks old in here."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“Is he old?”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "Is he old?"
   },
   {
    "t": "narrate",
    "text": "The Analyst was quiet for longer than the Collector had ever known it to be quiet."
   },
   {
-   "t": "narrate",
-   "text": "“Observation,” it said finally. “He is forty-four years old, out there. I have the log. He comes in at night, after she is asleep. He sits at the cabinet because it is the only thing in here he made before he made anything else."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Observation. He is forty-four years old, out there. I have the log. He comes in at night, after she is asleep. He sits at the cabinet because it is the only thing in here he made before he made anything else."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "He plays it because it is the only game in all the halls he has ever been sure he was good at."
   },
   {
    "t": "narrate",
-   "text": "He plays it because it is the only game in all the halls he has ever been sure he was good at.” It looked at the readers, filling the room, taking sides. “In here we see what a player brings with him. He brings that much age."
+   "text": "It looked at the readers, filling the room, taking sides."
   },
   {
-   "t": "narrate",
-   "text": "He is very old, in the only way that shows in here.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "In here we see what a player brings with him. He brings that much age. He is very old, in the only way that shows in here."
   },
   {
    "t": "narrate",
    "text": "The Collector thought about that. It thought about cataloguing it, and didn’t. Some things it had learned to leave out."
   },
   {
-   "t": "narrate",
-   "text": "“She sat in the Dreamer’s place,” it said."
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She sat in the Dreamer’s place."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes. And the Dreamer let her."
   },
   {
    "t": "narrate",
-   "text": "“Yes,” said the Analyst. “And the Dreamer let her.” It folded its hands. “Query,” it said, very quietly, so the readers couldn’t hear. “What do you suppose that means?”"
+   "text": "It folded its hands."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query."
+  },
+  {
+   "t": "narrate",
+   "text": "It spoke very quietly, so the readers couldn’t hear."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "What do you suppose that means?"
   },
   {
    "t": "narrate",

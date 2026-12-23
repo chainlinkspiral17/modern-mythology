@@ -24,6 +24,58 @@
   },
   {
    "t": "narrate",
+   "text": "In the hall, on the way out, Miriam stopped by the mirror. It is the old mirror, big, in a wooden frame, the one I have kept in a pillowcase for four years. The pillowcase was off. I had pulled it off two nights ago, after Barrio Espejo, and not put it back."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Is it showing?"
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "What’s in it?"
+  },
+  {
+   "t": "narrate",
+   "text": "I looked. I am telling you exactly what I saw, because I promised her on the eve of the parade that I would always tell her exactly."
+  },
+  {
+   "t": "narrate",
+   "text": "An old woman in a moth-eaten black coat with dark glasses, holding the arm of a woman with a face that language has nowhere to put. The second woman was looking at the first one, not at herself."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked, I would say, if I had to say, like somebody about to go on a journey. She did not look like a monster. She did not look beautiful. She looked like the face of a person who has decided where she is going."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "Two women. Going to the seaside."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "Good. That’s what I thought."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "The van came up Calle Vidrio a little before noon, with the boy from the highway in the front seat and the two from the market in the back, and stopped outside our door, and the girl in the doorway sang, [i]Vidrio, Terminal Cielo,[/i] and held out her hand."
   },
   {
@@ -31,8 +83,10 @@
    "text": "I had money. Miriam put her hand on my wrist."
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said. “Let me.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "No. Let me."
   },
   {
    "t": "narrate",
@@ -49,7 +103,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "The one picture I never printed. That’s my fare. And hers."
   },
   {
@@ -91,20 +145,34 @@
    "text": "He did not look at the doorframe. He leaned forward and held out, over the back of our seat, half of an arepa in a twist of paper, with mustard on it."
   },
   {
-   "t": "narrate",
-   "text": "“For Miriam,” he said. “From my father. For 1981.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "For Miriam. From my father. For 1981."
   },
   {
    "t": "narrate",
    "text": "Miriam took it in both hands. She held it under her nose for a long time, the way she holds a print up to the window when she wants me to think she can see it."
   },
   {
-   "t": "narrate",
-   "text": "“Tell the German,” she said, “that this does not cover the interest.” And she ate it, all of it, in the back of a van, in her good coat, with mustard on her chin, which I wiped off with my thumb, and which I will remember, I think, longer than the sea."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "happy",
+   "text": "Tell the German that this does not cover the interest."
   },
   {
    "t": "narrate",
-   "text": "Then Miriam took my arm and said, “Now. Tell me everything. All of it. From the beginning. Start with the street.”"
+   "text": "And she ate it, all of it, in the back of a van, in her good coat, with mustard on her chin, which I wiped off with my thumb, and which I will remember, I think, longer than the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Miriam took my arm."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "Now. Tell me everything. All of it. From the beginning. Start with the street."
   },
   {
    "t": "narrate",
@@ -141,7 +209,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "Slower. You’re rushing the dog."
   },
   {

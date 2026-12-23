@@ -1,0 +1,560 @@
+{
+ "Delia didn’t answer for a long time.|Out, she said.": [
+  [
+   "say",
+   "Delia",
+   "Out.",
+   "sad"
+  ]
+ ],
+ "Delia looked out the bay door at the lot|She’s gone, she said.": [
+  [
+   "say",
+   "Delia",
+   "She’s gone.",
+   "sad"
+  ]
+ ],
+ "Esther didn’t answer him. She walked to |For what?": [
+  [
+   "say",
+   "Joel",
+   "For what?",
+   "neutral"
+  ]
+ ],
+ "Esther smiled.|It was real. That was the thing that undid him, later, think": [
+  [
+   "narrate",
+   "It was real. That was the thing that undid him, later, thinking about it. It wasn’t a brave smile, a smile put on. Her whole face opened up across the table at her sister and she got up and went around and put her arms around Delia from behind, around her shoulders, and put her face in her sister’s hair."
+  ],
+  [
+   "say",
+   "Esther",
+   "Dee. Oh, Dee.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "Delia started crying, and Ruth started crying, and Ray got up and went out to the carport and stood under the live oak with his back to the house."
+  ]
+ ],
+ "Every night.|Ray would grunt. Okay.": [
+  [
+   "narrate",
+   "Ray would grunt."
+  ],
+  [
+   "say",
+   "Ray",
+   "Okay.",
+   "neutral"
+  ]
+ ],
+ "He didn’t like the French. He never said|What’s it say? he asked once.": [
+  [
+   "say",
+   "Joel",
+   "What’s it say?",
+   "neutral"
+  ]
+ ],
+ "He got in the Volvo and drove away. Esth|Who was that? Joel said.": [
+  [
+   "say",
+   "Joel",
+   "Who was that?",
+   "neutral"
+  ]
+ ],
+ "He married again, a woman named Brenda w|Years after, Delia Ruiz brought her car into the shop. It wa": [
+  [
+   "narrate",
+   "Years after, Delia Ruiz brought her car into the shop. It was the eleventh or twelfth year after, he thought. She was heavier and grayer and she had three kids now and the youngest was in the back seat of the minivan in a car seat, kicking, and she came into the bay herself to tell him it was pulling to the left."
+  ],
+  [
+   "say",
+   "Joel",
+   "Front left, inner tie rod.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "That was before she finished. She stopped and looked at him."
+  ]
+ ],
+ "He was young. Twenty-five, maybe. Thin, |Nail, Joel said. I can plug it or I can patch it. Patch is b": [
+  [
+   "say",
+   "Joel",
+   "Nail. I can plug it or I can patch it. Patch is better.",
+   "neutral"
+  ]
+ ],
+ "I can’t tell you.|You can’t tell me.": [
+  [
+   "say",
+   "Joel",
+   "You can’t tell me.",
+   "angry"
+  ]
+ ],
+ "I know what he said. She was looking out|What does that mean? Not here?": [
+  [
+   "say",
+   "Joel",
+   "What does that mean? Not here?",
+   "worried"
+  ]
+ ],
+ "I know.|I’m telling you anyway. It’s not you. You were the best thin": [
+  [
+   "say",
+   "Ray",
+   "I’m telling you anyway. It’s not you. You were the best thing that ever happened to her. You were the only thing in her whole life she ever picked that was just. Here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He put the putty knife back in his bag."
+  ],
+  [
+   "say",
+   "Ray",
+   "I hoped. When she married you. I thought, okay. Okay. She picked somebody who’s here. Maybe that’s it. Maybe she’s staying.",
+   "sad"
+  ]
+ ],
+ "I would like a ticket to Paris, please.|Joel laughed. You want to go to Paris?": [
+  [
+   "narrate",
+   "Joel laughed."
+  ],
+  [
+   "say",
+   "Joel",
+   "You want to go to Paris?",
+   "happy"
+  ]
+ ],
+ "It came out before he could stop it. A j|Yeah, Delia said, behind him, wiping her eyes. Yeah. Austin.": [
+  [
+   "say",
+   "Delia",
+   "Yeah.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was behind him, wiping her eyes."
+  ],
+  [
+   "say",
+   "Delia",
+   "Yeah. Austin. They got hills.",
+   "warm"
+  ]
+ ],
+ "It didn’t happen. They went to a doctor |It’s not you. He said there’s nothing wrong.": [
+  [
+   "say",
+   "Joel",
+   "It’s not you. He said there’s nothing wrong.",
+   "neutral"
+  ]
+ ],
+ "It’s not you, Ray said, to the wall.|I know.": [
+  [
+   "say",
+   "Joel",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "It’s not you. He said there’s nothing wr|I know what he said. She was looking out the windshield at t": [
+  [
+   "say",
+   "Esther",
+   "I know what he said.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was looking out the windshield at the concrete wall."
+  ],
+  [
+   "say",
+   "Esther",
+   "It’s me. It’s not something wrong. It’s just me. I’m not. I’m not built for it. Not here.",
+   "sad"
+  ]
+ ],
+ "Joel laughed. You want to go to Paris?|No, said Esther. I don’t know. It’s just what’s in the book.": [
+  [
+   "say",
+   "Esther",
+   "No. I don’t know. It’s just what’s in the book.",
+   "neutral"
+  ]
+ ],
+ "Joel liked him. He was surprised by how |She doing okay? Ray would say, from under the hood.": [
+  [
+   "say",
+   "Ray",
+   "She doing okay?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was under the hood."
+  ]
+ ],
+ "Joel patched the tire. He didn’t remembe|Forty, Joel said.": [
+  [
+   "say",
+   "Joel",
+   "Forty.",
+   "neutral"
+  ]
+ ],
+ "Joel stood there with the torque wrench |Austin? he said.": [
+  [
+   "say",
+   "Joel",
+   "Austin?",
+   "neutral"
+  ]
+ ],
+ "Joel thought it was a thing fathers said|They got an apartment off Airline, upstairs, in a building c": [
+  [
+   "narrate",
+   "They got an apartment off Airline, upstairs, in a building called the Fountain Terrace that had no fountain and no terrace, with a window unit in the bedroom and a ceiling fan in the front room that wobbled on its mount like it was trying to get away. Esther’s father came the first week with his tool bag and fixed the window unit without being asked and tightened the fan and stood on the kitchen counter in his boots to look at the thermostat."
+  ],
+  [
+   "say",
+   "Ray",
+   "This is garbage.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He came back the next day with a new one."
+  ]
+ ],
+ "Joel’s heart stopped. Gone. Like.|No. Not like that. Gone. She left. Delia’s face did somethin": [
+  [
+   "say",
+   "Delia",
+   "No. Not like that. Gone. She left.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Delia’s face did something."
+  ],
+  [
+   "say",
+   "Delia",
+   "A long time ago now. A couple of years after you. She went with him.",
+   "sad"
+  ]
+ ],
+ "Nail, Joel said. I can plug it or I can |Patch it, the man said. Thanks.": [
+  [
+   "say",
+   "The Man",
+   "Patch it. Thanks.",
+   "tired"
+  ]
+ ],
+ "No. Not like that. Gone. She left. Delia|Went where?": [
+  [
+   "say",
+   "Joel",
+   "Went where?",
+   "neutral"
+  ]
+ ],
+ "Nothing. Exercises.|Say some.": [
+  [
+   "say",
+   "Joel",
+   "Say some.",
+   "neutral"
+  ]
+ ],
+ "Ray didn’t say anything for a long time.|She’s happy, he said finally, because now Delia’s got somebo": [
+  [
+   "say",
+   "Ray",
+   "She’s happy, because now Delia’s got somebody. Now there’s somebody else in the house.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked at Joel, and his face was terrible."
+  ],
+  [
+   "say",
+   "Ray",
+   "She’s making sure there’s somebody to leave everybody with.",
+   "sad"
+  ]
+ ],
+ "Ray picked up his tool bag. At the door |I told you, he said. At the church. Don’t let her go alone. ": [
+  [
+   "say",
+   "Ray",
+   "I told you. At the church. Don’t let her go alone.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked at the patched wall."
+  ],
+  [
+   "say",
+   "Ray",
+   "I don’t think that was something anybody could do.",
+   "sad"
+  ]
+ ],
+ "Say some.|She thought about it. Then she said, Je voudrais un billet p": [
+  [
+   "narrate",
+   "She thought about it."
+  ],
+  [
+   "say",
+   "Esther",
+   "*Je voudrais un billet pour Paris, s’il vous plaît.*",
+   "neutral"
+  ]
+ ],
+ "She came home from her mother’s at nine |Who is he? Joel said.": [
+  [
+   "say",
+   "Joel",
+   "Who is he?",
+   "angry"
+  ]
+ ],
+ "She didn’t answer.|Who is he, Es? The guy with the Volvo. The guy in the lot. T": [
+  [
+   "say",
+   "Joel",
+   "Who is he, Es? The guy with the Volvo. The guy in the lot. The guy at the shop. Who is he? He hasn’t gotten one day older in six years. I’ve been watching. I’m not stupid. I’ve been watching him. He hasn’t gotten one day older and he talks to you in French in a church parking lot. Who is he?",
+   "angry"
+  ]
+ ],
+ "She didn’t turn around.|Nobody, she said. Somebody I knew.": [
+  [
+   "say",
+   "Esther",
+   "Nobody. Somebody I knew.",
+   "neutral"
+  ]
+ ],
+ "She doing okay? Ray would say, from unde|Yeah. She’s good.": [
+  [
+   "say",
+   "Joel",
+   "Yeah. She’s good.",
+   "neutral"
+  ]
+ ],
+ "She looked at him for a long time.|I don’t know, she said. I think I was made to.": [
+  [
+   "say",
+   "Esther",
+   "I don’t know. I think I was made to.",
+   "sad"
+  ]
+ ],
+ "She still doing the French?|Every night.": [
+  [
+   "say",
+   "Joel",
+   "Every night.",
+   "neutral"
+  ]
+ ],
+ "She thought about it. Then she said, Je |What’s that?": [
+  [
+   "say",
+   "Joel",
+   "What’s that?",
+   "neutral"
+  ]
+ ],
+ "She used to do that, Delia said.|I know, said Joel. I learned it off her.": [
+  [
+   "say",
+   "Joel",
+   "I know. I learned it off her.",
+   "neutral"
+  ]
+ ],
+ "She was looking at the baby’s face. Just|Somebody made you too.": [
+  [
+   "say",
+   "Esther",
+   "Somebody made you too.",
+   "warm"
+  ]
+ ],
+ "She’s gone, she said.|Joel’s heart stopped. Gone. Like.": [
+  [
+   "narrate",
+   "Joel’s heart stopped."
+  ],
+  [
+   "say",
+   "Joel",
+   "Gone. Like.",
+   "worried"
+  ]
+ ],
+ "That was the thing he’d become. Joel und|Esther didn’t answer him. She walked to the truck and got in": [
+  [
+   "narrate",
+   "Esther didn’t answer him. She walked to the truck and got in and shut the door and looked straight ahead through the windshield, and Joel got in beside her, and started the engine, and they drove home on Airline in silence with the Christmas lights going by on the houses, and at a red light at Tidwell she didn’t look at him."
+  ],
+  [
+   "say",
+   "Esther",
+   "I’m sorry.",
+   "sad"
+  ]
+ ],
+ "That was when he hit the wall. Once. Wit|Do you love him? he said.": [
+  [
+   "say",
+   "Joel",
+   "Do you love him?",
+   "hurt"
+  ]
+ ],
+ "The man turned. He looked at Joel. And J|Thank you, the man said. He paid in cash, two twenties, from": [
+  [
+   "say",
+   "The Man",
+   "Thank you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He paid in cash, two twenties, from his pocket. They were new bills. Very new. Joel would remember that. They were so new they stuck together."
+  ]
+ ],
+ "Then Delia got pregnant.|Delia had married Marcus Ruiz the summer before, who worked ": [
+  [
+   "narrate",
+   "Delia had married Marcus Ruiz the summer before, who worked the bay with Joel, a quiet heavyset guy with a ponytail who could rebuild a transmission blindfolded and cried at every movie, and they’d moved into the apartment over the shop that Mr. Alvarado rented out cheap to whoever was working for him. Delia got pregnant the first month. She didn’t tell anybody for a long time, because of Esther. She told Joel first, actually, by accident, throwing up behind the building on a Tuesday at ten in the morning with her hair held back in one hand and the other hand against the hot cinder block, and Joel came round the corner with a bag of trash and saw her, and she looked up at him with her face white and wet."
+  ],
+  [
+   "say",
+   "Delia",
+   "Don’t tell her. Please. Let me.",
+   "worried"
+  ]
+ ],
+ "They stood in the bay in the heat with t|How is she? Joel said finally.": [
+  [
+   "say",
+   "Joel",
+   "How is she?",
+   "neutral"
+  ]
+ ],
+ "They stood in the carport in the heat. R|She’s happy for her, Joel said. That’s good. That’s good, ri": [
+  [
+   "say",
+   "Joel",
+   "She’s happy for her. That’s good. That’s good, right?",
+   "neutral"
+  ]
+ ],
+ "They tried for a baby for three years.|It didn’t happen. They went to a doctor at Ben Taub and then": [
+  [
+   "narrate",
+   "It didn’t happen. They went to a doctor at Ben Taub and then to another one Esther’s mother found, in the Medical Center, who did tests and more tests and found nothing wrong with either of them."
+  ],
+  [
+   "say",
+   "The Doctor",
+   "Sometimes it just takes time.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the way they all said it."
+  ],
+  [
+   "narrate",
+   "Esther nodded. She held Joel’s hand in the parking garage afterward, on the fourth floor, in the heat, in the truck with the engine running and the air on high."
+  ],
+  [
+   "say",
+   "Esther",
+   "It’s me.",
+   "sad"
+  ]
+ ],
+ "What’s it say? he asked once.|Nothing. Exercises.": [
+  [
+   "say",
+   "Esther",
+   "Nothing. Exercises.",
+   "neutral"
+  ]
+ ],
+ "What’s that?|I would like a ticket to Paris, please.": [
+  [
+   "say",
+   "Esther",
+   "I would like a ticket to Paris, please.",
+   "neutral"
+  ]
+ ],
+ "When it was done, Ray stood back and loo|It’s not you, Ray said, to the wall.": [
+  [
+   "say",
+   "Ray",
+   "It’s not you.",
+   "neutral"
+  ]
+ ],
+ "Who is he, Es? The guy with the Volvo. T|I can’t tell you.": [
+  [
+   "say",
+   "Esther",
+   "I can’t tell you.",
+   "neutral"
+  ]
+ ],
+ "Yeah. She’s good.|She still doing the French?": [
+  [
+   "say",
+   "Ray",
+   "She still doing the French?",
+   "neutral"
+  ]
+ ],
+ "Years after, Delia Ruiz brought her car |She used to do that, Delia said.": [
+  [
+   "say",
+   "Delia",
+   "She used to do that.",
+   "surprised"
+  ]
+ ],
+ "You can’t tell me.|I can’t, she said. I’m sorry. You wouldn’t believe me. Nobod": [
+  [
+   "say",
+   "Esther",
+   "I can’t. I’m sorry. You wouldn’t believe me. Nobody would. I don’t believe me.",
+   "sad"
+  ]
+ ]
+}

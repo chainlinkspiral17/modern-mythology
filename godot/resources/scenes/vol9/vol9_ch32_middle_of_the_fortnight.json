@@ -155,8 +155,20 @@
    "text": "Her lottery is not the state lottery. Her prizes are not money. Her prizes are years. Not hers. Other people’s, left over, unclaimed, the way a seat is left over when a passenger does not come."
   },
   {
+   "t": "say",
+   "char": "Sor Lotería",
+   "expr": "happy",
+   "text": "Who wants a year?"
+  },
+  {
    "t": "narrate",
-   "text": "“Who wants a year?” she says, standing in the aisle while the van sways, holding up a ticket printed with a number and a saint. “A good year. Fresh. One careful owner. Who wants to win a year?”"
+   "text": "She is standing in the aisle while the van sways, holding up a ticket printed with a number and a saint."
+  },
+  {
+   "t": "say",
+   "char": "Sor Lotería",
+   "expr": "happy",
+   "text": "A good year. Fresh. One careful owner. Who wants to win a year?"
   },
   {
    "t": "narrate",
@@ -189,48 +201,6 @@
   {
    "t": "narrate",
    "text": "At the end of the route it is gone, and the seat cushion is warm, and the van, for one stop, the one between the market and the bridge, is a little heavier than it was."
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "The Bird Seller gets on at the foot of the spice row at half past ten, backwards, the way he always gets on, so that the cage on his back goes in first and the van fills with green and blue and yellow before it fills with him."
-  },
-  {
-   "t": "narrate",
-   "text": "He pays for two seats. He always pays for two seats, one for himself and one for the cage, and La Colectora has never once had to ask. The parrots talk the whole way. They say [i]CITY HEALTHY A FOR[/i]. They say [i]TOMORROW BUILDS ROAD THE[/i]."
-  },
-  {
-   "t": "narrate",
-   "text": "The one-eyed green one, who rides at the top of the cage where he can see out of the back window with his single eye, says [i]NOT TRANSFERABLE[/i], twice, to a man in the front row who is trying to sell La Colectora a watch instead of paying, and the man puts the watch away."
-  },
-  {
-   "t": "narrate",
-   "text": "There are new birds in the cage today. We see them through the bars when the van turns into the sun. He has been up the hill, to the grove behind the wire, with his net."
-  },
-  {
-   "t": "narrate",
-   "text": "There are three small brown ones, wild, that beat against the bars every time the van brakes, and in the bottom corner, on the floor of the cage, among the seed husks and the droppings, there is a small grey one that does not beat against anything."
-  },
-  {
-   "t": "narrate",
-   "text": "It sits with its head down, among all that color, the only bird in the cage that is not talking."
-  },
-  {
-   "t": "narrate",
-   "text": "When the van goes over the cobbles in Poblano it lifts its head once, at the sound of something we cannot hear, and sings three notes, rising. Then it puts its head down again."
-  },
-  {
-   "t": "narrate",
-   "text": "The parrots go quiet for the rest of the route. We do not know why."
-  },
-  {
-   "t": "narrate",
-   "text": "The Bird Seller does not know why either; he taps the cage with his knuckle twice, irritably, the way a man taps a radio, and the parrots look at him with their bright furious eyes and say nothing at all until he gets off."
   },
   {
    "t": "jump",

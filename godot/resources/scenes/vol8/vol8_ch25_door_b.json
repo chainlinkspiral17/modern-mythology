@@ -23,6 +23,42 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "I know, Daddy."
+  },
+  {
+   "t": "narrate",
+   "text": "He took his hand away and looked at it. There was water on his palm. He looked at it for a long time, the way he’d look at a gauge, at a reading he didn’t like and couldn’t argue with. Then he put the palm to his mouth, and tasted it, and closed his eyes."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Salt."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say goodbye."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what Delia would say, for the rest of her life, when she said anything. To Marcus that morning, on the phone, standing in the kitchen in her nightgown with the cord wound round her fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "To their mother at seven when she got up and came down the hall on her bad feet and saw the stain and sat down on the floor of the hall in her housecoat. To the police, who came at noon because their mother called them,"
+  },
+  {
+   "t": "narrate",
+   "text": "a young officer and an older one who stood in Esther’s room with their hats in their hands and looked at the stain on the wall and wrote [i]voluntary[/i] in a little notebook and said there wasn’t much they could do about a grown woman who’d packed a bag."
+  },
+  {
+   "t": "narrate",
+   "text": "To Joel, years later, in the bay at Alvarado’s. To everybody."
+  },
+  {
    "t": "narrate",
    "text": "[i]She didn’t say goodbye.[/i]"
   },
@@ -103,16 +139,24 @@
    "text": "She folded the page back up and put it inside the cover of the book and put the book in the drawer of the nightstand in her own bedroom, over the tire shop, under the Bible Marcus’s mother had given them, and closed the drawer."
   },
   {
+   "t": "say",
+   "char": "Marcus",
+   "expr": "neutral",
+   "text": "Why don’t you just find out what it says?"
+  },
+  {
    "t": "narrate",
-   "text": "“Why don’t you just find out what it says?” Marcus asked her once, years later, in bed, in the dark."
+   "text": "It was years later, in bed, in the dark."
   },
   {
    "t": "narrate",
    "text": "Delia lay on her back and looked at the ceiling."
   },
   {
-   "t": "narrate",
-   "text": "“Because then she’ll have said goodbye,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "Because then she’ll have said goodbye."
   },
   {
    "t": "narrate",
@@ -193,12 +237,20 @@
    "text": "Delia stared at her mother."
   },
   {
-   "t": "narrate",
-   "text": "“She was carrying,” Ruth said. “Didn’t you see? She didn’t drink the wine at Easter. She stopped eating eggs. She put her hand on her stomach every time she stood up.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "She was carrying. Didn’t you see? She didn’t drink the wine at Easter. She stopped eating eggs. She put her hand on her stomach every time she stood up."
   },
   {
    "t": "narrate",
-   "text": "She straightened the fork by the sixth plate, very carefully, with one finger, so it was exactly square to the edge of the table. “Mothers see.”"
+   "text": "She straightened the fork by the sixth plate, very carefully, with one finger, so it was exactly square to the edge of the table."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Mothers see."
   },
   {
    "t": "narrate",

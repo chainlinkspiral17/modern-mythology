@@ -49,16 +49,32 @@
    "text": "He sat down three stools from the door, on the stool that had been the harbormaster’s for as long as anybody could remember, though the harbormaster had been dead for twenty years and nobody sat there, and he put the skateboard on the stool beside him so nobody else could take it."
   },
   {
-   "t": "narrate",
-   "text": "“Ginger beer?” he said."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Ginger beer?"
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "We don’t have it."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Huh."
   },
   {
    "t": "narrate",
-   "text": "“We don’t have it.”"
+   "text": "He thought about it."
   },
   {
-   "t": "narrate",
-   "text": "“Huh.” He thought about it. “What do you have that’s like it?”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "What do you have that’s like it?"
   },
   {
    "t": "say",
@@ -71,8 +87,10 @@
    "text": "He looked at her then, properly, and grinned, and she felt it go through her like a dropped plate, and she was thirty-seven years old and had run the Missing Link alone since her great-grandmother died and she did not have time for this."
   },
   {
-   "t": "narrate",
-   "text": "“Coffee, then,” he said. “Black. And whatever pie you’re proudest of.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "happy",
+   "text": "Coffee, then. Black. And whatever pie you’re proudest of."
   },
   {
    "t": "narrate",
@@ -80,15 +98,35 @@
   },
   {
    "t": "narrate",
-   "text": "He ate it slowly, with his eyes closed, the way you’re supposed to eat it and nobody does, and when he was done he put down the fork and sat for a moment without opening his eyes and said, “Oh, that’s not fair.”"
+   "text": "He ate it slowly, with his eyes closed, the way you’re supposed to eat it and nobody does, and when he was done he put down the fork and sat for a moment without opening his eyes."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Oh, that’s not fair."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "What isn’t."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "That he made this."
   },
   {
    "t": "narrate",
-   "text": "“What isn’t.”"
+   "text": "He opened his eyes."
   },
   {
-   "t": "narrate",
-   "text": "“That he made this,” said the man, opening his eyes. “And it’s still this good.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "And it’s still this good."
   },
   {
    "t": "narrate",
@@ -251,16 +289,32 @@
    "text": "and when Pearl got to him first, because she had come out of the diner without putting down the pot, he looked up at her and started to laugh."
   },
   {
-   "t": "narrate",
-   "text": "“Earn mad skills,” he said, “through trial and error.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "happy",
+   "text": "Earn mad skills, through trial and error."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "worried",
+   "text": "You could have broken your neck."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Yeah. But look. I didn’t. And now I know where the bad spot is."
   },
   {
    "t": "narrate",
-   "text": "“You could have broken your neck.”"
+   "text": "He pointed up at the seawall."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said. “But look. I didn’t. And now I know where the bad spot is.” He pointed up at the seawall. “Right there. Past the bench. There’s a lip. You can’t see it. You have to fall off it to find out.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Right there. Past the bench. There’s a lip. You can’t see it. You have to fall off it to find out."
   },
   {
    "t": "narrate",
@@ -288,31 +342,59 @@
   },
   {
    "t": "narrate",
-   "text": "They talked. Not at first. At first he read and she did the books and the radio played and neither of them said anything, and it was the best hour of her day. Then one morning in June he looked up from his book and said, “Why’s it called the Missing Link?”"
+   "text": "They talked. Not at first. At first he read and she did the books and the radio played and neither of them said anything, and it was the best hour of her day. Then one morning in June he looked up from his book."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Why’s it called the Missing Link?"
   },
   {
    "t": "narrate",
    "text": "She looked up from the books."
   },
   {
-   "t": "narrate",
-   "text": "“My great-grandmother bought it from a man who called it that,” she said. “She said she never asked him why.”"
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "My great-grandmother bought it from a man who called it that. She said she never asked him why."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Huh."
   },
   {
    "t": "narrate",
-   "text": "“Huh,” said Wagner. He turned a page. “Bet I know who named it.”"
+   "text": "He turned a page."
   },
   {
-   "t": "narrate",
-   "text": "“Who?”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Bet I know who named it."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Who?"
   },
   {
    "t": "narrate",
    "text": "He looked at her over the book."
   },
   {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "warm",
+   "text": "You know who."
+  },
+  {
    "t": "narrate",
-   "text": "“You know who,” he said gently, and went back to reading."
+   "text": "He went back to reading."
   },
   {
    "t": "narrate",
@@ -332,19 +414,27 @@
   },
   {
    "t": "narrate",
-   "text": "It was late, after close, and she had found him sitting on the bench outside the Missing Link at one in the morning with his board on his knees and his face wet, and she hadn’t asked, and had brought him inside and poured him the last of the pot, which she never did for anybody, and said, “Sit down."
+   "text": "It was late, after close, and she had found him sitting on the bench outside the Missing Link at one in the morning with his board on his knees and his face wet, and she hadn’t asked, and had brought him inside and poured him the last of the pot, which she never did for anybody."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "warm",
+   "text": "Sit down. I’ve got you."
   },
   {
    "t": "narrate",
-   "text": "I’ve got you,” which she said to everybody, because her grandmother had said it and her great-grandmother before that, and it was the thing you said at the Missing Link, the way you’d say [i]good morning[/i] anywhere else."
+   "text": "She said it to everybody, because her grandmother had said it and her great-grandmother before that, and it was the thing you said at the Missing Link, the way you’d say [i]good morning[/i] anywhere else."
   },
   {
    "t": "narrate",
    "text": "He sat down. He looked at the coffee."
   },
   {
-   "t": "narrate",
-   "text": "“Who said that first?” he said. “That thing. Sit down, I’ve got you.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Who said that first? That thing. Sit down, I’ve got you."
   },
   {
    "t": "say",
@@ -353,40 +443,60 @@
    "text": "My great-grandmother. Doll. She ran this place sixty years."
   },
   {
-   "t": "narrate",
-   "text": "“Did he make her say it?”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Did he make her say it?"
   },
   {
    "t": "narrate",
    "text": "Pearl thought about it. She had thought about it before, alone, upstairs."
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said. “He asked her what she’d say if she could say anything. And she said that.”"
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "No. He asked her what she’d say if she could say anything. And she said that."
   },
   {
    "t": "narrate",
    "text": "Wagner put his face in his hands. Pearl stood behind the counter and waited."
   },
   {
-   "t": "narrate",
-   "text": "“There’s a room upstairs,” she said, after a while. She didn’t know why. “She kept it for him. For sixty years. I keep it now. Nobody goes in."
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "There’s a room upstairs."
   },
   {
    "t": "narrate",
-   "text": "When I was seven my cousins dared me to go up and I went and stood outside the door and there was music in there. A woman singing over a beat like a heart.” She turned the cup on its saucer. “I never told anybody that."
+   "text": "She didn’t know why."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "She kept it for him. For sixty years. I keep it now. Nobody goes in. When I was seven my cousins dared me to go up and I went and stood outside the door and there was music in there. A woman singing over a beat like a heart."
   },
   {
    "t": "narrate",
-   "text": "They all thought I made it up.”"
+   "text": "She turned the cup on its saucer."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "I never told anybody that. They all thought I made it up."
   },
   {
    "t": "narrate",
    "text": "Wagner took his hands away from his face."
   },
   {
-   "t": "narrate",
-   "text": "“Can I hear it?” he said."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Can I hear it?"
   },
   {
    "t": "narrate",
@@ -405,16 +515,32 @@
    "text": "Wagner stood in the doorway and looked at the picture of Doll Pruitt for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“She looks like you,” he said."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "She looks like you."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Everybody says that."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "serious",
+   "text": "No. I mean she looks like you, and he drew her. And you weren’t even born."
   },
   {
    "t": "narrate",
-   "text": "“Everybody says that.”"
+   "text": "He turned around and looked at Pearl in the dark of the stairwell."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said. “I mean she looks like you, and he drew her. And you weren’t even born.” He turned around and looked at Pearl in the dark of the stairwell. “He drew you, Pearl. Eighty years before. That’s you.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "serious",
+   "text": "He drew you, Pearl. Eighty years before. That’s you."
   },
   {
    "t": "narrate",
@@ -493,24 +619,34 @@
    "text": "Then he’d hang up and come back to the counter and sit down, and Pearl would put a ginger beer in front of him without asking, and neither of them would say anything, and after a while the dinner people would go back to their pie."
   },
   {
-   "t": "narrate",
-   "text": "“How much later?” she asked him once, on the boat, at night, with the cabin lights off. The first winter."
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "How much later?"
   },
   {
    "t": "narrate",
-   "text": "They were lying in the narrow bunk in the cabin of the [i]Marit[/i] with the rain on the deck over their heads and the boat moving on her mooring like something breathing."
+   "text": "On the boat, at night, with the cabin lights off. The first winter. They were lying in the narrow bunk in the cabin of the [i]Marit[/i] with the rain on the deck over their heads and the boat moving on her mooring like something breathing."
   },
   {
    "t": "narrate",
    "text": "He didn’t answer for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“He turned the clock up for us,” he said. “For her it’s a weekend. Maybe two. I go home on Sunday and it’s Sunday. She thinks I’m at a cabin with the guys. Which I am. I mean we’re—it’s a kind of—” He stopped."
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "He turned the clock up for us. For her it’s a weekend. Maybe two. I go home on Sunday and it’s Sunday. She thinks I’m at a cabin with the guys. Which I am. I mean we’re—it’s a kind of—"
   },
   {
    "t": "narrate",
-   "text": "“It’s two weekends, Pearl. For her. Six years here.”"
+   "text": "He stopped."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "sad",
+   "text": "It’s two weekends, Pearl. For her. Six years here."
   },
   {
    "t": "say",
@@ -519,22 +655,28 @@
    "text": "Six years."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the deal. Six years.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And then you go home and it’s Sunday.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yeah.”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "That’s the deal. Six years."
   },
   {
    "t": "say",
    "char": "Pearl",
    "expr": "neutral",
-   "text": "And you’ll have been gone two weekends. and I’ll be forty-three."
+   "text": "And then you go home and it’s Sunday."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "hurt",
+   "text": "And you’ll have been gone two weekends, and I’ll be forty-three."
   },
   {
    "t": "narrate",
@@ -575,76 +717,6 @@
   {
    "t": "narrate",
    "text": "and he talked to her over his shoulder for forty minutes about the color of the neon when it was off, and then he said, without turning around, painting the window:"
-  },
-  {
-   "t": "narrate",
-   "text": "“We’re practicing, you know. Dying.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Pearl stood in the middle of Front Street with the empty cup in her hand."
-  },
-  {
-   "t": "narrate",
-   "text": "“He thought this would be a good place for it,” Faust said. “Our friend. Safe. Somewhere you could try it and not stay tried. One of us is going to have to do it. Out there. For real. Pretty soon, I think. I think it’s me."
-  },
-  {
-   "t": "narrate",
-   "text": "Wagner thinks it’s him, he won’t say so. Jacob won’t talk about it at all, because of the boy.” He put a dab of white in the corner of the window, where the light hit the glass. “So we’re practicing. So it won’t be the first time."
-  },
-  {
-   "t": "narrate",
-   "text": "So we’ll know the way.”"
-  },
-  {
-   "t": "say",
-   "char": "Pearl",
-   "expr": "neutral",
-   "text": "How do you practice dying?"
-  },
-  {
-   "t": "narrate",
-   "text": "Faust turned around then, with the brush in his hand, and looked at her with his kind, tired, enormous face, and she saw that he was afraid. She had never seen it on him before. He was so busy talking that you never saw anything else."
-  },
-  {
-   "t": "narrate",
-   "text": "“No spoilers,” he said, and smiled, and turned back to the canvas."
-  },
-  {
-   "t": "narrate",
-   "text": "She saw them do it a week later."
-  },
-  {
-   "t": "narrate",
-   "text": "It was at dusk, the sky over the Theater going the color Miss Halvorsen’s chart used to call Almost Dusk, before the colors started going wrong."
-  },
-  {
-   "t": "narrate",
-   "text": "She was walking home along the waterfront and she saw them out at the end of the pier, past the Gaunt Man’s shed, the three of them standing at the very end where the rail stopped, in their T-shirts, with the things over their ears."
-  },
-  {
-   "t": "narrate",
-   "text": "She had seen those before."
-  },
-  {
-   "t": "narrate",
-   "text": "They were small and black and they wore them all the time, and sometimes when she was close to Wagner she could hear a voice in his, very faint, tinny, a woman’s voice, saying things she couldn’t make out."
-  },
-  {
-   "t": "narrate",
-   "text": "They were holding hands. Faust in the middle. And as she watched, they stepped off."
-  },
-  {
-   "t": "narrate",
-   "text": "She ran. She was halfway down the pier before she knew she was running, and old Kelly Lund was up off her bench behind her shouting,"
-  },
-  {
-   "t": "narrate",
-   "text": "and the Gaunt Man had come out of his shed and was standing at the rail looking down, and Pearl got to the end of the pier and looked over, and the water was black and moving and there was nothing on it. Nothing."
-  },
-  {
-   "t": "narrate",
-   "text": "Not a hand, not a head. The water closed over where they’d gone the way a door closes in a house where everybody’s asleep."
   },
   {
    "t": "jump",

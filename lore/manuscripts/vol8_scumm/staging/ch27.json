@@ -1,0 +1,734 @@
+{
+ "A little girl. Two, maybe. Sitting in gr|Her name’s Aria.": [
+  [
+   "say",
+   "Esther",
+   "Her name’s Aria.",
+   "neutral"
+  ]
+ ],
+ "After a long time Esther laughed. A smal|We’re a pair, she said.": [
+  [
+   "say",
+   "Esther",
+   "We’re a pair.",
+   "warm"
+  ]
+ ],
+ "And Ray’s eyes were open, and he was loo|Es, he said.": [
+  [
+   "say",
+   "Ray",
+   "Es.",
+   "neutral"
+  ]
+ ],
+ "And she stayed. Until three. Until the b|There, Esther said. Let it out.": [
+  [
+   "say",
+   "Esther",
+   "There. Let it out.",
+   "neutral"
+  ]
+ ],
+ "And there it was. The he. Delia felt it |Is he here?": [
+  [
+   "say",
+   "Delia",
+   "Is he here?",
+   "neutral"
+  ]
+ ],
+ "Because her sister was going. Not out th|Dee, said Esther. I’m sorry. I’m sorry. I stayed too long.": [
+  [
+   "say",
+   "Esther",
+   "Dee. I’m sorry. I’m sorry. I stayed too long.",
+   "sad"
+  ]
+ ],
+ "Bring her, said Delia.|Not yet.": [
+  [
+   "say",
+   "Esther",
+   "Not yet.",
+   "neutral"
+  ]
+ ],
+ "But Esther did. Esther lifted her head a|Yeah, Daddy, she said. I found it. There it was.": [
+  [
+   "say",
+   "Esther",
+   "Yeah, Daddy. I found it. There it was.",
+   "happy"
+  ]
+ ],
+ "But the next time, two years later, thre|You stayed for him.": [
+  [
+   "say",
+   "Delia",
+   "You stayed for him.",
+   "angry"
+  ]
+ ],
+ "Dee.|Go. Go back to your glass house. Go back to him. You’ve done": [
+  [
+   "say",
+   "Delia",
+   "Go. Go back to your glass house. Go back to him. You’ve done it before.",
+   "angry"
+  ]
+ ],
+ "Dee.|You stayed for him. You never stayed for her. You never stay": [
+  [
+   "say",
+   "Delia",
+   "You stayed for him. You never stayed for her. You never stayed for me. Fifteen hours for him and you nearly killed yourself doing it and she asked for you for a week, Es, a whole week, and you couldn’t stay *one hour* for her.",
+   "angry"
+  ]
+ ],
+ "Delia didn’t say anything for a while.|You put it under my pillow, she said.": [
+  [
+   "say",
+   "Delia",
+   "You put it under my pillow.",
+   "neutral"
+  ]
+ ],
+ "Delia didn’t say anything.|Did you read it? said Esther. The letter.": [
+  [
+   "say",
+   "Esther",
+   "Did you read it? The letter.",
+   "neutral"
+  ]
+ ],
+ "Delia looked at the picture.|That’s not a name, she said. That’s a song.": [
+  [
+   "say",
+   "Delia",
+   "That’s not a name. That’s a song.",
+   "neutral"
+  ]
+ ],
+ "Delia stood in the doorway in her housec|Oh, Es, she said. Oh, honey. Oh no.": [
+  [
+   "say",
+   "Delia",
+   "Oh, Es. Oh, honey. Oh no.",
+   "sad"
+  ]
+ ],
+ "Delia stopped.|I’m thirty-nine, Esther said. My birthday was last week. Ari": [
+  [
+   "say",
+   "Esther",
+   "I’m thirty-nine. My birthday was last week. Aria made me a cake. She’s four. It was mostly frosting.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at her sister across the table."
+  ],
+  [
+   "say",
+   "Esther",
+   "I’m sorry I’m not older, Dee. I’m sorry I’m not as old as you. I’d give you every year I’ve got. You know I would. I’d give you every one of them.",
+   "sad"
+  ]
+ ],
+ "Delia turned her head.|When we were little, said Esther. The key. I’m sorry I hit y": [
+  [
+   "say",
+   "Esther",
+   "When we were little. The key. I’m sorry I hit you. I knew you didn’t take it. I knew the second I did it. I knew it before. I hit you because I couldn’t hit him. Because he wasn’t there to hit. You were the only one there. You were always the only one there.",
+   "sad"
+  ]
+ ],
+ "Did you read it? said Esther. The letter|No.": [
+  [
+   "say",
+   "Delia",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Es, you look like you’re dying.|I’m not the one dying, said Esther, through her teeth. Stop ": [
+  [
+   "say",
+   "Esther",
+   "I’m not the one dying. Stop it. I’m staying. I’m staying this time.",
+   "angry"
+  ]
+ ],
+ "Esther closed her eyes and leaned her he|You used to braid my hair, Esther said. Remember? When you w": [
+  [
+   "say",
+   "Esther",
+   "You used to braid my hair. Remember? When you were little. You’d sit behind me on the bed and braid it. You were so bad at it. You’d pull.",
+   "warm"
+  ]
+ ],
+ "Esther closed her eyes.|How do you get here? Delia said.": [
+  [
+   "say",
+   "Delia",
+   "How do you get here?",
+   "neutral"
+  ]
+ ],
+ "Esther didn’t answer for a while. The wa|I had a baby, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "I had a baby.",
+   "neutral"
+  ]
+ ],
+ "Esther didn’t move. She stood in the doo|Okay, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "Okay.",
+   "neutral"
+  ]
+ ],
+ "Esther looked at her.|It’s like being the only person awake in a house, she said. ": [
+  [
+   "say",
+   "Esther",
+   "It’s like being the only person awake in a house. All the time. Even when he’s there. Even when the baby’s there. It’s like I’m the only one awake and everybody else is a dream I’m having, and if I go to sleep it all goes away, and I can’t go to sleep. And then I come here and I’m the dream. I’m the one that goes away.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "She put her hands in the pockets of the coat."
+  ],
+  [
+   "say",
+   "Esther",
+   "That’s what it’s like. You asked.",
+   "neutral"
+  ]
+ ],
+ "Esther looked.|I’m older than you now, said Delia. Did you know that? Did y": [
+  [
+   "say",
+   "Delia",
+   "I’m older than you now. Did you know that? Did you even think about that? You’re the big sister. You were always the big sister. You were born first. You got the bike, you got the room with the window, you got the French, you got Joel, you got *him*. And now look. I’m older than you. I’m your big sister now. I’ve got more gray than you. I’ve got bad knees. I’ve got Mama’s feet, Es. I’m going to get Mama’s kidneys. And you come in here with your coat wet looking thirty-eight and you stand at her stove.",
+   "angry"
+  ]
+ ],
+ "Esther nodded. Something went across her|Okay, she said. That’s okay.": [
+  [
+   "say",
+   "Esther",
+   "Okay. That’s okay.",
+   "neutral"
+  ]
+ ],
+ "Esther turned her head and looked at her|I was awake, said Delia. I heard you come in. I felt you put": [
+  [
+   "say",
+   "Delia",
+   "I was awake. I heard you come in. I felt you put it under. I felt your hand. You put your hand on my head, after. You stood there by the bed with your hand on my head for a long time. And I kept my eyes shut. I didn’t turn over. I could have turned over and said *Es*. I didn’t. Because if I didn’t turn over, you couldn’t say goodbye. For fifty-three years I’ve told myself I couldn’t remember if I was awake. I remember. I never told anybody. I’ve let everybody think you just left.",
+   "sad"
+  ]
+ ],
+ "Esther was quiet.|Yes, she said. Once.": [
+  [
+   "say",
+   "Esther",
+   "Yes. Once.",
+   "neutral"
+  ]
+ ],
+ "Fourteen months.|I know.": [
+  [
+   "say",
+   "Esther",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Go. Go back to your glass house. Go back|It’s not like that.": [
+  [
+   "say",
+   "Esther",
+   "It’s not like that.",
+   "neutral"
+  ]
+ ],
+ "He says not yet.|He says. Delia slammed a cabinet. He says. Forty years, Es. ": [
+  [
+   "say",
+   "Delia",
+   "*He says.*",
+   "angry"
+  ],
+  [
+   "narrate",
+   "Delia slammed a cabinet."
+  ],
+  [
+   "say",
+   "Delia",
+   "He says. Forty years, Es. He says. He says it’s hot so you’ll want to leave. He says it’s a deadline. He says not yet. Has that man ever said one true thing to you in his life?",
+   "angry"
+  ]
+ ],
+ "How do you get here? Delia said.|I go to sleep. Esther opened her eyes. In a chair. In a room": [
+  [
+   "say",
+   "Esther",
+   "I go to sleep.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Esther opened her eyes."
+  ],
+  [
+   "say",
+   "Esther",
+   "In a chair. In a room in a glass house on the ocean. There’s a machine. It’s like a game, he says, like the Nintendo at the Fontenots’, remember? You put it in. And you go to sleep in the chair, and you wake up standing on the corner of Airline and Tidwell, by the botánica, with your coat wet. And you walk here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked down at the water on the floor."
+  ],
+  [
+   "say",
+   "Esther",
+   "I’m sorry. About the floor.",
+   "neutral"
+  ]
+ ],
+ "I didn’t know if you’d let me in.|Their father let her in. That was the thing Delia would neve": [
+  [
+   "narrate",
+   "Their father let her in. That was the thing Delia would never forgive her for, of all the things, and she knew it wasn’t fair and she couldn’t help it. Ray was in his chair in the front room, seventy-eight years old, with his hands shaking on the arms of it, and Esther went in to him in the wet coat and knelt down on the carpet by his chair and put her head on his knee, and he put his shaking hand on her hair. He didn’t say anything. He didn’t ask where she’d been. He didn’t ask anything. He just sat there with his hand on her head, and his eyes closed, and his face working."
+  ],
+  [
+   "say",
+   "Ray",
+   "There you are, mija. There you are.",
+   "warm"
+  ]
+ ],
+ "I didn’t know. I told you, I didn’t know|You didn’t want to know!": [
+  [
+   "say",
+   "Delia",
+   "You didn’t want to know!",
+   "angry"
+  ]
+ ],
+ "I go to sleep. Esther opened her eyes. I|You walked here from Airline.": [
+  [
+   "say",
+   "Delia",
+   "You walked here from Airline.",
+   "neutral"
+  ]
+ ],
+ "I have to go, said Esther.|Of course you do.": [
+  [
+   "say",
+   "Delia",
+   "Of course you do.",
+   "cold"
+  ]
+ ],
+ "I know.|I’m so tired. You don’t know. Out there I can’t sleep, I hur": [
+  [
+   "say",
+   "Esther",
+   "I’m so tired. You don’t know. Out there I can’t sleep, I hurt too much, and then I come here and it’s the only time I don’t hurt, it’s the only place, I don’t know why. In here.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "She looked at her hands."
+  ],
+  [
+   "say",
+   "Esther",
+   "In here I’m just tired. Like after a long day. Like after the overnight at the Fiesta. I come in here to rest.",
+   "tired"
+  ]
+ ],
+ "I know.|No. I need to say it. I need to say it in English. Esther’s ": [
+  [
+   "say",
+   "Esther",
+   "No. I need to say it. I need to say it in English.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Esther’s voice was very thin."
+  ],
+  [
+   "say",
+   "Esther",
+   "I wrote it in the letter. In French. I wrote it, *pardon pour la clé, pardon pour ta bouche*. I wrote it in French because I couldn’t say it to you in English, because if I said it in English you’d hear it, and I was a coward. I was a coward my whole life, Dee. I went round and round that tree saying things to nobody in a language nobody could understand because I was too scared to say anything to anybody in a language they could.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She was crying now. Barely. She didn’t have the strength for more than that."
+  ],
+  [
+   "say",
+   "Esther",
+   "I’m sorry I hit you. I’m sorry I never said. I’m sorry I left without saying goodbye.",
+   "sad"
+  ]
+ ],
+ "I know.|You don’t know. You don’t know anything. Fourteen months ago": [
+  [
+   "say",
+   "Delia",
+   "You don’t know. You don’t know anything. Fourteen months ago, Es. On a Thursday. In the morning. In that room.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "Delia pointed down the hall. Her hand was shaking."
+  ],
+  [
+   "say",
+   "Delia",
+   "She asked for you. Did you know that? She asked for you the whole last week. Every time she woke up. *Is Esther here.* And I said no, Mama. And she said *let me know when she comes.* And I said I will, Mama. Every time. Like a liar.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "She stopped."
+  ],
+  [
+   "say",
+   "Delia",
+   "Where were you?",
+   "hurt"
+  ]
+ ],
+ "I remember.|I never told you to stop.": [
+  [
+   "say",
+   "Esther",
+   "I never told you to stop.",
+   "warm"
+  ]
+ ],
+ "Is he coming?|No, said Esther. He doesn’t come here anymore. He can’t. She": [
+  [
+   "say",
+   "Esther",
+   "No. He doesn’t come here anymore. He can’t.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She stopped, and tried again, the way you try a key that doesn’t fit."
+  ],
+  [
+   "say",
+   "Esther",
+   "It’s hard to explain, Dee. Where I live. It’s not the same. Time isn’t the same. I’ve been gone four years. For me. Four years and a little. I know it’s been more for you. I can see it on you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at Delia’s face."
+  ],
+  [
+   "say",
+   "Esther",
+   "I didn’t know it’d be this much. Nobody told me. I swear to God, Delia. I didn’t know about Mama.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She stopped."
+  ]
+ ],
+ "Is he here?|No.": [
+  [
+   "say",
+   "Esther",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "It was the first time in four months he’|I’m here, Daddy.": [
+  [
+   "say",
+   "Esther",
+   "I’m here, Daddy.",
+   "neutral"
+  ]
+ ],
+ "It’s not like that.|Then what’s it like? Delia turned around from the sink. Tell": [
+  [
+   "say",
+   "Delia",
+   "Then what’s it like?",
+   "angry"
+  ],
+  [
+   "narrate",
+   "Delia turned around from the sink."
+  ],
+  [
+   "say",
+   "Delia",
+   "Tell me what it’s like, Es. You’ve never told me one thing. Not one thing in your whole life. You went round and round that tree for a whole summer and I sat on the step and you never told me one thing. You stood in the hall with him and you never told me. You left a letter in French. In French, Esther. You knew I couldn’t read it. You knew. So what’s it like? Go ahead. I’m right here. I’ve been right here for forty-three years.",
+   "angry"
+  ]
+ ],
+ "I’m here, Daddy.|Es. His mouth worked. His face was gray and the left side of": [
+  [
+   "say",
+   "Ray",
+   "Es.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His mouth worked. His face was gray and the left side of it didn’t move."
+  ],
+  [
+   "say",
+   "Ray",
+   "Did. You. Find it.",
+   "neutral"
+  ]
+ ],
+ "I’m older than you now, said Delia. Did |Thirty-nine, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Thirty-nine.",
+   "neutral"
+  ]
+ ],
+ "I’m so tired, Dee, said Esther.|I know.": [
+  [
+   "say",
+   "Delia",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "No, said Esther. He doesn’t come here an|Twelve years, said Delia. It’s been twelve years.": [
+  [
+   "say",
+   "Delia",
+   "Twelve years. It’s been twelve years.",
+   "hurt"
+  ]
+ ],
+ "No.|Es, you look like you’re dying.": [
+  [
+   "say",
+   "Delia",
+   "Es, you look like you’re dying.",
+   "worried"
+  ]
+ ],
+ "No.|Is he coming?": [
+  [
+   "say",
+   "Delia",
+   "Is he coming?",
+   "neutral"
+  ]
+ ],
+ "Not yet.|Why not?": [
+  [
+   "say",
+   "Delia",
+   "Why not?",
+   "neutral"
+  ]
+ ],
+ "Of course you do.|Dee.": [
+  [
+   "say",
+   "Esther",
+   "Dee.",
+   "neutral"
+  ]
+ ],
+ "Okay, Esther said.|Fourteen months.": [
+  [
+   "say",
+   "Delia",
+   "Fourteen months.",
+   "angry"
+  ]
+ ],
+ "One year she came and said, very fast, s|Bring her, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "Bring her.",
+   "neutral"
+  ]
+ ],
+ "She didn’t go. Delia never knew how. She|You need to go, Delia said.": [
+  [
+   "say",
+   "Delia",
+   "You need to go.",
+   "worried"
+  ]
+ ],
+ "She opened it, and there was a woman sta|Hi, Dee, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Hi, Dee.",
+   "tired"
+  ]
+ ],
+ "She was walking with a cane. A hospital |I want to sit under the tree, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "I want to sit under the tree.",
+   "neutral"
+  ]
+ ],
+ "That’s not a name, she said. That’s a so|I know, said Esther. He picked it.": [
+  [
+   "say",
+   "Esther",
+   "I know. He picked it.",
+   "neutral"
+  ]
+ ],
+ "The kitchen. Always the kitchen. Delia w|I’m forty-nine, Delia said. Do you know that? I’m forty-nine": [
+  [
+   "say",
+   "Delia",
+   "I’m forty-nine. Do you know that? I’m forty-nine years old. Look at me. Look at my hands.",
+   "angry"
+  ]
+ ],
+ "The oak was huge now. It had always been|I’m sorry I hit you, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "I’m sorry I hit you.",
+   "neutral"
+  ]
+ ],
+ "They were quiet for a while.|I’m so tired, Dee, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "I’m so tired, Dee.",
+   "tired"
+  ]
+ ],
+ "We’re a pair, she said.|We’re a pair, said Delia.": [
+  [
+   "say",
+   "Delia",
+   "We’re a pair.",
+   "warm"
+  ]
+ ],
+ "When Esther came back into the kitchen h|I have to go, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "I have to go.",
+   "neutral"
+  ]
+ ],
+ "When we were little, said Esther. The ke|I know.": [
+  [
+   "say",
+   "Delia",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Why not?|He says not yet.": [
+  [
+   "say",
+   "Esther",
+   "He says not yet.",
+   "neutral"
+  ]
+ ],
+ "Yeah.|I was awake.": [
+  [
+   "say",
+   "Delia",
+   "I was awake.",
+   "neutral"
+  ]
+ ],
+ "Yes, she said. Once.|What?": [
+  [
+   "say",
+   "Delia",
+   "What?",
+   "neutral"
+  ]
+ ],
+ "You need to go, Delia said.|No.": [
+  [
+   "say",
+   "Esther",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "You put it under my pillow, she said.|Yeah.": [
+  [
+   "say",
+   "Esther",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "You stayed for him. You never stayed for|I didn’t know. I told you, I didn’t know.": [
+  [
+   "say",
+   "Esther",
+   "I didn’t know. I told you, I didn’t know.",
+   "hurt"
+  ]
+ ],
+ "You stayed for him.|Dee.": [
+  [
+   "say",
+   "Esther",
+   "Dee.",
+   "neutral"
+  ]
+ ],
+ "You used to braid my hair, Esther said. |I remember.": [
+  [
+   "say",
+   "Delia",
+   "I remember.",
+   "neutral"
+  ]
+ ],
+ "You walked here from Airline.|I didn’t know if you’d let me in.": [
+  [
+   "say",
+   "Esther",
+   "I didn’t know if you’d let me in.",
+   "neutral"
+  ]
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "An old water channel, said Yaya. From a |It’s a skatepark, said Timtam.": [
+  [
+   "say",
+   "Timtam",
+   "It’s a skatepark.",
+   "neutral"
+  ]
+ ],
+ "By noon the towns ahead were calling to |We go home, said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "We go home.",
+   "serious"
+  ]
+ ],
+ "He showed the phone to Yaya without a wo|I’m not getting out, she said.": [
+  [
+   "say",
+   "Yaya",
+   "I’m not getting out.",
+   "worried"
+  ]
+ ],
+ "I’m not getting out, she said.|You don’t have to get out.": [
+  [
+   "say",
+   "Timtam",
+   "You don’t have to get out.",
+   "neutral"
+  ]
+ ],
+ "Nobody in the bus said anything for a lo|What is it? said Lázaro, finally.": [
+  [
+   "say",
+   "Lázaro",
+   "What is it?",
+   "neutral"
+  ]
+ ],
+ "Not the road. Something on the road. A s|Stop, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Stop.",
+   "neutral"
+  ]
+ ],
+ "Then he played a bolero, very scratchy, |My daughter’s in the capital, she said. With the phone man. ": [
+  [
+   "say",
+   "Doña Herminia",
+   "My daughter’s in the capital. With the phone man.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put an egg on Timtam’s cake."
+  ],
+  [
+   "say",
+   "Doña Herminia",
+   "She’ll be looking at everything. She always looks at everything for too long. That’s how she got the phone man.",
+   "tired"
+  ]
+ ],
+ "Timtam looked at it through the window a|Your dad’s? she said.": [
+  [
+   "say",
+   "Yaya",
+   "Your dad’s?",
+   "neutral"
+  ]
+ ],
+ "What is it? said Lázaro, finally.|An old water channel, said Yaya. From a dam they never built": [
+  [
+   "say",
+   "Yaya",
+   "An old water channel. From a dam they never built.",
+   "neutral"
+  ]
+ ],
+ "You don’t have to get out.|Good, said Yaya. Because I’m not.": [
+  [
+   "say",
+   "Yaya",
+   "Good. Because I’m not.",
+   "neutral"
+  ]
+ ],
+ "Your dad’s? she said.|Everybody’s dad’s, said Timtam. There were a thousand of the": [
+  [
+   "say",
+   "Timtam",
+   "Everybody’s dad’s. There were a thousand of them a day.",
+   "neutral"
+  ]
+ ]
+}

@@ -24,6 +24,40 @@
   },
   {
    "t": "narrate",
+   "text": "Between Poblano and the Plaza the van ran with nobody talking."
+  },
+  {
+   "t": "narrate",
+   "text": "This is the stretch along the bottom of the avenue where the street lamps are on one side only, and the dark side belongs to the works: the hoardings with the road and the sun on them,"
+  },
+  {
+   "t": "narrate",
+   "text": "the stacked pipes, the yellow machines asleep with their buckets on the ground like dogs with their chins on their paws."
+  },
+  {
+   "t": "narrate",
+   "text": "In the headlights the orange flags along the fence lit one after another and went out, lit and went out, a long fuse burning toward La Costilla. Outside the clinic the queue had gone home. The floodlight was off."
+  },
+  {
+   "t": "narrate",
+   "text": "Paper cups were blowing along the gutter in the wind from the east, hundreds of them, small and white, rolling and stopping and rolling, as if the street were trying to count them and kept losing its place."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel drove with his wrists over the wheel. On the dashboard the three saints faced forward."
+  },
+  {
+   "t": "narrate",
+   "text": "They are plaster, a hand high, glued down with something from the hardware market that would hold a door to a wall, and they face forward when the road is only a road."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "The skater got on at the Plaza of the Liberators, a boy with a broken tooth and a deck covered in stickers, who paid in coins and stood in the doorway beside La Colectora with one hand on the rail, the way skaters ride, as though at any moment they might need to leave at speed."
   },
   {
@@ -43,8 +77,10 @@
    "text": "If you try to sell it, it turns into a sweet wrapper.” He grinned with his broken tooth. “He tried to sell his. That’s how he knows.”"
   },
   {
-   "t": "narrate",
-   "text": "“WRAPPER,” said a parrot."
+   "t": "say",
+   "char": "The Parrot",
+   "expr": "neutral",
+   "text": "WRAPPER."
   },
   {
    "t": "narrate",
@@ -75,8 +111,10 @@
    "text": "The parrot with one eye put its head out between the bars and looked at him, slowly, from his sneakers to his hair."
   },
   {
-   "t": "narrate",
-   "text": "“NOT TRANSFERABLE,” it said."
+   "t": "say",
+   "char": "The Parrot",
+   "expr": "neutral",
+   "text": "NOT TRANSFERABLE."
   },
   {
    "t": "narrate",
@@ -105,24 +143,46 @@
    "text": "He sat in the middle row beside the empty seat and he talked to the empty seat, which is not unusual on Don Ezequiel’s van, and which nobody remarked."
   },
   {
-   "t": "narrate",
-   "text": "“You know what they call it,” he said. “In the office. The last section. The bit where the new road meets the old deck, by La Costilla, the bit we’re finishing next week. They call it Leche y Miel."
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "You know what they call it. In the office. The last section. The bit where the new road meets the old deck, by La Costilla, the bit we’re finishing next week. They call it Leche y Miel. Because that’s where the money goes."
+  },
+  {
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "Milk and honey. You pour it in and it doesn’t come out."
   },
   {
    "t": "narrate",
-   "text": "Because that’s where the money goes. Milk and honey. You pour it in and it doesn’t come out.” He laughed. “Nobody knows who started calling it that. It’s on the drawings. Section 14, Leche y Miel. On the official drawings."
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "Nobody knows who started calling it that. It’s on the drawings. Section 14, Leche y Miel. On the official drawings. In a government building."
   },
   {
    "t": "narrate",
-   "text": "In a government building.” He turned the hard hat around in his lap. “You know what’s funny? It’s the best concrete I’ve ever poured. Smooth as glass."
+   "text": "He turned the hard hat around in his lap."
+  },
+  {
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "You know what’s funny? It’s the best concrete I’ve ever poured. Smooth as glass. For one night, before we open it, before the lorries and the paint and the barriers, it’ll be the smoothest road in the country. I’d like to skate it myself."
   },
   {
    "t": "narrate",
-   "text": "For one night, before we open it, before the lorries and the paint and the barriers, it’ll be the smoothest road in the country. I’d like to skate it myself.” He was quiet for a stop. “I won’t, though."
+   "text": "He was quiet for a stop."
   },
   {
-   "t": "narrate",
-   "text": "I’ll be at the ribbon cutting. Standing behind the minister. Holding the scissors box.”"
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "sad",
+   "text": "I won’t, though. I’ll be at the ribbon cutting. Standing behind the minister. Holding the scissors box."
   },
   {
    "t": "narrate",
@@ -137,32 +197,42 @@
    "text": "The engineer looked up through the roof as if he could see through it."
   },
   {
-   "t": "narrate",
-   "text": "“My father poured the first legs of that,” he said. “In the year of the big parade. Those piers. He was proud of them."
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "My father poured the first legs of that. In the year of the big parade. Those piers. He was proud of them."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
    "text": "He used to take me to look at them on Sundays when I was small and say, [i]that’s mine, that one, and that one[/i], like a man pointing at his children in a school photograph. The money stopped the week after the parade."
   },
   {
-   "t": "narrate",
-   "text": "Everybody knows that. He stood up on the pier with his trowel and waited for a lorry that never came, all day, and then he went home and didn’t pour again for six years.”"
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "Everybody knows that. He stood up on the pier with his trowel and waited for a lorry that never came, all day, and then he went home and didn’t pour again for six years."
   },
   {
    "t": "narrate",
-   "text": "He put a hand flat on the empty seat beside him, the way you put a hand on a sleeping dog to see if it is warm. “And now his son is finishing it. Fifty years later. Smoothest road in the country. That’s Por Puesto."
+   "text": "He put a hand flat on the empty seat beside him, the way you put a hand on a sleeping dog to see if it is warm."
   },
   {
-   "t": "narrate",
-   "text": "You wait long enough and somebody pours the rest.”"
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "tired",
+   "text": "And now his son is finishing it. Fifty years later. Smoothest road in the country. That’s Por Puesto. You wait long enough and somebody pours the rest."
   },
   {
    "t": "narrate",
    "text": "He looked at the empty seat as if it had said something."
   },
   {
-   "t": "narrate",
-   "text": "“Are you going?” he said. “To the opening?”"
+   "t": "say",
+   "char": "The Engineer",
+   "expr": "neutral",
+   "text": "Are you going? To the opening?"
   },
   {
    "t": "narrate",
@@ -173,82 +243,8 @@
    "text": "He got off in Poblano, at the corner where the bookbinders’ shutters are painted with dead men’s names. Before he got out he put a coin on the empty seat beside him. La Colectora did not touch it. When we reached the stand at the end of the night, it was gone."
   },
   {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "So that is three. A field that was poured over. A pipe in a mountain you can only find by accident. A road that is smoothest on the night before it opens."
-  },
-  {
-   "t": "narrate",
-   "text": "La Colectora, who is thirteen or near it and afraid of nothing and remembers every fare anyone has ever owed, wrote them down that night in the back of the notebook where she keeps the debts, under a heading she underlined twice: WHERE IT IS."
-  },
-  {
-   "t": "narrate",
-   "text": "The notebook is a school exercise book with a cartoon astronaut on the cover, gone soft at the corners from her back pocket. The front is fares, in columns, in pencil, in a hand that slopes uphill. The back is headings."
-  },
-  {
-   "t": "narrate",
-   "text": "There are not many. WHO OWES. WHO IS OWED. WHO GOT OFF AND CAME BACK. WHO DID NOT GET OFF. Under each one there are lines, some of them very old, some crossed out, some crossed out and then written in again. WHERE IT IS was new."
-  },
-  {
-   "t": "narrate",
-   "text": "Under it she wrote:"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]1. A field. Poured over. (Grandmother, Escalones. Did not pay. Correct.)[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]2. A pipe. In the mountain. Only by accident. (Skater, Plaza. Paid in coins, one of them foreign.)[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]3. A road. The night before. (Engineer, Puente. Coin on the seat. Gone.)[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "Then, after a long time, with the pencil held very upright, the way children hold it when they are about to write something they will be asked about:"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]4.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "and left the line empty."
-  },
-  {
-   "t": "narrate",
-   "text": "She does not believe any of them. She believes all of them. On a van, those are the same thing."
-  },
-  {
-   "t": "narrate",
-   "text": "On the dashboard the saints face forward. In the back the Sleeping Salesman snores."
-  },
-  {
-   "t": "narrate",
-   "text": "The Bird Seller has got off at the market with his wardrobe on his back, the little cage on top still empty, its matchstick still holding the door."
-  },
-  {
-   "t": "narrate",
-   "text": "On the floor by the sliding door, where the Ice Boy stood for two stops on the way up with his block on his shoulder, the metal is cold enough to ache, and perfectly dry. His ice has not melted in eleven years."
-  },
-  {
-   "t": "narrate",
-   "text": "We have stopped expecting it to."
-  },
-  {
-   "t": "narrate",
-   "text": "[i]End of Stopover 2.[/i]"
-  },
-  {
    "t": "jump",
-   "scene": "vol9_ch23_reagent"
+   "scene": "vol9_ch22_three_tellings_c"
   }
  ]
 }

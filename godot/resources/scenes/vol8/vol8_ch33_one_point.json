@@ -173,8 +173,10 @@
    "text": "She stood there and looked at her father on the stool with his spotted hands on the controls and the crab going across the tide pool and the stars falling, and the Dreamer, who was on the floor because she hadn’t been there a moment before, began to get up, and she said:"
   },
   {
-   "t": "narrate",
-   "text": "“No. Stay there.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "No. Stay there."
   },
   {
    "t": "narrate",
@@ -193,8 +195,10 @@
    "text": "999,998. D N D."
   },
   {
-   "t": "narrate",
-   "text": "“I want to play,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "I want to play."
   },
   {
    "t": "narrate",
@@ -209,8 +213,10 @@
    "text": "His hands didn’t stop. The crab dodged. [i]Bip.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“Dad,” she said. “I want to play.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "hurt",
+   "text": "Dad. I want to play."
   },
   {
    "t": "narrate",
@@ -229,24 +235,30 @@
    "text": "The Dreamer said, without meaning to, from the floor:"
   },
   {
-   "t": "narrate",
-   "text": "“He’s never been asked.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "softening",
+   "text": "He’s never been asked."
   },
   {
    "t": "narrate",
    "text": "The girl looked down at it."
   },
   {
-   "t": "narrate",
-   "text": "“In thirty years,” said the Dreamer. “Nobody has ever asked him for anything in here. Not once. They worship him or they argue about him or they leave him alone. Nobody’s ever asked him if they could play.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "warm",
+   "text": "In thirty years. Nobody has ever asked him for anything in here. Not once. They worship him or they argue about him or they leave him alone. Nobody’s ever asked him if they could play."
   },
   {
    "t": "narrate",
-   "text": "It looked at the cabinet. At the control panel, worn to the bare metal, the one joystick, the one red button. And beside the red button, on the left, a smaller one, square, white once, yellowed now, that nobody had ever pressed."
+   "text": "It looked at the cabinet. At the control panel, worn to the bare metal, the one joystick, the one red button. And beside the red button, on the left, a smaller one, square, white once, yellowed now, that nobody had ever pressed. 2 PLAYERS."
   },
   {
-   "t": "narrate",
-   "text": "2 PLAYERS. “It takes two,” the Dreamer said. “That one. It’s an old game. You take turns.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "warm",
+   "text": "It takes two. That one. It’s an old game. You take turns."
   },
   {
    "t": "narrate",
@@ -533,8 +545,10 @@
    "text": "He was smiling."
   },
   {
-   "t": "narrate",
-   "text": "“Good game,” he said."
+   "t": "say",
+   "char": "The Old Player",
+   "expr": "happy",
+   "text": "Good game."
   },
   {
    "t": "narrate",
@@ -566,8 +580,8 @@
   },
   {
    "t": "say",
-   "char": "The Girl",
-   "expr": "neutral",
+   "char": "Aria",
+   "expr": "warm",
    "text": "Good game, Dad."
   },
   {

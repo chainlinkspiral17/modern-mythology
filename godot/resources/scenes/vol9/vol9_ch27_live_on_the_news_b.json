@@ -27,20 +27,38 @@
    "text": "Her father switched off the projector. He did not switch on the lamp. They sat in the dark with the smell of hot dust."
   },
   {
-   "t": "narrate",
-   "text": "“Everyone in the city saw that,” he said. “Everyone who had a television. It was live. Your mother saw it. Miriam was in the crowd with her camera; she’s in the shot at minute four, if you know where to look."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Everyone in the city saw that. Everyone who had a television. It was live. Your mother saw it. Miriam was in the crowd with her camera; she’s in the shot at minute four, if you know where to look."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Don Ezequiel was stopped at a red light with it playing on a set in a shop window. Half the city saw that figure, that night, at minute nine, for two seconds. And the next morning nobody could remember it."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "I remember it now."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
    "t": "narrate",
-   "text": "Don Ezequiel was stopped at a red light with it playing on a set in a shop window. Half the city saw that figure, that night, at minute nine, for two seconds. And the next morning nobody could remember it.”"
+   "text": "He breathed out."
   },
   {
-   "t": "narrate",
-   "text": "“I remember it now.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.” He breathed out. “That’s what happens. When it comes back.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "tired",
+   "text": "That’s what happens. When it comes back."
   },
   {
    "t": "narrate",
@@ -51,44 +69,74 @@
    "text": "The figure did not blur. It stood in her mind exactly as it had stood under the lamppost, two seconds long and perfectly sharp, as if it had been printed there."
   },
   {
-   "t": "narrate",
-   "text": "“Run it again,” she said."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Run it again."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "I want to put the camera on it."
   },
   {
    "t": "narrate",
-   "text": "“No.”"
+   "text": "She was already reaching for the bag at her feet."
   },
   {
-   "t": "narrate",
-   "text": "“I want to put the camera on it.” She was already reaching for the bag at her feet. “On the wall. Eleven minutes, shutter open, the whole reel in one frame. Every float on top of every other float."
-  },
-  {
-   "t": "narrate",
-   "text": "Everything that moved goes to smoke, and whatever stood still is the only thing left.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "On the wall. Eleven minutes, shutter open, the whole reel in one frame. Every float on top of every other float. Everything that moved goes to smoke, and whatever stood still is the only thing left."
   },
   {
    "t": "narrate",
    "text": "His hand found her wrist in the dark. His fingers were dry and smelled of gum arabic and the red."
   },
   {
-   "t": "narrate",
-   "text": "“Not in this house,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Not in this house."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Why?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Because it notices."
   },
   {
    "t": "narrate",
-   "text": "“Why?”"
+   "text": "He did not let go."
   },
   {
-   "t": "narrate",
-   "text": "“Because it notices.” He did not let go. “When you look at it long enough, it notices. Your mother looked at it long enough. That’s all I am going to say about that tonight.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "When you look at it long enough, it notices. Your mother looked at it long enough. That’s all I am going to say about that tonight."
   },
   {
    "t": "narrate",
    "text": "She let the bag go. He let her wrist go. In the dark she heard him fold his hands, the small dry sound of it, the way he folded them in church on the two days a year he went."
   },
   {
-   "t": "narrate",
-   "text": "“Who is it, Papa?”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Who is it, Papa?"
   },
   {
    "t": "narrate",
@@ -99,22 +147,28 @@
    "text": "This time he did not stop."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know who it is,” he said. “I know what it’s for. It’s a passenger. It’s been waiting fifty years for a seat. And your mother took its photograph in this house, in the music room, at the piano, before you were born."
-  },
-  {
-   "t": "narrate",
-   "text": "I put that photograph with Miriam’s negatives. In the same place. Where no one will find them.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Where?”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "I don’t know who it is. I know what it’s for. It’s a passenger. It’s been waiting fifty years for a seat. And your mother took its photograph in this house, in the music room, at the piano, before you were born."
   },
   {
    "t": "say",
-   "char": "Her Father",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "I put that photograph with Miriam’s negatives. In the same place. Where no one will find them."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
    "expr": "neutral",
-   "text": "In the book. that I never bound."
+   "text": "Where?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "In the book that I never bound."
   },
   {
    "t": "jump",

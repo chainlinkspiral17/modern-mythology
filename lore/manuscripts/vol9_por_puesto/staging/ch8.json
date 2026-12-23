@@ -1,0 +1,210 @@
+{
+ "At the next stop the man beside the moth|The mango man at the bottom of the market is called Abilio, ": [
+  [
+   "narrate",
+   "The mango man at the bottom of the market is called Abilio, and he has sold me mangoes for four years without once lifting his eyes above my hands. I used to think this was kindness. Now I think he simply prefers fruit. He holds each mango to his nose before it goes in the bag, and tells me its age and its temper and the day it will be ready, the way a midwife talks about babies."
+  ],
+  [
+   "say",
+   "Abilio",
+   "This one Thursday. This one tonight. This one is a liar, take it anyway, it’s sweet.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "Today, when he hands me the bag, he looks up. Only as far as my chin. Only for a moment. Then down again, fast, at his scale, the way you look away from the sun and see it afterward on everything."
+  ]
+ ],
+ "Church steps, I say. A bride. She’s on t|How many steps?": [
+  [
+   "say",
+   "Miriam",
+   "How many steps?",
+   "neutral"
+  ]
+ ],
+ "He did beautiful work, she says, the way|You knew him.": [
+  [
+   "say",
+   "Chupa",
+   "You knew him.",
+   "neutral"
+  ]
+ ],
+ "He holds out the parcel and looks at the|Tell the German’s boy his father still owes me a sausage fro": [
+  [
+   "say",
+   "Miriam",
+   "Tell the German’s boy his father still owes me a sausage from 1981.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She is in the kitchen. I tell him, and for a moment I hear him nearly laugh."
+  ]
+ ],
+ "Her fingers go everywhere they went this|Something happened, she says.": [
+  [
+   "say",
+   "Miriam",
+   "Something happened.",
+   "thinking"
+  ]
+ ],
+ "How many steps?|I count the little reversed steps, white where they should b": [
+  [
+   "narrate",
+   "I count the little reversed steps, white where they should be dark."
+  ],
+  [
+   "say",
+   "Chupa",
+   "Seven.",
+   "neutral"
+  ]
+ ],
+ "I count the little reversed steps, white|San Judas. Miriam sets down her cup. Look to her left. Is th": [
+  [
+   "say",
+   "Miriam",
+   "San Judas.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "Miriam sets down her cup."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Look to her left. Is there a space? Where nobody in the crowd is standing?",
+   "serious"
+  ]
+ ],
+ "I photographed his girls. Before. Her fi|She takes her hands away and wipes them on the front of her ": [
+  [
+   "narrate",
+   "She takes her hands away and wipes them on the front of her nightdress, a small brisk gesture, like a baker’s."
+  ],
+  [
+   "say",
+   "Miriam",
+   "You dreamed about the sea again. Your left eye is swollen. You always sleep on that side when you dream about the sea.",
+   "neutral"
+  ]
+ ],
+ "She does it every day. She says faces ch|He did beautiful work, she says, the way you might say he wa": [
+  [
+   "say",
+   "Miriam",
+   "He did beautiful work.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She says it the way you might say *he was a beautiful liar*."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I’ll give him that.",
+   "neutral"
+  ]
+ ],
+ "She is quiet for a long time, her finger|Well, she says at last. That’s how it starts.": [
+  [
+   "say",
+   "Miriam",
+   "Well. That’s how it starts.",
+   "warm"
+  ]
+ ],
+ "Something happened, she says.|A boy smiled at me.": [
+  [
+   "say",
+   "Chupa",
+   "A boy smiled at me.",
+   "softening"
+  ]
+ ],
+ "The mango man at the bottom of the marke|You’re different today, he tells the mangoes.": [
+  [
+   "say",
+   "Abilio",
+   "You’re different today.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "He tells the mangoes."
+  ]
+ ],
+ "There is one box she never asks for. It |I dust around it. I have stood under it on the stepladder wi": [
+  [
+   "narrate",
+   "I dust around it. I have stood under it on the stepladder with the cloth in my hand and felt it above me the way you feel somebody standing too close behind you in a queue. Once, in my first month, I put my fingers on the tape. Miriam was in the kitchen, two rooms away, with the radio on."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Not that one, Chupa.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "I took my hand back as if the box were hot. I never asked how she knew. In this house it is better not to ask how she knows things. She knows the milk has turned by the sound it makes going into the cup. She knows it will rain by the way the boxes smell. She knows, she says, when a photograph in one of them has started to fade, because the house gets very slightly lighter."
+  ]
+ ],
+ "There is. The guests stand in a half-moo|There’s a space.": [
+  [
+   "say",
+   "Chupa",
+   "There’s a space.",
+   "neutral"
+  ]
+ ],
+ "There’s a space.|I left it, says Miriam. Every time. Seven weddings, seven ti": [
+  [
+   "say",
+   "Miriam",
+   "I left it. Every time. Seven weddings, seven times I shot her from the bottom of those steps, and every time I left room in the frame for him, in case he came while the shutter was open.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She holds out her hand and I give her the strip, and she runs her thumb along it as if she could read the grain."
+  ],
+  [
+   "say",
+   "Miriam",
+   "People think a photograph is what you put in it. It isn’t. It’s what you leave room for.",
+   "serious"
+  ]
+ ],
+ "This morning, after the coffee, she asks|Church steps, I say. A bride. She’s on the top step, by hers": [
+  [
+   "say",
+   "Chupa",
+   "Church steps. A bride. She’s on the top step, by herself. Lilies.",
+   "neutral"
+  ]
+ ],
+ "You knew him.|I photographed his girls. Before. Her fingers stop at my mou": [
+  [
+   "say",
+   "Miriam",
+   "I photographed his girls. Before.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her fingers stop at my mouth."
+  ],
+  [
+   "say",
+   "Miriam",
+   "You’re frowning. Stop. It’s the only part of your face that’s still yours, don’t waste it.",
+   "warm"
+  ]
+ ]
+}

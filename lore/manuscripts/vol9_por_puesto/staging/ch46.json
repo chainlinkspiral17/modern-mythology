@@ -1,0 +1,310 @@
+{
+ "Are you a ghost? said Lupe, against my n|No.": [
+  [
+   "say",
+   "Chupa",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Are you checking if I’m real? said Lupe.|I’m checking who I’m having breakfast with, said Miriam. Fac": [
+  [
+   "say",
+   "Miriam",
+   "I’m checking who I’m having breakfast with. Faces change in the night.",
+   "warm"
+  ]
+ ],
+ "As if a face could shrink in the night. |On the second day they brought the minister. He came up the ": [
+  [
+   "narrate",
+   "On the second day they brought the minister. He came up the clinic steps with four men in pressed shirts around him like the corners of a box, and a photographer from the consortium who shot me through a long lens from the bottom of the steps so that he would not have to stand near. The minister took my hand. His hand was damp and very soft and wore a ring with a little road and a little sun on it in gold. He looked at my collarbone. He spoke to my collarbone."
+  ],
+  [
+   "say",
+   "The Minister",
+   "An honor.",
+   "neutral"
+  ],
+  [
+   "say",
+   "The Minister",
+   "The city will never forget this face.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He did not raise his eyes once, and when the photographer called *one more, Minister, look at her, look at her*, he looked at my ear, and the flash went, and in the newspaper the next day it looks as if he is whispering something to me that I am too beautiful to hear."
+  ]
+ ],
+ "Does she have food?|She has everything, I said. In boxes.": [
+  [
+   "say",
+   "Chupa",
+   "She has everything. In boxes.",
+   "warm"
+  ]
+ ],
+ "Dr. Ramos noticed on the first morning. |I said, I know what I look like. I’ve seen it in other peopl": [
+  [
+   "say",
+   "Chupa",
+   "I know what I look like. I’ve seen it in other people for four years.",
+   "cold"
+  ]
+ ],
+ "Every morning at seven Dr. Celestino com|Still holding, he says. Still holding.": [
+  [
+   "say",
+   "Dr. Celestino",
+   "Still holding. Still holding.",
+   "happy"
+  ]
+ ],
+ "Her badge said ENF. ROSAURA. There was a|I’m taking one, I said. You won’t remember which.": [
+  [
+   "say",
+   "Chupa",
+   "I’m taking one. You won’t remember which.",
+   "cold"
+  ]
+ ],
+ "I carried Lupe up Calle Vidrio in the da|Two heartbeats, she said. Who’s the other one?": [
+  [
+   "say",
+   "Miriam",
+   "Two heartbeats. Who’s the other one?",
+   "surprised"
+  ]
+ ],
+ "I warmed the milk. There was honey in a |Milk and honey, she said.": [
+  [
+   "say",
+   "Lupe",
+   "Milk and honey.",
+   "thinking"
+  ]
+ ],
+ "I’m checking who I’m having breakfast wi|You’re blind.": [
+  [
+   "say",
+   "Lupe",
+   "You’re blind.",
+   "neutral"
+  ]
+ ],
+ "Lupe looked from Miriam to me, and back.|I don’t, said Miriam. I know what she feels like. It’s bette": [
+  [
+   "say",
+   "Miriam",
+   "I don’t. I know what she feels like. It’s better. It lies less.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "Her fingers stopped at the girl’s chin."
+  ],
+  [
+   "say",
+   "Miriam",
+   "You’re hungry. You’re very thin. You’ve been carrying something heavy for a long time, two somethings, I can feel it in your shoulders. Come in. Chupa, the bread. And warm the milk.",
+   "warm"
+  ]
+ ],
+ "Lupe was heavier than she looked and lig|You’re the lady on the billboard, she said.": [
+  [
+   "say",
+   "Lupe",
+   "You’re the lady on the billboard.",
+   "thinking"
+  ]
+ ],
+ "Miriam put out her hand, and found Lupe’|Are you checking if I’m real? said Lupe.": [
+  [
+   "say",
+   "Lupe",
+   "Are you checking if I’m real?",
+   "neutral"
+  ]
+ ],
+ "No.|The nurse thought you were.": [
+  [
+   "say",
+   "Lupe",
+   "The nurse thought you were.",
+   "neutral"
+  ]
+ ],
+ "She made me get the DESFILE box down fro|Where they look first is where they’ve already looked, she s": [
+  [
+   "say",
+   "Miriam",
+   "Where they look first is where they’ve already looked. Fifty years, and nobody ever opened it but me.",
+   "thinking"
+  ]
+ ],
+ "She thought about it. No, she said. Just|I know. I can only carry one. Someone else is coming for the": [
+  [
+   "say",
+   "Chupa",
+   "I know. I can only carry one. Someone else is coming for them.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "I did not know if this was true. I said it the way you put a coin under a pillow."
+  ]
+ ],
+ "She thought about that for half a block.|To a blind woman’s house.": [
+  [
+   "say",
+   "Chupa",
+   "To a blind woman’s house.",
+   "neutral"
+  ]
+ ],
+ "Since before you were born.|Lupe looked from Miriam to me, and back. Then how do you kno": [
+  [
+   "narrate",
+   "Lupe looked from Miriam to me, and back."
+  ],
+  [
+   "say",
+   "Lupe",
+   "Then how do you know what she looks like?",
+   "thinking"
+  ]
+ ],
+ "That’s what Torso’s ticket is for, said |Nobody sleeps, said Miriam. Not in this house. Not tonight.": [
+  [
+   "say",
+   "Miriam",
+   "Nobody sleeps. Not in this house. Not tonight.",
+   "serious"
+  ]
+ ],
+ "The city on the ninth night was very qui|Are you a ghost? said Lupe, against my neck.": [
+  [
+   "say",
+   "Lupe",
+   "Are you a ghost?",
+   "worried"
+  ]
+ ],
+ "The nurse is very tired.|She thought about that for half a block. Where are we going?": [
+  [
+   "narrate",
+   "She thought about that for half a block."
+  ],
+  [
+   "say",
+   "Lupe",
+   "Where are we going?",
+   "neutral"
+  ]
+ ],
+ "The nurse thought you were.|The nurse is very tired.": [
+  [
+   "say",
+   "Chupa",
+   "The nurse is very tired.",
+   "neutral"
+  ]
+ ],
+ "Then Miriam found the pillowcase, and th|The writer was here, she said. He took the ledger to the pro": [
+  [
+   "say",
+   "Miriam",
+   "The writer was here. He took the ledger to the professor’s girl. He left me these.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She pressed the negatives against her coat."
+  ],
+  [
+   "say",
+   "Miriam",
+   "So now there are three piles of paper in this city that could knock it down. And one of them is a child.",
+   "serious"
+  ]
+ ],
+ "They have hung a mirror in my room at th|Dr. Ramos noticed on the first morning. He noticed it the wa": [
+  [
+   "narrate",
+   "Dr. Ramos noticed on the first morning. He noticed it the way a man notices a stain on a tablecloth he has paid for."
+  ],
+  [
+   "say",
+   "Dr. Ramos",
+   "You’ll have to look at yourself eventually. You’re our best work.",
+   "cold"
+  ]
+ ],
+ "To a blind woman’s house.|Does she have food?": [
+  [
+   "say",
+   "Lupe",
+   "Does she have food?",
+   "neutral"
+  ]
+ ],
+ "Two heartbeats, she said. Who’s the othe|A girl from under the highway. And sixty-one folders.": [
+  [
+   "say",
+   "Chupa",
+   "A girl from under the highway. And sixty-one folders.",
+   "tired"
+  ]
+ ],
+ "Worse?|She thought about it. No, she said. Just more. And then: The": [
+  [
+   "narrate",
+   "She thought about it."
+  ],
+  [
+   "say",
+   "Lupe",
+   "No. Just more.",
+   "thinking"
+  ],
+  [
+   "say",
+   "Lupe",
+   "The twins are still in there.",
+   "worried"
+  ]
+ ],
+ "Yes.|You look different up close.": [
+  [
+   "say",
+   "Lupe",
+   "You look different up close.",
+   "thinking"
+  ]
+ ],
+ "You look different up close.|Worse?": [
+  [
+   "say",
+   "Chupa",
+   "Worse?",
+   "neutral"
+  ]
+ ],
+ "You’re blind.|Since before you were born.": [
+  [
+   "say",
+   "Miriam",
+   "Since before you were born.",
+   "neutral"
+  ]
+ ],
+ "You’re the lady on the billboard, she sa|Yes.": [
+  [
+   "say",
+   "Chupa",
+   "Yes.",
+   "neutral"
+  ]
+ ]
+}

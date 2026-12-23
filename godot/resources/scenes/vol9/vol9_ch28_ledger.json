@@ -192,11 +192,17 @@
   },
   {
    "t": "narrate",
-   "text": "We were in the kitchen."
+   "text": "We were in the kitchen. She had come down from his office with a face like a developed print, all the color fixed into it, and she sat at the table and did not speak for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "He says it’s in the book he never bound."
   },
   {
    "t": "narrate",
-   "text": "She had come down from his office with a face like a developed print, all the color fixed into it, and she sat at the table and did not speak for a long time, and then she said, “He says it’s in the book he never bound,” and I knew which book she meant, because it was the one I came here for."
+   "text": "I knew which book she meant, because it was the one I came here for."
   },
   {
    "t": "narrate",
@@ -219,28 +225,42 @@
    "text": "She listened the way she takes photographs, without moving, for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Vialsol,” she said at last."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "thinking",
+   "text": "Vialsol."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "What?"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Sr. V. The road with the sun. It’s on every hoarding along the highway. They’re the ones finishing the Costilla."
   },
   {
    "t": "narrate",
-   "text": "“What?”"
+   "text": "She got up and went to the window and looked out at the street, at the shutters painted with dead bookbinders’ names, at nothing."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "My mother used to say the Parade Fund built half this city. The overpasses. The tunnel. The first sections of the highway, in the seventies. All paid for out of the carnival money, she said, and nobody ever saw the accounts."
   },
   {
    "t": "narrate",
-   "text": "“Sr. V. The road with the sun. It’s on every hoarding along the highway. They’re the ones finishing the Costilla.”"
+   "text": "She turned round."
   },
   {
-   "t": "narrate",
-   "text": "She got up and went to the window and looked out at the street, at the shutters painted with dead bookbinders’ names, at nothing. “My mother used to say the Parade Fund built half this city. The overpasses. The tunnel."
-  },
-  {
-   "t": "narrate",
-   "text": "The first sections of the highway, in the seventies. All paid for out of the carnival money, she said, and nobody ever saw the accounts.” She turned round. “She photographed every overpass they built. Every one they didn’t finish."
-  },
-  {
-   "t": "narrate",
-   "text": "Forty of them. She called it [i]The Unfinished[/i]. I always thought it was about the city.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "She photographed every overpass they built. Every one they didn’t finish. Forty of them. She called it [i]The Unfinished[/i]. I always thought it was about the city."
   },
   {
    "t": "narrate",
@@ -255,8 +275,10 @@
    "text": "They went onto the chairs, the dresser, the floor, the top of the stove, which was cold, until the kitchen was paved with broken roads, each one shot from its broken end looking back at the lights of the city, each one stopping in the air."
   },
   {
-   "t": "narrate",
-   "text": "“Turn them over,” she said."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Turn them over."
   },
   {
    "t": "narrate",
@@ -299,12 +321,16 @@
    "text": "When I had finished she was sitting on the floor too, with her back against the dresser, and the prints all round us like the pieces of a road that had been dropped from a great height."
   },
   {
-   "t": "narrate",
-   "text": "“And now?” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "And now?"
   },
   {
-   "t": "narrate",
-   "text": "“Now I think it was an inventory.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "Now I think it was an inventory."
   },
   {
    "t": "narrate",

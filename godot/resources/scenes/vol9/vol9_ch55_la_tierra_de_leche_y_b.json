@@ -43,40 +43,70 @@
    "text": "Torso looked at it for a long time. Then he took the wrapper out of his strap and put it between his teeth."
   },
   {
-   "t": "narrate",
-   "text": "“Rule five,” he said, through the wrapper. “Tonight nobody has to stay awake.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "warm",
+   "text": "Rule five. Tonight nobody has to stay awake."
   },
   {
    "t": "say",
    "char": "Yoli",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Why?"
   },
   {
-   "t": "narrate",
-   "text": "“Because tonight there’s nothing to be scared of. Tonight it’s ours.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "happy",
+   "text": "Because tonight there’s nothing to be scared of. Tonight it’s ours."
   },
   {
    "t": "say",
    "char": "Ramoncito",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "The Planchados."
   },
   {
-   "t": "narrate",
-   "text": "“The Planchados are down there.” Torso pointed with his chin at the city, at the drums. “Every one of them. Tomorrow’s the opening. Tonight they’re ironing their shirts.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "The Planchados are down there."
   },
   {
    "t": "narrate",
-   "text": "That got a laugh. Then the two Marías, who do everything together and decide everything together and had not said a word all day, said together, “Rule six,” and everybody looked at them."
+   "text": "Torso pointed with his chin at the city, at the drums."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "happy",
+   "text": "Every one of them. Tomorrow’s the opening. Tonight they’re ironing their shirts."
   },
   {
    "t": "narrate",
-   "text": "“If anybody falls off,” said one María."
+   "text": "That got a laugh. Then the two Marías, who do everything together and decide everything together and had not said a word all day, spoke together."
+  },
+  {
+   "t": "say",
+   "char": "The Two Marías",
+   "expr": "serious",
+   "text": "Rule six."
   },
   {
    "t": "narrate",
-   "text": "“Everybody stops,” said the other."
+   "text": "Everybody looked at them."
+  },
+  {
+   "t": "say",
+   "char": "María",
+   "expr": "serious",
+   "text": "If anybody falls off."
+  },
+  {
+   "t": "say",
+   "char": "María",
+   "expr": "serious",
+   "text": "Everybody stops."
   },
   {
    "t": "narrate",
@@ -213,12 +243,50 @@
    "text": "Teo did not ride at all. He stood at the top of the slope and called the floats."
   },
   {
-   "t": "narrate",
-   "text": "“The Hermit,” he shouted, as Torso went past the first lamp post. “The Wheel of Fortune.” As Chispa came after, pushing nothing, running for the joy of it. “Justice.” As the twins went by doing their dance. “The Hanged Man.”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "happy",
+   "text": "The Hermit."
   },
   {
    "t": "narrate",
-   "text": "As Ramoncito went past on his cardboard, spinning, upside down as near as made no difference. “Death!”"
+   "text": "As Torso went past the first lamp post."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "happy",
+   "text": "The Wheel of Fortune."
+  },
+  {
+   "t": "narrate",
+   "text": "As Chispa came after, pushing nothing, running for the joy of it."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "happy",
+   "text": "Justice."
+  },
+  {
+   "t": "narrate",
+   "text": "As the twins went by doing their dance."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "happy",
+   "text": "The Hanged Man."
+  },
+  {
+   "t": "narrate",
+   "text": "As Ramoncito went past on his cardboard, spinning, upside down as near as made no difference."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "happy",
+   "text": "Death!"
   },
   {
    "t": "narrate",

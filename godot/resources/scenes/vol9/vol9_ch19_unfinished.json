@@ -143,8 +143,10 @@
    "text": "There were four of them, sitting on the crash barrier with the bucket between their feet, and the oldest stood up as she came, a young man really, nineteen or twenty, all elbows, with a plastic bag in his fist and a gold tooth he kept touching with his tongue as though checking it was still there."
   },
   {
-   "t": "narrate",
-   "text": "“Toll,” he said. “To walk on the bridge.”"
+   "t": "say",
+   "char": "Nando",
+   "expr": "neutral",
+   "text": "Toll. To walk on the bridge."
   },
   {
    "t": "say",
@@ -153,25 +155,55 @@
    "text": "It isn’t a bridge. It doesn’t go anywhere."
   },
   {
+   "t": "say",
+   "char": "Nando",
+   "expr": "happy",
+   "text": "That’s why it’s a toll and not a fare."
+  },
+  {
    "t": "narrate",
-   "text": "“That’s why it’s a toll and not a fare.” He grinned, gold. Then he looked at the tripod on her shoulder and the camera bag and her face, and the grin went slowly out, like a tide. “You’re her girl.”"
+   "text": "He grinned, gold. Then he looked at the tripod on her shoulder and the camera bag and her face, and the grin went slowly out, like a tide."
+  },
+  {
+   "t": "say",
+   "char": "Nando",
+   "expr": "serious",
+   "text": "You’re her girl."
   },
   {
    "t": "narrate",
    "text": "She did not ask whose. She found she could not."
   },
   {
-   "t": "narrate",
-   "text": "“She came every evening,” said the boy. “Six, seven years ago. I was small. She paid me to sit on her bag so nobody would take it while she was at the end. Two coins a night. She always paid before. Never after.”"
+   "t": "say",
+   "char": "Nando",
+   "expr": "serious",
+   "text": "She came every evening. Six, seven years ago. I was small. She paid me to sit on her bag so nobody would take it while she was at the end. Two coins a night. She always paid before. Never after."
   },
   {
    "t": "narrate",
-   "text": "He touched the gold tooth with his tongue. “She said if you pay after, it’s a debt. If you pay before, it’s a seat.” He sat back down on the barrier. “Go on. No toll. Tell her Nando said.”"
+   "text": "He touched the gold tooth with his tongue."
+  },
+  {
+   "t": "say",
+   "char": "Nando",
+   "expr": "serious",
+   "text": "She said if you pay after, it’s a debt. If you pay before, it’s a seat."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat back down on the barrier."
+  },
+  {
+   "t": "say",
+   "char": "Nando",
+   "expr": "warm",
+   "text": "Go on. No toll. Tell her Nando said."
   },
   {
    "t": "say",
    "char": "Maribel",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "She’s dead."
   },
   {
@@ -258,11 +290,19 @@
   },
   {
    "t": "narrate",
-   "text": "She folded the tripod in the dark. When she walked back along the deck the four boys on the crash barrier were looking at the sky over the mountain, and none of them looked at her, and Nando, as she passed, said without turning his head, “Did it come?”"
+   "text": "She folded the tripod in the dark. When she walked back along the deck the four boys on the crash barrier were looking at the sky over the mountain, and none of them looked at her, and Nando, as she passed, did not turn his head."
   },
   {
-   "t": "narrate",
-   "text": "“Did what come?”"
+   "t": "say",
+   "char": "Nando",
+   "expr": "worried",
+   "text": "Did it come?"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "surprised",
+   "text": "Did what come?"
   },
   {
    "t": "narrate",

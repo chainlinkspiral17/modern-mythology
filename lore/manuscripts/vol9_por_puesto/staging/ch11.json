@@ -1,0 +1,158 @@
+{
+ "He looked at her, and for a moment, in t|Mark is a light sleeper, he said. Fix your prints. The hypo’": [
+  [
+   "say",
+   "The Professor",
+   "Mark is a light sleeper. Fix your prints. The hypo’s old. They’ll fade.",
+   "neutral"
+  ]
+ ],
+ "He looked at the second print longer tha|Your mother took a photograph like this once, he said at las": [
+  [
+   "say",
+   "The Professor",
+   "Your mother took a photograph like this once. In this house. Before you were born.",
+   "serious"
+  ]
+ ],
+ "I put it somewhere safe. He took off his|Who is it, Papa?": [
+  [
+   "say",
+   "Maribel",
+   "Who is it, Papa?",
+   "worried"
+  ]
+ ],
+ "I thought, he said, and did not finish.|It’s me.": [
+  [
+   "say",
+   "Maribel",
+   "It’s me.",
+   "neutral"
+  ]
+ ],
+ "It’s me.|Yes. He looked past her at the line, the negatives hanging l": [
+  [
+   "say",
+   "The Professor",
+   "Yes.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked past her at the line, the negatives hanging like long dark ribbons, the two prints pinned and dripping. He put on his glasses. He stepped into the little room, which was too small for both of them, which had always been too small for both of them, and looked at the print of the piano for a long time."
+  ]
+ ],
+ "Maribel said nothing. In the tray beside|She was, a little, said Inés. Mostly she was working. I didn": [
+  [
+   "say",
+   "Inés",
+   "She was, a little. Mostly she was working. I didn’t understand that then. I understand it now.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "Another pause, longer."
+  ],
+  [
+   "say",
+   "Inés",
+   "I didn’t come to the funeral. I want you to know that I wanted to.",
+   "sad"
+  ]
+ ],
+ "Maribel? Inés. Her voice came through th|The light’s on, Maribel said. I can’t open the door.": [
+  [
+   "say",
+   "Maribel",
+   "The light’s on. I can’t open the door.",
+   "neutral"
+  ]
+ ],
+ "She heard him stop. She heard him stand |I thought, he said, and did not finish.": [
+  [
+   "say",
+   "The Professor",
+   "I thought—",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He did not finish."
+  ]
+ ],
+ "She was, a little, said Inés. Mostly she|Thank you, said Maribel, because it was the only thing that ": [
+  [
+   "say",
+   "Maribel",
+   "Thank you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the only thing that could be said through a door."
+  ]
+ ],
+ "Somebody knocked on the darkroom door. N|Maribel? Inés. Her voice came through the wood a little blur": [
+  [
+   "say",
+   "Inés",
+   "Maribel?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Inés. Her voice came through the wood a little blurred, the way voices do through water."
+  ],
+  [
+   "say",
+   "Inés",
+   "Your father said you were down here.",
+   "neutral"
+  ]
+ ],
+ "The light’s on, Maribel said. I can’t op|No. Of course not. A pause. Above them the guitar stopped an": [
+  [
+   "say",
+   "Inés",
+   "No. Of course not.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A pause. Above them the guitar stopped and started again, worse."
+  ],
+  [
+   "say",
+   "Inés",
+   "Your mother used to shut herself in there too. That summer. I used to think she was hiding from me.",
+   "sad"
+  ]
+ ],
+ "Where is it?|I put it somewhere safe. He took off his glasses and folded ": [
+  [
+   "say",
+   "The Professor",
+   "I put it somewhere safe.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He took off his glasses and folded them and held them, as if they were the thing he needed to put somewhere safe."
+  ],
+  [
+   "say",
+   "The Professor",
+   "She said the house keeps its own pictures. She said if you hold the shutter open long enough it shows you what it’s been keeping.",
+   "serious"
+  ]
+ ],
+ "Your mother took a photograph like this |Where is it?": [
+  [
+   "say",
+   "Maribel",
+   "Where is it?",
+   "neutral"
+  ]
+ ]
+}

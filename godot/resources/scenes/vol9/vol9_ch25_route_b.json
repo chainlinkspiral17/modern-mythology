@@ -23,64 +23,108 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I photographed this street."
+  },
+  {
    "t": "narrate",
-   "text": "“I photographed this street,” she says, at the corner where the bookbinders’ quarter begins. “Every carnival for twenty years. I used to stand just here. On that step. Is the step still there?”"
+   "text": "We are at the corner where the bookbinders’ quarter begins."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Every carnival for twenty years. I used to stand just here. On that step. Is the step still there?"
   },
   {
    "t": "narrate",
    "text": "“There’s a step. It’s broken.”"
   },
   {
-   "t": "narrate",
-   "text": "“It was always broken.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "It was always broken."
   },
   {
    "t": "narrate",
    "text": "She lets go of my arm and finds the step with her foot, and stands on it, and turns her face up the avenue, toward where the parade will come down, and for a moment I see her the way she must have been, small and furious with a camera at her eye."
   },
   {
-   "t": "narrate",
-   "text": "“This is where I shot the pageant girls when they came down on the floats. Your queens. Every year."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "This is where I shot the pageant girls when they came down on the floats. Your queens. Every year."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "They’d come down this street on the backs of trucks dressed as fruit and saints and the Republic, and they’d look at me, because they knew who I was, and I’d make them immortal."
   },
   {
    "t": "narrate",
-   "text": "They’d come down this street on the backs of trucks dressed as fruit and saints and the Republic, and they’d look at me, because they knew who I was, and I’d make them immortal.” She laughs. “For a week."
+   "text": "She laughs."
   },
   {
-   "t": "narrate",
-   "text": "Until the magazine was thrown away.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "happy",
+   "text": "For a week. Until the magazine was thrown away."
   },
   {
    "t": "narrate",
    "text": "She lifts her hands to her face, as if there were still a camera in them. Her fingers know where the focus ring was."
   },
   {
-   "t": "narrate",
-   "text": "“You had to be fast,” she says. “The trucks didn’t stop. You had the length of a lamppost."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You had to be fast. The trucks didn’t stop. You had the length of a lamppost."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You’d hear the band first, then the engine, then the girls, and you’d count the lampposts, and at the third one you’d shoot, and you had one chance, because by the time you’d wound on she was gone, and the next one was already coming, smiling at somebody else."
   },
   {
    "t": "narrate",
-   "text": "You’d hear the band first, then the engine, then the girls, and you’d count the lampposts, and at the third one you’d shoot, and you had one chance, because by the time you’d wound on she was gone, and the next one was already coming, smiling at somebody else.”"
+   "text": "Her hands come down."
   },
   {
-   "t": "narrate",
-   "text": "Her hands come down. “I never missed. Not once in twenty years. I used to dream about it afterward. The lampposts. Counting.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "I never missed. Not once in twenty years. I used to dream about it afterward. The lampposts. Counting."
   },
   {
    "t": "narrate",
    "text": "“Did you photograph me?”"
   },
   {
-   "t": "narrate",
-   "text": "“You were too young. I photographed the girls before you. I photographed the girls who went to Celestino before you.” She steps down. Her hand finds my arm again. “He came to every parade. Him and his partner, the quiet one."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You were too young. I photographed the girls before you. I photographed the girls who went to Celestino before you."
   },
   {
    "t": "narrate",
-   "text": "They’d stand at the back and watch the floats go by the way a farmer watches cattle. They’d pick girls."
+   "text": "She steps down. Her hand finds my arm again."
   },
   {
-   "t": "narrate",
-   "text": "Then a month later the girls would be in his clinic on the coast, and then six months after that they’d be on the floats again, and they wouldn’t look like anyone.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "He came to every parade. Him and his partner, the quiet one. They’d stand at the back and watch the floats go by the way a farmer watches cattle. They’d pick girls."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Then a month later the girls would be in his clinic on the coast, and then six months after that they’d be on the floats again, and they wouldn’t look like anyone."
   },
   {
    "t": "narrate",
@@ -155,40 +199,78 @@
    "text": "She stands in the middle of the pavement with people going around her on both sides like water around a stone, and she does not move for so long that I put my hand on her back to see if she is all right."
   },
   {
-   "t": "narrate",
-   "text": "“The other thing,” she says."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "The other thing."
   },
   {
    "t": "narrate",
    "text": "“He said you’d know.”"
   },
   {
-   "t": "narrate",
-   "text": "“I know.” Her mouth is a thin line under the dark glasses. “He means the negatives. The parade. The big one, in the seventies, the year they showed it on the television."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
-   "text": "I shot the whole night, every float, every mask, eleven rolls. I gave them to him to keep. He was the only person I knew with a house deep enough to hide things in. There were men asking about them. Men in very clean shirts.”"
+   "text": "Her mouth is a thin line under the dark glasses."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "He means the negatives. The parade. The big one, in the seventies, the year they showed it on the television. I shot the whole night, every float, every mask, eleven rolls. I gave them to him to keep."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "He was the only person I knew with a house deep enough to hide things in. There were men asking about them. Men in very clean shirts."
   },
   {
    "t": "narrate",
-   "text": "She turns her face toward me. “I never got them back. I kept meaning to ask, for thirty years, and then I couldn’t see, and it seemed better not to. I thought it was the last kind thing he did for me. Keeping them.”"
+   "text": "She turns her face toward me."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "I never got them back. I kept meaning to ask, for thirty years, and then I couldn’t see, and it seemed better not to. I thought it was the last kind thing he did for me. Keeping them."
   },
   {
    "t": "narrate",
    "text": "A bus goes past, very close, and the wind of it lifts the edge of my scarf, and I hold it down."
   },
   {
-   "t": "narrate",
-   "text": "“I changed the last roll in a doorway,” Miriam says. “By feel. In the dark, with the drums going so loud that the film canister was shaking in my hand. I remember thinking, this is the night."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I changed the last roll in a doorway. By feel. In the dark, with the drums going so loud that the film canister was shaking in my hand. I remember thinking, this is the night. This is the one they’ll remember me for."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Thirty-six frames. I shot the last float with the last frame."
   },
   {
    "t": "narrate",
-   "text": "This is the one they’ll remember me for. Thirty-six frames. I shot the last float with the last frame.” She is quiet. “And then the next morning nobody remembered the night at all. Not even the paper."
+   "text": "She is quiet."
   },
   {
-   "t": "narrate",
-   "text": "My editor said, [i]what parade?[/i] and laughed, and two days later the men in the shirts came to the paper and asked him for my rolls, and he didn’t laugh. That was when I took them to Anselmo.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "And then the next morning nobody remembered the night at all. Not even the paper."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "My editor said, [i]what parade?[/i] and laughed, and two days later the men in the shirts came to the paper and asked him for my rolls, and he didn’t laugh. That was when I took them to Anselmo."
   },
   {
    "t": "narrate",
@@ -209,7 +291,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "Now he’s sorry. Which means he looked at them."
   },
   {

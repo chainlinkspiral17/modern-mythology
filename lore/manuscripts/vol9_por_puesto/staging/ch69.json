@@ -1,0 +1,64 @@
+{
+ "It was the woman by the window who answe|It’s sitting up very straight, she said. Like a man in churc": [
+  [
+   "say",
+   "Chupa",
+   "It’s sitting up very straight. Like a man in church who isn’t sure he’s allowed. It has its hands on its knees. Its coat is good wool, old, worn at the cuffs. There’s nothing where its face is.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was quiet a moment."
+  ],
+  [
+   "say",
+   "Chupa",
+   "It’s looking out of the window. I think it’s looking at the city. I think it’s the first time it’s seen it from inside.",
+   "softening"
+  ]
+ ],
+ "It’s sitting up very straight, she said.|Does it frighten you? said the blind woman.": [
+  [
+   "say",
+   "Miriam",
+   "Does it frighten you?",
+   "neutral"
+  ]
+ ],
+ "Nobody in the van said anything for two |Then the painter in the back row leaned forward, very slight": [
+  [
+   "narrate",
+   "Then the painter in the back row leaned forward, very slightly, toward the woman in the middle, without looking at the seat beside her."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Is it there?",
+   "worried"
+  ]
+ ],
+ "The woman with the face thought about it|No, she said. It’s the only one in here who’s never stared a": [
+  [
+   "say",
+   "Chupa",
+   "No. It’s the only one in here who’s never stared at me.",
+   "warm"
+  ]
+ ],
+ "Then the painter in the back row leaned |Yes, said the woman with the print.": [
+  [
+   "say",
+   "Maribel",
+   "Yes.",
+   "serious"
+  ]
+ ],
+ "Yes, said the woman with the print.|What’s it like?": [
+  [
+   "say",
+   "Timtam",
+   "What’s it like?",
+   "thinking"
+  ]
+ ]
+}

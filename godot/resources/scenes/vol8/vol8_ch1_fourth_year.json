@@ -106,7 +106,13 @@
   },
   {
    "t": "narrate",
-   "text": "He came through the kitchen door in his socks, with his hair sticking up on one side, yawning, and said, “Sorry, sorry, I slept like the dead, is there still coffee—”"
+   "text": "He came through the kitchen door in his socks, with his hair sticking up on one side, yawning."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Sorry, sorry, I slept like the dead, is there still coffee—"
   },
   {
    "t": "narrate",
@@ -131,7 +137,7 @@
   {
    "t": "say",
    "char": "Dickens",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "How long."
   },
   {
@@ -149,8 +155,10 @@
    "text": "The harbormaster, who had never in his life shown interest in anything that wasn’t the tide, put down his cup and quietly left."
   },
   {
-   "t": "narrate",
-   "text": "“It was a month,” Dickens said through his hands. “For me. It was one month. I had—there was stuff at home, my dad, I had to—it was one month, Doll.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "hurt",
+   "text": "It was a month. For me. It was one month. I had—there was stuff at home, my dad, I had to—it was one month, Doll."
   },
   {
    "t": "narrate",
@@ -159,7 +167,7 @@
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Well. It was four years here."
   },
   {
@@ -169,7 +177,7 @@
   {
    "t": "say",
    "char": "June",
-   "expr": "neutral",
+   "expr": "hurt",
    "text": "I did long division. By myself. All of it. I got a hundred on the test and there wasn’t anybody to show."
   },
   {
@@ -179,7 +187,7 @@
   {
    "t": "say",
    "char": "Dickens",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "Show me now."
   },
   {

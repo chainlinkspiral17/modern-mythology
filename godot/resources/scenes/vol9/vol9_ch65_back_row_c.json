@@ -31,8 +31,10 @@
    "text": "We got in at the market. Timtam had a guitar case with no guitar in it, only clothes, because the guitar was his mother’s and had gone home. I had a satchel and a helmet I wasn’t going to need. La Colectora looked at us both in the door and held out her hand."
   },
   {
-   "t": "narrate",
-   "text": "“Two,” she said."
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Two."
   },
   {
    "t": "narrate",
@@ -61,40 +63,58 @@
    "duration": 900
   },
   {
-   "t": "narrate",
-   "text": "[i]Timtam:[/i] “So that’s it. We’re square.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "So that’s it. We’re square."
   },
   {
-   "t": "narrate",
-   "text": "[i]Stuttgart:[/i] “We were never square.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "We were never square."
   },
   {
-   "t": "narrate",
-   "text": "[i]Timtam:[/i] “That’s what I said.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "That’s what I said."
   },
   {
-   "t": "narrate",
-   "text": "[i]Timtam:[/i] “What’s in the bag?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "What’s in the bag?"
   },
   {
-   "t": "narrate",
-   "text": "[i]Stuttgart:[/i] “An arepa and a tomato.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "An arepa and a tomato."
   },
   {
-   "t": "narrate",
-   "text": "[i]Timtam:[/i] “Whose?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Whose?"
   },
   {
-   "t": "narrate",
-   "text": "[i]Stuttgart:[/i] “Mine.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Mine."
   },
   {
-   "t": "narrate",
-   "text": "[i]Timtam:[/i] “Half?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "Half?"
   },
   {
-   "t": "narrate",
-   "text": "[i]Stuttgart:[/i] “That’s forty you owe me.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "warm",
+   "text": "That’s forty you owe me."
   },
   {
    "t": "interlude",
@@ -111,8 +131,10 @@
    "text": "Timtam leaned forward between the seats."
   },
   {
-   "t": "narrate",
-   "text": "“Kid on the bumper,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "Kid on the bumper."
   },
   {
    "t": "say",
@@ -121,16 +143,34 @@
    "text": "Painter."
   },
   {
-   "t": "narrate",
-   "text": "“You never paid me for that ride. Forty kilometers an hour on La Tia’s bumper through the morning traffic. I’ve been meaning to send you a bill.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "You never paid me for that ride. Forty kilometers an hour on La Tia’s bumper through the morning traffic. I’ve been meaning to send you a bill."
   },
   {
    "t": "narrate",
-   "text": "Torso pointed up at the sun visor without looking at it. “Season ticket.”"
+   "text": "Torso pointed up at the sun visor without looking at it."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Season ticket."
   },
   {
    "t": "narrate",
-   "text": "Timtam looked at the wrapper for a long time. Then he sat back. “Fair,” he said, which is a word I have never once heard him use about anything."
+   "text": "Timtam looked at the wrapper for a long time. Then he sat back."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "softening",
+   "text": "Fair."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a word I have never once heard him use about anything."
   },
   {
    "t": "narrate",
@@ -149,8 +189,14 @@
    "text": "He laughed. I hadn’t heard him laugh before. It was a much bigger sound than he is."
   },
   {
+   "t": "say",
+   "char": "Torso",
+   "expr": "happy",
+   "text": "Good."
+  },
+  {
    "t": "narrate",
-   "text": "“Good,” he said, and put the lollipop in his cheek, and folded the plain wrapper into a square the size of a stamp, and put it away anyway."
+   "text": "He put the lollipop in his cheek, and folded the plain wrapper into a square the size of a stamp, and put it away anyway."
   },
   {
    "t": "narrate",

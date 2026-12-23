@@ -229,8 +229,10 @@
    "text": "The professor is a small man with ink on his fingers and an expression of permanent mild disappointment, as though the world were a manuscript with an error on every page. He read my card. He read it again. He looked at me for a long time over his glasses."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the one who writes,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "You’re the one who writes."
   },
   {
    "t": "narrate",
@@ -241,16 +243,26 @@
    "text": "[i]Note: it was the ink. He saw the ink on my fingers. Write that it was the ink.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“I’m looking for a book,” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I’m looking for a book."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Everyone who comes to this door is looking for a book."
   },
   {
    "t": "narrate",
-   "text": "“Everyone who comes to this door is looking for a book.” He stepped back to let me in. “Most of them are looking for the same one. It isn’t here. You can stay anyway. There’s a room at the top of the house."
+   "text": "He stepped back to let me in."
   },
   {
-   "t": "narrate",
-   "text": "You’ll pay me for it, in advance, and then you can stay until your work is complete.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Most of them are looking for the same one. It isn’t here. You can stay anyway. There’s a room at the top of the house. You’ll pay me for it, in advance, and then you can stay until your work is complete."
   },
   {
    "t": "narrate",
@@ -301,16 +313,20 @@
    "text": "Candles are to be blown out, never pinched, because pinched wicks smoke and smoke gets into the paper and the paper remembers."
   },
   {
-   "t": "narrate",
-   "text": "“Who had the room before me?” I asked him."
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Who had the room before me?"
   },
   {
    "t": "narrate",
    "text": "He stopped on the landing with his hand on the rail and thought about it longer than the question deserved."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody who finished,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "Nobody who finished."
   },
   {
    "t": "narrate",

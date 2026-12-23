@@ -85,8 +85,14 @@
    "text": "Each time, at the stop, he found himself listening, not to the silence but to something inside it, a sound just under hearing, like an engine idling three streets away, waiting for someone."
   },
   {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Again."
+  },
+  {
    "t": "narrate",
-   "text": "“Again,” said Yaya, and counted it in, and they went round, and stopped, and listened."
+   "text": "She counted it in, and they went round, and stopped, and listened."
   },
   {
    "t": "narrate",
@@ -103,12 +109,16 @@
    "text": "What’s it called?"
   },
   {
-   "t": "narrate",
-   "text": "“Six Seats.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Six Seats."
   },
   {
-   "t": "narrate",
-   "text": "“Why six?”"
+   "t": "say",
+   "char": "Yaya",
+   "expr": "thinking",
+   "text": "Why six?"
   },
   {
    "t": "narrate",
@@ -124,23 +134,35 @@
   },
   {
    "t": "narrate",
-   "text": "Lázaro stopped playing. “That’s dark, man.”"
+   "text": "Lázaro stopped playing."
   },
   {
-   "t": "narrate",
-   "text": "“It’s a love song.”"
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "serious",
+   "text": "That’s dark, man."
   },
   {
-   "t": "narrate",
-   "text": "“To who?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "It’s a love song."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "To who?"
   },
   {
    "t": "narrate",
    "text": "Timtam looked out through the gap in the shutters at the pineapple on the wall in the streetlight, still wet, still his, for now. Across the aisle Stuttgart’s father was hosing down the bratwurst stall and Stuttgart himself was nowhere."
   },
   {
-   "t": "narrate",
-   "text": "“Ask me after the tour,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Ask me after the tour."
   },
   {
    "t": "jump",

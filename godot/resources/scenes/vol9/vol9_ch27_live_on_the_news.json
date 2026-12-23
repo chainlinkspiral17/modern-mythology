@@ -105,16 +105,22 @@
    "text": "Something underneath the color."
   },
   {
-   "t": "narrate",
-   "text": "“Where was this?”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Where was this?"
   },
   {
-   "t": "narrate",
-   "text": "“Mama’s last overpass. Above the Costilla. Two nights ago.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Mama’s last overpass. Above the Costilla. Two nights ago."
   },
   {
-   "t": "narrate",
-   "text": "“Of course,” he said, very quietly. “Of course it was.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "Of course. Of course it was."
   },
   {
    "t": "narrate",
@@ -147,8 +153,10 @@
    "text": "He threaded a reel into it with fingers that shook a little and knew exactly what they were doing. He pulled the blind. He switched off the green lamp."
   },
   {
-   "t": "narrate",
-   "text": "“The television station threw this away in 1983,” he said in the dark. “I bought it from a man in the market for the price of a sausage. It’s the news. The night of the parade. The big one.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "The television station threw this away in 1983. I bought it from a man in the market for the price of a sausage. It’s the news. The night of the parade. The big one."
   },
   {
    "t": "narrate",

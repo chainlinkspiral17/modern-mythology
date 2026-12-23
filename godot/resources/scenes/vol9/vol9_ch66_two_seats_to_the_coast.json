@@ -53,12 +53,16 @@
    "text": "I went down. She was sitting at the kitchen table in her coat in the dark, with the DESFILE box in front of her and her hands flat on the lid, the way she sits when she is about to tell me something I won’t like."
   },
   {
-   "t": "narrate",
-   "text": "“We’re going to the coast,” she said. “To your mother’s.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "We’re going to the coast. To your mother’s."
   },
   {
-   "t": "narrate",
-   "text": "“My mother won’t see me.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "hurt",
+   "text": "My mother won’t see me."
   },
   {
    "t": "narrate",
@@ -89,52 +93,110 @@
    "text": "When I left she said, [i]come back when,[/i] and did not finish, and I have spent four years deciding which word she meant to put after it."
   },
   {
-   "t": "narrate",
-   "text": "“Your mother hasn’t seen you. That’s not the same.” She turned her face toward me. “I photographed your mother once. Did you know that? 1979. Miss Playa de las Reinas."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Your mother hasn’t seen you. That’s not the same."
   },
   {
    "t": "narrate",
-   "text": "She was nineteen and she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh. I was at that pageant. I was at every pageant. I took the picture they put on the sash.”"
+   "text": "She turned her face toward me."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I photographed your mother once. Did you know that? 1979. Miss Playa de las Reinas. She was nineteen and she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh. I was at that pageant."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I was at every pageant. I took the picture they put on the sash."
   },
   {
    "t": "narrate",
-   "text": "She was quiet for a moment. “I’d like to hear the sea. I haven’t heard it in nineteen years. I’d like you to describe it to me.”"
+   "text": "She was quiet for a moment."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "softening",
+   "text": "I’d like to hear the sea. I haven’t heard it in nineteen years. I’d like you to describe it to me."
   },
   {
    "t": "narrate",
    "text": "I sat down across from her. The house ticked."
   },
   {
-   "t": "narrate",
-   "text": "“You never told me.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "surprised",
+   "text": "You never told me."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "You never asked whose daughter you were. For four years you’ve only told me whose patient."
   },
   {
    "t": "narrate",
-   "text": "“You never asked whose daughter you were,” said Miriam. “For four years you’ve only told me whose patient.” She moved her hands on the lid of the box, a little, the way you smooth a sheet. “She had a gap here.”"
+   "text": "She moved her hands on the lid of the box, a little, the way you smooth a sheet."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "She had a gap here."
   },
   {
    "t": "narrate",
-   "text": "She touched her own front tooth. “She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one."
+   "text": "She touched her own front tooth."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
    "text": "He watched her the whole night the way he watched all of them, and at the end he went up to her mother and gave her his card, and your grandmother tore it in half in front of him and dropped it in the sand. I got that too."
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I was very fast in those days."
+  },
+  {
    "t": "narrate",
-   "text": "I was very fast in those days.” She smiled. “Your grandmother had excellent judgment. Your mother, less. But she never let him near her teeth.”"
+   "text": "She smiled."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "happy",
+   "text": "Your grandmother had excellent judgment. Your mother, less. But she never let him near her teeth."
   },
   {
    "t": "narrate",
    "text": "I put my hand up to my own mouth before I could stop it. Miriam heard it. She hears everything."
   },
   {
-   "t": "narrate",
-   "text": "“That’s hers,” she said. “The mouth. I knew it the first morning. They left the mouth. I thought, well, somebody on that coast still has some say.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "That’s hers. The mouth. I knew it the first morning. They left the mouth. I thought, well, somebody on that coast still has some say."
   },
   {
-   "t": "narrate",
-   "text": "“How do you know the van’s going that way?”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "thinking",
+   "text": "How do you know the van’s going that way?"
   },
   {
    "t": "say",
@@ -177,62 +239,38 @@
    "text": "Then the shutters with the dead men’s names. She counted them by touching them. The yellow door is the ninth."
   },
   {
-   "t": "narrate",
-   "text": "“The brass hand was cold,” she said. “I let it fall once. He opened it before the knock had finished going in. As if he’d been standing behind it for fifty years.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“For the binding,” she told me. “He’s doing it today. He says there’s room in the back of the book for pictures. He says a ledger that’s finished should have its receipts.” She smiled. “He cried. I could hear it. He’s a very sentimental man for a bookbinder.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What did you say to him?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "The brass hand was cold. I let it fall once. He opened it before the knock had finished going in. As if he’d been standing behind it for fifty years."
   },
   {
    "t": "say",
    "char": "Miriam",
    "expr": "neutral",
+   "text": "For the binding. He’s doing it today. He says there’s room in the back of the book for pictures. He says a ledger that’s finished should have its receipts."
+  },
+  {
+   "t": "narrate",
+   "text": "She smiled."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "He cried. I could hear it. He’s a very sentimental man for a bookbinder."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "What did you say to him?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "softening",
    "text": "I said I’m sorry about the other thing. And he said, so am I."
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "At five she read my face."
-  },
-  {
-   "t": "narrate",
-   "text": "She does it every morning."
-  },
-  {
-   "t": "narrate",
-   "text": "She has done it every morning for four years, sitting on the edge of her bed, her fingers starting at my hairline and coming down like rain down a window, over the brow they lifted and the cheekbones they carved and the nose they broke and set and broke again, lingering at the jaw."
-  },
-  {
-   "t": "narrate",
-   "text": "This morning she did it at the kitchen table, in the dark, because neither of us could see anyway, and it did not matter."
-  },
-  {
-   "t": "narrate",
-   "text": "She went slower than usual. At the end her fingertips rested on my mouth."
-  },
-  {
-   "t": "narrate",
-   "text": "“There,” she said. “I’ve got it now. I’ll know you anywhere.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You always knew me.”"
-  },
-  {
-   "t": "say",
-   "char": "Miriam",
-   "expr": "neutral",
-   "text": "I knew you in this house. This house is very small and full of boxes. I wanted to be sure I could find you on a beach."
   },
   {
    "t": "jump",

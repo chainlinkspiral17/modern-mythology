@@ -1,0 +1,346 @@
+{
+ "All of them, said Timtam.|Lázaro looked at the eleven cans. There are more walls than ": [
+  [
+   "narrate",
+   "Lázaro looked at the eleven cans."
+  ],
+  [
+   "say",
+   "Lázaro",
+   "There are more walls than paint.",
+   "worried"
+  ]
+ ],
+ "At a quarter to three the night watchman|That one, he said finally, and put the beam on a name halfwa": [
+  [
+   "say",
+   "Fermín",
+   "That one.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He put the beam on a name halfway down."
+  ],
+  [
+   "say",
+   "Fermín",
+   "That’s my wife’s cousin. He bought her a refrigerator once. I always wondered.",
+   "thinking"
+  ]
+ ],
+ "But they did this first.|Yeah, said Timtam. He looked at the map for a long time. He ": [
+  [
+   "say",
+   "Timtam",
+   "Yeah.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked at the map for a long time. He had been in more towns than he could count and two countries and a cockfight pit and he had never seen a map like it. It had no north. It had UP."
+  ],
+  [
+   "say",
+   "Timtam",
+   "You’ve been everywhere.",
+   "warm"
+  ]
+ ],
+ "Church, said Yaya.|Which church?": [
+  [
+   "say",
+   "Lázaro",
+   "Which church?",
+   "neutral"
+  ]
+ ],
+ "He stood back. Yaya stood beside him wit|It’s your best work, she said.": [
+  [
+   "say",
+   "Yaya",
+   "It’s your best work.",
+   "warm"
+  ]
+ ],
+ "How many walls? Lázaro asked.|All of them, said Timtam.": [
+  [
+   "say",
+   "Timtam",
+   "All of them.",
+   "serious"
+  ]
+ ],
+ "I thought they were dead people, Torso s|Some of them are dead.": [
+  [
+   "say",
+   "Timtam",
+   "Some of them are dead.",
+   "neutral"
+  ]
+ ],
+ "Is she calling someone? Lázaro whispered|No, said Yaya. She’s been waiting for someone to call.": [
+  [
+   "say",
+   "Yaya",
+   "No. She’s been waiting for someone to call.",
+   "softening"
+  ]
+ ],
+ "It was my best work last time.|Now it’s got a job, said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "Now it’s got a job.",
+   "warm"
+  ]
+ ],
+ "It’s spelled right.|Lupe will say it isn’t. Torso wiped his hand on the pillar, ": [
+  [
+   "say",
+   "Torso",
+   "Lupe will say it isn’t.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Torso wiped his hand on the pillar, which left a gold print the size of a small boy’s palm beside the arrow, five fingers and a smear. He looked at it, and decided to keep it."
+  ],
+  [
+   "say",
+   "Torso",
+   "Lupe says a lot of things.",
+   "warm"
+  ]
+ ],
+ "It’s spelled right?|It’s spelled right.": [
+  [
+   "say",
+   "Timtam",
+   "It’s spelled right.",
+   "warm"
+  ]
+ ],
+ "It’s your best work, she said.|It was my best work last time.": [
+  [
+   "say",
+   "Timtam",
+   "It was my best work last time.",
+   "neutral"
+  ]
+ ],
+ "I’ve been here, said Torso. You’ve been |Lots of seas. Same sea, mostly, from different ends.": [
+  [
+   "say",
+   "Timtam",
+   "Lots of seas. Same sea, mostly, from different ends.",
+   "warm"
+  ]
+ ],
+ "Lots of seas. Same sea, mostly, from dif|What’s it like?": [
+  [
+   "say",
+   "Torso",
+   "What’s it like?",
+   "neutral"
+  ]
+ ],
+ "Lázaro counted the paint. Eleven cans. F|Where did the primer come from? he said.": [
+  [
+   "say",
+   "Lázaro",
+   "Where did the primer come from?",
+   "neutral"
+  ]
+ ],
+ "Lázaro looked at the eleven cans. There |Then we do the ones people walk past on the way to work. The": [
+  [
+   "say",
+   "Timtam",
+   "Then we do the ones people walk past on the way to work. The market. The clinic. The pillars.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "Timtam squared the prints into a pile and slid them back into the bag."
+  ],
+  [
+   "say",
+   "Timtam",
+   "And the pineapple.",
+   "happy"
+  ]
+ ],
+ "Nena will kill you.|Nena left the light on, said Timtam. And a note that says sh": [
+  [
+   "say",
+   "Timtam",
+   "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court.",
+   "happy"
+  ]
+ ],
+ "Some of them are dead.|But they did this first.": [
+  [
+   "say",
+   "Torso",
+   "But they did this first.",
+   "serious"
+  ]
+ ],
+ "That was the difference, he thought. Tha|How many walls? Lázaro asked.": [
+  [
+   "say",
+   "Lázaro",
+   "How many walls?",
+   "neutral"
+  ]
+ ],
+ "That’s the best thing on the wall, he sa|It’s spelled right?": [
+  [
+   "say",
+   "Torso",
+   "It’s spelled right?",
+   "worried"
+  ]
+ ],
+ "The ground under La Costilla had been sw|What does it say? Torso asked.": [
+  [
+   "say",
+   "Torso",
+   "What does it say?",
+   "neutral"
+  ]
+ ],
+ "The nurse looked at the steps for a long|Is she calling someone? Lázaro whispered.": [
+  [
+   "say",
+   "Lázaro",
+   "Is she calling someone?",
+   "worried"
+  ]
+ ],
+ "The one with the door. She sat on the ed|You can go to hell for anything, said Lázaro.": [
+  [
+   "say",
+   "Lázaro",
+   "You can go to hell for anything.",
+   "serious"
+  ]
+ ],
+ "They drank from neither. Timtam had a ru|What mill? said Lázaro.": [
+  [
+   "say",
+   "Lázaro",
+   "What mill?",
+   "neutral"
+  ]
+ ],
+ "Timtam did not touch it up. You don’t to|That’s the best thing on the wall, he said.": [
+  [
+   "say",
+   "Timtam",
+   "That’s the best thing on the wall.",
+   "warm"
+  ]
+ ],
+ "Timtam told him.|Torso was quiet for a while. My map, he said, has a lot of t": [
+  [
+   "narrate",
+   "Torso was quiet for a while."
+  ],
+  [
+   "say",
+   "Torso",
+   "My map has a lot of those names on it. They’re streets.",
+   "thinking"
+  ]
+ ],
+ "Torso took the map out of his strap and |I thought they were dead people, Torso said. Streets are nam": [
+  [
+   "say",
+   "Torso",
+   "I thought they were dead people. Streets are named after dead people. Ofelia said.",
+   "thinking"
+  ]
+ ],
+ "Torso was quiet for a while. My map, he |Yeah, said Timtam. That’s how it works. First they pay for t": [
+  [
+   "say",
+   "Timtam",
+   "Yeah. That’s how it works. First they pay for the street. Then they name it after themselves.",
+   "cold"
+  ]
+ ],
+ "What mill? said Lázaro.|Doesn’t matter. It rhymes. Timtam shook the can. Every song ": [
+  [
+   "say",
+   "Timtam",
+   "Doesn’t matter. It rhymes.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "Timtam shook the can."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Every song has one line that’s only there to get you to the chorus. That’s that line.",
+   "neutral"
+  ]
+ ],
+ "What’s it like?|Timtam thought about lying. He had been asked that in a lot ": [
+  [
+   "narrate",
+   "Timtam thought about lying. He had been asked that in a lot of towns, by a lot of kids at the edge of a lot of crowds, and he had a lot of answers, and they were all good, and they all got a laugh."
+  ],
+  [
+   "say",
+   "Timtam",
+   "It’s like the end of a road, except it keeps going. You stand there and you think, that’s it, that’s as far as anyone can get. And then a boat goes past.",
+   "warm"
+  ]
+ ],
+ "Where did the primer come from? he said.|Church, said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "Church.",
+   "neutral"
+  ]
+ ],
+ "Which church?|The one with the door. She sat on the edge of the sink with ": [
+  [
+   "say",
+   "Yaya",
+   "The one with the door.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She sat on the edge of the sink with her drumsticks crossed in her lap. The sacristan, she said, had been sweeping the steps when she came by, an old man with one shoulder higher than the other from fifty years of ringing a bell from the same side, and she had told him what it was for, and he had looked at her a long while and then gone back to sweeping, and he had swept, she noticed, very carefully away from the vestry door, which was open, and from the bucket just inside it."
+  ],
+  [
+   "say",
+   "Yaya",
+   "He didn’t give it to me. He just didn’t sweep in front of it. That’s different. You can’t go to hell for not sweeping.",
+   "happy"
+  ]
+ ],
+ "Yeah, said Timtam. He looked at the map |I’ve been here, said Torso. You’ve been everywhere. Lupe say": [
+  [
+   "say",
+   "Torso",
+   "I’ve been here. You’ve been everywhere. Lupe says you’ve been to the sea.",
+   "neutral"
+  ]
+ ],
+ "You can go to hell for anything, said Lá|Then we’ll all go together, said Yaya, and we’ll need a drum": [
+  [
+   "say",
+   "Yaya",
+   "Then we’ll all go together, and we’ll need a drummer.",
+   "happy"
+  ]
+ ]
+}

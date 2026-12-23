@@ -35,20 +35,38 @@
    "text": "It did not turn its head. It had no face to turn. The smooth pale oval of the mask caught the light from the city and gave nothing back."
   },
   {
-   "t": "narrate",
-   "text": "“You’ve been following me,” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "serious",
+   "text": "You’ve been following me."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "narrate",
-   "text": "“No.” Its voice was ordinary. A man’s voice, not young. A little hoarse, as if it did not use it often. “You’ve been following me. I’ve been sitting still.”"
+   "text": "Its voice was ordinary. A man’s voice, not young. A little hoarse, as if it did not use it often."
   },
   {
-   "t": "narrate",
-   "text": "“Who are you?”"
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "You’ve been following me. I’ve been sitting still."
   },
   {
-   "t": "narrate",
-   "text": "“That’s not the question you came up here to ask.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "serious",
+   "text": "Who are you?"
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "That’s not the question you came up here to ask."
   },
   {
    "t": "narrate",
@@ -59,100 +77,168 @@
    "text": "I looked at my own right hand."
   },
   {
-   "t": "narrate",
-   "text": "“Are you me?” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "worried",
+   "text": "Are you me?"
   },
   {
    "t": "narrate",
    "text": "It was quiet for a while. Down in the city the drums went on."
   },
   {
-   "t": "narrate",
-   "text": "“I could be,” it said. “If you want. I’ve been a lot of people. I was the seventh mask in the first parade, when this was a lake. I was the empty chair on the cart in the parade fifty years ago."
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "I could be. If you want. I’ve been a lot of people. I was the seventh mask in the first parade, when this was a lake. I was the empty chair on the cart in the parade fifty years ago."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
    "text": "I’ve been in every photograph that woman’s mother ever took and every photograph that woman has taken since. I’ve been the last line of a ledger. I could be you, years from now, come back to see how it turned out."
   },
   {
-   "t": "narrate",
-   "text": "That would make a good ending. Your editor would like it.”"
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "That would make a good ending. Your editor would like it."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "thinking",
+   "text": "But you’re not."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "I’m a passenger. That’s all. I paid a long time ago. The city has been holding a seat for me since before it was a city, because a city is a van, and it doesn’t leave until the last fare is paid."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "Every so often it fills up, all but one seat. Then it waits. Then someone like you turns up."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Like me how?"
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "Someone who came for a book."
   },
   {
    "t": "narrate",
-   "text": "“But you’re not.”"
+   "text": "It turned its pale oval toward me then, for the first time. There was nothing in it. Not darkness. Not a face. Just smoothness, like the inside of a shell."
   },
   {
-   "t": "narrate",
-   "text": "“I’m a passenger,” it said. “That’s all. I paid a long time ago. The city has been holding a seat for me since before it was a city, because a city is a van, and it doesn’t leave until the last fare is paid."
-  },
-  {
-   "t": "narrate",
-   "text": "Every so often it fills up, all but one seat. Then it waits. Then someone like you turns up.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Like me how?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Someone who came for a book.” It turned its pale oval toward me then, for the first time. There was nothing in it. Not darkness. Not a face. Just smoothness, like the inside of a shell."
-  },
-  {
-   "t": "narrate",
-   "text": "“Someone who can sit very still and write it all down. That’s what holds the door open. Not the money. The money’s nothing. They’ll print more. It’s the writing down.”"
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "serious",
+   "text": "Someone who can sit very still and write it all down. That’s what holds the door open. Not the money. The money’s nothing. They’ll print more. It’s the writing down."
   },
   {
    "t": "narrate",
    "text": "I thought about the ledger. The six names that would not come up in any light. The seventh line. [i]Paid. One face.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“There were others,” I said. “Before me. Who came for the book.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "thinking",
+   "text": "There were others. Before me. Who came for the book."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "A few."
   },
   {
    "t": "narrate",
-   "text": "“A few.” It looked back out at the city. “A priest, once, who thought it was a gospel. A surveyor who thought it was a map. A woman with a camera who knew exactly what it was and wouldn’t say. The priest went home."
+   "text": "It looked back out at the city."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "A priest, once, who thought it was a gospel. A surveyor who thought it was a map. A woman with a camera who knew exactly what it was and wouldn’t say. The priest went home. The surveyor stayed and drew the road."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "The woman kept the shutter open as long as she could, and then she couldn’t."
   },
   {
    "t": "narrate",
-   "text": "The surveyor stayed and drew the road. The woman kept the shutter open as long as she could, and then she couldn’t.” It was quiet. “She got very close. Closer than anyone. She had her bag packed by the door.”"
+   "text": "It was quiet."
   },
   {
-   "t": "narrate",
-   "text": "“What happened?”"
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "sad",
+   "text": "She got very close. Closer than anyone. She had her bag packed by the door."
   },
   {
-   "t": "narrate",
-   "text": "“She ran out of time,” it said. “Most people do. It isn’t a punishment. It’s only arithmetic.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "What happened?"
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "neutral",
+   "text": "She ran out of time. Most people do. It isn’t a punishment. It’s only arithmetic."
   },
   {
    "t": "narrate",
    "text": "Behind us the bell on the desk did not ring. The bar of light came round again and lay for a moment across both our knees, the coat and my trousers, the same grey in that light, and went on."
   },
   {
-   "t": "narrate",
-   "text": "“Whose face?” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "serious",
+   "text": "Whose face?"
   },
   {
    "t": "narrate",
    "text": "It held up one of its ordinary hands and, very gently, touched my cheek with two fingers, the way Miriam touches Chupa’s every morning, reading."
   },
   {
-   "t": "narrate",
-   "text": "“Not yours,” it said. “You can keep yours. You’ll need it. You have a book to finish.” It took its hand away. “Tomorrow, when the ribbon falls, I’ll be at the edge of the crowd. You’ll see me. Don’t come over. Don’t speak."
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "warm",
+   "text": "Not yours. You can keep yours. You’ll need it. You have a book to finish."
   },
   {
    "t": "narrate",
-   "text": "Just write it down. And the day after, when the van comes to the yellow door, don’t get in.”"
+   "text": "It took its hand away."
   },
   {
-   "t": "narrate",
-   "text": "“I paid for a seat,” I said. “The professor wrote it in his ledger. The first night.”"
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "serious",
+   "text": "Tomorrow, when the ribbon falls, I’ll be at the edge of the crowd. You’ll see me. Don’t come over. Don’t speak. Just write it down. And the day after, when the van comes to the yellow door, don’t get in."
   },
   {
-   "t": "narrate",
-   "text": "“I know,” it said. “Thank you. That’s the one I’m taking.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "worried",
+   "text": "I paid for a seat. The professor wrote it in his ledger. The first night."
+  },
+  {
+   "t": "say",
+   "char": "The Figure in the Long Coat",
+   "expr": "warm",
+   "text": "I know. Thank you. That’s the one I’m taking."
   },
   {
    "t": "narrate",
@@ -167,90 +253,8 @@
    "text": "[i]In the writer’s words, because those are the only ones he will believe. Perhaps that is only what a writer would like to think.[/i]"
   },
   {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Page 144. Draft.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "I do not remember going back down."
-  },
-  {
-   "t": "narrate",
-   "text": "I remember the bell on the reception desk ringing once, behind me, and turning, and seeing that a key was missing from one of the pigeonholes, and that the boy in the football shirt was gone from his chair."
-  },
-  {
-   "t": "narrate",
-   "text": "The woman with the handbag was still there. She lifted one hand from the clasp, a little, the way you wave to someone on a platform when the train has already started."
-  },
-  {
-   "t": "narrate",
-   "text": "I remember the car, and the bulb, and the dent in the cushion opposite, which was empty now, and the city coming up to meet me with all its lights."
-  },
-  {
-   "t": "narrate",
-   "text": "At the bottom the turnstile turned for me without a coin."
-  },
-  {
-   "t": "narrate",
-   "text": "The van with the footballer on the back window was waiting at the last stop with its engine off and the girl with the braces asleep across the front seat, and I did not wake her. I walked."
-  },
-  {
-   "t": "narrate",
-   "text": "It is a long way from the foot of the Ojo to Poblano, and I walked all of it, through barrios where the drums had stopped trying and found the beat,"
-  },
-  {
-   "t": "narrate",
-   "text": "and people were dancing in the street at three in the morning in half their costumes, a man with a jaguar’s head and no shirt, a girl in a gold card sun holding her mother’s hand, asleep on her feet."
-  },
-  {
-   "t": "narrate",
-   "text": "I stopped and looked at the girl for a long time."
-  },
-  {
-   "t": "narrate",
-   "text": "Her mother looked at me as if I might be dangerous, and I suppose I was, a stranger staring at a child at three in the morning with his notebook open, and I said [i]she’s beautiful[/i], and the mother softened, and said [i]her grandmother made it[/i], and I went on before I could say anything else."
-  },
-  {
-   "t": "narrate",
-   "text": "When I got back to the house in Poblano it was nearly dawn and the professor was awake in the library, sitting at his workbench with a stack of loose folio leaves in front of him and a needle and a waxed thread in his hands."
-  },
-  {
-   "t": "narrate",
-   "text": "There was a smell in the room I did not know, sharp and animal and old, and on the end of the bench, folded over itself like a sleeping cat, lay a skin of dark red leather, so soft that the lamplight went into it instead of off it."
-  },
-  {
-   "t": "narrate",
-   "text": "I had taken that library apart shelf by shelf and I had never seen it. He must have kept it somewhere I did not look. There are a great many places in that house where I did not look. I am beginning to think he arranged them."
-  },
-  {
-   "t": "narrate",
-   "text": "He did not look up."
-  },
-  {
-   "t": "narrate",
-   "text": "“Is it time?” I said."
-  },
-  {
-   "t": "narrate",
-   "text": "“Nearly,” he said. “Go to bed. You’ve got a parade to write down.”"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Letter, on the hall table. Same hand. Last one, I think.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Mark. Good. Write it all down. Don’t get in.[/i]"
-  },
-  {
    "t": "jump",
-   "scene": "vol9_ch61_ribbon"
+   "scene": "vol9_ch60_hotel_on_the_mountain_c"
   }
  ]
 }

@@ -1,0 +1,118 @@
+{
+ "He looked at the empty seat as if it had|Are you going? he said. To the opening?": [
+  [
+   "say",
+   "The Engineer",
+   "Are you going? To the opening?",
+   "neutral"
+  ]
+ ],
+ "My cousin went, he said, to La Colectora|WRAPPER, said a parrot.": [
+  [
+   "say",
+   "The Parrot",
+   "WRAPPER.",
+   "neutral"
+  ]
+ ],
+ "She sat in the front row and arranged he|La Tierra de Leche y Miel was a field. Before any of this. S": [
+  [
+   "say",
+   "The Grandmother",
+   "La Tierra de Leche y Miel was a field. Before any of this.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She meant the city."
+  ],
+  [
+   "say",
+   "The Grandmother",
+   "My grandmother’s grandmother kept goats there. It was up on the shoulder of the mountain where the cloud sits, and it was so green that the goats gave milk like cream and the bees made honey from the flowers in the cracks of the rocks, and people walked up from the valley on feast days to drink the milk and eat the honey and lie in the grass and look at the sky. That’s all it was. A place to lie down. Then the men came and said it was too good to waste on goats, and they put a road through it, and the road was never finished, and the goats were eaten, and the grass was poured over. And the people who used to go up there on feast days, they kept going, out of habit, to the end of the road, and stood there, and looked at where the field had been, and that’s why we say it. That’s why when something’s lost we say it’s gone to Leche y Miel.",
+   "sad"
+  ]
+ ],
+ "She was quiet for two stops. The basket |The goats had names, she said. The first one was called La M": [
+  [
+   "say",
+   "The Grandmother",
+   "The goats had names. The first one was called La Ministra, because she ate everything and gave nothing back. My grandmother’s grandmother used to take bread up on the feast of the Assumption, and the honey was so thick you couldn’t pour it, you had to cut it, and the children slept in the grass in the afternoon with their mouths open and the bees walked in and out and nobody was ever stung. That’s what she told my grandmother. My grandmother told me. Now I’ve told you.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She looked at La Colectora for the first time."
+  ],
+  [
+   "say",
+   "The Grandmother",
+   "So now it’s yours. Don’t lose it.",
+   "serious"
+  ]
+ ],
+ "The engineer got on at the clinic, at th|You know what they call it, he said. In the office. The last": [
+  [
+   "say",
+   "The Engineer",
+   "You know what they call it. In the office. The last section. The bit where the new road meets the old deck, by La Costilla, the bit we’re finishing next week. They call it Leche y Miel. Because that’s where the money goes. Milk and honey. You pour it in and it doesn’t come out.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He laughed."
+  ],
+  [
+   "say",
+   "The Engineer",
+   "Nobody knows who started calling it that. It’s on the drawings. Section 14, Leche y Miel. On the official drawings. In a government building.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He turned the hard hat around in his lap."
+  ],
+  [
+   "say",
+   "The Engineer",
+   "You know what’s funny? It’s the best concrete I’ve ever poured. Smooth as glass. For one night, before we open it, before the lorries and the paint and the barriers, it’ll be the smoothest road in the country. I’d like to skate it myself.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was quiet for a stop."
+  ],
+  [
+   "say",
+   "The Engineer",
+   "I won’t, though. I’ll be at the ribbon cutting. Standing behind the minister. Holding the scissors box.",
+   "sad"
+  ]
+ ],
+ "The parrot with one eye put its head out|NOT TRANSFERABLE, it said.": [
+  [
+   "say",
+   "The Parrot",
+   "NOT TRANSFERABLE.",
+   "neutral"
+  ]
+ ],
+ "The van went under the end of La Costill|My father poured the first legs of that, he said. In the yea": [
+  [
+   "say",
+   "The Engineer",
+   "My father poured the first legs of that. In the year of the big parade. Those piers. He was proud of them. He used to take me to look at them on Sundays when I was small and say, *that’s mine, that one, and that one*, like a man pointing at his children in a school photograph. The money stopped the week after the parade. Everybody knows that. He stood up on the pier with his trowel and waited for a lorry that never came, all day, and then he went home and didn’t pour again for six years.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He put a hand flat on the empty seat beside him, the way you put a hand on a sleeping dog to see if it is warm."
+  ],
+  [
+   "say",
+   "The Engineer",
+   "And now his son is finishing it. Fifty years later. Smoothest road in the country. That’s Por Puesto. You wait long enough and somebody pours the rest.",
+   "tired"
+  ]
+ ]
+}

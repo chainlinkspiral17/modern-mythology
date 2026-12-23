@@ -67,16 +67,20 @@
    "text": "They stop longer at every place the surgeons went in, the brow, the cheekbones, the bridge of the nose, the hinge of the jaw, as if she were counting the doors of a house she is about to watch someone walk into."
   },
   {
-   "t": "narrate",
-   "text": "“You’re not frowning,” she says. “That’s worse.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "worried",
+   "text": "You’re not frowning. That’s worse."
   },
   {
    "t": "narrate",
    "text": "“I’m practicing.”"
   },
   {
-   "t": "narrate",
-   "text": "“Practicing what?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Practicing what?"
   },
   {
    "t": "narrate",
@@ -89,7 +93,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Remember what I said. Bring back out what you take in."
   },
   {
@@ -177,16 +181,20 @@
    "text": "Under his fingers everything he made turns toward him the way a dog that has been sold turns its head when it hears its first master on the street, before it remembers."
   },
   {
-   "t": "narrate",
-   "text": "“Look at you,” he says. “Look. At. You.”"
+   "t": "say",
+   "char": "Celestino",
+   "expr": "happy",
+   "text": "Look at you. Look. At. You."
   },
   {
    "t": "narrate",
    "text": "He turns my jaw toward the window. There is no sea out of this window, only the grey underside of the overpass and the orange flags along the new road. He turns it the other way. He sighs, the way a man sighs in front of a painting."
   },
   {
-   "t": "narrate",
-   "text": "“It held,” he says. “Four years. It held perfectly. Do you know how rare that is?”"
+   "t": "say",
+   "char": "Celestino",
+   "expr": "happy",
+   "text": "It held. Four years. It held perfectly. Do you know how rare that is?"
   },
   {
    "t": "narrate",
@@ -225,8 +233,10 @@
    "text": "Celestino laughs, delighted, as if I have done something clever at a dinner party."
   },
   {
-   "t": "narrate",
-   "text": "“We have a proposal,” he says."
+   "t": "say",
+   "char": "Celestino",
+   "expr": "neutral",
+   "text": "We have a proposal."
   },
   {
    "t": "narrate",
@@ -237,32 +247,60 @@
    "text": "Or a drawing of mine, made from photographs, the way you’d draw a saint. Under it, in tall clean letters: [i]THE FACE OF THE NEW ROAD.[/i]"
   },
   {
+   "t": "say",
+   "char": "Celestino",
+   "expr": "neutral",
+   "text": "For the opening. Thirty meters high. On the pillars of the Costilla. The minister will cut the ribbon underneath you."
+  },
+  {
    "t": "narrate",
-   "text": "“For the opening,” says Celestino. “Thirty meters high. On the pillars of the Costilla. The minister will cut the ribbon underneath you.” He smiles. “You’ll be the most looked-at woman in Por Puesto.”"
+   "text": "He smiles."
+  },
+  {
+   "t": "say",
+   "char": "Celestino",
+   "expr": "happy",
+   "text": "You’ll be the most looked-at woman in Por Puesto."
   },
   {
    "t": "narrate",
    "text": "“I already am.”"
   },
   {
-   "t": "narrate",
-   "text": "“No,” he says, gently. “Now they look and look away. After this they’ll look and keep looking. That’s the difference between a monster and a monument.”"
+   "t": "say",
+   "char": "Celestino",
+   "expr": "warm",
+   "text": "No. Now they look and look away. After this they’ll look and keep looking. That’s the difference between a monster and a monument."
   },
   {
    "t": "narrate",
    "text": "I think of the boy on the bus, who smiled. I don’t say anything."
   },
   {
-   "t": "narrate",
-   "text": "“You were the best I ever did,” says Celestino. He says it simply, as a man might say which year his vines gave the best wine. “I knew it on the float. Do you remember the float?"
+   "t": "say",
+   "char": "Celestino",
+   "expr": "neutral",
+   "text": "You were the best I ever did."
   },
   {
    "t": "narrate",
-   "text": "You were sixteen, dressed as the Republic, with that ridiculous torch, and you looked down at the crowd as if they owed you money. I said to Ramos, that one. That one has the bones.”"
+   "text": "He says it simply, as a man might say which year his vines gave the best wine."
+  },
+  {
+   "t": "say",
+   "char": "Celestino",
+   "expr": "happy",
+   "text": "I knew it on the float. Do you remember the float? You were sixteen, dressed as the Republic, with that ridiculous torch, and you looked down at the crowd as if they owed you money. I said to Ramos, that one. That one has the bones."
   },
   {
    "t": "narrate",
-   "text": "He lifts his hands an inch, as if my old face were still in them, the first one, the one my mother made. “Everybody else had a face. You had an architecture.”"
+   "text": "He lifts his hands an inch, as if my old face were still in them, the first one, the one my mother made."
+  },
+  {
+   "t": "say",
+   "char": "Celestino",
+   "expr": "warm",
+   "text": "Everybody else had a face. You had an architecture."
   },
   {
    "t": "narrate",
@@ -271,8 +309,8 @@
   {
    "t": "say",
    "char": "Celestino",
-   "expr": "neutral",
-   "text": "Of course. we’d want to freshen it a little first. A small procedure. Nothing. A day. Dr. Ramos would make you very comfortable."
+   "expr": "warm",
+   "text": "Of course, we’d want to freshen it a little first. A small procedure. Nothing. A day. Dr. Ramos would make you very comfortable."
   },
   {
    "t": "narrate",

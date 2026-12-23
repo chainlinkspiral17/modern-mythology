@@ -65,32 +65,52 @@
    "text": "Three kilos and four hundred grams."
   },
   {
-   "t": "narrate",
-   "text": "“What is it?” said his father, wiping his hands."
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "What is it?"
   },
   {
    "t": "narrate",
-   "text": "“Vitamins.”"
+   "text": "He was wiping his hands."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Vitamins."
   },
   {
    "t": "narrate",
    "text": "His father looked at the dial and then at his son and then back at the dial, the way he looked at a customer who said they had paid already. For less than a second his eyes went to the shelf under the counter where he kept his accounts, and came back."
   },
   {
-   "t": "narrate",
-   "text": "“Vitamins don’t weigh that much,” he said. “Lies weigh that much.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "Vitamins don’t weigh that much. Lies weigh that much."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "It’s sealed."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "So is a coffin."
   },
   {
    "t": "narrate",
-   "text": "“It’s sealed.”"
+   "text": "The old man took the parcel out of the pan and put it into Stuttgart’s hands and closed Stuttgart’s fingers around it with his own greasy ones."
   },
   {
-   "t": "narrate",
-   "text": "“So is a coffin.” The old man took the parcel out of the pan and put it into Stuttgart’s hands and closed Stuttgart’s fingers around it with his own greasy ones. “Deliver it. Don’t open it."
-  },
-  {
-   "t": "narrate",
-   "text": "And then come home and tell me nothing, so that when they ask me I can say nothing in a very honest voice.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "Deliver it. Don’t open it. And then come home and tell me nothing, so that when they ask me I can say nothing in a very honest voice."
   },
   {
    "t": "narrate",
@@ -209,24 +229,46 @@
    "text": "A woman near the corner touched his sleeve. She had a baby asleep against her neck and a boy of five or six holding the hem of her skirt, and she looked at the pharmacy’s green cross on his satchel and then at his face."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the German’s boy,” she said. “From Kalb’s.”"
+   "t": "say",
+   "char": "The Woman",
+   "expr": "neutral",
+   "text": "You’re the German’s boy. From Kalb’s."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "The Woman",
+   "expr": "worried",
+   "text": "Are they good?"
   },
   {
    "t": "narrate",
-   "text": "“Yes.”"
+   "text": "She nodded at the door, at the cups."
   },
   {
-   "t": "narrate",
-   "text": "“Are they good?” She nodded at the door, at the cups. “The vitamins. You bring them. Are they good?”"
+   "t": "say",
+   "char": "The Woman",
+   "expr": "worried",
+   "text": "The vitamins. You bring them. Are they good?"
   },
   {
    "t": "narrate",
    "text": "Stuttgart looked down at the box in his arms. It said what it said. VITAMINAS INFANTILES. 2 KG."
   },
   {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I only carry them."
+  },
+  {
    "t": "narrate",
-   "text": "“I only carry them,” he said, and heard how it sounded, and wished he had said anything else."
+   "text": "He heard how it sounded, and wished he had said anything else."
   },
   {
    "t": "narrate",
@@ -351,8 +393,14 @@
    "text": "Nothing?"
   },
   {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "Nothing."
+  },
+  {
    "t": "narrate",
-   "text": "“Nothing,” said Stuttgart, in a very honest voice."
+   "text": "He said it in a very honest voice."
   },
   {
    "t": "narrate",

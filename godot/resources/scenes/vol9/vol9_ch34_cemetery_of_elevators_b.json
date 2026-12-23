@@ -83,12 +83,30 @@
    "text": "Don Wilmer set them down at the bottom of the stack, by the stadium wall, beside a car that stood a little apart from the others with nothing built on top of it."
   },
   {
-   "t": "narrate",
-   "text": "“That one,” he told Rosalía, not Torso. “Nobody lives in that one. That one goes up at night.” He scratched under his cap. “It won’t hurt them. It never hurt anybody. It just goes up.” He thought about it."
+   "t": "say",
+   "char": "Don Wilmer",
+   "expr": "neutral",
+   "text": "That one. Nobody lives in that one. That one goes up at night."
   },
   {
    "t": "narrate",
-   "text": "“It’s the only one in the whole cemetery that still thinks it’s working.”"
+   "text": "He scratched under his cap."
+  },
+  {
+   "t": "say",
+   "char": "Don Wilmer",
+   "expr": "neutral",
+   "text": "It won’t hurt them. It never hurt anybody. It just goes up."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it."
+  },
+  {
+   "t": "say",
+   "char": "Don Wilmer",
+   "expr": "thinking",
+   "text": "It’s the only one in the whole cemetery that still thinks it’s working."
   },
   {
    "t": "narrate",

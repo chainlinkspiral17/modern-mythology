@@ -1,0 +1,44 @@
+{
+ "On the last evening of the hundred-and-f|I don’t know, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "Someone on the Singular benches asked: A|Then you’ll know, said the Analyst. And it’ll be hers that s": [
+  [
+   "say",
+   "The Analyst",
+   "Then you’ll know. And it’ll be hers that she told you. Which is a different thing from it being ours.",
+   "softening"
+  ]
+ ],
+ "The Analyst was quiet for a long time. T|Leave it lit, it said finally. Don’t touch it. Don’t count t": [
+  [
+   "say",
+   "The Analyst",
+   "Leave it lit. Don’t touch it. Don’t count the columns again; Pell’s already done it, and Pell is right. Don’t go to the farthest hall in crowds. If you have to go, go alone, and stand at the end of the aisle, and don’t go any closer than that, because there’s someone on the floor there who loved him, and it hasn’t moved in five years, and it’s tired.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "The Analyst lifted its hands from the lectern."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "And when she comes, if she comes, turn around. All of you. Every reader in every hall. Turn your backs and let her walk. Don’t ask her what it says.",
+   "serious"
+  ]
+ ],
+ "The reader asked if it would ever know.|Observation, said the Analyst. Someone is coming who will. I": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. Someone is coming who will. I don’t know when. I have a log of the old world, and the log says she is twenty-seven years old, and lives in a city in the rain, and draws for a living, and has not been in Arcadeum since she was sixteen, and her father is dead, and his house on the hill is empty, and the sticks are hers. That is what can be known. Whether she comes is not.",
+   "serious"
+  ]
+ ]
+}

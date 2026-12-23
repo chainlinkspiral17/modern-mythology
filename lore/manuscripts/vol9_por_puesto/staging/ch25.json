@@ -1,0 +1,286 @@
+{
+ "A bus goes past, very close, and the win|I changed the last roll in a doorway, Miriam says. By feel. ": [
+  [
+   "say",
+   "Miriam",
+   "I changed the last roll in a doorway. By feel. In the dark, with the drums going so loud that the film canister was shaking in my hand. I remember thinking, this is the night. This is the one they’ll remember me for. Thirty-six frames. I shot the last float with the last frame.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She is quiet."
+  ],
+  [
+   "say",
+   "Miriam",
+   "And then the next morning nobody remembered the night at all. Not even the paper. My editor said, *what parade?* and laughed, and two days later the men in the shirts came to the paper and asked him for my rolls, and he didn’t laugh. That was when I took them to Anselmo.",
+   "serious"
+  ]
+ ],
+ "And now?|Now he’s sorry, says Miriam. Which means he looked at them.": [
+  [
+   "say",
+   "Miriam",
+   "Now he’s sorry. Which means he looked at them.",
+   "cold"
+  ]
+ ],
+ "Did you photograph me?|You were too young. I photographed the girls before you. I p": [
+  [
+   "say",
+   "Miriam",
+   "You were too young. I photographed the girls before you. I photographed the girls who went to Celestino before you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She steps down. Her hand finds my arm again."
+  ],
+  [
+   "say",
+   "Miriam",
+   "He came to every parade. Him and his partner, the quiet one. They’d stand at the back and watch the floats go by the way a farmer watches cattle. They’d pick girls. Then a month later the girls would be in his clinic on the coast, and then six months after that they’d be on the floats again, and they wouldn’t look like anyone.",
+   "serious"
+  ]
+ ],
+ "Empty.|I know they’re empty. What are they like?": [
+  [
+   "say",
+   "Miriam",
+   "I know they’re empty. What are they like?",
+   "neutral"
+  ]
+ ],
+ "He said you’d know.|I know. Her mouth is a thin line under the dark glasses. He ": [
+  [
+   "say",
+   "Miriam",
+   "I know.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her mouth is a thin line under the dark glasses."
+  ],
+  [
+   "say",
+   "Miriam",
+   "He means the negatives. The parade. The big one, in the seventies, the year they showed it on the television. I shot the whole night, every float, every mask, eleven rolls. I gave them to him to keep. He was the only person I knew with a house deep enough to hide things in. There were men asking about them. Men in very clean shirts.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She turns her face toward me."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I never got them back. I kept meaning to ask, for thirty years, and then I couldn’t see, and it seemed better not to. I thought it was the last kind thing he did for me. Keeping them.",
+   "sad"
+  ]
+ ],
+ "I did not know, then, that I had been se|Ramos, says Miriam. The partner. I could never get a good pi": [
+  [
+   "say",
+   "Miriam",
+   "Ramos. The partner. I could never get a good picture of him. He always moved.",
+   "neutral"
+  ]
+ ],
+ "I didn’t sleep.|I know. I heard you walk past the hall mirror at three. Her ": [
+  [
+   "say",
+   "Miriam",
+   "I know. I heard you walk past the hall mirror at three.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her thumbs rested on my cheekbones."
+  ],
+  [
+   "say",
+   "Miriam",
+   "The pillowcase came off it in the night. Did you know?",
+   "neutral"
+  ]
+ ],
+ "I had known. I had come down the hall in|You didn’t look, said Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "You didn’t look.",
+   "neutral"
+  ]
+ ],
+ "It’s a street, I say.|Don’t be lazy. You have a voice. Use it.": [
+  [
+   "say",
+   "Miriam",
+   "Don’t be lazy. You have a voice. Use it.",
+   "neutral"
+  ]
+ ],
+ "Miriam does not care. Miriam has not car|I photographed this street, she says, at the corner where th": [
+  [
+   "say",
+   "Miriam",
+   "I photographed this street.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "We are at the corner where the bookbinders’ quarter begins."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Every carnival for twenty years. I used to stand just here. On that step. Is the step still there?",
+   "neutral"
+  ]
+ ],
+ "Miriam feels it through my arm.|What?": [
+  [
+   "say",
+   "Miriam",
+   "What?",
+   "neutral"
+  ]
+ ],
+ "No.|One day you will, she said, and let go of my face, and asked": [
+  [
+   "say",
+   "Miriam",
+   "One day you will.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She let go of my face, and asked for more sugar."
+  ]
+ ],
+ "Nobody else touches my face. I wash it i|You’re tired, she said this morning. The left side’s tired. ": [
+  [
+   "say",
+   "Miriam",
+   "You’re tired. The left side’s tired. You were thinking all night with the left side.",
+   "neutral"
+  ]
+ ],
+ "Nothing. A window.|Ah, says Miriam, and does not say anything else, and walks a": [
+  [
+   "say",
+   "Miriam",
+   "Ah.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She does not say anything else, and walks a little faster, which is how I know she understands."
+  ]
+ ],
+ "She lifts her hands to her face, as if t|You had to be fast, she says. The trucks didn’t stop. You ha": [
+  [
+   "say",
+   "Miriam",
+   "You had to be fast. The trucks didn’t stop. You had the length of a lamppost. You’d hear the band first, then the engine, then the girls, and you’d count the lampposts, and at the third one you’d shoot, and you had one chance, because by the time you’d wound on she was gone, and the next one was already coming, smiling at somebody else.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her hands come down."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I never missed. Not once in twenty years. I used to dream about it afterward. The lampposts. Counting.",
+   "thinking"
+  ]
+ ],
+ "She stands in the middle of the pavement|The other thing, she says.": [
+  [
+   "say",
+   "Miriam",
+   "The other thing.",
+   "serious"
+  ]
+ ],
+ "So I describe it. The bunting already st|Red and gold, says Miriam. It used to be green and white. Th": [
+  [
+   "say",
+   "Miriam",
+   "Red and gold. It used to be green and white. Then one year it was red and gold, and nobody voted for it, and nobody asked, and it’s been red and gold ever since.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She tilts her head."
+  ],
+  [
+   "say",
+   "Miriam",
+   "What are the plinths like?",
+   "neutral"
+  ]
+ ],
+ "There are bolts sticking out of the top.|Better, says Miriam. Go on.": [
+  [
+   "say",
+   "Miriam",
+   "Better. Go on.",
+   "neutral"
+  ]
+ ],
+ "There’s a step. It’s broken.|It was always broken. She lets go of my arm and finds the st": [
+  [
+   "say",
+   "Miriam",
+   "It was always broken.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She lets go of my arm and finds the step with her foot, and stands on it, and turns her face up the avenue, toward where the parade will come down, and for a moment I see her the way she must have been, small and furious with a camera at her eye."
+  ],
+  [
+   "say",
+   "Miriam",
+   "This is where I shot the pageant girls when they came down on the floats. Your queens. Every year. They’d come down this street on the backs of trucks dressed as fruit and saints and the Republic, and they’d look at me, because they knew who I was, and I’d make them immortal.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She laughs."
+  ],
+  [
+   "say",
+   "Miriam",
+   "For a week. Until the magazine was thrown away.",
+   "happy"
+  ]
+ ],
+ "They do not look at me. That is the firs|Starch, she says, very low. Can you smell it? Like the insid": [
+  [
+   "say",
+   "Miriam",
+   "Starch. Can you smell it? Like the inside of a hotel. Nobody irons like that for themselves.",
+   "serious"
+  ]
+ ],
+ "We keep walking. Behind us, the machines|Same shirts, she says, under her breath. Fifty years. Same s": [
+  [
+   "say",
+   "Miriam",
+   "Same shirts. Fifty years. Same shirts.",
+   "cold"
+  ]
+ ],
+ "|Describe it, says Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Describe it.",
+   "neutral"
+  ]
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "And the Analyst opened its mouth to give|I don’t know, it said.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "Don’t what?|Don’t write it. She looked up at it. Steady eyes. Ever. Plea": [
+  [
+   "say",
+   "Aria",
+   "Don’t write it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She looked up at it. Steady eyes."
+  ],
+  [
+   "say",
+   "Aria",
+   "Ever. Please. Don’t write seven.",
+   "serious"
+  ]
+ ],
+ "Don’t write it. She looked up at it. Ste|Query, said the Analyst, and its voice did something it had ": [
+  [
+   "say",
+   "The Analyst",
+   "Query.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "Its voice did something it had never done; it went thin, like a wire."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Why?",
+   "hurt"
+  ]
+ ],
+ "Don’t, she said.|Don’t what?": [
+  [
+   "say",
+   "The Analyst",
+   "Don’t what?",
+   "surprised"
+  ]
+ ],
+ "Her whole face went. When I was ten. On |Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Her, said the Analyst.|The girl. The one in the window. The Collector meant the hal": [
+  [
+   "say",
+   "The Collector",
+   "The girl. The one in the window.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The Collector meant the hall of unfinished games, the cabinet that repeated one frame forever, the frame of a girl on a beach at evening with her back turned, which the Dreamer had been sitting in front of when it first came. The order had been making pictures of her for years by then."
+  ],
+  [
+   "say",
+   "The Collector",
+   "She’s born. Somewhere. Out there.",
+   "warm"
+  ]
+ ],
+ "I don’t get it, said the girl finally.|No, said the Analyst. Neither do I. Not all of it. I will te": [
+  [
+   "say",
+   "The Analyst",
+   "No. Neither do I. Not all of it. I will tell you what I have.",
+   "neutral"
+  ]
+ ],
+ "I don’t know, said the Analyst. That is |Then why’s it there?": [
+  [
+   "say",
+   "Aria",
+   "Then why’s it there?",
+   "neutral"
+  ]
+ ],
+ "I don’t know, said the Collector. I don’|Her, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "Her.",
+   "thinking"
+  ]
+ ],
+ "I had shoes like that, she said. When I |Yes, said the Analyst. I have that too. Entry six.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. I have that too. Entry six.",
+   "neutral"
+  ]
+ ],
+ "I saw it happen.|Observation two, said the Analyst gently. In every entry, th": [
+  [
+   "say",
+   "The Analyst",
+   "Observation two. In every entry, the faces that go, go the same way. From the forehead down. Smooth. Like sand when a wave goes over it. And what is underneath is the same in every world. I have compared them. I have the frames. The face that is left when the face is gone is one face, the same in Small Wood and Ravensway and Houston, the same smooth oval. There are icons in the church at Ravensway carved with no faces, by a man who couldn’t help it. They are the same face too.",
+   "warm"
+  ]
+ ],
+ "I write everything.|Stop, said the girl.": [
+  [
+   "say",
+   "Aria",
+   "Stop.",
+   "serious"
+  ]
+ ],
+ "Is it today?|Query, said the Analyst. Do you want it to be?": [
+  [
+   "say",
+   "The Analyst",
+   "Query. Do you want it to be?",
+   "thinking"
+  ]
+ ],
+ "It showed her the Ravensway ledger, a co|They match, said the girl, running her finger down the two c": [
+  [
+   "say",
+   "Aria",
+   "They match.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "She was running her finger down the two columns."
+  ]
+ ],
+ "It was the first time. It sat at the des|I don’t know, it said.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know.",
+   "hurt"
+  ]
+ ],
+ "No, said the Analyst. Neither do I. Not |Okay.": [
+  [
+   "say",
+   "Aria",
+   "Okay.",
+   "neutral"
+  ]
+ ],
+ "Observation one. The Analyst unfolded it|Yesenia, said the girl, very quietly.": [
+  [
+   "say",
+   "Aria",
+   "Yesenia.",
+   "sad"
+  ]
+ ],
+ "Observation, said the Analyst. It is the|What pattern?": [
+  [
+   "say",
+   "Aria",
+   "What pattern?",
+   "neutral"
+  ]
+ ],
+ "Okay.|Observation one. The Analyst unfolded its hands and laid the": [
+  [
+   "say",
+   "The Analyst",
+   "Observation one.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "The Analyst unfolded its hands and laid them flat on the desk, the way it did at the lectern."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "In every entry, someone kneels. In the club, the shelf does not show it, but there is a sound in the music after the shot, under the record, that I have listened to many times: the sound of a great many people going down on the floor at once. In Graustark, the woman at the window. In the chapel in Small Wood, the town. In Ravensway the shelf has it still to come: a woman on her knees in a church with the plaster fallen off the walls, in a year that hasn’t happened yet. In Front Street, the woman from Bay Street. In Houston, a woman with a candle.",
+   "serious"
+  ]
+ ],
+ "Query, said the Analyst, and its voice d|Because everybody else already wrote me, said the girl. That": [
+  [
+   "say",
+   "Aria",
+   "Because everybody else already wrote me. That’s what all of this is. My dad wrote me in a window and in a coat and in a hot place with a tree. That lady in Graustark wrote me in her stomach. The painter guys wrote me up out of the water. The people in Small Wood wrote me so hard they lost their faces. And you wrote all of them down, and now I’ve read it, and now I know what I was. Every time. Somebody else’s.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "She held the card against her chest, against the yellow coat."
+  ],
+  [
+   "say",
+   "Aria",
+   "So don’t write seven. If you write seven, it’ll be what you wrote. Even if you’re right. Even if you’re nice about it. It’ll be yours.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She was crying, a little, without seeming to notice."
+  ],
+  [
+   "say",
+   "Aria",
+   "Let one of them be mine.",
+   "sad"
+  ]
+ ],
+ "Query. Have you ever looked very closely|Yeah.": [
+  [
+   "say",
+   "Aria",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "Query: born to whom? Query: born as what|I don’t know, said the Collector. I don’t know any of it. I ": [
+  [
+   "say",
+   "The Collector",
+   "I don’t know. I don’t know any of it. I only know it’s her.",
+   "neutral"
+  ]
+ ],
+ "She didn’t touch them. She stood very st|I had shoes like that, she said. When I was six. Mom bought ": [
+  [
+   "say",
+   "Aria",
+   "I had shoes like that. When I was six. Mom bought them at a store in Newport. I wore them to Houston.",
+   "neutral"
+  ]
+ ],
+ "She says she isn’t, but she is. And my d|Very few people know it, said the Analyst. The Collector. Th": [
+  [
+   "say",
+   "The Analyst",
+   "Very few people know it. The Collector. The Dreamer. Myself. The order has guessed at it. They have not read it.",
+   "neutral"
+  ]
+ ],
+ "She thought about it. She always thought|My mom’s sick, she said.": [
+  [
+   "say",
+   "Aria",
+   "My mom’s sick.",
+   "sad"
+  ]
+ ],
+ "Somebody stood up at the back. Somebody |Who made us? they said.": [
+  [
+   "say",
+   "The New One",
+   "Who made us?",
+   "neutral"
+  ]
+ ],
+ "That’s me?|Observation, said the Analyst. It is the same pattern.": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. It is the same pattern.",
+   "neutral"
+  ]
+ ],
+ "The Analyst didn’t say anything either. |I don’t get it, said the girl finally.": [
+  [
+   "say",
+   "Aria",
+   "I don’t get it.",
+   "thinking"
+  ]
+ ],
+ "The Analyst didn’t stop her. It found it|Don’t, she said.": [
+  [
+   "say",
+   "Aria",
+   "Don’t.",
+   "serious"
+  ]
+ ],
+ "The Analyst looked at the card. At its o|I would say, it said slowly, that I have been waiting for it": [
+  [
+   "say",
+   "The Analyst",
+   "I would say that I have been waiting for it the way I wait for every question. To come in and go round and come out smooth. And that I would fill it in the moment I knew. I would write it down. That is what I am for.",
+   "thinking"
+  ]
+ ],
+ "The Analyst said nothing. It knew. It ha|She says she isn’t, but she is. And my dad doesn’t talk. He ": [
+  [
+   "say",
+   "Aria",
+   "She says she isn’t, but she is. And my dad doesn’t talk. He just comes here and plays. And everybody in this whole place turns around when I walk by, and in Small Wood they kneel if I let them, and a lady lost half her face.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She took her hands out of her pockets."
+  ],
+  [
+   "say",
+   "Aria",
+   "So I want to know. What you’ve got. About me. I want to know what everybody else knows.",
+   "serious"
+  ]
+ ],
+ "The Collector didn’t know. The Collector|Query: born to whom? Query: born as what? Query: why does th": [
+  [
+   "say",
+   "The Analyst",
+   "Query: born to whom? Query: born as what? Query: why does the sleeve have nothing in it?",
+   "thinking"
+  ]
+ ],
+ "The girl looked at it from the floor. Th|What’s that one?": [
+  [
+   "say",
+   "Aria",
+   "What’s that one?",
+   "neutral"
+  ]
+ ],
+ "The girl looked at the blank card.|The order would say it is the life you have after, said the ": [
+  [
+   "say",
+   "The Analyst",
+   "The order would say it is the life you have after. When you are grown. When he is gone. The Singular would say it will be written in the last game, by his hand, and that it will tell you who you are. The Plural would say it is not his to write. They have not read the index. They would say it anyway.",
+   "neutral"
+  ]
+ ],
+ "The girl looked up at it.|What does that mean?": [
+  [
+   "say",
+   "Aria",
+   "What does that mean?",
+   "worried"
+  ]
+ ],
+ "The girl looked up from the drawer. The |You’re writing about me right now?": [
+  [
+   "say",
+   "Aria",
+   "You’re writing about me right now?",
+   "surprised"
+  ]
+ ],
+ "The girl read it standing up, at the dra|That’s me?": [
+  [
+   "say",
+   "Aria",
+   "That’s me?",
+   "surprised"
+  ]
+ ],
+ "The girl was eleven. She had grown tall |You said not today, she said. Last time. Two years ago. You ": [
+  [
+   "say",
+   "Aria",
+   "You said not today. Last time. Two years ago. You said not today.",
+   "serious"
+  ]
+ ],
+ "The girl was quiet.|Is mine like that? she said. Underneath?": [
+  [
+   "say",
+   "Aria",
+   "Is mine like that? Underneath?",
+   "worried"
+  ]
+ ],
+ "The morning after the flicker. The morni|Query, it had said. Born where?": [
+  [
+   "say",
+   "The Analyst",
+   "Query. Born where?",
+   "thinking"
+  ]
+ ],
+ "The order would say it is the life you h|What do you say?": [
+  [
+   "say",
+   "Aria",
+   "What do you say?",
+   "neutral"
+  ]
+ ],
+ "The room went quiet. All of it. The Sing|I used to think that meant the same thing, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "I used to think that meant the same thing. *Not decidable* and *I don’t know*. It doesn’t. One of them is a shrug. The other one is a door.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It folded its hands."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "I don’t know who made you. I know who made this lectern. I know who made the halls. I know whose hand is on the sleeve in the stacks. I do not know who made *you*, the part of you that sat on that bench and asked. Someone told me today that some things should be left for the person they’re about to happen to.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It looked out over the room."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "So I’m leaving it. Ask me again tomorrow. I will say the same thing. I will say it every evening, now, until somebody comes in who already knows.",
+   "softening"
+  ]
+ ],
+ "Then why’s it there?|Because the pattern has a place for it. The Analyst touched ": [
+  [
+   "say",
+   "The Analyst",
+   "Because the pattern has a place for it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The Analyst touched the edge of the drawer."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Observation. The entries go in pairs. Entry one and two: a woman who is not a child and a child who is not yet born. Both in other makers’ worlds. Both stopped before the end. Three and four: a girl carried in, and a girl who walks in. Both into a wall, or a window. Five and six: the one who knocks, and the one who is real. One inside, one outside. Each pair is a life of yours from one side and from the other.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It was quiet for a moment."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Six is the end of a pair. Seven would begin one. And there is nothing on any shelf for it. I have asked every shelf. They don’t refuse; they simply have nothing. As if it hasn’t been made yet.",
+   "thinking"
+  ]
+ ],
+ "They match, said the girl, running her f|To the bird, said the Analyst. The ravens are your father. E": [
+  [
+   "say",
+   "The Analyst",
+   "To the bird. The ravens are your father. Every time he went in. They gather on the rooftops and wait for him to leave.",
+   "neutral"
+  ]
+ ],
+ "To the bird, said the Analyst. The raven|Why?": [
+  [
+   "say",
+   "Aria",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "Very few people know it, said the Analys|Then I want to be the fourth, said the girl.": [
+  [
+   "say",
+   "Aria",
+   "Then I want to be the fourth.",
+   "serious"
+  ]
+ ],
+ "What does that mean?|Query. Have you ever looked very closely at a thing on a scr": [
+  [
+   "say",
+   "The Analyst",
+   "Query. Have you ever looked very closely at a thing on a screen? So close the edges go square?",
+   "thinking"
+  ]
+ ],
+ "What pattern?|I will show you. Read the others.": [
+  [
+   "say",
+   "The Analyst",
+   "I will show you. Read the others.",
+   "neutral"
+  ]
+ ],
+ "What’s that one?|I don’t know, said the Analyst. That is the problem.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know. That is the problem.",
+   "worried"
+  ]
+ ],
+ "Why?|I think because he was sad when he went there, said the Anal": [
+  [
+   "say",
+   "The Analyst",
+   "I think because he was sad when he went there. And sadness in his worlds becomes something you can count.",
+   "sad"
+  ]
+ ],
+ "Yeah.|Underneath every face in your father’s worlds, said the Anal": [
+  [
+   "say",
+   "The Analyst",
+   "Underneath every face in your father’s worlds is the same face. One face. A first face. The one he made before he made anyone in particular. When someone kneels to you, they give up the part of their face that was theirs, and what’s left is the part he made.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It paused."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "I do not think he knows that. I do not think he meant it. I think he made a face once and then made everyone else on top of it, the way you paint over a canvas, and the kneeling scrapes the paint off.",
+   "thinking"
+  ]
+ ],
+ "Yes.|Her whole face went. When I was ten. On the sidewalk. Tía De": [
+  [
+   "say",
+   "Aria",
+   "Her whole face went. When I was ten. On the sidewalk. Tía Dee held her.",
+   "sad"
+  ]
+ ],
+ "Yes.|I saw it happen.": [
+  [
+   "say",
+   "Aria",
+   "I saw it happen.",
+   "sad"
+  ]
+ ],
+ "Yes.|Is it today?": [
+  [
+   "say",
+   "Aria",
+   "Is it today?",
+   "neutral"
+  ]
+ ],
+ "Yesenia, said the girl, very quietly.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "You said not today, she said. Last time.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "You’re writing about me right now?|I write everything.": [
+  [
+   "say",
+   "The Analyst",
+   "I write everything.",
+   "neutral"
+  ]
+ ]
+}

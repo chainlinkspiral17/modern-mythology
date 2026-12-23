@@ -24,8 +24,8 @@
   },
   {
    "t": "say",
-   "char": "Her Father",
-   "expr": "neutral",
+   "char": "The Professor",
+   "expr": "thinking",
    "text": "I came to Por Puesto in the year of that parade."
   },
   {
@@ -53,40 +53,70 @@
    "text": "The camera heard him. It hears everything that stays long enough."
   },
   {
-   "t": "narrate",
-   "text": "“I was apprenticed to a binder in a grey country of rain,” he said. “And I came here with my tools in a suitcase because a man from the Fund wrote to my master and said they needed someone who could make a ledger that would last."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "I was apprenticed to a binder in a grey country of rain. And I came here with my tools in a suitcase because a man from the Fund wrote to my master and said they needed someone who could make a ledger that would last."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
    "text": "And on my first night your mother took my photograph. She was eighteen. She was standing on a roof."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
    "text": "I was walking past underneath with my suitcase and the parade was going by and she held the shutter open and I walked straight through the picture. She said afterwards I was the only person in it who wasn’t there."
   },
   {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "She said I came out as a man-shaped gap."
+  },
+  {
    "t": "narrate",
-   "text": "She said I came out as a man-shaped gap.” He laughed. “I said, then you’ll have to keep me. So you can fill me in.”"
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "I said, then you’ll have to keep me. So you can fill me in."
   },
   {
    "t": "narrate",
    "text": "He looked round at the tar, the parapet, the water tank, the hatch, as if he had only now noticed where he was sitting."
   },
   {
-   "t": "narrate",
-   "text": "“This roof,” he said. “I think it was this roof. There was a hat shop under it. She wouldn’t tell me for a year whether she’d meant to catch me or I’d just been in the way. Then she said both."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "This roof. I think it was this roof. There was a hat shop under it. She wouldn’t tell me for a year whether she’d meant to catch me or I’d just been in the way. Then she said both. She said that’s what a long exposure is."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "Everything that was meant and everything that was in the way, and you can’t get one out without the other."
   },
   {
    "t": "narrate",
-   "text": "She said that’s what a long exposure is. Everything that was meant and everything that was in the way, and you can’t get one out without the other.” He turned his empty coffee cup in his hands. “I didn’t want to be in a picture."
+   "text": "He turned his empty coffee cup in his hands."
   },
   {
-   "t": "narrate",
-   "text": "I didn’t want to be in this city. I was going to bind their book and take their money and get on the first bus. I had the ticket. I kept it for years in my wallet, the bus ticket, until it went soft. I never used it."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "softening",
+   "text": "I didn’t want to be in a picture. I didn’t want to be in this city. I was going to bind their book and take their money and get on the first bus. I had the ticket."
   },
   {
-   "t": "narrate",
-   "text": "I think she knew I wouldn’t. I think that’s why she kept the shutter open.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "softening",
+   "text": "I kept it for years in my wallet, the bus ticket, until it went soft. I never used it. I think she knew I wouldn’t. I think that’s why she kept the shutter open."
   },
   {
    "t": "narrate",

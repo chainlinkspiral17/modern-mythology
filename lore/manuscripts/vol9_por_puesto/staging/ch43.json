@@ -1,0 +1,342 @@
+{
+ "At the door, with her hand already on th|You were four, she said. The first time. Your mother brought": [
+  [
+   "say",
+   "Dra. Benavides",
+   "You were four. The first time. Your mother brought you in for something for your ears and you bit my finger and I gave you a lollipop so you’d let go. You’ve been coming back for the lollipop ever since. Twenty-five years. I should have charged you.",
+   "warm"
+  ]
+ ],
+ "Dra. Benavides sent me, said Stuttgart. |Yes, said the professor, I know who you are. Your father owe": [
+  [
+   "say",
+   "The Professor",
+   "Yes, I know who you are. Your father owes Miriam a sausage from 1981.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He came down the last stair."
+  ],
+  [
+   "say",
+   "The Professor",
+   "What are you carrying?",
+   "serious"
+  ]
+ ],
+ "Eat that.|I’m not hungry.": [
+  [
+   "say",
+   "Stuttgart",
+   "I’m not hungry.",
+   "tired"
+  ]
+ ],
+ "How did you know?|Because they came here first. She glanced past him, up at th": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Because they came here first.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She glanced past him, up at the roofs."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Last night. Two of them. They wanted to buy a reagent kit. I told them I’d run out. They looked at my bottles for a long time.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She pulled him inside, into the dark among the shelves, and shut the door."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "You can’t stay here. This is the first place they’ll look. They’ve already looked.",
+   "worried"
+  ]
+ ],
+ "I said every boy who has ever worked for|Where, then?": [
+  [
+   "say",
+   "Stuttgart",
+   "Where, then?",
+   "neutral"
+  ]
+ ],
+ "In Poblano you did not see a man come do|Morning, Don Severiano.": [
+  [
+   "say",
+   "Stuttgart",
+   "Morning, Don Severiano.",
+   "neutral"
+  ]
+ ],
+ "In the brown light of the shop he saw wh|I did that, she said, following his eyes. Before they came. ": [
+  [
+   "say",
+   "Dra. Benavides",
+   "I did that.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She followed his eyes."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Before they came. So they couldn’t read the labels.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She snorted."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "They read them anyway. They took them down one at a time and turned them round and read them and put them back facing the wall again, the way I’d had them. Very considerate. Men like that can read anything backwards. It’s the only way they ever read.",
+   "cold"
+  ]
+ ],
+ "In the window of a hat shop, behind a ba|He did not turn round. He bought a white candle from a girl ": [
+  [
+   "narrate",
+   "He did not turn round. He bought a white candle from a girl on a step with a baby asleep in a box beside her, for the dead, and paid her, and she looked at the coin and then at him."
+  ],
+  [
+   "say",
+   "The Candle Girl",
+   "For who?",
+   "neutral"
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "For my mother.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It was the first thing. She nodded and wrote nothing down, because candle girls in Poblano keep the names in their heads. When he walked on, the shirt stopped at her step. He heard it ask her something. He heard her, very clearly, the way the tomato women in the market said prices."
+  ],
+  [
+   "say",
+   "The Candle Girl",
+   "Candles are for the dead, señor. Are you dead?",
+   "cold"
+  ]
+ ],
+ "It took a long time. The coffee came. Up|Our lodger, said the daughter. He writes things down.": [
+  [
+   "say",
+   "Maribel",
+   "Our lodger. He writes things down.",
+   "neutral"
+  ]
+ ],
+ "I’m not hungry.|You’re white as a Dolorosa. Eat it. She watched him eat it t": [
+  [
+   "say",
+   "Dra. Benavides",
+   "You’re white as a Dolorosa. Eat it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She watched him eat it the way she watched a child take a dose."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "They asked about you. Not by name. They don’t use names. They asked whether I had a regular delivery boy. Tall. Serious. A German father. They asked whether he ever brought me anything he hadn’t been asked to bring.",
+   "serious"
+  ]
+ ],
+ "My father says running is a confession.|Your father, said Dra. Benavides, is the only honest man in ": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Your father is the only honest man in that market and the worst liar in the city. Don’t run.",
+   "serious"
+  ]
+ ],
+ "Our lodger, said the daughter. He writes|So do I.": [
+  [
+   "say",
+   "Stuttgart",
+   "So do I.",
+   "neutral"
+  ]
+ ],
+ "Put it on my account.|You don’t have an account. Your mother paid cash. She drew t": [
+  [
+   "say",
+   "Dra. Benavides",
+   "You don’t have an account. Your mother paid cash.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She drew the bolt. Her eyes went up the courtyard wall to the roofs, and down to the gate, and to him."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Go the long way. Not the long way you think. The long way they think. Stuttgart. Don’t run.",
+   "serious"
+  ]
+ ],
+ "She did not ask who he was. She stepped |In, she said.": [
+  [
+   "say",
+   "Maribel",
+   "In.",
+   "serious"
+  ]
+ ],
+ "She thought about it for the length of a|The professor’s, she said. The yellow door with the brass ha": [
+  [
+   "say",
+   "Dra. Benavides",
+   "The professor’s. The yellow door with the brass hand. Three streets from here. It’s the deepest house in Poblano. Your mother used to say you could hide a cathedral in it and lose it again by Tuesday.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She took off her glasses and looked at him with her naked tired eyes."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "He’s hidden worse than you. Go. Tell him I sent you. Tell him it’s the delivery boy. He’ll understand.",
+   "tired"
+  ]
+ ],
+ "She took one look at him and put the lol|They came to your flat, she said. Not a question.": [
+  [
+   "say",
+   "Dra. Benavides",
+   "They came to your flat.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Not a question."
+  ]
+ ],
+ "She went behind the counter and came bac|Eat that.": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Eat that.",
+   "serious"
+  ]
+ ],
+ "So do I.|Then you’ll have a lot to talk about, she said, if either of": [
+  [
+   "say",
+   "Maribel",
+   "Then you’ll have a lot to talk about, if either of you ever talks.",
+   "happy"
+  ]
+ ],
+ "Stuttgart put his hand flat on the satch|The second doll, he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "The second doll.",
+   "worried"
+  ]
+ ],
+ "The hall was books. The walls were books|Dra. Benavides sent me, said Stuttgart. She said to tell you": [
+  [
+   "say",
+   "Stuttgart",
+   "Dra. Benavides sent me. She said to tell you it’s the delivery boy.",
+   "tired"
+  ]
+ ],
+ "The professor looked at him for a long t|Put the kettle on, Maribel, he said. He’ll want to open the ": [
+  [
+   "say",
+   "The Professor",
+   "Put the kettle on, Maribel. He’ll want to open the third.",
+   "serious"
+  ]
+ ],
+ "The professor reached the last page. He |Short lines, he said. No adjectives. Every weight written do": [
+  [
+   "say",
+   "The Professor",
+   "Short lines. No adjectives. Every weight written down.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He looked at Stuttgart over his glasses."
+  ],
+  [
+   "say",
+   "The Professor",
+   "You keep a good book, young man. That’s the most dangerous thing a person can do in this city. I should know.",
+   "serious"
+  ]
+ ],
+ "They came to your flat, she said. Not a |How did you know?": [
+  [
+   "say",
+   "Stuttgart",
+   "How did you know?",
+   "surprised"
+  ]
+ ],
+ "What did you say?|I said every boy who has ever worked for Kalb has brought me": [
+  [
+   "say",
+   "Dra. Benavides",
+   "I said every boy who has ever worked for Kalb has brought me something he wasn’t asked to bring, because Kalb never remembers to send the insulin.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took the empty saucer."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Which is true. You learn that, in a pharmacy. The safest lie is a true thing told at the wrong size.",
+   "thinking"
+  ]
+ ],
+ "You don’t have an account. Your mother p|My father says running is a confession.": [
+  [
+   "say",
+   "Stuttgart",
+   "My father says running is a confession.",
+   "neutral"
+  ]
+ ],
+ "You were four, she said. The first time.|Put it on my account.": [
+  [
+   "say",
+   "Stuttgart",
+   "Put it on my account.",
+   "warm"
+  ]
+ ],
+ "You’re white as a Dolorosa. Eat it. She |What did you say?": [
+  [
+   "say",
+   "Stuttgart",
+   "What did you say?",
+   "worried"
+  ]
+ ]
+}

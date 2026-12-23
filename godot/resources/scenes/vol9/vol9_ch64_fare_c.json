@@ -57,7 +57,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Who’s that one?"
   },
   {
@@ -65,8 +65,20 @@
    "text": "Don Ezequiel looked at the saint for a long moment, as if he had not been asked in fifty years."
   },
   {
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "neutral",
+   "text": "Nobody knows."
+  },
+  {
    "t": "narrate",
-   "text": "“Nobody knows,” he said. His voice was rough from not using it. “He’s the one for the ones that don’t have one.”"
+   "text": "His voice was rough from not using it."
+  },
+  {
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "warm",
+   "text": "He’s the one for the ones that don’t have one."
   },
   {
    "t": "narrate",
@@ -93,8 +105,14 @@
    "text": "Then he turned back to the front, and put his chin up, and looked at the road. In the corner of his eye, in the little square of mirror, small and getting smaller, Chispa was still pushing at nothing."
   },
   {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Mercado."
+  },
+  {
    "t": "narrate",
-   "text": "“Mercado,” sang La Colectora, and the van pulled away."
+   "text": "The van pulled away."
   },
   {
    "t": "jump",

@@ -27,16 +27,22 @@
    "text": "Her father came down at one in the morning with two coffees. He did not come into the darkroom. He knocked twice on the frame of the door, the way he had knocked for her mother, and set the cups on the floor outside, and stood there."
   },
   {
-   "t": "narrate",
-   "text": "“Is it going well?”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Is it going well?"
   },
   {
-   "t": "narrate",
-   "text": "“It’s going slowly.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "tired",
+   "text": "It’s going slowly."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the same thing, in that room.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "That’s the same thing, in that room."
   },
   {
    "t": "narrate",
@@ -47,16 +53,32 @@
    "text": "He looked past her at the leaf on the wall, at his own young handwriting, the red and gold capitals he had done for men he had despised, for money he had needed, in a year when she did not exist."
   },
   {
-   "t": "narrate",
-   "text": "“I was proud of those capitals,” he said. “Isn’t that terrible? I sat up nights on them. I thought, whatever they’re for, the letters can be beautiful.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "I was proud of those capitals. Isn’t that terrible? I sat up nights on them. I thought, whatever they’re for, the letters can be beautiful."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "softening",
+   "text": "They are beautiful."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "Yes."
   },
   {
    "t": "narrate",
-   "text": "“They are beautiful.”"
+   "text": "He took off his glasses and folded them."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.” He took off his glasses and folded them. “That’s what’s terrible.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "That’s what’s terrible."
   },
   {
    "t": "narrate",
@@ -71,8 +93,10 @@
    "text": "She didn’t. He looked so old in the red light. She thought: he said ask me when it’s time to bind it. It isn’t time. Not yet."
   },
   {
-   "t": "narrate",
-   "text": "“Drink your coffee,” he said, “before the room gets it.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Drink your coffee, before the room gets it."
   },
   {
    "t": "interlude",
@@ -167,16 +191,22 @@
    "text": "He knew her before she spoke. He looked at her over the top pair of glasses and then, to be sure, through them."
   },
   {
-   "t": "narrate",
-   "text": "“The señora’s girl,” he said."
+   "t": "say",
+   "char": "Don Fermín",
+   "expr": "surprised",
+   "text": "The señora’s girl."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“The señora’s account is open.”"
+   "t": "say",
+   "char": "Don Fermín",
+   "expr": "warm",
+   "text": "The señora’s account is open."
   },
   {
    "t": "narrate",
@@ -191,12 +221,20 @@
    "text": "The last line was dated the March the calendar had stopped in, and had no figure beside it, only a little dash."
   },
   {
-   "t": "narrate",
-   "text": "“She came in for a box and I didn’t have it,” said Don Fermín. “I said, next week. She said, put it on the account, I’ll collect.” He wrote a new line under the dash, in red, slowly, with the tip of his tongue showing."
+   "t": "say",
+   "char": "Don Fermín",
+   "expr": "sad",
+   "text": "She came in for a box and I didn’t have it. I said, next week. She said, put it on the account, I’ll collect."
   },
   {
    "t": "narrate",
-   "text": "[i]Two boxes, fiber, 8×10. Collected by the daughter.[/i] “Pay me when she does.”"
+   "text": "He wrote a new line under the dash, in red, slowly, with the tip of his tongue showing. [i]Two boxes, fiber, 8×10. Collected by the daughter.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Don Fermín",
+   "expr": "warm",
+   "text": "Pay me when she does."
   },
   {
    "t": "narrate",

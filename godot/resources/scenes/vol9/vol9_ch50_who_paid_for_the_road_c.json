@@ -24,6 +24,46 @@
   },
   {
    "t": "narrate",
+   "text": "The pineapple took twenty minutes. He had painted it twice in his life, once on the TropiArepa shutter when he was nineteen and once on the butchers’ wall, and the city had painted out both."
+  },
+  {
+   "t": "narrate",
+   "text": "He did it again on the shutter, exactly where it had been, in sunglasses, with the cigar, the way the market remembered it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, because he could not help himself, he put a ledger in its hand, open, and a gold pen behind its leaf, and under its feet, very small, in the professor’s capitals: [i]ACCOUNTS RECEIVABLE.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He stood back. Yaya stood beside him with her sticks in her pocket."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "warm",
+   "text": "It’s your best work."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "It was my best work last time."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "warm",
+   "text": "Now it’s got a job."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "[i]ZINE PAGE, folded into eighths, left in every van on the 99 route the next morning:[/i]"
   },
   {
@@ -96,12 +136,18 @@
   },
   {
    "t": "narrate",
-   "text": "Torso was quiet for a while. “My map,” he said, “has a lot of those names on it. They’re streets.”"
+   "text": "Torso was quiet for a while."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "thinking",
+   "text": "My map has a lot of those names on it. They’re streets."
   },
   {
    "t": "say",
    "char": "Timtam",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "Yeah. That’s how it works. First they pay for the street. Then they name it after themselves."
   },
   {
@@ -119,20 +165,36 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "I thought they were dead people. Streets are named after dead people. Ofelia said."
   },
   {
-   "t": "narrate",
-   "text": "“Some of them are dead.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Some of them are dead."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "But they did this first."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "Yeah."
   },
   {
    "t": "narrate",
-   "text": "“But they did this first.”"
+   "text": "He looked at the map for a long time. He had been in more towns than he could count and two countries and a cockfight pit and he had never seen a map like it. It had no north. It had UP."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” said Timtam. He looked at the map for a long time. He had been in more towns than he could count and two countries and a cockfight pit and he had never seen a map like it. It had no north. It had UP. “You’ve been everywhere,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "You’ve been everywhere."
   },
   {
    "t": "say",
@@ -141,20 +203,26 @@
    "text": "I’ve been here. You’ve been everywhere. Lupe says you’ve been to the sea."
   },
   {
-   "t": "narrate",
-   "text": "“Lots of seas. Same sea, mostly, from different ends.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "Lots of seas. Same sea, mostly, from different ends."
   },
   {
-   "t": "narrate",
-   "text": "“What’s it like?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "What’s it like?"
   },
   {
    "t": "narrate",
    "text": "Timtam thought about lying. He had been asked that in a lot of towns, by a lot of kids at the edge of a lot of crowds, and he had a lot of answers, and they were all good, and they all got a laugh."
   },
   {
-   "t": "narrate",
-   "text": "“It’s like the end of a road,” he said, “except it keeps going. You stand there and you think, that’s it, that’s as far as anyone can get. And then a boat goes past.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "It’s like the end of a road, except it keeps going. You stand there and you think, that’s it, that’s as far as anyone can get. And then a boat goes past."
   },
   {
    "t": "narrate",
@@ -185,20 +253,38 @@
    "text": "Timtam did not touch it up. You don’t touch up somebody else’s tag. That’s the first rule, older than any of the others."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the best thing on the wall,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "That’s the best thing on the wall."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "worried",
+   "text": "It’s spelled right?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "It’s spelled right."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Lupe will say it isn’t."
   },
   {
    "t": "narrate",
-   "text": "“It’s spelled right?”"
+   "text": "Torso wiped his hand on the pillar, which left a gold print the size of a small boy’s palm beside the arrow, five fingers and a smear. He looked at it, and decided to keep it."
   },
   {
-   "t": "narrate",
-   "text": "“It’s spelled right.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Lupe will say it isn’t.” Torso wiped his hand on the pillar, which left a gold print the size of a small boy’s palm beside the arrow, five fingers and a smear. He looked at it, and decided to keep it. “Lupe says a lot of things.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "warm",
+   "text": "Lupe says a lot of things."
   },
   {
    "t": "narrate",

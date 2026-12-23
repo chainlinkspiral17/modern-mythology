@@ -1,0 +1,126 @@
+{
+ "He gave me this the moment I paid him, h|Everybody in this house isn’t family, Maribel said, and hear": [
+  [
+   "say",
+   "Maribel",
+   "Everybody in this house isn’t family.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She heard her mother’s voice come out of her own mouth, dry as a page, and saw from the way Mark’s eyes moved that he had heard something too, and was the kind of man who would write it down."
+  ]
+ ],
+ "He opened the door with his glasses push|He looked at her. He did not say six years. He did not say y": [
+  [
+   "narrate",
+   "He looked at her. He did not say *six years*. He did not say *you didn’t answer my letters* or *you didn’t come for the stone*. He looked at her bag and at her camera and at her face, in that order, like a man checking a parcel against a docket."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Your room has books in it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stepped aside."
+  ]
+ ],
+ "I didn’t come for books. I came for one |Then you’ll be leaving.": [
+  [
+   "say",
+   "Maribel",
+   "Then you’ll be leaving.",
+   "cold"
+  ]
+ ],
+ "Maribel looked at him for a long time. T|I came back because I keep seeing it.": [
+  [
+   "say",
+   "Maribel",
+   "I came back because I keep seeing it.",
+   "serious"
+  ]
+ ],
+ "Mark had a handshake like a man testing |Your father says you take photographs, he said.": [
+  [
+   "say",
+   "Mark",
+   "Your father says you take photographs.",
+   "neutral"
+  ]
+ ],
+ "Mark had not moved. He held up what was |He gave me this the moment I paid him, he said. I think he w": [
+  [
+   "say",
+   "Mark",
+   "He gave me this the moment I paid him. I think he wants somebody in the house who isn’t family.",
+   "neutral"
+  ]
+ ],
+ "My father says a lot of things to people|I didn’t come for books. I came for one book. He smiled. He ": [
+  [
+   "say",
+   "Mark",
+   "I didn’t come for books. I came for one book.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He smiled."
+  ],
+  [
+   "say",
+   "Mark",
+   "He says he doesn’t have it.",
+   "happy"
+  ]
+ ],
+ "She was summoned back to meet the strang|Maribel, this is Mark. He’s going to be living here until hi": [
+  [
+   "say",
+   "The Professor",
+   "Maribel, this is Mark. He’s going to be living here until his work is complete. Mark, this is Maribel, my kid. I’m not sure what brings her back, but here she is.",
+   "neutral"
+  ]
+ ],
+ "Then you’ll be leaving.|No, her father said, already turning back toward the stairs,": [
+  [
+   "say",
+   "The Professor",
+   "No.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "He was already turning back toward the stairs, toward his office and its lamp and its pots of red and gold."
+  ],
+  [
+   "say",
+   "The Professor",
+   "He’ll be staying. He’s going to help me with the cataloguing. God knows you never would.",
+   "cold"
+  ]
+ ],
+ "When she did turn, Mark was standing in |Do you see that too, he said. It was not quite a question.": [
+  [
+   "say",
+   "Mark",
+   "Do you see that too.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "It was not quite a question."
+  ]
+ ],
+ "Your father says you take photographs, h|My father says a lot of things to people who come for books.": [
+  [
+   "say",
+   "Maribel",
+   "My father says a lot of things to people who come for books.",
+   "cold"
+  ]
+ ]
+}

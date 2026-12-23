@@ -1,0 +1,378 @@
+{
+ "Another one washed in, the man said. His|No.": [
+  [
+   "say",
+   "Arthur",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Arthur didn’t say anything. He couldn’t.|What’s your name? Arthur said.": [
+  [
+   "say",
+   "Arthur",
+   "What’s your name?",
+   "neutral"
+  ]
+ ],
+ "Arthur framed it in black walnut with a |You wrote this? he said.": [
+  [
+   "say",
+   "Dickens",
+   "You wrote this?",
+   "neutral"
+  ]
+ ],
+ "Arthur held it. Nothing happened to him.|Huh, said the man. He took it back, carefully, and held it a": [
+  [
+   "say",
+   "Jay",
+   "Huh.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He took it back, carefully, and held it against his chest."
+  ],
+  [
+   "say",
+   "Jay",
+   "It doesn’t do anything for you. You’ve got all of yours.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He seemed pleased, and a little sad."
+  ],
+  [
+   "say",
+   "Jay",
+   "That’s good. Keep it that way. Don’t stay.",
+   "warm"
+  ]
+ ],
+ "Arthur opened his mouth to give the spee|Somebody has to make sure the fog doesn’t get stolen, he sai": [
+  [
+   "say",
+   "Arthur",
+   "Somebody has to make sure the fog doesn’t get stolen.",
+   "neutral"
+  ]
+ ],
+ "Arthur stood in front of it with the fog|Where did you get that? he said.": [
+  [
+   "say",
+   "Arthur",
+   "Where did you get that?",
+   "surprised"
+  ]
+ ],
+ "Arthur turned the two-by-four over in hi|It’s a good name, he said at last. I can tell. It’s plain.": [
+  [
+   "say",
+   "Arthur",
+   "It’s a good name. I can tell. It’s plain.",
+   "softening"
+  ]
+ ],
+ "Dean laughed. It was a strange laugh, st|Jay Rose used to draw like you, Dean said. Kind of. He wasn’": [
+  [
+   "say",
+   "Dickens",
+   "Jay Rose used to draw like you. Kind of. He wasn’t as good. He went somewhere. I opened the door for him, the real way, not the band, and I’m pretty sure he isn’t coming back, and I can’t go and check on him, it’s—I can’t go back there right now.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He put the stick on the counter beside the walnut frame, and then, out of the other pocket, a gray box the size of a paperback with no name on it and a soft band coiled on top."
+  ],
+  [
+   "say",
+   "Dickens",
+   "You’ll need this too. I made it. There’s about six of them in the world, and my friends have the other five.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He touched the band."
+  ],
+  [
+   "say",
+   "Dickens",
+   "Forehead, not eyes. Everybody does eyes the first time. Sit somewhere you can stay a while. You won’t be asleep. Your own head does the drawing. The stick only tells it what’s there, and who’s been.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Dickens",
+   "This is slow. Play it at night. It’ll feel like a long time. Don’t stay too long. And there’s a chest at the end of the pier. Don’t open it. If a girl ever comes—",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ],
+  [
+   "say",
+   "Dickens",
+   "You’ll know her. Give her what’s in it. Don’t give it to anybody else.",
+   "serious"
+  ]
+ ],
+ "Dean looked at him for a long time.|I’m sorry, he said.": [
+  [
+   "say",
+   "Dickens",
+   "I’m sorry.",
+   "sad"
+  ]
+ ],
+ "He looked at her then. He had never seen|You’re Kelly Lund, Arthur said. You worked at the bakery and": [
+  [
+   "say",
+   "Arthur",
+   "You’re Kelly Lund. You worked at the bakery and the Theater. You have a laugh like a dropped tray. When you were seven you put a note in the bronze hands and scratched out the name.",
+   "neutral"
+  ]
+ ],
+ "He said thank you. He had very good mann|Do you know who I am? she said.": [
+  [
+   "say",
+   "Kelly Lund",
+   "Do you know who I am?",
+   "neutral"
+  ]
+ ],
+ "He was twenty-three. He had gone to Los |He didn’t notice Dickens Dean until the end of the night. He": [
+  [
+   "narrate",
+   "He didn’t notice Dickens Dean until the end of the night. He was coiling cables at the back of the hall with the lights up and the cake gone to crumbs."
+  ],
+  [
+   "say",
+   "Dickens",
+   "You still do the thing where you kill it early and get a ballgame going?",
+   "neutral"
+  ]
+ ],
+ "I draw it. Writing’s the easy part.|How come the best people can’t wait to leave this town, Dean": [
+  [
+   "say",
+   "Dickens",
+   "How come the best people can’t wait to leave this town, and the worst can’t wait to see them go.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He turned around."
+  ],
+  [
+   "say",
+   "Dickens",
+   "Are you leaving?",
+   "neutral"
+  ]
+ ],
+ "I made them, Dean said once, at the end |You weren’t looking, said Jay. You were busy making them.": [
+  [
+   "say",
+   "Jay",
+   "You weren’t looking. You were busy making them.",
+   "neutral"
+  ]
+ ],
+ "In the eighteenth year, when Dean came u|Somebody should be here who knows, he said. When you’re gone": [
+  [
+   "say",
+   "Jay",
+   "Somebody should be here who knows. When you’re gone. Somebody who knows what this is.",
+   "serious"
+  ]
+ ],
+ "Is there a club? he said. If I came. Som|There’s Sharp, said Dean slowly. It’s got three dance floors": [
+  [
+   "say",
+   "Dickens",
+   "There’s Sharp. It’s got three dance floors. It’s got a jukebox. It doesn’t have a—",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "A look came over his face that Jay would remember for a very long time, longer than he would remember his own name: the look of a boy who has just been told there is a room in his own house he never knew about."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I never thought of a deejay. I never once thought of that.",
+   "surprised"
+  ]
+ ],
+ "It was a crab. Pencil, on a page torn ou|I drew it when I was sixteen, said Dean. In a dream journal.": [
+  [
+   "say",
+   "Dickens",
+   "I drew it when I was sixteen. In a dream journal. I want it in something that’ll last.",
+   "neutral"
+  ]
+ ],
+ "It was the pier. Drawn in pencil, very f|I made a place, Dean said. I don’t know how to say it so it ": [
+  [
+   "say",
+   "Dickens",
+   "I made a place. I don’t know how to say it so it doesn’t sound crazy. It’s like here if here had turned out the way it was supposed to. I go there. For me it’s been about two and a half years. For them it’s been fifteen.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He laughed, embarrassed."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I’ve never brought anybody. I thought about who I’d bring if I ever did, and it was you. I don’t know why. We never even talked.",
+   "neutral"
+  ]
+ ],
+ "Jay Rose used to draw like you, Dean sai|What girl?": [
+  [
+   "say",
+   "Arthur",
+   "What girl?",
+   "neutral"
+  ]
+ ],
+ "Jay had a gift. He could see when somebo|I made them, Dean said once, at the end of a night, while Ja": [
+  [
+   "say",
+   "Dickens",
+   "I made them.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Once, at the end of a night, while Jay coiled cables."
+  ],
+  [
+   "say",
+   "Dickens",
+   "All of them. And I couldn’t have told you Kelly Lund needed to hear that song.",
+   "neutral"
+  ]
+ ],
+ "Jay thought about Reseda, and the dryer,|Is there a club? he said. If I came. Somewhere I could play?": [
+  [
+   "say",
+   "Jay",
+   "Is there a club? If I came. Somewhere I could play?",
+   "neutral"
+  ]
+ ],
+ "No.|Neither am I, said the man. I think. He held out the plain s": [
+  [
+   "say",
+   "Jay",
+   "Neither am I. I think.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He held out the plain stick."
+  ],
+  [
+   "say",
+   "Jay",
+   "Hold that.",
+   "neutral"
+  ]
+ ],
+ "People do that here, she said. You notic|That’s not going to happen to me, said Jay. I’m not from her": [
+  [
+   "say",
+   "Jay",
+   "That’s not going to happen to me. I’m not from here.",
+   "neutral"
+  ]
+ ],
+ "She found him at the rail with a stick o|There’s a piece of the marionberry pie in there, she said. I": [
+  [
+   "say",
+   "Kelly Lund",
+   "There’s a piece of the marionberry pie in there. It’s my grandmother’s. I never gave anybody the recipe. I’m giving it to you. It’s on a card under the pie.",
+   "neutral"
+  ]
+ ],
+ "She started to cry.|Jay, she said.": [
+  [
+   "say",
+   "Kelly Lund",
+   "Jay.",
+   "sad"
+  ]
+ ],
+ "She took the two-by-four out of his hand|That was you, said Kelly Lund. Jay. That was your name. It w": [
+  [
+   "say",
+   "Kelly Lund",
+   "That was you. Jay. That was your name. It was you.",
+   "sad"
+  ]
+ ],
+ "The fourth thing was which hand he wrote|Jay, she said.": [
+  [
+   "say",
+   "Kelly Lund",
+   "Jay.",
+   "worried"
+  ]
+ ],
+ "The man looked at him. He had the most p|Another one washed in, the man said. His voice was dry and s": [
+  [
+   "say",
+   "Jay",
+   "Another one washed in.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His voice was dry and soft. He looked Arthur up and down, the overcoat, the boots, the bent coat-hanger shape of him."
+  ],
+  [
+   "say",
+   "Jay",
+   "You’re not from here.",
+   "neutral"
+  ]
+ ],
+ "The man was very tall and very thin and |Hello, said Arthur.": [
+  [
+   "say",
+   "Arthur",
+   "Hello.",
+   "neutral"
+  ]
+ ],
+ "The old man thought about it for a long |Plain, he said at last. I think it was something plain.": [
+  [
+   "say",
+   "Jay",
+   "Plain. I think it was something plain.",
+   "thinking"
+  ]
+ ],
+ "They had a room over the bookstore with |People do that here, she said. You notice you haven’t seen s": [
+  [
+   "say",
+   "Kelly Lund",
+   "People do that here. You notice you haven’t seen somebody in a while. And then you can’t remember when you last did.",
+   "neutral"
+  ]
+ ],
+ "You wrote this? he said.|I draw it. Writing’s the easy part.": [
+  [
+   "say",
+   "Arthur",
+   "I draw it. Writing’s the easy part.",
+   "neutral"
+  ]
+ ]
+}

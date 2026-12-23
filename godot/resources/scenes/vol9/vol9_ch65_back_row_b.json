@@ -55,8 +55,10 @@
    "text": "He didn’t take it. He looked at it in my hand, and then at my hand, and then at my face, for a long time, the way he looks at a cut of meat a supplier is swearing is fresh."
   },
   {
-   "t": "narrate",
-   "text": "“You look like your mother,” he said."
+   "t": "say",
+   "char": "Papa",
+   "expr": "softening",
+   "text": "You look like your mother."
   },
   {
    "t": "narrate",
@@ -125,20 +127,26 @@
    "text": "I put the key on the account book, on the open page."
   },
   {
-   "t": "narrate",
-   "text": "“You walk in from Barrio Cañaveral,” I said. “Two hours. I’ve seen you.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "You walk in from Barrio Cañaveral. Two hours. I’ve seen you."
   },
   {
    "t": "narrate",
    "text": "She looked at the key."
   },
   {
-   "t": "narrate",
-   "text": "“I’ll write it down,” she said."
+   "t": "say",
+   "char": "The Third Sister",
+   "expr": "neutral",
+   "text": "I’ll write it down."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "warm",
+   "text": "Don’t."
   },
   {
    "t": "narrate",
@@ -183,20 +191,42 @@
    "text": "She came out and sat in it herself, in her apron, with her grey hair coming out of its clip, and looked at me."
   },
   {
-   "t": "narrate",
-   "text": "“You owe him forty,” she said."
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "You owe him forty."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He owes me."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
-   "text": "“He owes me.”"
+   "text": "She has a voice like a radio from very far away, flat and bright, with the Australian under it like a second station."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "I’ve been listening to the two of you count it for twelve years. In my shop. On my machines. Thursdays."
   },
   {
    "t": "narrate",
-   "text": "“I know.” She has a voice like a radio from very far away, flat and bright, with the Australian under it like a second station. “I’ve been listening to the two of you count it for twelve years. In my shop. On my machines."
+   "text": "She folded her arms."
   },
   {
-   "t": "narrate",
-   "text": "Thursdays.” She folded her arms. “Keep counting. If you ever stop I’ll know something’s wrong.”"
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "Keep counting. If you ever stop I’ll know something’s wrong."
   },
   {
    "t": "narrate",

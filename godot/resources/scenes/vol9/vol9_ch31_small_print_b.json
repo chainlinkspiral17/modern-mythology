@@ -75,8 +75,10 @@
    "text": "“I’m going back in.”"
   },
   {
-   "t": "narrate",
-   "text": "“Where?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Where?"
   },
   {
    "t": "narrate",
@@ -91,28 +93,40 @@
    "text": "Miriam is quiet for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“You know what they’ll want,” she says. “They’ll want to finish it. Men like that never think anything is finished.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "worried",
+   "text": "You know what they’ll want. They’ll want to finish it. Men like that never think anything is finished."
   },
   {
    "t": "narrate",
    "text": "“I know.”"
   },
   {
-   "t": "narrate",
-   "text": "“And Ramos will want you to count.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "And Ramos will want you to count."
   },
   {
    "t": "narrate",
    "text": "I hold her hand very tightly. I have not told her. I have never told anyone."
   },
   {
-   "t": "narrate",
-   "text": "“They all counted,” says Miriam, very gently. “Every girl. I used to hear them tell each other, on the beach, the year after. Backwards from ten. Not one of them ever remembered getting past seven.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "softening",
+   "text": "They all counted. Every girl. I used to hear them tell each other, on the beach, the year after. Backwards from ten. Not one of them ever remembered getting past seven."
   },
   {
    "t": "narrate",
-   "text": "Her fingers find my mouth and rest there. “When he tells you to count, start at three.”"
+   "text": "Her fingers find my mouth and rest there."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "When he tells you to count, start at three."
   },
   {
    "t": "narrate",
@@ -121,8 +135,8 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
-   "text": "Then take the pillowcase off the mirror in the hall. before you go. Look at yourself once. So you know what you’re taking in there. So you know what to bring back out."
+   "expr": "serious",
+   "text": "Then take the pillowcase off the mirror in the hall, before you go. Look at yourself once. So you know what you’re taking in there. So you know what to bring back out."
   },
   {
    "t": "narrate",

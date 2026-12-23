@@ -39,8 +39,20 @@
    "text": "Not as if it were a sum. As if it were a picture in a book she had been told about and had finally been allowed to open."
   },
   {
+   "t": "say",
+   "char": "Nieves",
+   "expr": "neutral",
+   "text": "You’re the lady from the billboard."
+  },
+  {
    "t": "narrate",
-   "text": "“You’re the lady from the billboard,” she said. Everyone says that. “Why are you crying?”"
+   "text": "Everyone says that."
+  },
+  {
+   "t": "say",
+   "char": "Nieves",
+   "expr": "surprised",
+   "text": "Why are you crying?"
   },
   {
    "t": "narrate",
@@ -51,8 +63,10 @@
    "text": "and none of the hundred women was the worst thing in the street, because the street was full of things, it was carnival, there was a man on the corner with his head on backwards and a wolf in a wedding dress."
   },
   {
-   "t": "narrate",
-   "text": "“Because I’m going to have to describe it,” I said."
+   "t": "say",
+   "char": "Chupa",
+   "expr": "sad",
+   "text": "Because I’m going to have to describe it."
   },
   {
    "t": "narrate",
@@ -63,8 +77,10 @@
    "text": "She said her name was Nieves. She said she was six and three quarters. She pointed at the mask in my hand."
   },
   {
-   "t": "narrate",
-   "text": "“Can I?”"
+   "t": "say",
+   "char": "Nieves",
+   "expr": "happy",
+   "text": "Can I?"
   },
   {
    "t": "narrate",
@@ -75,16 +91,36 @@
    "text": "She put it on, and it covered her whole head and came down to her shoulders, and she turned to the nearest pane of glass and looked at herself, a small girl with a moon for a head and a green dress and bare glittering feet, and laughed, a real laugh, a child’s laugh, from the stomach."
   },
   {
-   "t": "narrate",
-   "text": "“It’s too big,” she said, and gave it back."
+   "t": "say",
+   "char": "Nieves",
+   "expr": "happy",
+   "text": "It’s too big."
   },
   {
    "t": "narrate",
-   "text": "“It was made for someone else.”"
+   "text": "She gave it back."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "It was made for someone else."
+  },
+  {
+   "t": "say",
+   "char": "Nieves",
+   "expr": "thinking",
+   "text": "Everything is."
   },
   {
    "t": "narrate",
-   "text": "“Everything is,” said Nieves, the way children in Barrio Espejo say things, as if reading them off the glass. “You can come back. Everybody comes back here. You don’t have to wear it next time.”"
+   "text": "She spoke the way children in Barrio Espejo say things, as if reading them off the glass."
+  },
+  {
+   "t": "say",
+   "char": "Nieves",
+   "expr": "warm",
+   "text": "You can come back. Everybody comes back here. You don’t have to wear it next time."
   },
   {
    "t": "narrate",
@@ -126,11 +162,27 @@
   },
   {
    "t": "narrate",
-   "text": "Once at the left cheekbone. “Darker or lighter than the rest?” she said. I told her. She nodded as if I had confirmed a rumor."
+   "text": "Once at the left cheekbone."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "Darker or lighter than the rest?"
   },
   {
    "t": "narrate",
-   "text": "Once at the eyes. She did not ask anything at the eyes. She only held her two thumbs very lightly on my eyelids, the way you hold the shutter release when you are waiting for a cloud to pass, and waited, and I waited, and then she said, “Go on.”"
+   "text": "I told her. She nodded as if I had confirmed a rumor."
+  },
+  {
+   "t": "narrate",
+   "text": "Once at the eyes. She did not ask anything at the eyes. She only held her two thumbs very lightly on my eyelids, the way you hold the shutter release when you are waiting for a cloud to pass, and waited, and I waited."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "softening",
+   "text": "Go on."
   },
   {
    "t": "narrate",
@@ -141,22 +193,26 @@
    "text": "When I had finished she took her hands away and was quiet."
   },
   {
-   "t": "narrate",
-   "text": "“Is that all?” she said."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Is that all?"
   },
   {
-   "t": "narrate",
-   "text": "“That’s all.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "tired",
+   "text": "That’s all."
   },
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "Well. I’ve heard worse. I’ve photographed worse. I’ve been married to worse."
   },
   {
    "t": "narrate",
-   "text": "And she laughed, the dry laugh she uses at funerals, and after a moment, to my own surprise, so did I."
+   "text": "She laughed, the dry laugh she uses at funerals, and after a moment, to my own surprise, so did I."
   },
   {
    "t": "narrate",

@@ -221,16 +221,40 @@
    "text": "one of them in black and white, and she had a cup of coffee in her hands and another on the step beside her, untouched, as if she had been expecting someone."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the photographer’s girl,” she said."
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "neutral",
+   "text": "You’re the photographer’s girl."
   },
   {
    "t": "narrate",
    "text": "Maribel stopped."
   },
   {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "neutral",
+   "text": "She came down once. Before you."
+  },
+  {
    "t": "narrate",
-   "text": "“She came down once. Before you.” The old woman nodded at the step, at the second cup. “She sat there. She drank my coffee. She said it was the worst coffee in the city and she was right.” She held the cup out. “Go on. It’s cold. It was cold for her too.”"
+   "text": "The old woman nodded at the step, at the second cup."
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "warm",
+   "text": "She sat there. She drank my coffee. She said it was the worst coffee in the city and she was right."
+  },
+  {
+   "t": "narrate",
+   "text": "She held the cup out."
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "neutral",
+   "text": "Go on. It’s cold. It was cold for her too."
   },
   {
    "t": "narrate",
@@ -241,20 +265,52 @@
    "text": "told her without being asked that she had watched it every night since, ten thousand times, perhaps more, and that she knew every float and every drummer and every face in the crowd, and that it was always exactly the same."
   },
   {
-   "t": "narrate",
-   "text": "“Always the same,” she said, and drank. “Except.”"
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "neutral",
+   "text": "Always the same."
   },
   {
    "t": "narrate",
-   "text": "“Except what?”"
+   "text": "She drank."
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "thinking",
+   "text": "Except."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Except what?"
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "serious",
+   "text": "The one at the edge."
   },
   {
    "t": "narrate",
-   "text": "“The one at the edge.” Doña Eulalia did not turn round to the televisions. She did not need to. “Under the lamppost. At minute nine. When I was a girl you could hardly see it. Now it’s half a step nearer. Every year, half a step.”"
+   "text": "Doña Eulalia did not turn round to the televisions. She did not need to."
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "serious",
+   "text": "Under the lamppost. At minute nine. When I was a girl you could hardly see it. Now it’s half a step nearer. Every year, half a step."
   },
   {
    "t": "narrate",
-   "text": "She put the cup down on the step between them, very carefully, in the exact ring it had left there. “Your mother asked me the same thing. I told her the same. She wrote it down.”"
+   "text": "She put the cup down on the step between them, very carefully, in the exact ring it had left there."
+  },
+  {
+   "t": "say",
+   "char": "Doña Eulalia",
+   "expr": "neutral",
+   "text": "Your mother asked me the same thing. I told her the same. She wrote it down."
   },
   {
    "t": "jump",

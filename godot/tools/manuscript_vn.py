@@ -28,10 +28,12 @@ every one (`--check` proves it, word for word, against the manuscript):
     awful,” said the boy, delighted.") stays prose, quotes and all: nothing
     of the writing is lost, and staging it is draft 2's job.
 
-The staging pass (draft 2) files its calls in vn.json, not in the scenes:
-"speakers" maps a dialogue paragraph's first 60 characters to who says it
-(an untagged line, a "he said" the exchange could not settle), so a revised
-manuscript can be ingested and converted again without losing them.
+The staging pass (draft 2) files its calls beside the manuscript, not in the
+scenes: staging/ch<N>.json maps a paragraph (stage_key: the paragraph before
+it and its own first words) to the nodes it becomes — Andy, 2026-12-23: "if a
+speaker is speaking, give it over to a character, take out the he saids and
+such" — so a revised manuscript can be ingested and converted again without
+losing them (a call that no longer matches a paragraph is named).
 
 What draft 1 leaves room for, and does not do: per-location backgrounds and
 3D views (each chapter has one placeholder `bg`, named in vn.json or after
@@ -213,10 +215,16 @@ def line_pages(text):
 # ── who is speaking ──────────────────────────────────────────────────────────
 
 def fingerprint(md_para):
-    """A paragraph's first 60 visible characters, quotes and markup aside: the
-    key a staging call is filed under in vn.json "speakers"."""
+    """A paragraph's first 60 visible characters, quotes and markup aside."""
     t = plain(markup(md_para)).replace("“", "").replace("”", "")
     return re.sub(r"\s+", " ", t).strip()[:60]
+
+
+def stage_key(chapter, prev_md, md_para):
+    """Where a staging call is filed: the chapter, the first 40 characters of
+    the paragraph before (a "“Yes.”" is many lines), the paragraph's own 60.
+    staging/ch<N>.json keys drop the chapter (the file is the chapter)."""
+    return f"{chapter}|{fingerprint(prev_md or '')[:40]}|{fingerprint(md_para)}"
 
 
 class Cast:
@@ -226,12 +234,25 @@ class Cast:
         self.chapter_alias = cfg.get("descriptors", {})    # "12": {"the boy": "Dickens"}
         self.narrators = cfg.get("narrators", {})          # "12": "Hedda" — whose "I said"
         # the staging pass's calls, kept beside the manuscript so they outlive a
-        # re-ingest: a dialogue paragraph's first words → who says it
-        self.speakers = {fingerprint(k): v for k, v in cfg.get("speakers", {}).items()}
+        # re-ingest (staging/ch<N>.json): a paragraph's key → its nodes
+        self.staging = {}
+        self.used = set()
+        for f in sorted((cfg.get("_folder") or Path(".")).glob("staging/ch*.json")):
+            try:
+                ch = int(re.sub(r"\D", "", f.stem))
+                for k, segs in json.loads(f.read_text(encoding="utf-8")).items():
+                    if not k.startswith("_"):
+                        self.staging[f"{ch}|{k}"] = segs
+            except (ValueError, OSError):
+                continue
         self.known = set(self.gender) | set(self.names.values())
 
-    def staged(self, md_para):
-        return self.speakers.get(fingerprint(md_para))
+    def staged(self, chapter, prev_md, md_para):
+        k = stage_key(chapter, prev_md, md_para)
+        segs = self.staging.get(k)
+        if segs is not None:
+            self.used.add(k)
+        return segs
 
     def display(self, raw, chapter):
         al = self.chapter_alias.get(str(chapter), {})
@@ -396,6 +417,7 @@ def parse_chapter_heading(h):
 
 
 def build_volume(cfg, folder):
+    cfg = dict(cfg, _folder=folder)
     vol = int(cfg["vol"])
     prefix = f"vol{vol}"
     cast = Cast(cfg)
@@ -487,6 +509,7 @@ def build_volume(cfg, folder):
                 state["chapter"] = n
                 state["chapter_title"] = title
                 state["chapter_card_due"] = True
+                state["prev_md"] = ""
                 cur = None
                 words_in.append((n, title))
                 continue
@@ -522,14 +545,28 @@ def build_volume(cfg, folder):
             words_in.append((state["chapter"], text))
             ensure_scene()
             sp = cur["_speakers"]
+            prev_md, state["prev_md"] = state.get("prev_md", ""), text
+            segs = cast.staged(state["chapter"], prev_md, text)
+            if isinstance(segs, list) and segs:
+                # the staging pass's reading: speech to its speaker, the tags
+                # gone, the narration around it kept (Andy, 2026-12-23)
+                for seg in segs:
+                    kind_s, body = seg[0], seg[-1] if seg[0] == "narrate" else seg[2]
+                    if kind_s == "say":
+                        who_s = cast.names.get(seg[1], seg[1])      # one nameplate per person
+                        expr = seg[3] if len(seg) > 3 and seg[3] else "neutral"
+                        for i, pg in enumerate(prose_pages(markup(body))):
+                            add({"t": "say", "char": who_s, "expr": expr, "text": pg, "_para_start": i == 0})
+                        sp.spoke(who_s)
+                    else:
+                        for i, pg in enumerate(prose_pages(markup(body))):
+                            add({"t": "narrate", "text": pg, "_para_start": i == 0})
+                continue
             d = split_dialogue(text)
             who, guess = (None, None)
             if d is not None:
                 quotes, tag, _tf = d
                 who, guess = sp.resolve(quotes, tag)
-                staged = cast.staged(text)
-                if staged:
-                    who, guess = staged, None
             if d is not None and who:
                 line = markup(say_text(d[0]))
                 for i, pg in enumerate(prose_pages(line)):
@@ -558,7 +595,8 @@ def build_volume(cfg, folder):
             s.pop(k)
         if not s.get("part"):
             s.pop("part", None)
-    return scenes, words_in
+    stale = sorted(set(cast.staging) - cast.used)
+    return scenes, words_in, stale
 
 
 # ── checks ───────────────────────────────────────────────────────────────────
@@ -616,7 +654,7 @@ def main(argv):
     a = ap.parse_args(argv)
     folder = Path(a.folder).resolve()
     cfg = json.loads((folder / "vn.json").read_text(encoding="utf-8"))
-    scenes, words_in = build_volume(cfg, folder)
+    scenes, words_in, stale_staging = build_volume(cfg, folder)
     vol = int(cfg["vol"])
     n_text = sum(1 for s in scenes for n in s["nodes"] if n["t"] in ("narrate", "say"))
     n_say = sum(1 for s in scenes for n in s["nodes"] if n["t"] == "say")
@@ -627,6 +665,9 @@ def main(argv):
     print(f"vol {vol}: {len(scenes)} scenes · {len(chapters)} chapters · {n_text} text nodes "
           f"({n_say} say, {n_guess} with a speaker_guess) · {total} words, {dropped} not in a node "
           f"(bare speech tags)")
+    if stale_staging:
+        print(f"   {len(stale_staging)} staging call(s) match no paragraph now (the manuscript changed?): "
+              + "; ".join(stale_staging[:5]))
     if a.check:
         from collections import Counter
         c = Counter(missing)

@@ -243,16 +243,26 @@
    "text": "The professor found me looking at the blank paper this afternoon and laughed, quietly, the way he laughed on the first night when he introduced me to his daughter, with a shuffling of expectation."
   },
   {
-   "t": "narrate",
-   "text": "“You still think it’s somewhere in the house,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "You still think it’s somewhere in the house."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "thinking",
+   "text": "Isn’t it?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "It will be."
   },
   {
    "t": "narrate",
-   "text": "“Isn’t it?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“It will be,” he said, and went back to his capitals."
+   "text": "He went back to his capitals."
   },
   {
    "t": "jump",

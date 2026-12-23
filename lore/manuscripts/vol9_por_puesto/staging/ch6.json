@@ -1,0 +1,114 @@
+{
+ "A nurse he had never seen before signed |He’s in a meeting, she said.": [
+  [
+   "say",
+   "The Nurse",
+   "He’s in a meeting.",
+   "cold"
+  ]
+ ],
+ "He had grown up here. His parents were e|You’re late, his father said, in the Spanish he had been fai": [
+  [
+   "say",
+   "His Father",
+   "You’re late.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He spoke in the Spanish he had been failing to finish for forty years, without looking up from the grill."
+  ]
+ ],
+ "He’s in a meeting, she said.|On payday? Stuttgart said.": [
+  [
+   "say",
+   "Stuttgart",
+   "On payday?",
+   "surprised"
+  ]
+ ],
+ "I sleep, he said.|You don’t sleep. You write in your little book. His father t": [
+  [
+   "say",
+   "His Father",
+   "You don’t sleep. You write in your little book.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His father turned a bratwurst with his fingers, which had no feeling left in them after forty years of grills."
+  ],
+  [
+   "say",
+   "His Father",
+   "Your mother wrote in a little book too. Recipes. Debts. Who said what to who at the wedding. When she died I read it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He shrugged, enormously, a north German shrug, a shrug with weather in it."
+  ],
+  [
+   "say",
+   "His Father",
+   "Everybody owed her money. Nobody paid. I didn’t ask them. What for? She was dead. I put the book on the shelf with the accounts.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He pointed the tongs at his son."
+  ],
+  [
+   "say",
+   "His Father",
+   "So. Write. But don’t write anything you want to be paid for.",
+   "serious"
+  ]
+ ],
+ "I’m early.|For you this is late. A bratwurst arepa appeared on the coun": [
+  [
+   "say",
+   "His Father",
+   "For you this is late.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A bratwurst arepa appeared on the counter in a twist of paper."
+  ],
+  [
+   "say",
+   "His Father",
+   "Eat. You look like your mother when she was dying.",
+   "neutral"
+  ]
+ ],
+ "On payday? Stuttgart said.|Every day is payday here, said the nurse, and closed the doo": [
+  [
+   "say",
+   "The Nurse",
+   "Every day is payday here.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She closed the door."
+  ]
+ ],
+ "Stuttgart looked at himself in the steel|I sleep, he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "I sleep.",
+   "neutral"
+  ]
+ ],
+ "You’re late, his father said, in the Spa|I’m early.": [
+  [
+   "say",
+   "Stuttgart",
+   "I’m early.",
+   "neutral"
+  ]
+ ]
+}

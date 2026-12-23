@@ -1,0 +1,562 @@
+{
+ "Always more flotsam in the current, said|What’s flotsam? said the kid.": [
+  [
+   "say",
+   "The Kid",
+   "What’s flotsam?",
+   "neutral"
+  ]
+ ],
+ "Are you calling me junk?|No. God. No. It’s a line. It’s a—I had a whole— He stopped. ": [
+  [
+   "say",
+   "Arthur",
+   "No. God. No. It’s a line. It’s a—I had a whole—",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He stopped. He put down one of the pieces of wood on the rail, very carefully, and rubbed his face with his free hand."
+  ],
+  [
+   "say",
+   "Arthur",
+   "Sorry. I’ve been waiting a long time to meet you. I think I got nervous.",
+   "neutral"
+  ]
+ ],
+ "Ariaster, Arthur said.|It’s my player name. You’re supposed to have a player name. ": [
+  [
+   "say",
+   "The Kid",
+   "It’s my player name. You’re supposed to have a player name. My dad says.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She hitched the backpack up on her shoulders."
+  ],
+  [
+   "say",
+   "The Kid",
+   "Aria’s my real name but I’m not supposed to say it in here. Because people get weird.",
+   "neutral"
+  ]
+ ],
+ "Arthur didn’t say anything. He put his h|So you just have to turn around, she said. When they look.": [
+  [
+   "say",
+   "The Kid",
+   "So you just have to turn around. When they look.",
+   "neutral"
+  ]
+ ],
+ "Arthur hadn’t known that. He looked at h|She says it’s fine, she said. It’s not fine. She held the co": [
+  [
+   "say",
+   "The Kid",
+   "She says it’s fine. It’s not fine.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She held the compass in both hands. It had gone dull over the years, the brass worn smooth, the little square steps at its edges almost gone, as if it had been handled so much it had rounded off."
+  ],
+  [
+   "say",
+   "The Kid",
+   "I want to give this back.",
+   "neutral"
+  ]
+ ],
+ "Arthur looked down the pier at the town.|Because they love you, he said. And they don’t know how to d": [
+  [
+   "say",
+   "Arthur",
+   "Because they love you. And they don’t know how to do it without wanting you to be the thing they wanted. Nobody here ever learned how. He never taught them.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was quiet for a moment."
+  ],
+  [
+   "say",
+   "Arthur",
+   "I’m not sure he knows how either.",
+   "neutral"
+  ]
+ ],
+ "Arthur stood very still on the pier.|My dad has the book, said the kid. The big one with the dog ": [
+  [
+   "say",
+   "The Kid",
+   "My dad has the book. The big one with the dog on the cover and the beach. The paintings. He reads it to me. He says he knew you in school.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She thought about it."
+  ],
+  [
+   "say",
+   "The Kid",
+   "He cries at the one where the old dog gets carried. On the beach. He always says he’s not crying, it’s allergies, but there’s no allergies in the house, we don’t have a cat.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the compass, and then back up at him."
+  ],
+  [
+   "say",
+   "The Kid",
+   "Is the three-legged one real? In real life?",
+   "neutral"
+  ]
+ ],
+ "He had a line for this. He had a whole s|Yeah, he said. That’s me.": [
+  [
+   "say",
+   "Arthur",
+   "Yeah. That’s me.",
+   "tired"
+  ]
+ ],
+ "He had not expected that. He didn’t know|Ariaster, Arthur said.": [
+  [
+   "say",
+   "Arthur",
+   "Ariaster.",
+   "surprised"
+  ]
+ ],
+ "He had rehearsed this. That was the emba|Another one washed ashore, I see.": [
+  [
+   "say",
+   "Arthur",
+   "Another one washed ashore, I see.",
+   "neutral"
+  ]
+ ],
+ "He laughed. He couldn’t help it. It went|No, he said. I’m a player too. Same as you.": [
+  [
+   "say",
+   "Arthur",
+   "No. I’m a player too. Same as you.",
+   "happy"
+  ]
+ ],
+ "He laughed. He laughed so hard he had to|Yeah, he said, when he could. It is. It’s a good one.": [
+  [
+   "say",
+   "Arthur",
+   "Yeah. It is. It’s a good one.",
+   "happy"
+  ]
+ ],
+ "He looked at her. She looked at him. A g|It’s junk, said Arthur, in his own voice. Floating junk. It’": [
+  [
+   "narrate",
+   "In his own voice."
+  ],
+  [
+   "say",
+   "Arthur",
+   "It’s junk. Floating junk. It’s a fancy word for junk.",
+   "neutral"
+  ]
+ ],
+ "He looked at her.|I never asked, she said. In nine years. I just called you th": [
+  [
+   "say",
+   "The Kid",
+   "I never asked. In nine years. I just called you the Gaunt Man in my head like everybody. That’s rude. What’s your name?",
+   "neutral"
+  ]
+ ],
+ "He said the line. He couldn’t help that |This old thing, he said, in the voice, holds potential. Alwa": [
+  [
+   "narrate",
+   "In the voice."
+  ],
+  [
+   "say",
+   "Arthur",
+   "This old thing holds potential. Always potential. Its hinges are stiff, but sometimes a bit of faith, or perhaps just the right touch, is all it takes.",
+   "neutral"
+  ]
+ ],
+ "He thought about the line. He had one fo|I think it points at the places where he didn’t finish, Arth": [
+  [
+   "say",
+   "Arthur",
+   "I think it points at the places where he didn’t finish. Your dad. The thin places. Where you can see through.",
+   "neutral"
+  ]
+ ],
+ "He took it. It was warm from her hands. |What’s your name? she said.": [
+  [
+   "say",
+   "The Kid",
+   "What’s your name?",
+   "neutral"
+  ]
+ ],
+ "I am tired.|Is that your dog?": [
+  [
+   "say",
+   "The Kid",
+   "Is that your dog?",
+   "neutral"
+  ]
+ ],
+ "I didn’t mean to, she said.|I know.": [
+  [
+   "say",
+   "Arthur",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "I know. I’m sorry. I’m going to stop.|It’s okay, said the kid generously. It’s a good voice.": [
+  [
+   "say",
+   "The Kid",
+   "It’s okay. It’s a good voice.",
+   "warm"
+  ]
+ ],
+ "I know.|I was just walking.": [
+  [
+   "say",
+   "The Kid",
+   "I was just walking.",
+   "sad"
+  ]
+ ],
+ "I know.|Mom’s sick.": [
+  [
+   "say",
+   "The Kid",
+   "Mom’s sick.",
+   "sad"
+  ]
+ ],
+ "I know.|Why do they do that?": [
+  [
+   "say",
+   "The Kid",
+   "Why do they do that?",
+   "sad"
+  ]
+ ],
+ "I was just walking.|I know.": [
+  [
+   "say",
+   "Arthur",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Is that your dog?|That’s Barnaby. Barnaby the second. The first one died.": [
+  [
+   "say",
+   "Arthur",
+   "That’s Barnaby. Barnaby the second. The first one died.",
+   "neutral"
+  ]
+ ],
+ "It came out strange. It came out of his |Arthur, said the girl. She tried it. That’s a plain name.": [
+  [
+   "say",
+   "The Kid",
+   "Arthur.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She tried it."
+  ],
+  [
+   "say",
+   "The Kid",
+   "That’s a plain name.",
+   "happy"
+  ]
+ ],
+ "It was in your box.|It was in my box for you.": [
+  [
+   "say",
+   "Arthur",
+   "It was in my box for you.",
+   "neutral"
+  ]
+ ],
+ "It’s junk, said Arthur, in his own voice|Are you calling me junk?": [
+  [
+   "say",
+   "The Kid",
+   "Are you calling me junk?",
+   "neutral"
+  ]
+ ],
+ "It’s my player name. You’re supposed to |They do, said Arthur. That’s good advice.": [
+  [
+   "say",
+   "Arthur",
+   "They do. That’s good advice.",
+   "neutral"
+  ]
+ ],
+ "It’s not mine.|It was in your box.": [
+  [
+   "say",
+   "The Kid",
+   "It was in your box.",
+   "neutral"
+  ]
+ ],
+ "I’m not going to come for a while, she s|I know.": [
+  [
+   "say",
+   "Arthur",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "My dad has the book, said the kid. The b|Yes, said Arthur. His voice wasn’t working right. He’s real.": [
+  [
+   "say",
+   "Arthur",
+   "Yes.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "His voice wasn’t working right."
+  ],
+  [
+   "say",
+   "Arthur",
+   "He’s real. He’s asleep on my foot right now. Out there.",
+   "softening"
+  ]
+ ],
+ "No, he said. I’m a player too. Same as y|I know, said the kid. I can tell. You’ve got a face. She poi": [
+  [
+   "say",
+   "The Kid",
+   "I know. I can tell. You’ve got a face.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She pointed at him."
+  ],
+  [
+   "say",
+   "The Kid",
+   "They don’t, really. Not like that. They’ve got the kind of face that’s on a box.",
+   "neutral"
+  ]
+ ],
+ "Nobody had asked him in Small Wood. In t|Arthur, he said.": [
+  [
+   "say",
+   "Arthur",
+   "Arthur.",
+   "neutral"
+  ]
+ ],
+ "Not north. Not at anything. At her chest|Oh, said the kid softly.": [
+  [
+   "say",
+   "The Kid",
+   "Oh.",
+   "surprised"
+  ]
+ ],
+ "She found the door on Gull Lane. The wea|There’s a library, she said finally. Of everything he ever m": [
+  [
+   "say",
+   "The Kid",
+   "There’s a library. Of everything he ever made. Of me. There’s a whole room about me. They think I’m—",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She stopped."
+  ],
+  [
+   "say",
+   "The Kid",
+   "They’ve got a book of all the people I’m going to be.",
+   "serious"
+  ]
+ ],
+ "She looked at that the longest.|Why’s it backwards?": [
+  [
+   "say",
+   "The Kid",
+   "Why’s it backwards?",
+   "neutral"
+  ]
+ ],
+ "She says it’s fine, she said. It’s not f|It’s not mine.": [
+  [
+   "say",
+   "Arthur",
+   "It’s not mine.",
+   "neutral"
+  ]
+ ],
+ "She thought about it with great seriousn|That’s a sad trick, she said.": [
+  [
+   "say",
+   "The Kid",
+   "That’s a sad trick.",
+   "sad"
+  ]
+ ],
+ "She turned her back on the woman, right |I didn’t mean to, she said.": [
+  [
+   "say",
+   "The Kid",
+   "I didn’t mean to.",
+   "sad"
+  ]
+ ],
+ "So you just have to turn around, she sai|I think so, said Arthur. I think that’s the trick. I think t": [
+  [
+   "say",
+   "Arthur",
+   "I think so. I think that’s the trick. I think that’s why the window’s like that.",
+   "neutral"
+  ]
+ ],
+ "That’s a sad trick, she said.|It is, said Arthur. It’s a really sad trick.": [
+  [
+   "say",
+   "Arthur",
+   "It is. It’s a really sad trick.",
+   "sad"
+  ]
+ ],
+ "The kid looked up at him from under the |You’re doing the voice again, she said.": [
+  [
+   "say",
+   "The Kid",
+   "You’re doing the voice again.",
+   "neutral"
+  ]
+ ],
+ "The kid thought about that. She seemed t|I’m Ariaster, she said.": [
+  [
+   "say",
+   "The Kid",
+   "I’m Ariaster.",
+   "neutral"
+  ]
+ ],
+ "The kid turned around and looked up at A|That’s you, she said.": [
+  [
+   "say",
+   "The Kid",
+   "That’s you.",
+   "neutral"
+  ]
+ ],
+ "The kid wiped her nose on the sleeve of |This was my mom’s, she said. The coat. She said I could have": [
+  [
+   "say",
+   "The Kid",
+   "This was my mom’s. The coat. She said I could have it for in here. She said I’d need something to hide in.",
+   "neutral"
+  ]
+ ],
+ "The kid’s face changed. She looked at hi|You’re the guy who draws the dog, she said.": [
+  [
+   "say",
+   "The Kid",
+   "You’re the guy who draws the dog.",
+   "surprised"
+  ]
+ ],
+ "The kid’s frown deepened.|Always more flotsam in the current, said Arthur, helplessly.": [
+  [
+   "say",
+   "Arthur",
+   "Always more flotsam in the current.",
+   "worried"
+  ]
+ ],
+ "The last time she came as a child, she w|I’m not going to come for a while, she said. I think. I’ve g": [
+  [
+   "say",
+   "The Kid",
+   "I’m not going to come for a while. I think. I’ve got school. And it’s—it’s hard. Here. Turning around all the time.",
+   "tired"
+  ]
+ ],
+ "The needle wouldn’t stay on her. It swun|What does it point at? she said.": [
+  [
+   "say",
+   "The Kid",
+   "What does it point at?",
+   "neutral"
+  ]
+ ],
+ "They do, said Arthur. That’s good advice|Are you an NPC?": [
+  [
+   "say",
+   "The Kid",
+   "Are you an NPC?",
+   "neutral"
+  ]
+ ],
+ "Why’s it backwards?|Because somebody I knew used to read it, said Arthur, to rem": [
+  [
+   "say",
+   "Arthur",
+   "Because somebody I knew used to read it, to remember things. And he’s not here anymore. And I don’t need it to remember.",
+   "neutral"
+  ]
+ ],
+ "Yeah, he said. That’s me.|You look tired.": [
+  [
+   "say",
+   "The Kid",
+   "You look tired.",
+   "neutral"
+  ]
+ ],
+ "Yes, said Arthur. His voice wasn’t worki|Cool, said the kid, and turned around, and walked on down th": [
+  [
+   "say",
+   "The Kid",
+   "Cool.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She turned around, and walked on down the pier toward the town."
+  ]
+ ],
+ "You look tired.|I am tired.": [
+  [
+   "say",
+   "Arthur",
+   "I am tired.",
+   "tired"
+  ]
+ ],
+ "You’re doing the voice again, she said.|I know. I’m sorry. I’m going to stop.": [
+  [
+   "say",
+   "Arthur",
+   "I know. I’m sorry. I’m going to stop.",
+   "neutral"
+  ]
+ ]
+}

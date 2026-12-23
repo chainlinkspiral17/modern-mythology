@@ -1,0 +1,54 @@
+{
+ "id": "vol8_ch39_last_visit_c",
+ "vol": 8,
+ "chapter": 39,
+ "type": "chapter",
+ "title": "The Last Visit",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch39_last_visit.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Then the tide turned and the water came in over the shelf and the picture went."
+  },
+  {
+   "t": "narrate",
+   "text": "I went home. I put the kettle on. I sat in the side yard with the blanket over my knees and the two hundred and sixty-first ledger, which is a real green one again, the coast store got a box in, and I put my ear to the bronze."
+  },
+  {
+   "t": "narrate",
+   "text": "It was cold. Then it ticked. And then, very far off, very small, a child’s voice, one I’d never heard, the voice of somebody who has just pushed something into a slot and doesn’t know yet what it does:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Is this thing on?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I wrote it down. The date and the hour. The wind, southwest, backing. And under it, because nobody else was going to, and because the seat was warm, I wrote the answer."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Yes. Come in. Mind the gulls.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "/"
+  }
+ ]
+}

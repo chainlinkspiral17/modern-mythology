@@ -135,8 +135,10 @@
    "text": "He walked all the way round La Tia, slowly, the way a man walks round a horse he has been told is for sale, and at the front he put his hand flat on her bumper and left it there."
   },
   {
-   "t": "narrate",
-   "text": "“Ruta 99,” he said."
+   "t": "say",
+   "char": "The Owner",
+   "expr": "neutral",
+   "text": "Ruta 99."
   },
   {
    "t": "say",
@@ -145,24 +147,46 @@
    "text": "She was."
   },
   {
-   "t": "narrate",
-   "text": "“She stopped here. Every day, twice a day, for years. The driver had a mustache like a broom.” He looked at Timtam, for the first time, and something in his face shifted, the way a picture shifts when you turn your head."
+   "t": "say",
+   "char": "The Owner",
+   "expr": "neutral",
+   "text": "She stopped here. Every day, twice a day, for years. The driver had a mustache like a broom."
   },
   {
    "t": "narrate",
-   "text": "“He fixed my jukebox. Nineteen-ninety-something. With chicken wire. Wouldn’t take money. Took a rum and a plate of beans and went back to his bus and drove off with the whole town waving.” He took his hand off the bumper."
+   "text": "He looked at Timtam, for the first time, and something in his face shifted, the way a picture shifts when you turn your head."
+  },
+  {
+   "t": "say",
+   "char": "The Owner",
+   "expr": "warm",
+   "text": "He fixed my jukebox. Nineteen-ninety-something. With chicken wire. Wouldn’t take money. Took a rum and a plate of beans and went back to his bus and drove off with the whole town waving."
   },
   {
    "t": "narrate",
-   "text": "“You’re his.”"
+   "text": "He took his hand off the bumper."
+  },
+  {
+   "t": "say",
+   "char": "The Owner",
+   "expr": "softening",
+   "text": "You’re his."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "I’m his."
   },
   {
    "t": "narrate",
-   "text": "“I’m his.”"
+   "text": "The owner nodded, as if that settled something that had been open a long time, and went back inside without another word."
   },
   {
-   "t": "narrate",
-   "text": "The owner nodded, as if that settled something that had been open a long time, and went back inside without another word, and Yaya, behind the wheel, said, very quietly, “Well, now we have to be good.”"
+   "t": "say",
+   "char": "Yaya",
+   "expr": "serious",
+   "text": "Well, now we have to be good."
   },
   {
    "t": "narrate",

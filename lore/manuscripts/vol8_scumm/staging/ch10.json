@@ -1,0 +1,362 @@
+{
+ "Beatriz sat in her chair by the window w|I saw you once, she said. On a bicycle. Going around a tree.": [
+  [
+   "say",
+   "Beatriz",
+   "I saw you once. On a bicycle. Going around a tree.",
+   "neutral"
+  ]
+ ],
+ "Beatriz stared at her.|I don’t need to read it, said Esther. I was there. I know wh": [
+  [
+   "say",
+   "Esther",
+   "I don’t need to read it. I was there. I know what’s in it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She pushed the key into Beatriz’s hand and closed the old fingers over it with her own."
+  ],
+  [
+   "say",
+   "Esther",
+   "I just needed to know I could. And I needed it not to be on his ring.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She smiled."
+  ],
+  [
+   "say",
+   "Esther",
+   "You’re the only person in any of his places who didn’t look. You keep it.",
+   "warm"
+  ]
+ ],
+ "Beatriz thought about lying. She was nin|I don’t think so, she said. I think he wanted to have it and": [
+  [
+   "say",
+   "Beatriz",
+   "I don’t think so. I think he wanted to have it and not use it. I think that’s the kind of thing he does. He keeps the key on the ring. He keeps it with all the doors. So he knows he could.",
+   "neutral"
+  ]
+ ],
+ "Beatriz, he said.|You’re late, said Beatriz. The pie’s been in since six.": [
+  [
+   "say",
+   "Beatriz",
+   "You’re late. The pie’s been in since six.",
+   "warm"
+  ]
+ ],
+ "Delia never took it, she said.|No, said Beatriz.": [
+  [
+   "say",
+   "Beatriz",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Esther laughed. It wasn’t a happy laugh.|That’s worse, she said.": [
+  [
+   "say",
+   "Esther",
+   "That’s worse.",
+   "neutral"
+  ]
+ ],
+ "Esther looked at him for a long moment. |That’s you, she said quietly. You know that, right? That’s n": [
+  [
+   "say",
+   "Esther",
+   "That’s you. You know that, right? That’s not a rule. That’s you. That’s just what you’re like.",
+   "softening"
+  ]
+ ],
+ "Esther looked up at her. She had a perfe|I’m not kneeling to you, honey, she said. My back hurts. I’m": [
+  [
+   "say",
+   "Esther",
+   "I’m not kneeling *to* you, honey. My back hurts. I’m kneeling to get down to where you are.",
+   "warm"
+  ]
+ ],
+ "Esther picked up the key off the table. |Did he read it? Esther said. Very quietly. Is that why he ha": [
+  [
+   "say",
+   "Esther",
+   "Did he read it? Is that why he had it? Did he read it?",
+   "hurt"
+  ]
+ ],
+ "Esther put the spoon down on the counter|Don’t, said Beatriz. Don’t kneel. Please. Not in here. You d": [
+  [
+   "say",
+   "Beatriz",
+   "Don’t. Don’t kneel. Please. Not in here. You don’t know what it does.",
+   "worried"
+  ]
+ ],
+ "Esther stopped stirring.|A long time ago, said Beatriz. On his screen. In the study. ": [
+  [
+   "say",
+   "Beatriz",
+   "A long time ago. On his screen. In the study. It came on by itself, one day when I was dusting. You were very small. Three or four. The bicycle was too big for you. You were going around and around the tree with your tongue between your teeth, and your mother came out on the step in a work shirt with her name on the pocket, and called you, and you nearly fell. And didn’t.",
+   "neutral"
+  ]
+ ],
+ "Esther thought about it. She was cutting|It used to, she said. It used to make me so angry I couldn’t": [
+  [
+   "say",
+   "Esther",
+   "It used to. It used to make me so angry I couldn’t breathe. That he heard me. When I was a little girl, in bed, praying. That it was him. All of it.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She swept the onion into the pan."
+  ],
+  [
+   "say",
+   "Esther",
+   "And then my sister had a baby. Delia. My little sister. And I held the baby, and I thought, well. Somebody made this one too. Delia and Marcus made her in a bedroom over a tire shop, and she didn’t ask for it, and she’s still hers.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She wiped her eyes on her wrist, from the onion."
+  ],
+  [
+   "say",
+   "Esther",
+   "I don’t know. You get made. Everybody gets made. Then you’re here, and it’s yours.",
+   "softening"
+  ]
+ ],
+ "Esther turned around. She had the spoon |That was the only tree on our street, she said.": [
+  [
+   "say",
+   "Esther",
+   "That was the only tree on our street.",
+   "surprised"
+  ]
+ ],
+ "He didn’t answer.|It does it by itself, he said finally. In here. Anything tha": [
+  [
+   "say",
+   "Dickens",
+   "It does it by itself. In here. Anything that wants too hard. It starts to look like the thing it wants. And if the thing it wants doesn’t have a face yet—",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ]
+ ],
+ "He sat at the kitchen table that night w|I didn’t make that, he said, into his hands. The faces. I ma": [
+  [
+   "say",
+   "Dickens",
+   "I didn’t make that. The faces. I made the window. I didn’t make that.",
+   "hurt"
+  ]
+ ],
+ "How long did you watch?|A minute, said Beatriz. Maybe two. Then I put a cloth over i": [
+  [
+   "say",
+   "Beatriz",
+   "A minute. Maybe two. Then I put a cloth over it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at her hands."
+  ],
+  [
+   "say",
+   "Beatriz",
+   "It’s still there. The cloth. I never took it off. It wasn’t mine to see. He said you were supposed to grow up on your own, with nobody watching. I knew he wouldn’t stop. So somebody had to.",
+   "neutral"
+  ]
+ ],
+ "I didn’t make that, he said, into his ha|You made the window, said Esther, at the stove.": [
+  [
+   "say",
+   "Esther",
+   "You made the window.",
+   "neutral"
+  ]
+ ],
+ "I didn’t make them kneel.|You made a window of a little girl and put it over an altar ": [
+  [
+   "say",
+   "Esther",
+   "You made a window of a little girl and put it over an altar in a town that never had anything to want.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned around with the spoon."
+  ],
+  [
+   "say",
+   "Esther",
+   "And then you left for seventy years. What did you think they were going to do, Dickens? Dust it?",
+   "neutral"
+  ]
+ ],
+ "I know.|How long did you watch?": [
+  [
+   "say",
+   "Esther",
+   "How long did you watch?",
+   "neutral"
+  ]
+ ],
+ "It was a diary. A girl’s diary, the kind|I got it for my twelfth birthday, said Esther. From my mom. ": [
+  [
+   "say",
+   "Esther",
+   "I got it for my twelfth birthday. From my mom. I wrote in it every night for a year. Everything. All of it. Who I liked. What I wanted. What I prayed for.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned it over in her hands."
+  ],
+  [
+   "say",
+   "Esther",
+   "And then I lost the key. I tore my whole room apart. I thought Delia took it. I hit her. I never forgave her for it. I’ve carried this around for twenty years locked. I brought it out with me, through the—the door, the whole—I don’t even know why. I can’t read it. I just couldn’t leave it.",
+   "neutral"
+  ]
+ ],
+ "My mother, said Beatriz. And hers. We we|Huh, said Esther. She turned the burner down. My dad’s from ": [
+  [
+   "say",
+   "Esther",
+   "Huh.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned the burner down."
+  ],
+  [
+   "say",
+   "Esther",
+   "My dad’s from Laredo. My mom’s people are Creole from Louisiana, and her grandmother was from Vietnam, and somewhere in there there’s a Czech guy nobody talks about.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She laughed."
+  ],
+  [
+   "say",
+   "Esther",
+   "He put a lot of people into me. I used to think that was just Houston.",
+   "happy"
+  ]
+ ],
+ "Not rudely. Not unkindly. She looked at |Esther, she said. Hi. You must be the one who kept it all cl": [
+  [
+   "say",
+   "Esther",
+   "Esther. Hi. You must be the one who kept it all clean. I’m so sorry about him.",
+   "warm"
+  ]
+ ],
+ "She closed it again. She snapped the has|You keep it, she said.": [
+  [
+   "say",
+   "Esther",
+   "You keep it.",
+   "neutral"
+  ]
+ ],
+ "She looked up at Beatriz.|Delia never took it, she said.": [
+  [
+   "say",
+   "Esther",
+   "Delia never took it.",
+   "serious"
+  ]
+ ],
+ "She met them at the door. He stopped on |Beatriz, he said.": [
+  [
+   "say",
+   "Dickens",
+   "Beatriz.",
+   "neutral"
+  ]
+ ],
+ "She said it so easily. That was the thin|Does it frighten you? Beatriz asked her. In Spanish. On the ": [
+  [
+   "say",
+   "Beatriz",
+   "Does it frighten you?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "In Spanish. On the fourth day."
+  ],
+  [
+   "say",
+   "Beatriz",
+   "Knowing.",
+   "neutral"
+  ]
+ ],
+ "She took it off the ring at the kitchen |This was on his ring, she said. When he left. Thirty-one key": [
+  [
+   "say",
+   "Beatriz",
+   "This was on his ring. When he left. Thirty-one keys and thirty doors. I’ve tried it in everything in this house. I think it’s yours.",
+   "neutral"
+  ]
+ ],
+ "That was the only tree on our street, sh|I know.": [
+  [
+   "say",
+   "Beatriz",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "That’s worse, she said.|Yes, said Beatriz. I’ve always thought so.": [
+  [
+   "say",
+   "Beatriz",
+   "Yes. I’ve always thought so.",
+   "neutral"
+  ]
+ ],
+ "They talked in Spanish, Beatriz and Esth|You too? said Esther.": [
+  [
+   "say",
+   "Esther",
+   "You too?",
+   "surprised"
+  ]
+ ],
+ "You made the window, said Esther, at the|I didn’t make them kneel.": [
+  [
+   "say",
+   "Dickens",
+   "I didn’t make them kneel.",
+   "neutral"
+  ]
+ ],
+ "You too? said Esther.|My mother, said Beatriz. And hers. We were the only ones. He": [
+  [
+   "say",
+   "Beatriz",
+   "My mother. And hers. We were the only ones. He put us here. I think he wanted somebody to talk to the way he talked when he was small.",
+   "neutral"
+  ]
+ ]
+}

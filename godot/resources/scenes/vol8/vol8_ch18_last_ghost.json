@@ -465,8 +465,10 @@
    "text": "She had made her body old on purpose; Katarin told me that once, at the table, the way you tell furniture things. She sat across from me and looked at me a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I could let you go,” she said. “I could write it. One line.”"
+   "t": "say",
+   "char": "Ines",
+   "expr": "softening",
+   "text": "I could let you go. I could write it. One line."
   },
   {
    "t": "narrate",

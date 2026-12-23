@@ -24,6 +24,172 @@
   },
   {
    "t": "narrate",
+   "text": "The quiet man was on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t seen him in two months. He looked worse than she’d ever seen him. His hair had gone thin at the front and there were marks under his eyes like thumbprints in soft clay."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked older than her father had looked, though she knew, the way she knew the floor was cold, that he wasn’t."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "You’re late."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he saw her face."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "What happened?"
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "sad",
+   "text": "My father."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up. He’d never stood up for her before. He stood on the steps with the thermos in his hand, and she saw him understand, and then she saw him do a thing she would think about for the rest of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked down at the floor, at the plates under his clean white shoes, the way a man looks down when he’s dropped his keys, as if her father might be lying there somewhere, and he might be able to pick him up."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "I’m sorry. I didn’t know you had."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Had what?"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "A father. I didn’t..."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped. He sat back down, heavily."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "softening",
+   "text": "He was a good man."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it in a different voice, the voice you use for something you’ve decided to make true."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "softening",
+   "text": "I’m sure he was a good man. He taught you the lamp."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "He did."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "Then he was a good man."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat beside him. She didn’t remember doing it. He poured coffee into the lid and gave it to her and she held it and didn’t drink it, and they sat there with the lamp between them, burning crooked, more light on the left than the right."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "Mine’s still going."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "Everyone says it’ll be soon and it’s been soon for a year. He doesn’t know me most days. Some days he thinks I’m his brother. I let him. I talk about the boat."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at his hands."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "I come here after. I sit in the car in the lot with the engine running and I come here. It’s the only place that’s darker than there."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Why is it dark here?"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer for so long she thought he hadn’t heard."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "Because I made it while I was sitting in that lot."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up, and walked off down the floor toward the pit, and she let him go."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what happened when he left by watching."
+  },
+  {
+   "t": "narrate",
+   "text": "He never said goodbye. He would be talking, or not talking, and then he would go still, a stillness different from a man resting, the stillness of a coat on a hook."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, slowly, over the space of a few breaths, the color would go out of him. It started at his edges, at his hands and the backs of his ears and the hem of the slick dark coat, and moved inward, and his white shoes went gray,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his face smoothed like wet sand when the tide comes over it, the nose softening, the eyes going to two shallow dishes, the mouth folding into a mouth that had never been cut."
+  },
+  {
+   "t": "narrate",
+   "text": "And then there was a gray man on the steps of number two where he had been."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time she saw it she backed away so fast she fell over her own pail. She sat on the floor plates in the cold with the lamp in her lap and watched the gray man sit. It didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It sat with its elbows on its knees, the way he sat, and its smooth face turned toward the gate."
+  },
+  {
+   "t": "narrate",
    "text": "It was still there when the light came. It was still there when she came back at six the next evening. At six, when the whistle went, it stood up."
   },
   {
@@ -143,20 +309,28 @@
    "text": "He was on the steps most nights. He watched her come up the floor toward him and he looked at her belly every time, quickly, and away."
   },
   {
-   "t": "narrate",
-   "text": "“Is that,” he started, one night."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Is that..."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“Whose?”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Whose?"
   },
   {
-   "t": "narrate",
-   "text": "“Pavel’s,” she said, surprised. “My husband.”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "surprised",
+   "text": "Pavel’s. My husband."
   },
   {
    "t": "narrate",
@@ -167,8 +341,20 @@
    "text": "Then he did a thing she had never seen him do, which was to take something small and flat and glowing out of the pocket of his coat and look at it, his face lit blue from underneath, and press it with his thumb, and press it again, and frown."
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "thinking",
+   "text": "I didn’t. I didn’t put a..."
+  },
+  {
    "t": "narrate",
-   "text": "“I didn’t,” he said. “I didn’t put a,” and didn’t finish. He put the glowing thing away. “Okay,” he said, to himself. “Okay. Okay.”"
+   "text": "He didn’t finish. He put the glowing thing away."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "thinking",
+   "text": "Okay. Okay. Okay."
   },
   {
    "t": "narrate",
@@ -187,12 +373,16 @@
    "text": "He came running up the floor. She had never seen him run. He knelt beside her in the cold in his thin coat and she saw that he was terrified, more frightened than she was, and that made her calm."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know how to do this,” he said. “I don’t know how to do this. I can go get someone. Who do I get? Is there a doctor? Did I make a—”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "I don’t know how to do this. I don’t know how to do this. I can go get someone. Who do I get? Is there a doctor? Did I make a—"
   },
   {
-   "t": "narrate",
-   "text": "“Nobody knows how,” Hedda said, between. “You hold the head.”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "serious",
+   "text": "Nobody knows how. You hold the head."
   },
   {
    "t": "narrate",
@@ -207,8 +397,10 @@
    "text": "She would remember very little of it later except the cold coming up through the plates, and the thread of water tapping its nail at the north end, and his voice, which went on the whole time, saying things she didn’t understand and didn’t need to."
   },
   {
-   "t": "narrate",
-   "text": "“Okay. You’re doing it. You’re doing it. Okay. My mom had me in the back of a cab. Did I ever tell you that? The driver wouldn’t take money after. Okay. Okay. I’ve got her. I’ve got her. Hedda. I’ve got her.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Okay. You’re doing it. You’re doing it. Okay. My mom had me in the back of a cab. Did I ever tell you that? The driver wouldn’t take money after. Okay. Okay. I’ve got her. I’ve got her. Hedda. I’ve got her."
   },
   {
    "t": "narrate",
@@ -235,13 +427,15 @@
    "text": "The quiet man was crying. He was kneeling on the floor in the cold with his thin coat soaked and his white shoes ruined with blood and he was crying with his mouth open like a child."
   },
   {
-   "t": "narrate",
-   "text": "“She’s real,” he said. “Hedda. She’s real. I didn’t make her. I didn’t put her in. I didn’t, I swear to God, I didn’t put her in.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "surprised",
+   "text": "She’s real. Hedda. She’s real. I didn’t make her. I didn’t put her in. I didn’t, I swear to God, I didn’t put her in."
   },
   {
    "t": "say",
    "char": "Hedda",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Katarin."
   },
   {
@@ -249,8 +443,10 @@
    "text": "It was her mother’s name."
   },
   {
-   "t": "narrate",
-   "text": "“Katarin,” he said. “Hi. Hi, Katarin.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "Katarin. Hi. Hi, Katarin."
   },
   {
    "t": "narrate",
@@ -261,12 +457,20 @@
    "text": "He looked at the baby a long time with his big wet eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Sixty-eight,” he said finally. It was the most there had ever been."
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Sixty-eight."
   },
   {
    "t": "narrate",
-   "text": "“Sixty-eight,” Hedda called back."
+   "text": "It was the most there had ever been."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "Sixty-eight."
   },
   {
    "t": "narrate",
@@ -286,11 +490,17 @@
   },
   {
    "t": "narrate",
-   "text": "and the quiet man would watch her the whole time, and once he held out his hand, and she took one of his fingers in her fist and pulled him to his feet and led him all the way down to number five and back, saying “Up. Up."
+   "text": "and the quiet man would watch her the whole time, and once he held out his hand, and she took one of his fingers in her fist and pulled him to his feet and led him all the way down to number five and back."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "happy",
+   "text": "Up. Up. Up."
   },
   {
    "t": "narrate",
-   "text": "Up,” and he went where he was led."
+   "text": "And he went where he was led."
   },
   {
    "t": "narrate",
@@ -305,68 +515,126 @@
    "text": "He lifted his head."
   },
   {
-   "t": "narrate",
-   "text": "“He died,” he said. “Tuesday.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "He died. Tuesday."
   },
   {
    "t": "narrate",
    "text": "She sat down beside him."
   },
   {
-   "t": "narrate",
-   "text": "“He knew me at the end,” he said. “That’s what everyone says, like it’s a prize. He did, though. He knew me. He said my name and then he said, You’re getting heavy. That’s all. You’re getting heavy. I don’t know what he meant.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "He knew me at the end. That’s what everyone says, like it’s a prize. He did, though. He knew me. He said my name and then he said, You’re getting heavy. That’s all. You’re getting heavy. I don’t know what he meant."
   },
   {
    "t": "narrate",
-   "text": "He laughed. “I’ve been trying to figure out what he meant for four days.”"
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "I’ve been trying to figure out what he meant for four days."
   },
   {
    "t": "narrate",
    "text": "Hedda didn’t say anything. She put her hand on the back of his neck, which she had never done, and left it there."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t come here anymore,” he said. “I’m sorry. I know that’s. I’m sorry. I made this place in that parking lot and every single thing in it smells like that parking lot and he’s not in the building anymore. I can’t sit here."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I can’t come here anymore. I’m sorry. I know that’s. I’m sorry. I made this place in that parking lot and every single thing in it smells like that parking lot and he’s not in the building anymore. I can’t sit here."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I have to go and do something else. I have to go make something that isn’t..."
   },
   {
    "t": "narrate",
-   "text": "I have to go and do something else. I have to go make something that isn’t...” He waved his hand at the dark, at the five furnaces, the rails going up into nothing, the long cold floor. “This.”"
+   "text": "He waved his hand at the dark, at the five furnaces, the rails going up into nothing, the long cold floor."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "This."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "sad",
+   "text": "Where will you go?"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "Somewhere with a lot of light. Somewhere flat. Somewhere hot."
   },
   {
    "t": "narrate",
-   "text": "“Where will you go?”"
+   "text": "He looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“Somewhere with a lot of light,” he said. “Somewhere flat. Somewhere hot.” He looked at her. “Somewhere nobody keeps the floor.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "Somewhere nobody keeps the floor."
   },
   {
    "t": "narrate",
    "text": "She understood that she was being told goodbye, and that he had never said goodbye before, and that it was the hardest thing she had ever heard him say, and that he was saying it badly."
   },
   {
-   "t": "narrate",
-   "text": "“Who’ll come?” she said. “For the shift?”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "worried",
+   "text": "Who’ll come? For the shift?"
   },
   {
    "t": "narrate",
    "text": "He looked toward the pit, and she saw that he knew. She saw that he had always known about every one of them."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” he said. “Somebody will. Maybe. I’ll try.” He put his hand over hers on his neck and held it there. “Hedda. Keep writing down what you see.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "I don’t know. Somebody will. Maybe. I’ll try."
   },
   {
    "t": "narrate",
-   "text": "“I will.”"
+   "text": "He put his hand over hers on his neck and held it there."
   },
   {
-   "t": "narrate",
-   "text": "“Even if it’s just zeros.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "Hedda. Keep writing down what you see."
   },
   {
-   "t": "narrate",
-   "text": "“I will.”"
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "I will."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "Even if it’s just zeros."
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "I will."
   },
   {
    "t": "narrate",

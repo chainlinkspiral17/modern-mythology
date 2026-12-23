@@ -63,7 +63,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Trucks. Lupe. Trucks. Get the twins."
   },
   {
@@ -105,7 +105,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Go. Lupe. The other way. Go."
   },
   {
@@ -215,8 +215,20 @@
    "text": "and then lifted Torso out, board and all, and set him beside her, and then, after a moment’s thought, covered both of them with a sheet of corrugated iron, propped on two paint tins so that it made a roof."
   },
   {
+   "t": "say",
+   "char": "Don Wilmer",
+   "expr": "neutral",
+   "text": "Nobody looks in a scrap cart."
+  },
+  {
    "t": "narrate",
-   "text": "“Nobody looks in a scrap cart,” he told the cart, wheeling them out from under the end of La Costilla into the morning. “Not police. Not priests. Not the shirts. God doesn’t look in a scrap cart, Rosalía. That’s why He made us.”"
+   "text": "He was wheeling them out from under the end of La Costilla into the morning."
+  },
+  {
+   "t": "say",
+   "char": "Don Wilmer",
+   "expr": "warm",
+   "text": "Not police. Not priests. Not the shirts. God doesn’t look in a scrap cart, Rosalía. That’s why He made us."
   },
   {
    "t": "narrate",

@@ -1,0 +1,86 @@
+{
+ "And now? I said.|Now I think it was an inventory.": [
+  [
+   "say",
+   "Maribel",
+   "Now I think it was an inventory.",
+   "serious"
+  ]
+ ],
+ "Forty of them. I read all forty, kneelin|And now? I said.": [
+  [
+   "say",
+   "Mark",
+   "And now?",
+   "neutral"
+  ]
+ ],
+ "I told Maribel.|We were in the kitchen. She had come down from his office wi": [
+  [
+   "narrate",
+   "We were in the kitchen. She had come down from his office with a face like a developed print, all the color fixed into it, and she sat at the table and did not speak for a long time."
+  ],
+  [
+   "say",
+   "Maribel",
+   "He says it’s in the book he never bound.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "I knew which book she meant, because it was the one I came here for."
+  ]
+ ],
+ "She laid them out on the kitchen table. |Turn them over, she said.": [
+  [
+   "say",
+   "Maribel",
+   "Turn them over.",
+   "neutral"
+  ]
+ ],
+ "She listened the way she takes photograp|Vialsol, she said at last.": [
+  [
+   "say",
+   "Maribel",
+   "Vialsol.",
+   "thinking"
+  ]
+ ],
+ "Vialsol, she said at last.|What?": [
+  [
+   "say",
+   "Mark",
+   "What?",
+   "neutral"
+  ]
+ ],
+ "What?|Sr. V. The road with the sun. It’s on every hoarding along t": [
+  [
+   "say",
+   "Maribel",
+   "Sr. V. The road with the sun. It’s on every hoarding along the highway. They’re the ones finishing the Costilla.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She got up and went to the window and looked out at the street, at the shutters painted with dead bookbinders’ names, at nothing."
+  ],
+  [
+   "say",
+   "Maribel",
+   "My mother used to say the Parade Fund built half this city. The overpasses. The tunnel. The first sections of the highway, in the seventies. All paid for out of the carnival money, she said, and nobody ever saw the accounts.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned round."
+  ],
+  [
+   "say",
+   "Maribel",
+   "She photographed every overpass they built. Every one they didn’t finish. Forty of them. She called it *The Unfinished*. I always thought it was about the city.",
+   "serious"
+  ]
+ ]
+}

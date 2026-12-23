@@ -23,6 +23,56 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "Did she say anything?"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "Yes. Before she went. She knelt down beside you."
+  },
+  {
+   "t": "narrate",
+   "text": "It holds up a hand before the Dreamer can say anything."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "Not like that. Not to you. Next to you. On the floor. The way he used to sit, the way you sat, side by side. With her back against the cabinet. And she sat there a long time. And then she said thank you."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "surprised",
+   "text": "To me?"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "To you."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "What did I say?"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector is quiet. It looks at the Analyst. The Analyst looks at the stool."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "sad",
+   "text": "You said, [i]who are you?[/i]"
+  },
+  {
    "t": "narrate",
    "text": "The Dreamer sits with that for a while."
   },
@@ -35,45 +85,67 @@
    "text": "The Dreamer can hear, far off, the halls breathing, the low ceaseless sound of ten million attract modes, and under it, nearer, the breath of the two people sitting on either side of it in their long gray coats, and nothing else."
   },
   {
-   "t": "narrate",
-   "text": "“Was it worth it?” it says."
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "thinking",
+   "text": "Was it worth it?"
   },
   {
    "t": "narrate",
    "text": "Neither of them answers right away."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know what I had,” says the Dreamer. “So I don’t know what I gave. You’ve told me, and I believe you, but it’s like being told about a house I used to live in. It sounds like a good house. I’m glad I lived there."
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "thinking",
+   "text": "I don’t know what I had. So I don’t know what I gave. You’ve told me, and I believe you, but it’s like being told about a house I used to live in. It sounds like a good house. I’m glad I lived there. I don’t miss it. I don’t know how."
   },
   {
    "t": "narrate",
-   "text": "I don’t miss it. I don’t know how.” It touches its smooth face again. “So I can’t tell if it was worth it. You’ll have to tell me.”"
+   "text": "It touches its smooth face again."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "So I can’t tell if it was worth it. You’ll have to tell me."
   },
   {
    "t": "narrate",
    "text": "The Collector looks at the stool for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“She went to the beach,” it says finally. “Four days ago. When she left here. Not out. Further in. To the hall of unfinished games. To the cabinet you came out of, in the eleventh year. The one with the frame on it."
-  },
-  {
-   "t": "narrate",
-   "text": "The girl on the beach at evening with her back turned. The one that repeats forever.” It stops. “I’d checked every cabinet that had appeared in fifty years. That one was older. That one was the first thing in the hall."
-  },
-  {
-   "t": "narrate",
-   "text": "I’d never thought to look. It was the place you came from.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And?”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "serious",
+   "text": "She went to the beach. Four days ago. When she left here. Not out. Further in. To the hall of unfinished games. To the cabinet you came out of, in the eleventh year. The one with the frame on it."
   },
   {
    "t": "say",
    "char": "The Collector",
+   "expr": "serious",
+   "text": "The girl on the beach at evening with her back turned. The one that repeats forever."
+  },
+  {
+   "t": "narrate",
+   "text": "It stops."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "serious",
+   "text": "I’d checked every cabinet that had appeared in fifty years. That one was older. That one was the first thing in the hall. I’d never thought to look. It was the place you came from."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
    "expr": "neutral",
+   "text": "And?"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
    "text": "And it wasn’t repeating anymore. The frame. When she got there. For the first time since the eleventh year, the girl in it had turned around."
   },
   {
@@ -81,12 +153,20 @@
    "text": "The Dreamer sits very still."
   },
   {
-   "t": "narrate",
-   "text": "“The Analyst was there,” says the Collector. “It watched her read it. It’ll tell you, if you like. It’s a long letter. I didn’t read it. I didn’t think I should.”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "The Analyst was there. It watched her read it. It’ll tell you, if you like. It’s a long letter. I didn’t read it. I didn’t think I should."
   },
   {
    "t": "narrate",
-   "text": "It puts its ink-stained hand flat on the warm floor, beside the Dreamer’s, not touching. “But it was worth it. If you need someone to say. It was worth it. I’m saying.”"
+   "text": "It puts its ink-stained hand flat on the warm floor, beside the Dreamer’s, not touching."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "But it was worth it. If you need someone to say. It was worth it. I’m saying."
   },
   {
    "t": "say",
@@ -111,8 +191,10 @@
    "text": "It finds that it doesn’t need to know any more than that."
   },
   {
-   "t": "narrate",
-   "text": "“Will you stay a while?” it says. “Both of you. I don’t know why I’m asking. It just seems like the kind of place where someone should stay.”"
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "warm",
+   "text": "Will you stay a while? Both of you. I don’t know why I’m asking. It just seems like the kind of place where someone should stay."
   },
   {
    "t": "narrate",
@@ -121,7 +203,7 @@
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Yes. We’ll stay."
   },
   {

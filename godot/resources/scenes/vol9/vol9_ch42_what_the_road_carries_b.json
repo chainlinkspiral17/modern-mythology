@@ -137,8 +137,10 @@
    "text": "Then he looks at La Colectora, and he speaks, which he has never done, in a voice like a door in a very old house."
   },
   {
-   "t": "narrate",
-   "text": "“It’s nearly time,” he says."
+   "t": "say",
+   "char": "The Ice Boy",
+   "expr": "serious",
+   "text": "It’s nearly time."
   },
   {
    "t": "narrate",
@@ -175,8 +177,10 @@
    "text": "In the front row, behind the sliding door, the drop gathers at the edge of the wet seat, and falls, and gathers, keeping a time of its own."
   },
   {
-   "t": "narrate",
-   "text": "“Not yet,” says Don Ezequiel, to nobody. “Not yet. Four more days.”"
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "tired",
+   "text": "Not yet. Not yet. Four more days."
   },
   {
    "t": "narrate",

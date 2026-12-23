@@ -154,15 +154,19 @@
   },
   {
    "t": "narrate",
-   "text": "A man who stops and waits is a man with nothing to hide. A delivery boy on the avenue at eleven at night is the most ordinary thing in the city. The car slowed. A window came down."
+   "text": "A man who stops and waits is a man with nothing to hide. A delivery boy on the avenue at eleven at night is the most ordinary thing in the city. The car slowed. A window came down. Flat shirt two leaned out."
   },
   {
-   "t": "narrate",
-   "text": "Flat shirt two leaned out and said, “What’s in the bag?”"
+   "t": "say",
+   "char": "Flat Shirt Two",
+   "expr": "cold",
+   "text": "What’s in the bag?"
   },
   {
-   "t": "narrate",
-   "text": "“Arepas,” I said. “You want one? It’s for a customer, but he’s always late.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Arepas. You want one? It’s for a customer, but he’s always late."
   },
   {
    "t": "narrate",
@@ -170,19 +174,33 @@
   },
   {
    "t": "narrate",
-   "text": "Then my phone rang. The ringtone was the TropiArepa jingle, which I have never changed because it makes customers trust you. The flat shirt winced at it the way everyone does."
+   "text": "Then my phone rang. The ringtone was the TropiArepa jingle, which I have never changed because it makes customers trust you. The flat shirt winced at it the way everyone does. I answered it with my hands still up, one finger."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Yes, sir, five minutes, sir, sorry, sir, there’s traffic."
   },
   {
    "t": "narrate",
-   "text": "I answered it with my hands still up, one finger, and said, “Yes, sir, five minutes, sir, sorry, sir, there’s traffic,” and Timtam on the other end said, very quietly, “There’s a car outside the back door, man. Go to the front."
+   "text": "Timtam was on the other end."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "There’s a car outside the back door, man. Go to the front. Yaya’s on the counter."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "tired",
+   "text": "Five minutes."
   },
   {
    "t": "narrate",
-   "text": "Yaya’s on the counter.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Five minutes,” I said, and hung up, and looked at the flat shirt like a tired man looks at a man who is making him late."
+   "text": "I hung up, and looked at the flat shirt like a tired man looks at a man who is making him late."
   },
   {
    "t": "narrate",

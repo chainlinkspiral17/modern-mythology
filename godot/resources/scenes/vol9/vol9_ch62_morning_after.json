@@ -111,8 +111,10 @@
    "text": "One of them stopped at our door. A young woman, very thin, with a baby on her hip that was not the child she was going for."
   },
   {
-   "t": "narrate",
-   "text": "“Is it this way?” she said."
+   "t": "say",
+   "char": "The Young Woman",
+   "expr": "worried",
+   "text": "Is it this way?"
   },
   {
    "t": "narrate",
@@ -185,24 +187,50 @@
    "text": "You were there?"
   },
   {
-   "t": "narrate",
-   "text": "“All night.” The left one flexed his hands. There was paint on them, white, from somewhere. “Somebody had to hold the doors. Doors in a place like that, they change their minds."
+   "t": "say",
+   "char": "The Left One",
+   "expr": "tired",
+   "text": "All night."
   },
   {
    "t": "narrate",
-   "text": "You open them and you turn your back and they’ve shut themselves again and you never know who did it.” He looked at his brother. “So we held them. One each. From two until the sky.”"
+   "text": "The left one flexed his hands. There was paint on them, white, from somewhere."
+  },
+  {
+   "t": "say",
+   "char": "The Left One",
+   "expr": "serious",
+   "text": "Somebody had to hold the doors. Doors in a place like that, they change their minds. You open them and you turn your back and they’ve shut themselves again and you never know who did it."
   },
   {
    "t": "narrate",
-   "text": "“Did the little ones get home?” said the right one, which was the first time anyone in Por Puesto had ever heard him speak, and his voice was high and soft, like a boy’s."
+   "text": "He looked at his brother."
+  },
+  {
+   "t": "say",
+   "char": "The Left One",
+   "expr": "tired",
+   "text": "So we held them. One each. From two until the sky."
+  },
+  {
+   "t": "say",
+   "char": "The Right One",
+   "expr": "worried",
+   "text": "Did the little ones get home?"
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first time anyone in Por Puesto had ever heard him speak, and his voice was high and soft, like a boy’s."
   },
   {
    "t": "narrate",
    "text": "La Colectora looked at him for a long moment in the mirror."
   },
   {
-   "t": "narrate",
-   "text": "“The twins are on the ramp,” she said. “With Doña Ofelia. Asleep.”"
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "warm",
+   "text": "The twins are on the ramp. With Doña Ofelia. Asleep."
   },
   {
    "t": "narrate",

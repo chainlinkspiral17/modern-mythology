@@ -59,20 +59,36 @@
    "text": "close enough to the trunk that the low branches brushed her hair, and the tires had worn a ring into the dirt that you could see from the street, a perfect brown circle three inches deep, like the tree was standing in the middle of a record."
   },
   {
-   "t": "narrate",
-   "text": "“How many,” Esther said, coming past the step."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "How many."
   },
   {
    "t": "narrate",
-   "text": "“Two hundred and six.”"
+   "text": "She came past the step."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Two hundred and six."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Liar."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Two hundred and seven."
   },
   {
    "t": "narrate",
-   "text": "“Liar.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Two hundred and seven,” said Delia, because she’d gone round again."
+   "text": "She’d gone round again."
   },
   {
    "t": "narrate",
@@ -99,8 +115,14 @@
    "text": "From the overpass on the feeder road you could look out over the whole flat neighborhood, roofs and roofs and roofs to the edge of the world, and it was the only green thing you could see."
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Why do you do it?"
+  },
+  {
    "t": "narrate",
-   "text": "“Why do you do it?” Delia had asked her, at the beginning of the summer."
+   "text": "That was at the beginning of the summer."
   },
   {
    "t": "narrate",
@@ -121,20 +143,32 @@
    "text": "I’m practicing."
   },
   {
-   "t": "narrate",
-   "text": "“For what?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "For what?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "For going somewhere."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You’re going in a circle."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You have to start somewhere."
   },
   {
    "t": "narrate",
-   "text": "“For going somewhere.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You’re going in a circle.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You have to start somewhere,” said Esther, and pushed off again."
+   "text": "She pushed off again."
   },
   {
    "t": "narrate",
@@ -153,28 +187,48 @@
    "text": "She was doing it again. She rode the circle with it open in the basket in front of her, held flat with one hand, steering with the other, and said the sentences out loud to the tree."
   },
   {
-   "t": "narrate",
-   "text": "“Je m’appelle Esther. J’ai douze ans. J’habite à Houston. Il fait très chaud.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Je m’appelle Esther. J’ai douze ans. J’habite à Houston. Il fait très chaud."
   },
   {
    "t": "narrate",
    "text": "Delia didn’t know what it meant. She learned it anyway, from the step, the way you learn the words to a song you hate from hearing it through a wall. By July she could have said the whole first chapter. She never did. She’d have died first."
   },
   {
-   "t": "narrate",
-   "text": "“Où est la gare?” said Esther, going round. “Où est la gare. Où est la gare.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Où est la gare?"
   },
   {
    "t": "narrate",
-   "text": "“What’s that one?”"
+   "text": "She was going round."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s the train station.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Où est la gare. Où est la gare."
   },
   {
-   "t": "narrate",
-   "text": "“There’s no train station.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What’s that one?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Where’s the train station."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "There’s no train station."
   },
   {
    "t": "narrate",
@@ -225,16 +279,32 @@
    "text": "He stood in the carport and took off his cap and looked at Esther going round the tree."
   },
   {
-   "t": "narrate",
-   "text": "“How many, Dee?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "How many, Dee?"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Four hundred and twelve."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "tired",
+   "text": "Lord."
   },
   {
    "t": "narrate",
-   "text": "“Four hundred and twelve.”"
+   "text": "He wiped his face with the cap."
   },
   {
-   "t": "narrate",
-   "text": "“Lord.” He wiped his face with the cap. “Es. Baby. Come in. You’re going to get heatstroke.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "worried",
+   "text": "Es. Baby. Come in. You’re going to get heatstroke."
   },
   {
    "t": "say",
@@ -243,12 +313,16 @@
    "text": "Six more."
   },
   {
-   "t": "narrate",
-   "text": "“Why six?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Why six?"
   },
   {
-   "t": "narrate",
-   "text": "“Because then it’s four hundred and eighteen and that’s a good number.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Because then it’s four hundred and eighteen and that’s a good number."
   },
   {
    "t": "narrate",
@@ -267,16 +341,20 @@
    "text": "Delia watched her."
   },
   {
-   "t": "narrate",
-   "text": "“Where are you going to go?” she said. “Really.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "serious",
+   "text": "Where are you going to go? Really."
   },
   {
    "t": "narrate",
    "text": "Esther didn’t lift her head."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know yet,” she said. “Somewhere with more than one tree.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "I don’t know yet. Somewhere with more than one tree."
   },
   {
    "t": "narrate",
@@ -303,8 +381,14 @@
    "text": "and married a man from Opelousas, and somewhere back in there, their mother said, rolling her eyes, there was a Czech man nobody would talk about."
   },
   {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Your daddy’s from Laredo, and I’m from all over, and y’all are from here. That’s all anybody needs to know."
+  },
+  {
    "t": "narrate",
-   "text": "“Your daddy’s from Laredo,” she’d say, “and I’m from all over, and y’all are from here. That’s all anybody needs to know.” Here meant Houston. Here meant Larkspur Drive. Delia used to think it meant the whole world."
+   "text": "Here meant Houston. Here meant Larkspur Drive. Delia used to think it meant the whole world."
   },
   {
    "t": "narrate",
@@ -319,8 +403,20 @@
    "text": "and gold edges on the pages, and a strap across the front that buckled into a little brass lock, and a key the size of Delia’s smallest fingernail on a red thread."
   },
   {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "warm",
+   "text": "For your secrets."
+  },
+  {
    "t": "narrate",
-   "text": "“For your secrets,” their mother had said, at the table, after the cake. “Every girl ought to have somewhere to put them.”"
+   "text": "It was at the table, after the cake."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "warm",
+   "text": "Every girl ought to have somewhere to put them."
   },
   {
    "t": "narrate",
@@ -375,48 +471,80 @@
    "text": "Esther saw them first. She stood at the counter with her butterscotch and looked up at the row of them."
   },
   {
-   "t": "narrate",
-   "text": "“Who’s that?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Who’s that?"
   },
   {
    "t": "narrate",
    "text": "Doña Chela didn’t turn around to look. She knew what Esther meant."
   },
   {
-   "t": "narrate",
-   "text": "“La niña que viene,” she said."
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "neutral",
+   "text": "La niña que viene."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Who?"
+  },
+  {
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "neutral",
+   "text": "The girl who’s coming."
   },
   {
    "t": "narrate",
-   "text": "“Who?”"
+   "text": "Doña Chela unwrapped her own butterscotch, slowly, with her twisted fingers."
+  },
+  {
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "neutral",
+   "text": "Everybody wants one this summer. I can’t keep them. The ladies come in, the men too, they say Chela, give me one for the girl. I don’t know who started it. Nobody knows."
   },
   {
    "t": "narrate",
-   "text": "“The girl who’s coming.” Doña Chela unwrapped her own butterscotch, slowly, with her twisted fingers. “Everybody wants one this summer. I can’t keep them. The ladies come in, the men too, they say Chela, give me one for the girl."
+   "text": "She put the candy in her mouth."
   },
   {
-   "t": "narrate",
-   "text": "I don’t know who started it. Nobody knows.” She put the candy in her mouth. “That’s how it is with the good ones.”"
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "neutral",
+   "text": "That’s how it is with the good ones."
   },
   {
-   "t": "narrate",
-   "text": "“Coming from where?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Coming from where?"
   },
   {
-   "t": "narrate",
-   "text": "“From wherever they come from, mija.”"
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "neutral",
+   "text": "From wherever they come from, mija."
   },
   {
-   "t": "narrate",
-   "text": "“Why doesn’t she have a face?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Why doesn’t she have a face?"
   },
   {
    "t": "narrate",
    "text": "Doña Chela looked at Esther for a long time. She looked at her the way the old women at church sometimes looked at her, Delia had noticed, a long look, as if they were checking her against something."
   },
   {
-   "t": "narrate",
-   "text": "“Because nobody knows it yet,” she said. “When she comes, she’ll bring it.”"
+   "t": "say",
+   "char": "Doña Chela",
+   "expr": "serious",
+   "text": "Because nobody knows it yet. When she comes, she’ll bring it."
   },
   {
    "t": "narrate",
@@ -436,7 +564,13 @@
   },
   {
    "t": "narrate",
-   "text": "She was in the bathtub at nine at night with the water as cold as she could make it, which in July wasn’t very cold, when she heard Esther’s door bang open and Esther’s voice, high and strange, a voice she’d never heard her sister use, say, “Where is it?”"
+   "text": "She was in the bathtub at nine at night with the water as cold as she could make it, which in July wasn’t very cold, when she heard Esther’s door bang open and Esther’s voice, high and strange, a voice she’d never heard her sister use."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "worried",
+   "text": "Where is it?"
   },
   {
    "t": "narrate",
@@ -457,7 +591,7 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Where is it."
   },
   {
@@ -465,33 +599,47 @@
    "text": "She wasn’t asking anyone. She was saying it to the floor."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s what?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Where’s what?"
   },
   {
    "t": "narrate",
    "text": "Esther looked up. Her face was blotched and wet and furious."
   },
   {
-   "t": "narrate",
-   "text": "“You took it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Took what?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“The key. You took the key. It was on my neck. It’s always on my neck. I took it off to take a shower and I put it on the sink and I came back and it was gone.” She stood up. She was shaking all over."
-  },
-  {
-   "t": "narrate",
-   "text": "“You were the only one in here. You were the only one. You took it.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "You took it."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "surprised",
+   "text": "Took what?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "The key. You took the key. It was on my neck. It’s always on my neck. I took it off to take a shower and I put it on the sink and I came back and it was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood up. She was shaking all over."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "You were the only one in here. You were the only one. You took it."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "worried",
    "text": "I didn’t. Es. I didn’t. I was in the bathtub. I didn’t even—"
   },
   {
@@ -524,22 +672,26 @@
   },
   {
    "t": "say",
-   "char": "Their Father",
-   "expr": "neutral",
+   "char": "Ray",
+   "expr": "serious",
    "text": "Give it back to her, Dee."
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t have it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Delia Marie.”"
   },
   {
    "t": "say",
    "char": "Delia",
    "expr": "neutral",
+   "text": "I don’t have it."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "serious",
+   "text": "Delia Marie."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "hurt",
    "text": "I don’t have it. I didn’t take it. I was in the bathtub. You can look. You can look everywhere."
   },
   {
@@ -589,66 +741,6 @@
   {
    "t": "narrate",
    "text": "Once, on a trip to their grandmother’s in Lafayette, she’d lain awake all night in a room so quiet she could hear her own blood and thought she was dying."
-  },
-  {
-   "t": "narrate",
-   "text": "She looked up at the house."
-  },
-  {
-   "t": "narrate",
-   "text": "Esther’s window was lit. The blind was up. And Esther was in it, standing at the glass in her nightgown, with the diary held against her chest in both arms, locked, looking out. Not at the tree. Not at Delia. Past them."
-  },
-  {
-   "t": "narrate",
-   "text": "Out over the roofs, toward the freeway, toward the overpass and the trucks and the long pale sweeps of light and whatever was on the other side of them."
-  },
-  {
-   "t": "narrate",
-   "text": "She stood there a long time. Delia watched her. She didn’t move. If Esther saw her down there in the dark in the dirt under the tree, she didn’t show it."
-  },
-  {
-   "t": "narrate",
-   "text": "Delia thought: [i]I didn’t take it.[/i] She thought it so hard it was almost out loud. [i]I didn’t take it. I wouldn’t. I wouldn’t ever. Whatever’s in there, I’d never.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "And then she thought, for the first time, the thing she would go on thinking for the rest of her life, in different words, at different ages, in kitchens and hospital hallways and on the porch in the heat."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t have the words for it yet at eleven. What she had was a feeling, very clear, sitting in the groove her sister had made going round and round the only tree on the street. It was the feeling that Esther was already gone."
-  },
-  {
-   "t": "narrate",
-   "text": "That she had been leaving the whole time."
-  },
-  {
-   "t": "narrate",
-   "text": "That every circle around the tree had been one more lap of a track that was going somewhere Delia couldn’t see, and Delia was sitting in the middle of it, in the dirt, and was always going to be."
-  },
-  {
-   "t": "narrate",
-   "text": "She took the bike out at dawn."
-  },
-  {
-   "t": "narrate",
-   "text": "She’d never ridden it. It was Esther’s. Nobody had ever said so but nobody had to."
-  },
-  {
-   "t": "narrate",
-   "text": "Delia had her own bike, a purple one with a white basket and streamers that she’d grown out of two summers ago and that sat in the carport with flat tires. She went past it."
-  },
-  {
-   "t": "narrate",
-   "text": "She took the maroon ten-speed off its kickstand from where Esther had leaned it against the tree, and walked it to the edge of the ring, and got on."
-  },
-  {
-   "t": "narrate",
-   "text": "It was much too big for her. Her feet barely reached the pedals at the bottom of the stroke. She wobbled. She put one foot down in the groove."
-  },
-  {
-   "t": "narrate",
-   "text": "She pushed off again and wobbled again and nearly went into the trunk and got her balance at the last second, and then she was riding. Badly. In the ring. Around the tree."
   },
   {
    "t": "jump",

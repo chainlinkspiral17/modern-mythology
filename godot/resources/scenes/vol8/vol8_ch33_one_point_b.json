@@ -35,16 +35,30 @@
    "text": "The girl looked down at the Dreamer, on the floor."
   },
   {
-   "t": "narrate",
-   "text": "“You can have your spot back,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "You can have your spot back."
   },
   {
    "t": "narrate",
    "text": "The Dreamer didn’t move."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "I don’t need it. I’m too big to sit on the floor."
+  },
+  {
    "t": "narrate",
-   "text": "“I don’t need it,” the girl said. “I’m too big to sit on the floor.” She looked at the empty stool. “He’ll come back tomorrow. Probably. He always does. Somebody should be here.”"
+   "text": "She looked at the empty stool."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "He’ll come back tomorrow. Probably. He always does. Somebody should be here."
   },
   {
    "t": "say",
@@ -53,13 +67,15 @@
    "text": "He’ll try to beat it."
   },
   {
-   "t": "narrate",
-   "text": "“He can’t. There isn’t any higher.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He can’t. There isn’t any higher."
   },
   {
    "t": "say",
    "char": "The Dreamer",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I know. He’ll try anyway."
   },
   {
@@ -67,8 +83,10 @@
    "text": "The girl thought about it, with her head on one side."
   },
   {
-   "t": "narrate",
-   "text": "“Good,” she said. “That’s good. Then he’ll have something to do.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "Good. That’s good. Then he’ll have something to do."
   },
   {
    "t": "narrate",
@@ -99,12 +117,20 @@
    "text": "The Turned said nothing. The Turned had begun to say [i]good game[/i] to one another, in passing, in the aisles, and to mean by it something nobody could quite explain."
   },
   {
-   "t": "narrate",
-   "text": "The Analyst, asked at the lectern, said: “Observation: she stopped at one point. She could have gone on. She had all her lives. She saw where the numbers went after that.” And then, after a long time: “I don’t know why."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Observation: she stopped at one point. She could have gone on. She had all her lives. She saw where the numbers went after that."
   },
   {
    "t": "narrate",
-   "text": "I think it was a kindness. I think she left him somewhere to stand.”"
+   "text": "And then, after a long time, it went on."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "softening",
+   "text": "I don’t know why. I think it was a kindness. I think she left him somewhere to stand."
   },
   {
    "t": "narrate",

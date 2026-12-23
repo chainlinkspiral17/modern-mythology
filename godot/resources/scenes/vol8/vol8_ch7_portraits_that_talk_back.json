@@ -78,7 +78,13 @@
   },
   {
    "t": "narrate",
-   "text": "On the fourth morning he stepped back and looked at me for a long time and said, “Okay. That’s you.”"
+   "text": "On the fourth morning he stepped back and looked at me for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Faust",
+   "expr": "neutral",
+   "text": "Okay. That’s you."
   },
   {
    "t": "narrate",
@@ -350,15 +356,33 @@
   },
   {
    "t": "narrate",
-   "text": "and she said nothing, and later that night after close she came over to the booth and sat down in it, the booth nobody sits in, and looked up at me and said, “He was, actually.”"
+   "text": "and she said nothing, and later that night after close she came over to the booth and sat down in it, the booth nobody sits in, and looked up at me."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "He was, actually."
   },
   {
    "t": "narrate",
    "text": "[i]He was what?[/i]"
   },
   {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Afraid of the dark."
+  },
+  {
    "t": "narrate",
-   "text": "“Afraid of the dark.” She was quiet. “He told me. He said it was the thing he was most afraid of about out there. That when it happens, for real, it’ll be dark, and he won’t have finished his coffee.”"
+   "text": "She was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "sad",
+   "text": "He told me. He said it was the thing he was most afraid of about out there. That when it happens, for real, it’ll be dark, and he won’t have finished his coffee."
   },
   {
    "t": "narrate",
@@ -567,7 +591,7 @@
   {
    "t": "say",
    "char": "Pearl",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "In case he didn’t finish his."
   },
   {

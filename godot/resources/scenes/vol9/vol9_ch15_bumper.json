@@ -105,12 +105,20 @@
    "text": "Then she took his hand and turned it over and pressed something into the palm and closed his fingers on it, and when he opened them it was a coin, an old one, the kind with a hole in the middle that the city had stopped making when he was small."
   },
   {
-   "t": "narrate",
-   "text": "“For the fare home,” she said. “In case she breaks down.”"
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "For the fare home. In case she breaks down."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Father",
+   "expr": "hurt",
+   "text": "She won’t break down."
   },
   {
    "t": "narrate",
-   "text": "“She won’t break down,” said his father, offended on the bus’s behalf."
+   "text": "He was offended on the bus’s behalf."
   },
   {
    "t": "narrate",
@@ -186,7 +194,13 @@
   },
   {
    "t": "narrate",
-   "text": "They were six blocks from the market when Yaya said, “There’s a kid on the bumper.”"
+   "text": "They were six blocks from the market."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "surprised",
+   "text": "There’s a kid on the bumper."
   },
   {
    "t": "narrate",
@@ -213,7 +227,7 @@
   {
    "t": "say",
    "char": "Timtam",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "No. God, no. Look at him."
   },
   {
@@ -253,38 +267,54 @@
    "text": "Timtam got out. He crouched down so his face was level with the boy’s."
   },
   {
-   "t": "narrate",
-   "text": "“That was illegal,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "That was illegal."
   },
   {
    "t": "say",
-   "char": "The Boy",
+   "char": "Torso",
    "expr": "neutral",
    "text": "So’s your mural."
   },
   {
    "t": "narrate",
-   "text": "Timtam laughed. He couldn’t help it. “You saw the pineapple?”"
+   "text": "Timtam laughed. He couldn’t help it."
   },
   {
-   "t": "narrate",
-   "text": "“Everybody saw the pineapple. They’re going to paint it over.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "You saw the pineapple?"
   },
   {
-   "t": "narrate",
-   "text": "“They always paint it over.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Everybody saw the pineapple. They’re going to paint it over."
   },
   {
-   "t": "narrate",
-   "text": "“Then why do you do it?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "They always paint it over."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "thinking",
+   "text": "Then why do you do it?"
   },
   {
    "t": "narrate",
    "text": "Timtam thought about it. He thought about it more seriously than he had ever thought about it, here, on the curb, with the band waiting and the engine ticking and the first customers starting to queue at TropiArepa behind him."
   },
   {
-   "t": "narrate",
-   "text": "“So they have to,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "So they have to."
   },
   {
    "t": "narrate",
@@ -312,8 +342,8 @@
   },
   {
    "t": "say",
-   "char": "The Boy",
-   "expr": "neutral",
+   "char": "Torso",
+   "expr": "serious",
    "text": "Do you know where it is?"
   },
   {
@@ -325,8 +355,10 @@
    "text": "at three in the morning at a bar in Los Caños, he had met an old man who said he had skated it the night before it opened and never been able to find it again."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said honestly. “But I’m going to eleven towns. I’ll ask.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "No. But I’m going to eleven towns. I’ll ask."
   },
   {
    "t": "narrate",
@@ -334,7 +366,13 @@
   },
   {
    "t": "narrate",
-   "text": "Timtam got back on the bus. Yaya pulled out. Lázaro, who had been asleep the whole time, sat up and said, “Did I miss something?”"
+   "text": "Timtam got back on the bus. Yaya pulled out. Lázaro, who had been asleep the whole time, sat up."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "tired",
+   "text": "Did I miss something?"
   },
   {
    "t": "say",
@@ -343,12 +381,20 @@
    "text": "A passenger."
   },
   {
-   "t": "narrate",
-   "text": "“We don’t take passengers. It’s on the ceiling.”"
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "We don’t take passengers. It’s on the ceiling."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "He didn’t take a seat."
   },
   {
    "t": "narrate",
-   "text": "“He didn’t take a seat,” said Yaya, and put her bare foot down."
+   "text": "She put her bare foot down."
   },
   {
    "t": "narrate",

@@ -1,0 +1,168 @@
+{
+ "id": "vol8_ch38_goodbyes_c",
+ "vol": 8,
+ "chapter": 38,
+ "type": "chapter",
+ "title": "Goodbyes",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "happy",
+   "text": "They look happy, mija. I don’t know who they are. I thought you’d want to know. They look happy."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood behind the chair with her hand on it. She didn’t say anything for a long time. Ruthie looked at the floor."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "Thank you. Thank you for watching them."
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "warm",
+   "text": "Somebody has to. Light me a candle on your way out. There’s one in the drawer. The girl with no face. I’m the last one who makes them, and I can’t make them anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "She left from the front step, the way she’d left at fourteen."
+  },
+  {
+   "t": "narrate",
+   "text": "The sun was going down behind the freeway and the heat was coming up off the street the way it did at that hour, in waves,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the cicadas were going in the live oak loud enough to hurt, and the Astros had lost, and her father was standing in the door behind Ruthie holding the frame with his good hand."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "You going back to Portland?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "For a while. Then one more place. Then I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "warm",
+   "text": "You can stay here. There’s room. There’s the seventh place."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria smiled. Ruthie saw it, from the side, and looked away fast, because she’d been told, and because it wasn’t hers to look at. But she’d seen it. Crooked, like the nose. Exactly like her great-grandmother had always said. Exactly her mother’s."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "That’s not for me. That’s for somebody who’s not done."
+  },
+  {
+   "t": "narrate",
+   "text": "She went down the steps and up Larkspur toward the feeder road in the yellow coat, in the heat, under the streetlights just coming on. She didn’t look back."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the block, under the last light, she stopped and put her hand out flat to the side, in the air, as if there were a wall there. Felt along it. Found what she was feeling for. And went through it, and was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie stood on the step for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, in the house, she heard her father going down the hall to the back room, slowly, his bad foot dragging a little on the linoleum the way it did at the end of the day. She heard him go in."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the unit running, the way it had run her whole life, the old sound, the sound he couldn’t sleep without."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she heard it stop."
+  },
+  {
+   "t": "narrate",
+   "text": "She went in. She went down the hall and stood in the doorway of the back room. Her father was standing by the window with his good hand on the switch, on the brown masking tape, DO NOT, and the unit was off, and the room was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the ocean. Ruthie listened for it. She’d heard the story; everybody had. Her father, at eighteen, in this room, switching it off for a ten-year-old girl and hearing the sea. She stood in the door and listened as hard as she had ever listened to anything."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing. The cicadas in the live oak. The freeway at the end of the street. A dog two yards over. A kid on a bike. The tick of the old unit cooling. Houston, on a Sunday night in August, ninety-four degrees at dusk, going on the way it went on."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "surprised",
+   "text": "It’s just quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "He sounded surprised."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "warm",
+   "text": "Yeah, Dad."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "thinking",
+   "text": "Huh."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood there a while longer with his hand on the switch."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "softening",
+   "text": "It’s just Houston."
+  },
+  {
+   "t": "narrate",
+   "text": "He left it off. He slept that night, and every night after, without it."
+  },
+  {
+   "t": "narrate",
+   "text": "And on Sunday, when Ruthie set the table, she set seven places, the way she always had, and lined the forks up with the bottoms of the plates, and stood back and looked at the seventh one a long time, and left it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch39_last_visit"
+  }
+ ]
+}

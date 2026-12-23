@@ -1,0 +1,398 @@
+{
+ "Because he’s dead.|Why doesn’t he eat?": [
+  [
+   "say",
+   "Ilse",
+   "Why doesn’t he eat?",
+   "thinking"
+  ]
+ ],
+ "Because he’s dead.|Why doesn’t he stay in the ground?": [
+  [
+   "say",
+   "Ilse",
+   "Why doesn’t he stay in the ground?",
+   "thinking"
+  ]
+ ],
+ "Crane looked down at the girl. She looke|She can’t come, Marta said. Whatever you want. She can’t.": [
+  [
+   "say",
+   "Marta",
+   "She can’t come. Whatever you want. She can’t.",
+   "cold"
+  ]
+ ],
+ "Get off me, Marta said.|Mrs. Cerny took her fingers away. It’s her, she said, and we": [
+  [
+   "narrate",
+   "Mrs. Cerny took her fingers away."
+  ],
+  [
+   "say",
+   "Mrs. Cerny",
+   "It’s her.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She went back across the row."
+  ]
+ ],
+ "He had more color by then. His hands wer|I have to go, Ilse said to him. She found the way in. She’s ": [
+  [
+   "say",
+   "Ilse",
+   "I have to go. She found the way in. She’s coming in by herself now, on her own. She doesn’t need to dream me anymore.",
+   "serious"
+  ]
+ ],
+ "He looked at her.|No, she said again, louder. You fell off a ladder. You were ": [
+  [
+   "say",
+   "Marta",
+   "No. You fell off a ladder. You were stupid and you fell off a ladder, I told you not to go up there in the wet and you went, and you fell off, and you’re dead, and I’m not doing it. I’m not putting out a plate for a dead man. Go back. Go back to the ground. Go back to the shift. Get out of my kitchen.",
+   "angry"
+  ]
+ ],
+ "I don’t know.|Who made the ground?": [
+  [
+   "say",
+   "Ilse",
+   "Who made the ground?",
+   "thinking"
+  ]
+ ],
+ "I don’t know.|Who made the river? Who made the whistle? Why do the men sta": [
+  [
+   "say",
+   "Ilse",
+   "Who made the river? Who made the whistle? Why do the men stand at the gate? Why don’t they go in? Why does Papa go in? Why does the lady with the lamp go round the side instead? Why are there birds on the chimneys? Who counts them? Why does he count them? What happens if he stops?",
+   "thinking"
+  ]
+ ],
+ "I don’t want anything, Crane said. His v|Of course she has a face. Everyone has a face.": [
+  [
+   "say",
+   "Marta",
+   "Of course she has a face. Everyone has a face.",
+   "neutral"
+  ]
+ ],
+ "Ilse turned and looked at her mother ove|I don’t know, Ilse said.": [
+  [
+   "say",
+   "Ilse",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "Marta crept closer through the dark. She|...and she’s got a bicycle, Ilse was saying, and she rides i": [
+  [
+   "say",
+   "Ilse",
+   "...and she’s got a bicycle, and she rides it round and round under the tree. There’s only one tree. It’s very flat and it’s very hot. Hotter than anything. And there’s a lady, and the lady rides it too, sometimes, with her hair up. And there’s a fan.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "Ilse swung her feet."
+  ],
+  [
+   "say",
+   "Ilse",
+   "And she’s asleep a lot. The girl. She’s asleep a lot and when she’s asleep I’m here. That’s how it works. I think that’s how it works.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She looked up at the gray man’s smooth face."
+  ],
+  [
+   "say",
+   "Ilse",
+   "Is that how it works?",
+   "thinking"
+  ]
+ ],
+ "Marta reached the gate. She pushed throu|Ilse, Marta said. It came out at last. Ilse!": [
+  [
+   "say",
+   "Marta",
+   "Ilse.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "It came out at last."
+  ],
+  [
+   "say",
+   "Marta",
+   "Ilse!",
+   "worried"
+  ]
+ ],
+ "Maybe.|Somebody made it. It doesn’t just come out of the ground.": [
+  [
+   "say",
+   "Ilse",
+   "Somebody made it. It doesn’t just come out of the ground.",
+   "serious"
+  ]
+ ],
+ "Of course she has a face. Everyone has a|No, said Crane. Not everyone. Not here.": [
+  [
+   "say",
+   "Crane",
+   "No. Not everyone. Not here.",
+   "serious"
+  ]
+ ],
+ "She asked the man on the steps, once. In|Where did she go?": [
+  [
+   "say",
+   "Marta",
+   "Where did she go?",
+   "cold"
+  ]
+ ],
+ "She banged it on the table in front of h|There, she said. There. Happy?": [
+  [
+   "say",
+   "Marta",
+   "There. There. Happy?",
+   "angry"
+  ]
+ ],
+ "She can’t come, Marta said. Whatever you|I don’t want anything, Crane said. His voice was a whisper. ": [
+  [
+   "say",
+   "Crane",
+   "I don’t want anything.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "His voice was a whisper."
+  ],
+  [
+   "say",
+   "Crane",
+   "I’ve waited sixty-two years. I wanted to look at her.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "His long face was wet."
+  ],
+  [
+   "say",
+   "Crane",
+   "She has a face. Look. She has her own face.",
+   "softening"
+  ]
+ ],
+ "She didn’t. She let Ilse go to the floor|She’s getting bigger, Ilse said. This was in the sixty-sixth": [
+  [
+   "say",
+   "Ilse",
+   "She’s getting bigger.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "This was in the sixty-sixth year. She was six, and looked eleven."
+  ],
+  [
+   "say",
+   "Ilse",
+   "She doesn’t sleep as much. She stays up. She has a light by her bed now, a little one, shaped like a moon. And her mama sings to her but she says, I’m too big, Mama. I’m fine. You can go.",
+   "thinking"
+  ]
+ ],
+ "She looked at him. He was the color of t|No, Marta said.": [
+  [
+   "say",
+   "Marta",
+   "No.",
+   "cold"
+  ]
+ ],
+ "She said it every time. She would not ma|Somebody knows, Ilse said once. She was four, and looked sev": [
+  [
+   "say",
+   "Ilse",
+   "Somebody knows.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She was four, and looked seven."
+  ]
+ ],
+ "She sat on the edge of the bed one night|I haven’t, she said. With anybody. I haven’t.": [
+  [
+   "say",
+   "Marta",
+   "I haven’t. With anybody. I haven’t.",
+   "worried"
+  ]
+ ],
+ "She’s getting bigger, Ilse said. This wa|And then what happens to you? said Marta from the floor. She": [
+  [
+   "say",
+   "Marta",
+   "And then what happens to you?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "She hadn’t meant to speak."
+  ]
+ ],
+ "Somebody knows, Ilse said once. She was |Maybe.": [
+  [
+   "say",
+   "Marta",
+   "Maybe.",
+   "neutral"
+  ]
+ ],
+ "Somebody made it. It doesn’t just come o|Lots of things come out of the ground here, Marta said, and ": [
+  [
+   "say",
+   "Marta",
+   "Lots of things come out of the ground here.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "Ilse laughed, a big laugh, a laugh you could hear at the end of the row, and Marta laughed with her, and across the table Andras turned his head on his wrong neck and looked at the girl, and her eyes went gray, and then he did a thing he had never done in six years at that table."
+  ]
+ ],
+ "That was the thing that frightened Raven|Why does Papa sit there?": [
+  [
+   "say",
+   "Ilse",
+   "Why does Papa sit there?",
+   "thinking"
+  ]
+ ],
+ "The fold where the man’s mouth would be |It’s okay, Ilse said. It’s okay. I’ll be her. I’m her anyway": [
+  [
+   "say",
+   "Ilse",
+   "It’s okay. It’s okay. I’ll be her. I’m her anyway.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She reached out and put her small hand flat on his chest, over his slick dark coat, and held it there."
+  ],
+  [
+   "say",
+   "Ilse",
+   "You’ll see. She’ll come and see you. When she’s big.",
+   "warm"
+  ]
+ ],
+ "The girl had started going out. Marta co|Where were you?": [
+  [
+   "say",
+   "Marta",
+   "Where were you?",
+   "worried"
+  ]
+ ],
+ "The street knew. Of course it did. The w|Get off me, Marta said.": [
+  [
+   "say",
+   "Marta",
+   "Get off me.",
+   "angry"
+  ]
+ ],
+ "They were small. A child’s shoes, for a |Benedek’s brother made them, Crane said. The cobbler. In the": [
+  [
+   "say",
+   "Crane",
+   "Benedek’s brother made them. The cobbler. In the twenty-fifth year. The week the doors were hung. He made them for her. For the girl. So that when she came she’d have something. They’ve been on the altar under a cloth for thirty-seven years.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He was still holding them out."
+  ],
+  [
+   "say",
+   "Crane",
+   "She’ll need them. Soon. She’s growing.",
+   "warm"
+  ]
+ ],
+ "Visiting.|Who?": [
+  [
+   "say",
+   "Marta",
+   "Who?",
+   "worried"
+  ]
+ ],
+ "Where were you?|Visiting.": [
+  [
+   "say",
+   "Ilse",
+   "Visiting.",
+   "neutral"
+  ]
+ ],
+ "Who made the ground?|I don’t know.": [
+  [
+   "say",
+   "Marta",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "Who made the river? Who made the whistle|I don’t know, Marta said. I don’t know. I don’t know.": [
+  [
+   "say",
+   "Marta",
+   "I don’t know. I don’t know. I don’t know.",
+   "tired"
+  ]
+ ],
+ "Who?|A friend.": [
+  [
+   "say",
+   "Ilse",
+   "A friend.",
+   "neutral"
+  ]
+ ],
+ "Why does Papa sit there?|Because he’s dead.": [
+  [
+   "say",
+   "Marta",
+   "Because he’s dead.",
+   "neutral"
+  ]
+ ],
+ "Why doesn’t he eat?|Because he’s dead.": [
+  [
+   "say",
+   "Marta",
+   "Because he’s dead.",
+   "neutral"
+  ]
+ ],
+ "Why doesn’t he stay in the ground?|I don’t know.": [
+  [
+   "say",
+   "Marta",
+   "I don’t know.",
+   "neutral"
+  ]
+ ]
+}

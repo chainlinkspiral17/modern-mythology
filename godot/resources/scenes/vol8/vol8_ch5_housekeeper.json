@@ -49,8 +49,10 @@
    "text": "and he said, in a Spanish better than Beatriz’s own, with an accent she had never heard, an accent from somewhere hot and loud and far away:"
   },
   {
-   "t": "narrate",
-   "text": "“Perdón, señora. Es que usted habla como alguien que conocí.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "Perdón, señora. Es que usted habla como alguien que conocí."
   },
   {
    "t": "narrate",
@@ -87,8 +89,20 @@
    "text": "And what happened to her?"
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I don’t know. I never found out. I think about it all the time."
+  },
+  {
    "t": "narrate",
-   "text": "“I don’t know,” he said. “I never found out. I think about it all the time.” He looked at his plate. “I think maybe that’s why you’re here.”"
+   "text": "He looked at his plate."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I think maybe that’s why you’re here."
   },
   {
    "t": "narrate",
@@ -147,28 +161,36 @@
    "text": "She asked him once, sitting on the seawall in March eating a piece of taffy from the coast store, what the inventory was for."
   },
   {
-   "t": "narrate",
-   "text": "“It’s how you get through,” he said. “In the games I used to play. You pick up everything. You don’t know why. And then you’re stuck, and you go through your pockets, and you try everything on everything. And something works.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "It’s how you get through. In the games I used to play. You pick up everything. You don’t know why. And then you’re stuck, and you go through your pockets, and you try everything on everything. And something works."
   },
   {
-   "t": "narrate",
-   "text": "“Is this a game?”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Is this a game?"
   },
   {
    "t": "narrate",
    "text": "He looked at her for a long time. He had taffy on his teeth."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” he said. “What do you think?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I don’t know. What do you think?"
   },
   {
    "t": "narrate",
    "text": "She thought about it. She was eight and she thought about it seriously, swinging her red boots against the wall."
   },
   {
-   "t": "narrate",
-   "text": "“I think if it was a game,” she said finally, “I’d be winning.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "thinking",
+   "text": "I think if it was a game, I’d be winning."
   },
   {
    "t": "narrate",
@@ -208,11 +230,23 @@
   },
   {
    "t": "narrate",
-   "text": "When she was done he was awake, sitting at the long desk with his face in his hands, and he looked up at her through his fingers and said, “How much do I owe you.”"
+   "text": "When she was done he was awake, sitting at the long desk with his face in his hands, and he looked up at her through his fingers."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "tired",
+   "text": "How much do I owe you."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "A dollar a day."
   },
   {
    "t": "narrate",
-   "text": "“A dollar a day,” she said, because it was the number her mother had told her to say."
+   "text": "It was the number her mother had told her to say."
   },
   {
    "t": "narrate",
@@ -295,40 +329,58 @@
    "text": "while he sat at the long desk with his screen lit blue and his face close to it, his hand moving on the desk in small movements like a hand on a tiller in a light chop."
   },
   {
-   "t": "narrate",
-   "text": "“You’re killing them,” she said."
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "serious",
+   "text": "You’re killing them."
   },
   {
    "t": "narrate",
    "text": "He turned around."
   },
   {
-   "t": "narrate",
-   "text": "“Not like Per,” she said. “Slower. Greta doesn’t paint anymore. Mr. Hennessey burned his books. Tomas Lund doesn’t sing at the chapel since you fixed the bell."
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "serious",
+   "text": "Not like Per. Slower. Greta doesn’t paint anymore. Mr. Hennessey burned his books. Tomas Lund doesn’t sing at the chapel since you fixed the bell."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "serious",
+   "text": "The harbormaster won’t tell anybody about the tide because you know more about it than he does. Everybody you’re good at something better than, they stop."
   },
   {
    "t": "narrate",
-   "text": "The harbormaster won’t tell anybody about the tide because you know more about it than he does. Everybody you’re good at something better than, they stop.” She looked at her tea. “You’re better than everybody at everything."
+   "text": "She looked at her tea."
   },
   {
-   "t": "narrate",
-   "text": "So everybody’s stopping.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "serious",
+   "text": "You’re better than everybody at everything. So everybody’s stopping."
   },
   {
    "t": "narrate",
    "text": "He didn’t say anything for a long time. Then he did something she would remember all her life, which was that he got up from the desk and came and sat down on the floor beside her with his back against the glass, and put his face on his knees."
   },
   {
-   "t": "narrate",
-   "text": "“What do I do,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "hurt",
+   "text": "What do I do."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know.”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "I don’t know."
   },
   {
-   "t": "narrate",
-   "text": "“You always know.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You always know."
   },
   {
    "t": "say",
@@ -361,8 +413,10 @@
    "text": "He stopped after that. He sat in the study with his face in his hands and Beatriz swept around him."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t even fail right,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I can’t even fail right."
   },
   {
    "t": "say",
@@ -389,28 +443,52 @@
    "text": "What does it sound like?"
   },
   {
-   "t": "narrate",
-   "text": "“Like I’m a creep.” He rubbed his face. “It’s—everybody I’ve ever asked has said no. Out there. Back home. I tell them what I want and they think I’m a lunatic, and they’re right, I guess."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Like I’m a creep."
   },
   {
    "t": "narrate",
-   "text": "So I thought I’d build somewhere she could grow up. A city. Hot. A city of freeways. Somewhere with nothing I’m good at. Not the sea, not the coast, not a town like this, a town I can fix. Somewhere broken."
+   "text": "He rubbed his face."
   },
   {
-   "t": "narrate",
-   "text": "Somewhere I’d be bad at. And she’d grow up there, the right way, on her own, and nobody would be better than her at anything because I wouldn’t be there. And when she was ready I’d go and meet her. And maybe she’d say yes.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "It’s—everybody I’ve ever asked has said no. Out there. Back home. I tell them what I want and they think I’m a lunatic, and they’re right, I guess. So I thought I’d build somewhere she could grow up. A city. Hot."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "A city of freeways. Somewhere with nothing I’m good at. Not the sea, not the coast, not a town like this, a town I can fix. Somewhere broken. Somewhere I’d be bad at."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "And she’d grow up there, the right way, on her own, and nobody would be better than her at anything because I wouldn’t be there. And when she was ready I’d go and meet her. And maybe she’d say yes."
   },
   {
    "t": "narrate",
    "text": "Beatriz thought about that for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“You could ask somebody here,” she said finally."
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "softening",
+   "text": "You could ask somebody here."
   },
   {
    "t": "narrate",
-   "text": "He turned back to the screen. “No,” he said gently. “I couldn’t.”"
+   "text": "He turned back to the screen."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "warm",
+   "text": "No. I couldn’t."
   },
   {
    "t": "narrate",
@@ -435,16 +513,22 @@
    "text": "He was quiet for a moment."
   },
   {
-   "t": "narrate",
-   "text": "“No,” he said. “I’m not going to make her like anybody. That’s the point. I’m going to make the city and let the city make her.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "No. I’m not going to make her like anybody. That’s the point. I’m going to make the city and let the city make her."
   },
   {
-   "t": "narrate",
-   "text": "“What if she doesn’t like you?”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "What if she doesn’t like you?"
   },
   {
-   "t": "narrate",
-   "text": "“Then she won’t,” he said. “Then at least it’ll be real.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Then she won’t. Then at least it’ll be real."
   },
   {
    "t": "narrate",
@@ -475,36 +559,54 @@
    "text": "Beatriz asked him who she was."
   },
   {
-   "t": "narrate",
-   "text": "“My daughter,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "My daughter."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "You don’t have a daughter."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "happy",
+   "text": "Not yet."
   },
   {
    "t": "narrate",
-   "text": "“You don’t have a daughter.”"
+   "text": "He smiled, and it was the happiest she ever saw him."
   },
   {
-   "t": "narrate",
-   "text": "“Not yet,” he said, and smiled, and it was the happiest she ever saw him."
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Is she the woman’s? The one in the hot city?"
   },
   {
-   "t": "narrate",
-   "text": "“Is she the woman’s? The one in the hot city?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I hope so."
   },
   {
-   "t": "narrate",
-   "text": "“I hope so.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Why can’t we see her face?”"
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Why can’t we see her face?"
   },
   {
    "t": "narrate",
    "text": "He looked up at the window for a long time, standing in the aisle of the empty chapel with the light coming through the girl and falling on the floor between them in two hundred and fifty-six colors."
   },
   {
-   "t": "narrate",
-   "text": "“Because I haven’t met her,” he said. “I don’t know what she looks like. I don’t get to know. She gets to decide.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Because I haven’t met her. I don’t know what she looks like. I don’t get to know. She gets to decide."
   },
   {
    "t": "narrate",
@@ -515,8 +617,10 @@
    "text": "He left in the eighteenth year. He told her the night before, in the study, the way he told her everything, at four in the morning, to the screen."
   },
   {
-   "t": "narrate",
-   "text": "“I need you to keep the house,” he said. “Don’t let anybody change anything. Don’t let them put in the last pane. Don’t let them move the desk.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "serious",
+   "text": "I need you to keep the house. Don’t let anybody change anything. Don’t let them put in the last pane. Don’t let them move the desk."
   },
   {
    "t": "say",
@@ -525,8 +629,20 @@
    "text": "What do I do?"
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "warm",
+   "text": "Keep house."
+  },
+  {
    "t": "narrate",
-   "text": "“Keep house,” he said, and smiled. “What you always do.”"
+   "text": "He smiled."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "warm",
+   "text": "What you always do."
   },
   {
    "t": "narrate",
@@ -595,50 +711,6 @@
   {
    "t": "narrate",
    "text": "[i]We’ve been good.[/i] Beatriz read some of them when she dusted the sills, because she dusted the chapel too now, nobody had asked her, and she put them back where she found them and said nothing."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t pray to the girl. She was the only person in Small Wood who had stood in that chapel and heard the man who made the window say that he didn’t know what the girl looked like."
-  },
-  {
-   "t": "narrate",
-   "text": "You couldn’t pray to somebody whose father hadn’t met her yet. It seemed to Beatriz like praying to a letter that hadn’t been written."
-  },
-  {
-   "t": "narrate",
-   "text": "The glass house stayed as he left it. She made sure of that. The desk where it was. The empty frame at the high corner of the long west wall. His cup on the desk, washed, upside down on a cloth."
-  },
-  {
-   "t": "narrate",
-   "text": "The screen, under the rag she had folded over it in the twenty-sixth year, which she never lifted."
-  },
-  {
-   "t": "narrate",
-   "text": "The rooms changed for her. She had expected that. He had always said the rooms became what you wanted them to be, and for the first twenty years she had wanted them to stay what he wanted, and they had."
-  },
-  {
-   "t": "narrate",
-   "text": "Then, somewhere in the forties, without her deciding anything, she noticed that the small room at the top of the stairs, the one that had been a closet, was not a closet anymore."
-  },
-  {
-   "t": "narrate",
-   "text": "It had a window, a round one, and a narrow bed, and a chair by the window, and a shelf with a cigar box on it, and in the cigar box there was a gull feather and a marble with a twist of green and a matchbook that wouldn’t strike."
-  },
-  {
-   "t": "narrate",
-   "text": "She hadn’t put them there. She hadn’t known she still had them. She stood in the doorway a long time."
-  },
-  {
-   "t": "narrate",
-   "text": "She slept in that room for the rest of her life."
-  },
-  {
-   "t": "narrate",
-   "text": "It was the only room in the glass house that had ever been hers, and the house had made it for her because she had wanted it without knowing, the way it did, and she was grateful, and she was angry, and she never told anybody either."
-  },
-  {
-   "t": "narrate",
-   "text": "In the twenty-sixth year, eight years after he left, the screen came on."
   },
   {
    "t": "jump",

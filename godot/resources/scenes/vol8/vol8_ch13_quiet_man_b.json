@@ -23,6 +23,96 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Who did this?"
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor stepped forward. He was proud. He didn’t know yet."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "angry",
+   "text": "Take it off."
+  },
+  {
+   "t": "say",
+   "char": "Tibor",
+   "expr": "surprised",
+   "text": "Sir?"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "angry",
+   "text": "Take it off. The face. Take it off."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice went up."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "angry",
+   "text": "You can’t. She doesn’t have one yet. You don’t know what she looks like. I don’t know what she looks like. Nobody knows. You can’t just put one on her. That’s somebody. That’s somebody’s face. Whose face is that?"
+  },
+  {
+   "t": "narrate",
+   "text": "Tibor was white."
+  },
+  {
+   "t": "say",
+   "char": "Tibor",
+   "expr": "worried",
+   "text": "Nobody’s. I made it up."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "angry",
+   "text": "You can’t make it up."
+  },
+  {
+   "t": "narrate",
+   "text": "And then he did a thing none of them would ever forget. He took the chisel out of Tibor’s hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He climbed onto the base of the niche in his thin coat and his white shoes and set the chisel against the girl’s forehead and struck it with the heel of his hand, and struck it again, and again,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stone came off in pieces and fell on the floor of the nave, and the face went, the round cheek and the small nose and the deep eyes and the mouth that was waiting for you to go first."
+  },
+  {
+   "t": "narrate",
+   "text": "He struck until there was an oval with nothing in it, rough, gouged, and his hand was bleeding from the chisel, and he was sobbing."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he got down. He gave Tibor back the chisel, handle first."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I’m sorry. I’m sorry. I’m sorry. It was beautiful. You’re so good. You’re so good, I didn’t know you’d be so good."
+  },
+  {
+   "t": "narrate",
+   "text": "He was holding his bleeding hand against his chest."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "She has to get to choose. She has to choose her own face. Do you understand? If I let you give her one, then she’s just. Then she’s just mine."
+  },
+  {
    "t": "narrate",
    "text": "He walked out of the church. He didn’t come back for two months."
   },
@@ -85,16 +175,24 @@
   {
    "t": "say",
    "char": "Tibor",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "I went south. I went south, Dad. I didn’t turn. I kept the river on my left the whole way. I went round the bend. I went round it."
   },
   {
-   "t": "narrate",
-   "text": "“What’s there?”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "worried",
+   "text": "What’s there?"
+  },
+  {
+   "t": "say",
+   "char": "Tibor",
+   "expr": "worried",
+   "text": "This."
   },
   {
    "t": "narrate",
-   "text": "“This,” Tibor said, and started to shake."
+   "text": "He started to shake."
   },
   {
    "t": "narrate",
@@ -125,22 +223,28 @@
    "text": "The quiet man listened without moving. When Gregor finished, he was quiet for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“There’s nothing past the bend,” he said. “I’m sorry. I didn’t build past the bend. I didn’t think anybody would want to go.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "There’s nothing past the bend. I’m sorry. I didn’t build past the bend. I didn’t think anybody would want to go."
   },
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "He’s good. You said it yourself. He’s so good. There’s nothing for him here. There’s a church, and then there’s nothing."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "I know."
   },
   {
-   "t": "narrate",
-   "text": "“Then take him.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "Then take him."
   },
   {
    "t": "narrate",
@@ -149,7 +253,7 @@
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Wherever you go. At night. After. You go somewhere. You come from somewhere. Take him. He’ll go where he’s led. He’ll carry things. He’s got good hands."
   },
   {
@@ -157,12 +261,20 @@
    "text": "He watched the quiet man’s face. He watched him want to say yes. He watched it so clearly that for a moment Gregor believed it, and his heart went up in his chest against the key."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t,” the quiet man said. “Gregor. I’m sorry. I can’t. He’s not. He can’t come with me. There isn’t a door. I’m not even really. When I go, I’m not walking anywhere. I’m just stopping.” He put his face in his bandaged hand."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I can’t. Gregor. I’m sorry. I can’t. He’s not. He can’t come with me. There isn’t a door. I’m not even really. When I go, I’m not walking anywhere. I’m just stopping."
   },
   {
    "t": "narrate",
-   "text": "“I can’t take anybody. I can’t take my dad. I can’t even take myself, half the time. I just sit in a car in a parking lot and wait to come back here.”"
+   "text": "He put his face in his bandaged hand."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I can’t take anybody. I can’t take my dad. I can’t even take myself, half the time. I just sit in a car in a parking lot and wait to come back here."
   },
   {
    "t": "narrate",
@@ -171,16 +283,24 @@
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Then build him something past the bend."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t do that either. Not anymore. I’m so tired, Gregor. I don’t have it. I can barely keep this going.” He looked up at the roof, the dark beams, the slate he’d sent down a line from nowhere. “This is all I’ve got left."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "I can’t do that either. Not anymore. I’m so tired, Gregor. I don’t have it. I can barely keep this going."
   },
   {
    "t": "narrate",
-   "text": "This is it. This is the last thing I’m building here.”"
+   "text": "He looked up at the roof, the dark beams, the slate he’d sent down a line from nowhere."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "This is all I’ve got left. This is it. This is the last thing I’m building here."
   },
   {
    "t": "narrate",
@@ -245,16 +365,20 @@
   {
    "t": "say",
    "char": "Tibor",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "He should’ve seen that."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“You think he’ll come back?”"
+   "t": "say",
+   "char": "Tibor",
+   "expr": "neutral",
+   "text": "You think he’ll come back?"
   },
   {
    "t": "narrate",
@@ -269,8 +393,10 @@
    "text": "The lamps on Tannery Street were burning so low you could have looked straight into them. And as they came up past the foot of the foundry hill, Gregor stopped, and stood, and Tibor stopped beside him."
   },
   {
-   "t": "narrate",
-   "text": "“Dad?”"
+   "t": "say",
+   "char": "Tibor",
+   "expr": "worried",
+   "text": "Dad?"
   },
   {
    "t": "narrate",
@@ -281,16 +407,22 @@
    "text": "He hadn’t known he would. He stood in the road and looked at it on its bootlace in his palm, the clover bow, the three teeth, and it was cold, and it had been cold against his chest for fifty-three years."
   },
   {
-   "t": "narrate",
-   "text": "“Go and get them,” he said to his son. “All of them. The gate men.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "Go and get them. All of them. The gate men."
   },
   {
-   "t": "narrate",
-   "text": "“Now?”"
+   "t": "say",
+   "char": "Tibor",
+   "expr": "surprised",
+   "text": "Now?"
   },
   {
-   "t": "narrate",
-   "text": "“Now.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "Now."
   },
   {
    "t": "narrate",
@@ -325,8 +457,20 @@
    "text": "They came up the hill in the dark and stopped where they always stopped, and they saw the gate open, and the chain on the road, and Gregor standing beside it with the key in his hand."
   },
   {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "There. It’s open. Go in. Go on. Go in, if you want. Or don’t. Go to the river. Go wherever you want."
+  },
+  {
    "t": "narrate",
-   "text": "“There,” Gregor said. “It’s open. Go in. Go on. Go in, if you want. Or don’t. Go to the river. Go wherever you want.” His voice did something he didn’t recognize. “Nobody’s going to tell us.”"
+   "text": "His voice did something he didn’t recognize."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "softening",
+   "text": "Nobody’s going to tell us."
   },
   {
    "t": "narrate",

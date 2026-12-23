@@ -53,8 +53,10 @@
    "text": "Per held the wheel and Nils stood in the stern with the boat hook, and neither of them said anything, and when they turned for home at last with the tide, Per said it, quietly, to the windshield, not to Nils."
   },
   {
-   "t": "narrate",
-   "text": "“I told you so.”"
+   "t": "say",
+   "char": "Per",
+   "expr": "sad",
+   "text": "I told you so."
   },
   {
    "t": "narrate",
@@ -65,8 +67,10 @@
    "text": "And Nils, standing in the stern with the boat hook still in his fist and the water going off him, said it back."
   },
   {
-   "t": "narrate",
-   "text": "“I told you so.”"
+   "t": "say",
+   "char": "Nils",
+   "expr": "sad",
+   "text": "I told you so."
   },
   {
    "t": "narrate",
@@ -89,16 +93,20 @@
    "text": "Then the boy came to town, and on the second or third day he walked down to the slip where they were mending, and stood and listened to them say it at each other twice, and then he said:"
   },
   {
-   "t": "narrate",
-   "text": "“Told him what?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Told him what?"
   },
   {
    "t": "narrate",
    "text": "They both looked up at him. He was holding a paper cup of Doll’s coffee and he had his collar turned up against the wind and he looked about twelve."
   },
   {
-   "t": "narrate",
-   "text": "“You keep saying you told each other,” he said. “What did you tell him?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You keep saying you told each other. What did you tell him?"
   },
   {
    "t": "narrate",
@@ -117,20 +125,34 @@
    "text": "Nils looked at the boy."
   },
   {
-   "t": "narrate",
-   "text": "“That it was too rough to go out,” Nils said. It came out of him like a stone out of a shoe. “He told me. The night Lars went. He told me it was too rough and I didn’t back him up. I didn’t say anything. I never say anything."
+   "t": "say",
+   "char": "Nils",
+   "expr": "hurt",
+   "text": "That it was too rough to go out."
   },
   {
    "t": "narrate",
-   "text": "And he’s been telling me ever since, and I’ve been telling him back, because if I didn’t, he’d have to know I knew.”"
+   "text": "It came out of him like a stone out of a shoe."
+  },
+  {
+   "t": "say",
+   "char": "Nils",
+   "expr": "hurt",
+   "text": "He told me. The night Lars went. He told me it was too rough and I didn’t back him up. I didn’t say anything. I never say anything. And he’s been telling me ever since, and I’ve been telling him back, because if I didn’t, he’d have to know I knew."
   },
   {
    "t": "narrate",
    "text": "The boy didn’t say anything for a while. He drank his coffee."
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "That’s the saddest thing I ever heard."
+  },
+  {
    "t": "narrate",
-   "text": "Then he said, “That’s the saddest thing I ever heard,” and his eyes were wet, and Nils thought, [i]who is this kid,[/i] and also, under that, [i]he means it,[/i] and that was the first time Nils Sorensen ever liked anybody he couldn’t understand."
+   "text": "His eyes were wet, and Nils thought, [i]who is this kid,[/i] and also, under that, [i]he means it,[/i] and that was the first time Nils Sorensen ever liked anybody he couldn’t understand."
   },
   {
    "t": "narrate",
@@ -172,31 +194,35 @@
   },
   {
    "t": "say",
-   "char": "The Boy",
+   "char": "Dickens",
    "expr": "neutral",
    "text": "Glass."
   },
   {
    "t": "narrate",
-   "text": "Per laughed. “We’re fishermen.”"
+   "text": "Per laughed."
+  },
+  {
+   "t": "say",
+   "char": "Per",
+   "expr": "happy",
+   "text": "We’re fishermen."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You built the boat shed."
   },
   {
    "t": "say",
    "char": "Per",
    "expr": "neutral",
-   "text": "You built the boat shed.",
-   "speaker_guess": "turn"
+   "text": "Our father built the boat shed. We held the boards."
   },
   {
    "t": "say",
-   "char": "The Boy",
-   "expr": "neutral",
-   "text": "Our father built the boat shed. We held the boards.",
-   "speaker_guess": "turn"
-  },
-  {
-   "t": "say",
-   "char": "The Boy",
+   "char": "Dickens",
    "expr": "neutral",
    "text": "That’s all I need. Somebody to hold the boards."
   },
@@ -215,7 +241,7 @@
   {
    "t": "say",
    "char": "Marit",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "What’s the catch."
   },
   {
@@ -228,23 +254,23 @@
    "t": "say",
    "char": "Marit",
    "expr": "neutral",
-   "text": "There’s always a catch.",
-   "speaker_guess": "turn"
+   "text": "There’s always a catch."
   },
   {
    "t": "say",
    "char": "Nils",
    "expr": "neutral",
-   "text": "I know.",
-   "speaker_guess": "turn"
+   "text": "I know."
   },
   {
    "t": "narrate",
    "text": "She looked at him across the table for a long time, the way she did when she was deciding whether he was lying to her, which he never was, because he never said enough to lie."
   },
   {
-   "t": "narrate",
-   "text": "“Do it,” she said. “And don’t let your brother do anything stupid.”"
+   "t": "say",
+   "char": "Marit",
+   "expr": "serious",
+   "text": "Do it. And don’t let your brother do anything stupid."
   },
   {
    "t": "narrate",
@@ -428,17 +454,31 @@
   },
   {
    "t": "say",
-   "char": "The Boy",
+   "char": "Dickens",
    "expr": "neutral",
    "text": "It does that. Sorry. I should’ve said. The room becomes what you want it to be."
   },
   {
-   "t": "narrate",
-   "text": "“What I want it to be?”"
+   "t": "say",
+   "char": "Nils",
+   "expr": "surprised",
+   "text": "What I want it to be?"
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Well. What I want it to be. Mostly."
   },
   {
    "t": "narrate",
-   "text": "“Well. What I want it to be. Mostly.” He came in and sat down on a crate of hinges. “What do you want it to be?”"
+   "text": "He came in and sat down on a crate of hinges."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "What do you want it to be?"
   },
   {
    "t": "narrate",
@@ -451,7 +491,7 @@
   {
    "t": "say",
    "char": "Nils",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Smaller."
   },
   {
@@ -467,12 +507,26 @@
    "text": "He had to sit down too, then. He sat on the crate of hinges next to the boy, and neither of them said anything for a while."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t think I like it,” Nils said at last."
+   "t": "say",
+   "char": "Nils",
+   "expr": "serious",
+   "text": "I don’t think I like it."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "tired",
+   "text": "No. Me neither. Not really."
   },
   {
    "t": "narrate",
-   "text": "“No,” said the boy. “Me neither. Not really.” He rubbed his face. “But I can’t stop doing it.”"
+   "text": "He rubbed his face."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "tired",
+   "text": "But I can’t stop doing it."
   },
   {
    "t": "narrate",
@@ -619,40 +673,14 @@
    "text": "He walked straight down Front Street and out onto the slip, where Nils was sitting on an upturned bucket staring at the water, because Nils had not known where else to go, and the boy stood in front of him."
   },
   {
-   "t": "narrate",
-   "text": "“I tried,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I tried."
   },
   {
    "t": "narrate",
    "text": "Nils looked up at him."
-  },
-  {
-   "t": "narrate",
-   "text": "“I tried to bring him back,” the boy said. “All night. I thought I could. I’ve always been able to. I can fix anything here. I fixed the joints. I fixed the pane with the crack."
-  },
-  {
-   "t": "narrate",
-   "text": "I know you saw me, I know you came up that night, I didn’t say anything because—” He stopped. His voice was coming apart. “I looked everywhere for him. Everywhere I keep things."
-  },
-  {
-   "t": "narrate",
-   "text": "I looked in every—I found the night Lars went, I found the boat, I found you holding him by the collar. I found Per when he was six, on this slip, crying because you’d dropped his crab. I found every day of him, Nils."
-  },
-  {
-   "t": "narrate",
-   "text": "I couldn’t find where he went. There’s nowhere for him to go. I never made anywhere for anybody to go.” He was crying now, standing on the slip with his arms at his sides like a child. “I’m sorry. I’m so sorry.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Nils stood up off the bucket and hit him in the mouth."
-  },
-  {
-   "t": "narrate",
-   "text": "He had never hit anybody in his life. He was the quiet Sorensen."
-  },
-  {
-   "t": "narrate",
-   "text": "He felt it go up his arm into his shoulder like a strap pulling tight under weight, and he felt the boy’s lip split under his knuckles, and the boy went down on the planks of the slip and stayed there, and let him."
   },
   {
    "t": "jump",

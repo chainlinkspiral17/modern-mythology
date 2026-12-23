@@ -489,7 +489,7 @@
      "title": "Act One — Too Real"
     }
    ],
-   "plays_in_more": 5,
+   "plays_in_more": 6,
    "heard_in": "",
    "quote": {
     "text": "Look what I've trapped. I think three elementals — water on the left, fire on the right, air in the middle.",
@@ -3174,7 +3174,7 @@
      "title": "Ch 4 — Wednesday List"
     }
    ],
-   "plays_in_more": 11,
+   "plays_in_more": 10,
    "heard_in": "",
    "quote": {
     "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
@@ -4234,29 +4234,49 @@
     },
     {
      "vol": 8,
+     "scene": "vol8_ch28_niece",
+     "title": "The Niece"
+    },
+    {
+     "vol": 8,
      "scene": "vol8_ch29_place_at_the_table",
      "title": "The Place at the Table"
     },
     {
      "vol": 8,
-     "scene": "vol8_ch37_letter_b",
-     "title": "The Letter"
+     "scene": "vol8_ch29_place_at_the_table_b",
+     "title": "The Place at the Table"
     },
     {
      "vol": 8,
-     "scene": "vol8_ch38_goodbyes",
-     "title": "Goodbyes"
+     "scene": "vol8_ch30_new_inquiry",
+     "title": "A New Inquiry"
     },
     {
      "vol": 8,
-     "scene": "vol8_ch38_goodbyes_b",
-     "title": "Goodbyes"
+     "scene": "vol8_ch30_new_inquiry_b",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism_b",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives",
+     "title": "The Index of Lives"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives_b",
+     "title": "The Index of Lives"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 7,
    "heard_in": "",
    "quote": {
-    "text": "He’s not happy. He’s in a bed. He’s in a bed and he can’t really talk anymore and he keeps asking for my mom.",
+    "text": "Yeah. That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.",
     "who": "Aria",
     "scene": "vol8_ch19_her_actual_face",
     "scene_title": "Her Actual Face"
@@ -4264,10 +4284,10 @@
    "art": [
     "res://assets/cg/sleeve_vol7_aria_theme.jpg",
     "res://assets/backgrounds/vol8_ch19_her_actual_face.jpg",
+    "res://assets/backgrounds/vol8_ch28_niece.jpg",
     "res://assets/backgrounds/vol8_ch29_place_at_the_table.jpg",
-    "res://assets/backgrounds/vol8_ch37_letter.jpg",
-    "res://assets/backgrounds/vol8_ch38_goodbyes.jpg",
-    "res://assets/vn/plates/chapter_v8_ch19.jpg"
+    "res://assets/backgrounds/vol8_ch30_new_inquiry.jpg",
+    "res://assets/backgrounds/vol8_ch31_schism.jpg"
    ],
    "mood": {
     "palette": "fog",

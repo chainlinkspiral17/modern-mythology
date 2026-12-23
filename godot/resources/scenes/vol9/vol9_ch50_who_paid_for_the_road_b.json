@@ -83,8 +83,20 @@
    "text": "This one was called Fermín, and he had a glass eye that he took out at night and kept in his shirt pocket so that it would not get tired, and when he turned his flashlight on the wall he did it with the eye he had left, and read for a long time."
   },
   {
+   "t": "say",
+   "char": "Fermín",
+   "expr": "thinking",
+   "text": "That one."
+  },
+  {
    "t": "narrate",
-   "text": "“That one,” he said finally, and put the beam on a name halfway down. “That’s my wife’s cousin. He bought her a refrigerator once. I always wondered.”"
+   "text": "He put the beam on a name halfway down."
+  },
+  {
+   "t": "say",
+   "char": "Fermín",
+   "expr": "thinking",
+   "text": "That’s my wife’s cousin. He bought her a refrigerator once. I always wondered."
   },
   {
    "t": "narrate",
@@ -133,8 +145,20 @@
    "text": "What mill?"
   },
   {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "Doesn’t matter. It rhymes."
+  },
+  {
    "t": "narrate",
-   "text": "“Doesn’t matter. It rhymes.” Timtam shook the can. “Every song has one line that’s only there to get you to the chorus. That’s that line.”"
+   "text": "Timtam shook the can."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Every song has one line that’s only there to get you to the chorus. That’s that line."
   },
   {
    "t": "interlude",
@@ -177,50 +201,14 @@
   {
    "t": "say",
    "char": "Lázaro",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Is she calling someone?"
   },
   {
    "t": "say",
    "char": "Yaya",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "No. She’s been waiting for someone to call."
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "The pineapple took twenty minutes. He had painted it twice in his life, once on the TropiArepa shutter when he was nineteen and once on the butchers’ wall, and the city had painted out both."
-  },
-  {
-   "t": "narrate",
-   "text": "He did it again on the shutter, exactly where it had been, in sunglasses, with the cigar, the way the market remembered it."
-  },
-  {
-   "t": "narrate",
-   "text": "Then, because he could not help himself, he put a ledger in its hand, open, and a gold pen behind its leaf, and under its feet, very small, in the professor’s capitals: [i]ACCOUNTS RECEIVABLE.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "He stood back. Yaya stood beside him with her sticks in her pocket."
-  },
-  {
-   "t": "narrate",
-   "text": "“It’s your best work,” she said."
-  },
-  {
-   "t": "narrate",
-   "text": "“It was my best work last time.”"
-  },
-  {
-   "t": "say",
-   "char": "Yaya",
-   "expr": "neutral",
-   "text": "Now it’s got a job."
   },
   {
    "t": "jump",

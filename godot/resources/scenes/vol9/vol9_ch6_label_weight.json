@@ -109,16 +109,36 @@
    "text": "Stuttgart had been named after the city where his father had once spent a single night in a youth hostel and been, he claimed, perfectly happy for the only time in his life."
   },
   {
-   "t": "narrate",
-   "text": "“You’re late,” his father said, in the Spanish he had been failing to finish for forty years, without looking up from the grill."
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "You’re late."
   },
   {
    "t": "narrate",
-   "text": "“I’m early.”"
+   "text": "He spoke in the Spanish he had been failing to finish for forty years, without looking up from the grill."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I’m early."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "For you this is late."
   },
   {
    "t": "narrate",
-   "text": "“For you this is late.” A bratwurst arepa appeared on the counter in a twist of paper. “Eat. You look like your mother when she was dying.”"
+   "text": "A bratwurst arepa appeared on the counter in a twist of paper."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Eat. You look like your mother when she was dying."
   },
   {
    "t": "narrate",
@@ -149,20 +169,46 @@
    "text": "He did not think about it. His fingers did."
   },
   {
-   "t": "narrate",
-   "text": "“I sleep,” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I sleep."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "You don’t sleep. You write in your little book."
   },
   {
    "t": "narrate",
-   "text": "“You don’t sleep. You write in your little book.” His father turned a bratwurst with his fingers, which had no feeling left in them after forty years of grills. “Your mother wrote in a little book too. Recipes. Debts."
+   "text": "His father turned a bratwurst with his fingers, which had no feeling left in them after forty years of grills."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Your mother wrote in a little book too. Recipes. Debts. Who said what to who at the wedding. When she died I read it."
   },
   {
    "t": "narrate",
-   "text": "Who said what to who at the wedding. When she died I read it.” He shrugged, enormously, a north German shrug, a shrug with weather in it. “Everybody owed her money. Nobody paid. I didn’t ask them. What for? She was dead."
+   "text": "He shrugged, enormously, a north German shrug, a shrug with weather in it."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Everybody owed her money. Nobody paid. I didn’t ask them. What for? She was dead. I put the book on the shelf with the accounts."
   },
   {
    "t": "narrate",
-   "text": "I put the book on the shelf with the accounts.” He pointed the tongs at his son. “So. Write. But don’t write anything you want to be paid for.”"
+   "text": "He pointed the tongs at his son."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "So. Write. But don’t write anything you want to be paid for."
   },
   {
    "t": "narrate",
@@ -361,18 +407,26 @@
    "text": "When he asked, politely, which doctor that was, she smiled at him the way you smile at a dog that has walked into church."
   },
   {
-   "t": "narrate",
-   "text": "“He’s in a meeting,” she said."
+   "t": "say",
+   "char": "The Nurse",
+   "expr": "cold",
+   "text": "He’s in a meeting."
   },
   {
    "t": "say",
    "char": "Stuttgart",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "On payday?"
   },
   {
+   "t": "say",
+   "char": "The Nurse",
+   "expr": "cold",
+   "text": "Every day is payday here."
+  },
+  {
    "t": "narrate",
-   "text": "“Every day is payday here,” said the nurse, and closed the door."
+   "text": "She closed the door."
   },
   {
    "t": "narrate",

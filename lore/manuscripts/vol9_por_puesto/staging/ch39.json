@@ -1,0 +1,134 @@
+{
+ "Doña Ofelia found him there. She came up|Trucks, she said. Before dawn. Four. I heard them from my be": [
+  [
+   "say",
+   "Doña Ofelia",
+   "Trucks. Before dawn. Four. I heard them from my bed.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "She spat through the fence, neatly, onto Vialsol’s clean ground."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "They put the children in like sacks of cement. Asleep. Every one of them asleep. One of the men told my nephew they were going to the clinic. *A bed for every child.*",
+   "angry"
+  ],
+  [
+   "narrate",
+   "She shook her head."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "Since when do they give us beds.",
+   "cold"
+  ]
+ ],
+ "His father looked at the arepa. Then he |You weigh it, said his father, in German, before you don’t e": [
+  [
+   "say",
+   "His Father",
+   "You weigh it before you don’t eat it. Then you know how much you didn’t eat.",
+   "neutral"
+  ]
+ ],
+ "His father turned a sausage.|Then I weigh it again, he said. In front of them.": [
+  [
+   "say",
+   "His Father",
+   "Then I weigh it again. In front of them.",
+   "serious"
+  ]
+ ],
+ "Kalb did not look up. The clinic is full|Full of what?": [
+  [
+   "say",
+   "Stuttgart",
+   "Full of what?",
+   "neutral"
+  ]
+ ],
+ "Kalb turned a page. He licked his thumb |Beds, he said. Full of beds. They had a delivery of their ow": [
+  [
+   "say",
+   "Señor Kalb",
+   "Beds. Full of beds. They had a delivery of their own this morning. Very early. They won’t need us till Tuesday.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked up then, over the paper, mild, pink, a man who had never in his life been hit."
+  ],
+  [
+   "say",
+   "Señor Kalb",
+   "You’ve got Señora Paredes and the priest’s drops and the insulin for the widow on the hill. Take the long way. The avenue’s full of lunatics.",
+   "neutral"
+  ]
+ ],
+ "Nothing for the clinic? said Stuttgart.|Kalb did not look up. The clinic is full.": [
+  [
+   "narrate",
+   "Kalb did not look up."
+  ],
+  [
+   "say",
+   "Señor Kalb",
+   "The clinic is full.",
+   "neutral"
+  ]
+ ],
+ "Ofelia looked at him sideways for a long|I didn’t see him go in a truck, she said. That’s all I know.": [
+  [
+   "say",
+   "Doña Ofelia",
+   "I didn’t see him go in a truck. That’s all I know. That one doesn’t go in trucks.",
+   "neutral"
+  ]
+ ],
+ "Señor Kalb was behind the register at ha|Nothing for the clinic? said Stuttgart.": [
+  [
+   "say",
+   "Stuttgart",
+   "Nothing for the clinic?",
+   "neutral"
+  ]
+ ],
+ "She took a mango off the top of the pile|I’ve fed them six years, she said. The little one, Chispa, s": [
+  [
+   "say",
+   "Doña Ofelia",
+   "I’ve fed them six years. The little one, Chispa, she came to me first with her front teeth still in. The tall one, Lupe, she owes me for a whole watermelon from last carnival, she thinks I’ve forgotten.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She put both hands on the bar of her cart."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "I haven’t forgotten. You tell her if you see her. Tell her Ofelia hasn’t forgotten the watermelon.",
+   "warm"
+  ]
+ ],
+ "The pills had come from Dra. Benavides. |Papa, he said. If you knew something was wrong. With a weigh": [
+  [
+   "say",
+   "Stuttgart",
+   "Papa. If you knew something was wrong. With a weight. And you told someone, and they didn’t believe you.",
+   "thinking"
+  ]
+ ],
+ "Trucks, she said. Before dawn. Four. I h|The boy, said Stuttgart. The one with no legs.": [
+  [
+   "say",
+   "Stuttgart",
+   "The boy. The one with no legs.",
+   "worried"
+  ]
+ ]
+}

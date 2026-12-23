@@ -1,0 +1,374 @@
+{
+ "And the next day the man in the clean sh|He just let you? A man like that?": [
+  [
+   "say",
+   "Maribel",
+   "He just let you? A man like that?",
+   "surprised"
+  ]
+ ],
+ "And then?|And the next day the man in the clean shirt came for the led": [
+  [
+   "say",
+   "The Professor",
+   "And the next day the man in the clean shirt came for the ledger, and I told him it wasn’t finished. And the day after, he came again. And I kept telling him it wasn’t finished. I took the pages out of the binding. I hid them. And then I hid Miriam’s negatives with them, because she gave them to me, and then your mother’s photograph, because your mother took it. Everything that had seen it. All in one place.",
+   "serious"
+  ]
+ ],
+ "At eleven she hung the print to dry and |He came to her room at midnight. He had never come to her ro": [
+  [
+   "narrate",
+   "He came to her room at midnight. He had never come to her room, not since she was a child. He stood in the door in his slippers with no glass of water and no reason."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Come and sit with me.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She went."
+  ]
+ ],
+ "Did you bind it?|I bound all of it. I sat in this house, in the room upstairs": [
+  [
+   "say",
+   "The Professor",
+   "I bound all of it. I sat in this house, in the room upstairs where the writer sleeps, with the parade going by under the window every night for a week, and I sewed every gathering and laced every cord and pared the leather until the light came through it, and on the last night I tipped in the last page, the grey one, and closed the boards over it, and put on the locks.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He was silent."
+  ],
+  [
+   "say",
+   "The Professor",
+   "And that night the parade was on the television, and in the parade, at minute nine, there was the figure you’ve seen.",
+   "serious"
+  ]
+ ],
+ "For a long time he did not speak. He sat|I was apprenticed in a grey country of rain, said her father": [
+  [
+   "say",
+   "The Professor",
+   "I was apprenticed in a grey country of rain, where nothing had ever happened. I swept my master’s floor for two years before he let me touch a needle. He taught me to letter and to illuminate and to bind the old way, by hand, with thread and leather and paste.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He smiled a little."
+  ],
+  [
+   "say",
+   "The Professor",
+   "I was twenty-three when the letter came. A commission from a city on the other side of the world. My master was too old to travel, so he sent me. I thought I would stay a season.",
+   "neutral"
+  ]
+ ],
+ "He got up from the bench. He put his han|Ask me when it’s time to bind it, he said. It’s nearly time.": [
+  [
+   "say",
+   "The Professor",
+   "Ask me when it’s time to bind it. It’s nearly time.",
+   "serious"
+  ]
+ ],
+ "He just let you? A man like that?|He stood outside this house, said her father, every evening ": [
+  [
+   "say",
+   "The Professor",
+   "He stood outside this house, every evening for a year. Across the street, under the lamp. In the clean shirt. Not doing anything. Then a different man stood there, for another year, in the same shirt. Then another. They never came in. They never broke a window. They simply stood, and waited for me to finish, the way you wait outside a shop that has a sign on it saying back in five minutes.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked toward the window, toward the street, the batik birds dark on their gold."
+  ],
+  [
+   "say",
+   "The Professor",
+   "After a few years I stopped looking to see if they were there. Sometimes I think the worst thing they ever did to me was that. They taught me not to look.",
+   "hurt"
+  ]
+ ],
+ "He stood outside this house, said her fa|Why didn’t you just give it to them? Or burn it?": [
+  [
+   "say",
+   "Maribel",
+   "Why didn’t you just give it to them? Or burn it?",
+   "neutral"
+  ]
+ ],
+ "He was silent for so long that she thoug|Then he said, very quietly, in a voice she had not heard sin": [
+  [
+   "narrate",
+   "Then he spoke, very quietly, in a voice she had not heard since she was four."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Your mother knew. She found it, the second winter we were married, long before you were born. I came down one night and there was a light under the door of this room. She had the pages on the piano, on this lid, under a candle, and her camera on its legs over them, and the shutter open. She photographed it, page by page, with the shutter open, for hours, at night, in this room. She said if she held it open long enough, she’d see who the six names belonged to. And she did.",
+   "sad"
+  ]
+ ],
+ "His workshop was under a skylight, said |What was his name?": [
+  [
+   "say",
+   "Maribel",
+   "What was his name?",
+   "neutral"
+  ]
+ ],
+ "I asked the man in the clean shirt about|Did you bind it?": [
+  [
+   "say",
+   "Maribel",
+   "Did you bind it?",
+   "neutral"
+  ]
+ ],
+ "I bound all of it. I sat in this house, |You saw it?": [
+  [
+   "say",
+   "Maribel",
+   "You saw it?",
+   "surprised"
+  ]
+ ],
+ "I never went home, said her father, beca|And Mama?": [
+  [
+   "say",
+   "Maribel",
+   "And Mama?",
+   "worried"
+  ]
+ ],
+ "I was in a bar on the corner. Everybody |And then?": [
+  [
+   "say",
+   "Maribel",
+   "And then?",
+   "neutral"
+  ]
+ ],
+ "It was the year of the big parade. A man|What was in it?": [
+  [
+   "say",
+   "Maribel",
+   "What was in it?",
+   "neutral"
+  ]
+ ],
+ "Maribel felt the leg of the piano agains|I asked the man in the clean shirt about it, said her father": [
+  [
+   "say",
+   "The Professor",
+   "I asked the man in the clean shirt about it. I was twenty-three and I thought a question was a thing you could ask. He looked at the page for a long time. He had very good manners. Then he said that it was an old leaf from an older book, that it had always been kept with the Fund’s accounts, that the Fund was a very old fund, older than its name, and that it was to be bound in at the back, exactly where it was, and not touched. *Not lettered. Not cleaned. Not read.* He said that the last page was the most important page in the book, and that I was being paid, chiefly, to put a cover over it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He smiled, not happily."
+  ],
+  [
+   "say",
+   "The Professor",
+   "I remember thinking that I had never been paid so much to do so little to a single leaf.",
+   "sad"
+  ]
+ ],
+ "Maribel remembered, from somewhere very |Who? she said.": [
+  [
+   "say",
+   "Maribel",
+   "Who?",
+   "worried"
+  ]
+ ],
+ "Outside, somewhere toward the market, a |It was the year of the big parade. A man met me off the coas": [
+  [
+   "say",
+   "The Professor",
+   "It was the year of the big parade. A man met me off the coast bus. A very rich man, in a very clean shirt. I won’t say his name either. He gave me a room in Poblano and a trunk of loose accounts, and he wanted them written out fair, every line by hand, the capitals in red and gold, and bound in full leather, blind-tooled, with locks. The Parade Fund. It was the biggest job I had ever been given, and I did all of it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked down at his hands, which had done it."
+  ],
+  [
+   "say",
+   "The Professor",
+   "You cannot letter a book without reading it. You cannot bind one without knowing where the weight is, where the spine will bend. So I read it.",
+   "serious"
+  ]
+ ],
+ "Outside, very far away, a van went past,|The last page was already written when the accounts came to ": [
+  [
+   "say",
+   "The Professor",
+   "The last page was already written when the accounts came to me. Not in my hand. In a smaller hand, older than mine, older than the Fund, in an ink like grey dust. Seven lines. Like seats. Six had names in them, or the shapes of names. I could never read them, not by any lamp. The seventh was empty, but it had been paid for. The amount was in the margin, in the same grey hand, and it wasn’t money.",
+   "serious"
+  ]
+ ],
+ "She looked up at him. In the dark he was|That’s why you never left, she said.": [
+  [
+   "say",
+   "Maribel",
+   "That’s why you never left.",
+   "softening"
+  ]
+ ],
+ "She said nothing. She had learned that f|His workshop was under a skylight, said her father. It raine": [
+  [
+   "say",
+   "The Professor",
+   "His workshop was under a skylight. It rained on the skylight every day of the year, or that is how I remember it, so that we worked in a grey light that came down through moving water, and everything in that room looked as if it were at the bottom of a pond. The paste pots. The presses. My master’s hands. He was very old. He had bound books for people who had been dead a hundred years by the time I swept his floor, and he talked about them as if they had just left the room. He used to say that a book is the only thing a man can make that is finished and still goes on happening.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He turned his hands over."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Your mother said something like that once, about prints. I never told her where I had heard it first.",
+   "sad"
+  ]
+ ],
+ "That doesn’t sound like enough to hide f|No. He was quiet for a long time. There was a last page.": [
+  [
+   "say",
+   "The Professor",
+   "No.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He was quiet for a long time."
+  ],
+  [
+   "say",
+   "The Professor",
+   "There was a last page.",
+   "serious"
+  ]
+ ],
+ "That’s why you never left, she said.|I never went home, said her father, because the book can’t l": [
+  [
+   "say",
+   "The Professor",
+   "I never went home, because the book can’t leave. And the book can’t leave because I’m the only one who knows where it is.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He turned his hands over on his knees, the way he turned a page."
+  ],
+  [
+   "say",
+   "The Professor",
+   "The rain stopped writing to me after a few years. I let it.",
+   "sad"
+  ]
+ ],
+ "The city. He said it simply. Every road.|That doesn’t sound like enough to hide for fifty years.": [
+  [
+   "say",
+   "Maribel",
+   "That doesn’t sound like enough to hide for fifty years.",
+   "thinking"
+  ]
+ ],
+ "The last page was already written when t|What was it?": [
+  [
+   "say",
+   "Maribel",
+   "What was it?",
+   "worried"
+  ]
+ ],
+ "What was his name?|I don’t say it, said her father. Not here. He was a careful ": [
+  [
+   "say",
+   "The Professor",
+   "I don’t say it. Not here. He was a careful man. He wouldn’t have wanted to be in this.",
+   "serious"
+  ]
+ ],
+ "What was in it?|The city. He said it simply. Every road. Every overpass. The": [
+  [
+   "say",
+   "The Professor",
+   "The city.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He said it simply."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Every road. Every overpass. The tunnel. The first sections of the highway. The grove on the hill. La Hondonada. La Costilla. Every place in Por Puesto that the Parade Fund was going to pour concrete on, for the next fifty years. And next to every place, who would be paid, and how much, and who would pay.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He breathed out."
+  ],
+  [
+   "say",
+   "The Professor",
+   "The carnival paid for it. Every peso people spent on the parade, every mask, every float, every drink on every payday, the Fund took a share, and that share built the roads, and the roads made the men in clean shirts very rich. That was all. That was the whole secret. The city was paying to be poured over and it didn’t know.",
+   "tired"
+  ]
+ ],
+ "What was it?|It said: one face.": [
+  [
+   "say",
+   "The Professor",
+   "It said: *one face.*",
+   "serious"
+  ]
+ ],
+ "Why didn’t you just give it to them? Or |Because a bound book can be delivered, said her father. And ": [
+  [
+   "say",
+   "The Professor",
+   "Because a bound book can be delivered. And whoever receives it can call the passenger to its seat. That’s what the Fund wanted. That’s what they still want. To fill the last place. To finish.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He shook his head slowly."
+  ],
+  [
+   "say",
+   "The Professor",
+   "And a book that’s burned is gone, and everything in it with it, and there would be no record anywhere of who paid for this city or what with. I am a binder. I couldn’t do either. So I did the only thing a binder can do that isn’t binding. I waited.",
+   "tired"
+  ]
+ ],
+ "You saw it?|I was in a bar on the corner. Everybody in the bar saw it. I": [
+  [
+   "say",
+   "The Professor",
+   "I was in a bar on the corner. Everybody in the bar saw it. I was the only one who had just closed a book on its page.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He put his hand flat on the piano lid beside him, the way he lays his hand on a book while the paste sets."
+  ],
+  [
+   "say",
+   "The Professor",
+   "The next morning nobody in the bar could remember it. I could. I have never been able not to.",
+   "tired"
+  ]
+ ]
+}

@@ -71,24 +71,32 @@
    "text": "When the Hanged Man went by with the old pesos falling from his pockets, he shut his eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Papa.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "softening",
+   "text": "Papa."
   },
   {
-   "t": "narrate",
-   "text": "“It’s the same,” he said. “Every one. The same masks. I thought they’d have made new ones.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "It’s the same. Every one. The same masks. I thought they’d have made new ones."
   },
   {
-   "t": "narrate",
-   "text": "“You used to ask that. When we came home. Whether it was the same.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "thinking",
+   "text": "You used to ask that. When we came home. Whether it was the same."
   },
   {
    "t": "narrate",
    "text": "He was quiet. A trombone somewhere below them went sharp and stayed sharp."
   },
   {
-   "t": "narrate",
-   "text": "“I used to hope she’d say no,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "I used to hope she’d say no."
   },
   {
    "t": "interlude",
@@ -167,8 +175,10 @@
    "text": "Somewhere in the middle of the bodies a guitar was playing and a woman with horns on her head was counting the crowd in, [i]four, five, six, seven,[/i] and Nena said a word that she would not have said in the shop, and laughed, and put her hand over her mouth."
   },
   {
-   "t": "narrate",
-   "text": "“That boy,” she said. “Twelve arepas I gave him. Twelve.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "happy",
+   "text": "That boy. Twelve arepas I gave him. Twelve."
   },
   {
    "t": "narrate",
@@ -183,8 +193,14 @@
    "text": "In the middle of it was Stuttgart, in an apron that was too big for him, and a camera on a man’s shoulder on the back of a pickup, swinging toward him."
   },
   {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Turn it up."
+  },
+  {
    "t": "narrate",
-   "text": "“Turn it up,” Nena said, to nobody, and went to the hatch in the roof and shouted down it, and a boy in the kitchen turned up the television on the shelf above the till."
+   "text": "She went to the hatch in the roof and shouted down it, and a boy in the kitchen turned up the television on the shelf above the till."
   },
   {
    "t": "narrate",
@@ -211,8 +227,20 @@
    "text": "After four minutes the kitchen went quiet. The boy shouted up through the hatch that it had gone to the station clock."
   },
   {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Four minutes. That’s enough. You can bake a cake in four minutes, if you’re in a hurry."
+  },
+  {
    "t": "narrate",
-   "text": "“Four minutes,” said Nena. “That’s enough. You can bake a cake in four minutes, if you’re in a hurry.” She looked at the camera. “Is he in it?”"
+   "text": "She looked at the camera."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Is he in it?"
   },
   {
    "t": "say",

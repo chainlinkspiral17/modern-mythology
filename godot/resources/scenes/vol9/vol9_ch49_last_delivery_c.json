@@ -45,48 +45,86 @@
    "text": "Timtam came out through the kitchen door with paint already on his hands and the bag over his shoulder and Yaya behind him with a bucket of white primer that said PROPERTY OF THE PARISH on the side."
   },
   {
-   "t": "narrate",
-   "text": "“I owe you,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "I owe you."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "warm",
+   "text": "It’s a loan."
   },
   {
    "t": "narrate",
-   "text": "“It’s a loan,” I said."
+   "text": "He grinned. It was the grin from when we were fifteen and stole a sign off the Ministry of Roads, which said MEN AT WORK, and put it on the door of the church."
   },
   {
-   "t": "narrate",
-   "text": "He grinned. It was the grin from when we were fifteen and stole a sign off the Ministry of Roads, which said MEN AT WORK, and put it on the door of the church. “Go to bed, Stuttgart.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "Go to bed, Stuttgart."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody sleeps,” I said. “Didn’t you hear? It’s a rule now.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Nobody sleeps. Didn’t you hear? It’s a rule now."
   },
   {
-   "t": "narrate",
-   "text": "“Whose rule?”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Whose rule?"
   },
   {
-   "t": "narrate",
-   "text": "“A kid with no legs. On top of the highway. The whole city’s keeping it.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "A kid with no legs. On top of the highway. The whole city’s keeping it."
   },
   {
    "t": "narrate",
    "text": "Timtam looked up the avenue, toward where La Costilla stopped in the dark over the road, and the black shape of the fallen tree against the lighter black of the sky, and somewhere up there, too far to see, the deck."
   },
   {
-   "t": "narrate",
-   "text": "“Torso,” he said. “Of course it is.” He shifted the bag on his shoulder. He weighed it, I saw him do it, the way my father would, the way I had been doing all day without noticing. “It’s lighter than I thought.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "Torso. Of course it is."
   },
   {
    "t": "narrate",
-   "text": "“It’s paper.”"
+   "text": "He shifted the bag on his shoulder. He weighed it, I saw him do it, the way my father would, the way I had been doing all day without noticing."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "It’s lighter than I thought."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "It’s paper."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "It’s the heaviest thing I’ve ever carried."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Then you’re carrying it wrong."
   },
   {
    "t": "narrate",
-   "text": "“It’s the heaviest thing I’ve ever carried.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Then you’re carrying it wrong,” said Yaya, and took the bucket of primer in both hands, and walked off up the alley toward the market with it, toward the long wall behind the butchers’ row, without looking back, the way she drives."
+   "text": "She took the bucket of primer in both hands, and walked off up the alley toward the market with it, toward the long wall behind the butchers’ row, without looking back, the way she drives."
   },
   {
    "t": "narrate",

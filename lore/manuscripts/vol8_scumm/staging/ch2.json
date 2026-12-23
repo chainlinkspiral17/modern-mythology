@@ -1,0 +1,340 @@
+{
+ "He didn’t say anything for a long time. |I didn’t know it was keeping them, he said finally. I didn’t": [
+  [
+   "say",
+   "Dickens",
+   "I didn’t know it was keeping them. I didn’t know anything was keeping them. That’s what I said when I was—",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He stopped. He put both hands over his face and rubbed it hard, the way a man does to wake up."
+  ],
+  [
+   "say",
+   "Dickens",
+   "When I was working. Late. I talk to myself. Everybody says so. My mom used to come to the door and I’d—",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He took his hands away and looked at the coffee soaking into the page."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I guess it heard me. I guess it’s the only thing here that heard me.",
+   "sad"
+  ]
+ ],
+ "He looked at the gull for a long time. H|I wouldn’t have done that, he said at last, quietly. The leg": [
+  [
+   "say",
+   "Dickens",
+   "I wouldn’t have done that. The leg.",
+   "softening"
+  ]
+ ],
+ "He looked up.|It talks, the sculptor said. Not often. With the wind in the": [
+  [
+   "say",
+   "The Sculptor",
+   "It talks. Not often. With the wind in the southwest. You have to be close. I’ve been writing it down since I was a child, or since whatever I was before I was this.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "They pointed at the ledger under his hand."
+  ],
+  [
+   "say",
+   "The Sculptor",
+   "That’s you. Isn’t it. That voice. That’s you.",
+   "serious"
+  ]
+ ],
+ "He put his hand flat over that one, as i|Where did you get these, he said. His voice was strange.": [
+  [
+   "say",
+   "Dickens",
+   "Where did you get these.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "His voice was strange."
+  ]
+ ],
+ "He told me too, Agnes said through the d|It was, said the sculptor, into the table.": [
+  [
+   "say",
+   "The Sculptor",
+   "It was.",
+   "sad"
+  ]
+ ],
+ "He was quiet a long while.|I think I did, he said. I think I made it. A long time ago. ": [
+  [
+   "say",
+   "Dickens",
+   "I think I did. I think I made it. A long time ago. I’m sorry.",
+   "sad"
+  ]
+ ],
+ "I didn’t know it was keeping them, he sa|Do you know how I made it? said the sculptor. The coil?": [
+  [
+   "say",
+   "The Sculptor",
+   "Do you know how I made it? The coil?",
+   "neutral"
+  ]
+ ],
+ "I know.|He was quiet. Then he said, What color is that?": [
+  [
+   "narrate",
+   "He was quiet."
+  ],
+  [
+   "say",
+   "Dickens",
+   "What color is that?",
+   "neutral"
+  ]
+ ],
+ "I wouldn’t have done that, he said at la|No, said the sculptor. You wouldn’t.": [
+  [
+   "say",
+   "The Sculptor",
+   "No. You wouldn’t.",
+   "neutral"
+  ]
+ ],
+ "It was a joke, mostly, and a way of maki|What do you call that one? he said.": [
+  [
+   "say",
+   "Dickens",
+   "What do you call that one?",
+   "neutral"
+  ]
+ ],
+ "It was the ugliest thing they had ever m|Can I see? the boy said, from the fence.": [
+  [
+   "say",
+   "Dickens",
+   "Can I see?",
+   "neutral"
+  ]
+ ],
+ "It was, said the sculptor, into the tabl|Was it?": [
+  [
+   "say",
+   "Agnes",
+   "Was it?",
+   "neutral"
+  ]
+ ],
+ "I’d have fixed the leg.|I know.": [
+  [
+   "say",
+   "The Sculptor",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Last week. I didn’t ask him to. He just |What.": [
+  [
+   "say",
+   "The Sculptor",
+   "What.",
+   "neutral"
+  ]
+ ],
+ "Like the cold through your feet, they sa|Agnes didn’t say anything for a while. Then she said, He cam": [
+  [
+   "narrate",
+   "Agnes didn’t say anything for a while."
+  ],
+  [
+   "say",
+   "Agnes",
+   "He came to my class.",
+   "neutral"
+  ]
+ ],
+ "No, said the sculptor. You wouldn’t.|I’d have fixed the leg.": [
+  [
+   "say",
+   "Dickens",
+   "I’d have fixed the leg.",
+   "neutral"
+  ]
+ ],
+ "Oh, this old thing? they said. Just a li|I don’t want to buy it, he said. I want to learn how you mad": [
+  [
+   "say",
+   "Dickens",
+   "I don’t want to buy it. I want to learn how you made it.",
+   "neutral"
+  ]
+ ],
+ "On the first night Agnes came up the hil|Then she said, Hill. I know what he told you.": [
+  [
+   "say",
+   "Agnes",
+   "Hill. I know what he told you.",
+   "softening"
+  ]
+ ],
+ "She tried to write it again a dozen time|It’s ours, she said. It doesn’t need to be on anything.": [
+  [
+   "say",
+   "Agnes",
+   "It’s ours. It doesn’t need to be on anything.",
+   "warm"
+  ]
+ ],
+ "She went along it again. The sculptor wa|It isn’t on here, Hill.": [
+  [
+   "say",
+   "Agnes",
+   "It isn’t on here, Hill.",
+   "surprised"
+  ]
+ ],
+ "The sculptor didn’t answer.|I’ll tell you what I decided, said Agnes. I decided I don’t ": [
+  [
+   "say",
+   "Agnes",
+   "I’ll tell you what I decided. I decided I don’t care. I decided I found them. He made them, all right. But I’m the one who sat at my kitchen table in the winter with you, arguing about the inside of a mussel shell. He wasn’t there for that. That’s ours.",
+   "serious"
+  ]
+ ],
+ "The sculptor knew who he was. Everybody |Lost, are we? they said. Or just admiring the local artistry": [
+  [
+   "say",
+   "The Sculptor",
+   "Lost, are we? Or just admiring the local artistry?",
+   "neutral"
+  ]
+ ],
+ "The sculptor lifted their head.|Come out, said Agnes. You’ve let the potatoes go cold twice.": [
+  [
+   "say",
+   "Agnes",
+   "Come out. You’ve let the potatoes go cold twice.",
+   "warm"
+  ]
+ ],
+ "The sculptor looked at her.|Last week. I didn’t ask him to. He just came in at the end o": [
+  [
+   "say",
+   "Agnes",
+   "Last week. I didn’t ask him to. He just came in at the end of the day and sat in the back on one of the little chairs with his knees up by his ears, and watched me do the colors with them.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned her cup on its saucer."
+  ],
+  [
+   "say",
+   "Agnes",
+   "And after, when they’d gone, he stood in front of the chart a long time. And he said I’d got them all. Every one. He said he didn’t think anybody would ever find them all. He said—",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She stopped."
+  ]
+ ],
+ "The sculptor looked. They hadn’t looked,|I don’t know, said the sculptor.": [
+  [
+   "say",
+   "The Sculptor",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "The sculptor put their forehead down on |He told me too, Agnes said through the door. About the chart": [
+  [
+   "say",
+   "Agnes",
+   "He told me too. About the chart. I went home and stood in front of it for an hour, and I thought, he’s right, there aren’t any more. I didn’t find them. They were the only ones there were. He put them there and I wrote down what he put there and I thought I was—",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "Her voice caught."
+  ],
+  [
+   "say",
+   "Agnes",
+   "I thought it was the best thing I ever did.",
+   "hurt"
+  ]
+ ],
+ "The sculptor watched him with a feeling |There’s a third thing, the sculptor said. Underneath.": [
+  [
+   "say",
+   "The Sculptor",
+   "There’s a third thing. Underneath.",
+   "thinking"
+  ]
+ ],
+ "The sculptor wiped their hands on the ra|Oh, this old thing? they said. Just a little piece I call th": [
+  [
+   "say",
+   "The Sculptor",
+   "Oh, this old thing? Just a little piece I call the Whispering Coil. It’s not for sale, mind you.",
+   "neutral"
+  ]
+ ],
+ "There’s a third thing, the sculptor said|What’s it like?": [
+  [
+   "say",
+   "Agnes",
+   "What’s it like?",
+   "neutral"
+  ]
+ ],
+ "They didn’t ask him about it. They were |Read that, they said.": [
+  [
+   "say",
+   "The Sculptor",
+   "Read that.",
+   "serious"
+  ]
+ ],
+ "They thought about it. They looked up at|Like the cold through your feet, they said. On a stone floor": [
+  [
+   "say",
+   "The Sculptor",
+   "Like the cold through your feet. On a stone floor. When you didn’t know you’d taken your shoes off.",
+   "thinking"
+  ]
+ ],
+ "They took it down the hill that Tuesday,|It’s not on here, she said.": [
+  [
+   "say",
+   "Agnes",
+   "It’s not on here.",
+   "surprised"
+  ]
+ ],
+ "What.|He said, ‘I only gave you two hundred and fifty-six.’": [
+  [
+   "say",
+   "Agnes",
+   "He said, ‘I only gave you two hundred and fifty-six.’",
+   "hurt"
+  ]
+ ],
+ "Where did you get these, he said. His vo|The coil.": [
+  [
+   "say",
+   "The Sculptor",
+   "The coil.",
+   "neutral"
+  ]
+ ]
+}

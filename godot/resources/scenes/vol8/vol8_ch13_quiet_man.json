@@ -104,30 +104,66 @@
   },
   {
    "t": "say",
-   "char": "The Young Man",
+   "char": "The Quiet Man",
    "expr": "neutral",
    "text": "You’re the foreman."
   },
   {
-   "t": "narrate",
-   "text": "“They walk behind me.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "They walk behind me."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
-   "text": "“I know.” He seemed embarrassed by knowing. “I didn’t give you a name. What is it?”"
+   "text": "He seemed embarrassed by knowing."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "I didn’t give you a name. What is it?"
   },
   {
    "t": "narrate",
    "text": "It was an odd way to ask. Gregor told him."
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "thinking",
+   "text": "Gregor."
+  },
+  {
    "t": "narrate",
-   "text": "“Gregor.” The young man tried it. “Halasz. That’s good. That’s better than what I would have done.” He looked back at the hillside. “Sorry. I’m being weird. I’ve been up for about thirty hours.”"
+   "text": "The young man tried it."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "Halasz. That’s good. That’s better than what I would have done."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked back at the hillside."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "Sorry. I’m being weird. I’ve been up for about thirty hours."
   },
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "You’re the owner."
   },
   {
@@ -139,28 +175,36 @@
    "text": "The young man was quiet for a moment."
   },
   {
-   "t": "narrate",
-   "text": "“I guess I am,” he said. “Yeah.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "thinking",
+   "text": "I guess I am. Yeah."
   },
   {
    "t": "narrate",
    "text": "Gregor’s heart was going in his chest against the key. Thirty-one years. He held the cap tighter against his stomach and made himself say it."
   },
   {
-   "t": "narrate",
-   "text": "“Then when do we start?”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "Then when do we start?"
   },
   {
    "t": "narrate",
    "text": "The quiet man turned and looked at him, and Gregor saw something happen in his face, saw him understand what he’d been asked, and saw that it frightened him more than anything Gregor could have imagined frightening the owner of a mill."
   },
   {
-   "t": "narrate",
-   "text": "“Start what?”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Start what?"
   },
   {
-   "t": "narrate",
-   "text": "“The shift.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "The shift."
   },
   {
    "t": "narrate",
@@ -171,26 +215,34 @@
    "text": "He told him about the key. He took it out from under his shirt and showed it, on its bootlace, and the young man reached out and touched it with one finger, carefully, as if it might be hot."
   },
   {
-   "t": "narrate",
-   "text": "“You’ve never opened it?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Nobody said.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And if somebody said?”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "surprised",
+   "text": "You’ve never opened it?"
   },
   {
    "t": "say",
    "char": "Gregor",
    "expr": "neutral",
-   "text": "Then we’d go in. and we’d work."
+   "text": "Nobody said."
   },
   {
-   "t": "narrate",
-   "text": "“Doing what?”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "And if somebody said?"
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
+   "expr": "serious",
+   "text": "Then we’d go in, and we’d work."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "Doing what?"
   },
   {
    "t": "narrate",
@@ -205,16 +257,20 @@
    "text": "It was like reaching for a cup on a shelf in the dark and finding the shelf."
   },
   {
-   "t": "narrate",
-   "text": "“The work,” he said finally."
+   "t": "say",
+   "char": "Gregor",
+   "expr": "thinking",
+   "text": "The work."
   },
   {
    "t": "narrate",
    "text": "The quiet man nodded slowly. He looked down at the bare hillside again, at the rectangle he’d walked."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said. “I never wrote that part either.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "Yeah. I never wrote that part either."
   },
   {
    "t": "narrate",
@@ -259,7 +315,7 @@
   {
    "t": "say",
    "char": "The Quiet Man",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Hi."
   },
   {
@@ -267,24 +323,46 @@
    "text": "Nobody answered."
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Okay. Um. Okay."
+  },
+  {
    "t": "narrate",
-   "text": "“Okay,” he said. “Um. Okay.” He looked at Gregor. Gregor looked back. “I need to tell you all something. I should have told you a long time ago. There isn’t a shift.”"
+   "text": "He looked at Gregor. Gregor looked back."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "serious",
+   "text": "I need to tell you all something. I should have told you a long time ago. There isn’t a shift."
   },
   {
    "t": "narrate",
    "text": "The men went on looking through the bars."
   },
   {
-   "t": "narrate",
-   "text": "“There’s no shift,” the quiet man said, louder. “It closed. It closed before any of you. There’s no work in there. There’s nothing to pour. You don’t have to do this. You can stop. You can go home at six."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "serious",
+   "text": "There’s no shift."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "It closed. It closed before any of you. There’s no work in there. There’s nothing to pour. You don’t have to do this. You can stop. You can go home at six. You can, I don’t know, you can stay home. You can go to the river. You can do anything."
   },
   {
    "t": "narrate",
-   "text": "You can, I don’t know, you can stay home. You can go to the river. You can do anything.” His voice cracked on anything. “I’m sorry. I’m so sorry. It’s my fault."
+   "text": "His voice cracked on anything."
   },
   {
-   "t": "narrate",
-   "text": "I made a foundry because I wanted something that was hot and loud and full of people and then I couldn’t. I couldn’t make it go. I’m sorry. You don’t have to stand here.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "hurt",
+   "text": "I’m sorry. I’m so sorry. It’s my fault. I made a foundry because I wanted something that was hot and loud and full of people and then I couldn’t. I couldn’t make it go. I’m sorry. You don’t have to stand here."
   },
   {
    "t": "narrate",
@@ -309,7 +387,7 @@
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Then what are we for?"
   },
   {
@@ -321,8 +399,10 @@
    "text": "The quiet man looked at him. Gregor watched the question go into him. He watched it go all the way down. The quiet man’s mouth opened, and closed, and opened."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” he said."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "sad",
+   "text": "I don’t know."
   },
   {
    "t": "narrate",
@@ -349,28 +429,42 @@
    "text": "Ruzena answered it. Gregor heard her voice in the hall, a sound she made only for priests and the dead, and went out and found her backed against the coat hooks with her hand over her mouth, and the quiet man on the step, in the rain, with no hat."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry,” he said. “I’m sorry it’s late. I wanted to ask you something.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "I’m sorry. I’m sorry it’s late. I wanted to ask you something."
   },
   {
    "t": "narrate",
    "text": "Gregor went out onto the step and pulled the door to behind him."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t give you a shift,” the quiet man said. “I tried. I sat with it for a long time. I don’t know how to make the foundry go. I don’t know how to make anything be poured. It’s like. It’s like a word I can’t remember."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "I can’t give you a shift. I tried. I sat with it for a long time. I don’t know how to make the foundry go. I don’t know how to make anything be poured. It’s like. It’s like a word I can’t remember. But I can give you something to build."
   },
   {
    "t": "narrate",
-   "text": "But I can give you something to build.” He wiped the rain off his face. “Would that be something? Would that be enough?”"
+   "text": "He wiped the rain off his face."
   },
   {
-   "t": "narrate",
-   "text": "“Build what?”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "worried",
+   "text": "Would that be something? Would that be enough?"
   },
   {
-   "t": "narrate",
-   "text": "“A church.”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Build what?"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "neutral",
+   "text": "A church."
   },
   {
    "t": "narrate",
@@ -381,16 +475,30 @@
    "text": "He thought about it now and found it was like the shelf in the dark, a shape with nothing in it."
   },
   {
-   "t": "narrate",
-   "text": "“For which saint?”"
+   "t": "say",
+   "char": "Gregor",
+   "expr": "thinking",
+   "text": "For which saint?"
   },
   {
    "t": "narrate",
    "text": "The quiet man laughed, which Gregor had never heard him do, a short, wet, startled sound."
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "softening",
+   "text": "For a girl. She’s not born yet. She’s not born anywhere. I don’t even know if."
+  },
+  {
    "t": "narrate",
-   "text": "“For a girl,” he said. “She’s not born yet. She’s not born anywhere. I don’t even know if.” He stopped. “For a girl. That’s all. I want somewhere that’s hers, before she comes. So there’s somewhere waiting.”"
+   "text": "He stopped."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "softening",
+   "text": "For a girl. That’s all. I want somewhere that’s hers, before she comes. So there’s somewhere waiting."
   },
   {
    "t": "narrate",
@@ -403,7 +511,7 @@
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "When do we start?"
   },
   {
@@ -443,8 +551,10 @@
    "text": "The quiet man was standing beside Gregor. He was looking at a flat, glowing thing in his hand, lit blue, and he looked up from it at the cars and let out a breath."
   },
   {
-   "t": "narrate",
-   "text": "“Okay,” he said. “Okay. That worked.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "surprised",
+   "text": "Okay. Okay. That worked."
   },
   {
    "t": "narrate",
@@ -453,7 +563,7 @@
   {
    "t": "say",
    "char": "Gregor",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Unload it."
   },
   {
@@ -497,21 +607,31 @@
    "text": "Somewhere in the fourth year of building Gregor noticed that Pavel Varga said “Mind your feet” to him on the scaffold, the same as he’d have said to anyone, and that the quiet man said “Thanks,” and that neither of them seemed to think it was strange."
   },
   {
-   "t": "narrate",
-   "text": "“Why at night?” Gregor asked him once. They were sitting on the half-built steps, eating out of Gregor’s pail, because the quiet man never brought food."
+   "t": "say",
+   "char": "Gregor",
+   "expr": "neutral",
+   "text": "Why at night?"
   },
   {
    "t": "narrate",
-   "text": "“It’s when I can get away.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“From what?”"
+   "text": "They were sitting on the half-built steps, eating out of Gregor’s pail, because the quiet man never brought food."
   },
   {
    "t": "say",
    "char": "The Quiet Man",
+   "expr": "tired",
+   "text": "It’s when I can get away."
+  },
+  {
+   "t": "say",
+   "char": "Gregor",
    "expr": "neutral",
+   "text": "From what?"
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "tired",
    "text": "Visiting hours end at nine. Then I drive home. Then I’m here."
   },
   {
@@ -523,20 +643,30 @@
    "text": "Ruzena’s face had looked like that, the winter her mother went."
   },
   {
-   "t": "narrate",
-   "text": "“My dad built a deck,” the quiet man said. “On the back of our house. When I was ten. It took him four summers. Everybody on the street made fun of him. It was the worst deck. Every board was a different length.” He laughed."
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "My dad built a deck. On the back of our house. When I was ten. It took him four summers. Everybody on the street made fun of him. It was the worst deck. Every board was a different length."
   },
   {
    "t": "narrate",
-   "text": "“He was so proud of it. He’d sit out there in the evenings and look at it like it was a cathedral.”"
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "He was so proud of it. He’d sit out there in the evenings and look at it like it was a cathedral."
   },
   {
    "t": "narrate",
    "text": "He looked up at the walls going up around them, the black shapes of them against the stars, the empty arches where the windows would go."
   },
   {
-   "t": "narrate",
-   "text": "“I keep thinking he’d like this,” he said. “And then I think he’d tell me the north wall’s crooked.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "warm",
+   "text": "I keep thinking he’d like this. And then I think he’d tell me the north wall’s crooked."
   },
   {
    "t": "say",
@@ -591,64 +721,6 @@
   {
    "t": "narrate",
    "text": "Gregor saw his face. He would think about it for the rest of his life. It was not anger, at first. It was fear, pure and white, the face of a man who has opened a door in his own house and found someone standing behind it."
-  },
-  {
-   "t": "narrate",
-   "text": "“Who did this?”"
-  },
-  {
-   "t": "narrate",
-   "text": "Tibor stepped forward. He was proud. He didn’t know yet."
-  },
-  {
-   "t": "say",
-   "char": "The Quiet Man",
-   "expr": "neutral",
-   "text": "Take it off."
-  },
-  {
-   "t": "narrate",
-   "text": "“Sir?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Take it off. The face. Take it off.” His voice went up. “You can’t. She doesn’t have one yet. You don’t know what she looks like. I don’t know what she looks like. Nobody knows. You can’t just put one on her. That’s somebody."
-  },
-  {
-   "t": "narrate",
-   "text": "That’s somebody’s face. Whose face is that?”"
-  },
-  {
-   "t": "narrate",
-   "text": "Tibor was white. “Nobody’s. I made it up.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You can’t make it up,” the quiet man said, and then he did a thing none of them would ever forget. He took the chisel out of Tibor’s hand."
-  },
-  {
-   "t": "narrate",
-   "text": "He climbed onto the base of the niche in his thin coat and his white shoes and set the chisel against the girl’s forehead and struck it with the heel of his hand, and struck it again, and again,"
-  },
-  {
-   "t": "narrate",
-   "text": "and stone came off in pieces and fell on the floor of the nave, and the face went, the round cheek and the small nose and the deep eyes and the mouth that was waiting for you to go first."
-  },
-  {
-   "t": "narrate",
-   "text": "He struck until there was an oval with nothing in it, rough, gouged, and his hand was bleeding from the chisel, and he was sobbing."
-  },
-  {
-   "t": "narrate",
-   "text": "Then he got down. He gave Tibor back the chisel, handle first."
-  },
-  {
-   "t": "narrate",
-   "text": "“I’m sorry,” he said. “I’m sorry. I’m sorry. It was beautiful. You’re so good. You’re so good, I didn’t know you’d be so good.” He was holding his bleeding hand against his chest. “She has to get to choose."
-  },
-  {
-   "t": "narrate",
-   "text": "She has to choose her own face. Do you understand? If I let you give her one, then she’s just. Then she’s just mine.”"
   },
   {
    "t": "jump",

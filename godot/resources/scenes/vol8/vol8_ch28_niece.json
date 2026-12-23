@@ -81,8 +81,10 @@
    "text": "At the six places."
   },
   {
-   "t": "narrate",
-   "text": "“Hi, Dee,” his great-aunt said, over his head."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Hi, Dee."
   },
   {
    "t": "narrate",
@@ -94,43 +96,63 @@
   },
   {
    "t": "say",
-   "char": "His Grandmother",
-   "expr": "neutral",
+   "char": "Delia",
+   "expr": "surprised",
    "text": "You brought her."
   },
   {
-   "t": "narrate",
-   "text": "“He said I could.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "He said I could."
   },
   {
-   "t": "narrate",
-   "text": "“[i]He said.[/i]”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "cold",
+   "text": "[i]He said.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“Dee. Please. Not today.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "Dee. Please. Not today."
   },
   {
    "t": "narrate",
    "text": "His grandmother looked at the girl. The girl looked back at her from behind the coat."
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "softening",
+   "text": "Hi, baby."
+  },
+  {
    "t": "narrate",
-   "text": "“Hi, baby,” said his grandmother, very softly, the way she talked to the cat. “Hi, Aria.”"
+   "text": "It was the way she talked to the cat."
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "Delia",
+   "expr": "softening",
+   "text": "Hi, Aria."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
    "expr": "neutral",
    "text": "Hi."
   },
   {
-   "t": "narrate",
-   "text": "“I’m your Tía Dee.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "warm",
+   "text": "I’m your Tía Dee."
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "Aria",
    "expr": "neutral",
    "text": "I know. You’re the one on the step."
   },
@@ -153,12 +175,12 @@
   {
    "t": "say",
    "char": "Teo",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "That’s my chair."
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "Aria",
    "expr": "neutral",
    "text": "No it’s not. It’s my mommy’s."
   },
@@ -167,8 +189,10 @@
    "text": "He looked at his great-aunt. She was standing in the doorway with her hand over her mouth."
   },
   {
-   "t": "narrate",
-   "text": "“It’s okay,” his great-aunt said. “It’s okay, mija. You can sit there.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "softening",
+   "text": "It’s okay. It’s okay, mija. You can sit there."
   },
   {
    "t": "narrate",
@@ -183,8 +207,10 @@
    "text": "She reached out and touched the fork in front of her, very carefully, with one finger, as if it might be hot."
   },
   {
-   "t": "narrate",
-   "text": "“This is the real one,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "This is the real one."
   },
   {
    "t": "say",
@@ -193,24 +219,40 @@
    "text": "The real what?"
   },
   {
-   "t": "narrate",
-   "text": "“The real table. I’ve seen it. I’ve seen it in my sleep. But this is the real one.” She touched the plate. “Mommy, it’s the real one.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "The real table. I’ve seen it. I’ve seen it in my sleep. But this is the real one."
   },
   {
    "t": "narrate",
-   "text": "“I know, baby.”"
+   "text": "She touched the plate."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "Mommy, it’s the real one."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know, baby."
   },
   {
    "t": "narrate",
    "text": "Teo didn’t know what she was talking about. He decided she was weird. He decided to say so."
   },
   {
-   "t": "narrate",
-   "text": "“You’re weird,” he said."
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "You’re weird."
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "Aria",
    "expr": "neutral",
    "text": "I know. Do you want to see the ants?"
   },
@@ -231,8 +273,10 @@
    "text": "The girl took him out there by the hand. She didn’t ask. She just took his hand, the way you’d take a little kid’s hand, even though he was bigger, and pulled him out the kitchen door into the heat, and squatted down by the drain in her church shoes."
   },
   {
-   "t": "narrate",
-   "text": "“Watch,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Watch."
   },
   {
    "t": "narrate",
@@ -255,40 +299,58 @@
    "text": "Teo stared."
   },
   {
-   "t": "narrate",
-   "text": "“How’d you do that?”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "surprised",
+   "text": "How’d you do that?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I don’t know. It just happens. Everything goes round when I’m here."
   },
   {
    "t": "narrate",
-   "text": "“I don’t know,” said the girl. “It just happens. Everything goes round when I’m here.” She looked up at him. Her eyes were a color he didn’t have a crayon for. “It’s because of my mommy. She went round the tree."
+   "text": "She looked up at him. Her eyes were a color he didn’t have a crayon for."
   },
   {
-   "t": "narrate",
-   "text": "So now everything goes round when I come. That’s what my daddy says.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s because of my mommy. She went round the tree. So now everything goes round when I come. That’s what my daddy says."
   },
   {
-   "t": "narrate",
-   "text": "“Who’s your daddy?”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Who’s your daddy?"
   },
   {
    "t": "narrate",
    "text": "The girl thought about it."
   },
   {
-   "t": "narrate",
-   "text": "“He’s old,” she said. “He lives in a glass house. He made all this.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "He’s old. He lives in a glass house. He made all this."
   },
   {
-   "t": "narrate",
-   "text": "“Made what?”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Made what?"
   },
   {
    "t": "narrate",
    "text": "She waved her hand. The carport. The bike. The ants going round. The heat coming up off the concrete, and the freeway at the end of the street, and the sky, white and huge. Everything."
   },
   {
-   "t": "narrate",
-   "text": "“This,” she said. “Houston.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "This. Houston."
   },
   {
    "t": "narrate",
@@ -300,7 +362,7 @@
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "Aria",
    "expr": "neutral",
    "text": "It only works for me. Sorry."
   },
@@ -323,8 +385,10 @@
    "text": "Then the girl’s mother said they had to go, and his grandmother cried, which Teo had never seen, not even when Grandpa Marcus’s mother died, and the girl stood in the kitchen doorway in her yellow coat, which was dry now, and looked back at the table, at the six places, and said:"
   },
   {
-   "t": "narrate",
-   "text": "“Who’s that one for?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Who’s that one for?"
   },
   {
    "t": "narrate",
@@ -335,8 +399,10 @@
    "text": "His grandmother wiped her face with the dishtowel."
   },
   {
-   "t": "narrate",
-   "text": "“That one’s for you, baby,” she said. “That’s been for you a long time.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "warm",
+   "text": "That one’s for you, baby. That’s been for you a long time."
   },
   {
    "t": "narrate",
@@ -347,8 +413,10 @@
    "text": "Very serious. Like in church. Then she climbed down."
   },
   {
-   "t": "narrate",
-   "text": "“Okay,” she said. “Now I sat in it.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Okay. Now I sat in it."
   },
   {
    "t": "narrate",
@@ -411,8 +479,10 @@
    "text": "and he was sweating through his shirt even with the cold coming out of it, and he was swearing, quietly, in English and in Spanish, at the compressor, when somebody said from the door:"
   },
   {
-   "t": "narrate",
-   "text": "“You’re doing it wrong.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You’re doing it wrong."
   },
   {
    "t": "narrate",
@@ -427,72 +497,136 @@
    "text": "Her hair was cut short, like a boy’s, and it was a color he didn’t have a name for, dark, or not dark, and her eyes were the color he’d never had a crayon for, and she was looking at the stain on the wall."
   },
   {
-   "t": "narrate",
-   "text": "“You’re Teo,” she said, still looking at the wall."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You’re Teo."
   },
   {
    "t": "narrate",
-   "text": "“Aria.”"
+   "text": "She was still looking at the wall."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "surprised",
+   "text": "Aria."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You got big."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Yeah. You didn’t."
   },
   {
    "t": "narrate",
-   "text": "“You got big.”"
+   "text": "She looked at him then."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s been four years. For me."
   },
   {
    "t": "narrate",
-   "text": "“Yeah. You didn’t.”"
+   "text": "She came into the room and stood in front of the stain, close, her nose almost touching it."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s been twelve for you. Mom says three to one. She says that’s the rate. Like money."
   },
   {
    "t": "narrate",
-   "text": "She looked at him then. “It’s been four years,” she said. “For me.” She came into the room and stood in front of the stain, close, her nose almost touching it. “It’s been twelve for you. Mom says three to one."
+   "text": "She put her hand up flat on the stain, at the height where the knob would have been, the way Teo had seen his grandmother do a hundred times."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s cold. It’s always cold. It’s the ocean. It’s the other side. My side."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "How do you know?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’ve touched it from the other side."
   },
   {
    "t": "narrate",
-   "text": "She says that’s the rate. Like money.” She put her hand up flat on the stain, at the height where the knob would have been, the way Teo had seen his grandmother do a hundred times. “It’s cold,” she said. “It’s always cold."
+   "text": "She was right; he was doing it wrong. She didn’t know anything about compressors. But she sat down on the floor next to him with her knees up and watched him for ten minutes."
   },
   {
-   "t": "narrate",
-   "text": "It’s the ocean. It’s the other side. My side.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Why don’t you just turn it off?"
   },
   {
-   "t": "narrate",
-   "text": "“How do you know?”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Because Grandma won’t let anybody turn it off."
   },
   {
-   "t": "narrate",
-   "text": "“I’ve touched it from the other side,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Why?"
   },
   {
-   "t": "narrate",
-   "text": "She was right; he was doing it wrong. She didn’t know anything about compressors."
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "I don’t know. Because of your mom. Because of the door. Because it’s been running since your mom left and she thinks if it stops something bad happens."
   },
   {
-   "t": "narrate",
-   "text": "But she sat down on the floor next to him with her knees up and watched him for ten minutes, and then she said, “Why don’t you just turn it off?” and he said, “Because Grandma won’t let anybody turn it off,” and she said, “Why?” and he said, “I don’t know."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What?"
   },
   {
-   "t": "narrate",
-   "text": "Because of your mom. Because of the door. Because it’s been running since your mom left and she thinks if it stops something bad happens,” and Aria said, “What?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know. She doesn’t know.”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "I don’t know. She doesn’t know."
   },
   {
    "t": "narrate",
    "text": "Aria looked at the unit for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Turn it off,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Turn it off."
   },
   {
-   "t": "narrate",
-   "text": "“I can’t.”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "I can’t."
   },
   {
-   "t": "narrate",
-   "text": "“Teo. Turn it off. I’m here. It’s okay if I’m here.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Teo. Turn it off. I’m here. It’s okay if I’m here."
   },
   {
    "t": "narrate",
@@ -527,12 +661,30 @@
    "text": "He looked at the stain. Aria was looking at it too. She had her hand on it."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the ocean,” she said. “That’s what she hears. That’s what Tía Dee’s been keeping out. Every night. Thirty-six years.” She took her hand off the wall and looked at her palm. It was wet."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "That’s the ocean. That’s what she hears. That’s what Tía Dee’s been keeping out. Every night. Thirty-six years."
   },
   {
    "t": "narrate",
-   "text": "“She doesn’t want to hear it, because if she hears it she’ll go through. She thinks. She thinks she’ll go through after my mom. So she keeps it running.” She wiped her hand on her jeans. “Turn it back on. She’s coming.”"
+   "text": "She took her hand off the wall and looked at her palm. It was wet."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "She doesn’t want to hear it, because if she hears it she’ll go through. She thinks. She thinks she’ll go through after my mom. So she keeps it running."
+  },
+  {
+   "t": "narrate",
+   "text": "She wiped her hand on her jeans."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "Turn it back on. She’s coming."
   },
   {
    "t": "narrate",
@@ -543,12 +695,16 @@
    "text": "A second later his grandmother was in the doorway in her housecoat, sixty-seven years old, holding on to the frame, white in the face."
   },
   {
-   "t": "narrate",
-   "text": "“Did it stop?” she said. “Teo. Did it stop?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "worried",
+   "text": "Did it stop? Teo. Did it stop?"
   },
   {
-   "t": "narrate",
-   "text": "“No, Grandma,” he said. “It’s fine. It’s still going.”"
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "No, Grandma. It’s fine. It’s still going."
   },
   {
    "t": "narrate",
@@ -585,72 +741,6 @@
   {
    "t": "narrate",
    "text": "Her granddaughter Yesenia ran the shop now, and she was there, on the sidewalk, in the front, holding a candle, lit, in the daylight."
-  },
-  {
-   "t": "say",
-   "char": "Teo",
-   "expr": "neutral",
-   "text": "What do they want?"
-  },
-  {
-   "t": "narrate",
-   "text": "He was at the front window. His grandmother was beside him. Aria was behind them, in the hall, in the dark of the hall, where they’d put her."
-  },
-  {
-   "t": "say",
-   "char": "His Grandmother",
-   "expr": "neutral",
-   "text": "Her."
-  },
-  {
-   "t": "narrate",
-   "text": "“Why?”"
-  },
-  {
-   "t": "narrate",
-   "text": "His grandmother didn’t answer. She was looking at Yesenia’s candle. At the girl on the glass, and the clear place where her face was."
-  },
-  {
-   "t": "narrate",
-   "text": "“Because they’ve been praying for her for sixty years,” his grandmother said. “Since before your mother was born. Since before I was. [i]La niña que viene.[/i] Doña Chela used to sell those candles to women who couldn’t have babies."
-  },
-  {
-   "t": "narrate",
-   "text": "Women whose babies died. Women who wanted something to come. I don’t know where she got it. Nobody knew. She said a man came into the shop once and told her what to put on the glass.” She was quiet. “And now she’s come."
-  },
-  {
-   "t": "narrate",
-   "text": "And they know it. I don’t know how. They just know it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Aria came out of the hall."
-  },
-  {
-   "t": "say",
-   "char": "His Grandmother",
-   "expr": "neutral",
-   "text": "Mija, no. Stay back."
-  },
-  {
-   "t": "narrate",
-   "text": "But Aria went past them both and opened the front door and went out onto the step. The top step. In the yellow coat."
-  },
-  {
-   "t": "narrate",
-   "text": "She stood there, ten years old, skinny, with her short hair and her crooked nose, and looked at the women on the sidewalk, and they looked at her."
-  },
-  {
-   "t": "narrate",
-   "text": "And Yesenia knelt."
-  },
-  {
-   "t": "narrate",
-   "text": "Right there. On the sidewalk on Larkspur Drive, in front of the house, on the hot concrete, in her work clothes, with the candle in both hands. She went down on both knees and looked up at Aria on the step."
-  },
-  {
-   "t": "narrate",
-   "text": "And Teo, at the window, watched her face go."
   },
   {
    "t": "jump",

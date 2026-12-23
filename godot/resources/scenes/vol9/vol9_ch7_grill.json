@@ -49,8 +49,10 @@
    "text": "She married a bus mechanic from Poblano who could fix anything with chicken wire and two-by-fours, and when their son was born she was homesick, and the thing she missed most from home was a chocolate biscuit, and so."
   },
   {
-   "t": "narrate",
-   "text": "“It could have been worse,” she said. “I also missed Vegemite.”"
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "happy",
+   "text": "It could have been worse. I also missed Vegemite."
   },
   {
    "t": "narrate",
@@ -69,44 +71,90 @@
    "text": "His mother sat at the back behind the counter with her feet up on a box of soap powder and her glasses on her head, doing the crossword from a newspaper three weeks old, in English, which she had sent from home in bundles and rationed like chocolate."
   },
   {
-   "t": "narrate",
-   "text": "“You smell like a tour,” she said, without looking up."
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "You smell like a tour."
   },
   {
    "t": "narrate",
-   "text": "“I smell like a wedding.”"
+   "text": "She did not look up."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "I smell like a wedding."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "Same thing. Somebody always cries and somebody always doesn’t get paid."
   },
   {
    "t": "narrate",
-   "text": "“Same thing. Somebody always cries and somebody always doesn’t get paid.” She held out her hand for the bag without looking and he put it in her hand. She weighed it, as if she could tell the gigs from the weight."
+   "text": "She held out her hand for the bag without looking and he put it in her hand. She weighed it, as if she could tell the gigs from the weight."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "Eleven towns. Fourteen days. Back by payday."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Back by payday."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "Your father used to say that."
   },
   {
    "t": "narrate",
-   "text": "“Eleven towns,” she said. “Fourteen days. Back by payday.”"
+   "text": "She filled in a word. It was the wrong word, he could see from upside down, but it fit, and she would not change it."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "sad",
+   "text": "He was back by payday for twenty years. Then his back went and the only road he had left was the one from the kitchen to the yard."
   },
   {
    "t": "narrate",
-   "text": "“Back by payday.”"
+   "text": "She put the pen down."
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "Eat something on the road that isn’t from a petrol station. And phone me from somewhere with a church, so I know you’re not dead."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Why a church?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "Because that’s where you’ll be if you are."
   },
   {
    "t": "narrate",
-   "text": "“Your father used to say that.” She filled in a word. It was the wrong word, he could see from upside down, but it fit, and she would not change it. “He was back by payday for twenty years."
+   "text": "She looked up at him, finally, over the crossword, her Australian eyes in her Por Puesto face, freckles gone into creases."
   },
   {
-   "t": "narrate",
-   "text": "Then his back went and the only road he had left was the one from the kitchen to the yard.” She put the pen down. “Eat something on the road that isn’t from a petrol station."
-  },
-  {
-   "t": "narrate",
-   "text": "And phone me from somewhere with a church, so I know you’re not dead.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Why a church?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Because that’s where you’ll be if you are.” She looked up at him, finally, over the crossword, her Australian eyes in her Por Puesto face, freckles gone into creases. “Go on. Go and set fire to the cheese.”"
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "Go on. Go and set fire to the cheese."
   },
   {
    "t": "narrate",
@@ -125,20 +173,42 @@
    "text": "A legless boy he’d seen paddle past on a board, fast as a rumor."
   },
   {
-   "t": "narrate",
-   "text": "“You’re burning the cheese,” said Nena from the register, which was where she managed the place from, the way a captain manages a ship from the wheel."
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "You’re burning the cheese."
   },
   {
    "t": "narrate",
-   "text": "“The cheese is fine. The cheese is singing.”"
+   "text": "Nena was at the register, which was where she managed the place from, the way a captain manages a ship from the wheel."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "The cheese is fine. The cheese is singing."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "The cheese is screaming."
   },
   {
    "t": "narrate",
-   "text": "“The cheese is screaming.” She took the order pad out of his hand and looked at the drawing. It was Stuttgart, eating an arepa at his father’s stall across the aisle, drawn in three lines and a smudge. “You two still fighting?”"
+   "text": "She took the order pad out of his hand and looked at the drawing. It was Stuttgart, eating an arepa at his father’s stall across the aisle, drawn in three lines and a smudge."
   },
   {
-   "t": "narrate",
-   "text": "“We’re not fighting. We’re accounting.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "You two still fighting?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "We’re not fighting. We’re accounting."
   },
   {
    "t": "narrate",
@@ -185,7 +255,7 @@
   {
    "t": "say",
    "char": "The Man",
-   "expr": "neutral",
+   "expr": "cold",
    "text": "Nothing."
   },
   {

@@ -123,8 +123,20 @@
    "text": "Somebody knocked on the darkroom door. Not her father’s knock. Three quick ones, polite, the knock of a guest looking for the bathroom."
   },
   {
+   "t": "say",
+   "char": "Inés",
+   "expr": "neutral",
+   "text": "Maribel?"
+  },
+  {
    "t": "narrate",
-   "text": "“Maribel?” Inés. Her voice came through the wood a little blurred, the way voices do through water. “Your father said you were down here.”"
+   "text": "Inés. Her voice came through the wood a little blurred, the way voices do through water."
+  },
+  {
+   "t": "say",
+   "char": "Inés",
+   "expr": "neutral",
+   "text": "Your father said you were down here."
   },
   {
    "t": "say",
@@ -133,20 +145,50 @@
    "text": "The light’s on. I can’t open the door."
   },
   {
+   "t": "say",
+   "char": "Inés",
+   "expr": "neutral",
+   "text": "No. Of course not."
+  },
+  {
    "t": "narrate",
-   "text": "“No. Of course not.” A pause. Above them the guitar stopped and started again, worse. “Your mother used to shut herself in there too. That summer. I used to think she was hiding from me.”"
+   "text": "A pause. Above them the guitar stopped and started again, worse."
+  },
+  {
+   "t": "say",
+   "char": "Inés",
+   "expr": "sad",
+   "text": "Your mother used to shut herself in there too. That summer. I used to think she was hiding from me."
   },
   {
    "t": "narrate",
    "text": "Maribel said nothing. In the tray beside her the fix gave off its thin sour breath."
   },
   {
-   "t": "narrate",
-   "text": "“She was, a little,” said Inés. “Mostly she was working. I didn’t understand that then. I understand it now.” Another pause, longer. “I didn’t come to the funeral. I want you to know that I wanted to.”"
+   "t": "say",
+   "char": "Inés",
+   "expr": "sad",
+   "text": "She was, a little. Mostly she was working. I didn’t understand that then. I understand it now."
   },
   {
    "t": "narrate",
-   "text": "“Thank you,” said Maribel, because it was the only thing that could be said through a door."
+   "text": "Another pause, longer."
+  },
+  {
+   "t": "say",
+   "char": "Inés",
+   "expr": "sad",
+   "text": "I didn’t come to the funeral. I want you to know that I wanted to."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Thank you."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only thing that could be said through a door."
   },
   {
    "t": "narrate",
@@ -175,56 +217,6 @@
   {
    "t": "narrate",
    "text": "The fourth had been in her own kitchen, in March, with the kettle on the stove and her coat over the chair, and two days later she had bought the ticket home."
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Print 1. The piano. 4 min.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "At first it was only what she had seen. The piano lid, the dust, the hand print in the dust. The candle a white explosion. The window a grey square with the batik breathing in it."
-  },
-  {
-   "t": "narrate",
-   "text": "Then, as the image came up out of the white paper in the tray like a face coming up out of water, she saw the bench."
-  },
-  {
-   "t": "narrate",
-   "text": "There was someone on it."
-  },
-  {
-   "t": "narrate",
-   "text": "Not a figure. A blur where nobody stood. The shape of a weight."
-  },
-  {
-   "t": "narrate",
-   "text": "A darkness on the bench the size of a sitting person, translucent, smeared at the edges the way moving things smear in a long exposure, but at the center almost still, as though whoever it was had sat very quietly for most of four minutes, listening to the piano that nobody played."
-  },
-  {
-   "t": "narrate",
-   "text": "She stopped the print. She fixed it. She held it up to the red bulb and looked for the face."
-  },
-  {
-   "t": "narrate",
-   "text": "There was no face. Where the face would be there was a pale oval with nothing on it, smooth as an egg."
-  },
-  {
-   "t": "narrate",
-   "text": "She went through the explanations the way her mother had taught her to go through a failed print, one by one, out loud, under her breath. Light leak: no, the edges were clean. Double exposure: no, the frame counter had moved once."
-  },
-  {
-   "t": "narrate",
-   "text": "Chemistry: no, the blacks were black and the whites were white. Camera shake: no, the candle flame stood up straight as a finger. That left the last one on her mother’s list, the one her mother had always said with a little smile."
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Movement. Something moved. A long exposure tells you only one thing for certain, and it is that something was there long enough to count.[/i]"
   },
   {
    "t": "jump",

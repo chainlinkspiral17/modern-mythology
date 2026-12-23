@@ -23,12 +23,64 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "The Sculptor",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "They took it down the hill that Tuesday, wrapped in a towel, and set it on Agnes Halvorsen’s kitchen table, and Agnes put on her glasses, and then took them off, and then went and stood in front of the chart on the wall over the sofa,"
+  },
+  {
+   "t": "narrate",
+   "text": "and went along it square by square with her finger, all sixteen rows, the way she had a thousand times, and came to the end, to Almost Dusk in the bottom right corner, and stopped."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "surprised",
+   "text": "It’s not on here."
+  },
+  {
+   "t": "narrate",
+   "text": "She went along it again. The sculptor watched her do it. Her finger was shaking by the end."
+  },
+  {
+   "t": "say",
+   "char": "Agnes",
+   "expr": "surprised",
+   "text": "It isn’t on here, Hill."
+  },
+  {
+   "t": "narrate",
+   "text": "She named it that night."
+  },
+  {
+   "t": "narrate",
+   "text": "She painted a square of it, as near as she could get with her paints, which wasn’t very near, on a scrap of the old butcher paper, and pinned it to the wall beside the chart, outside the sixteen rows, in the white space past the corner, by itself."
+  },
+  {
+   "t": "narrate",
+   "text": "And she lettered a name underneath in her careful hand, and the sculptor watched her letter it, and has never been able to say what the name was. They saw it written. They remember the shape of her hand moving."
+  },
+  {
+   "t": "narrate",
+   "text": "But in the morning, when they looked, the ink had gone. Not faded."
+  },
+  {
+   "t": "narrate",
+   "text": "Gone, as if the paper had never been touched, and the little square of violet-gold sat beside the chart with nothing under it at all, and stayed that way for the rest of Agnes Halvorsen’s life."
+  },
+  {
    "t": "narrate",
    "text": "She tried to write it again a dozen times over the years. It wouldn’t stay. In the end she let it be."
   },
   {
-   "t": "narrate",
-   "text": "“It’s ours,” she said. “It doesn’t need to be on anything.”"
+   "t": "say",
+   "char": "Agnes",
+   "expr": "warm",
+   "text": "It’s ours. It doesn’t need to be on anything."
   },
   {
    "t": "narrate",

@@ -87,12 +87,30 @@
    "text": "He called his mother. She answered on the second ring and said she was fine, she was fine, she had seen them, two very boring men in very boring shirts, and she had gone out and offered them a service wash, and they had left."
   },
   {
-   "t": "narrate",
-   "text": "“They smelled of starch,” she said. “Like a hotel. Nobody irons like that anymore, love, not even me. You only iron like that if somebody’s paying you to.” A machine thumped behind her, a big one, at the end of its spin. “Is Stuttgart all right?”"
+   "t": "say",
+   "char": "His Mother",
+   "expr": "neutral",
+   "text": "They smelled of starch. Like a hotel. Nobody irons like that anymore, love, not even me. You only iron like that if somebody’s paying you to."
   },
   {
    "t": "narrate",
-   "text": "“I don’t know,” said Timtam, which was the first true thing he had said all night."
+   "text": "A machine thumped behind her, a big one, at the end of its spin."
+  },
+  {
+   "t": "say",
+   "char": "His Mother",
+   "expr": "worried",
+   "text": "Is Stuttgart all right?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "sad",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first true thing he had said all night."
   },
   {
    "t": "interlude",
@@ -105,32 +123,60 @@
    "text": "Yaya came out with two glasses of the owner’s rum and gave him one and sat down beside him on the step, her bare feet on the cold stone."
   },
   {
-   "t": "narrate",
-   "text": "“Was that him?”"
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Was that him?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Did you hang up on him?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Good. Now you’ll have to ring him back. That’s how it works with you two. One of you hangs up and the other one carries it round for a week and then you both pretend it was the phone."
   },
   {
    "t": "narrate",
-   "text": "“Yeah.”"
+   "text": "She drank."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "warm",
+   "text": "You played well tonight."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "I don’t know why."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "warm",
+   "text": "I do."
   },
   {
    "t": "narrate",
-   "text": "“Did you hang up on him?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yeah.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Good,” said Yaya. “Now you’ll have to ring him back. That’s how it works with you two. One of you hangs up and the other one carries it round for a week and then you both pretend it was the phone.” She drank. “You played well tonight.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know why.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I do,” she said, and did not tell him, and went back inside, and through the window he could see Lázaro already asleep in the hammock upstairs with one arm hanging down, and hear him, through the floor and the glass and the jukebox, humming along to the bolero in exactly the right key."
+   "text": "She did not tell him, and went back inside, and through the window he could see Lázaro already asleep in the hammock upstairs with one arm hanging down, and hear him, through the floor and the glass and the jukebox, humming along to the bolero in exactly the right key."
   },
   {
    "t": "narrate",

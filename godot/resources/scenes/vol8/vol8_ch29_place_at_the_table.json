@@ -53,20 +53,36 @@
    "text": "Six places. She’d done it since she was five. She didn’t ask anymore. She got the forks straight."
   },
   {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Why do you still do six?"
+  },
+  {
    "t": "narrate",
-   "text": "“Why do you still do six?” Ruthie asked once, when she was thirteen and asking why about everything. “It’s literally just us.”"
+   "text": "That was when she was thirteen and asking why about everything."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "It’s literally just us."
   },
   {
    "t": "narrate",
    "text": "Delia had looked at the table."
   },
   {
-   "t": "narrate",
-   "text": "“Because I’m stubborn,” she said. “Because my mother was stubborn. Because I’m not done.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Because I’m stubborn. Because my mother was stubborn. Because I’m not done."
   },
   {
-   "t": "narrate",
-   "text": "“Done with what?”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Done with what?"
   },
   {
    "t": "say",
@@ -107,24 +123,32 @@
    "text": "She stood in the doorway with the water running off her coat."
   },
   {
-   "t": "narrate",
-   "text": "“Hi, Tía,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Hi, Tía."
   },
   {
    "t": "narrate",
    "text": "Delia didn’t get up. She couldn’t get up fast anymore; it took her a minute and both hands on the table. So she sat there and looked at her niece."
   },
   {
-   "t": "narrate",
-   "text": "“You came back,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "surprised",
+   "text": "You came back."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Yeah."
   },
   {
-   "t": "narrate",
-   "text": "“I said you wouldn’t. I told Teo. I said that was the last time you were a kid here.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I said you wouldn’t. I told Teo. I said that was the last time you were a kid here."
   },
   {
    "t": "say",
@@ -133,8 +157,20 @@
    "text": "It was. I’m not a kid now."
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "No. No, you’re not."
+  },
+  {
    "t": "narrate",
-   "text": "“No,” said Delia. “No, you’re not.” She looked at the black dress. She looked at it for a long time. “I know, baby,” she said. “I know. I knew under the tree. You didn’t have to come all this way to tell me.”"
+   "text": "She looked at the black dress. She looked at it for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "I know, baby. I know. I knew under the tree. You didn’t have to come all this way to tell me."
   },
   {
    "t": "say",
@@ -155,8 +191,10 @@
    "text": "A wet laugh."
   },
   {
-   "t": "narrate",
-   "text": "“Oh my God,” she said. “You’re Ruthie. You were asleep in my chair.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "Oh my God. You’re Ruthie. You were asleep in my chair."
   },
   {
    "t": "say",
@@ -165,8 +203,20 @@
    "text": "What?"
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You fell asleep in my chair. At the end. With your face on the tablecloth. You were like five."
+  },
+  {
    "t": "narrate",
-   "text": "“You fell asleep in my chair. At the end. With your face on the tablecloth. You were like five.” Aria wiped her face with the back of her wrist. “You were keeping it warm.”"
+   "text": "Aria wiped her face with the back of her wrist."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "You were keeping it warm."
   },
   {
    "t": "narrate",
@@ -179,20 +229,24 @@
    "text": "This is your cousin. Your father’s cousin. Aria. My sister’s girl."
   },
   {
-   "t": "narrate",
-   "text": "“The one with the coat,” said Ruthie slowly. “The one who.” She stopped. She looked at Aria’s face."
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "thinking",
+   "text": "The one with the coat. The one who."
   },
   {
    "t": "narrate",
-   "text": "Delia watched her look at it, and held her breath, the way she’d held it at the window twenty-four years ago watching Yesenia Castillo on the sidewalk. But Ruthie only looked. She didn’t kneel."
+   "text": "She stopped. She looked at Aria’s face. Delia watched her look at it, and held her breath, the way she’d held it at the window twenty-four years ago watching Yesenia Castillo on the sidewalk. But Ruthie only looked."
   },
   {
    "t": "narrate",
-   "text": "Ruthie had never knelt to anything in her life; she’d been raised by Teo, who’d seen what kneeling did."
+   "text": "She didn’t kneel. Ruthie had never knelt to anything in her life; she’d been raised by Teo, who’d seen what kneeling did. She looked at her father’s cousin’s face with her own face, which stayed."
   },
   {
-   "t": "narrate",
-   "text": "She looked at her father’s cousin’s face with her own face, which stayed, and she said, “Dad says you made ants go in a circle.”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Dad says you made ants go in a circle."
   },
   {
    "t": "say",
@@ -201,8 +255,10 @@
    "text": "Yeah. When I was six."
   },
   {
-   "t": "narrate",
-   "text": "“Can you still do it?”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Can you still do it?"
   },
   {
    "t": "say",
@@ -225,8 +281,10 @@
    "text": "and put her hands flat on the table on either side of the plate, and looked at the plate, and at the fork, which Ruthie had lined up with the bottom of the plate, one thumb from the edge."
   },
   {
-   "t": "narrate",
-   "text": "“It fits now,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "It fits now."
   },
   {
    "t": "narrate",
@@ -251,24 +309,46 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Ruthie."
   },
   {
-   "t": "narrate",
-   "text": "“What? Dad says.”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "What? Dad says."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Your dad says a lot of things."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "It’s okay."
   },
   {
    "t": "narrate",
-   "text": "“Your dad says a lot of things.”"
+   "text": "She put her fork down."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He was. He was kind of a lot of things. He still is. He’s not dead. He’s old. He sits."
   },
   {
    "t": "narrate",
-   "text": "“It’s okay,” said Aria. She put her fork down. “He was,” she said. “He was kind of a lot of things. He still is. He’s not dead. He’s old. He sits.” She looked at the plate. “He’s the one who sent me. He said I should come."
+   "text": "She looked at the plate."
   },
   {
-   "t": "narrate",
-   "text": "He said you’d want to know about the can.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He’s the one who sent me. He said I should come. He said you’d want to know about the can."
   },
   {
    "t": "narrate",
@@ -287,8 +367,10 @@
    "text": "And I took it out and put it on the bed. On the blanket. And I said, [i]This is from Ruth Moreau. She kept the books. She says it came out.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“What did he do?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What did he do?"
   },
   {
    "t": "say",
@@ -339,36 +421,68 @@
    "text": "Delia looked at her hands on the tablecloth. Old hands. Her mother’s hands. Spotted, with the knuckles big, with the wedding ring that wouldn’t come off anymore over the knuckle."
   },
   {
-   "t": "narrate",
-   "text": "“Good,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Good."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Tía."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "No. Good. I’m glad. Somebody should have cried about it. My mother never did. She just added it."
   },
   {
    "t": "narrate",
-   "text": "“Tía.”"
+   "text": "Delia looked up."
   },
   {
-   "t": "narrate",
-   "text": "“No. Good. I’m glad. Somebody should have cried about it. My mother never did. She just added it.” Delia looked up. “What did he do with it?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What did he do with it?"
   },
   {
    "t": "narrate",
    "text": "Aria almost smiled."
   },
   {
-   "t": "narrate",
-   "text": "“He gave it to me,” she said. “That night. He said it was for school. He said Ruth Moreau would want the books to come out right, and the only way they could come out right was if it went to the baby."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He gave it to me. That night. He said it was for school. He said Ruth Moreau would want the books to come out right, and the only way they could come out right was if it went to the baby."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He said that’s what she’d been saving it for. Not for him. For the baby. He said she just didn’t know it yet."
   },
   {
    "t": "narrate",
-   "text": "He said that’s what she’d been saving it for. Not for him. For the baby. He said she just didn’t know it yet.” Aria looked down the table at the empty places. “So. Your mom’s paying for art school.”"
+   "text": "Aria looked down the table at the empty places."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "So. Your mom’s paying for art school."
   },
   {
    "t": "narrate",
    "text": "Delia laughed. She hadn’t meant to. It came up out of her like something out of a well, and she put her hand over her mouth, and Ruthie looked at her in alarm, and she couldn’t stop."
   },
   {
-   "t": "narrate",
-   "text": "“Oh, Mama,” she said, through her hand. “Oh, Mama. Let him come and get it.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "happy",
+   "text": "Oh, Mama. Oh, Mama. Let him come and get it."
   },
   {
    "t": "say",
@@ -377,24 +491,42 @@
    "text": "He didn’t come. I brought it."
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know, baby."
+  },
+  {
    "t": "narrate",
-   "text": "“I know, baby,” said Delia, wiping her eyes. “I know. That’s how she’d have wanted it. She’d have wanted him to have to send somebody.”"
+   "text": "She was wiping her eyes."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "warm",
+   "text": "I know. That’s how she’d have wanted it. She’d have wanted him to have to send somebody."
   },
   {
    "t": "narrate",
    "text": "After dinner Delia sent Ruthie out to the carport."
   },
   {
-   "t": "narrate",
-   "text": "“Go try the ants,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Go try the ants."
   },
   {
-   "t": "narrate",
-   "text": "“Grandma, there aren’t any ants.”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Grandma, there aren’t any ants."
   },
   {
-   "t": "narrate",
-   "text": "“There are always ants. Go look.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "There are always ants. Go look."
   },
   {
    "t": "narrate",
@@ -405,8 +537,10 @@
    "text": "Then she got up, slowly. It took her a minute and both hands on the table. Aria stood up to help her and she waved her off."
   },
   {
-   "t": "narrate",
-   "text": "“Stay there,” she said. “Stay in that chair.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Stay there. Stay in that chair."
   },
   {
    "t": "narrate",
@@ -429,28 +563,58 @@
    "text": "She put it on the table in front of the sixth place. In front of her niece."
   },
   {
-   "t": "narrate",
-   "text": "“Do you read French?” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Do you read French?"
   },
   {
    "t": "narrate",
    "text": "Aria looked at the book. She didn’t touch it."
   },
   {
-   "t": "narrate",
-   "text": "“Mom taught me,” she said. “Her French. From this. From the one at home, she had a copy, she bought it again out there, the same one, the same edition, at a used bookstore in Newport when I was little. She taught me out of it."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Mom taught me. Her French. From this. From the one at home, she had a copy, she bought it again out there, the same one, the same edition, at a used bookstore in Newport when I was little. She taught me out of it."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "At the kitchen table. With the accents all wrong."
   },
   {
    "t": "narrate",
-   "text": "At the kitchen table. With the accents all wrong.” She looked up. “I can read it, Tía.”"
+   "text": "She looked up."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I can read it, Tía."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "There’s a letter inside the cover."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I know. She told me. She said she left it for you. She said you’d never read it. She said that was okay."
   },
   {
    "t": "narrate",
-   "text": "“There’s a letter inside the cover.”"
+   "text": "Aria’s hands were flat on the table on either side of the book."
   },
   {
-   "t": "narrate",
-   "text": "“I know,” said Aria. “She told me. She said she left it for you. She said you’d never read it. She said that was okay.” Aria’s hands were flat on the table on either side of the book. “Tía, she said that was okay. She said you didn’t have to.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Tía, she said that was okay. She said you didn’t have to."
   },
   {
    "t": "say",
@@ -463,8 +627,10 @@
    "text": "She sat down. Across from her niece. Not in her own chair; in the one next to it. Closer."
   },
   {
-   "t": "narrate",
-   "text": "“I’m ninety-one years old,” she said. “I’m done. I told Ruthie I’d tell her when I was done. I’m done, baby. Read it to me.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "serious",
+   "text": "I’m ninety-one years old. I’m done. I told Ruthie I’d tell her when I was done. I’m done, baby. Read it to me."
   },
   {
    "t": "narrate",
@@ -589,86 +755,6 @@
   {
    "t": "narrate",
    "text": "Ruthie hadn’t drawn it. Ruthie’s hands were on her phone. Ruthie was just watching."
-  },
-  {
-   "t": "say",
-   "char": "Delia",
-   "expr": "neutral",
-   "text": "Oh."
-  },
-  {
-   "t": "narrate",
-   "text": "Aria looked up."
-  },
-  {
-   "t": "narrate",
-   "text": "“Oh,” said Delia again. “Oh, Es.” She put her old hand down on the table, flat, on top of her niece’s hand on the letter. “I’m not his.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“No.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I was never his. She knew. She always knew.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I sat on that step,” said Delia, “for ninety years, baby. I thought I was waiting. I thought I was waiting for her to come back, I thought I was waiting for him to come and get it, I thought I was waiting to be done."
-  },
-  {
-   "t": "narrate",
-   "text": "I wasn’t waiting.” She looked at the window. At the carport. At the bike. At the great-granddaughter of Ray Moreau squatting in the dust with her phone, watching ants go round in a circle nobody had drawn. “I was watching."
-  },
-  {
-   "t": "narrate",
-   "text": "That’s all. Somebody had to watch.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Aria left at dark."
-  },
-  {
-   "t": "narrate",
-   "text": "She stood in the kitchen doorway in her mother’s coat, which was dry now, and the black dress, and looked back at the table. At the six places. At the plates nobody had used and the forks lined up one thumb from the edge."
-  },
-  {
-   "t": "narrate",
-   "text": "“I’m not going to say goodbye,” she said."
-  },
-  {
-   "t": "narrate",
-   "text": "“Good.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I’m going to say [i]au revoir[/i]. Mom said it’s not the same. She said it means until I see you again. She said it’s what you say when you’re not done.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Delia looked at her from the chair by the window."
-  },
-  {
-   "t": "narrate",
-   "text": "“Au revoir, baby,” she said. And she said it right, every sound of it, the way she’d heard it four thousand times from the step the summer she was eleven, with the accent exactly where it went. Aria’s mouth opened."
-  },
-  {
-   "t": "narrate",
-   "text": "“You said it right,” she said."
-  },
-  {
-   "t": "say",
-   "char": "Delia",
-   "expr": "neutral",
-   "text": "I always could. I just never did."
-  },
-  {
-   "t": "narrate",
-   "text": "She died in the winter. In February, on a Thursday, at night, like her mother. Not in the hospital. At home. In the house on Larkspur."
   },
   {
    "t": "jump",

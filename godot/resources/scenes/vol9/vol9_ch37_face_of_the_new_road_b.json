@@ -55,8 +55,10 @@
    "text": "She takes the cup back and looks into it, out of habit, the way you look into a cup you have just drunk from yourself."
   },
   {
-   "t": "narrate",
-   "text": "“Good girl,” she says."
+   "t": "say",
+   "char": "The Nurse",
+   "expr": "neutral",
+   "text": "Good girl."
   },
   {
    "t": "narrate",
@@ -143,8 +145,10 @@
    "text": "By the time they reach the window I have counted a hundred and twenty-two, and the man has said nothing at all."
   },
   {
-   "t": "narrate",
-   "text": "“How many?” he says."
+   "t": "say",
+   "char": "The Man in the White Shirt",
+   "expr": "neutral",
+   "text": "How many?"
   },
   {
    "t": "say",
@@ -153,8 +157,10 @@
    "text": "Sixty-one. Since the clearing."
   },
   {
-   "t": "narrate",
-   "text": "“And the opening’s in six days.”"
+   "t": "say",
+   "char": "The Man in the White Shirt",
+   "expr": "neutral",
+   "text": "And the opening’s in six days."
   },
   {
    "t": "say",

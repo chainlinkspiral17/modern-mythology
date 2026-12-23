@@ -14,9 +14,14 @@
   "Part two of two: Stopover 4 to the Terminus"
  ],
  "names": {
-  "Don Ezequiel": "Ezequiel",
   "Dra. Benavides": "Dra. Benavides",
-  "Colectora": "La Colectora"
+  "Colectora": "La Colectora",
+  "Ezequiel": "Don Ezequiel",
+  "Ofelia": "Doña Ofelia",
+  "Chepe": "Don Chepe",
+  "Dr. Celestino": "Celestino",
+  "Kalb": "Señor Kalb",
+  "Her Father": "The Professor"
  },
  "gender": {
   "Torso": "m",
@@ -29,10 +34,7 @@
   "Cantora": "f",
   "Lupe": "f",
   "Yaya": "f",
-  "Kalb": "m",
-  "Ezequiel": "m",
   "Lázaro": "m",
-  "Ofelia": "f",
   "Mark": "m",
   "Nena": "f",
   "Dra. Benavides": "f",
@@ -50,7 +52,10 @@
   "The Bird Seller": "m",
   "Ice Boy": "m",
   "The Canary": "m",
-  "Padre Anacleto": "m"
+  "Padre Anacleto": "m",
+  "Don Ezequiel": "m",
+  "Doña Ofelia": "f",
+  "Señor Kalb": "m"
  },
  "descriptors": {}
 }

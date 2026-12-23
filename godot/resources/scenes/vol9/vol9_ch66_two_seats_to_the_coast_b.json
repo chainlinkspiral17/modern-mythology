@@ -24,6 +24,50 @@
   },
   {
    "t": "narrate",
+   "text": "At five she read my face."
+  },
+  {
+   "t": "narrate",
+   "text": "She does it every morning."
+  },
+  {
+   "t": "narrate",
+   "text": "She has done it every morning for four years, sitting on the edge of her bed, her fingers starting at my hairline and coming down like rain down a window, over the brow they lifted and the cheekbones they carved and the nose they broke and set and broke again, lingering at the jaw."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning she did it at the kitchen table, in the dark, because neither of us could see anyway, and it did not matter."
+  },
+  {
+   "t": "narrate",
+   "text": "She went slower than usual. At the end her fingertips rested on my mouth."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "There. I’ve got it now. I’ll know you anywhere."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "You always knew me."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I knew you in this house. This house is very small and full of boxes. I wanted to be sure I could find you on a beach."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "When it was light I uncovered the mirrors."
   },
   {
@@ -103,8 +147,10 @@
    "text": "Miriam heard me doing it. She did not say anything. When I came back down she was smiling at the window, with her face turned to the light as if she were sunbathing."
   },
   {
-   "t": "narrate",
-   "text": "“It’s brighter in here,” she said. “I can feel it on my cheek.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "happy",
+   "text": "It’s brighter in here. I can feel it on my cheek."
   },
   {
    "t": "interlude",
@@ -137,78 +183,48 @@
    "text": "and she did not look up at my face, not because she was afraid to but because she was concentrating, and then she did look up, and kept looking, the way you look at weather."
   },
   {
-   "t": "narrate",
-   "text": "“You’re Miriam’s girl,” she said."
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "You’re Miriam’s girl."
   },
   {
-   "t": "narrate",
-   "text": "“We’re going away. Could you keep the key? Somebody should water the plant.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "We’re going away. Could you keep the key? Somebody should water the plant."
   },
   {
-   "t": "narrate",
-   "text": "“There’s a plant?”"
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "surprised",
+   "text": "There’s a plant?"
   },
   {
-   "t": "narrate",
-   "text": "“There’s a plant on the roof. She’s never seen it. I’ve kept it alive for four years out of spite.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "There’s a plant on the roof. She’s never seen it. I’ve kept it alive for four years out of spite."
   },
   {
    "t": "narrate",
    "text": "She took the key and put it in her apron pocket with the unpicked threads."
   },
   {
-   "t": "narrate",
-   "text": "“My son’s going today too,” she said. “On the van. With the German’s boy.” She went back to her scissors, and for a moment I thought that was all, and then she said, without looking up, “If he talks to you, let him."
+   "t": "say",
+   "char": "Timtam’s Mother",
+   "expr": "neutral",
+   "text": "My son’s going today too. On the van. With the German’s boy."
   },
   {
    "t": "narrate",
-   "text": "He’ll talk your ear off. But he’ll look at you while he does it. He’s always looked at people. I could never get him to stop.”"
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "In the hall, on the way out, Miriam stopped by the mirror. It is the old mirror, big, in a wooden frame, the one I have kept in a pillowcase for four years. The pillowcase was off. I had pulled it off two nights ago, after Barrio Espejo, and not put it back."
+   "text": "She went back to her scissors, and for a moment I thought that was all."
   },
   {
    "t": "say",
-   "char": "Miriam",
-   "expr": "neutral",
-   "text": "Is it showing?"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What’s in it?”"
-  },
-  {
-   "t": "narrate",
-   "text": "I looked. I am telling you exactly what I saw, because I promised her on the eve of the parade that I would always tell her exactly."
-  },
-  {
-   "t": "narrate",
-   "text": "An old woman in a moth-eaten black coat with dark glasses, holding the arm of a woman with a face that language has nowhere to put. The second woman was looking at the first one, not at herself."
-  },
-  {
-   "t": "narrate",
-   "text": "She looked, I would say, if I had to say, like somebody about to go on a journey. She did not look like a monster. She did not look beautiful. She looked like the face of a person who has decided where she is going."
-  },
-  {
-   "t": "narrate",
-   "text": "“Two women,” I said. “Going to the seaside.”"
-  },
-  {
-   "t": "say",
-   "char": "Miriam",
-   "expr": "neutral",
-   "text": "Good. That’s what I thought."
+   "char": "Timtam’s Mother",
+   "expr": "warm",
+   "text": "If he talks to you, let him. He’ll talk your ear off. But he’ll look at you while he does it. He’s always looked at people. I could never get him to stop."
   },
   {
    "t": "jump",

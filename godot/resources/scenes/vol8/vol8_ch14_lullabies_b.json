@@ -24,6 +24,52 @@
   },
   {
    "t": "narrate",
+   "text": "The cry came again, once, and then stopped, the way a baby’s cry stops when it has been picked up."
+  },
+  {
+   "t": "narrate",
+   "text": "The congregation finished the song. Every lamp in the church was leaning the same way, north, as if a door had opened somewhere and a draft come through, though Gregor’s oak doors were closed. Then the flames straightened."
+  },
+  {
+   "t": "narrate",
+   "text": "Abel Crane climbed the ladder to the loft with a lamp, very slowly, his black coat catching on the rungs. Margit watched his light go up into the dark over the doors and move back and forth."
+  },
+  {
+   "t": "narrate",
+   "text": "When he came down his face was gray."
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "worried",
+   "text": "There’s nobody."
+  },
+  {
+   "t": "narrate",
+   "text": "That night he wrote in the parish book, in the careful hand that had kept the store’s columns of nothing, the only entry he would ever make in it that was not a name or a date. Margit saw it the next morning. It was one line."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She is born. Not here.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The church changed after that. It wasn’t anything anyone said. The lullabies stayed the same, and the swaying, and Crane’s few words before the singing."
+  },
+  {
+   "t": "narrate",
+   "text": "But the waiting was different, the way waiting for a letter is different once you know it’s been posted. They had been keeping the church for a girl who hadn’t come into the world."
+  },
+  {
+   "t": "narrate",
+   "text": "Now they were keeping it for a girl who was somewhere in the world and hadn’t come to them yet. Margit heard women at the pump talk about her, in the sideways Ravensway way, without saying anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Is she walking yet, they didn’t say. Does she sleep. Is someone singing to her."
+  },
+  {
+   "t": "narrate",
    "text": "The strange words went on for a few years. Then, slowly, they changed. The fan and the freeway and the car seat gave way to other words, a child’s words, words for a world that was getting larger."
   },
   {
@@ -87,20 +133,30 @@
    "text": "She was grooming her, though she would never have used the word. She was handing it on."
   },
   {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "thinking",
+   "text": "When she comes, will she like them? The songs?"
+  },
+  {
    "t": "narrate",
-   "text": "“When she comes,” Katarin asked her once, in the vestry, “will she like them? The songs?”"
+   "text": "This was in the vestry."
   },
   {
    "t": "narrate",
    "text": "Margit was sixty-eight. Her hands were spotted and her voice had gone thin and high and broke on the low notes now, and she let Katarin take them."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” she said. “I don’t know if she’ll be the kind of person who likes being sung to.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "thinking",
+   "text": "I don’t know. I don’t know if she’ll be the kind of person who likes being sung to."
   },
   {
-   "t": "narrate",
-   "text": "“What if she isn’t?”"
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "What if she isn’t?"
   },
   {
    "t": "narrate",
@@ -115,8 +171,10 @@
    "text": "She thought about a girl somewhere in the world closing her door at night and saying, I’m fine, you can go."
   },
   {
-   "t": "narrate",
-   "text": "“Then we’ll have made a church,” she said, “for somebody who didn’t want one. And we’ll have to decide what to do about that.”"
+   "t": "say",
+   "char": "Margit",
+   "expr": "serious",
+   "text": "Then we’ll have made a church for somebody who didn’t want one. And we’ll have to decide what to do about that."
   },
   {
    "t": "narrate",
@@ -183,16 +241,20 @@
    "text": "A woman leaned out of the window. She was young, younger than Katarin, with her hair down and a shawl clutched at her throat and her face white with fury."
   },
   {
-   "t": "narrate",
-   "text": "“Go away,” she screamed. “Go away. Go home. What’s wrong with you? Go home!”"
+   "t": "say",
+   "char": "The Woman",
+   "expr": "angry",
+   "text": "Go away. Go away. Go home. What’s wrong with you? Go home!"
   },
   {
    "t": "narrate",
    "text": "It was the loudest voice Margit had ever heard in Ravensway. It went out over the rail yard and across the frozen river, and the singing faltered and stopped, and the congregation stood in the snow with their lamps and their mouths open."
   },
   {
-   "t": "narrate",
-   "text": "“She’s mine,” the woman screamed down at them. “She’s not yours. She’s mine. Go home.”"
+   "t": "say",
+   "char": "The Woman",
+   "expr": "angry",
+   "text": "She’s mine. She’s not yours. She’s mine. Go home."
   },
   {
    "t": "narrate",
@@ -215,8 +277,10 @@
    "text": "It was Katarin who moved first. She came up beside Margit in her mother’s coat and took her arm."
   },
   {
-   "t": "narrate",
-   "text": "“Come on,” Katarin said quietly. “Come on. It’s cold.”"
+   "t": "say",
+   "char": "Katarin",
+   "expr": "warm",
+   "text": "Come on. Come on. It’s cold."
   },
   {
    "t": "narrate",

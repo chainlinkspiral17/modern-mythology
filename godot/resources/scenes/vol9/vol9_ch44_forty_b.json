@@ -24,107 +24,421 @@
   },
   {
    "t": "narrate",
-   "text": "[b]THE LEDGER TOUR. ROUTING (draft, back of a ministry flyer, Day 9):[/b]"
+   "text": "Stuttgart told it from the beginning. The boxes that weighed too much. The queue of children. Dra. Benavides and the reagent the color of the orange flags. The boy on the board who kept his pill in his strap."
   },
   {
    "t": "narrate",
-   "text": "1. Market, behind the butchers’ row (the pineapple wall, they owe me a wall)\n2. Market, behind the tomato women (ask first, they bite)\n3. La Costilla, the pillars, as many as there are cans"
+   "text": "The swept ground under La Costilla. Kalb’s green folder: [i]community stabilization prior to clearance. Payment per kilo.[/i] The white business cards."
   },
   {
    "t": "narrate",
-   "text": "4. Clínica del Puente, front steps (risers, one line a step, like the Plaza)\n5. TropiArepa (Nena will kill me, then she’ll want a cut)"
+   "text": "He laid the phone on the table and swiped through the photographs, page after page, the Vialsol logo at the top of every one."
   },
   {
    "t": "narrate",
-   "text": "Load in after dark. Two nights for the prints, one night for the walls. Nobody sleeps. Primer from Yaya, she knows a church. Lázaro does the second wall, he can’t do capitals but he can do straight. Gold for the names."
+   "text": "He told it badly. He told it the way he wrote his logs, in short lines with the times in, and no adjectives, so that the worst things came out flattest. [i]Sixty children. One pill each.[/i]"
   },
   {
    "t": "narrate",
-   "text": "RED FOR THE CAPITALS, like the book. No signature. If they ask who did it, it was the city."
+   "text": "[i]Watched swallowing.[/i] Timtam found he had stopped breathing at the part about the queue, and had to start again on purpose, like a swimmer."
   },
   {
    "t": "narrate",
-   "text": "Encore: none. We’ll be gone."
+   "text": "At the part about the boy on the board, he put his cup down."
   },
   {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "He walked home the same way, past the white rectangles, in the late afternoon, and at the right angle the jaguar’s cap was coming up through the grey like a bruise."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "surprised",
+   "text": "Torso."
   },
   {
    "t": "narrate",
-   "text": "On Calle Vidrio the two men in pressed shirts were standing on either side of the green chair, looking at the laundromat, not at him. He crossed the road to them. He did not decide to."
+   "text": "Stuttgart looked at him."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "No legs. Wrapped hands. Chin out like he’s about to bite the weather."
   },
   {
    "t": "narrate",
-   "text": "His feet did it, the way they found the stage in the dark in towns he’d never played."
+   "text": "Timtam held his hand flat above the table at the height of a skateboard."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "He rode my bumper. Day three. Six blocks down Calle Vidrio at forty, holding on with one hand, the happiest thing I ever saw. He asked me about the place. La Tierra de Leche y Miel. He made me promise to ask in eleven towns."
   },
   {
    "t": "narrate",
-   "text": "They watched him come. They had the faces the market had described, pleasant and smooth and without anything in them, faces that had been ironed with the shirts. Up close they were younger than he’d thought."
+   "text": "He swallowed."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "sad",
+   "text": "I asked in four. Then the fever."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "He made me promise too. That was his price. For the pill."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "He charges everybody."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He charges everybody the same thing."
   },
   {
    "t": "narrate",
-   "text": "One of them had a shaving cut on his jaw, very small, carefully dabbed, and Timtam found that this was the most frightening thing about them, that they bled, that they were careful about it."
+   "text": "They looked at each other across the table, two men who had both been hired by the same boy for the same wage, and neither of them had been paid, and neither of them had asked to be."
   },
   {
    "t": "narrate",
-   "text": "He sat down on the green chair."
+   "text": "Stuttgart swiped to the next photograph. [i]Payment: per kilo.[/i]"
   },
   {
    "t": "narrate",
-   "text": "It was still warm from the sun. He had lifted the glass of water off the seat first and set it down on the pavement beside the chair leg, under its saucer."
+   "text": "Timtam looked at it for a long time. He was thinking of his mother’s scale. Not the kitchen one."
   },
   {
    "t": "narrate",
-   "text": "It was full again; his mother must have filled it after they drank it at eleven, so that it would be there for them tomorrow."
+   "text": "The big one in the laundromat, by the door, flat and steel and dented, on which every bag of washing that came into the shop on Calle Vidrio was set down and weighed before it was taken,"
   },
   {
    "t": "narrate",
-   "text": "He sat with his elbows on his knees and the can of red rattling in his jacket and looked across the road through the steamy window at his mother, folding, and after a while she looked up and saw him sitting in the chair she had put out for the men who were watching her,"
+   "text": "because a service wash was charged by the kilo, it always had been, it was on the sign in his mother’s handwriting with a little drawing of a sock. He had grown up sitting on that scale."
   },
   {
    "t": "narrate",
-   "text": "between the two of them, and she put her hand over her mouth, and then, slowly, the way she had once done for a boy on a bumper, she took it away and waved."
+   "text": "When he was four she used to weigh him on it every payday and write it on the wall by the door, in pencil, with the date, until the wall was a column of small numbers going up, and when the landlord made her paint it she had cried, and then made him stand against the fresh white and started again."
   },
   {
    "t": "narrate",
-   "text": "He waved back."
+   "text": "Somebody, somewhere in this city, had a column of small numbers too."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "Who signs it."
   },
   {
    "t": "narrate",
-   "text": "Neither of the Planchados moved."
+   "text": "His voice came out strange."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "Who signs for the kilos."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "Ramos. The doctor. Dr. R."
   },
   {
    "t": "narrate",
-   "text": "They stood one on each side of him like the two thieves, and the street went past, and the vans went up the hill singing, and after the length of a song, a long one, with a bridge, Timtam stood up and said, very politely, “Thanks for keeping my seat,” and went in to help her fold."
+   "text": "Stuttgart turned the phone face up so that it lay between them like a plate."
   },
   {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Written on the back of a TropiArepa order pad, left on the kitchen table:[/i]"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "cold",
+   "text": "And Kalb supplies. And I carried. Every box. I carried every one of them up that hill on the back of my scooter. Your scooter."
   },
   {
    "t": "narrate",
-   "text": "[i]who pays for the friend when the friend’s in the hole,\nyou do, you idiot, you pay with the whole.[/i]"
+   "text": "He said it very flat, like a weight read off a dial."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "hurt",
+   "text": "Twelve years of fortnights paying you back for the thing I carried them on."
   },
   {
    "t": "narrate",
-   "text": "(Bad. Fix later. Keep the idiot.)"
+   "text": "Nobody said anything. At the stove the woman stood very still with the coffee pot in her hand. At the end of the table the foreigner had stopped writing, and then, as if he could not help it, started again."
+  },
+  {
+   "t": "narrate",
+   "text": "After that Timtam did not speak until Stuttgart had finished. Outside, very faintly, from somewhere down in the city, there came the sound of drums, though there was no parade."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "What do you want from me."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "Walls."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at him."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "Nobody will print this. The newspapers belong to people who belong to Vialsol. The radio belongs to the ministry. If I give it to the police, the police will give it to the men with the business cards, and they’ll give me a bed at the clinic."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned the phone face down."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "But there isn’t a wall in the market quarter you haven’t painted. And every time the city paints over you, you paint again. You said it to me once, when we were fifteen. [i]So they have to.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "I said it to a kid on a bumper last week."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Then it’s still true."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "worried",
+   "text": "It was true about a pineapple."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam pushed his chair back on two legs, the way he had in school when a teacher asked him something he could answer."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "A pineapple is a misdemeanor, man. A pineapple costs you a night in the cells and a speech from the sergeant about public order. This isn’t a pineapple. This is names."
+  },
+  {
+   "t": "narrate",
+   "text": "He let the chair down."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "They’re outside my mother’s shop. Every day. She’s leaving them water."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "You know."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "I’m the reason they’re there."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart did not look away."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "I told you that in Los Caños and you hung up on me. They’re there already. They’ll be there whether you paint or not. The only question is whether they’re standing outside a laundromat because of something nobody knows, or because of something everybody knows."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned the phone over again, face down."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "Men like that are brave about secrets. They are not brave about walls."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at the face-down phone. He thought of the chair on the pavement with the saucer on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought of his mother folding a sheet corner to corner, saying [i]you have to be polite to people who are trying to frighten you[/i], and knew, the way you know the next chord, that she would say yes."
+  },
+  {
+   "t": "narrate",
+   "text": "She would say it before he finished asking. She had left a boy on a boat once because he was boring. She had never in her life been frightened of anything that wore a collar."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "If I paint it, it has to be all of them. Not one wall. Not a statement. You do one wall, they paint it out by lunch and nobody remembers. You do every wall in the city in one night, they can’t paint fast enough."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "They run out of grey. They have to use whatever’s in the depot."
+  },
+  {
+   "t": "narrate",
+   "text": "He was talking faster now, the way he did when a song was coming."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "And it can’t be in my writing. Everybody knows my writing. It has to be in theirs."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "That’s what I said."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "You said walls. I’m saying a tour."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam drank his coffee. It was terrible coffee. It was the best coffee he had ever had."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart blinked."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "Forty. That’s my price. The forty you owe me. Or I owe you. Whichever it is."
+  },
+  {
+   "t": "narrate",
+   "text": "He set the cup down."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "I’ve been carrying that forty for twelve years. Pay me the forty and I’ll paint every wall in Por Puesto."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked at him for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he reached into his pocket and took out his wallet, which was very thin, because it was the ninth day of the fortnight and it was always very thin on the ninth day, and counted out the notes. Twenty. Ten. Five. Five coins."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "He laid them on the table between them, in a little pile, beside the face-down phone."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at the pile."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he picked it up and folded it in half and put it into the pocket of Stuttgart’s shirt, the left one, over his heart, and buttoned the pocket closed with two fingers, the way you’d button a child’s coat."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "warm",
+   "text": "Keep it. I don’t want to be square with you. If we’re square we’ll have nothing to talk about."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put his hand over the pocket. For a moment, Timtam thought he was going to cry, and was terrified, because in twenty years he had never seen it and did not know what he would do."
+  },
+  {
+   "t": "narrate",
+   "text": "But Stuttgart only breathed out, long, the way his father breathed out after closing the grill for the night."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "softening",
+   "text": "Nothing you give is a gift."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "happy",
+   "text": "That’s right. It’s a loan. You owe me."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "serious",
+   "text": "Now get me something to paint from. I’m not painting phone screenshots. Nobody reads phone screenshots. They have to look like the real thing."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman at the stove turned round."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "They will. Give me two nights and a darkroom."
+  },
+  {
+   "t": "narrate",
+   "text": "At the table the foreigner stopped writing for the first time and looked up at all three of them, and Timtam saw on the page in front of him, in pencil, under a date, the words: [i]Two seats. Settled.[/i]"
   },
   {
    "t": "jump",
-   "scene": "vol9_ch45_humboldt"
+   "scene": "vol9_ch44_forty_c"
   }
  ]
 }

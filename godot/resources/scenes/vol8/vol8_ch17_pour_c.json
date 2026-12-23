@@ -1,0 +1,52 @@
+{
+ "id": "vol8_ch17_pour_c",
+ "vol": 8,
+ "chapter": 17,
+ "type": "chapter",
+ "title": "The Pour",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch17_pour.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "tired",
+   "text": "I’m sorry. I’ve been away. I’ve been away a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "The folded pages were not in her coat. She had known they wouldn’t be."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat for a long time with the phone in her lap after the pharmacy hung up, and then she got up and found a pen, and sat at the kitchen table, and began, from memory, in English, in her own hand, to write them out again. A pour."
+  },
+  {
+   "t": "narrate",
+   "text": "A river that comes up in the spring. A girl who goes too close. A woman with a lamp who looks for her every night and will not stop."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know yet that it would take her nine years, or that it would have a number on the end of it and a credit line with Dean’s name in it, small, after hers. She only knew that it was the inside of something, and that somebody had to write it down."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch18_last_ghost"
+  }
+ ]
+}

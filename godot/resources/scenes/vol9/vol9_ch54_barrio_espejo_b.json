@@ -48,16 +48,24 @@
   },
   {
    "t": "narrate",
-   "text": "Lupe walked beside me through all of it holding my hand, and did not look at any of them, and halfway down Calle Vidrio she said, without looking up, “They do it to Torso too. Not the same. But they do it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What does he do?”"
+   "text": "Lupe walked beside me through all of it holding my hand, and did not look at any of them, and halfway down Calle Vidrio she spoke, without looking up."
   },
   {
    "t": "say",
    "char": "Lupe",
+   "expr": "serious",
+   "text": "They do it to Torso too. Not the same. But they do it."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
    "expr": "neutral",
+   "text": "What does he do?"
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
    "text": "He looks back. Up. With his chin out. Like it’s their problem."
   },
   {
@@ -73,16 +81,20 @@
    "text": "and up above us, very high, on the trunk of the fallen tree that leaned against the deck, there were children. Lupe let go of my hand."
   },
   {
-   "t": "narrate",
-   "text": "“Thank you for the bed,” she said. “And the eggs. And the stuff about the pageant girls. Tell Miriam I’ll come back and she can tell me the rest.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "warm",
+   "text": "Thank you for the bed. And the eggs. And the stuff about the pageant girls. Tell Miriam I’ll come back and she can tell me the rest."
   },
   {
    "t": "narrate",
    "text": "Then she looked up at my face, through the sunglasses, the way she looks at everything, as if it owed her money."
   },
   {
-   "t": "narrate",
-   "text": "“You should take those off,” she said. “It’s carnival. Nobody’s the worst thing in the street at carnival.”"
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "You should take those off. It’s carnival. Nobody’s the worst thing in the street at carnival."
   },
   {
    "t": "narrate",

@@ -1,0 +1,218 @@
+{
+ "Bea held very still on the bench.|Who are you?": [
+  [
+   "say",
+   "Bea",
+   "Who are you?",
+   "neutral"
+  ]
+ ],
+ "Bea said nothing. She could speak; she h|He’s going to have a daughter, the painter said. Out there. ": [
+  [
+   "say",
+   "Faust",
+   "He’s going to have a daughter. Out there. Our friend. Not for a while. I think she heard about it. I think this whole town’s been praying her up out of the water for seventy years and she finally heard it and came up early to look.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was quiet."
+  ],
+  [
+   "say",
+   "Faust",
+   "I’m sorry about your face.",
+   "sad"
+  ]
+ ],
+ "Bea told him. The crack between the keys|He laughed. Of course, he said. Of course it’s in the crack.": [
+  [
+   "narrate",
+   "He laughed."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Of course. Of course it’s in the crack.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "And then he looked at her for a long moment, and something in his face changed, and when he spoke again it wasn’t his voice. It was a woman’s. Low and tired and amused, the voice of somebody who has been up all night with a sick child."
+  ]
+ ],
+ "Bring who in?|But the skateboard one was blinking, and rubbing his eyes, a": [
+  [
+   "narrate",
+   "But the skateboard one was blinking, and rubbing his eyes."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Sorry. Sorry, that happens. Did I say something weird?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "In his own voice. Bea said no, and he went back down the stair."
+  ]
+ ],
+ "He laughed. Of course, he said. Of cours|You’ve got a good ear, honey, said the voice. Better than hi": [
+  [
+   "say",
+   "Joan",
+   "You’ve got a good ear, honey. Better than his. He put that there without knowing he did. You’re the only one who heard it.",
+   "warm"
+  ]
+ ],
+ "He started again in the end, a little, a|Why don’t you sing in its key? Bea asked him once, on the wa": [
+  [
+   "say",
+   "Bea",
+   "Why don’t you sing in its key?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "On the way home in the dark. She was nine."
+  ],
+  [
+   "say",
+   "Bea",
+   "The bell’s?",
+   "neutral"
+  ]
+ ],
+ "Her father laughed. It was the only bitt|Because there isn’t one, Bea-bee, he said. That’s the troubl": [
+  [
+   "say",
+   "Tomas",
+   "Because there isn’t one, Bea-bee. That’s the trouble. It’s not a key. It’s a man.",
+   "hurt"
+  ]
+ ],
+ "Hester was quiet a long time. Her hand w|So I wouldn’t look up at the loft, she said.": [
+  [
+   "say",
+   "Hester",
+   "So I wouldn’t look up at the loft.",
+   "neutral"
+  ]
+ ],
+ "He’s going to have a daughter, the paint|I’m not, said Bea Lund.": [
+  [
+   "say",
+   "Bea",
+   "I’m not.",
+   "neutral"
+  ]
+ ],
+ "Joan, said the voice. I’m just riding al|Bring who in?": [
+  [
+   "say",
+   "Bea",
+   "Bring who in?",
+   "neutral"
+  ]
+ ],
+ "She and Hester Brandt live together now,|Why did you kneel? Bea asked her once, in the dark. All thos": [
+  [
+   "say",
+   "Bea",
+   "Why did you kneel?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "In the dark."
+  ],
+  [
+   "say",
+   "Bea",
+   "All those years. Every morning.",
+   "neutral"
+  ]
+ ],
+ "She did. And Tomas Lund, who had not sun|There, he said, when it was done. He wiped his face. There. ": [
+  [
+   "say",
+   "Tomas",
+   "There.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He wiped his face."
+  ],
+  [
+   "say",
+   "Tomas",
+   "There. Now I know where he put it.",
+   "warm"
+  ]
+ ],
+ "She told her father that night. She play|Do it again, he said.": [
+  [
+   "say",
+   "Tomas",
+   "Do it again.",
+   "serious"
+  ]
+ ],
+ "The painter sat down beside her. He didn|We were supposed to bring her back, he said at last, very qu": [
+  [
+   "say",
+   "Faust",
+   "We were supposed to bring her back. That was the practice. You go down, and you find what’s there, and you bring it back up. We’ve been doing it every week for five years. We always came up with nothing.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He rubbed his face."
+  ],
+  [
+   "say",
+   "Faust",
+   "This time we came up with her. She was just there. Under the water, past the bar, where it’s thin. Like she’d been waiting for somebody to come and get her. I don’t think she was dead, exactly. I think she just hadn’t started yet.",
+   "sad"
+  ]
+ ],
+ "The three strangers came in the seventy-|The one with the skateboard came once too. He came on a Sund": [
+  [
+   "narrate",
+   "The one with the skateboard came once too. He came on a Sunday and sat in the back pew and listened to Bea play in the bell’s key, and afterward he came up the narrow stair to the loft, which nobody ever did, and stood at the rail."
+  ],
+  [
+   "say",
+   "Wagner",
+   "How’d you find that?",
+   "neutral"
+  ]
+ ],
+ "Then the skateboard one looked up at the|Play, honey, said Joan.": [
+  [
+   "say",
+   "Joan",
+   "Play, honey.",
+   "neutral"
+  ]
+ ],
+ "Who are you?|Joan, said the voice. I’m just riding along. The skateboard ": [
+  [
+   "say",
+   "Joan",
+   "Joan. I’m just riding along.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The skateboard one’s face, which was not quite his face, looked down at the keys, at the crack, at Bea’s hands."
+  ],
+  [
+   "say",
+   "Joan",
+   "Listen to me. You’re going to play for her. Not now. Soon. They’re going to bring her in, and you’re going to be up here, and you’re going to play the key, and everybody down there is going to want to go down on the floor. You stay on the bench. Whatever happens. You keep your hands on the keys and you stay up.",
+   "serious"
+  ]
+ ]
+}

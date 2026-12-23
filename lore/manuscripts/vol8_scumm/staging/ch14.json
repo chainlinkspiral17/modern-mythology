@@ -1,0 +1,336 @@
+{
+ "A woman leaned out of the window. She wa|Go away, she screamed. Go away. Go home. What’s wrong with y": [
+  [
+   "say",
+   "The Woman",
+   "Go away. Go away. Go home. What’s wrong with you? Go home!",
+   "angry"
+  ]
+ ],
+ "Crane and she argued about them. It was |She’s coming to us, Crane said. This was in the thirtieth ye": [
+  [
+   "say",
+   "Crane",
+   "She’s coming to us.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "This was in the thirtieth year, in the vestry, with the lamp between them and a stack of order slips."
+  ],
+  [
+   "say",
+   "Crane",
+   "That’s what the owner told me. When she comes she’ll know what the work is. What we’re for. She’ll tell us.",
+   "serious"
+  ]
+ ],
+ "Crane stood in the middle of the floor w|That’s a lullaby, he said.": [
+  [
+   "say",
+   "Crane",
+   "That’s a lullaby.",
+   "neutral"
+  ]
+ ],
+ "Crane was quiet. He looked out at the ri|The church will be finished by winter, he said. It’s for a g": [
+  [
+   "say",
+   "Crane",
+   "The church will be finished by winter. It’s for a girl who hasn’t come. You know that.",
+   "serious"
+  ]
+ ],
+ "Everybody comes as a baby. Everybody. Sh|Tell her what?": [
+  [
+   "say",
+   "Crane",
+   "Tell her what?",
+   "neutral"
+  ]
+ ],
+ "Everyone knows.|It will need singing. I don’t know any songs. He said it as ": [
+  [
+   "say",
+   "Crane",
+   "It will need singing. I don’t know any songs.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He said it as if confessing a debt."
+  ],
+  [
+   "say",
+   "Crane",
+   "Nobody does. I’ve asked up and down Tannery Street. They look at me as if I’d asked them to fly.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He turned his narrow face back to her."
+  ],
+  [
+   "say",
+   "Crane",
+   "Except you, it seems.",
+   "neutral"
+  ]
+ ],
+ "He came down to the wash stones in the s|That, he said. What is that?": [
+  [
+   "say",
+   "Crane",
+   "That. What is that?",
+   "thinking"
+  ]
+ ],
+ "He looked up at the niches along the wal|He told me once, Crane said, slowly, that he made this whole": [
+  [
+   "say",
+   "Crane",
+   "He told me once that he made this whole town while sitting up all night next to someone he loved who was dying. In a car. In a lot. That’s what he said.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "His long face did something she’d never seen it do."
+  ],
+  [
+   "say",
+   "Crane",
+   "I’ve thought about it a great deal. I’ve wondered what a person sings, when they’re sitting up all night like that.",
+   "thinking"
+  ]
+ ],
+ "He told me once, Crane said, slowly, tha|I don’t know.": [
+  [
+   "say",
+   "Margit",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "He was silent a long time, in the vestry|Perhaps, he said, they’re from where she is.": [
+  [
+   "say",
+   "Crane",
+   "Perhaps they’re from where she is.",
+   "thinking"
+  ]
+ ],
+ "I don’t know any songs either. Just the |Then make more, said Abel Crane.": [
+  [
+   "say",
+   "Crane",
+   "Then make more.",
+   "serious"
+  ]
+ ],
+ "I don’t know, she said. I don’t know if |What if she isn’t?": [
+  [
+   "say",
+   "Katarin",
+   "What if she isn’t?",
+   "neutral"
+  ]
+ ],
+ "I don’t know.|No, said Crane. Nor do I. But I don’t think it’s glory.": [
+  [
+   "say",
+   "Crane",
+   "No. Nor do I. But I don’t think it’s glory.",
+   "softening"
+  ]
+ ],
+ "I don’t know.|They’re not from here.": [
+  [
+   "say",
+   "Crane",
+   "They’re not from here.",
+   "serious"
+  ]
+ ],
+ "I know.|It’s for putting a child to sleep.": [
+  [
+   "say",
+   "Crane",
+   "It’s for putting a child to sleep.",
+   "neutral"
+  ]
+ ],
+ "It was Katarin who moved first. She came|Come on, Katarin said quietly. Come on. It’s cold.": [
+  [
+   "say",
+   "Katarin",
+   "Come on. Come on. It’s cold.",
+   "warm"
+  ]
+ ],
+ "It was the loudest voice Margit had ever|She’s mine, the woman screamed down at them. She’s not yours": [
+  [
+   "say",
+   "The Woman",
+   "She’s mine. She’s not yours. She’s mine. Go home.",
+   "angry"
+  ]
+ ],
+ "It will need singing. I don’t know any s|I don’t know any songs either. Just the one. Just the tune.": [
+  [
+   "say",
+   "Margit",
+   "I don’t know any songs either. Just the one. Just the tune.",
+   "worried"
+  ]
+ ],
+ "It’s for putting a child to sleep.|I know. I’m sorry. I tried the other kind. I can’t.": [
+  [
+   "say",
+   "Margit",
+   "I know. I’m sorry. I tried the other kind. I can’t.",
+   "sad"
+  ]
+ ],
+ "Margit looked at the lamp. She thought a|That it’s all right, she said. That’s all you ever tell them": [
+  [
+   "say",
+   "Margit",
+   "That it’s all right. That’s all you ever tell them. Over and over. Until they believe it. Until you do.",
+   "softening"
+  ]
+ ],
+ "Margit taught her everything. Every song|When she comes, Katarin asked her once, in the vestry, will ": [
+  [
+   "say",
+   "Katarin",
+   "When she comes, will she like them? The songs?",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "This was in the vestry."
+  ]
+ ],
+ "Margit thought about it. She thought abo|Then we’ll have made a church, she said, for somebody who di": [
+  [
+   "say",
+   "Margit",
+   "Then we’ll have made a church for somebody who didn’t want one. And we’ll have to decide what to do about that.",
+   "serious"
+  ]
+ ],
+ "Margit was sixty-eight. Her hands were s|I don’t know, she said. I don’t know if she’ll be the kind o": [
+  [
+   "say",
+   "Margit",
+   "I don’t know. I don’t know if she’ll be the kind of person who likes being sung to.",
+   "thinking"
+  ]
+ ],
+ "Nothing. A thing my neighbor used to sin|To whom?": [
+  [
+   "say",
+   "Crane",
+   "To whom?",
+   "neutral"
+  ]
+ ],
+ "She stopped humming. Her face went hot.|Nothing. A thing my neighbor used to sing.": [
+  [
+   "say",
+   "Margit",
+   "Nothing. A thing my neighbor used to sing.",
+   "worried"
+  ]
+ ],
+ "She’ll be a baby, Margit said.|We don’t know that.": [
+  [
+   "say",
+   "Crane",
+   "We don’t know that.",
+   "serious"
+  ]
+ ],
+ "She’s coming to us, Crane said. This was|She’ll be a baby, Margit said.": [
+  [
+   "say",
+   "Margit",
+   "She’ll be a baby.",
+   "neutral"
+  ]
+ ],
+ "That’s a lullaby, he said.|I know.": [
+  [
+   "say",
+   "Margit",
+   "I know.",
+   "sad"
+  ]
+ ],
+ "The church will be finished by winter, h|Everyone knows.": [
+  [
+   "say",
+   "Margit",
+   "Everyone knows.",
+   "neutral"
+  ]
+ ],
+ "The congregation swayed to them as they |Where are you getting these? Abel Crane asked her.": [
+  [
+   "say",
+   "Crane",
+   "Where are you getting these?",
+   "thinking"
+  ]
+ ],
+ "They’re not from here.|I know.": [
+  [
+   "say",
+   "Margit",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "To whom?|To her baby.": [
+  [
+   "say",
+   "Margit",
+   "To her baby.",
+   "neutral"
+  ]
+ ],
+ "We don’t know that.|Everybody comes as a baby. Everybody. She heard her voice go": [
+  [
+   "say",
+   "Margit",
+   "Everybody comes as a baby. Everybody.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "She heard her voice go up and couldn’t stop it."
+  ],
+  [
+   "say",
+   "Margit",
+   "You don’t wait for a baby to tell you what you’re for. A baby doesn’t tell you anything. You tell her.",
+   "angry"
+  ]
+ ],
+ "When he came down his face was gray.|There’s nobody, he said.": [
+  [
+   "say",
+   "Crane",
+   "There’s nobody.",
+   "worried"
+  ]
+ ],
+ "Where are you getting these? Abel Crane |I don’t know.": [
+  [
+   "say",
+   "Margit",
+   "I don’t know.",
+   "neutral"
+  ]
+ ]
+}

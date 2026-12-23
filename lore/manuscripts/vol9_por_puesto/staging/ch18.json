@@ -1,0 +1,144 @@
+{
+ "He did not laugh. He did not look surpri|Who told you that?": [
+  [
+   "say",
+   "The Professor",
+   "Who told you that?",
+   "serious"
+  ]
+ ],
+ "He looked up the stairs, toward the room|Because a book that’s bound is finished, he said. And then e": [
+  [
+   "say",
+   "The Professor",
+   "Because a book that’s bound is finished. And then everybody in it has to get off.",
+   "serious"
+  ]
+ ],
+ "I didn’t answer. I couldn’t. I don’t rem|It was never bound, he said.": [
+  [
+   "say",
+   "The Professor",
+   "It was never bound.",
+   "serious"
+  ]
+ ],
+ "It was bound in a green cloth so old the|Tell her she can keep it, he said. Tell her I’m sorry about ": [
+  [
+   "say",
+   "The Professor",
+   "Tell her she can keep it. Tell her I’m sorry about the other thing.",
+   "sad"
+  ]
+ ],
+ "It was never bound, he said.|What?": [
+  [
+   "say",
+   "Mark",
+   "What?",
+   "surprised"
+  ]
+ ],
+ "Looking.|I said I was a writer, and that it was my job. She said it w": [
+  [
+   "narrate",
+   "I said I was a writer, and that it was my job. She said it was nobody’s job. Then she asked me what I was writing, and I told her the truth, which is that I am writing everyone down."
+  ],
+  [
+   "say",
+   "Chupa",
+   "Am I in it?",
+   "neutral"
+  ]
+ ],
+ "Miriam’s girl, he said.|She says you owe her the Humboldt.": [
+  [
+   "say",
+   "Chupa",
+   "She says you owe her the Humboldt.",
+   "neutral"
+  ]
+ ],
+ "She says you owe her the Humboldt.|Miriam has been saying that since 1979.": [
+  [
+   "say",
+   "The Professor",
+   "Miriam has been saying that since 1979.",
+   "neutral"
+  ]
+ ],
+ "She took off her sunglasses, as if to ma|What am I doing?": [
+  [
+   "say",
+   "Mark",
+   "What am I doing?",
+   "neutral"
+  ]
+ ],
+ "So I will describe what she did instead,|She took off her sunglasses, as if to make me stop looking. ": [
+  [
+   "narrate",
+   "She took off her sunglasses, as if to make me stop looking. I did not stop. She put them back on."
+  ],
+  [
+   "say",
+   "Chupa",
+   "The professor owes Miriam the Humboldt.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Chupa",
+   "Most people can’t do what you’re doing.",
+   "neutral"
+  ]
+ ],
+ "Tell her she can keep it, he said. Tell |What other thing?": [
+  [
+   "say",
+   "Chupa",
+   "What other thing?",
+   "neutral"
+  ]
+ ],
+ "The book you’re looking for. It was neve|Why not?": [
+  [
+   "say",
+   "Mark",
+   "Why not?",
+   "neutral"
+  ]
+ ],
+ "The professor came down the stairs while|Miriam’s girl, he said.": [
+  [
+   "say",
+   "The Professor",
+   "Miriam’s girl.",
+   "surprised"
+  ]
+ ],
+ "What am I doing?|Looking.": [
+  [
+   "say",
+   "Chupa",
+   "Looking.",
+   "neutral"
+  ]
+ ],
+ "What other thing?|She’ll know.": [
+  [
+   "say",
+   "The Professor",
+   "She’ll know.",
+   "sad"
+  ]
+ ],
+ "What?|The book you’re looking for. It was never bound. I was suppo": [
+  [
+   "say",
+   "The Professor",
+   "The book you’re looking for. It was never bound. I was supposed to bind it. A long time ago. I had the pages. I had the boards cut and the thread waxed. And then I didn’t.",
+   "serious"
+  ]
+ ]
+}

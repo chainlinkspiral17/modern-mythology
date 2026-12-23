@@ -77,20 +77,52 @@
    "text": "She lingers at the jaw. She always lingers at the jaw."
   },
   {
-   "t": "narrate",
-   "text": "“He did beautiful work,” she says, the way you might say [i]he was a beautiful liar[/i]. “I’ll give him that.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "He did beautiful work."
   },
   {
    "t": "narrate",
-   "text": "“You knew him.”"
+   "text": "She says it the way you might say [i]he was a beautiful liar[/i]."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I’ll give him that."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "You knew him."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I photographed his girls. Before."
   },
   {
    "t": "narrate",
-   "text": "“I photographed his girls. Before.” Her fingers stop at my mouth. “You’re frowning. Stop. It’s the only part of your face that’s still yours, don’t waste it.”"
+   "text": "Her fingers stop at my mouth."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "You’re frowning. Stop. It’s the only part of your face that’s still yours, don’t waste it."
   },
   {
    "t": "narrate",
-   "text": "She takes her hands away and wipes them on the front of her nightdress, a small brisk gesture, like a baker’s. “You dreamed about the sea again,” she says. “Your left eye is swollen. You always sleep on that side when you dream about the sea.”"
+   "text": "She takes her hands away and wipes them on the front of her nightdress, a small brisk gesture, like a baker’s."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You dreamed about the sea again. Your left eye is swollen. You always sleep on that side when you dream about the sea."
   },
   {
    "t": "narrate",
@@ -169,36 +201,68 @@
    "text": "This morning, after the coffee, she asks for the box by the window marked BODAS, weddings, and I take out a sleeve without choosing and hold the strip up to the grey light coming in over the sink."
   },
   {
-   "t": "narrate",
-   "text": "“Church steps,” I say. “A bride. She’s on the top step, by herself. Lilies.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Church steps. A bride. She’s on the top step, by herself. Lilies."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "How many steps?"
   },
   {
    "t": "narrate",
-   "text": "“How many steps?”"
+   "text": "I count the little reversed steps, white where they should be dark."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Seven."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "San Judas."
   },
   {
    "t": "narrate",
-   "text": "I count the little reversed steps, white where they should be dark. “Seven.”"
+   "text": "Miriam sets down her cup."
   },
   {
-   "t": "narrate",
-   "text": "“San Judas.” Miriam sets down her cup. “Look to her left. Is there a space? Where nobody in the crowd is standing?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Look to her left. Is there a space? Where nobody in the crowd is standing?"
   },
   {
    "t": "narrate",
    "text": "There is. The guests stand in a half-moon below her, aunts and children and a priest with his hand raised as if to stop traffic, and on her left there is a gap the width of one man, as clean as a pulled tooth."
   },
   {
-   "t": "narrate",
-   "text": "“There’s a space.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "There’s a space."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "I left it. Every time. Seven weddings, seven times I shot her from the bottom of those steps, and every time I left room in the frame for him, in case he came while the shutter was open."
   },
   {
    "t": "narrate",
-   "text": "“I left it,” says Miriam. “Every time. Seven weddings, seven times I shot her from the bottom of those steps, and every time I left room in the frame for him, in case he came while the shutter was open.”"
+   "text": "She holds out her hand and I give her the strip, and she runs her thumb along it as if she could read the grain."
   },
   {
-   "t": "narrate",
-   "text": "She holds out her hand and I give her the strip, and she runs her thumb along it as if she could read the grain. “People think a photograph is what you put in it. It isn’t. It’s what you leave room for.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "People think a photograph is what you put in it. It isn’t. It’s what you leave room for."
   },
   {
    "t": "narrate",
@@ -210,15 +274,21 @@
   },
   {
    "t": "narrate",
-   "text": "Miriam was in the kitchen, two rooms away, with the radio on, and she said without raising her voice, “Not that one, Chupa,” and I took my hand back as if the box were hot. I never asked how she knew."
+   "text": "Miriam was in the kitchen, two rooms away, with the radio on."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Not that one, Chupa."
   },
   {
    "t": "narrate",
-   "text": "In this house it is better not to ask how she knows things. She knows the milk has turned by the sound it makes going into the cup. She knows it will rain by the way the boxes smell."
+   "text": "I took my hand back as if the box were hot. I never asked how she knew. In this house it is better not to ask how she knows things. She knows the milk has turned by the sound it makes going into the cup."
   },
   {
    "t": "narrate",
-   "text": "She knows, she says, when a photograph in one of them has started to fade, because the house gets very slightly lighter."
+   "text": "She knows it will rain by the way the boxes smell. She knows, she says, when a photograph in one of them has started to fade, because the house gets very slightly lighter."
   },
   {
    "t": "narrate",
@@ -233,8 +303,14 @@
    "text": "He holds out the parcel and looks at the doorframe. I take it and look at the street. It is the most polite exchange I have had in years."
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "happy",
+   "text": "Tell the German’s boy his father still owes me a sausage from 1981."
+  },
+  {
    "t": "narrate",
-   "text": "“Tell the German’s boy his father still owes me a sausage from 1981,” Miriam calls from the kitchen, and I tell him, and for a moment I hear him nearly laugh."
+   "text": "She is in the kitchen. I tell him, and for a moment I hear him nearly laugh."
   },
   {
    "t": "narrate",
@@ -358,19 +434,27 @@
   },
   {
    "t": "narrate",
-   "text": "He holds each mango to his nose before it goes in the bag, and tells me its age and its temper and the day it will be ready, the way a midwife talks about babies. “This one Thursday. This one tonight."
+   "text": "He holds each mango to his nose before it goes in the bag, and tells me its age and its temper and the day it will be ready, the way a midwife talks about babies."
+  },
+  {
+   "t": "say",
+   "char": "Abilio",
+   "expr": "warm",
+   "text": "This one Thursday. This one tonight. This one is a liar, take it anyway, it’s sweet."
   },
   {
    "t": "narrate",
-   "text": "This one is a liar, take it anyway, it’s sweet.” Today, when he hands me the bag, he looks up. Only as far as my chin. Only for a moment."
+   "text": "Today, when he hands me the bag, he looks up. Only as far as my chin. Only for a moment. Then down again, fast, at his scale, the way you look away from the sun and see it afterward on everything."
+  },
+  {
+   "t": "say",
+   "char": "Abilio",
+   "expr": "surprised",
+   "text": "You’re different today."
   },
   {
    "t": "narrate",
-   "text": "Then down again, fast, at his scale, the way you look away from the sun and see it afterward on everything."
-  },
-  {
-   "t": "narrate",
-   "text": "“You’re different today,” he tells the mangoes."
+   "text": "He tells the mangoes."
   },
   {
    "t": "narrate",
@@ -389,20 +473,26 @@
    "text": "They go slower this time, as though the road had changed since she last walked it, and they stop at the corner of my mouth, which I can feel is still turned up a little, the way a page stays bent where somebody has folded it to keep their place."
   },
   {
-   "t": "narrate",
-   "text": "“Something happened,” she says."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "Something happened."
   },
   {
-   "t": "narrate",
-   "text": "“A boy smiled at me.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "A boy smiled at me."
   },
   {
    "t": "narrate",
    "text": "She is quiet for a long time, her fingertips resting on my mouth like a seal on a letter."
   },
   {
-   "t": "narrate",
-   "text": "“Well,” she says at last. “That’s how it starts.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "Well. That’s how it starts."
   },
   {
    "t": "jump",

@@ -37,28 +37,42 @@
    "text": "and she did it on Tuesdays and Thursdays and Saturdays because Mondays and Wednesdays and Fridays she sat in a recliner on the North Freeway feeder road from six in the morning until ten with her blood going out of her and coming back in."
   },
   {
-   "t": "narrate",
-   "text": "“You don’t have to come in, Miss Ruth,” said Rudy Alvarado. He said it every Tuesday. He was the son."
+   "t": "say",
+   "char": "Rudy",
+   "expr": "neutral",
+   "text": "You don’t have to come in, Miss Ruth."
   },
   {
    "t": "narrate",
-   "text": "He was fifty-four years old and she had known him since he was in diapers in a playpen behind the counter, and he still called her Miss Ruth, and he still couldn’t look at her arm. “It’s all on the computer. Angie does it."
+   "text": "He said it every Tuesday. He was the son. He was fifty-four years old and she had known him since he was in diapers in a playpen behind the counter, and he still called her Miss Ruth, and he still couldn’t look at her arm."
+  },
+  {
+   "t": "say",
+   "char": "Rudy",
+   "expr": "neutral",
+   "text": "It’s all on the computer. Angie does it. You know Angie does it."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I know Angie does it."
+  },
+  {
+   "t": "say",
+   "char": "Rudy",
+   "expr": "neutral",
+   "text": "So you don’t have to."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I know I don’t have to."
   },
   {
    "t": "narrate",
-   "text": "You know Angie does it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I know Angie does it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“So you don’t have to.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I know I don’t have to,” said Ruth, and sat down at the desk in the office behind the counter, where she had sat since before he could walk, and opened the ledger."
+   "text": "She sat down at the desk in the office behind the counter, where she had sat since before he could walk, and opened the ledger."
   },
   {
    "t": "narrate",
@@ -97,24 +111,34 @@
    "text": "Nobody asked her why. Rudy had asked once, the first year, carefully, the way you’d ask somebody about their religion."
   },
   {
-   "t": "narrate",
-   "text": "“So I’ll know,” she said."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "So I’ll know."
   },
   {
-   "t": "narrate",
-   "text": "“Know what, Miss Ruth?”"
+   "t": "say",
+   "char": "Rudy",
+   "expr": "neutral",
+   "text": "Know what, Miss Ruth?"
   },
   {
-   "t": "narrate",
-   "text": "“If it’s right.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "If it’s right."
   },
   {
-   "t": "narrate",
-   "text": "“The computer does it right.”"
+   "t": "say",
+   "char": "Rudy",
+   "expr": "neutral",
+   "text": "The computer does it right."
   },
   {
-   "t": "narrate",
-   "text": "“Then it won’t take me long,” she said."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Then it won’t take me long."
   },
   {
    "t": "narrate",
@@ -219,12 +243,16 @@
    "text": "Mama. Mama. You’re doing it again."
   },
   {
-   "t": "narrate",
-   "text": "“Doing what?”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Doing what?"
   },
   {
-   "t": "narrate",
-   "text": "“You’re adding. You’re moving your lips.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You’re adding. You’re moving your lips."
   },
   {
    "t": "narrate",
@@ -247,12 +275,16 @@
    "text": "about a priest and a parrot, and laughed at the end of it every time as if she’d never heard it before, and Ruth laughed too, every time, because it was the least she could do."
   },
   {
-   "t": "narrate",
-   "text": "“I wasn’t adding.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I wasn’t adding."
   },
   {
-   "t": "narrate",
-   "text": "“You were. You were adding Gladys’s lines on the machine. I watched you.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You were. You were adding Gladys’s lines on the machine. I watched you."
   },
   {
    "t": "narrate",
@@ -265,12 +297,16 @@
    "text": "She’s going to be done before me. She came in after me."
   },
   {
-   "t": "narrate",
-   "text": "“Mama.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Mama."
   },
   {
-   "t": "narrate",
-   "text": "“I’m just saying.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I’m just saying."
   },
   {
    "t": "narrate",
@@ -297,13 +333,15 @@
    "text": "She was always the one."
   },
   {
-   "t": "narrate",
-   "text": "“You don’t have to come, Dee.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "You don’t have to come, Dee."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "I know I don’t have to."
   },
   {
@@ -385,20 +423,28 @@
    "text": "I called them."
   },
   {
-   "t": "narrate",
-   "text": "“Who?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Who?"
   },
   {
-   "t": "narrate",
-   "text": "“The hospital. That afternoon. I called the billing office. I sat on the floor in the hall with the phone, because the cord didn’t reach the kitchen, and the baby on a blanket next to me, and I called them."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "The hospital. That afternoon. I called the billing office. I sat on the floor in the hall with the phone, because the cord didn’t reach the kitchen, and the baby on a blanket next to me, and I called them."
   },
   {
-   "t": "narrate",
-   "text": "And I said there’s a mistake, I have a bill here that says it’s paid, and nobody paid it. And the woman went away and came back and said no, ma’am, it was paid. In cash. At the window. The day you were discharged. By a gentleman.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "And I said there’s a mistake, I have a bill here that says it’s paid, and nobody paid it. And the woman went away and came back and said no, ma’am, it was paid. In cash. At the window. The day you were discharged. By a gentleman."
   },
   {
-   "t": "narrate",
-   "text": "“What gentleman?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What gentleman?"
   },
   {
    "t": "say",
@@ -423,22 +469,28 @@
    "text": "The Spanish channel. A man with a gold microphone, on the television, on a stage with dancers. Ruth’s blood going out through a tube in her arm and round through the machine and back."
   },
   {
-   "t": "narrate",
-   "text": "“Why are you telling me this, Mama?”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "worried",
+   "text": "Why are you telling me this, Mama?"
   },
   {
    "t": "say",
    "char": "Ruth",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Because I’m going to die."
   },
   {
-   "t": "narrate",
-   "text": "“Mama.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "hurt",
+   "text": "Mama."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t Mama me. I’m seventy-four and my kidneys are gone and the doctor said on Monday what she said, and you were there. You heard her. We don’t have to pretend.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "serious",
+   "text": "Don’t Mama me. I’m seventy-four and my kidneys are gone and the doctor said on Monday what she said, and you were there. You heard her. We don’t have to pretend."
   },
   {
    "t": "narrate",
@@ -457,24 +509,44 @@
    "text": "I took twenty a week out of the grocery money for nine years, Dee, and I put it in the coffee can, and I told him it was going to the hospital. Nine years. Do you know how much that is?"
   },
   {
-   "t": "narrate",
-   "text": "“Mama.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Mama."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Nine thousand three hundred and sixty dollars. I know. I added it."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Where is it?"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "In the can. Where do you think? I never spent it. I never knew who to give it to."
   },
   {
    "t": "narrate",
-   "text": "“Nine thousand three hundred and sixty dollars. I know. I added it.”"
+   "text": "She closed her eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Where is it?”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "tired",
+   "text": "I wanted to pay him back. I always wanted to pay him back. You can’t owe somebody for a baby. You can’t. It’s not right. I’ve carried it forty-three years, Delia. That number."
   },
   {
-   "t": "narrate",
-   "text": "“In the can,” said Ruth. “Where do you think? I never spent it. I never knew who to give it to.” She closed her eyes. “I wanted to pay him back. I always wanted to pay him back. You can’t owe somebody for a baby. You can’t."
-  },
-  {
-   "t": "narrate",
-   "text": "It’s not right. I’ve carried it forty-three years, Delia. That number. Two thousand one hundred and eighty-six dollars and forty cents. I’ve added it to every column I ever wrote.”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "tired",
+   "text": "Two thousand one hundred and eighty-six dollars and forty cents. I’ve added it to every column I ever wrote."
   },
   {
    "t": "narrate",
@@ -521,28 +593,36 @@
    "text": "She’d come up beside him at the glass. She’d been raised in Opelousas; you didn’t walk past somebody crying."
   },
   {
-   "t": "narrate",
-   "text": "“Which one’s yours, honey?” she’d said."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "warm",
+   "text": "Which one’s yours, honey?"
   },
   {
    "t": "narrate",
    "text": "He’d looked at her. He’d looked at her for a long time, as if he knew her, as if he’d been waiting for her to come down the hall. And then he’d looked back through the glass."
   },
   {
-   "t": "narrate",
-   "text": "“The one at the end,” he said. “With no name yet.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "The one at the end. With no name yet."
   },
   {
    "t": "narrate",
    "text": "Ruth looked. At the corner. At the pink card. MOREAU, GIRL."
   },
   {
-   "t": "narrate",
-   "text": "“That one’s mine,” she said."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "That one’s mine."
   },
   {
-   "t": "narrate",
-   "text": "“Yes,” he said. “I know. I’m sorry.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "sad",
+   "text": "Yes. I know. I’m sorry."
   },
   {
    "t": "narrate",
@@ -567,12 +647,16 @@
    "text": "You should have told. You should have told somebody."
   },
   {
-   "t": "narrate",
-   "text": "“Who?”"
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Who?"
   },
   {
-   "t": "narrate",
-   "text": "“Daddy.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Daddy."
   },
   {
    "t": "say",
@@ -603,54 +687,54 @@
    "text": "I gave her the diary."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "serious",
+   "text": "No. You don’t know. Listen to me."
   },
   {
    "t": "narrate",
-   "text": "“No. You don’t know. Listen to me.” Ruth turned her head on the pillow. It was hard now, turning her head. “I gave her the diary when she was twelve because I heard her at night. Talking. In French. To somebody. Praying."
-  },
-  {
-   "t": "narrate",
-   "text": "I’d stand in the hall and listen to my daughter praying in my mother’s French to somebody, and it wasn’t God."
-  },
-  {
-   "t": "narrate",
-   "text": "I knew how you prayed to God in French, Dee, I’d heard it every night of my life till I was eighteen, my mother on her knees on the floor of her bedroom saying the [i]Je vous salue Marie[/i]. This wasn’t that. This was [i]tu[/i]."
-  },
-  {
-   "t": "narrate",
-   "text": "You don’t say [i]tu[/i] to God. You say [i]tu[/i] to a boy.” She stopped. Her breath was short. “I thought, she needs somewhere to put it. Somewhere that isn’t him. So I bought her a diary. With a lock."
-  },
-  {
-   "t": "narrate",
-   "text": "I thought if she had a place to put it down, a place that was only hers, she wouldn’t have to say it to him every night.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And then the key.”"
+   "text": "Ruth turned her head on the pillow. It was hard now, turning her head."
   },
   {
    "t": "say",
    "char": "Ruth",
    "expr": "neutral",
-   "text": "And then the key. And she hit you. And I let her. I let everybody think you took it."
+   "text": "I gave her the diary when she was twelve because I heard her at night. Talking. In French. To somebody. Praying. I’d stand in the hall and listen to my daughter praying in my mother’s French to somebody, and it wasn’t God."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I knew how you prayed to God in French, Dee, I’d heard it every night of my life till I was eighteen, my mother on her knees on the floor of her bedroom saying the [i]Je vous salue Marie[/i]. This wasn’t that. This was [i]tu[/i]."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "You don’t say [i]tu[/i] to God. You say [i]tu[/i] to a boy."
   },
   {
    "t": "narrate",
-   "text": "“Mama, it doesn’t matter.”"
+   "text": "She stopped. Her breath was short."
   },
   {
-   "t": "narrate",
-   "text": "“It does matter. It matters to me. I’m adding it up.” Ruth’s hand moved on the blanket, the hand with the fistula, the hand that hummed."
+   "t": "say",
+   "char": "Ruth",
+   "expr": "tired",
+   "text": "I thought, she needs somewhere to put it. Somewhere that isn’t him. So I bought her a diary. With a lock. I thought if she had a place to put it down, a place that was only hers, she wouldn’t have to say it to him every night."
   },
   {
-   "t": "narrate",
-   "text": "“I let everybody think you took it because I knew you didn’t, and I knew who did, and I couldn’t say who did without saying all of it. So I let you carry it. Twenty years. That’s in the column too. That’s on me.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Delia was crying now. Quietly. The way she’d always cried, since she was little, with her mouth closed and her face red and her hands in her lap. Ruth watched her."
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "And then the key."
   },
   {
    "t": "jump",

@@ -1,0 +1,164 @@
+{
+ "He did it with the bird. Gris had sat on|I need you to find them, he said. The ones who were under th": [
+  [
+   "say",
+   "Torso",
+   "I need you to find them. The ones who were under the highway with me. Pelón and Yoli and the Canary and the little ones. They’re all over now. They ran when the trucks came. Some of them are on the rooftops. Some are in the market. You fly better than you did. Go and sing that song at them.",
+   "serious"
+  ]
+ ],
+ "He told them, to keep them awake. He lay|How many times have you watched it? said Yoli.": [
+  [
+   "say",
+   "Yoli",
+   "How many times have you watched it?",
+   "neutral"
+  ]
+ ],
+ "How many times have you watched it? said|Teo thought. All of them, he said. There’s only the one. It’": [
+  [
+   "narrate",
+   "Teo thought."
+  ],
+  [
+   "say",
+   "Teo",
+   "All of them. There’s only the one. It’s always on.",
+   "neutral"
+  ]
+ ],
+ "It says one, said Pelón. Tickets say one|This one doesn’t say anything. It’s a wrapper. That’s how yo": [
+  [
+   "say",
+   "Torso",
+   "This one doesn’t say anything. It’s a wrapper. That’s how you know it’s real.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Torso held it up against the sky, where there was nothing to see."
+  ],
+  [
+   "say",
+   "Torso",
+   "I’m not going without all of you. If it only takes one, it can take me and I’ll stand at the door and hold it open. I’ve held a lot of doors. Mostly with my head.",
+   "happy"
+  ]
+ ],
+ "She was standing at the foot of the trun|She stays with me, Ofelia shouted up. I told you. She has th": [
+  [
+   "say",
+   "Ofelia",
+   "She stays with me. I told you. She has the face for mangoes. Send somebody down.",
+   "serious"
+  ]
+ ],
+ "Teo thought. All of them, he said. There|There’s one at the end, Teo said, after a while, that nobody": [
+  [
+   "say",
+   "Teo",
+   "There’s one at the end that nobody remembers. It’s just a seat. A chair on a cart, pulled by six men in masks. There’s nobody in it.",
+   "thinking"
+  ]
+ ],
+ "The boy looked at him. He had very large|Tall, he said. Too long for the cot. Her arm hung down.": [
+  [
+   "say",
+   "Teo",
+   "Tall. Too long for the cot. Her arm hung down.",
+   "neutral"
+  ]
+ ],
+ "The boy nobody knew, Teo, didn’t laugh. |Then who’s that for? he said.": [
+  [
+   "say",
+   "Teo",
+   "Then who’s that for?",
+   "worried"
+  ]
+ ],
+ "Then a boy nobody knew, who said he had |What girl? said Torso.": [
+  [
+   "say",
+   "Torso",
+   "What girl?",
+   "worried"
+  ]
+ ],
+ "There’s one at the end, Teo said, after |There’s somebody in it, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "There’s somebody in it.",
+   "serious"
+  ]
+ ],
+ "This is a ticket, he said. To La Tierra |It says one, said Pelón. Tickets say one.": [
+  [
+   "say",
+   "Pelón",
+   "It says one. Tickets say one.",
+   "neutral"
+  ]
+ ],
+ "Torso did not say anything for a while. |Who took her?": [
+  [
+   "say",
+   "Torso",
+   "Who took her?",
+   "worried"
+  ]
+ ],
+ "Torso took the lollipop wrapper out of h|This is a ticket, he said. To La Tierra de Leche y Miel. It’": [
+  [
+   "say",
+   "Torso",
+   "This is a ticket. To La Tierra de Leche y Miel. It’s at the end of this road. Past the gap. The skaters said, and the grandmother said, and the engineer said, and they all said different things, but they all said it was at the end.",
+   "serious"
+  ]
+ ],
+ "Two. Nobody eats anything a grown-up giv|Three. If you hear an orange flag, wake everybody. (You can’": [
+  [
+   "narrate",
+   "*Three. If you hear an orange flag, wake everybody.*"
+  ],
+  [
+   "say",
+   "Yoli",
+   "You can’t hear a flag.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Torso",
+   "You can. It snaps. Listen.",
+   "serious"
+  ]
+ ],
+ "Who took her?|I don’t know, said the boy. I only saw her face. The lady’s.": [
+  [
+   "say",
+   "Teo",
+   "I don’t know. I only saw her face. The lady’s.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He turned the bracelet."
+  ],
+  [
+   "say",
+   "Teo",
+   "I’m not going to tell you about it.",
+   "serious"
+  ]
+ ],
+ "Yoli asked the question all of them had |What happens to us after?": [
+  [
+   "say",
+   "Yoli",
+   "What happens to us after?",
+   "worried"
+  ]
+ ]
+}

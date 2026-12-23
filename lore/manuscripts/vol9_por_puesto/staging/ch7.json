@@ -1,0 +1,252 @@
+{
+ "Back by payday.|Your father used to say that. She filled in a word. It was t": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "Your father used to say that.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She filled in a word. It was the wrong word, he could see from upside down, but it fit, and she would not change it."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "He was back by payday for twenty years. Then his back went and the only road he had left was the one from the kitchen to the yard.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She put the pen down."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "Eat something on the road that isn’t from a petrol station. And phone me from somewhere with a church, so I know you’re not dead.",
+   "warm"
+  ]
+ ],
+ "He came every day at one. He stood in th|What can I get you, Timtam said.": [
+  [
+   "say",
+   "Timtam",
+   "What can I get you.",
+   "neutral"
+  ]
+ ],
+ "He flipped grill food at the TropiArepa |You’re burning the cheese, said Nena from the register, whic": [
+  [
+   "say",
+   "Nena",
+   "You’re burning the cheese.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Nena was at the register, which was where she managed the place from, the way a captain manages a ship from the wheel."
+  ]
+ ],
+ "He went by the laundromat that morning o|You smell like a tour, she said, without looking up.": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "You smell like a tour.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She did not look up."
+  ]
+ ],
+ "I smell like a wedding.|Same thing. Somebody always cries and somebody always doesn’": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "Same thing. Somebody always cries and somebody always doesn’t get paid.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She held out her hand for the bag without looking and he put it in her hand. She weighed it, as if she could tell the gigs from the weight."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "Eleven towns. Fourteen days. Back by payday.",
+   "neutral"
+  ]
+ ],
+ "It’s a love song.|To who?": [
+  [
+   "say",
+   "Lázaro",
+   "To who?",
+   "neutral"
+  ]
+ ],
+ "Lázaro stopped playing. That’s dark, man|It’s a love song.": [
+  [
+   "say",
+   "Timtam",
+   "It’s a love song.",
+   "neutral"
+  ]
+ ],
+ "Nothing, said the man.|We’re out of that, said Timtam. Had a run on it this morning": [
+  [
+   "say",
+   "Timtam",
+   "We’re out of that. Had a run on it this morning.",
+   "neutral"
+  ]
+ ],
+ "Outside, the market had gone dark except|What’s it called? said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "What’s it called?",
+   "neutral"
+  ]
+ ],
+ "Same thing. Somebody always cries and so|Back by payday.": [
+  [
+   "say",
+   "Timtam",
+   "Back by payday.",
+   "neutral"
+  ]
+ ],
+ "She would tell you this herself, if you |It could have been worse, she said. I also missed Vegemite.": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "It could have been worse. I also missed Vegemite.",
+   "happy"
+  ]
+ ],
+ "Six Seats.|Why six?": [
+  [
+   "say",
+   "Yaya",
+   "Why six?",
+   "thinking"
+  ]
+ ],
+ "The cheese is fine. The cheese is singin|The cheese is screaming. She took the order pad out of his h": [
+  [
+   "say",
+   "Nena",
+   "The cheese is screaming.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took the order pad out of his hand and looked at the drawing. It was Stuttgart, eating an arepa at his father’s stall across the aisle, drawn in three lines and a smudge."
+  ],
+  [
+   "say",
+   "Nena",
+   "You two still fighting?",
+   "neutral"
+  ]
+ ],
+ "The cheese is screaming. She took the or|We’re not fighting. We’re accounting.": [
+  [
+   "say",
+   "Timtam",
+   "We’re not fighting. We’re accounting.",
+   "neutral"
+  ]
+ ],
+ "The man turned his head. He had a face l|Nothing, said the man.": [
+  [
+   "say",
+   "The Man",
+   "Nothing.",
+   "cold"
+  ]
+ ],
+ "The stop was the problem. They played up|Again, said Yaya, and counted it in, and they went round, an": [
+  [
+   "say",
+   "Yaya",
+   "Again.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She counted it in, and they went round, and stopped, and listened."
+  ]
+ ],
+ "Timtam looked out through the gap in the|Ask me after the tour, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Ask me after the tour.",
+   "neutral"
+  ]
+ ],
+ "What’s it called? said Yaya.|Six Seats.": [
+  [
+   "say",
+   "Timtam",
+   "Six Seats.",
+   "neutral"
+  ]
+ ],
+ "Why a church?|Because that’s where you’ll be if you are. She looked up at ": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "Because that’s where you’ll be if you are.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked up at him, finally, over the crossword, her Australian eyes in her Por Puesto face, freckles gone into creases."
+  ],
+  [
+   "say",
+   "Timtam’s Mother",
+   "Go on. Go and set fire to the cheese.",
+   "warm"
+  ]
+ ],
+ "Yaya did not stop. She went round the ri|Lázaro stopped playing. That’s dark, man.": [
+  [
+   "narrate",
+   "Lázaro stopped playing."
+  ],
+  [
+   "say",
+   "Lázaro",
+   "That’s dark, man.",
+   "serious"
+  ]
+ ],
+ "You smell like a tour, she said, without|I smell like a wedding.": [
+  [
+   "say",
+   "Timtam",
+   "I smell like a wedding.",
+   "neutral"
+  ]
+ ],
+ "Your father used to say that. She filled|Why a church?": [
+  [
+   "say",
+   "Timtam",
+   "Why a church?",
+   "neutral"
+  ]
+ ],
+ "You’re burning the cheese, said Nena fro|The cheese is fine. The cheese is singing.": [
+  [
+   "say",
+   "Timtam",
+   "The cheese is fine. The cheese is singing.",
+   "happy"
+  ]
+ ]
+}

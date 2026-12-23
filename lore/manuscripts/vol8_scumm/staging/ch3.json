@@ -1,0 +1,280 @@
+{
+ "And Nils, standing in the stern with the|I told you so.": [
+  [
+   "say",
+   "Nils",
+   "I told you so.",
+   "sad"
+  ]
+ ],
+ "Anders looked up then, startled. He had |Told me what? said Anders.": [
+  [
+   "say",
+   "Anders",
+   "Told me what?",
+   "surprised"
+  ]
+ ],
+ "Glass, said the boy.|Per laughed. We’re fishermen.": [
+  [
+   "narrate",
+   "Per laughed."
+  ],
+  [
+   "say",
+   "Per",
+   "We’re fishermen.",
+   "happy"
+  ]
+ ],
+ "He had to sit down too, then. He sat on |I don’t think I like it, Nils said at last.": [
+  [
+   "say",
+   "Nils",
+   "I don’t think I like it.",
+   "serious"
+  ]
+ ],
+ "I don’t know, said Nils.|There’s always a catch.": [
+  [
+   "say",
+   "Marit",
+   "There’s always a catch.",
+   "neutral"
+  ]
+ ],
+ "I don’t think I like it, Nils said at la|No, said the boy. Me neither. Not really. He rubbed his face": [
+  [
+   "say",
+   "Dickens",
+   "No. Me neither. Not really.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He rubbed his face."
+  ],
+  [
+   "say",
+   "Dickens",
+   "But I can’t stop doing it.",
+   "tired"
+  ]
+ ],
+ "In the morning the boy came down the nor|I tried, he said.": [
+  [
+   "say",
+   "Dickens",
+   "I tried.",
+   "sad"
+  ]
+ ],
+ "It does that, the boy said. Sorry. I sho|What I want it to be?": [
+  [
+   "say",
+   "Nils",
+   "What I want it to be?",
+   "surprised"
+  ]
+ ],
+ "Marit died in the fortieth year. Anders |I told you so, Nils said, after a while.": [
+  [
+   "say",
+   "Nils",
+   "I told you so.",
+   "warm"
+  ]
+ ],
+ "Nils looked around. The glass walls, the|Smaller, Nils said.": [
+  [
+   "say",
+   "Nils",
+   "Smaller.",
+   "thinking"
+  ]
+ ],
+ "Nils looked at the boy.|That it was too rough to go out, Nils said. It came out of h": [
+  [
+   "say",
+   "Nils",
+   "That it was too rough to go out.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "It came out of him like a stone out of a shoe."
+  ],
+  [
+   "say",
+   "Nils",
+   "He told me. The night Lars went. He told me it was too rough and I didn’t back him up. I didn’t say anything. I never say anything. And he’s been telling me ever since, and I’ve been telling him back, because if I didn’t, he’d have to know I knew.",
+   "hurt"
+  ]
+ ],
+ "Nils looked up at him.|I tried to bring him back, the boy said. All night. I though": [
+  [
+   "say",
+   "Dickens",
+   "I tried to bring him back. All night. I thought I could. I’ve always been able to. I can fix anything here. I fixed the joints. I fixed the pane with the crack. I know you saw me, I know you came up that night, I didn’t say anything because—",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He stopped. His voice was coming apart."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I looked everywhere for him. Everywhere I keep things. I looked in every—I found the night Lars went, I found the boat, I found you holding him by the collar. I found Per when he was six, on this slip, crying because you’d dropped his crab. I found every day of him, Nils. I couldn’t find where he went. There’s nowhere for him to go. I never made anywhere for anybody to go.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He was crying now, standing on the slip with his arms at his sides like a child."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I’m sorry. I’m so sorry.",
+   "sad"
+  ]
+ ],
+ "Our father built the boat shed. We held |That’s all I need, said the boy. Somebody to hold the boards": [
+  [
+   "say",
+   "Dickens",
+   "That’s all I need. Somebody to hold the boards.",
+   "neutral"
+  ]
+ ],
+ "Per laughed. We’re fishermen.|You built the boat shed.": [
+  [
+   "say",
+   "Dickens",
+   "You built the boat shed.",
+   "neutral"
+  ]
+ ],
+ "She looked at him across the table for a|Do it, she said. And don’t let your brother do anything stup": [
+  [
+   "say",
+   "Marit",
+   "Do it. And don’t let your brother do anything stupid.",
+   "serious"
+  ]
+ ],
+ "That it was too rough to go out, Nils sa|The boy didn’t say anything for a while. He drank his coffee": [
+  [
+   "narrate",
+   "The boy didn’t say anything for a while. He drank his coffee."
+  ],
+  [
+   "say",
+   "Dickens",
+   "That’s the saddest thing I ever heard.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "His eyes were wet, and Nils thought, *who is this kid,* and also, under that, *he means it,* and that was the first time Nils Sorensen ever liked anybody he couldn’t understand."
+  ]
+ ],
+ "The boy was looking at him from the door|It does that, the boy said. Sorry. I should’ve said. The roo": [
+  [
+   "say",
+   "Dickens",
+   "It does that. Sorry. I should’ve said. The room becomes what you want it to be.",
+   "neutral"
+  ]
+ ],
+ "The boy went straight to the slip. He of|What kind of house? said Per.": [
+  [
+   "say",
+   "Per",
+   "What kind of house?",
+   "neutral"
+  ]
+ ],
+ "Then the boy came to town, and on the se|Told him what?": [
+  [
+   "say",
+   "Dickens",
+   "Told him what?",
+   "neutral"
+  ]
+ ],
+ "There’s always a catch.|I know.": [
+  [
+   "say",
+   "Nils",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "They both looked up at him. He was holdi|You keep saying you told each other, he said. What did you t": [
+  [
+   "say",
+   "Dickens",
+   "You keep saying you told each other. What did you tell him?",
+   "neutral"
+  ]
+ ],
+ "They had gone out for the pots in a sout|I told you so.": [
+  [
+   "say",
+   "Per",
+   "I told you so.",
+   "sad"
+  ]
+ ],
+ "They went home and asked Marit. Nils’s w|What’s the catch, Marit said.": [
+  [
+   "say",
+   "Marit",
+   "What’s the catch.",
+   "serious"
+  ]
+ ],
+ "What I want it to be?|Well. What I want it to be. Mostly. He came in and sat down ": [
+  [
+   "say",
+   "Dickens",
+   "Well. What I want it to be. Mostly.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He came in and sat down on a crate of hinges."
+  ],
+  [
+   "say",
+   "Dickens",
+   "What do you want it to be?",
+   "neutral"
+  ]
+ ],
+ "What kind of house? said Per.|Glass, said the boy.": [
+  [
+   "say",
+   "Dickens",
+   "Glass.",
+   "neutral"
+  ]
+ ],
+ "What’s the catch, Marit said.|I don’t know, said Nils.": [
+  [
+   "say",
+   "Nils",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "You built the boat shed.|Our father built the boat shed. We held the boards.": [
+  [
+   "say",
+   "Per",
+   "Our father built the boat shed. We held the boards.",
+   "neutral"
+  ]
+ ]
+}

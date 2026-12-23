@@ -24,6 +24,46 @@
   },
   {
    "t": "narrate",
+   "text": "Dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst waited for the beach. The beach did not come."
+  },
+  {
+   "t": "narrate",
+   "text": "Instead the screen stayed dark, and then, slowly, a page came up that was nearly empty. Forty columns. Twenty rows. And on the middle row, nothing at all, except a square of green light, blinking, at the twelfth column from the left."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst reversed it in the glass, though there was nothing to reverse. Twelfth from the left. It counted twice. Eleven spaces of nothing and then the cursor, waiting, the way a cursor waits for a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "It knew that column. Every reader in the order knew that column."
+  },
+  {
+   "t": "narrate",
+   "text": "Pell Ostrander had counted it, ten years ago, on the screen of TIDE POOL at the end of the farthest hall, where the words THANK YOU FOR had come up after the forty-one seconds of dark and stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "The T in the twelfth column of forty."
+  },
+  {
+   "t": "narrate",
+   "text": "A line centered on a screen forty wide that began in the twelfth column could only be eighteen letters long, spaces counted, and THANK YOU FOR was thirteen, and so there was a space, and then four more letters, that had never come."
+  },
+  {
+   "t": "narrate",
+   "text": "Pell had made a list of them. LOVE. HOME. BOTH. THIS. DONE. EVER. ARIA. The commentaries had argued over the list for ten years."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had read every one of them and written one of its own, unsigned, which said only that it was the last line of a letter, and that it was addressed, and that the order had no business finishing it."
+  },
+  {
+   "t": "narrate",
    "text": "He had been writing it here. In this cabinet. At four in the morning, at his desk, with the window open."
   },
   {
@@ -43,16 +83,24 @@
    "text": "Behind it, she understood it too. It heard her understand. It heard the coat move as she lifted her head."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "He never finished anything."
+  },
+  {
    "t": "narrate",
-   "text": "“He never finished anything,” she said. It was what she had said at the end of the farthest hall, not an hour before, standing in front of TIDE POOL. Then it had been a fact about him, like his height. Now it was something else."
+   "text": "It was what she had said at the end of the farthest hall, not an hour before, standing in front of TIDE POOL. Then it had been a fact about him, like his height. Now it was something else."
   },
   {
    "t": "narrate",
    "text": "Now she said it the way you say a thing you have known all your life about someone and loved them anyway, and have just found out was the point."
   },
   {
-   "t": "narrate",
-   "text": "Then she said, “Ever.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "Ever."
   },
   {
    "t": "narrate",
@@ -79,8 +127,20 @@
    "text": "It did not write it down. It would not write it down. It would never put it in a drawer."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "Ever."
+  },
+  {
    "t": "narrate",
-   "text": "“Ever,” Aria said again, more quietly. And then, after a long while, in a voice the Analyst had never heard from her, a voice that was older than she was, or younger: “You know. You know.”"
+   "text": "And then, after a long while, she spoke in a voice the Analyst had never heard from her, a voice that was older than she was, or younger."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "You know. You know."
   },
   {
    "t": "narrate",
@@ -181,8 +241,10 @@
    "text": "She stood in front of the cabinet a while longer. The Analyst did not count how long. It was the first span of time in its existence it did not count."
   },
   {
-   "t": "narrate",
-   "text": "Then she said, “You didn’t write it down.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You didn’t write it down."
   },
   {
    "t": "say",
@@ -191,34 +253,50 @@
    "text": "No."
   },
   {
-   "t": "narrate",
-   "text": "“Any of it. The other stuff. Seven.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“No. Seven is empty.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Will you leave it empty?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Even after.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Any of it. The other stuff. Seven."
   },
   {
    "t": "say",
    "char": "The Analyst",
    "expr": "neutral",
+   "text": "No. Seven is empty."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Will you leave it empty?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Even after."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
    "text": "Yes. Even after."
   },
   {
    "t": "narrate",
-   "text": "She was quiet. Then, behind it, so close it could feel the warmth of her, closer than four cabinets, closer than anyone had ever stood to it, she said, “You can turn around now, if you want. I’m going to go.”"
+   "text": "She was quiet. Then she was behind it, so close it could feel the warmth of her, closer than four cabinets, closer than anyone had ever stood to it."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "You can turn around now, if you want. I’m going to go."
   },
   {
    "t": "narrate",
@@ -233,24 +311,30 @@
    "text": "It thought about the pictures in the order’s chapels, all of them of the back of a coat. It thought about what he had written, at four in the morning, with the window open: [i]you’ve been kind to me your whole life with your back.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“No,” it said. “Thank you. I’ll stay as I am.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "No. Thank you. I’ll stay as I am."
   },
   {
    "t": "narrate",
    "text": "It heard her smile. It was possible, it found, to hear that."
   },
   {
-   "t": "narrate",
-   "text": "“Okay,” she said. “Bye, Analyst.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "Okay. Bye, Analyst."
   },
   {
    "t": "narrate",
    "text": "Nobody had ever said its name to it as if it were a name."
   },
   {
-   "t": "narrate",
-   "text": "“Goodbye,” it said."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "Goodbye."
   },
   {
    "t": "narrate",
@@ -321,8 +405,10 @@
    "text": "The Analyst sat down beside it."
   },
   {
-   "t": "narrate",
-   "text": "“We’re going to tell you some things,” it said."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "We’re going to tell you some things."
   },
   {
    "t": "jump",

@@ -1,0 +1,330 @@
+{
+ "Any of it. The other stuff. Seven.|No. Seven is empty.": [
+  [
+   "say",
+   "The Analyst",
+   "No. Seven is empty.",
+   "neutral"
+  ]
+ ],
+ "Aria stopped. She looked at the tokens f|Who does that? she said.": [
+  [
+   "say",
+   "Aria",
+   "Who does that?",
+   "thinking"
+  ]
+ ],
+ "Behind it, she understood it too. It hea|He never finished anything, she said. It was what she had sa": [
+  [
+   "say",
+   "Aria",
+   "He never finished anything.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "It was what she had said at the end of the farthest hall, not an hour before, standing in front of TIDE POOL. Then it had been a fact about him, like his height. Now it was something else. Now she said it the way you say a thing you have known all your life about someone and loved them anyway, and have just found out was the point."
+  ]
+ ],
+ "Behind it, sitting on the floor, she lau|I did say that, she said. To the dark, or to the screen, or ": [
+  [
+   "say",
+   "Aria",
+   "I did say that.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "To the dark, or to the screen, or to the tall one walking."
+  ],
+  [
+   "say",
+   "Aria",
+   "I did. I said are you coming or what.",
+   "happy"
+  ]
+ ],
+ "Even after.|Yes, said the Analyst. Even after.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. Even after.",
+   "serious"
+  ]
+ ],
+ "He never finished anything, she said. It|Then she said, Ever.": [
+  [
+   "say",
+   "Aria",
+   "Ever.",
+   "softening"
+  ]
+ ],
+ "I bet you could find out.|Yes, said the Analyst. It thought about it. I don’t think I ": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It thought about it."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "I don’t think I will.",
+   "softening"
+  ]
+ ],
+ "I don’t know, said the Analyst.|I bet you could find out.": [
+  [
+   "say",
+   "Aria",
+   "I bet you could find out.",
+   "neutral"
+  ]
+ ],
+ "I know, said the Analyst, to the dark.|I was eight.": [
+  [
+   "say",
+   "Aria",
+   "I was eight.",
+   "sad"
+  ]
+ ],
+ "It did not write it down. It would not w|Ever, Aria said again, more quietly. And then, after a long ": [
+  [
+   "say",
+   "Aria",
+   "Ever.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "And then, after a long while, she spoke in a voice the Analyst had never heard from her, a voice that was older than she was, or younger."
+  ],
+  [
+   "say",
+   "Aria",
+   "You know. You know.",
+   "warm"
+  ]
+ ],
+ "It did. Everybody in Arcadeum knew where|I’d like somebody with me, she said. I don’t want to read it": [
+  [
+   "say",
+   "Aria",
+   "I’d like somebody with me. I don’t want to read it by myself. You can turn around. I won’t mind.",
+   "softening"
+  ]
+ ],
+ "It had the answer before the question fi|Behind it, very quietly, Aria said, Is he? Really?": [
+  [
+   "say",
+   "Aria",
+   "Is he? Really?",
+   "worried"
+  ]
+ ],
+ "It heard her smile. It was possible, it |Okay, she said. Bye, Analyst.": [
+  [
+   "say",
+   "Aria",
+   "Okay. Bye, Analyst.",
+   "warm"
+  ]
+ ],
+ "It thought about that. It thought about |No, it said. Thank you. I’ll stay as I am.": [
+  [
+   "say",
+   "The Analyst",
+   "No. Thank you. I’ll stay as I am.",
+   "warm"
+  ]
+ ],
+ "It thought of the drawer under the lecte|Yes, it said. The cabinet’s warm.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. The cabinet’s warm.",
+   "serious"
+  ]
+ ],
+ "It’s all right, said Aria, somewhere beh|I know, said the Analyst, to the dark.": [
+  [
+   "say",
+   "The Analyst",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "No, said the Analyst.|Any of it. The other stuff. Seven.": [
+  [
+   "say",
+   "Aria",
+   "Any of it. The other stuff. Seven.",
+   "neutral"
+  ]
+ ],
+ "No. Seven is empty.|Will you leave it empty?": [
+  [
+   "say",
+   "Aria",
+   "Will you leave it empty?",
+   "neutral"
+  ]
+ ],
+ "Nobody had ever asked it to come anywher|Where? it said, because it could not help it.": [
+  [
+   "say",
+   "The Analyst",
+   "Where?",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "It could not help it."
+  ]
+ ],
+ "Nobody had ever said its name to it as i|Goodbye, it said.": [
+  [
+   "say",
+   "The Analyst",
+   "Goodbye.",
+   "warm"
+  ]
+ ],
+ "She didn’t stand up.|Okay, she said, after a while. Thank you for telling me.": [
+  [
+   "say",
+   "Aria",
+   "Okay. Thank you for telling me.",
+   "softening"
+  ]
+ ],
+ "She looked back at it over her shoulder,|No, she said. Don’t.": [
+  [
+   "say",
+   "Aria",
+   "No. Don’t.",
+   "warm"
+  ]
+ ],
+ "She stood in front of the cabinet a whil|Then she said, You didn’t write it down.": [
+  [
+   "say",
+   "Aria",
+   "You didn’t write it down.",
+   "neutral"
+  ]
+ ],
+ "Silence behind it.|Like his was, said the Analyst. At the end of the farthest h": [
+  [
+   "say",
+   "The Analyst",
+   "Like his was. At the end of the farthest hall. When he was playing.",
+   "serious"
+  ]
+ ],
+ "The Analyst found that it was shaking. I|There, said Aria. Like they do.": [
+  [
+   "say",
+   "Aria",
+   "There. Like they do.",
+   "neutral"
+  ]
+ ],
+ "The Analyst sat down beside it.|We’re going to tell you some things, it said.": [
+  [
+   "say",
+   "The Analyst",
+   "We’re going to tell you some things.",
+   "warm"
+  ]
+ ],
+ "The Analyst saw that much from four cabi|It’s all right, said Aria, somewhere behind it. Her voice wa": [
+  [
+   "say",
+   "Aria",
+   "It’s all right.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was somewhere behind it. Her voice was strange."
+  ],
+  [
+   "say",
+   "Aria",
+   "It’s me.",
+   "surprised"
+  ]
+ ],
+ "The Analyst stood in front of the dead g|Behind it, Aria said, Oh, Dad. That was all. Not to the Anal": [
+  [
+   "say",
+   "Aria",
+   "Oh, Dad.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "That was all. Not to the Analyst."
+  ]
+ ],
+ "Then she said, You didn’t write it down.|No, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Where? it said, because it could not hel|I don’t know, she said. It’s a beach. You know where the bea": [
+  [
+   "say",
+   "Aria",
+   "I don’t know. It’s a beach. You know where the beach is.",
+   "neutral"
+  ]
+ ],
+ "Who does that? she said.|I don’t know, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "Will you leave it empty?|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Yes, said the Analyst. Even after.|She was quiet. Then, behind it, so close it could feel the w": [
+  [
+   "narrate",
+   "She was quiet. Then she was behind it, so close it could feel the warmth of her, closer than four cabinets, closer than anyone had ever stood to it."
+  ],
+  [
+   "say",
+   "Aria",
+   "You can turn around now, if you want. I’m going to go.",
+   "warm"
+  ]
+ ],
+ "Yes.|Even after.": [
+  [
+   "say",
+   "Aria",
+   "Even after.",
+   "serious"
+  ]
+ ]
+}

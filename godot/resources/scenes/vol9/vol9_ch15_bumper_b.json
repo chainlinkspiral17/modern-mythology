@@ -80,7 +80,13 @@
   },
   {
    "t": "narrate",
-   "text": "He asked the priest, who said, kindly, as if Timtam were simple, “Exodus, my son. Chapter three, verse eight. A land flowing with milk and honey. It is a promise, not an address.”"
+   "text": "He asked the priest, who spoke kindly, as if Timtam were simple."
+  },
+  {
+   "t": "say",
+   "char": "Padre Anacleto",
+   "expr": "warm",
+   "text": "Exodus, my son. Chapter three, verse eight. A land flowing with milk and honey. It is a promise, not an address."
   },
   {
    "t": "narrate",
@@ -92,11 +98,23 @@
   },
   {
    "t": "narrate",
-   "text": "He asked an old man playing dominoes alone under the square’s one streetlight, moving the tiles for both sides, who listened to the whole question without looking up and then laid down a double six and said: “Ask a Ruta 99 driver."
+   "text": "He asked an old man playing dominoes alone under the square’s one streetlight, moving the tiles for both sides, who listened to the whole question without looking up and then laid down a double six."
+  },
+  {
+   "t": "say",
+   "char": "The Old Man Playing Dominoes",
+   "expr": "neutral",
+   "text": "Ask a Ruta 99 driver. The 99 men used to say there was a stop on the old road over the mountain that isn’t on any timetable."
   },
   {
    "t": "narrate",
-   "text": "The 99 men used to say there was a stop on the old road over the mountain that isn’t on any timetable.” He matched the six. “They said they never stopped at it. They said you could hear it, going past. Like water. Like bees.”"
+   "text": "He matched the six."
+  },
+  {
+   "t": "say",
+   "char": "The Old Man Playing Dominoes",
+   "expr": "thinking",
+   "text": "They said they never stopped at it. They said you could hear it, going past. Like water. Like bees."
   },
   {
    "t": "say",
@@ -109,8 +127,14 @@
    "text": "The old man looked up then, for the first time, at Timtam, and then past him at La Tia standing in the square with her side painted, and looked at her for a long while, the way you look at a woman you knew when you were both young."
   },
   {
+   "t": "say",
+   "char": "The Old Man Playing Dominoes",
+   "expr": "neutral",
+   "text": "Then he heard it."
+  },
+  {
    "t": "narrate",
-   "text": "“Then he heard it,” said the old man, and went back to his game, and won it, against himself."
+   "text": "He went back to his game, and won it, against himself."
   },
   {
    "t": "interlude",

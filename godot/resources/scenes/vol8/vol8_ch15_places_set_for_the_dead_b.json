@@ -24,6 +24,40 @@
   },
   {
    "t": "narrate",
+   "text": "Emil came down in his nightshirt, rubbing his eyes, and stopped in the doorway."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "surprised",
+   "text": "Grandma."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin poured the tea."
+  },
+  {
+   "t": "narrate",
+   "text": "By the seventieth year there were more places set in Ravensway than there were people to eat at them."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted once, the way her mother had counted the gray ones in the pit, walking the streets with the lamp before dawn and looking through windows at tables."
+  },
+  {
+   "t": "narrate",
+   "text": "Tannery Street, Cinder Row, the houses along the rail yard, the narrow ones up by the church. In house after house, the plates, the cups, the stale bread. In some houses one. In the Mráz house three."
+  },
+  {
+   "t": "narrate",
+   "text": "In the Cernys’ the small one, at the corner, with the chair built up on a crate. She stood at the end of Tannery Street at first light and did the sum and the sum came out the wrong way."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead of Ravensway outnumbered the living by eleven."
+  },
+  {
+   "t": "narrate",
    "text": "The lamps on the street were almost out by then. You could look straight at them."
   },
   {
@@ -93,36 +127,60 @@
    "text": "He turned his head. His eyes found the lamp and went bright."
   },
   {
-   "t": "narrate",
-   "text": "“Oh,” he said. “Oh, look at that. Look at that. That’s so good. You’ve got the lamp.” He giggled. “I love that. You can’t even tell. Can you tell? I can’t tell.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "happy",
+   "text": "Oh. Oh, look at that. Look at that. That’s so good. You’ve got the lamp."
   },
   {
    "t": "narrate",
-   "text": "“Tell what?”"
+   "text": "He giggled."
+  },
+  {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "happy",
+   "text": "I love that. You can’t even tell. Can you tell? I can’t tell."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "worried",
+   "text": "Tell what?"
   },
   {
    "t": "narrate",
    "text": "He stood up. Her grandfather’s coat slid off his shoulders onto the steps. He was taller than she’d thought, thin as a rail, in his slick dark coat with the white writing, and he swayed a little on his white shoes, like a man who hasn’t stood in a long time."
   },
   {
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "happy",
+   "text": "That it’s not real."
+  },
+  {
    "t": "narrate",
-   "text": "“That it’s not real,” he said, and laughed, and walked past her, close, too close, so that she smelled him, cigarette smoke and wet wool and something sharp, like a pharmacy."
+   "text": "He laughed, and walked past her, close, too close, so that she smelled him, cigarette smoke and wet wool and something sharp, like a pharmacy."
   },
   {
    "t": "narrate",
    "text": "He walked down the floor between the furnaces toward the small door, and the dead men at their places turned their heads and watched him go, all of them, every one, and he waved to them as he went, little waves, with just his fingers."
   },
   {
-   "t": "narrate",
-   "text": "“Hi. Hi. Hi. Good job. Hi.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "happy",
+   "text": "Hi. Hi. Hi. Good job. Hi."
   },
   {
    "t": "narrate",
    "text": "At the small door he stopped and looked back at her with his bright wet eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Is there a camera?” he said. “In town? Does anybody have a camera? I want to get the stacks. With the birds. I bet they’re so good at night.”"
+   "t": "say",
+   "char": "The Quiet Man",
+   "expr": "happy",
+   "text": "Is there a camera? In town? Does anybody have a camera? I want to get the stacks. With the birds. I bet they’re so good at night."
   },
   {
    "t": "narrate",

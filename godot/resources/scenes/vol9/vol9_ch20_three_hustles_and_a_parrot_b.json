@@ -83,8 +83,10 @@
    "text": "When they reached the top, under the broken end of the highway, he put his feet down and turned around on the seat."
   },
   {
-   "t": "narrate",
-   "text": "“My name’s Stuttgart,” he said. “Did you swallow the vitamin?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "My name’s Stuttgart. Did you swallow the vitamin?"
   },
   {
    "t": "jump",

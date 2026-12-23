@@ -47,8 +47,10 @@
    "text": "He did not laugh. He did not look surprised. He took his glasses down off his forehead and put them on and looked at me through them, the way you look at a word you are not sure is spelled right."
   },
   {
-   "t": "narrate",
-   "text": "“Who told you that?”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Who told you that?"
   },
   {
    "t": "narrate",
@@ -59,28 +61,38 @@
    "text": "I do not remember who gave me the card."
   },
   {
-   "t": "narrate",
-   "text": "“It was never bound,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "It was never bound."
   },
   {
-   "t": "narrate",
-   "text": "“What?”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "surprised",
+   "text": "What?"
   },
   {
-   "t": "narrate",
-   "text": "“The book you’re looking for. It was never bound. I was supposed to bind it. A long time ago. I had the pages. I had the boards cut and the thread waxed. And then I didn’t.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "The book you’re looking for. It was never bound. I was supposed to bind it. A long time ago. I had the pages. I had the boards cut and the thread waxed. And then I didn’t."
   },
   {
-   "t": "narrate",
-   "text": "“Why not?”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Why not?"
   },
   {
    "t": "narrate",
    "text": "He looked up the stairs, toward the room at the top of the house where I sleep, and then down the hall, toward the music room where the piano is, where his daughter saw the hand in the dust, and then at me."
   },
   {
-   "t": "narrate",
-   "text": "“Because a book that’s bound is finished,” he said. “And then everybody in it has to get off.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Because a book that’s bound is finished. And then everybody in it has to get off."
   },
   {
    "t": "narrate",

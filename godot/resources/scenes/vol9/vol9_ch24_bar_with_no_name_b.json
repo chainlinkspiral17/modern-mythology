@@ -69,40 +69,64 @@
    "text": "The owner was old and had been drinking his own rum since the bar opened. He laughed."
   },
   {
-   "t": "narrate",
-   "text": "“Everybody asks,” he said. “Every skater who comes through here on the way to the coast. You know what I tell them? It’s in the drains. Under the city. The old river."
+   "t": "say",
+   "char": "The Owner",
+   "expr": "happy",
+   "text": "Everybody asks. Every skater who comes through here on the way to the coast. You know what I tell them? It’s in the drains. Under the city. The old river."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Owner",
+   "expr": "happy",
    "text": "Before they buried it in concrete in the fifties, the river ran right through the middle of Por Puesto, and when they covered it over they left the channel, a great smooth concrete pipe, kilometers of it, dry in the dry season."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Owner",
+   "expr": "happy",
    "text": "The skaters found it in the seventies. They used to go down through a manhole in Poblano and skate all night under the parades. Leche y Miel."
   },
   {
-   "t": "narrate",
-   "text": "Because of the color of the water when it rains, like milk, and the sound in the pipe, like bees.”"
+   "t": "say",
+   "char": "The Owner",
+   "expr": "happy",
+   "text": "Because of the color of the water when it rains, like milk, and the sound in the pipe, like bees."
   },
   {
    "t": "narrate",
    "text": "Timtam looked at him."
   },
   {
-   "t": "narrate",
-   "text": "“Two years ago,” he said, “at three in the morning, in there, you told me you skated it yourself. The night before it opened. And you never found it again.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Two years ago, at three in the morning, in there, you told me you skated it yourself. The night before it opened. And you never found it again."
   },
   {
    "t": "narrate",
    "text": "The owner thought about this for a while. He drank."
   },
   {
-   "t": "narrate",
-   "text": "“Did I?” he said. “Then I did.” He looked out at the dark, where the road went down. “I’ve been a lot of places at three in the morning. It doesn’t make them less true. It makes them harder to get back to.”"
+   "t": "say",
+   "char": "The Owner",
+   "expr": "neutral",
+   "text": "Did I? Then I did."
   },
   {
    "t": "narrate",
-   "text": "“Is it still there?”"
+   "text": "He looked out at the dark, where the road went down."
+  },
+  {
+   "t": "say",
+   "char": "The Owner",
+   "expr": "thinking",
+   "text": "I’ve been a lot of places at three in the morning. It doesn’t make them less true. It makes them harder to get back to."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Is it still there?"
   },
   {
    "t": "say",
@@ -136,71 +160,123 @@
   },
   {
    "t": "narrate",
-   "text": "Timtam stood up. “What about her?”"
+   "text": "Timtam stood up."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "worried",
+   "text": "What about her?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "She’s fine. She’s fine. There were two men outside the laundromat this afternoon. White shirts. Pressed. They stood there for nine minutes and watched her fold sheets and didn’t go in."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "worried",
+   "text": "Who are they?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "The market calls them Los Planchados."
   },
   {
    "t": "narrate",
-   "text": "“She’s fine. She’s fine. There were two men outside the laundromat this afternoon. White shirts. Pressed. They stood there for nine minutes and watched her fold sheets and didn’t go in.”"
+   "text": "A pause. The line hissed with the distance, all that road and all that mountain."
   },
   {
-   "t": "narrate",
-   "text": "“Who are they?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“The market calls them Los Planchados.” A pause. The line hissed with the distance, all that road and all that mountain. “I think they’re watching her because of me.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "I think they’re watching her because of me."
   },
   {
    "t": "narrate",
    "text": "Timtam was quiet. Inside the bar Yaya was laughing at something Lázaro had said, and someone had put the jukebox on, an old bolero, very scratchy."
   },
   {
-   "t": "narrate",
-   "text": "“Because of you,” he said."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Because of you."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Because of what I’m delivering. I can’t tell you on the phone."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "You called me at midnight in Los Caños to tell me two men in shirts are looking at my mother because of you, and you can’t tell me why."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Timtam."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "Twelve years."
   },
   {
    "t": "narrate",
-   "text": "“Because of what I’m delivering. I can’t tell you on the phone.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You called me at midnight in Los Caños to tell me two men in shirts are looking at my mother because of you, and you can’t tell me why.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Timtam.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Twelve years.” He didn’t know where it came from. He did know."
+   "text": "He didn’t know where it came from. He did know."
   },
   {
    "t": "narrate",
    "text": "It came from the same place every argument they’d ever had came from, from twenty years of fortnights stacked one on top of the other until the stack was taller than both of them, with the debt at the bottom of it like a stone."
   },
   {
-   "t": "narrate",
-   "text": "“Twelve years I’ve been waiting for you to pay me back, and now you pay me in this.”"
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "Twelve years I’ve been waiting for you to pay me back, and now you pay me in this."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I did pay you back."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "angry",
+   "text": "You paid me back forty short."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "You owed me forty for the amp."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "The amp was a gift."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "cold",
+   "text": "Nothing you give is a gift."
   },
   {
    "t": "narrate",
-   "text": "“I did pay you back.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You paid me back forty short.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You owed me forty for the amp.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“The amp was a gift.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Nothing you give is a gift,” said Stuttgart, very quietly, and that was the thing, that was the knife, and they both heard it go in."
+   "text": "That was the thing, that was the knife, and they both heard it go in."
   },
   {
    "t": "narrate",

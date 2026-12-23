@@ -1,0 +1,452 @@
+{
+ "And the Analyst, every evening, gave the|Observation, it said. Every cabinet in these halls bears a m": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. Every cabinet in these halls bears a maker’s name. Some bear many. Each of you was made by someone, and most of you by more than one, and none of those makers is here. That is what can be known.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It would fold its hands on the lectern."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "Query: does a hall of makers have a Maker? The question is not decidable from inside the hall.",
+   "thinking"
+  ]
+ ],
+ "Ellery didn’t know who she was asking. T|A girl rows people across a river, she said. At night. She t": [
+  [
+   "say",
+   "Ellery",
+   "A girl rows people across a river. At night. She takes them to the far bank and leaves them there. Then she goes back for the next one. That’s all. It isn’t finished.",
+   "neutral"
+  ]
+ ],
+ "Ellery didn’t. She was watching the fron|Query, said Brother Halt. His voice shook. The child who cam": [
+  [
+   "say",
+   "Brother Halt",
+   "Query.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "His voice shook."
+  ],
+  [
+   "say",
+   "Brother Halt",
+   "The child who came through the door in the stacks. Who walked the halls in the coat. Who sat on the floor in the farthest hall.",
+   "worried"
+  ]
+ ],
+ "Ellery looked at her hands. Still raw. F|I believe he made the far bank, she said. In my game. I beli": [
+  [
+   "say",
+   "Ellery",
+   "I believe he made the far bank. In my game. I believe he’s the one who knows what’s there. Somebody has to.",
+   "serious"
+  ]
+ ],
+ "Ellery stood on her side of the gap. She|Have you got the fare? she said.": [
+  [
+   "say",
+   "Ellery",
+   "Have you got the fare?",
+   "neutral"
+  ]
+ ],
+ "Ellery would remember the silence for th|Observation, it said finally. Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Observation. Yes.",
+   "serious"
+  ]
+ ],
+ "He comes every day.|So do I. I come to this bench every day. Am I God? Oro grinn": [
+  [
+   "say",
+   "Oro",
+   "So do I. I come to this bench every day. Am I God?",
+   "happy"
+  ],
+  [
+   "narrate",
+   "Oro grinned at her, square-toothed."
+  ],
+  [
+   "say",
+   "Oro",
+   "Don’t answer that.",
+   "happy"
+  ]
+ ],
+ "He’s the oldest thing here.|He’s the oldest visitor. The cabinet’s older. You’ve seen it": [
+  [
+   "say",
+   "Oro",
+   "He’s the oldest *visitor.* The cabinet’s older. You’ve seen it. Item two.",
+   "neutral"
+  ]
+ ],
+ "He’s the oldest visitor. The cabinet’s o|He comes every day.": [
+  [
+   "say",
+   "Ellery",
+   "He comes every day.",
+   "neutral"
+  ]
+ ],
+ "I didn’t know, he said. Ell. I swear to |I know.": [
+  [
+   "say",
+   "Ellery",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "I know.|I’ll take it out. Right now. I’ll put another one in.": [
+  [
+   "say",
+   "Oro",
+   "I’ll take it out. Right now. I’ll put another one in.",
+   "worried"
+  ]
+ ],
+ "I know.|You don’t know. You don’t know anything about me. You haven’": [
+  [
+   "say",
+   "Oro",
+   "You don’t know. You don’t know anything about me. You haven’t talked to me in six years.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "His knee was jiggling. He couldn’t keep it still."
+  ],
+  [
+   "say",
+   "Oro",
+   "I come here every night. Did you know that? I run the halls from the concourse to the Partition and back every night and I stop here and I look at your boat. Every night. That’s my time. That’s the only time I keep anymore.",
+   "hurt"
+  ]
+ ],
+ "It is, said the Dreamer. It always is, i|Have you got the fare?": [
+  [
+   "say",
+   "Ellery",
+   "Have you got the fare?",
+   "neutral"
+  ]
+ ],
+ "It wasn’t me. I wasn’t there. I would ne|I know.": [
+  [
+   "say",
+   "Ellery",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "It’s simple, Oro said, that night, low, |He’s the oldest thing here.": [
+  [
+   "say",
+   "Ellery",
+   "He’s the oldest thing here.",
+   "neutral"
+  ]
+ ],
+ "I’ll take it out. Right now. I’ll put an|No, said Ellery. Leave it. She put her hand flat on the cabi": [
+  [
+   "say",
+   "Ellery",
+   "No. Leave it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put her hand flat on the cabinet, on the side of it, the way she’d seen the girl do in the farthest hall, the Dreamer had told her. It was cold."
+  ],
+  [
+   "say",
+   "Ellery",
+   "It’s a good place for it. It’s always been a wall. I just didn’t know.",
+   "sad"
+  ]
+ ],
+ "No, said Ellery. Leave it. She put her h|You said God.": [
+  [
+   "say",
+   "Ellery",
+   "You said God.",
+   "neutral"
+  ]
+ ],
+ "Not out of courtesy. She understood that|Go on, she said. Not loudly. To the dark in front of her, wi": [
+  [
+   "say",
+   "Ellery",
+   "Go on.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "Not loudly. To the dark in front of her, with him behind her. The sixth line."
+  ],
+  [
+   "say",
+   "Ellery",
+   "Don’t look back at me.",
+   "softening"
+  ]
+ ],
+ "One day there had been no shape on the n|The river’s high tonight, Ellery said.": [
+  [
+   "say",
+   "Ellery",
+   "The river’s high tonight.",
+   "neutral"
+  ]
+ ],
+ "Oro came up beside her. He had been up a|I didn’t know, he said. Ell. I swear to God, I didn’t pick t": [
+  [
+   "say",
+   "Oro",
+   "I didn’t know. Ell. I swear to God, I didn’t pick them. We just took the dead ones. I didn’t know yours was in there.",
+   "worried"
+  ]
+ ],
+ "Oro had come out of a racing game in the|It’s simple, Oro said, that night, low, while the room fille": [
+  [
+   "say",
+   "Oro",
+   "It’s simple.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He spoke low, that night, while the room filled."
+  ],
+  [
+   "say",
+   "Oro",
+   "She’s a player. Players have dads. He’s her dad. That makes him a player too. Same as the hundreds that come through the concourse every year with their hands on their joysticks and their eyes glazed. It doesn’t make him anything.",
+   "neutral"
+  ]
+ ],
+ "Oro looked at her for a long time.|There’s nothing there, Ell, he said gently. It’s the edge of": [
+  [
+   "say",
+   "Oro",
+   "There’s nothing there, Ell. It’s the edge of the screen. Nobody finished it. That’s all it is.",
+   "warm"
+  ]
+ ],
+ "Oro was not one of the three. Ellery fou|It wasn’t me. I wasn’t there. I would never. You have to kno": [
+  [
+   "say",
+   "Oro",
+   "It wasn’t me. I wasn’t there. I would never. You have to know I would never.",
+   "worried"
+  ]
+ ],
+ "Query, said Brother Halt. His voice shoo|Yes, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "She called the Old Player her father.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "That was the night. Afterward the order |You believe it, he said. Don’t you. Halt’s thing. You believ": [
+  [
+   "say",
+   "Oro",
+   "You believe it. Don’t you. Halt’s thing. You believe he’s God.",
+   "serious"
+  ]
+ ],
+ "The Dreamer reached into its pocket and |Keep it, said the Dreamer. Everybody in the order carries on": [
+  [
+   "say",
+   "The Dreamer",
+   "Keep it. Everybody in the order carries one. Nobody ever spends it. You’ll see.",
+   "warm"
+  ]
+ ],
+ "The Plural said no. They said the farthe|And the Analyst, asked, said: Observation: both of these thi": [
+  [
+   "say",
+   "The Analyst",
+   "Observation: both of these things may be true.",
+   "thinking"
+  ]
+ ],
+ "The girl looked at the screen. At the em|What’s on the far bank?": [
+  [
+   "say",
+   "Aria",
+   "What’s on the far bank?",
+   "thinking"
+  ]
+ ],
+ "The girl thought about that, with great |Then she’s the only one who knows, she said. The girl in the": [
+  [
+   "say",
+   "Aria",
+   "Then she’s the only one who knows. The girl in the boat. She’s been there. She’s seen it every time. She just never got to look.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She glanced at Ellery, quickly, and away again, the way they’d all learned to, the way the girl had learned too: a glance and a turn."
+  ],
+  [
+   "say",
+   "Aria",
+   "I bet it’s nice. I bet somebody meets you. I bet somebody always does.",
+   "warm"
+  ]
+ ],
+ "The river’s high tonight, Ellery said.|It is, said the Dreamer. It always is, in that one.": [
+  [
+   "say",
+   "The Dreamer",
+   "It is. It always is, in that one.",
+   "warm"
+  ]
+ ],
+ "The room breathed in.|The log shows it, said the Analyst. He made this place. He m": [
+  [
+   "say",
+   "The Analyst",
+   "The log shows it. He made this place. He made the three worlds on the shelf, and he made the Collector, and the halls, and the order’s first forty cabinets, and he wrote the word on the empty sleeve. That is a fact, and I will not pretend it isn’t.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It folded its hands."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "But you have asked me a second question inside the first one, Brother Halt, and I want everyone in this room to hear me separate them. You asked if he is the Maker of Arcadeum. He is. You did not ask, but you meant: is he therefore God. And to that I say what I have always said. The question is not decidable from inside the hall.",
+   "serious"
+  ]
+ ],
+ "The room was silent. Ellery felt Oro’s k|Yes, said the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Then she walked along it, slowly, readin|What’s this one? she said.": [
+  [
+   "say",
+   "Aria",
+   "What’s this one?",
+   "neutral"
+  ]
+ ],
+ "Then she walked back up the long hall to|Next, she said, to nobody, and almost laughed.": [
+  [
+   "say",
+   "Ellery",
+   "Next.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "She almost laughed."
+  ]
+ ],
+ "What?|Just now. I swear to God. You said it. She looked at him. Wh": [
+  [
+   "say",
+   "Ellery",
+   "Just now. *I swear to God.* You said it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at him."
+  ],
+  [
+   "say",
+   "Ellery",
+   "Which one?",
+   "serious"
+  ]
+ ],
+ "What’s on the far bank?|Nobody knows, said Ellery. The person who made it didn’t dec": [
+  [
+   "say",
+   "Ellery",
+   "Nobody knows. The person who made it didn’t decide.",
+   "neutral"
+  ]
+ ],
+ "Why not? somebody shouted from the back.|Because I made a lectern once, said the Analyst. Out of a co": [
+  [
+   "say",
+   "The Analyst",
+   "Because I made a lectern once. Out of a control panel. You are leaning on it. It does not worship me.",
+   "neutral"
+  ]
+ ],
+ "Yes, said the Analyst.|She called the Old Player her father.": [
+  [
+   "say",
+   "Brother Halt",
+   "She called the Old Player her father.",
+   "worried"
+  ]
+ ],
+ "Yes, said the Analyst.|Then I ask the question again, said Brother Halt, as it has ": [
+  [
+   "say",
+   "Brother Halt",
+   "Then I ask the question again, as it has never been asked. Not *who made us.* Not *does a hall of makers have a Maker.* I ask: is the Old Player He who wrote the three worlds and the fourth, and filled the stacks, and told the Collector to index everything?",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He was trembling all over now, his old armor rattling softly."
+  ],
+  [
+   "say",
+   "Brother Halt",
+   "Is the Old Player the Maker of Arcadeum?",
+   "serious"
+  ]
+ ],
+ "Yes.|And she said, in the stacks, before the shelf of the three w": [
+  [
+   "say",
+   "Brother Halt",
+   "And she said, in the stacks, before the shelf of the three worlds, that the hand on the sleeve that says *Born* is his hand.",
+   "worried"
+  ]
+ ],
+ "You said God.|What?": [
+  [
+   "say",
+   "Oro",
+   "What?",
+   "surprised"
+  ]
+ ]
+}

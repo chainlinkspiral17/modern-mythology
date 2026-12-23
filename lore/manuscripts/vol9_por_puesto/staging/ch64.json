@@ -1,0 +1,270 @@
+{
+ "And then what? You stay on the step of a|He’d be good at it, said Ramoncito. He’s got the head for it": [
+  [
+   "say",
+   "Ramoncito",
+   "He’d be good at it. He’s got the head for it.",
+   "happy"
+  ]
+ ],
+ "Chispa nodded, hugely.|It’s payday, said Torso. You said. If I didn’t find it by ne": [
+  [
+   "say",
+   "Torso",
+   "It’s payday. You said. If I didn’t find it by next payday, we sell it.",
+   "worried"
+  ]
+ ],
+ "Chispa watched him do it. She did not sa|Lupe, he said. Was there a note?": [
+  [
+   "say",
+   "Torso",
+   "Lupe. Was there a note?",
+   "thinking"
+  ]
+ ],
+ "Don Ezequiel looked at the saint for a l|Nobody knows, he said. His voice was rough from not using it": [
+  [
+   "say",
+   "Don Ezequiel",
+   "Nobody knows.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His voice was rough from not using it."
+  ],
+  [
+   "say",
+   "Don Ezequiel",
+   "He’s the one for the ones that don’t have one.",
+   "warm"
+  ]
+ ],
+ "Doña Ofelia got there first. She went do|Eat, she said. You’ll have juice on your face. They’ll think": [
+  [
+   "say",
+   "Doña Ofelia",
+   "Eat. You’ll have juice on your face. They’ll think you’re happy.",
+   "warm"
+  ]
+ ],
+ "Eat, she said. You’ll have juice on your|I am, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "I am.",
+   "happy"
+  ]
+ ],
+ "From the front seat the dashboard was at|Who’s that one? said Torso.": [
+  [
+   "say",
+   "Torso",
+   "Who’s that one?",
+   "thinking"
+  ]
+ ],
+ "He held up the wrapper.|Is this enough? he said.": [
+  [
+   "say",
+   "Torso",
+   "Is this enough?",
+   "worried"
+  ]
+ ],
+ "He thought about it. He looked at the ei|No, he said.": [
+  [
+   "say",
+   "Torso",
+   "No.",
+   "softening"
+  ]
+ ],
+ "I am, said Torso.|Then they’ll be right for once, said Ofelia, and put her han": [
+  [
+   "say",
+   "Doña Ofelia",
+   "Then they’ll be right for once.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She put her hand the size of a skillet on top of his head, and kept it there a moment, and took it away."
+  ]
+ ],
+ "I know.|Do you want me to stop?": [
+  [
+   "say",
+   "Lupe",
+   "Do you want me to stop?",
+   "neutral"
+  ]
+ ],
+ "I made it up, she said.|I know.": [
+  [
+   "say",
+   "Torso",
+   "I know.",
+   "softening"
+  ]
+ ],
+ "I said I’d hold the door, said Torso.|You said you’d hold the door with your head, said the Canary": [
+  [
+   "say",
+   "The Canary",
+   "You said you’d hold the door with your head, and we’d all go through.",
+   "neutral"
+  ]
+ ],
+ "It stopped at the foot of the on-ramp. L|La Costilla, she sang. Terminal Cielo. Seven seats.": [
+  [
+   "say",
+   "La Colectora",
+   "La Costilla. Terminal Cielo. Seven seats.",
+   "neutral"
+  ]
+ ],
+ "It’s payday, said Torso. You said. If I |You found it. Lupe did not look away from him. It was last n": [
+  [
+   "say",
+   "Lupe",
+   "You found it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Lupe did not look away from him."
+  ],
+  [
+   "say",
+   "Lupe",
+   "It was last night. I was there. I was lying on my back on it. It doesn’t mean we can sell it now. It means it’s the van’s turn.",
+   "serious"
+  ]
+ ],
+ "Lupe settled it. Lupe always settles it,|We’re not going, she said.": [
+  [
+   "say",
+   "Lupe",
+   "We’re not going.",
+   "serious"
+  ]
+ ],
+ "Lupe was holding a twin. She did not ask|I made it up, she said.": [
+  [
+   "say",
+   "Lupe",
+   "I made it up.",
+   "neutral"
+  ]
+ ],
+ "No, he said.|It said FAST, said Lupe. It still says it. And she shifted t": [
+  [
+   "say",
+   "Lupe",
+   "It said FAST. It still says it.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "And she shifted the twin to her other hip and went to tell the Canary to stop singing at Teo’s grandmother, who was enjoying it far too much."
+  ]
+ ],
+ "She took it from him. She held it up aga|That’s a season ticket, she said. Good for any route, any da": [
+  [
+   "say",
+   "La Colectora",
+   "That’s a season ticket. Good for any route, any day, any time. Whoever’s holding it rides free.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She looked past him at the crew."
+  ],
+  [
+   "say",
+   "La Colectora",
+   "That means all of you. Whenever you want. You just come to the stand and tell them Torso’s paid.",
+   "warm"
+  ]
+ ],
+ "Shut up, Ramoncito.|It’s a compliment.": [
+  [
+   "say",
+   "Ramoncito",
+   "It’s a compliment.",
+   "neutral"
+  ]
+ ],
+ "Teo’s grandmother came last. She came up|I’ll go after, said Teo. After the van. Somebody has to tell": [
+  [
+   "say",
+   "Teo",
+   "I’ll go after. After the van. Somebody has to tell them how it ended. They’ve only ever seen the start.",
+   "serious"
+  ]
+ ],
+ "The crew had argued about it all morning|You said all of us or nobody, said Yoli.": [
+  [
+   "say",
+   "Yoli",
+   "You said all of us or nobody.",
+   "angry"
+  ]
+ ],
+ "Then he turned back to the front, and pu|Mercado, sang La Colectora, and the van pulled away.": [
+  [
+   "say",
+   "La Colectora",
+   "Mercado.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The van pulled away."
+  ]
+ ],
+ "They all looked at her.|We’ve got the road, she said. Look at it. It’s ours. We had ": [
+  [
+   "say",
+   "Lupe",
+   "We’ve got the road. Look at it. It’s ours. We had it first. Nobody’s going to put anybody under it again, because everybody saw us on the television on top of it. Doña Ofelia says the parents are taking the little ones home. The ones who haven’t got parents, she says they can come to her. She’s got a whole hammock.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Lupe looked at the twins, who were asleep against Ofelia’s knees, and at Chispa, who was awake and wasn’t going to let anyone forget it."
+  ],
+  [
+   "say",
+   "Lupe",
+   "Somebody has to stay and push.",
+   "warm"
+  ]
+ ],
+ "You found it. Lupe did not look away fro|And you, said Lupe to Torso, have to go. Because you’ve want": [
+  [
+   "say",
+   "Lupe",
+   "And you have to go. Because you’ve wanted to since before I knew you. Because you’re the only one of us who ever kept the ticket. Because if you don’t, it’s just a wrapper.",
+   "warm"
+  ]
+ ],
+ "You said all of us or nobody, said Yoli.|I said I’d hold the door, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "I said I’d hold the door.",
+   "serious"
+  ]
+ ],
+ "You said you’d hold the door with your h|Then I’ll hold it.": [
+  [
+   "say",
+   "Torso",
+   "Then I’ll hold it.",
+   "serious"
+  ]
+ ]
+}

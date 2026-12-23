@@ -75,35 +75,53 @@
    "text": "He sat in front of it for a while on his board, with the city at his back, and the wrapper in his teeth, and the crew strung out behind him on the road, quieter now, tired, happy, kneeling or lying on the warm concrete."
   },
   {
-   "t": "narrate",
-   "text": "“Lupe,” he said, without turning round. “You were right. We should have sold it.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "sad",
+   "text": "Lupe. You were right. We should have sold it."
   },
   {
    "t": "say",
    "char": "Lupe",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "No. We shouldn’t."
   },
   {
-   "t": "narrate",
-   "text": "“It’s a wrapper. They’d have given us nothing.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "tired",
+   "text": "It’s a wrapper. They’d have given us nothing."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "serious",
+   "text": "That’s why we shouldn’t."
   },
   {
    "t": "narrate",
-   "text": "“That’s why we shouldn’t.” Lupe sat up. “Torso. This is it. Isn’t it? This is the place. The skaters said up, under, road. The grandmother said a field. The engineer said Section 14. This is all of them. This is the land of milk and honey. It’s tonight.”"
+   "text": "Lupe sat up."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "happy",
+   "text": "Torso. This is it. Isn’t it? This is the place. The skaters said up, under, road. The grandmother said a field. The engineer said Section 14. This is all of them. This is the land of milk and honey. It’s tonight."
   },
   {
    "t": "narrate",
    "text": "He thought about that. He looked at the city with its lights. He looked at the eighteen names on the hard shoulder with the bird tracks across them."
   },
   {
-   "t": "narrate",
-   "text": "“It’s only tonight,” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "softening",
+   "text": "It’s only tonight."
   },
   {
    "t": "say",
    "char": "Lupe",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "So? So is everything."
   },
   {

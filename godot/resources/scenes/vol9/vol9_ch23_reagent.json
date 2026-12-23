@@ -67,16 +67,30 @@
    "text": "His father looked at the empty pan. Then at the satchel. Then at his son, with those pale northern eyes that had never got used to the sun and had spent forty years narrowed against it."
   },
   {
-   "t": "narrate",
-   "text": "“Today you don’t weigh,” he said. His Spanish had never fitted his mouth. He wore it the way he wore the apron, too big at the chest and too short at the knee."
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Today you don’t weigh."
   },
   {
    "t": "narrate",
-   "text": "“I know what they weigh.”"
+   "text": "His Spanish had never fitted his mouth. He wore it the way he wore the apron, too big at the chest and too short at the knee."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I know what they weigh."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Then you know more than the scale."
   },
   {
    "t": "narrate",
-   "text": "“Then you know more than the scale.” His father turned the scale back to where it had been, exactly, to the old ring it had worn in the counter, and reached up and turned the radio louder. A bolero."
+   "text": "His father turned the scale back to where it had been, exactly, to the old ring it had worn in the counter, and reached up and turned the radio louder. A bolero."
   },
   {
    "t": "narrate",
@@ -171,8 +185,10 @@
    "text": "With the blind down the light in the shop went the brown of old tea, and it smelled of camphor and floor polish and the sugar in the lollipop jar."
   },
   {
-   "t": "narrate",
-   "text": "“Sit,” she said."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Sit."
   },
   {
    "t": "narrate",
@@ -191,20 +207,52 @@
    "text": "She took the twist of waxed paper from him with tweezers, as if the pill inside might bite, and opened it on a white tile under the lamp, and looked at the pill for a long time through a jeweler’s glass screwed into her eye."
   },
   {
-   "t": "narrate",
-   "text": "“Pretty,” she said. “Somebody spent money on the die.” She turned it with the tweezers. “Road. Sun. You know who that is?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Pretty. Somebody spent money on the die."
   },
   {
    "t": "narrate",
-   "text": "“It’s on the hoardings. On the highway.”"
+   "text": "She turned it with the tweezers."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "thinking",
+   "text": "Road. Sun. You know who that is?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "It’s on the hoardings. On the highway."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "cold",
+   "text": "Vialsol."
   },
   {
    "t": "narrate",
-   "text": "“Vialsol.” She said it the way you’d say the name of a dog that had bitten you. “The consortium. Roads and sunshine. They’re building the last section of the Costilla, the bit that finally connects."
+   "text": "She said it the way you’d say the name of a dog that had bitten you."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "The consortium. Roads and sunshine. They’re building the last section of the Costilla, the bit that finally connects. They’re also, if you read the very small print on the clinic’s banner, which nobody does, its sponsor."
   },
   {
    "t": "narrate",
-   "text": "They’re also, if you read the very small print on the clinic’s banner, which nobody does, its sponsor.” She took the glass out of her eye. “Hand me the blue bottle. No. The other blue bottle.”"
+   "text": "She took the glass out of her eye."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Hand me the blue bottle. No. The other blue bottle."
   },
   {
    "t": "narrate",
@@ -223,40 +271,76 @@
    "text": "She took down a book. Not a pharmacist’s book. An old one, cloth-bound, soft as skin, with a professor’s bookplate inside the cover, and she found a page and ran her finger down a column and stopped."
   },
   {
-   "t": "narrate",
-   "text": "“Anselmo bound this for me,” she said, without looking up. “Twenty-five years ago. My father’s notes, all loose, in a shoebox."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Anselmo bound this for me. Twenty-five years ago. My father’s notes, all loose, in a shoebox. He gave it back in a week, sewn, with my father’s initials in gold on the spine, and he knew everything in it. Every recipe. Every dose. He could have recited it."
   },
   {
    "t": "narrate",
-   "text": "He gave it back in a week, sewn, with my father’s initials in gold on the spine, and he knew everything in it. Every recipe. Every dose. He could have recited it.” Her finger stayed on the column. “He reads everything he binds."
+   "text": "Her finger stayed on the column."
   },
   {
-   "t": "narrate",
-   "text": "If you ever want to keep a secret in Poblano, don’t take it to the yellow door.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "He reads everything he binds. If you ever want to keep a secret in Poblano, don’t take it to the yellow door."
   },
   {
    "t": "narrate",
    "text": "She read the column again. Her finger did not move."
   },
   {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "cold",
+   "text": "It’s a sedative. Strong. Pediatric dose, if you hate the child."
+  },
+  {
    "t": "narrate",
-   "text": "“It’s a sedative,” she said. “Strong. Pediatric dose, if you hate the child.” She looked at the pill. “It’s been pressed to look like a vitamin. Somebody wants children to sleep. A lot of children. Every night, and most of the day.”"
+   "text": "She looked at the pill."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "It’s been pressed to look like a vitamin. Somebody wants children to sleep. A lot of children. Every night, and most of the day."
   },
   {
    "t": "narrate",
    "text": "Stuttgart said nothing. In the window the plaster saints kept their faces very still."
   },
   {
-   "t": "narrate",
-   "text": "“What does it do?” he said. “If they keep taking it.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "What does it do? If they keep taking it."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "They sleep. They wake up hungry and slow. They don’t remember the day. A week of it and they don’t remember the week."
   },
   {
    "t": "narrate",
-   "text": "“They sleep. They wake up hungry and slow. They don’t remember the day. A week of it and they don’t remember the week.” She put the tweezers down. “After that I don’t know. Nobody writes that page."
+   "text": "She put the tweezers down."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "After that I don’t know. Nobody writes that page. Nobody’s ever been allowed to give children enough of this for long enough to write that page."
   },
   {
    "t": "narrate",
-   "text": "Nobody’s ever been allowed to give children enough of this for long enough to write that page.” She looked at him. “Who gave it to you?”"
+   "text": "She looked at him."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Who gave it to you?"
   },
   {
    "t": "narrate",
@@ -271,68 +355,100 @@
    "text": "Benavides nodded, slowly, as if he had passed something."
   },
   {
-   "t": "narrate",
-   "text": "“Good,” she said. “Don’t tell me. Don’t tell anyone. Whoever it was, they’re the only one in this whole business who did the sensible thing.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Good. Don’t tell me. Don’t tell anyone. Whoever it was, they’re the only one in this whole business who did the sensible thing."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Why?"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "I don’t know why. I’m a pharmacist. I know what. Why is your department."
   },
   {
    "t": "narrate",
-   "text": "“Why?” he said at last."
+   "text": "She closed the book."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know why. I’m a pharmacist. I know what. Why is your department.” She closed the book. “Who are you delivering for now, Stuttgart?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Who are you delivering for now, Stuttgart?"
   },
   {
    "t": "narrate",
    "text": "She had asked him that two days ago. Then it had been a question. Now it was something else."
   },
   {
-   "t": "narrate",
-   "text": "“Kalb,” he said. “Who delivers for someone. Who delivers for Vialsol.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Kalb. Who delivers for someone. Who delivers for Vialsol."
   },
   {
-   "t": "narrate",
-   "text": "“And who do you deliver for?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "And who do you deliver for?"
   },
   {
    "t": "narrate",
    "text": "He looked at the pill on the white tile, the small road running into the small sun, and he thought of the boy in the shade of La Costilla with his hand on the little one’s chest to feel her breathe."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know yet,” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "thinking",
+   "text": "I don’t know yet."
   },
   {
    "t": "narrate",
    "text": "And then, because the blind was down, and the light was brown, and nobody had ever asked him a question in this room that he had not been able to answer, he asked her the other one. The one he had been carrying since the funeral, since the hat."
   },
   {
-   "t": "narrate",
-   "text": "“Did she know?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "hurt",
+   "text": "Did she know?"
   },
   {
    "t": "narrate",
    "text": "Benavides did not pretend not to understand. That was the thing about her. She had never once in his life pretended not to understand him."
   },
   {
-   "t": "narrate",
-   "text": "“Your mother,” she said."
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Your mother."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "hurt",
+   "text": "When you sold her the pills. At cost. Did she know they wouldn’t work?"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "softening",
+   "text": "Your mother knew everything. She knew what the pills were for and what they weren’t for. She stood where you’re standing and I told her, and she said, [i]Then I’ll take them anyway, so that he doesn’t have to watch me not take them.[/i]"
   },
   {
    "t": "narrate",
-   "text": "“When you sold her the pills. At cost. Did she know they wouldn’t work?”"
+   "text": "She took off her glasses. She did not fold them this time. She held them in her hand."
   },
   {
-   "t": "narrate",
-   "text": "“Your mother knew everything,” said Benavides. “She knew what the pills were for and what they weren’t for."
-  },
-  {
-   "t": "narrate",
-   "text": "She stood where you’re standing and I told her, and she said, [i]Then I’ll take them anyway, so that he doesn’t have to watch me not take them.[/i]” She took off her glasses. She did not fold them this time. She held them in her hand."
-  },
-  {
-   "t": "narrate",
-   "text": "“She lined them up on the kitchen windowsill. You remember that. In a row, in the sun. She used to touch them in the morning, one by one, like a rosary. That was for you. All of it was for you.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "warm",
+   "text": "She lined them up on the kitchen windowsill. You remember that. In a row, in the sun. She used to touch them in the morning, one by one, like a rosary. That was for you. All of it was for you."
   },
   {
    "t": "narrate",

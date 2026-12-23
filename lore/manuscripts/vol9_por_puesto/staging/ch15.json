@@ -1,0 +1,220 @@
+{
+ "A passenger, said Yaya.|We don’t take passengers. It’s on the ceiling.": [
+  [
+   "say",
+   "Lázaro",
+   "We don’t take passengers. It’s on the ceiling.",
+   "neutral"
+  ]
+ ],
+ "Afterward, as he had promised the boy, h|He asked the priest, who said, kindly, as if Timtam were sim": [
+  [
+   "narrate",
+   "He asked the priest, who spoke kindly, as if Timtam were simple."
+  ],
+  [
+   "say",
+   "Padre Anacleto",
+   "Exodus, my son. Chapter three, verse eight. A land flowing with milk and honey. It is a promise, not an address.",
+   "warm"
+  ]
+ ],
+ "Do I stop? said Yaya.|No, said Timtam. God, no. Look at him.": [
+  [
+   "say",
+   "Timtam",
+   "No. God, no. Look at him.",
+   "happy"
+  ]
+ ],
+ "Everybody saw the pineapple. They’re goi|They always paint it over.": [
+  [
+   "say",
+   "Timtam",
+   "They always paint it over.",
+   "neutral"
+  ]
+ ],
+ "For the fare home, she said. In case she|She won’t break down, said his father, offended on the bus’s": [
+  [
+   "say",
+   "Timtam’s Father",
+   "She won’t break down.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He was offended on the bus’s behalf."
+  ]
+ ],
+ "He asked an old man playing dominoes alo|My father drove the 99, said Timtam.": [
+  [
+   "say",
+   "Timtam",
+   "My father drove the 99.",
+   "neutral"
+  ]
+ ],
+ "He asked two boys sitting on the church |He asked an old man playing dominoes alone under the square’": [
+  [
+   "narrate",
+   "He asked an old man playing dominoes alone under the square’s one streetlight, moving the tiles for both sides, who listened to the whole question without looking up and then laid down a double six."
+  ],
+  [
+   "say",
+   "The Old Man Playing Dominoes",
+   "Ask a Ruta 99 driver. The 99 men used to say there was a stop on the old road over the mountain that isn’t on any timetable.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He matched the six."
+  ],
+  [
+   "say",
+   "The Old Man Playing Dominoes",
+   "They said they never stopped at it. They said you could hear it, going past. Like water. Like bees.",
+   "thinking"
+  ]
+ ],
+ "He knew the boy. He had drawn him, on th|Do I stop? said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "Do I stop?",
+   "neutral"
+  ]
+ ],
+ "His mother came out of the back door of |For the fare home, she said. In case she breaks down.": [
+  [
+   "say",
+   "Timtam’s Mother",
+   "For the fare home. In case she breaks down.",
+   "warm"
+  ]
+ ],
+ "So’s your mural, said the boy.|Timtam laughed. He couldn’t help it. You saw the pineapple?": [
+  [
+   "narrate",
+   "Timtam laughed. He couldn’t help it."
+  ],
+  [
+   "say",
+   "Timtam",
+   "You saw the pineapple?",
+   "happy"
+  ]
+ ],
+ "That was illegal, he said.|So’s your mural, said the boy.": [
+  [
+   "say",
+   "Torso",
+   "So’s your mural.",
+   "neutral"
+  ]
+ ],
+ "The boy considered this. Then he held up|Do you know where it is? said the boy.": [
+  [
+   "say",
+   "Torso",
+   "Do you know where it is?",
+   "serious"
+  ]
+ ],
+ "The boy nodded, as if this were a contra|Timtam got back on the bus. Yaya pulled out. Lázaro, who had": [
+  [
+   "narrate",
+   "Timtam got back on the bus. Yaya pulled out. Lázaro, who had been asleep the whole time, sat up."
+  ],
+  [
+   "say",
+   "Lázaro",
+   "Did I miss something?",
+   "tired"
+  ]
+ ],
+ "The old man looked up then, for the firs|Then he heard it, said the old man, and went back to his gam": [
+  [
+   "say",
+   "The Old Man Playing Dominoes",
+   "Then he heard it.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He went back to his game, and won it, against himself."
+  ]
+ ],
+ "The summer they were nine he had taught |They were six blocks from the market when Yaya said, There’s": [
+  [
+   "narrate",
+   "They were six blocks from the market."
+  ],
+  [
+   "say",
+   "Yaya",
+   "There’s a kid on the bumper.",
+   "surprised"
+  ]
+ ],
+ "They always paint it over.|Then why do you do it?": [
+  [
+   "say",
+   "Torso",
+   "Then why do you do it?",
+   "thinking"
+  ]
+ ],
+ "Timtam got back on the bus. Yaya pulled |A passenger, said Yaya.": [
+  [
+   "say",
+   "Yaya",
+   "A passenger.",
+   "neutral"
+  ]
+ ],
+ "Timtam got out. He crouched down so his |That was illegal, he said.": [
+  [
+   "say",
+   "Timtam",
+   "That was illegal.",
+   "happy"
+  ]
+ ],
+ "Timtam had heard of it. Everybody had he|No, he said honestly. But I’m going to eleven towns. I’ll as": [
+  [
+   "say",
+   "Timtam",
+   "No. But I’m going to eleven towns. I’ll ask.",
+   "serious"
+  ]
+ ],
+ "Timtam laughed. He couldn’t help it. You|Everybody saw the pineapple. They’re going to paint it over.": [
+  [
+   "say",
+   "Torso",
+   "Everybody saw the pineapple. They’re going to paint it over.",
+   "neutral"
+  ]
+ ],
+ "Timtam thought about it. He thought abou|So they have to, he said.": [
+  [
+   "say",
+   "Timtam",
+   "So they have to.",
+   "serious"
+  ]
+ ],
+ "We don’t take passengers. It’s on the ce|He didn’t take a seat, said Yaya, and put her bare foot down": [
+  [
+   "say",
+   "Yaya",
+   "He didn’t take a seat.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put her bare foot down."
+  ]
+ ]
+}

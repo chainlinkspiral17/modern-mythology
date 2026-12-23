@@ -1,0 +1,124 @@
+{
+ "A boy in a jaguar mask came and stood in|What are you taking?": [
+  [
+   "say",
+   "The Boy",
+   "What are you taking?",
+   "neutral"
+  ]
+ ],
+ "Always the same, she said, and drank. Ex|Except what?": [
+  [
+   "say",
+   "Maribel",
+   "Except what?",
+   "neutral"
+  ]
+ ],
+ "Everything, said Maribel.|The boy thought about this. Then you need longer, he said, a": [
+  [
+   "narrate",
+   "The boy thought about this."
+  ],
+  [
+   "say",
+   "The Boy",
+   "Then you need longer.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He went away."
+  ]
+ ],
+ "Except what?|The one at the edge. Doña Eulalia did not turn round to the ": [
+  [
+   "say",
+   "Doña Eulalia",
+   "The one at the edge.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Doña Eulalia did not turn round to the televisions. She did not need to."
+  ],
+  [
+   "say",
+   "Doña Eulalia",
+   "Under the lamppost. At minute nine. When I was a girl you could hardly see it. Now it’s half a step nearer. Every year, half a step.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She put the cup down on the step between them, very carefully, in the exact ring it had left there."
+  ],
+  [
+   "say",
+   "Doña Eulalia",
+   "Your mother asked me the same thing. I told her the same. She wrote it down.",
+   "neutral"
+  ]
+ ],
+ "Maribel sat on the step and drank the co|Always the same, she said, and drank. Except.": [
+  [
+   "say",
+   "Doña Eulalia",
+   "Always the same.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She drank."
+  ],
+  [
+   "say",
+   "Doña Eulalia",
+   "Except.",
+   "thinking"
+  ]
+ ],
+ "Maribel stopped.|She came down once. Before you. The old woman nodded at the ": [
+  [
+   "say",
+   "Doña Eulalia",
+   "She came down once. Before you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The old woman nodded at the step, at the second cup."
+  ],
+  [
+   "say",
+   "Doña Eulalia",
+   "She sat there. She drank my coffee. She said it was the worst coffee in the city and she was right.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She held the cup out."
+  ],
+  [
+   "say",
+   "Doña Eulalia",
+   "Go on. It’s cold. It was cold for her too.",
+   "neutral"
+  ]
+ ],
+ "One old woman did more than look. She wa|You’re the photographer’s girl, she said.": [
+  [
+   "say",
+   "Doña Eulalia",
+   "You’re the photographer’s girl.",
+   "neutral"
+  ]
+ ],
+ "What are you taking?|Everything, said Maribel.": [
+  [
+   "say",
+   "Maribel",
+   "Everything.",
+   "neutral"
+  ]
+ ]
+}

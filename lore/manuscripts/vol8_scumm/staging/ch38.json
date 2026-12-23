@@ -1,0 +1,960 @@
+{
+ "A beach, said Aria.|A beach. And rain, sometimes. And a glass house up on a hill": [
+  [
+   "say",
+   "Yesenia",
+   "A beach. And rain, sometimes. And a glass house up on a hill, all lit up, with nobody in it now. Six years nobody in it. I used to see a man at a desk. Every night. Very late. Writing.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The smooth face didn’t move, but something in the old body went still."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "I don’t see him now.",
+   "sad"
+  ]
+ ],
+ "A beach. And rain, sometimes. And a glas|No, said Aria. He died.": [
+  [
+   "say",
+   "Aria",
+   "No. He died.",
+   "sad"
+  ]
+ ],
+ "A light. Low down, at the height of a pe|Don’t, said Lutz.": [
+  [
+   "say",
+   "Lutz",
+   "Don’t.",
+   "serious"
+  ]
+ ],
+ "And never came for the can.|He came, said Aria. I took it to him. He counted it twice an": [
+  [
+   "say",
+   "Aria",
+   "He came. I took it to him. He counted it twice and cried and gave it back to me. That was coming for it, I think. For him.",
+   "softening"
+  ]
+ ],
+ "And your mother. Aria stopped. No. I tol|Will you come back?": [
+  [
+   "say",
+   "Ilka",
+   "Will you come back?",
+   "neutral"
+  ]
+ ],
+ "Any good?|No, said Aria. Not really. I’m all right. I do signs now. Fo": [
+  [
+   "say",
+   "Aria",
+   "No. Not really. I’m all right. I do signs now. For shops. I paint them by hand. People like that it’s by hand.",
+   "neutral"
+  ]
+ ],
+ "Aria didn’t answer. Ruthie, by the door,|Two people, said Yesenia Castillo. Walking. A tall one and a": [
+  [
+   "say",
+   "Yesenia",
+   "Two people. Walking. A tall one and a little one. Up the beach, toward a rock with a hole in it, the sea going in and out. They walk and walk. And the rock doesn’t get any closer.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She tilted her smooth face a little, as if listening."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "They don’t seem to mind. They’re just walking. The tall one’s got his hands in his pockets. The little one keeps looking up at him.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "A pause."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "They look happy, mija. I don’t know who they are. I thought you’d want to know. They look happy.",
+   "happy"
+  ]
+ ],
+ "Aria didn’t move for a long time.|Then she said, Here.": [
+  [
+   "say",
+   "Aria",
+   "Here.",
+   "softening"
+  ]
+ ],
+ "Aria smiled. Ruthie saw it, from the sid|That’s not for me, said Aria. That’s for somebody who’s not ": [
+  [
+   "say",
+   "Aria",
+   "That’s not for me. That’s for somebody who’s not done.",
+   "warm"
+  ]
+ ],
+ "Aria stood behind the chair with her han|Thank you, Aria said finally. Thank you for watching them.": [
+  [
+   "say",
+   "Aria",
+   "Thank you. Thank you for watching them.",
+   "softening"
+  ]
+ ],
+ "Aria stood in front of the shoes for a l|They’d never fit, Aria said. I don’t even remember them. Tha": [
+  [
+   "say",
+   "Aria",
+   "They’d never fit. I don’t even remember them. That’s the strange part. Everyone keeps telling me what I was, in here, and out there, and the other places, and I don’t remember any of it. I remember a yellow coat, and my mom’s car, and the AC at my aunt’s. That’s all. I’m just me.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "A pause."
+  ],
+  [
+   "say",
+   "Aria",
+   "I’m sorry I don’t remember her. The girl. She sounds brave.",
+   "sad"
+  ]
+ ],
+ "Aria stopped at the bottom of the steps.|Hi, said Aria.": [
+  [
+   "say",
+   "Aria",
+   "Hi.",
+   "softening"
+  ]
+ ],
+ "At the bottom of Cinder Hill, under the |Tell them thank you, said Aria. Tell them they can go in now": [
+  [
+   "say",
+   "Aria",
+   "Tell them thank you. Tell them they can go in now. Tell them it was the nicest thing anyone’s done for me in a long time.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She looked up at the pattern shop roof. Ilka didn’t know how she knew to look there."
+  ],
+  [
+   "say",
+   "Aria",
+   "Tell him too.",
+   "warm"
+  ]
+ ],
+ "Ay, don’t, said Yesenia. I was forty. I |A beach, said Aria.": [
+  [
+   "say",
+   "Aria",
+   "A beach.",
+   "neutral"
+  ]
+ ],
+ "Behind her Ilka heard Aria start to cry,|I want to go up to the church, Aria said afterward. Just to ": [
+  [
+   "say",
+   "Aria",
+   "I want to go up to the church. Just to look. Then I’ll go.",
+   "neutral"
+  ]
+ ],
+ "Come in, she said. You’re dying in that |I can’t take it off, said Aria. I mean I could. I don’t want": [
+  [
+   "say",
+   "Aria",
+   "I can’t take it off. I mean I could. I don’t want to. It’s Mom’s.",
+   "neutral"
+  ]
+ ],
+ "Did you count her? she said.|No.": [
+  [
+   "say",
+   "Lutz",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Doña Yesenia, said Ruthie. Somebody’s he|I know who’s here, said Yesenia. Her voice came from somewhe": [
+  [
+   "say",
+   "Yesenia",
+   "I know who’s here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Her voice came from somewhere behind the smoothness, the way Ruthie’s great-grandmother had always said it did, like a radio in another room."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "I felt her come up the stairs. Tell her to stand behind me, mija. I’ve got nothing left to give.",
+   "tired"
+  ]
+ ],
+ "For a while, said Aria. Then one more pl|You can stay here. There’s room. There’s the seventh place.": [
+  [
+   "say",
+   "Her Father",
+   "You can stay here. There’s room. There’s the seventh place.",
+   "warm"
+  ]
+ ],
+ "Forty-one, said Lutz, where he’d left of|Forty-two, said Ilka. Forty-three.": [
+  [
+   "say",
+   "Ilka",
+   "Forty-two. Forty-three.",
+   "neutral"
+  ]
+ ],
+ "He came. Paid in full. A. M.|One more, said Aria, in the car. If that’s all right. Then I": [
+  [
+   "say",
+   "Aria",
+   "One more.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was in the car."
+  ],
+  [
+   "say",
+   "Aria",
+   "If that’s all right. Then I’ll go.",
+   "neutral"
+  ]
+ ],
+ "Her father nodded slowly, as if that set|Any good?": [
+  [
+   "say",
+   "Her Father",
+   "Any good?",
+   "neutral"
+  ]
+ ],
+ "Her father thought about that for a long|That’s a hell of a way to pay a bill, he said.": [
+  [
+   "say",
+   "Her Father",
+   "That’s a hell of a way to pay a bill.",
+   "neutral"
+  ]
+ ],
+ "Her father woke up when they came throug|Hey, cuz, he said finally.": [
+  [
+   "say",
+   "Her Father",
+   "Hey, cuz.",
+   "warm"
+  ]
+ ],
+ "Hey, Teo.|You got old.": [
+  [
+   "say",
+   "Her Father",
+   "You got old.",
+   "neutral"
+  ]
+ ],
+ "Hey, cuz, he said finally.|Hey, Teo.": [
+  [
+   "say",
+   "Aria",
+   "Hey, Teo.",
+   "warm"
+  ]
+ ],
+ "He’s dead, said Aria. Two years, for me.|Ilka, at the wall, said, Eight years. The last one went the ": [
+  [
+   "say",
+   "Ilka",
+   "Eight years. The last one went the night of the long note. Lutz wrote none.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She had not meant to speak. It came out of her the way the numbers did."
+  ]
+ ],
+ "Hi, said Aria. I’m sorry. About your fac|Ay, don’t, said Yesenia. I was forty. I knew better. My gran": [
+  [
+   "say",
+   "Yesenia",
+   "Ay, don’t. I was forty. I knew better. My grandmother told me a hundred times. Don’t want her. Just light the candle. I wanted her anyway.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She laughed, a dry small laugh behind the smoothness."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "Fifty-seven years I’ve had this window. It’s not so bad. You know what I see in it?",
+   "warm"
+  ]
+ ],
+ "Huh, said her father. I had a sign. On A|I know, said Aria. I saw it. On the way in. It’s still there": [
+  [
+   "say",
+   "Aria",
+   "I know. I saw it. On the way in. It’s still there.",
+   "warm"
+  ]
+ ],
+ "I can’t take it off, said Aria. I mean I|I know whose it is, said Ruthie. Come in anyway.": [
+  [
+   "say",
+   "Ruthie",
+   "I know whose it is. Come in anyway.",
+   "warm"
+  ]
+ ],
+ "I don’t remember, said Ilka, which was a|Will you take me to her?": [
+  [
+   "say",
+   "Aria",
+   "Will you take me to her?",
+   "neutral"
+  ]
+ ],
+ "I know, said Aria. I saw it. On the way |Luis’s kid kept it, said her father, and his face did someth": [
+  [
+   "say",
+   "Her Father",
+   "Luis’s kid kept it.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "His face did something Ruthie hadn’t seen it do since before the first stroke."
+  ],
+  [
+   "say",
+   "Her Father",
+   "He kept the sign.",
+   "happy"
+  ]
+ ],
+ "I know.|She hums.": [
+  [
+   "say",
+   "Ilka",
+   "She hums.",
+   "neutral"
+  ]
+ ],
+ "I want to go up to the church, Aria said|There’s nobody there, said Ilka. At night.": [
+  [
+   "say",
+   "Ilka",
+   "There’s nobody there. At night.",
+   "neutral"
+  ]
+ ],
+ "I will.|And your mother. Aria stopped. No. I told her.": [
+  [
+   "say",
+   "Aria",
+   "And your mother.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Aria stopped."
+  ],
+  [
+   "say",
+   "Aria",
+   "No. I told her.",
+   "softening"
+  ]
+ ],
+ "Ilka climbed the iron stair. Lutz was on|Did you count her? she said.": [
+  [
+   "say",
+   "Ilka",
+   "Did you count her?",
+   "neutral"
+  ]
+ ],
+ "Ilka didn’t know. Nobody knew. The dogs |I think it was the whistle, said Ilka. I think somebody blew": [
+  [
+   "say",
+   "Ilka",
+   "I think it was the whistle. I think somebody blew it. Somewhere else.",
+   "thinking"
+  ]
+ ],
+ "Ilka didn’t know. She said so.|Me neither, said Aria. He’d have known. He was good at those": [
+  [
+   "say",
+   "Aria",
+   "Me neither. He’d have known. He was good at those.",
+   "warm"
+  ]
+ ],
+ "Ilka looked, then. She couldn’t help it.|There, she said. That’s what you were looking at. Now you’ve": [
+  [
+   "say",
+   "Aria",
+   "There. That’s what you were looking at. Now you’ve got it.",
+   "warm"
+  ]
+ ],
+ "Ilka stood aside. She found she didn’t k|Hello, Rosa, said Aria.": [
+  [
+   "say",
+   "Aria",
+   "Hello, Rosa.",
+   "warm"
+  ]
+ ],
+ "Ilka stood in it with her heart going. B|Was that her? Aria said, in the dark. The mother?": [
+  [
+   "say",
+   "Aria",
+   "Was that her? The mother?",
+   "surprised"
+  ]
+ ],
+ "Ilka stopped where she was, in the middl|It’s all right, said the woman behind her. It’s me. You can,": [
+  [
+   "say",
+   "Aria",
+   "It’s all right. It’s me. You can, if you’re careful. Just don’t want anything.",
+   "warm"
+  ]
+ ],
+ "Ilka thought about it. She thought about|She can’t talk, Ilka said.": [
+  [
+   "say",
+   "Ilka",
+   "She can’t talk.",
+   "neutral"
+  ]
+ ],
+ "Ilka, at the wall, said, Eight years. Th|Eight, said Aria. Okay. Her voice did something. I didn’t kn": [
+  [
+   "say",
+   "Aria",
+   "Eight. Okay.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "Her voice did something."
+  ],
+  [
+   "say",
+   "Aria",
+   "I didn’t know about the long note. What was it?",
+   "neutral"
+  ]
+ ],
+ "It’s all right, said the woman behind he|I always want something, said Ilka, to the street.": [
+  [
+   "say",
+   "Ilka",
+   "I always want something.",
+   "worried"
+  ]
+ ],
+ "It’s just quiet, said her father. He sou|Yeah, Dad.": [
+  [
+   "say",
+   "Ruthie",
+   "Yeah, Dad.",
+   "warm"
+  ]
+ ],
+ "I’m twenty-nine, said Aria.|That’s old, said her father. He looked at the TV. The Astros": [
+  [
+   "say",
+   "Her Father",
+   "That’s old.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked at the TV. The Astros were still losing. He looked back at her."
+  ],
+  [
+   "say",
+   "Her Father",
+   "Last time I saw you, you were fourteen and you took that coffee can. I always wondered. What’d you do with it?",
+   "neutral"
+  ]
+ ],
+ "Leave it, she said. Okay? Even after.|After what?": [
+  [
+   "say",
+   "Ruthie",
+   "After what?",
+   "surprised"
+  ]
+ ],
+ "Marta, said Ilka. Marta Kos.|I didn’t know her name. Aria was quiet. I’m glad I said it. ": [
+  [
+   "say",
+   "Aria",
+   "I didn’t know her name.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "Aria was quiet."
+  ],
+  [
+   "say",
+   "Aria",
+   "I’m glad I said it. I didn’t know if I should. I didn’t know if it was a lie.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She turned around, then, in the dark, so that she was facing Ilka, and Ilka couldn’t see her face at all, there was no light, and she understood that Aria had turned round because of that."
+  ],
+  [
+   "say",
+   "Aria",
+   "Is it a lie, if it’s the only thing that lets someone go to bed?",
+   "thinking"
+  ]
+ ],
+ "Me too, said the woman. That’s the troub|Yes.": [
+  [
+   "say",
+   "Ilka",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "No, said Aria. And then, I said that las|You said it to my mother.": [
+  [
+   "say",
+   "Ilka",
+   "You said it to my mother.",
+   "neutral"
+  ]
+ ],
+ "No, said Aria. He died.|I know, mija. I saw. I saw the lights go. She was quiet. But": [
+  [
+   "say",
+   "Yesenia",
+   "I know, mija. I saw. I saw the lights go.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She was quiet."
+  ],
+  [
+   "say",
+   "Yesenia",
+   "But I see something else now. Since a few days. Down on the sand. You want to know?",
+   "warm"
+  ]
+ ],
+ "No, said Aria. Not really. I’m all right|Huh, said her father. I had a sign. On Airline. Ruthie picke": [
+  [
+   "say",
+   "Her Father",
+   "Huh. I had a sign. On Airline. Ruthie picked the colors.",
+   "neutral"
+  ]
+ ],
+ "Not that new, said Ruthie. Thirty-three |Who’s it for?": [
+  [
+   "say",
+   "Aria",
+   "Who’s it for?",
+   "neutral"
+  ]
+ ],
+ "Nothing. Then the hum. Two notes, the se|I said I wouldn’t come back, said Aria. I know. I’m sorry. I": [
+  [
+   "say",
+   "Aria",
+   "I said I wouldn’t come back. I know. I’m sorry. I’m not staying. I just wanted to say goodbye properly. I didn’t, last time. I said it at the door like it was raining and I had somewhere to be.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "A pause."
+  ],
+  [
+   "say",
+   "Aria",
+   "I did have somewhere to be. He had about three years. I sat with him. Most of it. You’d have liked him, I think, the last bit. He was funnier at the end. He stopped pretending he was any good at anything except the one game.",
+   "softening"
+  ]
+ ],
+ "Ruthie knew it. Every Moreau knew that c|It’s empty, said Aria, to the stone. I brought it back. I di": [
+  [
+   "say",
+   "Aria",
+   "It’s empty. I brought it back. I didn’t know where else. I thought about the closet. But that’s Ruthie’s closet now.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She put her hand on the lid."
+  ],
+  [
+   "say",
+   "Aria",
+   "There’s a note in it. It’s not money. Don’t laugh.",
+   "softening"
+  ]
+ ],
+ "Ruthie told her. Aria came in and stood |Hi, said Aria. I’m sorry. About your face. I was ten.": [
+  [
+   "say",
+   "Aria",
+   "Hi. I’m sorry. About your face. I was ten.",
+   "sad"
+  ]
+ ],
+ "Ruthie told her. Somebody who’s not done|Leave it, she said. Okay? Even after.": [
+  [
+   "say",
+   "Aria",
+   "Leave it. Okay? Even after.",
+   "serious"
+  ]
+ ],
+ "She can’t talk, Ilka said.|I know.": [
+  [
+   "say",
+   "Aria",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "She had not known she was getting up.|Don’t count it, he said. Some things you don’t count.": [
+  [
+   "say",
+   "Lutz",
+   "Don’t count it. Some things you don’t count.",
+   "serious"
+  ]
+ ],
+ "She hums.|I know, said the woman. I heard. He told me. Somebody told h": [
+  [
+   "say",
+   "Aria",
+   "I know. I heard. He told me. Somebody told him.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was quiet."
+  ],
+  [
+   "say",
+   "Aria",
+   "Will you walk in front of me? I don’t want anybody to see me and get down. I don’t want that to happen again. Not here.",
+   "worried"
+  ]
+ ],
+ "She looked at the seventh place for a lo|That’s new, she said.": [
+  [
+   "say",
+   "Aria",
+   "That’s new.",
+   "neutral"
+  ]
+ ],
+ "She sat down on the tar beside him with |Forty-one, said Lutz, where he’d left off, as if no time had": [
+  [
+   "say",
+   "Lutz",
+   "Forty-one.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was where he’d left off, as if no time had passed at all. And then he was looking down at the town, at Cinder Row and Tannery Street, where the doors were closing one by one and the people going in, and in every house, one after another, a lamp being turned up in a front room."
+  ],
+  [
+   "say",
+   "Lutz",
+   "Forty-two. Forty-three.",
+   "neutral"
+  ]
+ ],
+ "She stepped aside.|Come in, she said. You’re dying in that coat. Come in and ta": [
+  [
+   "say",
+   "Ruthie",
+   "Come in. You’re dying in that coat. Come in and take it off. I’ve got the AC on. Well. The real one. Not his.",
+   "warm"
+  ]
+ ],
+ "She told them about her father instead. |The guy who paid the bill, he said finally. At the hospital.": [
+  [
+   "say",
+   "Her Father",
+   "The guy who paid the bill. At the hospital. When your mom was born. Cash. Friend of the family.",
+   "thinking"
+  ]
+ ],
+ "She was in a chair by the window in a pi|Doña Yesenia, said Ruthie. Somebody’s here.": [
+  [
+   "say",
+   "Ruthie",
+   "Doña Yesenia. Somebody’s here.",
+   "neutral"
+  ]
+ ],
+ "She was seven, said Ilka. She walked in |Yeah, said Aria. That’s brave.": [
+  [
+   "say",
+   "Aria",
+   "Yeah. That’s brave.",
+   "sad"
+  ]
+ ],
+ "Tell them thank you, said Aria. Tell the|I will.": [
+  [
+   "say",
+   "Ilka",
+   "I will.",
+   "neutral"
+  ]
+ ],
+ "Thank you, Aria said finally. Thank you |Somebody has to, said Yesenia. Light me a candle on your way": [
+  [
+   "say",
+   "Yesenia",
+   "Somebody has to. Light me a candle on your way out. There’s one in the drawer. The girl with no face. I’m the last one who makes them, and I can’t make them anymore.",
+   "warm"
+  ]
+ ],
+ "That’s new, she said.|Not that new, said Ruthie. Thirty-three years.": [
+  [
+   "say",
+   "Ruthie",
+   "Not that new. Thirty-three years.",
+   "neutral"
+  ]
+ ],
+ "That’s old, said her father. He looked a|Art school, said Aria. Portland. Four years.": [
+  [
+   "say",
+   "Aria",
+   "Art school. Portland. Four years.",
+   "neutral"
+  ]
+ ],
+ "The gray man didn’t answer. The iron wen|I’m going to take your picture, Aria said. Is that all right": [
+  [
+   "say",
+   "Aria",
+   "I’m going to take your picture. Is that all right? You always wanted to take everybody’s. Nobody ever took yours.",
+   "warm"
+  ]
+ ],
+ "The gray man didn’t move. He sat with hi|I’m sorry, said Aria. I know who you are. He told me. You’re": [
+  [
+   "say",
+   "Aria",
+   "I’m sorry. I know who you are. He told me. You’re the year he was the worst. You’re the bit he couldn’t put anywhere.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She went up the steps. Ilka heard her go up, and sit down, on the top step, beside the gray man, where the owner used to sit, and Hedda Varga with her lamp, and Lutz, once, on the night of the long note."
+  ],
+  [
+   "say",
+   "Aria",
+   "He’s gone. He’s not coming. You can stop waiting too, if you want. I don’t know if you can. I don’t know what you are.",
+   "softening"
+  ]
+ ],
+ "The guy who paid the bill, he said final|Yeah, said Aria.": [
+  [
+   "say",
+   "Aria",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "The hum. Two notes.|He’s dead, said Aria. Two years, for me. Out there. I think ": [
+  [
+   "say",
+   "Aria",
+   "He’s dead. Two years, for me. Out there. I think it’s longer for you. The birds would have gone.",
+   "sad"
+  ]
+ ],
+ "The sun was going down behind the freewa|You going back to Portland? he said.": [
+  [
+   "say",
+   "Her Father",
+   "You going back to Portland?",
+   "neutral"
+  ]
+ ],
+ "The woman laughed. It was a tired laugh,|Me too, said the woman. That’s the trouble with it. Are you ": [
+  [
+   "say",
+   "Aria",
+   "Me too. That’s the trouble with it. Are you Rosa’s?",
+   "tired"
+  ]
+ ],
+ "The woman looked down at the fork.|Hi, Ruthie, she said. You were at the end. With the forks. Y": [
+  [
+   "say",
+   "Aria",
+   "Hi, Ruthie. You were at the end. With the forks. You patted me on the back.",
+   "warm"
+  ]
+ ],
+ "There was nothing. The cicadas in the li|It’s just quiet, said her father. He sounded surprised.": [
+  [
+   "say",
+   "Her Father",
+   "It’s just quiet.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "He sounded surprised."
+  ]
+ ],
+ "There’s nobody there, said Ilka. At nigh|Good.": [
+  [
+   "say",
+   "Aria",
+   "Good.",
+   "neutral"
+  ]
+ ],
+ "They’d never fit, Aria said. I don’t eve|She was seven, said Ilka. She walked in with the dead.": [
+  [
+   "say",
+   "Ilka",
+   "She was seven. She walked in with the dead.",
+   "serious"
+  ]
+ ],
+ "Was that her? Aria said, in the dark. Th|Marta, said Ilka. Marta Kos.": [
+  [
+   "say",
+   "Ilka",
+   "Marta. Marta Kos.",
+   "neutral"
+  ]
+ ],
+ "Will you come back?|No, said Aria. And then, I said that last time.": [
+  [
+   "say",
+   "Aria",
+   "No.",
+   "neutral"
+  ],
+  [
+   "say",
+   "Aria",
+   "I said that last time.",
+   "neutral"
+  ]
+ ],
+ "Yeah, Dad.|Huh, he said. He stood there a while longer with his hand on": [
+  [
+   "say",
+   "Her Father",
+   "Huh.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He stood there a while longer with his hand on the switch."
+  ],
+  [
+   "say",
+   "Her Father",
+   "It’s just Houston.",
+   "softening"
+  ]
+ ],
+ "Yeah, said Aria.|And never came for the can.": [
+  [
+   "say",
+   "Her Father",
+   "And never came for the can.",
+   "neutral"
+  ]
+ ],
+ "Yes.|You were on her hip. In the door. You put your hand on her c": [
+  [
+   "say",
+   "Aria",
+   "You were on her hip. In the door. You put your hand on her chest.",
+   "neutral"
+  ]
+ ],
+ "You going back to Portland? he said.|For a while, said Aria. Then one more place. Then I don’t kn": [
+  [
+   "say",
+   "Aria",
+   "For a while. Then one more place. Then I don’t know.",
+   "neutral"
+  ]
+ ],
+ "You got old.|I’m twenty-nine, said Aria.": [
+  [
+   "say",
+   "Aria",
+   "I’m twenty-nine.",
+   "neutral"
+  ]
+ ],
+ "You said it to my mother.|I know. I’m saying it to you. She smiled. Ilka didn’t see it": [
+  [
+   "say",
+   "Aria",
+   "I know. I’m saying it to you.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She smiled. Ilka didn’t see it. She heard it."
+  ],
+  [
+   "say",
+   "Aria",
+   "You don’t need me. You’ve got the windows.",
+   "warm"
+  ]
+ ],
+ "You were on her hip. In the door. You pu|I don’t remember, said Ilka, which was a lie. She remembered": [
+  [
+   "say",
+   "Ilka",
+   "I don’t remember.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was a lie. She remembered the hand, and the smoothness, and the heat of her own palm. She remembered nothing else of that night but those. She had been building the rest out of other people’s telling for eighteen years."
+  ]
+ ]
+}

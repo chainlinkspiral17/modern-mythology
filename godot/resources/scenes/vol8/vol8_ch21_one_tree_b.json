@@ -24,6 +24,66 @@
   },
   {
    "t": "narrate",
+   "text": "She looked up at the house."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther’s window was lit. The blind was up. And Esther was in it, standing at the glass in her nightgown, with the diary held against her chest in both arms, locked, looking out. Not at the tree. Not at Delia. Past them."
+  },
+  {
+   "t": "narrate",
+   "text": "Out over the roofs, toward the freeway, toward the overpass and the trucks and the long pale sweeps of light and whatever was on the other side of them."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there a long time. Delia watched her. She didn’t move. If Esther saw her down there in the dark in the dirt under the tree, she didn’t show it."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia thought: [i]I didn’t take it.[/i] She thought it so hard it was almost out loud. [i]I didn’t take it. I wouldn’t. I wouldn’t ever. Whatever’s in there, I’d never.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then she thought, for the first time, the thing she would go on thinking for the rest of her life, in different words, at different ages, in kitchens and hospital hallways and on the porch in the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t have the words for it yet at eleven. What she had was a feeling, very clear, sitting in the groove her sister had made going round and round the only tree on the street. It was the feeling that Esther was already gone."
+  },
+  {
+   "t": "narrate",
+   "text": "That she had been leaving the whole time."
+  },
+  {
+   "t": "narrate",
+   "text": "That every circle around the tree had been one more lap of a track that was going somewhere Delia couldn’t see, and Delia was sitting in the middle of it, in the dirt, and was always going to be."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the bike out at dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d never ridden it. It was Esther’s. Nobody had ever said so but nobody had to."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had her own bike, a purple one with a white basket and streamers that she’d grown out of two summers ago and that sat in the carport with flat tires. She went past it."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the maroon ten-speed off its kickstand from where Esther had leaned it against the tree, and walked it to the edge of the ring, and got on."
+  },
+  {
+   "t": "narrate",
+   "text": "It was much too big for her. Her feet barely reached the pedals at the bottom of the stroke. She wobbled. She put one foot down in the groove."
+  },
+  {
+   "t": "narrate",
+   "text": "She pushed off again and wobbled again and nearly went into the trunk and got her balance at the last second, and then she was riding. Badly. In the ring. Around the tree."
+  },
+  {
+   "t": "narrate",
    "text": "She went round once. The leaves brushed her hair."
   },
   {
@@ -103,12 +163,20 @@
    "text": "And Delia saw her sister understand where she’d been, and on what, and saw her decide not to say anything about it, which in their family was a kind of saying something."
   },
   {
-   "t": "narrate",
-   "text": "“Il fait très chaud,” Esther said, to her cereal."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Il fait très chaud."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I don’t know what that means."
   },
   {
    "t": "narrate",
-   "text": "“I don’t know what that means,” said Delia, though she did."
+   "text": "She did, though."
   },
   {
    "t": "narrate",

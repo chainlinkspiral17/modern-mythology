@@ -87,20 +87,62 @@
    "text": "Everybody who works a door in Zona Centro knows the delivery riders, the way sailors know the lighthouses."
   },
   {
-   "t": "narrate",
-   "text": "“Night staff,” he said, signing. “The minister doesn’t eat. He’s been practicing with the scissors.” He jerked his head at the portrait. “On the ribbons off the gift baskets. There’s a bin full of them in his office, cut in half."
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "neutral",
+   "text": "Night staff."
   },
   {
    "t": "narrate",
-   "text": "Red ones, gold ones. He wants to get it in one go on the day. Last time a minister cut a ribbon in this city it took him four goes and the newspaper ran all four.” He gave me back my pen. “You’ve got a car behind you, brother.”"
+   "text": "He signed."
+  },
+  {
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "happy",
+   "text": "The minister doesn’t eat. He’s been practicing with the scissors."
   },
   {
    "t": "narrate",
-   "text": "“I know.”"
+   "text": "He jerked his head at the portrait."
+  },
+  {
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "happy",
+   "text": "On the ribbons off the gift baskets. There’s a bin full of them in his office, cut in half. Red ones, gold ones. He wants to get it in one go on the day. Last time a minister cut a ribbon in this city it took him four goes and the newspaper ran all four."
   },
   {
    "t": "narrate",
-   "text": "“Grey. Two shirts. Been parked across the road since you pulled in.” He looked at the bag on my back and then, with great care, at the baseball. “I didn’t see a thing. I’m listening to the game.”"
+   "text": "He gave me back my pen."
+  },
+  {
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "serious",
+   "text": "You’ve got a car behind you, brother."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "serious",
+   "text": "Grey. Two shirts. Been parked across the road since you pulled in."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the bag on my back and then, with great care, at the baseball."
+  },
+  {
+   "t": "say",
+   "char": "The Security Guard",
+   "expr": "neutral",
+   "text": "I didn’t see a thing. I’m listening to the game."
   },
   {
    "t": "narrate",
@@ -119,12 +161,16 @@
    "text": "Between them on the table there was a third paper plate with nothing on it. They had been laying a plate for the third one every day for thirty years, I think, and never once said so."
   },
   {
-   "t": "narrate",
-   "text": "“Grey car,” said the eldest, to the tomatoes."
+   "t": "say",
+   "char": "The Eldest",
+   "expr": "neutral",
+   "text": "Grey car."
   },
   {
-   "t": "narrate",
-   "text": "“Two shirts,” said the middle, to the sky."
+   "t": "say",
+   "char": "The Middle Sister",
+   "expr": "neutral",
+   "text": "Two shirts."
   },
   {
    "t": "narrate",
@@ -169,8 +215,10 @@
    "text": "My father did not look up from the grill. He never does. He knows my scooter by its cough the way he knows a sausage is done by its sound, and he had the arepa on the counter in its twist of paper before I had my helmet off, mustard whether I asked or not."
   },
   {
-   "t": "narrate",
-   "text": "“Eat.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Eat."
   },
   {
    "t": "narrate",
@@ -189,28 +237,38 @@
    "text": "My father wiped his hands on his apron and looked at the bag on my back. He didn’t touch it. He looked at it the way he looks at a parcel on the scale, the needle swinging, settling."
   },
   {
-   "t": "narrate",
-   "text": "“Heavy bag,” he said."
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Heavy bag."
   },
   {
-   "t": "narrate",
-   "text": "“Arepas.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Arepas."
   },
   {
-   "t": "narrate",
-   "text": "“Arepas don’t weigh that much.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Arepas don’t weigh that much."
   },
   {
    "t": "narrate",
    "text": "I didn’t say anything. He took a second bratwurst arepa off the grill and wrapped it and put a second twist of paper beside it, sauerkraut, and pushed them across the counter toward me with one finger."
   },
   {
-   "t": "narrate",
-   "text": "“For the car,” he said. “The thin one looks hungry. Tell him no charge.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "For the car. The thin one looks hungry. Tell him no charge."
   },
   {
-   "t": "narrate",
-   "text": "“Papa.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "worried",
+   "text": "Papa."
   },
   {
    "t": "narrate",
@@ -225,8 +283,10 @@
    "text": "and the one in the passenger seat, the one who had been watching me eat, looked at the arepa, and at me, and at my father across the road, who was not looking at any of us, who was turning sausages."
   },
   {
-   "t": "narrate",
-   "text": "“From the stand,” I said. “No charge. Mustard whether you asked or not.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "From the stand. No charge. Mustard whether you asked or not."
   },
   {
    "t": "narrate",

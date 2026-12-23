@@ -23,28 +23,142 @@
    "pos": "right"
   },
   {
-   "t": "narrate",
-   "text": "“You’re lying. You’re lying to me.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "happy",
+   "text": "This one’s gray. It’s so gray. It’s the most beautiful thing. You’ll see."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "How do you know I’ll love it?"
   },
   {
    "t": "narrate",
-   "text": "“I’ve never lied to you,” he said. “I’ve never once. I couldn’t. You lie to me. You do. Every night in that booth, you tell me you’re happy here."
+   "text": "He looked at her like she’d asked how he knew the sky was up."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Because I made you to."
   },
   {
    "t": "narrate",
-   "text": "You tell me you like the overnight and the woman in the bathrobe and the cops and the freeway. You tell me you’re fine. And it’s a lie. I know it’s a lie. I know because I made you so it would be a lie."
+   "text": "She didn’t sleep that day. She lay on top of the sheet in her room in the heat with the window unit her father had fixed going full blast and looked at the ceiling and thought about it. [i]I made you to.[/i] She thought about the tree."
   },
   {
    "t": "narrate",
-   "text": "I made you so you’d want to go.” His voice broke. “I’m sorry. I know how that sounds. I know exactly how that sounds.”"
+   "text": "The French. The train station. The glass house in her dreams, with the empty frame at the corner. The list she’d said every night since she was six, on her knees, and the feeling at the end of it. Of being heard."
+  },
+  {
+   "t": "narrate",
+   "text": "Of someone close, listening very hard, trying."
+  },
+  {
+   "t": "narrate",
+   "text": "She got up and got down on her knees by the bed, the way she hadn’t since she was sixteen. She put her hands together. She started the list."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped. She couldn’t. She knelt there in the cold air from the unit with her hands together and her mouth open and nothing came out, because she knew, now, kneeling there, who would hear it."
+  },
+  {
+   "t": "narrate",
+   "text": "He parked in the dark lot behind the Fiesta on Airline, the one that had been closed since the storm, on a Saturday night in May, because she asked him to. She didn’t want to be on the freeway. She wanted to be somewhere that wasn’t going anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The lot was empty. One light on a pole at the far end, buzzing, orange. The rest was dark."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned the engine off and they sat in the Volvo with the windows down and the heat coming in and the sound of the freeway a few blocks away, the long low sound that never stopped."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "serious",
+   "text": "Tell me. Now. Tonight. Tell me or don’t come back."
+  },
+  {
+   "t": "narrate",
+   "text": "So he told her."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all of it. She would learn later, years later, in a dark hallway in her parents’ house, that it hadn’t been all of it. But enough. He told her about the place he came from."
+  },
+  {
+   "t": "narrate",
+   "text": "About the gray stick and the night and the time that ran fast inside and slow outside. He told her he had made the town on the gray sea and the foundry where he’d worked nights and this. Houston. All of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The freeways and the heat and Larkspur Drive and the one tree. He told her he had made her mother and her father and her sister. He told her he had made her. That he’d made her for himself."
+  },
+  {
+   "t": "narrate",
+   "text": "That she was the one person anywhere he had ever wanted to make."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat in the passenger seat with her hands in her lap and listened. She didn’t interrupt. She didn’t cry. Her face, she thought later, must have done something, because he kept stopping to look at it and then looking away."
+  },
+  {
+   "t": "narrate",
+   "text": "When he was finished, the light at the end of the lot buzzed. A truck went by on Airline."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "You’re lying."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "angry",
+   "text": "You’re lying. You’re lying to me."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "hurt",
+   "text": "I’ve never lied to you. I’ve never once. I couldn’t. You lie to me. You do. Every night in that booth, you tell me you’re happy here. You tell me you like the overnight and the woman in the bathrobe and the cops and the freeway."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "hurt",
+   "text": "You tell me you’re fine. And it’s a lie. I know it’s a lie. I know because I made you so it would be a lie. I made you so you’d want to go."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice broke."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I’m sorry. I know how that sounds. I know exactly how that sounds."
   },
   {
    "t": "narrate",
    "text": "Esther looked at him in the dark of the car. At his young face, his still face, that hadn’t moved in four years. At the hands on the wheel without a single scar."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the devil,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "cold",
+   "text": "You’re the devil."
   },
   {
    "t": "narrate",
@@ -119,22 +233,32 @@
    "text": "In August a man came in at seven in the morning at the end of her shift and ordered a taquito with potato and egg and a large coffee and stood at the counter and read her name tag."
   },
   {
-   "t": "narrate",
-   "text": "“Ester,” he said. Like the chemical. Like it was spelled without the H."
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Ester."
   },
   {
    "t": "narrate",
-   "text": "“Esther,” she said. “There’s an H.”"
+   "text": "Like the chemical. Like it was spelled without the H."
   },
   {
    "t": "say",
-   "char": "Doll",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Esther. There’s an H."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
    "expr": "neutral",
    "text": "Where?"
   },
   {
-   "t": "narrate",
-   "text": "“Second letter.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Second letter."
   },
   {
    "t": "narrate",
@@ -149,25 +273,53 @@
    "text": "JOEL, and he was so tired his eyes were going in different directions."
   },
   {
-   "t": "narrate",
-   "text": "“I see it,” he said. “Sorry. I’m dead. I just did a double.” He straightened up. “That’s a nice name. Like in the Bible. The queen.”"
+   "t": "say",
+   "char": "Joel",
+   "expr": "tired",
+   "text": "I see it. Sorry. I’m dead. I just did a double."
   },
   {
    "t": "narrate",
-   "text": "“You read the Bible?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“My grandma did. At me.” He grinned. He had a chipped front tooth. “She’d have liked you. You look like you don’t take any crap.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t.”"
+   "text": "He straightened up."
   },
   {
    "t": "say",
    "char": "Joel",
    "expr": "neutral",
+   "text": "That’s a nice name. Like in the Bible. The queen."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You read the Bible?"
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "My grandma did. At me."
+  },
+  {
+   "t": "narrate",
+   "text": "He grinned. He had a chipped front tooth."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "happy",
+   "text": "She’d have liked you. You look like you don’t take any crap."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I don’t."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "happy",
    "text": "Good. Me neither. Except all day, from everybody."
   },
   {
@@ -176,11 +328,17 @@
   },
   {
    "t": "narrate",
-   "text": "He took his taquito and his coffee to booth six, because it was open, and sat down in it with his back to the window and ate like a starving man,"
+   "text": "He took his taquito and his coffee to booth six, because it was open, and sat down in it with his back to the window and ate like a starving man, and when he was done he balled up the foil and shot it at the trash can by the door and missed by a yard."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Damn."
   },
   {
    "t": "narrate",
-   "text": "and when he was done he balled up the foil and shot it at the trash can by the door and missed by a yard and said “Damn,” loud enough that the whole place heard, and got up and picked it up and put it in, and waved at her on the way out."
+   "text": "It was loud enough that the whole place heard. He got up and picked it up and put it in, and waved at her on the way out."
   },
   {
    "t": "narrate",
@@ -196,20 +354,28 @@
   },
   {
    "t": "narrate",
-   "text": "When she told him, a month later, over coffee in booth six at seven in the morning, that she’d always wanted to go somewhere, he said, “Like where? Like Austin?”"
+   "text": "She told him, a month later, over coffee in booth six at seven in the morning, that she’d always wanted to go somewhere."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Like where? Like Austin?"
   },
   {
    "t": "narrate",
    "text": "And she laughed so hard she cried, and he looked hurt, and she had to tell him it wasn’t him, it was just that nobody had ever asked her the question as if it had an easy answer."
   },
   {
-   "t": "narrate",
-   "text": "“Austin’s nice,” Joel said, wounded. “They got hills.”"
+   "t": "say",
+   "char": "Joel",
+   "expr": "hurt",
+   "text": "Austin’s nice. They got hills."
   },
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I know. I know. I’m sorry. Austin’s nice."
   },
   {
@@ -222,11 +388,17 @@
   },
   {
    "t": "narrate",
-   "text": "He didn’t know that yet. She didn’t tell him."
+   "text": "He didn’t know that yet. She didn’t tell him. She stood by the truck in the heat at seven-thirty in the morning with the freeway roaring at the end of the lot and the orange A-frame behind her, and he leaned out the window."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Same time tomorrow?"
   },
   {
    "t": "narrate",
-   "text": "She stood by the truck in the heat at seven-thirty in the morning with the freeway roaring at the end of the lot and the orange A-frame behind her, and he leaned out the window and said, “Same time tomorrow?” and she said yes."
+   "text": "She said yes."
   },
   {
    "t": "narrate",

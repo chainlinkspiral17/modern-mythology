@@ -603,25 +603,33 @@
    "text": "Observation. You can’t find it."
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "tired",
+   "text": "No."
   },
   {
-   "t": "narrate",
-   "text": "“You’ve looked everywhere.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You’ve never not found anything.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "You’ve looked everywhere."
   },
   {
    "t": "say",
    "char": "The Collector",
+   "expr": "tired",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
    "expr": "neutral",
+   "text": "You’ve never not found anything."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "tired",
    "text": "No. Not once. Not since the broom."
   },
   {
@@ -629,8 +637,10 @@
    "text": "The Analyst took the card from it, gently, and read it, and was quiet for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Query,” it said finally. “Does the Dreamer know?”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query. Does the Dreamer know?"
   },
   {
    "t": "jump",

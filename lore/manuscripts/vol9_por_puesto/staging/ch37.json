@@ -1,0 +1,152 @@
+{
+ "And the opening’s in six days.|They’ll sleep till then, says the nurse. Dr. Ramos is very g": [
+  [
+   "say",
+   "The Nurse",
+   "They’ll sleep till then. Dr. Ramos is very good.",
+   "neutral"
+  ]
+ ],
+ "Celestino laughs, delighted, as if I hav|We have a proposal, he says.": [
+  [
+   "say",
+   "Celestino",
+   "We have a proposal.",
+   "neutral"
+  ]
+ ],
+ "He shows me on a screen. A billboard. A |For the opening, says Celestino. Thirty meters high. On the ": [
+  [
+   "say",
+   "Celestino",
+   "For the opening. Thirty meters high. On the pillars of the Costilla. The minister will cut the ribbon underneath you.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He smiles."
+  ],
+  [
+   "say",
+   "Celestino",
+   "You’ll be the most looked-at woman in Por Puesto.",
+   "happy"
+  ]
+ ],
+ "He turns my jaw toward the window. There|It held, he says. Four years. It held perfectly. Do you know": [
+  [
+   "say",
+   "Celestino",
+   "It held. Four years. It held perfectly. Do you know how rare that is?",
+   "happy"
+  ]
+ ],
+ "He writes in a small black book with a p|How many? he says.": [
+  [
+   "say",
+   "The Man in the White Shirt",
+   "How many?",
+   "neutral"
+  ]
+ ],
+ "Her hand stays on my jaw. Outside a man |Remember what I said, says Miriam. Bring back out what you t": [
+  [
+   "say",
+   "Miriam",
+   "Remember what I said. Bring back out what you take in.",
+   "serious"
+  ]
+ ],
+ "How many? he says.|Sixty-one, says the nurse. Since the clearing.": [
+  [
+   "say",
+   "The Nurse",
+   "Sixty-one. Since the clearing.",
+   "neutral"
+  ]
+ ],
+ "I already am.|No, he says, gently. Now they look and look away. After this": [
+  [
+   "say",
+   "Celestino",
+   "No. Now they look and look away. After this they’ll look and keep looking. That’s the difference between a monster and a monument.",
+   "warm"
+  ]
+ ],
+ "I think of the boy on the bus, who smile|You were the best I ever did, says Celestino. He says it sim": [
+  [
+   "say",
+   "Celestino",
+   "You were the best I ever did.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He says it simply, as a man might say which year his vines gave the best wine."
+  ],
+  [
+   "say",
+   "Celestino",
+   "I knew it on the float. Do you remember the float? You were sixteen, dressed as the Republic, with that ridiculous torch, and you looked down at the crowd as if they owed you money. I said to Ramos, that one. That one has the bones.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He lifts his hands an inch, as if my old face were still in them, the first one, the one my mother made."
+  ],
+  [
+   "say",
+   "Celestino",
+   "Everybody else had a face. You had an architecture.",
+   "warm"
+  ]
+ ],
+ "In the corner Ramos says nothing. In the|Of course, says Celestino, we’d want to freshen it a little ": [
+  [
+   "say",
+   "Celestino",
+   "Of course, we’d want to freshen it a little first. A small procedure. Nothing. A day. Dr. Ramos would make you very comfortable.",
+   "warm"
+  ]
+ ],
+ "I’m practicing.|Practicing what?": [
+  [
+   "say",
+   "Miriam",
+   "Practicing what?",
+   "neutral"
+  ]
+ ],
+ "She does it on the edge of her bed, as a|You’re not frowning, she says. That’s worse.": [
+  [
+   "say",
+   "Miriam",
+   "You’re not frowning. That’s worse.",
+   "worried"
+  ]
+ ],
+ "She takes the cup back and looks into it|Good girl, she says.": [
+  [
+   "say",
+   "The Nurse",
+   "Good girl.",
+   "neutral"
+  ]
+ ],
+ "Sixty-one, says the nurse. Since the cle|And the opening’s in six days.": [
+  [
+   "say",
+   "The Man in the White Shirt",
+   "And the opening’s in six days.",
+   "neutral"
+  ]
+ ],
+ "They are cool, and they smell of lemon s|Look at you, he says. Look. At. You.": [
+  [
+   "say",
+   "Celestino",
+   "Look at you. Look. At. You.",
+   "happy"
+  ]
+ ]
+}

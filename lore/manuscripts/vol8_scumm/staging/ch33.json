@@ -1,0 +1,144 @@
+{
+ "999,998. D N D.|I want to play, she said.": [
+  [
+   "say",
+   "Aria",
+   "I want to play.",
+   "serious"
+  ]
+ ],
+ "Because he wasn’t asking for anything. T|Good game, Dad, said the girl.": [
+  [
+   "say",
+   "Aria",
+   "Good game, Dad.",
+   "warm"
+  ]
+ ],
+ "He can’t. There isn’t any higher.|I know, said the Dreamer. He’ll try anyway.": [
+  [
+   "say",
+   "The Dreamer",
+   "I know. He’ll try anyway.",
+   "warm"
+  ]
+ ],
+ "He was smiling.|Good game, he said.": [
+  [
+   "say",
+   "The Old Player",
+   "Good game.",
+   "happy"
+  ]
+ ],
+ "He’ll try to beat it, said the Dreamer.|He can’t. There isn’t any higher.": [
+  [
+   "say",
+   "Aria",
+   "He can’t. There isn’t any higher.",
+   "neutral"
+  ]
+ ],
+ "His hands didn’t stop. The crab dodged. |Dad, she said. I want to play.": [
+  [
+   "say",
+   "Aria",
+   "Dad. I want to play.",
+   "hurt"
+  ]
+ ],
+ "I don’t need it, the girl said. I’m too |He’ll try to beat it, said the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "He’ll try to beat it.",
+   "neutral"
+  ]
+ ],
+ "She stood at the end of the aisle in the|No. Stay there.": [
+  [
+   "say",
+   "Aria",
+   "No. Stay there.",
+   "serious"
+  ]
+ ],
+ "The Dreamer didn’t move.|I don’t need it, the girl said. I’m too big to sit on the fl": [
+  [
+   "say",
+   "Aria",
+   "I don’t need it. I’m too big to sit on the floor.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She looked at the empty stool."
+  ],
+  [
+   "say",
+   "Aria",
+   "He’ll come back tomorrow. Probably. He always does. Somebody should be here.",
+   "warm"
+  ]
+ ],
+ "The Dreamer said, without meaning to, fr|He’s never been asked.": [
+  [
+   "say",
+   "The Dreamer",
+   "He’s never been asked.",
+   "softening"
+  ]
+ ],
+ "The Turned said nothing. The Turned had |The Analyst, asked at the lectern, said: Observation: she st": [
+  [
+   "say",
+   "The Analyst",
+   "Observation: she stopped at one point. She could have gone on. She had all her lives. She saw where the numbers went after that.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "And then, after a long time, it went on."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "I don’t know why. I think it was a kindness. I think she left him somewhere to stand.",
+   "softening"
+  ]
+ ],
+ "The girl looked down at it.|In thirty years, said the Dreamer. Nobody has ever asked him": [
+  [
+   "say",
+   "The Dreamer",
+   "In thirty years. Nobody has ever asked him for anything in here. Not once. They worship him or they argue about him or they leave him alone. Nobody’s ever asked him if they could play.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It looked at the cabinet. At the control panel, worn to the bare metal, the one joystick, the one red button. And beside the red button, on the left, a smaller one, square, white once, yellowed now, that nobody had ever pressed. 2 PLAYERS."
+  ],
+  [
+   "say",
+   "The Dreamer",
+   "It takes two. That one. It’s an old game. You take turns.",
+   "warm"
+  ]
+ ],
+ "The girl looked down at the Dreamer, on |You can have your spot back, she said.": [
+  [
+   "say",
+   "Aria",
+   "You can have your spot back.",
+   "warm"
+  ]
+ ],
+ "The girl thought about it, with her head|Good, she said. That’s good. Then he’ll have something to do": [
+  [
+   "say",
+   "Aria",
+   "Good. That’s good. Then he’ll have something to do.",
+   "happy"
+  ]
+ ]
+}

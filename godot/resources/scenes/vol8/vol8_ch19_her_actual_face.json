@@ -169,8 +169,20 @@
    "text": "and came down the iron stair afterward, which he never did, and walked to the pump in his slow settled way and stood there among the women."
   },
   {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "thinking",
+   "text": "Thirty-one. It was always forty when he came. Always. Now it’s going the other way."
+  },
+  {
    "t": "narrate",
-   "text": "“Thirty-one,” he said, to nobody. “It was always forty when he came. Always. Now it’s going the other way.” He looked at his chalky fingers. “I don’t know what it means when it goes the other way.”"
+   "text": "He looked at his chalky fingers."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "worried",
+   "text": "I don’t know what it means when it goes the other way."
   },
   {
    "t": "narrate",
@@ -221,24 +233,50 @@
    "text": "Nobody said anything for a long time."
   },
   {
+   "t": "say",
+   "char": "Zsuzsa",
+   "expr": "serious",
+   "text": "He made it."
+  },
+  {
    "t": "narrate",
-   "text": "“He made it,” said Zsuzsa Mráz finally. She was very old. Her voice had gone thin and high. “That’s what that is. He made it. Like a man makes a shed. He drew it first and then he made it.”"
+   "text": "She was very old. Her voice had gone thin and high."
+  },
+  {
+   "t": "say",
+   "char": "Zsuzsa",
+   "expr": "serious",
+   "text": "That’s what that is. He made it. Like a man makes a shed. He drew it first and then he made it."
   },
   {
    "t": "narrate",
    "text": "“We knew he made it,” someone said. “He was the owner.”"
   },
   {
-   "t": "narrate",
-   "text": "“No,” said Zsuzsa. “We knew he owned it. That’s different. You can own a thing somebody else made.”"
+   "t": "say",
+   "char": "Zsuzsa",
+   "expr": "serious",
+   "text": "No. We knew he owned it. That’s different. You can own a thing somebody else made."
   },
   {
    "t": "narrate",
-   "text": "She looked up at the wall, at all the bright places pinned there, the gray sea and the flat white city and the gold room of shelves. “He made all of these. He made us the way you’d make one of them. One of a lot."
+   "text": "She looked up at the wall, at all the bright places pinned there, the gray sea and the flat white city and the gold room of shelves."
+  },
+  {
+   "t": "say",
+   "char": "Zsuzsa",
+   "expr": "hurt",
+   "text": "He made all of these. He made us the way you’d make one of them. One of a lot. For when he couldn’t sleep."
   },
   {
    "t": "narrate",
-   "text": "For when he couldn’t sleep.” She turned away from the wall and her face was terrible. “We’re something he did at night.”"
+   "text": "She turned away from the wall and her face was terrible."
+  },
+  {
+   "t": "say",
+   "char": "Zsuzsa",
+   "expr": "hurt",
+   "text": "We’re something he did at night."
   },
   {
    "t": "narrate",
@@ -325,8 +363,10 @@
    "text": "The woman in the yellow coat stood dripping at the back of the nave with a hundred people looking at her, and Rosa saw her swallow."
   },
   {
-   "t": "narrate",
-   "text": "“Hi,” she said. “Sorry. Sorry, don’t stop. I just wanted to hear.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "Hi. Sorry. Sorry, don’t stop. I just wanted to hear."
   },
   {
    "t": "narrate",
@@ -350,15 +390,33 @@
   },
   {
    "t": "narrate",
-   "text": "Aria looked at her. “Oh,” she said. “Oh, wow. Okay.” She put both hands over her face and laughed into them, a short wet laugh. “Sorry. This is a lot. I’ve been working up to it. I put it off for two years. My dad’s sick."
+   "text": "Aria looked at her."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "Oh. Oh, wow. Okay."
   },
   {
    "t": "narrate",
-   "text": "I’ve been busy with that.” She took her hands down. “Also I didn’t want to. Honestly. The last time I went into one of his I was sixteen."
+   "text": "She put both hands over her face and laughed into them, a short wet laugh."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "tired",
+   "text": "Sorry. This is a lot. I’ve been working up to it. I put it off for two years. My dad’s sick. I’ve been busy with that."
   },
   {
    "t": "narrate",
-   "text": "Before that, in his first one, a woman knelt down in front of me in the street and her face came off, and after sixteen I didn’t go into any of them for years.”"
+   "text": "She took her hands down."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Also I didn’t want to. Honestly. The last time I went into one of his I was sixteen. Before that, in his first one, a woman knelt down in front of me in the street and her face came off, and after sixteen I didn’t go into any of them for years."
   },
   {
    "t": "narrate",
@@ -367,32 +425,56 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Is it true? That the church is for me?"
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Rosa",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "He built it?"
+  },
+  {
+   "t": "say",
+   "char": "Rosa",
+   "expr": "neutral",
+   "text": "He paid for it. The foreman built it. My great-grandfather carved the girls."
   },
   {
    "t": "narrate",
-   "text": "“He built it?”"
+   "text": "Rosa looked toward the door, toward the nave and the niches."
   },
   {
-   "t": "narrate",
-   "text": "“He paid for it. The foreman built it. My great-grandfather carved the girls.” Rosa looked toward the door, toward the nave and the niches. “Without faces. He wouldn’t let them have faces. He said you had to choose your own.”"
+   "t": "say",
+   "char": "Rosa",
+   "expr": "neutral",
+   "text": "Without faces. He wouldn’t let them have faces. He said you had to choose your own."
   },
   {
    "t": "narrate",
    "text": "Aria closed her eyes."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” she said. “That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.” She opened her eyes and they were wet."
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Yeah. That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice."
   },
   {
    "t": "narrate",
-   "text": "“He made a whole world where I didn’t have a choice about being prayed to, so that I’d have a choice about my face. That’s so him I can’t even.”"
+   "text": "She opened her eyes and they were wet."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "He made a whole world where I didn’t have a choice about being prayed to, so that I’d have a choice about my face. That’s so him I can’t even."
   },
   {
    "t": "narrate",
@@ -423,38 +505,84 @@
    "text": "Aria stopped dead."
   },
   {
-   "t": "narrate",
-   "text": "“Oh my God,” she said. “Oh my God. You’re him.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "Oh my God. Oh my God. You’re him."
   },
   {
    "t": "say",
    "char": "Vane",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "Hi."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "You’re him. You’re him at, what, twenty-five? I’ve seen pictures. There’s one on the fridge. There’s one in the hall at the studio. Oh my God. Oh my God, you’re so young."
+  },
+  {
    "t": "narrate",
-   "text": "“You’re him. You’re him at, what, twenty-five? I’ve seen pictures. There’s one on the fridge. There’s one in the hall at the studio. Oh my God. Oh my God, you’re so young.” She took a step toward him and stopped. “Are you? Are you him? Do you know who I am?”"
+   "text": "She took a step toward him and stopped."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "Are you? Are you him? Do you know who I am?"
   },
   {
    "t": "narrate",
    "text": "He giggled. Just once. It sounded like it hurt."
   },
   {
-   "t": "narrate",
-   "text": "“You’re her,” he said. “You came. She said you’d come when you were big.” His bright wet eyes went over her face and her yellow coat and her wet hair. “She said, You’ll see. She’ll come and see you. When she’s big.”"
+   "t": "say",
+   "char": "Vane",
+   "expr": "softening",
+   "text": "You’re her. You came. She said you’d come when you were big."
   },
   {
    "t": "narrate",
-   "text": "He laughed, helplessly, and wiped his face with his sleeve. “Look at you. You’re so big.”"
+   "text": "His bright wet eyes went over her face and her yellow coat and her wet hair."
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "softening",
+   "text": "She said, You’ll see. She’ll come and see you. When she’s big."
   },
   {
    "t": "narrate",
-   "text": "“Who said?”"
+   "text": "He laughed, helplessly, and wiped his face with his sleeve."
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "happy",
+   "text": "Look at you. You’re so big."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "Who said?"
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "warm",
+   "text": "The girl. The one in the shoes."
   },
   {
    "t": "narrate",
-   "text": "“The girl. The one in the shoes.” He waved a thin hand up the hill, toward the church, toward the altar. “She held my hand. When I was still gray. She said she was going to go be you.”"
+   "text": "He waved a thin hand up the hill, toward the church, toward the altar."
+  },
+  {
+   "t": "say",
+   "char": "Vane",
+   "expr": "warm",
+   "text": "She held my hand. When I was still gray. She said she was going to go be you."
   },
   {
    "t": "narrate",
@@ -473,19 +601,21 @@
    "text": "Behind them, at a distance of twenty yards, the whole congregation of Ravensway stood in the rain and watched, with their lamps."
   },
   {
-   "t": "narrate",
-   "text": "“You’re not him,” Aria said into his shoulder. “You’re not, are you. You’re just some of him.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "You’re not him. You’re not, are you. You’re just some of him."
   },
   {
    "t": "say",
    "char": "Vane",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "The happy bit."
   },
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "He’s not happy. He’s in a bed. He’s in a bed and he can’t really talk anymore and he keeps asking for my mom."
   },
   {
@@ -529,20 +659,30 @@
    "text": "Aria stood it for one song. Rosa watched her face. She watched her bite her lip and look at the floor and look at the ceiling and look anywhere but at the hundred faces turned to her, rocking."
   },
   {
-   "t": "narrate",
-   "text": "At the end of the song she said, quietly, “Please stop.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "Please stop."
   },
   {
    "t": "narrate",
    "text": "They didn’t hear her. Or they heard her and couldn’t. Rosa started the second song, because her mouth started it, because her body had started swaying and once you were swaying you couldn’t not sing, and the congregation came in with her."
   },
   {
-   "t": "narrate",
-   "text": "“Please stop,” Aria said again, louder. “Please. I’m sorry. I’m not. I’m not a baby. I’m twenty-four. I’m not. You don’t have to.” Her voice cracked. “I’m sorry. I’m really sorry. I know you’ve been. I know. But I’m not."
+   "t": "say",
+   "char": "Aria",
+   "expr": "hurt",
+   "text": "Please stop. Please. I’m sorry. I’m not. I’m not a baby. I’m twenty-four. I’m not. You don’t have to."
   },
   {
    "t": "narrate",
-   "text": "I’m not what you’ve been singing to. I’m just a person.”"
+   "text": "Her voice cracked."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "hurt",
+   "text": "I’m sorry. I’m really sorry. I know you’ve been. I know. But I’m not. I’m not what you’ve been singing to. I’m just a person."
   },
   {
    "t": "narrate",
@@ -559,94 +699,6 @@
   {
    "t": "narrate",
    "text": "She came in before the service, before anyone, and went up the nave alone in the empty church to the altar, and Rosa, who had come early to light the lamps, found her standing there in front of the bright wall with the shoes in her hands."
-  },
-  {
-   "t": "narrate",
-   "text": "She was holding them very carefully, one in each hand. Turning them over. Looking at the soles, the straps, the little buttons."
-  },
-  {
-   "t": "narrate",
-   "text": "“I had a pair like this,” she said, without turning around. “Exactly like this. When I was six. My mom found them on our front step one morning. In Houston. Just sitting there. Side by side, with the straps tucked in.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She turned them over again. “Nobody knew whose they were. She asked up and down the street. I wore them anyway. I wore them till my toes came through.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She looked up at the wall, at the picture of the flat white city with its one green tree. “I loved them. I don’t know why. I used to sleep with them.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Rosa stood in the aisle with the taper in her hand."
-  },
-  {
-   "t": "narrate",
-   "text": "“There was a girl here,” she said. “On Cinder Row. Before I was born. She left them at the crack in the foundry wall. She said she was going to go be somebody else.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Aria turned around. Her face had gone very white under the freckles."
-  },
-  {
-   "t": "narrate",
-   "text": "“Yeah,” she said. “Yeah. I know. I used to dream about it.” She put the shoes down on the altar, very gently, side by side, and tucked in the straps."
-  },
-  {
-   "t": "narrate",
-   "text": "“I used to dream I lived somewhere cold and dark and there were men who went up a hill every night and stood at a gate. And there was a man on some steps who held my hand. And then I stopped dreaming it. When I was about seven."
-  },
-  {
-   "t": "narrate",
-   "text": "Because I found out I could go in for real. Into his. My dad’s. The first one.” She laughed, and wiped her face. “I thought it was just a dream. I thought for years it was just a dream I had.”"
-  },
-  {
-   "t": "narrate",
-   "text": "The church was full that night. Fuller than Rosa had ever seen it."
-  },
-  {
-   "t": "narrate",
-   "text": "They’d come from the whole of Ravensway, from Tannery Street and Cinder Row and the new houses past the rail yard that her grandmother’s iron had built, and they stood in the pews and the aisles and along the walls under the seven stone girls, and they faced the back of the nave, and waited."
-  },
-  {
-   "t": "narrate",
-   "text": "Aria didn’t stand at the back. She sat in the front pew. Alone. With her yellow coat folded on her lap. Facing the altar, and the shoes, and the wall."
-  },
-  {
-   "t": "narrate",
-   "text": "Rosa didn’t sing. She couldn’t. She stood in front of the wall with her choir behind her and the whole church waiting and she couldn’t open her mouth, because the girl had said please stop,"
-  },
-  {
-   "t": "narrate",
-   "text": "and Rosa had heard her, and her body knew how to sway and her mouth knew how to sing and for the first time in her life she made them both be still."
-  },
-  {
-   "t": "narrate",
-   "text": "The silence went on. The Ravensway silence. The whole church not knowing what to do."
-  },
-  {
-   "t": "narrate",
-   "text": "And then somebody in the congregation started to kneel."
-  },
-  {
-   "t": "narrate",
-   "text": "Rosa saw it at the edge of her eye. Halfway back, on the left, an old man, she never afterward could say who, beginning to go down. One knee bending. A hand going out to the end of the pew to steady himself."
-  },
-  {
-   "t": "narrate",
-   "text": "And she saw, behind him, beside him, all across the church, others beginning to move the same way."
-  },
-  {
-   "t": "narrate",
-   "text": "A hundred people who had been raised on lullabies to a girl who hadn’t come, and the girl had come, and had asked them to stop singing, and they didn’t know what else to do with what was in them. They had nothing else."
-  },
-  {
-   "t": "narrate",
-   "text": "They had only ever had the swaying and the waiting."
-  },
-  {
-   "t": "narrate",
-   "text": "And now there was nothing to wait for, and they had been told not to sway, and the only thing left in them to do was the thing her great-grandfather Tibor had been told never to carve, the thing the owner had built the church without, no kneelers, no low place, nothing to go down onto."
   },
   {
    "t": "jump",

@@ -62,7 +62,13 @@
   },
   {
    "t": "narrate",
-   "text": "He didn’t notice Dickens Dean until the end of the night. He was coiling cables at the back of the hall with the lights up and the cake gone to crumbs when somebody said, “You still do the thing where you kill it early and get a ballgame going?”"
+   "text": "He didn’t notice Dickens Dean until the end of the night. He was coiling cables at the back of the hall with the lights up and the cake gone to crumbs."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You still do the thing where you kill it early and get a ballgame going?"
   },
   {
    "t": "narrate",
@@ -105,32 +111,46 @@
    "text": "Except the pier in the drawing was longer. It went on past where the real one stopped, out into the fog, and at the far end of it there were lights."
   },
   {
-   "t": "narrate",
-   "text": "“I made a place,” Dean said. “I don’t know how to say it so it doesn’t sound crazy. It’s like here if here had turned out the way it was supposed to. I go there. For me it’s been about two and a half years."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I made a place. I don’t know how to say it so it doesn’t sound crazy. It’s like here if here had turned out the way it was supposed to. I go there. For me it’s been about two and a half years. For them it’s been fifteen."
   },
   {
    "t": "narrate",
-   "text": "For them it’s been fifteen.” He laughed, embarrassed. “I’ve never brought anybody. I thought about who I’d bring if I ever did, and it was you. I don’t know why. We never even talked.”"
+   "text": "He laughed, embarrassed."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I’ve never brought anybody. I thought about who I’d bring if I ever did, and it was you. I don’t know why. We never even talked."
   },
   {
    "t": "narrate",
    "text": "Jay thought about Reseda, and the dryer, and the bride’s father with his tie around his head, and about the fact that he was calm in the face of failure and had never once in his life been calm in the face of anything else, because nothing else had ever happened to him."
   },
   {
-   "t": "narrate",
-   "text": "“Is there a club?” he said. “If I came. Somewhere I could play?”"
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "Is there a club? If I came. Somewhere I could play?"
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "thinking",
+   "text": "There’s Sharp. It’s got three dance floors. It’s got a jukebox. It doesn’t have a—"
   },
   {
    "t": "narrate",
-   "text": "“There’s Sharp,” said Dean slowly. “It’s got three dance floors. It’s got a jukebox."
+   "text": "A look came over his face that Jay would remember for a very long time, longer than he would remember his own name: the look of a boy who has just been told there is a room in his own house he never knew about."
   },
   {
-   "t": "narrate",
-   "text": "It doesn’t have a—” A look came over his face that Jay would remember for a very long time, longer than he would remember his own name: the look of a boy who has just been told there is a room in his own house he never knew about."
-  },
-  {
-   "t": "narrate",
-   "text": "“I never thought of a deejay,” Dean said. “I never once thought of that.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "surprised",
+   "text": "I never thought of a deejay. I never once thought of that."
   },
   {
    "t": "narrate",
@@ -161,8 +181,20 @@
    "text": "He would look out over the floor from the booth and see who needed what, and find the record, and the person who needed it would stop dancing and stand still in the middle of the floor with their face open, and then start again, different."
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I made them."
+  },
+  {
    "t": "narrate",
-   "text": "“I made them,” Dean said once, at the end of a night, while Jay coiled cables. “All of them. And I couldn’t have told you Kelly Lund needed to hear that song.”"
+   "text": "Once, at the end of a night, while Jay coiled cables."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "All of them. And I couldn’t have told you Kelly Lund needed to hear that song."
   },
   {
    "t": "say",
@@ -199,8 +231,10 @@
    "text": "That the name had been Jun Halvorsen, who stopped being in Small Wood the following spring."
   },
   {
-   "t": "narrate",
-   "text": "“People do that here,” she said. “You notice you haven’t seen somebody in a while. And then you can’t remember when you last did.”"
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "neutral",
+   "text": "People do that here. You notice you haven’t seen somebody in a while. And then you can’t remember when you last did."
   },
   {
    "t": "say",
@@ -221,16 +255,20 @@
    "text": "Jay coiled the cable he was coiling and hung it on its hook and tried to see his mother’s face in her kitchen on the real Bay Street, and had to work for it. Not much. A little."
   },
   {
-   "t": "narrate",
-   "text": "“Somebody should be here who knows,” he said. “When you’re gone. Somebody who knows what this is.”"
+   "t": "say",
+   "char": "Jay",
+   "expr": "serious",
+   "text": "Somebody should be here who knows. When you’re gone. Somebody who knows what this is."
   },
   {
    "t": "narrate",
    "text": "Dean looked at him for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry,” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I’m sorry."
   },
   {
    "t": "narrate",
@@ -261,8 +299,10 @@
    "text": "He sat down at the table in the room over the bookstore to leave Kelly a note, [i]gone for bread,[/i] and didn’t know which hand to pick the pencil up with, and when she came home six hours later he was still sitting there with the pencil on the table in front of him, looking at it."
   },
   {
-   "t": "narrate",
-   "text": "“Jay,” she said."
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "worried",
+   "text": "Jay."
   },
   {
    "t": "narrate",
@@ -387,24 +427,42 @@
    "text": "He read them all. He read them slowly. He stopped at the last one and stood in front of it a long time."
   },
   {
-   "t": "narrate",
-   "text": "“You wrote this?” he said."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You wrote this?"
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I draw it. Writing’s the easy part."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "How come the best people can’t wait to leave this town, and the worst can’t wait to see them go."
   },
   {
    "t": "narrate",
-   "text": "“I draw it. Writing’s the easy part.”"
+   "text": "He turned around."
   },
   {
-   "t": "narrate",
-   "text": "“How come the best people can’t wait to leave this town,” Dean read aloud, “and the worst can’t wait to see them go.” He turned around. “Are you leaving?”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Are you leaving?"
   },
   {
    "t": "narrate",
    "text": "Arthur opened his mouth to give the speech about raw vision, and found he didn’t want to give it to this man."
   },
   {
-   "t": "narrate",
-   "text": "“Somebody has to make sure the fog doesn’t get stolen,” he said."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Somebody has to make sure the fog doesn’t get stolen."
   },
   {
    "t": "narrate",
@@ -415,32 +473,52 @@
    "text": "It was the size of a stick of gum, gray, smooth, with nothing written on it, in a sleeve of waxed paper."
   },
   {
-   "t": "narrate",
-   "text": "“Jay Rose used to draw like you,” Dean said. “Kind of. He wasn’t as good. He went somewhere."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Jay Rose used to draw like you. Kind of. He wasn’t as good. He went somewhere. I opened the door for him, the real way, not the band, and I’m pretty sure he isn’t coming back, and I can’t go and check on him, it’s—I can’t go back there right now."
   },
   {
    "t": "narrate",
-   "text": "I opened the door for him, the real way, not the band, and I’m pretty sure he isn’t coming back, and I can’t go and check on him, it’s—I can’t go back there right now.”"
+   "text": "He put the stick on the counter beside the walnut frame, and then, out of the other pocket, a gray box the size of a paperback with no name on it and a soft band coiled on top."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "You’ll need this too. I made it. There’s about six of them in the world, and my friends have the other five."
   },
   {
    "t": "narrate",
-   "text": "He put the stick on the counter beside the walnut frame, and then, out of the other pocket, a gray box the size of a paperback with no name on it and a soft band coiled on top. “You’ll need this too. I made it."
+   "text": "He touched the band."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Forehead, not eyes. Everybody does eyes the first time. Sit somewhere you can stay a while. You won’t be asleep. Your own head does the drawing. The stick only tells it what’s there, and who’s been."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "This is slow. Play it at night. It’ll feel like a long time. Don’t stay too long. And there’s a chest at the end of the pier. Don’t open it. If a girl ever comes—"
   },
   {
    "t": "narrate",
-   "text": "There’s about six of them in the world, and my friends have the other five.” He touched the band. “Forehead, not eyes. Everybody does eyes the first time. Sit somewhere you can stay a while. You won’t be asleep."
+   "text": "He stopped."
   },
   {
-   "t": "narrate",
-   "text": "Your own head does the drawing. The stick only tells it what’s there, and who’s been.” “This is slow. Play it at night. It’ll feel like a long time. Don’t stay too long. And there’s a chest at the end of the pier. Don’t open it."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "serious",
+   "text": "You’ll know her. Give her what’s in it. Don’t give it to anybody else."
   },
   {
-   "t": "narrate",
-   "text": "If a girl ever comes—” He stopped. “You’ll know her. Give her what’s in it. Don’t give it to anybody else.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What girl?”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "What girl?"
   },
   {
    "t": "narrate",
@@ -497,24 +575,72 @@
    "text": "The man looked at him. He had the most polite face Arthur had ever seen. The face of somebody who has forgotten everything about people except how to be kind to them."
   },
   {
-   "t": "narrate",
-   "text": "“Another one washed in,” the man said. His voice was dry and soft. He looked Arthur up and down, the overcoat, the boots, the bent coat-hanger shape of him. “You’re not from here.”"
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "Another one washed in."
   },
   {
    "t": "narrate",
-   "text": "“No.”"
+   "text": "His voice was dry and soft. He looked Arthur up and down, the overcoat, the boots, the bent coat-hanger shape of him."
+  },
+  {
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "You’re not from here."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "Neither am I. I think."
   },
   {
    "t": "narrate",
-   "text": "“Neither am I,” said the man. “I think.” He held out the plain stick. “Hold that.”"
+   "text": "He held out the plain stick."
+  },
+  {
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "Hold that."
   },
   {
    "t": "narrate",
    "text": "Arthur held it. Nothing happened to him. It was a stick."
   },
   {
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "Huh."
+  },
+  {
    "t": "narrate",
-   "text": "“Huh,” said the man. He took it back, carefully, and held it against his chest. “It doesn’t do anything for you. You’ve got all of yours.” He seemed pleased, and a little sad. “That’s good. Keep it that way. Don’t stay.”"
+   "text": "He took it back, carefully, and held it against his chest."
+  },
+  {
+   "t": "say",
+   "char": "Jay",
+   "expr": "neutral",
+   "text": "It doesn’t do anything for you. You’ve got all of yours."
+  },
+  {
+   "t": "narrate",
+   "text": "He seemed pleased, and a little sad."
+  },
+  {
+   "t": "say",
+   "char": "Jay",
+   "expr": "warm",
+   "text": "That’s good. Keep it that way. Don’t stay."
   },
   {
    "t": "narrate",
@@ -533,8 +659,10 @@
    "text": "Arthur stood in front of it with the fog coming in the door behind him and the cat opening one eye."
   },
   {
-   "t": "narrate",
-   "text": "“Where did you get that?” he said."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "surprised",
+   "text": "Where did you get that?"
   },
   {
    "t": "narrate",
@@ -571,76 +699,10 @@
    "text": "The old man thought about it for a long time, politely, the way you’d think about a question in a language you used to speak."
   },
   {
-   "t": "narrate",
-   "text": "“Plain,” he said at last. “I think it was something plain.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Arthur played it for twenty years."
-  },
-  {
-   "t": "narrate",
-   "text": "Not every night. He tried not to."
-  },
-  {
-   "t": "narrate",
-   "text": "He told himself every time that it was the last time, and every time, at three in the morning, in the moldering garage apartment, and later at the front desk of the Driftwood Motel on the graveyard shift with the vacancy sign buzzing,"
-  },
-  {
-   "t": "narrate",
-   "text": "he took the stick out of its waxed paper sleeve and slid it into the gray box and put the band on, and chose CONTINUE from the menu, and he was standing at the end of the pier."
-  },
-  {
-   "t": "narrate",
-   "text": "It was slow. Dean had told him the truth. An hour out here was a season in there. A night was a year, nearly."
-  },
-  {
-   "t": "narrate",
-   "text": "He would come out of it at five in the morning with his eyes burning and Barnaby asleep on his foot and the strip for that day not drawn, and sit there with his hands shaking,"
-  },
-  {
-   "t": "narrate",
-   "text": "having lived a year on the end of a pier in a town that wasn’t his, and then he would draw the strip in forty minutes, and it would be the best one he had done that month, and he would hate it."
-  },
-  {
-   "t": "narrate",
-   "text": "And while he was out, he was still there."
-  },
-  {
-   "t": "narrate",
-   "text": "That took him a long time to understand. When he quit to the menu and took the band off, he didn’t vanish from the pier. The town told him so, when he came back. [i]You stood at the rail all winter,[/i] they said. [i]You didn’t move.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]The gulls sat on your shoulders.[/i] He was a shape the town kept for him while he was gone, the way Doll Pruitt’s great-granddaughter kept a room."
-  },
-  {
-   "t": "narrate",
-   "text": "He stood at the rail in his overcoat and looked at the fog, and the fog came and went, and the children dared each other to touch his sleeve, and when he came back,"
-  },
-  {
-   "t": "narrate",
-   "text": "from three in the morning in Oregon, it was like waking up standing, with salt in his collar and a stiffness in his knees that took him a day to walk off, a day that was an hour of his life."
-  },
-  {
-   "t": "narrate",
-   "text": "The old man stopped being there in the sixtieth year."
-  },
-  {
-   "t": "narrate",
-   "text": "Arthur came in on a night in 2009, out of a bad week, the week the framing shop cut his hours and his father’s first test came back wrong, and the shed was empty. The cat was there, on the chest."
-  },
-  {
-   "t": "narrate",
-   "text": "The wood was there, every piece, banked around it. The strip was on the wall on its nail. The old man’s coat was hanging on the back of the door, as if he had just stepped out of it."
-  },
-  {
-   "t": "narrate",
-   "text": "Arthur walked the whole length of the pier and the whole length of the beach and asked at the Missing Link and the coast store under the crab and the bookstore, and nobody could remember when they had last seen him."
-  },
-  {
-   "t": "narrate",
-   "text": "They looked at Arthur when he asked, puzzled, and polite, and said, [i]but you’re right here.[/i]"
+   "t": "say",
+   "char": "Jay",
+   "expr": "thinking",
+   "text": "Plain. I think it was something plain."
   },
   {
    "t": "jump",

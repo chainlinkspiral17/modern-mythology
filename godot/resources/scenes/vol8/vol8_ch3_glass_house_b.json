@@ -23,6 +23,50 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I tried to bring him back. All night. I thought I could. I’ve always been able to. I can fix anything here. I fixed the joints. I fixed the pane with the crack. I know you saw me, I know you came up that night, I didn’t say anything because—"
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped. His voice was coming apart."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I looked everywhere for him. Everywhere I keep things. I looked in every—I found the night Lars went, I found the boat, I found you holding him by the collar."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I found Per when he was six, on this slip, crying because you’d dropped his crab. I found every day of him, Nils. I couldn’t find where he went. There’s nowhere for him to go. I never made anywhere for anybody to go."
+  },
+  {
+   "t": "narrate",
+   "text": "He was crying now, standing on the slip with his arms at his sides like a child."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I’m sorry. I’m so sorry."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils stood up off the bucket and hit him in the mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never hit anybody in his life. He was the quiet Sorensen."
+  },
+  {
+   "t": "narrate",
+   "text": "He felt it go up his arm into his shoulder like a strap pulling tight under weight, and he felt the boy’s lip split under his knuckles, and the boy went down on the planks of the slip and stayed there, and let him."
+  },
+  {
    "t": "narrate",
    "text": "Nils stood over him breathing hard with his fist still closed. Half the waterfront was watching. The harbormaster had come out of his shed. Doll Pruitt was at the door of the Missing Link with the pot in her hand."
   },
@@ -119,8 +163,10 @@
    "text": "He had never said anything. Anders didn’t look up."
   },
   {
-   "t": "narrate",
-   "text": "“I told you so,” Nils said, after a while."
+   "t": "say",
+   "char": "Nils",
+   "expr": "warm",
+   "text": "I told you so."
   },
   {
    "t": "narrate",
@@ -129,7 +175,7 @@
   {
    "t": "say",
    "char": "Anders",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Told me what?"
   },
   {

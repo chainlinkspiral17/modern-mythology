@@ -23,24 +23,126 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "Tell them thank you. Tell them they can go in now. Tell them it was the nicest thing anyone’s done for me in a long time."
+  },
+  {
    "t": "narrate",
-   "text": "“No.”"
+   "text": "She looked up at the pattern shop roof. Ilka didn’t know how she knew to look there."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "Tell him too."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "I will."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "And your mother."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stopped."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "No. I told her."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Will you come back?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I said that last time."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "You said it to my mother."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "I know. I’m saying it to you."
+  },
+  {
+   "t": "narrate",
+   "text": "She smiled. Ilka didn’t see it. She heard it."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "You don’t need me. You’ve got the windows."
+  },
+  {
+   "t": "narrate",
+   "text": "And she went along the rail-yard road toward the bend in the yellow coat, past the coal tipple and the empty signal box, until the yellow was the only bright thing in the dark, and then wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka climbed the iron stair. Lutz was on his bucket, facing the town, with his chalk."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Did you count her?"
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "narrate",
    "text": "She sat down on the tar beside him with her knees up."
   },
   {
-   "t": "narrate",
-   "text": "“Forty-one,” said Lutz, where he’d left off, as if no time had passed at all."
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Forty-one."
   },
   {
    "t": "narrate",
-   "text": "And then, looking down at the town, at Cinder Row and Tannery Street, where the doors were closing one by one and the people going in, and in every house, one after another, a lamp being turned up in a front room: “Forty-two."
+   "text": "It was where he’d left off, as if no time had passed at all."
   },
   {
    "t": "narrate",
-   "text": "Forty-three.”"
+   "text": "And then he was looking down at the town, at Cinder Row and Tannery Street, where the doors were closing one by one and the people going in, and in every house, one after another, a lamp being turned up in a front room."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Forty-two. Forty-three."
   },
   {
    "t": "say",
@@ -157,8 +259,10 @@
    "text": "The woman looked down at the fork."
   },
   {
-   "t": "narrate",
-   "text": "“Hi, Ruthie,” she said. “You were at the end. With the forks. You patted me on the back.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "Hi, Ruthie. You were at the end. With the forks. You patted me on the back."
   },
   {
    "t": "narrate",
@@ -185,8 +289,10 @@
    "text": "She stepped aside."
   },
   {
-   "t": "narrate",
-   "text": "“Come in,” she said. “You’re dying in that coat. Come in and take it off. I’ve got the AC on. Well. The real one. Not his.”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "warm",
+   "text": "Come in. You’re dying in that coat. Come in and take it off. I’ve got the AC on. Well. The real one. Not his."
   },
   {
    "t": "say",
@@ -197,7 +303,7 @@
   {
    "t": "say",
    "char": "Ruthie",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I know whose it is. Come in anyway."
   },
   {
@@ -205,16 +311,22 @@
    "text": "Her father woke up when they came through the front room. He looked at the woman in the yellow coat for a long time from his chair with his bad hand in his lap. He didn’t get up. He couldn’t, fast."
   },
   {
-   "t": "narrate",
-   "text": "“Hey, cuz,” he said finally."
+   "t": "say",
+   "char": "Her Father",
+   "expr": "warm",
+   "text": "Hey, cuz."
   },
   {
-   "t": "narrate",
-   "text": "“Hey, Teo.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "Hey, Teo."
   },
   {
-   "t": "narrate",
-   "text": "“You got old.”"
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "You got old."
   },
   {
    "t": "say",
@@ -223,8 +335,20 @@
    "text": "I’m twenty-nine."
   },
   {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "That’s old."
+  },
+  {
    "t": "narrate",
-   "text": "“That’s old,” said her father. He looked at the TV. The Astros were still losing. He looked back at her. “Last time I saw you, you were fourteen and you took that coffee can. I always wondered. What’d you do with it?”"
+   "text": "He looked at the TV. The Astros were still losing. He looked back at her."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "Last time I saw you, you were fourteen and you took that coffee can. I always wondered. What’d you do with it?"
   },
   {
    "t": "say",
@@ -237,8 +361,10 @@
    "text": "Her father nodded slowly, as if that settled something he’d had money on."
   },
   {
-   "t": "narrate",
-   "text": "“Any good?”"
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "Any good?"
   },
   {
    "t": "say",
@@ -255,12 +381,24 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I know. I saw it. On the way in. It’s still there."
   },
   {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "softening",
+   "text": "Luis’s kid kept it."
+  },
+  {
    "t": "narrate",
-   "text": "“Luis’s kid kept it,” said her father, and his face did something Ruthie hadn’t seen it do since before the first stroke. “He kept the sign.”"
+   "text": "His face did something Ruthie hadn’t seen it do since before the first stroke."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "happy",
+   "text": "He kept the sign."
   },
   {
    "t": "narrate",
@@ -279,8 +417,10 @@
    "text": "She looked at the seventh place for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“That’s new,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "That’s new."
   },
   {
    "t": "say",
@@ -289,8 +429,10 @@
    "text": "Not that new. Thirty-three years."
   },
   {
-   "t": "narrate",
-   "text": "“Who’s it for?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Who’s it for?"
   },
   {
    "t": "narrate",
@@ -301,12 +443,16 @@
    "text": "She looked at the seventh place and nodded slowly, the way Ruthie’s father had nodded about the art school."
   },
   {
-   "t": "narrate",
-   "text": "“Leave it,” she said. “Okay? Even after.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "Leave it. Okay? Even after."
   },
   {
-   "t": "narrate",
-   "text": "“After what?”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "surprised",
+   "text": "After what?"
   },
   {
    "t": "narrate",
@@ -325,8 +471,10 @@
    "text": "Her father listened with his good hand on the table and didn’t say anything, and Ruthie could see him putting it together, the way you put together the parts of a unit you’ve taken apart, slowly, in the right order."
   },
   {
-   "t": "narrate",
-   "text": "“The guy who paid the bill,” he said finally. “At the hospital. When your mom was born. Cash. Friend of the family.”"
+   "t": "say",
+   "char": "Her Father",
+   "expr": "thinking",
+   "text": "The guy who paid the bill. At the hospital. When your mom was born. Cash. Friend of the family."
   },
   {
    "t": "say",
@@ -335,13 +483,15 @@
    "text": "Yeah."
   },
   {
-   "t": "narrate",
-   "text": "“And never came for the can.”"
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "And never came for the can."
   },
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "He came. I took it to him. He counted it twice and cried and gave it back to me. That was coming for it, I think. For him."
   },
   {
@@ -349,8 +499,10 @@
    "text": "Her father thought about that for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“That’s a hell of a way to pay a bill,” he said."
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "That’s a hell of a way to pay a bill."
   },
   {
    "t": "narrate",
@@ -405,8 +557,20 @@
    "text": "Ruthie knew it. Every Moreau knew that can, though most of them had never seen it. Maxwell House. Hall closet. Top shelf, behind the Christmas decorations."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "It’s empty. I brought it back. I didn’t know where else. I thought about the closet. But that’s Ruthie’s closet now."
+  },
+  {
    "t": "narrate",
-   "text": "“It’s empty,” said Aria, to the stone. “I brought it back. I didn’t know where else. I thought about the closet. But that’s Ruthie’s closet now.” She put her hand on the lid. “There’s a note in it. It’s not money. Don’t laugh.”"
+   "text": "She put her hand on the lid."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "There’s a note in it. It’s not money. Don’t laugh."
   },
   {
    "t": "narrate",
@@ -433,8 +597,20 @@
    "text": "[i]He came. Paid in full. A. M.[/i]"
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "One more."
+  },
+  {
    "t": "narrate",
-   "text": "“One more,” said Aria, in the car. “If that’s all right. Then I’ll go.”"
+   "text": "She was in the car."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "If that’s all right. Then I’ll go."
   },
   {
    "t": "narrate",
@@ -459,12 +635,20 @@
    "text": "Doña Yesenia. Somebody’s here."
   },
   {
-   "t": "narrate",
-   "text": "“I know who’s here,” said Yesenia. Her voice came from somewhere behind the smoothness, the way Ruthie’s great-grandmother had always said it did, like a radio in another room. “I felt her come up the stairs."
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "neutral",
+   "text": "I know who’s here."
   },
   {
    "t": "narrate",
-   "text": "Tell her to stand behind me, mija. I’ve got nothing left to give.”"
+   "text": "Her voice came from somewhere behind the smoothness, the way Ruthie’s great-grandmother had always said it did, like a radio in another room."
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "tired",
+   "text": "I felt her come up the stairs. Tell her to stand behind me, mija. I’ve got nothing left to give."
   },
   {
    "t": "narrate",
@@ -473,16 +657,24 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "Hi. I’m sorry. About your face. I was ten."
   },
   {
-   "t": "narrate",
-   "text": "“Ay, don’t,” said Yesenia. “I was forty. I knew better. My grandmother told me a hundred times. Don’t want her. Just light the candle. I wanted her anyway.” She laughed, a dry small laugh behind the smoothness."
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "warm",
+   "text": "Ay, don’t. I was forty. I knew better. My grandmother told me a hundred times. Don’t want her. Just light the candle. I wanted her anyway."
   },
   {
    "t": "narrate",
-   "text": "“Fifty-seven years I’ve had this window. It’s not so bad. You know what I see in it?”"
+   "text": "She laughed, a dry small laugh behind the smoothness."
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "warm",
+   "text": "Fifty-seven years I’ve had this window. It’s not so bad. You know what I see in it?"
   },
   {
    "t": "say",
@@ -491,154 +683,70 @@
    "text": "A beach."
   },
   {
-   "t": "narrate",
-   "text": "“A beach. And rain, sometimes. And a glass house up on a hill, all lit up, with nobody in it now. Six years nobody in it. I used to see a man at a desk. Every night. Very late. Writing.”"
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "neutral",
+   "text": "A beach. And rain, sometimes. And a glass house up on a hill, all lit up, with nobody in it now. Six years nobody in it. I used to see a man at a desk. Every night. Very late. Writing."
   },
   {
    "t": "narrate",
-   "text": "The smooth face didn’t move, but something in the old body went still. “I don’t see him now.”"
+   "text": "The smooth face didn’t move, but something in the old body went still."
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "sad",
+   "text": "I don’t see him now."
   },
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "No. He died."
   },
   {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "sad",
+   "text": "I know, mija. I saw. I saw the lights go."
+  },
+  {
    "t": "narrate",
-   "text": "“I know, mija. I saw. I saw the lights go.” She was quiet. “But I see something else now. Since a few days. Down on the sand. You want to know?”"
+   "text": "She was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "warm",
+   "text": "But I see something else now. Since a few days. Down on the sand. You want to know?"
   },
   {
    "t": "narrate",
    "text": "Aria didn’t answer. Ruthie, by the door, saw her hand go to the back of the old woman’s chair and hold on."
   },
   {
-   "t": "narrate",
-   "text": "“Two people,” said Yesenia Castillo. “Walking. A tall one and a little one. Up the beach, toward a rock with a hole in it, the sea going in and out. They walk and walk. And the rock doesn’t get any closer.”"
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "warm",
+   "text": "Two people. Walking. A tall one and a little one. Up the beach, toward a rock with a hole in it, the sea going in and out. They walk and walk. And the rock doesn’t get any closer."
   },
   {
    "t": "narrate",
-   "text": "She tilted her smooth face a little, as if listening. “They don’t seem to mind. They’re just walking. The tall one’s got his hands in his pockets. The little one keeps looking up at him.” A pause. “They look happy, mija."
-  },
-  {
-   "t": "narrate",
-   "text": "I don’t know who they are. I thought you’d want to know. They look happy.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Aria stood behind the chair with her hand on it. She didn’t say anything for a long time. Ruthie looked at the floor."
-  },
-  {
-   "t": "narrate",
-   "text": "“Thank you,” Aria said finally. “Thank you for watching them.”"
+   "text": "She tilted her smooth face a little, as if listening."
   },
   {
    "t": "say",
    "char": "Yesenia",
-   "expr": "neutral",
-   "text": "Somebody has to. Light me a candle on your way out. There’s one in the drawer. The girl with no face. I’m the last one who makes them, and I can’t make them anymore."
+   "expr": "warm",
+   "text": "They don’t seem to mind. They’re just walking. The tall one’s got his hands in his pockets. The little one keeps looking up at him."
   },
   {
    "t": "narrate",
-   "text": "She left from the front step, the way she’d left at fourteen."
-  },
-  {
-   "t": "narrate",
-   "text": "The sun was going down behind the freeway and the heat was coming up off the street the way it did at that hour, in waves,"
-  },
-  {
-   "t": "narrate",
-   "text": "and the cicadas were going in the live oak loud enough to hurt, and the Astros had lost, and her father was standing in the door behind Ruthie holding the frame with his good hand."
-  },
-  {
-   "t": "narrate",
-   "text": "“You going back to Portland?” he said."
-  },
-  {
-   "t": "say",
-   "char": "Aria",
-   "expr": "neutral",
-   "text": "For a while. Then one more place. Then I don’t know."
-  },
-  {
-   "t": "narrate",
-   "text": "“You can stay here. There’s room. There’s the seventh place.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Aria smiled. Ruthie saw it, from the side, and looked away fast, because she’d been told, and because it wasn’t hers to look at. But she’d seen it. Crooked, like the nose. Exactly like her great-grandmother had always said. Exactly her mother’s."
-  },
-  {
-   "t": "say",
-   "char": "Aria",
-   "expr": "neutral",
-   "text": "That’s not for me. That’s for somebody who’s not done."
-  },
-  {
-   "t": "narrate",
-   "text": "She went down the steps and up Larkspur toward the feeder road in the yellow coat, in the heat, under the streetlights just coming on. She didn’t look back."
-  },
-  {
-   "t": "narrate",
-   "text": "At the end of the block, under the last light, she stopped and put her hand out flat to the side, in the air, as if there were a wall there. Felt along it. Found what she was feeling for. And went through it, and was gone."
-  },
-  {
-   "t": "narrate",
-   "text": "Ruthie stood on the step for a long time."
-  },
-  {
-   "t": "narrate",
-   "text": "Behind her, in the house, she heard her father going down the hall to the back room, slowly, his bad foot dragging a little on the linoleum the way it did at the end of the day. She heard him go in."
-  },
-  {
-   "t": "narrate",
-   "text": "She heard the unit running, the way it had run her whole life, the old sound, the sound he couldn’t sleep without."
-  },
-  {
-   "t": "narrate",
-   "text": "Then she heard it stop."
-  },
-  {
-   "t": "narrate",
-   "text": "She went in. She went down the hall and stood in the doorway of the back room. Her father was standing by the window with his good hand on the switch, on the brown masking tape, DO NOT, and the unit was off, and the room was quiet."
-  },
-  {
-   "t": "narrate",
-   "text": "Not the ocean. Ruthie listened for it. She’d heard the story; everybody had. Her father, at eighteen, in this room, switching it off for a ten-year-old girl and hearing the sea. She stood in the door and listened as hard as she had ever listened to anything."
-  },
-  {
-   "t": "narrate",
-   "text": "There was nothing. The cicadas in the live oak. The freeway at the end of the street. A dog two yards over. A kid on a bike. The tick of the old unit cooling. Houston, on a Sunday night in August, ninety-four degrees at dusk, going on the way it went on."
-  },
-  {
-   "t": "say",
-   "char": "Her Father",
-   "expr": "neutral",
-   "text": "It’s just quiet."
-  },
-  {
-   "t": "narrate",
-   "text": "He sounded surprised."
-  },
-  {
-   "t": "narrate",
-   "text": "“Yeah, Dad.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Huh,” he said. He stood there a while longer with his hand on the switch. “It’s just Houston.”"
-  },
-  {
-   "t": "narrate",
-   "text": "He left it off. He slept that night, and every night after, without it."
-  },
-  {
-   "t": "narrate",
-   "text": "And on Sunday, when Ruthie set the table, she set seven places, the way she always had, and lined the forks up with the bottoms of the plates, and stood back and looked at the seventh one a long time, and left it."
+   "text": "A pause."
   },
   {
    "t": "jump",
-   "scene": "vol8_ch39_last_visit"
+   "scene": "vol8_ch38_goodbyes_c"
   }
  ]
 }

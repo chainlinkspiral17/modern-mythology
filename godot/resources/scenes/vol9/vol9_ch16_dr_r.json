@@ -57,16 +57,32 @@
    "text": "For less than a second his eyes went to the shelf under the counter, where he kept his accounts, the way they had the night before. Then they came back."
   },
   {
-   "t": "narrate",
-   "text": "“In the north, where I come from,” he said, “there is a word for a man who weighs what isn’t his.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "serious",
+   "text": "In the north, where I come from, there is a word for a man who weighs what isn’t his."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "What word?"
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "I forget it. That is the point of coming here."
   },
   {
    "t": "narrate",
-   "text": "“What word?”"
+   "text": "He picked up the knife again."
   },
   {
-   "t": "narrate",
-   "text": "“I forget it,” said his father. “That is the point of coming here.” He picked up the knife again. “Go. You will be late, and Kalb will ring me to complain, and I will have to pretend to understand his Spanish.”"
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Go. You will be late, and Kalb will ring me to complain, and I will have to pretend to understand his Spanish."
   },
   {
    "t": "interlude",
@@ -139,12 +155,24 @@
    "text": "The nurse at the side door signed for both parcels. [i]Dr. R.[/i], in the looping hand."
   },
   {
-   "t": "narrate",
-   "text": "“Is he in today?” said Stuttgart, as if it were nothing, as if it were the weather."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Is he in today?"
   },
   {
    "t": "narrate",
-   "text": "“He’s always in,” said the nurse, and shut the door."
+   "text": "He said it as if it were nothing, as if it were the weather."
+  },
+  {
+   "t": "say",
+   "char": "The Nurse",
+   "expr": "cold",
+   "text": "He’s always in."
+  },
+  {
+   "t": "narrate",
+   "text": "She shut the door."
   },
   {
    "t": "narrate",

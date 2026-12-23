@@ -67,24 +67,36 @@
    "text": "Doña Ofelia saw him from behind her pyramid of mangoes and stopped slicing."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s your engine?” she said."
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "neutral",
+   "text": "Where’s your engine?"
   },
   {
    "t": "narrate",
    "text": "Chispa. She meant Chispa. Everyone in the market called Chispa his engine, which Chispa pretended to hate."
   },
   {
-   "t": "narrate",
-   "text": "“Sleeping.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Sleeping."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "worried",
+   "text": "At this hour? The sun’s been up three hours."
   },
   {
    "t": "narrate",
-   "text": "“At this hour? The sun’s been up three hours.” Ofelia looked at him, and then up the hill toward La Costilla, and then at the knife in her hand, as though the knife had said something."
+   "text": "Ofelia looked at him, and then up the hill toward La Costilla, and then at the knife in her hand, as though the knife had said something. She dropped him a slice of mango without looking, the way she always did."
   },
   {
-   "t": "narrate",
-   "text": "She dropped him a slice of mango without looking, the way she always did. “Tell her I asked. Tell Lupe too. Tell them Ofelia says nobody sleeps in the daytime unless they’re dead or rich.”"
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "worried",
+   "text": "Tell her I asked. Tell Lupe too. Tell them Ofelia says nobody sleeps in the daytime unless they’re dead or rich."
   },
   {
    "t": "narrate",
@@ -104,11 +116,13 @@
   },
   {
    "t": "narrate",
-   "text": "He rolled up to her and looked up. She looked down."
+   "text": "He rolled up to her and looked up. She looked down. She did the thing, the quick sad softening, and reached for her purse. Torso spoke in his best English, which he had learned entirely from the labels on imported shampoo."
   },
   {
-   "t": "narrate",
-   "text": "She did the thing, the quick sad softening, and reached for her purse, and Torso said, in his best English, which he had learned entirely from the labels on imported shampoo, “No money. You want see La Tierra de Leche y Miel?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "happy",
+   "text": "No money. You want see La Tierra de Leche y Miel?"
   },
   {
    "t": "narrate",
@@ -125,7 +139,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "Yes. Silky smooth. For all types."
   },
   {
@@ -231,7 +245,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Hey."
   },
   {
@@ -245,8 +259,10 @@
    "text": "The Bird Seller turned. He looked down at Torso, and at the parrot, and at the gold-printed wrapper in the parrot’s beak, and his eyes did something quick and greedy and then something slow and careful."
   },
   {
-   "t": "narrate",
-   "text": "“That’s a parrot’s property now,” he said. “Law of the market.”"
+   "t": "say",
+   "char": "The Bird Seller",
+   "expr": "cold",
+   "text": "That’s a parrot’s property now. Law of the market."
   },
   {
    "t": "narrate",
@@ -313,8 +329,20 @@
    "text": "In the end Torso gave him ten dollars and a promise, and the Bird Seller reached into the cage and said something to the one-eyed parrot in a language that was not Spanish, and the parrot dropped the wrapper into his palm, slightly damp."
   },
   {
+   "t": "say",
+   "char": "The Parrot",
+   "expr": "neutral",
+   "text": "Not transferable."
+  },
+  {
    "t": "narrate",
-   "text": "“Not transferable,” said the parrot, perfectly clearly, as Torso rolled away. “NOT TRANSFERABLE.”"
+   "text": "Torso rolled away."
+  },
+  {
+   "t": "say",
+   "char": "The Parrot",
+   "expr": "neutral",
+   "text": "NOT TRANSFERABLE."
   },
   {
    "t": "narrate",

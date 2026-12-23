@@ -23,6 +23,56 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Sixty-eight on the low."
+  },
+  {
+   "t": "narrate",
+   "text": "She knelt by the condenser in somebody’s backyard with the sweat running into her eyes."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "thinking",
+   "text": "Two-twenty on the high. That’s low, right? It’s undercharged?"
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Could be undercharged. Could be the metering device. What’s the line feel like?"
+  },
+  {
+   "t": "narrate",
+   "text": "She’d put her hand on the suction line, the fat one, the way he’d showed her."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "thinking",
+   "text": "Cold. Not cold enough. Sweating, but not a lot."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "So?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "So it’s undercharged. There’s a leak."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
    "t": "narrate",
    "text": "She looked at him. Then she got up and went and got the soap."
   },
@@ -32,22 +82,28 @@
   },
   {
    "t": "narrate",
-   "text": "and when she found it, the little froth of bubbles growing and shrinking on a brazed joint like something breathing, she sat back on her heels and looked at it and said, “Oh,” in a voice he’d never heard her use."
+   "text": "and when she found it, the little froth of bubbles growing and shrinking on a brazed joint like something breathing, she sat back on her heels and looked at it."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "surprised",
+   "text": "Oh."
   },
   {
    "t": "narrate",
-   "text": "A voice like she’d found something she’d lost."
+   "text": "It was a voice he’d never heard her use. A voice like she’d found something she’d lost."
   },
   {
    "t": "say",
    "char": "Ray",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "There it is."
   },
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "There it is."
   },
   {
@@ -67,54 +123,78 @@
    "text": "The face from the curb. Listening. Very still."
   },
   {
-   "t": "narrate",
-   "text": "“Daddy,” she said, on the fifth day, in the van, on the feeder road, with the power starting to come back in patches across the city, a street of lights here and a dark street there, like a board somebody was filling in."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Daddy."
   },
   {
    "t": "narrate",
-   "text": "“Did you ever want to live somewhere else?”"
+   "text": "It was the fifth day, in the van, on the feeder road, with the power starting to come back in patches across the city, a street of lights here and a dark street there, like a board somebody was filling in."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "thinking",
+   "text": "Did you ever want to live somewhere else?"
   },
   {
    "t": "narrate",
    "text": "He drove."
   },
   {
-   "t": "narrate",
-   "text": "“Laredo,” he said. “Every day. Every single day for twenty years. I’d wake up and the first thing I’d think was, I could go back. I could put everything in the van and drive down 59 and be there by dinner. I could see my mother.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Laredo. Every day. Every single day for twenty years. I’d wake up and the first thing I’d think was, I could go back. I could put everything in the van and drive down 59 and be there by dinner. I could see my mother."
   },
   {
-   "t": "narrate",
-   "text": "“Why didn’t you?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Why didn’t you?"
   },
   {
    "t": "narrate",
    "text": "He thought about it."
   },
   {
-   "t": "narrate",
-   "text": "“First I couldn’t,” he said. “I didn’t have the money. Then I met your mom. Then I had the business. Then I had you.” He looked at her across the seat. “Then one morning I woke up and the first thing I thought wasn’t Laredo."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "First I couldn’t. I didn’t have the money. Then I met your mom. Then I had the business. Then I had you."
   },
   {
    "t": "narrate",
-   "text": "It was, I wonder if the Fontenots’ compressor’s going to make it through August. And I lay there in bed and I thought, well. I guess that’s that.”"
+   "text": "He looked at her across the seat."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Then one morning I woke up and the first thing I thought wasn’t Laredo. It was, I wonder if the Fontenots’ compressor’s going to make it through August. And I lay there in bed and I thought, well. I guess that’s that."
   },
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "That’s sad."
   },
   {
-   "t": "narrate",
-   "text": "“Is it?”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Is it?"
   },
   {
    "t": "narrate",
    "text": "She didn’t answer. She was looking out the window at the city, at the patches of light and dark, the freeway going on and on beside them in the afternoon heat, flat to the edge of the world."
   },
   {
-   "t": "narrate",
-   "text": "“It’s sad if you meant to go,” she said. “It’s not sad if you didn’t.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "It’s sad if you meant to go. It’s not sad if you didn’t."
   },
   {
    "t": "say",
@@ -123,8 +203,14 @@
    "text": "I meant to."
   },
   {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "Then it’s sad."
+  },
+  {
    "t": "narrate",
-   "text": "“Then it’s sad,” said Esther, and turned on the radio."
+   "text": "She turned on the radio."
   },
   {
    "t": "narrate",
@@ -132,7 +218,17 @@
   },
   {
    "t": "narrate",
-   "text": "and that night Esther went to work at the Whataburger on the feeder road and didn’t come home till two, and the next morning when Ray asked if she wanted to hold the light she said, “I’m tired, Daddy,” and went back to bed."
+   "text": "and that night Esther went to work at the Whataburger on the feeder road and didn’t come home till two, and the next morning Ray asked if she wanted to hold the light."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "I’m tired, Daddy."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back to bed."
   },
   {
    "t": "narrate",
@@ -207,40 +303,60 @@
    "text": "It came on. A hum. Then the fan. Then the first cold air."
   },
   {
-   "t": "narrate",
-   "text": "“Daddy?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Daddy?"
   },
   {
    "t": "narrate",
    "text": "He took the flashlight out of his teeth. She’d turned over. She was looking at him in the dark from the bed with her eyes half open."
   },
   {
-   "t": "narrate",
-   "text": "“Go back to sleep, baby,” he said. “It died. I fixed it. It’ll be cold in a minute.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "warm",
+   "text": "Go back to sleep, baby. It died. I fixed it. It’ll be cold in a minute."
   },
   {
    "t": "narrate",
    "text": "She looked at the unit, at the little green light on the front of it. She lay very still on top of the sheet with the cold air starting to come across the room toward her."
   },
   {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "He says it’s never going to be cold here."
+  },
+  {
    "t": "narrate",
-   "text": "“He says it’s never going to be cold here,” she said. Her voice was thick with sleep. “He says he made it so it would always be hot, because he wanted me to want to leave.”"
+   "text": "Her voice was thick with sleep."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "He says he made it so it would always be hot, because he wanted me to want to leave."
   },
   {
    "t": "narrate",
    "text": "Ray knelt on the carpet with the screwdriver in one hand and the flashlight in the other."
   },
   {
-   "t": "narrate",
-   "text": "“Who says?” he said."
+   "t": "say",
+   "char": "Ray",
+   "expr": "worried",
+   "text": "Who says?"
   },
   {
    "t": "narrate",
    "text": "She didn’t answer. Her eyes were closing. The cold air reached her and he saw her pull the sheet up over her shoulder, the way she used to when she was small, and turn her face into the pillow."
   },
   {
-   "t": "narrate",
-   "text": "“It’ll be cold in a minute,” Ray said again."
+   "t": "say",
+   "char": "Ray",
+   "expr": "softening",
+   "text": "It’ll be cold in a minute."
   },
   {
    "t": "narrate",

@@ -73,16 +73,20 @@
    "text": "The Analyst had stood beside the Collector in the aisle that ran no direction and looked at the word for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Query,” it had said. “Born where?”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query. Born where?"
   },
   {
    "t": "narrate",
    "text": "The Collector didn’t know. The Collector was already writing the card."
   },
   {
-   "t": "narrate",
-   "text": "“Query: born to whom? Query: born as what? Query: why does the sleeve have nothing in it?”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query: born to whom? Query: born as what? Query: why does the sleeve have nothing in it?"
   },
   {
    "t": "say",
@@ -93,12 +97,14 @@
   {
    "t": "say",
    "char": "The Analyst",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Her."
   },
   {
-   "t": "narrate",
-   "text": "“The girl. The one in the window.”"
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "The girl. The one in the window."
   },
   {
    "t": "narrate",
@@ -106,7 +112,13 @@
   },
   {
    "t": "narrate",
-   "text": "The order had been making pictures of her for years by then. “She’s born. Somewhere. Out there.”"
+   "text": "The order had been making pictures of her for years by then."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "warm",
+   "text": "She’s born. Somewhere. Out there."
   },
   {
    "t": "narrate",
@@ -189,21 +201,27 @@
    "text": "The girl was eleven. She had grown tall that year, all at once, the way they do, and the coat almost fit. She had cut the blue out of her hair. She stood in the middle of the Analyst’s room with her hands in the coat’s pockets and didn’t touch anything."
   },
   {
-   "t": "narrate",
-   "text": "“You said not today,” she said. “Last time. Two years ago. You said not today.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Yes.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Is it today?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "You said not today. Last time. Two years ago. You said not today."
   },
   {
    "t": "say",
    "char": "The Analyst",
    "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Is it today?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
    "text": "Query. Do you want it to be?"
   },
   {
@@ -219,20 +237,30 @@
    "text": "Nobody in the order did that anymore. They had all decided everything."
   },
   {
-   "t": "narrate",
-   "text": "“My mom’s sick,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "My mom’s sick."
   },
   {
    "t": "narrate",
    "text": "The Analyst said nothing. It knew. It had the Htown ledger; it had the log. It knew a great deal it had never been asked."
   },
   {
-   "t": "narrate",
-   "text": "“She says she isn’t, but she is. And my dad doesn’t talk. He just comes here and plays. And everybody in this whole place turns around when I walk by, and in Small Wood they kneel if I let them, and a lady lost half her face.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "She says she isn’t, but she is. And my dad doesn’t talk. He just comes here and plays. And everybody in this whole place turns around when I walk by, and in Small Wood they kneel if I let them, and a lady lost half her face."
   },
   {
    "t": "narrate",
-   "text": "She took her hands out of her pockets. “So I want to know. What you’ve got. About me. I want to know what everybody else knows.”"
+   "text": "She took her hands out of her pockets."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
+   "text": "So I want to know. What you’ve got. About me. I want to know what everybody else knows."
   },
   {
    "t": "say",
@@ -242,8 +270,8 @@
   },
   {
    "t": "say",
-   "char": "The Girl",
-   "expr": "neutral",
+   "char": "Aria",
+   "expr": "serious",
    "text": "Then I want to be the fourth."
   },
   {
@@ -287,8 +315,10 @@
    "text": "The girl read it standing up, at the drawer, with her lips moving. Then she read it again."
   },
   {
-   "t": "narrate",
-   "text": "“That’s me?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "That’s me?"
   },
   {
    "t": "say",
@@ -297,12 +327,16 @@
    "text": "Observation. It is the same pattern."
   },
   {
-   "t": "narrate",
-   "text": "“What pattern?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What pattern?"
   },
   {
-   "t": "narrate",
-   "text": "“I will show you. Read the others.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I will show you. Read the others."
   },
   {
    "t": "narrate",
@@ -393,8 +427,10 @@
    "text": "She didn’t touch them. She stood very still."
   },
   {
-   "t": "narrate",
-   "text": "“I had shoes like that,” she said. “When I was six. Mom bought them at a store in Newport. I wore them to Houston.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I had shoes like that. When I was six. Mom bought them at a store in Newport. I wore them to Houston."
   },
   {
    "t": "say",
@@ -427,17 +463,21 @@
    "text": "The girl looked up from the drawer. The Analyst was at the desk with a pen in its hand."
   },
   {
-   "t": "narrate",
-   "text": "“You’re writing about me right now?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I write everything.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "You’re writing about me right now?"
   },
   {
    "t": "say",
-   "char": "The Girl",
+   "char": "The Analyst",
    "expr": "neutral",
+   "text": "I write everything."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "serious",
    "text": "Stop."
   },
   {
@@ -497,8 +537,10 @@
    "text": "The Analyst didn’t say anything either. It had learned that from the Dreamer, a little. It sat at the desk with its folded hands."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t get it,” said the girl finally."
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "I don’t get it."
   },
   {
    "t": "say",
@@ -507,92 +549,140 @@
    "text": "No. Neither do I. Not all of it. I will tell you what I have."
   },
   {
-   "t": "narrate",
-   "text": "“Okay.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Okay."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Observation one."
   },
   {
    "t": "narrate",
-   "text": "“Observation one.” The Analyst unfolded its hands and laid them flat on the desk, the way it did at the lectern. “In every entry, someone kneels."
+   "text": "The Analyst unfolded its hands and laid them flat on the desk, the way it did at the lectern."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "In every entry, someone kneels."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
    "text": "In the club, the shelf does not show it, but there is a sound in the music after the shot, under the record, that I have listened to many times: the sound of a great many people going down on the floor at once."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
    "text": "In Graustark, the woman at the window. In the chapel in Small Wood, the town. In Ravensway the shelf has it still to come: a woman on her knees in a church with the plaster fallen off the walls, in a year that hasn’t happened yet."
   },
   {
-   "t": "narrate",
-   "text": "In Front Street, the woman from Bay Street. In Houston, a woman with a candle.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "In Front Street, the woman from Bay Street. In Houston, a woman with a candle."
   },
   {
-   "t": "narrate",
-   "text": "“Yesenia,” said the girl, very quietly."
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Yesenia."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“Her whole face went. When I was ten. On the sidewalk. Tía Dee held her.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Her whole face went. When I was ten. On the sidewalk. Tía Dee held her."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
-   "t": "narrate",
-   "text": "“I saw it happen.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "I saw it happen."
   },
   {
-   "t": "narrate",
-   "text": "“Observation two,” said the Analyst gently. “In every entry, the faces that go, go the same way. From the forehead down. Smooth. Like sand when a wave goes over it. And what is underneath is the same in every world."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "Observation two. In every entry, the faces that go, go the same way. From the forehead down. Smooth. Like sand when a wave goes over it. And what is underneath is the same in every world. I have compared them. I have the frames."
   },
   {
-   "t": "narrate",
-   "text": "I have compared them. I have the frames. The face that is left when the face is gone is one face, the same in Small Wood and Ravensway and Houston, the same smooth oval."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "The face that is left when the face is gone is one face, the same in Small Wood and Ravensway and Houston, the same smooth oval. There are icons in the church at Ravensway carved with no faces, by a man who couldn’t help it."
   },
   {
-   "t": "narrate",
-   "text": "There are icons in the church at Ravensway carved with no faces, by a man who couldn’t help it. They are the same face too.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "warm",
+   "text": "They are the same face too."
   },
   {
    "t": "narrate",
    "text": "The girl looked up at it."
   },
   {
-   "t": "narrate",
-   "text": "“What does that mean?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "What does that mean?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "Query. Have you ever looked very closely at a thing on a screen? So close the edges go square?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "serious",
+   "text": "Underneath every face in your father’s worlds is the same face. One face. A first face. The one he made before he made anyone in particular. When someone kneels to you, they give up the part of their face that was theirs, and what’s left is the part he made."
   },
   {
    "t": "narrate",
-   "text": "“Query. Have you ever looked very closely at a thing on a screen? So close the edges go square?”"
+   "text": "It paused."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Underneath every face in your father’s worlds,” said the Analyst, “is the same face. One face. A first face. The one he made before he made anyone in particular."
-  },
-  {
-   "t": "narrate",
-   "text": "When someone kneels to you, they give up the part of their face that was theirs, and what’s left is the part he made.” It paused. “I do not think he knows that. I do not think he meant it."
-  },
-  {
-   "t": "narrate",
-   "text": "I think he made a face once and then made everyone else on top of it, the way you paint over a canvas, and the kneeling scrapes the paint off.”"
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "thinking",
+   "text": "I do not think he knows that. I do not think he meant it. I think he made a face once and then made everyone else on top of it, the way you paint over a canvas, and the kneeling scrapes the paint off."
   },
   {
    "t": "narrate",
    "text": "The girl was quiet."
   },
   {
-   "t": "narrate",
-   "text": "“Is mine like that?” she said. “Underneath?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "Is mine like that? Underneath?"
   },
   {
    "t": "narrate",
@@ -607,8 +697,10 @@
    "text": "The Analyst looked at the girl on the floor with her steady gray-green eyes and her mother’s nose, and the question went round in it, and it did not know."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” it said."
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "hurt",
+   "text": "I don’t know."
   },
   {
    "t": "narrate",
@@ -623,36 +715,14 @@
    "text": "in its own small upright hand, another column: the log of the times her father had come into Ravensway, out there, from the old world, with a stick in one of his gray boxes and a band on his forehead."
   },
   {
-   "t": "narrate",
-   "text": "“They match,” said the girl, running her finger down the two columns."
-  },
-  {
    "t": "say",
-   "char": "The Analyst",
-   "expr": "neutral",
-   "text": "To the bird. The ravens are your father. Every time he went in. They gather on the rooftops and wait for him to leave."
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "They match."
   },
   {
    "t": "narrate",
-   "text": "“Why?”"
-  },
-  {
-   "t": "say",
-   "char": "The Analyst",
-   "expr": "neutral",
-   "text": "I think because he was sad when he went there. And sadness in his worlds becomes something you can count."
-  },
-  {
-   "t": "narrate",
-   "text": "It showed her the crab cartridge in the Collector’s catalogue, the one she had put in the slot under the claw in Small Wood, shelved in Arcadeum in the hall of unfinished games under a date that hadn’t happened yet."
-  },
-  {
-   "t": "narrate",
-   "text": "It showed her the frame from the hall, the girl on the beach at evening with her back turned, that the Dreamer had been sitting in front of when it first came, and she looked at it for a long time and said, “That’s the beach by our house."
-  },
-  {
-   "t": "narrate",
-   "text": "That’s the rock with the hole in it,” and the Analyst wrote that down later, after she’d gone, because she had asked it to stop, and it had stopped, but she hadn’t said for how long."
+   "text": "She was running her finger down the two columns."
   },
   {
    "t": "jump",

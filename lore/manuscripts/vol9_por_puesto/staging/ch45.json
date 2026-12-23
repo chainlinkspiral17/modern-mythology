@@ -1,0 +1,202 @@
+{
+ "Chupa’s not here, she said. She’s at the|How did you know?": [
+  [
+   "say",
+   "Mark",
+   "How did you know?",
+   "surprised"
+  ]
+ ],
+ "Describe it, said Miriam.|It’s a book.": [
+  [
+   "say",
+   "Mark",
+   "It’s a book.",
+   "neutral"
+  ]
+ ],
+ "Everyone in this city knows that about m|Chupa’s not here, she said. She’s at the clinic. Being the f": [
+  [
+   "say",
+   "Miriam",
+   "Chupa’s not here. She’s at the clinic. Being the face of the new road.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "Her mouth did something bitter."
+  ],
+  [
+   "say",
+   "Miriam",
+   "You’ve come for the book.",
+   "serious"
+  ]
+ ],
+ "How did you know?|Because I’ve been waiting fifty years for someone to come fo": [
+  [
+   "say",
+   "Miriam",
+   "Because I’ve been waiting fifty years for someone to come for it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She stepped back."
+  ],
+  [
+   "say",
+   "Miriam",
+   "And because I had my hands on it every night while she read it to me, and every night since she went. I’m blind, not stupid. The boards are too thick.",
+   "neutral"
+  ]
+ ],
+ "I counted. Eleven rolls, cut into strips|They’re there, I said.": [
+  [
+   "say",
+   "Mark",
+   "They’re there.",
+   "neutral"
+  ]
+ ],
+ "I had seen it before. I did not tell her|Keeper, said Miriam. She wrote Keeper.": [
+  [
+   "say",
+   "Miriam",
+   "Keeper. She wrote Keeper.",
+   "surprised"
+  ]
+ ],
+ "I lifted another stitch. Through the win|I didn’t go blind all at once, said Miriam, as if I had aske": [
+  [
+   "say",
+   "Miriam",
+   "I didn’t go blind all at once. People think it’s a door. It isn’t. It’s a long exposure run backward. The light goes out of things a little at a time, from the edges, and what’s left gets sharper, because it’s all there is. For a year I could only see faces. Then only eyes. Then only the light in the middle of eyes. The last thing I saw clearly was a girl on a float at the carnival, nineteen years ago, dressed as the Republic, crying under her crown. I had the camera up. I didn’t take it. I thought, I don’t need to, I’ll remember this.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She laughed, shortly."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I was right.",
+   "sad"
+  ]
+ ],
+ "I put everything back in the waxed paper|Take the rest to his daughter, she said. She can see. I can’": [
+  [
+   "say",
+   "Miriam",
+   "Take the rest to his daughter. She can see. I can’t.",
+   "serious"
+  ]
+ ],
+ "It was on her kitchen table, under the w|He was the best binder in Poblano, said Miriam. I’ll give hi": [
+  [
+   "say",
+   "Miriam",
+   "He was the best binder in Poblano. I’ll give him that. Go on.",
+   "neutral"
+  ]
+ ],
+ "It’s a book.|Don’t be lazy. Chupa says that to me too, and I tell her the": [
+  [
+   "say",
+   "Miriam",
+   "Don’t be lazy. Chupa says that to me too, and I tell her the same. You’re a writer. Describe what your hands are doing.",
+   "serious"
+  ]
+ ],
+ "Keeper, said Miriam. She wrote Keeper.|Yes.": [
+  [
+   "say",
+   "Mark",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Miriam heard the waxed paper. Her hand f|The negatives, she said. Are they there?": [
+  [
+   "say",
+   "Miriam",
+   "The negatives. Are they there?",
+   "worried"
+  ]
+ ],
+ "Miriam was quiet.|He had a terrible haircut, she said at last. When he came. T": [
+  [
+   "say",
+   "Miriam",
+   "He had a terrible haircut. When he came. The worst in the hemisphere. He got off the coast bus with a suitcase of tools and a haircut some aunt had given him in the rain country, and he stood in the bus station looking at the mountain as if it had insulted him personally.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She found the edge of the table with her fingertips and followed it, the way you follow a line of print."
+  ],
+  [
+   "say",
+   "Miriam",
+   "I was there to photograph the bus station for a magazine. A story about progress. They were going to knock it down and build a better one. They didn’t. I have a picture of him somewhere, in one of these boxes, standing under the departure board with that haircut. I never printed it. You never print the ones that turn out to matter.",
+   "sad"
+  ]
+ ],
+ "Note: Write it in the present tense, so |The house on Calle Vidrio is narrow and tall and full of box": [
+  [
+   "narrate",
+   "The house on Calle Vidrio is narrow and tall and full of boxes. Miriam opened the door herself. She stood in it in a moth-eaten black coat with dark glasses on, and turned her face toward me the way a sunflower turns."
+  ],
+  [
+   "say",
+   "Miriam",
+   "You’re the one who writes.",
+   "neutral"
+  ]
+ ],
+ "On the back, in a woman’s slanting capit|Describe it, said Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Describe it.",
+   "serious"
+  ]
+ ],
+ "She gave me a kitchen knife. I did not u|Describe it, said Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Describe it.",
+   "neutral"
+  ]
+ ],
+ "Yes.|She used to bring me her contact sheets. The professor’s wif": [
+  [
+   "say",
+   "Miriam",
+   "She used to bring me her contact sheets. The professor’s wife. Before I lost the last of the light. She’d sit where you’re sitting and hold them up to that window and I’d look until I couldn’t, and tell her what was wrong with them.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "Her mouth moved."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Nothing was wrong with them. She was better than me. She was the only one of all of them who ever held the shutter open long enough. The rest of us were in a hurry. We wanted the moment. She wanted what was standing behind the moment, waiting for it to get out of the way.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She turned her face toward the window, toward the light she could not see."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Keeper is what she called the house. Not the man. The house. She said it kept things the way a person keeps a secret, by standing in front of it.",
+   "thinking"
+  ]
+ ]
+}

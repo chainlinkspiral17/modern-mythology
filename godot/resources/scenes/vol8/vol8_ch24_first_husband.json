@@ -74,7 +74,17 @@
   },
   {
    "t": "narrate",
-   "text": "Esther’s father came the first week with his tool bag and fixed the window unit without being asked and tightened the fan and stood on the kitchen counter in his boots to look at the thermostat and said, “This is garbage,” and came back the next day with a new one."
+   "text": "Esther’s father came the first week with his tool bag and fixed the window unit without being asked and tightened the fan and stood on the kitchen counter in his boots to look at the thermostat."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "This is garbage."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back the next day with a new one."
   },
   {
    "t": "narrate",
@@ -85,24 +95,42 @@
    "text": "You could stand side by side with Ray Moreau for an hour with your heads under a hood and come away feeling like you’d had a long conversation about something important, without either of you having said a word about it."
   },
   {
-   "t": "narrate",
-   "text": "“She doing okay?” Ray would say, from under the hood."
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "She doing okay?"
   },
   {
    "t": "narrate",
-   "text": "“Yeah. She’s good.”"
+   "text": "He was under the hood."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Yeah. She’s good."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "She still doing the French?"
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Every night."
   },
   {
    "t": "narrate",
-   "text": "“She still doing the French?”"
+   "text": "Ray would grunt."
   },
   {
-   "t": "narrate",
-   "text": "“Every night.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Ray would grunt. “Okay.”"
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Okay."
   },
   {
    "t": "narrate",
@@ -153,32 +181,54 @@
    "text": "Not fast. Not like she was hiding it. Just closing it. Like a door."
   },
   {
-   "t": "narrate",
-   "text": "“What’s it say?” he asked once."
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "What’s it say?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Nothing. Exercises."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Say some."
   },
   {
    "t": "narrate",
-   "text": "“Nothing. Exercises.”"
+   "text": "She thought about it."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "[i]Je voudrais un billet pour Paris, s’il vous plaît.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "What’s that?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I would like a ticket to Paris, please."
   },
   {
    "t": "narrate",
-   "text": "“Say some.”"
+   "text": "Joel laughed."
   },
   {
-   "t": "narrate",
-   "text": "She thought about it. Then she said, “[i]Je voudrais un billet pour Paris, s’il vous plaît.[/i]”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What’s that?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I would like a ticket to Paris, please.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Joel laughed. “You want to go to Paris?”"
+   "t": "say",
+   "char": "Joel",
+   "expr": "happy",
+   "text": "You want to go to Paris?"
   },
   {
    "t": "say",
@@ -207,24 +257,52 @@
    "text": "It didn’t happen. They went to a doctor at Ben Taub and then to another one Esther’s mother found, in the Medical Center, who did tests and more tests and found nothing wrong with either of them."
   },
   {
-   "t": "narrate",
-   "text": "“Sometimes it just takes time,” the doctor said, the way they all said it. Esther nodded."
+   "t": "say",
+   "char": "The Doctor",
+   "expr": "neutral",
+   "text": "Sometimes it just takes time."
   },
   {
    "t": "narrate",
-   "text": "She held Joel’s hand in the parking garage afterward, on the fourth floor, in the heat, in the truck with the engine running and the air on high, and said, “It’s me.”"
+   "text": "It was the way they all said it."
   },
   {
    "t": "narrate",
-   "text": "“It’s not you. He said there’s nothing wrong.”"
+   "text": "Esther nodded. She held Joel’s hand in the parking garage afterward, on the fourth floor, in the heat, in the truck with the engine running and the air on high."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "It’s me."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "It’s not you. He said there’s nothing wrong."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know what he said."
   },
   {
    "t": "narrate",
-   "text": "“I know what he said.” She was looking out the windshield at the concrete wall. “It’s me. It’s not something wrong. It’s just me. I’m not. I’m not built for it. Not here.”"
+   "text": "She was looking out the windshield at the concrete wall."
   },
   {
-   "t": "narrate",
-   "text": "“What does that mean? Not here?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "It’s me. It’s not something wrong. It’s just me. I’m not. I’m not built for it. Not here."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "worried",
+   "text": "What does that mean? Not here?"
   },
   {
    "t": "narrate",
@@ -248,7 +326,13 @@
   },
   {
    "t": "narrate",
-   "text": "and Joel came round the corner with a bag of trash and saw her, and she looked up at him with her face white and wet, and said, “Don’t tell her. Please. Let me.”"
+   "text": "and Joel came round the corner with a bag of trash and saw her, and she looked up at him with her face white and wet."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "worried",
+   "text": "Don’t tell her. Please. Let me."
   },
   {
    "t": "narrate",
@@ -268,11 +352,17 @@
   },
   {
    "t": "narrate",
-   "text": "Her whole face opened up across the table at her sister and she got up and went around and put her arms around Delia from behind, around her shoulders, and put her face in her sister’s hair and said, “Dee."
+   "text": "Her whole face opened up across the table at her sister and she got up and went around and put her arms around Delia from behind, around her shoulders, and put her face in her sister’s hair."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "Dee. Oh, Dee."
   },
   {
    "t": "narrate",
-   "text": "Oh, Dee,” and Delia started crying, and Ruth started crying, and Ray got up and went out to the carport and stood under the live oak with his back to the house."
+   "text": "Delia started crying, and Ruth started crying, and Ray got up and went out to the carport and stood under the live oak with his back to the house."
   },
   {
    "t": "narrate",
@@ -293,8 +383,20 @@
    "text": "Ray didn’t say anything for a long time."
   },
   {
+   "t": "say",
+   "char": "Ray",
+   "expr": "sad",
+   "text": "She’s happy, because now Delia’s got somebody. Now there’s somebody else in the house."
+  },
+  {
    "t": "narrate",
-   "text": "“She’s happy,” he said finally, “because now Delia’s got somebody. Now there’s somebody else in the house.” He looked at Joel, and his face was terrible. “She’s making sure there’s somebody to leave everybody with.”"
+   "text": "He looked at Joel, and his face was terrible."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "sad",
+   "text": "She’s making sure there’s somebody to leave everybody with."
   },
   {
    "t": "narrate",
@@ -317,8 +419,10 @@
    "text": "The baby was asleep, red and crumpled and furious even asleep, and Esther looked at its face for a long time with her own face very close to it, and Joel heard her say something, very low, not to him, not to Delia in the bed, to the baby."
   },
   {
-   "t": "narrate",
-   "text": "“Somebody made you too.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "Somebody made you too."
   },
   {
    "t": "narrate",
@@ -357,7 +461,7 @@
   {
    "t": "say",
    "char": "The Man",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "Patch it. Thanks."
   },
   {
@@ -423,8 +527,10 @@
    "text": "She didn’t turn around."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody,” she said. “Somebody I knew.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Nobody. Somebody I knew."
   },
   {
    "t": "narrate",
@@ -488,15 +594,23 @@
   },
   {
    "t": "narrate",
-   "text": "Esther didn’t answer him. She walked to the truck and got in and shut the door and looked straight ahead through the windshield, and Joel got in beside her, and started the engine,"
+   "text": "Esther didn’t answer him."
   },
   {
    "t": "narrate",
-   "text": "and they drove home on Airline in silence with the Christmas lights going by on the houses, and at a red light at Tidwell she said, very quietly, without looking at him, “I’m sorry.”"
+   "text": "She walked to the truck and got in and shut the door and looked straight ahead through the windshield, and Joel got in beside her, and started the engine, and they drove home on Airline in silence with the Christmas lights going by on the houses, and at a red light at Tidwell she didn’t look at him."
   },
   {
-   "t": "narrate",
-   "text": "“For what?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I’m sorry."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "For what?"
   },
   {
    "t": "narrate",
@@ -569,7 +683,7 @@
   {
    "t": "say",
    "char": "Joel",
-   "expr": "neutral",
+   "expr": "angry",
    "text": "Who is he?"
   },
   {
@@ -577,76 +691,16 @@
    "text": "She didn’t answer."
   },
   {
-   "t": "narrate",
-   "text": "“Who is he, Es? The guy with the Volvo. The guy in the lot. The guy at the shop. Who is he? He hasn’t gotten one day older in six years. I’ve been watching. I’m not stupid. I’ve been watching him."
+   "t": "say",
+   "char": "Joel",
+   "expr": "angry",
+   "text": "Who is he, Es? The guy with the Volvo. The guy in the lot. The guy at the shop. Who is he? He hasn’t gotten one day older in six years. I’ve been watching. I’m not stupid. I’ve been watching him."
   },
   {
-   "t": "narrate",
-   "text": "He hasn’t gotten one day older and he talks to you in French in a church parking lot. Who is he?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I can’t tell you.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You can’t tell me.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I can’t,” she said. “I’m sorry. You wouldn’t believe me. Nobody would. I don’t believe me.”"
-  },
-  {
-   "t": "narrate",
-   "text": "That was when he hit the wall. Once. With his right hand, his torquing hand, closed, next to the door, by her head but not near it, a foot away, and the drywall went in around his knuckles like paper and he felt two of them go,"
-  },
-  {
-   "t": "narrate",
-   "text": "and he stood there with his hand in the wall and the white dust coming down on his boots and her standing in the doorway not moving, not even flinching, looking at him with that face."
-  },
-  {
-   "t": "narrate",
-   "text": "“Do you love him?” he said."
-  },
-  {
-   "t": "narrate",
-   "text": "She looked at him for a long time."
-  },
-  {
-   "t": "narrate",
-   "text": "“I don’t know,” she said. “I think I was made to.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She moved back to Larkspur Drive in April. Into her old room, with the window unit her father had fixed. Joel stayed at the Fountain Terrace."
-  },
-  {
-   "t": "narrate",
-   "text": "He went to work with his hand in a splint and changed tires left-handed for six weeks, slow, seven minutes, eight, and Mr. Alvarado didn’t say anything, and Marcus didn’t say anything,"
-  },
-  {
-   "t": "narrate",
-   "text": "and Delia came down from the apartment over the shop every day at noon with two plates of whatever she’d made and sat on the tailgate of his truck with him in the shade of the building and didn’t say anything either."
-  },
-  {
-   "t": "narrate",
-   "text": "Marisol on her hip. Then on the tailgate between them, eating rice with her fingers."
-  },
-  {
-   "t": "narrate",
-   "text": "Ruth stopped coming to the shop. Her feet, she said. Joel knew it wasn’t her feet."
-  },
-  {
-   "t": "narrate",
-   "text": "Ray came by the Fountain Terrace once, in May. He stood at the door with his tool bag. Joel let him in."
-  },
-  {
-   "t": "narrate",
-   "text": "Ray went into the bedroom and looked at the hole in the wall by the door, the shape of a fist, and set down his tool bag, and took out a putty knife and a tub of compound and a square of mesh, and patched it. Didn’t say anything."
-  },
-  {
-   "t": "narrate",
-   "text": "Feathered it out, three coats, waited between them, sat on the edge of the bed while it dried. Sanded it. Joel stood in the door and watched him."
+   "t": "say",
+   "char": "Joel",
+   "expr": "angry",
+   "text": "He hasn’t gotten one day older and he talks to you in French in a church parking lot. Who is he?"
   },
   {
    "t": "jump",

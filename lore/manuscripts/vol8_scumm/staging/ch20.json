@@ -1,0 +1,420 @@
+{
+ "And he had known it when the count fell |Then why did it go up again? Ilka said.": [
+  [
+   "say",
+   "Ilka",
+   "Then why did it go up again?",
+   "thinking"
+  ]
+ ],
+ "And it was a count again.|How old are you? Ilka said, on the second morning, sitting o": [
+  [
+   "say",
+   "Ilka",
+   "How old are you?",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She said it on the second morning, sitting on the tar with her knees up."
+  ]
+ ],
+ "But it wasn’t saying it. He’d felt the d|So the girl had climbed up. Rosa’s daughter. The baby the ri": [
+  [
+   "narrate",
+   "So the girl had climbed up. Rosa’s daughter. The baby the river had lifted into her mother’s arms, now ten and thin and long-legged and asking questions the way her great-grandmother Ines used to, the way nobody else in Ravensway ever had. She came up the iron stair at dawn in her nightdress and her mother’s coat and stood on the tar behind him."
+  ],
+  [
+   "say",
+   "Ilka",
+   "What’s the number?",
+   "neutral"
+  ]
+ ],
+ "Count.|Count what?": [
+  [
+   "say",
+   "Ilka",
+   "Count what?",
+   "thinking"
+  ]
+ ],
+ "Every night?|Not every night. But a lot of nights. Lutz turned the chalk ": [
+  [
+   "say",
+   "Lutz",
+   "Not every night. But a lot of nights.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "Lutz turned the chalk in his fingers."
+  ],
+  [
+   "say",
+   "Lutz",
+   "A lot of nights, for forty years, somebody was looking in at us from the dark and not saying anything. That’s what I counted.",
+   "softening"
+  ]
+ ],
+ "Fifteen.|Fifteen.": [
+  [
+   "say",
+   "Ilka",
+   "Fifteen.",
+   "neutral"
+  ]
+ ],
+ "He chalked them on the tar in a new row,|What happens when it gets to none? Ilka said.": [
+  [
+   "say",
+   "Ilka",
+   "What happens when it gets to none?",
+   "worried"
+  ]
+ ],
+ "He didn’t answer for a long time. The sk|There was nothing on the stacks the first morning, he said. ": [
+  [
+   "say",
+   "Lutz",
+   "There was nothing on the stacks the first morning. I remember that. There’s nothing before that I remember. I came up the stair and sat down and there was nothing on them. And then there was one.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He looked at his chalky fingers."
+  ],
+  [
+   "say",
+   "Lutz",
+   "I don’t think there was a river before that morning. I don’t think there was anything. I think he made the stair, and the bucket, and me, and told me to sit.",
+   "thinking"
+  ]
+ ],
+ "He didn’t answer for a long time.|One, he said.": [
+  [
+   "say",
+   "Lutz",
+   "One.",
+   "sad"
+  ]
+ ],
+ "He didn’t answer.|Mama says you’ll stop, Ilka said. She wrote it. On the slate": [
+  [
+   "say",
+   "Ilka",
+   "Mama says you’ll stop. She wrote it. On the slate. She said when it’s none, you’ll stop, because there won’t be anything to count, and you’ll come down the stair and you won’t go up again.",
+   "worried"
+  ]
+ ],
+ "He goes, he said. Out there. Not here. T|And you?": [
+  [
+   "say",
+   "Lutz",
+   "And you?",
+   "neutral"
+  ]
+ ],
+ "He had sat on his bucket and counted it |Then who was it? said Ilka.": [
+  [
+   "say",
+   "Ilka",
+   "Then who was it?",
+   "thinking"
+  ]
+ ],
+ "He looked at the girl. She was looking a|Him, Lutz said. I think.": [
+  [
+   "say",
+   "Lutz",
+   "Him. I think.",
+   "serious"
+  ]
+ ],
+ "He looked at the stacks. Eleven, that mo|I don’t know, he said. I’ve never been to none.": [
+  [
+   "say",
+   "Lutz",
+   "I don’t know. I’ve never been to none.",
+   "thinking"
+  ]
+ ],
+ "He looked down at the yard. The cranes. |I don’t know, he said. Maybe not. Maybe the same.": [
+  [
+   "say",
+   "Lutz",
+   "I don’t know. Maybe not. Maybe the same.",
+   "thinking"
+  ]
+ ],
+ "He told her. It was nineteen.|Nineteen, she said back.": [
+  [
+   "say",
+   "Ilka",
+   "Nineteen.",
+   "neutral"
+  ]
+ ],
+ "He wrote it. A small round shape on the |None, said Lutz.": [
+  [
+   "say",
+   "Lutz",
+   "None.",
+   "serious"
+  ]
+ ],
+ "Hi, Lutz, he said. You came down.|It’s going to none, Lutz said.": [
+  [
+   "say",
+   "Lutz",
+   "It’s going to none.",
+   "serious"
+  ]
+ ],
+ "Him, he said. Still him. I don’t know ho|Every night?": [
+  [
+   "say",
+   "Ilka",
+   "Every night?",
+   "thinking"
+  ]
+ ],
+ "I don’t know, he said. Maybe not. Maybe |Older than the river?": [
+  [
+   "say",
+   "Ilka",
+   "Older than the river?",
+   "thinking"
+  ]
+ ],
+ "I know.|What happens when it gets there?": [
+  [
+   "say",
+   "Lutz",
+   "What happens when it gets there?",
+   "serious"
+  ]
+ ],
+ "Ilka came up the stair behind him in her|What’s the number?": [
+  [
+   "say",
+   "Ilka",
+   "What’s the number?",
+   "neutral"
+  ]
+ ],
+ "Ilka looked at it. Then she looked at hi|None, she said back.": [
+  [
+   "say",
+   "Ilka",
+   "None.",
+   "serious"
+  ]
+ ],
+ "It’s going to none, Lutz said.|I know.": [
+  [
+   "say",
+   "Vane",
+   "I know.",
+   "tired"
+  ]
+ ],
+ "Like the birds, she said finally.|Like the birds, said Lutz.": [
+  [
+   "say",
+   "Lutz",
+   "Like the birds.",
+   "warm"
+  ]
+ ],
+ "Lutz looked at the stacks.|Him, he said. Still him. I don’t know how. He wasn’t here. H": [
+  [
+   "say",
+   "Lutz",
+   "Him. Still him. I don’t know how. He wasn’t here. He never came. Nobody saw him on the steps, nobody saw him on the hill. But they came, one at a time.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He was quiet."
+  ],
+  [
+   "say",
+   "Lutz",
+   "I think he was looking. From wherever he was. I think he was looking in at us. At her, at what she was doing. Through a crack, maybe. The way the Cinder Row girl went through a crack. I think every time he looked, I got one.",
+   "softening"
+  ]
+ ],
+ "Lutz looked at them for a long time. The|One, he said. Two.": [
+  [
+   "say",
+   "Lutz",
+   "One. Two.",
+   "thinking"
+  ]
+ ],
+ "Lutz thought about it. Nobody had ever a|Old, he said.": [
+  [
+   "say",
+   "Lutz",
+   "Old.",
+   "thinking"
+  ]
+ ],
+ "Mama says you’ll stop, Ilka said. She wr|Your mother’s very clever, said Lutz.": [
+  [
+   "say",
+   "Lutz",
+   "Your mother’s very clever.",
+   "warm"
+  ]
+ ],
+ "Old, he said.|Older than the church?": [
+  [
+   "say",
+   "Ilka",
+   "Older than the church?",
+   "thinking"
+  ]
+ ],
+ "Older than the church?|Yes.": [
+  [
+   "say",
+   "Lutz",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "One a week, at first. Then one every few|Seventeen.": [
+  [
+   "say",
+   "Lutz",
+   "Seventeen.",
+   "neutral"
+  ]
+ ],
+ "One, he said.|One, said Ilka.": [
+  [
+   "say",
+   "Ilka",
+   "One.",
+   "sad"
+  ]
+ ],
+ "Seventeen.|Fifteen.": [
+  [
+   "say",
+   "Lutz",
+   "Fifteen.",
+   "neutral"
+  ]
+ ],
+ "Seventeen.|Seventeen.": [
+  [
+   "say",
+   "Ilka",
+   "Seventeen.",
+   "neutral"
+  ]
+ ],
+ "The Professor lifted his head. He wasn’t|Hi, Lutz, he said. You came down.": [
+  [
+   "say",
+   "Vane",
+   "Hi, Lutz. You came down.",
+   "tired"
+  ]
+ ],
+ "The Professor looked at him for a long t|He goes, he said. Out there. Not here. There. He’s nearly go": [
+  [
+   "say",
+   "Vane",
+   "He goes. Out there. Not here. There. He’s nearly gone already. He can’t look in anymore. That’s why they’re leaving.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He tipped his head at the roof, at the stacks above it, at the birds."
+  ],
+  [
+   "say",
+   "Vane",
+   "When there’s none, it means he’s not anywhere anymore. Not even somewhere he could look from.",
+   "sad"
+  ]
+ ],
+ "The Professor smiled. It was not a giggl|I’m some of him, the Professor said. The happy bit. Remember": [
+  [
+   "say",
+   "Vane",
+   "I’m some of him. The happy bit. Remember? She said that. The girl in the coat. You’re just some of him.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He looked at his hands again."
+  ],
+  [
+   "say",
+   "Vane",
+   "I don’t think there’s a happy bit of somebody who isn’t anywhere.",
+   "sad"
+  ]
+ ],
+ "The girl thought about that. She was a R|Like the birds, she said finally.": [
+  [
+   "say",
+   "Ilka",
+   "Like the birds.",
+   "thinking"
+  ]
+ ],
+ "There was nothing on the stacks the firs|Told you to sit and what?": [
+  [
+   "say",
+   "Ilka",
+   "Told you to sit and what?",
+   "thinking"
+  ]
+ ],
+ "Three ravens. One on the second stack, o|Three.": [
+  [
+   "say",
+   "Lutz",
+   "Three.",
+   "neutral"
+  ]
+ ],
+ "Three.|Three.": [
+  [
+   "say",
+   "Ilka",
+   "Three.",
+   "neutral"
+  ]
+ ],
+ "Told you to sit and what?|Count.": [
+  [
+   "say",
+   "Lutz",
+   "Count.",
+   "neutral"
+  ]
+ ],
+ "Yes.|Older than the foundry?": [
+  [
+   "say",
+   "Ilka",
+   "Older than the foundry?",
+   "thinking"
+  ]
+ ],
+ "Your mother’s very clever, said Lutz.|Is she right?": [
+  [
+   "say",
+   "Ilka",
+   "Is she right?",
+   "worried"
+  ]
+ ]
+}

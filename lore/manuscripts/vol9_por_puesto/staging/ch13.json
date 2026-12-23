@@ -1,0 +1,294 @@
+{
+ "A girl with a shaved head said, It’s not|An old man on a bench, who had been a skater in the seventie": [
+  [
+   "narrate",
+   "An old man on a bench, who had been a skater in the seventies and still wore the shoes, did not look up from his newspaper."
+  ],
+  [
+   "say",
+   "The Old Man On A Bench",
+   "It’s on the road. Wherever they finish a road, for one night, before the cars, that’s where it is.",
+   "neutral"
+  ]
+ ],
+ "A man was coming down as they started up|Cayetano, he said, tapping his chest, as if Torso had asked.": [
+  [
+   "say",
+   "Cayetano",
+   "Cayetano.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He tapped his chest, as if Torso had asked."
+  ],
+  [
+   "say",
+   "Cayetano",
+   "Twenty years I carry this same bottle up and down. Up full, down empty. One day I’ll get to the top with it and find out what it’s for.",
+   "happy"
+  ]
+ ],
+ "An old woman came down the steps with a |You’re going up, she said.": [
+  [
+   "say",
+   "The Old Woman",
+   "You’re going up.",
+   "neutral"
+  ]
+ ],
+ "Ask, he said.|La Tierra de Leche y Miel, said a boy with a broken tooth an": [
+  [
+   "say",
+   "The Boy With A Broken Tooth",
+   "La Tierra de Leche y Miel.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was a boy with a broken tooth and a deck covered in stickers for bands that had never been famous."
+  ],
+  [
+   "say",
+   "The Boy With A Broken Tooth",
+   "My cousin’s been.",
+   "neutral"
+  ]
+ ],
+ "Flaco looked at him for a long time. The|Ask, he said.": [
+  [
+   "say",
+   "Flaco",
+   "Ask.",
+   "neutral"
+  ]
+ ],
+ "It means you can’t sell it, said Torso.|It means you can’t sell it, said Lupe. It doesn’t say anythi": [
+  [
+   "say",
+   "Lupe",
+   "It means *you* can’t sell it. It doesn’t say anything about me.",
+   "neutral"
+  ]
+ ],
+ "La Tierra de Leche y Miel, said a boy wi|Where?": [
+  [
+   "say",
+   "Torso",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "Laundry, said Torso.|Laundry doesn’t have headlights, said Chispa.": [
+  [
+   "say",
+   "Chispa",
+   "Laundry doesn’t have headlights.",
+   "worried"
+  ]
+ ],
+ "Lupe gave the wrapper back. She did it s|If you don’t find it by next payday, she said, we sell it.": [
+  [
+   "say",
+   "Lupe",
+   "If you don’t find it by next payday, we sell it.",
+   "serious"
+  ]
+ ],
+ "Lupe looked at Chispa for a long time. T|Where is it, then, she said. Your Land of Milk and Honey.": [
+  [
+   "say",
+   "Lupe",
+   "Where is it, then. Your Land of Milk and Honey.",
+   "serious"
+  ]
+ ],
+ "Lupe presided, because Lupe always presi|This ticket admits one. No expiry. Not transferable. Present": [
+  [
+   "say",
+   "Lupe",
+   "*This ticket admits one. No expiry. Not transferable. Present at gate.*",
+   "neutral"
+  ]
+ ],
+ "She set the basket down. She sat. She to|What did she see? said Chispa, who had stopped crying.": [
+  [
+   "say",
+   "Chispa",
+   "What did she see?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "She had stopped crying."
+  ]
+ ],
+ "That’s not a vote, said Lupe.|It’s better than a vote, said the Marías together, and went ": [
+  [
+   "say",
+   "The Marías",
+   "It’s better than a vote.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "They went back to sleep against each other like a pair of shoes."
+  ]
+ ],
+ "The Liberator himself had been taken dow|If I ride the Sword, said Torso, you answer.": [
+  [
+   "say",
+   "Torso",
+   "If I ride the Sword, you answer.",
+   "serious"
+  ]
+ ],
+ "The court was in full session, insofar a|That’s not a vote, said Lupe.": [
+  [
+   "say",
+   "Lupe",
+   "That’s not a vote.",
+   "neutral"
+  ]
+ ],
+ "The skaters of Por Puesto gathered in th|Questions cost, said the king of the plaza, a long boy calle": [
+  [
+   "say",
+   "Flaco",
+   "Questions cost.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "The king of the plaza was a long boy called Flaco who was eighteen and had a moustache that he combed. He did not get off his board to say it. He did not need to."
+  ],
+  [
+   "say",
+   "Flaco",
+   "What have you got?",
+   "cold"
+  ]
+ ],
+ "This ticket admits one. No expiry. Not t|What’s transferable, said one twin.": [
+  [
+   "say",
+   "The Twin",
+   "What’s transferable.",
+   "neutral"
+  ]
+ ],
+ "To La Tierra de Leche y Miel.|What’s your name, child?": [
+  [
+   "say",
+   "The Old Woman",
+   "What’s your name, child?",
+   "neutral"
+  ]
+ ],
+ "Torso looked at Chispa. Chispa looked at|I’m not alone, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "I’m not alone.",
+   "serious"
+  ]
+ ],
+ "Torso.|That’s not a name. That’s a cut of meat. She looked at him w": [
+  [
+   "say",
+   "The Old Woman",
+   "That’s not a name. That’s a cut of meat.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at him with eyes as pale as rice water."
+  ],
+  [
+   "say",
+   "The Old Woman",
+   "What did your mother call you?",
+   "softening"
+  ]
+ ],
+ "Up the hill, far above them, above the l|Laundry, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "Laundry.",
+   "neutral"
+  ]
+ ],
+ "Up. The boy pointed with his chin at the|A girl with a shaved head said, It’s not up, it’s under. It’": [
+  [
+   "say",
+   "The Girl With A Shaved Head",
+   "It’s not up, it’s under. It’s in the drains. The old drains, before the river was buried.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was a girl with a shaved head."
+  ]
+ ],
+ "What did she see? said Chispa, who had s|She never said. She only said it was still up there, driving": [
+  [
+   "say",
+   "The Old Woman",
+   "She never said. She only said it was still up there, driving, looking for its last fare.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "The old woman picked up her basket."
+  ],
+  [
+   "say",
+   "The Old Woman",
+   "Don’t go up alone, child. Never wait anywhere alone. Not on this hill.",
+   "serious"
+  ]
+ ],
+ "What’s transferable, said one twin.|It means you can’t sell it, said Torso.": [
+  [
+   "say",
+   "Torso",
+   "It means you can’t sell it.",
+   "serious"
+  ]
+ ],
+ "What’s your name, child?|Torso.": [
+  [
+   "say",
+   "Torso",
+   "Torso.",
+   "neutral"
+  ]
+ ],
+ "Where?|Up. The boy pointed with his chin at the mountain. Past the ": [
+  [
+   "say",
+   "The Boy With A Broken Tooth",
+   "Up.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The boy pointed with his chin at the mountain."
+  ],
+  [
+   "say",
+   "The Boy With A Broken Tooth",
+   "Past the stairs. It’s carved into the hill, man. Full pipe. Concrete like glass.",
+   "happy"
+  ]
+ ],
+ "You’re going up, she said.|To La Tierra de Leche y Miel.": [
+  [
+   "say",
+   "Torso",
+   "To La Tierra de Leche y Miel.",
+   "neutral"
+  ]
+ ]
+}

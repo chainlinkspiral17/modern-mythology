@@ -24,6 +24,90 @@
   },
   {
    "t": "narrate",
+   "text": "One year Esther came and Delia was in the hospital, with her gallbladder, and Esther sat by the bed for an hour and Delia was asleep the whole time on the morphine and woke up to the wet chair."
+  },
+  {
+   "t": "narrate",
+   "text": "One year she came and said, very fast, standing in the kitchen doorway, that Aria was having dreams. About a hot place with one tree. A city with no end."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d draw it, in crayon, over and over, the freeway and the tree and a little stick figure going round and round it, and she’d say [i]that’s me[/i], and Esther would say [i]no, baby, that’s Mommy[/i], and Aria would say [i]no, it’s me, I’m going round so somebody can see me.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Bring her."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Not yet."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Why not?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "He says not yet."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "[i]He says.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia slammed a cabinet."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "angry",
+   "text": "He says. Forty years, Es. He says. He says it’s hot so you’ll want to leave. He says it’s a deadline. He says not yet. Has that man ever said one true thing to you in his life?"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Yes. Once."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "What?"
+  },
+  {
+   "t": "narrate",
+   "text": "But she wouldn’t say. She went out the door. That was the year Delia was fifty-two. Esther was thirty-nine, still, or forty."
+  },
+  {
+   "t": "narrate",
+   "text": "One year Esther came at Christmas and there was the whole family, Marcus and Marisol and Marisol’s husband Gil and the two boys, and Esther sat at the end of the table in the sixth place, the baby’s place,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Marisol’s younger boy, Teo, who was four, climbed into her lap and asked her why her coat was wet, and she said [i]because I walked through the ocean to get here[/i], and he believed her."
+  },
+  {
+   "t": "narrate",
+   "text": "And then there was a year she came and Delia didn’t recognize her."
+  },
+  {
+   "t": "narrate",
    "text": "Delia was seventy-six. She was alone in the house on Larkspur by then; Marcus was gone, two years gone, a heart attack in the carport at seventy-three, with his hands in a transmission he was rebuilding for Teo."
   },
   {
@@ -53,7 +137,7 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "Hi, Dee."
   },
   {
@@ -61,8 +145,10 @@
    "text": "Delia stood in the doorway in her housecoat, holding on to the frame."
   },
   {
-   "t": "narrate",
-   "text": "“Oh, Es,” she said. “Oh, honey. Oh no.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "sad",
+   "text": "Oh, Es. Oh, honey. Oh no."
   },
   {
    "t": "narrate",
@@ -99,20 +185,30 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "tired",
    "text": "I’m so tired, Dee."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "I’m so tired. You don’t know. Out there I can’t sleep, I hurt too much, and then I come here and it’s the only time I don’t hurt, it’s the only place, I don’t know why. In here."
   },
   {
    "t": "narrate",
-   "text": "“I’m so tired. You don’t know. Out there I can’t sleep, I hurt too much, and then I come here and it’s the only time I don’t hurt, it’s the only place, I don’t know why. In here.” She looked at her hands. “In here I’m just tired."
+   "text": "She looked at her hands."
   },
   {
-   "t": "narrate",
-   "text": "Like after a long day. Like after the overnight at the Fiesta. I come in here to rest.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "tired",
+   "text": "In here I’m just tired. Like after a long day. Like after the overnight at the Fiesta. I come in here to rest."
   },
   {
    "t": "narrate",
@@ -133,16 +229,20 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "You used to braid my hair. Remember? When you were little. You’d sit behind me on the bed and braid it. You were so bad at it. You’d pull."
   },
   {
-   "t": "narrate",
-   "text": "“I remember.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I remember."
   },
   {
-   "t": "narrate",
-   "text": "“I never told you to stop.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "I never told you to stop."
   },
   {
    "t": "narrate",
@@ -227,44 +327,68 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "When we were little. The key. I’m sorry I hit you. I knew you didn’t take it. I knew the second I did it. I knew it before. I hit you because I couldn’t hit him. Because he wasn’t there to hit. You were the only one there. You were always the only one there."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "No. I need to say it. I need to say it in English."
   },
   {
    "t": "narrate",
-   "text": "“No. I need to say it. I need to say it in English.” Esther’s voice was very thin. “I wrote it in the letter. In French. I wrote it, [i]pardon pour la clé, pardon pour ta bouche[/i]."
+   "text": "Esther’s voice was very thin."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I wrote it in the letter. In French. I wrote it, [i]pardon pour la clé, pardon pour ta bouche[/i]. I wrote it in French because I couldn’t say it to you in English, because if I said it in English you’d hear it, and I was a coward."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I was a coward my whole life, Dee. I went round and round that tree saying things to nobody in a language nobody could understand because I was too scared to say anything to anybody in a language they could."
   },
   {
    "t": "narrate",
-   "text": "I wrote it in French because I couldn’t say it to you in English, because if I said it in English you’d hear it, and I was a coward. I was a coward my whole life, Dee."
+   "text": "She was crying now. Barely. She didn’t have the strength for more than that."
   },
   {
-   "t": "narrate",
-   "text": "I went round and round that tree saying things to nobody in a language nobody could understand because I was too scared to say anything to anybody in a language they could.” She was crying now. Barely."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t have the strength for more than that. “I’m sorry I hit you. I’m sorry I never said. I’m sorry I left without saying goodbye.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "sad",
+   "text": "I’m sorry I hit you. I’m sorry I never said. I’m sorry I left without saying goodbye."
   },
   {
    "t": "narrate",
    "text": "Delia didn’t say anything for a while."
   },
   {
-   "t": "narrate",
-   "text": "“You put it under my pillow,” she said."
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You put it under my pillow."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Yeah."
   },
   {
-   "t": "narrate",
-   "text": "“I was awake.”"
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I was awake."
   },
   {
    "t": "narrate",
@@ -273,19 +397,19 @@
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "I was awake. I heard you come in. I felt you put it under. I felt your hand. You put your hand on my head, after. You stood there by the bed with your hand on my head for a long time. And I kept my eyes shut. I didn’t turn over."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "I could have turned over and said [i]Es[/i]. I didn’t. Because if I didn’t turn over, you couldn’t say goodbye. For fifty-three years I’ve told myself I couldn’t remember if I was awake. I remember. I never told anybody."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "I’ve let everybody think you just left."
   },
   {
@@ -297,13 +421,15 @@
    "text": "After a long time Esther laughed. A small laugh. A cough, almost."
   },
   {
-   "t": "narrate",
-   "text": "“We’re a pair,” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "warm",
+   "text": "We’re a pair."
   },
   {
    "t": "say",
    "char": "Delia",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "We’re a pair."
   },
   {

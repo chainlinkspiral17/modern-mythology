@@ -1,0 +1,182 @@
+{
+ "Doña Ofelia’s stall is three crates and |Who is he, Torso says, with his mouth full.": [
+  [
+   "say",
+   "Torso",
+   "Who is he.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His mouth is full."
+  ]
+ ],
+ "It says not transferable, he says.|It says a lot of things. Lupe shifts a twin to her other hip": [
+  [
+   "say",
+   "Lupe",
+   "It says a lot of things.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Lupe shifts a twin to her other hip. The twin is asleep, with its mouth open, and the other twin is pulling at Lupe’s hair to wake it, and Lupe, without looking, untangles one twin from the other and goes on."
+  ],
+  [
+   "say",
+   "Lupe",
+   "The saint at the cathedral says *I am the way*. Doesn’t mean she gives directions.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looks at the wrapper in his hand, and then at him, and something in her face that has been eleven years old for a long time goes briefly older."
+  ],
+  [
+   "say",
+   "Lupe",
+   "Don’t lose it. Whatever it is. If it’s money, it’s the crew’s money. If it’s not money—",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She stops, and hitches the twin up again, and does not say what it is if it is not money, and walks off toward the drain with Chispa trotting behind."
+  ]
+ ],
+ "Nobody. She cuts another slice. That’s h|The boots go away. The polished shoes stand for a long momen": [
+  [
+   "narrate",
+   "The boots go away. The polished shoes stand for a long moment in front of Doña Ofelia’s crates, and Torso sees one of them turn a little toward her skirts, toward him, as if it can smell mango juice."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "Two for one, señor, today only, for a healthy city.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The shoes go away too."
+  ]
+ ],
+ "Red or green, he says.|Which is better?": [
+  [
+   "say",
+   "Torso",
+   "Which is better?",
+   "neutral"
+  ]
+ ],
+ "The old man is called Don Chepe, and his|Red or green, he says.": [
+  [
+   "say",
+   "Don Chepe",
+   "Red or green.",
+   "neutral"
+  ]
+ ],
+ "Today a man in a pressed shirt stops in |They cleanse the city of color, she says to nobody, slicing ": [
+  [
+   "say",
+   "Doña Ofelia",
+   "They cleanse the city of color.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She is slicing a mango."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "Every payday. Like washing a shirt.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "She drops a slice down to him without looking."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "Eat. You have juice on your face. They’ll think you’re happy.",
+   "warm"
+  ]
+ ],
+ "Torso takes it back out of her fingers. |It says not transferable, he says.": [
+  [
+   "say",
+   "Torso",
+   "It says not transferable.",
+   "serious"
+  ]
+ ],
+ "When the crew finds him Lupe holds out h|How much do you think somebody would pay for that, she says.": [
+  [
+   "say",
+   "Lupe",
+   "How much do you think somebody would pay for that.",
+   "thinking"
+  ]
+ ],
+ "Which is better?|Neither. Red’s luckier. He fishes in the jar with two finger": [
+  [
+   "say",
+   "Don Chepe",
+   "Neither. Red’s luckier.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He fishes in the jar with two fingers like tongs. The jar has stood on that counter since the year of the old parade, he says, and he has filled it every payday since, and he has never once seen the bottom of it, though he has looked. He holds the lollipop up to the light through the hatch, frowning at it, the way he frowns at a note that might be false."
+  ],
+  [
+   "say",
+   "Don Chepe",
+   "That one’s been waiting.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He gives it to Torso anyway."
+  ]
+ ],
+ "Who is he, Torso says, with his mouth fu|Nobody. She cuts another slice. That’s his job. Being nobody": [
+  [
+   "say",
+   "Doña Ofelia",
+   "Nobody.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She cuts another slice."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "That’s his job. Being nobody very carefully.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "The knife goes through the mango and into the plank and stays there."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "There’s more of them this fortnight. Last payday, one. This payday, I’ve counted four. They don’t buy, they don’t sell, they don’t sweat, and they iron their shirts so you can’t see where they’ve been sitting.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She pulls the knife out."
+  ],
+  [
+   "say",
+   "Doña Ofelia",
+   "When a man’s shirt is that flat, mijo, it means somebody else is doing his living for him.",
+   "serious"
+  ]
+ ]
+}

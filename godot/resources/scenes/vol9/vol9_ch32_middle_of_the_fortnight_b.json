@@ -24,6 +24,48 @@
   },
   {
    "t": "narrate",
+   "text": "The Bird Seller gets on at the foot of the spice row at half past ten, backwards, the way he always gets on, so that the cage on his back goes in first and the van fills with green and blue and yellow before it fills with him."
+  },
+  {
+   "t": "narrate",
+   "text": "He pays for two seats. He always pays for two seats, one for himself and one for the cage, and La Colectora has never once had to ask. The parrots talk the whole way. They say [i]CITY HEALTHY A FOR[/i]. They say [i]TOMORROW BUILDS ROAD THE[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "The one-eyed green one, who rides at the top of the cage where he can see out of the back window with his single eye, says [i]NOT TRANSFERABLE[/i], twice, to a man in the front row who is trying to sell La Colectora a watch instead of paying, and the man puts the watch away."
+  },
+  {
+   "t": "narrate",
+   "text": "There are new birds in the cage today. We see them through the bars when the van turns into the sun. He has been up the hill, to the grove behind the wire, with his net."
+  },
+  {
+   "t": "narrate",
+   "text": "There are three small brown ones, wild, that beat against the bars every time the van brakes, and in the bottom corner, on the floor of the cage, among the seed husks and the droppings, there is a small grey one that does not beat against anything."
+  },
+  {
+   "t": "narrate",
+   "text": "It sits with its head down, among all that color, the only bird in the cage that is not talking."
+  },
+  {
+   "t": "narrate",
+   "text": "When the van goes over the cobbles in Poblano it lifts its head once, at the sound of something we cannot hear, and sings three notes, rising. Then it puts its head down again."
+  },
+  {
+   "t": "narrate",
+   "text": "The parrots go quiet for the rest of the route. We do not know why."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller does not know why either; he taps the cage with his knuckle twice, irritably, the way a man taps a radio, and the parrots look at him with their bright furious eyes and say nothing at all until he gets off."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
    "text": "The wrestlers get on at the foot of La Torre Hueca at noon."
   },
   {
@@ -51,12 +93,16 @@
    "text": "And the two men look up at them, and then at each other, and one of them takes out his last coins and the other one takes them, and the argument goes out of the van like air out of a tire."
   },
   {
-   "t": "narrate",
-   "text": "“Settled,” says the black skull."
+   "t": "say",
+   "char": "The Black Skull",
+   "expr": "neutral",
+   "text": "Settled."
   },
   {
-   "t": "narrate",
-   "text": "“Settled,” says the white."
+   "t": "say",
+   "char": "The White Skull",
+   "expr": "neutral",
+   "text": "Settled."
   },
   {
    "t": "narrate",

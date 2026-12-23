@@ -379,33 +379,43 @@
    "text": "Nena came through from the front and stood beside him with her arms folded and watched the aisle through the gap in the shutter until the white shirts had gone round the corner by the fish, and then a little longer."
   },
   {
-   "t": "narrate",
-   "text": "“Your father’s flooded the whole row,” she said. “Abelardo’s ice is floating.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "Your father’s flooded the whole row. Abelardo’s ice is floating."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
-   "t": "narrate",
-   "text": "“The sisters are speaking to each other. Two of them. In numbers, but still.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "The sisters are speaking to each other. Two of them. In numbers, but still."
   },
   {
    "t": "narrate",
    "text": "She took a cloth off her shoulder and wiped the steel where the man had put his hands, slowly, all of it, and then looked at the cloth as if she expected to find something on it, and threw it in the bin."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t want to know,” she said. “Keep the apron. Bring it back clean. He’ll notice.”"
+   "t": "say",
+   "char": "Nena",
+   "expr": "serious",
+   "text": "I don’t want to know. Keep the apron. Bring it back clean. He’ll notice."
   },
   {
-   "t": "narrate",
-   "text": "“He’s in the mountains.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He’s in the mountains."
   },
   {
    "t": "say",
    "char": "Nena",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "He notices from the mountains. That boy notices from the moon."
   },
   {

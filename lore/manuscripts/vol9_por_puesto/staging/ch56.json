@@ -1,0 +1,176 @@
+{
+ "As many as you can.|We can do the whole of Row C, she said. And the butchers. Th": [
+  [
+   "say",
+   "The Eldest",
+   "We can do the whole of Row C. And the butchers. The butchers owe us.",
+   "neutral"
+  ]
+ ],
+ "He wrote everything down.|Not that, she said. He wrote nothing down about us. That’s h": [
+  [
+   "say",
+   "The Third Sister",
+   "Not that. He wrote nothing down about us. That’s how we knew he meant it.",
+   "warm"
+  ]
+ ],
+ "How many people? said the eldest.|As many as you can.": [
+  [
+   "say",
+   "Stuttgart",
+   "As many as you can.",
+   "serious"
+  ]
+ ],
+ "I can’t take that.|It’s not for you, said the third sister. Give it to him. Tel": [
+  [
+   "say",
+   "The Third Sister",
+   "It’s not for you. Give it to him. Tell him it’s the first payment. Tell him it’s not hard any more.",
+   "warm"
+  ]
+ ],
+ "I put the letter in my pocket. I put the|It found me, I said.": [
+  [
+   "say",
+   "Stuttgart",
+   "It found me.",
+   "serious"
+  ]
+ ],
+ "I read it standing at the counter. Most |That’s the sentence, said Dra. Benavides. The rest is just t": [
+  [
+   "say",
+   "Dra. Benavides",
+   "That’s the sentence. The rest is just to stop them saying I don’t know my business.",
+   "serious"
+  ]
+ ],
+ "It found me, I said.|It found you, said Dra. Benavides, on a holiday, when you we": [
+  [
+   "say",
+   "Dra. Benavides",
+   "It found you, on a holiday, when you were tired. It always does. Go on. I’m opening.",
+   "warm"
+  ]
+ ],
+ "It was hard for nine years, said the mid|He never asked once, said the eldest.": [
+  [
+   "say",
+   "The Eldest",
+   "He never asked once.",
+   "warm"
+  ]
+ ],
+ "It’s not for you, said the third sister.|The man who sells padlocks, Don Ulises, who had been listeni": [
+  [
+   "narrate",
+   "The man who sells padlocks, Don Ulises, who had been listening from the next stall with a key in his teeth, took the key out."
+  ],
+  [
+   "say",
+   "Don Ulises",
+   "The padlocks are in.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He went to tell the spice row."
+  ]
+ ],
+ "She’d typed it up overnight on the machi|They’ll take my license, she said, if I’m lucky.": [
+  [
+   "say",
+   "Dra. Benavides",
+   "They’ll take my license, if I’m lucky.",
+   "serious"
+  ]
+ ],
+ "That’s the sentence, said Dra. Benavides|They’ll say you’re lying.": [
+  [
+   "say",
+   "Stuttgart",
+   "They’ll say you’re lying.",
+   "worried"
+  ]
+ ],
+ "The eldest told it, and the other two co|It was hard for nine years, said the middle sister.": [
+  [
+   "say",
+   "The Middle Sister",
+   "It was hard for nine years.",
+   "sad"
+  ]
+ ],
+ "The eldest tomato woman looked at the mi|Then the third one, the one who does the books, took off her": [
+  [
+   "narrate",
+   "Then the third one, the one who does the books, took off her reading glasses."
+  ],
+  [
+   "say",
+   "The Third Sister",
+   "Your father gave us credit for nine years when the market fire took our stock. Nine years. He never wrote it down.",
+   "serious"
+  ]
+ ],
+ "The middle sister reached across the tom|How many people? said the eldest.": [
+  [
+   "say",
+   "The Eldest",
+   "How many people?",
+   "serious"
+  ]
+ ],
+ "The pharmacy is a cupboard. Everybody in|Read it, she said. Before you take it. I want you to know wh": [
+  [
+   "say",
+   "Dra. Benavides",
+   "Read it. Before you take it. I want you to know what you’re carrying.",
+   "serious"
+  ]
+ ],
+ "The third said nothing. She’d gone back |I can’t take that.": [
+  [
+   "say",
+   "Stuttgart",
+   "I can’t take that.",
+   "surprised"
+  ]
+ ],
+ "Then the third one, the one who does the|He wrote everything down.": [
+  [
+   "say",
+   "Stuttgart",
+   "He wrote everything down.",
+   "neutral"
+  ]
+ ],
+ "They’ll say you’re lying.|They can say I’m lying. They can’t say I didn’t sign it. She": [
+  [
+   "say",
+   "Dra. Benavides",
+   "They can say I’m lying. They can’t say I didn’t sign it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She closed the jar."
+  ],
+  [
+   "say",
+   "Dra. Benavides",
+   "Your mother used to come in here and buy her pills and tell me about you. Every week. What you ate. What you broke. That you were going to be something careful. A surveyor. An accountant. She thought it was a compliment. I always told her, careful isn’t a job. Careful is what you do while you’re waiting for the job to find you.",
+   "warm"
+  ]
+ ],
+ "They’ll take my license, she said, if I’|And if you’re not?": [
+  [
+   "say",
+   "Stuttgart",
+   "And if you’re not?",
+   "worried"
+  ]
+ ]
+}

@@ -63,28 +63,52 @@
    "text": "Kalb looked at him the way a man looks at a step that has moved."
   },
   {
-   "t": "narrate",
-   "text": "“A customer,” he said."
+   "t": "say",
+   "char": "Señor Kalb",
+   "expr": "neutral",
+   "text": "A customer."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "He’s not on the clinic board."
+  },
+  {
+   "t": "say",
+   "char": "Señor Kalb",
+   "expr": "neutral",
+   "text": "Then he’s a private customer."
   },
   {
    "t": "narrate",
-   "text": "“He’s not on the clinic board.”"
+   "text": "Kalb picked the phone up again, although nobody had called."
   },
   {
-   "t": "narrate",
-   "text": "“Then he’s a private customer.” Kalb picked the phone up again, although nobody had called. “You deliver, Stuttgart. You don’t read. That’s why I like you. Your father reads. Look where it got him. Sausages.”"
+   "t": "say",
+   "char": "Señor Kalb",
+   "expr": "warm",
+   "text": "You deliver, Stuttgart. You don’t read. That’s why I like you. Your father reads. Look where it got him. Sausages."
   },
   {
    "t": "narrate",
    "text": "He did not dial at once. He held the phone against his chest, the way a priest holds a book, and looked at Stuttgart over it with his soft kind eyes, and took a sugared almond from the glass dish beside the register and ate it, and did not offer the dish."
   },
   {
-   "t": "narrate",
-   "text": "“You look tired,” he said. “Don’t get tired, Stuttgart. Tired men start counting things."
+   "t": "say",
+   "char": "Señor Kalb",
+   "expr": "warm",
+   "text": "You look tired. Don’t get tired, Stuttgart. Tired men start counting things. And then they can’t stop, and they count everything, and they find that it never adds up, and they become very unhappy, and I have to find somebody new."
   },
   {
    "t": "narrate",
-   "text": "And then they can’t stop, and they count everything, and they find that it never adds up, and they become very unhappy, and I have to find somebody new.” He smiled. “And you are so good at the stairs at La Torre Hueca.”"
+   "text": "He smiled."
+  },
+  {
+   "t": "say",
+   "char": "Señor Kalb",
+   "expr": "happy",
+   "text": "And you are so good at the stairs at La Torre Hueca."
   },
   {
    "t": "narrate",
@@ -141,20 +165,42 @@
    "text": "She gave him one now. A red one, the cheap kind on a paper stem."
   },
   {
-   "t": "narrate",
-   "text": "“What does a vitamin weigh,” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "What does a vitamin weigh."
   },
   {
    "t": "narrate",
-   "text": "She looked at him over her glasses. “Which vitamin?”"
+   "text": "She looked at him over her glasses."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Which vitamin?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "A children’s one. A box of them. Say a box that says two kilos."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Then it weighs two kilos. Give or take the cardboard. Maybe two point one."
   },
   {
    "t": "narrate",
-   "text": "“A children’s one. A box of them. Say a box that says two kilos.”"
+   "text": "She was quiet for a moment."
   },
   {
-   "t": "narrate",
-   "text": "“Then it weighs two kilos,” she said. “Give or take the cardboard. Maybe two point one.” She was quiet for a moment. “Why?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "thinking",
+   "text": "Why?"
   },
   {
    "t": "narrate",
@@ -169,36 +215,62 @@
    "text": "One of them, a small dark virgin with a chipped nose, had been placed so that she looked straight through the gap between the two shop windows at Benavides’s counter, and had been looking at it, as far as Stuttgart knew, his whole life."
   },
   {
-   "t": "narrate",
-   "text": "“If you were going to put something else in a box of children’s vitamins,” he said slowly, “so that it weighed more. What would it be?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "thinking",
+   "text": "If you were going to put something else in a box of children’s vitamins, so that it weighed more. What would it be?"
   },
   {
    "t": "narrate",
    "text": "Dra. Benavides took off her glasses. She folded them. She set them on the counter between them, beside the jar of lollipops, very precisely, the way you set down something that might go off."
   },
   {
-   "t": "narrate",
-   "text": "“More pills,” she said. “Different pills. Pressed to look the same. That’s what I’d do, if I were a criminal and not a pharmacist.” She looked at him for a long time. “Who are you delivering for, Stuttgart?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "More pills. Different pills. Pressed to look the same. That’s what I’d do, if I were a criminal and not a pharmacist."
   },
   {
    "t": "narrate",
-   "text": "“Kalb.”"
+   "text": "She looked at him for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“And who is Kalb delivering for?”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Who are you delivering for, Stuttgart?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Kalb."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "And who is Kalb delivering for?"
   },
   {
    "t": "narrate",
    "text": "He didn’t know. That was the honest answer and he gave it."
   },
   {
-   "t": "narrate",
-   "text": "“Bring me one,” she said. “Don’t open a box. Don’t steal anything. Find a child who’s been given one and hasn’t swallowed it. Children never swallow anything they’re told to. Bring me one, and I’ll tell you what it is.”"
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "Bring me one. Don’t open a box. Don’t steal anything. Find a child who’s been given one and hasn’t swallowed it. Children never swallow anything they’re told to. Bring me one, and I’ll tell you what it is."
   },
   {
    "t": "narrate",
-   "text": "She put her glasses back on, and was a pharmacist again. “And then you’ll have to decide whether you wish you didn’t know.”"
+   "text": "She put her glasses back on, and was a pharmacist again."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "serious",
+   "text": "And then you’ll have to decide whether you wish you didn’t know."
   },
   {
    "t": "narrate",

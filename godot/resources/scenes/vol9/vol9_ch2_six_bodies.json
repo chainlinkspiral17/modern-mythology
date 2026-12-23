@@ -287,8 +287,14 @@
    "text": "That one doesn’t pay."
   },
   {
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "neutral",
+   "text": "That one never pays."
+  },
+  {
    "t": "narrate",
-   "text": "“That one never pays,” says Don Ezequiel, and for the first time in fifty years he almost closes his eyes."
+   "text": "For the first time in fifty years he almost closes his eyes."
   },
   {
    "t": "jump",

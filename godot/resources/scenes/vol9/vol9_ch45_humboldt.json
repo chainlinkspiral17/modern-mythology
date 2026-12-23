@@ -156,23 +156,55 @@
   },
   {
    "t": "narrate",
-   "text": "The house on Calle Vidrio is narrow and tall and full of boxes. Miriam opened the door herself. She stood in it in a moth-eaten black coat with dark glasses on, and turned her face toward me the way a sunflower turns, and said, “You’re the one who writes.”"
+   "text": "The house on Calle Vidrio is narrow and tall and full of boxes. Miriam opened the door herself. She stood in it in a moth-eaten black coat with dark glasses on, and turned her face toward me the way a sunflower turns."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You’re the one who writes."
   },
   {
    "t": "narrate",
    "text": "Everyone in this city knows that about me, and I have told no one."
   },
   {
-   "t": "narrate",
-   "text": "“Chupa’s not here,” she said. “She’s at the clinic. Being the face of the new road.” Her mouth did something bitter. “You’ve come for the book.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "cold",
+   "text": "Chupa’s not here. She’s at the clinic. Being the face of the new road."
   },
   {
    "t": "narrate",
-   "text": "“How did you know?”"
+   "text": "Her mouth did something bitter."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "You’ve come for the book."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "surprised",
+   "text": "How did you know?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Because I’ve been waiting fifty years for someone to come for it."
   },
   {
    "t": "narrate",
-   "text": "“Because I’ve been waiting fifty years for someone to come for it.” She stepped back. “And because I had my hands on it every night while she read it to me, and every night since she went. I’m blind, not stupid. The boards are too thick.”"
+   "text": "She stepped back."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "And because I had my hands on it every night while she read it to me, and every night since she went. I’m blind, not stupid. The boards are too thick."
   },
   {
    "t": "narrate",
@@ -203,12 +235,16 @@
    "text": "Describe it."
   },
   {
-   "t": "narrate",
-   "text": "“It’s a book.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "It’s a book."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t be lazy. Chupa says that to me too, and I tell her the same. You’re a writer. Describe what your hands are doing.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Don’t be lazy. Chupa says that to me too, and I tell her the same. You’re a writer. Describe what your hands are doing."
   },
   {
    "t": "narrate",
@@ -227,24 +263,32 @@
    "text": "Miriam was quiet."
   },
   {
-   "t": "narrate",
-   "text": "“He had a terrible haircut,” she said at last. “When he came. The worst in the hemisphere."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "He had a terrible haircut. When he came. The worst in the hemisphere."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "He got off the coast bus with a suitcase of tools and a haircut some aunt had given him in the rain country, and he stood in the bus station looking at the mountain as if it had insulted him personally."
   },
   {
    "t": "narrate",
-   "text": "He got off the coast bus with a suitcase of tools and a haircut some aunt had given him in the rain country, and he stood in the bus station looking at the mountain as if it had insulted him personally.”"
+   "text": "She found the edge of the table with her fingertips and followed it, the way you follow a line of print."
   },
   {
-   "t": "narrate",
-   "text": "She found the edge of the table with her fingertips and followed it, the way you follow a line of print. “I was there to photograph the bus station for a magazine. A story about progress."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "I was there to photograph the bus station for a magazine. A story about progress. They were going to knock it down and build a better one. They didn’t."
   },
   {
-   "t": "narrate",
-   "text": "They were going to knock it down and build a better one. They didn’t. I have a picture of him somewhere, in one of these boxes, standing under the departure board with that haircut. I never printed it."
-  },
-  {
-   "t": "narrate",
-   "text": "You never print the ones that turn out to matter.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "I have a picture of him somewhere, in one of these boxes, standing under the departure board with that haircut. I never printed it. You never print the ones that turn out to matter."
   },
   {
    "t": "narrate",
@@ -255,20 +299,32 @@
    "text": "I lifted another stitch. Through the window behind her, down the slope of the street, I could just see the green chair outside the laundromat, and the two white shirts beside it, very small, like a pair of matches standing up."
   },
   {
-   "t": "narrate",
-   "text": "“I didn’t go blind all at once,” said Miriam, as if I had asked. “People think it’s a door. It isn’t. It’s a long exposure run backward."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "I didn’t go blind all at once. People think it’s a door. It isn’t. It’s a long exposure run backward. The light goes out of things a little at a time, from the edges, and what’s left gets sharper, because it’s all there is."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "For a year I could only see faces. Then only eyes. Then only the light in the middle of eyes. The last thing I saw clearly was a girl on a float at the carnival, nineteen years ago, dressed as the Republic, crying under her crown."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "I had the camera up. I didn’t take it. I thought, I don’t need to, I’ll remember this."
   },
   {
    "t": "narrate",
-   "text": "The light goes out of things a little at a time, from the edges, and what’s left gets sharper, because it’s all there is. For a year I could only see faces. Then only eyes. Then only the light in the middle of eyes."
+   "text": "She laughed, shortly."
   },
   {
-   "t": "narrate",
-   "text": "The last thing I saw clearly was a girl on a float at the carnival, nineteen years ago, dressed as the Republic, crying under her crown. I had the camera up. I didn’t take it. I thought, I don’t need to, I’ll remember this.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She laughed, shortly. “I was right.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "I was right."
   },
   {
    "t": "narrate",
@@ -295,16 +351,20 @@
    "text": "Miriam heard the waxed paper. Her hand found my wrist and held it very hard."
   },
   {
-   "t": "narrate",
-   "text": "“The negatives,” she said. “Are they there?”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "worried",
+   "text": "The negatives. Are they there?"
   },
   {
    "t": "narrate",
    "text": "I counted. Eleven rolls, cut into strips, sleeved. I held one strip up to her window. Tiny people standing on their heads in the dark. Masks. Floats. A crowd. At the edge of one frame, under a lamppost, a figure in a long coat, perfectly sharp."
   },
   {
-   "t": "narrate",
-   "text": "“They’re there,” I said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "They’re there."
   },
   {
    "t": "narrate",

@@ -115,8 +115,20 @@
    "text": "Under the eleven rolls of negatives, which she had put back in the box the night they came home to her and had not touched since, under her old flash and a coil of cable and a ribbon that said MISS PLAYA DE LAS REINAS in gold, there was a mask wrapped in a pageant sash."
   },
   {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "I wore it in 1971. The year before. I was a moon."
+  },
+  {
    "t": "narrate",
-   "text": "“I wore it in 1971,” she said. “The year before. I was a moon.” She ran her thumb along the edge of it, where the papier-mâché had gone soft. “Everyone is a monster at a parade. That’s the point of a parade. For one night nobody is the most anything.”"
+   "text": "She ran her thumb along the edge of it, where the papier-mâché had gone soft."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "Everyone is a monster at a parade. That’s the point of a parade. For one night nobody is the most anything."
   },
   {
    "t": "narrate",
@@ -139,8 +151,10 @@
    "text": "and when a man in the crowd shouted [i]beautiful[/i] at the moons it was not at her, it was at all twelve, and she said it was the happiest night of her life."
   },
   {
-   "t": "narrate",
-   "text": "“The next year I went back with a camera,” she said. “That was my mistake. You can be in a parade or you can photograph it. You can’t do both. I chose wrong, and I have been looking at it ever since, with my eyes shut.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "The next year I went back with a camera. That was my mistake. You can be in a parade or you can photograph it. You can’t do both. I chose wrong, and I have been looking at it ever since, with my eyes shut."
   },
   {
    "t": "narrate",
@@ -167,13 +181,15 @@
    "text": "She never took it off."
   },
   {
-   "t": "narrate",
-   "text": "“Whose is the ribbon?” I said."
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "Whose is the ribbon?"
   },
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Somebody’s. Leave it. It’s waiting too."
   },
   {
@@ -187,16 +203,30 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Go and see."
   },
   {
-   "t": "narrate",
-   "text": "“See what?”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "worried",
+   "text": "See what?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "You know what. Go to Barrio Espejo. I’ll be here."
   },
   {
    "t": "narrate",
-   "text": "“You know what. Go to Barrio Espejo. I’ll be here.” She turned her blind face to the window. “I want you to tell me what you look like. Nobody has told me in four years. You won’t.”"
+   "text": "She turned her blind face to the window."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "softening",
+   "text": "I want you to tell me what you look like. Nobody has told me in four years. You won’t."
   },
   {
    "t": "jump",

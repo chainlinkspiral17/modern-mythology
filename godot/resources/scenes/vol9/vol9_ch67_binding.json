@@ -111,8 +111,10 @@
    "text": "Behind them, sewn in as a last gathering, were eleven rolls of negatives in glassine sleeves, folded flat, Miriam’s, and behind those, a single print: her mother’s, the one from the Humboldt, the piano and the candle and the faceless figure on the bench."
   },
   {
-   "t": "narrate",
-   "text": "“Receipts,” said her father, without looking up. “A ledger should have its receipts.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Receipts. A ledger should have its receipts."
   },
   {
    "t": "narrate",
@@ -145,40 +147,74 @@
    "text": "The needle went in at the head of each fold and along the inside and out at the tail, and at the end of every fold he made a small knot that caught the fold below it, a loop and a pull, the same movement every time, so quick she could not follow it."
   },
   {
-   "t": "narrate",
-   "text": "“Kettle stitch,” he said, without being asked. “It ties each one to the one before. So that none of them can come out alone.” He pulled the thread through. “My master used to say a book is just a row of people holding each other’s wrists.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Kettle stitch. It ties each one to the one before. So that none of them can come out alone."
   },
   {
    "t": "narrate",
-   "text": "“What was he like?”"
+   "text": "He pulled the thread through."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "My master used to say a book is just a row of people holding each other’s wrists."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "What was he like?"
   },
   {
    "t": "narrate",
    "text": "Her father thought about it, which he does not always do before he answers."
   },
   {
-   "t": "narrate",
-   "text": "“Wet,” he said. “Everything there was wet. His hands were always cold, so he worked fast, so his stitches were the best in the country, because he wanted to get his hands back in his pockets."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "Wet. Everything there was wet. His hands were always cold, so he worked fast, so his stitches were the best in the country, because he wanted to get his hands back in his pockets. He never once said a kind word to me in two years."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "When I left he gave me his second-best bone folder, wrapped in a page of the newspaper with the weather forecast on it. Rain."
   },
   {
    "t": "narrate",
-   "text": "He never once said a kind word to me in two years. When I left he gave me his second-best bone folder, wrapped in a page of the newspaper with the weather forecast on it. Rain.”"
+   "text": "He held up the folder he was using, a smooth yellow blade of bone worn to the shape of a thumb."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "This one. I wrote to him every month for three years. He wrote back twice. Both times about the weather."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Did you ever think of going back?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Every day for five years. Then every week. Then I met your mother properly, and then I thought about it on my birthday. Then I forgot to."
   },
   {
    "t": "narrate",
-   "text": "He held up the folder he was using, a smooth yellow blade of bone worn to the shape of a thumb. “This one. I wrote to him every month for three years. He wrote back twice. Both times about the weather.”"
+   "text": "He bent to the frame."
   },
   {
-   "t": "narrate",
-   "text": "“Did you ever think of going back?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Every day for five years,” he said. “Then every week. Then I met your mother properly, and then I thought about it on my birthday. Then I forgot to.” He bent to the frame. “You don’t decide to stay somewhere."
-  },
-  {
-   "t": "narrate",
-   "text": "You just keep not leaving until it’s the same thing.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "thinking",
+   "text": "You don’t decide to stay somewhere. You just keep not leaving until it’s the same thing."
   },
   {
    "t": "narrate",
@@ -197,12 +233,14 @@
    "text": "and sewed them on at the head and the tail of the spine, so that when the book was closed there would be a little band of red and gold showing at the top, like the edge of a sleeve."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody sees those,” she said."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Nobody sees those."
   },
   {
    "t": "say",
-   "char": "Her Father",
+   "char": "The Professor",
    "expr": "neutral",
    "text": "Everybody sees those. Nobody notices them. That’s different."
   },
@@ -223,20 +261,26 @@
    "text": "There was one end still loose, at the tail, where the last kettle stitch had not been tied off. A short length of waxed linen sticking out of the spine like a hair from a sleeve."
   },
   {
-   "t": "narrate",
-   "text": "“A binder doesn’t tie the last knot on his own book,” he said. “That was the only rule my master ever told me I could tell anyone. Somebody else has to close it. Otherwise it’s not finished, it’s only stopped.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "A binder doesn’t tie the last knot on his own book. That was the only rule my master ever told me I could tell anyone. Somebody else has to close it. Otherwise it’s not finished, it’s only stopped."
   },
   {
    "t": "narrate",
    "text": "She looked at the thread. She looked at him."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know how.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "worried",
+   "text": "I don’t know how."
   },
   {
-   "t": "narrate",
-   "text": "“Loop. Under the one before. Pull.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Loop. Under the one before. Pull."
   },
   {
    "t": "narrate",

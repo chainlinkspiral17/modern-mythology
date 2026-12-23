@@ -1,0 +1,52 @@
+{
+ "He talked the whole time he made me. Fou|On the fourth morning he stepped back and looked at me for a": [
+  [
+   "narrate",
+   "On the fourth morning he stepped back and looked at me for a long time."
+  ],
+  [
+   "say",
+   "Faust",
+   "Okay. That’s you.",
+   "neutral"
+  ]
+ ],
+ "He was what?|Afraid of the dark. She was quiet. He told me. He said it wa": [
+  [
+   "say",
+   "Pearl",
+   "Afraid of the dark.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was quiet."
+  ],
+  [
+   "say",
+   "Pearl",
+   "He told me. He said it was the thing he was most afraid of about out there. That when it happens, for real, it’ll be dark, and he won’t have finished his coffee.",
+   "sad"
+  ]
+ ],
+ "That wasn’t true. I made it up. You can |The boy believed me. He was three. He went and told Pearl th": [
+  [
+   "narrate",
+   "The boy believed me. He was three. He went and told Pearl that the man who painted the paintings was afraid of the dark, and Pearl looked up at me across the diner with an expression I can only describe as *you have got to be kidding me,* and I said nothing, and she said nothing, and later that night after close she came over to the booth and sat down in it, the booth nobody sits in, and looked up at me."
+  ],
+  [
+   "say",
+   "Pearl",
+   "He was, actually.",
+   "neutral"
+  ]
+ ],
+ "Then she poured a cup of coffee, black, |In case he didn’t finish his, said Pearl.": [
+  [
+   "say",
+   "Pearl",
+   "In case he didn’t finish his.",
+   "sad"
+  ]
+ ]
+}

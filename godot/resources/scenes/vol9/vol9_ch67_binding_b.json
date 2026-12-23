@@ -39,18 +39,22 @@
    "text": "It was the face of a man who has been told the end of a story he is in."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t write this part,” her father said, without turning round."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Don’t write this part."
   },
   {
    "t": "say",
    "char": "Mark",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I have to."
   },
   {
-   "t": "narrate",
-   "text": "“Then write it slowly.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "softening",
+   "text": "Then write it slowly."
   },
   {
    "t": "narrate",
@@ -71,8 +75,10 @@
    "text": "At a quarter past eleven he stopped, and took his glasses off, and turned to the last page."
   },
   {
-   "t": "narrate",
-   "text": "“Look,” he said."
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "Look."
   },
   {
    "t": "interlude",
@@ -118,8 +124,8 @@
   },
   {
    "t": "say",
-   "char": "Her Father",
-   "expr": "neutral",
+   "char": "The Professor",
+   "expr": "thinking",
    "text": "It’s waiting. It comes up when the fare is paid. The others are on the van already. Somebody’s been paying them all the way across the city."
   },
   {
@@ -133,64 +139,108 @@
    "duration": 900
   },
   {
-   "t": "narrate",
-   "text": "“You knew,” she said. “You knew whose they’d be. All along.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "hurt",
+   "text": "You knew. You knew whose they’d be. All along."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "No."
   },
   {
    "t": "narrate",
-   "text": "“No.” He put his glasses back on. “Your mother knew. She saw this page the week I came."
+   "text": "He put his glasses back on."
   },
   {
-   "t": "narrate",
-   "text": "She was eighteen and she had no business in my room and she came up the stairs over the bookbinder’s anyway, with her camera, and looked over my shoulder while I was lettering,"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Your mother knew. She saw this page the week I came. She was eighteen and she had no business in my room and she came up the stairs over the bookbinder’s anyway, with her camera, and looked over my shoulder while I was lettering,"
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
    "text": "and before I could cover it she had the shutter open on it by candlelight, an hour, two, sitting on my bed with her chin on her knees, telling me to keep still. She read it in the print, the way you read things in yours."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
    "text": "She said it was six people who didn’t know each other yet, and one who’d been waiting since the lake. She said someday the city would fill the van and the passenger would go home and the Fund would have nothing left to buy."
   },
   {
-   "t": "narrate",
-   "text": "And she said one of the six would be ours.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "And she said one of the six would be ours."
   },
   {
    "t": "narrate",
    "text": "Maribel looked at the sixth line."
   },
   {
-   "t": "narrate",
-   "text": "“She said that? Ours?”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "surprised",
+   "text": "She said that? Ours?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "She said, Anselmo, one of them is going to be our daughter, and you’ll have to let her get in."
   },
   {
    "t": "narrate",
-   "text": "“She said, Anselmo, one of them is going to be our daughter, and you’ll have to let her get in.”"
+   "text": "He laughed, very quietly, the laugh he had used on the first night when he introduced her to the writer, with a shuffling of expectation."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "I said, we don’t have a daughter. She said, not yet."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "surprised",
+   "text": "You hadn’t even—"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "I had known her two days. I had been in the country four."
   },
   {
    "t": "narrate",
-   "text": "He laughed, very quietly, the laugh he had used on the first night when he introduced her to the writer, with a shuffling of expectation. “I said, we don’t have a daughter. She said, not yet.”"
+   "text": "He turned the bone folder over in his fingers."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "She was always a long way ahead of the picture. Then I hid the leaves, and she let me hide them, and she never asked where for forty years. She had her own work. She had you."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "sad",
+   "text": "The year before she got sick she found them again, in the Humboldt, and photographed every page, all night, in the music room, with the shutter open. I think she wanted to be sure she had been right."
   },
   {
    "t": "narrate",
-   "text": "“You hadn’t even—”"
+   "text": "He looked at the seventh line."
   },
   {
-   "t": "narrate",
-   "text": "“I had known her two days. I had been in the country four.” He turned the bone folder over in his fingers. “She was always a long way ahead of the picture."
-  },
-  {
-   "t": "narrate",
-   "text": "Then I hid the leaves, and she let me hide them, and she never asked where for forty years. She had her own work. She had you."
-  },
-  {
-   "t": "narrate",
-   "text": "The year before she got sick she found them again, in the Humboldt, and photographed every page, all night, in the music room, with the shutter open. I think she wanted to be sure she had been right.”"
-  },
-  {
-   "t": "narrate",
-   "text": "He looked at the seventh line. “She had. She always was. It was very tiring.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "She had. She always was. It was very tiring."
   },
   {
    "t": "narrate",
@@ -201,8 +251,20 @@
    "text": "It shut with a soft, final sound. The red leather settled over the boards. He laid his hand on it, flat, and waited, the way he had been waiting all morning."
   },
   {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "serious",
+   "text": "It was never bound. Because a book that’s bound is finished, and everybody in it has to get off."
+  },
+  {
    "t": "narrate",
-   "text": "“It was never bound,” he said. “Because a book that’s bound is finished, and everybody in it has to get off.” He lifted his hand from the cover. “Now it’s bound.”"
+   "text": "He lifted his hand from the cover."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "softening",
+   "text": "Now it’s bound."
   },
   {
    "t": "jump",

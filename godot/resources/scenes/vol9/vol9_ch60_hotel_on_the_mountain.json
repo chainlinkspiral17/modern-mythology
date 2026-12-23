@@ -107,20 +107,26 @@
    "text": "When I said El Cerro del Ojo she stopped singing."
   },
   {
-   "t": "narrate",
-   "text": "“Nobody goes up the Ojo at night,” she said."
+   "t": "say",
+   "char": "The Girl with the Braces",
+   "expr": "serious",
+   "text": "Nobody goes up the Ojo at night."
   },
   {
-   "t": "narrate",
-   "text": "“I’m not going up. Only to the bottom.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I’m not going up. Only to the bottom."
   },
   {
    "t": "narrate",
    "text": "She looked at the money in my hand, and then at my face, and then, for some reason, at my shoes."
   },
   {
-   "t": "narrate",
-   "text": "“Keep it,” she said. “Nobody pays to go to the Ojo.”"
+   "t": "say",
+   "char": "The Girl with the Braces",
+   "expr": "serious",
+   "text": "Keep it. Nobody pays to go to the Ojo."
   },
   {
    "t": "narrate",
@@ -235,20 +241,42 @@
    "text": "She was perhaps sixty, in a good blue dress that had been ironed for something, and she had the handbag clasped on her knees with both hands the way women of her age hold a handbag on a bus, as if the bus might try something."
   },
   {
-   "t": "narrate",
-   "text": "“Are you checking in?” she said."
+   "t": "say",
+   "char": "The Woman with the Handbag",
+   "expr": "neutral",
+   "text": "Are you checking in?"
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "thinking",
+   "text": "No. I don’t think so."
+  },
+  {
+   "t": "say",
+   "char": "The Woman with the Handbag",
+   "expr": "neutral",
+   "text": "Nobody says yes the first time."
   },
   {
    "t": "narrate",
-   "text": "“No,” I said. “I don’t think so.”"
+   "text": "She looked at the pigeonholes."
+  },
+  {
+   "t": "say",
+   "char": "The Woman with the Handbag",
+   "expr": "neutral",
+   "text": "I was at my daughter’s. We were making the costume for the little one. A sun. Gold card. I bent down to pick up the scissors."
   },
   {
    "t": "narrate",
-   "text": "“Nobody says yes the first time.” She looked at the pigeonholes. “I was at my daughter’s. We were making the costume for the little one. A sun. Gold card. I bent down to pick up the scissors.” She smoothed the handbag."
+   "text": "She smoothed the handbag."
   },
   {
-   "t": "narrate",
-   "text": "“I’d have liked to see her in it. She’s the sun. She’s riding the horse.”"
+   "t": "say",
+   "char": "The Woman with the Handbag",
+   "expr": "sad",
+   "text": "I’d have liked to see her in it. She’s the sun. She’s riding the horse."
   },
   {
    "t": "narrate",
@@ -263,8 +291,10 @@
    "text": "I have decided to leave her believing it, here, on this page, because this is the one place in the city where I am allowed to decide anything."
   },
   {
-   "t": "narrate",
-   "text": "“They’ll call me,” she said. “When the room’s ready.”"
+   "t": "say",
+   "char": "The Woman with the Handbag",
+   "expr": "neutral",
+   "text": "They’ll call me. When the room’s ready."
   },
   {
    "t": "narrate",
@@ -283,20 +313,34 @@
    "text": "As I crossed the lobby the old man in pajamas looked up at me. He had a newspaper folded on his knee, open at the crossword, and a pencil, and he had filled in nothing."
   },
   {
-   "t": "narrate",
-   "text": "“It’s the restaurant,” he said, as if I had asked. “Up there. It goes round. Every time it comes past the window with the sea in it, I think, now they’ll call me. And it goes on round.” He tapped the newspaper with his pencil."
+   "t": "say",
+   "char": "The Old Man in Pajamas",
+   "expr": "neutral",
+   "text": "It’s the restaurant. Up there. It goes round. Every time it comes past the window with the sea in it, I think, now they’ll call me. And it goes on round."
   },
   {
    "t": "narrate",
-   "text": "“Seven across. [i]What the driver waits for.[/i] Four letters.”"
+   "text": "He tapped the newspaper with his pencil."
+  },
+  {
+   "t": "say",
+   "char": "The Old Man in Pajamas",
+   "expr": "thinking",
+   "text": "Seven across. [i]What the driver waits for.[/i] Four letters."
   },
   {
    "t": "narrate",
    "text": "I did not know. I said so."
   },
   {
+   "t": "say",
+   "char": "The Old Man in Pajamas",
+   "expr": "warm",
+   "text": "Nobody does. I’ve been sitting here since lunch. I think it might be a trick question."
+  },
+  {
    "t": "narrate",
-   "text": "“Nobody does,” he said, comfortably. “I’ve been sitting here since lunch. I think it might be a trick question.” And he went back to looking up at the slow white underside of the restaurant, with his pencil ready."
+   "text": "And he went back to looking up at the slow white underside of the restaurant, with his pencil ready."
   },
   {
    "t": "narrate",

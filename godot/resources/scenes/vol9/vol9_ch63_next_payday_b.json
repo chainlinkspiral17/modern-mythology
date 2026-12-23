@@ -86,7 +86,13 @@
   },
   {
    "t": "narrate",
-   "text": "At the church she did not get off. She sat looking at its doors, and then she took off her veil and folded it and put it in her handbag, and said to La Colectora, “Take me home, please. I’ve changed my mind.”"
+   "text": "At the church she did not get off. She sat looking at its doors, and then she took off her veil and folded it and put it in her handbag."
+  },
+  {
+   "t": "say",
+   "char": "The Widow of Seven Weddings",
+   "expr": "softening",
+   "text": "Take me home, please. I’ve changed my mind."
   },
   {
    "t": "narrate",
@@ -125,8 +131,10 @@
    "text": "He stood on the pavement for a moment in the crumpled suit he had slept in for a fortnight, blinking, a man of about fifty with a good face going to seed, and he turned round to the van and said, through the open door, the first words anyone had ever heard him say awake:"
   },
   {
-   "t": "narrate",
-   "text": "“What day is it?”"
+   "t": "say",
+   "char": "The Sleeping Salesman",
+   "expr": "surprised",
+   "text": "What day is it?"
   },
   {
    "t": "say",
@@ -136,11 +144,17 @@
   },
   {
    "t": "narrate",
-   "text": "He nodded, as if this were the answer he had been afraid of and also the one he wanted, and felt in his jacket, and found nothing, and felt in the other side, and found nothing,"
+   "text": "He nodded, as if this were the answer he had been afraid of and also the one he wanted, and felt in his jacket, and found nothing, and felt in the other side, and found nothing."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "warm",
+   "text": "You’re paid up."
   },
   {
    "t": "narrate",
-   "text": "and La Colectora said, “You’re paid up,” which she has never said to anyone, and he walked away into the market without his case, with his hands in his empty pockets, looking at everything."
+   "text": "She has never said it to anyone, and he walked away into the market without his case, with his hands in his empty pockets, looking at everything."
   },
   {
    "t": "narrate",
@@ -194,19 +208,39 @@
   },
   {
    "t": "narrate",
-   "text": "He was a big man in a clean shirt with his hair wet from the tap and the expression of someone who has been told what he did by his wife, and he came up to the door at the stand and held out a coin, a real one, current, and said, “I believe I owe you.”"
+   "text": "He was a big man in a clean shirt with his hair wet from the tap and the expression of someone who has been told what he did by his wife, and he came up to the door at the stand and held out a coin, a real one, current."
+  },
+  {
+   "t": "say",
+   "char": "The Drunk",
+   "expr": "neutral",
+   "text": "I believe I owe you."
   },
   {
    "t": "narrate",
    "text": "La Colectora looked in her book. She looked at him."
   },
   {
-   "t": "narrate",
-   "text": "“You gave us a button,” she said."
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "You gave us a button."
+  },
+  {
+   "t": "say",
+   "char": "The Drunk",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
-   "text": "“I know.” He went red. “It was off my good jacket. She’s been on at me all morning. Is there any chance…”"
+   "text": "He went red."
+  },
+  {
+   "t": "say",
+   "char": "The Drunk",
+   "expr": "worried",
+   "text": "It was off my good jacket. She’s been on at me all morning. Is there any chance…"
   },
   {
    "t": "narrate",
@@ -217,13 +251,15 @@
    "text": "He held the button in his palm as if it were a tooth he had lost as a child and been given back."
   },
   {
-   "t": "narrate",
-   "text": "“It’s been in there with all that money,” he said."
+   "t": "say",
+   "char": "The Drunk",
+   "expr": "surprised",
+   "text": "It’s been in there with all that money."
   },
   {
    "t": "say",
    "char": "La Colectora",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "It’s been in there with everybody’s."
   },
   {

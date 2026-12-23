@@ -155,7 +155,7 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Describe it."
   },
   {
@@ -177,28 +177,46 @@
   {
    "t": "say",
    "char": "Miriam",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Keeper. She wrote Keeper."
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "She used to bring me her contact sheets. The professor’s wife. Before I lost the last of the light. She’d sit where you’re sitting and hold them up to that window and I’d look until I couldn’t, and tell her what was wrong with them."
   },
   {
    "t": "narrate",
-   "text": "“She used to bring me her contact sheets. The professor’s wife. Before I lost the last of the light."
+   "text": "Her mouth moved."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "Nothing was wrong with them. She was better than me. She was the only one of all of them who ever held the shutter open long enough. The rest of us were in a hurry. We wanted the moment."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "sad",
+   "text": "She wanted what was standing behind the moment, waiting for it to get out of the way."
   },
   {
    "t": "narrate",
-   "text": "She’d sit where you’re sitting and hold them up to that window and I’d look until I couldn’t, and tell her what was wrong with them.” Her mouth moved. “Nothing was wrong with them. She was better than me."
+   "text": "She turned her face toward the window, toward the light she could not see."
   },
   {
-   "t": "narrate",
-   "text": "She was the only one of all of them who ever held the shutter open long enough. The rest of us were in a hurry. We wanted the moment. She wanted what was standing behind the moment, waiting for it to get out of the way.”"
-  },
-  {
-   "t": "narrate",
-   "text": "She turned her face toward the window, toward the light she could not see. “Keeper is what she called the house. Not the man. The house. She said it kept things the way a person keeps a secret, by standing in front of it.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "thinking",
+   "text": "Keeper is what she called the house. Not the man. The house. She said it kept things the way a person keeps a secret, by standing in front of it."
   },
   {
    "t": "narrate",
@@ -209,8 +227,10 @@
    "text": "I put everything back in the waxed paper. Miriam held out her hands, and I gave her the negatives, and she held them against her chest for a long time like a woman holding a baby that is not breathing, waiting for it to breathe."
   },
   {
-   "t": "narrate",
-   "text": "“Take the rest to his daughter,” she said. “She can see. I can’t.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "Take the rest to his daughter. She can see. I can’t."
   },
   {
    "t": "narrate",

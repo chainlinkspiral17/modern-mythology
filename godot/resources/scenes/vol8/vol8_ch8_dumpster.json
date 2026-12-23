@@ -67,20 +67,26 @@
   {
    "t": "say",
    "char": "Toby",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "That’s not fish. Whatever that is. That’s not fish."
   },
   {
-   "t": "narrate",
-   "text": "“It’s probably fish.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "It’s probably fish."
   },
   {
-   "t": "narrate",
-   "text": "“Bet you a dollar it’s not.”"
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "Bet you a dollar it’s not."
   },
   {
-   "t": "narrate",
-   "text": "“Bet you a dollar I’ll find out.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "happy",
+   "text": "Bet you a dollar I’ll find out."
   },
   {
    "t": "narrate",
@@ -119,13 +125,15 @@
    "text": "Faintly. Like a clock in another room."
   },
   {
-   "t": "narrate",
-   "text": "“Is it fish?” Toby said, from outside."
+   "t": "say",
+   "char": "Toby",
+   "expr": "worried",
+   "text": "Is it fish?"
   },
   {
    "t": "say",
    "char": "Lars",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "You owe me a dollar."
   },
   {

@@ -1,0 +1,136 @@
+{
+ "How do you know?|Because you’ve stopped breathing.": [
+  [
+   "say",
+   "Miriam",
+   "Because you’ve stopped breathing.",
+   "neutral"
+  ]
+ ],
+ "I do not know what that means. I think i|Then take the pillowcase off the mirror in the hall, says Mi": [
+  [
+   "say",
+   "Miriam",
+   "Then take the pillowcase off the mirror in the hall, before you go. Look at yourself once. So you know what you’re taking in there. So you know what to bring back out.",
+   "serious"
+  ]
+ ],
+ "I do. Children in ones and twos and crew|What’s under the slogan?": [
+  [
+   "say",
+   "Miriam",
+   "What’s under the slogan?",
+   "neutral"
+  ]
+ ],
+ "I go back to her. I sit beside her. The |Celestino and Ramos, says Miriam. Forty years. Different bui": [
+  [
+   "say",
+   "Miriam",
+   "Celestino and Ramos. Forty years. Different building. Same names.",
+   "cold"
+  ]
+ ],
+ "I hold her hand very tightly. I have not|They all counted, says Miriam, very gently. Every girl. I us": [
+  [
+   "say",
+   "Miriam",
+   "They all counted. Every girl. I used to hear them tell each other, on the beach, the year after. Backwards from ten. Not one of them ever remembered getting past seven.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "Her fingers find my mouth and rest there."
+  ],
+  [
+   "say",
+   "Miriam",
+   "When he tells you to count, start at three.",
+   "warm"
+  ]
+ ],
+ "I know.|And Ramos will want you to count.": [
+  [
+   "say",
+   "Miriam",
+   "And Ramos will want you to count.",
+   "neutral"
+  ]
+ ],
+ "I remember one more thing, and I have ne|They’re doing it to the children, says Miriam. I don’t know ": [
+  [
+   "say",
+   "Miriam",
+   "They’re doing it to the children. I don’t know why. I don’t need to know why. I know the smell of it. The whole street smells of it. It smells like the coast.",
+   "serious"
+  ]
+ ],
+ "It is five in the afternoon, and the lig|Describe it, says Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Describe it.",
+   "neutral"
+  ]
+ ],
+ "I’m going back in.|Where?": [
+  [
+   "say",
+   "Miriam",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "Miriam is quiet for a long time.|You know what they’ll want, she says. They’ll want to finish": [
+  [
+   "say",
+   "Miriam",
+   "You know what they’ll want. They’ll want to finish it. Men like that never think anything is finished.",
+   "worried"
+  ]
+ ],
+ "Small writing.|Read it.": [
+  [
+   "say",
+   "Miriam",
+   "Read it.",
+   "neutral"
+  ]
+ ],
+ "There is a queue outside the clinic. It |Describe it, says Miriam.": [
+  [
+   "say",
+   "Miriam",
+   "Describe it.",
+   "neutral"
+  ]
+ ],
+ "They’re doctors. They do clinics.|They did a clinic on the coast. For pageant girls. She turns": [
+  [
+   "say",
+   "Miriam",
+   "They did a clinic on the coast. For pageant girls.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turns her face toward the queue, toward the sound of it, the shuffling, the small coughs, the nurse saying *drink, drink it all, good*."
+  ],
+  [
+   "say",
+   "Miriam",
+   "They used to say they were making the girls beautiful. What they were making was the girls quiet. That was what Ramos was for. The quiet one. He did the anesthetics. He did them very well. Some of the girls stayed under for days.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "Her hand finds my wrist."
+  ],
+  [
+   "say",
+   "Miriam",
+   "Did you stay under for days?",
+   "worried"
+  ]
+ ]
+}

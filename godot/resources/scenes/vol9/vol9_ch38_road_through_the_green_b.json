@@ -24,95 +24,185 @@
   },
   {
    "t": "narrate",
-   "text": "When they came out on the far side, at dusk, on the edge of the valley, with the whole fevered city spread out below them in its bowl of lights, Timtam took the beer mat off the guitar case and found that the next line of the lyric had written itself while he was looking the other way."
+   "text": "The jungle begins all at once."
   },
   {
    "t": "narrate",
-   "text": "[i]who pays for the seat, who pays for the road,\nwho pays for the friend when the friend’s in the hole,\nthe kid on the bumper don’t pay no fare,\nthe road that he’s looking for isn’t there.[/i]"
+   "text": "One moment you are on a bare shoulder of mountain with the grass bleached gold and the sky enormous."
   },
   {
    "t": "narrate",
-   "text": "He read it three times. It was in his handwriting. He did not remember holding the pen."
+   "text": "The next, the road turns, and drops, and you are inside something green and breathing, so dense that the light comes through it in pieces, like light coming through the water of a pool. The trees close over the road."
   },
   {
    "t": "narrate",
-   "text": "[i]Isn’t there.[/i] He looked at the phone with its three pictures of red mud. He thought it might be the truest thing he had ever written, and the most wrong, and that the song would have to decide which."
+   "text": "Vines hang down and brush the roof of the bus. Everything drips. Somewhere, always, unseen, there is a bird calling the same three notes, rising."
   },
   {
    "t": "narrate",
-   "text": "He called Stuttgart. Nobody answered. He called again."
+   "text": "La Tia went down through it slowly, in low gear, her engine grumbling like an old woman on stairs. Yaya drove with both hands. Lázaro was awake for once, at the window, silent."
   },
   {
    "t": "narrate",
-   "text": "He called twelve times, all the way down the mountain and into the lit streets, and nobody answered, and he did not leave a message, not once, because every message he started in his head was the wrong one."
+   "text": "Timtam sat at the front with the door open, the way he always rode, and the wet green air came in and lay on his skin."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. I’m sorry about Los Caños.[/i] Wrong."
+   "text": "He had been on this road as a baby. He did not remember it. He remembered it now."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. My mother says the shirts came back.[/i] Wrong."
+   "text": "Not the road. Something on the road. A shape in the green, seen from a front seat, from very low down, a long time ago, with his father’s hand on the gear stick and his mother singing in the back."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Stop."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. There’s a road out here that isn’t there.[/i] Wrong."
+   "text": "Yaya stopped."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. You still owe me forty.[/i] True, and wrong."
+   "text": "There was a gap in the trees on the left, where a landslip had taken the jungle off a slope and left it bare, raw red earth, with the rain running down it in little channels."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. I still owe you forty.[/i] True, and more wrong."
+   "text": "And in the slope, carved into it, or poured into it, or grown out of it, there was a curve."
   },
   {
    "t": "narrate",
-   "text": "[i]It’s me. Pick up, you German idiot, the city’s gone mad and I’m coming home and I need to know you’re in it.[/i]"
+   "text": "It was concrete. It had to be concrete."
   },
   {
    "t": "narrate",
-   "text": "That one was right. He did not say it. He let it ring out, and called again, and let that ring out too."
+   "text": "It was grey and smooth and very old, with moss in its seams and ferns growing from its lip, and it went down into the hillside in a long, perfect, sweeping bowl, deeper than the bus was long,"
   },
   {
    "t": "narrate",
-   "text": "At the bottom of the mountain the old road came out under the end of the closed highway, and there were men in orange there too, at a barrier, with torches,"
+   "text": "and then curved up again on the far side into a lip, and then into a second bowl beyond it, and a third, a chain of them going down the hill into the green and out of sight."
   },
   {
    "t": "narrate",
-   "text": "turning the traffic back toward the city, and as La Tia came down the last bend toward them one of the men raised his torch and looked at the bus,"
+   "text": "The rain ran down the inside of the first bowl in a thin white sheet, and the sound of it in the curve of the concrete was like milk being poured, and the sound of the insects all around it in the trees was like bees."
   },
   {
    "t": "narrate",
-   "text": "at the letters as tall as a child along her side, RUTA 99, WE STOP ANYWHERE, and lowered the torch, and lifted the barrier without being asked, and stood back to let her through the way you stand back for a hearse."
+   "text": "Nobody in the bus said anything for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "What is it?"
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "An old water channel. From a dam they never built."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "It’s a skatepark."
   },
   {
    "t": "narrate",
-   "text": "Yaya did not slow down."
+   "text": "He got out. He walked to the lip of the first bowl, in the rain, and stood at the edge, and looked down into it. It was smooth. Smoother than anything he had ever seen poured in Por Puesto. Smooth as glass. Smooth as the inside of a shell."
   },
   {
    "t": "narrate",
-   "text": "They came into the city at nine. The streets were full and silent."
+   "text": "He crouched and put his hand flat on the lip. It was warm. Not warm like stone in the sun, because there was no sun, only rain and green. Warm like the hood of La Tia an hour after a gig. Warm like the top of a head."
   },
   {
    "t": "narrate",
-   "text": "On Calle Vidrio his mother’s laundromat was lit and open, the only lit thing on the street, the machines going round and round in their windows like a row of moons,"
+   "text": "There were marks on it. Not graffiti. He knew graffiti; he knew every way a person could put themselves on a wall."
   },
   {
    "t": "narrate",
-   "text": "and his mother was standing in the doorway with a basket of folded sheets against her hip, watching the corner, the way she used to watch it on the nights his father drove the late run."
+   "text": "These were long grey lines, faint, curving down the inside of the bowl and up the far side and over the lip, crossing and recrossing, the way the lines cross on the palm of a hand. Wheel marks. Hundreds of them. Thousands."
   },
   {
    "t": "narrate",
-   "text": "When she saw the bus she did not wave either. She put the basket down on the step, very carefully, the way you put down something you have been carrying for a long time, and went in to put the kettle on."
+   "text": "Laid down one over another over years, as if every skater who had ever told a story about this place in a bar at three in the morning had come here first, and ridden it, and left."
   },
   {
    "t": "narrate",
-   "text": "The bird with the three rising notes had stopped following them somewhere in the green."
+   "text": "He thought of the old man in Los Caños, the owner of the bar with no name, who had laughed and poured his own rum and said he had met a skater once who had ridden it the night before it opened and never found it again."
+  },
+  {
+   "t": "narrate",
+   "text": "He took out his phone and photographed it. Three pictures. The bowl, the chain of bowls going down, the rain running in the curve."
+  },
+  {
+   "t": "narrate",
+   "text": "When he got back into the bus he looked at the pictures, and they were of a red landslip in the rain with nothing in it at all."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked out of the door. The bowl was still there. The rain was still running in it like milk."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed the phone to Yaya without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the screen and then out of the window and then at the screen again, and then she gave him back the phone and put both her hands on the wheel at ten and two, the way she sat at the kit before the count-in."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "worried",
+   "text": "I’m not getting out."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "You don’t have to get out."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Good. Because I’m not."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro was drawing it, in ballpoint, on the back of a set list, the first thing Timtam had ever seen him draw, with his tongue between his teeth like a child, and when he had finished he folded it in four and put it in the bin bag with his bass and never mentioned it again."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam tried one more thing before they left."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the stub of a marker out of his pocket, the fat silver one he used for tags, and leaned out of the door, and reached down, and drew on the lip of the first bowl a pineapple in sunglasses, small, the size of his palm."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the fastest one he had ever done. It was good."
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya put the bus in gear without a word. They drove on down through the jungle. Timtam watched the bowl in the side mirror until the green closed over it, and in the mirror the lip was bare, grey, smooth, with the rain running over it, and no pineapple at all."
+  },
+  {
+   "t": "narrate",
+   "text": "The bird with the three rising notes followed them for a long time."
   },
   {
    "t": "jump",
-   "scene": "vol9_ch39_second_doll"
+   "scene": "vol9_ch38_road_through_the_green_c"
   }
  ]
 }

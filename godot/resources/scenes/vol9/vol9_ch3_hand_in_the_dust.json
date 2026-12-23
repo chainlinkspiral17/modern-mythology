@@ -83,8 +83,10 @@
    "text": "She was summoned back to meet the stranger who’d come looking for books and whom her father had bade to stay. Father demurred to introduce them, slighting to sunlight."
   },
   {
-   "t": "narrate",
-   "text": "“Maribel, this is Mark. He’s going to be living here until his work is complete. Mark, this is Maribel, my kid. I’m not sure what brings her back, but here she is.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Maribel, this is Mark. He’s going to be living here until his work is complete. Mark, this is Maribel, my kid. I’m not sure what brings her back, but here she is."
   },
   {
    "t": "narrate",
@@ -105,24 +107,54 @@
    "text": "His fingers were stained at the tips, not with nicotine but with something blue-black and permanent, and when he let go of her hand he looked at his own palm for a second, as if he expected to find something written there."
   },
   {
-   "t": "narrate",
-   "text": "“Your father says you take photographs,” he said."
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "Your father says you take photographs."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "cold",
+   "text": "My father says a lot of things to people who come for books."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I didn’t come for books. I came for one book."
   },
   {
    "t": "narrate",
-   "text": "“My father says a lot of things to people who come for books.”"
+   "text": "He smiled."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "happy",
+   "text": "He says he doesn’t have it."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "cold",
+   "text": "Then you’ll be leaving."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "cold",
+   "text": "No."
   },
   {
    "t": "narrate",
-   "text": "“I didn’t come for books. I came for one book.” He smiled. “He says he doesn’t have it.”"
+   "text": "He was already turning back toward the stairs, toward his office and its lamp and its pots of red and gold."
   },
   {
-   "t": "narrate",
-   "text": "“Then you’ll be leaving.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“No,” her father said, already turning back toward the stairs, toward his office and its lamp and its pots of red and gold, “he’ll be staying. He’s going to help me with the cataloguing. God knows you never would.”"
+   "t": "say",
+   "char": "The Professor",
+   "expr": "cold",
+   "text": "He’ll be staying. He’s going to help me with the cataloguing. God knows you never would."
   },
   {
    "t": "narrate",
@@ -149,12 +181,20 @@
    "text": "Mark had not moved. He held up what was in his hand, an old iron key on a loop of red thread, the kind her father tied to everything he did not want to lose."
   },
   {
-   "t": "narrate",
-   "text": "“He gave me this the moment I paid him,” he said. “I think he wants somebody in the house who isn’t family.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "He gave me this the moment I paid him. I think he wants somebody in the house who isn’t family."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "cold",
+   "text": "Everybody in this house isn’t family."
   },
   {
    "t": "narrate",
-   "text": "“Everybody in this house isn’t family,” Maribel said, and heard her mother’s voice come out of her own mouth, dry as a page, and saw from the way Mark’s eyes moved that he had heard something too, and was the kind of man who would write it down."
+   "text": "She heard her mother’s voice come out of her own mouth, dry as a page, and saw from the way Mark’s eyes moved that he had heard something too, and was the kind of man who would write it down."
   },
   {
    "t": "narrate",
@@ -230,11 +270,17 @@
   },
   {
    "t": "narrate",
-   "text": "He looked at her. He did not say [i]six years[/i]. He did not say [i]you didn’t answer my letters[/i] or [i]you didn’t come for the stone[/i]."
+   "text": "He looked at her. He did not say [i]six years[/i]. He did not say [i]you didn’t answer my letters[/i] or [i]you didn’t come for the stone[/i]. He looked at her bag and at her camera and at her face, in that order, like a man checking a parcel against a docket."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "neutral",
+   "text": "Your room has books in it."
   },
   {
    "t": "narrate",
-   "text": "He looked at her bag and at her camera and at her face, in that order, like a man checking a parcel against a docket, and then he said, “Your room has books in it,” and stepped aside."
+   "text": "He stepped aside."
   },
   {
    "t": "narrate",
@@ -417,16 +463,24 @@
    "text": "When she did turn, Mark was standing in the doorway with a pencil behind his ear and his notebook open, and he was not looking at her. He was looking at the piano bench, where the dust was disturbed in the shape of somebody sitting down."
   },
   {
+   "t": "say",
+   "char": "Mark",
+   "expr": "thinking",
+   "text": "Do you see that too."
+  },
+  {
    "t": "narrate",
-   "text": "“Do you see that too,” he said. It was not quite a question."
+   "text": "It was not quite a question."
   },
   {
    "t": "narrate",
    "text": "Maribel looked at him for a long time. Then she wound the film on, the little ratcheting sound loud in the room, and said the first true thing she had said since she came home."
   },
   {
-   "t": "narrate",
-   "text": "“I came back because I keep seeing it.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "I came back because I keep seeing it."
   },
   {
    "t": "jump",

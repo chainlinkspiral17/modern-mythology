@@ -1,0 +1,144 @@
+{
+ "Don’t tell my father, she said.|I won’t.": [
+  [
+   "say",
+   "Mark",
+   "I won’t.",
+   "neutral"
+  ]
+ ],
+ "I won’t.|Not yet, she said, and heard her mother in it, and did not m": [
+  [
+   "say",
+   "Maribel",
+   "Not yet.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She heard her mother in it, and did not mind."
+  ]
+ ],
+ "It isn’t a bridge, said Maribel. It does|That’s why it’s a toll and not a fare. He grinned, gold. The": [
+  [
+   "say",
+   "Nando",
+   "That’s why it’s a toll and not a fare.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He grinned, gold. Then he looked at the tripod on her shoulder and the camera bag and her face, and the grin went slowly out, like a tide."
+  ],
+  [
+   "say",
+   "Nando",
+   "You’re her girl.",
+   "serious"
+  ]
+ ],
+ "Maribel looked from the notebook to the |When did you write that?": [
+  [
+   "say",
+   "Maribel",
+   "When did you write that?",
+   "worried"
+  ]
+ ],
+ "She came every evening, said the boy. Si|She’s dead, said Maribel.": [
+  [
+   "say",
+   "Maribel",
+   "She’s dead.",
+   "sad"
+  ]
+ ],
+ "She closed the shutter. She did not see |She folded the tripod in the dark. When she walked back alon": [
+  [
+   "narrate",
+   "She folded the tripod in the dark. When she walked back along the deck the four boys on the crash barrier were looking at the sky over the mountain, and none of them looked at her, and Nando, as she passed, did not turn his head."
+  ],
+  [
+   "say",
+   "Nando",
+   "Did it come?",
+   "worried"
+  ]
+ ],
+ "She did not ask whose. She found she cou|She came every evening, said the boy. Six, seven years ago. ": [
+  [
+   "say",
+   "Nando",
+   "She came every evening. Six, seven years ago. I was small. She paid me to sit on her bag so nobody would take it while she was at the end. Two coins a night. She always paid before. Never after.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He touched the gold tooth with his tongue."
+  ],
+  [
+   "say",
+   "Nando",
+   "She said if you pay after, it’s a debt. If you pay before, it’s a seat.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He sat back down on the barrier."
+  ],
+  [
+   "say",
+   "Nando",
+   "Go on. No toll. Tell her Nando said.",
+   "warm"
+  ]
+ ],
+ "She folded the tripod in the dark. When |Did what come?": [
+  [
+   "say",
+   "Maribel",
+   "Did what come?",
+   "surprised"
+  ]
+ ],
+ "She’s dead, said Maribel.|I know, said Nando. Tell her anyway.": [
+  [
+   "say",
+   "Nando",
+   "I know. Tell her anyway.",
+   "neutral"
+  ]
+ ],
+ "The boys at the on-ramp minded her. Ther|Toll, he said. To walk on the bridge.": [
+  [
+   "say",
+   "Nando",
+   "Toll. To walk on the bridge.",
+   "neutral"
+  ]
+ ],
+ "The coffee pot began to hiss on the stov|Don’t tell my father, she said.": [
+  [
+   "say",
+   "Maribel",
+   "Don’t tell my father.",
+   "serious"
+  ]
+ ],
+ "Toll, he said. To walk on the bridge.|It isn’t a bridge, said Maribel. It doesn’t go anywhere.": [
+  [
+   "say",
+   "Maribel",
+   "It isn’t a bridge. It doesn’t go anywhere.",
+   "neutral"
+  ]
+ ],
+ "When did you write that?|The day I came, said Mark. Before I met you.": [
+  [
+   "say",
+   "Mark",
+   "The day I came. Before I met you.",
+   "serious"
+  ]
+ ]
+}

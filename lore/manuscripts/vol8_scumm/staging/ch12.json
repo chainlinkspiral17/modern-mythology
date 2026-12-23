@@ -1,0 +1,766 @@
+{
+ "A father. I didn’t... He stopped. He sat|He did.": [
+  [
+   "say",
+   "Hedda",
+   "He did.",
+   "neutral"
+  ]
+ ],
+ "By the time the twenty-fourth year came,|The quiet man came less. When he came, he didn’t bring the t": [
+  [
+   "narrate",
+   "The quiet man came less. When he came, he didn’t bring the thermos. He sat on the steps of number two and didn’t talk. Katarin was two by then. Hedda brought her to the floor some nights, because Pavel was at the gate and the house was cold, and the girl would toddle up and down between the furnaces in the lamplight with her arms out, and the quiet man would watch her the whole time, and once he held out his hand, and she took one of his fingers in her fist and pulled him to his feet and led him all the way down to number five and back."
+  ],
+  [
+   "say",
+   "Katarin",
+   "Up. Up. Up.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "And he went where he was led."
+  ]
+ ],
+ "Even if it’s just zeros.|I will.": [
+  [
+   "say",
+   "Hedda",
+   "I will.",
+   "neutral"
+  ]
+ ],
+ "Forty-four, Lutz called, the morning aft|Forty-four, she called back.": [
+  [
+   "say",
+   "Hedda",
+   "Forty-four.",
+   "neutral"
+  ]
+ ],
+ "Had what?|A father. I didn’t... He stopped. He sat back down, heavily.": [
+  [
+   "say",
+   "The Quiet Man",
+   "A father. I didn’t...",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He stopped. He sat back down, heavily."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "He was a good man.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "He said it in a different voice, the voice you use for something you’ve decided to make true."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sure he was a good man. He taught you the lamp.",
+   "softening"
+  ]
+ ],
+ "He asked for his brother today, the quie|Who was it?": [
+  [
+   "say",
+   "Hedda",
+   "Who was it?",
+   "neutral"
+  ]
+ ],
+ "He came back.|Not every night. In the first year he came a dozen times and": [
+  [
+   "narrate",
+   "Not every night. In the first year he came a dozen times and in the second year more. He always came after the whistle and before midnight, and he was always on the steps of number two when she came back up from the pit, as if he had grown there while she wasn’t looking. He never came through the gap in the fence. She asked him once how he got in."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I just sort of start here.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And then he looked unhappy at having said it."
+  ]
+ ],
+ "He came running up the floor. She had ne|I don’t know how to do this, he said. I don’t know how to do": [
+  [
+   "say",
+   "The Quiet Man",
+   "I don’t know how to do this. I don’t know how to do this. I can go get someone. Who do I get? Is there a doctor? Did I make a—",
+   "worried"
+  ]
+ ],
+ "He did.|Then he was a good man.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Then he was a good man.",
+   "warm"
+  ]
+ ],
+ "He didn’t go back to his counting. He st|He’s here, then, Lutz said.": [
+  [
+   "say",
+   "Lutz",
+   "He’s here, then.",
+   "serious"
+  ]
+ ],
+ "He didn’t say much. That was what the to|They moved him to the place with the garden, he said one nig": [
+  [
+   "say",
+   "The Quiet Man",
+   "They moved him to the place with the garden.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He said it one night, not to her, to the furnace."
+  ]
+ ],
+ "He had been crying. Not now, but recentl|Is it on? he said.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Is it on?",
+   "neutral"
+  ]
+ ],
+ "He held the head.|It took until the light. She would remember very little of i": [
+  [
+   "narrate",
+   "It took until the light. She would remember very little of it later except the cold coming up through the plates, and the thread of water tapping its nail at the north end, and his voice, which went on the whole time, saying things she didn’t understand and didn’t need to."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Okay. You’re doing it. You’re doing it. Okay. My mom had me in the back of a cab. Did I ever tell you that? The driver wouldn’t take money after. Okay. Okay. I’ve got her. I’ve got her. Hedda. I’ve got her.",
+   "worried"
+  ]
+ ],
+ "He lifted his head.|He died, he said. Tuesday.": [
+  [
+   "say",
+   "The Quiet Man",
+   "He died. Tuesday.",
+   "sad"
+  ]
+ ],
+ "He looked at her for a long moment. Then|What do you do, he said. In here. All night.": [
+  [
+   "say",
+   "The Quiet Man",
+   "What do you do. In here. All night.",
+   "neutral"
+  ]
+ ],
+ "He looked at her for a long time. Then h|I didn’t, he said. I didn’t put a, and didn’t finish. He put": [
+  [
+   "say",
+   "The Quiet Man",
+   "I didn’t. I didn’t put a...",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He didn’t finish. He put the glowing thing away."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Okay. Okay. Okay.",
+   "thinking"
+  ]
+ ],
+ "He looked for a long time. She heard him|Oh, God, he said. I never got to them.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Oh, God. I never got to them.",
+   "sad"
+  ]
+ ],
+ "He looked toward the pit, and she saw th|I don’t know, he said. Somebody will. Maybe. I’ll try. He pu": [
+  [
+   "say",
+   "The Quiet Man",
+   "I don’t know. Somebody will. Maybe. I’ll try.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He put his hand over hers on his neck and held it there."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Hedda. Keep writing down what you see.",
+   "warm"
+  ]
+ ],
+ "He nodded at the furnace behind him. Num|No, Hedda said. None of them.": [
+  [
+   "say",
+   "Hedda",
+   "No. None of them.",
+   "neutral"
+  ]
+ ],
+ "He stood up. He’d never stood up for her|I’m sorry, he said. I didn’t know you had.": [
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sorry. I didn’t know you had.",
+   "sad"
+  ]
+ ],
+ "He wasn’t. He closed it and put both his|Write what you see, he said. That’s the job. Somebody’s got ": [
+  [
+   "say",
+   "Her Father",
+   "Write what you see. That’s the job. Somebody’s got to write what they see.",
+   "serious"
+  ]
+ ],
+ "Hedda didn’t say anything. She put her h|I can’t come here anymore, he said. I’m sorry. I know that’s": [
+  [
+   "say",
+   "The Quiet Man",
+   "I can’t come here anymore. I’m sorry. I know that’s. I’m sorry. I made this place in that parking lot and every single thing in it smells like that parking lot and he’s not in the building anymore. I can’t sit here. I have to go and do something else. I have to go make something that isn’t...",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He waved his hand at the dark, at the five furnaces, the rails going up into nothing, the long cold floor."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "This.",
+   "hurt"
+  ]
+ ],
+ "I can’t come here anymore, he said. I’m |Where will you go?": [
+  [
+   "say",
+   "Hedda",
+   "Where will you go?",
+   "sad"
+  ]
+ ],
+ "I don’t know how to do this, he said. I |Nobody knows how, Hedda said, between. You hold the head.": [
+  [
+   "say",
+   "Hedda",
+   "Nobody knows how. You hold the head.",
+   "serious"
+  ]
+ ],
+ "I don’t know, he said. Somebody will. Ma|I will.": [
+  [
+   "say",
+   "Hedda",
+   "I will.",
+   "neutral"
+  ]
+ ],
+ "I keep the floor.|For who?": [
+  [
+   "say",
+   "The Quiet Man",
+   "For who?",
+   "neutral"
+  ]
+ ],
+ "I know. He didn’t get up. I’m sorry. I j|Where?": [
+  [
+   "say",
+   "Hedda",
+   "Where?",
+   "neutral"
+  ]
+ ],
+ "I will.|Even if it’s just zeros.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Even if it’s just zeros.",
+   "warm"
+  ]
+ ],
+ "Is that, he started, one night.|Yes.": [
+  [
+   "say",
+   "Hedda",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "I’m sorry, he said. I didn’t know you ha|Had what?": [
+  [
+   "say",
+   "Hedda",
+   "Had what?",
+   "neutral"
+  ]
+ ],
+ "Katarin, Hedda said. It was her mother’s|Katarin, he said. Hi. Hi, Katarin.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Katarin. Hi. Hi, Katarin.",
+   "warm"
+  ]
+ ],
+ "Lutz chalked the number on the roof. The|Forty-four, Lutz called, the morning after the quiet man’s f": [
+  [
+   "say",
+   "Lutz",
+   "Forty-four.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the morning after the quiet man’s fifth or sixth visit."
+  ]
+ ],
+ "Mine’s still going, the quiet man said a|Why is it dark here?": [
+  [
+   "say",
+   "Hedda",
+   "Why is it dark here?",
+   "neutral"
+  ]
+ ],
+ "No, Hedda said. None of them.|I thought I’d put it on. He turned and looked up at the furn": [
+  [
+   "say",
+   "The Quiet Man",
+   "I thought I’d put it on.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He turned and looked up at the furnace, at the cold iron belly of it going up into the dark."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I wanted something to be warm.",
+   "sad"
+  ]
+ ],
+ "Oh, God, he said. I never got to them.|They’ve been here since before I was born.": [
+  [
+   "say",
+   "Hedda",
+   "They’ve been here since before I was born.",
+   "neutral"
+  ]
+ ],
+ "She didn’t say anything.|It goes up when he’s here, Lutz said. Forty, forty-two, fort": [
+  [
+   "say",
+   "Lutz",
+   "It goes up when he’s here. Forty, forty-two, forty-four. When he’s gone it drops back. I’ve had the chalk on it four months.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked out across the yard, at the cranes, at the chained gate."
+  ],
+  [
+   "say",
+   "Lutz",
+   "It’s his mill. That’s what it is. The owner’s come back to see what’s left.",
+   "serious"
+  ]
+ ],
+ "She didn’t understand him.|He nodded at the furnace behind him. Number two. Is it runni": [
+  [
+   "narrate",
+   "He nodded at the furnace behind him."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Number two. Is it running?",
+   "neutral"
+  ]
+ ],
+ "She didn’t write the sums anywhere else.|Good night, she said to them, at the end of her round, the w": [
+  [
+   "say",
+   "Hedda",
+   "Good night.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She said it to them, at the end of her round, the way her father had. And then she went and sat on the steps of number two with the lamp beside her and her pail on her knees, and ate the onion, and waited for the light."
+  ]
+ ],
+ "She gave them to him. He held the socks |Who made these?": [
+  [
+   "say",
+   "The Quiet Man",
+   "Who made these?",
+   "surprised"
+  ]
+ ],
+ "She hadn’t seen him in two months. He lo|You’re late, he said. Then he saw her face. What happened?": [
+  [
+   "say",
+   "The Quiet Man",
+   "You’re late.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Then he saw her face."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "What happened?",
+   "worried"
+  ]
+ ],
+ "She liked that. She thought about it on |He asked for his brother today, the quiet man said, on anoth": [
+  [
+   "say",
+   "The Quiet Man",
+   "He asked for his brother today.",
+   "sad"
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "His brother’s been dead since before I was born. He kept asking the nurse to call him. He had the number. He knew the number by heart, the old one, with the exchange. She dialed it for him, to be nice, and it rang somewhere. Some house. Somebody picked up.",
+   "sad"
+  ]
+ ],
+ "She sat beside him. She didn’t remember |Mine’s still going, the quiet man said after a long time. Ev": [
+  [
+   "say",
+   "The Quiet Man",
+   "Mine’s still going.",
+   "tired"
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Everyone says it’ll be soon and it’s been soon for a year. He doesn’t know me most days. Some days he thinks I’m his brother. I let him. I talk about the boat.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He looked at his hands."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I come here after. I sit in the car in the lot with the engine running and I come here. It’s the only place that’s darker than there.",
+   "tired"
+  ]
+ ],
+ "She sat down beside him.|He knew me at the end, he said. That’s what everyone says, l": [
+  [
+   "say",
+   "The Quiet Man",
+   "He knew me at the end. That’s what everyone says, like it’s a prize. He did, though. He knew me. He said my name and then he said, You’re getting heavy. That’s all. You’re getting heavy. I don’t know what he meant.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He laughed."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I’ve been trying to figure out what he meant for four days.",
+   "sad"
+  ]
+ ],
+ "She stood with the lamp. It was the firs|You can’t be in here, she said, though she had no idea wheth": [
+  [
+   "say",
+   "Hedda",
+   "You can’t be in here.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She had no idea whether that was true. Nobody had ever been in here to be told."
+  ]
+ ],
+ "She understood that she was being told g|Who’ll come? she said. For the shift?": [
+  [
+   "say",
+   "Hedda",
+   "Who’ll come? For the shift?",
+   "worried"
+  ]
+ ],
+ "She worked through it. There was nothing|Is that, he started, one night.": [
+  [
+   "say",
+   "The Quiet Man",
+   "Is that...",
+   "worried"
+  ]
+ ],
+ "She’s real, he said. Hedda. She’s real. |Katarin, Hedda said. It was her mother’s name.": [
+  [
+   "say",
+   "Hedda",
+   "Katarin.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It was her mother’s name."
+  ]
+ ],
+ "Sixty-eight, he said finally. It was the|Sixty-eight, Hedda called back.": [
+  [
+   "say",
+   "Hedda",
+   "Sixty-eight.",
+   "neutral"
+  ]
+ ],
+ "Somebody on the street.|I didn’t, he said, and turned them over as if they had writi": [
+  [
+   "say",
+   "The Quiet Man",
+   "I didn’t.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He turned them over as if they had writing on them."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I didn’t make anyone who knits.",
+   "thinking"
+  ]
+ ],
+ "The quiet man was crying. He was kneelin|She’s real, he said. Hedda. She’s real. I didn’t make her. I": [
+  [
+   "say",
+   "The Quiet Man",
+   "She’s real. Hedda. She’s real. I didn’t make her. I didn’t put her in. I didn’t, I swear to God, I didn’t put her in.",
+   "surprised"
+  ]
+ ],
+ "There was a place along the north side, |Don’t tell them, he’d said, meaning the men at the gate. The": [
+  [
+   "say",
+   "Her Father",
+   "Don’t tell them.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He meant the men at the gate."
+  ],
+  [
+   "say",
+   "Her Father",
+   "They’d only stand at this, instead.",
+   "neutral"
+  ]
+ ],
+ "They moved him to the place with the gar|Who?": [
+  [
+   "say",
+   "Hedda",
+   "Who?",
+   "neutral"
+  ]
+ ],
+ "They’ve been here since before I was bor|He made a sound. It wasn’t a laugh. You were born on Tuesday": [
+  [
+   "narrate",
+   "He made a sound. It wasn’t a laugh."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "You were born on Tuesday.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And then he closed his eyes as if he’d dropped something heavy on his own foot."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Sorry. Sorry. I didn’t mean that. Forget it.",
+   "worried"
+  ]
+ ],
+ "What do you do, he said. In here. All ni|I keep the floor.": [
+  [
+   "say",
+   "Hedda",
+   "I keep the floor.",
+   "neutral"
+  ]
+ ],
+ "When Hedda carried her out of the castin|Sixty-eight, he said finally. It was the most there had ever": [
+  [
+   "say",
+   "Lutz",
+   "Sixty-eight.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the most there had ever been."
+  ]
+ ],
+ "Where will you go?|Somewhere with a lot of light, he said. Somewhere flat. Some": [
+  [
+   "say",
+   "The Quiet Man",
+   "Somewhere with a lot of light. Somewhere flat. Somewhere hot.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He looked at her."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Somewhere nobody keeps the floor.",
+   "tired"
+  ]
+ ],
+ "Who made these?|Somebody on the street.": [
+  [
+   "say",
+   "Hedda",
+   "Somebody on the street.",
+   "neutral"
+  ]
+ ],
+ "Who was it?|Nobody. A woman. She said wrong number. He laughed, the not-": [
+  [
+   "say",
+   "The Quiet Man",
+   "Nobody. A woman. She said wrong number.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He laughed, the not-laugh."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "He talked to her for twenty minutes anyway. She let him. I don’t know who she was. I keep thinking about her. Somewhere there’s a woman who let my dad talk to her for twenty minutes about a boat.",
+   "sad"
+  ]
+ ],
+ "Who?|My dad. He turned the thermos lid in his fingers. It’s nice.": [
+  [
+   "say",
+   "The Quiet Man",
+   "My dad.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He turned the thermos lid in his fingers."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "It’s nice. There’s a fountain. He hates fountains. He says they’re water that can’t make up its mind.",
+   "neutral"
+  ]
+ ],
+ "Whose?|Pavel’s, she said, surprised. My husband.": [
+  [
+   "say",
+   "Hedda",
+   "Pavel’s. My husband.",
+   "surprised"
+  ]
+ ],
+ "Why is it dark here?|He didn’t answer for so long she thought he hadn’t heard. Th": [
+  [
+   "narrate",
+   "He didn’t answer for so long she thought he hadn’t heard."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "Because I made it while I was sitting in that lot.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He stood up, and walked off down the floor toward the pit, and she let him go."
+  ]
+ ],
+ "Yes.|Whose?": [
+  [
+   "say",
+   "The Quiet Man",
+   "Whose?",
+   "worried"
+  ]
+ ],
+ "You can’t be in here, she said, though s|I know. He didn’t get up. I’m sorry. I just need to sit some": [
+  [
+   "say",
+   "The Quiet Man",
+   "I know.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He didn’t get up."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "I’m sorry. I just need to sit somewhere for a minute that isn’t.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He made a gesture, a small one, with two fingers, at the roof, or past the roof."
+  ],
+  [
+   "say",
+   "The Quiet Man",
+   "That isn’t there.",
+   "tired"
+  ]
+ ],
+ "You’re late, he said. Then he saw her fa|My father.": [
+  [
+   "say",
+   "Hedda",
+   "My father.",
+   "sad"
+  ]
+ ]
+}

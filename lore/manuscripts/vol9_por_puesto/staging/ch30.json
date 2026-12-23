@@ -1,0 +1,44 @@
+{
+ "Before the opening? said another.|Before the opening, said the man in the white shirt. His voi": [
+  [
+   "say",
+   "The Man in the White Shirt",
+   "Before the opening.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "His voice was mild and pleasant and had no expression in it at all, the way a pressed shirt has no expression."
+  ],
+  [
+   "say",
+   "The Man in the White Shirt",
+   "The minister doesn’t want them in the pictures.",
+   "cold"
+  ]
+ ],
+ "Section fourteen, said one of the orange|Before the opening? said another.": [
+  [
+   "say",
+   "Another Orange Man",
+   "Before the opening?",
+   "neutral"
+  ]
+ ],
+ "The light went over Torso. He did not mo|Section fourteen, said one of the orange men. All of it to t": [
+  [
+   "say",
+   "One of the Orange Men",
+   "Section fourteen. All of it to the barrier line.",
+   "neutral"
+  ]
+ ],
+ "They’ll wake up.|They won’t, said the man in the white shirt. That’s what the": [
+  [
+   "say",
+   "The Man in the White Shirt",
+   "They won’t. That’s what the clinic is for.",
+   "cold"
+  ]
+ ]
+}

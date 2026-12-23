@@ -57,8 +57,10 @@
    "text": "He broke a piece off the second banana and put it on the concrete between them. The bird looked at it for a long time, as if it were a question. Then it ate it, all of it, in small furious stabs, and looked at him again, and he broke off another."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the last of the shopping,” he told it. “After that we’re poor.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "warm",
+   "text": "That’s the last of the shopping. After that we’re poor."
   },
   {
    "t": "narrate",

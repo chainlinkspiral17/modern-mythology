@@ -24,6 +24,54 @@
   },
   {
    "t": "narrate",
+   "text": "It came out of her before she could stop it. One of the seven. She hadn’t said one of them in years. She put her hand over her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "Oro laughed. Not at her. It came out of him like a breath let go."
+  },
+  {
+   "t": "narrate",
+   "text": "He reached in his pocket and held up his token."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t heal the schism. Nobody did; it didn’t heal."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on for forty years, and for all she knew it would go on forever, a wall of unfinished things across the hundred-and-tenth hall with the Singular weeping on one side and the Plural reading names on the other."
+  },
+  {
+   "t": "narrate",
+   "text": "But Ellery and Oro sat on the same bench again, in the Long Reading Room, in the gap between the two ends of it, where nobody else sat. They were the first. Others came, slowly, over the years. A handful. Then more."
+  },
+  {
+   "t": "narrate",
+   "text": "People who couldn’t decide, or who had decided both ways and then given up deciding, or who had simply loved somebody on the other side. The order didn’t have a name for them at first. Then it did."
+  },
+  {
+   "t": "narrate",
+   "text": "It called them the Turned, because when the question was asked, every evening, and the Analyst gave its answer, and half the room liked it and half the room didn’t,"
+  },
+  {
+   "t": "narrate",
+   "text": "the readers on the middle bench turned around and sat with their backs to the lectern, facing the door, together, the way you turn your back on someone you love."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl came through it all. That was the thing Ellery would remember, when she was old. Through all of it, the wall and the chapel and the broken arm and Brother Halt muttering in the concourse, the girl kept coming."
+  },
+  {
+   "t": "narrate",
+   "text": "Through the door in the stacks. Once a season, or once a year, or three times in a month and then not for two years. She got taller. She lost the blue in her hair and put it back and lost it again."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked through the halls between the turned backs in her coat, which fit her better every time, and went through the gap at the end of the Partition without seeming to notice it was a wall, and sat on the floor in the farthest hall beside her father and watched him play."
+  },
+  {
+   "t": "narrate",
    "text": "Once, when Ellery was on her own at the Partition, the girl came back through the gap and stopped. She was twelve or thirteen then."
   },
   {
@@ -35,24 +83,30 @@
    "text": "Then she walked along it, slowly, reading the titles. Ellery watched her. She stopped in front of FERRY."
   },
   {
-   "t": "narrate",
-   "text": "“What’s this one?” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "What’s this one?"
   },
   {
    "t": "narrate",
    "text": "Ellery didn’t know who she was asking. There was nobody else there. She heard herself answer."
   },
   {
-   "t": "narrate",
-   "text": "“A girl rows people across a river,” she said. “At night. She takes them to the far bank and leaves them there. Then she goes back for the next one. That’s all. It isn’t finished.”"
+   "t": "say",
+   "char": "Ellery",
+   "expr": "neutral",
+   "text": "A girl rows people across a river. At night. She takes them to the far bank and leaves them there. Then she goes back for the next one. That’s all. It isn’t finished."
   },
   {
    "t": "narrate",
    "text": "The girl looked at the screen. At the empty boat rocking on the river."
   },
   {
-   "t": "narrate",
-   "text": "“What’s on the far bank?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "What’s on the far bank?"
   },
   {
    "t": "say",
@@ -65,12 +119,20 @@
    "text": "The girl thought about that, with great seriousness, her head on one side."
   },
   {
-   "t": "narrate",
-   "text": "“Then she’s the only one who knows,” she said. “The girl in the boat. She’s been there. She’s seen it every time. She just never got to look.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "Then she’s the only one who knows. The girl in the boat. She’s been there. She’s seen it every time. She just never got to look."
   },
   {
    "t": "narrate",
-   "text": "She glanced at Ellery, quickly, and away again, the way they’d all learned to, the way the girl had learned too: a glance and a turn. “I bet it’s nice,” she said. “I bet somebody meets you. I bet somebody always does.”"
+   "text": "She glanced at Ellery, quickly, and away again, the way they’d all learned to, the way the girl had learned too: a glance and a turn."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "I bet it’s nice. I bet somebody meets you. I bet somebody always does."
   },
   {
    "t": "narrate",
@@ -141,8 +203,20 @@
    "text": "So as not to be one more thing they have to carry."
   },
   {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "softening",
+   "text": "Go on."
+  },
+  {
    "t": "narrate",
-   "text": "“Go on,” she said. Not loudly. To the dark in front of her, with him behind her. The sixth line. “Don’t look back at me.”"
+   "text": "Not loudly. To the dark in front of her, with him behind her. The sixth line."
+  },
+  {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "softening",
+   "text": "Don’t look back at me."
   },
   {
    "t": "narrate",
@@ -153,8 +227,14 @@
    "text": "Then she walked back up the long hall toward the Partition, where Oro would be waiting at the gap with her token in his hand, because he always was."
   },
   {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "happy",
+   "text": "Next."
+  },
+  {
    "t": "narrate",
-   "text": "“Next,” she said, to nobody, and almost laughed."
+   "text": "She almost laughed."
   },
   {
    "t": "jump",

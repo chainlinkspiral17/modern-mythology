@@ -1,0 +1,180 @@
+{
+ "And that one?|That one’s not for sale.": [
+  [
+   "say",
+   "The Candle Woman",
+   "That one’s not for sale.",
+   "neutral"
+  ]
+ ],
+ "And when it’s finished? he said.|I don’t know.": [
+  [
+   "say",
+   "Mark",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "For whoever comes late, she said. There’|Who taught you to keep it?": [
+  [
+   "say",
+   "Mark",
+   "Who taught you to keep it?",
+   "neutral"
+  ]
+ ],
+ "He did not seem surprised. He nodded, sl|And when it’s finished? he said.": [
+  [
+   "say",
+   "The Professor",
+   "And when it’s finished?",
+   "neutral"
+  ]
+ ],
+ "He read them standing up, with his coffe|Where did you hear this?": [
+  [
+   "say",
+   "The Professor",
+   "Where did you hear this?",
+   "neutral"
+  ]
+ ],
+ "He went to the window and stood there wi|Write that down too, he said, without turning round. The clo": [
+  [
+   "say",
+   "The Professor",
+   "Write that down too. The cloud. Somebody should.",
+   "neutral"
+  ]
+ ],
+ "I didn’t.|No, he said. I don’t suppose you did. He sat down across fro": [
+  [
+   "say",
+   "The Professor",
+   "No. I don’t suppose you did.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He sat down across from me. He looked very old."
+  ],
+  [
+   "say",
+   "The Professor",
+   "The tree came down yesterday. Did you know? The one in the grove above the highway. The oldest in the valley. They cut it for the last section of the road.",
+   "tired"
+  ]
+ ],
+ "I don’t know.|I do, said the professor. He stood up and picked up his cold": [
+  [
+   "say",
+   "The Professor",
+   "I do.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stood up and picked up his cold coffee and looked down at me with an expression I had not seen on him before, a kind of terrible pity."
+  ],
+  [
+   "say",
+   "The Professor",
+   "When it’s finished, someone will bind it. And then everybody in it has to get off.",
+   "sad"
+  ]
+ ],
+ "I had heard it fall. Everyone in the cit|My wife used to say, said the professor, that if anyone cut ": [
+  [
+   "say",
+   "The Professor",
+   "My wife used to say that if anyone cut that tree, the passenger would get out.",
+   "serious"
+  ]
+ ],
+ "Is this her story?|No. He touched the top page with one finger. Hers came from ": [
+  [
+   "say",
+   "The Professor",
+   "No.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He touched the top page with one finger."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Hers came from the old woman who sold candles at the bottom of this street, who had it from her grandmother. In theirs there were no seeds and no gourds. The tree simply asked, and the people paid, and nobody ever said with what.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked at me over his glasses, the way he looks at a word he is not sure is spelled right."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Yours is better made. That is what I don’t like about it.",
+   "worried"
+  ]
+ ],
+ "My wife used to say, said the professor,|Is this her story?": [
+  [
+   "say",
+   "Mark",
+   "Is this her story?",
+   "neutral"
+  ]
+ ],
+ "On the shelf behind the counter, alone, |And that one?": [
+  [
+   "say",
+   "Mark",
+   "And that one?",
+   "neutral"
+  ]
+ ],
+ "She looked at me for a long moment. She |For whoever comes late, she said. There’s always somebody la": [
+  [
+   "say",
+   "The Candle Woman",
+   "For whoever comes late. There’s always somebody late.",
+   "neutral"
+  ]
+ ],
+ "That one’s not for sale.|Who is it for?": [
+  [
+   "say",
+   "Mark",
+   "Who is it for?",
+   "neutral"
+  ]
+ ],
+ "Where did you hear this?|I didn’t.": [
+  [
+   "say",
+   "Mark",
+   "I didn’t.",
+   "neutral"
+  ]
+ ],
+ "Who taught you to keep it?|Nobody teaches that. She wrapped the candle I had bought, on": [
+  [
+   "say",
+   "The Candle Woman",
+   "Nobody teaches that.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She wrapped the candle I had bought, one, white, in a sheet of newspaper from a year I could not read."
+  ],
+  [
+   "say",
+   "The Candle Woman",
+   "You’d paint it, and then where would they sit?",
+   "neutral"
+  ]
+ ]
+}

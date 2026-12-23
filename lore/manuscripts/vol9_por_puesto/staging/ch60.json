@@ -1,0 +1,322 @@
+{
+ "A few. It looked back out at the city. A|What happened?": [
+  [
+   "say",
+   "Mark",
+   "What happened?",
+   "neutral"
+  ]
+ ],
+ "Are you checking in? she said.|No, I said. I don’t think so.": [
+  [
+   "say",
+   "Mark",
+   "No. I don’t think so.",
+   "thinking"
+  ]
+ ],
+ "As I crossed the lobby the old man in pa|It’s the restaurant, he said, as if I had asked. Up there. I": [
+  [
+   "say",
+   "The Old Man in Pajamas",
+   "It’s the restaurant. Up there. It goes round. Every time it comes past the window with the sea in it, I think, now they’ll call me. And it goes on round.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He tapped the newspaper with his pencil."
+  ],
+  [
+   "say",
+   "The Old Man in Pajamas",
+   "Seven across. *What the driver waits for.* Four letters.",
+   "thinking"
+  ]
+ ],
+ "Behind us the bell on the desk did not r|Whose face? I said.": [
+  [
+   "say",
+   "Mark",
+   "Whose face?",
+   "serious"
+  ]
+ ],
+ "But you’re not.|I’m a passenger, it said. That’s all. I paid a long time ago": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "I’m a passenger. That’s all. I paid a long time ago. The city has been holding a seat for me since before it was a city, because a city is a van, and it doesn’t leave until the last fare is paid. Every so often it fills up, all but one seat. Then it waits. Then someone like you turns up.",
+   "neutral"
+  ]
+ ],
+ "He did not look up.|Is it time? I said.": [
+  [
+   "say",
+   "Mark",
+   "Is it time?",
+   "neutral"
+  ]
+ ],
+ "I could be, it said. If you want. I’ve b|But you’re not.": [
+  [
+   "say",
+   "Mark",
+   "But you’re not.",
+   "thinking"
+  ]
+ ],
+ "I did not know. I said so.|Nobody does, he said, comfortably. I’ve been sitting here si": [
+  [
+   "say",
+   "The Old Man in Pajamas",
+   "Nobody does. I’ve been sitting here since lunch. I think it might be a trick question.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "And he went back to looking up at the slow white underside of the restaurant, with his pencil ready."
+  ]
+ ],
+ "I did not tell her that the lottery for |They’ll call me, she said. When the room’s ready.": [
+  [
+   "say",
+   "The Woman with the Handbag",
+   "They’ll call me. When the room’s ready.",
+   "neutral"
+  ]
+ ],
+ "I looked at my own right hand.|Are you me? I said.": [
+  [
+   "say",
+   "Mark",
+   "Are you me?",
+   "worried"
+  ]
+ ],
+ "I paid for a seat, I said. The professor|I know, it said. Thank you. That’s the one I’m taking.": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "I know. Thank you. That’s the one I’m taking.",
+   "warm"
+  ]
+ ],
+ "I thought about the ledger. The six name|There were others, I said. Before me. Who came for the book.": [
+  [
+   "say",
+   "Mark",
+   "There were others. Before me. Who came for the book.",
+   "thinking"
+  ]
+ ],
+ "I took a van to the foot of the mountain|Nobody goes up the Ojo at night, she said.": [
+  [
+   "say",
+   "The Girl with the Braces",
+   "Nobody goes up the Ojo at night.",
+   "serious"
+  ]
+ ],
+ "Is it time? I said.|Nearly, he said. Go to bed. You’ve got a parade to write dow": [
+  [
+   "say",
+   "Her Father",
+   "Nearly. Go to bed. You’ve got a parade to write down.",
+   "neutral"
+  ]
+ ],
+ "It did not turn its head. It had no face|You’ve been following me, I said.": [
+  [
+   "say",
+   "Mark",
+   "You’ve been following me.",
+   "serious"
+  ]
+ ],
+ "It held up one of its ordinary hands and|Not yours, it said. You can keep yours. You’ll need it. You ": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "Not yours. You can keep yours. You’ll need it. You have a book to finish.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It took its hand away."
+  ],
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "Tomorrow, when the ribbon falls, I’ll be at the edge of the crowd. You’ll see me. Don’t come over. Don’t speak. Just write it down. And the day after, when the van comes to the yellow door, don’t get in.",
+   "serious"
+  ]
+ ],
+ "It was quiet for a while. Down in the ci|I could be, it said. If you want. I’ve been a lot of people.": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "I could be. If you want. I’ve been a lot of people. I was the seventh mask in the first parade, when this was a lake. I was the empty chair on the cart in the parade fifty years ago. I’ve been in every photograph that woman’s mother ever took and every photograph that woman has taken since. I’ve been the last line of a ledger. I could be you, years from now, come back to see how it turned out. That would make a good ending. Your editor would like it.",
+   "neutral"
+  ]
+ ],
+ "I’m a passenger, it said. That’s all. I |Like me how?": [
+  [
+   "say",
+   "Mark",
+   "Like me how?",
+   "neutral"
+  ]
+ ],
+ "Like me how?|Someone who came for a book. It turned its pale oval toward ": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "Someone who came for a book.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It turned its pale oval toward me then, for the first time. There was nothing in it. Not darkness. Not a face. Just smoothness, like the inside of a shell."
+  ],
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "Someone who can sit very still and write it all down. That’s what holds the door open. Not the money. The money’s nothing. They’ll print more. It’s the writing down.",
+   "serious"
+  ]
+ ],
+ "No, I said. I don’t think so.|Nobody says yes the first time. She looked at the pigeonhole": [
+  [
+   "say",
+   "The Woman with the Handbag",
+   "Nobody says yes the first time.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She looked at the pigeonholes."
+  ],
+  [
+   "say",
+   "The Woman with the Handbag",
+   "I was at my daughter’s. We were making the costume for the little one. A sun. Gold card. I bent down to pick up the scissors.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She smoothed the handbag."
+  ],
+  [
+   "say",
+   "The Woman with the Handbag",
+   "I’d have liked to see her in it. She’s the sun. She’s riding the horse.",
+   "sad"
+  ]
+ ],
+ "No. Its voice was ordinary. A man’s voic|Who are you?": [
+  [
+   "say",
+   "Mark",
+   "Who are you?",
+   "serious"
+  ]
+ ],
+ "Nobody goes up the Ojo at night, she sai|I’m not going up. Only to the bottom.": [
+  [
+   "say",
+   "Mark",
+   "I’m not going up. Only to the bottom.",
+   "neutral"
+  ]
+ ],
+ "Not yours, it said. You can keep yours. |I paid for a seat, I said. The professor wrote it in his led": [
+  [
+   "say",
+   "Mark",
+   "I paid for a seat. The professor wrote it in his ledger. The first night.",
+   "worried"
+  ]
+ ],
+ "She looked at the money in my hand, and |Keep it, she said. Nobody pays to go to the Ojo. And she let": [
+  [
+   "say",
+   "The Girl with the Braces",
+   "Keep it. Nobody pays to go to the Ojo.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "And she let me on, and sat on the step with her back to me the whole way, and when I got off at the last stop she did not sing the next one until the van had turned the corner, so that I would not hear where she was going next."
+  ]
+ ],
+ "The woman with the handbag looked again.|Are you checking in? she said.": [
+  [
+   "say",
+   "The Woman with the Handbag",
+   "Are you checking in?",
+   "neutral"
+  ]
+ ],
+ "There were others, I said. Before me. Wh|A few. It looked back out at the city. A priest, once, who t": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "A few.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It looked back out at the city."
+  ],
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "A priest, once, who thought it was a gospel. A surveyor who thought it was a map. A woman with a camera who knew exactly what it was and wouldn’t say. The priest went home. The surveyor stayed and drew the road. The woman kept the shutter open as long as she could, and then she couldn’t.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was quiet."
+  ],
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "She got very close. Closer than anyone. She had her bag packed by the door.",
+   "sad"
+  ]
+ ],
+ "What happened?|She ran out of time, it said. Most people do. It isn’t a pun": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "She ran out of time. Most people do. It isn’t a punishment. It’s only arithmetic.",
+   "neutral"
+  ]
+ ],
+ "Who are you?|That’s not the question you came up here to ask.": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "That’s not the question you came up here to ask.",
+   "neutral"
+  ]
+ ],
+ "You’ve been following me, I said.|No. Its voice was ordinary. A man’s voice, not young. A litt": [
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "No.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Its voice was ordinary. A man’s voice, not young. A little hoarse, as if it did not use it often."
+  ],
+  [
+   "say",
+   "The Figure in the Long Coat",
+   "You’ve been following me. I’ve been sitting still.",
+   "neutral"
+  ]
+ ]
+}

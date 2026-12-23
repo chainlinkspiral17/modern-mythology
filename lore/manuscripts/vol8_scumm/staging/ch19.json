@@ -1,0 +1,458 @@
+{
+ "A woman named Ines gave it to me, Aria s|Ines was my grandmother, said Rosa.": [
+  [
+   "say",
+   "Rosa",
+   "Ines was my grandmother.",
+   "neutral"
+  ]
+ ],
+ "Aria closed her eyes.|Yeah, she said. That sounds like him. That sounds exactly li": [
+  [
+   "say",
+   "Aria",
+   "Yeah. That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She opened her eyes and they were wet."
+  ],
+  [
+   "say",
+   "Aria",
+   "He made a whole world where I didn’t have a choice about being prayed to, so that I’d have a choice about my face. That’s so him I can’t even.",
+   "sad"
+  ]
+ ],
+ "Aria stood it for one song. Rosa watched|At the end of the song she said, quietly, Please stop.": [
+  [
+   "say",
+   "Aria",
+   "Please stop.",
+   "softening"
+  ]
+ ],
+ "Aria stopped dead.|Oh my God, she said. Oh my God. You’re him.": [
+  [
+   "say",
+   "Aria",
+   "Oh my God. Oh my God. You’re him.",
+   "surprised"
+  ]
+ ],
+ "Aria turned around. Her face had gone ve|Yeah, she said. Yeah. I know. I used to dream about it. She ": [
+  [
+   "say",
+   "Aria",
+   "Yeah. Yeah. I know. I used to dream about it.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She put the shoes down on the altar, very gently, side by side, and tucked in the straps."
+  ],
+  [
+   "say",
+   "Aria",
+   "I used to dream I lived somewhere cold and dark and there were men who went up a hill every night and stood at a gate. And there was a man on some steps who held my hand. And then I stopped dreaming it. When I was about seven. Because I found out I could go in for real. Into his. My dad’s. The first one.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She laughed, and wiped her face."
+  ],
+  [
+   "say",
+   "Aria",
+   "I thought it was just a dream. I thought for years it was just a dream I had.",
+   "sad"
+  ]
+ ],
+ "At her temples. Her jaw. The backs of he|No, Aria said. No, no, no. Don’t. Oh God. Don’t.": [
+  [
+   "say",
+   "Aria",
+   "No. No, no, no. Don’t. Oh God. Don’t.",
+   "worried"
+  ]
+ ],
+ "He built it?|He paid for it. The foreman built it. My great-grandfather c": [
+  [
+   "say",
+   "Rosa",
+   "He paid for it. The foreman built it. My great-grandfather carved the girls.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Rosa looked toward the door, toward the nave and the niches."
+  ],
+  [
+   "say",
+   "Rosa",
+   "Without faces. He wouldn’t let them have faces. He said you had to choose your own.",
+   "neutral"
+  ]
+ ],
+ "He giggled. Just once. It sounded like i|You’re her, he said. You came. She said you’d come when you ": [
+  [
+   "say",
+   "Vane",
+   "You’re her. You came. She said you’d come when you were big.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "His bright wet eyes went over her face and her yellow coat and her wet hair."
+  ],
+  [
+   "say",
+   "Vane",
+   "She said, You’ll see. She’ll come and see you. When she’s big.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "He laughed, helplessly, and wiped his face with his sleeve."
+  ],
+  [
+   "say",
+   "Vane",
+   "Look at you. You’re so big.",
+   "happy"
+  ]
+ ],
+ "He looked down at her for a long time wi|Twenty-four, he said again, gently, as if it were the beginn": [
+  [
+   "say",
+   "Lutz",
+   "Twenty-four.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He said it as if it were the beginning of something, and went back to his chalk."
+  ]
+ ],
+ "Her name was Aria. She told Rosa that af|A woman named Ines gave it to me, Aria said. The stick. Two ": [
+  [
+   "say",
+   "Aria",
+   "A woman named Ines gave it to me. The stick. Two years ago. She said she’d been in here a long time and she couldn’t come back anymore. She said there was a church in here with my name on it and I should come and see it before somebody did something stupid.",
+   "neutral"
+  ]
+ ],
+ "Hi, said Professor Vane.|You’re him. You’re him at, what, twenty-five? I’ve seen pict": [
+  [
+   "say",
+   "Aria",
+   "You’re him. You’re him at, what, twenty-five? I’ve seen pictures. There’s one on the fridge. There’s one in the hall at the studio. Oh my God. Oh my God, you’re so young.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "She took a step toward him and stopped."
+  ],
+  [
+   "say",
+   "Aria",
+   "Are you? Are you him? Do you know who I am?",
+   "worried"
+  ]
+ ],
+ "Ines was my grandmother, said Rosa.|Aria looked at her. Oh, she said. Oh, wow. Okay. She put bot": [
+  [
+   "narrate",
+   "Aria looked at her."
+  ],
+  [
+   "say",
+   "Aria",
+   "Oh. Oh, wow. Okay.",
+   "surprised"
+  ],
+  [
+   "narrate",
+   "She put both hands over her face and laughed into them, a short wet laugh."
+  ],
+  [
+   "say",
+   "Aria",
+   "Sorry. This is a lot. I’ve been working up to it. I put it off for two years. My dad’s sick. I’ve been busy with that.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "She took her hands down."
+  ],
+  [
+   "say",
+   "Aria",
+   "Also I didn’t want to. Honestly. The last time I went into one of his I was sixteen. Before that, in his first one, a woman knelt down in front of me in the street and her face came off, and after sixteen I didn’t go into any of them for years.",
+   "serious"
+  ]
+ ],
+ "Is it true? Aria said. That the church i|Yes.": [
+  [
+   "say",
+   "Rosa",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Nobody said anything for a long time.|He made it, said Zsuzsa Mráz finally. She was very old. Her ": [
+  [
+   "say",
+   "Zsuzsa",
+   "He made it.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She was very old. Her voice had gone thin and high."
+  ],
+  [
+   "say",
+   "Zsuzsa",
+   "That’s what that is. He made it. Like a man makes a shed. He drew it first and then he made it.",
+   "serious"
+  ]
+ ],
+ "Oh my God, she said. Oh my God. You’re h|Hi, said Professor Vane.": [
+  [
+   "say",
+   "Vane",
+   "Hi.",
+   "softening"
+  ]
+ ],
+ "Old Lutz, who was the oldest man in Rave|Thirty-one, he said, to nobody. It was always forty when he ": [
+  [
+   "say",
+   "Lutz",
+   "Thirty-one. It was always forty when he came. Always. Now it’s going the other way.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He looked at his chalky fingers."
+  ],
+  [
+   "say",
+   "Lutz",
+   "I don’t know what it means when it goes the other way.",
+   "worried"
+  ]
+ ],
+ "Rosa didn’t know what to say. She had be|Is it true? Aria said. That the church is for me?": [
+  [
+   "say",
+   "Aria",
+   "Is it true? That the church is for me?",
+   "thinking"
+  ]
+ ],
+ "Rosa looked up at Aria.|It’s all right, Rosa said. It’s all right. You don’t have to": [
+  [
+   "say",
+   "Rosa",
+   "It’s all right. It’s all right. You don’t have to be anything. It’s all right.",
+   "warm"
+  ]
+ ],
+ "Rosa stood in the aisle with the taper i|There was a girl here, she said. On Cinder Row. Before I was": [
+  [
+   "say",
+   "Rosa",
+   "There was a girl here. On Cinder Row. Before I was born. She left them at the crack in the foundry wall. She said she was going to go be somebody else.",
+   "serious"
+  ]
+ ],
+ "She slid off the front pew onto her knee|I’m sorry, Aria said. She was crying. I’m sorry. I’m sorry. ": [
+  [
+   "say",
+   "Aria",
+   "I’m sorry.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She was crying."
+  ],
+  [
+   "say",
+   "Aria",
+   "I’m sorry. I’m sorry. I can’t fix it. I don’t know how to fix it. I’m sorry.",
+   "sad"
+  ]
+ ],
+ "She told Rosa she wouldn’t, at the door,|It’s better, Aria said. If I’m not here. You don’t need me. ": [
+  [
+   "say",
+   "Aria",
+   "It’s better. If I’m not here. You don’t need me. You never needed me. You needed somebody to tell you it was okay to stop waiting. I’m sorry it was me. I’m sorry it cost you that.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She looked past Rosa into the church, at the bright wall, at the picture of the dark town with its name across the top and the pencil in the corner. *for when I can’t sleep.*"
+  ],
+  [
+   "say",
+   "Aria",
+   "I’m going to go sit with him. He’s not got long. I’m going to go sit with him and hold his hand.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "She laughed, a little."
+  ],
+  [
+   "say",
+   "Aria",
+   "I think he’d like that. I think he’s been waiting for somebody to do that for about thirty years.",
+   "warm"
+  ]
+ ],
+ "She was holding them very carefully, one|I had a pair like this, she said, without turning around. Ex": [
+  [
+   "say",
+   "Aria",
+   "I had a pair like this. Exactly like this. When I was six. My mom found them on our front step one morning. In Houston. Just sitting there. Side by side, with the straps tucked in.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She turned them over again."
+  ],
+  [
+   "say",
+   "Aria",
+   "Nobody knew whose they were. She asked up and down the street. I wore them anyway. I wore them till my toes came through.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "She looked up at the wall, at the picture of the flat white city with its one green tree."
+  ],
+  [
+   "say",
+   "Aria",
+   "I loved them. I don’t know why. I used to sleep with them.",
+   "softening"
+  ]
+ ],
+ "The happy bit, said Vane.|He’s not happy, Aria said. He’s in a bed. He’s in a bed and ": [
+  [
+   "say",
+   "Aria",
+   "He’s not happy. He’s in a bed. He’s in a bed and he can’t really talk anymore and he keeps asking for my mom.",
+   "sad"
+  ]
+ ],
+ "The woman in the yellow coat stood dripp|Hi, she said. Sorry. Sorry, don’t stop. I just wanted to hea": [
+  [
+   "say",
+   "Aria",
+   "Hi. Sorry. Sorry, don’t stop. I just wanted to hear.",
+   "worried"
+  ]
+ ],
+ "Then she walked up to him, close, too cl|You’re not him, Aria said into his shoulder. You’re not, are": [
+  [
+   "say",
+   "Aria",
+   "You’re not him. You’re not, are you. You’re just some of him.",
+   "sad"
+  ]
+ ],
+ "They didn’t hear her. Or they heard her |Please stop, Aria said again, louder. Please. I’m sorry. I’m": [
+  [
+   "say",
+   "Aria",
+   "Please stop. Please. I’m sorry. I’m not. I’m not a baby. I’m twenty-four. I’m not. You don’t have to.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "Her voice cracked."
+  ],
+  [
+   "say",
+   "Aria",
+   "I’m sorry. I’m really sorry. I know you’ve been. I know. But I’m not. I’m not what you’ve been singing to. I’m just a person.",
+   "hurt"
+  ]
+ ],
+ "We knew he made it, someone said. He was|No, said Zsuzsa. We knew he owned it. That’s different. You ": [
+  [
+   "say",
+   "Zsuzsa",
+   "No. We knew he owned it. That’s different. You can own a thing somebody else made.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She looked up at the wall, at all the bright places pinned there, the gray sea and the flat white city and the gold room of shelves."
+  ],
+  [
+   "say",
+   "Zsuzsa",
+   "He made all of these. He made us the way you’d make one of them. One of a lot. For when he couldn’t sleep.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "She turned away from the wall and her face was terrible."
+  ],
+  [
+   "say",
+   "Zsuzsa",
+   "We’re something he did at night.",
+   "hurt"
+  ]
+ ],
+ "Who said?|The girl. The one in the shoes. He waved a thin hand up the ": [
+  [
+   "say",
+   "Vane",
+   "The girl. The one in the shoes.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He waved a thin hand up the hill, toward the church, toward the altar."
+  ],
+  [
+   "say",
+   "Vane",
+   "She held my hand. When I was still gray. She said she was going to go be you.",
+   "warm"
+  ]
+ ],
+ "Yes.|He built it?": [
+  [
+   "say",
+   "Aria",
+   "He built it?",
+   "thinking"
+  ]
+ ],
+ "You’re her, he said. You came. She said |Who said?": [
+  [
+   "say",
+   "Aria",
+   "Who said?",
+   "surprised"
+  ]
+ ],
+ "You’re not him, Aria said into his shoul|The happy bit, said Vane.": [
+  [
+   "say",
+   "Vane",
+   "The happy bit.",
+   "softening"
+  ]
+ ]
+}

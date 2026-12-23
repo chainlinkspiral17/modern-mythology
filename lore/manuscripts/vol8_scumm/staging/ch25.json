@@ -1,0 +1,448 @@
+{
+ "A silence. In the hall. In the house. In|And you lied to me, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "And you lied to me.",
+   "hurt"
+  ]
+ ],
+ "And then nothing. Nothing at all. A long|Marisol said, Mama?": [
+  [
+   "say",
+   "Marisol",
+   "Mama?",
+   "worried"
+  ]
+ ],
+ "And you lied to me, said Esther.|In my mind, I’ve created you as the perfect woman.": [
+  [
+   "say",
+   "The Man",
+   "In my mind, I’ve created you as the perfect woman.",
+   "neutral"
+  ]
+ ],
+ "Delia knelt on the bathroom floor with h|Yes, said Esther. Her voice was shaking. Delia could hear it": [
+  [
+   "say",
+   "Esther",
+   "Yes.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "Her voice was shaking. Delia could hear it. She could hear, too, that her sister had moved. Closer to him. The way you can hear it in a voice."
+  ]
+ ],
+ "Delia lay on her back and looked at the |Because then she’ll have said goodbye, she said.": [
+  [
+   "say",
+   "Delia",
+   "Because then she’ll have said goodbye.",
+   "sad"
+  ]
+ ],
+ "Delia stared at her mother.|She was carrying, Ruth said. Didn’t you see? She didn’t drin": [
+  [
+   "say",
+   "Ruth",
+   "She was carrying. Didn’t you see? She didn’t drink the wine at Easter. She stopped eating eggs. She put her hand on her stomach every time she stood up.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She straightened the fork by the sixth plate, very carefully, with one finger, so it was exactly square to the edge of the table."
+  ],
+  [
+   "say",
+   "Ruth",
+   "Mothers see.",
+   "neutral"
+  ]
+ ],
+ "Delia stood there.|What?": [
+  [
+   "say",
+   "Delia",
+   "What?",
+   "surprised"
+  ]
+ ],
+ "Delia stopped breathing.|When you were praying to God, the man said, which I gave you": [
+  [
+   "say",
+   "The Man",
+   "When you were praying to God, which I gave you, that belief, it was one of those things I really find attractive but can’t really understand. When you were praying to God, you were praying to me. Those wishes you were making. I was able to hear them. And I was calling out to you with all my being.",
+   "neutral"
+  ]
+ ],
+ "Delia stopped. Her arm was in the bathwa|Yes, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Delia took her hand off her daughter’s m|Who was that? said Marisol.": [
+  [
+   "say",
+   "Marisol",
+   "Who was that?",
+   "neutral"
+  ]
+ ],
+ "Ducks don’t get tired.|This one does. Look at him. He’s been swimming all day.": [
+  [
+   "say",
+   "Delia",
+   "This one does. Look at him. He’s been swimming all day.",
+   "neutral"
+  ]
+ ],
+ "Esther had been living at home for three|What are you doing?": [
+  [
+   "say",
+   "Delia",
+   "What are you doing?",
+   "neutral"
+  ]
+ ],
+ "He looked at her for a long time.|I’m sorry about the key, he said.": [
+  [
+   "say",
+   "The Man",
+   "I’m sorry about the key.",
+   "sad"
+  ]
+ ],
+ "He looked up at her. He had very tired e|Hi, Delia, he said.": [
+  [
+   "say",
+   "The Man",
+   "Hi, Delia.",
+   "tired"
+  ]
+ ],
+ "He nodded slowly. He put his hand out an|It’s wet, he said.": [
+  [
+   "say",
+   "Ray",
+   "It’s wet.",
+   "neutral"
+  ]
+ ],
+ "He took his hand away and looked at it. |Salt, he said.": [
+  [
+   "say",
+   "Ray",
+   "Salt.",
+   "neutral"
+  ]
+ ],
+ "I know.|It’s cold. He kept his hand there. It’s cold, Dee.": [
+  [
+   "say",
+   "Ray",
+   "It’s cold.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He kept his hand there."
+  ],
+  [
+   "say",
+   "Ray",
+   "It’s cold, Dee.",
+   "sad"
+  ]
+ ],
+ "In my mind, I’ve created you as the perf|I’m not perfect.": [
+  [
+   "say",
+   "Esther",
+   "I’m not perfect.",
+   "neutral"
+  ]
+ ],
+ "It’s bedtime. The duck’s tired.|Ducks don’t get tired.": [
+  [
+   "say",
+   "Marisol",
+   "Ducks don’t get tired.",
+   "angry"
+  ]
+ ],
+ "It’s cold. He kept his hand there. It’s |I know, Daddy.": [
+  [
+   "say",
+   "Delia",
+   "I know, Daddy.",
+   "sad"
+  ]
+ ],
+ "It’s just a feeling, the man said. His v|You are the devil, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "You are the devil.",
+   "neutral"
+  ]
+ ],
+ "It’s not going to get cool. It’s Houston|I know, said Esther. I know.": [
+  [
+   "say",
+   "Esther",
+   "I know. I know.",
+   "tired"
+  ]
+ ],
+ "It’s wet, he said.|I know.": [
+  [
+   "say",
+   "Delia",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "I’m not perfect.|Yes. Of course you aren’t. But you’re perfect for me.": [
+  [
+   "say",
+   "The Man",
+   "Yes. Of course you aren’t. But you’re perfect for me.",
+   "warm"
+  ]
+ ],
+ "Mari. Baby. Let go. We’ll get it tomorro|No.": [
+  [
+   "say",
+   "Marisol",
+   "No.",
+   "angry"
+  ]
+ ],
+ "No, the man said. Yes. Maybe. I’m mostly|That scares me.": [
+  [
+   "say",
+   "Esther",
+   "That scares me.",
+   "worried"
+  ]
+ ],
+ "No.|It’s bedtime. The duck’s tired.": [
+  [
+   "say",
+   "Delia",
+   "It’s bedtime. The duck’s tired.",
+   "neutral"
+  ]
+ ],
+ "Nothing, Esther would say. Waiting for i|It’s not going to get cool. It’s Houston.": [
+  [
+   "say",
+   "Delia",
+   "It’s not going to get cool. It’s Houston.",
+   "neutral"
+  ]
+ ],
+ "Ruth didn’t say anything. She put the ri|For the baby, said Ruth.": [
+  [
+   "say",
+   "Ruth",
+   "For the baby.",
+   "neutral"
+  ]
+ ],
+ "She could have. There were people. There|Why don’t you just find out what it says? Marcus asked her o": [
+  [
+   "say",
+   "Marcus",
+   "Why don’t you just find out what it says?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was years later, in bed, in the dark."
+  ]
+ ],
+ "She hadn’t told anyone. Who would she te|You called me the devil, the man said, in the dark hall, whe": [
+  [
+   "say",
+   "The Man",
+   "You called me the devil, when we were alone together. Do you still mean that?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was in the dark hall."
+  ]
+ ],
+ "She hated that he knew her name. She hat|Leave her alone. She’s been through enough. You’ve wrecked h": [
+  [
+   "say",
+   "Delia",
+   "Leave her alone. She’s been through enough. You’ve wrecked her whole life. She can’t. She doesn’t do anything. She sits in the yard. She’s thirty-one years old and she sits in the dirt under a tree waiting for you. Leave her alone. Go wherever you go. Don’t come back.",
+   "angry"
+  ]
+ ],
+ "She stood at the end of her sister’s mad|Es, she said.": [
+  [
+   "say",
+   "Delia",
+   "Es.",
+   "sad"
+  ]
+ ],
+ "She went somewhere, Ray said.|Yes.": [
+  [
+   "say",
+   "Delia",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "She’d crossed the street to him. In the |Leave her alone, Delia said.": [
+  [
+   "say",
+   "Delia",
+   "Leave her alone.",
+   "angry"
+  ]
+ ],
+ "That scares me.|Good, said the man. Life should be scary. I’m terrified of e": [
+  [
+   "say",
+   "The Man",
+   "Good. Life should be scary. I’m terrified of everything and I’m the happiest guy I know, but I can live with my fear and enjoy the experience of just living.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stopped. When he spoke again his voice had gone very low and very strange, the voice of someone at the edge of something, someone standing at the top of a ladder."
+  ],
+  [
+   "say",
+   "The Man",
+   "My animal body is starting to shake. On a fundamental level. I think I must kiss you now.",
+   "neutral"
+  ]
+ ],
+ "The night her sister left, Delia Ruiz wa|Mari. Baby. Let go. We’ll get it tomorrow.": [
+  [
+   "say",
+   "Delia",
+   "Mari. Baby. Let go. We’ll get it tomorrow.",
+   "tired"
+  ]
+ ],
+ "Then he came in and sat down on the bed |She went somewhere, Ray said.": [
+  [
+   "say",
+   "Ray",
+   "She went somewhere.",
+   "neutral"
+  ]
+ ],
+ "Then the voice in the hall. A man’s voic|Are you happy?": [
+  [
+   "say",
+   "The Man",
+   "Are you happy?",
+   "neutral"
+  ]
+ ],
+ "What are you doing?|Nothing, Esther would say. Waiting for it to get cool.": [
+  [
+   "say",
+   "Esther",
+   "Nothing. Waiting for it to get cool.",
+   "neutral"
+  ]
+ ],
+ "What does that even mean.|It’s just a feeling, the man said. His voice cracked. Delia ": [
+  [
+   "say",
+   "The Man",
+   "It’s just a feeling.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "His voice cracked. Delia heard it."
+  ],
+  [
+   "say",
+   "The Man",
+   "If you still don’t feel it, after all these years. I’ll just keep trying. I’ll just disappear and come back when you least expect it.",
+   "sad"
+  ]
+ ],
+ "What if I have a confession to make, the|Yes.": [
+  [
+   "say",
+   "Esther",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "What?|The key. To her diary. When you were eleven. I’m sorry. That": [
+  [
+   "say",
+   "The Man",
+   "The key. To her diary. When you were eleven. I’m sorry. That wasn’t you. You didn’t take it. Everybody thought you did. I’m sorry.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked down at his hands."
+  ],
+  [
+   "say",
+   "The Man",
+   "I took it. I needed it somewhere else. I didn’t think about what it would do to you. I didn’t think about you at all. I’m sorry. I’m sorry I didn’t think about you.",
+   "sad"
+  ]
+ ],
+ "Who was that? said Marisol.|Nobody, said Delia. Get out of the tub. You’re a prune.": [
+  [
+   "say",
+   "Delia",
+   "Nobody. Get out of the tub. You’re a prune.",
+   "neutral"
+  ]
+ ],
+ "Yes, said Esther. Her voice was shaking.|What if I have a confession to make, the man said. Would you": [
+  [
+   "say",
+   "The Man",
+   "What if I have a confession to make. Would you believe me? Remember when I told you, you lie to me, in the car in that dark lot.",
+   "neutral"
+  ]
+ ],
+ "Yes. Of course you aren’t. But you’re pe|What does that even mean.": [
+  [
+   "say",
+   "Esther",
+   "What does that even mean.",
+   "neutral"
+  ]
+ ],
+ "Yes.|I know you’re going to find this hard to believe, the man sa": [
+  [
+   "say",
+   "The Man",
+   "I know you’re going to find this hard to believe. But I created you.",
+   "serious"
+  ]
+ ],
+ "You are the devil, said Esther.|No, the man said. Yes. Maybe. I’m mostly good. But with you ": [
+  [
+   "say",
+   "The Man",
+   "No. Yes. Maybe. I’m mostly good. But with you I’ll never play fair.",
+   "neutral"
+  ]
+ ]
+}

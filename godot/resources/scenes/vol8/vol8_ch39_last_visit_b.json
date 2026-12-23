@@ -24,6 +24,38 @@
   },
   {
    "t": "narrate",
+   "text": "She went round the loop. At the north end, where Front Street turns into itself, she stopped and put her hand out flat in the air at the place where the road starts over, as if there were a wall there. Felt along it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she shook her head, the way you shake your head at an old dog that’s done something it always does, and turned and walked back the other way."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the home behind the chapel."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t go in. I stood at the window, the side one, the one that looks into the sun room. The four of them were there in their chairs in the flat light, with their faces. His faces. Hester Brandt’s great-niece and the others."
+  },
+  {
+   "t": "narrate",
+   "text": "And Aria came in and stood in the middle of the room and looked at them, all four, and I saw her see it. I saw her see whose face it was."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t turn around."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to Hester Brandt’s great-niece, the oldest, and knelt down beside the chair, not like that, not the chapel way, the way you’d kneel beside a chair to be the same height as someone, and put her hand on the old woman’s cheek."
+  },
+  {
+   "t": "narrate",
+   "text": "On his cheek. The thin, tired cheek, with the stubble that wasn’t there, that you could almost see."
+  },
+  {
+   "t": "narrate",
    "text": "The old woman put her hand over Aria’s hand and held it there."
   },
   {
@@ -35,48 +67,86 @@
    "text": "She came out after an hour and saw me on the bench and came over and sat down."
   },
   {
-   "t": "narrate",
-   "text": "“You’re the sculptor,” she said."
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You’re the sculptor."
   },
   {
-   "t": "narrate",
-   "text": "“I’m a sculptor.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "I’m a sculptor."
   },
   {
-   "t": "narrate",
-   "text": "“There was a very old one. When I was a kid. Who let me in to hear the coil.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "There was a very old one. When I was a kid. Who let me in to hear the coil."
   },
   {
-   "t": "narrate",
-   "text": "“Yes,” I said. “That was me. I think. Or the one before. It’s hard to say.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "thinking",
+   "text": "Yes. That was me. I think. Or the one before. It’s hard to say."
   },
   {
    "t": "narrate",
    "text": "She looked at me for a while, sideways, the way people look at you when they’re deciding whether you’re joking."
   },
   {
-   "t": "narrate",
-   "text": "“It went quiet,” I said. “The coil. This morning. When you came in. It hasn’t been quiet in nine years.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "It went quiet. The coil. This morning. When you came in. It hasn’t been quiet in nine years."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "Nine years. That’s two, for me. About."
   },
   {
    "t": "narrate",
-   "text": "“Nine years,” she said. “That’s two, for me. About.” She looked at her hands. “It’s all of it, isn’t it. Everything it ever said. All at once.”"
+   "text": "She looked at her hands."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "It’s all of it, isn’t it. Everything it ever said. All at once."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "That’s when he died. I bet. It started when he died. It’s playing everything back."
   },
   {
    "t": "narrate",
-   "text": "“Yes.”"
+   "text": "She was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "That’s what happens. When you die out there. I’ve been round all of them now. Everything he made is playing it all back. The birds in the rain town are gone. The halls went dark. My aunt’s house stopped. Here it’s the coil."
   },
   {
    "t": "narrate",
-   "text": "“That’s when he died,” she said. “I bet. It started when he died. It’s playing everything back.” She was quiet. “That’s what happens. When you die out there. I’ve been round all of them now."
+   "text": "She put her head back against the chapel wall."
   },
   {
-   "t": "narrate",
-   "text": "Everything he made is playing it all back. The birds in the rain town are gone. The halls went dark. My aunt’s house stopped. Here it’s the coil.” She put her head back against the chapel wall. “Can I hear it? I know it’s quiet."
-  },
-  {
-   "t": "narrate",
-   "text": "I’d like to see it. One more time.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "tired",
+   "text": "Can I hear it? I know it’s quiet. I’d like to see it. One more time."
   },
   {
    "t": "narrate",
@@ -87,16 +157,26 @@
    "text": "She stopped and looked at the gull."
   },
   {
-   "t": "narrate",
-   "text": "“I remember that,” she said. “That’s the wrong one. Somebody told me. It’s the one he didn’t make.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I remember that. That’s the wrong one. Somebody told me. It’s the one he didn’t make."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "The first sculptor made it. On purpose. To be bad at something. It’s a color he didn’t give us. It won’t let you write its name down."
   },
   {
    "t": "narrate",
-   "text": "“The first sculptor made it,” I said. “On purpose. To be bad at something. It’s a color he didn’t give us. It won’t let you write its name down.” I touched its cold head, the way I do every morning."
+   "text": "I touched its cold head, the way I do every morning."
   },
   {
-   "t": "narrate",
-   "text": "“It’s the last color in town, nearly. When the rest go gray I’ll still have this.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "It’s the last color in town, nearly. When the rest go gray I’ll still have this."
   },
   {
    "t": "narrate",
@@ -111,8 +191,10 @@
    "text": "You stand at that fence with a person looking at the coil, and it comes up out of you, the way the Pell boys say [i]Blimey[/i], the way the fourth Doll says [i]What can I get you[/i], the way Arthur says [i]Another one washed in[/i]."
   },
   {
-   "t": "narrate",
-   "text": "“Oh, this old thing?” I said. “Just a little piece I call the Whispering Coil. It’s not for sale, mind you.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "Oh, this old thing? Just a little piece I call the Whispering Coil. It’s not for sale, mind you."
   },
   {
    "t": "narrate",
@@ -120,23 +202,25 @@
   },
   {
    "t": "narrate",
-   "text": "And then she laughed. She laughed so hard she had to put her hand on the gate."
+   "text": "And then she laughed. She laughed so hard she had to put her hand on the gate. I stood there in my bandana going red, which is one of the colors we still have, and she laughed and wiped her eyes."
   },
   {
-   "t": "narrate",
-   "text": "I stood there in my bandana going red, which is one of the colors we still have, and she laughed and wiped her eyes and said, “No, no, I’m sorry, I’m not laughing at you, it’s just, he wrote that. I’ve seen it. In his notebook."
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "No, no, I’m sorry, I’m not laughing at you, it’s just, he wrote that. I’ve seen it. In his notebook. He thought it was so good. He thought it was the best line in the whole game."
   },
   {
-   "t": "narrate",
-   "text": "He thought it was so good. He thought it was the best line in the whole game.”"
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "It’s not a very good line."
   },
   {
-   "t": "narrate",
-   "text": "“It’s not a very good line,” I said."
-  },
-  {
-   "t": "narrate",
-   "text": "“It’s a terrible line,” she said. “He loved it. It’s the most [i]him[/i] thing in the world.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "It’s a terrible line. He loved it. It’s the most [i]him[/i] thing in the world."
   },
   {
    "t": "narrate",
@@ -168,7 +252,13 @@
   },
   {
    "t": "narrate",
-   "text": "She read for a long time. Sometimes she laughed. Once she said, “He used to say that. At the desk. Okay, save. Out loud. To nobody. I used to hear it from my room.”"
+   "text": "She read for a long time. Sometimes she laughed."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "He used to say that. At the desk. Okay, save. Out loud. To nobody. I used to hear it from my room."
   },
   {
    "t": "narrate",
@@ -187,12 +277,26 @@
    "text": "Aria looked at it a long time."
   },
   {
-   "t": "narrate",
-   "text": "“He always says that,” she said finally. “Everywhere. Don’t let her stay. Go home.” She closed the ledger on her finger. “He never once said it to me. To my face. He just wrote it in every world he made. So somebody else would have to.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "He always says that. Everywhere. Don’t let her stay. Go home."
   },
   {
    "t": "narrate",
-   "text": "“Do you want to stay?” I said."
+   "text": "She closed the ledger on her finger."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "He never once said it to me. To my face. He just wrote it in every world he made. So somebody else would have to."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "Do you want to stay?"
   },
   {
    "t": "narrate",
@@ -203,8 +307,10 @@
    "text": "At the gray roofs and the faded awnings and the crab with its newspaper eyes and the chapel with its round window, and the bay going out flat and pale into the fog, and the pier, and at the end of the pier a tall shape at the rail."
   },
   {
-   "t": "narrate",
-   "text": "“Yes,” she said. “That’s the problem.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Yes. That’s the problem."
   },
   {
    "t": "narrate",
@@ -243,44 +349,84 @@
    "text": "And Aria sat up on the bench and stared at the coil and put her hand over her mouth, and I saw her face go through about six things at once, and then settle on one I couldn’t name, and she took her hand away and said:"
   },
   {
-   "t": "narrate",
-   "text": "“That’s me.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "That’s me."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "surprised",
+   "text": "You?"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "That’s me. At work. Painting a sign. I paint signs, for shops, by hand. I do that. I talk to myself when I’m doing the letters. I didn’t know I did that till my boss told me."
   },
   {
    "t": "narrate",
-   "text": "“You?”"
+   "text": "She laughed, and it broke in the middle."
   },
   {
-   "t": "narrate",
-   "text": "“That’s me. At work. Painting a sign. I paint signs, for shops, by hand. I do that. I talk to myself when I’m doing the letters. I didn’t know I did that till my boss told me.” She laughed, and it broke in the middle."
-  },
-  {
-   "t": "narrate",
-   "text": "“That was this morning. That was a sign for a bakery. On Alberta. I did the S three times.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "That was this morning. That was a sign for a bakery. On Alberta. I did the S three times."
   },
   {
    "t": "narrate",
    "text": "I wrote it down. The date and the hour and the wind. I wrote it under all of his, in the two hundred and fortieth ledger, in a child’s spelling tablet with the lines very far apart: [i]A woman’s voice. Not his. No, left, further left. That’s good, that’ll do.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“It’s catching me now,” Aria said. “Isn’t it. Instead of him. It catches whoever’s making something.” She put her palm flat on the cold bronze. “He made it to catch himself. And now he’s not making anything. So it’s got me.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "It’s catching me now. Isn’t it. Instead of him. It catches whoever’s making something."
   },
   {
    "t": "narrate",
-   "text": "“Is that all right?” I said."
+   "text": "She put her palm flat on the cold bronze."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "He made it to catch himself. And now he’s not making anything. So it’s got me."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "neutral",
+   "text": "Is that all right?"
   },
   {
    "t": "narrate",
    "text": "She thought about it."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know,” she said. “I think so. I think I’d rather it caught me than nobody.” She took her hand off the bronze. “You’ll have to write me down now. Instead of him. I’m sorry. I’m very boring at work.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "I don’t know. I think so. I think I’d rather it caught me than nobody."
   },
   {
    "t": "narrate",
-   "text": "“I’ll manage,” I said."
+   "text": "She took her hand off the bronze."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "happy",
+   "text": "You’ll have to write me down now. Instead of him. I’m sorry. I’m very boring at work."
+  },
+  {
+   "t": "say",
+   "char": "Wren",
+   "expr": "warm",
+   "text": "I’ll manage."
   },
   {
    "t": "narrate",
@@ -369,7 +515,7 @@
   {
    "t": "say",
    "char": "Arthur",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "She said, you keep it. She said, you’re the one who forgets."
   },
   {
@@ -383,7 +529,7 @@
   {
    "t": "say",
    "char": "Arthur",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "And I didn’t forget it. For a long time after. Weeks. I didn’t have to ask you once. You remember that? That whole winter?"
   },
   {
@@ -551,32 +697,8 @@
    "text": "and the one in front with the basket looking back over her shoulder at the others, laughing, her face, I could see her face even through the water, just a kid’s face, nobody’s, her own."
   },
   {
-   "t": "narrate",
-   "text": "Then the tide turned and the water came in over the shelf and the picture went."
-  },
-  {
-   "t": "narrate",
-   "text": "I went home. I put the kettle on. I sat in the side yard with the blanket over my knees and the two hundred and sixty-first ledger, which is a real green one again, the coast store got a box in, and I put my ear to the bronze."
-  },
-  {
-   "t": "narrate",
-   "text": "It was cold. Then it ticked. And then, very far off, very small, a child’s voice, one I’d never heard, the voice of somebody who has just pushed something into a slot and doesn’t know yet what it does:"
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Is this thing on?[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "I wrote it down. The date and the hour. The wind, southwest, backing. And under it, because nobody else was going to, and because the seat was warm, I wrote the answer."
-  },
-  {
-   "t": "narrate",
-   "text": "[i]Yes. Come in. Mind the gulls.[/i]"
-  },
-  {
-   "t": "narrate",
-   "text": "/"
+   "t": "jump",
+   "scene": "vol8_ch39_last_visit_c"
   }
  ]
 }

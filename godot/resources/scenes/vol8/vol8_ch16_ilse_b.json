@@ -23,6 +23,68 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "In the sixty-seventh year, at six o’clock on an evening in late autumn, Ilse walked up the hill with the men."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta was at the stove. She heard the whistle and the doors and the boots and turned and the chair was under the bolt and the bolt was back and the street door was open and the girl was gone. She ran out into Cinder Row."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t scream. She would remember that. For the first time in her life her voice wouldn’t come."
+  },
+  {
+   "t": "narrate",
+   "text": "She ran down the row and across the rail yard and up Tannery Street in her apron in the dusk, and she saw them ahead of her going up the hill, the living men with their pails and the dead men walking among them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in the middle of them, small, smaller than any of them, no pail, in a gray wool dress and a pair of black leather shoes with a strap and a button, her daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men stopped at the line in the road, the way they always did. The dead walked on through."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilse walked on through with the dead."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta reached the gate. She pushed through the old men at the line."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them, she never knew who, put out his arm to stop her, and she hit it out of the way and went over the line, and into the yard, the first living person to cross it since the foundry closed."
+  },
+  {
+   "t": "narrate",
+   "text": "She ran down the yard between the dead cranes and her daughter was ahead of her, walking, calm, with the dead men around her, toward the casting house."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "Ilse."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out at last."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "worried",
+   "text": "Ilse!"
+  },
+  {
    "t": "narrate",
    "text": "The girl didn’t turn."
   },
@@ -55,16 +117,30 @@
    "text": "Not brown, or gray, or green, or blue, or gold. All of them. Moving. Like oil on water. Like something looking out of the girl at the man through every pair of eyes that had ever looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“I have to go,” Ilse said to him. “She found the way in. She’s coming in by herself now, on her own. She doesn’t need to dream me anymore.”"
+   "t": "say",
+   "char": "Ilse",
+   "expr": "serious",
+   "text": "I have to go. She found the way in. She’s coming in by herself now, on her own. She doesn’t need to dream me anymore."
   },
   {
    "t": "narrate",
    "text": "The fold where the man’s mouth would be moved, very slightly. Nothing came out."
   },
   {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "warm",
+   "text": "It’s okay. It’s okay. I’ll be her. I’m her anyway."
+  },
+  {
    "t": "narrate",
-   "text": "“It’s okay,” Ilse said. “It’s okay. I’ll be her. I’m her anyway.” She reached out and put her small hand flat on his chest, over his slick dark coat, and held it there. “You’ll see. She’ll come and see you. When she’s big.”"
+   "text": "She reached out and put her small hand flat on his chest, over his slick dark coat, and held it there."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "warm",
+   "text": "You’ll see. She’ll come and see you. When she’s big."
   },
   {
    "t": "narrate",
@@ -187,8 +263,10 @@
    "text": "She stood in front of him with her lamp and the shoes in her pockets."
   },
   {
-   "t": "narrate",
-   "text": "“Where did she go?”"
+   "t": "say",
+   "char": "Marta",
+   "expr": "cold",
+   "text": "Where did she go?"
   },
   {
    "t": "narrate",

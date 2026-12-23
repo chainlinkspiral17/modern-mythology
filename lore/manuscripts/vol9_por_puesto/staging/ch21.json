@@ -1,0 +1,334 @@
+{
+ "A fat man with a phone, said Stuttgart, |Who does the fat man carry for?": [
+  [
+   "say",
+   "Torso",
+   "Who does the fat man carry for?",
+   "neutral"
+  ]
+ ],
+ "Can I have it? he said.|What for?": [
+  [
+   "say",
+   "Torso",
+   "What for?",
+   "neutral"
+  ]
+ ],
+ "Don’t wake her, said the boy, behind him|I wasn’t going to.": [
+  [
+   "say",
+   "Stuttgart",
+   "I wasn’t going to.",
+   "neutral"
+  ]
+ ],
+ "Everything’s a story, said the boy, with|No.": [
+  [
+   "say",
+   "Stuttgart",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "Farmacia Kalb.|Who’s Kalb?": [
+  [
+   "say",
+   "Torso",
+   "Who’s Kalb?",
+   "neutral"
+  ]
+ ],
+ "He had not lost his place. It had not ma|How long have they been like that? said Stuttgart.": [
+  [
+   "say",
+   "Stuttgart",
+   "How long have they been like that?",
+   "neutral"
+  ]
+ ],
+ "How long have they been like that? said |Since the cups. Two nights. The boy did not look round. They": [
+  [
+   "say",
+   "Torso",
+   "Since the cups. Two nights.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The boy did not look round."
+  ],
+  [
+   "say",
+   "Torso",
+   "They take the vitamins at night and then they sleep all day. Every day. Lupe used to work. Now she sleeps. Chispa sleeps. They wake up hungry and they don’t remember the day. Every day they wake up later.",
+   "tired"
+  ]
+ ],
+ "I don’t want paying, said the boy, insul|It isn’t pay. It’s lunch. Stuttgart did not lower his hand. ": [
+  [
+   "say",
+   "Stuttgart",
+   "It isn’t pay. It’s lunch.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Stuttgart did not lower his hand."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "For her. For when she wakes up hungry and doesn’t remember the day.",
+   "warm"
+  ]
+ ],
+ "I wasn’t going to.|You were counting.": [
+  [
+   "say",
+   "Torso",
+   "You were counting.",
+   "neutral"
+  ]
+ ],
+ "It was a good question. Stuttgart realiz|Because I carry them, he said. The boxes. To the clinic. And": [
+  [
+   "say",
+   "Stuttgart",
+   "Because I carry them. The boxes. To the clinic. And the boxes weigh too much.",
+   "neutral"
+  ]
+ ],
+ "Nearly everywhere.|Then you’ll look. The boy opened his hand. That’s the price.": [
+  [
+   "say",
+   "Torso",
+   "Then you’ll look.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The boy opened his hand."
+  ],
+  [
+   "say",
+   "Torso",
+   "That’s the price. You look. Every delivery. Every street. You ask.",
+   "serious"
+  ]
+ ],
+ "No.|You deliver everywhere.": [
+  [
+   "say",
+   "Torso",
+   "You deliver everywhere.",
+   "neutral"
+  ]
+ ],
+ "Stuttgart did not know. He said so.|The boy seemed to like that better than an answer. He though": [
+  [
+   "narrate",
+   "The boy seemed to like that better than an answer. He thought for a moment more."
+  ],
+  [
+   "say",
+   "Torso",
+   "Do you know where La Tierra de Leche y Miel is?",
+   "neutral"
+  ]
+ ],
+ "Stuttgart heard Benavides in it, the sam|And you?": [
+  [
+   "say",
+   "Stuttgart",
+   "And you?",
+   "neutral"
+  ]
+ ],
+ "Stuttgart put down the stand of the scoo|Don’t wake her, said the boy, behind him. Not a warning. A r": [
+  [
+   "say",
+   "Torso",
+   "Don’t wake her.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Not a warning. A request."
+  ],
+  [
+   "say",
+   "Torso",
+   "She cries when you wake her. She doesn’t know where she is. And then she sleeps again anyway.",
+   "sad"
+  ]
+ ],
+ "Stuttgart reached into his satchel, into|I don’t want paying, said the boy, insulted.": [
+  [
+   "say",
+   "Torso",
+   "I don’t want paying.",
+   "angry"
+  ]
+ ],
+ "Stuttgart took the pill. It weighed noth|What’s your name? he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "What’s your name?",
+   "neutral"
+  ]
+ ],
+ "That’s not a name.|Neither’s Stuttgart, said Torso, and turned on his board and": [
+  [
+   "say",
+   "Torso",
+   "Neither’s Stuttgart.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He turned on his board and paddled back into the shade, where his crew lay sleeping on the cardboard under the end of the road, and lay down beside the little one against the pillar, and put a hand on her chest, to feel her breathe."
+  ]
+ ],
+ "The boy closed his fingers over the pill|Then what?": [
+  [
+   "say",
+   "Torso",
+   "Then what?",
+   "neutral"
+  ]
+ ],
+ "The boy did not answer the question. He |Why? he said.": [
+  [
+   "say",
+   "Torso",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "The boy looked at him for a while, at hi|Who do you carry for? the boy said.": [
+  [
+   "say",
+   "Torso",
+   "Who do you carry for?",
+   "neutral"
+  ]
+ ],
+ "The boy looked at the arepa, and at Stut|The price is still the price, he said.": [
+  [
+   "say",
+   "Torso",
+   "The price is still the price.",
+   "serious"
+  ]
+ ],
+ "The boy seemed to like that better than |The skatepark? It’s a story.": [
+  [
+   "say",
+   "Stuttgart",
+   "The skatepark? It’s a story.",
+   "neutral"
+  ]
+ ],
+ "The price is still the price, he said.|I know.": [
+  [
+   "say",
+   "Stuttgart",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Then he thought about what Benavides had|Can I have it? he said.": [
+  [
+   "say",
+   "Stuttgart",
+   "Can I have it?",
+   "neutral"
+  ]
+ ],
+ "There was nothing there. Then the boy re|Chispa taught me, said the boy. You hold the coins under you": [
+  [
+   "say",
+   "Torso",
+   "Chispa taught me. You hold the coins under your tongue so nobody can take them. You can hold anything under your tongue. The nurse watches you swallow. She doesn’t watch your tongue.",
+   "neutral"
+  ]
+ ],
+ "Torso.|That’s not a name.": [
+  [
+   "say",
+   "Stuttgart",
+   "That’s not a name.",
+   "neutral"
+  ]
+ ],
+ "What for?|To find out what it is.": [
+  [
+   "say",
+   "Stuttgart",
+   "To find out what it is.",
+   "neutral"
+  ]
+ ],
+ "What’s your name? he said.|Torso.": [
+  [
+   "say",
+   "Torso",
+   "Torso.",
+   "neutral"
+  ]
+ ],
+ "Who do you carry for? the boy said.|Farmacia Kalb.": [
+  [
+   "say",
+   "Stuttgart",
+   "Farmacia Kalb.",
+   "neutral"
+  ]
+ ],
+ "Who does the fat man carry for?|Stuttgart heard Benavides in it, the same question in the sa": [
+  [
+   "narrate",
+   "Stuttgart heard Benavides in it, the same question in the same order, from a boy who had never met her, and felt the hair stand up on his arms."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "I don’t know. That’s what I’m trying to find out.",
+   "serious"
+  ]
+ ],
+ "Who’s Kalb?|A fat man with a phone, said Stuttgart, and the boy almost s": [
+  [
+   "say",
+   "Stuttgart",
+   "A fat man with a phone.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The boy almost smiled."
+  ]
+ ],
+ "You deliver everywhere.|Nearly everywhere.": [
+  [
+   "say",
+   "Stuttgart",
+   "Nearly everywhere.",
+   "neutral"
+  ]
+ ],
+ "You were counting.|Stuttgart stood up. Yes.": [
+  [
+   "narrate",
+   "Stuttgart stood up."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "Yes.",
+   "neutral"
+  ]
+ ]
+}

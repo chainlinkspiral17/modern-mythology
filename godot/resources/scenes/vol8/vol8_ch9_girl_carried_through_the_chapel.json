@@ -73,16 +73,30 @@
    "text": "He was singing in the old keys, the ones that were there, and the bell in the chapel tower would ring the hour while he sang and cut across him like a knife through string, and he’d stop, and wait, and start again."
   },
   {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "Why don’t you sing in its key?"
+  },
+  {
    "t": "narrate",
-   "text": "“Why don’t you sing in its key?” Bea asked him once, on the way home in the dark. She was nine. “The bell’s?”"
+   "text": "On the way home in the dark. She was nine."
+  },
+  {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "The bell’s?"
   },
   {
    "t": "narrate",
    "text": "Her father laughed. It was the only bitter laugh she ever heard from him."
   },
   {
-   "t": "narrate",
-   "text": "“Because there isn’t one, Bea-bee,” he said. “That’s the trouble. It’s not a key. It’s a man.”"
+   "t": "say",
+   "char": "Tomas",
+   "expr": "hurt",
+   "text": "Because there isn’t one, Bea-bee. That’s the trouble. It’s not a key. It’s a man."
   },
   {
    "t": "narrate",
@@ -173,8 +187,10 @@
    "text": "When she stopped, he didn’t say anything for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“Do it again,” he said."
+   "t": "say",
+   "char": "Tomas",
+   "expr": "serious",
+   "text": "Do it again."
   },
   {
    "t": "narrate",
@@ -189,8 +205,20 @@
    "text": "and her father stood at the rail of the loft with tears running down into his collar and sang the old hymn in the new key, the bell’s key, the man’s key, all the way to the end."
   },
   {
+   "t": "say",
+   "char": "Tomas",
+   "expr": "warm",
+   "text": "There."
+  },
+  {
    "t": "narrate",
-   "text": "“There,” he said, when it was done. He wiped his face. “There. Now I know where he put it.”"
+   "text": "He wiped his face."
+  },
+  {
+   "t": "say",
+   "char": "Tomas",
+   "expr": "warm",
+   "text": "There. Now I know where he put it."
   },
   {
    "t": "narrate",
@@ -270,11 +298,13 @@
   },
   {
    "t": "narrate",
-   "text": "The one with the skateboard came once too."
+   "text": "The one with the skateboard came once too. He came on a Sunday and sat in the back pew and listened to Bea play in the bell’s key, and afterward he came up the narrow stair to the loft, which nobody ever did, and stood at the rail."
   },
   {
-   "t": "narrate",
-   "text": "He came on a Sunday and sat in the back pew and listened to Bea play in the bell’s key, and afterward he came up the narrow stair to the loft, which nobody ever did, and stood at the rail, and said, “How’d you find that?”"
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "How’d you find that?"
   },
   {
    "t": "narrate",
@@ -282,43 +312,75 @@
   },
   {
    "t": "narrate",
-   "text": "He laughed. “Of course,” he said. “Of course it’s in the crack.” And then he looked at her for a long moment, and something in his face changed, and when he spoke again it wasn’t his voice. It was a woman’s."
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "happy",
+   "text": "Of course. Of course it’s in the crack."
   },
   {
    "t": "narrate",
-   "text": "Low and tired and amused, the voice of somebody who has been up all night with a sick child."
+   "text": "And then he looked at her for a long moment, and something in his face changed, and when he spoke again it wasn’t his voice. It was a woman’s. Low and tired and amused, the voice of somebody who has been up all night with a sick child."
   },
   {
-   "t": "narrate",
-   "text": "“You’ve got a good ear, honey,” said the voice. “Better than his. He put that there without knowing he did. You’re the only one who heard it.”"
+   "t": "say",
+   "char": "Joan",
+   "expr": "warm",
+   "text": "You’ve got a good ear, honey. Better than his. He put that there without knowing he did. You’re the only one who heard it."
   },
   {
    "t": "narrate",
    "text": "Bea held very still on the bench."
   },
   {
-   "t": "narrate",
-   "text": "“Who are you?”"
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "Who are you?"
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "neutral",
+   "text": "Joan. I’m just riding along."
   },
   {
    "t": "narrate",
-   "text": "“Joan,” said the voice. “I’m just riding along.” The skateboard one’s face, which was not quite his face, looked down at the keys, at the crack, at Bea’s hands. “Listen to me. You’re going to play for her. Not now. Soon."
+   "text": "The skateboard one’s face, which was not quite his face, looked down at the keys, at the crack, at Bea’s hands."
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "serious",
+   "text": "Listen to me. You’re going to play for her. Not now. Soon. They’re going to bring her in, and you’re going to be up here, and you’re going to play the key, and everybody down there is going to want to go down on the floor."
+  },
+  {
+   "t": "say",
+   "char": "Joan",
+   "expr": "serious",
+   "text": "You stay on the bench. Whatever happens. You keep your hands on the keys and you stay up."
+  },
+  {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "Bring who in?"
   },
   {
    "t": "narrate",
-   "text": "They’re going to bring her in, and you’re going to be up here, and you’re going to play the key, and everybody down there is going to want to go down on the floor. You stay on the bench. Whatever happens."
+   "text": "But the skateboard one was blinking, and rubbing his eyes."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "Sorry. Sorry, that happens. Did I say something weird?"
   },
   {
    "t": "narrate",
-   "text": "You keep your hands on the keys and you stay up.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Bring who in?”"
-  },
-  {
-   "t": "narrate",
-   "text": "But the skateboard one was blinking, and rubbing his eyes, and saying, “Sorry. Sorry, that happens. Did I say something weird?” in his own voice, and Bea said no, and he went back down the stair."
+   "text": "In his own voice. Bea said no, and he went back down the stair."
   },
   {
    "t": "narrate",
@@ -601,34 +663,6 @@
   {
    "t": "narrate",
    "text": "Not because she couldn’t see it; she could see, somehow, the way you see in a dream, without eyes. Because when she looked at the stair, it didn’t look like anything she knew."
-  },
-  {
-   "t": "narrate",
-   "text": "The painter sat down beside her. He didn’t talk. He sat there for a long time."
-  },
-  {
-   "t": "narrate",
-   "text": "“We were supposed to bring her back,” he said at last, very quietly. “That was the practice. You go down, and you find what’s there, and you bring it back up. We’ve been doing it every week for five years."
-  },
-  {
-   "t": "narrate",
-   "text": "We always came up with nothing.” He rubbed his face. “This time we came up with her. She was just there. Under the water, past the bar, where it’s thin. Like she’d been waiting for somebody to come and get her."
-  },
-  {
-   "t": "narrate",
-   "text": "I don’t think she was dead, exactly. I think she just hadn’t started yet.”"
-  },
-  {
-   "t": "narrate",
-   "text": "Bea said nothing. She could speak; she had learned that within the hour, that she still had a voice, that it came out of the smooth place where her mouth had been and sounded the same as it always had. She just didn’t have anything to say."
-  },
-  {
-   "t": "narrate",
-   "text": "“He’s going to have a daughter,” the painter said. “Out there. Our friend. Not for a while. I think she heard about it."
-  },
-  {
-   "t": "narrate",
-   "text": "I think this whole town’s been praying her up out of the water for seventy years and she finally heard it and came up early to look.” He was quiet. “I’m sorry about your face.”"
   },
   {
    "t": "jump",

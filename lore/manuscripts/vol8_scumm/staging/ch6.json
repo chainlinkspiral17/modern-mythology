@@ -1,0 +1,668 @@
+{
+ "And then you go home and it’s Sunday.|Yeah.": [
+  [
+   "say",
+   "Wagner",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "Coffee, then, he said. Black. And whatev|She brought him the marionberry. She was proudest of it, tho": [
+  [
+   "narrate",
+   "She brought him the marionberry. She was proudest of it, though she’d never told anybody that, and she didn’t know how he knew. He ate it slowly, with his eyes closed, the way you’re supposed to eat it and nobody does, and when he was done he put down the fork and sat for a moment without opening his eyes."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Oh, that’s not fair.",
+   "neutral"
+  ]
+ ],
+ "Don’t be scared, the voice said. I’m jus|Who are you?": [
+  [
+   "say",
+   "Pearl",
+   "Who are you?",
+   "worried"
+  ]
+ ],
+ "Earn mad skills, he said, through trial |You could have broken your neck.": [
+  [
+   "say",
+   "Pearl",
+   "You could have broken your neck.",
+   "worried"
+  ]
+ ],
+ "Everybody says that.|No, he said. I mean she looks like you, and he drew her. And": [
+  [
+   "say",
+   "Wagner",
+   "No. I mean she looks like you, and he drew her. And you weren’t even born.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He turned around and looked at Pearl in the dark of the stairwell."
+  ],
+  [
+   "say",
+   "Wagner",
+   "He drew you, Pearl. Eighty years before. That’s you.",
+   "serious"
+  ]
+ ],
+ "Faust turned around then, with the brush|No spoilers, he said, and smiled, and turned back to the can": [
+  [
+   "say",
+   "Faust",
+   "No spoilers.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He smiled, and turned back to the canvas."
+  ]
+ ],
+ "Ginger beer? he said.|We don’t have it.": [
+  [
+   "say",
+   "Pearl",
+   "We don’t have it.",
+   "neutral"
+  ]
+ ],
+ "He came in every morning after he’d skat|They talked. Not at first. At first he read and she did the ": [
+  [
+   "narrate",
+   "They talked. Not at first. At first he read and she did the books and the radio played and neither of them said anything, and it was the best hour of her day. Then one morning in June he looked up from his book."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Why’s it called the Missing Link?",
+   "neutral"
+  ]
+ ],
+ "He didn’t answer for a long time.|He turned the clock up for us, he said. For her it’s a weeke": [
+  [
+   "say",
+   "Wagner",
+   "He turned the clock up for us. For her it’s a weekend. Maybe two. I go home on Sunday and it’s Sunday. She thinks I’m at a cabin with the guys. Which I am. I mean we’re—it’s a kind of—",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ],
+  [
+   "say",
+   "Wagner",
+   "It’s two weekends, Pearl. For her. Six years here.",
+   "sad"
+  ]
+ ],
+ "He doesn’t, said Pearl.|No, said Joan. Probably not. A pause. Listen. I’m going to t": [
+  [
+   "say",
+   "Joan",
+   "No. Probably not.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A pause."
+  ],
+  [
+   "say",
+   "Joan",
+   "Listen. I’m going to tell you something, and you’re going to forget I told you, and then one day you’re going to remember. In the last year. When they carry her through. When you hear the singing, don’t kneel. Whatever anybody else does. You stand up.",
+   "serious"
+  ]
+ ],
+ "He fell, sometimes. Not often. He fell o|Earn mad skills, he said, through trial and error.": [
+  [
+   "say",
+   "Wagner",
+   "Earn mad skills, through trial and error.",
+   "happy"
+  ]
+ ],
+ "He looked at her over the book.|You know who, he said gently, and went back to reading.": [
+  [
+   "say",
+   "Wagner",
+   "You know who.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He went back to reading."
+  ]
+ ],
+ "He looked at her then, properly, and gri|Coffee, then, he said. Black. And whatever pie you’re proude": [
+  [
+   "say",
+   "Wagner",
+   "Coffee, then. Black. And whatever pie you’re proudest of.",
+   "happy"
+  ]
+ ],
+ "He sat down. He looked at the coffee.|Who said that first? he said. That thing. Sit down, I’ve got": [
+  [
+   "say",
+   "Wagner",
+   "Who said that first? That thing. Sit down, I’ve got you.",
+   "neutral"
+  ]
+ ],
+ "He thought this would be a good place fo|How do you practice dying? said Pearl.": [
+  [
+   "say",
+   "Pearl",
+   "How do you practice dying?",
+   "neutral"
+  ]
+ ],
+ "He turned the clock up for us, he said. |Six years, said Pearl.": [
+  [
+   "say",
+   "Pearl",
+   "Six years.",
+   "neutral"
+  ]
+ ],
+ "Huh, said Wagner. He turned a page. Bet |Who?": [
+  [
+   "say",
+   "Pearl",
+   "Who?",
+   "neutral"
+  ]
+ ],
+ "Huh. He thought about it. What do you ha|Nothing’s like it, said Pearl. That’s the point of it.": [
+  [
+   "say",
+   "Pearl",
+   "Nothing’s like it. That’s the point of it.",
+   "neutral"
+  ]
+ ],
+ "I asked him, he said. Our friend. Before|I know, said Pearl.": [
+  [
+   "say",
+   "Pearl",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "I know, said Pearl.|I’d be holding nothing, said Wagner, and I’d have been holdi": [
+  [
+   "say",
+   "Wagner",
+   "I’d be holding nothing, and I’d have been holding nothing the whole time.",
+   "sad"
+  ]
+ ],
+ "I lied to her, he said. Just now. Every |Nobody, said Pearl. That was the trouble.": [
+  [
+   "say",
+   "Pearl",
+   "Nobody. That was the trouble.",
+   "sad"
+  ]
+ ],
+ "Is this a dream? Pearl said.|No, said Joan, very gently. This isn’t a dream, honey. I wis": [
+  [
+   "say",
+   "Joan",
+   "No. This isn’t a dream, honey. I wish I could tell you it was. It’d be easier for everybody.",
+   "softening"
+  ],
+  [
+   "narrate",
+   "The face that was Wagner’s and wasn’t looked at her in the dark."
+  ],
+  [
+   "say",
+   "Joan",
+   "He loves you. You know that. He’d never say it. He thinks he doesn’t get to.",
+   "softening"
+  ]
+ ],
+ "It was a Tuesday in April of the seventy|Ginger beer? he said.": [
+  [
+   "say",
+   "Wagner",
+   "Ginger beer?",
+   "neutral"
+  ]
+ ],
+ "It was a woman’s. Low, amused, tired, a |Hello, honey, said the voice.": [
+  [
+   "say",
+   "Joan",
+   "Hello, honey.",
+   "warm"
+  ]
+ ],
+ "My great-grandmother bought it from a ma|Huh, said Wagner. He turned a page. Bet I know who named it.": [
+  [
+   "say",
+   "Wagner",
+   "Huh.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He turned a page."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Bet I know who named it.",
+   "neutral"
+  ]
+ ],
+ "My great-grandmother, said Pearl. Doll. |Did he make her say it?": [
+  [
+   "say",
+   "Wagner",
+   "Did he make her say it?",
+   "neutral"
+  ]
+ ],
+ "No, said Joan, very gently. This isn’t a|He doesn’t, said Pearl.": [
+  [
+   "say",
+   "Pearl",
+   "He doesn’t.",
+   "neutral"
+  ]
+ ],
+ "No, said Joan. Probably not. A pause. Li|Carry who?": [
+  [
+   "say",
+   "Pearl",
+   "Carry who?",
+   "neutral"
+  ]
+ ],
+ "Pearl lay very still.|Don’t be scared, the voice said. I’m just riding along. I’m ": [
+  [
+   "say",
+   "Joan",
+   "Don’t be scared. I’m just riding along. I’m in all three of them. They have to share me. It’s not very comfortable, frankly, and the tall one never stops thinking, but it’s what we’ve got.",
+   "warm"
+  ]
+ ],
+ "Pearl sat up. The boat moved on its moor|Is this a dream? Pearl said.": [
+  [
+   "say",
+   "Pearl",
+   "Is this a dream?",
+   "neutral"
+  ]
+ ],
+ "Pearl stood in the middle of Front Stree|He thought this would be a good place for it, Faust said. Ou": [
+  [
+   "say",
+   "Faust",
+   "He thought this would be a good place for it. Our friend. Safe. Somewhere you could try it and not stay tried. One of us is going to have to do it. Out there. For real. Pretty soon, I think. I think it’s me. Wagner thinks it’s him, he won’t say so. Jacob won’t talk about it at all, because of the boy.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He put a dab of white in the corner of the window, where the light hit the glass."
+  ],
+  [
+   "say",
+   "Faust",
+   "So we’re practicing. So it won’t be the first time. So we’ll know the way.",
+   "neutral"
+  ]
+ ],
+ "Pearl thought about it. She had thought |No, she said. He asked her what she’d say if she could say a": [
+  [
+   "say",
+   "Pearl",
+   "No. He asked her what she’d say if she could say anything. And she said that.",
+   "neutral"
+  ]
+ ],
+ "Pearl was lying in the bed. She had been|What would happen? she said.": [
+  [
+   "say",
+   "Pearl",
+   "What would happen?",
+   "neutral"
+  ]
+ ],
+ "She brought him the marionberry. She was|What isn’t.": [
+  [
+   "say",
+   "Pearl",
+   "What isn’t.",
+   "neutral"
+  ]
+ ],
+ "She did know. Everybody in Small Wood kn|She told him about the room upstairs in August. She didn’t m": [
+  [
+   "narrate",
+   "She told him about the room upstairs in August. She didn’t mean to. It was late, after close, and she had found him sitting on the bench outside the Missing Link at one in the morning with his board on his knees and his face wet, and she hadn’t asked, and had brought him inside and poured him the last of the pot, which she never did for anybody."
+  ],
+  [
+   "say",
+   "Pearl",
+   "Sit down. I’ve got you.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She said it to everybody, because her grandmother had said it and her great-grandmother before that, and it was the thing you said at the Missing Link, the way you’d say *good morning* anywhere else."
+  ]
+ ],
+ "She found out because Faust told her. Fa|We’re practicing, you know. Dying.": [
+  [
+   "say",
+   "Faust",
+   "We’re practicing, you know. Dying.",
+   "neutral"
+  ]
+ ],
+ "She looked up from the books.|My great-grandmother bought it from a man who called it that": [
+  [
+   "say",
+   "Pearl",
+   "My great-grandmother bought it from a man who called it that. She said she never asked him why.",
+   "neutral"
+  ]
+ ],
+ "She looks like you, he said.|Everybody says that.": [
+  [
+   "say",
+   "Pearl",
+   "Everybody says that.",
+   "neutral"
+  ]
+ ],
+ "Six years, said Pearl.|That’s the deal. Six years.": [
+  [
+   "say",
+   "Wagner",
+   "That’s the deal. Six years.",
+   "neutral"
+  ]
+ ],
+ "That’s the deal. Six years.|And then you go home and it’s Sunday.": [
+  [
+   "say",
+   "Pearl",
+   "And then you go home and it’s Sunday.",
+   "neutral"
+  ]
+ ],
+ "Then he gave him back to Pearl.|You’re a better man than he is, Pearl said. She didn’t know ": [
+  [
+   "say",
+   "Pearl",
+   "You’re a better man than he is.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She didn’t know she was going to say it until she did."
+  ],
+  [
+   "say",
+   "Pearl",
+   "Than your friend. You know that. You’re a better man than him. You never lied to anybody.",
+   "neutral"
+  ]
+ ],
+ "Then he’d hang up and come back to the c|How much later? she asked him once, on the boat, at night, w": [
+  [
+   "say",
+   "Pearl",
+   "How much later?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "On the boat, at night, with the cabin lights off. The first winter. They were lying in the narrow bunk in the cabin of the *Marit* with the rain on the deck over their heads and the boat moving on her mooring like something breathing."
+  ]
+ ],
+ "They swam in. They came up the ladder at|What was it like, she said. Her voice was shaking. What’s it": [
+  [
+   "say",
+   "Pearl",
+   "What was it like.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "Her voice was shaking."
+  ],
+  [
+   "say",
+   "Pearl",
+   "What’s it like?",
+   "worried"
+  ]
+ ],
+ "Wagner knew it best. He sat in the windo|Could I take him? he said to her once. Very quietly. Not to ": [
+  [
+   "say",
+   "Wagner",
+   "Could I take him?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Very quietly. Not to her, really. To the window."
+  ],
+  [
+   "say",
+   "Wagner",
+   "If I carried him. Off the end of the pier. If I held on.",
+   "neutral"
+  ]
+ ],
+ "Wagner looked up at her. Water was runni|It’s quiet, he said. And then it isn’t. He coughed. And some": [
+  [
+   "say",
+   "Wagner",
+   "It’s quiet. And then it isn’t.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He coughed."
+  ],
+  [
+   "say",
+   "Wagner",
+   "And somebody says, *again.*",
+   "tired"
+  ]
+ ],
+ "Wagner put his face in his hands. Pearl |There’s a room upstairs, she said, after a while. She didn’t": [
+  [
+   "say",
+   "Pearl",
+   "There’s a room upstairs.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She didn’t know why."
+  ],
+  [
+   "say",
+   "Pearl",
+   "She kept it for him. For sixty years. I keep it now. Nobody goes in. When I was seven my cousins dared me to go up and I went and stood outside the door and there was music in there. A woman singing over a beat like a heart.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She turned the cup on its saucer."
+  ],
+  [
+   "say",
+   "Pearl",
+   "I never told anybody that. They all thought I made it up.",
+   "neutral"
+  ]
+ ],
+ "Wagner shook his head.|I lied to her, he said. Just now. Every week. He wiped his f": [
+  [
+   "say",
+   "Wagner",
+   "I lied to her. Just now. Every week.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He wiped his face with the back of his wrist."
+  ],
+  [
+   "say",
+   "Wagner",
+   "I never said I was out with the boys and a girl at a diner, and the girl’s got my kid. I said I was keeping them out of trouble.",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "He laughed, a terrible laugh."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Who was keeping me out of trouble, Pearl?",
+   "hurt"
+  ]
+ ],
+ "Wagner stood in the doorway and looked a|She looks like you, he said.": [
+  [
+   "say",
+   "Wagner",
+   "She looks like you.",
+   "neutral"
+  ]
+ ],
+ "Wagner took his hands away from his face|Can I hear it? he said.": [
+  [
+   "say",
+   "Wagner",
+   "Can I hear it?",
+   "neutral"
+  ]
+ ],
+ "Wagner was silent a long time.|I asked him, he said. Our friend. Before we came. I asked wh": [
+  [
+   "say",
+   "Wagner",
+   "I asked him. Our friend. Before we came. I asked what happens if you try to bring something out. Anything. A stone off the beach. He said you get to the end of the pier and you’re holding nothing. Not that you dropped it. That you were never holding anything.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked down at the boy asleep on his chest."
+  ],
+  [
+   "say",
+   "Wagner",
+   "I couldn’t—I wouldn’t—Pearl, I wouldn’t find out. I wouldn’t try to find out.",
+   "sad"
+  ]
+ ],
+ "We don’t have it.|Huh. He thought about it. What do you have that’s like it?": [
+  [
+   "say",
+   "Wagner",
+   "Huh.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He thought about it."
+  ],
+  [
+   "say",
+   "Wagner",
+   "What do you have that’s like it?",
+   "neutral"
+  ]
+ ],
+ "What isn’t.|That he made this, said the man, opening his eyes. And it’s ": [
+  [
+   "say",
+   "Wagner",
+   "That he made this.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He opened his eyes."
+  ],
+  [
+   "say",
+   "Wagner",
+   "And it’s still this good.",
+   "neutral"
+  ]
+ ],
+ "Who are you?|Joan. A laugh. Just Joan. I’m the one who says again.": [
+  [
+   "say",
+   "Joan",
+   "Joan.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A laugh."
+  ],
+  [
+   "say",
+   "Joan",
+   "Just Joan. I’m the one who says *again.*",
+   "happy"
+  ]
+ ],
+ "Who said that first? he said. That thing|My great-grandmother, said Pearl. Doll. She ran this place s": [
+  [
+   "say",
+   "Pearl",
+   "My great-grandmother. Doll. She ran this place sixty years.",
+   "neutral"
+  ]
+ ],
+ "Yeah.|And you’ll have been gone two weekends, said Pearl, and I’ll": [
+  [
+   "say",
+   "Pearl",
+   "And you’ll have been gone two weekends, and I’ll be forty-three.",
+   "hurt"
+  ]
+ ],
+ "You could have broken your neck.|Yeah, he said. But look. I didn’t. And now I know where the ": [
+  [
+   "say",
+   "Wagner",
+   "Yeah. But look. I didn’t. And now I know where the bad spot is.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He pointed up at the seawall."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Right there. Past the bench. There’s a lip. You can’t see it. You have to fall off it to find out.",
+   "neutral"
+  ]
+ ]
+}

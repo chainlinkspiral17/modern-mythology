@@ -1,0 +1,64 @@
+{
+ "Don Wilmer set them down at the bottom o|That one, he told Rosalía, not Torso. Nobody lives in that o": [
+  [
+   "say",
+   "Don Wilmer",
+   "That one. Nobody lives in that one. That one goes up at night.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He scratched under his cap."
+  ],
+  [
+   "say",
+   "Don Wilmer",
+   "It won’t hurt them. It never hurt anybody. It just goes up.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He thought about it."
+  ],
+  [
+   "say",
+   "Don Wilmer",
+   "It’s the only one in the whole cemetery that still thinks it’s working.",
+   "thinking"
+  ]
+ ],
+ "His name was Don Wilmer, and he was a ch|Nobody looks in a scrap cart, he told the cart, wheeling the": [
+  [
+   "say",
+   "Don Wilmer",
+   "Nobody looks in a scrap cart.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He was wheeling them out from under the end of La Costilla into the morning."
+  ],
+  [
+   "say",
+   "Don Wilmer",
+   "Not police. Not priests. Not the shirts. God doesn’t look in a scrap cart, Rosalía. That’s why He made us.",
+   "warm"
+  ]
+ ],
+ "She woke. Not all the way, not like a pe|Trucks, Torso said. Lupe. Trucks. Get the twins.": [
+  [
+   "say",
+   "Torso",
+   "Trucks. Lupe. Trucks. Get the twins.",
+   "worried"
+  ]
+ ],
+ "The men in orange were three pillars awa|Go, said Torso. Lupe. The other way. Go.": [
+  [
+   "say",
+   "Torso",
+   "Go. Lupe. The other way. Go.",
+   "worried"
+  ]
+ ]
+}

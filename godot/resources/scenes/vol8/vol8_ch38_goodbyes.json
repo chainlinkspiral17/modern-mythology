@@ -83,7 +83,7 @@
   {
    "t": "say",
    "char": "Lutz",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "Don’t."
   },
   {
@@ -91,8 +91,10 @@
    "text": "She had not known she was getting up."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t count it,” he said. “Some things you don’t count.”"
+   "t": "say",
+   "char": "Lutz",
+   "expr": "serious",
+   "text": "Don’t count it. Some things you don’t count."
   },
   {
    "t": "narrate",
@@ -119,12 +121,16 @@
    "text": "She stood with her back to the rail yard and her face to the town and her heart going like the drop hammer."
   },
   {
-   "t": "narrate",
-   "text": "“It’s all right,” said the woman behind her. “It’s me. You can, if you’re careful. Just don’t want anything.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "It’s all right. It’s me. You can, if you’re careful. Just don’t want anything."
   },
   {
-   "t": "narrate",
-   "text": "“I always want something,” said Ilka, to the street."
+   "t": "say",
+   "char": "Ilka",
+   "expr": "worried",
+   "text": "I always want something."
   },
   {
    "t": "narrate",
@@ -132,25 +138,37 @@
   },
   {
    "t": "say",
-   "char": "The Woman",
-   "expr": "neutral",
+   "char": "Aria",
+   "expr": "tired",
    "text": "Me too. That’s the trouble with it. Are you Rosa’s?"
   },
   {
-   "t": "narrate",
-   "text": "“Yes.”"
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "You were on her hip. In the door. You put your hand on her chest."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "I don’t remember."
   },
   {
    "t": "narrate",
-   "text": "“You were on her hip. In the door. You put your hand on her chest.”"
+   "text": "It was a lie. She remembered the hand, and the smoothness, and the heat of her own palm. She remembered nothing else of that night but those. She had been building the rest out of other people’s telling for eighteen years."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t remember,” said Ilka, which was a lie. She remembered the hand, and the smoothness, and the heat of her own palm. She remembered nothing else of that night but those. She had been building the rest out of other people’s telling for eighteen years."
-  },
-  {
-   "t": "narrate",
-   "text": "“Will you take me to her?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Will you take me to her?"
   },
   {
    "t": "narrate",
@@ -171,16 +189,32 @@
    "text": "She can’t talk."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "She hums."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I know. I heard. He told me. Somebody told him."
   },
   {
    "t": "narrate",
-   "text": "“She hums.”"
+   "text": "She was quiet."
   },
   {
-   "t": "narrate",
-   "text": "“I know,” said the woman. “I heard. He told me. Somebody told him.” She was quiet. “Will you walk in front of me? I don’t want anybody to see me and get down. I don’t want that to happen again. Not here.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "worried",
+   "text": "Will you walk in front of me? I don’t want anybody to see me and get down. I don’t want that to happen again. Not here."
   },
   {
    "t": "narrate",
@@ -241,7 +275,7 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Hello, Rosa."
   },
   {
@@ -249,12 +283,20 @@
    "text": "Nothing. Then the hum. Two notes, the second lower. The way you’d say a number back."
   },
   {
-   "t": "narrate",
-   "text": "“I said I wouldn’t come back,” said Aria. “I know. I’m sorry. I’m not staying. I just wanted to say goodbye properly. I didn’t, last time. I said it at the door like it was raining and I had somewhere to be.” A pause."
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "I said I wouldn’t come back. I know. I’m sorry. I’m not staying. I just wanted to say goodbye properly. I didn’t, last time. I said it at the door like it was raining and I had somewhere to be."
   },
   {
    "t": "narrate",
-   "text": "“I did have somewhere to be. He had about three years. I sat with him. Most of it. You’d have liked him, I think, the last bit. He was funnier at the end. He stopped pretending he was any good at anything except the one game.”"
+   "text": "A pause."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "I did have somewhere to be. He had about three years. I sat with him. Most of it. You’d have liked him, I think, the last bit. He was funnier at the end. He stopped pretending he was any good at anything except the one game."
   },
   {
    "t": "narrate",
@@ -263,16 +305,34 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "He’s dead. Two years, for me. Out there. I think it’s longer for you. The birds would have gone."
   },
   {
-   "t": "narrate",
-   "text": "Ilka, at the wall, said, “Eight years. The last one went the night of the long note. Lutz wrote none.” She had not meant to speak. It came out of her the way the numbers did."
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Eight years. The last one went the night of the long note. Lutz wrote none."
   },
   {
    "t": "narrate",
-   "text": "“Eight,” said Aria. “Okay.” Her voice did something. “I didn’t know about the long note. What was it?”"
+   "text": "She had not meant to speak. It came out of her the way the numbers did."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "Eight. Okay."
+  },
+  {
+   "t": "narrate",
+   "text": "Her voice did something."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I didn’t know about the long note. What was it?"
   },
   {
    "t": "narrate",
@@ -281,7 +341,7 @@
   {
    "t": "say",
    "char": "Ilka",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "I think it was the whistle. I think somebody blew it. Somewhere else."
   },
   {
@@ -329,8 +389,10 @@
    "text": "Behind her Ilka heard Aria start to cry, very quietly, and her mother go on humming."
   },
   {
-   "t": "narrate",
-   "text": "“I want to go up to the church,” Aria said afterward. “Just to look. Then I’ll go.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I want to go up to the church. Just to look. Then I’ll go."
   },
   {
    "t": "say",
@@ -339,8 +401,10 @@
    "text": "There’s nobody there. At night."
   },
   {
-   "t": "narrate",
-   "text": "“Good.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Good."
   },
   {
    "t": "narrate",
@@ -371,23 +435,37 @@
    "text": "Aria stood in front of the shoes for a long time. Ilka could tell from where her steps had stopped."
   },
   {
-   "t": "narrate",
-   "text": "“They’d never fit,” Aria said. “I don’t even remember them. That’s the strange part. Everyone keeps telling me what I was, in here, and out there, and the other places, and I don’t remember any of it."
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "They’d never fit. I don’t even remember them. That’s the strange part. Everyone keeps telling me what I was, in here, and out there, and the other places, and I don’t remember any of it."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "I remember a yellow coat, and my mom’s car, and the AC at my aunt’s. That’s all. I’m just me."
   },
   {
    "t": "narrate",
-   "text": "I remember a yellow coat, and my mom’s car, and the AC at my aunt’s. That’s all. I’m just me.” A pause. “I’m sorry I don’t remember her. The girl. She sounds brave.”"
+   "text": "A pause."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "sad",
+   "text": "I’m sorry I don’t remember her. The girl. She sounds brave."
   },
   {
    "t": "say",
    "char": "Ilka",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "She was seven. She walked in with the dead."
   },
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "Yeah. That’s brave."
   },
   {
@@ -421,7 +499,7 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "softening",
    "text": "Hi."
   },
   {
@@ -433,16 +511,20 @@
    "text": "His box camera was on its tripod on the floor plates beside him, folded, the brass plate on one leg gone green."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry,” said Aria. “I know who you are. He told me. You’re the year he was the worst. You’re the bit he couldn’t put anywhere.” She went up the steps."
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "I’m sorry. I know who you are. He told me. You’re the year he was the worst. You’re the bit he couldn’t put anywhere."
   },
   {
    "t": "narrate",
-   "text": "Ilka heard her go up, and sit down, on the top step, beside the gray man, where the owner used to sit, and Hedda Varga with her lamp, and Lutz, once, on the night of the long note. “He’s gone,” Aria said. “He’s not coming."
+   "text": "She went up the steps. Ilka heard her go up, and sit down, on the top step, beside the gray man, where the owner used to sit, and Hedda Varga with her lamp, and Lutz, once, on the night of the long note."
   },
   {
-   "t": "narrate",
-   "text": "You can stop waiting too, if you want. I don’t know if you can. I don’t know what you are.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "He’s gone. He’s not coming. You can stop waiting too, if you want. I don’t know if you can. I don’t know what you are."
   },
   {
    "t": "narrate",
@@ -451,7 +533,7 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I’m going to take your picture. Is that all right? You always wanted to take everybody’s. Nobody ever took yours."
   },
   {
@@ -467,8 +549,10 @@
    "text": "At the gate. At what he was looking at."
   },
   {
-   "t": "narrate",
-   "text": "“There,” she said. “That’s what you were looking at. Now you’ve got it.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "warm",
+   "text": "There. That’s what you were looking at. Now you’ve got it."
   },
   {
    "t": "narrate",
@@ -539,8 +623,10 @@
    "text": "Aria didn’t move for a long time."
   },
   {
-   "t": "narrate",
-   "text": "Then she said, “Here.”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "softening",
+   "text": "Here."
   },
   {
    "t": "narrate",
@@ -567,8 +653,10 @@
    "text": "Ilka went and looked, the next morning. It hadn’t moved. But the hook it hung on had been dusty for seventy years, and in the morning it wasn’t."
   },
   {
-   "t": "narrate",
-   "text": "“Was that her?” Aria said, in the dark. “The mother?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "Was that her? The mother?"
   },
   {
    "t": "say",
@@ -577,16 +665,30 @@
    "text": "Marta. Marta Kos."
   },
   {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "I didn’t know her name."
+  },
+  {
    "t": "narrate",
-   "text": "“I didn’t know her name.” Aria was quiet. “I’m glad I said it. I didn’t know if I should. I didn’t know if it was a lie.”"
+   "text": "Aria was quiet."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "I’m glad I said it. I didn’t know if I should. I didn’t know if it was a lie."
   },
   {
    "t": "narrate",
    "text": "She turned around, then, in the dark, so that she was facing Ilka, and Ilka couldn’t see her face at all, there was no light, and she understood that Aria had turned round because of that."
   },
   {
-   "t": "narrate",
-   "text": "“Is it a lie, if it’s the only thing that lets someone go to bed?”"
+   "t": "say",
+   "char": "Aria",
+   "expr": "thinking",
+   "text": "Is it a lie, if it’s the only thing that lets someone go to bed?"
   },
   {
    "t": "narrate",
@@ -595,7 +697,7 @@
   {
    "t": "say",
    "char": "Aria",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "Me neither. He’d have known. He was good at those."
   },
   {
@@ -613,48 +715,6 @@
   {
    "t": "narrate",
    "text": "Not one of them had turned. Not one."
-  },
-  {
-   "t": "narrate",
-   "text": "“Tell them thank you,” said Aria. “Tell them they can go in now. Tell them it was the nicest thing anyone’s done for me in a long time.” She looked up at the pattern shop roof. Ilka didn’t know how she knew to look there. “Tell him too.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I will.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And your mother.” Aria stopped. “No. I told her.”"
-  },
-  {
-   "t": "say",
-   "char": "Doll",
-   "expr": "neutral",
-   "text": "Will you come back?"
-  },
-  {
-   "t": "narrate",
-   "text": "“No,” said Aria. And then, “I said that last time.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“You said it to my mother.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“I know. I’m saying it to you.” She smiled. Ilka didn’t see it. She heard it. “You don’t need me. You’ve got the windows.”"
-  },
-  {
-   "t": "narrate",
-   "text": "And she went along the rail-yard road toward the bend in the yellow coat, past the coal tipple and the empty signal box, until the yellow was the only bright thing in the dark, and then wasn’t."
-  },
-  {
-   "t": "narrate",
-   "text": "Ilka climbed the iron stair. Lutz was on his bucket, facing the town, with his chalk."
-  },
-  {
-   "t": "narrate",
-   "text": "“Did you count her?” she said."
   },
   {
    "t": "jump",

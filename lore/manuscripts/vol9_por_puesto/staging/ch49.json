@@ -1,0 +1,290 @@
+{
+ "Arepas.|Arepas don’t weigh that much.": [
+  [
+   "say",
+   "His Father",
+   "Arepas don’t weigh that much.",
+   "neutral"
+  ]
+ ],
+ "For the car, he said. The thin one looks|Papa.": [
+  [
+   "say",
+   "Stuttgart",
+   "Papa.",
+   "worried"
+  ]
+ ],
+ "Grey car, said the eldest, to the tomato|Two shirts, said the middle, to the sky.": [
+  [
+   "say",
+   "The Middle Sister",
+   "Two shirts.",
+   "neutral"
+  ]
+ ],
+ "He grinned. It was the grin from when we|Nobody sleeps, I said. Didn’t you hear? It’s a rule now.": [
+  [
+   "say",
+   "Stuttgart",
+   "Nobody sleeps. Didn’t you hear? It’s a rule now.",
+   "neutral"
+  ]
+ ],
+ "He looked at the bag for a long moment. |Then my phone rang. The ringtone was the TropiArepa jingle, ": [
+  [
+   "narrate",
+   "Then my phone rang. The ringtone was the TropiArepa jingle, which I have never changed because it makes customers trust you. The flat shirt winced at it the way everyone does. I answered it with my hands still up, one finger."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "Yes, sir, five minutes, sir, sorry, sir, there’s traffic.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Timtam was on the other end."
+  ],
+  [
+   "say",
+   "Timtam",
+   "There’s a car outside the back door, man. Go to the front. Yaya’s on the counter.",
+   "serious"
+  ]
+ ],
+ "Heavy bag, he said.|Arepas.": [
+  [
+   "say",
+   "Stuttgart",
+   "Arepas.",
+   "neutral"
+  ]
+ ],
+ "I didn’t say anything. He took a second |For the car, he said. The thin one looks hungry. Tell him no": [
+  [
+   "say",
+   "His Father",
+   "For the car. The thin one looks hungry. Tell him no charge.",
+   "neutral"
+  ]
+ ],
+ "I know.|Grey. Two shirts. Been parked across the road since you pull": [
+  [
+   "say",
+   "The Security Guard",
+   "Grey. Two shirts. Been parked across the road since you pulled in.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He looked at the bag on my back and then, with great care, at the baseball."
+  ],
+  [
+   "say",
+   "The Security Guard",
+   "I didn’t see a thing. I’m listening to the game.",
+   "neutral"
+  ]
+ ],
+ "I owe you, he said.|It’s a loan, I said.": [
+  [
+   "say",
+   "Stuttgart",
+   "It’s a loan.",
+   "warm"
+  ]
+ ],
+ "I took a real order to the sisters at th|Grey car, said the eldest, to the tomatoes.": [
+  [
+   "say",
+   "The Eldest",
+   "Grey car.",
+   "neutral"
+  ]
+ ],
+ "It’s a loan, I said.|He grinned. It was the grin from when we were fifteen and st": [
+  [
+   "narrate",
+   "He grinned. It was the grin from when we were fifteen and stole a sign off the Ministry of Roads, which said MEN AT WORK, and put it on the door of the church."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Go to bed, Stuttgart.",
+   "happy"
+  ]
+ ],
+ "It’s paper.|It’s the heaviest thing I’ve ever carried.": [
+  [
+   "say",
+   "Timtam",
+   "It’s the heaviest thing I’ve ever carried.",
+   "serious"
+  ]
+ ],
+ "It’s the heaviest thing I’ve ever carrie|Then you’re carrying it wrong, said Yaya, and took the bucke": [
+  [
+   "say",
+   "Yaya",
+   "Then you’re carrying it wrong.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She took the bucket of primer in both hands, and walked off up the alley toward the market with it, toward the long wall behind the butchers’ row, without looking back, the way she drives."
+  ]
+ ],
+ "My father did not look up from the grill|Eat.": [
+  [
+   "say",
+   "His Father",
+   "Eat.",
+   "neutral"
+  ]
+ ],
+ "My father wiped his hands on his apron a|Heavy bag, he said.": [
+  [
+   "say",
+   "His Father",
+   "Heavy bag.",
+   "neutral"
+  ]
+ ],
+ "Night staff, he said, signing. The minis|I know.": [
+  [
+   "say",
+   "Stuttgart",
+   "I know.",
+   "neutral"
+  ]
+ ],
+ "Nobody sleeps, I said. Didn’t you hear? |Whose rule?": [
+  [
+   "say",
+   "Timtam",
+   "Whose rule?",
+   "neutral"
+  ]
+ ],
+ "So I walked across the road with a bratw|From the stand, I said. No charge. Mustard whether you asked": [
+  [
+   "say",
+   "Stuttgart",
+   "From the stand. No charge. Mustard whether you asked or not.",
+   "neutral"
+  ]
+ ],
+ "The Ministry of Roads is the only buildi|Night staff, he said, signing. The minister doesn’t eat. He’": [
+  [
+   "say",
+   "The Security Guard",
+   "Night staff.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He signed."
+  ],
+  [
+   "say",
+   "The Security Guard",
+   "The minister doesn’t eat. He’s been practicing with the scissors.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He jerked his head at the portrait."
+  ],
+  [
+   "say",
+   "The Security Guard",
+   "On the ribbons off the gift baskets. There’s a bin full of them in his office, cut in half. Red ones, gold ones. He wants to get it in one go on the day. Last time a minister cut a ribbon in this city it took him four goes and the newspaper ran all four.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He gave me back my pen."
+  ],
+  [
+   "say",
+   "The Security Guard",
+   "You’ve got a car behind you, brother.",
+   "serious"
+  ]
+ ],
+ "Then my phone rang. The ringtone was the|Five minutes, I said, and hung up, and looked at the flat sh": [
+  [
+   "say",
+   "Stuttgart",
+   "Five minutes.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "I hung up, and looked at the flat shirt like a tired man looks at a man who is making him late."
+  ]
+ ],
+ "They looked at the helmet. They looked a|Arepas, I said. You want one? It’s for a customer, but he’s ": [
+  [
+   "say",
+   "Stuttgart",
+   "Arepas. You want one? It’s for a customer, but he’s always late.",
+   "neutral"
+  ]
+ ],
+ "This is where in the films the hero does|They looked at the helmet. They looked at the bag. TropiArep": [
+  [
+   "narrate",
+   "They looked at the helmet. They looked at the bag. TropiArepa. And I watched it happen, the thing that happens every time, the thing my father taught me in the shop when I was eight and the inspectors came: they stopped seeing me. A man who stops and waits is a man with nothing to hide. A delivery boy on the avenue at eleven at night is the most ordinary thing in the city. The car slowed. A window came down. Flat shirt two leaned out."
+  ],
+  [
+   "say",
+   "Flat Shirt Two",
+   "What’s in the bag?",
+   "cold"
+  ]
+ ],
+ "Timtam came out through the kitchen door|I owe you, he said.": [
+  [
+   "say",
+   "Timtam",
+   "I owe you.",
+   "warm"
+  ]
+ ],
+ "Timtam looked up the avenue, toward wher|Torso, he said. Of course it is. He shifted the bag on his s": [
+  [
+   "say",
+   "Timtam",
+   "Torso. Of course it is.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He shifted the bag on his shoulder. He weighed it, I saw him do it, the way my father would, the way I had been doing all day without noticing."
+  ],
+  [
+   "say",
+   "Timtam",
+   "It’s lighter than I thought.",
+   "thinking"
+  ]
+ ],
+ "Torso, he said. Of course it is. He shif|It’s paper.": [
+  [
+   "say",
+   "Stuttgart",
+   "It’s paper.",
+   "neutral"
+  ]
+ ],
+ "Whose rule?|A kid with no legs. On top of the highway. The whole city’s ": [
+  [
+   "say",
+   "Stuttgart",
+   "A kid with no legs. On top of the highway. The whole city’s keeping it.",
+   "neutral"
+  ]
+ ]
+}

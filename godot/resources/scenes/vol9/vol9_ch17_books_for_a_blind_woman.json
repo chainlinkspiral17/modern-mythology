@@ -33,12 +33,16 @@
    "text": "In Miriam’s house every mirror wears a pillowcase. I put them on the first week I came, eleven mirrors and one silver tray, and Miriam laughed when I told her. She said she had not seen her own face in nineteen years and it had never once done her any harm."
   },
   {
-   "t": "narrate",
-   "text": "“It isn’t for me,” I told her."
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "It isn’t for me."
   },
   {
-   "t": "narrate",
-   "text": "“I know who it’s for,” she said."
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I know who it’s for."
   },
   {
    "t": "narrate",
@@ -157,16 +161,22 @@
    "text": "Today she wants books."
   },
   {
-   "t": "narrate",
-   "text": "“Professor Anselmo’s house, in Poblano,” she says. “The yellow door with the brass hand on it. Tell him Miriam sent you and that he owes me the Humboldt. He’ll pretend not to know what you mean. Wait him out.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Professor Anselmo’s house, in Poblano. The yellow door with the brass hand on it. Tell him Miriam sent you and that he owes me the Humboldt. He’ll pretend not to know what you mean. Wait him out."
   },
   {
-   "t": "narrate",
-   "text": "“You can’t read them,” I say."
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "You can’t read them."
   },
   {
-   "t": "narrate",
-   "text": "“You’ll read them to me. You have a good voice. It’s the only thing they left alone.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "warm",
+   "text": "You’ll read them to me. You have a good voice. It’s the only thing they left alone."
   },
   {
    "t": "narrate",
@@ -177,26 +187,44 @@
    "text": "Her coffee is in front of her and her hands are around it and her face is turned toward the window, toward the light she can feel on one cheek, the way a plant turns."
   },
   {
-   "t": "narrate",
-   "text": "“And don’t let him show you round,” she says. “Anselmo will want to show you round. He shows everybody round. Everybody who goes into that house comes out a page lighter.”"
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "And don’t let him show you round. Anselmo will want to show you round. He shows everybody round. Everybody who goes into that house comes out a page lighter."
   },
   {
-   "t": "narrate",
-   "text": "“What does that mean?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“It means take the book and come home.” She drinks. “He’ll have a lodger. He always has a lodger. Some foreigner looking for something. Don’t tell the lodger anything.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What would I tell him?”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "What does that mean?"
   },
   {
    "t": "say",
    "char": "Miriam",
    "expr": "neutral",
-   "text": "You’d be surprised. what people tell a man who is writing things down."
+   "text": "It means take the book and come home."
+  },
+  {
+   "t": "narrate",
+   "text": "She drinks."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "serious",
+   "text": "He’ll have a lodger. He always has a lodger. Some foreigner looking for something. Don’t tell the lodger anything."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "What would I tell him?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "You’d be surprised what people tell a man who is writing things down."
   },
   {
    "t": "narrate",
@@ -283,20 +311,40 @@
    "text": "He does not stop."
   },
   {
-   "t": "narrate",
-   "text": "“You must be from Miriam,” he says. His Spanish is careful and strange. “The professor said someone might come. I’m Mark. I’m staying here until my work is complete.”"
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "You must be from Miriam."
   },
   {
    "t": "narrate",
-   "text": "“What work?”"
+   "text": "His Spanish is careful and strange."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "The professor said someone might come. I’m Mark. I’m staying here until my work is complete."
+  },
+  {
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "What work?"
   },
   {
    "t": "narrate",
    "text": "He smiles, and it fits."
   },
   {
+   "t": "say",
+   "char": "Mark",
+   "expr": "happy",
+   "text": "I’m writing everyone down."
+  },
+  {
    "t": "narrate",
-   "text": "“I’m writing everyone down,” he says, and steps back to let me into the dark of the hall, where the professor’s books go up the walls into the ceiling and every one of them, I think, has a face pressed shut inside it."
+   "text": "He steps back to let me into the dark of the hall, where the professor’s books go up the walls into the ceiling and every one of them, I think, has a face pressed shut inside it."
   },
   {
    "t": "jump",

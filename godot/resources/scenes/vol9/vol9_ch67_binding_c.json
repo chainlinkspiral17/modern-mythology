@@ -75,21 +75,41 @@
    "text": "She turned to her father."
   },
   {
-   "t": "narrate",
-   "text": "“Come with me,” she said, knowing what he would say."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "sad",
+   "text": "Come with me."
   },
   {
    "t": "narrate",
-   "text": "“I’m not on the page.” He smiled. “Somebody has to stay and keep the books. And the writer’s not finished. I told him he could stay until his work is complete.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“What does that mean?”"
+   "text": "She knew what he would say."
   },
   {
    "t": "say",
-   "char": "Her Father",
+   "char": "The Professor",
    "expr": "neutral",
+   "text": "I’m not on the page."
+  },
+  {
+   "t": "narrate",
+   "text": "He smiled."
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
+   "text": "Somebody has to stay and keep the books. And the writer’s not finished. I told him he could stay until his work is complete."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "thinking",
+   "text": "What does that mean?"
+  },
+  {
+   "t": "say",
+   "char": "The Professor",
+   "expr": "warm",
    "text": "I’ve never known. I say it to all of them."
   },
   {

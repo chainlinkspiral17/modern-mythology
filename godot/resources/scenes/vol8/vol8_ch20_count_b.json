@@ -24,6 +24,54 @@
   },
   {
    "t": "narrate",
+   "text": "He didn’t answer for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "sad",
+   "text": "One."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "sad",
+   "text": "One."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the street, at the pump, Rosa stood with her bucket and her smooth face turned up to the roof, and hummed. Two notes. The second lower."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside her, and behind her, in the street, at the pump, at the doors of Tannery Street, at the foot of the iron stair with their loaves and their plums, there were others. Dozens."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole of Ravensway, it looked like, in the cold, in their coats, come out at first light without anyone telling them, and standing in the street below the pattern shop with their faces turned up."
+  },
+  {
+   "t": "narrate",
+   "text": "“One,” they said. Not loud. Not together. In pieces, the Ravensway way, from all over the street, a word here and a word there, until it had been said by everyone."
+  },
+  {
+   "t": "narrate",
+   "text": "He stayed on the roof that day. He had never stayed on the roof past the light. He sat on his bucket through the morning and the noon and the afternoon and watched the one raven on the seventh stack, and it didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "At six o’clock, by the water-tower clock, there was no whistle, because there hadn’t been a whistle for fifty years. But the dogs of Ravensway lay down in the street anyway, all of them, at once, as if they’d heard something."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz heard it too. He didn’t know what it was. Something very far off."
+  },
+  {
+   "t": "narrate",
+   "text": "Something like a long note, sagging in the middle and climbing, coming up from somewhere outside the bend, from past where the river went and the stone came from and the girl in the yellow coat had walked away into the dark."
+  },
+  {
+   "t": "narrate",
    "text": "It stopped."
   },
   {
@@ -145,7 +193,7 @@
   {
    "t": "say",
    "char": "Lutz",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "None."
   },
   {
@@ -153,8 +201,10 @@
    "text": "Ilka looked at it. Then she looked at him."
   },
   {
-   "t": "narrate",
-   "text": "“None,” she said back."
+   "t": "say",
+   "char": "Ilka",
+   "expr": "serious",
+   "text": "None."
   },
   {
    "t": "narrate",
@@ -205,8 +255,10 @@
    "text": "Lutz looked at them for a long time. Then he licked the end of the chalk, and leaned forward on his bucket, and began, under his breath, very carefully, to count."
   },
   {
-   "t": "narrate",
-   "text": "“One,” he said. “Two.”"
+   "t": "say",
+   "char": "Lutz",
+   "expr": "thinking",
+   "text": "One. Two."
   },
   {
    "t": "narrate",

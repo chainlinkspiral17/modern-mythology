@@ -1,0 +1,338 @@
+{
+ "And what happened to her? said her mothe|I don’t know, he said. I never found out. I think about it a": [
+  [
+   "say",
+   "Dickens",
+   "I don’t know. I never found out. I think about it all the time.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked at his plate."
+  ],
+  [
+   "say",
+   "Dickens",
+   "I think maybe that’s why you’re here.",
+   "sad"
+  ]
+ ],
+ "Beatriz asked him who she was.|My daughter, he said.": [
+  [
+   "say",
+   "Dickens",
+   "My daughter.",
+   "neutral"
+  ]
+ ],
+ "Beatriz sat on the stairs and listened t|And what happened to her? said her mother.": [
+  [
+   "say",
+   "Her Mother",
+   "And what happened to her?",
+   "neutral"
+  ]
+ ],
+ "Beatriz thought about that for a long ti|You could ask somebody here, she said finally.": [
+  [
+   "say",
+   "Beatriz",
+   "You could ask somebody here.",
+   "softening"
+  ]
+ ],
+ "Beatriz told him. She was the only one w|You’re killing them, she said.": [
+  [
+   "say",
+   "Beatriz",
+   "You’re killing them.",
+   "serious"
+  ]
+ ],
+ "He didn’t say anything for a long time. |What do I do, he said.": [
+  [
+   "say",
+   "Dickens",
+   "What do I do.",
+   "hurt"
+  ]
+ ],
+ "He left in the eighteenth year. He told |I need you to keep the house, he said. Don’t let anybody cha": [
+  [
+   "say",
+   "Dickens",
+   "I need you to keep the house. Don’t let anybody change anything. Don’t let them put in the last pane. Don’t let them move the desk.",
+   "serious"
+  ]
+ ],
+ "He looked at her for a long time. He had|I don’t know, he said. What do you think?": [
+  [
+   "say",
+   "Dickens",
+   "I don’t know. What do you think?",
+   "neutral"
+  ]
+ ],
+ "He looked up at the window for a long ti|Because I haven’t met her, he said. I don’t know what she lo": [
+  [
+   "say",
+   "Dickens",
+   "Because I haven’t met her. I don’t know what she looks like. I don’t get to know. She gets to decide.",
+   "neutral"
+  ]
+ ],
+ "He said it just like that, one night tha|What does it sound like? said Beatriz.": [
+  [
+   "say",
+   "Beatriz",
+   "What does it sound like?",
+   "neutral"
+  ]
+ ],
+ "He stopped after that. He sat in the stu|I can’t even fail right, he said.": [
+  [
+   "say",
+   "Dickens",
+   "I can’t even fail right.",
+   "sad"
+  ]
+ ],
+ "He turned around.|Not like Per, she said. Slower. Greta doesn’t paint anymore.": [
+  [
+   "say",
+   "Beatriz",
+   "Not like Per. Slower. Greta doesn’t paint anymore. Mr. Hennessey burned his books. Tomas Lund doesn’t sing at the chapel since you fixed the bell. The harbormaster won’t tell anybody about the tide because you know more about it than he does. Everybody you’re good at something better than, they stop.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "She looked at her tea."
+  ],
+  [
+   "say",
+   "Beatriz",
+   "You’re better than everybody at everything. So everybody’s stopping.",
+   "serious"
+  ]
+ ],
+ "He was asleep on the floor of the study |She swept. She swept for three days. The gray dust went into": [
+  [
+   "narrate",
+   "She swept. She swept for three days. The gray dust went into the dustpan and out the back door and she watched it blow off the hill on the wind and go out over the bay, glinting, and she never saw where it came down. When she was done he was awake, sitting at the long desk with his face in his hands, and he looked up at her through his fingers."
+  ],
+  [
+   "say",
+   "Dickens",
+   "How much do I owe you.",
+   "tired"
+  ]
+ ],
+ "He was quiet for a moment.|No, he said. I’m not going to make her like anybody. That’s ": [
+  [
+   "say",
+   "Dickens",
+   "No. I’m not going to make her like anybody. That’s the point. I’m going to make the city and let the city make her.",
+   "neutral"
+  ]
+ ],
+ "I can’t even fail right, he said.|No, said Beatriz. You can’t.": [
+  [
+   "say",
+   "Beatriz",
+   "No. You can’t.",
+   "neutral"
+  ]
+ ],
+ "I don’t know.|You always know.": [
+  [
+   "say",
+   "Dickens",
+   "You always know.",
+   "neutral"
+  ]
+ ],
+ "I hope so.|Why can’t we see her face?": [
+  [
+   "say",
+   "Beatriz",
+   "Why can’t we see her face?",
+   "neutral"
+  ]
+ ],
+ "I need you to keep the house, he said. D|What do I do? said Beatriz.": [
+  [
+   "say",
+   "Beatriz",
+   "What do I do?",
+   "neutral"
+  ]
+ ],
+ "Is she the woman’s? The one in the hot c|I hope so.": [
+  [
+   "say",
+   "Dickens",
+   "I hope so.",
+   "neutral"
+  ]
+ ],
+ "It occurred to her because of him. He ca|Perdón, señora. Es que usted habla como alguien que conocí.": [
+  [
+   "say",
+   "Dickens",
+   "Perdón, señora. Es que usted habla como alguien que conocí.",
+   "sad"
+  ]
+ ],
+ "It’s how you get through, he said. In th|Is this a game?": [
+  [
+   "say",
+   "Beatriz",
+   "Is this a game?",
+   "neutral"
+  ]
+ ],
+ "My daughter, he said.|You don’t have a daughter.": [
+  [
+   "say",
+   "Beatriz",
+   "You don’t have a daughter.",
+   "neutral"
+  ]
+ ],
+ "No, he said. I’m not going to make her l|What if she doesn’t like you?": [
+  [
+   "say",
+   "Beatriz",
+   "What if she doesn’t like you?",
+   "neutral"
+  ]
+ ],
+ "Not yet, he said, and smiled, and it was|Is she the woman’s? The one in the hot city?": [
+  [
+   "say",
+   "Beatriz",
+   "Is she the woman’s? The one in the hot city?",
+   "neutral"
+  ]
+ ],
+ "She asked him once, sitting on the seawa|It’s how you get through, he said. In the games I used to pl": [
+  [
+   "say",
+   "Dickens",
+   "It’s how you get through. In the games I used to play. You pick up everything. You don’t know why. And then you’re stuck, and you go through your pockets, and you try everything on everything. And something works.",
+   "neutral"
+  ]
+ ],
+ "She didn’t ask why. She was nineteen and|Will you make her like my mother? Beatriz said. Like Carmen?": [
+  [
+   "say",
+   "Beatriz",
+   "Will you make her like my mother? Like Carmen?",
+   "neutral"
+  ]
+ ],
+ "She swept. She swept for three days. The|A dollar a day, she said, because it was the number her moth": [
+  [
+   "say",
+   "Beatriz",
+   "A dollar a day.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It was the number her mother had told her to say."
+  ]
+ ],
+ "She thought about it. She was eight and |I think if it was a game, she said finally, I’d be winning.": [
+  [
+   "say",
+   "Beatriz",
+   "I think if it was a game, I’d be winning.",
+   "thinking"
+  ]
+ ],
+ "What do I do, he said.|I don’t know.": [
+  [
+   "say",
+   "Beatriz",
+   "I don’t know.",
+   "neutral"
+  ]
+ ],
+ "What do I do? said Beatriz.|Keep house, he said, and smiled. What you always do.": [
+  [
+   "say",
+   "Dickens",
+   "Keep house.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He smiled."
+  ],
+  [
+   "say",
+   "Dickens",
+   "What you always do.",
+   "warm"
+  ]
+ ],
+ "What does it sound like? said Beatriz.|Like I’m a creep. He rubbed his face. It’s—everybody I’ve ev": [
+  [
+   "say",
+   "Dickens",
+   "Like I’m a creep.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He rubbed his face."
+  ],
+  [
+   "say",
+   "Dickens",
+   "It’s—everybody I’ve ever asked has said no. Out there. Back home. I tell them what I want and they think I’m a lunatic, and they’re right, I guess. So I thought I’d build somewhere she could grow up. A city. Hot. A city of freeways. Somewhere with nothing I’m good at. Not the sea, not the coast, not a town like this, a town I can fix. Somewhere broken. Somewhere I’d be bad at. And she’d grow up there, the right way, on her own, and nobody would be better than her at anything because I wouldn’t be there. And when she was ready I’d go and meet her. And maybe she’d say yes.",
+   "neutral"
+  ]
+ ],
+ "What if she doesn’t like you?|Then she won’t, he said. Then at least it’ll be real.": [
+  [
+   "say",
+   "Dickens",
+   "Then she won’t. Then at least it’ll be real.",
+   "neutral"
+  ]
+ ],
+ "You always know.|I’m nineteen, said Beatriz. I don’t know anything.": [
+  [
+   "say",
+   "Beatriz",
+   "I’m nineteen. I don’t know anything.",
+   "neutral"
+  ]
+ ],
+ "You could ask somebody here, she said fi|He turned back to the screen. No, he said gently. I couldn’t": [
+  [
+   "narrate",
+   "He turned back to the screen."
+  ],
+  [
+   "say",
+   "Dickens",
+   "No. I couldn’t.",
+   "warm"
+  ]
+ ],
+ "You don’t have a daughter.|Not yet, he said, and smiled, and it was the happiest she ev": [
+  [
+   "say",
+   "Dickens",
+   "Not yet.",
+   "happy"
+  ],
+  [
+   "narrate",
+   "He smiled, and it was the happiest she ever saw him."
+  ]
+ ]
+}

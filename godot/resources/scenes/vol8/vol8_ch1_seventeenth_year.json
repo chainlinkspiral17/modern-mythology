@@ -95,7 +95,7 @@
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I know what I am, honey."
   },
   {
@@ -105,7 +105,7 @@
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I’m the woman who waited. That’s what I am. I don’t care who made it. I did it."
   },
   {
@@ -131,7 +131,7 @@
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "With one tree."
   },
   {
@@ -139,8 +139,20 @@
    "text": "He went very still."
   },
   {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "I saw your book. Years ago. You left it open."
+  },
+  {
    "t": "narrate",
-   "text": "“I saw your book,” she said. “Years ago. You left it open.” She was surprised how steady her voice was. “She’s pretty. She doesn’t smile much.”"
+   "text": "She was surprised how steady her voice was."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "She’s pretty. She doesn’t smile much."
   },
   {
    "t": "say",
@@ -159,8 +171,14 @@
    "text": "He didn’t answer for a long time. The neon buzzed in the window. Out on the bay a bell buoy rang, and rang again, the way it had rung every night of her life."
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "serious",
+   "text": "She will be. As real as you."
+  },
+  {
    "t": "narrate",
-   "text": "“She will be,” he said finally. “As real as you.” She knew he meant it as the kindest thing he had, and she knew that it was, and she knew also that it was the cruelest thing anybody had ever said to her, and that he would never understand why."
+   "text": "She knew he meant it as the kindest thing he had, and she knew that it was, and she knew also that it was the cruelest thing anybody had ever said to her, and that he would never understand why."
   },
   {
    "t": "say",
@@ -169,8 +187,20 @@
    "text": "Will you come back?"
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I don’t know."
+  },
+  {
    "t": "narrate",
-   "text": "“I don’t know.” He wiped his face with the heel of his hand. “I don’t think I’ll be able to stay away. I never could.”"
+   "text": "He wiped his face with the heel of his hand."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I don’t think I’ll be able to stay away. I never could."
   },
   {
    "t": "narrate",
@@ -191,7 +221,7 @@
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "It’s yours. It always was. I was just keeping it for somebody."
   },
   {

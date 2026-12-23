@@ -43,32 +43,54 @@
    "text": "And then, the butcher’s boy said, the screen went to the station clock, and then to a cartoon, and then, at midnight, the cartoon was interrupted by a man in a tie reading a statement from the Ministry of Roads that said nothing at all, at great length, and everyone in the market had laughed at him."
   },
   {
-   "t": "narrate",
-   "text": "“Four minutes is enough,” said the woman beside him. “My mother had a stroke in four minutes. It changed everything.”"
+   "t": "say",
+   "char": "The Woman Beside Him",
+   "expr": "serious",
+   "text": "Four minutes is enough. My mother had a stroke in four minutes. It changed everything."
+  },
+  {
+   "t": "say",
+   "char": "The Spice Seller",
+   "expr": "neutral",
+   "text": "It was three and a half."
   },
   {
    "t": "narrate",
-   "text": "“It was three and a half,” said a man in the back, a spice seller, who had been at the front of the ring. “I was counting. My cousin is in the control room."
+   "text": "A man in the back, a spice seller, had been at the front of the ring."
+  },
+  {
+   "t": "say",
+   "char": "The Spice Seller",
+   "expr": "neutral",
+   "text": "I was counting. My cousin is in the control room. He says the director had his hand on the switch the whole time and didn’t pull it."
+  },
+  {
+   "t": "say",
+   "char": "The Spice Seller",
+   "expr": "neutral",
+   "text": "He says the director stood there with his hand on the switch, sweating, for three and a half minutes, listening, and then a phone rang, and he pulled it, and then he went out to the parking lot and was sick."
+  },
+  {
+   "t": "say",
+   "char": "The Butcher’s Boy",
+   "expr": "neutral",
+   "text": "Four."
+  },
+  {
+   "t": "say",
+   "char": "The Spice Seller",
+   "expr": "neutral",
+   "text": "Three and a half."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Four."
   },
   {
    "t": "narrate",
-   "text": "He says the director had his hand on the switch the whole time and didn’t pull it."
-  },
-  {
-   "t": "narrate",
-   "text": "He says the director stood there with his hand on the switch, sweating, for three and a half minutes, listening, and then a phone rang, and he pulled it, and then he went out to the parking lot and was sick.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Four,” said the butcher’s boy."
-  },
-  {
-   "t": "narrate",
-   "text": "“Three and a half.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Four,” said La Colectora, from the door, without turning round, and they both stopped, because she remembers everything, and she had been watching it on the little television in the window of the cigarette kiosk across from the stump, with the sound turned down, the whole time, counting."
+   "text": "She spoke from the door, without turning round, and they both stopped, because she remembers everything, and she had been watching it on the little television in the window of the cigarette kiosk across from the stump, with the sound turned down, the whole time, counting."
   },
   {
    "t": "narrate",
@@ -193,7 +215,7 @@
   {
    "t": "say",
    "char": "The Nurse",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "For this one. I don’t know whose it is. Nobody came for it."
   },
   {

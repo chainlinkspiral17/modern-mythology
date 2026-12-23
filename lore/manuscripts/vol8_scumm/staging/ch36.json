@@ -1,0 +1,756 @@
+{
+ "All of them, says the Analyst. The Singu|And then she came here.": [
+  [
+   "say",
+   "The Dreamer",
+   "And then she came here.",
+   "neutral"
+  ]
+ ],
+ "All of them?|All of them, says the Analyst. The Singular and the Plural a": [
+  [
+   "say",
+   "The Analyst",
+   "All of them. The Singular and the Plural and the Turned. Eleven thousand. I told them to turn, five years ago, from the lectern, and they remembered. She walked from the hundred-and-first hall to here between eleven thousand turned backs. It took her most of a day. Nobody spoke. Nobody looked. I’ve never heard the halls so quiet. You could hear her shoes.",
+   "serious"
+  ]
+ ],
+ "All right.|You won’t remember them. Probably. We’ll tell you anyway.": [
+  [
+   "say",
+   "The Analyst",
+   "You won’t remember them. Probably. We’ll tell you anyway.",
+   "warm"
+  ]
+ ],
+ "And she came.|Yes, says the Collector. Four days ago.": [
+  [
+   "say",
+   "The Collector",
+   "Yes. Four days ago.",
+   "neutral"
+  ]
+ ],
+ "And she didn’t turn around, says the Ana|Why?": [
+  [
+   "say",
+   "The Dreamer",
+   "Why?",
+   "neutral"
+  ]
+ ],
+ "And she got it? it says. What I knew?|Yes, says the Collector. We saw it go. It went out of you in": [
+  [
+   "say",
+   "The Collector",
+   "Yes. We saw it go. It went out of you into her through your hands. We couldn’t see what it was. Light, a little. And a smell. Salt. And her face changed. She stood there holding your hands and her face changed, the way a face changes when you remember something you didn’t know you’d forgotten. And she said, *oh.* Very quietly. *Oh. It’s the beach.*",
+   "warm"
+  ]
+ ],
+ "And she said, will you tell me?|And you said, I can’t.": [
+  [
+   "say",
+   "The Analyst",
+   "And you said, *I can’t.*",
+   "neutral"
+  ]
+ ],
+ "And then nothing.|I’m sorry, it says. I don’t remember him.": [
+  [
+   "say",
+   "The Dreamer",
+   "I’m sorry. I don’t remember him.",
+   "neutral"
+  ]
+ ],
+ "And then she came here, says the Collect|She knew what it was, says the Analyst. Before anyone told h": [
+  [
+   "say",
+   "The Analyst",
+   "She knew what it was. Before anyone told her. She stood at the end of the aisle and read it, THANK YOU FOR, and she knew. She said, *he never finished anything.* Not angry. Just as if it were a fact about him, like his height.",
+   "neutral"
+  ]
+ ],
+ "And then she came here.|And then she came here, says the Collector. And you were sit": [
+  [
+   "say",
+   "The Collector",
+   "And then she came here. And you were sitting where you’re sitting. And she stood at the end of the aisle where we’re standing. And she looked at the screen.",
+   "neutral"
+  ]
+ ],
+ "And then she let go of your hands, says |Did she say anything?": [
+  [
+   "say",
+   "The Dreamer",
+   "Did she say anything?",
+   "neutral"
+  ]
+ ],
+ "And then they saw who was walking.|She was twenty-nine, says the Collector. By her count. She h": [
+  [
+   "say",
+   "The Collector",
+   "She was twenty-nine. By her count. She had her mother’s coat on. It fit. She’d cut her hair short. She had a stick in her hand, one of his, in its sleeve, the one for here, with its name written on the sleeve and crossed out. She must have found it in the glass house. On his desk. She walked through the hundred-and-first hall the way he used to, from nowhere, already walking. And every reader in the halls turned their back.",
+   "serious"
+  ]
+ ],
+ "And then you got up off the floor, says |And she didn’t turn around, says the Analyst. That’s the thi": [
+  [
+   "say",
+   "The Analyst",
+   "And she didn’t turn around. That’s the thing I’ll never understand. She’d turned around her whole life. In Small Wood and in Houston and here. For anyone who looked at her that way. She knew the trick; she knew it better than any of us. She could have turned her back on you and you couldn’t have done it. And she didn’t. She stood there with her face wet and she looked at you, and she let you.",
+   "thinking"
+  ]
+ ],
+ "And then?|And then you got up off the floor, says the Collector. For t": [
+  [
+   "say",
+   "The Collector",
+   "And then you got up off the floor. For the first time in ten years. Slowly. Your knees were stiff. You’d been sitting so long. You got up and you walked to the end of the aisle, to her, and you stood in front of her.",
+   "sad"
+  ]
+ ],
+ "And you said yes, says the Analyst.|And she said, will you tell me?": [
+  [
+   "say",
+   "The Collector",
+   "And she said, *will you tell me?*",
+   "neutral"
+  ]
+ ],
+ "And you said, I can’t.|Why couldn’t I?": [
+  [
+   "say",
+   "The Dreamer",
+   "Why couldn’t I?",
+   "neutral"
+  ]
+ ],
+ "And you, says the Analyst, came in the e|Whose?": [
+  [
+   "say",
+   "The Dreamer",
+   "Whose?",
+   "neutral"
+  ]
+ ],
+ "And?|And it wasn’t repeating anymore, says the Collector. The fra": [
+  [
+   "say",
+   "The Collector",
+   "And it wasn’t repeating anymore. The frame. When she got there. For the first time since the eleventh year, the girl in it had turned around.",
+   "warm"
+  ]
+ ],
+ "At me?|At your face. She’d never looked at it before. In twenty yea": [
+  [
+   "say",
+   "The Collector",
+   "At your face. She’d never looked at it before. In twenty years of visits. None of us had ever let her, and she’d learned not to. But she looked at you, there, on the floor, and you looked up at her, and she said, *you know where it is.*",
+   "serious"
+  ]
+ ],
+ "Because a dream isn’t a thing you can sa|And how do you do that? says the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "And how do you do that?",
+   "neutral"
+  ]
+ ],
+ "Did I?|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "Did she say anything?|Yes, says the Collector. Before she went. She knelt down bes": [
+  [
+   "say",
+   "The Collector",
+   "Yes. Before she went. She knelt down beside you.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It holds up a hand before the Dreamer can say anything."
+  ],
+  [
+   "say",
+   "The Collector",
+   "Not like that. Not to you. Next to you. On the floor. The way he used to sit, the way you sat, side by side. With her back against the cabinet. And she sat there a long time. And then she said thank you.",
+   "warm"
+  ]
+ ],
+ "How did I know?|You dream what he dreamed, says the Analyst. You told me so,": [
+  [
+   "say",
+   "The Analyst",
+   "You dream what he dreamed. You told me so, once, a long time ago. You didn’t mean to. And he dreamed where he put it. The last night. He put it there and went to sleep in his chair and dreamed it, and you dreamed it too, and you knew.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "The Analyst looks at it."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "And you didn’t tell us. For ten years. Because it wasn’t ours. And you knew that, too.",
+   "warm"
+  ]
+ ],
+ "I didn’t look, says the Collector. Not a|How did I know?": [
+  [
+   "say",
+   "The Dreamer",
+   "How did I know?",
+   "neutral"
+  ]
+ ],
+ "I don’t know, says the Analyst. Query. I|I do, says the Collector, quietly.": [
+  [
+   "say",
+   "The Collector",
+   "I do.",
+   "softening"
+  ]
+ ],
+ "I knew that, it says.|Yes, says the Analyst. You knew it. You said so. You said, I": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. You knew it. You said so. You said, *I know what it costs.* And she said, *don’t.* She said it the way she said it to me, about the seventh drawer. *Please don’t.* She was crying. She said she didn’t need it, she’d go without it, she’d go home, it was all right, he never finished anything, she was used to it.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "The Analyst’s voice goes very thin."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "And you said, *it isn’t for you.*",
+   "hurt"
+  ]
+ ],
+ "I know, says the Collector. That’s all r|Gave to who? says the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "Gave to who?",
+   "neutral"
+  ]
+ ],
+ "It finds that it doesn’t need to know an|Will you stay a while? it says. Both of you. I don’t know wh": [
+  [
+   "say",
+   "The Dreamer",
+   "Will you stay a while? Both of you. I don’t know why I’m asking. It just seems like the kind of place where someone should stay.",
+   "warm"
+  ]
+ ],
+ "It tells it there are eleven million cab|And you, says the Analyst, came in the eleventh year. Out of": [
+  [
+   "say",
+   "The Analyst",
+   "And you came in the eleventh year. Out of a dream.",
+   "warm"
+  ]
+ ],
+ "It thinks about that. It turns the word |All right, it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "All right.",
+   "neutral"
+  ]
+ ],
+ "It thinks.|On a floor, it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "On a floor.",
+   "neutral"
+  ]
+ ],
+ "It’s the end of a letter, says the Analy|I didn’t look, says the Collector. Not after the eleven days": [
+  [
+   "say",
+   "The Collector",
+   "I didn’t look. Not after the eleven days. I knew you knew.",
+   "neutral"
+  ]
+ ],
+ "I’m sorry, it says. I don’t remember him|I know, says the Collector. That’s all right. That’s what yo": [
+  [
+   "say",
+   "The Collector",
+   "I know. That’s all right. That’s what you gave.",
+   "warm"
+  ]
+ ],
+ "I’m the Analyst, says the one with the f|Hello, it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "Hello.",
+   "neutral"
+  ]
+ ],
+ "Neither of them answers right away.|I don’t know what I had, says the Dreamer. So I don’t know w": [
+  [
+   "say",
+   "The Dreamer",
+   "I don’t know what I had. So I don’t know what I gave. You’ve told me, and I believe you, but it’s like being told about a house I used to live in. It sounds like a good house. I’m glad I lived there. I don’t miss it. I don’t know how.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "It touches its smooth face again."
+  ],
+  [
+   "say",
+   "The Dreamer",
+   "So I can’t tell if it was worth it. You’ll have to tell me.",
+   "neutral"
+  ]
+ ],
+ "She knew what it was, says the Analyst. |Then she looked at you, says the Collector.": [
+  [
+   "say",
+   "The Collector",
+   "Then she looked at you.",
+   "neutral"
+  ]
+ ],
+ "She was twenty-nine, says the Collector.|All of them?": [
+  [
+   "say",
+   "The Dreamer",
+   "All of them?",
+   "surprised"
+  ]
+ ],
+ "She went to the beach, it says finally. |And?": [
+  [
+   "say",
+   "The Dreamer",
+   "And?",
+   "neutral"
+  ]
+ ],
+ "So I waited for her, it says slowly.|Yes.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes.",
+   "neutral"
+  ]
+ ],
+ "THANK YOU FOR, says the screen.|What does it mean? says the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "What does it mean?",
+   "neutral"
+  ]
+ ],
+ "The Analyst is quiet for a moment.|Because a dream isn’t a thing you can say, it says. You told": [
+  [
+   "say",
+   "The Analyst",
+   "Because a dream isn’t a thing you can say. You told her that. You said it to her, and to us, at the end of the aisle, and it was the longest thing anyone had heard you say in a hundred and fifty years. You said a dream is not a set of directions. You said you could tell her it was a beach, and a rock with a hole in it, and a girl with her back turned, but that you couldn’t tell her *where*, because in the dream there wasn’t a where. There was only the feeling of standing behind her. You said if you tried to say it, it would come out as words, and the words would be wrong, the way all the commentaries were wrong. You said the only way to give her a dream was to give her the whole thing. All of it. Everything you’d ever dreamed. Every night he ever slept.",
+   "serious"
+  ]
+ ],
+ "The Analyst looks at the Collector. The |His, says the Collector.": [
+  [
+   "say",
+   "The Collector",
+   "His.",
+   "sad"
+  ]
+ ],
+ "The Analyst unfolds its hands.|To her, it says.": [
+  [
+   "say",
+   "The Analyst",
+   "To her.",
+   "neutral"
+  ]
+ ],
+ "The Analyst was there, says the Collecto|All right, says the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "All right.",
+   "neutral"
+  ]
+ ],
+ "The Collector and the Analyst look at ea|It’s the first face, says the Analyst gently. The one he mad": [
+  [
+   "say",
+   "The Analyst",
+   "It’s the first face. The one he made before he made anyone. Smooth. Like the icons in the church at Ravensway. Like the woman with the candle in Houston. It’s not ugly. It’s very calm. It looks like someone listening.",
+   "warm"
+  ]
+ ],
+ "The Collector doesn’t answer. It gets up|He sat here, it says. For a hundred years. Every day. He was": [
+  [
+   "say",
+   "The Collector",
+   "He sat here. For a hundred years. Every day. He was very old. He played the crab.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It nods at the screen."
+  ],
+  [
+   "say",
+   "The Collector",
+   "You sat where you’re sitting. Next to him. On the floor. Every day. For a hundred years. You didn’t talk. You just sat. You kept the place warm.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "Its voice does something."
+  ],
+  [
+   "say",
+   "The Collector",
+   "That’s what they called you. In the old language. The one who keeps the place warm.",
+   "sad"
+  ]
+ ],
+ "The Collector is quiet. It looks at the |You said, says the Collector, who are you?": [
+  [
+   "say",
+   "The Collector",
+   "You said, *who are you?*",
+   "sad"
+  ]
+ ],
+ "The Collector looks at the floor.|You kneel, it says.": [
+  [
+   "say",
+   "The Collector",
+   "You kneel.",
+   "sad"
+  ]
+ ],
+ "The Collector looks at the stool for a l|She went to the beach, it says finally. Four days ago. When ": [
+  [
+   "say",
+   "The Collector",
+   "She went to the beach. Four days ago. When she left here. Not out. Further in. To the hall of unfinished games. To the cabinet you came out of, in the eleventh year. The one with the frame on it. The girl on the beach at evening with her back turned. The one that repeats forever.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "It stops."
+  ],
+  [
+   "say",
+   "The Collector",
+   "I’d checked every cabinet that had appeared in fifty years. That one was older. That one was the first thing in the hall. I’d never thought to look. It was the place you came from.",
+   "serious"
+  ]
+ ],
+ "The Collector makes a sound. Small. It p|And you’re the Dreamer, says the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "And you’re the Dreamer.",
+   "warm"
+  ]
+ ],
+ "The Collector makes the sound again.|And then he died, says the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "And then he died.",
+   "sad"
+  ]
+ ],
+ "The Collector makes the sound, the small|Yes, says the Analyst. We’ll stay.": [
+  [
+   "say",
+   "The Analyst",
+   "Yes. We’ll stay.",
+   "warm"
+  ]
+ ],
+ "The Dreamer knows the rule. It doesn’t r|I knew that, it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "I knew that.",
+   "neutral"
+  ]
+ ],
+ "The Dreamer listens. It is a good story.|You were there, says the Analyst. For the one point. You wer": [
+  [
+   "say",
+   "The Analyst",
+   "You were there. For the one point. You were on the floor. You told her to put the token in. You told her he’d never been asked.",
+   "warm"
+  ]
+ ],
+ "The Dreamer looks at the stool too, beca|Who’s he?": [
+  [
+   "say",
+   "The Dreamer",
+   "Who’s he?",
+   "neutral"
+  ]
+ ],
+ "The Dreamer puts one hand up and touches|And she got it? it says. What I knew?": [
+  [
+   "say",
+   "The Dreamer",
+   "And she got it? What I knew?",
+   "neutral"
+  ]
+ ],
+ "The Dreamer sits on the warm floor and l|And then?": [
+  [
+   "say",
+   "The Dreamer",
+   "And then?",
+   "neutral"
+  ]
+ ],
+ "The Dreamer sits very still.|The Analyst was there, says the Collector. It watched her re": [
+  [
+   "say",
+   "The Collector",
+   "The Analyst was there. It watched her read it. It’ll tell you, if you like. It’s a long letter. I didn’t read it. I didn’t think I should.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It puts its ink-stained hand flat on the warm floor, beside the Dreamer’s, not touching."
+  ],
+  [
+   "say",
+   "The Collector",
+   "But it was worth it. If you need someone to say. It was worth it. I’m saying.",
+   "warm"
+  ]
+ ],
+ "The Dreamer thinks about this. It’s stra|So I waited for her, it says slowly.": [
+  [
+   "say",
+   "The Dreamer",
+   "So I waited for her.",
+   "thinking"
+  ]
+ ],
+ "The Dreamer waits.|And you said yes, says the Analyst.": [
+  [
+   "say",
+   "The Analyst",
+   "And you said yes.",
+   "neutral"
+  ]
+ ],
+ "The Dreamer waits.|Ten years ago. In the hundred-and-fiftieth year. On that sto": [
+  [
+   "say",
+   "The Analyst",
+   "Ten years ago. In the hundred-and-fiftieth year. On that stool. Out there, in a glass house on a hill, his breath stopped, and in here his hands came off the controls, and the crab went on without him for forty-one seconds, and then every screen in Arcadeum went dark.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "The Analyst nods at the cabinet."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "And that came up. And it’s been there ever since. And you have been sitting there, in that place, with your back against that cabinet, for ten years, looking at it, and you didn’t speak to anyone, and you didn’t move.",
+   "sad"
+  ]
+ ],
+ "The one by her house, says the Analyst. |And then she let go of your hands, says the Collector, and y": [
+  [
+   "say",
+   "The Collector",
+   "And then she let go of your hands, and you sat down. Right there, at the end of the aisle, on the floor. And then you got up again, and came back here, to your place. You didn’t seem to know why. You just came back and sat down where you’ve always sat. And she stood at the end of the aisle and watched you do it, and she was crying so hard she couldn’t stand up straight.",
+   "sad"
+  ]
+ ],
+ "The screen hums. THANK YOU FOR. The squa|Was it worth it? it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "Was it worth it?",
+   "thinking"
+  ]
+ ],
+ "Then she looked at you, says the Collect|At me?": [
+  [
+   "say",
+   "The Dreamer",
+   "At me?",
+   "surprised"
+  ]
+ ],
+ "They both look at it.|Because you asked her, says the Collector. Nobody else ever ": [
+  [
+   "say",
+   "The Collector",
+   "Because you asked her. Nobody else ever did. In a hundred and fifty years. All of them, the ones who knelt, in the chapel and on Front Street and the sidewalk in Houston, they just went down. They never asked. You asked her if you could.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It looks at its ink-stained hands."
+  ],
+  [
+   "say",
+   "The Collector",
+   "You said, *may I*, and she said yes. And she held your hands. Both of them. While you did it.",
+   "warm"
+  ]
+ ],
+ "They’re there. Two hands, in its lap, on|What happened to my face? it says.": [
+  [
+   "say",
+   "The Dreamer",
+   "What happened to my face?",
+   "neutral"
+  ]
+ ],
+ "To me?|To you.": [
+  [
+   "say",
+   "The Collector",
+   "To you.",
+   "warm"
+  ]
+ ],
+ "To you.|What did I say?": [
+  [
+   "say",
+   "The Dreamer",
+   "What did I say?",
+   "neutral"
+  ]
+ ],
+ "We’re going to tell you some things, say|All right.": [
+  [
+   "say",
+   "The Dreamer",
+   "All right.",
+   "neutral"
+  ]
+ ],
+ "What does it mean? says the Dreamer.|It’s the end of a letter, says the Analyst. He wrote a lette": [
+  [
+   "say",
+   "The Analyst",
+   "It’s the end of a letter. He wrote a letter. At the end. For her. Somewhere in here. And the last line came out on this screen because this is where he was sitting when he ran out of breath. And nobody could find the rest. The Collector looked for eleven days. The order has been arguing about it for ten years. They’ve written commentaries.",
+   "neutral"
+  ]
+ ],
+ "What wasn’t?|The kneeling. You said it wasn’t for her. You said everyone ": [
+  [
+   "say",
+   "The Analyst",
+   "The kneeling. You said it wasn’t for her. You said everyone who’d ever knelt to her had knelt to get something, to have her be the thing they wanted. You said you didn’t want anything. You’d had everything. You’d had a hundred years on a floor next to someone who didn’t need you to talk. You said you were kneeling for him. So the letter could get where it was going.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "The Analyst stops."
+  ],
+  [
+   "say",
+   "The Analyst",
+   "You said, *I’m the one who keeps the place warm. Let me keep it warm one more time. Then you can have it.*",
+   "sad"
+  ]
+ ],
+ "Which beach?|The one by her house, says the Analyst. With the rock. The o": [
+  [
+   "say",
+   "The Analyst",
+   "The one by her house. With the rock. The one with the hole in it.",
+   "warm"
+  ]
+ ],
+ "Why?|I don’t know, says the Analyst. Query. I don’t know.": [
+  [
+   "say",
+   "The Analyst",
+   "I don’t know. Query. I don’t know.",
+   "hurt"
+  ]
+ ],
+ "Yes, says the Analyst. You knew it. You |What wasn’t?": [
+  [
+   "say",
+   "The Dreamer",
+   "What wasn’t?",
+   "neutral"
+  ]
+ ],
+ "Yes, says the Collector. Before she went|To me?": [
+  [
+   "say",
+   "The Dreamer",
+   "To me?",
+   "surprised"
+  ]
+ ],
+ "Yes, says the Collector. We saw it go. I|Which beach?": [
+  [
+   "say",
+   "The Dreamer",
+   "Which beach?",
+   "neutral"
+  ]
+ ],
+ "Yes.|And she came.": [
+  [
+   "say",
+   "The Dreamer",
+   "And she came.",
+   "neutral"
+  ]
+ ],
+ "Yes.|That was clever of me, says the Dreamer.": [
+  [
+   "say",
+   "The Dreamer",
+   "That was clever of me.",
+   "happy"
+  ]
+ ],
+ "You were there, says the Analyst. For th|Did I?": [
+  [
+   "say",
+   "The Dreamer",
+   "Did I?",
+   "surprised"
+  ]
+ ],
+ "You won’t remember them. Probably. We’ll|All right, it says. It thinks that is kind.": [
+  [
+   "say",
+   "The Dreamer",
+   "All right.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "It thinks that is kind."
+  ]
+ ]
+}

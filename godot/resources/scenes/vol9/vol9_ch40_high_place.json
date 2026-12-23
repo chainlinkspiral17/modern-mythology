@@ -71,8 +71,10 @@
    "text": "She ate four mangoes standing up at Ofelia’s cart with the juice running to her elbows and then she cried, and then she ate a fifth."
   },
   {
-   "t": "narrate",
-   "text": "“Where’s Lupe,” she said. “Where are the twins.”"
+   "t": "say",
+   "char": "Chispa",
+   "expr": "worried",
+   "text": "Where’s Lupe. Where are the twins."
   },
   {
    "t": "narrate",
@@ -83,32 +85,52 @@
    "text": "He told Chispa the truth, which was that he didn’t know, and that he was going to find out, and that where he was going now, nobody could push him."
   },
   {
-   "t": "narrate",
-   "text": "“I always push you.”"
+   "t": "say",
+   "char": "Chispa",
+   "expr": "hurt",
+   "text": "I always push you."
   },
   {
-   "t": "narrate",
-   "text": "“Not up a tree.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Not up a tree."
   },
   {
    "t": "narrate",
    "text": "Chispa looked at him for a long time with mango on her chin, the look of a person working out a sum that has come out wrong and deciding whose fault it is."
   },
   {
-   "t": "narrate",
-   "text": "“You can’t climb a tree,” she said. “You haven’t got anything to climb with.”"
+   "t": "say",
+   "char": "Chispa",
+   "expr": "thinking",
+   "text": "You can’t climb a tree. You haven’t got anything to climb with."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I’ve got these."
   },
   {
    "t": "narrate",
-   "text": "“I’ve got these.” He held up his hands in their black rubber."
+   "text": "He held up his hands in their black rubber."
+  },
+  {
+   "t": "say",
+   "char": "Chispa",
+   "expr": "neutral",
+   "text": "They’re for the road."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "Everything’s for the road."
   },
   {
    "t": "narrate",
-   "text": "“They’re for the road.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Everything’s for the road,” said Torso, which was a thing Lupe said, and which he had never understood until he heard himself saying it."
+   "text": "It was a thing Lupe said, and which he had never understood until he heard himself saying it."
   },
   {
    "t": "narrate",
@@ -127,36 +149,60 @@
    "text": "Then she split an aloe leaf from the pot she kept under the cart for sunburned tourists, and laid it on, cold as a coin itself, and tied it there with a strip of plastic bag round his chest, tight, like a bandolier."
   },
   {
-   "t": "narrate",
-   "text": "“Who did that?” she said."
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "angry",
+   "text": "Who did that?"
   },
   {
-   "t": "narrate",
-   "text": "“A man with a shirt.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "A man with a shirt."
   },
   {
    "t": "narrate",
    "text": "Ofelia did not ask which man, or which shirt. She tied the knot so hard he gasped."
   },
   {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "serious",
+   "text": "Then you watch your back, on top of everything else."
+  },
+  {
    "t": "narrate",
-   "text": "“Then you watch your back,” she said, “on top of everything else,” and that was the end of the medicine."
+   "text": "That was the end of the medicine."
   },
   {
    "t": "narrate",
    "text": "Then she put a hand the size of a skillet on Chispa’s head."
   },
   {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "warm",
+   "text": "She stays with me. She can sell mangoes. She has the face for it."
+  },
+  {
    "t": "narrate",
-   "text": "“She stays with me,” she said. “She can sell mangoes. She has the face for it.” She looked down at Torso. “Where are you going?”"
+   "text": "She looked down at Torso."
+  },
+  {
+   "t": "say",
+   "char": "Doña Ofelia",
+   "expr": "neutral",
+   "text": "Where are you going?"
   },
   {
    "t": "narrate",
    "text": "Torso looked up the avenue to where the broken end of La Costilla stuck out over the road, and above it, laid across it like a giant’s arm across a pillow, the fallen crown of the Mother’s Tree."
   },
   {
-   "t": "narrate",
-   "text": "“Up,” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "Up."
   },
   {
    "t": "interlude",

@@ -67,8 +67,20 @@
    "text": "A man was coming down as they started up, with an empty gas cylinder on his shoulder and a full one coming up behind him on a boy. He looked at Torso and grinned with the four teeth he had."
   },
   {
+   "t": "say",
+   "char": "Cayetano",
+   "expr": "happy",
+   "text": "Cayetano."
+  },
+  {
    "t": "narrate",
-   "text": "“Cayetano,” he said, tapping his chest, as if Torso had asked. “Twenty years I carry this same bottle up and down. Up full, down empty. One day I’ll get to the top with it and find out what it’s for.”"
+   "text": "He tapped his chest, as if Torso had asked."
+  },
+  {
+   "t": "say",
+   "char": "Cayetano",
+   "expr": "happy",
+   "text": "Twenty years I carry this same bottle up and down. Up full, down empty. One day I’ll get to the top with it and find out what it’s for."
   },
   {
    "t": "narrate",
@@ -95,24 +107,44 @@
    "text": "An old woman came down the steps with a basket of washing on her head and stopped beside them, and looked at Torso, and did not look away."
   },
   {
-   "t": "narrate",
-   "text": "“You’re going up,” she said."
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "neutral",
+   "text": "You’re going up."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "To La Tierra de Leche y Miel."
+  },
+  {
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "neutral",
+   "text": "What’s your name, child?"
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Torso."
+  },
+  {
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "neutral",
+   "text": "That’s not a name. That’s a cut of meat."
   },
   {
    "t": "narrate",
-   "text": "“To La Tierra de Leche y Miel.”"
+   "text": "She looked at him with eyes as pale as rice water."
   },
   {
-   "t": "narrate",
-   "text": "“What’s your name, child?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Torso.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“That’s not a name. That’s a cut of meat.” She looked at him with eyes as pale as rice water. “What did your mother call you?”"
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "softening",
+   "text": "What did your mother call you?"
   },
   {
    "t": "narrate",
@@ -139,12 +171,30 @@
    "text": "She said her sister had gone up the steps to look for it. She said her sister had come down with her hair white."
   },
   {
-   "t": "narrate",
-   "text": "“What did she see?” said Chispa, who had stopped crying."
+   "t": "say",
+   "char": "Chispa",
+   "expr": "worried",
+   "text": "What did she see?"
   },
   {
    "t": "narrate",
-   "text": "“She never said. She only said it was still up there, driving, looking for its last fare.” The old woman picked up her basket. “Don’t go up alone, child. Never wait anywhere alone. Not on this hill.”"
+   "text": "She had stopped crying."
+  },
+  {
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "serious",
+   "text": "She never said. She only said it was still up there, driving, looking for its last fare."
+  },
+  {
+   "t": "narrate",
+   "text": "The old woman picked up her basket."
+  },
+  {
+   "t": "say",
+   "char": "The Old Woman",
+   "expr": "serious",
+   "text": "Don’t go up alone, child. Never wait anywhere alone. Not on this hill."
   },
   {
    "t": "narrate",
@@ -153,7 +203,7 @@
   {
    "t": "say",
    "char": "Torso",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "I’m not alone."
   },
   {
@@ -177,7 +227,7 @@
   {
    "t": "say",
    "char": "Chispa",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Laundry doesn’t have headlights."
   },
   {

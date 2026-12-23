@@ -140,15 +140,25 @@
   },
   {
    "t": "narrate",
-   "text": "Then the painter in the back row leaned forward, very slightly, toward the woman in the middle, and said, without looking at the seat beside her, “Is it there?”"
+   "text": "Then the painter in the back row leaned forward, very slightly, toward the woman in the middle, without looking at the seat beside her."
   },
   {
-   "t": "narrate",
-   "text": "“Yes,” said the woman with the print."
+   "t": "say",
+   "char": "Timtam",
+   "expr": "worried",
+   "text": "Is it there?"
   },
   {
-   "t": "narrate",
-   "text": "“What’s it like?”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "thinking",
+   "text": "What’s it like?"
   },
   {
    "t": "narrate",
@@ -159,16 +169,24 @@
    "text": "It was the woman by the window who answered, because the blind woman had asked her to, under her breath, with a hand on her arm: [i]describe it to me.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“It’s sitting up very straight,” she said. “Like a man in church who isn’t sure he’s allowed. It has its hands on its knees. Its coat is good wool, old, worn at the cuffs. There’s nothing where its face is.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "neutral",
+   "text": "It’s sitting up very straight. Like a man in church who isn’t sure he’s allowed. It has its hands on its knees. Its coat is good wool, old, worn at the cuffs. There’s nothing where its face is."
   },
   {
    "t": "narrate",
-   "text": "She was quiet a moment. “It’s looking out of the window. I think it’s looking at the city. I think it’s the first time it’s seen it from inside.”"
+   "text": "She was quiet a moment."
   },
   {
    "t": "say",
-   "char": "The Blind Woman",
+   "char": "Chupa",
+   "expr": "softening",
+   "text": "It’s looking out of the window. I think it’s looking at the city. I think it’s the first time it’s seen it from inside."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
    "expr": "neutral",
    "text": "Does it frighten you?"
   },
@@ -177,8 +195,10 @@
    "text": "The woman with the face thought about it, honestly, the way she does everything now."
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said. “It’s the only one in here who’s never stared at me.”"
+   "t": "say",
+   "char": "Chupa",
+   "expr": "warm",
+   "text": "No. It’s the only one in here who’s never stared at me."
   },
   {
    "t": "interlude",

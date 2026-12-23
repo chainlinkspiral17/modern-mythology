@@ -73,8 +73,20 @@
    "text": "It was a Tuesday in February and she was nineteen. She knew him the second the doors opened. She would have known him anywhere. She’d been knowing him for four years."
   },
   {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Water."
+  },
+  {
    "t": "narrate",
-   "text": "“Water,” he said, at the counter. “Just a water. Is that okay?”"
+   "text": "He was at the counter."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Just a water. Is that okay?"
   },
   {
    "t": "say",
@@ -131,46 +143,84 @@
    "text": "Just sat. Like it was a bench. And looked at the parking lot for a while."
   },
   {
-   "t": "narrate",
-   "text": "Then he’d said, “Excuse me. Do you know where the train station is?”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Excuse me. Do you know where the train station is?"
   },
   {
    "t": "narrate",
    "text": "She’d laughed. She couldn’t help it. She’d laughed so hard she had to put her hand over her mouth."
   },
   {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "What?"
+  },
+  {
    "t": "narrate",
-   "text": "“What?” he said. He was smiling a little, like he knew."
+   "text": "He was smiling a little, like he knew."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "happy",
+   "text": "Nothing. Nothing. Sorry. There isn’t one."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "There isn’t a train station?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "happy",
+   "text": "Not one you’d want."
+  },
+  {
+   "t": "narrate",
+   "text": "She wiped her eyes."
   },
   {
    "t": "say",
    "char": "Esther",
    "expr": "neutral",
-   "text": "Nothing. Nothing. Sorry. There isn’t one."
+   "text": "There’s Amtrak downtown, I think. Once a day. Nobody takes it. Nobody takes trains here. You drive."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Where to?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Anywhere. Everywhere. It’s all here."
   },
   {
    "t": "narrate",
-   "text": "“There isn’t a train station?”"
+   "text": "She waved her hand at the parking lot, the library, Airline, the heat coming up off all of it."
   },
   {
-   "t": "narrate",
-   "text": "“Not one you’d want.” She wiped her eyes. “There’s Amtrak downtown, I think. Once a day. Nobody takes it. Nobody takes trains here. You drive.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Where to?”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Anywhere. Everywhere. It’s all here.” She waved her hand at the parking lot, the library, Airline, the heat coming up off all of it. “You just drive around in it.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You just drive around in it."
   },
   {
    "t": "narrate",
    "text": "He nodded slowly. He didn’t look at her. He looked at the parking lot with his elbows on his knees."
   },
   {
-   "t": "narrate",
-   "text": "“There should be one,” he said. “A train station. Somewhere you could leave from.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "serious",
+   "text": "There should be one. A train station. Somewhere you could leave from."
   },
   {
    "t": "narrate",
@@ -190,11 +240,17 @@
   },
   {
    "t": "narrate",
-   "text": "The bus stop on Airline in front of the Fiesta, at dusk, when she was sixteen, coming home from school. He was on the bench."
+   "text": "The bus stop on Airline in front of the Fiesta, at dusk, when she was sixteen, coming home from school. He was on the bench. She sat down on the other end of it and waited for the 44 and neither of them said anything for ten minutes."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "You dream about a house made of glass."
   },
   {
    "t": "narrate",
-   "text": "She sat down on the other end of it and waited for the 44 and neither of them said anything for ten minutes, and then he said, “You dream about a house made of glass,” and she got up and walked home, two miles, in the heat, rather than sit there."
+   "text": "She got up and walked home, two miles, in the heat, rather than sit there."
   },
   {
    "t": "narrate",
@@ -206,11 +262,25 @@
   },
   {
    "t": "narrate",
-   "text": "The library steps, when she was seventeen. Before the storm. He was sitting on the top step with a book he wasn’t reading."
+   "text": "The library steps, when she was seventeen. Before the storm. He was sitting on the top step with a book he wasn’t reading. She came out with her arms full."
   },
   {
-   "t": "narrate",
-   "text": "She came out with her arms full and he said, “Are you still praying?” and she said, “What?” and he said, “At night. You used to pray every night. On your knees by the bed. You used to make a list.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Are you still praying?"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "surprised",
+   "text": "What?"
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "At night. You used to pray every night. On your knees by the bed. You used to make a list."
   },
   {
    "t": "narrate",
@@ -233,16 +303,28 @@
    "text": "Not by God in the sky. By someone close. Someone listening very hard. Someone who was trying."
   },
   {
+   "t": "say",
+   "char": "Esther",
+   "expr": "worried",
+   "text": "Who are you?"
+  },
+  {
    "t": "narrate",
-   "text": "“Who are you?” she said, on the library steps, at seventeen."
+   "text": "It was on the library steps, at seventeen."
   },
   {
    "t": "narrate",
    "text": "He looked up at her. He had very tired eyes."
   },
   {
+   "t": "say",
+   "char": "The Man",
+   "expr": "worried",
+   "text": "I’m sorry. I shouldn’t have said that. That was. I’m sorry."
+  },
+  {
    "t": "narrate",
-   "text": "“I’m sorry,” he said. “I shouldn’t have said that. That was. I’m sorry.” And he got up and went down the steps past her, and she smelled nothing, nothing at all, as he went by, not sweat, not soap, nothing, in July."
+   "text": "And he got up and went down the steps past her, and she smelled nothing, nothing at all, as he went by, not sweat, not soap, nothing, in July."
   },
   {
    "t": "narrate",
@@ -254,7 +336,29 @@
   },
   {
    "t": "narrate",
-   "text": "and he’d been walking the other way, and they’d stopped in the road and looked at each other in the starlight, and he’d said, “Your dad’s looking for you,” and she’d said, “I know,” and he’d said, “Go home,” and she had."
+   "text": "and he’d been walking the other way, and they’d stopped in the road and looked at each other in the starlight."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Your dad’s looking for you."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Go home."
+  },
+  {
+   "t": "narrate",
+   "text": "She had."
   },
   {
    "t": "narrate",
@@ -281,8 +385,10 @@
    "text": "He looked at her across the table."
   },
   {
-   "t": "narrate",
-   "text": "“Hi,” he said."
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Hi."
   },
   {
    "t": "say",
@@ -291,20 +397,32 @@
    "text": "Hi."
   },
   {
-   "t": "narrate",
-   "text": "“I’m sorry about the library. And the bus stop.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I’m sorry about the library. And the bus stop."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "It’s okay."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "worried",
+   "text": "It’s not. It was creepy. I know it was creepy. I didn’t. I’m not very good at this. I don’t know how to talk to you without it being creepy, because I know all this stuff I shouldn’t, and I don’t know how to not know it."
   },
   {
    "t": "narrate",
-   "text": "“It’s okay.”"
+   "text": "He turned the water cup around in his hands."
   },
   {
-   "t": "narrate",
-   "text": "“It’s not. It was creepy. I know it was creepy. I didn’t. I’m not very good at this. I don’t know how to talk to you without it being creepy, because I know all this stuff I shouldn’t, and I don’t know how to not know it.”"
-  },
-  {
-   "t": "narrate",
-   "text": "He turned the water cup around in his hands. “I’m trying to just. Be a guy in a booth.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I’m trying to just. Be a guy in a booth."
   },
   {
    "t": "say",
@@ -313,36 +431,46 @@
    "text": "You’re not a guy in a booth."
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "No."
   },
   {
-   "t": "narrate",
-   "text": "“What are you?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "What are you?"
   },
   {
    "t": "narrate",
    "text": "He didn’t answer. He looked out the window at the feeder road."
   },
   {
-   "t": "narrate",
-   "text": "“Can I tell you later?” he said. “Not tonight. I’ll tell you. I promise. I just. Can I sit here first? For a while? Can I just sit here and you sit there and we just talk like people?”"
+   "t": "say",
+   "char": "The Man",
+   "expr": "tired",
+   "text": "Can I tell you later? Not tonight. I’ll tell you. I promise. I just. Can I sit here first? For a while? Can I just sit here and you sit there and we just talk like people?"
   },
   {
    "t": "narrate",
    "text": "She looked at him for a long time. At his still, unscarred hands around the cup. At the marks under his eyes. He looked so tired. He looked like her father did on the ninth day after the storm."
   },
   {
-   "t": "narrate",
-   "text": "“What’s your name?” she said."
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "What’s your name?"
   },
   {
    "t": "narrate",
    "text": "He told her."
   },
   {
-   "t": "narrate",
-   "text": "“That’s a weird name.”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "That’s a weird name."
   },
   {
    "t": "say",
@@ -369,13 +497,13 @@
   {
    "t": "say",
    "char": "Esther",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "I’m sorry."
   },
   {
    "t": "say",
    "char": "Dickens",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "Yeah. Me too."
   },
   {
@@ -402,7 +530,7 @@
   },
   {
    "t": "say",
-   "char": "Doll",
+   "char": "Dickens",
    "expr": "neutral",
    "text": "Where?"
   },
@@ -410,12 +538,17 @@
    "t": "say",
    "char": "Esther",
    "expr": "neutral",
-   "text": "Somewhere with more than one tree.",
-   "speaker_guess": "turn"
+   "text": "Somewhere with more than one tree."
   },
   {
    "t": "narrate",
-   "text": "He looked at her across the table for a long time. Then he said, very quietly, “I’m sorry about the tree.”"
+   "text": "He looked at her across the table for a long time."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "sad",
+   "text": "I’m sorry about the tree."
   },
   {
    "t": "narrate",
@@ -458,12 +591,14 @@
    "text": "around and around, the way she’d ridden around the tree, and she sat with her feet on the dash and watched the city go by in lights."
   },
   {
-   "t": "narrate",
-   "text": "“Look,” he said, one night."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Look."
   },
   {
    "t": "narrate",
-   "text": "He’d driven them up onto the highest of the interchanges, the big one where five freeways came together in ramps stacked six high, looping over each other in the dark like somebody had dropped a handful of ribbons from the sky."
+   "text": "One night, he’d driven them up onto the highest of the interchanges, the big one where five freeways came together in ramps stacked six high, looping over each other in the dark like somebody had dropped a handful of ribbons from the sky."
   },
   {
    "t": "narrate",
@@ -484,52 +619,90 @@
    "text": "He didn’t answer for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I made it go on,” he said. “So you wouldn’t be able to see the end of it. So you’d want to know.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "serious",
+   "text": "I made it go on. So you wouldn’t be able to see the end of it. So you’d want to know."
   },
   {
    "t": "narrate",
    "text": "She looked at him."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the thing,” he said. “That’s the thing I said I’d tell you.” He had his hands on the wheel and he was looking straight ahead through the windshield, not at her. “Not tonight. I’m sorry. I keep saying not tonight."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "That’s the thing. That’s the thing I said I’d tell you."
   },
   {
    "t": "narrate",
-   "text": "I’m scared to. I’m scared of what your face will do.”"
+   "text": "He had his hands on the wheel and he was looking straight ahead through the windshield, not at her."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
+   "text": "Not tonight. I’m sorry. I keep saying not tonight. I’m scared to. I’m scared of what your face will do."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "serious",
+   "text": "Tell me."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Soon."
   },
   {
    "t": "narrate",
-   "text": "“Tell me.”"
+   "text": "He took a breath."
   },
   {
-   "t": "narrate",
-   "text": "“Soon.” He took a breath. “It has to be soon. That’s the other thing. There’s not a lot of time.”"
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
+   "text": "It has to be soon. That’s the other thing. There’s not a lot of time."
   },
   {
-   "t": "narrate",
-   "text": "“Time for what?”"
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Time for what?"
   },
   {
    "t": "narrate",
    "text": "He turned and looked at her, and she saw that he was frightened, really frightened, in a way she had never seen a grown man frightened, not her father in the storm, not anyone."
   },
   {
-   "t": "narrate",
-   "text": "“It slows down,” he said. “Everything. Where I’m from."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
+   "text": "It slows down. Everything. Where I’m from."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
    "text": "It’s slowing down, and it’s going to keep slowing, and I’m going to be able to come less and less, and one day I’ll come and you’ll be thirty, and then forty, and I’ll still be this, and then one day I’ll come and you’ll be gone."
   },
   {
-   "t": "narrate",
-   "text": "Or I won’t be able to come at all.” He was gripping the wheel. “I need you to come with me. Not now. I know not now. But soon. Before I can’t. There’s a deadline here. I’m sorry. I didn’t make that part."
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
+   "text": "Or I won’t be able to come at all."
   },
   {
    "t": "narrate",
-   "text": "That’s the one part I didn’t make.”"
+   "text": "He was gripping the wheel."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "worried",
+   "text": "I need you to come with me. Not now. I know not now. But soon. Before I can’t. There’s a deadline here. I’m sorry. I didn’t make that part. That’s the one part I didn’t make."
   },
   {
    "t": "narrate",
@@ -568,98 +741,6 @@
    "char": "Esther",
    "expr": "neutral",
    "text": "I’ve never seen the sea. Not really. Galveston. That’s not the sea. That’s brown."
-  },
-  {
-   "t": "narrate",
-   "text": "“This one’s gray,” he said. “It’s so gray. It’s the most beautiful thing. You’ll see.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“How do you know I’ll love it?”"
-  },
-  {
-   "t": "narrate",
-   "text": "He looked at her like she’d asked how he knew the sky was up."
-  },
-  {
-   "t": "narrate",
-   "text": "“Because I made you to,” he said."
-  },
-  {
-   "t": "narrate",
-   "text": "She didn’t sleep that day. She lay on top of the sheet in her room in the heat with the window unit her father had fixed going full blast and looked at the ceiling and thought about it. [i]I made you to.[/i] She thought about the tree."
-  },
-  {
-   "t": "narrate",
-   "text": "The French. The train station. The glass house in her dreams, with the empty frame at the corner. The list she’d said every night since she was six, on her knees, and the feeling at the end of it. Of being heard."
-  },
-  {
-   "t": "narrate",
-   "text": "Of someone close, listening very hard, trying."
-  },
-  {
-   "t": "narrate",
-   "text": "She got up and got down on her knees by the bed, the way she hadn’t since she was sixteen. She put her hands together. She started the list."
-  },
-  {
-   "t": "narrate",
-   "text": "She stopped. She couldn’t. She knelt there in the cold air from the unit with her hands together and her mouth open and nothing came out, because she knew, now, kneeling there, who would hear it."
-  },
-  {
-   "t": "narrate",
-   "text": "He parked in the dark lot behind the Fiesta on Airline, the one that had been closed since the storm, on a Saturday night in May, because she asked him to. She didn’t want to be on the freeway. She wanted to be somewhere that wasn’t going anywhere."
-  },
-  {
-   "t": "narrate",
-   "text": "The lot was empty. One light on a pole at the far end, buzzing, orange. The rest was dark."
-  },
-  {
-   "t": "narrate",
-   "text": "He turned the engine off and they sat in the Volvo with the windows down and the heat coming in and the sound of the freeway a few blocks away, the long low sound that never stopped."
-  },
-  {
-   "t": "say",
-   "char": "Esther",
-   "expr": "neutral",
-   "text": "Tell me. Now. Tonight. Tell me or don’t come back."
-  },
-  {
-   "t": "narrate",
-   "text": "So he told her."
-  },
-  {
-   "t": "narrate",
-   "text": "Not all of it. She would learn later, years later, in a dark hallway in her parents’ house, that it hadn’t been all of it. But enough. He told her about the place he came from."
-  },
-  {
-   "t": "narrate",
-   "text": "About the gray stick and the night and the time that ran fast inside and slow outside. He told her he had made the town on the gray sea and the foundry where he’d worked nights and this. Houston. All of it."
-  },
-  {
-   "t": "narrate",
-   "text": "The freeways and the heat and Larkspur Drive and the one tree. He told her he had made her mother and her father and her sister. He told her he had made her. That he’d made her for himself."
-  },
-  {
-   "t": "narrate",
-   "text": "That she was the one person anywhere he had ever wanted to make."
-  },
-  {
-   "t": "narrate",
-   "text": "She sat in the passenger seat with her hands in her lap and listened. She didn’t interrupt. She didn’t cry. Her face, she thought later, must have done something, because he kept stopping to look at it and then looking away."
-  },
-  {
-   "t": "narrate",
-   "text": "When he was finished, the light at the end of the lot buzzed. A truck went by on Airline."
-  },
-  {
-   "t": "say",
-   "char": "Esther",
-   "expr": "neutral",
-   "text": "You’re lying."
-  },
-  {
-   "t": "narrate",
-   "text": "“No.”"
   },
   {
    "t": "jump",

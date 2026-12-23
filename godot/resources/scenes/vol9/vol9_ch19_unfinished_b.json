@@ -125,13 +125,15 @@
    "text": "Maribel looked from the notebook to the print and back."
   },
   {
-   "t": "narrate",
-   "text": "“When did you write that?”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "worried",
+   "text": "When did you write that?"
   },
   {
    "t": "say",
    "char": "Mark",
-   "expr": "neutral",
+   "expr": "serious",
    "text": "The day I came. Before I met you."
   },
   {
@@ -143,16 +145,26 @@
    "text": "It boiled over and put out the flame, and the kitchen filled with the smell of burnt coffee and gas, and Maribel reached past him and turned off the tap, and the small ordinary danger of it was a relief so large she had to hold on to the edge of the stove."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t tell my father,” she said."
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "Don’t tell my father."
+  },
+  {
+   "t": "say",
+   "char": "Mark",
+   "expr": "neutral",
+   "text": "I won’t."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "Not yet."
   },
   {
    "t": "narrate",
-   "text": "“I won’t.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Not yet,” she said, and heard her mother in it, and did not mind."
+   "text": "She heard her mother in it, and did not mind."
   },
   {
    "t": "narrate",

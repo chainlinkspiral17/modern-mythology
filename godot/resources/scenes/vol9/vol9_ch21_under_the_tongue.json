@@ -33,16 +33,20 @@
    "text": "The boy did not answer the question. He looked at Stuttgart the way the market women looked at a man who asked the price of something before he had touched it."
   },
   {
-   "t": "narrate",
-   "text": "“Why?” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Why?"
   },
   {
    "t": "narrate",
    "text": "It was a good question. Stuttgart realized he did not have a good answer, or rather that he had a true one and it was too large to say on a scooter seat at the top of a hill. So he said the part that was small enough."
   },
   {
-   "t": "narrate",
-   "text": "“Because I carry them,” he said. “The boxes. To the clinic. And the boxes weigh too much.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Because I carry them. The boxes. To the clinic. And the boxes weigh too much."
   },
   {
    "t": "narrate",
@@ -123,12 +127,20 @@
    "text": "How long have they been like that?"
   },
   {
-   "t": "narrate",
-   "text": "“Since the cups. Two nights.” The boy did not look round. “They take the vitamins at night and then they sleep all day. Every day. Lupe used to work. Now she sleeps. Chispa sleeps."
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Since the cups. Two nights."
   },
   {
    "t": "narrate",
-   "text": "They wake up hungry and they don’t remember the day. Every day they wake up later.”"
+   "text": "The boy did not look round."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "tired",
+   "text": "They take the vitamins at night and then they sleep all day. Every day. Lupe used to work. Now she sleeps. Chispa sleeps. They wake up hungry and they don’t remember the day. Every day they wake up later."
   },
   {
    "t": "narrate",
@@ -159,20 +171,42 @@
    "text": "He did not touch her. He watched her chest. He counted, under his breath, from long habit. One. And a long way off, two."
   },
   {
-   "t": "narrate",
-   "text": "“Don’t wake her,” said the boy, behind him. Not a warning. A request. “She cries when you wake her. She doesn’t know where she is. And then she sleeps again anyway.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Don’t wake her."
   },
   {
    "t": "narrate",
-   "text": "“I wasn’t going to.”"
+   "text": "Not a warning. A request."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "sad",
+   "text": "She cries when you wake her. She doesn’t know where she is. And then she sleeps again anyway."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I wasn’t going to."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "You were counting."
   },
   {
    "t": "narrate",
-   "text": "“You were counting.”"
+   "text": "Stuttgart stood up."
   },
   {
-   "t": "narrate",
-   "text": "Stuttgart stood up. “Yes.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Yes."
   },
   {
    "t": "narrate",
@@ -180,33 +214,53 @@
   },
   {
    "t": "say",
-   "char": "The Boy",
+   "char": "Torso",
    "expr": "neutral",
    "text": "Who do you carry for?"
   },
   {
-   "t": "narrate",
-   "text": "“Farmacia Kalb.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Farmacia Kalb."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Who’s Kalb?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "A fat man with a phone."
   },
   {
    "t": "narrate",
-   "text": "“Who’s Kalb?”"
+   "text": "The boy almost smiled."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Who does the fat man carry for?"
   },
   {
    "t": "narrate",
-   "text": "“A fat man with a phone,” said Stuttgart, and the boy almost smiled."
+   "text": "Stuttgart heard Benavides in it, the same question in the same order, from a boy who had never met her, and felt the hair stand up on his arms."
   },
   {
-   "t": "narrate",
-   "text": "“Who does the fat man carry for?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "serious",
+   "text": "I don’t know. That’s what I’m trying to find out."
   },
   {
-   "t": "narrate",
-   "text": "Stuttgart heard Benavides in it, the same question in the same order, from a boy who had never met her, and felt the hair stand up on his arms. “I don’t know,” he said. “That’s what I’m trying to find out.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“And you?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "And you?"
   },
   {
    "t": "narrate",
@@ -222,7 +276,7 @@
   },
   {
    "t": "say",
-   "char": "The Boy",
+   "char": "Torso",
    "expr": "neutral",
    "text": "Chispa taught me. You hold the coins under your tongue so nobody can take them. You can hold anything under your tongue. The nurse watches you swallow. She doesn’t watch your tongue."
   },
@@ -255,16 +309,22 @@
    "text": "Then he thought about what Benavides had said last. [i]And then you’ll have to decide whether you wish you didn’t know.[/i]"
   },
   {
-   "t": "narrate",
-   "text": "“Can I have it?” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Can I have it?"
   },
   {
-   "t": "narrate",
-   "text": "“What for?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "What for?"
   },
   {
-   "t": "narrate",
-   "text": "“To find out what it is.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "To find out what it is."
   },
   {
    "t": "narrate",
@@ -275,8 +335,10 @@
    "text": "He was nine or ten, perhaps, it was hard to say, small for it, with a face that the street had made older and something else had kept young, and he looked at Stuttgart with his chin out and his eyes clear, the way he had looked up at the banner under the floodlight."
   },
   {
-   "t": "narrate",
-   "text": "“Then what?”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Then what?"
   },
   {
    "t": "narrate",
@@ -284,43 +346,83 @@
   },
   {
    "t": "narrate",
-   "text": "The boy seemed to like that better than an answer. He thought for a moment more. Then he said, “Do you know where La Tierra de Leche y Miel is?”"
+   "text": "The boy seemed to like that better than an answer. He thought for a moment more."
   },
   {
-   "t": "narrate",
-   "text": "“The skatepark? It’s a story.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Do you know where La Tierra de Leche y Miel is?"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "The skatepark? It’s a story."
   },
   {
    "t": "narrate",
    "text": "“Everything’s a story,” said the boy, with enormous contempt. “Do you know where it is?”"
   },
   {
-   "t": "narrate",
-   "text": "“No.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "You deliver everywhere."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Nearly everywhere."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Then you’ll look."
   },
   {
    "t": "narrate",
-   "text": "“You deliver everywhere.”"
+   "text": "The boy opened his hand."
   },
   {
-   "t": "narrate",
-   "text": "“Nearly everywhere.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Then you’ll look.” The boy opened his hand. “That’s the price. You look. Every delivery. Every street. You ask.”"
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "That’s the price. You look. Every delivery. Every street. You ask."
   },
   {
    "t": "narrate",
    "text": "Stuttgart reached into his satchel, into the main pocket, not the zipped one, and took out the paper twist his father had put on the counter that morning, a bratwurst arepa gone cold and soft, which he had not had time to eat. He held it out."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t want paying,” said the boy, insulted."
+   "t": "say",
+   "char": "Torso",
+   "expr": "angry",
+   "text": "I don’t want paying."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "It isn’t pay. It’s lunch."
   },
   {
    "t": "narrate",
-   "text": "“It isn’t pay. It’s lunch.” Stuttgart did not lower his hand. “For her. For when she wakes up hungry and doesn’t remember the day.”"
+   "text": "Stuttgart did not lower his hand."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "warm",
+   "text": "For her. For when she wakes up hungry and doesn’t remember the day."
   },
   {
    "t": "narrate",
@@ -331,12 +433,16 @@
    "text": "Then he took it, and did not eat it, and put it on the crate beside the jam jar with the plastic flower, inside the chalk lines, where she would see it first."
   },
   {
-   "t": "narrate",
-   "text": "“The price is still the price,” he said."
+   "t": "say",
+   "char": "Torso",
+   "expr": "serious",
+   "text": "The price is still the price."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
    "t": "narrate",
@@ -347,20 +453,32 @@
    "text": "He folded it back into its twist of paper and put it in the inside pocket of his satchel, the one with the zip, beside his delivery log, and zipped it shut, and felt it there against his side like a second heart."
   },
   {
-   "t": "narrate",
-   "text": "“What’s your name?” he said."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "What’s your name?"
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Torso."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "That’s not a name."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Neither’s Stuttgart."
   },
   {
    "t": "narrate",
-   "text": "“Torso.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“That’s not a name.”"
-  },
-  {
-   "t": "narrate",
-   "text": "“Neither’s Stuttgart,” said Torso, and turned on his board and paddled back into the shade, where his crew lay sleeping on the cardboard under the end of the road, and lay down beside the little one against the pillar, and put a hand on her chest, to feel her breathe."
+   "text": "He turned on his board and paddled back into the shade, where his crew lay sleeping on the cardboard under the end of the road, and lay down beside the little one against the pillar, and put a hand on her chest, to feel her breathe."
   },
   {
    "t": "narrate",

@@ -1,0 +1,466 @@
+{
+ "Coming from where?|From wherever they come from, mija.": [
+  [
+   "say",
+   "Doña Chela",
+   "From wherever they come from, mija.",
+   "neutral"
+  ]
+ ],
+ "Delia Marie.|I don’t have it, said Delia. I didn’t take it. I was in the ": [
+  [
+   "say",
+   "Delia",
+   "I don’t have it. I didn’t take it. I was in the bathtub. You can look. You can look everywhere.",
+   "hurt"
+  ]
+ ],
+ "Delia counted. Somebody had to. She sat |How many, Esther said, coming past the step.": [
+  [
+   "say",
+   "Esther",
+   "How many.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She came past the step."
+  ]
+ ],
+ "Delia didn’t know what it meant. She lea|Où est la gare? said Esther, going round. Où est la gare. Où": [
+  [
+   "say",
+   "Esther",
+   "Où est la gare?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She was going round."
+  ],
+  [
+   "say",
+   "Esther",
+   "Où est la gare. Où est la gare.",
+   "neutral"
+  ]
+ ],
+ "Delia got out of the tub and wrapped a t|Where is it, Esther said. She wasn’t asking anyone. She was ": [
+  [
+   "say",
+   "Esther",
+   "Where is it.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "She wasn’t asking anyone. She was saying it to the floor."
+  ]
+ ],
+ "Delia watched her.|Where are you going to go? she said. Really.": [
+  [
+   "say",
+   "Delia",
+   "Where are you going to go? Really.",
+   "serious"
+  ]
+ ],
+ "Doña Chela didn’t turn around to look. S|La niña que viene, she said.": [
+  [
+   "say",
+   "Doña Chela",
+   "La niña que viene.",
+   "neutral"
+  ]
+ ],
+ "Doña Chela looked at Esther for a long t|Because nobody knows it yet, she said. When she comes, she’l": [
+  [
+   "say",
+   "Doña Chela",
+   "Because nobody knows it yet. When she comes, she’ll bring it.",
+   "serious"
+  ]
+ ],
+ "Esther didn’t lift her head.|I don’t know yet, she said. Somewhere with more than one tre": [
+  [
+   "say",
+   "Esther",
+   "I don’t know yet. Somewhere with more than one tree.",
+   "tired"
+  ]
+ ],
+ "Esther had stopped the bike with one foo|I’m practicing, Esther said.": [
+  [
+   "say",
+   "Esther",
+   "I’m practicing.",
+   "neutral"
+  ]
+ ],
+ "Esther looked up. Her face was blotched |You took it.": [
+  [
+   "say",
+   "Esther",
+   "You took it.",
+   "angry"
+  ]
+ ],
+ "Esther saw them first. She stood at the |Who’s that?": [
+  [
+   "say",
+   "Esther",
+   "Who’s that?",
+   "neutral"
+  ]
+ ],
+ "Esther’s birthday was in April. Their mo|For your secrets, their mother had said, at the table, after": [
+  [
+   "say",
+   "Ruth",
+   "For your secrets.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "It was at the table, after the cake."
+  ],
+  [
+   "say",
+   "Ruth",
+   "Every girl ought to have somewhere to put them.",
+   "warm"
+  ]
+ ],
+ "For going somewhere.|You’re going in a circle.": [
+  [
+   "say",
+   "Delia",
+   "You’re going in a circle.",
+   "neutral"
+  ]
+ ],
+ "For what?|For going somewhere.": [
+  [
+   "say",
+   "Esther",
+   "For going somewhere.",
+   "neutral"
+  ]
+ ],
+ "Four hundred and twelve.|Lord. He wiped his face with the cap. Es. Baby. Come in. You": [
+  [
+   "say",
+   "Ray",
+   "Lord.",
+   "tired"
+  ],
+  [
+   "narrate",
+   "He wiped his face with the cap."
+  ],
+  [
+   "say",
+   "Ray",
+   "Es. Baby. Come in. You’re going to get heatstroke.",
+   "worried"
+  ]
+ ],
+ "From wherever they come from, mija.|Why doesn’t she have a face?": [
+  [
+   "say",
+   "Esther",
+   "Why doesn’t she have a face?",
+   "neutral"
+  ]
+ ],
+ "Give it back to her, Dee, said their fat|I don’t have it.": [
+  [
+   "say",
+   "Delia",
+   "I don’t have it.",
+   "neutral"
+  ]
+ ],
+ "He stood in the carport and took off his|How many, Dee?": [
+  [
+   "say",
+   "Ray",
+   "How many, Dee?",
+   "neutral"
+  ]
+ ],
+ "How many, Dee?|Four hundred and twelve.": [
+  [
+   "say",
+   "Delia",
+   "Four hundred and twelve.",
+   "neutral"
+  ]
+ ],
+ "How many, Esther said, coming past the s|Two hundred and six.": [
+  [
+   "say",
+   "Delia",
+   "Two hundred and six.",
+   "neutral"
+  ]
+ ],
+ "I don’t have it.|Delia Marie.": [
+  [
+   "say",
+   "Ray",
+   "Delia Marie.",
+   "serious"
+  ]
+ ],
+ "Il fait très chaud, Esther said, to her |I don’t know what that means, said Delia, though she did.": [
+  [
+   "say",
+   "Delia",
+   "I don’t know what that means.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She did, though."
+  ]
+ ],
+ "It was a fat paperback with a cracked sp|Je m’appelle Esther. J’ai douze ans. J’habite à Houston. Il ": [
+  [
+   "say",
+   "Esther",
+   "Je m’appelle Esther. J’ai douze ans. J’habite à Houston. Il fait très chaud.",
+   "neutral"
+  ]
+ ],
+ "It was the only tree on the street. Deli|Why do you do it? Delia had asked her, at the beginning of t": [
+  [
+   "say",
+   "Delia",
+   "Why do you do it?",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "That was at the beginning of the summer."
+  ]
+ ],
+ "I’m practicing, Esther said.|For what?": [
+  [
+   "say",
+   "Delia",
+   "For what?",
+   "neutral"
+  ]
+ ],
+ "La niña que viene, she said.|Who?": [
+  [
+   "say",
+   "Esther",
+   "Who?",
+   "neutral"
+  ]
+ ],
+ "Liar.|Two hundred and seven, said Delia, because she’d gone round ": [
+  [
+   "say",
+   "Delia",
+   "Two hundred and seven.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She’d gone round again."
+  ]
+ ],
+ "Lord. He wiped his face with the cap. Es|Six more, said Esther.": [
+  [
+   "say",
+   "Esther",
+   "Six more.",
+   "neutral"
+  ]
+ ],
+ "Où est la gare? said Esther, going round|What’s that one?": [
+  [
+   "say",
+   "Delia",
+   "What’s that one?",
+   "neutral"
+  ]
+ ],
+ "She worked the counter there four days a|She was from Lafayette. Her people were Creole, she said, wh": [
+  [
+   "narrate",
+   "She was from Lafayette. Her people were Creole, she said, which meant a lot of things depending on who you asked, and her grandmother had come from Vietnam on a boat in a year she never said, and married a man from Opelousas, and somewhere back in there, their mother said, rolling her eyes, there was a Czech man nobody would talk about."
+  ],
+  [
+   "say",
+   "Ruth",
+   "Your daddy’s from Laredo, and I’m from all over, and y’all are from here. That’s all anybody needs to know.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Here meant Houston. Here meant Larkspur Drive. Delia used to think it meant the whole world."
+  ]
+ ],
+ "Six more, said Esther.|Why six?": [
+  [
+   "say",
+   "Ray",
+   "Why six?",
+   "neutral"
+  ]
+ ],
+ "The girl who’s coming. Doña Chela unwrap|Coming from where?": [
+  [
+   "say",
+   "Esther",
+   "Coming from where?",
+   "neutral"
+  ]
+ ],
+ "The key went missing on the twentieth of|Delia knew the date because it was the twentieth day of the ": [
+  [
+   "narrate",
+   "Delia knew the date because it was the twentieth day of the hundred-degree days and she’d been keeping track of those too, on the back of her hand in ballpoint, a row of little lines. She was in the bathtub at nine at night with the water as cold as she could make it, which in July wasn’t very cold, when she heard Esther’s door bang open and Esther’s voice, high and strange, a voice she’d never heard her sister use."
+  ],
+  [
+   "say",
+   "Esther",
+   "Where is it?",
+   "worried"
+  ]
+ ],
+ "The key. You took the key. It was on my |I didn’t, Delia said. Es. I didn’t. I was in the bathtub. I ": [
+  [
+   "say",
+   "Delia",
+   "I didn’t. Es. I didn’t. I was in the bathtub. I didn’t even—",
+   "worried"
+  ]
+ ],
+ "Their mother came running. Then their fa|Give it back to her, Dee, said their father.": [
+  [
+   "say",
+   "Ray",
+   "Give it back to her, Dee.",
+   "serious"
+  ]
+ ],
+ "Took what?|The key. You took the key. It was on my neck. It’s always on": [
+  [
+   "say",
+   "Esther",
+   "The key. You took the key. It was on my neck. It’s always on my neck. I took it off to take a shower and I put it on the sink and I came back and it was gone.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "She stood up. She was shaking all over."
+  ],
+  [
+   "say",
+   "Esther",
+   "You were the only one in here. You were the only one. You took it.",
+   "angry"
+  ]
+ ],
+ "Two hundred and six.|Liar.": [
+  [
+   "say",
+   "Esther",
+   "Liar.",
+   "neutral"
+  ]
+ ],
+ "What’s that one?|Where’s the train station.": [
+  [
+   "say",
+   "Esther",
+   "Where’s the train station.",
+   "neutral"
+  ]
+ ],
+ "When she went in, Esther was at the kitc|Il fait très chaud, Esther said, to her cereal.": [
+  [
+   "say",
+   "Esther",
+   "Il fait très chaud.",
+   "neutral"
+  ]
+ ],
+ "Where is it, Esther said. She wasn’t ask|Where’s what?": [
+  [
+   "say",
+   "Delia",
+   "Where’s what?",
+   "neutral"
+  ]
+ ],
+ "Where’s the train station.|There’s no train station.": [
+  [
+   "say",
+   "Delia",
+   "There’s no train station.",
+   "neutral"
+  ]
+ ],
+ "Who?|The girl who’s coming. Doña Chela unwrapped her own buttersc": [
+  [
+   "say",
+   "Doña Chela",
+   "The girl who’s coming.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "Doña Chela unwrapped her own butterscotch, slowly, with her twisted fingers."
+  ],
+  [
+   "say",
+   "Doña Chela",
+   "Everybody wants one this summer. I can’t keep them. The ladies come in, the men too, they say Chela, give me one for the girl. I don’t know who started it. Nobody knows.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She put the candy in her mouth."
+  ],
+  [
+   "say",
+   "Doña Chela",
+   "That’s how it is with the good ones.",
+   "neutral"
+  ]
+ ],
+ "Why six?|Because then it’s four hundred and eighteen and that’s a goo": [
+  [
+   "say",
+   "Esther",
+   "Because then it’s four hundred and eighteen and that’s a good number.",
+   "neutral"
+  ]
+ ],
+ "You took it.|Took what?": [
+  [
+   "say",
+   "Delia",
+   "Took what?",
+   "surprised"
+  ]
+ ],
+ "You’re going in a circle.|You have to start somewhere, said Esther, and pushed off aga": [
+  [
+   "say",
+   "Esther",
+   "You have to start somewhere.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She pushed off again."
+  ]
+ ]
+}

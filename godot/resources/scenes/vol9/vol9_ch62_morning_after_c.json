@@ -82,12 +82,18 @@
   },
   {
    "t": "narrate",
-   "text": "She put it on the dashboard between the saints, face down, and said, “It’s only an hour. Somebody gave it up last night. They won’t be needing it.”"
+   "text": "She put it on the dashboard between the saints, face down."
+  },
+  {
+   "t": "say",
+   "char": "Sor Lotería",
+   "expr": "neutral",
+   "text": "It’s only an hour. Somebody gave it up last night. They won’t be needing it."
   },
   {
    "t": "say",
    "char": "La Colectora",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Who?"
   },
   {
@@ -99,12 +105,20 @@
    "text": "Sor Lotería adjusted her wimple, which is made of old lottery tickets folded into pleats and starched with sugar water, and looked out of the window at the steps going up into the grey."
   },
   {
-   "t": "narrate",
-   "text": "“Someone who had more than they wanted,” she said. “It happens more than you would think. People are always asking for more time. Then they get it and they don’t know where to put it. They keep it in a drawer."
+   "t": "say",
+   "char": "Sor Lotería",
+   "expr": "thinking",
+   "text": "Someone who had more than they wanted. It happens more than you would think. People are always asking for more time. Then they get it and they don’t know where to put it. They keep it in a drawer. Last night somebody opened the drawer."
   },
   {
    "t": "narrate",
-   "text": "Last night somebody opened the drawer.” She stood. “He’s owed it. Fifty years of nights. One hour is a down payment. Tell him I said so, when he wakes up. Tell him the rest is on account.”"
+   "text": "She stood."
+  },
+  {
+   "t": "say",
+   "char": "Sor Lotería",
+   "expr": "warm",
+   "text": "He’s owed it. Fifty years of nights. One hour is a down payment. Tell him I said so, when he wakes up. Tell him the rest is on account."
   },
   {
    "t": "narrate",
@@ -201,13 +215,15 @@
    "text": "He woke at a quarter past six. He looked at his hands on the wheel as if he had never seen them. He looked at the ticket on the dashboard, and turned it over, and it was blank on both sides now."
   },
   {
-   "t": "narrate",
-   "text": "“Was I asleep?” he said."
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "surprised",
+   "text": "Was I asleep?"
   },
   {
    "t": "say",
    "char": "La Colectora",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "An hour."
   },
   {
@@ -215,12 +231,16 @@
    "text": "He thought about this. He rubbed his face with both hands, slowly, the way a man rubs the face of someone else, to see if it is still there."
   },
   {
-   "t": "narrate",
-   "text": "“Did anyone get on?”"
+   "t": "say",
+   "char": "Don Ezequiel",
+   "expr": "worried",
+   "text": "Did anyone get on?"
   },
   {
-   "t": "narrate",
-   "text": "“No,” she said. “Not yet.”"
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "warm",
+   "text": "No. Not yet."
   },
   {
    "t": "narrate",

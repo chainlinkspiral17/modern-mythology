@@ -87,28 +87,42 @@
    "text": "He did not take the bag straight away. He stood in the darkroom door with his helmet under his arm and looked at the prints still hanging on the line, the twenty-two pages, the faint grey room around each one, the woman’s hands passing."
   },
   {
-   "t": "narrate",
-   "text": "“That’s you,” he said. “In all of them.”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "surprised",
+   "text": "That’s you. In all of them."
   },
   {
-   "t": "narrate",
-   "text": "“That’s the point.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "That’s the point."
   },
   {
    "t": "narrate",
    "text": "He nodded slowly, the way he had nodded at her father’s kitchen table when the professor said [i]every weight written down.[/i] He looked at the hands for a long time. Then at the leaf with the thumbprint in the gold, and her own thumb hovering over it."
   },
   {
-   "t": "narrate",
-   "text": "“My mother kept the books for a hardware merchant,” he said. “Thirty years. She used to say a column of figures is a kind of photograph. Of where the money stood still long enough to be counted.” He put the helmet on."
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "thinking",
+   "text": "My mother kept the books for a hardware merchant. Thirty years. She used to say a column of figures is a kind of photograph. Of where the money stood still long enough to be counted."
   },
   {
    "t": "narrate",
-   "text": "His voice came out of it a little muffled, a little further away. “I never knew what she meant.”"
+   "text": "He put the helmet on. His voice came out of it a little muffled, a little further away."
   },
   {
-   "t": "narrate",
-   "text": "“Do you now?”"
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "sad",
+   "text": "I never knew what she meant."
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Do you now?"
   },
   {
    "t": "say",
@@ -117,13 +131,15 @@
    "text": "No. But I’ve started writing it down."
   },
   {
-   "t": "narrate",
-   "text": "“If you get caught,” she said, “you’re delivering arepas.”"
+   "t": "say",
+   "char": "Maribel",
+   "expr": "serious",
+   "text": "If you get caught, you’re delivering arepas."
   },
   {
    "t": "say",
    "char": "Stuttgart",
-   "expr": "neutral",
+   "expr": "happy",
    "text": "I’m always delivering arepas. That’s the whole trick."
   },
   {

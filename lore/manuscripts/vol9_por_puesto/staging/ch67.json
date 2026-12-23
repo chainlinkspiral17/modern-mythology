@@ -1,0 +1,312 @@
+{
+ "At a quarter past eleven he stopped, and|Look, he said.": [
+  [
+   "say",
+   "Her Father",
+   "Look.",
+   "serious"
+  ]
+ ],
+ "Come with me, she said, knowing what he |I’m not on the page. He smiled. Somebody has to stay and kee": [
+  [
+   "say",
+   "Her Father",
+   "I’m not on the page.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He smiled."
+  ],
+  [
+   "say",
+   "Her Father",
+   "Somebody has to stay and keep the books. And the writer’s not finished. I told him he could stay until his work is complete.",
+   "warm"
+  ]
+ ],
+ "Did you ever think of going back?|Every day for five years, he said. Then every week. Then I m": [
+  [
+   "say",
+   "Her Father",
+   "Every day for five years. Then every week. Then I met your mother properly, and then I thought about it on my birthday. Then I forgot to.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He bent to the frame."
+  ],
+  [
+   "say",
+   "Her Father",
+   "You don’t decide to stay somewhere. You just keep not leaving until it’s the same thing.",
+   "thinking"
+  ]
+ ],
+ "Don’t write this part, her father said, |I have to, said Mark.": [
+  [
+   "say",
+   "Mark",
+   "I have to.",
+   "serious"
+  ]
+ ],
+ "He cut the cords. He took the sewn block|Nobody sees those, she said.": [
+  [
+   "say",
+   "Maribel",
+   "Nobody sees those.",
+   "neutral"
+  ]
+ ],
+ "He finished the sewing first. The needle|Kettle stitch, he said, without being asked. It ties each on": [
+  [
+   "say",
+   "Her Father",
+   "Kettle stitch. It ties each one to the one before. So that none of them can come out alone.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He pulled the thread through."
+  ],
+  [
+   "say",
+   "Her Father",
+   "My master used to say a book is just a row of people holding each other’s wrists.",
+   "warm"
+  ]
+ ],
+ "He stood on the threshold in his socks w|Don’t write this part, her father said, without turning roun": [
+  [
+   "say",
+   "Her Father",
+   "Don’t write this part.",
+   "serious"
+  ]
+ ],
+ "Her father thought about it, which he do|Wet, he said. Everything there was wet. His hands were alway": [
+  [
+   "say",
+   "Her Father",
+   "Wet. Everything there was wet. His hands were always cold, so he worked fast, so his stitches were the best in the country, because he wanted to get his hands back in his pockets. He never once said a kind word to me in two years. When I left he gave me his second-best bone folder, wrapped in a page of the newspaper with the weather forecast on it. Rain.",
+   "thinking"
+  ],
+  [
+   "narrate",
+   "He held up the folder he was using, a smooth yellow blade of bone worn to the shape of a thumb."
+  ],
+  [
+   "say",
+   "Her Father",
+   "This one. I wrote to him every month for three years. He wrote back twice. Both times about the weather.",
+   "warm"
+  ]
+ ],
+ "I don’t know how.|Loop. Under the one before. Pull.": [
+  [
+   "say",
+   "Her Father",
+   "Loop. Under the one before. Pull.",
+   "neutral"
+  ]
+ ],
+ "I have to, said Mark.|Then write it slowly.": [
+  [
+   "say",
+   "Her Father",
+   "Then write it slowly.",
+   "softening"
+  ]
+ ],
+ "It shut with a soft, final sound. The re|It was never bound, he said. Because a book that’s bound is ": [
+  [
+   "say",
+   "Her Father",
+   "It was never bound. Because a book that’s bound is finished, and everybody in it has to get off.",
+   "serious"
+  ],
+  [
+   "narrate",
+   "He lifted his hand from the cover."
+  ],
+  [
+   "say",
+   "Her Father",
+   "Now it’s bound.",
+   "softening"
+  ]
+ ],
+ "I’m not on the page. He smiled. Somebody|What does that mean?": [
+  [
+   "say",
+   "Maribel",
+   "What does that mean?",
+   "thinking"
+  ]
+ ],
+ "Kettle stitch, he said, without being as|What was he like?": [
+  [
+   "say",
+   "Maribel",
+   "What was he like?",
+   "neutral"
+  ]
+ ],
+ "Maribel looked at the sixth line.|She said that? Ours?": [
+  [
+   "say",
+   "Maribel",
+   "She said that? Ours?",
+   "surprised"
+  ]
+ ],
+ "Nobody sees those, she said.|Everybody sees those, said her father. Nobody notices them. ": [
+  [
+   "say",
+   "Her Father",
+   "Everybody sees those. Nobody notices them. That’s different.",
+   "neutral"
+  ]
+ ],
+ "She looked at the thread. She looked at |I don’t know how.": [
+  [
+   "say",
+   "Maribel",
+   "I don’t know how.",
+   "worried"
+  ]
+ ],
+ "She said that? Ours?|She said, Anselmo, one of them is going to be our daughter, ": [
+  [
+   "say",
+   "Her Father",
+   "She said, Anselmo, one of them is going to be our daughter, and you’ll have to let her get in.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He laughed, very quietly, the laugh he had used on the first night when he introduced her to the writer, with a shuffling of expectation."
+  ],
+  [
+   "say",
+   "Her Father",
+   "I said, we don’t have a daughter. She said, not yet.",
+   "warm"
+  ]
+ ],
+ "She said, Anselmo, one of them is going |You hadn’t even—": [
+  [
+   "say",
+   "Maribel",
+   "You hadn’t even—",
+   "surprised"
+  ]
+ ],
+ "She turned to her father.|Come with me, she said, knowing what he would say.": [
+  [
+   "say",
+   "Maribel",
+   "Come with me.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "She knew what he would say."
+  ]
+ ],
+ "The ledger leaves were on the sewing fra|Receipts, said her father, without looking up. A ledger shou": [
+  [
+   "say",
+   "Her Father",
+   "Receipts. A ledger should have its receipts.",
+   "neutral"
+  ]
+ ],
+ "The seventh line said what it had always|You knew, she said. You knew whose they’d be. All along.": [
+  [
+   "say",
+   "Maribel",
+   "You knew. You knew whose they’d be. All along.",
+   "hurt"
+  ]
+ ],
+ "The sixth was still grey. A smudge. She |It’s waiting, her father said. It comes up when the fare is ": [
+  [
+   "say",
+   "Her Father",
+   "It’s waiting. It comes up when the fare is paid. The others are on the van already. Somebody’s been paying them all the way across the city.",
+   "thinking"
+  ]
+ ],
+ "There was one end still loose, at the ta|A binder doesn’t tie the last knot on his own book, he said.": [
+  [
+   "say",
+   "Her Father",
+   "A binder doesn’t tie the last knot on his own book. That was the only rule my master ever told me I could tell anyone. Somebody else has to close it. Otherwise it’s not finished, it’s only stopped.",
+   "serious"
+  ]
+ ],
+ "Wet, he said. Everything there was wet. |Did you ever think of going back?": [
+  [
+   "say",
+   "Maribel",
+   "Did you ever think of going back?",
+   "neutral"
+  ]
+ ],
+ "What does that mean?|I’ve never known, said her father. I say it to all of them.": [
+  [
+   "say",
+   "Her Father",
+   "I’ve never known. I say it to all of them.",
+   "warm"
+  ]
+ ],
+ "You hadn’t even—|I had known her two days. I had been in the country four. He": [
+  [
+   "say",
+   "Her Father",
+   "I had known her two days. I had been in the country four.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He turned the bone folder over in his fingers."
+  ],
+  [
+   "say",
+   "Her Father",
+   "She was always a long way ahead of the picture. Then I hid the leaves, and she let me hide them, and she never asked where for forty years. She had her own work. She had you. The year before she got sick she found them again, in the Humboldt, and photographed every page, all night, in the music room, with the shutter open. I think she wanted to be sure she had been right.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "He looked at the seventh line."
+  ],
+  [
+   "say",
+   "Her Father",
+   "She had. She always was. It was very tiring.",
+   "warm"
+  ]
+ ],
+ "You knew, she said. You knew whose they’|No. He put his glasses back on. Your mother knew. She saw th": [
+  [
+   "say",
+   "Her Father",
+   "No.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He put his glasses back on."
+  ],
+  [
+   "say",
+   "Her Father",
+   "Your mother knew. She saw this page the week I came. She was eighteen and she had no business in my room and she came up the stairs over the bookbinder’s anyway, with her camera, and looked over my shoulder while I was lettering, and before I could cover it she had the shutter open on it by candlelight, an hour, two, sitting on my bed with her chin on her knees, telling me to keep still. She read it in the print, the way you read things in yours. She said it was six people who didn’t know each other yet, and one who’d been waiting since the lake. She said someday the city would fill the van and the passenger would go home and the Fund would have nothing left to buy. And she said one of the six would be ours.",
+   "warm"
+  ]
+ ]
+}

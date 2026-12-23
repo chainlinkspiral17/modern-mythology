@@ -23,6 +23,122 @@
    "pos": "right"
   },
   {
+   "t": "say",
+   "char": "Delia",
+   "expr": "surprised",
+   "text": "Oh."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria looked up."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Oh. Oh, Es."
+  },
+  {
+   "t": "narrate",
+   "text": "She put her old hand down on the table, flat, on top of her niece’s hand on the letter."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I’m not his."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I was never his. She knew. She always knew."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I sat on that step, for ninety years, baby. I thought I was waiting. I thought I was waiting for her to come back, I thought I was waiting for him to come and get it, I thought I was waiting to be done. I wasn’t waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the window. At the carport. At the bike. At the great-granddaughter of Ray Moreau squatting in the dust with her phone, watching ants go round in a circle nobody had drawn."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I was watching. That’s all. Somebody had to watch."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria left at dark."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the kitchen doorway in her mother’s coat, which was dry now, and the black dress, and looked back at the table. At the six places. At the plates nobody had used and the forks lined up one thumb from the edge."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’m not going to say goodbye."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Good."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’m going to say [i]au revoir[/i]. Mom said it’s not the same. She said it means until I see you again. She said it’s what you say when you’re not done."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia looked at her from the chair by the window."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "warm",
+   "text": "Au revoir, baby."
+  },
+  {
+   "t": "narrate",
+   "text": "And she said it right, every sound of it, the way she’d heard it four thousand times from the step the summer she was eleven, with the accent exactly where it went. Aria’s mouth opened."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "surprised",
+   "text": "You said it right."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I always could. I just never did."
+  },
+  {
+   "t": "narrate",
+   "text": "She died in the winter. In February, on a Thursday, at night, like her mother. Not in the hospital. At home. In the house on Larkspur."
+  },
+  {
    "t": "narrate",
    "text": "Teo found her in the morning. He came at seven, the way he did on Thursdays before the home health girl, to make her coffee, and he knew from the driveway."
   },
@@ -119,16 +235,20 @@
    "text": "Her father was watching her from the kitchen door."
   },
   {
-   "t": "narrate",
-   "text": "“Who’s that for?” he said."
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Who’s that for?"
   },
   {
    "t": "narrate",
    "text": "Ruthie looked at the plate. She thought about it, seriously, the way her great-grandmother had taught her to do everything, the forks and the plates and the thumb from the edge."
   },
   {
-   "t": "narrate",
-   "text": "“I don’t know yet,” she said. “Somebody who’s not done.”"
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "thinking",
+   "text": "I don’t know yet. Somebody who’s not done."
   },
   {
    "t": "narrate",

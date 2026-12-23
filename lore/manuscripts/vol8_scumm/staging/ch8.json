@@ -1,0 +1,332 @@
+{
+ "A sound on the line like somebody sittin|It’s been three years here, said the voice. Three. I didn’t—": [
+  [
+   "say",
+   "Wagner",
+   "It’s been three years here. Three. I didn’t—I couldn’t—I tried a bunch of times, it didn’t go through, it just rang out, I thought maybe it was gone. I thought maybe you were all—",
+   "hurt"
+  ],
+  [
+   "narrate",
+   "The voice broke and came back."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Eighteen.",
+   "hurt"
+  ]
+ ],
+ "Because that’s where it goes, said Lars,|Who’s going to find it?": [
+  [
+   "say",
+   "Toby",
+   "Who’s going to find it?",
+   "neutral"
+  ]
+ ],
+ "Bet you a dollar it’s not.|Bet you a dollar I’ll find out.": [
+  [
+   "say",
+   "Lars",
+   "Bet you a dollar I’ll find out.",
+   "happy"
+  ]
+ ],
+ "Did you find it? said his father.|Find what?": [
+  [
+   "say",
+   "Lars",
+   "Find what?",
+   "neutral"
+  ]
+ ],
+ "Find what?|The bad spot. On the wall.": [
+  [
+   "say",
+   "Wagner",
+   "The bad spot. On the wall.",
+   "neutral"
+  ]
+ ],
+ "He knew who. Everybody in Small Wood kne|Are you going to do it? said Toby. He sounded terrified. He ": [
+  [
+   "say",
+   "Toby",
+   "Are you going to do it?",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He sounded terrified. He sounded like every Pell who had ever lived."
+  ]
+ ],
+ "He went back to the alley behind the old|Why there? said Toby.": [
+  [
+   "say",
+   "Toby",
+   "Why there?",
+   "neutral"
+  ]
+ ],
+ "He went back to the booth. He pulled the|Hello?": [
+  [
+   "say",
+   "Lars",
+   "Hello?",
+   "neutral"
+  ]
+ ],
+ "Hey, said the voice. Is this— And stoppe|It’s Lars, said Lars.": [
+  [
+   "say",
+   "Lars",
+   "It’s Lars.",
+   "neutral"
+  ]
+ ],
+ "His mother was behind the counter with t|Mom, he said.": [
+  [
+   "say",
+   "Lars",
+   "Mom.",
+   "neutral"
+  ]
+ ],
+ "How old are you?|Eighteen.": [
+  [
+   "say",
+   "Lars",
+   "Eighteen.",
+   "neutral"
+  ]
+ ],
+ "Is it fish? Toby said, from outside.|You owe me a dollar, said Lars.": [
+  [
+   "say",
+   "Lars",
+   "You owe me a dollar.",
+   "happy"
+  ]
+ ],
+ "It smelled of old seafood, which made se|That’s not fish, said Toby. Whatever that is. That’s not fis": [
+  [
+   "say",
+   "Toby",
+   "That’s not fish. Whatever that is. That’s not fish.",
+   "worried"
+  ]
+ ],
+ "It’s probably fish.|Bet you a dollar it’s not.": [
+  [
+   "say",
+   "Toby",
+   "Bet you a dollar it’s not.",
+   "neutral"
+  ]
+ ],
+ "Lars closed his eyes.|Yeah, he said. Past the bench. There’s a lip.": [
+  [
+   "say",
+   "Lars",
+   "Yeah. Past the bench. There’s a lip.",
+   "neutral"
+  ]
+ ],
+ "Lars didn’t say anything. He had planned|Did you find it? said his father.": [
+  [
+   "say",
+   "Wagner",
+   "Did you find it?",
+   "neutral"
+  ]
+ ],
+ "Lars wiped his hands on his father’s jac|Somebody who doesn’t mind putting their head in a dumpster, ": [
+  [
+   "say",
+   "Lars",
+   "Somebody who doesn’t mind putting their head in a dumpster.",
+   "happy"
+  ]
+ ],
+ "Lars, said the voice.|Yeah.": [
+  [
+   "say",
+   "Lars",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "Like a hundred times.|His father laughed. It was a terrible sound and the best one": [
+  [
+   "narrate",
+   "His father laughed. It was a terrible sound and the best one Lars had ever heard."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Good. Good. That’s good. That’s the only way.",
+   "happy"
+  ]
+ ],
+ "Mom, he said.|Go on, she said. Very quietly. It’s not for me.": [
+  [
+   "say",
+   "Pearl",
+   "Go on. It’s not for me.",
+   "softening"
+  ]
+ ],
+ "Tell you what?|That there was a key. To something. In the crab. That it was": [
+  [
+   "say",
+   "Toby",
+   "That there was a key. To something. In the crab. That it was a story. That his dad told him and he didn’t believe it either.",
+   "worried"
+  ],
+  [
+   "narrate",
+   "Toby swallowed."
+  ],
+  [
+   "say",
+   "Toby",
+   "He said it kept things in order. Whatever was in there. That if it ever woke up, something would—",
+   "worried"
+  ],
+  [
+   "narrate",
+   "He stopped."
+  ],
+  [
+   "say",
+   "Toby",
+   "He never said what. He was worried about it. He was worried about everything.",
+   "worried"
+  ]
+ ],
+ "That was the gift. Not the door. The top|No, said Lars.": [
+  [
+   "say",
+   "Lars",
+   "No.",
+   "neutral"
+  ]
+ ],
+ "That’s not fish, said Toby. Whatever tha|It’s probably fish.": [
+  [
+   "say",
+   "Lars",
+   "It’s probably fish.",
+   "neutral"
+  ]
+ ],
+ "The line was silent for so long he thoug|Lars, said the voice.": [
+  [
+   "say",
+   "Wagner",
+   "Lars.",
+   "neutral"
+  ]
+ ],
+ "There was a sound on the line. Wind, or |Hey, said the voice. Is this— And stopped. Sorry. I don’t—I ": [
+  [
+   "say",
+   "Wagner",
+   "Hey. Is this—",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "And stopped."
+  ],
+  [
+   "say",
+   "Wagner",
+   "Sorry. I don’t—I don’t know who I’m—",
+   "neutral"
+  ]
+ ],
+ "Toby Pell was behind the counter in his |You look awful, said Toby.": [
+  [
+   "say",
+   "Toby",
+   "You look awful.",
+   "worried"
+  ]
+ ],
+ "Toby let go of his ankles, and Lars went|Is it fish? Toby said, from outside.": [
+  [
+   "say",
+   "Toby",
+   "Is it fish?",
+   "worried"
+  ]
+ ],
+ "Toby looked at it. Toby’s face went the |Where did you get that, said Toby. Where did you—that’s the—": [
+  [
+   "say",
+   "Toby",
+   "Where did you get that. Where did you—that’s the—my granddad used to tell me—",
+   "surprised"
+  ]
+ ],
+ "Where did you get that, said Toby. Where|Tell you what?": [
+  [
+   "say",
+   "Lars",
+   "Tell you what?",
+   "neutral"
+  ]
+ ],
+ "Why there? said Toby.|Because that’s where it goes, said Lars, climbing down. That": [
+  [
+   "say",
+   "Lars",
+   "Because that’s where it goes.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He climbed down."
+  ],
+  [
+   "say",
+   "Lars",
+   "That’s where you find it.",
+   "neutral"
+  ]
+ ],
+ "Yeah, he said. Past the bench. There’s a|You fell off it.": [
+  [
+   "say",
+   "Wagner",
+   "You fell off it.",
+   "neutral"
+  ]
+ ],
+ "Yeah.|How old are you?": [
+  [
+   "say",
+   "Wagner",
+   "How old are you?",
+   "neutral"
+  ]
+ ],
+ "You fell off it.|Like a hundred times.": [
+  [
+   "say",
+   "Lars",
+   "Like a hundred times.",
+   "neutral"
+  ]
+ ],
+ "You look awful, said Toby.|Come outside.": [
+  [
+   "say",
+   "Lars",
+   "Come outside.",
+   "neutral"
+  ]
+ ]
+}

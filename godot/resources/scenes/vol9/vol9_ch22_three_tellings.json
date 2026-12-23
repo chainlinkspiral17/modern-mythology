@@ -143,44 +143,82 @@
    "text": "She sat in the front row and arranged her skirt and said to nobody, to the windscreen, to the saints:"
   },
   {
-   "t": "narrate",
-   "text": "“La Tierra de Leche y Miel was a field. Before any of this.” She meant the city. “My grandmother’s grandmother kept goats there."
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "neutral",
+   "text": "La Tierra de Leche y Miel was a field. Before any of this."
   },
   {
    "t": "narrate",
+   "text": "She meant the city."
+  },
+  {
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
+   "text": "My grandmother’s grandmother kept goats there."
+  },
+  {
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
    "text": "It was up on the shoulder of the mountain where the cloud sits, and it was so green that the goats gave milk like cream and the bees made honey from the flowers in the cracks of the rocks,"
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
    "text": "and people walked up from the valley on feast days to drink the milk and eat the honey and lie in the grass and look at the sky. That’s all it was. A place to lie down."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
    "text": "Then the men came and said it was too good to waste on goats, and they put a road through it, and the road was never finished, and the goats were eaten, and the grass was poured over."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
    "text": "And the people who used to go up there on feast days, they kept going, out of habit, to the end of the road, and stood there, and looked at where the field had been, and that’s why we say it."
   },
   {
-   "t": "narrate",
-   "text": "That’s why when something’s lost we say it’s gone to Leche y Miel.”"
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "sad",
+   "text": "That’s why when something’s lost we say it’s gone to Leche y Miel."
   },
   {
    "t": "narrate",
    "text": "She was quiet for two stops. The basket sat on her knees now, and her hands sat on the basket, brown and folded and enormous, the knuckles like the knots in a rope."
   },
   {
-   "t": "narrate",
-   "text": "“The goats had names,” she said. “The first one was called La Ministra, because she ate everything and gave nothing back."
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "warm",
+   "text": "The goats had names. The first one was called La Ministra, because she ate everything and gave nothing back."
   },
   {
-   "t": "narrate",
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "warm",
    "text": "My grandmother’s grandmother used to take bread up on the feast of the Assumption, and the honey was so thick you couldn’t pour it, you had to cut it, and the children slept in the grass in the afternoon with their mouths open and the bees walked in and out and nobody was ever stung."
   },
   {
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "warm",
+   "text": "That’s what she told my grandmother. My grandmother told me. Now I’ve told you."
+  },
+  {
    "t": "narrate",
-   "text": "That’s what she told my grandmother. My grandmother told me. Now I’ve told you.” She looked at La Colectora for the first time. “So now it’s yours. Don’t lose it.”"
+   "text": "She looked at La Colectora for the first time."
+  },
+  {
+   "t": "say",
+   "char": "The Grandmother",
+   "expr": "serious",
+   "text": "So now it’s yours. Don’t lose it."
   },
   {
    "t": "narrate",
@@ -189,40 +227,6 @@
   {
    "t": "narrate",
    "text": "Women from the stairs do not pay for the ride down; that is older than the route and older than the van, and comes, they say, from the time when the stairs had a mule instead of us, and the mule would not take money, only bread."
-  },
-  {
-   "t": "interlude",
-   "text": "* * *",
-   "sub": "",
-   "duration": 900
-  },
-  {
-   "t": "narrate",
-   "text": "Between Poblano and the Plaza the van ran with nobody talking."
-  },
-  {
-   "t": "narrate",
-   "text": "This is the stretch along the bottom of the avenue where the street lamps are on one side only, and the dark side belongs to the works: the hoardings with the road and the sun on them,"
-  },
-  {
-   "t": "narrate",
-   "text": "the stacked pipes, the yellow machines asleep with their buckets on the ground like dogs with their chins on their paws."
-  },
-  {
-   "t": "narrate",
-   "text": "In the headlights the orange flags along the fence lit one after another and went out, lit and went out, a long fuse burning toward La Costilla. Outside the clinic the queue had gone home. The floodlight was off."
-  },
-  {
-   "t": "narrate",
-   "text": "Paper cups were blowing along the gutter in the wind from the east, hundreds of them, small and white, rolling and stopping and rolling, as if the street were trying to count them and kept losing its place."
-  },
-  {
-   "t": "narrate",
-   "text": "Don Ezequiel drove with his wrists over the wheel. On the dashboard the three saints faced forward."
-  },
-  {
-   "t": "narrate",
-   "text": "They are plaster, a hand high, glued down with something from the hardware market that would hold a door to a wall, and they face forward when the road is only a road."
   },
   {
    "t": "jump",

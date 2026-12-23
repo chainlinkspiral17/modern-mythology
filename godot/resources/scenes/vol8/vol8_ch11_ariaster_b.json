@@ -24,6 +24,76 @@
   },
   {
    "t": "narrate",
+   "text": "The first summer, she didn’t know. She thought they were being friendly. Then on the third visit a woman knelt. Right in the street."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman Arthur didn’t know, young, from Bay Street, who went down on her knees on the wet asphalt in front of the Missing Link as the kid walked by and put her face up, and her mouth open, and Arthur, from the end of the pier, a quarter mile away, saw it start to happen."
+  },
+  {
+   "t": "narrate",
+   "text": "Saw the woman’s face begin to go smooth from the forehead down, like sand when a wave goes over it."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid saw it too."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped. She looked at the woman on her knees. And Arthur watched her understand, all at once, the way you understand a rule in a game only when it kills you: that it was her. That she was doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "That standing there being looked at, being who they wanted, was taking this woman’s face away."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned her back on the woman, right there in the middle of Front Street, and stood with her face turned away, toward the bay, toward the pier, toward Arthur, in her yellow coat with her hood up, exactly the way the girl stood in the chapel window, and Arthur saw the woman’s face stop going."
+  },
+  {
+   "t": "narrate",
+   "text": "Half of it was gone. The forehead and the eyes, smooth. The nose and the mouth still there, open, gasping."
+  },
+  {
+   "t": "narrate",
+   "text": "The kid stood with her back to her until the woman got up off her knees and stumbled away down the street, and then the kid walked all the way out to the end of the pier without turning around once, and came and stood next to Arthur at the rail, and cried."
+  },
+  {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "I didn’t mean to."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "I was just walking."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "Why do they do that?"
+  },
+  {
+   "t": "narrate",
    "text": "Arthur looked down the pier at the town. At the chapel with its round window, where a girl in a yellow coat stood with her face turned away in two hundred and fifty-six colors,"
   },
   {
@@ -31,24 +101,40 @@
    "text": "the way she had stood for more than a hundred years, and he understood, for the first time, that the man who designed that window had not been being humble or proud. He had been drawing instructions."
   },
   {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Because they love you. And they don’t know how to do it without wanting you to be the thing they wanted. Nobody here ever learned how. He never taught them."
+  },
+  {
    "t": "narrate",
-   "text": "“Because they love you,” he said. “And they don’t know how to do it without wanting you to be the thing they wanted. Nobody here ever learned how. He never taught them.” He was quiet for a moment. “I’m not sure he knows how either.”"
+   "text": "He was quiet for a moment."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I’m not sure he knows how either."
   },
   {
    "t": "narrate",
    "text": "The kid wiped her nose on the sleeve of the yellow raincoat, which was still too big for her, and would be for years."
   },
   {
-   "t": "narrate",
-   "text": "“This was my mom’s,” she said. “The coat. She said I could have it for in here. She said I’d need something to hide in.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "This was my mom’s. The coat. She said I could have it for in here. She said I’d need something to hide in."
   },
   {
    "t": "narrate",
    "text": "Arthur didn’t say anything. He put his hand on the top of her hood, very lightly, the way you’d put a hand on a dog that has come in out of the rain."
   },
   {
-   "t": "narrate",
-   "text": "“So you just have to turn around,” she said. “When they look.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "So you just have to turn around. When they look."
   },
   {
    "t": "say",
@@ -61,13 +147,15 @@
    "text": "She thought about it with great seriousness."
   },
   {
-   "t": "narrate",
-   "text": "“That’s a sad trick,” she said."
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "That’s a sad trick."
   },
   {
    "t": "say",
    "char": "Arthur",
-   "expr": "neutral",
+   "expr": "sad",
    "text": "It is. It’s a really sad trick."
   },
   {
@@ -79,40 +167,60 @@
    "text": "She came up the pier from the sea end in the fog at nine in the morning the way she always had, and he was at the rail, and she stood beside him and looked at the town for a long time."
   },
   {
-   "t": "narrate",
-   "text": "“I’m not going to come for a while,” she said. “I think. I’ve got school. And it’s—it’s hard. Here. Turning around all the time.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "tired",
+   "text": "I’m not going to come for a while. I think. I’ve got school. And it’s—it’s hard. Here. Turning around all the time."
   },
   {
-   "t": "narrate",
-   "text": "“I know.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I know."
   },
   {
-   "t": "narrate",
-   "text": "“Mom’s sick.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "Mom’s sick."
   },
   {
    "t": "narrate",
    "text": "Arthur hadn’t known that. He looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“She says it’s fine,” she said. “It’s not fine.” She held the compass in both hands."
+   "t": "say",
+   "char": "The Kid",
+   "expr": "sad",
+   "text": "She says it’s fine. It’s not fine."
   },
   {
    "t": "narrate",
-   "text": "It had gone dull over the years, the brass worn smooth, the little square steps at its edges almost gone, as if it had been handled so much it had rounded off. “I want to give this back.”"
+   "text": "She held the compass in both hands. It had gone dull over the years, the brass worn smooth, the little square steps at its edges almost gone, as if it had been handled so much it had rounded off."
   },
   {
-   "t": "narrate",
-   "text": "“It’s not mine.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "I want to give this back."
   },
   {
-   "t": "narrate",
-   "text": "“It was in your box.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "It’s not mine."
   },
   {
-   "t": "narrate",
-   "text": "“It was in my box for you.”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "It was in your box."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "It was in my box for you."
   },
   {
    "t": "narrate",
@@ -123,16 +231,20 @@
    "text": "He took it. It was warm from her hands. The needle twitched, and swung, and settled, and pointed at her, and stayed."
   },
   {
-   "t": "narrate",
-   "text": "“What’s your name?” she said."
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "What’s your name?"
   },
   {
    "t": "narrate",
    "text": "He looked at her."
   },
   {
-   "t": "narrate",
-   "text": "“I never asked,” she said. “In nine years. I just called you the Gaunt Man in my head like everybody. That’s rude. What’s your name?”"
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "I never asked. In nine years. I just called you the Gaunt Man in my head like everybody. That’s rude. What’s your name?"
   },
   {
    "t": "narrate",
@@ -147,8 +259,10 @@
    "text": "The town had a shape for him and didn’t care what was in it."
   },
   {
-   "t": "narrate",
-   "text": "“Arthur,” he said."
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "Arthur."
   },
   {
    "t": "narrate",
@@ -163,8 +277,20 @@
    "text": "It was just a name. Somebody had asked him for it and he had said it."
   },
   {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "neutral",
+   "text": "Arthur."
+  },
+  {
    "t": "narrate",
-   "text": "“Arthur,” said the girl. She tried it. “That’s a plain name.”"
+   "text": "She tried it."
+  },
+  {
+   "t": "say",
+   "char": "The Kid",
+   "expr": "happy",
+   "text": "That’s a plain name."
   },
   {
    "t": "narrate",
@@ -175,8 +301,10 @@
    "text": "and somewhere far down the waterfront, in the room above the Missing Link where Pearl Pruitt’s boy had been born, a woman began to sing over a beat like a heart."
   },
   {
-   "t": "narrate",
-   "text": "“Yeah,” he said, when he could. “It is. It’s a good one.”"
+   "t": "say",
+   "char": "Arthur",
+   "expr": "happy",
+   "text": "Yeah. It is. It’s a good one."
   },
   {
    "t": "narrate",

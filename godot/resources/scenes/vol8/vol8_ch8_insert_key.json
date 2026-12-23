@@ -115,12 +115,14 @@
   {
    "t": "say",
    "char": "Toby",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "You look awful."
   },
   {
-   "t": "narrate",
-   "text": "“Come outside.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Come outside."
   },
   {
    "t": "narrate",
@@ -145,20 +147,40 @@
   {
    "t": "say",
    "char": "Toby",
-   "expr": "neutral",
+   "expr": "surprised",
    "text": "Where did you get that. Where did you—that’s the—my granddad used to tell me—"
   },
   {
-   "t": "narrate",
-   "text": "“Tell you what?”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Tell you what?"
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "worried",
+   "text": "That there was a key. To something. In the crab. That it was a story. That his dad told him and he didn’t believe it either."
   },
   {
    "t": "narrate",
-   "text": "“That there was a key. To something. In the crab. That it was a story. That his dad told him and he didn’t believe it either.” Toby swallowed. “He said it kept things in order. Whatever was in there."
+   "text": "Toby swallowed."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "worried",
+   "text": "He said it kept things in order. Whatever was in there. That if it ever woke up, something would—"
   },
   {
    "t": "narrate",
-   "text": "That if it ever woke up, something would—” He stopped. “He never said what. He was worried about it. He was worried about everything.”"
+   "text": "He stopped."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "worried",
+   "text": "He never said what. He was worried about it. He was worried about everything."
   },
   {
    "t": "narrate",
@@ -203,7 +225,7 @@
   {
    "t": "say",
    "char": "Toby",
-   "expr": "neutral",
+   "expr": "worried",
    "text": "Are you going to do it?"
   },
   {
@@ -255,20 +277,36 @@
    "text": "Why there?"
   },
   {
-   "t": "narrate",
-   "text": "“Because that’s where it goes,” said Lars, climbing down. “That’s where you find it.”"
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "Because that’s where it goes."
   },
   {
    "t": "narrate",
-   "text": "“Who’s going to find it?”"
+   "text": "He climbed down."
+  },
+  {
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "That’s where you find it."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "Who’s going to find it?"
   },
   {
    "t": "narrate",
    "text": "Lars wiped his hands on his father’s jacket."
   },
   {
-   "t": "narrate",
-   "text": "“Somebody who doesn’t mind putting their head in a dumpster,” he said."
+   "t": "say",
+   "char": "Lars",
+   "expr": "happy",
+   "text": "Somebody who doesn’t mind putting their head in a dumpster."
   },
   {
    "t": "narrate",

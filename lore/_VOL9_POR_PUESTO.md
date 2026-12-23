@@ -6,8 +6,12 @@ version of their visual novels leaving room for all the features and
 improvements we currently have." Then: "por puesto is modern south american
 magickal realism."
 
-Status: **VN text draft 1** (every word of the manuscript is in a scene).
-Nothing here is done; draft 2's targets are at the bottom.
+Status: **VN text draft 2** — every word in a scene, the speech the speakers'
+(1,282 `say` lines, 93 nameplates; staging as SCUMM's, see `lore/_VOL8_SCUMM.md`
+§ Draft 2, calls in `lore/manuscripts/vol9_por_puesto/staging/`). Named
+first-person narrators speak as themselves (Chupa, Mark, Stuttgart where the
+text names them); Maribel's father is "The Professor" throughout; 74 pages with
+quotes stay prose. Nothing here is done; the next targets are at the bottom.
 
 ## The source (CANON = THE TEXT)
 
@@ -56,9 +60,9 @@ Cinzel plates.
 ## Draft 2 targets
 
 1. **Stage the dialogue** (as SCUMM's target 1): the 992 prose pages with
-   speech, calls filed in vn.json `"speakers"`. Andy's ruling holds here too
-   (2026-12-23, "Keep it as narration"): a tag that carries manner stays
-   narration.
+   speech, calls filed in `staging/ch<N>.json`. Andy's ruling (2026-12-23):
+   "if a speaker is speaking, give it over to a character, take out the he
+   saids and such" — see `lore/_VOL8_SCUMM.md` § Draft 2, target 1.
 2. **Who narrates.** The book speaks in a choral "we" (the tellers at the
    stand on Avenida Sin Nombre), in first-person "I" sections, and through Gris
    in the grove. Draft 1 reads all of it as `_narrator_vol9`; a narrator voice

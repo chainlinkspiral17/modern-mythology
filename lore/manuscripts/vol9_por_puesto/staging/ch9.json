@@ -1,0 +1,52 @@
+{
+ "He stopped on the landing with his hand |Nobody who finished, he said.": [
+  [
+   "say",
+   "The Professor",
+   "Nobody who finished.",
+   "thinking"
+  ]
+ ],
+ "I’m looking for a book, I said.|Everyone who comes to this door is looking for a book. He st": [
+  [
+   "say",
+   "The Professor",
+   "Everyone who comes to this door is looking for a book.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He stepped back to let me in."
+  ],
+  [
+   "say",
+   "The Professor",
+   "Most of them are looking for the same one. It isn’t here. You can stay anyway. There’s a room at the top of the house. You’ll pay me for it, in advance, and then you can stay until your work is complete.",
+   "neutral"
+  ]
+ ],
+ "Note: it was the ink. He saw the ink on |I’m looking for a book, I said.": [
+  [
+   "say",
+   "Mark",
+   "I’m looking for a book.",
+   "neutral"
+  ]
+ ],
+ "The professor gave me the rules on the s|Who had the room before me? I asked him.": [
+  [
+   "say",
+   "Mark",
+   "Who had the room before me?",
+   "neutral"
+  ]
+ ],
+ "The professor is a small man with ink on|You’re the one who writes, he said.": [
+  [
+   "say",
+   "The Professor",
+   "You’re the one who writes.",
+   "neutral"
+  ]
+ ]
+}

@@ -56,7 +56,13 @@
   },
   {
    "t": "narrate",
-   "text": "But he stood dripping on the mat with a duffel bag over one shoulder and a black notebook with a marbled cover clamped under his arm to keep it dry, and he said it the way you’d ask after somebody’s health: “I heard you had a room you weren’t using.”"
+   "text": "But he stood dripping on the mat with a duffel bag over one shoulder and a black notebook with a marbled cover clamped under his arm to keep it dry, and he said it the way you’d ask after somebody’s health."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I heard you had a room you weren’t using."
   },
   {
    "t": "narrate",
@@ -122,23 +128,55 @@
   },
   {
    "t": "narrate",
-   "text": "The next morning the boy came down at six in his socks and sat on the stool next to the harbormaster’s cap, and the harbormaster said “Tide’s coming in,” and the boy said, “Where’s it been?”"
+   "text": "The next morning the boy came down at six in his socks and sat on the stool next to the harbormaster’s cap."
+  },
+  {
+   "t": "say",
+   "char": "The Harbormaster",
+   "expr": "neutral",
+   "text": "Tide’s coming in."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Where’s it been?"
   },
   {
    "t": "narrate",
-   "text": "The harbormaster opened his mouth. Doll, with the pot in her hand, watched him do it. He opened his mouth and nothing came out of it for a long moment, and then he said, slowly, like a man feeling for a step in the dark: “Well."
+   "text": "The harbormaster opened his mouth. Doll, with the pot in her hand, watched him do it. He opened his mouth and nothing came out of it for a long moment, and then he spoke, slowly, like a man feeling for a step in the dark."
+  },
+  {
+   "t": "say",
+   "char": "The Harbormaster",
+   "expr": "thinking",
+   "text": "Well. Out. I suppose. Out past the bar. I never thought about it."
   },
   {
    "t": "narrate",
-   "text": "Out. I suppose. Out past the bar. I never thought about it.” He looked down into his coffee. “My mother used to say it went to visit the people it drowned.”"
+   "text": "He looked down into his coffee."
+  },
+  {
+   "t": "say",
+   "char": "The Harbormaster",
+   "expr": "thinking",
+   "text": "My mother used to say it went to visit the people it drowned."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "happy",
+   "text": "That’s awful."
+  },
+  {
+   "t": "say",
+   "char": "The Harbormaster",
+   "expr": "neutral",
+   "text": "She was an awful woman."
   },
   {
    "t": "narrate",
-   "text": "“That’s awful,” said the boy, delighted."
-  },
-  {
-   "t": "narrate",
-   "text": "“She was an awful woman,” said the harbormaster, and laughed, a sound nobody in the Missing Link had ever heard him make, and then he picked up his cap and put it on his head and left without finishing his coffee, and Doll stood holding the pot and felt the hair go up along her arms."
+   "text": "He laughed, a sound nobody in the Missing Link had ever heard him make, and then he picked up his cap and put it on his head and left without finishing his coffee, and Doll stood holding the pot and felt the hair go up along her arms."
   },
   {
    "t": "narrate",
@@ -157,13 +195,25 @@
    "text": "He had never known. He had been worried his whole life and had never once been told what about."
   },
   {
+   "t": "say",
+   "char": "June",
+   "expr": "worried",
+   "text": "Is that good?"
+  },
+  {
    "t": "narrate",
-   "text": "“Is that good?” June asked her that night, in bed, with the rain on the roof. “When he does that? To people?”"
+   "text": "In bed, with the rain on the roof."
+  },
+  {
+   "t": "say",
+   "char": "June",
+   "expr": "worried",
+   "text": "When he does that? To people?"
   },
   {
    "t": "say",
    "char": "Doll",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "I don’t know, baby."
   },
   {
@@ -265,8 +315,10 @@
    "text": "She thought about it. She wiped the same stretch of counter three times."
   },
   {
-   "t": "narrate",
-   "text": "“Sit down,” she said finally. “I’d say, sit down, I’ve got you.”"
+   "t": "say",
+   "char": "Doll",
+   "expr": "softening",
+   "text": "Sit down. I’d say, sit down, I’ve got you."
   },
   {
    "t": "narrate",
@@ -275,16 +327,22 @@
   {
    "t": "say",
    "char": "Dickens",
-   "expr": "neutral",
+   "expr": "warm",
    "text": "That’s better. Say that."
   },
   {
    "t": "narrate",
-   "text": "She tried it the next morning, on the harbormaster, and he sat down so heavily the stool groaned, and ordered the eggs he had ordered every morning for fourteen years, and then he said, “No. Wait."
+   "text": "She tried it the next morning, on the harbormaster, and he sat down so heavily the stool groaned, and ordered the eggs he had ordered every morning for fourteen years."
+  },
+  {
+   "t": "say",
+   "char": "The Harbormaster",
+   "expr": "neutral",
+   "text": "No. Wait. The pancakes."
   },
   {
    "t": "narrate",
-   "text": "The pancakes,” and ate them as if somebody might take them away."
+   "text": "He ate them as if somebody might take them away."
   },
   {
    "t": "narrate",
@@ -297,7 +355,7 @@
   {
    "t": "say",
    "char": "Dickens",
-   "expr": "neutral",
+   "expr": "thinking",
    "text": "Here. Sort of. A place a lot like here."
   },
   {
@@ -307,8 +365,20 @@
    "text": "Where?"
   },
   {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Up the coast. Down the coast."
+  },
+  {
    "t": "narrate",
-   "text": "“Up the coast. Down the coast.” He laughed. “It’s hard to explain. It’s my first time outside Small Wood.”"
+   "text": "He laughed."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "happy",
+   "text": "It’s hard to explain. It’s my first time outside Small Wood."
   },
   {
    "t": "narrate",

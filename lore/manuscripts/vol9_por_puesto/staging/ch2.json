@@ -1,0 +1,22 @@
+{
+ "On the dashboard the three saints turn t|That one doesn’t pay, says La Colectora.": [
+  [
+   "say",
+   "La Colectora",
+   "That one doesn’t pay.",
+   "neutral"
+  ]
+ ],
+ "That one doesn’t pay, says La Colectora.|That one never pays, says Don Ezequiel, and for the first ti": [
+  [
+   "say",
+   "Don Ezequiel",
+   "That one never pays.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "For the first time in fifty years he almost closes his eyes."
+  ]
+ ]
+}

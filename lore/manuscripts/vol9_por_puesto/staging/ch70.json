@@ -1,0 +1,30 @@
+{
+ "Isn’t it?|It will be, he said, and went back to his capitals.": [
+  [
+   "say",
+   "Her Father",
+   "It will be.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He went back to his capitals."
+  ]
+ ],
+ "The professor found me looking at the bl|You still think it’s somewhere in the house, he said.": [
+  [
+   "say",
+   "Her Father",
+   "You still think it’s somewhere in the house.",
+   "warm"
+  ]
+ ],
+ "You still think it’s somewhere in the ho|Isn’t it?": [
+  [
+   "say",
+   "Mark",
+   "Isn’t it?",
+   "thinking"
+  ]
+ ]
+}

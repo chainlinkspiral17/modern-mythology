@@ -1,0 +1,364 @@
+{
+ "Because of what I’m delivering. I can’t |You called me at midnight in Los Caños to tell me two men in": [
+  [
+   "say",
+   "Timtam",
+   "You called me at midnight in Los Caños to tell me two men in shirts are looking at my mother because of you, and you can’t tell me why.",
+   "angry"
+  ]
+ ],
+ "Because of you, he said.|Because of what I’m delivering. I can’t tell you on the phon": [
+  [
+   "say",
+   "Stuttgart",
+   "Because of what I’m delivering. I can’t tell you on the phone.",
+   "neutral"
+  ]
+ ],
+ "Did I? he said. Then I did. He looked ou|Is it still there?": [
+  [
+   "say",
+   "Timtam",
+   "Is it still there?",
+   "neutral"
+  ]
+ ],
+ "Did you hang up on him?|Yeah.": [
+  [
+   "say",
+   "Timtam",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "Good, said Yaya. Now you’ll have to ring|I don’t know why.": [
+  [
+   "say",
+   "Timtam",
+   "I don’t know why.",
+   "neutral"
+  ]
+ ],
+ "He called his mother. She answered on th|They smelled of starch, she said. Like a hotel. Nobody irons": [
+  [
+   "say",
+   "His Mother",
+   "They smelled of starch. Like a hotel. Nobody irons like that anymore, love, not even me. You only iron like that if somebody’s paying you to.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A machine thumped behind her, a big one, at the end of its spin."
+  ],
+  [
+   "say",
+   "His Mother",
+   "Is Stuttgart all right?",
+   "worried"
+  ]
+ ],
+ "I did pay you back.|You paid me back forty short.": [
+  [
+   "say",
+   "Timtam",
+   "You paid me back forty short.",
+   "angry"
+  ]
+ ],
+ "I don’t know why.|I do, she said, and did not tell him, and went back inside, ": [
+  [
+   "say",
+   "Yaya",
+   "I do.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "She did not tell him, and went back inside, and through the window he could see Lázaro already asleep in the hammock upstairs with one arm hanging down, and hear him, through the floor and the glass and the jukebox, humming along to the bolero in exactly the right key."
+  ]
+ ],
+ "Is it still there?|Everything’s still there, said the owner. That’s the problem": [
+  [
+   "say",
+   "The Owner",
+   "Everything’s still there. That’s the problem with Por Puesto. Nothing ever goes. It just gets something poured on top of it.",
+   "neutral"
+  ]
+ ],
+ "It was Stuttgart. Stuttgart did not call|Your mother, said Stuttgart.": [
+  [
+   "say",
+   "Stuttgart",
+   "Your mother.",
+   "neutral"
+  ]
+ ],
+ "I’m his.|The owner nodded, as if that settled something that had been": [
+  [
+   "narrate",
+   "The owner nodded, as if that settled something that had been open a long time, and went back inside without another word."
+  ],
+  [
+   "say",
+   "Yaya",
+   "Well, now we have to be good.",
+   "serious"
+  ]
+ ],
+ "Ruta 99, he said.|She was, said Timtam.": [
+  [
+   "say",
+   "Timtam",
+   "She was.",
+   "neutral"
+  ]
+ ],
+ "She stopped here. Every day, twice a day|I’m his.": [
+  [
+   "say",
+   "Timtam",
+   "I’m his.",
+   "neutral"
+  ]
+ ],
+ "She was, said Timtam.|She stopped here. Every day, twice a day, for years. The dri": [
+  [
+   "say",
+   "The Owner",
+   "She stopped here. Every day, twice a day, for years. The driver had a mustache like a broom.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked at Timtam, for the first time, and something in his face shifted, the way a picture shifts when you turn your head."
+  ],
+  [
+   "say",
+   "The Owner",
+   "He fixed my jukebox. Nineteen-ninety-something. With chicken wire. Wouldn’t take money. Took a rum and a plate of beans and went back to his bus and drove off with the whole town waving.",
+   "warm"
+  ],
+  [
+   "narrate",
+   "He took his hand off the bumper."
+  ],
+  [
+   "say",
+   "The Owner",
+   "You’re his.",
+   "softening"
+  ]
+ ],
+ "She’s fine. She’s fine. There were two m|Who are they?": [
+  [
+   "say",
+   "Timtam",
+   "Who are they?",
+   "worried"
+  ]
+ ],
+ "The amp was a gift.|Nothing you give is a gift, said Stuttgart, very quietly, an": [
+  [
+   "say",
+   "Stuttgart",
+   "Nothing you give is a gift.",
+   "cold"
+  ],
+  [
+   "narrate",
+   "That was the thing, that was the knife, and they both heard it go in."
+  ]
+ ],
+ "The owner came out when they pulled in. |Ruta 99, he said.": [
+  [
+   "say",
+   "The Owner",
+   "Ruta 99.",
+   "neutral"
+  ]
+ ],
+ "The owner thought about this for a while|Did I? he said. Then I did. He looked out at the dark, where": [
+  [
+   "say",
+   "The Owner",
+   "Did I? Then I did.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "He looked out at the dark, where the road went down."
+  ],
+  [
+   "say",
+   "The Owner",
+   "I’ve been a lot of places at three in the morning. It doesn’t make them less true. It makes them harder to get back to.",
+   "thinking"
+  ]
+ ],
+ "The owner was old and had been drinking |Everybody asks, he said. Every skater who comes through here": [
+  [
+   "say",
+   "The Owner",
+   "Everybody asks. Every skater who comes through here on the way to the coast. You know what I tell them? It’s in the drains. Under the city. The old river. Before they buried it in concrete in the fifties, the river ran right through the middle of Por Puesto, and when they covered it over they left the channel, a great smooth concrete pipe, kilometers of it, dry in the dry season. The skaters found it in the seventies. They used to go down through a manhole in Poblano and skate all night under the parades. Leche y Miel. Because of the color of the water when it rains, like milk, and the sound in the pipe, like bees.",
+   "happy"
+  ]
+ ],
+ "They smelled of starch, she said. Like a|I don’t know, said Timtam, which was the first true thing he": [
+  [
+   "say",
+   "Timtam",
+   "I don’t know.",
+   "sad"
+  ],
+  [
+   "narrate",
+   "It was the first true thing he had said all night."
+  ]
+ ],
+ "Timtam looked at him.|Two years ago, he said, at three in the morning, in there, y": [
+  [
+   "say",
+   "Timtam",
+   "Two years ago, at three in the morning, in there, you told me you skated it yourself. The night before it opened. And you never found it again.",
+   "neutral"
+  ]
+ ],
+ "Timtam stood up. What about her?|She’s fine. She’s fine. There were two men outside the laund": [
+  [
+   "say",
+   "Stuttgart",
+   "She’s fine. She’s fine. There were two men outside the laundromat this afternoon. White shirts. Pressed. They stood there for nine minutes and watched her fold sheets and didn’t go in.",
+   "neutral"
+  ]
+ ],
+ "Timtam was quiet. Inside the bar Yaya wa|Because of you, he said.": [
+  [
+   "say",
+   "Timtam",
+   "Because of you.",
+   "neutral"
+  ]
+ ],
+ "Timtam.|Twelve years. He didn’t know where it came from. He did know": [
+  [
+   "say",
+   "Timtam",
+   "Twelve years.",
+   "angry"
+  ],
+  [
+   "narrate",
+   "He didn’t know where it came from. He did know. It came from the same place every argument they’d ever had came from, from twenty years of fortnights stacked one on top of the other until the stack was taller than both of them, with the debt at the bottom of it like a stone."
+  ],
+  [
+   "say",
+   "Timtam",
+   "Twelve years I’ve been waiting for you to pay me back, and now you pay me in this.",
+   "angry"
+  ]
+ ],
+ "Twelve years. He didn’t know where it ca|I did pay you back.": [
+  [
+   "say",
+   "Stuttgart",
+   "I did pay you back.",
+   "neutral"
+  ]
+ ],
+ "Was that him?|Yeah.": [
+  [
+   "say",
+   "Timtam",
+   "Yeah.",
+   "neutral"
+  ]
+ ],
+ "Who are they?|The market calls them Los Planchados. A pause. The line hiss": [
+  [
+   "say",
+   "Stuttgart",
+   "The market calls them Los Planchados.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "A pause. The line hissed with the distance, all that road and all that mountain."
+  ],
+  [
+   "say",
+   "Stuttgart",
+   "I think they’re watching her because of me.",
+   "serious"
+  ]
+ ],
+ "Yaya came out with two glasses of the ow|Was that him?": [
+  [
+   "say",
+   "Yaya",
+   "Was that him?",
+   "neutral"
+  ]
+ ],
+ "Yeah.|Did you hang up on him?": [
+  [
+   "say",
+   "Yaya",
+   "Did you hang up on him?",
+   "neutral"
+  ]
+ ],
+ "Yeah.|Good, said Yaya. Now you’ll have to ring him back. That’s ho": [
+  [
+   "say",
+   "Yaya",
+   "Good. Now you’ll have to ring him back. That’s how it works with you two. One of you hangs up and the other one carries it round for a week and then you both pretend it was the phone.",
+   "neutral"
+  ],
+  [
+   "narrate",
+   "She drank."
+  ],
+  [
+   "say",
+   "Yaya",
+   "You played well tonight.",
+   "warm"
+  ]
+ ],
+ "You called me at midnight in Los Caños t|Timtam.": [
+  [
+   "say",
+   "Stuttgart",
+   "Timtam.",
+   "neutral"
+  ]
+ ],
+ "You owed me forty for the amp.|The amp was a gift.": [
+  [
+   "say",
+   "Timtam",
+   "The amp was a gift.",
+   "neutral"
+  ]
+ ],
+ "You paid me back forty short.|You owed me forty for the amp.": [
+  [
+   "say",
+   "Stuttgart",
+   "You owed me forty for the amp.",
+   "neutral"
+  ]
+ ],
+ "Your mother, said Stuttgart.|Timtam stood up. What about her?": [
+  [
+   "narrate",
+   "Timtam stood up."
+  ],
+  [
+   "say",
+   "Timtam",
+   "What about her?",
+   "worried"
+  ]
+ ]
+}
