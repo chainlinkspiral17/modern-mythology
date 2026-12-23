@@ -174,6 +174,27 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-23 · the bot plays to win, and "hard" gets measured
+
+- **The bot is the difficulty gauge.** `GauntletPlaytest --runs 3 --seed 1`
+  now values cards by what their effects do (win conditions, deadlines,
+  relief) and walks toward what's worth doing, so it wins most runs. Read
+  its per-scenario "peak %" (how close a loss stat came to its max):
+  under about 30% on a hard scenario means it's hard in name only. After
+  this pass, hard scenarios peak at 72 to 92%.
+- **`inertia_thresholds[].tick_per_turn` and `effects` do nothing.** Only
+  `starting_state.inertia_per_turn` ticks. When free (0 Time) relief cards
+  exist, the tick must roughly match the relief a turn can buy.
+- **Don't run the bot and a route for one scenario at once:** a route can
+  resume the bot's mid-run save from the shared user:// folder.
+- **Every space needs its own camera,** including setup-added spaces
+  (`scenario_spaces_additions`). The engine borrows a neighbour's and logs
+  "no camera for" when one is missing.
+- **Engine fixes this pass:** SIT WITH ends the phase through planning;
+  step cards land on the visitor whose next step matches; step chains
+  connect at 4/4; requirement kinds `turn_at_least` and `any_of`; the
+  CLOCK line shows beats a card in hand waits on; threats.json is optional.
+
 ### 2026-12-23 · screen review · five routes played on screen, frame by frame
 
 Five hand routes (THE LEAP, THE TASTING, THE SUPPLY SKIFF, THE LAST
@@ -229,8 +250,8 @@ every command, read the way a first-time player reads them.
   x≈900 and above y≈520 at 1280×720, clear of the HUD panels. Check with
   `GauntletPlaytest --camera-tour arcana/id --hud off`; contact sheets
   live in the project files under gauntlet-playtest/cameras/.
-- **`visitor_schedule` turn 1 shows on turn 2.** Put a visitor in
-  `scenario_visitors` with a start space to have them present on turn 1.
+- **`visitor_schedule` turn 1 means turn 1** (fixed 2026-12-23; before
+  that it showed on turn 2).
 - **Andy's calls (2026-12-22, later):** signing early in THE CLEAR MORNING
   is a red choice that ends the run; unfinished scenarios carry
   `"hidden": true` and stay off the spread (old_lacombe,
