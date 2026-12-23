@@ -102,6 +102,15 @@ take subject `crowd` (vn.json `picture_subject`): anonymous passers-by blurred b
 their own motion, faceless, never in focus or looking out, caught mid-act and cut
 off — none of them one of the story's people, who are drawn as portraits.
 
+**The vehicles (same evening):** "the van keeps being rendered with the front driver
+dashboard out the left. weird." `lore/manuscripts/vol9_por_puesto/pictures.json` now
+gives every vehicle interior (Don Ezequiel's van, the van, the footballer van, La
+Tia, the city bus, the black car) its camera and layout: from the back looking
+forward, left-hand drive, the dashboard across the front under the windshield, never
+on a side wall — and the text's own furnishings (the three saints, the taped red
+vinyl, the bottle-cap rosary, EL QUE PAGA MANDA, the drum kit where the seventh row
+was).
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

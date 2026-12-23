@@ -127,6 +127,11 @@ the 2026-10-27 complaint again.
   and a mug (every frame had them).
 - Say the name once: manuscript_pictures.py's prompt no longer repeats it, and
   `prompt_name` drops the "(night)" tag.
+- A vehicle interior needs its camera and its layout written out (Andy: "the van
+  keeps being rendered with the front driver dashboard out the left. weird."):
+  where the camera sits, which way it looks, the dashboard across the front
+  under the windshield, the wheel on the driving side, and "never on a side
+  wall". Por Puesto's `pictures.json` carries it for every van, bus and car.
 
 ### 2026-10-27 · words in the world are written out in full (pass 190)
 
