@@ -45549,5 +45549,822 @@
     "outputs": [
       "godot/assets/concept/meshy/vol8_gull_lane_door/vol8_gull_lane_door_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-23T19:26:09+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_gull_lane_door",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_gull_lane_door/front.png",
+    "output": "godot/assets/backgrounds/vol8_gull_lane_door.jpg"
+  },
+  {
+    "at": "2026-12-23T19:26:10+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_gull_lane_door",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_gull_lane_door/front.png",
+    "output": "godot/assets/backgrounds/vol8_gull_lane_door.jpg"
+  },
+  {
+    "at": "2026-12-23T19:26:26+00:00",
+    "stage": "image",
+    "slug": "vol8_halasz_doorstep",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Gregor Halasz's door, on Tannery Street, like this: backed against the coat hooks with her hand over her mouth \u2026 the quiet man on the step, in the rain, with no hat \u2026 Gregor stood on his own step in the rain with the door shut behind him \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: Gregor Halasz's door, on Tannery Street. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_halasz_doorstep/vol8_halasz_doorstep_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:26:34+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_halasz_doorstep",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_halasz_doorstep/front.png",
+    "output": "godot/assets/backgrounds/vol8_halasz_doorstep.jpg"
+  },
+  {
+    "at": "2026-12-23T19:26:50+00:00",
+    "stage": "image",
+    "slug": "vol8_hermann_nursery",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The nursery window at Hermann Hospital like this: In the hallway outside the nursery at Hermann \u2026 twelve bassinets behind the glass, in two rows, under the yellow lights \u2026 a pink card on the end of the bassinet that just said MOREAU, GIRL \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The nursery window at Hermann Hospital. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_hermann_nursery/vol8_hermann_nursery_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:27:13+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_hermann_nursery",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_hermann_nursery/front.png",
+    "output": "godot/assets/backgrounds/vol8_hermann_nursery.jpg"
+  },
+  {
+    "at": "2026-12-23T19:27:28+00:00",
+    "stage": "image",
+    "slug": "vol8_hospital_garage",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The hospital parking garage, fourth floor, like this: the parking garage afterward, on the fourth floor \u2026 looking out the windshield at the concrete wall \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The hospital parking garage, fourth floor. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_hospital_garage/vol8_hospital_garage_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:27:33+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_hospital_garage",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_hospital_garage/front.png",
+    "output": "godot/assets/backgrounds/vol8_hospital_garage.jpg"
+  },
+  {
+    "at": "2026-12-23T19:27:50+00:00",
+    "stage": "image",
+    "slug": "vol8_interchange_top_ramp",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The top of the highest interchange like this: the big one where five freeways came together in ramps stacked six high \u2026 looping over each other in the dark like somebody had dropped a handful of ribbons from the sky \u2026 The towers downtown standing up in the haze \u2026 The refineries off to the east with their flares going like candles \u2026 Lights and lights and lights to the edge of the world \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The top of the highest interchange. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_interchange_top_ramp/vol8_interchange_top_ramp_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:27:56+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_interchange_top_ramp",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_interchange_top_ramp/front.png",
+    "output": "godot/assets/backgrounds/vol8_interchange_top_ramp.jpg"
+  },
+  {
+    "at": "2026-12-23T19:28:13+00:00",
+    "stage": "image",
+    "slug": "vol8_larkspur_back_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The house on Larkspur \u2014 the back room (the old window unit) like this: the back room, the one that used to have the stain \u2026 Window unit, older than Ruthie, older than her father \u2026 a strip of masking tape across the switch \u2026 DO NOT \u2026 the unit was off, and the room was quiet \u2026 Additional direction: At dusk. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The house on Larkspur \u2014 the back room (the old window unit). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_larkspur_back_room/vol8_larkspur_back_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:28:19+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_larkspur_back_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_larkspur_back_room/front.png",
+    "output": "godot/assets/backgrounds/vol8_larkspur_back_room.jpg"
+  },
+  {
+    "at": "2026-12-23T19:28:34+00:00",
+    "stage": "image",
+    "slug": "vol8_library_steps",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The library steps like this: sitting on the top step with a book he wasn\u2019t reading \u2026 She stood on the library steps with the books in her arms \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The library steps. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_library_steps/vol8_library_steps_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:28:39+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_library_steps",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_library_steps/front.png",
+    "output": "godot/assets/backgrounds/vol8_library_steps.jpg"
+  },
+  {
+    "at": "2026-12-23T19:28:55+00:00",
+    "stage": "image",
+    "slug": "vol8_low_tide_shelf",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The low-tide shelf below the pier (the real town, under), like this: the wet rock at the bottom of the year\u2019s lowest water \u2026 Faint, wobbling, like a picture through moving water. The shorter pier. The white shed. The crab, red, with its claws up, grinning. a row of soft gray bands on little stands \u2026 the north road, the one that in Small Wood only loops back on itself \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The low-tide shelf below the pier (the real town, under). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_low_tide_shelf/vol8_low_tide_shelf_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:29:00+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_low_tide_shelf",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_low_tide_shelf/front.png",
+    "output": "godot/assets/backgrounds/vol8_low_tide_shelf.jpg"
+  },
+  {
+    "at": "2026-12-23T19:29:19+00:00",
+    "stage": "image",
+    "slug": "vol8_missing_link_front",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Missing Link from Front Street like this: a tall man in the middle of Front Street with an easel and a coffee going cold on the curb beside him \u2026 You\u2019re the window under it full of morning \u2026 You\u2019re the door with the bell over it and the bench outside \u2026 the chrome strip along the counter that you can see through the window if you look \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The Missing Link from Front Street. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_missing_link_front/vol8_missing_link_front_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:29:27+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_missing_link_front",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_missing_link_front/front.png",
+    "output": "godot/assets/backgrounds/vol8_missing_link_front.jpg"
+  },
+  {
+    "at": "2026-12-23T19:29:47+00:00",
+    "stage": "image",
+    "slug": "vol8_missing_link_phone_booth",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Missing Link \u2014 the phone booth at the back like this: The phone was in the booth at the back of the Missing Link, by the restrooms \u2026 It was black and heavy, with a dial \u2026 He pulled the folding door half closed \u2026 He picked up the receiver. It was heavy and cold. Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The Missing Link \u2014 the phone booth at the back. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_missing_link_phone_booth/vol8_missing_link_phone_booth_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:29:52+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_missing_link_phone_booth",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_missing_link_phone_booth/front.png",
+    "output": "godot/assets/backgrounds/vol8_missing_link_phone_booth.jpg"
+  },
+  {
+    "at": "2026-12-23T19:30:08+00:00",
+    "stage": "image",
+    "slug": "vol8_northwest_hospital_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The hospital at Northwest \u2014 the room with the window like this: the room with the window that looked out at the freeway \u2026 standing by the window with the baby against her shoulder and swaying \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The hospital at Northwest \u2014 the room with the window. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_northwest_hospital_room/vol8_northwest_hospital_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:30:13+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_northwest_hospital_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_northwest_hospital_room/front.png",
+    "output": "godot/assets/backgrounds/vol8_northwest_hospital_room.jpg"
+  },
+  {
+    "at": "2026-12-23T19:30:29+00:00",
+    "stage": "image",
+    "slug": "vol8_oak_forest_backyard",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Behind somebody's house in Oak Forest like this: kneeling by the condenser in somebody\u2019s backyard \u2026 kneeling in the dirt behind somebody\u2019s house in Oak Forest \u2026 the little froth of bubbles growing and shrinking on a brazed joint \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: Behind somebody's house in Oak Forest. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_oak_forest_backyard/vol8_oak_forest_backyard_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:30:35+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_oak_forest_backyard",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_oak_forest_backyard/front.png",
+    "output": "godot/assets/backgrounds/vol8_oak_forest_backyard.jpg"
+  },
+  {
+    "at": "2026-12-23T19:30:50+00:00",
+    "stage": "image",
+    "slug": "vol8_oak_village_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Yesenia's room at the Oak Village home like this: on the second floor, in a room with a window that faced the parking lot \u2026 in a chair by the window in a pink housecoat \u2026 the heat shimmering off the cars and the freeway beyond it \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: Yesenia's room at the Oak Village home. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_oak_village_room/vol8_oak_village_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:31:00+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_oak_village_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_oak_village_room/front.png",
+    "output": "godot/assets/backgrounds/vol8_oak_village_room.jpg"
+  },
+  {
+    "at": "2026-12-23T19:31:17+00:00",
+    "stage": "image",
+    "slug": "vol8_ocampo_kitchen",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Ocampos' kitchen like this: her mother was at the stove \u2026 the way she said it to any boy who came to the back door \u2026 he stood in the doorway with his hair wet from the rain \u2026 sat him down at the table with a plate of arepas \u2026 Beatriz sat on the stairs and listened to all of it through the banisters \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The Ocampos' kitchen. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_ocampo_kitchen/vol8_ocampo_kitchen_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:31:24+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_ocampo_kitchen",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_ocampo_kitchen/front.png",
+    "output": "godot/assets/backgrounds/vol8_ocampo_kitchen.jpg"
+  },
+  {
+    "at": "2026-12-23T19:31:41+00:00",
+    "stage": "image",
+    "slug": "vol8_real_driftwood_motel_office",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The back office of the Driftwood Motel like this: A desk with a lamp on it and a paper cup and a small gray box with a cord running up out of it \u2026 a window with a buzzing sign outside it, red, half the letters dead \u2026 A dog on the floor, asleep, a wiry three-legged dog with one ear up and one ear down \u2026 a man in the chair behind the desk, leaned back in a flannel shirt with a soft gray band across his forehead \u2026 with the vacancy sign buzzing \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the real town on the Oregon coast that Small Wood was made from: The back office of the Driftwood Motel. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_real_driftwood_motel_office/vol8_real_driftwood_motel_office_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:31:46+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_real_driftwood_motel_office",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_real_driftwood_motel_office/front.png",
+    "output": "godot/assets/backgrounds/vol8_real_driftwood_motel_office.jpg"
+  },
+  {
+    "at": "2026-12-23T19:32:05+00:00",
+    "stage": "image",
+    "slug": "vol8_real_elks_lodge",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Elks Lodge on the real Front Street like this: the Elks Lodge on the real Front Street of the real Small Wood, Oregon \u2026 coiling cables at the back of the hall with the lights up and the cake gone to crumbs \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the real town on the Oregon coast that Small Wood was made from: The Elks Lodge on the real Front Street. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_real_elks_lodge/vol8_real_elks_lodge_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:32:10+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_real_elks_lodge",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_real_elks_lodge/front.png",
+    "output": "godot/assets/backgrounds/vol8_real_elks_lodge.jpg"
+  },
+  {
+    "at": "2026-12-23T19:32:27+00:00",
+    "stage": "image",
+    "slug": "vol8_real_heceta_frame",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Heceta Frame & Matting on Highway 101 like this: cutting mat board in the back room of Heceta Frame & Matting on Highway 101 \u2026 the strips Arthur had pinned to the corkboard by the register \u2026 put the drawing down on the counter \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the real town on the Oregon coast that Small Wood was made from: Heceta Frame & Matting on Highway 101. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_real_heceta_frame/vol8_real_heceta_frame_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:32:32+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_real_heceta_frame",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_real_heceta_frame/front.png",
+    "output": "godot/assets/backgrounds/vol8_real_heceta_frame.jpg"
+  },
+  {
+    "at": "2026-12-23T19:32:48+00:00",
+    "stage": "image",
+    "slug": "vol8_real_pier",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The pier in the real Small Wood like this: The fog was in \u2026 the sign at the head of the pier said what it had always said, COOS BAY, GATEWAY TO THE DEEP BLUE \u2026 He opened it on the rail \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the real town on the Oregon coast that Small Wood was made from: The pier in the real Small Wood. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_real_pier/vol8_real_pier_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:32:55+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_real_pier",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_real_pier/front.png",
+    "output": "godot/assets/backgrounds/vol8_real_pier.jpg"
+  },
+  {
+    "at": "2026-12-23T19:33:12+00:00",
+    "stage": "image",
+    "slug": "vol8_rosas_front_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The narrow house on Tannery Street \u2014 the front room like this: the front room of the narrow house \u2026 facing the stove, very straight, with her hands folded in front of her \u2026 her slate on the table \u2026 on the rag rug Ilka\u2019s grandmother had made \u2026 the yellow coat against the gray choir dress \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The narrow house on Tannery Street \u2014 the front room. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_rosas_front_room/vol8_rosas_front_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:33:17+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_rosas_front_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_rosas_front_room/front.png",
+    "output": "godot/assets/backgrounds/vol8_rosas_front_room.jpg"
+  },
+  {
+    "at": "2026-12-23T19:33:34+00:00",
+    "stage": "image",
+    "slug": "vol8_singular_chapel",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Singular\u2019s chapel (the hundred-and-third hall) like this: a cabinet they had made themselves, out of parts, painted gold \u2026 a picture of an old man\u2019s hands on the screen \u2026 Glass all over the floor of the hundred-and-third hall \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the Arcadeum, a library of games: The Singular\u2019s chapel (the hundred-and-third hall). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_singular_chapel/vol8_singular_chapel_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:33:53+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_singular_chapel",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_singular_chapel/front.png",
+    "output": "godot/assets/backgrounds/vol8_singular_chapel.jpg"
+  },
+  {
+    "at": "2026-12-23T19:34:12+00:00",
+    "stage": "image",
+    "slug": "vol8_sorensen_boat_shed",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Sorensen boat shed like this: stands against the wall of the Sorensen boat shed \u2026 took the nets down off the wall of the boat shed \u2026 stood in the door of the boat shed with the pane of glass beside him \u2026 Salt doesn\u2019t scum it and the gulls don\u2019t use it \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The Sorensen boat shed. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_sorensen_boat_shed/vol8_sorensen_boat_shed_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:34:18+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_sorensen_boat_shed",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_sorensen_boat_shed/front.png",
+    "output": "godot/assets/backgrounds/vol8_sorensen_boat_shed.jpg"
+  },
+  {
+    "at": "2026-12-23T19:34:34+00:00",
+    "stage": "image",
+    "slug": "vol8_south_wall_crack",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The crack in the south wall of the casting house like this: the wall of the casting house went up into the dark \u2026 It was brick, old brick, black with a century of a heat that had never been \u2026 a narrow black crack where two courses of brick had parted \u2026 set them side by side on the floor with the toes pointing at the wall \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The crack in the south wall of the casting house. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_south_wall_crack/vol8_south_wall_crack_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:34:40+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_south_wall_crack",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_south_wall_crack/front.png",
+    "output": "godot/assets/backgrounds/vol8_south_wall_crack.jpg"
+  },
+  {
+    "at": "2026-12-23T19:34:56+00:00",
+    "stage": "image",
+    "slug": "vol8_st_rose_church",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes St. Rose of Lima like this: came up the aisle on her father\u2019s arm \u2026 Ray shook his hand at the altar \u2026 two pews behind her family at St. Rose \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: St. Rose of Lima. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_st_rose_church/vol8_st_rose_church_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:35:37+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_st_rose_church",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_st_rose_church/front.png",
+    "output": "godot/assets/backgrounds/vol8_st_rose_church.jpg"
+  },
+  {
+    "at": "2026-12-23T19:35:55+00:00",
+    "stage": "image",
+    "slug": "vol8_st_rose_lot",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The parking lot of St. Rose like this: the parking lot of St. Rose after the Christmas Eve Mass \u2026 standing by the Volvo in the cold \u2026 his breath going up in the cold \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The parking lot of St. Rose. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_st_rose_lot/vol8_st_rose_lot_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:36:00+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_st_rose_lot",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_st_rose_lot/front.png",
+    "output": "godot/assets/backgrounds/vol8_st_rose_lot.jpg"
+  },
+  {
+    "at": "2026-12-23T19:36:18+00:00",
+    "stage": "image",
+    "slug": "vol8_teo_house_spring_branch",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Teo's house in Spring Branch like this: at Teo\u2019s house in Spring Branch, where the family came to eat \u2026 she stood at the end of the table with one more plate in her hand \u2026 sat in the corner with a candle she didn\u2019t light \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: Teo's house in Spring Branch. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_teo_house_spring_branch/vol8_teo_house_spring_branch_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:36:23+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_teo_house_spring_branch",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_teo_house_spring_branch/front.png",
+    "output": "godot/assets/backgrounds/vol8_teo_house_spring_branch.jpg"
+  },
+  {
+    "at": "2026-12-23T19:36:39+00:00",
+    "stage": "image",
+    "slug": "vol8_the_stacks",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The stacks like this: Shelves that went up into the dark past where the eye could follow \u2026 Gray sticks the size of a stick of gum in waxed-paper sleeves, millions of them \u2026 the cart with the squeaking front wheel \u2026 the dim glow coming in through the far door from the halls \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the Arcadeum, a library of games: The stacks. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_the_stacks/vol8_the_stacks_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:36:45+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_the_stacks",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_the_stacks/front.png",
+    "output": "godot/assets/backgrounds/vol8_the_stacks.jpg"
+  },
+  {
+    "at": "2026-12-23T19:37:00+00:00",
+    "stage": "image",
+    "slug": "vol8_varga_bedroom",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Varga house \u2014 the big bed like this: in the big bed \u2026 the side of the bed where her father lay all day with his boots on and his eyes closed \u2026 Additional direction: By day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The Varga house \u2014 the big bed. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_varga_bedroom/vol8_varga_bedroom_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:37:04+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_varga_bedroom",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_varga_bedroom/front.png",
+    "output": "godot/assets/backgrounds/vol8_varga_bedroom.jpg"
+  },
+  {
+    "at": "2026-12-23T19:37:19+00:00",
+    "stage": "image",
+    "slug": "vol8_varga_front_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Varga house \u2014 the front room like this: standing at the glass in the front room with her forehead against it \u2026 women from Tannery Street sitting in chairs along the walls with their hands in their laps \u2026 Additional direction: The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The Varga house \u2014 the front room. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_varga_front_room/vol8_varga_front_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:37:28+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_varga_front_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_varga_front_room/front.png",
+    "output": "godot/assets/backgrounds/vol8_varga_front_room.jpg"
+  },
+  {
+    "at": "2026-12-23T19:37:45+00:00",
+    "stage": "image",
+    "slug": "vol8_varga_landing",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Varga house \u2014 the stairs and the landing like this: the water was coming up the stairs and the basket was on the top step \u2026 the high window where Rosa was leaning out screaming for help \u2026 the water and the floating chairs \u2026 Additional direction: At dawn. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The Varga house \u2014 the stairs and the landing. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_varga_landing/vol8_varga_landing_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:37:51+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_varga_landing",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_varga_landing/front.png",
+    "output": "godot/assets/backgrounds/vol8_varga_landing.jpg"
+  },
+  {
+    "at": "2026-12-23T19:38:09+00:00",
+    "stage": "image",
+    "slug": "vol8_volvo_freeways",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Volvo on the freeways at night like this: An old Volvo, dark green, square as a box \u2026 the windows down and the radio low \u2026 she sat with her feet on the dash and watched the city go by in lights \u2026 Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: The Volvo on the freeways at night. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_volvo_freeways/vol8_volvo_freeways_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:38:17+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_volvo_freeways",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_volvo_freeways/front.png",
+    "output": "godot/assets/backgrounds/vol8_volvo_freeways.jpg"
+  },
+  {
+    "at": "2026-12-23T19:38:36+00:00",
+    "stage": "image",
+    "slug": "vol8_yachats_beach",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The beach by her house (the rock with the hole in it), dreamed, like this: a beach at evening, wet sand \u2026 a black rock out in the shallows with a hole worn through it that the sea went in and out of \u2026 a girl standing at the edge of the water with her back turned \u2026 Additional direction: At dusk. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in the old world: Yachats, on the Oregon coast: The beach by her house (the rock with the hole in it), dreamed. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here. Only the things the description names say who was there; add no stand-in props of your own (no stray coat, mug or open door the description does not give).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_yachats_beach/vol8_yachats_beach_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T19:38:53+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_yachats_beach",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_yachats_beach/front.png",
+    "output": "godot/assets/backgrounds/vol8_yachats_beach.jpg"
+  },
+  {
+    "at": "2026-12-23T20:38:22+00:00",
+    "stage": "image",
+    "slug": "vol9_ezequiel_van",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Don Ezequiel\u2019s van \u2014 inside like this: on its dashboard stands a row of plastic saints \u2026 Six seats behind the driver, in three rows of two \u2026 a red vinyl that has been mended with so many colors of tape \u2026 A rosary of bottle caps swinging from the mirror. A sticker on the ceiling \u2026 The sliding door does not slide. Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela): Don Ezequiel\u2019s van \u2014 inside. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) \u2014 seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples \u2014 the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) \u2014 with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography \u2014 saints, virgins, sacred hearts, ex-votos, candles, little shrines \u2014 watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal \u2014 Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky \u2014 grill smoke, exhaust, incense and candle soot hanging in the light \u2014 humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThe story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion \u2014 passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know \u2014 and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol9_ezequiel_van/vol9_ezequiel_van_front_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T20:39:44+00:00",
+    "stage": "image",
+    "slug": "vol9_ezequiel_van",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Don Ezequiel\u2019s van \u2014 inside like this: on its dashboard stands a row of plastic saints \u2026 Six seats behind the driver, in three rows of two \u2026 a red vinyl that has been mended with so many colors of tape \u2026 A rosary of bottle caps swinging from the mirror. A sticker on the ceiling \u2026 The sliding door does not slide. Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela): Don Ezequiel\u2019s van \u2014 inside. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) \u2014 seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples \u2014 the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) \u2014 with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography \u2014 saints, virgins, sacred hearts, ex-votos, candles, little shrines \u2014 watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal \u2014 Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky \u2014 grill smoke, exhaust, incense and candle soot hanging in the light \u2014 humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThe story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion \u2014 passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know \u2014 and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol9_ezequiel_van/vol9_ezequiel_van_front_openai_gpt-image-2.5-sunburst_03.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T20:40:50+00:00",
+    "stage": "image",
+    "slug": "vol9_ezequiel_van",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Don Ezequiel\u2019s van \u2014 inside like this: on its dashboard stands a row of plastic saints \u2026 Six seats behind the driver, in three rows of two \u2026 a red vinyl that has been mended with so many colors of tape \u2026 A rosary of bottle caps swinging from the mirror. A sticker on the ceiling \u2026 The sliding door does not slide. Additional direction: At night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela): Don Ezequiel\u2019s van \u2014 inside. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) \u2014 seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples \u2014 the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) \u2014 with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography \u2014 saints, virgins, sacred hearts, ex-votos, candles, little shrines \u2014 watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal \u2014 Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky \u2014 grill smoke, exhaust, incense and candle soot hanging in the light \u2014 humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description or the line about people below lets them in, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThe story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion \u2014 passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know \u2014 and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging, posters, calendars \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would \u2014 on its outside front, or a window sign that reads correctly from the street \u2014 never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol9_ezequiel_van/vol9_ezequiel_van_front_openai_gpt-image-2.5-sunburst_04.png"
+    ]
   }
 ]
