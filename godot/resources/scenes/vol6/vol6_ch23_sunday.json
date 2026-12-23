@@ -645,7 +645,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the back of the Civic. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
+   "text": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the bed of the truck. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/114.mp3"
   },
   {
@@ -734,7 +734,7 @@
   {
    "t": "say",
    "char": "Linda",
-   "text": "[shot:closeup linda]I have, in seventy-eight years, watched many friendships of seventeen-year-olds.",
+   "text": "[shot:closeup linda]I have, in seventy-one years, watched many friendships of seventeen-year-olds.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/128.mp3"
   },

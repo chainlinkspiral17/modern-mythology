@@ -336,7 +336,7 @@
   },
   {
    "t": "narrate",
-   "text": "He is going to give his father, who is somewhere in Nuevo León doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question.",
+   "text": "He is going to give his father, who is somewhere in San Luis Potosí doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/063.mp3"
   },
   {
@@ -1157,7 +1157,7 @@
   {
    "t": "say",
    "char": "Doug",
-   "text": "Diego is going to senior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here.",
+   "text": "Diego is going to junior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_inventory/197.mp3"
   },

@@ -253,7 +253,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for sixteen weeks. The two coffees coexist. Nobody mentions it.",
+      "text": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for twelve weeks. The two coffees coexist. Nobody mentions it.",
       "voice": "assets/audio/voice/vol6_ch17_table/043.mp3"
     },
     {
@@ -1344,7 +1344,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I stopped when I had Jesse. I haven't touched one in twenty years.",
+      "text": "I stopped when I had Jesse. I haven't touched one in seventeen years.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/212.mp3"
     },

@@ -9114,7 +9114,7 @@
    "old": "[shot:establish_b]They talk about the small things that two women in their late forties talk about, in a kitchen, on a Monday morning, when they have decided, together, that this is going to be one of the hours in which they do not perform anything.",
    "take": "assets/audio/voice/vol6_ch11_eileen/095.mp3",
    "at": "2026-12-22",
-   "new": "[shot:establish_b]They talk about the small things two women in their late forties talk about in a kitchen on a Monday morning, once they've decided, together, that for one hour they aren't performing anything."
+   "new": "[shot:establish_b]They talk about the small things two women talk about in a kitchen on a Monday morning, once they've decided, together, that for one hour they aren't performing anything."
   },
   "vol6_ch11_eileen#98": {
    "old": "[shot:insert doorway]At eight forty-six Eileen leaves.",
@@ -9180,7 +9180,7 @@
    "old": "She does not, in the getting up, make the bed. The bed is a queen. There is a side that is hers and a side that has, since June, not been used. She has, for sixteen weeks, been sleeping on her side and not on his.",
    "take": "assets/audio/voice/vol6_ch11_kitchen/015.ogg",
    "at": "2026-12-22",
-   "new": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For sixteen weeks she has slept on hers and left his alone."
+   "new": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For twelve weeks she has slept on hers and left his alone."
   },
   "vol6_ch11_kitchen#16": {
    "old": "She does not, in the morning, pull his side of the comforter up. She does not pull her own up either. The bed stays open.",
@@ -10308,7 +10308,7 @@
    "old": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he had brought. He walks out to the Civic at eleven thirty-six.",
    "take": "assets/audio/voice/vol6_ch13_two_a_days/167.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the Civic."
+   "new": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the truck."
   },
   "vol6_ch14_live_oak#6": {
    "old": "[trip:1.2][mood:night]He takes the back road. He takes the back road that goes past the strip mall on Live Oak Street, the way he has been taking the back road past the strip mall on Live Oak Street, every Wednesday and every Friday and most Mondays, since late June.",
@@ -12942,7 +12942,7 @@
    "old": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette, at eleven-thirty, is at the window.",
    "take": "assets/audio/voice/vol6_ch23_sleep/126.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette is at the window."
+   "new": "[shot:insert window~]The Geller porch light at the end of Meadowlark Circle is on. Don's silhouette is at the window."
   },
   "vol6_ch23_sleep#133": {
    "old": "In a different cul-de-sac, the Henderson living room light goes off at eleven-eighteen. Eileen and Jim climb the stairs together.",
@@ -12954,7 +12954,7 @@
    "old": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed at eleven-oh-two, has gotten up at eleven-thirty for a glass of water, is downstairs, has not yet gone back up.",
    "take": "assets/audio/voice/vol6_ch23_sleep/142.mp3",
    "at": "2026-12-22",
-   "new": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed, has gotten up again for a glass of water, is downstairs, has not yet gone back up."
+   "new": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Miller house has the kitchen light still on. Bianca, who had gone to bed, has gotten up again for a glass of water, is downstairs, has not yet gone back up."
   },
   "vol6_ch23_sunday#16": {
    "old": "Thank you, abuela.",
@@ -13578,7 +13578,7 @@
    "old": "[shot:insert coffee_maker]The Cuisinart is still on, running its own pot on the counter in the small ambient hum of a household appliance that has been running on every morning of the past sixteen weeks. The two coffees coexist.",
    "take": "assets/audio/voice/vol6_ch17_table/043.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for sixteen weeks. The two coffees coexist. Nobody mentions it."
+   "new": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for twelve weeks. The two coffees coexist. Nobody mentions it."
   },
   "vol6_ch17_table#45": {
    "old": "Not the canning. Peggy herself. Peggy is, by Eileen's telling, sixty-eight. Peggy had been a teacher — elementary school, second grade, for thirty-one years at the same school in New Auburn. Peggy had retired three years ago.",
@@ -14280,7 +14280,7 @@
    "old": "I stopped when I had Jesse. I have not touched one in twenty years.",
    "take": "assets/audio/voice/vol6_ch17_table/212.mp3",
    "at": "2026-12-22",
-   "new": "I stopped when I had Jesse. I haven't touched one in twenty years."
+   "new": "I stopped when I had Jesse. I haven't touched one in seventeen years."
   },
   "vol6_ch17_table#214": {
    "old": "You have one in the house.",
@@ -15462,13 +15462,13 @@
    "old": "The two things, in the Civic, sit beside each other in his interior. Neither pushes the other out.",
    "take": "assets/audio/voice/vol6_ch19_chains/007.mp3",
    "at": "2026-12-22",
-   "new": "In the Civic the two things sit side by side inside him. Neither one pushes the other out."
+   "new": "In the truck the two things sit side by side inside him. Neither one pushes the other out."
   },
   "vol6_ch19_chains#8": {
    "old": "The Civic drives.",
    "take": "assets/audio/voice/vol6_ch19_chains/008.mp3",
    "at": "2026-12-22",
-   "new": "The Civic, at least, knows the way."
+   "new": "The truck, at least, knows the way."
   },
   "vol6_ch19_chains#10": {
    "old": "[sfx:vn_pull_in 0.4]He pulls into the Kowalski driveway at one fifty-three.",
@@ -15684,7 +15684,7 @@
    "old": "He gets in the Civic. He drives.",
    "take": "assets/audio/voice/vol6_ch19_chains/103.mp3",
    "at": "2026-12-22",
-   "new": "He gets in the Civic and drives."
+   "new": "He gets in the truck and drives."
   },
   "vol6_ch19_chains#110": {
    "old": "[shot:closeup gracie]His mother is at the kitchen with Gracie, helping Gracie with the second-to-last page of the sticker activity book. Gracie, when Ben comes in, looks up.",
@@ -16176,7 +16176,7 @@
    "old": "[shot:insert sheet]Marcus, who turns when Ben gets out of the Civic, gives Ben a small thumbs-up that is, by Marcus's unmistakable register, the yeah man of a teammate who has already read the sheet and who is signaling Ben that the read is going to be good.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/079.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert sheet]Marcus turns when Ben gets out of the Civic and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good."
+   "new": "[shot:insert sheet]Marcus turns when Ben gets out of the truck and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good."
   },
   "vol6_ch19_depthchart#84": {
    "old": "He does not, on the cross, run.",
@@ -16320,7 +16320,7 @@
    "old": "He turns. He goes back to the Civic.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/124.mp3",
    "at": "2026-12-22",
-   "new": "He walks back to the Civic."
+   "new": "He walks back to the truck."
   },
   "vol6_ch19_depthchart#126": {
    "old": "He does not, on the drive, immediately know where he is going.",
@@ -16356,7 +16356,7 @@
    "old": "[shot:insert shed]Ben, on instinct that he does not, in the moment, examine, pulls the Civic into the small lot behind the shed.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/132.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the Civic into the little lot behind the shed."
+   "new": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the truck into the little lot behind the shed."
   },
   "vol6_ch19_depthchart#133": {
    "old": "He parks. He gets out. He walks to the open shed door.",
@@ -18620,6 +18620,162 @@
    "take": "assets/audio/voice/vol7_ch4_finn/123.mp3",
    "at": "2026-12-22",
    "new": "[shot:establish]He left a little after five."
+  },
+  "vol6_ch11_eileen#125": {
+   "old": "She thinks, this morning, about all of it — about Mike, about Sammy, about her mother, about her father, about the radio, about Eileen at the kitchen table at five AM tomorrow, about the shape her life has, in the past sixteen weeks,",
+   "take": "assets/audio/voice/vol6_ch11_eileen/125.ogg",
+   "at": "2026-12-23",
+   "new": "She thinks, this morning, about all of it — about Mike, about Sammy, about her mother, about her father, about the radio, about Eileen at the kitchen table at five AM tomorrow, about the shape her life has, in the past twelve weeks,"
+  },
+  "vol6_ch11_kitchen#187": {
+   "old": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down to Texas in the move from Lubbock in 1989 and that has, in the years since, lived in three different houses with her.",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/186.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down from Lubbock in the move in 1989 and that has, in the years since, lived in three different houses with her."
+  },
+  "vol6_ch13_home#13": {
+   "old": "[shot:insert daisy]Daisy, the family's twelve-year-old golden, is at Bill's feet.",
+   "take": "assets/audio/voice/vol6_ch13_home/013.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert daisy]Daisy, the family's twelve-year-old golden mutt, is at Bill's feet."
+  },
+  "vol6_ch13_home#60": {
+   "old": "[view:vehicle_cab_civic][mood:day_bright][shot:closeup ben~]In the Civic he sits for a count with both hands on the wheel.",
+   "take": "assets/audio/voice/vol6_ch13_home/060.mp3",
+   "at": "2026-12-23",
+   "new": "[view:vehicle_cab][mood:day_bright][shot:closeup ben~]In the truck he sits for a count with both hands on the wheel."
+  },
+  "vol6_ch13_two_a_days#17": {
+   "old": "He gets out of the Civic.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/017.mp3",
+   "at": "2026-12-23",
+   "new": "He gets out of the truck."
+  },
+  "vol6_ch13_two_a_days#168": {
+   "old": "[shot:insert truck]The Civic is parked four spaces down from Coach K's truck. The truck is still there.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/168.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert truck]His truck is parked four spaces down from Coach K's. Coach K's is still there."
+  },
+  "vol6_ch13_two_a_days#170": {
+   "old": "Ben, on his way to the Civic, does not interrupt them.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/170.mp3",
+   "at": "2026-12-23",
+   "new": "Ben, on his way to the truck, does not interrupt them."
+  },
+  "vol6_ch14_live_oak#11": {
+   "old": "He thinks, briefly: I am, at twenty, going to play a venue.",
+   "take": "assets/audio/voice/vol6_ch14_live_oak/011.mp3",
+   "at": "2026-12-23",
+   "new": "He thinks, briefly: I am, at seventeen, going to play a venue. A real one. With a bar I can't drink at."
+  },
+  "vol6_ch14_substation_nine#116": {
+   "old": "He thinks: Em is doing, at eighteen, the thing I should, at twenty, have been doing in this band all summer.",
+   "take": "assets/audio/voice/vol6_ch14_substation_nine/114.mp3",
+   "at": "2026-12-23",
+   "new": "He thinks: Em is doing, at eighteen, the thing I should, at seventeen, have been doing in this band all summer."
+  },
+  "vol6_ch19_chains#97": {
+   "old": "[shot:establish]Ben walks to the Civic.",
+   "take": "assets/audio/voice/vol6_ch19_chains/096.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:establish]Ben walks to the truck."
+  },
+  "vol6_ch20_bridge#27": {
+   "old": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since 2023 and who is,",
+   "take": "assets/audio/voice/vol6_ch20_bridge/027.mp3",
+   "at": "2026-12-23",
+   "new": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,"
+  },
+  "vol6_ch20_bridge#28": {
+   "old": "at twenty, beginning to learn the difference between a thing he wrote that he likes and a thing he wrote that is, by the small objective measure songs have, good — sounds good.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/028.mp3",
+   "at": "2026-12-23",
+   "new": "at seventeen, beginning to learn the difference between a thing he wrote that he likes and a thing he wrote that is, by the small objective measure songs have, good — sounds good."
+  },
+  "vol6_ch20_bridge#80": {
+   "old": "The song is the song. Tomorrow night at nine PM he is going to play it at The Foxhole. He is twenty. He is going to play, at twenty, the first song he has written that is the song. He has a band.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/080.mp3",
+   "at": "2026-12-23",
+   "new": "The song is the song. Tomorrow night at nine PM he is going to play it at The Foxhole. He is seventeen. He is going to play, at seventeen, the first song he has written that is the song. He has a band."
+  },
+  "vol6_ch20_bridge#224": {
+   "old": "He is, this Friday at ten-fifteen PM, twenty years old. The asymmetry is also the data. The data is what the next ten years of his life is going to be made of. He is okay with that.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/223.mp3",
+   "at": "2026-12-23",
+   "new": "He is seventeen years old, this Friday night. The asymmetry is also the data. The data is what the next ten years of his life is going to be made of. He is okay with that."
+  },
+  "vol6_ch20_prints#68": {
+   "old": "You are twenty. The work you did this summer is going to — is going to be the thing that people in this town remember as the moment somebody finally said something out loud.",
+   "take": "assets/audio/voice/vol6_ch20_prints/068.mp3",
+   "at": "2026-12-23",
+   "new": "You are seventeen. The work you did this summer is going to — is going to be the thing that people in this town remember as the moment somebody finally said something out loud."
+  },
+  "vol6_ch21_porch#44": {
+   "old": "A neighbor's porch light, three doors down, is also on. Two miles away, across Bianca Marin's cul-de-sac, Don Geller's porch light will come on at five oh-two, the way Bianca has watched it come on every morning since June.",
+   "take": "assets/audio/voice/vol6_ch21_porch/044.mp3",
+   "at": "2026-12-23",
+   "new": "A neighbor's porch light, three doors down, is also on. Two miles away, across Meadowlark Circle, Don Geller's porch light will come on at five oh-two, the way Bianca has watched it come on every morning since June."
+  },
+  "vol6_ch22_inventory#63": {
+   "old": "He is going to give his father, who is somewhere in Nuevo León doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/063.mp3",
+   "at": "2026-12-23",
+   "new": "He is going to give his father, who is somewhere in San Luis Potosí doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question."
+  },
+  "vol6_ch22_inventory#197": {
+   "old": "Diego is going to senior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/197.mp3",
+   "at": "2026-12-23",
+   "new": "Diego is going to junior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here."
+  },
+  "vol6_ch22_sunday#6": {
+   "old": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/006.mp3",
+   "at": "2026-12-23",
+   "new": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house, two doors down on Meadowlark, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed."
+  },
+  "vol6_ch22_sunday#11": {
+   "old": "[view:diego_bedroom_night][shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/011.mp3",
+   "at": "2026-12-23",
+   "new": "[view:diego_bedroom_night][shot:insert phone]At the Ramos house on Ashberry, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone."
+  },
+  "vol6_ch22_sunday#15": {
+   "old": "[shot:closeup bianca]At the Marin house on Elm, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/015.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:closeup bianca]At the Miller house on Meadowlark, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019."
+  },
+  "vol6_ch23_sleep#152": {
+   "old": "[shot:establish]In a different cul-de-sac, the Garcia house — Diego's grandmother's house — is dark. Diego is asleep. His grandmother, who had been on the porch with her rosary as she has been since 1979, is in her bed. The rosary is on her nightstand. The eyes are closed.",
+   "take": "assets/audio/voice/vol6_ch23_sleep/152.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:establish]In a different cul-de-sac, the Ramos house — Diego's grandmother's house — is dark. Diego is asleep. His grandmother, who had been on the porch with her rosary as she has been since 1979, is in her bed. The rosary is on her nightstand. The eyes are closed."
+  },
+  "vol6_ch23_sunday#114": {
+   "old": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the back of the Civic. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/114.mp3",
+   "at": "2026-12-23",
+   "new": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the bed of the truck. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker."
+  },
+  "vol6_ch23_sunday#128": {
+   "old": "[shot:closeup linda]I have, in seventy-eight years, watched many friendships of seventeen-year-olds.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/128.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:closeup linda]I have, in seventy-one years, watched many friendships of seventeen-year-olds."
+  },
+  "vol7_ch1_morning#11": {
+   "old": "The window had not had a curtain in any of the three summers she had been coming up to this cabin and she did not, this morning, want one. The light was the right light.",
+   "take": "assets/audio/voice/vol7_ch1_morning/011.mp3",
+   "at": "2026-12-23",
+   "new": "The window had not had a curtain all this summer, the summer she had started coming up to this cabin, and she did not, this morning, want one. The light was the right light."
+  },
+  "vol7_ch3_apartment#82": {
+   "old": "Because the painting isn't coming. Because I've been at the Daily Grind for two and a half years and I'm very good at it and it isn't what I'm doing.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/082.mp3",
+   "at": "2026-12-23",
+   "new": "Because the painting isn't coming. Because I've been at the Daily Grind for three years and I'm very good at it and it isn't what I'm doing."
   }
  }
 }

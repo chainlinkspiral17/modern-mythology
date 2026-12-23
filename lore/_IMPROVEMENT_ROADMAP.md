@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 835: the knots, resolved (vol 6 draft 22, vol 7 draft 9).**
+Andy: "Go ahead with your fixes." Every proposal in `lore/_VOL6_KNOTS.md` and the
+proposed vol 7 knots, applied: Jesse seventeen; Diego sixteen (junior year); the
+Millers on Meadowlark (not "the Marin house on Elm"); the Hendersons two doors
+down; Diego Ramos (not Diaz/Garcia); Ben's pickup, not the Civic (Jesse's) — Ch 13's
+shot and Ch 19's opening set move to `vehicle_cab` (the applier learned BG edits);
+Daisy a golden mutt; Linda seventy-one; twelve weeks; Diego's father in San Luis
+Potosí; Lubbock; vol 7: Lena's first cabin summer, her apartment on Hemlock (she
+walks), three Grind years, four Board Lords years. 46 lines. Still open: vol 6's
+names-used-twice and the NexCorp Henderson; vol 7's unproposed knots (dates and
+names: Brandon's death, Tem's grandmother, Eddvard's surname, Olaf's cabin …).
+Note: `build_vehicle_cab.py`'s comment still says ch19 is in the Civic.
+
 **2026-12-23 · pass 834: Voice Studio 1c — every line that needs a voice.**
 Andy: "In the voice tool make a section like the character redub, but for all the
 changed or lines needing voice." A new panel under 1b: every line whose words were

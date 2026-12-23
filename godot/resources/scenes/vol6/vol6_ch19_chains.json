@@ -7,7 +7,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "3d:vehicle_cab_civic"
+   "src": "3d:vehicle_cab"
   },
   {
    "t": "hide",
@@ -39,12 +39,12 @@
   },
   {
    "t": "narrate",
-   "text": "In the Civic the two things sit side by side inside him. Neither one pushes the other out.",
+   "text": "In the truck the two things sit side by side inside him. Neither one pushes the other out.",
    "voice": "assets/audio/voice/vol6_ch19_chains/007.mp3"
   },
   {
    "t": "narrate",
-   "text": "The Civic, at least, knows the way.",
+   "text": "The truck, at least, knows the way.",
    "voice": "assets/audio/voice/vol6_ch19_chains/008.mp3"
   },
   {
@@ -555,7 +555,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Ben walks to the Civic.",
+   "text": "[shot:establish]Ben walks to the truck.",
    "voice": "assets/audio/voice/vol6_ch19_chains/096.mp3"
   },
   {
@@ -588,7 +588,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets in the Civic and drives.",
+   "text": "He gets in the truck and drives.",
    "voice": "assets/audio/voice/vol6_ch19_chains/103.mp3"
   },
   {

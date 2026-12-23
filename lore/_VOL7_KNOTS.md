@@ -5,6 +5,14 @@
 > lines marked HISTORY, which the trio-since-middle-school history (Andy's
 > direction) needs changed for it to hold; those carry a proposed line.
 
+## Resolved (2026-12-23, Andy: "Go ahead with your fixes")
+
+Applied: the HISTORY lines below (vol 7 drafts 2 and 7), and in
+`godot/tools/vol7_voice/draft9_knots.py` knot 3 (Lena first came up to the cabin
+this summer), knot 4 (Lena lives over The Salty Tome on Hemlock and walks —
+Cedar Place is Roy's street), knot 5 (three years at the Daily Grind) and knot 18
+(four years of Board Lords). The rest below have no proposal yet: Andy's call.
+
 ## The trio's past (HISTORY needs these)
 
 1. **Lena's arrival.** "a girl in Salem before she came up here at eighteen"
