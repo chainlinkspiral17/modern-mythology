@@ -1,0 +1,240 @@
+{
+ "id": "vol9_ch32_middle_of_the_fortnight",
+ "vol": 9,
+ "chapter": 32,
+ "type": "chapter",
+ "title": "The Middle of the Fortnight",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch32_middle_of_the_fortnight.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Middle of the Fortnight",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day the money runs out."
+  },
+  {
+   "t": "narrate",
+   "text": "It always does. Payday is fourteen days long only on the calendar."
+  },
+  {
+   "t": "narrate",
+   "text": "In the pocket it is five days, six at most, and then the city wakes up one morning and turns its coat inside out and finds nothing in the lining but lint and old tickets, and the whole valley changes key."
+  },
+  {
+   "t": "narrate",
+   "text": "We feel it in the fares. On payday everyone pays in notes, and they do not wait for change."
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day they pay in coins, counted out of the palm one by one, and they count the change twice, and they tell La Colectora about their sister’s operation and their landlord and the price of eggs,"
+  },
+  {
+   "t": "narrate",
+   "text": "so that she will understand, and she always understands, and she writes it down in the back of her notebook in the column marked OWED, and she will remember it for fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Here is the column, as it stood at noon on the sixth day of this fortnight, in pencil, in a school exercise book with a cartoon astronaut on the cover, in the round hand of a girl who learned to write on the van:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Sra. Paz, Escalones to Mercado, 2 fares. Sister’s operation (the left eye this time).[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The man with the cockerel. 1 fare. Says the cockerel will pay when it wins.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Two nurses from the Puente, night shift, 2 fares. Did not say why. Did not look at each other.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Boy with violin case. 1 fare. Played for it instead. Not enough. Half owed.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Don Rubén the locksmith. 1 fare. Landlord changed the locks on him. He is a locksmith. He says that is not the point.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Old lady in the blue hat. 3 fares. Hers, and her husband’s, and her husband’s again, because he died in 1988 and she still pays for him and today she could not.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A woman from La Hondonada. 1 fare. Paid in a coin from before the money changed. Accepted.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The Ice Boy. 0 fares. Never asks. Never owes. Floor dry.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She does not cross anything out. Nobody has ever come back and paid a sixth-day debt. That is not why she writes them down."
+  },
+  {
+   "t": "narrate",
+   "text": "She writes them down because a fare owed is a seat that somebody sat in, and if nobody remembers it, then nobody sat there, and La Colectora will not have that on her van."
+  },
+  {
+   "t": "narrate",
+   "text": "We feel it in the streets. On payday the vendors lean into the bus windows and hand up stacks of things to sell further along. On the sixth day they lean in to ask whether anyone is selling. The dancing stops in Poblano."
+  },
+  {
+   "t": "narrate",
+   "text": "The speaker on the car roof is turned off."
+  },
+  {
+   "t": "narrate",
+   "text": "The overpasses, which were dangerous on payday because of drink, are dangerous now because of the lack of it, and the functioning folk avoid them for a different reason and by the same instinct."
+  },
+  {
+   "t": "narrate",
+   "text": "And we feel it in the van, in the weight, which is different. On payday the van is heavy with what people are going to do. On the sixth day it is heavy with what they have done."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel says he can feel the difference in the steering through Escalones. On payday the van wants to climb."
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day it wants to roll back down, the way a man who has spent his wages wants to go back to the night before and spend them again, differently."
+  },
+  {
+   "t": "narrate",
+   "text": "He holds it on the hill with the handbrake and his whole forearm and a sound in his throat like a man lifting a sack, and La Colectora sings louder to cover it, and the saints hold on."
+  },
+  {
+   "t": "narrate",
+   "text": "He has not slept in fifty years, and on the sixth day it shows. Not in his eyes, which are always open, and always the same, wet and red at the rims like the eyes of a horse that has been looking at the sun. It shows in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "On payday they lie on the wheel. On the sixth day they grip it."
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day he chews coffee beans out of a paper twist on the dashboard, one at a time, in front of the saints, and offers one to each of them first, and they never take it, and he eats theirs too."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Sor Lotería gets on at the church of San Judas at nine in the morning with her tray of tickets around her neck on a string."
+  },
+  {
+   "t": "narrate",
+   "text": "She is a nun, or dresses like one, in a habit the color of old milk, and she has been selling her tickets on Don Ezequiel’s van for as long as La Colectora has been alive."
+  },
+  {
+   "t": "narrate",
+   "text": "Her lottery is not the state lottery. Her prizes are not money. Her prizes are years. Not hers. Other people’s, left over, unclaimed, the way a seat is left over when a passenger does not come."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who wants a year?” she says, standing in the aisle while the van sways, holding up a ticket printed with a number and a saint. “A good year. Fresh. One careful owner. Who wants to win a year?”"
+  },
+  {
+   "t": "narrate",
+   "text": "On payday nobody buys. On payday everyone has enough years of their own."
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day she sells nine tickets between San Judas and the market, and every buyer holds the ticket to the window to read the number and then puts it away very carefully, in an inside pocket, against the skin, and does not say whose year they hope it is."
+  },
+  {
+   "t": "narrate",
+   "text": "We have never seen anyone win. We have never seen anyone ask for their money back."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning the ninth ticket goes to the old lady in the blue hat, the one who pays for her dead husband."
+  },
+  {
+   "t": "narrate",
+   "text": "She buys it with the last coin she was going to give La Colectora, and La Colectora watches her do it and says nothing and writes [i]3 fares[/i] in the column. The old lady holds the ticket up to the window."
+  },
+  {
+   "t": "narrate",
+   "text": "It has the number 1988 on it and a picture of San Judas, patron of lost causes. She does not put it in her pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "She puts it in the empty seat beside her, on the cushion, face up, where he used to sit, and leaves it there when she gets off at the market. Nobody touches it."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the route it is gone, and the seat cushion is warm, and the van, for one stop, the one between the market and the bridge, is a little heavier than it was."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller gets on at the foot of the spice row at half past ten, backwards, the way he always gets on, so that the cage on his back goes in first and the van fills with green and blue and yellow before it fills with him."
+  },
+  {
+   "t": "narrate",
+   "text": "He pays for two seats. He always pays for two seats, one for himself and one for the cage, and La Colectora has never once had to ask. The parrots talk the whole way. They say [i]CITY HEALTHY A FOR[/i]. They say [i]TOMORROW BUILDS ROAD THE[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "The one-eyed green one, who rides at the top of the cage where he can see out of the back window with his single eye, says [i]NOT TRANSFERABLE[/i], twice, to a man in the front row who is trying to sell La Colectora a watch instead of paying, and the man puts the watch away."
+  },
+  {
+   "t": "narrate",
+   "text": "There are new birds in the cage today. We see them through the bars when the van turns into the sun. He has been up the hill, to the grove behind the wire, with his net."
+  },
+  {
+   "t": "narrate",
+   "text": "There are three small brown ones, wild, that beat against the bars every time the van brakes, and in the bottom corner, on the floor of the cage, among the seed husks and the droppings, there is a small grey one that does not beat against anything."
+  },
+  {
+   "t": "narrate",
+   "text": "It sits with its head down, among all that color, the only bird in the cage that is not talking."
+  },
+  {
+   "t": "narrate",
+   "text": "When the van goes over the cobbles in Poblano it lifts its head once, at the sound of something we cannot hear, and sings three notes, rising. Then it puts its head down again."
+  },
+  {
+   "t": "narrate",
+   "text": "The parrots go quiet for the rest of the route. We do not know why."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller does not know why either; he taps the cage with his knuckle twice, irritably, the way a man taps a radio, and the parrots look at him with their bright furious eyes and say nothing at all until he gets off."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch32_middle_of_the_fortnight_b"
+  }
+ ]
+}

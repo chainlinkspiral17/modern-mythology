@@ -1,0 +1,150 @@
+{
+ "id": "vol9_ch67_binding_c",
+ "vol": 9,
+ "chapter": 67,
+ "type": "chapter",
+ "title": "Binding",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch67_binding.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the van before she saw it. Everybody in Poblano did. The engine on the hill, the girl’s voice in the door, singing the route as if the stops were the names of saints: [i]Poblano. Terminal Cielo. One more.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She picked up her print."
+  },
+  {
+   "t": "narrate",
+   "text": "The long exposure from the TropiArepa roof, two hours at f/64, the whole parade gone to air and only what had stood still left in it: the road, the pillars, the ribbon, the row of old clothes from La Hondonada standing at the foot of the ramp,"
+  },
+  {
+   "t": "narrate",
+   "text": "the man-shaped gap at the edge of the avenue where a young binder with a suitcase had walked through her mother’s picture fifty years ago and come out as nothing, and, sharp as handwriting, beside a writer with a notebook, the passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the middle of the frame, faint, grey, the six. You could see them if you knew. A boy on a board at the far end of the road. Two young men in a ring and on a truck. Two women walking."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the roof, behind the camera, where no photographer can be in her own picture, a woman’s shadow, holding the shutter open."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what had kept her on the stool under the red bulb until a quarter to eight. Not the passenger. She had known the passenger would be there; it was in every picture. The shadow."
+  },
+  {
+   "t": "narrate",
+   "text": "A photographer is never in her own photograph. That is the first thing you learn, before f-stops, before anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Your mother tells you, the first time she puts the camera in your hands: [i]you’re the one thing it can’t see.[/i] And there she was anyway, at the edge of the parapet,"
+  },
+  {
+   "t": "narrate",
+   "text": "a grey shape with its arms up, faint as breath on glass, in her mother’s posture, so exactly in her mother’s posture that for a whole minute in the darkroom she had not been sure which of them it was."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not show it to him. She turned it face up on the table beside the red book and let him look, and he looked, for a long time, and took off his glasses again and put them on again and did not say anything at all,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then he put one finger, very lightly, not on the passenger and not on the six, but on the shadow on the roof."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned to her father."
+  },
+  {
+   "t": "narrate",
+   "text": "“Come with me,” she said, knowing what he would say."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not on the page.” He smiled. “Somebody has to stay and keep the books. And the writer’s not finished. I told him he could stay until his work is complete.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What does that mean?”"
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "I’ve never known. I say it to all of them."
+  },
+  {
+   "t": "narrate",
+   "text": "They did not hug, because they are not a family that hugs. He put his hand flat on the top of her head for a moment, the way he had laid it on the book."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he went to the window, and she went down the stairs, past the piano with its lid shut and the dust on it gone, past the hall table where a letter lay unopened with a stamp that did not print the name of its city, and opened the yellow door."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The van was there. The girl in the doorway held out her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel had nothing to pay with but what she was carrying. The print, which she would not give. The camera on its strap, her mother’s camera, which she would not give either."
+  },
+  {
+   "t": "narrate",
+   "text": "She unscrewed the lens cap from the camera and put it in the girl’s palm."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora looked at it. A small black circle of metal, worn shiny at the rim by two women’s thumbs. She turned it over."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she put it in her pouch, and wrote on the sixth line, and Maribel, at that moment, heard her father, up in the library, say [i]ah,[/i] very softly, the way he does when a letter comes up in the gold."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The one who kept the shutter open.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She got in. She sat in the middle, with the print on her knees."
+  },
+  {
+   "t": "narrate",
+   "text": "The camera on its strap against her chest had no cap now, and the lens looked out at the van with its one open eye, and she did not cover it with her hand, though for the first minute she wanted to."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside her was the only empty seat."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_1"
+  }
+ ]
+}

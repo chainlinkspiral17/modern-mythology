@@ -1,0 +1,136 @@
+{
+ "id": "vol8_ch8_dumpster",
+ "vol": 8,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Crab Claw Chaos — THE DUMPSTER",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Crab Claw Chaos",
+   "sub": "Small Wood · THE DUMPSTER",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Lars Pruitt found the cartridge in the summer of the ninety-fifth year, when he was sixteen, because Toby Pell bet him a dollar he wouldn’t put his head in the dumpster behind the old fish market, and Lars had never once in his life turned down a bet that involved falling into something."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a heat wave. Small Wood didn’t get heat waves."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody said so, all that week, standing in the shade of the Theater marquee fanning themselves with menus from the Missing Link: [i]we don’t get heat waves here,[/i] as if saying it would make the heat embarrassed and leave."
+  },
+  {
+   "t": "narrate",
+   "text": "The tar on Front Street went soft. The copper fish on the end of the breakwater turned so hot in the sun you couldn’t touch it, and the gulls stood around on the seawall with their beaks open, panting, like dogs."
+  },
+  {
+   "t": "narrate",
+   "text": "And the dumpster behind the fish market, which had been closed since before Lars was born and had sat in the alley rusting the whole time, began to smell."
+  },
+  {
+   "t": "narrate",
+   "text": "It smelled of old seafood, which made sense. It also smelled of something else."
+  },
+  {
+   "t": "narrate",
+   "text": "Something chemical and sharp, like the inside of the arcade under Sharp when the cabinets had been on all night, like hot plastic and dust and the air right before a thunderstorm. Toby noticed it first."
+  },
+  {
+   "t": "narrate",
+   "text": "Toby noticed everything first and worried about all of it."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a Pell, and the Pells ran the coast store under the big plaster crab, and they had been worried since the beginning of the world, father to son, and Toby’s father had been worried and his grandfather before that, and Toby, at sixteen, was well on his way."
+  },
+  {
+   "t": "say",
+   "char": "Toby",
+   "expr": "neutral",
+   "text": "That’s not fish. Whatever that is. That’s not fish."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s probably fish.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Bet you a dollar it’s not.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Bet you a dollar I’ll find out.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went in up to the waist. Toby held his ankles. The inside of the dumpster was dark and hot and full of collapsed crates and wet newspapers gone to paste and a crab pot with the netting rotted out of it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the chemical smell was strongest at the bottom, in the corner, under a crate, and Lars got his hand under the crate and felt something hard and square and cool. Cool. In that heat. He pulled it out."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a game cartridge. Gray plastic, the old kind, the kind that went in the cabinets in Sharp’s basement before anybody now alive had been born. Perfectly preserved."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a mark on it, not a smear of fish, though it had been lying in the bottom of a dumpster in a heat wave."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a label on the front, hand-drawn, in marker: a crab, red, cartoonish, with its claws up in the air like a boxer, and over it in big bubble letters, CRAB CLAW CHAOS."
+  },
+  {
+   "t": "narrate",
+   "text": "And under that, very small, in pencil, in a hand Lars didn’t know:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]For L. When you’re ready. — J.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Toby let go of his ankles, and Lars went the rest of the way into the dumpster headfirst, and lay there in the dark on the wet newspapers with the cartridge held up over his face in both hands like something he’d caught, and it was clicking."
+  },
+  {
+   "t": "narrate",
+   "text": "Faintly. Like a clock in another room."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it fish?” Toby said, from outside."
+  },
+  {
+   "t": "say",
+   "char": "Lars",
+   "expr": "neutral",
+   "text": "You owe me a dollar."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch8_high_score"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch68_east_7",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The road climbed. The city fell away behind. The air changed: wetter, greener, full of the smell of leaves and earth and the warm rot of the forest floor. The mountain came up on the left like a green wave about to break."
+  },
+  {
+   "t": "narrate",
+   "text": "In it, ahead, was a black mouth, the tunnel, and the road went into it."
+  },
+  {
+   "t": "narrate",
+   "text": "The old road came up out of the jungle beside the new one, cracked, with trees growing through it, and on its broken edge there were concrete bowls in a row, half full of rainwater, and bees at the rim of every one."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird did not know what the bowls were for. The bees did. They were drinking from them as if someone had set them out on purpose, a long time ago, and had been meaning to come back."
+  },
+  {
+   "t": "narrate",
+   "text": "At the last bend a boy stood on the hard shoulder with a block of ice in his arms."
+  },
+  {
+   "t": "narrate",
+   "text": "The van stopped for him. The young grey bird did not understand the boy or the ice."
+  },
+  {
+   "t": "narrate",
+   "text": "She understood that the ice had a smell, sweet, like a flower that has not opened yet, and that when he set it down on the road and it broke open all at once like a fist, the smell came up through the air in a column,"
+  },
+  {
+   "t": "narrate",
+   "text": "white and gold, and every bee on the old road lifted off its bowl and turned toward it, and her sister, who had forgotten so much in the cage, opened her beak and drank the air."
+  },
+  {
+   "t": "narrate",
+   "text": "Under the road, under the concrete, far down, something began to run."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_8"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "vol8_ch20_count_b",
+ "vol": 8,
+ "chapter": 20,
+ "type": "chapter",
+ "title": "The Count",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch20_count.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "It stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Up on the seventh stack the raven stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "It stretched one wing, and then the other, slowly, the way an old man stretches when he’s been sitting a long time and has to get up and go out in the cold. It looked down at the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "At the casting house and the open gate and the rusted chain in the grass."
+  },
+  {
+   "t": "narrate",
+   "text": "At the town, at Tannery Street going up the slope with its bright white lamps coming on in the dusk, one after another, and Cinder Row, and the church on its hill with its bright wall and its little black shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "It looked, Lutz thought, the way you look at a place for the last time when you know you’re not coming back to it, the way you try to see all of it at once, so you’ll have it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it dropped off the lip of the stack and opened its wings and went."
+  },
+  {
+   "t": "narrate",
+   "text": "It went down over the yard and over the gate and out over the river, low, black against the green water, and along the river toward the bend, and round the bend, and was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz sat on his bucket with the chalk in his fist."
+  },
+  {
+   "t": "narrate",
+   "text": "In the casting house that night, a foundryman named Benedek, on his way past number two to the charging door, stopped and looked at the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a gray man sitting on them."
+  },
+  {
+   "t": "narrate",
+   "text": "Smooth all over. The color of wet cement, of the underside of a mushroom, of a sky about to snow. With its elbows on its knees and its face, which was no face, two shallow dishes and a fold, turned toward the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside it on the floor plates there was a box camera on a folded wooden tripod, with a little brass plate screwed to one leg."
+  },
+  {
+   "t": "narrate",
+   "text": "Benedek didn’t touch it. He went and found the log, the old one, the one that had hung from its string at number five since before anyone, as thick as two loaves now, that nobody had written in since Katarin Varga died."
+  },
+  {
+   "t": "narrate",
+   "text": "He found the last page. He found a pencil, which was sharp, though nobody had sharpened it. And above the place where he would have signed, if he’d been a man who kept logs, he wrote what he saw."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]One man on the steps. Not ours.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning Lutz came up the iron stair."
+  },
+  {
+   "t": "narrate",
+   "text": "He hadn’t been sure he would."
+  },
+  {
+   "t": "narrate",
+   "text": "He had lain all night in his narrow room at the back of the pattern shop, which he had never once in a hundred and fifty years lain in at night, because at night he slept on the roof, and he had listened to the town, and thought about what Rosa had written on her slate."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]When it’s none, you’ll stop.[/i] And he had thought that it was probably true, and that it was probably all right, and that he had probably done what he was made for."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the end of the night when the light was coming he had got up anyway, the way you get up for a shift, and gone up."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on his bucket."
+  },
+  {
+   "t": "narrate",
+   "text": "The stacks were empty."
+  },
+  {
+   "t": "narrate",
+   "text": "All seven. Black against the paling sky, with the smoke from the foundry going up past them, and nothing on their lips at all."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat and looked at them, the way he had looked at them on the first morning, before there was a river, before there was anything, when he didn’t yet know what a number was for."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka came up the stair in her mother’s coat and stood behind him on the tar. She didn’t ask. She looked at the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz took the chalk. He knelt on the tar at the end of the last row, at the very edge of the roof, where it dropped to the yard. His knees ached. His hand shook. He had never in his life written this number."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda Varga had written it every night for sixty years in her log, in columns, under the dials, and her daughter after her. He never had. Not once."
+  },
+  {
+   "t": "narrate",
+   "text": "Not since the first morning, the very first, in the corner by the stair, when it was the only number he had."
+  },
+  {
+   "t": "narrate",
+   "text": "He wrote it. A small round shape on the black tar. Closed."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "None."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka looked at it. Then she looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“None,” she said back."
+  },
+  {
+   "t": "narrate",
+   "text": "And from the street below, from the pump and the doors and the foot of the iron stair, in pieces, the Ravensway way, it came up to them. [i]None. None. None.[/i] Until everyone had said it. Until it had been counted."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t stop."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing that surprised him most. He had been so sure."
+  },
+  {
+   "t": "narrate",
+   "text": "He knelt on the tar beside the zero with the chalk in his hand and waited to stop, to feel whatever it was that had told him on the first morning to sit go out of him, the way the color goes out of a cloth in the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "And it didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "He was still there. Kneeling. With the chalk."
+  },
+  {
+   "t": "narrate",
+   "text": "He got up off his knees, slowly, the way old men get up. He looked at the stacks. Empty. He looked at the bucket. He picked the bucket up and turned it round, so that it faced the other way. Away from the stacks. Toward the town."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Below him Ravensway was waking up. Tannery Street going up the slope, and Cinder Row past the rail yard, and the new streets beyond that the woman with the notebook’s iron had built, and the church on its hill."
+  },
+  {
+   "t": "narrate",
+   "text": "The lamps were going out one by one along the streets as the day came, the bright white lamps. And in the houses, one by one, in the gray before the sun, the windows were lighting. A kitchen. A bedroom."
+  },
+  {
+   "t": "narrate",
+   "text": "A front room where someone was setting a table. A narrow house at the end of Cinder Row, empty for sixty years, where somebody had moved in after the flood, and the window was gold."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz looked at them for a long time. Then he licked the end of the chalk, and leaned forward on his bucket, and began, under his breath, very carefully, to count."
+  },
+  {
+   "t": "narrate",
+   "text": "“One,” he said. “Two.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka sat down on the tar beside him with her knees up, in her mother’s coat, and said them back."
+  },
+  {
+   "t": "narrate",
+   "text": "/"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch21_one_tree"
+  }
+ ]
+}

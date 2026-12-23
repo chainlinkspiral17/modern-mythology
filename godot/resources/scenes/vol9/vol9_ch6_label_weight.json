@@ -1,0 +1,406 @@
+{
+ "id": "vol9_ch6_label_weight",
+ "vol": 9,
+ "chapter": 6,
+ "type": "chapter",
+ "title": "Label Weight",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch6_label_weight.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Label Weight",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 1. PAYDAY. 07:30. Collect from back room. 14 parcels. Señor Kalb signed manifest without reading it (as always). 07:45. Note: parcel 9, Clínica del Puente. Label says 2 kg. Feels like more."
+  },
+  {
+   "t": "narrate",
+   "text": "On payday the market woke up rich and went to bed poor, and in between it did everything it had been putting off for two weeks."
+  },
+  {
+   "t": "narrate",
+   "text": "Farmacia Kalb stood at the top of the market where the market stopped pretending to be a street, a narrow green front with a gold cross in the window that had not lit up since the eighties and a back room that smelled of cardboard, menthol and floor polish."
+  },
+  {
+   "t": "narrate",
+   "text": "Señor Kalb was a soft man with soft hands and a moustache he trimmed with nail scissors at the counter between customers."
+  },
+  {
+   "t": "narrate",
+   "text": "He had inherited the pharmacy from an uncle and the uncle’s manners along with it, and he signed everything that was put in front of him in the same small upright signature,"
+  },
+  {
+   "t": "narrate",
+   "text": "invoices, manifests, the birthday cards of his staff, the way some men cross themselves going past a church, out of a habit that had long since forgotten what it was for."
+  },
+  {
+   "t": "narrate",
+   "text": "That morning he had signed Stuttgart’s manifest with his coffee in the other hand and his eyes on the television in the corner, where a woman in a yellow hard hat was standing on a stretch of new highway, smiling, explaining something with her arms."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart came through the back alleys of El Mercado de Abajo at a quarter to eight with the scooter idling under him and fourteen parcels bungeed to the rack in a tower that leaned, like the city, slightly west."
+  },
+  {
+   "t": "narrate",
+   "text": "The stalls were still drifting into place. That was the thing nobody from outside believed about the market, that it moved. Not much."
+  },
+  {
+   "t": "narrate",
+   "text": "A stall that sold sandals on Monday might be three rows over by Friday, and on payday the whole place shifted all at once in the night like a sleeper turning over, so that the first hour of every fortnight was spent with old women arguing about where the cheese had gone."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning it was Doña Rosaura, who sold the white cheese in leaves of banana, and who had gone to bed in Row F and woken up, she said, in Row G, next to the chicken feet, which was an insult to the cheese."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing in the aisle with her hands on her hips telling the chicken-foot man that he had moved in the night to be near her, and the chicken-foot man, who was eighty and deaf in the ear that faced her, was nodding pleasantly and cleaning his nails with a feather."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart threaded the scooter between them at walking pace."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind him the cheese woman’s voice rose and the chicken-foot man nodded and somewhere up the row a radio was playing a bolero about a woman who had left a man for a better street,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the whole market smelled of coffee and blood and the first oranges, and it was, he thought, as close to happy as Por Puesto ever got before nine."
+  },
+  {
+   "t": "narrate",
+   "text": "He had grown up here."
+  },
+  {
+   "t": "narrate",
+   "text": "His parents were expatriates who married locally, his father from somewhere in the north of Germany so flat and cold that he said he had come to Por Puesto to see what a hill looked like and stayed to complain about it."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man still ran the stall at the end of the butchers’ row: bratwurst folded into arepas, sauerkraut on the side if you asked, mustard whether you asked or not."
+  },
+  {
+   "t": "narrate",
+   "text": "FUSSION, said the hand-painted sign, with one S too many, which his father would not paint out because it was the mistake the customers knew."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had been named after the city where his father had once spent a single night in a youth hostel and been, he claimed, perfectly happy for the only time in his life."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re late,” his father said, in the Spanish he had been failing to finish for forty years, without looking up from the grill."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m early.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For you this is late.” A bratwurst arepa appeared on the counter in a twist of paper. “Eat. You look like your mother when she was dying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His mother had been dead long enough for his father to make jokes about her. That was how the old man grieved, in installments, a little every payday, so that the whole sum would never come due at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked at himself in the steel of the grill hood. A long face, unshaven, the eyes gone grey underneath from a fortnight of evenings that had ended at the kitchen table with the log open. He did look like her."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the trouble."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end she had gone the color of newspaper, a soft dirty grey, and sat at the back of this stall on the upturned crate with her feet in a bucket of cold water and her hand on her chest as though she were keeping something in,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when customers asked her how she was she said [i]better[/i], every day, [i]better[/i], until the word wore out."
+  },
+  {
+   "t": "narrate",
+   "text": "She used to tie the parcels for the old man in the mornings, the sausages for the restaurants, with a knot she had learned from her own father, who had been a postman. Stuttgart still tied every parcel with it."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not think about it. His fingers did."
+  },
+  {
+   "t": "narrate",
+   "text": "“I sleep,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t sleep. You write in your little book.” His father turned a bratwurst with his fingers, which had no feeling left in them after forty years of grills. “Your mother wrote in a little book too. Recipes. Debts."
+  },
+  {
+   "t": "narrate",
+   "text": "Who said what to who at the wedding. When she died I read it.” He shrugged, enormously, a north German shrug, a shrug with weather in it. “Everybody owed her money. Nobody paid. I didn’t ask them. What for? She was dead."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the book on the shelf with the accounts.” He pointed the tongs at his son. “So. Write. But don’t write anything you want to be paid for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart ate."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the aisle, under the tin roof with the pineapple in sunglasses painted on it, TropiArepa was already open, and Timtam was on the grill with his hair tied up in a sock, flipping, singing to the radio, drawing on the back of an order pad with his free hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw Stuttgart and lifted the spatula in a salute that could have been friendly or could have been a reminder. They had gone to public school together."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been looking after each other’s backs for twenty years, which in Por Puesto meant mostly that each of them knew exactly where to put the knife and had so far chosen not to."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart lifted his arepa back. That was the whole conversation. It was a good one."
+  },
+  {
+   "t": "narrate",
+   "text": "08:10. Parcels 1 to 4. Mercado (various). Delivered. One tip: a mango. 08:55. Parcel 5. Sra. Miriam, Calle Vidrio. Eye drops. Housekeeper answered (scarf, sunglasses, did not look at me)."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam called from inside: “Tell the German’s boy his father still owes me a sausage from 1981.” 09:20. Parcel 6. Arena del Puente, back door. Liniment, large. For Los Gemelos Calavera."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them signed (both in masks; could not tell which). 09:40. Parcel 7. Notary Ugarte, Calle Lacre. Sleeping tablets. Third time this month. Not my business. 09:55. Parcel 8. Hotel Edén, room 14. No answer."
+  },
+  {
+   "t": "narrate",
+   "text": "Left with the cat at the desk. Cat signed (paw, ink pad, desk clerk’s idea of a joke)."
+  },
+  {
+   "t": "narrate",
+   "text": "Calle Vidrio was all glass in the mornings, the shop windows and the bottle walls of the old houses and the laundromat with its row of round portholes, and the sun came down the street and bounced from one side to the other like a ball nobody was allowed to catch."
+  },
+  {
+   "t": "narrate",
+   "text": "He rode it with his eyes half shut."
+  },
+  {
+   "t": "narrate",
+   "text": "The housekeeper at Miriam’s door had stood in the shade with her face turned away from him toward the street, the way he stood in a lift with strangers, and when she took the parcel her hand had been very steady, a good hand, with short nails, a hand that worked."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not seen her face. He had the feeling, riding away, that this was a courtesy she had done him, and that he had done her the same one back, and that it was the most honest transaction he would make all day."
+  },
+  {
+   "t": "narrate",
+   "text": "The parcel for the clinic was the ninth."
+  },
+  {
+   "t": "narrate",
+   "text": "He had packed it last, at the bottom of the tower, because it was the heaviest, and on the hill up to the overpass the thing he had written down at a quarter to eight stopped being a feeling."
+  },
+  {
+   "t": "narrate",
+   "text": "It was much heavier than it should have been. It leaned on the back of the scooter like a passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "The road up to the overpass ran between hoardings."
+  },
+  {
+   "t": "narrate",
+   "text": "They had gone up in the dry season along the whole length of the highway works, sheets of painted metal two men high, and on them, in colors brighter than anything in the barrios behind them,"
+  },
+  {
+   "t": "narrate",
+   "text": "were pictures of the city that was going to be: families in clean cars on a white road, a child holding a balloon, a river, though there had been no river in that part of the valley in living memory, all of it running away toward a sun painted so yellow it looked hot to touch."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the hoardings you could hear the machines."
+  },
+  {
+   "t": "narrate",
+   "text": "Every hundred meters there was a gap where a gate stood open and men in orange vests sat in the shade of a truck eating arepas out of paper, and every one of them looked up at the scooter as it passed, not with interest, the way a dog looks up at a noise, and every one of them looked down again."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had written on one of the hoardings, over the painted child’s face, in black marker, a single word, and somebody else had painted over the word, and the paint was the wrong white, so that the word showed through it like a bruise."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart could not read it. He did not slow down to try."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a careful man in a careless city. He did not open other people’s parcels. He did not ask what was in them."
+  },
+  {
+   "t": "narrate",
+   "text": "He delivered pills to old men and creams to young women and once, memorably, a single glass eye in a velvet box to a priest."
+  },
+  {
+   "t": "narrate",
+   "text": "His job was the distance between the counter and the door, and he did it well, and he was paid on the first and the fifteenth, like everybody, so that his life came to him in fourteen-day pieces, and there was never time between the pieces to look up."
+  },
+  {
+   "t": "narrate",
+   "text": "He had rules."
+  },
+  {
+   "t": "narrate",
+   "text": "He had made them himself, in the first year, after a man in Barrio Espejo had opened a parcel on the doorstep in front of him and found something in it that made him sit down on the step and weep, and had looked up at Stuttgart as if Stuttgart had put it there."
+  },
+  {
+   "t": "narrate",
+   "text": "Never be in the room when it is opened. Never carry anything you have not been given a docket for. Never take a tip that is bigger than the fare. Never go up to a door that is already open."
+  },
+  {
+   "t": "narrate",
+   "text": "Never read the label more than once, because the first time is information and the second time is a question. He had kept them for twelve years."
+  },
+  {
+   "t": "narrate",
+   "text": "They had kept him in work and out of the newspapers, and if there was a hole in them the size of a kilo and a half, he had not yet put his foot in it."
+  },
+  {
+   "t": "narrate",
+   "text": "The label on parcel 9 said: VITAMINAS INFANTILES. 2 KG. CLÍNICA DEL PUENTE. ATN: DR. R."
+  },
+  {
+   "t": "narrate",
+   "text": "He pulled the scooter over at the bottom of the overpass, in the shade of La Costilla, where the unfinished highway ended in the air and the children lived beneath it."
+  },
+  {
+   "t": "narrate",
+   "text": "He weighed the parcel in his hands the way his father weighed meat, without a scale, by feel and by insult. Three kilos. More. A kilo and a half of something that was not on the label."
+  },
+  {
+   "t": "narrate",
+   "text": "He read the label again. That was the second time. He knew it was the second time while he was doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "He shook the box, very gently, by his ear, the way his mother used to shake the birthday presents she had wrapped herself, to tease him. It did not rattle. Vitamins rattled."
+  },
+  {
+   "t": "narrate",
+   "text": "Vitamins came in bottles, and bottles came in boxes with cardboard between them, and the whole thing chattered like teeth when you went over a pothole, and he had gone over every pothole between the market and here and the box on the back of the scooter had not said a word."
+  },
+  {
+   "t": "narrate",
+   "text": "Whatever was inside was packed tight, or it was soft, or it was one thing and not many. He put it down on the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood looking at it with his helmet in his hand, a tall man in a pharmacy vest at the bottom of a broken highway at ten in the morning on payday,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he felt for the first time in twelve years exactly as he had felt as a boy standing outside the headmaster’s office with something in his pocket that was not his."
+  },
+  {
+   "t": "narrate",
+   "text": "Above him, at the broken edge of the deck, the rebar curled out of the concrete like fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "Below him, in the shade, the children were waking up in their cardboard, and one of them, a boy with no legs, was already gone, a slap of hands on the on-ramp and then nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "The clinic was a white box beside the overpass with a blue cross on the door and a line of children outside it that went around the corner. FREE VITAMINS, said a banner. FOR A HEALTHY CITY."
+  },
+  {
+   "t": "narrate",
+   "text": "Under the slogan, small, the logo of a company Stuttgart had seen on the hoardings along the highway works, a stylized road running into a stylized sun."
+  },
+  {
+   "t": "narrate",
+   "text": "A nurse he had never seen before signed for the parcel. She signed [i]Dr. R.[/i] in a looping hand."
+  },
+  {
+   "t": "narrate",
+   "text": "She was young, with her hair scraped back so tight it pulled the corners of her eyes, and her uniform had been ironed so sharply that the creases in the sleeves stood up like the edges of paper."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, through the door, he could see a corridor painted the green of hospitals everywhere and a row of blue plastic chairs and, at the end, a second door with a small round window in it, the kind you see in the doors of kitchens and operating rooms, and the window was dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The place smelled of disinfectant and of something sweet underneath, like the smell of a cake shop that has been closed for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "When he asked, politely, which doctor that was, she smiled at him the way you smile at a dog that has walked into church."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s in a meeting,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "On payday?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Every day is payday here,” said the nurse, and closed the door."
+  },
+  {
+   "t": "narrate",
+   "text": "He rode away. He did not look back. He was a careful man."
+  },
+  {
+   "t": "narrate",
+   "text": "But careful is a thing you do with your hands, his father said, not with your head. The head does what it likes."
+  },
+  {
+   "t": "narrate",
+   "text": "All the way down the hill, past the hoardings and the men in orange and the painted child with the bruise on its face, his head did what it liked."
+  },
+  {
+   "t": "narrate",
+   "text": "It weighed the parcel again, on the back of the scooter where the parcel no longer was. It counted the children in the line. It went back to the round window in the second door and stood in front of it and tried to see through."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the hill he stopped, and took out the log, and after a long moment he wrote down the truth, which was the most dangerous thing he had ever done with a pen."
+  },
+  {
+   "t": "narrate",
+   "text": "10:20. Parcel 9. Clínica del Puente. Signed: “Dr. R.” Label weight 2 kg. Actual weight more than 3. Difference unknown. Note to self: weigh the next one."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch7_grill"
+  }
+ ]
+}

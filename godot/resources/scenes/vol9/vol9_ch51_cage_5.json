@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch51_cage_5",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller keeps his stall at the far end of the market, by the gate where the buses turn."
+  },
+  {
+   "t": "narrate",
+   "text": "In the day it is a wall of cages, small ones stacked on large ones, parakeets and canaries and finches and thrushes and a toucan that bites."
+  },
+  {
+   "t": "narrate",
+   "text": "At night he throws a blanket over the wall and goes to sleep in a hammock strung behind it, with the one-eyed parrot on his chest like a brooch."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird landed on the top cage and walked along it, and the blanket under her feet was full of small heartbeats."
+  },
+  {
+   "t": "narrate",
+   "text": "She found her sister by the song. Her sister had stopped singing the east wind. Caged birds forget it."
+  },
+  {
+   "t": "narrate",
+   "text": "She was singing a little three-note thing the Bird Seller whistled to all of them in the mornings when he fed them, a song that meant [i]seed[/i] and [i]sit still[/i] and [i]you are mine.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird sang the east wind at the blanket, once, very loud, the way she sang at the children’s drooping heads."
+  },
+  {
+   "t": "narrate",
+   "text": "The three-note song stopped."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_6"
+  }
+ ]
+}

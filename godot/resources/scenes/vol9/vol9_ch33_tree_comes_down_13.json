@@ -1,0 +1,48 @@
+{
+ "id": "vol9_ch33_tree_comes_down_13",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "13.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "She landed, eventually, after two days and a night of flying badly from roof to roof, on the highway deck, on the concrete that hummed now too, because the tree’s roots ran under it."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy with no legs was sitting at the very edge, looking out across the gap with his chin up and his eyes clear, as if he had been waiting for someone to arrive."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris sat down beside him. It was the first thing she had ever chosen."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch34_cemetery_of_elevators"
+  }
+ ]
+}

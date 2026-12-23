@@ -1,0 +1,144 @@
+{
+ "id": "vol8_ch3_glass_house_b",
+ "vol": 8,
+ "chapter": 3,
+ "type": "chapter",
+ "title": "The Glass House",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch3_glass_house.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Nils stood over him breathing hard with his fist still closed. Half the waterfront was watching. The harbormaster had come out of his shed. Doll Pruitt was at the door of the Missing Link with the pot in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "And Nils stood there, and waited for the boy to get up, and the boy didn’t, and something in Nils knew, the way he knew the size of a room with his feet, that the boy wasn’t going to get up until Nils had decided whether to hit him again."
+  },
+  {
+   "t": "narrate",
+   "text": "That he would lie there on the planks for a year if he had to. That he would let Nils hit him as many times as it took."
+  },
+  {
+   "t": "narrate",
+   "text": "And that was the worst thing. Worse than the blue light. Worse than the pane standing whole on the grass. That he would let him."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils sat back down on his bucket and put his face in his hands and wept."
+  },
+  {
+   "t": "narrate",
+   "text": "After a while he felt the boy sit up beside him on the slip with his lip bleeding into his collar, and after another while he felt an arm come around his shoulders, and he thought about shaking it off, and didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "They sat there like that on the slip in front of the whole waterfront until the tide had come all the way in and started to go back out again, and neither of them said a word,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that was the thing nobody in Small Wood ever forgot, more than the blue light, more than the funeral, more than anything else that happened that year. That they just sat there."
+  },
+  {
+   "t": "narrate",
+   "text": "That the quiet Sorensen and the boy who could fix anything sat on the slip with the tide going in and out and couldn’t fix it."
+  },
+  {
+   "t": "narrate",
+   "text": "The last pane of the long west wall was never put in."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy offered. Many times, over the years."
+  },
+  {
+   "t": "narrate",
+   "text": "He offered to put it in himself, at night, the way he did everything else; or to have the town do it; or to have it come up the north road some morning in a crate stenciled with his initials. Nils said no."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it the way he said everything, without a reason, and the boy didn’t ask for one. So there is a frame up there with nothing in it, at the high corner where Per was reaching, and you can see it from the bay."
+  },
+  {
+   "t": "narrate",
+   "text": "The fishermen use it to steer by now. [i]Line up the empty window with the copper fish,[/i] they tell the young ones, [i]and you’re clear of the bar.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The pane that fell stands against the wall of the Sorensen boat shed. It has stood there for sixty years. Nobody has ever moved it. It doesn’t get dirty."
+  },
+  {
+   "t": "narrate",
+   "text": "Salt doesn’t scum it and the gulls don’t use it and the rain runs off it without leaving a mark."
+  },
+  {
+   "t": "narrate",
+   "text": "And if you stand in front of it, as Nils has, every morning of his life since, with his coffee, before he goes out, you can see the bay in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the bay behind you. That’s the strange part. Nils figured it out the first winter. The bay in the pane is the bay as it was the afternoon it fell. The last week of August."
+  },
+  {
+   "t": "narrate",
+   "text": "A clear day with a high, thin haze and the sun on the water and a gust coming up off it you can’t see but can tell is coming, by the way the light lies on the swell."
+  },
+  {
+   "t": "narrate",
+   "text": "And the north hill is in it, and the glass house with its frame, and if you look long enough, if you stand very still in the cold with the coffee going cold in your hand, you can see a figure up on the scaffold at the high corner, small as a fly, reaching for the strap."
+  },
+  {
+   "t": "narrate",
+   "text": "He never falls. Nils has watched for sixty years. The figure reaches, and reaches, and the gust is always coming, and it never comes."
+  },
+  {
+   "t": "narrate",
+   "text": "Marit died in the fortieth year. Anders grew up and went out on the [i]Marit[/i] for a while and then let it rot on its mooring, the way Nils had let it rot before him, after Per, and then one day,"
+  },
+  {
+   "t": "narrate",
+   "text": "an old man himself almost, Anders took the nets down off the wall of the boat shed and began to mend them, slowly, by himself, without anybody asking him to. Nils watched him do it from the door. He didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never said anything. Anders didn’t look up."
+  },
+  {
+   "t": "narrate",
+   "text": "“I told you so,” Nils said, after a while."
+  },
+  {
+   "t": "narrate",
+   "text": "Anders looked up then, startled. He had never heard his father say it. He had been four years old the last time it was said between the brothers, and he didn’t remember."
+  },
+  {
+   "t": "say",
+   "char": "Anders",
+   "expr": "neutral",
+   "text": "Told me what?"
+  },
+  {
+   "t": "narrate",
+   "text": "And Nils Sorensen, who was ninety-one years old and had been the quiet one all his life, stood in the door of the boat shed with the pane of glass beside him holding the last afternoon of his brother in it, and laughed until he had to sit down."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch4_man_who_pays_for_plain"
+  }
+ ]
+}

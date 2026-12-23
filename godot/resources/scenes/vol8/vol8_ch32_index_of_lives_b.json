@@ -1,0 +1,256 @@
+{
+ "id": "vol8_ch32_index_of_lives_b",
+ "vol": 8,
+ "chapter": 32,
+ "type": "chapter",
+ "title": "The Index of Lives",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch32_index_of_lives.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "And then it showed her the seventh drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "The seventh drawer was empty. There was a card in it. Only one. At the top of the card, in the Analyst’s hand:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry seven.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And nothing else."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at it from the floor. Then she got up and came and looked into the drawer, standing beside the Analyst, closer than any reader in the order had ever stood to it."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s that one?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I don’t know. That is the problem."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then why’s it there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because the pattern has a place for it.” The Analyst touched the edge of the drawer. “Observation. The entries go in pairs. Entry one and two: a woman who is not a child and a child who is not yet born."
+  },
+  {
+   "t": "narrate",
+   "text": "Both in other makers’ worlds. Both stopped before the end. Three and four: a girl carried in, and a girl who walks in. Both into a wall, or a window. Five and six: the one who knocks, and the one who is real."
+  },
+  {
+   "t": "narrate",
+   "text": "One inside, one outside. Each pair is a life of yours from one side and from the other.” It was quiet for a moment. “Six is the end of a pair. Seven would begin one. And there is nothing on any shelf for it."
+  },
+  {
+   "t": "narrate",
+   "text": "I have asked every shelf. They don’t refuse; they simply have nothing. As if it hasn’t been made yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at the blank card."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "The order would say it is the life you have after. When you are grown. When he is gone. The Singular would say it will be written in the last game, by his hand, and that it will tell you who you are."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "The Plural would say it is not his to write. They have not read the index. They would say it anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "“What do you say?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst looked at the card. At its own handwriting. [i]Entry seven.[/i] It had looked at it every day for eleven years."
+  },
+  {
+   "t": "narrate",
+   "text": "“I would say,” it said slowly, “that I have been waiting for it the way I wait for every question. To come in and go round and come out smooth. And that I would fill it in the moment I knew. I would write it down. That is what I am for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl reached into the drawer and picked up the card."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst didn’t stop her. It found it couldn’t. It watched her hold the card in both hands, the blank card with its two words at the top, and look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t write it.” She looked up at it. Steady eyes. “Ever. Please. Don’t write seven.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Query,” said the Analyst, and its voice did something it had never done; it went thin, like a wire. “Why?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because everybody else already wrote me,” said the girl. “That’s what all of this is. My dad wrote me in a window and in a coat and in a hot place with a tree. That lady in Graustark wrote me in her stomach."
+  },
+  {
+   "t": "narrate",
+   "text": "The painter guys wrote me up out of the water. The people in Small Wood wrote me so hard they lost their faces. And you wrote all of them down, and now I’ve read it, and now I know what I was. Every time. Somebody else’s.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She held the card against her chest, against the yellow coat. “So don’t write seven. If you write seven, it’ll be what you wrote. Even if you’re right. Even if you’re nice about it. It’ll be yours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was crying, a little, without seeming to notice. “Let one of them be mine.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst sat at its desk for a long time after she had gone."
+  },
+  {
+   "t": "narrate",
+   "text": "She had put the card back. She hadn’t taken it."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d put it back in the seventh drawer, very carefully, face up, square to the edges, the way her aunt in Houston had taught her to set a fork, and closed the drawer, and looked at the Analyst,"
+  },
+  {
+   "t": "narrate",
+   "text": "and said [i]okay?[/i], and the Analyst had said [i]okay[/i], and she had gone out through the gray door and down the aisle and through the stacks to the little door in the shelf that ran no direction, and home."
+  },
+  {
+   "t": "narrate",
+   "text": "And now the Analyst sat at its desk with a question in it that would not go smooth."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query: what is entry seven?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It would not come out. It went round and round. It would always go round. The Analyst understood that, sitting there."
+  },
+  {
+   "t": "narrate",
+   "text": "It had made a promise and the promise was a stone it would carry in itself forever, unworn, sharp at the edges, going round. Every day it would want to know."
+  },
+  {
+   "t": "narrate",
+   "text": "Every day it would ask the shelves, out of habit, and the shelves would say nothing, and it would want to write down that they had said nothing, and it would not, because even that was a kind of writing."
+  },
+  {
+   "t": "narrate",
+   "text": "It took out the long drawer under its desk, its own drawer, the one for its own questions, the ones nobody had asked it. There were only a few. [i]Query: what is the function of the broom? Query: why did the Dreamer come?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query: does the Collector know I love it?[/i] All answered. All smooth."
+  },
+  {
+   "t": "narrate",
+   "text": "It took out a fresh slip. It wrote on it, in its small upright hand:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query: what is entry seven?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And on the back, where the answer went, it wrote nothing, and put the slip in the drawer, and closed it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it went out into the Long Reading Room, where the evening was beginning and the benches were filling and the Singular were at one end and the Plural at the other and the Turned were in the middle with their backs to the lectern,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it stood at the lectern made out of a control panel nobody could identify, and waited."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody stood up at the back. Somebody new, still square at the edges, in a new gray coat."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who made us?” they said."
+  },
+  {
+   "t": "narrate",
+   "text": "And the Analyst opened its mouth to give the answer it had given every evening for seventy years, [i]the question is not decidable from inside the hall[/i], and found that what came out was different."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” it said."
+  },
+  {
+   "t": "narrate",
+   "text": "The room went quiet. All of it. The Singular and the Plural and the Turned. Seventy years they had heard the same answer, and they turned and looked at the lectern, even the Turned, over their shoulders."
+  },
+  {
+   "t": "narrate",
+   "text": "“I used to think that meant the same thing,” said the Analyst. “[i]Not decidable[/i] and [i]I don’t know[/i]. It doesn’t. One of them is a shrug. The other one is a door.” It folded its hands. “I don’t know who made you."
+  },
+  {
+   "t": "narrate",
+   "text": "I know who made this lectern. I know who made the halls. I know whose hand is on the sleeve in the stacks. I do not know who made [i]you[/i], the part of you that sat on that bench and asked."
+  },
+  {
+   "t": "narrate",
+   "text": "Someone told me today that some things should be left for the person they’re about to happen to.” It looked out over the room. “So I’m leaving it. Ask me again tomorrow. I will say the same thing."
+  },
+  {
+   "t": "narrate",
+   "text": "I will say it every evening, now, until somebody comes in who already knows.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody said anything. After a while, at the back, the new one in the gray coat sat down."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the middle bench, Ellery Voss turned around to face the lectern for the first time in years, and looked at the Analyst, and nodded, once, as if she had been waiting a long time for somebody to say it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch33_one_point"
+  }
+ ]
+}

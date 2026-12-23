@@ -1,0 +1,178 @@
+{
+ "id": "vol9_ch23_reagent_b",
+ "vol": 9,
+ "chapter": 23,
+ "type": "chapter",
+ "title": "Reagent",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch23_reagent.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "When he came out into the white noon the two men were at the saint shop."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood side by side in front of the window, looking in at the plaster virgins and the bleeding hearts and the San Cristóbals with their staffs and their Christ children on their shoulders, and they were not looking at saints."
+  },
+  {
+   "t": "narrate",
+   "text": "They wore white shirts with collars so sharp you could have cut paper on them and creases down the sleeves like the blades of knives. Nothing on them had ever been rumpled. Not their trousers. Not their hair."
+  },
+  {
+   "t": "narrate",
+   "text": "Not their faces, which were smooth and pleasant and completely without expression, the way a pressed shirt is without expression."
+  },
+  {
+   "t": "narrate",
+   "text": "It was noon in Poblano in the dry season and every man on the street had dark half-moons under his arms. They did not. Their shoes had walked through the dust of the old quarter and were clean."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them had a pen clipped to his shirt pocket, exactly in the middle, as if he had measured."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Fermín had woken up. He took the newspaper off his face and looked at them from his chair the way old men in Poblano look at anything new, which is to say as though it had already happened once, in 1958, and been worse."
+  },
+  {
+   "t": "narrate",
+   "text": "“San Cristóbal,” said the one with the pen. He pointed through the glass. “The big one. How much?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Don Fermín told him."
+  },
+  {
+   "t": "narrate",
+   "text": "The man nodded, as if the price confirmed a suspicion, and did not buy it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he turned his head and looked at Stuttgart, mildly, the way you look at a stall you are going to come back to."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart got on the scooter. He kicked it. It coughed and did not start. He kicked it again."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a thing that happens in films, and he had always thought it happened only in films, and now he understood that it happened in films because it happened in life, at exactly these moments, to men with something zipped against their ribs."
+  },
+  {
+   "t": "narrate",
+   "text": "On the third kick it caught. He did not look at the window."
+  },
+  {
+   "t": "narrate",
+   "text": "He pulled out into the crooked street and rode down it at the speed of a man with a delivery to make, and in the mirror, for as long as the street was straight, which was not long, the two white shirts stood side by side in front of the saints and did not move at all."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The market had a name for them by the end of that day. By the end of the next it had a name for them in every barrio from the coast road to the stairs. [i]Los Planchados.[/i] The Ironed Ones."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been seen at the fish stalls and at the money-changers’ corner and at the bottom of the clinic steps. They had been seen asking the price of things and nodding at the answer as if it confirmed a suspicion."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been seen outside a laundromat on Calle Vidrio, looking in at an Australian woman folding sheets, for nine minutes, without speaking."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart rode back to the market by the long way, by the old streets that bent around churches and dead trees, the way the vans went on payday nights. He did not look behind him. His father said looking behind you was a confession."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked anyway, in the only way a careful man can, sideways, in other things. In the dark glass of a closed bank. In the chrome of a parked ice-cream cart."
+  },
+  {
+   "t": "narrate",
+   "text": "In the eyes of a dog at a corner, which were looking past him, at something further back."
+  },
+  {
+   "t": "narrate",
+   "text": "A funeral went by on the Calle de los Plateros, six men carrying a small coffin and a brass band playing a cumbia very slowly, and he pulled in to let it pass and took off his helmet, the way you do,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in the moment with his head bare and the trumpets going by he saw, at the far end of the street, a white shirt step into a doorway, not quickly, not slowly, the way a man steps out of the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "13:35. Not followed (?). 13:36. Followed. 13:37. Vialsol. Sedative. Children. Find out why."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At dusk he rode down Calle Vidrio on the way to his last drop."
+  },
+  {
+   "t": "narrate",
+   "text": "The laundromat was lit. It always was; it was the brightest window on the street, all white tile and steam and the big front-loaders turning like the eyes of a row of patient animals."
+  },
+  {
+   "t": "narrate",
+   "text": "The Australian woman was inside folding sheets with her reading glasses on her head and her lips moving, singing something to the machines. Nobody was watching her."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the street, on the pavement opposite her window, two cigarette ends lay side by side, ground out exactly parallel, a hand’s width apart, like a pair of shoes left outside a door."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped the scooter and looked at them for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he looked at the window, at the woman inside, who had known him since he was seven and had fed him and her son fish fingers at that table by the dryers on a thousand afternoons when his own mother was at work,"
+  },
+  {
+   "t": "narrate",
+   "text": "and who had said to him, once, at fifteen, [i]You two are going to kill each other or save each other, and I don’t mind which as long as you do it outside.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He took out his phone. He found the name. He did not press it."
+  },
+  {
+   "t": "narrate",
+   "text": "He rode on."
+  },
+  {
+   "t": "narrate",
+   "text": "18:50. Calle Vidrio. Laundromat. Heard: 2 men, 9 min, this afternoon. Seen: 2 cigarettes. 18:51. Her son is in the mountains. 18:52. Tell him (?). 23:58. Told him."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch24_bar_with_no_name"
+  }
+ ]
+}

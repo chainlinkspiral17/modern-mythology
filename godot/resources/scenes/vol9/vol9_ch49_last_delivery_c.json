@@ -1,0 +1,120 @@
+{
+ "id": "vol9_ch49_last_delivery_c",
+ "vol": 9,
+ "chapter": 49,
+ "type": "chapter",
+ "title": "Last Delivery",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch49_last_delivery.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "23:02. Delivered, TropiArepa, front counter. Recipient: Y., counter. Bag passed under counter to recipient T. (at back, in apron, flour on face). Signature: none. Tip: none. Customer comment: [i]took you long enough.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "23:04. Note: The grey car went past the window twice. On the second pass the flat shirt in the passenger seat was asleep with his head against the glass. Somebody had given him an arepa. I don’t know what Yaya puts in the cheese and I’m not going to ask."
+  },
+  {
+   "t": "narrate",
+   "text": "23:10. Note to self: Papa, the scale in the shop. 3.4 kilos. I know what you were weighing now. I’m sorry I didn’t ask."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam came out through the kitchen door with paint already on his hands and the bag over his shoulder and Yaya behind him with a bucket of white primer that said PROPERTY OF THE PARISH on the side."
+  },
+  {
+   "t": "narrate",
+   "text": "“I owe you,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a loan,” I said."
+  },
+  {
+   "t": "narrate",
+   "text": "He grinned. It was the grin from when we were fifteen and stole a sign off the Ministry of Roads, which said MEN AT WORK, and put it on the door of the church. “Go to bed, Stuttgart.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody sleeps,” I said. “Didn’t you hear? It’s a rule now.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Whose rule?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A kid with no legs. On top of the highway. The whole city’s keeping it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked up the avenue, toward where La Costilla stopped in the dark over the road, and the black shape of the fallen tree against the lighter black of the sky, and somewhere up there, too far to see, the deck."
+  },
+  {
+   "t": "narrate",
+   "text": "“Torso,” he said. “Of course it is.” He shifted the bag on his shoulder. He weighed it, I saw him do it, the way my father would, the way I had been doing all day without noticing. “It’s lighter than I thought.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s paper.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s the heaviest thing I’ve ever carried.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you’re carrying it wrong,” said Yaya, and took the bucket of primer in both hands, and walked off up the alley toward the market with it, toward the long wall behind the butchers’ row, without looking back, the way she drives."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam went after her. At the corner he turned round, walking backwards, and lifted his paint-stained hand, and it could have been a salute or it could have been a reminder. I lifted mine back. That was the whole conversation. It was a good one."
+  },
+  {
+   "t": "narrate",
+   "text": "I watched them go into the dark with the bag. I have delivered, at a guess, forty thousand parcels in this city. Pills to old men. Creams to young women. A glass eye to a priest."
+  },
+  {
+   "t": "narrate",
+   "text": "Three and a half kilos of a lie to a clinic under a road, twice a day, for most of a fortnight, signed for by a doctor who isn’t there. Every one of them I delivered sealed, and every one of them I was paid to never open."
+  },
+  {
+   "t": "narrate",
+   "text": "This was the first one I ever delivered that I wanted everybody to open."
+  },
+  {
+   "t": "narrate",
+   "text": "23:15. Shift end. Mileage: too much. Weather: about to change."
+  },
+  {
+   "t": "narrate",
+   "text": "Off the clock."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch50_who_paid_for_the_road"
+  }
+ ]
+}

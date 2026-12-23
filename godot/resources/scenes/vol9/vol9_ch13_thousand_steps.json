@@ -1,0 +1,272 @@
+{
+ "id": "vol9_ch13_thousand_steps",
+ "vol": 9,
+ "chapter": 13,
+ "type": "chapter",
+ "title": "A Thousand Steps",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch13_thousand_steps.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 2: Overpass",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "A Thousand Steps",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The crew held court on the morning of the second day under La Costilla, on the big flat slab where the highway’s shadow fell at nine o’clock, and the question before the court was the wrapper."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe presided, because Lupe always presided, though she presided slowly that morning."
+  },
+  {
+   "t": "narrate",
+   "text": "They had all slept like dropped coats after the clinic cups, all of them but Torso, and woken with thick tongues, and the twins kept yawning into the middle of their own words."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on an upturned crate with the wrapper held up to the light between two fingers, the gold letters catching the sun, and she read it out again for the twins, who could not read and did not believe anyone who could."
+  },
+  {
+   "t": "narrate",
+   "text": "“[i]This ticket admits one. No expiry. Not transferable. Present at gate.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s transferable,” said one twin."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "It means you can’t sell it."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "It means [i]you[/i] can’t sell it. It doesn’t say anything about me."
+  },
+  {
+   "t": "narrate",
+   "text": "The court was in full session, insofar as a court can be in session when half of it is asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón, who had shaved his own head with the same stolen razor Chispa used for the inner tubes and had the scabs to prove it, voted to sell, so that he could buy a slingshot with real rubber instead of the strip of balloon he used now, which only frightened pigeons and not very much."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli voted however her little sister voted, because her little sister rode on her back everywhere and so got a say in everything, but her little sister was asleep with her cheek on Yoli’s shoulder and a string of spit connecting them, so Yoli abstained."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary, who sang to the tourists in the Plaza of the Liberators for coins and had forgotten how to say anything without singing it, sang his vote, a tune about a boat that nobody understood, and then fell asleep halfway through the second verse."
+  },
+  {
+   "t": "narrate",
+   "text": "Ramoncito was asleep sitting up with his eyes open, which the twins found so funny they forgot to vote at all."
+  },
+  {
+   "t": "narrate",
+   "text": "The two Marías, who were not sisters and not cousins and had simply been called María by two different mothers on the same unimaginative day, offered instead of a vote a story, which was that in La Tierra de Leche y Miel there were no grown-ups at all, and the drinking fountains gave milk,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the bees lived in the handrails and made honey that you could lick off the metal after you had ground down them, and that if a grown-up tried to get in, the concrete went soft and swallowed him to the knees and left him standing there forever as a statue, which was where statues came from."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "That’s not a vote."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s better than a vote,” said the Marías together, and went back to sleep against each other like a pair of shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the argument, and it went the way the crew’s arguments always went, round and round like water in a drain."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe said that a ticket to the most famous skatepark in the world, which did not exist, was worth a lot of money to a tourist who did not know it didn’t exist, and that the money was worth a week of chicken."
+  },
+  {
+   "t": "narrate",
+   "text": "The twins said chicken. Chispa, who was seven and the size of a big dog and had never once in her life voted against Torso, said that if the place didn’t exist then the ticket was worth nothing and so they might as well keep it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and if the place did exist then the ticket was worth everything and so they had better keep it, and either way, she said, look, keep it, and then she sat down, astonished at herself."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe looked at Chispa for a long time. Then she looked at Torso."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where is it, then,” she said. “Your Land of Milk and Honey.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso didn’t know. That was the truth and he told it. He said he would find out."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe gave the wrapper back. She did it slowly, the way Doña Ofelia gave back change when she thought you’d been rude, and when Torso took it she held on for one second longer than she needed to."
+  },
+  {
+   "t": "narrate",
+   "text": "“If you don’t find it by next payday,” she said, “we sell it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He folded the wrapper into a square the size of a stamp and slid it under the inner-tube strapping on his left palm, flat against the skin, where nobody could get it without taking his whole hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he paddled up the on-ramp before anyone could change their mind."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He asked the skaters first. That was obvious."
+  },
+  {
+   "t": "narrate",
+   "text": "The skaters of Por Puesto gathered in the Plaza of the Liberators, which had been built for statues and was now used for grinding the statues’ plinths,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they were older than Torso and had legs and treated him the way big dogs treat a small one, which is to say with a mixture of contempt and wary respect. He showed them nothing. He asked a question, and nobody answered it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Questions cost,” said the king of the plaza, a long boy called Flaco who was eighteen and had a moustache that he combed. He did not get off his board to say it. He did not need to. “What have you got?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had a few coins under his tongue and a wrapper under his strap, and he was not going to show either. So he looked past Flaco at the Liberator’s Steps."
+  },
+  {
+   "t": "narrate",
+   "text": "The Liberator himself had been taken down years ago, in one of the troubles, and nobody had put anyone up instead, so the steps went up twenty meters of pink marble to an empty plinth with bolts sticking out of it like the stumps of teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "Down the middle of the steps ran a bronze handrail as thick as a man’s arm, polished gold by fifty years of hands, which the skaters called the Sword. Everybody rode the little rails. Nobody rode the Sword."
+  },
+  {
+   "t": "narrate",
+   "text": "Flaco had tried it once and his collarbone still clicked when he combed his moustache."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "If I ride the Sword. you answer."
+  },
+  {
+   "t": "narrate",
+   "text": "The plaza went quiet the way a market goes quiet when somebody drops a crate of eggs."
+  },
+  {
+   "t": "narrate",
+   "text": "It took him ten minutes to get to the top, on his hands, step by step, with the board strapped to his back and Chispa climbing behind him saying [i]you’re mad,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]you’re mad, you’re mad[/i] in a happy voice, and the whole plaza watching, and the Canary waking up and singing something with a drumroll in it."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top he sat on the plinth among the bolts and unstrapped the board and set it on the rail with its trucks hooked over the bronze. He lifted himself onto it with his arms, the way you lower yourself into cold water."
+  },
+  {
+   "t": "narrate",
+   "text": "He put his palms flat on the wood in front of him. He looked down. From up there the plaza was a plate and the skaters were crumbs on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he let go of the plinth."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sword sang. That was what everybody said afterwards, and for once in Por Puesto everybody was telling the truth: the rail sang under the trucks, a long bright humming note like a finger round the rim of a glass,"
+  },
+  {
+   "t": "narrate",
+   "text": "getting higher, and Torso went down it on the board with his chin up and his hands held out to the sides like a priest blessing the crowd,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at the bottom the rail ended in a bronze curl like a fern and threw him off into the air, and for one second he was the height of a grown man, which he had never been, and then he hit the paving on his board and rolled, and spun, and stopped in front of Flaco with his eyes clear."
+  },
+  {
+   "t": "narrate",
+   "text": "Flaco looked at him for a long time. Then he took the comb out of his pocket and combed his moustache, which was what he did instead of applauding."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ask,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“La Tierra de Leche y Miel,” said a boy with a broken tooth and a deck covered in stickers for bands that had never been famous. “My cousin’s been.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Up.” The boy pointed with his chin at the mountain. “Past the stairs. It’s carved into the hill, man. Full pipe. Concrete like glass.”"
+  },
+  {
+   "t": "narrate",
+   "text": "A girl with a shaved head said, “It’s not up, it’s under. It’s in the drains. The old drains, before the river was buried.”"
+  },
+  {
+   "t": "narrate",
+   "text": "An old man on a bench, who had been a skater in the seventies and still wore the shoes, said without looking up from his newspaper: “It’s on the road. Wherever they finish a road, for one night, before the cars, that’s where it is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The skaters laughed at him. Torso did not laugh. He wrote all three down later on the cigarette carton, but at the time, being a practical boy, he went for the first one, because up was a direction and he had never been up."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch13_thousand_steps_b"
+  }
+ ]
+}

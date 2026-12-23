@@ -1,0 +1,238 @@
+{
+ "id": "vol9_ch46_night_ward",
+ "vol": 9,
+ "chapter": 46,
+ "type": "chapter",
+ "title": "The Night Ward",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch46_night_ward.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Night Ward",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "They have hung a mirror in my room at the clinic, and I have hung my nightdress over it."
+  },
+  {
+   "t": "narrate",
+   "text": "Dr. Ramos noticed on the first morning. He noticed it the way a man notices a stain on a tablecloth he has paid for. “You’ll have to look at yourself eventually,” he said. “You’re our best work.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I said, “I know what I look like. I’ve seen it in other people for four years.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. He has a laugh like a drawer of knives being shut."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he gave me the pill, and I put it under my tongue, and when he had gone I spat it into the hem of the curtain with the other three, the way the boy under the highway does,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way Miriam told me the pageant girls used to, in the years she photographed them, when someone backstage went down the line with something to make them smile."
+  },
+  {
+   "t": "narrate",
+   "text": "I have been the face of the new road for three days. I have stood on the clinic’s front steps in a white dress while men from the consortium photographed me beside the road and the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "I have shaken hands with a minister who would not look higher than my collarbone."
+  },
+  {
+   "t": "narrate",
+   "text": "I have been told I will stand beside the minister when he cuts the ribbon, on the last section of La Costilla with the city under me and my own face thirty meters high behind me, and smile."
+  },
+  {
+   "t": "narrate",
+   "text": "Every morning at seven Dr. Celestino comes to measure me."
+  },
+  {
+   "t": "narrate",
+   "text": "He brings a pair of calipers in a velvet case, brass, very old, his father’s, he says, and he sits on the edge of the bed and takes my face between the two cold points and reads it off like a tide table. Brow to chin."
+  },
+  {
+   "t": "narrate",
+   "text": "Cheekbone to cheekbone. The bridge of the nose, which he broke twice."
+  },
+  {
+   "t": "narrate",
+   "text": "He writes the numbers in a little black book with a pencil he licks, and frowns at them, and then they are the same as yesterday and he smiles, the way a man smiles at a clock that has kept good time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Still holding,” he says. “Still holding.”"
+  },
+  {
+   "t": "narrate",
+   "text": "As if a face could shrink in the night. As if I could wake up one morning smaller, the way the children under the highway wake up lighter, and somebody would have to write it down."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second day they brought the minister."
+  },
+  {
+   "t": "narrate",
+   "text": "He came up the clinic steps with four men in pressed shirts around him like the corners of a box, and a photographer from the consortium who shot me through a long lens from the bottom of the steps so that he would not have to stand near."
+  },
+  {
+   "t": "narrate",
+   "text": "The minister took my hand. His hand was damp and very soft and wore a ring with a little road and a little sun on it in gold. He looked at my collarbone. He said to my collarbone, “An honor.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He said, “The city will never forget this face,” and he did not raise his eyes once, and when the photographer called [i]one more, Minister, look at her, look at her[/i],"
+  },
+  {
+   "t": "narrate",
+   "text": "he looked at my ear, and the flash went, and in the newspaper the next day it looks as if he is whispering something to me that I am too beautiful to hear."
+  },
+  {
+   "t": "narrate",
+   "text": "At night I walk."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The clinic is a house that has eaten other houses. You can feel the old walls inside the new ones, the way you can feel bone through a cheek."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a corridor on the second floor where the tiles change from white to old green, and the air goes cold and smells of wax, and the doors have brass numbers instead of plastic ones. That is the old house."
+  },
+  {
+   "t": "narrate",
+   "text": "Celestino’s father’s house. The first clinic."
+  },
+  {
+   "t": "narrate",
+   "text": "I went down that corridor the first night expecting to find myself in it. The girls from the coast, the queens before me, our measurements in some cabinet, the way you expect to find your own street in an old book about your town."
+  },
+  {
+   "t": "narrate",
+   "text": "We are not here. There is nothing of the pageants in this house. The coast was for us, the white room with the window full of sea."
+  },
+  {
+   "t": "narrate",
+   "text": "This place belonged to the old man for something else, years before the son ever held a scalpel, and the son only kept it on, the way you keep a father’s watch. I was almost disappointed."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a terrible thing to discover that the worst thing that ever happened to you was not the center of anyone’s plan."
+  },
+  {
+   "t": "narrate",
+   "text": "But it is the same business, all the same. I know it by the smell. A man in a clean shirt at a desk, deciding what a body is worth, and writing it down."
+  },
+  {
+   "t": "narrate",
+   "text": "Halfway along the green corridor there is a portrait. An old man in a doctor’s coat, in oils gone brown as gravy, with a gold frame and a little brass plate that says only [i]Fundador[/i]. He has his son’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "He has the same way of holding them, a little forward, as if he were about to take your face. The painter made his eyes follow you. I don’t know whether he meant to."
+  },
+  {
+   "t": "narrate",
+   "text": "I walked under it two nights and felt them on the back of my neck like the cold points of the calipers, and tonight, the third, I took off my scarf and stood on a chair and hung it over the frame, the way I would have hung it over a mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "I left it there. Nobody walks that corridor at night, and in the day, I think, nobody looks up."
+  },
+  {
+   "t": "narrate",
+   "text": "There are other things in the old house. A room with tiered wooden benches going up in a horseshoe around a bare tiled floor with a drain in the middle, where students must once have sat to watch."
+  },
+  {
+   "t": "narrate",
+   "text": "A cupboard of glass jars with nothing in them but a little cloudy water and their labels, in a beautiful copperplate, [i]specimen[/i], [i]specimen[/i], [i]specimen[/i], as if whatever they held had dissolved out of embarrassment."
+  },
+  {
+   "t": "narrate",
+   "text": "A door with a brass 7 on it that does not open, and under the door, at night, a line of light."
+  },
+  {
+   "t": "narrate",
+   "text": "The records room is at the end of the green corridor. It is not locked, because nobody who walks this corridor at night is supposed to be awake."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the files in a pillowcase."
+  },
+  {
+   "t": "narrate",
+   "text": "Sixty-one children, sixty-one green folders, each one with a name and a weight and a photograph and the words [i]community stabilization[/i] in a box at the top, and a line that says what the child is worth by the kilo."
+  },
+  {
+   "t": "narrate",
+   "text": "I did not read them. I could not have read them and kept walking. I read one name, Lupe Guaramato, age eleven, because I needed to know which cot."
+  },
+  {
+   "t": "narrate",
+   "text": "The room is lined with green steel drawers, the kind that roll out on runners and boom when they hit the end, so I opened them slowly, with my hip against them, the way you close a door on a sleeping house."
+  },
+  {
+   "t": "narrate",
+   "text": "The folders smelled of carbon paper and floor polish."
+  },
+  {
+   "t": "narrate",
+   "text": "Each one had a photograph clipped to the front, a small square one, taken with a flash, so that every child looked surprised, every child looked like someone woken in the night."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at me from the folders one after another, sixty-one times, as I lifted them out. I could not bear it."
+  },
+  {
+   "t": "narrate",
+   "text": "I turned each photograph face down against its folder as I took it, the way you close the eyes of the dead, and put it in the pillowcase."
+  },
+  {
+   "t": "narrate",
+   "text": "Two folders were clipped together with one photograph between them. Two small boys in one frame, curled into each other, the flash on their two faces like one face."
+  },
+  {
+   "t": "narrate",
+   "text": "The box at the top said [i]gemelos[/i], and under it, where the names should be, someone had written [i]sin nombre[/i] and then crossed it out and written [i]ver Guaramato[/i], as if whoever filled it in had decided that two boys with no names belonged to the girl who had carried them."
+  },
+  {
+   "t": "narrate",
+   "text": "I put them in the pillowcase together. I would not separate them even on paper."
+  },
+  {
+   "t": "narrate",
+   "text": "A pillowcase of sixty-one children weighs a little less than one child. I have thought about that since. I think it is the most important thing I know."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch46_night_ward_b"
+  }
+ ]
+}

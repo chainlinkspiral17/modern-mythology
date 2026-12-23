@@ -1,0 +1,258 @@
+{
+ "id": "vol9_ch39_second_doll",
+ "vol": 9,
+ "chapter": 39,
+ "type": "chapter",
+ "title": "The Second Doll",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch39_second_doll.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Second Doll",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 7. 07:30. No clinic parcels today. First day in a week. 07:31. Asked why. 09:15. La Costilla. Not a delivery. Gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Señor Kalb was behind the register at half past seven with his reading glasses on his forehead and the morning paper open at the horse racing, under the laminated photograph of himself and the minister and the ribbon."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Nothing for the clinic?"
+  },
+  {
+   "t": "narrate",
+   "text": "Kalb did not look up. “The clinic is full.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Full of what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Kalb turned a page. He licked his thumb to do it. He had very clean thumbs, Kalb, for a man who handled money all day; he washed them in the dispensary sink between customers, the way a surgeon washes, and dried them on a towel with his initials on it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Beds,” he said. “Full of beds. They had a delivery of their own this morning. Very early. They won’t need us till Tuesday.” He looked up then, over the paper, mild, pink, a man who had never in his life been hit."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’ve got Señora Paredes and the priest’s drops and the insulin for the widow on the hill. Take the long way. The avenue’s full of lunatics.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart took the long way."
+  },
+  {
+   "t": "narrate",
+   "text": "07:50. Sra. Paredes, Poblano. Blood pressure. Paid. Asked if I’d seen the masks. Said no. 08:20. Padre Ignacio, San Judas. Eye drops (for the good eye). Paid in coins from the poor box. Blessed the scooter. 08:55."
+  },
+  {
+   "t": "narrate",
+   "text": "Viuda Ochoa, Escalones, step 211. Insulin. Not home. Left with neighbor. Neighbor wearing a bird."
+  },
+  {
+   "t": "narrate",
+   "text": "La Costilla was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the road. The road was still there, the long grey rib of it stopping in the air over Avenida Sin Nombre, the rebar curling at the end."
+  },
+  {
+   "t": "narrate",
+   "text": "And above it now, up on the hill, there was a raw gap in the sky where the oldest tree in the valley had been, and its great crown lay across the broken end of the highway like a dead hand laid on a table."
+  },
+  {
+   "t": "narrate",
+   "text": "What was gone was everything under it. The cardboard. The blankets. The stolen hammock. The crates. The small fires. The children."
+  },
+  {
+   "t": "narrate",
+   "text": "The ground under the road had been swept, actually swept, with brooms, so clean that Stuttgart could see the marks of the bristles in the dust."
+  },
+  {
+   "t": "narrate",
+   "text": "A new fence ran the length of it, chain-link topped with wire, with a sign every twenty meters: VIALSOL. SECTION 14. AUTHORIZED PERSONNEL. FOR A HEALTHY CITY."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood at the fence a long time. Behind him the fevered city went about its morning with its eyes too bright."
+  },
+  {
+   "t": "narrate",
+   "text": "They had swept it the way his father swept the stall at closing, every corner, under everything, so that a man coming the next morning would find no sign that meat had ever been sold there. But a broom only gets what lies loose."
+  },
+  {
+   "t": "narrate",
+   "text": "On the pillar nearest the fence, at the height of a child sitting down, someone had scratched a grid into the concrete with a nail, nine squares, for a game with bottle caps, and in three of the squares the caps were still there, pressed into the cracks too tight for a broom."
+  },
+  {
+   "t": "narrate",
+   "text": "Two red. One green. Someone had been winning."
+  },
+  {
+   "t": "narrate",
+   "text": "Further along, at the foot of the last pillar, where the old road stopped, there was a long dark stain on the swept ground, the shape of a storm drain, and in the drain, among the leaves, the stub of a cigarette."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not know why he noticed the cigarette. He noticed everything that morning. That was what the fever did to him, he decided later; it did not make him see things that were not there, like the others. It made him unable to stop seeing the things that were."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia found him there. She came up the avenue pushing her fruit cart with its wheels squeaking, and stopped beside him, and looked through the fence at the swept ground, and did not offer him a mango."
+  },
+  {
+   "t": "narrate",
+   "text": "“Trucks,” she said. “Before dawn. Four. I heard them from my bed.” She spat through the fence, neatly, onto Vialsol’s clean ground. “They put the children in like sacks of cement. Asleep. Every one of them asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "One of the men told my nephew they were going to the clinic. [i]A bed for every child.[/i]” She shook her head. “Since when do they give us beds.”"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "The boy. The one with no legs."
+  },
+  {
+   "t": "narrate",
+   "text": "Ofelia looked at him sideways for a long moment."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t see him go in a truck,” she said. “That’s all I know. That one doesn’t go in trucks.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She took a mango off the top of the pile, after all, and turned it in her hand, and put it back."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve fed them six years,” she said. “The little one, Chispa, she came to me first with her front teeth still in. The tall one, Lupe, she owes me for a whole watermelon from last carnival, she thinks I’ve forgotten.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She put both hands on the bar of her cart. “I haven’t forgotten. You tell her if you see her. Tell her Ofelia hasn’t forgotten the watermelon.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He said he would. He did not know why it was that, of everything, that made his throat close."
+  },
+  {
+   "t": "narrate",
+   "text": "09:40. Doña O. Trucks. 4. Children asleep. To clinic. 09:41. Torso: not seen. 09:42. Owed: 1 watermelon (Lupe). Message to deliver."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At noon he went to his father’s stall, because it was noon and that was where he went at noon, and because he did not know where else to put himself."
+  },
+  {
+   "t": "narrate",
+   "text": "His father was at the grill in his apron, turning the sausages with his fingers, the way he had always done, because he said tongs were for people who were afraid of their food. The market around him had the fever."
+  },
+  {
+   "t": "narrate",
+   "text": "The butchers’ row was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The tomato sisters sat each at her own end of their stall not speaking, which was normal, but they were also not selling, which was not; they were simply looking at their tomatoes, all three of them, as if the tomatoes might at any moment explain something."
+  },
+  {
+   "t": "narrate",
+   "text": "A man went past with a goat on a string and a cardboard mask of the Moon on his head and sat down on an upturned crate and began, very quietly, to cry."
+  },
+  {
+   "t": "narrate",
+   "text": "His father put an arepa on the counter in front of him without being asked, split, with the sausage folded inside it, and a line of mustard down the middle as straight as a ruler."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart did not eat it."
+  },
+  {
+   "t": "narrate",
+   "text": "His father looked at the arepa. Then he looked at his son. He had a way of looking that Stuttgart had spent most of his childhood trying to get out from under, a heavy, patient, northern look, like a cloud that has decided to stay over one field."
+  },
+  {
+   "t": "narrate",
+   "text": "“You weigh it,” said his father, in German, “before you don’t eat it. Then you know how much you didn’t eat.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was the kind of thing his father said. It was meant to be a joke."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart heard, under it, the old scale behind the counter, the brass one with the weights his father had brought in a suitcase forty years ago from a country so flat you could see the rain coming three days off, and his mother, years ago,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the kitchen table, counting her heart pills into a saucer every Sunday, seven, one for each day, and his father weighing the bottle afterward on the brass scale without saying anything, to see how many were left, because his mother would not tell him."
+  },
+  {
+   "t": "narrate",
+   "text": "The pills had come from Dra. Benavides. They had been the right pills. They had not been enough."
+  },
+  {
+   "t": "narrate",
+   "text": "“Papa,” he said. “If you knew something was wrong. With a weight. And you told someone, and they didn’t believe you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His father turned a sausage."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then I weigh it again,” he said. “In front of them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart ate the arepa. It was very good. It was always very good."
+  },
+  {
+   "t": "narrate",
+   "text": "His father watched him eat all of it, and then took the paper and folded it and dropped it in the bin, and turned back to the grill, and said, to the sausages, in Spanish, in the slow careful voice he kept for customers: “Go and do your deliveries.”"
+  },
+  {
+   "t": "narrate",
+   "text": "12:10. Papa. 1 arepa. Paid (not by me). 12:30–20:45. Deliveries. 9. Nobody looked at anybody."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch39_second_doll_b"
+  }
+ ]
+}

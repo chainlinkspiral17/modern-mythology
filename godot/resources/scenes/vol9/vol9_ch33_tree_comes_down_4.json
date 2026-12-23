@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch33_tree_comes_down_4",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The men with the machines wore orange. They spoke into their hands. They tied ribbons around the trunks of the trees they meant to keep and did not tie a ribbon around the Mother’s Tree. Gris watched them not tie it."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not know what ribbons meant. She knew what [i]not[/i] meant. Every animal knows what [i]not[/i] means. It is the first word."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them came close. He was the man who had come up the path with the lamp and the long yellow tape on the night of the drums, the night the Minister came, and he had a new tape now,"
+  },
+  {
+   "t": "narrate",
+   "text": "red, and he put one end of it against the trunk of the Mother’s Tree and walked backwards with the other end until he was standing by the gate. Then he wrote something on his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he looked down and saw the low nest in the crook of the roots, and the old grey bird sitting up very high in it, and the young one beside her, and he stood there for a moment looking at them."
+  },
+  {
+   "t": "narrate",
+   "text": "He was the only one of them who looked. Then he took off his orange hat and turned it round in his hands and put it on again, and went back to the machines."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_5"
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "id": "vol8_ch10_made_woman",
+ "vol": 8,
+ "chapter": 10,
+ "type": "chapter",
+ "title": "The Made Woman",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch10_made_woman.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Made Woman",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "He came back in the ninetieth year, and he had aged."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first thing, and for a long time it was the only thing anyone in Small Wood could talk about. Not that he had come back. Everybody had always known, in the way the town knew things, that he would come back."
+  },
+  {
+   "t": "narrate",
+   "text": "Not that he had brought a woman with him, though he had, and that was the second thing. That he was older."
+  },
+  {
+   "t": "narrate",
+   "text": "Seventy-two years after he walked out the end of the pier for good, the man who built the glass house walked back up it in the rain on a Tuesday in March with a woman beside him,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he had lines at the corners of his eyes, and gray at his temples, and the beginning of a softness under the jaw, and a way of standing, a little stooped, a little careful, as if his back hurt in the cold."
+  },
+  {
+   "t": "narrate",
+   "text": "He was thirty-four."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz Ocampo worked it out later, at the kitchen table in the glass house, with a pencil, from what he told her: three or four years of his life inside the town, at the beginning, when the town was eighteen years old, and then twelve years outside it, and the twelve had happened to him."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a wife now. He had a house in a city on the real coast. He had worked for a company, and then for himself, and then for more people than he could count. He had been sick once, badly. He had buried his father."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a bad knee from something he did on a mountain. He had been living, all that time, the way people live, a year at a time, while the town lived seventy-two years without him and waited."
+  },
+  {
+   "t": "narrate",
+   "text": "Ninety-eight years old, Beatriz stood on the step of the glass house in her apron with a ring of thirty-one keys in her pocket and watched him come up the north road with the woman, and she thought, [i]you look like a person.[/i] She had never once in her life thought that about him before."
+  },
+  {
+   "t": "narrate",
+   "text": "She had known he was coming for three days. The house told her. It started on the Saturday: the rooms, which had been the sizes Beatriz wanted them for fifty years, began to go back to the sizes he wanted."
+  },
+  {
+   "t": "narrate",
+   "text": "The long room got long again."
+  },
+  {
+   "t": "narrate",
+   "text": "The study stretched itself out to the dimensions it had been in the eleventh year, and the desk moved, though nobody moved it, an inch at a time, back to where it had stood when he sat at it every night with his screen lit blue."
+  },
+  {
+   "t": "narrate",
+   "text": "Her own little room at the top of the stairs, with the round window and the narrow bed and the cigar box, didn’t change."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the doorway of it on the Sunday night and held her breath, and it stayed hers, and she sat down on the bed and cried for a while, from relief, and then she went downstairs and made up the big bedroom on the west side for two."
+  },
+  {
+   "t": "narrate",
+   "text": "For two. She knew that too. She didn’t know how."
+  },
+  {
+   "t": "narrate",
+   "text": "She met them at the door. He stopped on the step below her, the way he used to stop on the slip in front of Nils Sorensen, and looked up at her, at her white hair and her apron and her hands gone to knots,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his face did what Doll Pruitt had told her his face used to do, long ago, in the kitchen doorway of the Missing Link: it went across him like a wave over a rock. He had always known about the time."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never, Beatriz thought, had to see it on somebody he had left a child."
+  },
+  {
+   "t": "narrate",
+   "text": "“Beatriz,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "You’re late. The pie’s been in since six."
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. It came out of him like something breaking. And the wind turned."
+  },
+  {
+   "t": "narrate",
+   "text": "She felt it, on the step, the way she’d felt it on the seawall when she was eight, swinging her red boots, the wind going from west to southwest because he laughed, as if it had been waiting seventy-two years for permission."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first time it had turned since he left. Down in the town she heard the bell buoy ring once, out of time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she looked at the woman."
+  },
+  {
+   "t": "narrate",
+   "text": "She was not what anybody in Small Wood had imagined. Beatriz knew that before the woman had taken off her coat, and she knew the town would never forgive her for it."
+  },
+  {
+   "t": "narrate",
+   "text": "The town had been imagining her for ninety years. The woman he would build in the hot city of freeways. The wife."
+  },
+  {
+   "t": "narrate",
+   "text": "They had imagined her, Beatriz knew, the way they imagined the girl in the chapel window: tall, and pale, and terrible, the kind of beautiful that makes you put your hand over your mouth, a woman made out of every wish of the most gifted man any of them would ever know."
+  },
+  {
+   "t": "narrate",
+   "text": "They had imagined somebody who would look at them, when she came, the way the window looked: with her face turned away."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman on the step was short. Broad in the shoulders, round in the face, with dark hair cut blunt at the jaw and a nose that had been broken once and set a little crooked. She was thirty-three, maybe."
+  },
+  {
+   "t": "narrate",
+   "text": "She had on a man’s canvas work jacket over a sweatshirt with the name of a tire shop on it, and jeans, and a pair of sneakers that had been white a long time ago, and she was pregnant. Six months. Seven."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood on the step of the glass house with one hand on the small of her back and the other on her belly, the way pregnant women stand at the end of a long day, and she looked up at the house,"
+  },
+  {
+   "t": "narrate",
+   "text": "the whole impossible height of it, the glass going up and up into the rain, the empty frame at the high corner, and her face did something Beatriz would think about for the rest of her life, which was not very long."
+  },
+  {
+   "t": "narrate",
+   "text": "She wasn’t impressed."
+  },
+  {
+   "t": "narrate",
+   "text": "Not rudely. Not unkindly. She looked at the glass house the way you look at a very expensive car somebody’s left parked across your driveway."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she looked at Beatriz, and Beatriz saw her see the apron and the white hair and the hands, and her face changed again, and softened, and she put out her own hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Esther,” she said. “Hi. You must be the one who kept it all clean. I’m so sorry about him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They had a week. It was the best week of Beatriz Ocampo’s life, and she had had ninety-eight years of them to choose from."
+  },
+  {
+   "t": "narrate",
+   "text": "He went down into the town. Every day, all day, from early to late, the way he had in the first winter."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the Missing Link and sat at the end of the counter and Pearl Pruitt, who was fifty-two and had never seen him before in her life and had known his face from a drawing over a bed since she was seven, poured him the last of the pot, and didn’t say a word, and he didn’t either."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the coast store under the crab and bought taffy from a Pell. He went to the end of the pier and stood at the rail with the Gaunt Man for a whole afternoon, two thin men in long coats looking at the fog,"
+  },
+  {
+   "t": "narrate",
+   "text": "and nobody could hear what they said, and when he came back up the north road that night he went straight into the study and shut the door and didn’t come out until morning."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the boat shed and looked at the pane of glass that leaned against the wall with the last afternoon of Per Sorensen in it, and old Anders Sorensen, who was nearly ninety, stood beside him and didn’t say anything, the way his father never had."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the chapel. He went on the first day and came back white, and Beatriz knew why. He had seen the Smooth."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty-one of them, still, the ones who had knelt when the three men carried the girl through, nine years before, going about the town with nothing on the front of their heads for the eye to hold."
+  },
+  {
+   "t": "narrate",
+   "text": "He had seen the seawater on the inside of the glass. He had seen the tin cup on the sill."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat at the kitchen table that night with his face in his hands. Esther stood at the stove behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "She had taken over the stove on the second morning, gently, the way you take a bag from somebody who’s carried it too long, and Beatriz had let her, because she was ninety-eight and her knees were very bad, and because she liked to watch Esther cook."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther cooked like somebody who had never once cooked for an audience. Fast, messy, with the radio on, tasting off the spoon and making faces."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t make that,” he said, into his hands. “The faces. I made the window. I didn’t make that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You made the window,” said Esther, at the stove."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t make them kneel.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You made a window of a little girl and put it over an altar in a town that never had anything to want.” She turned around with the spoon. “And then you left for seventy years. What did you think they were going to do, Dickens? Dust it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "“It does it by itself,” he said finally. “In here. Anything that wants too hard. It starts to look like the thing it wants. And if the thing it wants doesn’t have a face yet—” He stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked at him for a long moment. Then she put the spoon down, and came around the table, and stood behind his chair, and put both her hands on his shoulders, the way you’d steady a man on a ladder."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s you,” she said quietly. “You know that, right? That’s not a rule. That’s you. That’s just what you’re like.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz, in her chair by the window, watched him not argue."
+  },
+  {
+   "t": "narrate",
+   "text": "They talked in Spanish, Beatriz and Esther, in the afternoons, while he was down in the town. It started by accident."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther swore at a pot that boiled over, in a Spanish Beatriz had never heard, a flat, fast, hot-weather Spanish with half its consonants left on the floor, and Beatriz laughed, and answered, in her mother’s Spanish, and Esther turned around from the stove with her mouth open."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "You too?"
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "My mother. And hers. We were the only ones. He put us here. I think he wanted somebody to talk to the way he talked when he was small."
+  },
+  {
+   "t": "narrate",
+   "text": "“Huh,” said Esther. She turned the burner down. “My dad’s from Laredo. My mom’s people are Creole from Louisiana, and her grandmother was from Vietnam, and somewhere in there there’s a Czech guy nobody talks about.” She laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "“He put a lot of people into me. I used to think that was just Houston.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She said it so easily. That was the thing Beatriz could never get over, that whole week. That Esther knew. She knew what she was."
+  },
+  {
+   "t": "narrate",
+   "text": "He had told her, years ago, in a dark hallway, and she had called him the devil, and he had said [i]no, yes, maybe,[/i] and she had married somebody else and then not, and he had come back, and come back, and she had come out with him at last through a door in a wall,"
+  },
+  {
+   "t": "narrate",
+   "text": "pregnant, into a world she had been told her whole life was the only one, to find it was one of several, and she talked about it at the stove the way other women talk about where their grandparents came from."
+  },
+  {
+   "t": "narrate",
+   "text": "“Does it frighten you?” Beatriz asked her. In Spanish. On the fourth day. “Knowing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther thought about it. She was cutting onions. She cut the whole onion before she answered."
+  },
+  {
+   "t": "narrate",
+   "text": "“It used to,” she said. “It used to make me so angry I couldn’t breathe. That he heard me. When I was a little girl, in bed, praying. That it was him. All of it.” She swept the onion into the pan. “And then my sister had a baby."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia. My little sister. And I held the baby, and I thought, well. Somebody made this one too. Delia and Marcus made her in a bedroom over a tire shop, and she didn’t ask for it, and she’s still hers.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She wiped her eyes on her wrist, from the onion. “I don’t know. You get made. Everybody gets made. Then you’re here, and it’s yours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz sat in her chair by the window with her hands in her lap."
+  },
+  {
+   "t": "narrate",
+   "text": "“I saw you once,” she said. “On a bicycle. Going around a tree.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther stopped stirring."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "A long time ago. On his screen. In the study. It came on by itself, one day when I was dusting. You were very small. Three or four. The bicycle was too big for you."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "You were going around and around the tree with your tongue between your teeth, and your mother came out on the step in a work shirt with her name on the pocket, and called you, and you nearly fell. And didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther turned around. She had the spoon in her hand. Her face was very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“That was the only tree on our street,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How long did you watch?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A minute,” said Beatriz. “Maybe two. Then I put a cloth over it.” She looked at her hands. “It’s still there. The cloth. I never took it off. It wasn’t mine to see."
+  },
+  {
+   "t": "narrate",
+   "text": "He said you were supposed to grow up on your own, with nobody watching. I knew he wouldn’t stop. So somebody had to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther put the spoon down on the counter, very carefully. She came across the kitchen and knelt down in front of Beatriz’s chair, awkwardly, the way a woman seven months gone kneels, one hand on the arm of the chair, and Beatriz felt her whole body go cold."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Don’t. Don’t kneel. Please. Not in here. You don’t know what it does."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked up at her. She had a perfectly ordinary face, round and tired and a little crooked at the nose, and it stayed on her."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not kneeling [i]to[/i] you, honey,” she said. “My back hurts. I’m kneeling to get down to where you are.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she put her arms around Beatriz Ocampo and held her, a long time, in the kitchen of the glass house, with the onions going in the pan, and Beatriz, who had been held perhaps a dozen times in ninety-eight years, sat in her chair and let her."
+  },
+  {
+   "t": "narrate",
+   "text": "On the last night she gave Esther the key."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t been sure. She had carried it in her apron pocket all week on the ring with the other thirty, the small one, the old plain one with the worn bow, the one that didn’t fit anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She had been sure for seventy-two years who it was for. She had been sure since the day the screen came on."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the woman had come, and she was so ordinary, and so tired, and so kind, that Beatriz had begun to be afraid that she had been wrong about everything, and that the key would be just a key,"
+  },
+  {
+   "t": "narrate",
+   "text": "and fit nothing, and the woman would turn it over in her fingers and smile politely and put it in her pocket and forget it, and Beatriz would have kept it seventy-two years for no one."
+  },
+  {
+   "t": "narrate",
+   "text": "She took it off the ring at the kitchen table after supper, while he was in the study with the door shut, and held it out across the table."
+  },
+  {
+   "t": "narrate",
+   "text": "“This was on his ring,” she said. “When he left. Thirty-one keys and thirty doors. I’ve tried it in everything in this house. I think it’s yours.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked at it for a long moment without taking it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she got up from the table, slowly, with a hand on the small of her back, and went upstairs to the west bedroom, and came back down with her bag, a cheap nylon duffel with a broken zipper, and sat down, and went through it, and took out a book."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a diary. A girl’s diary, the kind you buy at a drugstore, with a padded vinyl cover gone soft at the corners, pink once and gray now, with a unicorn on the front so worn you could barely tell."
+  },
+  {
+   "t": "narrate",
+   "text": "It had a little brass hasp across the edge of the pages, and a little brass lock."
+  },
+  {
+   "t": "narrate",
+   "text": "“I got it for my twelfth birthday,” said Esther. “From my mom. I wrote in it every night for a year. Everything. All of it. Who I liked. What I wanted. What I prayed for.” She turned it over in her hands. “And then I lost the key."
+  },
+  {
+   "t": "narrate",
+   "text": "I tore my whole room apart. I thought Delia took it. I hit her. I never forgave her for it. I’ve carried this around for twenty years locked. I brought it out with me, through the—the door, the whole—I don’t even know why."
+  },
+  {
+   "t": "narrate",
+   "text": "I can’t read it. I just couldn’t leave it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at Beatriz."
+  },
+  {
+   "t": "narrate",
+   "text": "“Delia never took it,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther picked up the key off the table. She held it a long time. Beatriz watched her hand. It was shaking, a little, the way Beatriz’s own hands shook now."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did he read it?” Esther said. Very quietly. “Is that why he had it? Did he read it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz thought about lying. She was ninety-eight, and she had kept his secrets for ninety years, and she found that she didn’t have the strength left to keep one from this woman."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t think so,” she said. “I think he wanted to have it and not use it. I think that’s the kind of thing he does. He keeps the key on the ring. He keeps it with all the doors. So he knows he could.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Esther laughed. It wasn’t a happy laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s worse,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Beatriz",
+   "expr": "neutral",
+   "text": "Yes. I’ve always thought so."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther put the key into the little brass lock. It fit. Of course it fit."
+  },
+  {
+   "t": "narrate",
+   "text": "It turned with a click so small that Beatriz barely heard it over the rain on the glass, and the hasp came free, and the diary of a twelve-year-old girl from the only street in a hot flat city with a tree on it lay open on the kitchen table of the glass house, and Esther didn’t look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "She closed it again. She snapped the hasp shut. She turned the key the other way, and took it out, and held it out across the table to Beatriz."
+  },
+  {
+   "t": "narrate",
+   "text": "“You keep it,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz stared at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t need to read it,” said Esther. “I was there. I know what’s in it.” She pushed the key into Beatriz’s hand and closed the old fingers over it with her own. “I just needed to know I could."
+  },
+  {
+   "t": "narrate",
+   "text": "And I needed it not to be on his ring.” She smiled. “You’re the only person in any of his places who didn’t look. You keep it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They left in the morning. Beatriz stood on the step of the glass house in her apron with the rain coming down and watched them go down the north road, the two of them, slowly, because Esther couldn’t go fast, his arm through hers."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the road, where it met Front Street, Esther stopped and turned around and looked back up the hill, at the house, and at Beatriz on the step, and lifted her hand. Beatriz lifted hers."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they went on down toward the waterfront and the pier and the fog, and she couldn’t see them anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "The rooms went back that afternoon. Not to his sizes. To hers. The long room got short enough to cross. The desk moved its inch at a time back to where she had always kept it."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the study and watched it go, and she didn’t cry, and that surprised her."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she did a thing she hadn’t done in twenty years, because of her knees. She went down the north road herself, very slowly, with her stick, and along Front Street in the rain, and into the chapel."
+  },
+  {
+   "t": "narrate",
+   "text": "It was empty. It was the middle of a Wednesday. The candles were lit on the sill under the girl in the window, and the tin cup was there, and it was empty too; somebody had already been."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz sat down in the back pew, the way she used to when she was nineteen and the window was new and he stood in the aisle and told her he didn’t know what the girl looked like, that she got to decide."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at the girl in the yellow coat with her face turned away."
+  },
+  {
+   "t": "narrate",
+   "text": "For seventy-nine years Beatriz Ocampo had come into this chapel and not prayed. You couldn’t pray to somebody whose father hadn’t met her. It had seemed to her like praying to a letter that hadn’t been written."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t pray now. She was ninety-eight and she didn’t know how and it was too late to learn."
+  },
+  {
+   "t": "narrate",
+   "text": "But she sat in the back pew with her stick across her knees and the small brass key in her fist, and she found that she was talking to the window anyway, in Spanish, under her breath, the way her mother used to talk to the saints in the kitchen when the bread wouldn’t rise."
+  },
+  {
+   "t": "narrate",
+   "text": "Not asking for anything. Just telling."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Your mother’s nice,[/i] she said. [i]She’s short. She’s got a crooked nose. She cooks with the radio on. She’s going to be tired all the time, so be good to her. And when you come here, don’t let them look at you too long.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Turn around if you have to. You get to decide.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The window was the same as it had always been. Two hundred and fifty-six colors, and a girl in a field of flowers or stars. But the letter had been written now. Beatriz knew that the way she knew the count of the keys."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere out past the end of the pier, in a city on a real coast, under a real roof, a short woman with a crooked nose had her hand on her belly, and the letter was inside her, being written, a little more every day, in a hand nobody in Small Wood would ever be able to read."
+  },
+  {
+   "t": "narrate",
+   "text": "Beatriz Ocampo died that summer, in the room at the top of the stairs with the round window, with the cigar box on the shelf and the brass key in it, among the gull feather and the green marble and the matchbook that wouldn’t strike."
+  },
+  {
+   "t": "narrate",
+   "text": "Her grand-niece Lucia found her. Lucia keeps the house now. She dusts the rooms nobody visits."
+  },
+  {
+   "t": "narrate",
+   "text": "She doesn’t know what the little key is for, and she’s never tried it in anything, because her great-aunt told her once, near the end, that it didn’t open anything in Small Wood, and that was the point of it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch11_ariaster"
+  }
+ ]
+}

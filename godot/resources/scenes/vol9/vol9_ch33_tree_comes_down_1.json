@@ -1,0 +1,62 @@
+{
+ "id": "vol9_ch33_tree_comes_down_1",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 4: Fever",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "The Tree Comes Down",
+   "sub": "Stopover 4: Fever · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The machines came into the grove before light, yellow and patient, with the faces of old beetles. Gris had seen beetles. She had eaten beetles. She had never seen beetles that ate trees."
+  },
+  {
+   "t": "narrate",
+   "text": "They came through a gate in the fence of wire diamonds that had not been there the day before, a gate that opened in the middle like a beak. Their eyes were lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "Their breath was black and hung in the grass after they had passed, so that the dew, when the light came, was grey."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind them along the fence the orange flags snapped in the dawn wind like a row of small fires that had decided not to spread."
+  },
+  {
+   "t": "narrate",
+   "text": "On a stump at the edge of the grove the Minister sat with his tail around his feet and his white bib very clean, watching the machines the way he watched the low nests at dusk, with interest, without hurry, as though all of this had been arranged for him."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_2"
+  }
+ ]
+}

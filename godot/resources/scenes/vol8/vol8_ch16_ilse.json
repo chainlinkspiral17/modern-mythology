@@ -1,0 +1,648 @@
+{
+ "id": "vol8_ch16_ilse",
+ "vol": 8,
+ "chapter": 16,
+ "type": "chapter",
+ "title": "Ilse",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch16_ilse.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Ilse",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Marta Kos did not set a place for her husband."
+  },
+  {
+   "t": "narrate",
+   "text": "Everyone on Cinder Row knew it by the second morning, the way everyone knew everything in Ravensway, through walls, without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "Andras Kos had fallen from the ladder on the water tower in the fifty-eighth year, in October, mending the clock that wasn’t a church clock, and broken his neck on the cobbles below, and been buried behind the tower under it, so that the clock he had been mending ticked over him."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second evening he got up out of the ground and walked up the hill with the men at six, and through the open gate, and in."
+  },
+  {
+   "t": "narrate",
+   "text": "And at dawn he came home to the narrow house at the end of Cinder Row and sat down in his chair at the kitchen table."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta was standing at the stove. She was twenty years old. She had been married eleven months."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him. He was the color of the casting house floor. His neck sat wrong on his shoulders, a little forward, a little to the side, as if he were always about to look at something on the floor. He smelled of iron."
+  },
+  {
+   "t": "narrate",
+   "text": "He folded his hands on the table in front of him, in front of the bare wood, and waited."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "No."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said again, louder. “You fell off a ladder. You were stupid and you fell off a ladder, I told you not to go up there in the wet and you went, and you fell off, and you’re dead, and I’m not doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m not putting out a plate for a dead man. Go back. Go back to the ground. Go back to the shift. Get out of my kitchen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The whole of Cinder Row heard it. There were eleven houses on the row and the walls were thin and Marta’s voice was not a Ravensway voice. It never had been. Her mother used to say she’d been born with somebody else’s throat."
+  },
+  {
+   "t": "narrate",
+   "text": "It went through the plaster of every house on the row and into every kitchen where a dead man sat at a table with a plate in front of him, and in every kitchen the living stood very still."
+  },
+  {
+   "t": "narrate",
+   "text": "Andras didn’t move. He sat with his hands folded and his neck wrong and looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "At ten o’clock he went upstairs and lay down on his side of the bed and closed his eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta slept that night, and every night for a month, on the floor of the front room in her coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She gave in at the first snow. She didn’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "She came down one morning and he was in his chair with his hands folded on the bare wood, the way he’d been every morning, and the light was gray through the window, and there was snow on the shoulders of his good coat that hadn’t melted, because he wasn’t warm enough to melt it."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood and looked at the snow on his shoulders."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went to the cupboard and took down a plate."
+  },
+  {
+   "t": "narrate",
+   "text": "She banged it on the table in front of him. She banged down the cup and the fork. She sawed at the bread with the knife like it had insulted her, and threw a slice on the plate, and poured tea into the cup until it ran over into the saucer and onto the wood."
+  },
+  {
+   "t": "narrate",
+   "text": "“There,” she said. “There. Happy?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked down at the plate. Then he took one hand off the table and reached up, slowly, with his neck wrong, and brushed the snow off his own shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat down across from him and cried with her face in her hands until the tea went cold."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sick in the spring."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought it was grief. She’d heard grief could do that, though she’d never heard it from anyone, because in Ravensway nobody said what grief did."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sick in the mornings with her dead husband sitting across from her and sick at noon and so tired by the middle of the afternoon that she lay down on the front room floor where she’d slept that first month and couldn’t get up."
+  },
+  {
+   "t": "narrate",
+   "text": "In summer she let out her skirts. In autumn she couldn’t hide it."
+  },
+  {
+   "t": "narrate",
+   "text": "She was carrying a child."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on the edge of the bed one night with her hands on her belly and Andras lying beside her with his boots on and his eyes closed, not breathing, a year dead, and she said it out loud to the dark, because there was nobody else to say it to."
+  },
+  {
+   "t": "narrate",
+   "text": "“I haven’t,” she said. “With anybody. I haven’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t. She knew it the way she knew her own name. There had been nobody since Andras, and there had been no Andras since October of the year before, not in that way, not in any way, only a cold man at a table."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted on her fingers. She counted again. It came out wrong every time. It came out as if the child had simply arrived in her, the way snow arrives on a sill."
+  },
+  {
+   "t": "narrate",
+   "text": "The street knew. Of course it did. The women at the pump looked at her belly and away."
+  },
+  {
+   "t": "narrate",
+   "text": "Old Mrs. Cerny, whose drowned son sat at her table every morning in his Sunday clothes, crossed the row once and stood in front of Marta at her door and looked at her for a long time,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then reached out and put two fingers on Marta’s belly, very lightly, the way the women touched the gouged girl in the church on their way in."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "Get off me."
+  },
+  {
+   "t": "narrate",
+   "text": "Mrs. Cerny took her fingers away. “It’s her,” she said, and went back across the row."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl was born in the sixtieth year, in winter, at two in the morning, in the narrow house at the end of Cinder Row,"
+  },
+  {
+   "t": "narrate",
+   "text": "with Marta alone on the bed and her dead husband lying beside her with his eyes closed and the baby coming out of her into the cold room like something being pulled out of the ground by its root."
+  },
+  {
+   "t": "narrate",
+   "text": "She caught it herself. There was nobody else."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a girl. She was small and slick and furious and had a whole face, all at once, crumpled and finished, and she opened her eyes almost at once, which Marta had heard babies didn’t do."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at her mother out of the blanket with eyes that were brown, Marta’s own brown, the brown of the river when the sun is on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Andras turned his head on the pillow."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never moved in the day. Not once in fifteen months. He turned his head on the pillow with his neck wrong and opened his eyes and looked at the baby."
+  },
+  {
+   "t": "narrate",
+   "text": "And the baby turned her head in the blanket and looked back at him, and Marta, holding her, saw the baby’s eyes go gray. Not darker. Gray. The gray of the casting house floor. The gray of him."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the baby looked back up at her mother, and they were brown again."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first time."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside, the whole town came and stood in the snow under her window and sang. She heard them come."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard their boots on the frozen yard and saw their lamps on the ceiling, and heard the song start up, slow, the river and the whistle, the floor and the door, and she lay in the bed with the baby on her chest and felt the song come through the shutters and try to get into the room,"
+  },
+  {
+   "t": "narrate",
+   "text": "to get into the baby, and she got up out of the bed with the cord still on her and the baby in one arm and threw the shutters open and screamed at them until they went away."
+  },
+  {
+   "t": "narrate",
+   "text": "She named the girl Ilse. It wasn’t anybody’s name. She’d never heard it. It came into her mouth when she shut the window, already worn smooth, as if someone somewhere had been saying it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilse grew fast."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody said so. Not to Marta. Marta had made sure of that, the night with the shutters. But she heard it. Through the walls, at the pump, in the way the old women on the row looked at the girl and then at each other."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Walking already. Talking already. Look at her. Look at the size of her.[/i] At one she was walking. At two she was talking in sentences."
+  },
+  {
+   "t": "narrate",
+   "text": "At three she was the size of a child of five and she could reach the latch on the street door, and Marta had to put a bolt on it, high up, and a chair under the bolt."
+  },
+  {
+   "t": "narrate",
+   "text": "And she asked."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing that frightened Ravensway more than the growing. Ilse asked. Nobody in Ravensway asked anything. Nobody ever had."
+  },
+  {
+   "t": "narrate",
+   "text": "You didn’t ask why the whistle went at six or why the men stood at the gate or why the dead got up out of the ground. You didn’t ask what was past the bend. You didn’t ask."
+  },
+  {
+   "t": "narrate",
+   "text": "And Ilse asked all of it, in her small high voice that was not a Ravensway voice either, she’d got her mother’s throat, it went through walls."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why does Papa sit there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because he’s dead.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why doesn’t he eat?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because he’s dead.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why doesn’t he stay in the ground?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who made the ground?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who made the river? Who made the whistle? Why do the men stand at the gate? Why don’t they go in? Why does Papa go in? Why does the lady with the lamp go round the side instead? Why are there birds on the chimneys?"
+  },
+  {
+   "t": "narrate",
+   "text": "Who counts them? Why does he count them? What happens if he stops?”"
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "I don’t know. I don’t know. I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "She said it every time. She would not make things up. She would not lie to the girl the way she’d been lied to all her life by a town that never said anything, which was its own kind of lie, a lie by keeping its mouth shut."
+  },
+  {
+   "t": "narrate",
+   "text": "She said [i]I don’t know[/i] until her throat was raw, and Ilse would look up at her with her brown eyes, Marta’s eyes, and nod, very seriously, as if [i]I don’t know[/i] were a real answer and she was filing it away."
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody knows,” Ilse said once. She was four, and looked seven."
+  },
+  {
+   "t": "narrate",
+   "text": "“Maybe.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody made it. It doesn’t just come out of the ground.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Lots of things come out of the ground here,” Marta said, and Ilse laughed, a big laugh, a laugh you could hear at the end of the row, and Marta laughed with her,"
+  },
+  {
+   "t": "narrate",
+   "text": "and across the table Andras turned his head on his wrong neck and looked at the girl, and her eyes went gray, and then he did a thing he had never done in six years at that table."
+  },
+  {
+   "t": "narrate",
+   "text": "He moved his mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "No sound came out. But his lips moved, the colorless lips, and Marta saw the shape they made, and the shape was two syllables, and the shape was the girl’s name."
+  },
+  {
+   "t": "narrate",
+   "text": "Her eyes changed for everybody."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta kept track. She couldn’t help it. She was not a woman who kept track of things, she was not Hedda Varga with her log or Old Lutz with his chalk, but she found herself doing it, the way you find yourself counting stairs in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "For Marta they were brown. For Andras, gray. For old Mrs. Cerny across the row they were a pale clear green, the green of the river ice where her son had gone through."
+  },
+  {
+   "t": "narrate",
+   "text": "For Katarin Varga, who came by sometimes with bread because she was the only one on Tannery Street who wasn’t afraid of Marta, they were a deep strange blue, a blue Marta had never seen anywhere in Ravensway and couldn’t think where Katarin would have seen it either."
+  },
+  {
+   "t": "narrate",
+   "text": "And for the church, when Abel Crane came, they were gold."
+  },
+  {
+   "t": "narrate",
+   "text": "He came in the sixty-second year. He was so old by then he could barely walk, a tall dry stick of a man in a black coat gone green at every seam, and he came down Cinder Row alone with a cane and stood on Marta’s step and knocked."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta opened the door with Ilse behind her legs."
+  },
+  {
+   "t": "narrate",
+   "text": "Crane looked down at the girl. She looked up at him. And Marta, standing over her, saw the gold come into her daughter’s eyes like a lamp being turned up behind a window, and saw the old man see it, and saw his face break open."
+  },
+  {
+   "t": "say",
+   "char": "Marta",
+   "expr": "neutral",
+   "text": "She can’t come. Whatever you want. She can’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t want anything,” Crane said. His voice was a whisper. “I’ve waited sixty-two years. I wanted to look at her.” His long face was wet. “She has a face. Look. She has her own face.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Of course she has a face. Everyone has a face.”"
+  },
+  {
+   "t": "say",
+   "char": "Crane",
+   "expr": "neutral",
+   "text": "No. Not everyone. Not here."
+  },
+  {
+   "t": "narrate",
+   "text": "He reached into his coat. Marta stiffened. He brought out a pair of shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "They were small. A child’s shoes, for a child of about six, of black leather gone soft with age and very carefully kept, with a strap across each and a button, and the soles were hardly marked. He held them out to Marta in both his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“Benedek’s brother made them,” Crane said. “The cobbler. In the twenty-fifth year. The week the doors were hung. He made them for her. For the girl. So that when she came she’d have something."
+  },
+  {
+   "t": "narrate",
+   "text": "They’ve been on the altar under a cloth for thirty-seven years.” He was still holding them out. “She’ll need them. Soon. She’s growing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Marta looked at the shoes. She thought about refusing them. She thought about throwing them into the snow."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about how Ilse’s feet were already too big for the shoes she’d made out of felt and an old belt, and how there was no cobbler in Ravensway anymore, Benedek’s brother having died and got up and gone to the shift like all the rest."
+  },
+  {
+   "t": "narrate",
+   "text": "She took them."
+  },
+  {
+   "t": "narrate",
+   "text": "Crane nodded. He looked at the girl once more, at the gold in her eyes. Then he turned and went away up Cinder Row on his cane, very slowly. He lived four more winters."
+  },
+  {
+   "t": "narrate",
+   "text": "He died in the sixty-sixth year, a week after he had stood at Hedda Varga’s grave in the snow, and on the second evening he got up out of the ground behind the water tower and did not go to the gate. He went to the church."
+  },
+  {
+   "t": "narrate",
+   "text": "And they say that every Sunday after that, at evensong, there was a tall gray shape at the back of the nave in a coat gone green at the seams, and that it swayed."
+  },
+  {
+   "t": "narrate",
+   "text": "The man on the steps was Ilse’s friend."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta found that out in the sixty-fifth year, by following her."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl had started going out. Marta couldn’t stop her."
+  },
+  {
+   "t": "narrate",
+   "text": "She was five and the size of a girl of nine and she could move the chair and reach the bolt, and some nights after the whistle, when Andras had gone up the hill and Marta was asleep at the table with her head on her arms, Ilse would slip out."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta would wake at three with the cold coming in from the open door and run out into Cinder Row in her stockings, screaming the girl’s name, and every time Ilse would be walking back down the row toward her out of the dark, calm, with her hands in her pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where were you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Visiting.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A friend.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So one night Marta pretended to sleep. She lay with her head on her arms and her eyes open a crack and watched her daughter move the chair and climb it and draw the bolt, so quietly, and slip out, and Marta counted to fifty and went after her."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilse went up the hill. Not by Tannery Street but by the back way, the cinder path behind the houses, and along the north side of the foundry fence past the slag, to the place where the fence stopped. Marta had never seen it."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know it was there."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the dark behind the slag heap and watched her daughter walk through the place where the fence wasn’t, without slowing, as if she’d been doing it all her life, and go down the long yard between the dead cranes toward the casting house, and in through the small door."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta followed."
+  },
+  {
+   "t": "narrate",
+   "text": "She had never been inside. Almost nobody living had. The cold came up through her stockings like water."
+  },
+  {
+   "t": "narrate",
+   "text": "There was light ahead, at the far end of the shed, a lopsided light, more on the left than the right, and she saw Katarin Varga by it, with the brass lamp, reading a dial out loud in her low voice."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Zero.[/i] And all around in the dark, at the furnaces, on the rails high up, at the edges of a great black pit, she saw the shapes of men moving, and knew them, and one of them was Andras with his neck wrong, standing at a furnace with his hands on the cold iron."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the steps of the second furnace there was a man sitting with his elbows on his knees, and her daughter was sitting beside him."
+  },
+  {
+   "t": "narrate",
+   "text": "He was gray, mostly. A gray man, the color of wet cement, with a smooth face turned toward the gate. But his shoes were white, a dull bone white, and there was color coming into his hands, and Ilse was holding one of them."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sitting beside him on the step, very close, with her small hand in his gray one, talking."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta crept closer through the dark. She could hear her."
+  },
+  {
+   "t": "narrate",
+   "text": "“...and she’s got a bicycle,” Ilse was saying, “and she rides it round and round under the tree. There’s only one tree. It’s very flat and it’s very hot. Hotter than anything."
+  },
+  {
+   "t": "narrate",
+   "text": "And there’s a lady, and the lady rides it too, sometimes, with her hair up. And there’s a fan.” Ilse swung her feet. “And she’s asleep a lot. The girl. She’s asleep a lot and when she’s asleep I’m here. That’s how it works."
+  },
+  {
+   "t": "narrate",
+   "text": "I think that’s how it works.” She looked up at the gray man’s smooth face. “Is that how it works?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The gray man didn’t answer. But his hand, the one Ilse was holding, closed a little around hers."
+  },
+  {
+   "t": "narrate",
+   "text": "And Marta, standing in the dark by the third furnace with her stockings soaked through with cold, saw the color come up into his fingers like blood into a pressed thumb."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t stop it. That was the thing she could never forgive herself, afterward, and never stopped going over, night after night for the rest of her life. She could have stopped it. She could have bolted the door higher."
+  },
+  {
+   "t": "narrate",
+   "text": "She could have taken the girl and walked her round the bend in the river and come back in from the other side and kept walking, round and round, until something gave. She could have done anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t. She let Ilse go to the floor. She went with her, after that, most nights."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on the floor plates in her coat with her knees up and watched her daughter sit on the step beside the gray man, holding his hand and talking, while Katarin Varga walked her rounds with the lamp and read out the zeros and the dead men worked at nothing all around them."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t stop it because it was the only time she ever saw the girl look like she was where she was meant to be. And because Ilse talked, on the step, about the other girl. And Marta wanted to hear."
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s getting bigger,” Ilse said. This was in the sixty-sixth year. She was six, and looked eleven. “She doesn’t sleep as much. She stays up. She has a light by her bed now, a little one, shaped like a moon."
+  },
+  {
+   "t": "narrate",
+   "text": "And her mama sings to her but she says, I’m too big, Mama. I’m fine. You can go.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And then what happens to you?” said Marta from the floor. She hadn’t meant to speak."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilse turned and looked at her mother over her shoulder. Her eyes, for Marta, were brown."
+  },
+  {
+   "t": "say",
+   "char": "Ilse",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "In the sixty-seventh year, at six o’clock on an evening in late autumn, Ilse walked up the hill with the men."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta was at the stove. She heard the whistle and the doors and the boots and turned and the chair was under the bolt and the bolt was back and the street door was open and the girl was gone. She ran out into Cinder Row."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t scream. She would remember that. For the first time in her life her voice wouldn’t come."
+  },
+  {
+   "t": "narrate",
+   "text": "She ran down the row and across the rail yard and up Tannery Street in her apron in the dusk, and she saw them ahead of her going up the hill, the living men with their pails and the dead men walking among them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in the middle of them, small, smaller than any of them, no pail, in a gray wool dress and a pair of black leather shoes with a strap and a button, her daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men stopped at the line in the road, the way they always did. The dead walked on through."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilse walked on through with the dead."
+  },
+  {
+   "t": "narrate",
+   "text": "Marta reached the gate. She pushed through the old men at the line."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them, she never knew who, put out his arm to stop her, and she hit it out of the way and went over the line, and into the yard, the first living person to cross it since the foundry closed."
+  },
+  {
+   "t": "narrate",
+   "text": "She ran down the yard between the dead cranes and her daughter was ahead of her, walking, calm, with the dead men around her, toward the casting house."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ilse,” Marta said. It came out at last. “Ilse!”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch16_ilse_b"
+  }
+ ]
+}

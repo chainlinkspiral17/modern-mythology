@@ -1,0 +1,212 @@
+{
+ "id": "vol8_ch25_door_b",
+ "vol": 8,
+ "chapter": 25,
+ "type": "chapter",
+ "title": "The Door",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch25_door.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She didn’t say goodbye.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It was true. She hadn’t. But it wasn’t the whole truth, and Delia knew it, and that was why she said it so often and so hard, as if by saying it hard enough she could make it the whole truth and be done."
+  },
+  {
+   "t": "narrate",
+   "text": "Because there was the French book."
+  },
+  {
+   "t": "narrate",
+   "text": "She found it that afternoon, after the police had gone, under her own pillow in the back bedroom, where Marisol had slept. She didn’t know when Esther had put it there. Sometime in the night."
+  },
+  {
+   "t": "narrate",
+   "text": "Sometime between the dark hall and three in the morning, while Delia lay on top of the covers with her eyes open listening to the window unit through the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister had come into the room where Delia was lying awake and had put the book under the pillow next to her head, and Delia hadn’t heard her. Or had heard her, and hadn’t turned her head. She would never know which."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d lie awake over it for thirty years."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Le Français Facile, Première Année.[/i] Somebody else’s name crossed out inside the cover. The spine held together with packing tape. Twenty years of her sister’s pencil in every margin."
+  },
+  {
+   "t": "narrate",
+   "text": "And inside the front cover, folded, a sheet of notebook paper. Spiral-torn, with the little ragged fringe still on it. Written on both sides in Esther’s small square hand, the hand from the tickets at Alvarado’s, ESTHER over the pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "In French."
+  },
+  {
+   "t": "narrate",
+   "text": "All of it. Every word. Both sides of the page. Delia sat on the trundle bed and turned it over and over in her hands and couldn’t read a word of it. Not one."
+  },
+  {
+   "t": "narrate",
+   "text": "She had sat on the step for a whole summer at eleven and heard [i]je m’appelle Esther, j’habite à Houston, il fait très chaud[/i] four thousand times, and she had pretended not to, and by July she could have said the whole first chapter, sounds only, like a song through a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "She had never learned what any of it meant. She could pick out [i]je[/i] and [i]tu[/i] and [i]Houston[/i]. She could pick out, near the bottom, [i]pardon[/i]. That was all."
+  },
+  {
+   "t": "narrate",
+   "text": "Except the top line. The first two words. Those she knew."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Chère Delia,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "There was no blank. No line. For the first time, for whatever that was worth, the name was filled in."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t get it translated."
+  },
+  {
+   "t": "narrate",
+   "text": "She could have. There were people. There was a woman at church who’d grown up in Montréal. There was a French teacher at the high school Marisol would go to."
+  },
+  {
+   "t": "narrate",
+   "text": "There were, later, machines that would do it in a second if you held the page up to them. Delia knew all that."
+  },
+  {
+   "t": "narrate",
+   "text": "She folded the page back up and put it inside the cover of the book and put the book in the drawer of the nightstand in her own bedroom, over the tire shop, under the Bible Marcus’s mother had given them, and closed the drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why don’t you just find out what it says?” Marcus asked her once, years later, in bed, in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia lay on her back and looked at the ceiling."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because then she’ll have said goodbye,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Marcus didn’t understand. She didn’t expect him to. He put his arm over her and went to sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "She lay awake and thought about it, as she would think about it on a great many nights: the door in the wall, and the gray light, and the sea, and her sister’s voice in the dark hall saying [i]that scares me[/i],"
+  },
+  {
+   "t": "narrate",
+   "text": "and the man’s voice saying [i]good[/i], and the page in the drawer in a language she had never learned because she’d been too proud, at eleven, sitting on the step, to let her sister see her listening."
+  },
+  {
+   "t": "narrate",
+   "text": "As long as she didn’t know what it said, Esther hadn’t said it. As long as Esther hadn’t said it, it wasn’t goodbye."
+  },
+  {
+   "t": "narrate",
+   "text": "As long as it wasn’t goodbye, Delia was still sitting on the step in the shade of the porch roof between ten and two with a Bomb Pop melting down her wrist, counting, and her sister was still going round."
+  },
+  {
+   "t": "narrate",
+   "text": "The stain on the wall never came out."
+  },
+  {
+   "t": "narrate",
+   "text": "Their father tried. He was Ray Moreau; he tried."
+  },
+  {
+   "t": "narrate",
+   "text": "He scraped it and primed it with Kilz and painted it three coats of the same eggshell white as the rest of the room, and a month later it came back through, brown at the edges, the shape of a door, with the rounded mark at the height of a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He cut the drywall out and put in a new piece, and taped it, and mudded it, and sanded it, and painted it. A month later it came back. He went into the wall, finally, in October, with a pry bar and a flashlight, to find the leak."
+  },
+  {
+   "t": "narrate",
+   "text": "There was no leak. There was no pipe in that wall."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing in it at all but studs and the back of the siding and, on the inside face of the siding, when he shone the flashlight on it, a dusting of something white and crystalline,"
+  },
+  {
+   "t": "narrate",
+   "text": "like frost, that he touched with his fingertip and tasted, and then sat down on the floor of his older daughter’s empty room with the pry bar in his lap, and didn’t get up for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "He closed the wall back up. He painted it. The stain came back. After that he left it."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia set a place for her sister at Sunday dinner that week. She didn’t decide to."
+  },
+  {
+   "t": "narrate",
+   "text": "She was setting the table at her parents’ house, the way she did every Sunday, and her hands put down five plates instead of four, and five forks, and five glasses, and when she saw what she’d done she stood there with the last glass in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother came in from the kitchen with the rice. She looked at the table. At the fifth place, at Esther’s chair, on the side by the window, where she’d sat since she was big enough to sit at the table."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth didn’t say anything. She put the rice down in the middle of the table. Then she went and got a sixth plate, and a fork, and a glass, and set them at the end of the table, where nobody sat. Delia looked at her."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "For the baby."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stared at her mother."
+  },
+  {
+   "t": "narrate",
+   "text": "“She was carrying,” Ruth said. “Didn’t you see? She didn’t drink the wine at Easter. She stopped eating eggs. She put her hand on her stomach every time she stood up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She straightened the fork by the sixth plate, very carefully, with one finger, so it was exactly square to the edge of the table. “Mothers see.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she sat down in her own chair, heavily, on her bad feet, and folded her hands on the tablecloth, and waited for Ray to come in from the carport and say grace."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch26_books_at_the_tire_shop"
+  }
+ ]
+}

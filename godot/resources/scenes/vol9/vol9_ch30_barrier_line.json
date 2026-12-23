@@ -1,0 +1,336 @@
+{
+ "id": "vol9_ch30_barrier_line",
+ "vol": 9,
+ "chapter": 30,
+ "type": "chapter",
+ "title": "Barrier Line",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch30_barrier_line.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Barrier Line",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]From Torso’s map, the inside of the cigarette carton, as of Day 5:[/i] LA COSTILLA (home) now has a cross beside it, small, the kind you put on a grave or a treasure."
+  },
+  {
+   "t": "narrate",
+   "text": "CLINIC (cups) has a face drawn next to it with a smile and a line through the smile. OFELIA (mango, safe) is still safe. KIOSK (bull)."
+  },
+  {
+   "t": "narrate",
+   "text": "STUTTGART (scooter, looks) with an arrow from his name to every corner of the carton, because that was the price."
+  },
+  {
+   "t": "narrate",
+   "text": "And off the edge of the cardboard, LECHE Y MIEL, with its question mark, and under it a tally of strokes, five of them, one for each night of swallowing nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "He had told the scooter man it was the tongue. It was not the tongue. Any fool can hold a thing under his tongue, and any nurse knows it. The trick was the lip, and the trick under the trick was the face."
+  },
+  {
+   "t": "narrate",
+   "text": "He had learned the trick under the trick from El Mago Cirilo, who did coins in the Plaza of the Liberators on Sundays for the tourists, in a velvet waistcoat that had been red when the old president was young."
+  },
+  {
+   "t": "narrate",
+   "text": "Cirilo could make a coin go into one ear of a fat German and come out of his wife’s handbag."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had watched him every Sunday for a year from under the bench where the pigeons were fed, and on the last Sunday before Cirilo went to the coast to die, the old man had bent down and put a coin in Torso’s palm and closed his fingers over it and said, [i]Nobody watches the hand, little brother.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]That’s a lie they tell children. Everybody watches the face.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]If the face is happy, the hand is innocent.[/i] Then he had opened Torso’s fingers, and the coin was not there, and Torso had found it that night under his own tongue and never understood how."
+  },
+  {
+   "t": "narrate",
+   "text": "The nurse in the blue mask watched every child swallow. She watched your throat, the way a cat watches a hole."
+  },
+  {
+   "t": "narrate",
+   "text": "The children called her La Lechuza, the owl, because she did not turn her eyes to look at you, she turned her whole head, slowly, on top of her blue collar, and you could not tell whether she was smiling under the mask or only breathing."
+  },
+  {
+   "t": "narrate",
+   "text": "And so you had to swallow, really swallow, a big dry gulp with your eyes squeezed shut and a little cough after, and you had to do it with the pill tucked flat into the space between your lower teeth and your lip, where the nurse’s eyes did not go, and then you had to smile at her."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the part that mattered. The smile. A child who has swallowed something bad does not smile at the person who gave it to him, and so, the nurse believed, a child who smiles has swallowed nothing bad."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight he had done it as well as he had ever done anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He had rolled up to the door under the floodlight with Chispa’s hands on his shoulders and taken the paper cup in both hands like a chalice, the way the little ones did when they wanted to be praised, and tipped it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and gulped, and coughed, and wiped his mouth with the back of his wrist, and looked up at La Lechuza with his chin out and his eyes clear and smiled the smile Cirilo had taught him, the happy face over the innocent hand."
+  },
+  {
+   "t": "narrate",
+   "text": "And La Lechuza had turned her whole head down toward him and said [i]good boy[/i], through the mask, and put two fingers on the top of his head, lightly, the way you test whether bread is done."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had been smiling at her every night for five nights."
+  },
+  {
+   "t": "narrate",
+   "text": "Every night, he rolled out of the clinic with the floodlight on his back and a white pill against his gum, and spat it into a twist of waxed paper behind the first pillar of La Costilla, and put it in the strap on his palm, on the side away from the wrapper."
+  },
+  {
+   "t": "narrate",
+   "text": "He had four now. He had given one to the scooter man, Stuttgart. He did not know what he would do with the others. He kept them the way he kept the wrapper, because a thing you have kept is a thing you can use."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew did not keep theirs. The crew swallowed."
+  },
+  {
+   "t": "narrate",
+   "text": "He had tried to teach Chispa the lip trick, Chispa who had taught him the coins, and Chispa had swallowed it out of fright, the nurse looking at her, and Lupe had said [i]don’t be stupid, they’re vitamins, they’re free[/i], and swallowed hers like a shot of rum, and the twins did what Lupe did."
+  },
+  {
+   "t": "narrate",
+   "text": "He had tried four times with Chispa."
+  },
+  {
+   "t": "narrate",
+   "text": "On the first night he had shown her, under the pillar, with a pebble, and she had got it at once, because Chispa got everything at once, the way she had got the coins and the razor and the trick of crying on purpose for a tourist and stopping the instant the money was in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second night she had gone pale in the queue and swallowed the pebble she was practicing with, and been sick behind the clinic, and laughed about it."
+  },
+  {
+   "t": "narrate",
+   "text": "On the third night she had tried, really tried, and La Lechuza had turned her whole head down and looked at her, and kept looking, and Chispa’s throat had moved all by itself, the way a throat does when an owl looks at it."
+  },
+  {
+   "t": "narrate",
+   "text": "On the fourth night Chispa had not tried at all. She had walked back from the floodlight with her hand in Torso’s collar and said, quite reasonably, [i]I like sleeping.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]When I sleep I’m not hungry[/i], and he had not been able to think of a single thing to say against it."
+  },
+  {
+   "t": "narrate",
+   "text": "So every night now, by eleven, the crew was asleep. Heavy. Flat. And every night now, Torso lay awake on his board in the middle of them, with his hands behind his head, looking up at the broken end of the highway against the stars, alone."
+  },
+  {
+   "t": "narrate",
+   "text": "Not only his crew. The whole underside of La Costilla slept now, pillar after pillar of it, the way a street sleeps after a wedding. Pelón slept with his slingshot still in his fist."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli slept with her little sister tied to her back in a shawl, the two of them breathing together. The Canary, who had sung in the Plaza of the Liberators every night for three years and could not stop singing even in his dreams,"
+  },
+  {
+   "t": "narrate",
+   "text": "slept with his mouth open and sang nothing at all, and that was the worst of it, worse than the flatness, worse than the fly on Chispa’s cheek: that under the end of the road,"
+  },
+  {
+   "t": "narrate",
+   "text": "where for as long as Torso could remember someone had always been singing, or fighting, or crying, or telling a lie so good that everyone stopped to listen, there was now only breathing, slow and even, sixty children going in and out together like the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "He listened to the city instead. It was the only one awake with him. The drums from Poblano, far off, where somebody was still spending last week’s money."
+  },
+  {
+   "t": "narrate",
+   "text": "A van horn at the stand on Avenida Sin Nombre, two short and one long, which was Don Ezequiel’s, everyone knew it. The squeak of Doña Ofelia’s cart going home along the avenue, one wheel complaining."
+  },
+  {
+   "t": "narrate",
+   "text": "Dogs passing a rumor from roof to roof. A drunk under the overpass singing a bolero about a woman who had left him for a bus driver, getting the words wrong in the same place every night, which was a comfort."
+  },
+  {
+   "t": "narrate",
+   "text": "And the highway itself, the long concrete rib of it, ticking overhead as it cooled, the way a tin roof ticks, as though something up there on the deck were walking very slowly from one end to the other and stopping, now and then, to listen."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about the scooter man, Stuttgart, and whether he was looking."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about Lupe’s hand held out flat on the second day of the fortnight, [i]if you don’t find it by next payday we sell it[/i], and counted on his fingers the days that were left, and got nine, and did not like the number, and counted again and got nine."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about the wrapper under his strap, against his palm, where the sweat of five nights had softened it so that the gold letters were starting to come off on his skin."
+  },
+  {
+   "t": "narrate",
+   "text": "In the right light, if he held up his left hand, there was a faint gold word printed backwards across the heel of it. He could not read it. He did not need to."
+  },
+  {
+   "t": "narrate",
+   "text": "Tonight, while the concrete overhead ticked as it gave back the heat of the day, the lights came."
+  },
+  {
+   "t": "narrate",
+   "text": "There were four of them, white, moving, held at chest height, coming along the underside of La Costilla from the far end where the new section met the old."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso heard the men before he saw them, their boots on the gravel, the clink of something metal. He lay very still. He made his breathing slow and deep like the others."
+  },
+  {
+   "t": "narrate",
+   "text": "He had learned that much from the nurse: if you pretend hard enough, people believe what they expect to see."
+  },
+  {
+   "t": "narrate",
+   "text": "The men were in orange. Three of them. The fourth was not in orange. The fourth wore a white shirt, and in the moving light from the others’ lamps, Torso could see that the shirt had a crease down each sleeve as sharp as a knife."
+  },
+  {
+   "t": "narrate",
+   "text": "They stopped twenty meters away, at the third pillar, and one of the orange men put a long yellow tape against it and called out numbers. Another wrote them down. They moved to the fourth pillar."
+  },
+  {
+   "t": "narrate",
+   "text": "They did this pillar by pillar along the whole underside of the road, coming closer, the light going over the cardboard and the blankets and the stolen hammock and the sleeping children like the beam of a lighthouse over water."
+  },
+  {
+   "t": "narrate",
+   "text": "At the sixth pillar the man in the white shirt stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "One of the twins had kicked off a shoe in his sleep, a cracked plastic sandal, pink, that had been somebody’s sister’s once, and it lay on its side in the dust a little way from the cardboard. The man bent down."
+  },
+  {
+   "t": "narrate",
+   "text": "He picked it up between two fingers. He looked at it in the light of the lamps, turning it over, the way the tourist had turned her upside-down map."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he set it down again beside the twin’s bare foot, the right way up, neatly, straight, its toe lined up with the toe of the other sandal, the way a man in a shop sets a pair of shoes on a shelf so that they will look their best for a customer."
+  },
+  {
+   "t": "narrate",
+   "text": "He straightened up and wiped his fingers on a handkerchief and walked on."
+  },
+  {
+   "t": "narrate",
+   "text": "The light went over Torso. He did not move. He kept his eyes shut and his breathing slow, and through his eyelids the light was red, and then it was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Section fourteen,” said one of the orange men. “All of it to the barrier line.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Before the opening?” said another."
+  },
+  {
+   "t": "narrate",
+   "text": "“Before the opening,” said the man in the white shirt. His voice was mild and pleasant and had no expression in it at all, the way a pressed shirt has no expression. “The minister doesn’t want them in the pictures.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They’ll wake up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They won’t,” said the man in the white shirt. “That’s what the clinic is for.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They went on, measuring. Pillar by pillar."
+  },
+  {
+   "t": "narrate",
+   "text": "The last pillar of La Costilla stood at the very end, where the old road stopped in the air and the new road was going to meet it, and the men stood there a long time with their lights pointed up at the curl of rebar, talking about concrete and joins and a date."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they went back the way they had come, and the lights went small, and were gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso lay in the dark. Beside him Chispa breathed slow and heavy, with her mouth open, and a fly walked on her cheek, and she did not wake."
+  },
+  {
+   "t": "narrate",
+   "text": "He waited until the drunk under the overpass had got the bolero wrong twice more."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he rolled off his board and put his mouth to Chispa’s ear and said her name, and then her other name, the one she had told only him, and then he pinched the soft place under her arm where it hurts most, the place Lupe used on the twins in the mornings."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa sighed. She turned her face toward him without opening her eyes and said, very clearly, [i]two for one[/i], which was what the holy card boy shouted in the market, and went back down to wherever she was."
+  },
+  {
+   "t": "narrate",
+   "text": "He tried Lupe. He tried Pelón, who woke for one second, looked straight at him with his slingshot raised, said [i]orange[/i], and fell asleep again with the stone still in the pouch. He tried nobody else."
+  },
+  {
+   "t": "narrate",
+   "text": "He lay back down on his board and understood something that he had been refusing to understand for five nights, which was that if the trucks came, nobody under this road would get up and run except him, and he had no legs."
+  },
+  {
+   "t": "narrate",
+   "text": "After a long time Torso sat up. He took the cigarette carton out from under his board, and the stub of ballpoint, and in the light of the city coming up off the valley floor, which is never really dark,"
+  },
+  {
+   "t": "narrate",
+   "text": "he found the place on his map where he had drawn La Costilla, home, with a little house on it, and next to it he drew a line, and next to the line he wrote:"
+  },
+  {
+   "t": "narrate",
+   "text": "SECTION 14. BARRIER LINE. BEFORE THE OPENING."
+  },
+  {
+   "t": "narrate",
+   "text": "And under that, smaller, because he did not want anyone to see it, not even himself:"
+  },
+  {
+   "t": "narrate",
+   "text": "THEY WON’T WAKE UP."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he lay down again with his hand on Chispa’s chest, to feel her breathe, and looked up at the end of the road, and did not sleep at all."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch31_small_print"
+  }
+ ]
+}

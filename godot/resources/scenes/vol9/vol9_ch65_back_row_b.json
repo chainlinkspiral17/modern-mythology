@@ -1,0 +1,210 @@
+{
+ "id": "vol9_ch65_back_row_b",
+ "vol": 9,
+ "chapter": 65,
+ "type": "chapter",
+ "title": "Back Row",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch65_back_row.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "09:00. Papa."
+  },
+  {
+   "t": "narrate",
+   "text": "I went upstairs. He was awake, sitting on the edge of his bed with the radio on, boleros, and he’d watched it."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d watched all four minutes on the little television in the kitchen with the sound turned down because he can’t follow it fast."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d watched his son say the name of the clinic and the name of the pharmacy and the name of the fund in the voice he uses for customers who don’t speak the language, and then he’d watched the cartoon."
+  },
+  {
+   "t": "narrate",
+   "text": "I sat down next to him. I told him I was leaving. I told him where, as far as I knew, which wasn’t far. I told him the van was coming at half past eleven. I told him in Spanish, because that’s what we speak, his too slow and mine too fast."
+  },
+  {
+   "t": "narrate",
+   "text": "He listened. Then he looked at the apron, which I was still wearing, because I’d slept in it."
+  },
+  {
+   "t": "narrate",
+   "text": "I took his ledger out of the apron pocket. The weights. Three point four, two point nine, three point one, and at the bottom [i]Nicht mehr.[/i] I’d had it on me since the corner of the avenue. I held it out to him."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t take it. He looked at it in my hand, and then at my hand, and then at my face, for a long time, the way he looks at a cut of meat a supplier is swearing is fresh."
+  },
+  {
+   "t": "narrate",
+   "text": "“You look like your mother,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped there. He didn’t finish it. For twenty years he has finished that sentence every way a sentence can be finished: when she was angry, when she was tired, when she was dying, when she was about to say something clever."
+  },
+  {
+   "t": "narrate",
+   "text": "This time he didn’t. He let it stand on its own, the way you leave a chair out at the table for somebody who isn’t late, just gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he put his hand over mine, over the ledger, and pushed it back against my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "He said one word, in German, which he has not spoken to me since I was six."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Geh.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Go."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he got up and went downstairs and opened the shop, because it was payday, and people would want breakfast."
+  },
+  {
+   "t": "narrate",
+   "text": "09:20. Note: at the counter he made one bratwurst arepa, folded it in paper, put mustard on it without asking, and put it in my satchel. He didn’t say [i]eat.[/i] He didn’t have to. It’s the first thing I’ve delivered in three years that I know the weight of."
+  },
+  {
+   "t": "narrate",
+   "text": "09:35. Note: FUSSION. One S too many. I asked him once, years ago, why he wouldn’t paint it out. He said, because if I fix it, people will think it’s somebody else’s shop. Today I stood under it a long time. It’s his shop."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "10:05. Market, Row C. The scooter."
+  },
+  {
+   "t": "narrate",
+   "text": "The tomato sisters were at their stalls. All three. Two days in a row now; the market will never recover. The eldest was building pyramids. The middle one was pretending not to watch the eldest."
+  },
+  {
+   "t": "narrate",
+   "text": "The third was sitting on a crate behind them with the account book on her knees and her reading glasses on a cord, doing the books in public for the first time in thirty years, and people kept walking past slowly to look at her, the way you walk past an eclipse."
+  },
+  {
+   "t": "narrate",
+   "text": "I parked the scooter in front of her. The scooter."
+  },
+  {
+   "t": "narrate",
+   "text": "The one Timtam lent me the money for twelve years ago, the one that’s carried every parcel in this log, pills and creams and a glass eye and a box of children’s sleep weighing three point four."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the key on the account book, on the open page."
+  },
+  {
+   "t": "narrate",
+   "text": "“You walk in from Barrio Cañaveral,” I said. “Two hours. I’ve seen you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the key."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ll write it down,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked up at me over the reading glasses, and then she understood, and she closed the account book on the key like a clam closing on a pearl, and did not say thank you, which is how I knew she meant it."
+  },
+  {
+   "t": "narrate",
+   "text": "The eldest sister threw me a tomato. I caught it. It’s in the satchel with the arepa."
+  },
+  {
+   "t": "narrate",
+   "text": "10:40. Note: on foot. I don’t know how to walk in this city. I keep getting to places too slowly and seeing everything on the way."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "11:05. Calle Vidrio. The laundromat. Waited outside."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam went in with the guitar case and came out without the guitar. Through the window I watched him put it on the folding counter between the stacks of clinic blankets, the ones she’s been unpicking all night,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his mother looked at it and didn’t touch it, and then she put her hand on the sticker from the port in Western Australia, flat, as if she were taking its temperature."
+  },
+  {
+   "t": "narrate",
+   "text": "By the door there was a chair. A kitchen chair, set out on the pavement facing the street."
+  },
+  {
+   "t": "narrate",
+   "text": "For a week she had left it out for the two men in white shirts who stood there every day watching her, very punctual, so they’d have somewhere to sit. It was empty now. The men were gone."
+  },
+  {
+   "t": "narrate",
+   "text": "She came out and sat in it herself, in her apron, with her grey hair coming out of its clip, and looked at me."
+  },
+  {
+   "t": "narrate",
+   "text": "“You owe him forty,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“He owes me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” She has a voice like a radio from very far away, flat and bright, with the Australian under it like a second station. “I’ve been listening to the two of you count it for twelve years. In my shop. On my machines."
+  },
+  {
+   "t": "narrate",
+   "text": "Thursdays.” She folded her arms. “Keep counting. If you ever stop I’ll know something’s wrong.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam came out and kissed the top of her head. She didn’t get up. She stayed in the chair she had put out for the men who were watching her, and watched him go."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch65_back_row_c"
+  }
+ ]
+}

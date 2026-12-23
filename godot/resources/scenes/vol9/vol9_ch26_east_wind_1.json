@@ -1,0 +1,44 @@
+{
+ "id": "vol9_ch26_east_wind_1",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "East Wind",
+   "sub": "Stopover 3: Market · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The fence came on the fifth day. It was made of wire twisted into small diamonds, and it went all the way round the grove, and the diamonds were exactly too small for a bird to walk through and exactly large enough to see through,"
+  },
+  {
+   "t": "narrate",
+   "text": "so that you could stand on one side of the fence and look at the whole world on the other side of it and not be able to get there. Gris understood at once that this was the point."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_2"
+  }
+ ]
+}

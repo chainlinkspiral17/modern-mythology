@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch26_east_wind_7",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "It came out wrong in many ways."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time, it came out like the hinge of the gate at the bottom of the hill, the one the men in orange had left open."
+  },
+  {
+   "t": "narrate",
+   "text": "The second time it came out like the kettle in the hut where the men in orange ate their lunch, a thin high scream that went nowhere. The third time it came out like the Minister yawning."
+  },
+  {
+   "t": "narrate",
+   "text": "After that it came out like nothing in the world, which the Cantora seemed to find more promising."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother watched from the low nest."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had never sung. Not once. She was older than the canopy birds, older in her blood, nearer to the walkers, and when she opened her beak what came out was the old sound, the door sound, and nothing else."
+  },
+  {
+   "t": "narrate",
+   "text": "She watched Gris learn the song she could not sing with her long, patient, reptile look, and Gris could not tell what was in the look, and that was the first time in her life she had not been able to tell."
+  },
+  {
+   "t": "narrate",
+   "text": "That evening, when the light went, her mother pulled a twig out of the side of the low nest with her beak, and walked a little way from the roots, and laid it across the path that went east."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning Gris stepped over it."
+  },
+  {
+   "t": "narrate",
+   "text": "In the evening her mother laid it there again."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_8"
+  }
+ ]
+}

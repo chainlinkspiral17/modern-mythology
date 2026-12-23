@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch26_east_wind_2",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "It came up the hill in the morning on the shoulders of men in orange."
+  },
+  {
+   "t": "narrate",
+   "text": "The wire was rolled into great round bundles, like the shells of snails grown too large for any snail, and the men carried them bent over, slowly, in a line, so that from the roots of the Mother’s Tree they looked like a procession of very patient animals carrying their houses to a new place."
+  },
+  {
+   "t": "narrate",
+   "text": "They brought a machine for the posts. It was yellow and it had one long arm, and it lifted the arm and let it fall, and the post went into the ground a hand’s depth at a time, and each time the arm fell it made a sound."
+  },
+  {
+   "t": "narrate",
+   "text": "The sound was the old sound."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the sound the great clawed walkers made, the ones who came before birds, the sound like a door, and every bird in the grove heard it and went still, because it was the oldest sound they knew and they had not expected to hear it from a machine."
+  },
+  {
+   "t": "narrate",
+   "text": "The men did not look at the birds. Men do not look at birds unless they are selling them. To the men the grove was a place where a fence would go, and the birds in it were like the weather in it, something to be worked around."
+  },
+  {
+   "t": "narrate",
+   "text": "Among them was the man with the yellow tape. He measured the distance from the trunk of the Mother’s Tree to the first post, and wrote it down, and measured it again, and wrote it down again, as if the tree might have moved while he was writing."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_3"
+  }
+ ]
+}

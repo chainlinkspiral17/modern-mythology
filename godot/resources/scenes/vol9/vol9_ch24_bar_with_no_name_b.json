@@ -1,0 +1,222 @@
+{
+ "id": "vol9_ch24_bar_with_no_name_b",
+ "vol": 9,
+ "chapter": 24,
+ "type": "chapter",
+ "title": "The Bar With No Name",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Between sets he went round the room and asked."
+  },
+  {
+   "t": "narrate",
+   "text": "He had promised. Eleven towns, he had told the boy on the curb, [i]I’ll ask[/i], and the boy had nodded as if it were a contract, and Timtam had found that it was one. So he asked. He asked everyone."
+  },
+  {
+   "t": "narrate",
+   "text": "He leaned on tables and crouched by chairs and shouted over the jukebox, and wrote the answers on the inside of his forearm with a ballpoint until his arm was blue to the elbow."
+  },
+  {
+   "t": "narrate",
+   "text": "A trucker said La Tierra de Leche y Miel was a truck stop on the coast road, south of Puerto Sal, with a waitress who would marry you for one night if you could finish the soup."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl of twelve said it was a level in a video game her brother had played for two years and never finished, and that he said you could see it from the level before, glowing on a hill, and could never get there because the bridge was always out."
+  },
+  {
+   "t": "narrate",
+   "text": "The schoolteacher, who drank alone at the end of the bar in a cardigan, said it was in the Bible, and that it was a promise, and that promises were not places, and that people who looked for promises on maps ended up selling cheese by the side of the road, and then she bought him a drink."
+  },
+  {
+   "t": "narrate",
+   "text": "The owner’s wife, who ran the kitchen and had not come out of it all night, said through the hatch, without looking up from the beans, that it was where her first husband had gone, and that he could stay there."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy of about nine who was supposed to be asleep said it was up the road, past El Mirador, if the road was open. He said it with total confidence. He said everybody knew that."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Afterward the owner gave them rum and arepas and a room above the bar with two beds and a hammock, and Timtam sat on the step outside with the guitar on his knees and his breath smoking in the mountain cold and asked the owner about La Tierra de Leche y Miel."
+  },
+  {
+   "t": "narrate",
+   "text": "The owner was old and had been drinking his own rum since the bar opened. He laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "“Everybody asks,” he said. “Every skater who comes through here on the way to the coast. You know what I tell them? It’s in the drains. Under the city. The old river."
+  },
+  {
+   "t": "narrate",
+   "text": "Before they buried it in concrete in the fifties, the river ran right through the middle of Por Puesto, and when they covered it over they left the channel, a great smooth concrete pipe, kilometers of it, dry in the dry season."
+  },
+  {
+   "t": "narrate",
+   "text": "The skaters found it in the seventies. They used to go down through a manhole in Poblano and skate all night under the parades. Leche y Miel."
+  },
+  {
+   "t": "narrate",
+   "text": "Because of the color of the water when it rains, like milk, and the sound in the pipe, like bees.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two years ago,” he said, “at three in the morning, in there, you told me you skated it yourself. The night before it opened. And you never found it again.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The owner thought about this for a while. He drank."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did I?” he said. “Then I did.” He looked out at the dark, where the road went down. “I’ve been a lot of places at three in the morning. It doesn’t make them less true. It makes them harder to get back to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it still there?”"
+  },
+  {
+   "t": "say",
+   "char": "The Owner",
+   "expr": "neutral",
+   "text": "Everything’s still there. That’s the problem with Por Puesto. Nothing ever goes. It just gets something poured on top of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam wrote on the back of his hand: [i]UNDER. Drains. Manhole in Poblano. Milk + bees.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then his phone rang."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "It was Stuttgart. Stuttgart did not call people. Stuttgart sent texts with full stops at the end, like a man signing a delivery. Timtam looked at the name on the screen for three rings before he answered."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Your mother."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam stood up. “What about her?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s fine. She’s fine. There were two men outside the laundromat this afternoon. White shirts. Pressed. They stood there for nine minutes and watched her fold sheets and didn’t go in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who are they?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The market calls them Los Planchados.” A pause. The line hissed with the distance, all that road and all that mountain. “I think they’re watching her because of me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam was quiet. Inside the bar Yaya was laughing at something Lázaro had said, and someone had put the jukebox on, an old bolero, very scratchy."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because of you,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because of what I’m delivering. I can’t tell you on the phone.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You called me at midnight in Los Caños to tell me two men in shirts are looking at my mother because of you, and you can’t tell me why.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Timtam.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Twelve years.” He didn’t know where it came from. He did know."
+  },
+  {
+   "t": "narrate",
+   "text": "It came from the same place every argument they’d ever had came from, from twenty years of fortnights stacked one on top of the other until the stack was taller than both of them, with the debt at the bottom of it like a stone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Twelve years I’ve been waiting for you to pay me back, and now you pay me in this.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I did pay you back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You paid me back forty short.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You owed me forty for the amp.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The amp was a gift.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing you give is a gift,” said Stuttgart, very quietly, and that was the thing, that was the knife, and they both heard it go in."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam hung up."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood on the step in the cold for a long time with the phone in his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Below him in the dark the road wound down the mountain toward the city, and far, far down, so small it could have been stars, he could see the lights of Por Puesto in its valley, and somewhere in among them a laundromat on Calle Vidrio, shut for the night, and two men in pressed shirts, or not."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch24_bar_with_no_name_c"
+  }
+ ]
+}

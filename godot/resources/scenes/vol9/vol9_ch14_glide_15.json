@@ -1,0 +1,40 @@
+{
+ "id": "vol9_ch14_glide_15",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "15.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "That night she climbed back into the low nest and her mother made room, and the Cantora sang the east wind three branches up, and below them in the dark the orange flags moved in the wind, all together, the way the birds of the canopy move, as if they were going somewhere."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch15_bumper"
+  }
+ ]
+}

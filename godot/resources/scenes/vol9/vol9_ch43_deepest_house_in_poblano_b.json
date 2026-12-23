@@ -1,0 +1,226 @@
+{
+ "id": "vol9_ch43_deepest_house_in_poblano_b",
+ "vol": 9,
+ "chapter": 43,
+ "type": "chapter",
+ "title": "The Deepest House in Poblano",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch43_deepest_house_in_poblano.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Three streets. He walked them the way you walk in a dream where you know that if you hurry the floor will give."
+  },
+  {
+   "t": "narrate",
+   "text": "Poblano at eight in the morning on the ninth day was candles."
+  },
+  {
+   "t": "narrate",
+   "text": "The candle makers were putting out their trays on the steps, tallow and wax, the plain white ones for the dead and the red ones for the saints and the black ones nobody asked about,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the smoke of the testing wicks hung in the street at the height of a man’s face so that he walked through it as through a curtain. The shutters of the old binderies were still down."
+  },
+  {
+   "t": "narrate",
+   "text": "Painted on each of them, in the old style, in letters gone pale as the inside of a shell, were the names of the binders who had worked behind them, back and back, the dead ones under the living ones and the living ones fading into the dead: [i]Hnos.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ugarte, Encuadernación Fina. Viuda de Lisandro, Lomos y Dorados. R. Peraza, Libros de Cuentas, Se Rayan Libros.[/i] Ledgers ruled to order."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had once made a living in this street ruling the lines that other people’s money walked along."
+  },
+  {
+   "t": "narrate",
+   "text": "In the window of a hat shop, behind a bald mannequin head wearing a black mantilla, he saw the white shirt. Forty meters back. Walking when he walked. Stopping, to look at candles, when he stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not turn round. He bought a white candle from a girl on a step with a baby asleep in a box beside her, for the dead, and paid her, and she looked at the coin and then at him and said,"
+  },
+  {
+   "t": "narrate",
+   "text": "“For who?” and he said, “For my mother,” because it was the first thing, and she nodded and wrote nothing down, because candle girls in Poblano keep the names in their heads. When he walked on, the shirt stopped at her step."
+  },
+  {
+   "t": "narrate",
+   "text": "He heard it ask her something. He heard her say, very clearly, the way the tomato women in the market said prices, “Candles are for the dead, señor. Are you dead?”"
+  },
+  {
+   "t": "narrate",
+   "text": "A van went past him up the hill, a por puesto, white once, with the girl hanging out of the sliding door singing the stops, and for a second its side came between him and the hat shop window and he could not see the shirt at all, only the van, and the faces in its windows, and an empty seat."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it was gone up the hill, and the yellow door was in front of him."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The brass hand on the yellow door was a woman’s hand holding a small brass ball. When he lifted it and let it fall, the knock went in a long way, as though the house were deeper than the street."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman opened the door. Not old. His age, perhaps. Dark hair tied back, ink or chemicals on her fingers, a face that looked as if it had been up all night and had decided to stay up."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him: the sweat, the torn trouser leg, the satchel strapped across his chest, the plaster dust from the virgins on his shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she looked past him, down the street, toward the corner. He did not have to turn round to know what she saw. A white shirt, standing at the corner, very still, the way you stand when you have not yet decided to come closer."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not ask who he was. She stepped back, the way you step back to let someone into a van."
+  },
+  {
+   "t": "narrate",
+   "text": "“In,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He went in. She shut the yellow door behind him, and the brass hand knocked once, by itself, as it swung to."
+  },
+  {
+   "t": "narrate",
+   "text": "The hall was books. The walls were books, going up into the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of the stairs a small man with ink on his fingers and glasses pushed up on his forehead stood with one hand on the banister and looked at Stuttgart for a long moment over the top of them, the way you look at a word you are not sure is spelled right."
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "Dra. Benavides sent me. She said to tell you it’s the delivery boy."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said the professor, “I know who you are. Your father owes Miriam a sausage from 1981.” He came down the last stair. “What are you carrying?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put his hand flat on the satchel, over the zipped pocket, over the photographs and the pill and the log, and found that his hand was shaking, and could not make it stop."
+  },
+  {
+   "t": "narrate",
+   "text": "“The second doll,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "The professor looked at him for a long time. Then he looked at his daughter, and something passed between them that Stuttgart could not read."
+  },
+  {
+   "t": "narrate",
+   "text": "“Put the kettle on, Maribel,” he said. “He’ll want to open the third.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The kitchen was at the back of the house, down two steps, with a window onto a courtyard where a lemon tree was dying with great dignity in a tin bath."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart sat at the table with his back to the wall, because he could not have sat any other way, and the professor’s daughter made coffee in a dented pot with a woman’s name scratched into the base, and did not ask him anything, and he was so grateful for that that he could not speak."
+  },
+  {
+   "t": "narrate",
+   "text": "The professor sat opposite him and held out his hand, palm up, the way Benavides held out her hand for a prescription."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart unzipped the pocket. He put it all on the table, one thing at a time, in the order he had collected them, because that was the only order he knew. The log."
+  },
+  {
+   "t": "narrate",
+   "text": "The twist of waxed paper with the pill in it, slightly melted at one edge, the road and the sun. The phone. He did not know why he did it in order."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought afterwards that his mother had done it for him, from the end of a bed twenty years away. [i]First this, then this.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The professor did not touch the pill. He did not touch the phone."
+  },
+  {
+   "t": "narrate",
+   "text": "He picked up the log, the cheap exercise book with the soft cover and DAY 1 written on the front in marker, and opened it, and read it the way Stuttgart had seen him, once,"
+  },
+  {
+   "t": "narrate",
+   "text": "through the bindery window, reading a manuscript somebody had brought him to restore: slowly, from the beginning, with his lips very slightly moving, turning each page by its corner."
+  },
+  {
+   "t": "narrate",
+   "text": "It took a long time. The coffee came."
+  },
+  {
+   "t": "narrate",
+   "text": "Upstairs a floorboard creaked, the long slow creak of somebody standing on a landing to listen, and Stuttgart looked up the stairwell and saw a man’s shoe, and the cuff of a trouser, and a hand holding a pencil, and then they withdrew."
+  },
+  {
+   "t": "say",
+   "char": "The Daughter",
+   "expr": "neutral",
+   "text": "Our lodger. He writes things down."
+  },
+  {
+   "t": "narrate",
+   "text": "“So do I.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you’ll have a lot to talk about,” she said, “if either of you ever talks.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The professor reached the last page. He closed the book. He set it down on the table, square to the edge, and put the flat of his hand on it, as if he were swearing on it, or keeping it shut."
+  },
+  {
+   "t": "narrate",
+   "text": "“Short lines,” he said. “No adjectives. Every weight written down.” He looked at Stuttgart over his glasses. “You keep a good book, young man. That’s the most dangerous thing a person can do in this city. I should know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "08:30. Poblano. The yellow door. Not a delivery. 08:31. Received."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch44_forty"
+  }
+ ]
+}

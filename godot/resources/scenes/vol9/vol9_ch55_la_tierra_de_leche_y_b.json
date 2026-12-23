@@ -1,0 +1,232 @@
+{
+ "id": "vol9_ch55_la_tierra_de_leche_y_b",
+ "vol": 9,
+ "chapter": 55,
+ "type": "chapter",
+ "title": "La Tierra de Leche y Miel",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch55_la_tierra_de_leche.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "At dusk the city lit its carnival lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "That is something you only see from up high: the whole valley coming on in colors, string by string, the barrios tuning up, drums starting in Los Mil Escalones and answering from the market and answering again from La Torre Hueca, where somebody on the thirtieth floor had a trumpet."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on and on, ring after ring, the lights and the drums, until the whole of Por Puesto was humming like the inside of a bus."
+  },
+  {
+   "t": "narrate",
+   "text": "And under it, empty, dark, smooth as a skating rink, ran the road."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso looked at it for a long time. Then he took the wrapper out of his strap and put it between his teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "“Rule five,” he said, through the wrapper. “Tonight nobody has to stay awake.”"
+  },
+  {
+   "t": "say",
+   "char": "Yoli",
+   "expr": "neutral",
+   "text": "Why?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because tonight there’s nothing to be scared of. Tonight it’s ours.”"
+  },
+  {
+   "t": "say",
+   "char": "Ramoncito",
+   "expr": "neutral",
+   "text": "The Planchados."
+  },
+  {
+   "t": "narrate",
+   "text": "“The Planchados are down there.” Torso pointed with his chin at the city, at the drums. “Every one of them. Tomorrow’s the opening. Tonight they’re ironing their shirts.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That got a laugh. Then the two Marías, who do everything together and decide everything together and had not said a word all day, said together, “Rule six,” and everybody looked at them."
+  },
+  {
+   "t": "narrate",
+   "text": "“If anybody falls off,” said one María."
+  },
+  {
+   "t": "narrate",
+   "text": "“Everybody stops,” said the other."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso took the marker out of his strap and wrote rule five on the back of the map, under the gap that was not a gap any more, and under it, in his careful capitals, the new one. [i]SIX.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]IF ANYBODY FALLS OFF, EVERYBODY STOPS.[/i] It was the first rule he had not made himself. He looked at it for a while. He found he liked it better than his."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "They went in a line, the way they cross the avenue. Torso first on the board."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa behind, pushing, because that is what Chispa does, she is smallest and she pushes, and Doña Ofelia had brought her to the ramp at dusk with a hammock on her shoulder and a pot of black beans,"
+  },
+  {
+   "t": "narrate",
+   "text": "and said, [i]Go on, I’m not climbing a tree at my age, I’ll be here,[/i] and sat down at the bottom of the on-ramp with the pot on her knees like a gatekeeper."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe came running from the Calle Vidrio side with her arms out like a plane, and Torso did not ask how, and she did not say, except that a woman with a face like a billboard had brought her to the foot of the ramp and gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The twins came last, out of Ofelia’s hammock at the foot of the ramp, still drowsy from the clinic, holding hands, doing the dance that is half cumbia and half a fit, which is how the twins walk when they are happy."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary sang. Pelón fired gravel at the moon. Teo from La Hondonada called out the floats of the old parade in order, one by one, the way his television had taught him, the Fool and the Magician and the High Priestess, and the others shouted them back."
+  },
+  {
+   "t": "narrate",
+   "text": "And Torso rode."
+  },
+  {
+   "t": "narrate",
+   "text": "I want to tell you what it is like, because he never could. He tried, years later, and it came out as [i]smooth[/i], and [i]fast[/i], and [i]the wind[/i], which are all true and are not it. It is like this."
+  },
+  {
+   "t": "narrate",
+   "text": "All his life the ground had been something he dragged himself across."
+  },
+  {
+   "t": "narrate",
+   "text": "Broken pavement and dog mess and glass, steps, curbs, the hill up to the Plaza of the Liberators, cardboard and gravel and the grit of the market floor ground into his palms."
+  },
+  {
+   "t": "narrate",
+   "text": "All his life the city had been a thing that pushed back."
+  },
+  {
+   "t": "narrate",
+   "text": "The road did not push back."
+  },
+  {
+   "t": "narrate",
+   "text": "It was new. Nobody had ever been on it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was so smooth that the board’s wheels made almost no sound, only a long soft hiss like milk poured into a bowl, and the slope ran gently down from the top of La Costilla toward the mountain, a single long curve, and he did not have to paddle."
+  },
+  {
+   "t": "narrate",
+   "text": "He held his hands up off the concrete and the road carried him."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never held his hands up. Not once, not on any street, not in his life. His hands were his feet."
+  },
+  {
+   "t": "narrate",
+   "text": "They were always down, always on the ground, always slapping, and the inner tube on his palms was black with the city and his knuckles were ridged with old cuts like the bark of a tree. Now they were in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not know what to do with them."
+  },
+  {
+   "t": "narrate",
+   "text": "He held them out on either side of him like a boy pretending to be a plane, like Lupe running, and the wind went through his fingers, and he understood for the first time why people who have legs wave their arms about when they are happy."
+  },
+  {
+   "t": "narrate",
+   "text": "It is because the arms are free. It is because there is nothing else for them to do."
+  },
+  {
+   "t": "narrate",
+   "text": "On either side the city went past, all its lights, all its drums, below him for once, every street and barrio, every name. He could see the market."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see Calle Vidrio and the laundromat and the yellow door in Poblano with a light in its top window."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see the stump of the Mother’s Tree, which the trucks had not yet taken away, standing in its square of churned mud with a bird on it, and he knew which bird,"
+  },
+  {
+   "t": "narrate",
+   "text": "because Gris and her sister had flown on ahead of him and were waiting, and as he passed they lifted off and came alongside, one at each shoulder, low, flying just above the white line."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind him the crew were shrieking. Not the shriek of the Planchados in the night. The other one."
+  },
+  {
+   "t": "narrate",
+   "text": "They came down after him any way they could. Yoli ran with her sister on her back and her sister’s arms round her neck, both of them screaming."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón slid on his heels like a skater with no board, arms out, and fell, and rolled, and everybody stopped, the way the new rule said, and he got up laughing with the skin off one knee and everybody went on."
+  },
+  {
+   "t": "narrate",
+   "text": "Ramoncito sat on a sheet of the cardboard they had slept on and let the slope take him, spinning slowly, and at the bottom he lay on his back and said he was never getting up again, he was going to live here."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary sang the whole way down, not a tourist song, his own, the one he never sings for coins. The two Marías walked, hand in hand, very fast, very upright, as if they were late for church, and their faces were shining."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo did not ride at all. He stood at the top of the slope and called the floats."
+  },
+  {
+   "t": "narrate",
+   "text": "“The Hermit,” he shouted, as Torso went past the first lamp post. “The Wheel of Fortune.” As Chispa came after, pushing nothing, running for the joy of it. “Justice.” As the twins went by doing their dance. “The Hanged Man.”"
+  },
+  {
+   "t": "narrate",
+   "text": "As Ramoncito went past on his cardboard, spinning, upside down as near as made no difference. “Death!”"
+  },
+  {
+   "t": "narrate",
+   "text": "And the crew shouted back, [i]Death has the best sweets![/i] because every child in Por Puesto knows that, the way they know the van that went up the steps."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch55_la_tierra_de_leche_y_c"
+  }
+ ]
+}

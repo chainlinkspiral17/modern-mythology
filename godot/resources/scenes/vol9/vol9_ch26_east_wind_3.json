@@ -1,0 +1,88 @@
+{
+ "id": "vol9_ch26_east_wind_3",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "By the afternoon the grove had learned the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "The ants learned it first. They had a road that went from the roots down the hill to a place where something sweet had been spilled, and the fence lay across their road, and they did not go round it."
+  },
+  {
+   "t": "narrate",
+   "text": "They went through it, through the diamonds, the way they went through everything, and did not seem to notice that anything had changed."
+  },
+  {
+   "t": "narrate",
+   "text": "A lizard learned it next."
+  },
+  {
+   "t": "narrate",
+   "text": "It put its head through one of the diamonds to look at the far side and could not get its shoulders through after, and stayed there, half in and half out of the world, very still, for most of the afternoon, until a man in orange flicked it free with a finger without looking."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris learned it last, and worst."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked down to the river."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the walk she made every day, at the hour when the light came in low under the canopy, to the bottom of the grove where the water came down brown and fast off the mountain, to look at her first sister standing on her stone in the middle of the current."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister did not turn. Her sister never turned. But Gris went every day and stood on the bank and looked, because looking was a thing to do with her eyes, the way walking was a thing to do with her legs."
+  },
+  {
+   "t": "narrate",
+   "text": "The fence was between them now."
+  },
+  {
+   "t": "narrate",
+   "text": "It ran along the bank, the near side of the water, a long way in both directions. Gris put her face to the diamonds. On the far side of the wire, on her stone, her sister stood as she always stood, watching the water for something that moved."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris called. Her sister did not turn."
+  },
+  {
+   "t": "narrate",
+   "text": "River birds do not turn. Gris had known that before. She had not known, until the fence, that knowing a thing and seeing it through wire are different, and that the second one is heavier."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_4"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "vol9_ch57_page_six",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE SIX",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE SIX",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. THE PILLARS OF LA COSTILLA COMING UP AHEAD, GOLD-NAMED, WITH THE NEW HIGHWAY RISING OVER THEM ON ITS FRESH GREY LEGS. AT THE TOP OF THE ON-RAMP, TINY, THE RIBBON AND THE MINISTER."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Song three. “The Tree That Lay Down.”"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: This is the slow one. Lázaro cries every time. He says it’s the bass."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. NO DIALOGUE. THE STUMP OF THE MOTHER’S TREE IN ITS SQUARE OF MUD AS THE TRUCK PASSES IT. SOMEBODY HAS PUT CANDLES ALL ROUND THE STUMP. HUNDREDS. AND FLOWERS. AND A LOLLIPOP."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. SMALL. BESIDE THE STUMP, PARKED, ENGINE OFF, DOORS OPEN, AN OLD WHITE POR PUESTO VAN. THE DRIVER BEHIND THE WHEEL WITH HIS EYES OPEN."
+  },
+  {
+   "t": "narrate",
+   "text": "A GIRL SITTING ON THE STEP WITH A SCHOOL EXERCISE BOOK ON HER KNEES, WATCHING THE PARADE GO BY THE WAY YOU WATCH TRAFFIC."
+  },
+  {
+   "t": "narrate",
+   "text": "ON THE DASHBOARD, THREE LITTLE PLASTIC SAINTS, ALL TURNED THE SAME WAY, AWAY FROM THE ROAD, TOWARD AN EMPTY SEAT IN THE BACK."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: the saints. Make sure you can see which way the saints are facing."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. TIMTAM, LOOKING AT THE STUMP AS HE PLAYS."
+  },
+  {
+   "t": "narrate",
+   "text": "LYRIC:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]she held the hill, she held the rain,\nshe held the birds and the old refrain,\nthey cut her down to lay a road,\nnow tell me, mama, what we owe.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. LÁZARO, CRYING, PLAYING. YAYA, NOT LOOKING AT HIM, PASSING HIM A NAPKIN WITH THE TROPIAREPA PINEAPPLE ON IT WITHOUT MISSING A BEAT. WILMER, SILENT FOR THE FIRST TIME, HOLDING BOTH COWBELLS AGAINST HIS CHEST LIKE A MAN HOLDING HIS HAT IN CHURCH."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 6. THE FLAT SHIRTS AT THE SIDE OF THE TRUCK. ONE OF THEM HAS HIS HAND ON THE TAILGATE."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_seven"
+  }
+ ]
+}

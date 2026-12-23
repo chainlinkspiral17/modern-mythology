@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch68_east_1",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "East",
+   "sub": "Terminus: Next Payday · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "A roof rack is a good place for a bird. It is high, so cats cannot reach it. It is made of bars, so claws can grip it. It is warm from the sun and from the engine underneath."
+  },
+  {
+   "t": "narrate",
+   "text": "And it moves, which is the thing birds like best and admit least, because a bird that is carried does not have to decide where it is going."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird and her sister rode the van’s roof rack out of La Costilla with their feathers flat in the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "Below them, through the metal, they could feel the boy. Not hear him. Feel him, the way you feel a warm stone in a cold wall. He was in the front, under them, with his chin up."
+  },
+  {
+   "t": "narrate",
+   "text": "On the third bar from the front, in the rust, there were scratches. Small ones, four to a set, three forward and one back. The young grey bird put her feet in them, and they fitted, nearly."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been made by older feet, heavier, with a singer’s grip."
+  },
+  {
+   "t": "narrate",
+   "text": "On the first morning of the fortnight, before the young grey bird could fly, before she knew there was a van, the Cantora had come down from the grove and sat on this bar in the dawn and looked down the avenue, counting."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora had flown west on the morning the machines came, without ceremony, and had not come back. The bar remembered her anyway. Metal does. It is slower than wood but it keeps what it is given."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_2"
+  }
+ ]
+}

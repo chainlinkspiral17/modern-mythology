@@ -1,0 +1,644 @@
+{
+ "id": "vol8_ch38_goodbyes_b",
+ "vol": 8,
+ "chapter": 38,
+ "type": "chapter",
+ "title": "Goodbyes",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She sat down on the tar beside him with her knees up."
+  },
+  {
+   "t": "narrate",
+   "text": "“Forty-one,” said Lutz, where he’d left off, as if no time had passed at all."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, looking down at the town, at Cinder Row and Tannery Street, where the doors were closing one by one and the people going in, and in every house, one after another, a lamp being turned up in a front room: “Forty-two."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty-three.”"
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Forty-two. Forty-three."
+  },
+  {
+   "t": "narrate",
+   "text": "It took them most of the night. They got past three hundred twice."
+  },
+  {
+   "t": "narrate",
+   "text": "The plate in the Professor’s camera, when Ilka’s cousin developed it in the spring, in a tin bath in the back of the chemist’s, showed the gate of the Ravensway Iron Works at night,"
+  },
+  {
+   "t": "narrate",
+   "text": "open, with the rusted chain in the grass, and the rail-yard road beyond it running to the bend, and at the bend, very small, a smudge of pale where something bright had been walking away. Nobody in it facing the camera."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the only photograph ever taken in Ravensway with nobody in it facing the camera. Ilka hung it in the church, under the bright wall, beside the shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "In Houston it was a Sunday, and ninety-eight degrees in the shade of the live oak, and Ruthie Ortega was setting the table."
+  },
+  {
+   "t": "narrate",
+   "text": "Seven places. Seven plates, seven forks, seven glasses. The bottom of the fork lined up with the bottom of the plate, and the plate one thumb from the edge. Her great-grandmother had shown her."
+  },
+  {
+   "t": "narrate",
+   "text": "Her great-grandmother’s mother had shown her great-grandmother."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie had shown her own boys, both of them, and they did it wrong on purpose to make her yell, and she yelled, and they did it again, and that was a kind of love too, she figured, the kind that comes out sideways in a family where nobody says things."
+  },
+  {
+   "t": "narrate",
+   "text": "Five for the old reasons. She didn’t know all of them. One for the baby, at the end, the sixth, that her great-grandmother had set for sixty years for a girl who came four times and then didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "And one more, the seventh, that Ruthie had set since she was seventeen, since the day Grandma Dee died in the back room in front of a wall that wasn’t wet anymore. Somebody who’s not done."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d said it at seventeen without knowing why. She still didn’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d set it every Sunday for thirty-three years, and nobody had ever sat there, and her ex-husband had thought it was creepy, which was one of about fifty things."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father was asleep in his chair in the front room with the TV on. The Astros, losing. He was seventy-five."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d had a small stroke in March and a smaller one in June and now his left hand didn’t close all the way and he slept a lot."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d sold Ortega Heating & Air to Luis’s son two years ago and come to live with her, in the house on Larkspur, in the back room, the one that used to have the stain. He’d asked for that room. She’d never asked him why."
+  },
+  {
+   "t": "narrate",
+   "text": "The unit in the back room was still running. The old one."
+  },
+  {
+   "t": "narrate",
+   "text": "Window unit, older than Ruthie, older than her father, with a strip of masking tape across the switch so brown now you could barely read what someone had written on it in marker. DO NOT. It didn’t even cool anymore. It just ran."
+  },
+  {
+   "t": "narrate",
+   "text": "It made the sound. Her father liked the sound. He said he couldn’t sleep without it. He said it reminded him of his grandmother."
+  },
+  {
+   "t": "narrate",
+   "text": "The doorbell rang."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody rang the doorbell on Larkspur. People knocked or they came round the side to the kitchen door or they called first."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie stood with a fork in her hand and listened to the bell going in the hall, that cheap two-tone buzz her great-grandfather Marcus had put in when her grandmother was a girl and nobody had ever replaced,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she thought, Jehovah’s Witnesses, in this heat, God bless them, and went and opened the door."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a woman on the step in a yellow coat."
+  },
+  {
+   "t": "narrate",
+   "text": "In August. In Houston. In ninety-eight degrees. A wool coat, old, mustard yellow, the elbows gone shiny, the hem coming down on one side, buttoned to the neck. And her face running with sweat. And her short dark hair wet with it."
+  },
+  {
+   "t": "narrate",
+   "text": "And her nose crooked, like it had been broken once, and her mouth crooked, and her eyes a color Ruthie couldn’t have named."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie knew her before she knew she knew her. Her body knew. Her hand let go of the fork and the fork fell on the hall floor and rang."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman looked down at the fork."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi, Ruthie,” she said. “You were at the end. With the forks. You patted me on the back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t kneel. That was the thing Ruthie was proudest of, for the rest of her life, when there was nobody around to tell."
+  },
+  {
+   "t": "narrate",
+   "text": "She was fifty years old and standing in her own front door in her house shoes and she had heard about this all her life, at the kitchen table, from her great-grandmother,"
+  },
+  {
+   "t": "narrate",
+   "text": "in pieces, the way the family told things: the girl, and the candles, and Yesenia Castillo on the sidewalk, and what happened to Yesenia’s face. [i]Don’t look at her like that, mija. Don’t want anything.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Just let her be your cousin.[/i] And Ruthie stood there and felt the wanting come up in her like a wave, from her feet, enormous, old, not even hers, a hundred years of women on Airline buying candles with clear glass where the face should be."
+  },
+  {
+   "t": "narrate",
+   "text": "And she didn’t kneel."
+  },
+  {
+   "t": "narrate",
+   "text": "She stepped aside."
+  },
+  {
+   "t": "narrate",
+   "text": "“Come in,” she said. “You’re dying in that coat. Come in and take it off. I’ve got the AC on. Well. The real one. Not his.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I can’t take it off. I mean I could. I don’t want to. It’s Mom’s."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "I know whose it is. Come in anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father woke up when they came through the front room. He looked at the woman in the yellow coat for a long time from his chair with his bad hand in his lap. He didn’t get up. He couldn’t, fast."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hey, cuz,” he said finally."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hey, Teo.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You got old.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’m twenty-nine."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s old,” said her father. He looked at the TV. The Astros were still losing. He looked back at her. “Last time I saw you, you were fourteen and you took that coffee can. I always wondered. What’d you do with it?”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Art school. Portland. Four years."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father nodded slowly, as if that settled something he’d had money on."
+  },
+  {
+   "t": "narrate",
+   "text": "“Any good?”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "No. Not really. I’m all right. I do signs now. For shops. I paint them by hand. People like that it’s by hand."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "Huh. I had a sign. On Airline. Ruthie picked the colors."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I know. I saw it. On the way in. It’s still there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Luis’s kid kept it,” said her father, and his face did something Ruthie hadn’t seen it do since before the first stroke. “He kept the sign.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They ate at the kitchen table. The boys were at their dad’s. It was the three of them and the seven places."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie put her father at the head and herself across from the stove and she didn’t have to say anything to Aria about where to sit."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria went straight to the end, to the sixth chair, the baby’s chair, and sat down in it as if she’d sat there every Sunday of her life, and put her hand flat on the plate."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the seventh place for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s new,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Not that new. Thirty-three years."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s it for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie told her. Somebody who’s not done. She felt stupid saying it out loud to someone who’d been to the places Aria had been, someone who was, if you believed the old women, a sort of god. But Aria didn’t laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the seventh place and nodded slowly, the way Ruthie’s father had nodded about the art school."
+  },
+  {
+   "t": "narrate",
+   "text": "“Leave it,” she said. “Okay? Even after.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“After what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "But Aria didn’t say after what."
+  },
+  {
+   "t": "narrate",
+   "text": "She told them about her father instead. Over the rice and the chicken and the green beans Ruthie had made too many of, she told them he was dead. Two years for her. Six for them. She told them he’d been the man."
+  },
+  {
+   "t": "narrate",
+   "text": "The one Grandma Dee used to talk about, the one on the curb, the one with the key."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father listened with his good hand on the table and didn’t say anything, and Ruthie could see him putting it together, the way you put together the parts of a unit you’ve taken apart, slowly, in the right order."
+  },
+  {
+   "t": "narrate",
+   "text": "“The guy who paid the bill,” he said finally. “At the hospital. When your mom was born. Cash. Friend of the family.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Yeah."
+  },
+  {
+   "t": "narrate",
+   "text": "“And never came for the can.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He came. I took it to him. He counted it twice and cried and gave it back to me. That was coming for it, I think. For him."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father thought about that for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s a hell of a way to pay a bill,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "After dinner Aria asked to see the grave."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie drove. Her father came, because he wouldn’t be left, in the front seat with the window down and his bad hand on the sill in the hot wind. Aria sat in the back in her coat."
+  },
+  {
+   "t": "narrate",
+   "text": "Out Larkspur to the feeder road, along the freeway past the botánica, past Ortega Heating & Air with its sign that Ruthie had picked the colors for when she was four, blue and orange,"
+  },
+  {
+   "t": "narrate",
+   "text": "the Astros’ colors, to the cemetery off Airline with the chain-link fence and the plastic flowers and the one big pecan tree that every family fought over in the summer for the shade."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia Ruiz was under the pecan tree. Ruthie’s grandmother Marisol had fought for it. [i]She sat under a tree her whole life. She’s not lying in the sun.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "DELIA MOREAU RUIZ."
+  },
+  {
+   "t": "narrate",
+   "text": "And the dates in Houston years, which nobody but the family understood, and under that, because Ruthie’s grandmother had insisted, in letters too small and too many for the stone, so that the man at the monument place had charged extra and complained: [i]She set the table.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood in front of the stone a long time. Ruthie stood back with her father, by the car, and looked at the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Aria knelt."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie’s heart stopped. But it wasn’t that. It wasn’t anything like that."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria knelt down in front of her great-aunt’s grave in the dry grass the way anybody kneels at a grave, to be closer, to put a hand on the stone, and she took something out of the pocket of the yellow coat and set it down in front of the stone, on the grass, where people leave things."
+  },
+  {
+   "t": "narrate",
+   "text": "A coffee can. Metal. The old kind. The blue gone gray."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie knew it. Every Moreau knew that can, though most of them had never seen it. Maxwell House. Hall closet. Top shelf, behind the Christmas decorations."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s empty,” said Aria, to the stone. “I brought it back. I didn’t know where else. I thought about the closet. But that’s Ruthie’s closet now.” She put her hand on the lid. “There’s a note in it. It’s not money. Don’t laugh.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie didn’t ask what the note said. She never opened the can."
+  },
+  {
+   "t": "narrate",
+   "text": "She left it there, under the pecan tree, and the groundskeeper left it too, for years, because people at that cemetery left stranger things than coffee cans, and it rusted slowly and went the color of the earth."
+  },
+  {
+   "t": "narrate",
+   "text": "But years later, her younger boy, who had his great-great-great-grandmother Ruth’s head for numbers and none of her patience, went out there alone one afternoon when he was sixteen and couldn’t stand the house, and sat under the pecan tree, and opened it."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a slip of green paper inside. Ledger paper. Old. A column ruled down the side in faded red."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the column, in one hand, small and careful and very old: [i]Balance: let him come and get it.[/i] And under that, in another hand, in pencil, a little crooked:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He came. Paid in full. A. M.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“One more,” said Aria, in the car. “If that’s all right. Then I’ll go.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Yesenia Castillo was ninety-seven and lived in the Oak Village home on Airline, on the second floor, in a room with a window that faced the parking lot. Ruthie had brought her candles for years, after the botánica closed."
+  },
+  {
+   "t": "narrate",
+   "text": "Yesenia couldn’t see the candles, exactly. She said she could feel the heat of them, and that was enough."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie went in first. She told the woman at the desk it was family. It was, sort of. Everyone on Larkspur was a sort of family to Yesenia Castillo, the faceless woman from the candle shop."
+  },
+  {
+   "t": "narrate",
+   "text": "She was in a chair by the window in a pink housecoat, with a blanket on her knees in the cold of the AC, and her face was what it had been for fifty-seven years: a smooth pale oval, turned toward the glass, toward the parking lot and the heat shimmering off the cars and the freeway beyond it."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "Doña Yesenia. Somebody’s here."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know who’s here,” said Yesenia. Her voice came from somewhere behind the smoothness, the way Ruthie’s great-grandmother had always said it did, like a radio in another room. “I felt her come up the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "Tell her to stand behind me, mija. I’ve got nothing left to give.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie told her. Aria came in and stood behind the chair, behind the old woman’s shoulder, facing the window, the same way she was facing."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Hi. I’m sorry. About your face. I was ten."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ay, don’t,” said Yesenia. “I was forty. I knew better. My grandmother told me a hundred times. Don’t want her. Just light the candle. I wanted her anyway.” She laughed, a dry small laugh behind the smoothness."
+  },
+  {
+   "t": "narrate",
+   "text": "“Fifty-seven years I’ve had this window. It’s not so bad. You know what I see in it?”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "A beach."
+  },
+  {
+   "t": "narrate",
+   "text": "“A beach. And rain, sometimes. And a glass house up on a hill, all lit up, with nobody in it now. Six years nobody in it. I used to see a man at a desk. Every night. Very late. Writing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The smooth face didn’t move, but something in the old body went still. “I don’t see him now.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "No. He died."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know, mija. I saw. I saw the lights go.” She was quiet. “But I see something else now. Since a few days. Down on the sand. You want to know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria didn’t answer. Ruthie, by the door, saw her hand go to the back of the old woman’s chair and hold on."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two people,” said Yesenia Castillo. “Walking. A tall one and a little one. Up the beach, toward a rock with a hole in it, the sea going in and out. They walk and walk. And the rock doesn’t get any closer.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She tilted her smooth face a little, as if listening. “They don’t seem to mind. They’re just walking. The tall one’s got his hands in his pockets. The little one keeps looking up at him.” A pause. “They look happy, mija."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know who they are. I thought you’d want to know. They look happy.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood behind the chair with her hand on it. She didn’t say anything for a long time. Ruthie looked at the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "“Thank you,” Aria said finally. “Thank you for watching them.”"
+  },
+  {
+   "t": "say",
+   "char": "Yesenia",
+   "expr": "neutral",
+   "text": "Somebody has to. Light me a candle on your way out. There’s one in the drawer. The girl with no face. I’m the last one who makes them, and I can’t make them anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "She left from the front step, the way she’d left at fourteen."
+  },
+  {
+   "t": "narrate",
+   "text": "The sun was going down behind the freeway and the heat was coming up off the street the way it did at that hour, in waves,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the cicadas were going in the live oak loud enough to hurt, and the Astros had lost, and her father was standing in the door behind Ruthie holding the frame with his good hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“You going back to Portland?” he said."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "For a while. Then one more place. Then I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "“You can stay here. There’s room. There’s the seventh place.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria smiled. Ruthie saw it, from the side, and looked away fast, because she’d been told, and because it wasn’t hers to look at. But she’d seen it. Crooked, like the nose. Exactly like her great-grandmother had always said. Exactly her mother’s."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "That’s not for me. That’s for somebody who’s not done."
+  },
+  {
+   "t": "narrate",
+   "text": "She went down the steps and up Larkspur toward the feeder road in the yellow coat, in the heat, under the streetlights just coming on. She didn’t look back."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the block, under the last light, she stopped and put her hand out flat to the side, in the air, as if there were a wall there. Felt along it. Found what she was feeling for. And went through it, and was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruthie stood on the step for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, in the house, she heard her father going down the hall to the back room, slowly, his bad foot dragging a little on the linoleum the way it did at the end of the day. She heard him go in."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the unit running, the way it had run her whole life, the old sound, the sound he couldn’t sleep without."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she heard it stop."
+  },
+  {
+   "t": "narrate",
+   "text": "She went in. She went down the hall and stood in the doorway of the back room. Her father was standing by the window with his good hand on the switch, on the brown masking tape, DO NOT, and the unit was off, and the room was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the ocean. Ruthie listened for it. She’d heard the story; everybody had. Her father, at eighteen, in this room, switching it off for a ten-year-old girl and hearing the sea. She stood in the door and listened as hard as she had ever listened to anything."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing. The cicadas in the live oak. The freeway at the end of the street. A dog two yards over. A kid on a bike. The tick of the old unit cooling. Houston, on a Sunday night in August, ninety-four degrees at dusk, going on the way it went on."
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "It’s just quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "He sounded surprised."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah, Dad.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Huh,” he said. He stood there a while longer with his hand on the switch. “It’s just Houston.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He left it off. He slept that night, and every night after, without it."
+  },
+  {
+   "t": "narrate",
+   "text": "And on Sunday, when Ruthie set the table, she set seven places, the way she always had, and lined the forks up with the bottoms of the plates, and stood back and looked at the seventh one a long time, and left it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch39_last_visit"
+  }
+ ]
+}

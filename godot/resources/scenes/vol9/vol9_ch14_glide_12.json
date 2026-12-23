@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch14_glide_12",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Later that morning the men came back to look at what they had done."
+  },
+  {
+   "t": "narrate",
+   "text": "There were three of them, in orange, and they brought a thing that stood on three thin legs and had one eye."
+  },
+  {
+   "t": "narrate",
+   "text": "They set it up at the edge of the grove, and one of them bent and put his own eye against its eye and looked through it at the Mother’s Tree for a long time without blinking, the way the old birds look at a thing they mean to remember."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he straightened and waved his arm, and another man walked to the trunk and tied a strip of the orange cloth around it, at the height of his chest, in a knot."
+  },
+  {
+   "t": "narrate",
+   "text": "Birds do not tie. Gris had never seen anything tied. She looked at the knot on the trunk of the tree that held the sky up and did not know what it meant, only that it was tight, and that the tree could not reach it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_13"
+  }
+ ]
+}

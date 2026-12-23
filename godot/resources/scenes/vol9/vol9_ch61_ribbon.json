@@ -1,0 +1,116 @@
+{
+ "id": "vol9_ch61_ribbon",
+ "vol": 9,
+ "chapter": 61,
+ "type": "chapter",
+ "title": "Ribbon",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch61_ribbon.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Ribbon",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "And at the top of the on-ramp where the new highway rose out of La Costilla on its fresh grey legs, with the names still gold on the pillars underneath it because the city had run out of white paint at four in the morning,"
+  },
+  {
+   "t": "narrate",
+   "text": "the minister stood behind a ribbon as wide as a bedsheet holding a pair of scissors as long as his forearm,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the parade came up the avenue toward him with all twenty-two masks in front, the Fool and the Magician and the Hanged Man with his feet tied to a cross of broom handles, the Tower made of cardboard and set alight on purpose,"
+  },
+  {
+   "t": "narrate",
+   "text": "Death on stilts handing out sweets, and behind the masks the brass bands and the drummers and the dancers from every barrio in the valley, from Poblano with their candles and from Los Mil Escalones who had carried a whole staircase down on their shoulders to dance on,"
+  },
+  {
+   "t": "narrate",
+   "text": "and from La Hondonada, where it was still the night of the old parade on every television, and who came up out of their sunken streets blinking, in clothes fifty years out of fashion, saying to everyone they passed that they had seen this before,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Maribel stood on the roof of TropiArepa with her father beside her and her camera on its tripod and the shutter open, open, open, letting it all in, the minister and the masks and the smoke and the old parade showing through the new one like a second negative laid over the first,"
+  },
+  {
+   "t": "narrate",
+   "text": "and her father said something about the year he came to Por Puesto and she did not hear it and the camera did, and down in the crowd Chupa walked with Miriam on her arm and her scarf in her pocket and her face bare to the whole city for the first time in four years, and nobody stared,"
+  },
+  {
+   "t": "narrate",
+   "text": "because everyone was a monster tonight, everyone was too beautiful or too hideous to imagine, a man beside her had the head of a jaguar and a child had the face of a moon,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Miriam said [i]describe it to me, all of it,[/i] and Chupa did, and her voice was the only thing they left alone and it carried,"
+  },
+  {
+   "t": "narrate",
+   "text": "while ahead of them Stuttgart stood very still inside a ring of dancers from the market who had linked arms around him in his father’s bratwurst apron and would not let Los Planchados through, the tomato sisters among them, all three, holding hands for the first time since the funeral,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Stuttgart was looking straight down the lens of the television camera that the parade committee had hired for the broadcast and saying, slowly, in the voice his father used for customers who did not speak the language, the name of the clinic and the name of the pharmacy and the name of the fund,"
+  },
+  {
+   "t": "narrate",
+   "text": "and somewhere above the drums Timtam was playing on the back of a flatbed float with Ruta 99, the fifth song, the one that had no encore, and the crowd that had read the walls that morning was singing the chorus back at him [i]carne, calle, valle[/i], the meat and the street and the valley,"
+  },
+  {
+   "t": "narrate",
+   "text": "the meet and the beat and the heat, and the minister lifted his scissors, and Mark, at the edge of the crowd, wrote it all down without looking at his notebook, because he was looking at a masked figure in the press of bodies who was looking back at him, a figure in the oldest mask of all,"
+  },
+  {
+   "t": "narrate",
+   "text": "the one with no face painted on it, and Mark knew, the way you know a word in a language you are learning, that it had been standing at the edge of every photograph Maribel had taken, and that it had come for its seat, and the scissors closed, and the ribbon fell, and at that exact moment,"
+  },
+  {
+   "t": "narrate",
+   "text": "from the far end of the empty deck, where the highway rose toward the mountain and the sky, came a sound like rain on a tin roof, slap, slap, slap,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was the sound of a boy with no legs and a crew of children behind him paddling and pushing and running onto the smooth grey concrete before anyone else could,"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso first with his chin up and the wrapper held between his teeth, Chispa pushing, Lupe running with her arms out like a plane, the twins doing the dance that was half cumbia and half a fit, and above them two young grey birds flying low and straight along the white line in the center,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the whole parade turned, the masks and the bands and the minister and the television camera, all of it turned like the saints on a dashboard,"
+  },
+  {
+   "t": "narrate",
+   "text": "to watch the children take the road that had been paid for with their sleep, while Gris rose over them into the ultraviolet patterns that only birds can see and saw the city all at once,"
+  },
+  {
+   "t": "narrate",
+   "text": "every passenger, every barrio, every street named after the men who paid for it, and thought nothing about it at all, because she was a bird, and a bird’s life is unsubtle and mean and their song is ever sweet, and she sang."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch62_morning_after"
+  }
+ ]
+}

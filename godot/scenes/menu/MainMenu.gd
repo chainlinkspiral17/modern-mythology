@@ -22,8 +22,8 @@ const VOLUME_META: Array = [
 	{"vol": 5,  "title": "Major Arcana",               "skin": "arcana",    "locked": false},
 	{"vol": 6,  "title": "Planned Community",          "skin": "suburban",  "locked": false},
 	{"vol": 7,  "title": "Land of Milk & Honey",       "skin": "pastoral",  "locked": false},
-	{"vol": 8,  "title": "SCUMM",                      "skin": "scumm",     "locked": true},
-	{"vol": 9,  "title": "Por Puesto",                 "skin": "caliente",  "locked": true},
+	{"vol": 8,  "title": "SCUMM",                      "skin": "scumm",     "locked": false},
+	{"vol": 9,  "title": "Por Puesto",                 "skin": "caliente",  "locked": false},
 	{"vol": 10, "title": "ROFLcopter",                 "skin": "glitch",    "locked": true},
 ]
 

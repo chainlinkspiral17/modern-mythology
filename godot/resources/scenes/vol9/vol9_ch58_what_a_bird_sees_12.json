@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_12",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The drums came up the avenue like weather."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird lifted off the line and rose, and her sister rose with her, out of the smoke and the noise and the smell of fried dough and candle wax and paint, up past the gold names on the pillars,"
+  },
+  {
+   "t": "narrate",
+   "text": "up past the roof where the woman with the camera stood with her father, up past the tallest of the masks, Death on his stilts, who raised one bone hand as she went by as if he could see her, which perhaps he could, up into the last of the light."
+  },
+  {
+   "t": "narrate",
+   "text": "From there she could see all of it at once. Every passenger, every barrio, every thread."
+  },
+  {
+   "t": "narrate",
+   "text": "And she thought nothing about it, because she was a bird."
+  },
+  {
+   "t": "narrate",
+   "text": "But she did not fly away, either. She stayed up there, over the road, circling, the way the old Cantora used to circle over the van, waiting to sing."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch59_open"
+  }
+ ]
+}

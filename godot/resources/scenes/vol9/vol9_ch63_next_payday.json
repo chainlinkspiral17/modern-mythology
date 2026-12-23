@@ -1,0 +1,220 @@
+{
+ "id": "vol9_ch63_next_payday",
+ "vol": 9,
+ "chapter": 63,
+ "type": "chapter",
+ "title": "Next Payday",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch63_next_payday.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Terminus: Next Payday",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "Next Payday",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The stand on the avenue with no name is where the vans of Por Puesto line up nose to tail on payday, engines ticking, and where the old men sit on upturned crates under the lamp post in the hour when the streetlights have given up, and tell each other the city."
+  },
+  {
+   "t": "narrate",
+   "text": "We were first at the stand on Day 14. We are always first. We have been first for fifty years, because Don Ezequiel never sleeps and so never oversleeps."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning he had slept an hour, and we were still first, because the other drivers had been at carnival all night and were lying in their own back seats with their shoes off."
+  },
+  {
+   "t": "narrate",
+   "text": "We know them all."
+  },
+  {
+   "t": "narrate",
+   "text": "The second van belongs to Urbina, who is thin and sings tangos to his engine, and he was asleep across his front seats with a carnival garland round his neck and one bare foot out of the window, and the sole of the foot was painted gold."
+  },
+  {
+   "t": "narrate",
+   "text": "The third belongs to the widow Arrieta, who drives in a hairnet and has never once been late, and she was asleep sitting up at the wheel with her hands at ten and two, and her colectora, her granddaughter, was asleep on her shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "The fourth was empty. Its driver had walked home and forgotten it."
+  },
+  {
+   "t": "narrate",
+   "text": "The fifth was ours again, or seemed to be, until you looked: it was only our reflection, in the shutters of the pawnshop on the corner, which are polished every payday so that people can see themselves going in."
+  },
+  {
+   "t": "narrate",
+   "text": "The old men were on their crates."
+  },
+  {
+   "t": "narrate",
+   "text": "There are four of them."
+  },
+  {
+   "t": "narrate",
+   "text": "There have always been four, though not always the same four; when one goes, another old man comes and sits down on the empty crate, and nobody asks him to and nobody tells him to leave, and in a few paydays he is telling the city with the rest."
+  },
+  {
+   "t": "narrate",
+   "text": "Chepe, who wears two watches, one on each wrist, set an hour apart, because he does not trust the government to have chosen the right one. Margarito, who sells cigarettes singly from a tin and smokes the ones nobody buys."
+  },
+  {
+   "t": "narrate",
+   "text": "A deaf man nobody has ever called anything but Maestro, who taught in the school on Calle Vidrio for forty years and listens with his whole face."
+  },
+  {
+   "t": "narrate",
+   "text": "And the oldest, Don Anacleto, who has told the founding of the city at this stand every payday since before we were built."
+  },
+  {
+   "t": "narrate",
+   "text": "He was telling it when we pulled in. He always tells it the same way and then changes the ending."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning he had got to the van that left with a seat empty and went up the steps and never came down, and to the sister who climbed after it and came back with white hair, and he had come to the part where he chooses."
+  },
+  {
+   "t": "narrate",
+   "text": "“And some say,” said Don Anacleto, “that it is still up there, driving, looking for the sixth fare. And some say the man who never came was the devil, or a government man, which is the same thing on a Tuesday."
+  },
+  {
+   "t": "narrate",
+   "text": "And some say,” and he looked at the sky, which was going from the grey of a dirty plate to the blue of a clean one, “that it got where it was going."
+  },
+  {
+   "t": "narrate",
+   "text": "That it went past the end of every road and the five got out into a field of white light, and the empty seat came home alone.”"
+  },
+  {
+   "t": "say",
+   "char": "Margarito",
+   "expr": "neutral",
+   "text": "You said that one last payday."
+  },
+  {
+   "t": "narrate",
+   "text": "“I say it when I feel like it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You only say that one when you’ve won something.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Don Anacleto did not answer. He looked up at us as we pulled in, and then looked again, and took his cigarette out of his mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "“Look at the board,” he said."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Every van in Por Puesto has a route board in the windscreen: a strip of painted tin, or card, or in the new vans a little screen, that says where it goes. Ours is tin."
+  },
+  {
+   "t": "narrate",
+   "text": "It was painted by hand fifty years ago by a sign painter on the Calle Vidrio whose grandson, now, paints walls at night. It lists our stops in black on yellow, one after another, down the board: MERCADO. VIDRIO. POBLANO."
+  },
+  {
+   "t": "narrate",
+   "text": "LA COSTILLA. ESCALONES. And at the bottom, in letters so faded you had to know they were there, the last stop on the route, the one no van in living memory has ever reached, because the road to it was never finished:"
+  },
+  {
+   "t": "narrate",
+   "text": "TERMINAL CIELO."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning the last line was not faded. It was fresh black on fresh yellow, the paint still tacky, as if the old sign painter had come in the night and done it over. Nobody had."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel had been asleep with his hands on the wheel. La Colectora had been sitting on the step. We would have known."
+  },
+  {
+   "t": "narrate",
+   "text": "The old men got up off their crates, which they do not do for anything short of a funeral, and came and stood in front of our windscreen in a row, like men in front of a painting in a museum they have been dragged to by their daughters."
+  },
+  {
+   "t": "say",
+   "char": "Chepe",
+   "expr": "neutral",
+   "text": "That’s Remigio’s hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Remigio’s been dead since the devaluation.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know whose hand it is. I watched him do every board on this stand. He had a way with a C. He started it at the bottom, not the top, like a man drawing a horseshoe. Look at the C.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at the C. It started at the bottom."
+  },
+  {
+   "t": "say",
+   "char": "Margarito",
+   "expr": "neutral",
+   "text": "He always left that one faint. On every board he did. The last stop. I asked him once. He said you don’t paint a stop nobody’s reached. He said it’s like carving a man’s name on his grave while he’s still eating his breakfast."
+  },
+  {
+   "t": "say",
+   "char": "Margarito",
+   "expr": "neutral",
+   "text": "You leave it faint. You leave it room."
+  },
+  {
+   "t": "narrate",
+   "text": "The Maestro had not heard any of this. He stepped up to the windscreen and put one finger, very lightly, on the corner of the last letter, and took it away, and looked at the fingertip. There was a little black on it."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed it to the others without a word, the way he used to hold up a piece of chalk to a class that was talking, and they were quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man at the stand looked at it for a long time. Then he put his cigarette back in his mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "“So it’s today,” he said."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch63_next_payday_b"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "vol8_ch1_eleventh_year",
+ "vol": 8,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "The Room Above the Diner — The eleventh year",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The eleventh year",
+   "sub": "The Room Above the Diner",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "By the eleventh year there was hardly anybody in Small Wood he didn’t pay for something."
+  },
+  {
+   "t": "narrate",
+   "text": "He had built a house of glass on the top of the north hill, where there had never been anything but grass and a crooked fence post, and it had cost a man his life,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he lived up there now, more or less, though he still kept the room above the diner and still slept in it, some nights, when he slept."
+  },
+  {
+   "t": "narrate",
+   "text": "He had opened Sharp, the club at the end of Front Street that had been dark since anybody could remember, and filled it."
+  },
+  {
+   "t": "narrate",
+   "text": "He had put new seats in the Theater and a new roof on the school and a new bell in the chapel, and the new bell was in a key the old organist said didn’t exist. People had started calling him the mayor. He hated it."
+  },
+  {
+   "t": "narrate",
+   "text": "They kept doing it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Missing Link was full from six in the morning until close. People Doll had never seen sitting down in her life sat in her booths and talked."
+  },
+  {
+   "t": "narrate",
+   "text": "They talked about money, which they had never had and had never particularly missed, and about what they would do with more of it, which they had never thought about before, and about him. Always about him. Where he was."
+  },
+  {
+   "t": "narrate",
+   "text": "What he was building next. Whether it was true he was going to put a lighthouse on the south bluff where there had never been rocks."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll poured their coffee and said [i]sit down, I’ve got you,[/i] and they sat down, and she found that she didn’t like them as much as she used to. They had been so quiet, before. She had liked them quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t known that about herself."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the year she found the other drawings."
+  },
+  {
+   "t": "narrate",
+   "text": "She wasn’t looking. She would swear to that, later, to herself, in the dark, more times than she could count."
+  },
+  {
+   "t": "narrate",
+   "text": "She had gone up to the room above the diner to change the sheets he hardly slept in, and he’d left the black notebook with the marbled cover open on the desk, which he never did. It was open to a drawing of a woman."
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t Doll. That was the first thing. It wasn’t anybody from Small Wood. Doll knew every face in Small Wood and some of them she had known for so long she couldn’t see them anymore, and this face she had never seen."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl, really. Seventeen, eighteen, the age he’d been when he walked in out of the rain. Dark hair pulled back. A wide mouth that didn’t look like it smiled easily."
+  },
+  {
+   "t": "narrate",
+   "text": "She was on a bicycle, under a tree, and the tree was strange: it was the only tree on the page, and the ground all around it was flat as a griddle and crossed with long gray lines like roads seen from very high up, and the sky over her was white, not with cloud but with heat."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll had never seen a sky like that. She had lived her whole life under a sky that was the color of a nickel."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned the page. There was the girl again, at a kitchen table, with a workbook open in front of her and her chin on her fist. And again, asleep on a couch with a television on."
+  },
+  {
+   "t": "narrate",
+   "text": "And again, older, and again, and again, the same girl getting older a few pages at a time, the way you’d draw a house you meant to build from every side, as if he were working out, page by page, how she would grow up, and couldn’t stop."
+  },
+  {
+   "t": "narrate",
+   "text": "There were dates on some of them. Not dates like Doll’s calendar. Numbers, with [i]Y[/i] in front of them. [i]Y3. Y7. Y12.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She closed the notebook and put it back exactly the way she had found it, open to the girl on the bicycle under the one tree, and she changed his sheets, and went down the stairs, and served the lunch rush, and she didn’t say anything to anybody, because what was there to say."
+  },
+  {
+   "t": "narrate",
+   "text": "That the man she loved had been drawing another woman. That the other woman was a child. That she lived somewhere with one tree."
+  },
+  {
+   "t": "narrate",
+   "text": "She was forty-seven. She looked at herself in the mirror over the sink in the diner’s bathroom that night, after close, a long time, with the water running."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went out and turned off the neon and sat in the dark at the counter, and when he came down the back stairs at one in the morning in his socks,"
+  },
+  {
+   "t": "narrate",
+   "text": "she poured him the last of the pot as she always did, and didn’t say a word about it, and he talked to her about the lighthouse on the south bluff where there had never been rocks, and she listened."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first lie she ever told him. It was a lie made out of nothing, out of not saying, and she found it was easy, and that frightened her more than the drawings had."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch1_seventeenth_year"
+  }
+ ]
+}

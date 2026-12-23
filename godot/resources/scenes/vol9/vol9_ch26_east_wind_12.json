@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch26_east_wind_12",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "When it was full dark Gris walked to the edge of the grove, where the fence ran across the top of the hill and the city lay below, and she sang toward it."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not sing the song well."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang it toward the market, where the cage had gone, where the Cantora said the Bird Seller kept his corner among the spice sellers, and she did not know whether a song could go that far or whether her sister could hear it in a cage among so many talking birds."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang it anyway. The wind took it."
+  },
+  {
+   "t": "narrate",
+   "text": "The wind that night was from the east, coming over the mountain behind her and down across the grove and the fence and the hill, so that the song went the way the wind went, down toward the lights, the way a leaf goes down a gutter, and she lost it, and sang another."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_13"
+  }
+ ]
+}

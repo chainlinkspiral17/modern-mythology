@@ -1,0 +1,120 @@
+{
+ "id": "vol8_ch8_high_score",
+ "vol": 8,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Crab Claw Chaos — HIGH SCORE",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "HIGH SCORE",
+   "sub": "Crab Claw Chaos",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "There was only one machine in Small Wood old enough to take it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the black cabinet in the corner of the arcade under Sharp. The one with no name on it. Everybody knew it."
+  },
+  {
+   "t": "narrate",
+   "text": "Every kid in Small Wood had stood in front of it at some point and looked at the high score list, the ten lines of glowing green letters at the top of the screen, and seen the same three initials on every line. D N D. D N D."
+  },
+  {
+   "t": "narrate",
+   "text": "D N D. All the way down. Nobody had ever beaten a single one of them. Nobody had ever come close."
+  },
+  {
+   "t": "narrate",
+   "text": "Most people in Small Wood couldn’t remember what the game on it even was, because nobody played it anymore; you put your quarter in and the screen went black and the high score list came up and you just looked at it, the ten lines of D N D, and after a while you went and played something else."
+  },
+  {
+   "t": "narrate",
+   "text": "The man with the beard had kept the arcades, when Lars was a baby. Jacob. Lars didn’t remember him."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembered a voice, maybe, and a beard against his cheek, and the smell of something cooking, breaded and fried, and his mother said that was schnitzel, that the man with the beard used to make it in the back of the Missing Link on Sundays and feed it to him in little pieces off his finger."
+  },
+  {
+   "t": "narrate",
+   "text": "Jacob had sat in the arcade under Sharp every night for six years with the backs off the cabinets and his face lit green, and when anybody asked what he was doing he said [i]seeing how he did it.[/i] He had been especially interested in the black one."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars’s mother said he used to talk to it."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars’s mother also said the painting over the booth at the Missing Link talked, and Lars knew that one was true, because it talked to him every day, so he didn’t see why the other one wouldn’t be."
+  },
+  {
+   "t": "narrate",
+   "text": "It took him three days to work out how to get the cartridge in. There was no slot. Not on the front."
+  },
+  {
+   "t": "narrate",
+   "text": "He found it in the end in the back of the cabinet, behind a panel held on with four screws that didn’t want to turn, the kind of slot you’d only find if somebody had shown you,"
+  },
+  {
+   "t": "narrate",
+   "text": "or if you’d been told there was one, and he hadn’t been told, he had just looked, the way his father apparently used to look at the seawall to find the place where it would throw him."
+  },
+  {
+   "t": "narrate",
+   "text": "He put the cartridge in. He put a quarter in. The screen went black."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the high score list came up. The ten green lines. D N D, D N D, D N D, all the way down, the way it had always been since before Small Wood had anybody in it to see it."
+  },
+  {
+   "t": "narrate",
+   "text": "Except the top one."
+  },
+  {
+   "t": "narrate",
+   "text": "The top line said J A C, and beside it a number with so many digits it went off the edge of the screen."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars stood in front of the cabinet in the empty arcade with his hand still on the coin slot and his mouth open. Then he laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed so loud and so long that the old man who swept the arcade at night came down the stairs to see what was wrong, and found him sitting on the floor with his back against the black cabinet,"
+  },
+  {
+   "t": "narrate",
+   "text": "laughing with his whole body, and the old man didn’t know what was so funny, and Lars couldn’t have told him, and that was the best part."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had beaten him. The man who made the town. Somebody had done the one thing in Small Wood nobody could do, and then hidden it, and left it in a dumpster, for Lars."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch8_game"
+  }
+ ]
+}

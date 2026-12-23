@@ -1,0 +1,214 @@
+{
+ "id": "vol8_ch4_man_who_pays_for_plain_b",
+ "vol": 8,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "The Man Who Pays for Plain Wood",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch4_man_who_pays_for.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "They thought he was the same man. That was the thing. They had never been able to tell them apart. A tall thin man in a long coat at the end of the pier, holding a stick. The town had a shape for that. It didn’t much care who filled it."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur sat down on the barnacled chest with the cat in his lap and the old man’s coat on the door, and put his face in his hands, and when he came out at five in the morning in the garage apartment with the rain on the tin roof,"
+  },
+  {
+   "t": "narrate",
+   "text": "Barnaby had his chin on Arthur’s slipper, and Arthur sat there until it got light, and then drew a strip with no jokes in it at all, a silent one, four panels of a pier in the fog with nobody on it, and it got more letters than anything he had ever drawn."
+  },
+  {
+   "t": "narrate",
+   "text": "He started paying for the wood that spring. In there."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man had collected it; Arthur paid for it, because he had the green bills now, the ones with the crowned woman, that turned up in the pocket of the old man’s coat when he put it on, the way things turned up in Small Wood when you needed them."
+  },
+  {
+   "t": "narrate",
+   "text": "The children brought him driftwood off the beach in armfuls, the beautiful silver kind, twisted, perfect, and he gave them a penny a piece and put it back on the beach when they’d gone."
+  },
+  {
+   "t": "narrate",
+   "text": "And when one of them, once in a long while, brought him a plain piece, a dull ugly piece, a piece of nothing with a nail in it, he gave them a dollar. A whole green dollar."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The man who pays for plain wood,[/i] they called him, and then just [i]the plain wood man,[/i] and then, as towns do, by the first thing they saw."
+  },
+  {
+   "t": "narrate",
+   "text": "The Gaunt Man."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t mind. He had been gaunt since he was twelve. It was the first name anybody had ever given him that fit."
+  },
+  {
+   "t": "narrate",
+   "text": "He never needed the wood the way the old man had. He had all of his. That was the bargain, and he knew it, and it was worse than the old man’s, in its way."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur went back out every morning at five to a real town with a real mill that had shut in 1994 and real rain on a real tin roof and a real dog who would die, and nothing he did on the end of the pier changed any of it, and nothing he did out there changed the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a man with two lives, and neither one of them was the one he was supposed to be living."
+  },
+  {
+   "t": "narrate",
+   "text": "But he kept the wood."
+  },
+  {
+   "t": "narrate",
+   "text": "He banked it around the chest the way the old man had, and he talked to it, at night, the way the old man had, and sometimes when a child brought him a really plain piece, a slat off a lobster trap with a hole drilled through it,"
+  },
+  {
+   "t": "narrate",
+   "text": "he held it a while before he put it down, and thought about the man who had needed it, and what it had given him back, and he understood that he was keeping it for somebody who wasn’t coming."
+  },
+  {
+   "t": "narrate",
+   "text": "And that this was a thing he was good at."
+  },
+  {
+   "t": "narrate",
+   "text": "In the sixty-first year, on a gray morning in March, an old woman came out to the end of the pier with a cane and a basket over her arm and a hat with a feather in it that had belonged to somebody else."
+  },
+  {
+   "t": "narrate",
+   "text": "She found him at the rail with a stick of wood in his hands, the ugliest she had ever seen, a splintered length of two-by-four with a strip of tar paper stapled to it. She stood beside him a while. He didn’t look at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s a piece of the marionberry pie in there,” she said. “It’s my grandmother’s. I never gave anybody the recipe. I’m giving it to you. It’s on a card under the pie.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He said thank you. He had very good manners. Everybody in Small Wood said so."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you know who I am?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her then. He had never seen her before in his life. He knew exactly who she was."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man had told him, a hundred times, on a hundred nights on the end of the pier, the one thing about her he had kept when everything else had gone, the way you keep the one coin that was in your pocket when the boat went over."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "You’re Kelly Lund. You worked at the bakery and the Theater. You have a laugh like a dropped tray. When you were seven you put a note in the bronze hands and scratched out the name."
+  },
+  {
+   "t": "narrate",
+   "text": "She started to cry."
+  },
+  {
+   "t": "narrate",
+   "text": "“Jay,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "And Arthur Finch, who was twenty-nine years old in a garage apartment in Oregon at four in the morning, and had a webcomic named after a misspelled joke about a helicopter,"
+  },
+  {
+   "t": "narrate",
+   "text": "and had watched the only woman he had ever loved get on a southbound Greyhound in the rain without either of them waving, stood at the end of a pier in a town that wasn’t his and looked at the old woman crying beside him, and thought about saying it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m not him. He stopped being here. I don’t know where he went.[/i] He thought about it with great care, the way he thought about the last panel of a strip."
+  },
+  {
+   "t": "narrate",
+   "text": "She took the two-by-four out of his hands, gently, and held it, and he saw something cross her face like a gust on the water: a road, a real road,"
+  },
+  {
+   "t": "narrate",
+   "text": "with a yellow line, going south out of a real town, and a girl standing at the side of it with her thumb out, a girl who had never in her life done it and never would. Then it went. She gave him back the wood."
+  },
+  {
+   "t": "say",
+   "char": "Kelly Lund",
+   "expr": "neutral",
+   "text": "That was you. Jay. That was your name. It was you."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur turned the two-by-four over in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a good name,” he said at last. “I can tell. It’s plain.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She laughed, then, through the crying, the dropped-tray laugh, and it went down the pier and out over the bay, and the gulls lifted off the rail all at once and went up crying."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she picked up her cane and walked back down the pier, slowly, into the fog, and Arthur stood at the rail and watched her go, and when she was gone he went into the shed and took the old man’s strip down off its nail,"
+  },
+  {
+   "t": "narrate",
+   "text": "his own strip, and turned it over, and on the back, in pencil, very small, so that the hand that wrote it wouldn’t shake, he drew a crab, and beside it, his initials."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he put it back up, face to the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "He is still out there, at the end of the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "He is also, most mornings, in a real town on a real coast, on a cedar log at the mouth of the bay at dawn with a sketchbook on his knees, watching a three-legged dog chase gulls into the surf."
+  },
+  {
+   "t": "narrate",
+   "text": "He has never told anybody in either place about the other one. He draws the pier sometimes, in the Sunday strips, silent, four panels of fog. His readers think it’s a metaphor."
+  },
+  {
+   "t": "narrate",
+   "text": "The chest is still shut. The cat is still on it. Every so often, at three in the morning, standing at the rail with a piece of plain wood in each hand, the Gaunt Man looks back down the long pier toward the town,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the lights of Front Street and the dark glass house on the north hill and the chapel with its round window, where a girl in a yellow coat stands in a field of flowers or stars with her face turned away, and he thinks: [i]you’ll know her.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He thinks he will. He hopes it’s soon. He is getting very tired of being two people, and he would like, before he’s done, to be the one who gave somebody what was in the box."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch5_housekeeper"
+  }
+ ]
+}

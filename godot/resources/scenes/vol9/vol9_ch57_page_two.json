@@ -1,0 +1,112 @@
+{
+ "id": "vol9_ch57_page_two",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE TWO",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE TWO",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. FLASHBACK BORDER (WAVY, LIKE THE OLD ROMANCE COMICS MY MUM KEPT UNDER THE COUNTER AT THE LAUNDROMAT). THE ALLEY BEHIND TROPIAREPA. THREE HOURS EARLIER. CRATES, GREASE DRUMS, A DOG ASLEEP IN A TIRE. THE TRUCK BACKED IN WITH ITS TAILGATE DOWN."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: 13:30. Load-in."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. NENA IN THE KITCHEN DOOR, ARMS FOLDED, A STACK OF FOIL-WRAPPED AREPAS ON A TRAY BALANCED ON ONE HIP. SHE IS NOT SMILING. NENA HAS NOT SMILED SINCE A TAX INSPECTOR IN 2009."
+  },
+  {
+   "t": "narrate",
+   "text": "NENA: This is your fee."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: That’s twelve arepas."
+  },
+  {
+   "t": "narrate",
+   "text": "NENA: That’s three each and the cousin gets the cheese ends. If you get arrested you were never employed here. If you die you die in the apron."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. LÁZARO AT THE CRATE TABLE, TONGUE OUT, PRESSING HALF A POTATO INTO AN INK PAD AND THEN ONTO A SHEET OF PAPER. THE POTATO HAS BEEN CARVED INTO THE PARADE COMMITTEE’S SEAL, BACKWARDS, PERFECTLY."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: The eagle’s facing the wrong way."
+  },
+  {
+   "t": "narrate",
+   "text": "YAYA: (off) Nobody looks at the eagle."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: The committee looks at the eagle. The eagle is all the committee has."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. TIMTAM ON A LADDER AGAINST THE TRUCK DOOR, SIGN-WRITING. HIS BRUSHSTROKES ARE BIG AND CONFIDENT AND SLIGHTLY CROOKED."
+  },
+  {
+   "t": "narrate",
+   "text": "IN THE CORNER OF THE PANEL, AN INSET: A PAIR OF OLD HANDS, SPOTTED, STEADY, LETTERING A TIN ROUTE BOARD IN BLACK ON YELLOW. WE DON’T SEE WHOSE."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: I letter like my mother’s side of the family. Badly and fast."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: The steady hands are somebody else’s story."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. YAYA HOLDING UP THE JOKE-SHOP HORNS, LOOKING AT THEM. BEHIND HER, THROUGH THE ALLEY’S MOUTH, WE CAN SEE THE COMMITTEE MEN CARRYING THE DEVIL MASK PAST ON TWO POLES, AND ON THE DEVIL’S LAPEL A LITTLE BADGE, A ROAD RUNNING INTO A SUN."
+  },
+  {
+   "t": "narrate",
+   "text": "YAYA: The real Devil has a badge this year."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: Everybody has a badge this year."
+  },
+  {
+   "t": "narrate",
+   "text": "YAYA: Then I’m going as the Devil before the badge."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note, receipt 2, other side, in Nena’s writing: [i]Mesa 4 — 2 reina pepiada, 1 guayoyo. SE FUE SIN PAGAR.[/i] Somebody always leaves without paying. Leave this in. It’s the theme."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_three"
+  }
+ ]
+}

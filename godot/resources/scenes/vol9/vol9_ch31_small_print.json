@@ -1,0 +1,308 @@
+{
+ "id": "vol9_ch31_small_print",
+ "vol": 9,
+ "chapter": 31,
+ "type": "chapter",
+ "title": "The Small Print",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch31_small_print.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Small Print",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam wants to see the end of the route."
+  },
+  {
+   "t": "narrate",
+   "text": "She says [i]see[/i]. She has always said see. On the sixth day of the fortnight, in the late afternoon, we take the van down to the bottom of Avenida Sin Nombre where the parade will turn,"
+  },
+  {
+   "t": "narrate",
+   "text": "and walk the last part on foot, past the market, past the end of La Costilla where the old highway stops in the air, to the foot of the overpass where the clinic is."
+  },
+  {
+   "t": "narrate",
+   "text": "It is Don Ezequiel’s van, the old one, the color of every wall in the city. Miriam will not take any other. She says the others drive as though the road owed them money, and Don Ezequiel drives as though he owes the road."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora hangs from the door and sings the route and takes our coins without looking at my face, which is her courtesy, and calls Miriam [i]señora[/i] and me [i]mi reina[/i], which is everyone’s name in that van and no one’s."
+  },
+  {
+   "t": "narrate",
+   "text": "On the sixth day the coins are small and warm and counted twice. A man in the front row is explaining to her about his landlord. She is writing it down in a school exercise book with a pencil she licks."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody sits beside us. Nobody ever does."
+  },
+  {
+   "t": "narrate",
+   "text": "The seat next to me in any vehicle in Por Puesto is a little country of its own, with its own weather, and people would rather stand in the aisle with their shopping against their knees than go and live in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam sits by the window. She keeps her face turned to the glass that she cannot see through, and names the barrios as we pass them by their smells, the way other people count rosary beads."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Poblano[/i], for the candle smoke and the glue. [i]Calle Vidrio[/i], for the hot sheets of the laundromat. [i]The market[/i], for blood and oranges and diesel."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The bridge[/i], for nothing, for the smell of nothing, which she says is the smell of new concrete, and which she says she has always hated, the way you hate the smell of a house where nobody has died yet."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard, among the plastic saints, the small brown one that nobody can name is turned a little toward us. I tell myself that a van shakes, and that plastic saints move when a van shakes."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of La Costilla there are children asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "It is five in the afternoon, and the light is long and yellow and full of dust, and under the end of the old highway, on cardboard, in the shade of the pillars, children are lying in rows the way they lie on a beach."
+  },
+  {
+   "t": "narrate",
+   "text": "They are not tired. I have seen tired children, I was a tired child, I was carried off pageant stages at midnight asleep in my sash with glitter in my eyelashes. These children are not that."
+  },
+  {
+   "t": "narrate",
+   "text": "They lie the way the drowned lie when the sea brings them in at Playa de las Reinas, on their backs, with their hands open."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Describe it."
+  },
+  {
+   "t": "narrate",
+   "text": "I tell her. Her hand tightens on my arm, and we stand there, the two of us, an old blind woman in a moth-eaten coat and a creature in a green scarf, looking at something only one of us can see."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them is awake. Only one. A boy, small, sitting on a skateboard in the middle of the sleepers with his back very straight, and he has no legs, and he is looking at me. He does not look away."
+  },
+  {
+   "t": "narrate",
+   "text": "He does not smile, either, the way the boy on the bus smiled."
+  },
+  {
+   "t": "narrate",
+   "text": "He looks at me the way you look at someone who is standing on the same side of a river as you, and then he turns back to the girl sleeping beside him and puts his hand on her chest, and I understand that he is counting her breaths, and that he has been doing it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "We walk on."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "There is a queue outside the clinic. It is the longest queue I have ever seen in Por Puesto, and I have seen the queue for the lottery on the night before carnival."
+  },
+  {
+   "t": "narrate",
+   "text": "It goes along the front of the building and round the corner and down the side street out of sight, and it is made of children."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Describe it."
+  },
+  {
+   "t": "narrate",
+   "text": "I do. Children in ones and twos and crews, holding hands, holding each other’s shirts. Barefoot and in school shoes. Some of them very small, carried."
+  },
+  {
+   "t": "narrate",
+   "text": "A nurse in a blue mask at the door, handing out paper cups, watching each child drink. A floodlight not yet switched on."
+  },
+  {
+   "t": "narrate",
+   "text": "A banner across the front of the building: FREE VITAMINS FOR A HEALTHY CITY, and a little picture of a road running into a sun."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s under the slogan?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Small writing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Read it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I have to go close."
+  },
+  {
+   "t": "narrate",
+   "text": "I have to walk along the front of the queue to the banner, with my hat and my scarf, and the children turn and look at me, the whole queue turns, a long line of small faces going still one after another like the surface of a pond, and none of them look away."
+  },
+  {
+   "t": "narrate",
+   "text": "Children do not look away. I stand under the banner and lift my sunglasses so I can read the small print in the dusk, and a little girl in the queue says [i]oh[/i], just that, very softly, as if she has seen the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "She is six, perhaps. She has a plastic bracelet on her wrist with a number on it, written in marker, 38, and a paper crown from a bakery on her head, gone soft at the points."
+  },
+  {
+   "t": "narrate",
+   "text": "She lets go of her brother’s shirt and takes one step out of the queue toward me, and I think, she is going to touch it,"
+  },
+  {
+   "t": "narrate",
+   "text": "she is going to put her hand up and touch my face the way Miriam does in the mornings, and I do not know what will happen if she does, I have never let a stranger touch it, not since the bandages came off."
+  },
+  {
+   "t": "narrate",
+   "text": "Her brother pulls her back by the collar. She goes back into the line without complaint, without taking her eyes off me, and the nurse in the blue mask, without turning her eyes, turns her whole head and looks at us both."
+  },
+  {
+   "t": "narrate",
+   "text": "“[i]A Vialsol community initiative,[/i]” I read aloud. “[i]In partnership with the Ministry of Roads. Medical direction: Dr. C. Celestino. Dr. A. Ramos.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "Behind me, I hear Miriam sit down. There is a bench there, a concrete one, and she finds it without looking and sits on it all at once, the way you sit when your knees decide for you."
+  },
+  {
+   "t": "narrate",
+   "text": "I go back to her. I sit beside her. The children in the queue are still looking at me, and I let them."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Celestino and Ramos. Forty years. Different building. Same names."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’re doctors. They do clinics.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They did a clinic on the coast. For pageant girls.” She turns her face toward the queue, toward the sound of it, the shuffling, the small coughs, the nurse saying [i]drink, drink it all, good[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "“They used to say they were making the girls beautiful. What they were making was the girls quiet. That was what Ramos was for. The quiet one. He did the anesthetics. He did them very well."
+  },
+  {
+   "t": "narrate",
+   "text": "Some of the girls stayed under for days.” Her hand finds my wrist. “Did you stay under for days?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t answer. I don’t remember."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember the white room on the coast and the window full of sea and Dr. Celestino’s hands on my jaw, turning it toward the light, and then I remember waking in my mother’s house with my face in bandages and a calendar on the wall that said a different month."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember one more thing, and I have never told it to anyone, not even Miriam, because it is not a memory so much as a stain."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember a light above me, round, very bright, like the moon seen from the bottom of a well, and a shape against the light, a head and shoulders, bending,"
+  },
+  {
+   "t": "narrate",
+   "text": "and a voice under the shape that was kind, so kind, the kindest voice I have ever heard, saying [i]count backwards from ten, little queen[/i], and I remember getting to seven. I have never got past seven."
+  },
+  {
+   "t": "narrate",
+   "text": "In the four years since, on the nights I cannot sleep, I lie in Miriam’s house of covered mirrors and count backwards from ten, and every time I get to seven I stop, as if there is a door there, and someone is standing on the other side of it with their hand on the handle, waiting for me to say six."
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "They’re doing it to the children. I don’t know why. I don’t need to know why. I know the smell of it. The whole street smells of it. It smells like the coast."
+  },
+  {
+   "t": "narrate",
+   "text": "It does. Under the diesel and the frying and the hot dust, there is a sweetness, faint, like fruit forgotten in a shut room. I had thought it was the bakery. It is not the bakery."
+  },
+  {
+   "t": "narrate",
+   "text": "The floodlight comes on. It is very bright and very white, and it lights the queue from above so that every child has a black shadow pooled around its feet like spilled ink, and it lights me,"
+  },
+  {
+   "t": "narrate",
+   "text": "on the bench, with my sunglasses still pushed up on my hair and my face bare, and a man coming out of the side door of the clinic stops on the step and looks at me."
+  },
+  {
+   "t": "narrate",
+   "text": "He is old. Older than Miriam."
+  },
+  {
+   "t": "narrate",
+   "text": "He is small and neat, in a white coat over a pressed white shirt, and he has the softest, kindest face I have ever seen on a man, and he looks at me across the queue of children the way a farmer looks at a cow he sold years ago and has just seen again in a field."
+  },
+  {
+   "t": "narrate",
+   "text": "I know him. I have never seen him while I was awake."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ramos,” says Miriam, beside me, who cannot see."
+  },
+  {
+   "t": "narrate",
+   "text": "“How do you know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because you’ve stopped breathing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The old man smiles at me. It is a very gentle smile. Then he turns and goes back inside, and the nurse at the door hands out another paper cup."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch31_small_print_b"
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "id": "vol9_ch40_high_place",
+ "vol": 9,
+ "chapter": 40,
+ "type": "chapter",
+ "title": "The High Place",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch40_high_place.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The High Place",
+   "sub": "Stopover 4: Fever",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The map, as of Day 8."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Drawn on the inside of a cigarette carton, on Doña Ofelia’s cart, with the mango juice still on his fingers.[/i] HOME, the little house under La Costilla, is crossed out with one hard line, and beside it, small: SWEPT."
+  },
+  {
+   "t": "narrate",
+   "text": "The storm drain is drawn as a long box with two dots in it, one big, one small. Behind the stadium, a stack of squares for the Cemetery of Elevators, and on the top square a little sun with rays. ARROW TO OFELIA. CHISPA HERE."
+  },
+  {
+   "t": "narrate",
+   "text": "Up the hill, where the grove was, a stump. From the stump to the end of the road, a long fat line with branches on it, like a fish skeleton."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the end of the line, where the road stops in the air, Torso has drawn himself, not as a boy, the way he never draws himself, but as an arrow pointing up."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He left Chispa with Doña Ofelia on the morning of the eighth day."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa did not want to be left."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa was awake now, properly awake, for the first time in a week, and starving, and furious about it, the way a child is furious when she discovers that something has been taken from her while she was not looking."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate four mangoes standing up at Ofelia’s cart with the juice running to her elbows and then she cried, and then she ate a fifth."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s Lupe,” she said. “Where are the twins.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso did not know. Lupe had run the other way with a twin under each arm and that was the last he had seen of her."
+  },
+  {
+   "t": "narrate",
+   "text": "He told Chispa the truth, which was that he didn’t know, and that he was going to find out, and that where he was going now, nobody could push him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I always push you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Not up a tree.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa looked at him for a long time with mango on her chin, the look of a person working out a sum that has come out wrong and deciding whose fault it is."
+  },
+  {
+   "t": "narrate",
+   "text": "“You can’t climb a tree,” she said. “You haven’t got anything to climb with.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve got these.” He held up his hands in their black rubber."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’re for the road.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Everything’s for the road,” said Torso, which was a thing Lupe said, and which he had never understood until he heard himself saying it."
+  },
+  {
+   "t": "narrate",
+   "text": "Ofelia had sat him on the edge of the cart and lifted his shirt, without asking, the way she lifted the cloth off a tray of fruit to see what had gone bad."
+  },
+  {
+   "t": "narrate",
+   "text": "The burn from the cigarette was on his back below the shoulder blade, round, the size of a coin, with a white blister in the middle of it that had broken in the night."
+  },
+  {
+   "t": "narrate",
+   "text": "Ofelia looked at it and said a word Torso had only ever heard from bus drivers."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she split an aloe leaf from the pot she kept under the cart for sunburned tourists, and laid it on, cold as a coin itself, and tied it there with a strip of plastic bag round his chest, tight, like a bandolier."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who did that?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“A man with a shirt.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ofelia did not ask which man, or which shirt. She tied the knot so hard he gasped."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you watch your back,” she said, “on top of everything else,” and that was the end of the medicine."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she put a hand the size of a skillet on Chispa’s head."
+  },
+  {
+   "t": "narrate",
+   "text": "“She stays with me,” she said. “She can sell mangoes. She has the face for it.” She looked down at Torso. “Where are you going?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso looked up the avenue to where the broken end of La Costilla stuck out over the road, and above it, laid across it like a giant’s arm across a pillow, the fallen crown of the Mother’s Tree."
+  },
+  {
+   "t": "narrate",
+   "text": "“Up,” he said."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He did his shopping first, because a boy who goes up anything without shopping first comes down it faster than he went."
+  },
+  {
+   "t": "narrate",
+   "text": "He had six coins left from before the trucks, and the four pills in his strap, which were not for spending, and the wrapper, which was not for anything."
+  },
+  {
+   "t": "narrate",
+   "text": "At the kiosk at the corner of the market, where the old man sold lollipops and single cigarettes and batteries that might work, he bought a roll of black electrician’s tape for four coins,"
+  },
+  {
+   "t": "narrate",
+   "text": "and argued for ten minutes about the fifth, and got two bananas for it, on the grounds that the bananas were going brown and the old man could see the fever on him and would rather have a coin than a story."
+  },
+  {
+   "t": "narrate",
+   "text": "The sixth coin he put under his tongue, the way Chispa taught him, because a boy with one coin is a boy who can still buy something on the way back down."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he went round the end of the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a man at the fence. Not a Planchado; a watchman, old, in an orange vest too big for him, on a folding chair under a beach umbrella that said a brand of beer, with a radio in his lap and his chin on his chest."
+  },
+  {
+   "t": "narrate",
+   "text": "The radio was playing the news about the fever. The watchman was asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso paddled past him so close he could have taken the radio, and thought about it, and did not, because a boy who steals on the way up has to explain himself on the way down, and Torso did not intend to explain himself to anyone ever again."
+  },
+  {
+   "t": "narrate",
+   "text": "The fence went all the way along the bottom of the road, chain-link and wire, VIALSOL every twenty meters. But the fence stopped at the hillside, where the slope went up toward the grove, and the tree had not fallen along the fence. It had fallen across it."
+  },
+  {
+   "t": "narrate",
+   "text": "The trunk came down from the raw stump on the hill at a long slant, thick as a van, and the crown lay on the broken end of the deck, and between the two, the great grey body of the tree made a road of its own."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had never climbed a tree. He climbed this one."
+  },
+  {
+   "t": "narrate",
+   "text": "He went up it on his hands, the way he went up everything, the way he had gone up three hundred and seventy-three of the thousand steps. The bark was rough and gave him grip. The branches that stuck out from the trunk were rungs."
+  },
+  {
+   "t": "narrate",
+   "text": "He started at the bottom, where the trunk came up out of the raw stump among the great roots that still held the hill, and he wrapped the new tape round the old rubber on both palms before he went, three turns, and bit it off with his teeth, and tasted it the whole way up."
+  },
+  {
+   "t": "narrate",
+   "text": "Before he had gone a meter, in the crook of a great root where it left the stump like a crooked elbow, he found a nest."
+  },
+  {
+   "t": "narrate",
+   "text": "It was very low, too low, almost on the ground; anyone could have reached it, a cat, a dog, a boy. It was the size of a hat, woven of grass and hair and a strip of blue plastic bag, and it was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "There was grey down in the bottom of it, soft, a few tufts, and one feather, longer, darker, an old bird’s. Torso put his hand in it. It was dry."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a little warm, as if someone had been sitting in it until a moment ago and had got up to see who was knocking."
+  },
+  {
+   "t": "narrate",
+   "text": "He took nothing from it. He did not know why. He went on."
+  },
+  {
+   "t": "narrate",
+   "text": "The tree was not empty. That was what nobody tells you about a fallen tree. The whole city was looking at it as if it were dead, and it was full."
+  },
+  {
+   "t": "narrate",
+   "text": "Ants ran along the bark in a black ribbon, carrying white things, going up the trunk in one line and down in another, as orderly as a market on a payday morning. Orchids grew in the forks, tight and pale, like ears."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a lizard on a branch that looked at him and did not move, and a whole nation of small brown moths that came up out of the bark in a cloud when his hand touched it and settled again behind him."
+  },
+  {
+   "t": "narrate",
+   "text": "The wood smelled of rain and pepper. Somewhere in it, deep down, there was a sound like a pipe ticking as it cools, which he decided was the tree, still settling."
+  },
+  {
+   "t": "narrate",
+   "text": "It took him the whole afternoon. Twice he slipped and hung by one arm over the fence and the swept ground and the drop, and twice he got the other hand back on."
+  },
+  {
+   "t": "narrate",
+   "text": "The second time, hanging, he saw the watchman far below wake up, and stretch, and look at the swept ground, and look at the fence, and not look up. Nobody looks up. Torso had made a whole life out of that."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere along the way the inner tube on his left palm tore, and he felt the wrapper under it, against his skin, damp with sweat, and held his fist closed around it and climbed one-handed for a while until he could tie the strap again with his teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "At dusk he came out of the leaves of the crown onto the deck."
+  },
+  {
+   "t": "narrate",
+   "text": "It was enormous up there. It was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The noise of the city came up from below like the noise of the sea from the top of a cliff, and the wind came along the deck from the east, cool, smelling of the mountain, and the whole of Por Puesto lay below him in its bowl going blue, the lights coming on in the hills one by one."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see everything. That was the thing nobody had told him either."
+  },
+  {
+   "t": "narrate",
+   "text": "He had lived his whole life at the height of a knee, and the city had been feet, and wheels, and the undersides of stalls, and the faces of people looking down. Now it was the other way round."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see the market, the whole of it, its tin roofs in rows like the scales of a fish."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see the clinic beside the overpass with its floodlight on, and the long white roof of the wing behind it, and could not see what was under the roof."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see Calle Vidrio, and a laundromat with its lights on, and in the yard behind it a bus with letters as tall as a child along its side."
+  },
+  {
+   "t": "narrate",
+   "text": "He could see Los Mil Escalones going up the far hill in a zigzag of lamps, and he counted the turns, and got to the place where he had stopped, three hundred and seventy-three, and saw that from up here it was not even halfway."
+  },
+  {
+   "t": "narrate",
+   "text": "The old deck ran away from him behind, cracked and weedy, back toward the city. And in front of him, where the old road stopped, the new road began. It was not joined yet."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a gap between them, two meters perhaps, a slot of empty air with the avenue far below. But across the gap the new section went on, pale and grey and new, and smooth. He could see how smooth it was from here."
+  },
+  {
+   "t": "narrate",
+   "text": "It went out from the broken end over the valley on its tall grey legs, curving gently, rising, toward the mountain and the dark, and on its surface the last of the light lay like milk in a bowl."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso sat down at the very edge of the old deck with the gap in front of him, and his board beside him, and the wrapper in his fist, and looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "He heard the voice again. The one from the elevator car. Very faint, very far, from the direction the new road went. Saying his name. The real one."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not answer. He did not have to. He had come."
+  },
+  {
+   "t": "narrate",
+   "text": "He ate one of the bananas. He kept the other, the way he kept everything."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch40_high_place_b"
+  }
+ ]
+}

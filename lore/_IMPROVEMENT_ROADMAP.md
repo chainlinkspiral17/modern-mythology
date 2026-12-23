@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 839: vols 8 and 9 — the text, draft 1 (SCUMM, Por Puesto).**
+Andy: "look at the latest rough drafts of scumm and por puesto on the drive and
+begin building out the basic text version of their visual novels leaving room
+for all the features and improvements we currently have"; "scumm's visual novel
+look is 256 color lucasarts/sierra graphic adventure video game from the 1990s.
+por puesto is modern south american magickal realism." The manuscripts (SCUMM's
+four parts, 194,745 words; Por Puesto's two-part expanded draft, 193,475 words)
+are in `lore/manuscripts/` (manuscript_ingest.py: the Docs HTML export, italics
+kept, word for word against the plain text), and manuscript_vn.py made them
+88 + 228 scenes: part and chapter cards, narrate pages by the page rule, `say`
+only where the text names the speaker (434 + 153; SCUMM chapter 1 staged as
+the pilot through vn.json "speakers"), every other line of speech kept as
+prose (`--check`: nothing missing but bare speech tags). Unlocked in the
+menu, HUD, scene editor and the reading-order flow (7 → 8 → 9); `scumm` and
+`caliente` skins. No vol 2 VGA pictures for SCUMM (Andy: "no, don't use that,
+I don't think I liked that, for scumm") — every chapter names a new one. Draft 2
+targets (both docs): stage the dialogue into vn.json "speakers", backgrounds
+per place (the list is Andy's to generate), the 256-color palette pass for
+vol 8, narrators per teller, documents as pages, music, cues.
+
 **2026-12-23 · pass 838: the user's merge landed; the Tarot Gauntlet line came with it.**
 The Steam Machine's merge (merge_user_work.py) kept all 113 of the user's take
 changes and flagged 82 takes recorded against words that have changed since

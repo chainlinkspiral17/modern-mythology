@@ -1,0 +1,396 @@
+{
+ "id": "vol9_ch5_wrapper",
+ "vol": 9,
+ "chapter": 5,
+ "type": "chapter",
+ "title": "The Wrapper",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch5_wrapper.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Wrapper",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Torso is a skaterboy sin piernas. He has heard every word the city has for what he is and has decided none of them are his. What he is, is fast."
+  },
+  {
+   "t": "narrate",
+   "text": "He is nine or ten. Nobody has the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "He has decided his birthday is payday, every payday, because on payday people are generous and on his birthday he deserves it, and so by his own count he is two hundred and something years old and still the youngest thing on the street."
+  },
+  {
+   "t": "narrate",
+   "text": "He wakes on La Costilla, the long rib of concrete where the highway stops in the air over Avenida Sin Nombre and simply forgets to continue."
+  },
+  {
+   "t": "narrate",
+   "text": "Under it the crew sleeps in a heap of cardboard and blankets and one stolen hammock that nobody has the right to, and above it the rebar curls out of the broken edge like the fingers of someone who let go."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso sleeps on his board. He has always slept on his board. Lupe says he was born on it, that his mother left him in the market on a plank with four wheels and a note that said FAST, and that this is why he is the way he is."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe is eleven, the oldest of them, and lies the way other people breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón says that is not true."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón, who shaved his own head with the same razor Chispa stole and keeps a slingshot in his back pocket for pigeons and for men, says Torso fell off the back of a lorry carrying televisions and that is why he always knows what is going to happen next."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary says Torso’s mother was a saint in a glass box in the cathedral and came alive one night to have him and went back into the box in the morning, and that you can see her still if you go on a weekday, smiling, with her feet missing, which is where his went."
+  },
+  {
+   "t": "narrate",
+   "text": "The Canary is six and believes this. The Canary sings in his sleep. The old woman who sells chewing gum outside the savings bank on the avenue once told Torso she had known his mother, and that she was a dancer,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that she had no legs either and danced on her hands at the circus in Pie de Monte, and then the old woman asked for a coin for having told him, and he gave her two, because it was the best one."
+  },
+  {
+   "t": "narrate",
+   "text": "He collects them. He keeps every version, the way the old women at the van stand keep every ending to the story of the empty seat, and he takes them out at night and looks at them, and he has never once wanted to choose."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew wakes the way a heap of puppies wakes, from the bottom up. María Grande and María Chica, who are not sisters and not the same size and fight about which one is which."
+  },
+  {
+   "t": "narrate",
+   "text": "Yoli and her little sister, who sleep back to back like bookends and wake at exactly the same moment, every day, without a sound."
+  },
+  {
+   "t": "narrate",
+   "text": "Ramoncito, who wakes last and complaining and is always hungry, and who has the best pair of shoes in the crew and will not say where he got them. The twins, who wake already holding hands."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a broken pipe at the foot of pillar six that has been running for three years, clean water from somewhere under the city, cold even in the dry season, and they wash their faces in it one after another in order of age,"
+  },
+  {
+   "t": "narrate",
+   "text": "which means Lupe first and the Canary last, and by the time the Canary gets there the water has made a little river through the dust that runs off down the slope toward the avenue and is gone into the gutters by seven."
+  },
+  {
+   "t": "narrate",
+   "text": "The pigeons that live in the rebar at the end of the deck watch them from above, waiting for crumbs. Pelón watches the pigeons, waiting for lunch."
+  },
+  {
+   "t": "narrate",
+   "text": "He paddles on his hands across pavement and asphalt."
+  },
+  {
+   "t": "narrate",
+   "text": "His palms are wrapped in strips of a tire inner tube that Chispa cut for him with a stolen razor, and they slap the road, slap, slap, slap, and he is gone down the on-ramp before the crew is properly awake. They will catch up."
+  },
+  {
+   "t": "narrate",
+   "text": "They always catch up. He is their totem, their mascot pet, their broken half-brother, and they need him at the front where the tourists can see him."
+  },
+  {
+   "t": "narrate",
+   "text": "Payday is a good day for the work. The work is this. Chispa, who is seven and the size of a big dog, pushes Torso into the market crowd at the corner where the money-changers stand."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe walks behind with a twin on each hip until the moment comes to set them down, and then with her hands open. The twins, who have no other name, do a dance that is half cumbia and half a fit."
+  },
+  {
+   "t": "narrate",
+   "text": "And Torso rolls out into the middle of all those legs and looks up."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the whole trick. He looks up. The city is used to beggars who look down, who make themselves smaller."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso was never given enough of himself to make smaller, so he looks up with his chin out and his eyes clear, and people stop. People stop the way they stop for a parade. They hold him up to the sun, is how Lupe says it."
+  },
+  {
+   "t": "narrate",
+   "text": "They press coins into his inner-tube palms, and arepas gone stiff from the morning, and once a whole roast chicken still in its bag, which the crew talked about for a month. They talk to him."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the strange part, the part none of the others understand. The shoppers talk to him. They tell him about their husbands and their debts and their sick dogs."
+  },
+  {
+   "t": "narrate",
+   "text": "They tell him things they would not tell a priest, because a priest would remember and Torso, they assume, will not."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso remembers everything."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembers that the woman who sells plastic buckets is in love with the man who sells plastic chairs, and that neither will cross the aisle, because buckets and chairs have been on opposite sides since before either of them was born."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembers that the money-changer with the gold watch owes the money-changer with the silver watch more than either watch is worth, and that they meet every payday at the corner by the drain to not discuss it."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembers that the butcher’s wife hides her own money in a jar of pickled chilies because nobody, not even a thief, will put a hand in there."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembers a fat man in a straw hat who knelt down on the pavement one payday, right down on his knees in his good trousers, to tell Torso that his dog had died in the night and that he had not cried for his own father but had cried for the dog,"
+  },
+  {
+   "t": "narrate",
+   "text": "and what did that make him, and Torso had said it made him a man with a dog, and the fat man had given him a whole note, folded very small, and gone away comforted, and had never once since looked at Torso when he passed."
+  },
+  {
+   "t": "narrate",
+   "text": "It is all money. That is what the others do not understand. A coin is money for a day."
+  },
+  {
+   "t": "narrate",
+   "text": "A thing somebody told you is money for a year, if you know who to sell it to, and when, and if you are careful never to sell it back to the one who told you. Torso keeps them under his tongue with the coins."
+  },
+  {
+   "t": "narrate",
+   "text": "From down here, the market is a forest of legs. He knows it the way the Canary knows songs."
+  },
+  {
+   "t": "narrate",
+   "text": "Sandals and rubber boots and pointed shoes with the backs trodden down, the bare black feet of the porters with their sacks, the white shoes of the nurses from the clinic who come down on their break for juice, the dusty boots of the men from the highway works."
+  },
+  {
+   "t": "narrate",
+   "text": "Knees. Hems. Plastic bags swinging at the height of his face, full of onions and bleach and fish."
+  },
+  {
+   "t": "narrate",
+   "text": "Dropped things: a coin, a button, a bus ticket, half a cigarette still alight, a child’s hair clip shaped like a star, which he gives to Chispa, who has no hair to speak of and wears it on her shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "Up there, where the faces are, the market is noise and prices. Down here it is weather, and he knows its weather better than anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "Today a man in a pressed shirt stops in front of him and does not give him anything. The shirt is ironed so flat it looks painted on, and he does not sweat in it, though the whole market is sweating."
+  },
+  {
+   "t": "narrate",
+   "text": "He only looks, the way a man looks at a wall he is going to knock down. Then he lifts his phone and speaks into it, and Torso hears the word [i]policía[/i] the way you hear thunder before you see the cloud."
+  },
+  {
+   "t": "narrate",
+   "text": "By the time the patrol truck noses into the corner the crew has scattered like spilled rice, and Torso has paddled under a fruit stall where Doña Ofelia stands with her feet apart over him like a church."
+  },
+  {
+   "t": "narrate",
+   "text": "“They cleanse the city of color,” she says to nobody, slicing a mango. “Every payday. Like washing a shirt.” She drops a slice down to him without looking. “Eat. You have juice on your face. They’ll think you’re happy.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia’s stall is three crates and a plank and an umbrella that was once the colors of a futbol team and is now the colors of sun."
+  },
+  {
+   "t": "narrate",
+   "text": "She has been on this corner, she says, since before the corner, and her feet in their men’s sandals are planted on either side of Torso’s board like the legs of a table."
+  },
+  {
+   "t": "narrate",
+   "text": "From under her skirts he can see the boots of the policemen going past, slowly, and stopping, and turning, and he can see the polished shoes of the man in the flat shirt walking beside them and pointing, here, there, the way a man points at furniture in a shop."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who is he,” Torso says, with his mouth full."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody.” She cuts another slice. “That’s his job. Being nobody very carefully.” The knife goes through the mango and into the plank and stays there. “There’s more of them this fortnight. Last payday, one."
+  },
+  {
+   "t": "narrate",
+   "text": "This payday, I’ve counted four. They don’t buy, they don’t sell, they don’t sweat, and they iron their shirts so you can’t see where they’ve been sitting.” She pulls the knife out."
+  },
+  {
+   "t": "narrate",
+   "text": "“When a man’s shirt is that flat, mijo, it means somebody else is doing his living for him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boots go away. The polished shoes stand for a long moment in front of Doña Ofelia’s crates, and Torso sees one of them turn a little toward her skirts, toward him,"
+  },
+  {
+   "t": "narrate",
+   "text": "as if it can smell mango juice, and then Doña Ofelia says, very loudly, “Two for one, señor, today only, for a healthy city,” and the shoes go away too."
+  },
+  {
+   "t": "narrate",
+   "text": "When the truck is gone he has nineteen coins. Lupe will want fifteen. He keeps four in his mouth, under his tongue, the way Chispa taught him, and with the four he buys a lollipop from the old man at the kiosk who sells cigarettes one at a time."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man is called Don Chepe, and his kiosk is a tin box painted green with a hatch the size of a letterbox, and he has sat inside it so long that nobody has seen his legs in twenty years, which makes him and Torso, he says, colleagues."
+  },
+  {
+   "t": "narrate",
+   "text": "He sells cigarettes singly, and matches by the half box, and razor blades, and phone cards for phones nobody has anymore, and from a big glass jar on the counter, lollipops."
+  },
+  {
+   "t": "narrate",
+   "text": "He counts change out loud on his fingers even when it is only one coin. He takes the four coins out of Torso’s palm one at a time, wet from his mouth, and dries each on his sleeve without comment, because he is a professional."
+  },
+  {
+   "t": "narrate",
+   "text": "“Red or green,” he says."
+  },
+  {
+   "t": "narrate",
+   "text": "“Which is better?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Neither. Red’s luckier.” He fishes in the jar with two fingers like tongs."
+  },
+  {
+   "t": "narrate",
+   "text": "The jar has stood on that counter since the year of the old parade, he says, and he has filled it every payday since, and he has never once seen the bottom of it, though he has looked."
+  },
+  {
+   "t": "narrate",
+   "text": "He holds the lollipop up to the light through the hatch, frowning at it, the way he frowns at a note that might be false. “That one’s been waiting,” he says, to himself, and gives it to Torso anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a cheap lollipop, a red ball of sugar on a paper stem. The wrapper is waxed paper printed with a cartoon of a bull wearing sunglasses."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso unwraps it slowly, because the unwrapping is part of the pleasure, and something is printed on the inside of the wrapper, small, in gold, the kind of thing that is usually a joke or a fortune."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]CONGRATULATIONS. THIS TICKET ADMITS ONE (1) TO LA TIERRA DE LECHE Y MIEL. NO EXPIRY. NOT TRANSFERABLE. PRESENT AT GATE.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He reads it four times. He turns it over. There is nothing on the back except the bull."
+  },
+  {
+   "t": "narrate",
+   "text": "Every skater in Por Puesto knows about La Tierra de Leche y Miel, the same way every child knows about the van that went up the steps and never came down."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a skatepark, the best one in the world, poured from concrete so smooth it feels like water. It has a bowl as deep as a cathedral and rails that sing when you grind them."
+  },
+  {
+   "t": "narrate",
+   "text": "It is somewhere in the city or just outside it or underneath it. It probably doesn’t actually exist. Nobody Torso has ever met has been there, and everybody Torso has ever met knows somebody who has."
+  },
+  {
+   "t": "narrate",
+   "text": "He sits on the curb with the lollipop in his cheek and the wrapper held flat between two fingers so the wind can’t have it, and he feels something he has never felt before, which is that something in the world was printed for him."
+  },
+  {
+   "t": "narrate",
+   "text": "Not for a boy. For him. ADMITS ONE. He has never been one of anything."
+  },
+  {
+   "t": "narrate",
+   "text": "He has been one of the crew, one of the children under the highway, one of the ones the man in the flat shirt points at, and on paydays one of the sights of the market, like the one-eyed parrot and the woman who reads cards with a lizard."
+  },
+  {
+   "t": "narrate",
+   "text": "But ONE, by itself, in gold, with a bracket round it so nobody could mistake it for some other number, that is new. He reads it again. The bracket is the best part. Somebody took care that it should be only one."
+  },
+  {
+   "t": "narrate",
+   "text": "He thinks about the bowl as deep as a cathedral. He thinks about concrete so smooth you could not hear your wheels on it, so smooth it would be like being carried. He has never in his life been carried anywhere he chose."
+  },
+  {
+   "t": "narrate",
+   "text": "He has been pushed, by Chispa, and towed, by the bumpers of buses, and lifted, by shoppers who wanted to see how light he was and then put him down again in a different place without asking,"
+  },
+  {
+   "t": "narrate",
+   "text": "and once, when he was small, he was carried a long way by somebody in the dark whose face he does not remember. He does not count that one."
+  },
+  {
+   "t": "narrate",
+   "text": "He thinks about a road that would hold him up all the way to the end of itself without anybody’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he thinks: it is a lollipop wrapper. And he thinks: so was the last good thing."
+  },
+  {
+   "t": "narrate",
+   "text": "The lollipop survives by its paper stem, going soft in his mouth, and he does not notice it bend."
+  },
+  {
+   "t": "narrate",
+   "text": "When the crew finds him Lupe holds out her hand for the coins and he gives her fifteen, and then he shows her the wrapper. She reads it. Her face does two things at once, the first wanting to laugh and the second not laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "“How much do you think somebody would pay for that,” she says."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso takes it back out of her fingers. He does it gently, the way you take a coin off the eye of a sleeping drunk, so that she does not notice until it is gone."
+  },
+  {
+   "t": "narrate",
+   "text": "“It says not transferable,” he says."
+  },
+  {
+   "t": "narrate",
+   "text": "“It says a lot of things.” Lupe shifts a twin to her other hip."
+  },
+  {
+   "t": "narrate",
+   "text": "The twin is asleep, with its mouth open, and the other twin is pulling at Lupe’s hair to wake it, and Lupe, without looking, untangles one twin from the other and goes on. “The saint at the cathedral says [i]I am the way[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Doesn’t mean she gives directions.” She looks at the wrapper in his hand, and then at him, and something in her face that has been eleven years old for a long time goes briefly older. “Don’t lose it,” she says. “Whatever it is."
+  },
+  {
+   "t": "narrate",
+   "text": "If it’s money, it’s the crew’s money. If it’s not money,” and she stops, and hitches the twin up again, and does not say what it is if it is not money, and walks off toward the drain with Chispa trotting behind."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch5_wrapper_b"
+  }
+ ]
+}

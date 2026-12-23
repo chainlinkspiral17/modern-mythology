@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch26_east_wind_11",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "11.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The Minister came at dusk, as he always came. He did not come along the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "He came along the top of the fence. He walked it the way the old women of the city walk the edge of a roof to take in the washing, one foot in front of the other on the single wire that ran along the top,"
+  },
+  {
+   "t": "narrate",
+   "text": "not hurrying, not looking down, and he walked it all the way from the gate to the post nearest the Mother’s Tree, and sat on the post, and folded his tail around his feet."
+  },
+  {
+   "t": "narrate",
+   "text": "He was very pleased with the fence. Gris could see that he was pleased. It had not been built to keep him out. Nothing is ever built to keep the Minister out."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been built to keep things in, and he had understood that at once, the way Gris had, and he approved."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother made the old sound. The Minister did not leave. He washed one paw, slowly, and then the other, and looked at the low nest, and at the twig across the path, and at Gris, and blinked, which in cats is a kind of contract."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_12"
+  }
+ ]
+}

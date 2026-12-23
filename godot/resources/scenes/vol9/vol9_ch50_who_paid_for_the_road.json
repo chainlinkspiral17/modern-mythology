@@ -1,0 +1,218 @@
+{
+ "id": "vol9_ch50_who_paid_for_the_road",
+ "vol": 9,
+ "chapter": 50,
+ "type": "chapter",
+ "title": "Who Paid for the Road",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch50_who_paid_for_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Who Paid for the Road",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]RUTA 99. SET LIST. ONE NIGHT ONLY. VENUE: THE WHOLE CITY.[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Fourteen Days (opener, loud)\n2. Planchado Blues\n3. The Tree That Lay Down\n4. Six Seats\n5. Who Paid For the Road (no encore, we’ll be gone)"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had played in a band that was always traveling for nine years, and in nine years he had learned that a city is a stage that doesn’t know it yet. You load in after dark. You find the power. You make the noise before anyone can tell you no."
+  },
+  {
+   "t": "narrate",
+   "text": "He could list the stages. He kept the list in the back of the set-list book, in pencil, the way his father had kept the mileage of La Tia in grease pencil on the inside of the engine cover."
+  },
+  {
+   "t": "narrate",
+   "text": "A cockfight pit in a town on the coast road where the roosters had to be carried out before the first song and carried back in after the last."
+  },
+  {
+   "t": "narrate",
+   "text": "A bullring with no bull, only a goat that wandered across the sand during the slow one and would not leave. The forecourt of a gas station whose owner paid them in diesel."
+  },
+  {
+   "t": "narrate",
+   "text": "A quinceañera where the birthday girl cried through the whole set and then asked them to play it again. A prison yard, once, through a fence. A church hall with the saints turned to face the wall so they would not have to hear it."
+  },
+  {
+   "t": "narrate",
+   "text": "A wedding where nobody knew whose wedding it was. Two funerals. In none of them had anyone ever said, before the first chord, [i]yes, go on, this is a stage.[/i] That was the point."
+  },
+  {
+   "t": "narrate",
+   "text": "You played and the room found out afterward what it had been."
+  },
+  {
+   "t": "narrate",
+   "text": "The power tonight was eleven cans of spray paint in a TropiArepa delivery bag, two rollers taped to broom handles, and a bucket of white primer Yaya had liberated from the back of a church. The noise was the names."
+  },
+  {
+   "t": "narrate",
+   "text": "They loaded in at half past eleven, in the TropiArepa kitchen with the shutters down, a quarter of an hour after Stuttgart rode away and the bag had come under the counter into Timtam’s floury hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Nena had gone home and left the light on over the grill and a note taped to the fryer that said [i]I don’t know anything. Clean the hotplate.[/i] The kitchen smelled of corn and old oil and the onions she cut every night for the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam opened the bag on the steel counter, between the cheese grater and the cash box, and took out the prints one at a time and laid them face up in rows, twenty-two of them, the way you lay out a hand of cards you are not sure you can play."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro counted the paint. Eleven cans. Four gold, three red, three black, one green that nobody had asked for. He counted them twice and then a third time, moving his lips, which is what he does instead of praying."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where did the primer come from?” he said."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Church."
+  },
+  {
+   "t": "narrate",
+   "text": "“Which church?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The one with the door.” She sat on the edge of the sink with her drumsticks crossed in her lap."
+  },
+  {
+   "t": "narrate",
+   "text": "The sacristan, she said, had been sweeping the steps when she came by, an old man with one shoulder higher than the other from fifty years of ringing a bell from the same side, and she had told him what it was for,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he had looked at her a long while and then gone back to sweeping, and he had swept, she noticed, very carefully away from the vestry door, which was open, and from the bucket just inside it."
+  },
+  {
+   "t": "narrate",
+   "text": "“He didn’t give it to me,” she said. “He just didn’t sweep in front of it. That’s different. You can’t go to hell for not sweeping.”"
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "You can go to hell for anything."
+  },
+  {
+   "t": "say",
+   "char": "Yaya",
+   "expr": "neutral",
+   "text": "Then we’ll all go together. and we’ll need a drummer."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam did not join in. He was reading the prints."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel had printed the ledger pages in her mother’s darkroom over two nights, long exposures, the shutter open for so long that the paper had taken on a faint grey ghost of everything else in the room, the enlarger, the drying lines, her own hands."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Nobody can say these are faked,[/i] she had said, pinning them to the line like laundry. [i]Look.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You can see me in them.[/i] Timtam had looked, and you could, and behind her in two of the prints there was a figure in a parade mask that was not in the room, and nobody had said anything about it."
+  },
+  {
+   "t": "narrate",
+   "text": "The ledger was in the professor’s handwriting, decades younger, a beautiful hand, the capitals illuminated in red and gold as if the names were saints. They were not saints."
+  },
+  {
+   "t": "narrate",
+   "text": "They were the men who had paid for the highway, and who they had paid, and what they had paid with. Some of the names were companies. Some of the companies had become ministries."
+  },
+  {
+   "t": "narrate",
+   "text": "The first name on the first page was the Parade Fund."
+  },
+  {
+   "t": "narrate",
+   "text": "His father would have liked the pages. Not what was on them; the fact of them. His father had been a man who wrote things down where they could not be lost."
+  },
+  {
+   "t": "narrate",
+   "text": "When he rebuilt an engine he chalked the date on the block, and the name of whoever had paid for the parts, and when the engine came apart again ten years later there was the date and the name,"
+  },
+  {
+   "t": "narrate",
+   "text": "a little faded, waiting, and his father would read it out loud to whoever was in the yard as if it were a letter from a cousin. [i]Here is the truth,[/i] he used to say, tapping the chalk. [i]It was always in there.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]You only have to open it up.[/i] La Tia had nineteen dates chalked inside her, and Timtam knew them all, and none of them had ever done anybody any harm, and none of them had ever been read by anyone but the men who had their hands in the engine."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the difference, he thought. That was the whole show. A receipt inside an engine is a secret. A receipt on a wall is a song."
+  },
+  {
+   "t": "say",
+   "char": "Lázaro",
+   "expr": "neutral",
+   "text": "How many walls?"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "All of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Lázaro looked at the eleven cans. “There are more walls than paint.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then we do the ones people walk past on the way to work. The market. The clinic. The pillars.” Timtam squared the prints into a pile and slid them back into the bag. “And the pineapple.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nena will kill you.”"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch50_who_paid_for_the_road_b"
+  }
+ ]
+}

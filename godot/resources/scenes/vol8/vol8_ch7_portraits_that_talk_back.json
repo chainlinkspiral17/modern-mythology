@@ -1,0 +1,586 @@
+{
+ "id": "vol8_ch7_portraits_that_talk_back",
+ "vol": 8,
+ "chapter": 7,
+ "type": "chapter",
+ "title": "Portraits That Talk Back",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch7_portraits_that_talk_back.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Portraits That Talk Back",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "I am the Missing Link at seven in the morning on the ninth of May in the seventy-sixth year, and I have been for a long time now, and I would like it noted that I did not ask to be."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody asks. That’s the first thing you learn, if you’re a painting. You’re there and then you’re there."
+  },
+  {
+   "t": "narrate",
+   "text": "One minute there is a tall man in the middle of Front Street with an easel and a coffee going cold on the curb beside him, talking, talking, talking, about the color of a neon sign when it’s switched off,"
+  },
+  {
+   "t": "narrate",
+   "text": "which is not a color, which is the ghost of a color, which is blue the way a bruise is blue after it’s stopped hurting, and the next minute you are that sign. You’re the window under it full of morning."
+  },
+  {
+   "t": "narrate",
+   "text": "You’re the door with the bell over it and the bench outside where a girl in red boots used to wait. You’re the light on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "You’re the chrome strip along the counter that you can see through the window if you look, and you have to look, because you’re it."
+  },
+  {
+   "t": "narrate",
+   "text": "He talked the whole time he made me. Four mornings. I remember every word."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s the second thing you learn, if you’re a painting: you remember everything that was said while you were being made, the way a shell remembers the sea, and you can never get it out."
+  },
+  {
+   "t": "narrate",
+   "text": "He talked about his mother’s kitchen and a girl named Margaret he was supposed to be set up with once and didn’t call. He talked about the Norwegians, which he got from the skateboard one."
+  },
+  {
+   "t": "narrate",
+   "text": "He talked about a cartoon he saw when he was six where a cat paints a door on a wall and walks through it."
+  },
+  {
+   "t": "narrate",
+   "text": "He talked about being afraid, once, on the third morning, for about four minutes, so quietly that the woman who runs the diner, who had come out with a fresh cup, didn’t hear it over the gulls. I heard it. I was half done by then."
+  },
+  {
+   "t": "narrate",
+   "text": "I had my window and most of my sign. I heard him say [i]I welcome what’s next,[/i] to nobody, to the brush, and then say it again like he was checking whether it was true."
+  },
+  {
+   "t": "narrate",
+   "text": "On the fourth morning he stepped back and looked at me for a long time and said, “Okay. That’s you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And I said, “Is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "And he laughed so hard he knocked the coffee off the curb."
+  },
+  {
+   "t": "narrate",
+   "text": "There are a hundred and nine of us. I know because we count."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted every building on Front Street and then every building on Bay Street and then the chapel and the school and the coast store under the plaster crab and the glass house on the hill and the end of the pier and the Gaunt Man’s shed,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then he started on the people, though only a few, because he said people were harder, they wouldn’t hold still in the right way. He gave every painting to whoever owned what was in it. That was the rule."
+  },
+  {
+   "t": "narrate",
+   "text": "So I hang in the Missing Link, inside, on the wall over the booth by the window that nobody sits in. I’m the Missing Link hanging in the Missing Link. You can see me from the counter."
+  },
+  {
+   "t": "narrate",
+   "text": "If you stand in the right place by the register you can see me and the real window behind me at the same time, me in the morning and the window in whatever time it actually is,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the customers like to do that, they like to stand there and look back and forth, and say [i]oh, it’s just like it,[/i] and I say [i]I’m better, actually,[/i] and they scream."
+  },
+  {
+   "t": "narrate",
+   "text": "We all talk. We talked from the first day. Nobody knows why, least of all him. [i]Painting burns an image from memory,[/i] he said once, at the counter, when the woman who runs the diner asked him. [i]That’s all I know.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I make it slow and it gets heavy and then it’s got opinions.[/i] He thought it was funny."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it happened to him before, back home, out there, with three things he painted once that he called the elementals, and they wouldn’t shut up either."
+  },
+  {
+   "t": "narrate",
+   "text": "I asked him what elementals were and he said [i]water, fire and air,[/i] and I asked him where the fourth one was and he looked at me with the strangest expression and said, [i]you’re looking at her. She’s the frame.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t understand that for years."
+  },
+  {
+   "t": "narrate",
+   "text": "We talk to each other, too. That took a while to figure out. There’s no way for a painting to hear another painting across a town, it doesn’t make sense, and it doesn’t, and we do."
+  },
+  {
+   "t": "narrate",
+   "text": "The Theater says it’s because we’re all the same hand. The Theater thinks it’s very smart."
+  },
+  {
+   "t": "narrate",
+   "text": "The Theater has a marquee and a pair of red doors and he gave it a little crowd of people out front in coats lined up for a Saturday matinee that has never happened, and it has never forgiven him for the matinee, and it talks about it constantly."
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel says it’s because we’re all the same color underneath."
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel is very serious and has the window in it, the girl with her face turned, done tiny, and the chapel will not discuss the girl, and if you bring her up it goes quiet for a day."
+  },
+  {
+   "t": "narrate",
+   "text": "The coast store under the crab says it doesn’t know why we can hear each other and it’s worried about it. The coast store is always worried. It has the same worry the man in it had, the one who’s dead now; it’s in the paint."
+  },
+  {
+   "t": "narrate",
+   "text": "The glass house doesn’t talk."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted it from the bottom of the north road on a clear afternoon and it came out perfect, every pane, the empty frame at the high corner and all, and it just hangs in the front room on the hill where old Beatriz dusts it, and it doesn’t say anything at all."
+  },
+  {
+   "t": "narrate",
+   "text": "We tried, the first year. We called up to it every night. It never answered. The Theater says that’s because there’s nobody home. The chapel says that’s not funny."
+  },
+  {
+   "t": "narrate",
+   "text": "The pier talks to me most. The end of the pier, with the shed."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted it at dusk with the fog coming in and the Gaunt Man standing at the rail, small, very small, with his back turned, and it hangs in the shed now over the barnacle chest,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at night when the Missing Link is closed and the chairs are up on the tables the pier and I talk, because we’re at opposite ends of the waterfront and somebody has to keep an eye on it from both sides."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He’s talking to himself again,[/i] the pier says. It means the Gaunt Man."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]What’s he saying?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Plain. Plain. Plain.[/i] A pause. [i]He’s holding a piece of a lobster trap.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Is it plain?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s the plainest thing I ever saw,[/i] says the pier, with great tenderness, and I know exactly what it means, because the pier and I were made in the same hand, and that hand was not his. The other one’s."
+  },
+  {
+   "t": "narrate",
+   "text": "The one who built everything. That’s the thing about us that nobody in Small Wood has worked out yet, and it’s why we talk, I think, though the Theater would disagree."
+  },
+  {
+   "t": "narrate",
+   "text": "We’re the only things in this town that he didn’t make."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman who runs the diner is called Pearl. I love her. I’ve never told her. Paintings don’t get to tell people things like that; it’s considered vulgar."
+  },
+  {
+   "t": "narrate",
+   "text": "The Theater tells people it loves them all the time, actresses, ushers, a dog that sleeps under its marquee, and nobody believes it, which is the Theater’s whole problem."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl doesn’t like me much. That’s fair. I was rude to her the first week."
+  },
+  {
+   "t": "narrate",
+   "text": "She was doing the books at the end of the counter at ten in the morning, which is the dead hour, and she said, out loud, to the books, [i]I don’t know why I bother,[/i] and I said, [i]Neither do I, honestly,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]you’re forty dollars short in March and you’ve been forty dollars short in March for three years and you never look,[/i] and she dropped her pencil and looked up at me with her mouth open, and I said, [i]It’s the eggs.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The supplier’s charging you for a case he doesn’t bring.[/i] And she didn’t speak to me for a month. Then she called the supplier."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she came over to the booth one morning at the dead hour and stood in front of me with her arms crossed and said, [i]Thank you,[/i] very stiffly, and I said, [i]You’re welcome,[/i] very stiffly, and we’ve been like that since. Stiff. Fond."
+  },
+  {
+   "t": "narrate",
+   "text": "Like two people who share a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "I saw it all, the thing with the skateboard one. I want that on the record."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody in Small Wood thinks they know and none of them saw it like I did, because none of them were hanging over the booth by the window every day for five years with nothing to do but look."
+  },
+  {
+   "t": "narrate",
+   "text": "I saw the first morning, when he asked for ginger beer and she ordered three cases before he was out the door. I saw him read at the counter with a pencil behind his ear. I saw her watch him read."
+  },
+  {
+   "t": "narrate",
+   "text": "I saw her stop doing the books and start doing the books again so he wouldn’t see her stop."
+  },
+  {
+   "t": "narrate",
+   "text": "I saw the phone ring every Thursday at eight and I saw her listen and I saw her pretend she wasn’t listening, every Thursday for six years, and I never said one word, and the Theater says that’s the most restraint any painting in Small Wood has ever shown, and for once the Theater is right."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t see the boat. Nobody painted the boat. But I heard about it. The pier sees the harbor, and the pier said the cabin lights stayed on late on the [i]Marit[/i] that first winter, and the pier is not a gossip, so I believed it."
+  },
+  {
+   "t": "narrate",
+   "text": "I heard the boy born. He was born upstairs. I was right under it."
+  },
+  {
+   "t": "narrate",
+   "text": "You don’t think a painting can hear through a ceiling and you’d be right, normally, but I heard him, a thin furious noise at about four in the afternoon on a Tuesday in March, and every painting in Small Wood heard me hear him, because I said, out loud,"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]oh,[/i] and the chapel said [i]what,[/i] and I said [i]there’s somebody new,[/i] and there was a silence all across the town, a hundred and eight paintings holding still, and then the Theater said, very quietly, for once in its life, [i]a real one?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And I said I didn’t know. I still don’t. He’s half and half."
+  },
+  {
+   "t": "narrate",
+   "text": "Half the skateboard one, who came from out there, and half Pearl, who was born here, in this town, in a bed on Bay Street, to people who were born here too, all the way back to the first winter, all the way back to the beginning."
+  },
+  {
+   "t": "narrate",
+   "text": "We argued about it for a week, all of us. The coast store was worried he would disappear, the way people do here. The chapel said he was a miracle and wouldn’t say what kind."
+  },
+  {
+   "t": "narrate",
+   "text": "The pier said the Gaunt Man stood at the rail for a whole night after he heard and held a piece of plain wood against his chest like a baby."
+  },
+  {
+   "t": "narrate",
+   "text": "I decided it doesn’t matter. I decided he’s Lars. That’s what they named him. After the one who drowned, before any of us."
+  },
+  {
+   "t": "narrate",
+   "text": "I decided that the way I decided to love Pearl, which is to say not at all; it was just there in me one morning, like the light on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "I talked to the boy. I talked to him more than anybody."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat in the booth under me from the time he could sit up."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl put him there with a cracker while she worked the counter, and I talked to him, because somebody had to, and because he was the only person in the Missing Link who never once screamed when I did."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at me with his father’s eyes, the skateboard one’s eyes, and listened, and laughed, and when he could talk he talked back."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Why are you always morning?[/i] he said. He was three."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Because that’s when he painted me.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Why didn’t he paint you at night?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Because he was afraid of the dark.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "That wasn’t true. I made it up. You can do that, if you’re a painting; you can say things that aren’t in you. It’s the only thing we can do that the town can’t. The town can only say what it was given. We can make things up."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave us that by accident, I think, the tall one, by talking the whole time he painted us, by being so full of things that weren’t true yet that some of it got in the paint."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy believed me. He was three."
+  },
+  {
+   "t": "narrate",
+   "text": "He went and told Pearl that the man who painted the paintings was afraid of the dark, and Pearl looked up at me across the diner with an expression I can only describe as [i]you have got to be kidding me,[/i] and I said nothing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she said nothing, and later that night after close she came over to the booth and sat down in it, the booth nobody sits in, and looked up at me and said, “He was, actually.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He was what?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Afraid of the dark.” She was quiet. “He told me. He said it was the thing he was most afraid of about out there. That when it happens, for real, it’ll be dark, and he won’t have finished his coffee.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t say anything. I didn’t know what to say. I had made it up."
+  },
+  {
+   "t": "narrate",
+   "text": "I had made something up and it had turned out to be true, and I had never heard of that happening, not to a painting, not to anybody, and I hung there over the booth and felt the paint in me go cold."
+  },
+  {
+   "t": "narrate",
+   "text": "They left in the eighty-first year. After the chapel. We don’t talk about the chapel. All of us agreed, the next day, and we’ve kept to it. The chapel itself won’t speak at all now."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s the second of us to go quiet, after the glass house, and we’re all a little afraid of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The skateboard one came in on the last Thursday and the phone rang and I watched him talk and I watched Pearl not listen and I watched the boy on the counter in his pajamas eating a crust."
+  },
+  {
+   "t": "narrate",
+   "text": "And when the skateboard one came back from the booth with his face wet, he didn’t look at Pearl first, or the boy. He looked at me."
+  },
+  {
+   "t": "narrate",
+   "text": "Over the booth. At the window full of morning. He looked at me a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Take care of them,[/i] I heard him say. He didn’t say it out loud. I don’t know how I heard it. Maybe he’d been around us so long, five years, six, that some of the paint had got in him too."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I can’t do anything,[/i] I said. [i]I’m a painting. I’m stuck at seven in the morning.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Then be seven in the morning,[/i] he said. [i]Every day. For them. That’s plenty.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then he went out and rode the wall in the dark, and the pier watched him walk out past the shed into the fog, and told me, and I told the others, and nobody said anything for the rest of the night. A hundred and nine of us, holding still."
+  },
+  {
+   "t": "narrate",
+   "text": "The tall one left the bookstore full. Canvases stacked to the ceiling. Some finished, most not."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl and old Beatriz went in after and tried to clear it and couldn’t, there was too much, and in the end they locked it and left it, and it’s still locked, and the unfinished ones in there talk. We can hear them."
+  },
+  {
+   "t": "narrate",
+   "text": "You can’t imagine what it’s like, a painting with half a face, or a street with no end, or a sky he started at the top and didn’t get down to the horizon. They talk in pieces. They don’t make sense."
+  },
+  {
+   "t": "narrate",
+   "text": "The Theater calls them the attic and won’t listen to them. I listen. Somebody should."
+  },
+  {
+   "t": "narrate",
+   "text": "The town stopped listening to us, after. That was the hardest part."
+  },
+  {
+   "t": "narrate",
+   "text": "While the three of them were here everybody talked to us, it was the newest thing in Small Wood, people came from Bay Street to the Missing Link just to stand by the register and look back and forth between me and the window and wait for me to say something rude."
+  },
+  {
+   "t": "narrate",
+   "text": "After they left, people forgot. Not forgot us. Forgot we talked. They’d walk past the Theater and the Theater would shout something about the matinee and they’d look around for who said it, puzzled, and walk on."
+  },
+  {
+   "t": "narrate",
+   "text": "They stopped hearing us the way they stopped hearing the bell buoy, or the coil on the hill, or the harbormaster saying the tide was coming in, a long time ago, before anybody remembers. It’s what they do here."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re very good at not hearing things."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl still hears me. And Lars. Nobody else."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy grew up under me. He did his arithmetic in the booth nobody sits in. He showed me his marks. He fell off the seawall every morning for a year looking for a spot and came in with his elbows bloody and showed me those too."
+  },
+  {
+   "t": "narrate",
+   "text": "He told me when he loved a girl and when she didn’t love him back and when he loved a different one."
+  },
+  {
+   "t": "narrate",
+   "text": "He told me he wanted to see out there, past the end of the pier, where his father went, and I told him he couldn’t, and he said [i]how do you know,[/i] and I didn’t, so I said nothing, which is what you say when you’re a painting and you don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "He asked me once, when he was about fourteen, sitting in the booth with a ginger beer from the case under the counter that nobody drinks but him, why the man who made the town didn’t make us."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]He did,[/i] I said. [i]Sort of. He made the tall one bring the paint.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]That’s not the same.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]No,[/i] I said. [i]It’s not.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at me with his father’s eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]So you’re like me,[/i] he said."
+  },
+  {
+   "t": "narrate",
+   "text": "I hadn’t thought of that. I’d had six years under the skateboard one and then fourteen more watching his boy grow up under me in the booth, and I had never once thought of it. Half and half. Half from out there and half from here."
+  },
+  {
+   "t": "narrate",
+   "text": "Made in this town by somebody who wasn’t from it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Yes,[/i] I said. [i]I suppose I am.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He grinned. It was Pearl’s grin. It went through me like light through glass."
+  },
+  {
+   "t": "narrate",
+   "text": "One night in the ninety-fourth year, about three in the morning, every painting in Small Wood went silent at once."
+  },
+  {
+   "t": "narrate",
+   "text": "We’d never done that. Not even the night after the chapel. There’s always somebody talking; the Theater, if nobody else."
+  },
+  {
+   "t": "narrate",
+   "text": "But at about three in the morning, all at once, from one end of town to the other, a hundred and nine of us and the attic too, it went quiet. Not because we decided to. Because something went through the paint."
+  },
+  {
+   "t": "narrate",
+   "text": "All of it, at once, the way a gust goes through grass, the way a shiver goes through a dog in its sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "I felt it go through my window. Through the sign. Through the light on the glass and the bench outside and the chrome strip on the counter you can just see if you look. It was cold and then it wasn’t, and then, for a moment, I wasn’t seven in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "I was dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Just for a moment. My window went black, and my sign went black, and the light on the glass went out, and I was the Missing Link at night, the way he never painted me, the way I told the boy he was afraid to. Dark. Completely."
+  },
+  {
+   "t": "narrate",
+   "text": "And quiet, the way it is after the last customer and before the first."
+  },
+  {
+   "t": "narrate",
+   "text": "And then I heard him. The tall one. In the paint, the way I’d heard him on the third morning, talking to the brush when he thought nobody was listening. Not saying much. Just one thing, quietly, as if he were checking whether it was true."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Oh,[/i] he said. [i]It’s not so bad.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then I was morning again. My window filled with light. The bench came back, and the sign, the blue of a bruise that’s stopped hurting."
+  },
+  {
+   "t": "narrate",
+   "text": "And across the town, one by one, the others started up again: the coast store first, worried, and then the pier, and then, slowly, the Theater, saying, [i]what was that, what was that, did anybody else feel that,[/i] in a voice I had never heard it use."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t answer. I knew what it was. One of them, out there, had done the real thing. It had happened, the way they’d practiced it off the end of the pier, every week for five years, holding hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had stepped off, and it had been dark, and they hadn’t come up, and nobody had said [i]again.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know if it was him. I think it was. He’s the one who was afraid of the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning Pearl came in at five to open, and turned on the lights, and stood behind the counter for a long time looking up at me. She didn’t say anything. She didn’t have to. She’d felt it too. I could see it on her."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she poured a cup of coffee, black, and carried it across the diner, and set it on the table of the booth nobody sits in, right under me, where it steamed in the cold."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "In case he didn’t finish his."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s still there. She pours a fresh one every morning at five. It goes cold by seven, which is my hour, which is when I am, and nobody drinks it, and that’s the point of it, she says. Like the ginger beer."
+  },
+  {
+   "t": "narrate",
+   "text": "Some things you keep because nobody’s coming. You keep them so the place stays the shape of somebody who might."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch8_dumpster"
+  }
+ ]
+}

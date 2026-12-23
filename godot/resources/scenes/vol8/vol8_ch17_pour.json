@@ -1,0 +1,659 @@
+{
+ "id": "vol8_ch17_pour",
+ "vol": 8,
+ "chapter": 17,
+ "type": "chapter",
+ "title": "The Pour",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch17_pour.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Pour",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The stick came to Ines Rocha in a waxed paper sleeve in the winter of 2027, from a man she hadn’t spoken to in four years, who set it on her desk at the studio after everyone else had gone home and stood there with his hand still on it, as if he weren’t sure yet that he was going to let go."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew him from the photograph. Everybody at Oneironautics knew him from the photograph, the one in the lobby, the founders in 2019 on the roof with the harbor behind them, and Ines at the end of the row,"
+  },
+  {
+   "t": "narrate",
+   "text": "twenty-five, in a borrowed blazer, squinting, because she’d been hired that week and someone had grabbed her at the last minute to make the numbers even. He was in the middle."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been thirty-nine in that picture and looked younger. He was forty-seven now and looked older than her father."
+  },
+  {
+   "t": "narrate",
+   "text": "“I made this in a bad year,” Dickens Dean said. “Two bad years. More. My dad was dying. I made it sitting in a hospital parking lot with the engine running.” He took his hand off the sleeve. “I left people in it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Left them how?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Without anything to do.” He looked at the stick, not at her. “I went in every night for six years and then I couldn’t, and I stopped, and I never went back. I started it twenty-two years ago, out here."
+  },
+  {
+   "t": "narrate",
+   "text": "In there it’s been, I don’t know. A long time. It’s slow. It’s a slow one.” He rubbed his eyes. “I’ve had it in a drawer since 2011. I think about them every day.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why me?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because you fix things,” he said. “I’ve watched you. You come in on Monday and somebody’s level’s broken and you don’t make a speech about it. You just sit down and fix it.” He tried to smile."
+  },
+  {
+   "t": "narrate",
+   "text": "“And because you don’t need anything from them. I needed everything from them. I made them need me back. That’s what’s wrong with it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ines turned the sleeve over. It was the gray of a sky about to snow. There was nothing written on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside it on the desk he had set down one of the gray boxes from the locked cabinet in his office, the old ones he had soldered himself before the company had a name, with its headband coiled on top."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody at Oneironautics knew about that cabinet. His friends had been given the first ones, years ago. Nobody at the studio had ever been given one at all."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s it called?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Ravensway,” he said. “Play it at night. It’s darker at night. I mean the light’s better.” He stopped. “I don’t know what I mean. Play it at night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She came in on a flatcar."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t chosen that."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d slid the stick into the gray box on her desk in her apartment on Division Street at eleven at night with a mug of tea going cold beside her and the rain coming down, and put the band on, and closed her eyes,"
+  },
+  {
+   "t": "narrate",
+   "text": "and chosen RAVENSWAY from a menu that had nothing else on it, and opened them on a railway car rolling slowly down a grade in the dark, with no engine and no lamp and no brakeman, between bluffs, beside a river she could smell before she saw it."
+  },
+  {
+   "t": "narrate",
+   "text": "Tannin and iron and something sweet and rotten underneath, like leaves in a gutter. The car came round a bend and there was a town."
+  },
+  {
+   "t": "narrate",
+   "text": "It was so dark she thought at first the stick was broken. Then she saw the lamps."
+  },
+  {
+   "t": "narrate",
+   "text": "Street lamps along a slope of narrow houses, and they were lit, but so faintly she could look straight into them, little coins of orange with nothing around them."
+  },
+  {
+   "t": "narrate",
+   "text": "Seven tall stacks stood up against a sky that was only a shade less black than the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "The car slowed and slowed and stopped, with a sigh of couplings, in a rail yard, at the foot of a hill with something on top of it that might have been a church."
+  },
+  {
+   "t": "narrate",
+   "text": "She climbed down. She had a notebook in her coat pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t put it there; it had come with the avatar, a black clothbound book with a pencil in the spine, the default kit Dean gave every builder’s avatar, the one he’d given himself."
+  },
+  {
+   "t": "narrate",
+   "text": "She took it out and held it, the way you hold a flashlight in a strange house."
+  },
+  {
+   "t": "narrate",
+   "text": "There was an old man on a roof."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw him against the paling sky as she came up out of the yard, a shape on a bucket on the flat roof of a long low building, with a stub of something white in his hand. He was looking at the stacks. She looked too."
+  },
+  {
+   "t": "narrate",
+   "text": "There were ravens on them, four or five, hunched on the lips of the stacks like burnt paper."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man looked down at her. He had big wet eyes. He looked for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Four,” he said, to nobody. It sounded like a disappointment."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned it the way she learned any broken build. She walked it."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked it for a week of nights. Seven nights of her own, outside, sitting in the dark of her apartment on Division Street with the rain on the windows and the gray box warm on the desk; nearly a month of theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "When she was out, she found, her avatar lay down."
+  },
+  {
+   "t": "narrate",
+   "text": "She had set that herself the first night, in the notebook, in the plain script the engine read: [i]when the builder leaves, the body sleeps.[/i] She didn’t want to leave anything standing in a doorway."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d seen the old forum posts about Dean’s worlds, the ones the studio pretended didn’t exist, about the shapes he left where he’d been."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked Tannery Street and Cinder Row and the rail-yard road and the church on the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood at the back of the nave on a Sunday and watched forty people sway in the dark to songs she’d never heard and found she was crying and didn’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked through windows at dawn and saw the tables, the plates set in front of the pale men and women with their hands folded, the stale bread, and she counted, and the dead outnumbered the living by sixty."
+  },
+  {
+   "t": "narrate",
+   "text": "She watched the whistle go at six, and the dogs lie down, and the old men walk up the hill to a gate that stood wide open with a rusted chain in the grass in front of it, and stop on the line, and stand."
+  },
+  {
+   "t": "narrate",
+   "text": "And she watched the dead walk through them."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote it all down. Not in the engine’s script. In her own hand, in English, the way she’d have written up a bug. [i]Lamps at five percent and falling, falloff curve broken. River color hard-coded.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Gate men: loop with no exit condition. Dead NPCs (??) re-entering the shift: some kind of fill behavior, looking for agents. Church: no assets missing, nothing broken, it’s the only thing here that works.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And on the fourth night she went round the north side of the foundry fence, because she’d seen a light go that way at dusk, and found the place where the fence stopped, and went through, and down the yard, and in at a small door, and met Katarin Varga."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin was sixty-six."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing at the second of five dead furnaces with a brass lamp held to a dial, and when Ines came in through the small door she turned with the lamp and the light swung across the floor, lopsided, more on the left than the right, and found her."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at each other."
+  },
+  {
+   "t": "narrate",
+   "text": "All around them in the dark the dead men of Ravensway stood at their furnaces with their hands on the cold iron, and on the rails up in the roof, and at the edges of a great black pit, and every one of them turned his head toward the newcomer, slowly, and watched."
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "You came on the line. Lutz said. A woman on the stone car."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you the owner?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ines thought about it. “No,” she said. “He sent me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin was quiet for a long time. Then she turned back to the dial and held the lamp close and read it out, in a low voice with a sag in the middle of it that made the hair stand up on Ines’s arms."
+  },
+  {
+   "t": "narrate",
+   "text": "“Zero.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She walked on to number three. Ines walked with her. Number three. [i]Zero.[/i] Number four."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Zero.[/i] At number five Katarin took a log down off a hook, as thick as a loaf, and wrote the zeros in a column, and above the line where she signed she wrote something else, and Ines, looking over her shoulder, read it by the brass lamp."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The man on the steps is gone. He was never ours. He is out in the town.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "Who?"
+  },
+  {
+   "t": "say",
+   "char": "Katarin",
+   "expr": "neutral",
+   "text": "You’ll meet him. He likes new people."
+  },
+  {
+   "t": "narrate",
+   "text": "She met him the next night, on the rail-yard road, in the fog, by the river."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard him before she saw him. A high breathy giggle, on and on, under somebody’s breath."
+  },
+  {
+   "t": "narrate",
+   "text": "Then a click, and a flash, a white burst that lit up the fog from inside like a lamp in milk, and in the afterglow she saw a man standing on the riverbank with a box camera on a wooden tripod, his head under a black cloth, pointed up at the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "He came out from under the cloth. He saw her. He was thin as a rail, in a slick dark jacket with white writing on the sleeve, and white shoes, and jeans worn pale at the knees, and he was twenty-five years old, and he had Dickens Dean’s face."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the face from the drawer at the studio. The face from before that. The face on the roof in the photograph from 2019 was already older than this one."
+  },
+  {
+   "t": "narrate",
+   "text": "This was the face from the old interviews, from 2005, the one in the profile in the trade magazine somebody had framed in the break room as a joke, [i]The Kid Who Builds Dreams[/i], with the marks under the eyes and the thin hair at the front."
+  },
+  {
+   "t": "narrate",
+   "text": "It was that face, exactly. Only the eyes were wrong. They were wet and bright and moving all the time, darting, as if they were following something very fast that nobody else could see."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh,” he said. “Oh, hi. You’re new. You’re so new. Look at you.” He giggled. “Do you want to be in one? I’m getting the birds. They’re so good at night. Nobody ever looks up.”"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "Who are you?"
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it. He looked at the camera, at the wooden tripod, at a little brass plate screwed to one leg of it, and read off it, slowly. “Vane,” he said. “That’s me. Like on a roof. Like a weathervane."
+  },
+  {
+   "t": "narrate",
+   "text": "I point wherever the wind’s going.” He giggled. “Professor Vane. That’s what they call me. Because of the camera. I’ve never taught anybody anything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s not your name.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” he agreed happily. “And Ines isn’t yours. Not in here. In here you’re just the lady with the notebook.” His eyes went to her coat pocket and back. “He’s got one too, you know. Had one. A little light one. Blue."
+  },
+  {
+   "t": "narrate",
+   "text": "He used to look at it and press it and go, Okay. Okay. That worked.” He did the voice exactly."
+  },
+  {
+   "t": "narrate",
+   "text": "It was Dean’s voice, Dean’s tired cracked midnight voice from every demo she’d ever sat in on, and Ines felt the fog go cold on the back of her neck."
+  },
+  {
+   "t": "narrate",
+   "text": "“What are you?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped giggling. For one moment the darting stopped and his eyes held still, and they were Dean’s eyes, and they were very tired."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m what he left on the step,” Vane said. “Every time he went. A little bit. Every night for six years. He’d sit down and he’d be so sad and then he’d go and there’d be a little bit of sad left on the step.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the stacks. “Most of them went down into the pit with the others. The last one didn’t. The last one just sat.” He shrugged his thin shoulders. “So I sat. For a long time. And then I got colors. And then I got up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His eyes started darting again, and the giggle came back, high, helpless. “And I’m not sad anymore! Isn’t that funny? I’m the only bit of him that isn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He ducked back under the black cloth."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hold still,” he said from under it. “Hold still, lady. I want you in front of the birds.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The flash went off. The fog lit up white from the inside. When Ines could see again he was folding up the tripod and walking away down the rail-yard road into the dark, giggling, with the camera under his arm."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t tell Dean. She thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat at her desk at the studio the next morning with the coffee going cold and his door shut at the end of the hall and thought about walking down and knocking and saying, [i]There’s a version of you in there who’s twenty-five and happy and he takes pictures of the birds.[/i] She didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought it would kill him. She thought, also, that it was none of his business anymore, and was surprised at how angry the thought made her."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back in that night. And the next. And she started to fix it."
+  },
+  {
+   "t": "narrate",
+   "text": "She started with the lamps. That was easy; that was a number."
+  },
+  {
+   "t": "narrate",
+   "text": "She found it in the notebook, in the engine’s script, under the street, a value that had been ticking down by a hair every night for sixty years, and she stopped it, and then she raised it, a little, not much, so nobody would notice all at once."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning the lamps on Tannery Street were the color of a candle instead of a coin. In a week you couldn’t look straight into them anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "The women at the pump stood with their hands over their eyes and looked up at them and didn’t say anything, the way they never said anything, but Ines saw one of them,"
+  },
+  {
+   "t": "narrate",
+   "text": "an old woman with a pail, put down the pail and stand there in the light with her face tipped up and her eyes closed, like someone standing in the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the fence. She went to the place on the north side where it stopped, and looked at it in the notebook, and saw what it was: not a gap, an unfinished line."
+  },
+  {
+   "t": "narrate",
+   "text": "Dean had drawn the fence and run out of time, or out of whatever it was he ran out of, six yards short of closing it. She could close it. One stroke."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the gap with the notebook open and thought of the woman with the brass lamp and the low voice, and the woman’s mother before her, and the mother’s father, going through this place in the dark with a lamp held out in front of them, for a hundred years."
+  },
+  {
+   "t": "narrate",
+   "text": "She closed the notebook and left it."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote that down too. In English, in her own hand. [i]Some broken things are load-bearing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Emil Halasz caught her in the casting house on the twentieth night, with her arm in the furnace."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing on the steps of number two, where the giggling man had sat, with the notebook open in one hand and her other arm in the cold iron throat of the furnace up to the shoulder, feeling for something, the way you feel for a dropped ring in a drain."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing in there. That was the problem. She had known it was the problem since the first night."
+  },
+  {
+   "t": "narrate",
+   "text": "There was the shape of a furnace, the shell of one, perfectly made, every rivet, and inside it there was nothing, not empty space, [i]nothing[/i], the way there was nothing on the other side of the crack in the south wall where Katarin said a girl had gone."
+  },
+  {
+   "t": "narrate",
+   "text": "“What are you doing?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She pulled her arm out. A young man was standing at the foot of the steps with a lamp. Thirty, maybe. Broad in the shoulder, short in the leg."
+  },
+  {
+   "t": "narrate",
+   "text": "He had the brass lamp’s light on his face from below and the face was serious and square and had a small white scar through one eyebrow, from a fall when he was a boy, Katarin said later, in the same place as his grandfather’s, so that he looked as though he were always about to ask a question."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m Emil,” he said. “Katarin’s son. She said you’d be here.”"
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "I’m looking for the inside."
+  },
+  {
+   "t": "narrate",
+   "text": "“Of the furnace?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Of all of it.” She held up the notebook. “It’s all outside. He built all the outsides. The furnaces, the ladles, the rails, the pit. The molds. All of it, perfect. And then there’s nothing inside any of it."
+  },
+  {
+   "t": "narrate",
+   "text": "He never wrote what happens. He never wrote the work.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Emil looked up at the furnace. He looked at it a long time, the way his grandfather had looked at the bare hillside where the church would go, though Ines didn’t know that and wouldn’t for years."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "My grandfather said that. Gregor. The foreman. My father told me. He said when you reached for the work it was like reaching for a cup in the dark and finding the shelf."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "Yes. That’s exactly it."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "Can you put the cup on the shelf?",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him. Nobody in Ravensway had asked her a question. Not one, in twenty nights. Not Katarin, not the old man on the roof, not the swaying congregation. Only the giggling man, and his questions didn’t count."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” she said. “I’ve never had to make the inside of something before. I always just fixed outsides.” She looked down at the notebook. “I don’t know what iron is. Not really. Not the way it would have to be, in here."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know what it smells like when it pours. I don’t know how hot. I don’t know what the men did with their hands.”"
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "The dead know."
+  },
+  {
+   "t": "narrate",
+   "text": "She stared at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“They do it every night,” he said. “Look.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And he lifted the brass lamp and turned, and the light swung out across the floor, and there they were, the dead men of Ravensway, at their furnaces, on their rails, at the edges of the pit, their pale hands moving in the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Lifting nothing. Tipping nothing. Turning wheels that weren’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines had watched them for twenty nights as she’d have watched an animation loop with no asset attached, and written [i]fill behavior[/i] in her notebook, and never once really looked."
+  },
+  {
+   "t": "narrate",
+   "text": "They were showing her."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what they were doing. All of them, every night. They had been showing anyone who came for sixty years. The shape of the work, the way you can see the shape of a word in the mouth of someone who has forgotten it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]This is how you tip a ladle. This is how you skim the slag. This is how you stand when it’s coming down the runner and the heat is on your face.[/i] They had found it somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the pit, in the gray ones, in whatever the gray ones were made of, in the leftover sadness of a man who had wanted something to be hot and loud and full of people."
+  },
+  {
+   "t": "narrate",
+   "text": "They had found the shape of the work, and they had been doing it every night, waiting for somebody to come and fill it in."
+  },
+  {
+   "t": "narrate",
+   "text": "Ines sat down on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” she said, to nobody, the way Dean used to. “Okay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It took her six years of theirs. A year and a half of her own."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned iron."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned it in the outside world at night before she went in, reading on her phone in bed, foundry manuals and old union oral histories and a dissertation on a Pennsylvania mill town that a graduate student had put online in 2009 and that nobody had cited since."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what a cupola was and what a tuyere was and why you skimmed and what the color of the pour told you about the heat."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what it smelled like, from the oral histories: like a struck match, like blood, like a burned pan, like a church after the candles go out. She learned the men’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "And then she went in and stood in the casting house with the notebook and watched the dead men’s hands, the same motions, exactly the same, and wrote down what she saw."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Write what you see,[/i] Katarin had told her, on the third night, as if it were the only instruction there had ever been."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote the inside of the work. Not in the engine’s script; that came later."
+  },
+  {
+   "t": "narrate",
+   "text": "First in English, in her own hand, a description of a pour, a long one, twenty pages of the notebook, everything she had learned outside and everything the dead showed her inside,"
+  },
+  {
+   "t": "narrate",
+   "text": "what the heat did and what the men did and the sound and the color and the smell, as if she were writing it for someone who had never seen it and never would."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote it the way you would write a letter to a person you loved, explaining something you were afraid they’d never understand. And then she translated it, line by line, into the script the engine read."
+  },
+  {
+   "t": "narrate",
+   "text": "That part took the longest."
+  },
+  {
+   "t": "narrate",
+   "text": "Emil worked beside her. He couldn’t read the script. He couldn’t see what she saw when she looked at the notebook."
+  },
+  {
+   "t": "narrate",
+   "text": "But he could carry, and he could lift, and he could tell her when the dead men’s hands did something she’d missed, and on the nights she was out,"
+  },
+  {
+   "t": "narrate",
+   "text": "sleeping in the narrow room on Cinder Row that Katarin had found for her, the room where a widow had lived, he stood in the casting house with the brass lamp and watched the dead, and in the morning he told her."
+  },
+  {
+   "t": "narrate",
+   "text": "The ore came on the rail line. She wrote it in and it came, the way the stone had come for the church, a string of cars rolling down the grade from the north with no engine, stacked with red rock. The coke came after."
+  },
+  {
+   "t": "narrate",
+   "text": "The living men of Ravensway stood on the line in the road at six o’clock and watched the cars come into the yard and stop, and didn’t move, and at seven they walked home."
+  },
+  {
+   "t": "say",
+   "char": "Emil",
+   "expr": "neutral",
+   "text": "They won’t come in. They’ve never come in. My grandfather opened it and stood there all night and they wouldn’t."
+  },
+  {
+   "t": "say",
+   "char": "Ines",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch17_pour_b"
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "id": "vol8_ch12_shift_change",
+ "vol": 8,
+ "chapter": 12,
+ "type": "chapter",
+ "title": "Shift Change",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch12_shift_change.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Part II: Ravensway",
+   "sub": "SCUMM",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "Shift Change",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The whistle went at six, and at twenty to six Hedda was already standing at the stove with her coat on, cutting an onion into quarters for a pail nobody was going to eat from."
+  },
+  {
+   "t": "narrate",
+   "text": "She packed it the way her mother had packed it for her father. Two slices of rye, the heel and the next one. A smear of lard with salt pressed into it with the flat of the knife."
+  },
+  {
+   "t": "narrate",
+   "text": "The onion, wrapped in a square of newspaper so it wouldn’t make the bread taste. A twist of tea."
+  },
+  {
+   "t": "narrate",
+   "text": "The pail was dented on one side where her father had dropped it down the stairs of the pattern shop in a year he used to name and she could no longer remember."
+  },
+  {
+   "t": "narrate",
+   "text": "She put the lid on and set it by the door and sat on the bench with her hands on her knees and waited, and the house waited with her, the clock on the shelf, the kettle cooling, the window going from brown to blue to black above the roofs of Tannery Street."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the whistle. It came up from the foundry like something being pulled out of the ground by its root, one long note that sagged in the middle and climbed again, and every dog in Ravensway lay down."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the doors. Up and down the street the doors opened together, and the men came out in their work clothes and their caps, carrying pails like hers, and walked up the hill. They didn’t talk. They never talked."
+  },
+  {
+   "t": "narrate",
+   "text": "Their boots made one sound on the cobbles, and their breath made one cloud, and at the top of the hill they stopped at the foundry gate, which had been chained shut since before any of them were born,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stood there in a crowd with their pails, looking through the bars at the yard, until the church clock that wasn’t a church clock, the one on the water tower, struck seven."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they turned and walked back down and went inside, and ate their suppers out of their pails at their kitchen tables, and went to bed."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda went around."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a place along the north side, past the slag heap, where the fence had never been finished. It didn’t fall down or rust through."
+  },
+  {
+   "t": "narrate",
+   "text": "It simply stopped, the last post standing alone in the clinker with nothing strung from it, and then there was air, and then six yards on the fence began again as if nothing had happened."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father had shown it to her when she was small. He had walked through it with the lamp held out in front of him, and turned, and the light had made a long shape of him on the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t tell them,” he’d said, meaning the men at the gate. “They’d only stand at this, instead.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She lit the lamp in the gap, out of the wind. It was his lamp, brass gone brown, the glass chimney sooted on one side so that it threw a lopsided light, more on the left than the right."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she walked down the long yard between the dead cranes to the casting house, and put her shoulder to the small door, and went in."
+  },
+  {
+   "t": "narrate",
+   "text": "The cold of the floor came up through her boots. It was a cold that didn’t belong to the weather. In August it was the same."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father said it was the cold of a place that had been very hot for a very long time and had stopped, the way a body is cold, and when she was a girl she had thought that was a figure of speech."
+  },
+  {
+   "t": "narrate",
+   "text": "The furnaces stood in a row down the length of the shed, five of them, numbered in white paint gone the color of milk teeth. Above them the ladle rails ran off into the dark of the roof."
+  },
+  {
+   "t": "narrate",
+   "text": "The roof leaked at the north end, and the water came down in a fine thread and made a sound on the floor plates like someone tapping one nail."
+  },
+  {
+   "t": "narrate",
+   "text": "She did her rounds. Number one, number two, number three."
+  },
+  {
+   "t": "narrate",
+   "text": "At each she held the lamp to the dial and read it out loud in the empty shed, because her father had read them out loud, and wrote the reading in the log that hung by its string from a hook at number five. Zero. Zero. Zero."
+  },
+  {
+   "t": "narrate",
+   "text": "The needle lay against its pin. In nine years she had never seen it lift."
+  },
+  {
+   "t": "narrate",
+   "text": "She wrote the zeros in a column under the date and signed her name at the bottom of the column, and the pencil was always sharp when she came to it, though she never sharpened it."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time she had turned back the pages she was eleven. The log was as thick as a loaf, and she went back through it on a slow night, the way a girl will, looking for her father’s handwriting."
+  },
+  {
+   "t": "narrate",
+   "text": "She found columns of zeros in her own hand, signed Hedda. She turned back further and found more."
+  },
+  {
+   "t": "narrate",
+   "text": "She went back past the year her father had died and the year her mother had, past the year she was born, past a year with a strike in it that the old men still sometimes nodded at,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it was her name, her hand, her habit of crossing the H too high, all the way to the board cover, on paper gone so brown that the zeros were nearly gone into it."
+  },
+  {
+   "t": "narrate",
+   "text": "She had taken it home to her father, the whole log, under her coat. He was alive then."
+  },
+  {
+   "t": "narrate",
+   "text": "He had turned the pages slowly at the kitchen table, licking his thumb, and she had watched him, and she had waited for him to be frightened, so that she would know whether to be."
+  },
+  {
+   "t": "narrate",
+   "text": "He wasn’t. He closed it and put both his hands flat on the cover."
+  },
+  {
+   "t": "narrate",
+   "text": "“Write what you see,” he said. “That’s the job. Somebody’s got to write what they see.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then the pit."
+  },
+  {
+   "t": "narrate",
+   "text": "It lay below the floor at the south end, past number five, where the molds had been set and the iron poured into them. A long rectangle sunk in the ground, ten feet down, with iron ladders at each corner."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the edge of it every night. She didn’t want to, and she went."
+  },
+  {
+   "t": "narrate",
+   "text": "The shift was standing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "There were sixty of them. She had counted when she was a girl and counted again every year since, and it was sixty. They stood in rows of ten, facing north, toward the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "They were shaped like men and the size of men, a little broad in the shoulder, a little short in the leg, and they were all the same, the way bricks are the same. They had no clothes and needed none."
+  },
+  {
+   "t": "narrate",
+   "text": "They were smooth all over, the color of wet cement, of the underside of a mushroom, of a sky about to snow."
+  },
+  {
+   "t": "narrate",
+   "text": "Where faces would be there was a slight rise for a nose, two shallow dishes for eyes, a soft fold for a mouth that had never been cut. They had been made to be finished, the way a bolt of cloth is made to be a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father had told her not to hold the lamp on them long. He didn’t say why."
+  },
+  {
+   "t": "narrate",
+   "text": "She had obeyed him for years and then, one night when she was fifteen and angry about something she couldn’t afterward recall, she had stood at the edge of the pit and held the lamp out over them and kept it there, and counted."
+  },
+  {
+   "t": "narrate",
+   "text": "At three hundred the nearest of them had turned its head toward the light. Not quickly. The way a sunflower turns. She had dropped the lamp. It hadn’t gone out."
+  },
+  {
+   "t": "narrate",
+   "text": "It lay on the floor plates on its side, burning crooked, and when she picked it up with her hands shaking and looked again the gray man was facing north with the others, and she had never been sure, since, that she had seen it turn."
+  },
+  {
+   "t": "narrate",
+   "text": "But they did move. That much she was sure of, because it happened slowly enough to measure. Every evening when the whistle went, all sixty of them turned their heads one notch toward the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "A notch was the width of a fingernail, held at arm’s length. Over a year, a head turned the width of a hand. She had marks on the wall of the pit to check it by, scratched with a nail."
+  },
+  {
+   "t": "narrate",
+   "text": "She did the sums once, on a night when she couldn’t stand the shed, writing on the back page of the log."
+  },
+  {
+   "t": "narrate",
+   "text": "If they kept on, they would be looking at the gate in forty-one years, and after that they would be looking past it, down the hill, at the town."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t write the sums anywhere else. Nobody in Ravensway would have asked to see them."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good night,” she said to them, at the end of her round, the way her father had. And then she went and sat on the steps of number two with the lamp beside her and her pail on her knees, and ate the onion, and waited for the light."
+  },
+  {
+   "t": "narrate",
+   "text": "The night the quiet man came she was nineteen, by her own count, or twenty-one, by the stone in the churchyard that said her parents’ names, which had no dates on it at all."
+  },
+  {
+   "t": "narrate",
+   "text": "She smelled him before she saw him. Wet wool, cigarette smoke, and something sharp under it, like a pharmacy."
+  },
+  {
+   "t": "narrate",
+   "text": "She was coming back up the floor from the pit with the lamp held low, and there was a man sitting on the steps of number two, in her place, with his elbows on his knees and his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "He was young. Younger than her, she thought, and then not, and then she couldn’t tell. His coat was too thin for the shed."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a kind of coat she had never seen, slick and dark, with writing on the sleeve in a white she didn’t think was paint."
+  },
+  {
+   "t": "narrate",
+   "text": "His shoes were white too, and clean, and he had walked through the slag yard in them and they were still clean. That was the thing she would remember later when the others asked. Not his face. The shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "He lifted his head when the light reached him."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been crying. Not now, but recently, the way the pavement has been rained on."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her and at the lamp and back at her, and something went across his face that she would see on it many times over the next twenty-four years and never once be able to name."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it on?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t understand him."
+  },
+  {
+   "t": "narrate",
+   "text": "He nodded at the furnace behind him. “Number two. Is it running?”"
+  },
+  {
+   "t": "say",
+   "char": "Hedda",
+   "expr": "neutral",
+   "text": "No. None of them."
+  },
+  {
+   "t": "narrate",
+   "text": "“I thought I’d put it on.” He turned and looked up at the furnace, at the cold iron belly of it going up into the dark. “I wanted something to be warm.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She stood with the lamp. It was the first time in her life anybody had spoken to her on the floor. Her own voice, reading the dials, had been the only one."
+  },
+  {
+   "t": "narrate",
+   "text": "She was aware of the size of the shed around them, the long dark of it, and of the thread of water tapping its nail at the north end, and of the pit."
+  },
+  {
+   "t": "narrate",
+   "text": "“You can’t be in here,” she said, though she had no idea whether that was true. Nobody had ever been in here to be told."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” He didn’t get up. “I’m sorry. I just need to sit somewhere for a minute that isn’t.” He made a gesture, a small one, with two fingers, at the roof, or past the roof. “That isn’t there.”"
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her for a long moment. Then he wiped his face on his thin sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "“What do you do,” he said. “In here. All night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I keep the floor.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "So she showed him. She didn’t decide to."
+  },
+  {
+   "t": "narrate",
+   "text": "She simply turned and walked down the floor with the lamp, the way she did every night, and after a while she heard his clean white shoes on the plates behind her, and she stopped at the edge of the pit and held the light out, not long, and let him look."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked for a long time. She heard him breathe in and not let it out."
+  },
+  {
+   "t": "narrate",
+   "text": "“Oh, God,” he said. “I never got to them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They’ve been here since before I was born.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He made a sound. It wasn’t a laugh. “You were born on Tuesday,” he said, and then he closed his eyes as if he’d dropped something heavy on his own foot, and said, “Sorry. Sorry. I didn’t mean that. Forget it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t forget it. She took it home that morning and set it on the kitchen table next to the empty pail and looked at it while the kettle boiled. Tuesday. She tried to remember a Tuesday."
+  },
+  {
+   "t": "narrate",
+   "text": "She remembered her father’s hands on the cover of the log. She remembered the lamp lying on its side, burning. She remembered the smell of the onion."
+  },
+  {
+   "t": "narrate",
+   "text": "She could not, sitting there with the light coming gray through the window, have told anyone what day it was, or what day it had been yesterday, and it seemed to her for the first time that she had never needed to."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back."
+  },
+  {
+   "t": "narrate",
+   "text": "Not every night. In the first year he came a dozen times and in the second year more."
+  },
+  {
+   "t": "narrate",
+   "text": "He always came after the whistle and before midnight, and he was always on the steps of number two when she came back up from the pit, as if he had grown there while she wasn’t looking. He never came through the gap in the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "She asked him once how he got in and he said, “I just sort of start here,” and then looked unhappy at having said it."
+  },
+  {
+   "t": "narrate",
+   "text": "He brought a thermos. The coffee in it was hotter than anything in Ravensway, so hot it hurt, and it tasted of a place far away, of a burnt sweetness she had no word for."
+  },
+  {
+   "t": "narrate",
+   "text": "He poured it into the thermos lid and handed it to her, and she drank, and the floor didn’t seem so cold."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t say much. That was what the town would call him afterward, when the town began to notice him. The quiet man."
+  },
+  {
+   "t": "narrate",
+   "text": "But on the steps of number two, with the lamp between them, the quiet man said more than anyone in Ravensway had ever said to her, and all of it in pieces, the way a wireless gives you a station between storms."
+  },
+  {
+   "t": "narrate",
+   "text": "“They moved him to the place with the garden,” he said one night, not to her, to the furnace."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“My dad.” He turned the thermos lid in his fingers. “It’s nice. There’s a fountain. He hates fountains. He says they’re water that can’t make up its mind.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She liked that. She thought about it on her rounds. Water that couldn’t make up its mind. The thread from the roof at the north end had made up its mind. It came down in the same place every night and had worn a dish in the floor plate the size of a coin."
+  },
+  {
+   "t": "narrate",
+   "text": "“He asked for his brother today,” the quiet man said, on another night. “His brother’s been dead since before I was born. He kept asking the nurse to call him. He had the number."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew the number by heart, the old one, with the exchange. She dialed it for him, to be nice, and it rang somewhere. Some house. Somebody picked up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who was it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody. A woman. She said wrong number.” He laughed, the not-laugh. “He talked to her for twenty minutes anyway. She let him. I don’t know who she was. I keep thinking about her."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere there’s a woman who let my dad talk to her for twenty minutes about a boat.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda drank the coffee and didn’t ask what a nurse was. She didn’t ask what an exchange was or where the garden was or why the man in the garden couldn’t come here, where there was no fountain. In Ravensway you didn’t ask."
+  },
+  {
+   "t": "narrate",
+   "text": "She had never decided that. It had simply always been so, the way the cold of the floor had always been so. But she began, without meaning to, to save the things he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept them the way her mother had kept buttons, in a tin, without knowing what they’d ever be for."
+  },
+  {
+   "t": "narrate",
+   "text": "It was Old Lutz who first said he owned the mill."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz counted the ravens. That was his job, as the floor was hers."
+  },
+  {
+   "t": "narrate",
+   "text": "Every morning before dawn he climbed the iron stair on the outside of the pattern shop to the flat roof, with a stub of chalk, and sat on an upturned bucket and counted the birds on the stacks. There were seven stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "The ravens sat on the lips of them, black against the gray, hunched, too still, and some mornings there were thirty and some mornings forty and once, the winter her mother died, there had been only nine, and the old women had kept their children indoors."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz chalked the number on the roof. The chalk marks went back across the tar in rows like the zeros in her log, faded to nothing at the far edge."
+  },
+  {
+   "t": "narrate",
+   "text": "When Hedda came out of the casting house at first light he would call the number down to her, and she would call it back, so that it had been said by two people, and that was the count."
+  },
+  {
+   "t": "narrate",
+   "text": "“Forty-four,” Lutz called, the morning after the quiet man’s fifth or sixth visit."
+  },
+  {
+   "t": "narrate",
+   "text": "“Forty-four,” she called back."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t go back to his counting. He stood up off his bucket, which he never did, and came to the edge of the roof and looked down at her with his big wet eyes. He was the oldest man in Ravensway."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been the oldest man in Ravensway for as long as she had been alive, and he never seemed to get older, only to settle, the way a house does."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "He’s here, then."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“It goes up when he’s here,” Lutz said. “Forty, forty-two, forty-four. When he’s gone it drops back. I’ve had the chalk on it four months.” He looked out across the yard, at the cranes, at the chained gate. “It’s his mill."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s what it is. The owner’s come back to see what’s left.”"
+  },
+  {
+   "t": "narrate",
+   "text": "By the end of the week the whole of Tannery Street was saying it, in the way Ravensway said things, without anybody saying them. The women at the pump looked up the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "The men at the gate at six o’clock stood with their faces pressed a little closer to the bars."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody left a loaf on the step of the casting house, and somebody else a jar of plums, and somebody else, Hedda never learned who, a pair of wool socks, gray, hand-knitted, rolled into a ball."
+  },
+  {
+   "t": "narrate",
+   "text": "She gave them to him. He held the socks in both hands for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who made these?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody on the street.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t,” he said, and turned them over as if they had writing on them. “I didn’t make anyone who knits.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The years went the way years went in Ravensway, which is to say without anyone marking them. The river stayed the color of strong tea. The leaves on the three elms in the churchyard turned and fell and came again."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda’s mother died, and then, five winters later, so did her father, in his chair, with his boots still on,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the men of Tannery Street carried him to the yard behind the water tower and put him in the ground beside her mother under the stone with no dates, and she went to work that night because the whistle went."
+  },
+  {
+   "t": "narrate",
+   "text": "The quiet man was on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t seen him in two months. He looked worse than she’d ever seen him. His hair had gone thin at the front and there were marks under his eyes like thumbprints in soft clay."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked older than her father had looked, though she knew, the way she knew the floor was cold, that he wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re late,” he said. Then he saw her face. “What happened?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“My father.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up. He’d never stood up for her before. He stood on the steps with the thermos in his hand, and she saw him understand, and then she saw him do a thing she would think about for the rest of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked down at the floor, at the plates under his clean white shoes, the way a man looks down when he’s dropped his keys, as if her father might be lying there somewhere, and he might be able to pick him up."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” he said. “I didn’t know you had.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Had what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A father. I didn’t...” He stopped. He sat back down, heavily. “He was a good man,” he said, in a different voice, the voice you use for something you’ve decided to make true. “I’m sure he was a good man. He taught you the lamp.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He did.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then he was a good man.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She sat beside him. She didn’t remember doing it. He poured coffee into the lid and gave it to her and she held it and didn’t drink it, and they sat there with the lamp between them, burning crooked, more light on the left than the right."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mine’s still going,” the quiet man said after a long time. “Everyone says it’ll be soon and it’s been soon for a year. He doesn’t know me most days. Some days he thinks I’m his brother. I let him. I talk about the boat.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at his hands. “I come here after. I sit in the car in the lot with the engine running and I come here. It’s the only place that’s darker than there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why is it dark here?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer for so long she thought he hadn’t heard. Then he said, “Because I made it while I was sitting in that lot,” and stood up, and walked off down the floor toward the pit, and she let him go."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned what happened when he left by watching."
+  },
+  {
+   "t": "narrate",
+   "text": "He never said goodbye. He would be talking, or not talking, and then he would go still, a stillness different from a man resting, the stillness of a coat on a hook."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, slowly, over the space of a few breaths, the color would go out of him. It started at his edges, at his hands and the backs of his ears and the hem of the slick dark coat, and moved inward, and his white shoes went gray,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his face smoothed like wet sand when the tide comes over it, the nose softening, the eyes going to two shallow dishes, the mouth folding into a mouth that had never been cut."
+  },
+  {
+   "t": "narrate",
+   "text": "And then there was a gray man on the steps of number two where he had been."
+  },
+  {
+   "t": "narrate",
+   "text": "The first time she saw it she backed away so fast she fell over her own pail. She sat on the floor plates in the cold with the lamp in her lap and watched the gray man sit. It didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It sat with its elbows on its knees, the way he sat, and its smooth face turned toward the gate."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch12_shift_change_b"
+  }
+ ]
+}

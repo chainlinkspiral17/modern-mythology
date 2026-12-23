@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch68_east_9",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "9.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The van went into the tunnel. The roof rack went into the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird did not."
+  },
+  {
+   "t": "narrate",
+   "text": "She let go of the bar."
+  },
+  {
+   "t": "narrate",
+   "text": "The wind took her off the rack and up and back, and for a moment she was in the air above the road with the van’s roof going away beneath her into the mountain, carrying the boy and the others and the thing that weighed less than a feather, and she was not on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister let go too. They hung there together in the east wind at the mouth of the tunnel, flying badly, then not badly."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they turned, and went over the mountain instead of through it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_10"
+  }
+ ]
+}

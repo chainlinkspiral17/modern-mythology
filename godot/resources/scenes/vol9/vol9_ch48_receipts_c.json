@@ -1,0 +1,134 @@
+{
+ "id": "vol9_ch48_receipts_c",
+ "vol": 9,
+ "chapter": 48,
+ "type": "chapter",
+ "title": "Receipts",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch48_receipts.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: forty minutes. Leaf fourteen.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She noticed it on the fourteenth leaf, the one with the clinic on it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Clínica del Puente, house and grounds, granted to Dr. Celestino the elder, for the health of the city, carried to Vialsol.[/i] She was moving about the room as usual, letting herself into the picture,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she was humming, she realized, the chant from the parades of her childhood, [i]carnival, carne calle valle[/i], and the sound of her humming had a second voice under it."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped. The second voice stopped a moment after."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not turn around. She was in a darkroom, three meters by two, with one door, which was shut, and a safelight, and the hum of the enlarger’s fan. There was no one behind her."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew there was no one behind her the way you know there is no one in a photograph you took of an empty room."
+  },
+  {
+   "t": "narrate",
+   "text": "And she stood very still with the lens cap in her hand while the shutter stood open, and she let the forty minutes run all the way out, because she was her mother’s daughter, and because whatever was in the room was in the room whether she looked or not, and she would rather it was in the picture."
+  },
+  {
+   "t": "narrate",
+   "text": "In the tray, an hour later, leaf fourteen came up the way the others had: the page, sharp; the room, faint; her own hands, grey and passing. And behind her left shoulder, at the height of a tall man, a mask. Not a blur."
+  },
+  {
+   "t": "narrate",
+   "text": "A mask, sharp as the handwriting, oval and pale and blank, and the long dark line of a coat beneath it, standing as still as she had stood, for as long, at the edge of the lamplight, waiting for her to finish."
+  },
+  {
+   "t": "narrate",
+   "text": "It was in one other print, leaf twenty-two, the last page, the one with the seven lines. In that one it stood closer."
+  },
+  {
+   "t": "narrate",
+   "text": "She pinned them all to the line with the others, wet, like laundry, and stood back, and counted. Twenty-two pages. Twenty-two receipts. Two ghosts. One of them was her."
+  },
+  {
+   "t": "narrate",
+   "text": "She went upstairs at dawn on Day 11 and did not sleep, because the city’s newest rule had reached even Poblano, carried down off the highway by children: nobody sleeps now."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere the woman with the face that language has nowhere to put was sitting up with a child from the cots and a pillowcase of green folders, keeping watch. The whole city was keeping watch. You could feel it through the walls."
+  },
+  {
+   "t": "narrate",
+   "text": "At eight Stuttgart came up the back stairs for the prints in his delivery helmet, and she gave him two copies of everything in a TropiArepa bag, and kept a third, and kept the negatives."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not take the bag straight away. He stood in the darkroom door with his helmet under his arm and looked at the prints still hanging on the line, the twenty-two pages, the faint grey room around each one, the woman’s hands passing."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s you,” he said. “In all of them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s the point.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He nodded slowly, the way he had nodded at her father’s kitchen table when the professor said [i]every weight written down.[/i] He looked at the hands for a long time. Then at the leaf with the thumbprint in the gold, and her own thumb hovering over it."
+  },
+  {
+   "t": "narrate",
+   "text": "“My mother kept the books for a hardware merchant,” he said. “Thirty years. She used to say a column of figures is a kind of photograph. Of where the money stood still long enough to be counted.” He put the helmet on."
+  },
+  {
+   "t": "narrate",
+   "text": "His voice came out of it a little muffled, a little further away. “I never knew what she meant.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you now?”"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "No. But I’ve started writing it down."
+  },
+  {
+   "t": "narrate",
+   "text": "“If you get caught,” she said, “you’re delivering arepas.”"
+  },
+  {
+   "t": "say",
+   "char": "Stuttgart",
+   "expr": "neutral",
+   "text": "I’m always delivering arepas. That’s the whole trick."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch49_last_delivery"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "vol8_ch21_one_tree_b",
+ "vol": 8,
+ "chapter": 21,
+ "type": "chapter",
+ "title": "The One Tree",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch21_one_tree.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She went round once. The leaves brushed her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "She went round twice. She could see why Esther did it. You had to concentrate so hard on not falling that there wasn’t room in your head for anything else. Not the heat. Not the key. Not your split lip. Just the circle. Just keeping going."
+  },
+  {
+   "t": "narrate",
+   "text": "On the third time round, she didn’t turn."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t decide not to. She just came round past the carport and kept going straight, out of the ring, across the dead yard, over the curb with a jolt that rattled her teeth, and into the street."
+  },
+  {
+   "t": "narrate",
+   "text": "Down Larkspur Drive in the early light, past the same house and the same house and the same house, wobbling, standing on the pedals because she couldn’t reach them sitting down, with the morning already heating up around her and the sprinklers going on in the few yards that still had grass."
+  },
+  {
+   "t": "narrate",
+   "text": "To the end of the street. Onto the feeder road."
+  },
+  {
+   "t": "narrate",
+   "text": "Along the feeder road on the shoulder, with the cars going past her, close, honking, all the way to the foot of the overpass, where she got off and walked the bike up the long concrete slope because she couldn’t pedal it up."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top she stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d seen it before, from the back seat of the car. She had never stood on it. The overpass went over the freeway in a long curve and at the top of the curve you could see everything."
+  },
+  {
+   "t": "narrate",
+   "text": "The freeway itself, under her, six lanes each way, already full, a river of metal and glass and heat going both directions as far as she could see,"
+  },
+  {
+   "t": "narrate",
+   "text": "toward downtown in one direction, where the towers stood up gray in the haze like the stacks of something, and away from downtown in the other, toward nowhere, toward more of this. And on either side of the freeway, the city."
+  },
+  {
+   "t": "narrate",
+   "text": "Flat. Flat to the edge of the world. Roofs and roofs and roofs and parking lots and the long gray lines of other freeways crossing it, stacked, looping over each other in the distance like ribbons somebody had dropped."
+  },
+  {
+   "t": "narrate",
+   "text": "Water towers. A Fiesta sign. The sky over it white, not with clouds but with heat, the color of the inside of a light bulb."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked for the end of it. She stood at the railing on the overpass with her sister’s bike and looked in every direction for the place where the city stopped and something else began, the train station, [i]la gare[/i], anything."
+  },
+  {
+   "t": "narrate",
+   "text": "There wasn’t one. It went on."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia stood there until the sun was all the way up and the heat came down on the overpass like a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she turned the bike around and walked it back down the slope, and rode it back along the feeder road on the shoulder, and down Larkspur Drive past the same houses,"
+  },
+  {
+   "t": "narrate",
+   "text": "and into the front yard, and leaned it against the trunk of the live oak exactly where Esther had left it, with the front wheel in the groove."
+  },
+  {
+   "t": "narrate",
+   "text": "When she went in, Esther was at the kitchen table with a bowl of cereal and the locked diary beside her. She looked at Delia. At the sweat on her, and the dust on her feet, and her split lip."
+  },
+  {
+   "t": "narrate",
+   "text": "And Delia saw her sister understand where she’d been, and on what, and saw her decide not to say anything about it, which in their family was a kind of saying something."
+  },
+  {
+   "t": "narrate",
+   "text": "“Il fait très chaud,” Esther said, to her cereal."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know what that means,” said Delia, though she did."
+  },
+  {
+   "t": "narrate",
+   "text": "She got a bowl down from the cupboard and sat down across from her sister and poured her own, and they ate together without talking, the two of them, in the kitchen on Larkspur Drive,"
+  },
+  {
+   "t": "narrate",
+   "text": "with the window unit clanking and the freeway going on and on at the end of the street, and the thirty-first day of a hundred and three degrees coming up white over all the roofs of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "In the front yard the bike leaned against the only tree with its wheel in the ring. The key to the diary was never found."
+  },
+  {
+   "t": "narrate",
+   "text": "Not that summer, and not in the forty years after, when Delia was the one going through the house, every drawer and every pocket, after everyone else had gone."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch22_freon"
+  }
+ ]
+}

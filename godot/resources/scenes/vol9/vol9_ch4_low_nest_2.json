@@ -1,0 +1,96 @@
+{
+ "id": "vol9_ch4_low_nest_2",
+ "vol": 9,
+ "chapter": 4,
+ "type": "chapter",
+ "title": "Low Nest",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "Low Nest",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother walked her home the way a storm walks a leaf. Every few steps she stopped and pecked Gris on the back of the head, not hard, the way you tap a clock that has stopped. Gris understood this as love. It was the only kind on offer."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother was very old. Gris did not know this, because she had nothing to measure it against, but her body knew it, the way a body knows the ground is uneven."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother’s feet were scaled like the bark of a palm and her claws had grown long and curled and clicked on stones."
+  },
+  {
+   "t": "narrate",
+   "text": "When she stood still she stood the way the great clawed walkers must have stood, before there were birds, before there were trees to be birds in, with her head drawn back and her neck in an S and her eye on nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Sometimes in the middle of walking she forgot she was walking and stopped, and Gris walked into her tail. Sometimes she pecked a pebble three times, slowly, as if it had once been a seed and might be persuaded to be one again."
+  },
+  {
+   "t": "narrate",
+   "text": "The path home went past the place where the grove ended and the hill began to fall toward the valley, and there the ground was different. It was harder. It had been flattened by something that was not rain."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris stopped to peck it, and it tasted of nothing, of stone that had been made instead of found, and her mother tapped her on the back of the head, twice, and walked on."
+  },
+  {
+   "t": "narrate",
+   "text": "The nest was where it always was, a hand’s height off the ground in the crook of two roots, and it was empty. The sisters had not come back."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother climbed into it and settled over the space where the eggs had been and looked at nothing with her long, patient, reptile look, and Gris climbed in beside her and was warmed by mistake."
+  },
+  {
+   "t": "narrate",
+   "text": "The nest was made of what the grove had to offer and what the city had sent up the hill on the wind: twigs, moss, the hair of a dog, a strip of red thread,"
+  },
+  {
+   "t": "narrate",
+   "text": "the silver paper off a sweet, a feather that was not her mother’s, and one long curl of something pale and thin that Gris did not yet know was the shaving off a sheet of leather. It smelled of all of them."
+  },
+  {
+   "t": "narrate",
+   "text": "It smelled, more than anything, of having been sat in."
+  },
+  {
+   "t": "narrate",
+   "text": "Above the nest the Mother’s Tree went up and up, further than Gris could lift her head. It was the oldest tree in the valley. It did not know this either."
+  },
+  {
+   "t": "narrate",
+   "text": "Its roots went down into the hill and along under the hill and, the old birds said, all the way down into the valley under the city,"
+  },
+  {
+   "t": "narrate",
+   "text": "where they drank from a river nobody had seen in a hundred years, and that was why its leaves stayed green in the dry season when the rest of the grove went the color of paper."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch4_low_nest_3"
+  }
+ ]
+}

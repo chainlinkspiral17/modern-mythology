@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch51_cage_4",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The city from the air at dawn is not the city from the ground. From the ground it is legs and wheels and noise. From the air it is a map of where you may land."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird had learned it in four days, badly, from the boy’s shoulder and from the rooftops. The tin roofs are good in the morning and bad by noon, when they burn."
+  },
+  {
+   "t": "narrate",
+   "text": "The water tanks on the roofs of Poblano are good to drink from if you can bear the taste of rust. The cathedral is good and full of grackles who will not share."
+  },
+  {
+   "t": "narrate",
+   "text": "Every cable that runs between two poles is a perch, and every perch has been somebody’s for a hundred years, and they will tell you so."
+  },
+  {
+   "t": "narrate",
+   "text": "The cats are everywhere and nowhere. You learn the shapes of the places they sit. A gap under a car. The top of a wall in shade. The dark inside a doorway, which is a cat even when it is not."
+  },
+  {
+   "t": "narrate",
+   "text": "Over the market the east wind caught her under the wings and took her higher than she meant to go, up and round in a wide loop, over the ridge, and turned her, and there it was below her,"
+  },
+  {
+   "t": "narrate",
+   "text": "the square of churned mud where the Mother’s Tree had stood, and the stump, and the fence of small diamonds lying flat where the tree had crushed it, and a man in orange asleep in the cab of a yellow machine with his boots out of the window."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not land. There was nobody in the roots. The low nest had gone with the tree. The stump was white at the top where the saw had been and dark at the edges where the rain had been, like a plate somebody had eaten from and left."
+  },
+  {
+   "t": "narrate",
+   "text": "She sang over it once, the east wind, the first step and the second and the third, and held the top for as long as she could, which was longer now, and let it fall."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she let the wind turn her again, and went down the hill toward the noise, the way the loud one had gone."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_5"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "vol8_ch1_seventeenth_year",
+ "vol": 8,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "The Room Above the Diner — The seventeenth year",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The seventeenth year",
+   "sub": "The Room Above the Diner",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Doll Pruitt was fifty-three and her knees hurt in the cold and her hands had begun to look like the bronze ones he’d made of them, so many years before, and he was still eighteen."
+  },
+  {
+   "t": "narrate",
+   "text": "June was married. She had married the boyfriend nobody approved of, the Lund boy with the cigarette behind his ear, who had turned out fine, the way they mostly do, and she had a baby girl of her own now,"
+  },
+  {
+   "t": "narrate",
+   "text": "Rosie, who had her grandmother’s wrist and her grandfather’s silence, though she would never meet him, and they lived over on Bay Street in a house the glass money had bought. Doll still ran the diner. She still kept the room."
+  },
+  {
+   "t": "narrate",
+   "text": "He still came down the back stairs in his socks some mornings, when he was there, which was less and less, and sat at the end of the counter and drank the last of the pot after close."
+  },
+  {
+   "t": "narrate",
+   "text": "He was gone more than he was here, now. A year at a time, sometimes. Two. She’d stopped counting."
+  },
+  {
+   "t": "narrate",
+   "text": "When he came back he always looked at her the same way, the way he’d looked at her in the kitchen doorway that morning in the fourth year, as if the time had happened to him and not to her, as if he had to be told all over again."
+  },
+  {
+   "t": "narrate",
+   "text": "And every time, she told him, and every time it landed on him like a wave on a rock, and every time he sat down."
+  },
+  {
+   "t": "narrate",
+   "text": "She asked him, one night in that seventeenth year, where he went."
+  },
+  {
+   "t": "narrate",
+   "text": "She had never asked before. She had made a point of never asking. But she was fifty-three and she was tired, and the rain was coming down on the windows of the Missing Link the way it had the night he first walked in, and she thought, if not now, when."
+  },
+  {
+   "t": "narrate",
+   "text": "He told her."
+  },
+  {
+   "t": "narrate",
+   "text": "He told her all of it. Sitting at the counter with his cup going cold."
+  },
+  {
+   "t": "narrate",
+   "text": "That there was another Small Wood, a real one, on the real coast of a real Oregon, where he’d gone to high school, where his father had brought his family home from somewhere far away to fall apart. That he’d made this one."
+  },
+  {
+   "t": "narrate",
+   "text": "That he’d made it out of that one, out of memory and wanting and a dream he’d had when he was sixteen about a crab coming up out of the bay."
+  },
+  {
+   "t": "narrate",
+   "text": "That he had made the diner and the counter and the coffee machine he’d fixed, and the room upstairs, and the rain on the windows, and the pie, and the jukebox."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped there. He couldn’t go on. She watched him try. He looked at her, and his mouth opened, and nothing came out."
+  },
+  {
+   "t": "narrate",
+   "text": "She reached across the counter and took his hand."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "I know what I am, honey."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "I’m the woman who waited. That’s what I am. I don’t care who made it. I did it."
+  },
+  {
+   "t": "narrate",
+   "text": "He cried then. She’d never seen him cry, not even the morning after Per Sorensen went into the ground, when he came down the north road gray in the face with his lip split open."
+  },
+  {
+   "t": "narrate",
+   "text": "He put his head down on the counter of the Missing Link and cried like a boy, which he was, and she held his hand and let him."
+  },
+  {
+   "t": "narrate",
+   "text": "When he was done he told her he was going to leave. Not the way he always left. For good."
+  },
+  {
+   "t": "narrate",
+   "text": "He had friends, he said, three of them, back home, who needed somewhere to learn a hard thing, and he was going to give them the town for a while. And there was a woman, he said. He hadn’t met her yet."
+  },
+  {
+   "t": "narrate",
+   "text": "He was going to make a city for her, a hot one, a city of freeways, and let her grow up there on her own, and go and find her when she was grown."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "With one tree."
+  },
+  {
+   "t": "narrate",
+   "text": "He went very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“I saw your book,” she said. “Years ago. You left it open.” She was surprised how steady her voice was. “She’s pretty. She doesn’t smile much.”"
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "No. She doesn’t. Not yet."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Is she real?"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer for a long time. The neon buzzed in the window. Out on the bay a bell buoy rang, and rang again, the way it had rung every night of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "“She will be,” he said finally. “As real as you.” She knew he meant it as the kindest thing he had, and she knew that it was, and she knew also that it was the cruelest thing anybody had ever said to her, and that he would never understand why."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Will you come back?"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know.” He wiped his face with the heel of his hand. “I don’t think I’ll be able to stay away. I never could.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She nodded. She had known that about him since the first night."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Then keep the room."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "It’s your room, Doll."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "It’s yours. It always was. I was just keeping it for somebody."
+  },
+  {
+   "t": "narrate",
+   "text": "She keeps it still. She’s eighty-one."
+  },
+  {
+   "t": "narrate",
+   "text": "The bed is made and the box of drawings is under it, and the one of her laughing with her wrist at her forehead is still over the bed, gone brown at the corners, and nobody has slept there since he left, though once,"
+  },
+  {
+   "t": "narrate",
+   "text": "in the winter, her great-granddaughter Pearl crept up the back stairs on a dare and came down white-faced and swore she’d heard music up there, low, through the door, a woman singing over a beat like a heart."
+  },
+  {
+   "t": "narrate",
+   "text": "When the little ones ask Doll about the man who lived above the diner, she tells them he was the best thing that ever happened to Small Wood and the worst, and that he never meant a bit of the harm, and that she’d let him do it all again."
+  },
+  {
+   "t": "narrate",
+   "text": "They ask her what harm, and she says that he taught everybody in town to say something new, and then he went away, and they had to keep on saying it by themselves."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she pours them a cup of the last of the pot, too strong and too late for children, and lets them drink it, and says [i]sit down,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’ve got you,[/i] because somebody did that for her once, and she has never forgotten what it was like to sit at the end of a counter with somebody who wanted to hear about your life."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch2_coil"
+  }
+ ]
+}

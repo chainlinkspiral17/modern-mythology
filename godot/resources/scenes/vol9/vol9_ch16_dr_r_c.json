@@ -1,0 +1,66 @@
+{
+ "id": "vol9_ch16_dr_r_c",
+ "vol": 9,
+ "chapter": 16,
+ "type": "chapter",
+ "title": "Dr. R.",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch16_dr_r.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "That night he sat at the kitchen table in his flat above the shoe repairer with the light of the open fridge for a lamp, because the bulb had gone in the summer and he had not got round to it,"
+  },
+  {
+   "t": "narrate",
+   "text": "and copied out the day’s log in clean, the way he did every night, so that the log he handed in on the fifteenth would be the log of a careful man."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not copy the 09:06 note. He did not copy 13:20 or 13:21. He wrote them instead on a separate sheet, and folded the sheet in four, and put it in the inside pocket of his satchel, the one with the zip."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he sat for a long time with the green lollipop on the table in front of him, still in its wrapper, and the fridge humming, and thought about where in Por Puesto you would find a child who did not do what it was told."
+  },
+  {
+   "t": "narrate",
+   "text": "Every child in this city, he thought. And not one of them who would give it to a man in a pharmacy shirt."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about the queue under the floodlight, and the paper cups, and the nurse in the blue mask watching every throat. He thought about the girl asleep across the blue chairs with her shoe on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "And he thought, last, about the boy on the board, the one with no legs and the rubber on his hands, who had not been looking at the ground like the others,"
+  },
+  {
+   "t": "narrate",
+   "text": "who had been looking up at the banner as if reading the small print, and who had turned his head, out of all that queue, and looked at Stuttgart."
+  },
+  {
+   "t": "narrate",
+   "text": "23:40. Kitchen. Not a delivery. 23:41. The boy on the board looked up. 23:42. Children who look up don’t swallow. (?)"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch17_books_for_a_blind_woman"
+  }
+ ]
+}

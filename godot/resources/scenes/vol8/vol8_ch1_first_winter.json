@@ -1,0 +1,334 @@
+{
+ "id": "vol8_ch1_first_winter",
+ "vol": 8,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "The Room Above the Diner — The first winter",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Part I: Small Wood",
+   "sub": "SCUMM",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "The Room Above the Diner",
+   "sub": "Small Wood · The first winter",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Doll Pruitt had kept the room above the Missing Link empty for eight years, since the night Lars went out with the Sorensen boys to pull crab pots in weather nobody sensible would have gone out in and came back to her two days later in a tarp on the deck of somebody else’s boat."
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t a shrine. She had never been the kind for shrines."
+  },
+  {
+   "t": "narrate",
+   "text": "It was just that every time she thought about renting it, she thought about a stranger’s boots on the floor over her head while she wiped down the counter at night, and she found she would rather have the quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "Then in November a boy came in out of the rain in a coat too big for him in the arms and asked was it true there was a room."
+  },
+  {
+   "t": "narrate",
+   "text": "She never did find out who told him. Nobody in Small Wood had talked about that room in eight years."
+  },
+  {
+   "t": "narrate",
+   "text": "But he stood dripping on the mat with a duffel bag over one shoulder and a black notebook with a marbled cover clamped under his arm to keep it dry, and he said it the way you’d ask after somebody’s health: “I heard you had a room you weren’t using.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was seventeen, maybe. Eighteen. All elbows and nerve, with that glaze boys get when they’ve been driving all night and are too proud to say so."
+  },
+  {
+   "t": "narrate",
+   "text": "Her daughter June, who was nine and doing her spelling at the end of the counter, put down her pencil and stared at him, and he winked at her, and June went red to the ears and pretended to be very interested in the word [i]necessary.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "It’s not much."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "I don’t need much."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "It’s twenty a week."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid her a month in advance from a fold of bills she’d never seen the like of, crisp, faintly green, with a woman on them she didn’t recognize, a woman in profile wearing a crown of what might have been feathers or might have been rays of light."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll looked at them a long time. Then she put them in the register under the cash tray, and took the key off the hook, and that was how Dickens Dean came to live above the Missing Link."
+  },
+  {
+   "t": "narrate",
+   "text": "The harbormaster was at the counter when it happened, the way the harbormaster was at the counter every morning of the world, on the third stool from the door with his cap on the stool beside him so nobody could take it."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched the boy go up the back stairs with his bag. Then he turned to Doll and said what he said every morning at that hour, which was “Tide’s coming in,” and held out his cup."
+  },
+  {
+   "t": "narrate",
+   "text": "He had said it every morning for as long as Doll had owned the diner. She had stopped hearing it. Everybody in Small Wood had a thing they said."
+  },
+  {
+   "t": "narrate",
+   "text": "Mrs. Kettering said [i]I won’t see another spring[/i] from her porch to anyone passing, and had said it through eleven springs."
+  },
+  {
+   "t": "narrate",
+   "text": "The man who ran the coast store under the big plaster crab said [i]Lovely day for it, isn’t it, if you don’t mind the worry,[/i] whatever the weather, and nobody had ever asked him what the worry was."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sorensen brothers said [i]I told you so[/i] to each other, alternately, like men passing a bucket."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll herself said [i]What can I get you[/i] perhaps four hundred times a day, and if you’d asked her whether that was strange she would have told you it was a diner, and that was what you said in one."
+  },
+  {
+   "t": "narrate",
+   "text": "The next morning the boy came down at six in his socks and sat on the stool next to the harbormaster’s cap, and the harbormaster said “Tide’s coming in,” and the boy said, “Where’s it been?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The harbormaster opened his mouth. Doll, with the pot in her hand, watched him do it. He opened his mouth and nothing came out of it for a long moment, and then he said, slowly, like a man feeling for a step in the dark: “Well."
+  },
+  {
+   "t": "narrate",
+   "text": "Out. I suppose. Out past the bar. I never thought about it.” He looked down into his coffee. “My mother used to say it went to visit the people it drowned.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s awful,” said the boy, delighted."
+  },
+  {
+   "t": "narrate",
+   "text": "“She was an awful woman,” said the harbormaster, and laughed, a sound nobody in the Missing Link had ever heard him make, and then he picked up his cap and put it on his head and left without finishing his coffee, and Doll stood holding the pot and felt the hair go up along her arms."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on like that all winter. He talked to people, and they said things."
+  },
+  {
+   "t": "narrate",
+   "text": "Mrs. Kettering told him on her porch that she wouldn’t see another spring, and he asked her what she’d do with it if she did, and she told him, at length, through two pots of tea and the better part of an afternoon: she would go to Portland, which she had never seen, and buy a hat."
+  },
+  {
+   "t": "narrate",
+   "text": "The man under the crab told him it was a lovely day for it, if you didn’t mind the worry, and the boy said [i]What worry?[/i], and the man took his apron off and sat down on his own front step and put his face in it and said he didn’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never known. He had been worried his whole life and had never once been told what about."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is that good?” June asked her that night, in bed, with the rain on the roof. “When he does that? To people?”"
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "I don’t know, baby."
+  },
+  {
+   "t": "say",
+   "char": "June",
+   "expr": "neutral",
+   "text": "Mr. Abernathy cried at the Theater. In the middle of the cartoon. Kelly Lund said it was because Dickens asked him what his favorite movie was and he couldn’t remember ever seeing one."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll lay awake a long time after June slept. She thought about it, the way you think about a noise in the house: whether it was something, whether to get up. In the end she didn’t get up."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a terrible tenant and the best thing that had happened to her in eight years. He came and went at every hour."
+  },
+  {
+   "t": "narrate",
+   "text": "He played music up there she’d never heard, a woman singing over a beat like a heart, low through the floorboards at two in the morning. He filled the room with paper."
+  },
+  {
+   "t": "narrate",
+   "text": "When she went up to change the sheets she found the walls covered, every inch, with drawings and maps and lists in a small cramped hand, pinned up with thumbtacks he must have bought out of every store on Front Street: maps of the town, but wrong,"
+  },
+  {
+   "t": "narrate",
+   "text": "with streets that didn’t exist and buildings in the wrong places, and drawings of people she knew, the Sorensen brothers and the sculptor and old Mrs. Kettering on her porch, done so well she sat down on the bed and couldn’t get up for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "There was one of her. It was pinned up by itself, over the bed, where a person lying down would see it last thing."
+  },
+  {
+   "t": "narrate",
+   "text": "She was behind the counter with the pot in one hand and the other hand up pushing her hair off her forehead with the back of her wrist, and she was laughing at something off the edge of the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know she did that with her wrist. She didn’t know she laughed like that. She sat on the edge of his bed with the clean sheets in her lap and looked at it until she heard June calling her from the bottom of the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "He fixed the jukebox, which had been broken since before she bought the place, and when it played again it played songs that hadn’t been on it. That was the first thing she couldn’t make sense of and decided not to try."
+  },
+  {
+   "t": "narrate",
+   "text": "The cards in the little windows still said what they’d always said, Patsy Cline and the Everly Brothers and a polka record somebody had left as a joke, but when you pressed B-7 for “Crazy” you got the woman singing over the beat like a heart,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when you pressed C-2 you got a man with a voice like gravel in a coffee can telling you he’d be your mirror, and when you pressed the polka you got the polka, and that was somehow the strangest of all."
+  },
+  {
+   "t": "narrate",
+   "text": "The Lund girls came in after school and spent their quarters on it and danced between the booths. Doll let them. She had a rule against dancing in the diner, and she found that she had forgotten why."
+  },
+  {
+   "t": "narrate",
+   "text": "He fixed the coffee machine. He fixed the drip in the walk-in that Lars had been meaning to get to the week he died."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat at the end of the counter with June every afternoon and did her arithmetic with her, and June, who had hated arithmetic with a pure and steady hatred, began to bring home papers with stars on them. Doll asked her how."
+  },
+  {
+   "t": "narrate",
+   "text": "June thought about it with her pencil in her mouth."
+  },
+  {
+   "t": "say",
+   "char": "June",
+   "expr": "neutral",
+   "text": "He makes it a game. Like there’s a door, and the number is the key, and if you get it wrong you just try another key. You don’t lose anything. You just stand there and try keys."
+  },
+  {
+   "t": "narrate",
+   "text": "And he talked to Doll. That was the thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Late, after close, with the chairs up on the tables and the rain on the windows and the neon in the window buzzing [i]OPEN[/i] to nobody, he’d come down in his socks and sit at the counter and she’d pour him the last of the pot, and they’d talk."
+  },
+  {
+   "t": "narrate",
+   "text": "About nothing. About Lars, who he asked about, and who nobody else in town had asked her about in years, because they thought it was kinder not to. About the town."
+  },
+  {
+   "t": "narrate",
+   "text": "About what it was like to run a diner, and why the pie had to be marionberry and couldn’t be blackberry, and how many times in a day a person could say [i]what can I get you[/i] before it stopped meaning anything and became a kind of prayer."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "What would you say instead? If you could say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it. She wiped the same stretch of counter three times."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sit down,” she said finally. “I’d say, sit down, I’ve got you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her over his cup."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "That’s better. Say that."
+  },
+  {
+   "t": "narrate",
+   "text": "She tried it the next morning, on the harbormaster, and he sat down so heavily the stool groaned, and ordered the eggs he had ordered every morning for fourteen years, and then he said, “No. Wait."
+  },
+  {
+   "t": "narrate",
+   "text": "The pancakes,” and ate them as if somebody might take them away."
+  },
+  {
+   "t": "narrate",
+   "text": "She asked Dickens once where he was from."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it a long time. He turned his cup around and around on the counter."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Here. Sort of. A place a lot like here."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Up the coast. Down the coast.” He laughed. “It’s hard to explain. It’s my first time outside Small Wood.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She laughed too, because he was in Small Wood, and he knew it, and it was the kind of joke that only works at one in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "But he didn’t laugh for long, and when she looked at him over the counter he was looking at her the way you look at a photograph of somebody you’ve lost, and she felt something turn over in her that had been lying still for eight years."
+  },
+  {
+   "t": "narrate",
+   "text": "She was thirty-six. He was too young, and she knew it, and so did the whole town by Easter. Mrs. Kettering said so from her porch to anyone going by, in place of the thing about the spring."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sorensen brothers said so to each other on the boat and then fell out over which of them had said it first. Doll didn’t care. For the first time since the tarp on the deck she woke up in the morning wanting the day to start."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch1_second_year"
+  }
+ ]
+}

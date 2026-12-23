@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch14_glide_13",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "13.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "On the third day the city was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "The drums had stopped in the night. The smoke had thinned."
+  },
+  {
+   "t": "narrate",
+   "text": "From the edge of the grove the valley lay below like a dog asleep after a fight, flat and still and licking itself, and the vans went up and down its sides slowly, as if they were sore."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang that this was what happened after the fever: the city lay down for a few days and forgot what it had done, and then got up and did it again."
+  },
+  {
+   "t": "narrate",
+   "text": "In the afternoon it rained."
+  },
+  {
+   "t": "narrate",
+   "text": "The rain came over the mountain in a grey wall and walked across the grove leaf by leaf, and every bird in the canopy shut its beak and pulled its head down into its shoulders and became a lump, and the ultraviolet streets went dark one by one, like a city when the power goes."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris sat under her mother in the low nest with the water running down the outside of her mother’s wings and not one drop of it reaching her, and thought that this, too, was a kind of flying."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_14"
+  }
+ ]
+}

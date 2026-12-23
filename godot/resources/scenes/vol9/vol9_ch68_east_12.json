@@ -1,0 +1,60 @@
+{
+ "id": "vol9_ch68_east_12",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "12.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Below her, far down, at the foot of the mountain, the road came out of the tunnel like a thread out of a needle, and ran along the edge of the blue, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of it there was a van."
+  },
+  {
+   "t": "narrate",
+   "text": "Six threads came out of it, in the color that has no name, and lay on the edge of the light and went no further, because they had arrived. A seventh, the other color, the one under red, went on."
+  },
+  {
+   "t": "narrate",
+   "text": "It went out over the water, straight, low, toward the line where the blue of the sea and the blue of the sky had agreed to stop arguing, and it did not tremble, and it did not hurry, and it did not look back."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not go down. That was not her stop. She sang once, over it, from very high, the song every bird knows, which has no words and is ever sweet, so that whoever was in it would know which way she had gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she and her sister went on, out over the water, east, into the wind, until even the patterns in the light that only birds can see could not have told you which of the two grey specks was her."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch69_terminal_cielo"
+  }
+ ]
+}

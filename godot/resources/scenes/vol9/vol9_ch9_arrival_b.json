@@ -1,0 +1,42 @@
+{
+ "id": "vol9_ch9_arrival_b",
+ "vol": 9,
+ "chapter": 9,
+ "type": "chapter",
+ "title": "Arrival",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch9_arrival.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table this evening when I came down to meet her, addressed to me at this house, which I did not know I would be living in until noon today:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. You have arrived. Good. Remember what we agreed: everyone, everything, no omissions. A fortnight. Then come home. The seat is paid.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: no stamp, no postmark. One fold, exactly down the middle, the way a leaf is folded before it is sewn into a book.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch10_queue"
+  }
+ ]
+}

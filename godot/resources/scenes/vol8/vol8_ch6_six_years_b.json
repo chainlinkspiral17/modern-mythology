@@ -1,0 +1,388 @@
+{
+ "id": "vol8_ch6_six_years_b",
+ "vol": 8,
+ "chapter": 6,
+ "type": "chapter",
+ "title": "Six Years",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch6_six_years.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She stood at the end of the pier and screamed Wagner’s name."
+  },
+  {
+   "t": "narrate",
+   "text": "The Gaunt Man put his long hand on her arm."
+  },
+  {
+   "t": "narrate",
+   "text": "“Wait,” he said, in his dry, polite voice. “They do this. Wait.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She waited. A minute. Two. She counted, the way her great-grandmother had told her the town counted the eleven minutes the night the bell buoy stopped. At three minutes, Faust came up. Then Jacob."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, at four, so long after the others that she had stopped breathing, Wagner, gasping, his hair plastered over his face, and he looked up at the end of the pier and saw her standing there, and his face did something she would see in her dreams for the rest of her life."
+  },
+  {
+   "t": "narrate",
+   "text": "They swam in. They came up the ladder at the slip one after the other, streaming, and sat down on the planks with their backs against the pilings, and nobody said anything. Pearl stood over Wagner."
+  },
+  {
+   "t": "narrate",
+   "text": "“What was it like,” she said. Her voice was shaking. “What’s it like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Wagner looked up at her. Water was running out of his ear from the black thing in it."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s quiet,” he said. “And then it isn’t.” He coughed. “And somebody says, [i]again.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "They did it every week for five years."
+  },
+  {
+   "t": "narrate",
+   "text": "Joan spoke to her once."
+  },
+  {
+   "t": "narrate",
+   "text": "That was in the third year, on the boat, in the middle of the night. Pearl woke up in the narrow bunk and Wagner was sitting up beside her in the dark with his back against the bulkhead and his eyes open, and he was talking, and it wasn’t his voice."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a woman’s. Low, amused, tired, a voice like somebody who has been up all night with a sick child and has decided to find it funny."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out of Wagner’s mouth, and Wagner’s face moved with it, but the face wasn’t his either, quite. Something behind it was turned toward Pearl, the way you turn toward a person in a dark room when you hear them wake."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hello, honey,” said the voice."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl lay very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t be scared,” the voice said. “I’m just riding along. I’m in all three of them. They have to share me. It’s not very comfortable, frankly, and the tall one never stops thinking, but it’s what we’ve got.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who are you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Joan.” A laugh. “Just Joan. I’m the one who says [i]again.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl sat up. The boat moved on its mooring. Out in the harbor the bell buoy rang, once."
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Is this a dream?"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Joan, very gently. “This isn’t a dream, honey. I wish I could tell you it was. It’d be easier for everybody.” The face that was Wagner’s and wasn’t looked at her in the dark. “He loves you. You know that."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d never say it. He thinks he doesn’t get to.”"
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "He doesn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Joan. “Probably not.” A pause. “Listen. I’m going to tell you something, and you’re going to forget I told you, and then one day you’re going to remember. In the last year. When they carry her through."
+  },
+  {
+   "t": "narrate",
+   "text": "When you hear the singing, don’t kneel. Whatever anybody else does. You stand up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Carry who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "But Wagner was blinking, and rubbing his face, and saying [i]what, what is it, what time is it,[/i] in his own voice, and Joan was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl did forget. She forgot for three years."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy was born in the seventy-ninth year, in March, in the room above the diner."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t planned that. Nobody plans that. She was behind the counter on a Tuesday at the dead hour doing the books when it started, and by the time anybody could have got her home to Bay Street it was too late,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Faust and Jacob carried her up the back stairs between them like a piece of furniture while Wagner ran for the doctor, and the only bed in the building was the one Doll Pruitt had kept made for sixty years, under the picture of herself laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "They named him Lars. That was Pearl’s idea. Wagner wanted to name him after somebody out there, a grandfather of his, and Pearl said no, and Wagner didn’t argue, because there was nobody out there who would ever meet the boy, and they both knew it."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing nobody had to say and everybody knew. Jacob knew it."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl saw it on him the first time he held the baby, on the second day, sitting on the edge of Doll’s bed with the boy in the crook of his arm and the photograph of his own son in his shirt pocket, and Jacob’s face was full of something so much bigger than happiness that she had to look away."
+  },
+  {
+   "t": "narrate",
+   "text": "Faust knew it. He painted the baby every day for a month, and he didn’t talk while he did it, which was the only month anybody in Small Wood ever saw John Faust paint without talking."
+  },
+  {
+   "t": "narrate",
+   "text": "Wagner knew it best. He sat in the window of the room above the diner every night for the first weeks with the boy asleep on his chest, looking out at the harbor, at the [i]Marit[/i] on her mooring, at the end of the pier where the fog came in."
+  },
+  {
+   "t": "narrate",
+   "text": "“Could I take him?” he said to her once. Very quietly. Not to her, really. To the window. “If I carried him. Off the end of the pier. If I held on.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl was lying in the bed. She had been waiting for him to ask it for nine months."
+  },
+  {
+   "t": "narrate",
+   "text": "“What would happen?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Wagner was silent a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I asked him,” he said. “Our friend. Before we came. I asked what happens if you try to bring something out. Anything. A stone off the beach. He said you get to the end of the pier and you’re holding nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Not that you dropped it. That you were never holding anything.” He looked down at the boy asleep on his chest. “I couldn’t—I wouldn’t—Pearl, I wouldn’t find out. I wouldn’t try to find out.”"
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "I know."
+  },
+  {
+   "t": "say",
+   "char": "Wagner",
+   "expr": "neutral",
+   "text": "I’d be holding nothing. and I’d have been holding nothing the whole time."
+  },
+  {
+   "t": "narrate",
+   "text": "They left in the eighty-first year. In the autumn, after the thing in the chapel, which Pearl didn’t talk about afterward, not to anybody, not even to the boy when he was grown and asked. She stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "That was all she would ever say. When everybody else went down, she remembered, and stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "The last night, Wagner came into the Missing Link at eight in the evening on a Thursday, with his board under his arm. The dinner people were finishing their pie."
+  },
+  {
+   "t": "narrate",
+   "text": "Lars was two and a half and sitting on the counter beside the register in his pajamas, under the shelf with the bronze hands, eating a piece of crust, because Pearl let him, because her grandmother had let her."
+  },
+  {
+   "t": "narrate",
+   "text": "Wagner sat on the harbormaster’s stool. Pearl put a ginger beer in front of him. Neither of them said anything."
+  },
+  {
+   "t": "narrate",
+   "text": "At eight o’clock the phone rang in the booth at the back."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole diner jumped. It jumped every week, it had jumped every week for six years, and it jumped now, and Lars on the counter dropped his crust and laughed,"
+  },
+  {
+   "t": "narrate",
+   "text": "because he thought the phone was the funniest thing in the world, and Wagner got up off the stool, and went back to the booth, and pulled the folding door half closed."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl stood behind the counter with her hand on the boy’s back and listened."
+  },
+  {
+   "t": "narrate",
+   "text": "He talked for a long time that night. Longer than usual. His voice was low and she couldn’t make out most of it over the dinner noise, and she didn’t try. She heard him laugh once."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard him say [i]no, it was good, it was really good.[/i] She heard him say [i]I’ll tell you about it.[/i] She heard him say [i]Sunday.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she heard the four stones going down on the wall, the way they always went down, one after the other, in his warm low voice that he never used at the counter."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Be home later.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Out with the boys.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Keeping them out of trouble.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then a silence. A long one. Long enough that the diner, which had gone back to its pie, began to notice it, the way you notice when a clock stops. Lars on the counter looked toward the booth."
+  },
+  {
+   "t": "narrate",
+   "text": "The dinner people looked toward the booth. Pearl didn’t. She looked at the bronze hands on the shelf, so full of things that you couldn’t see them, and she waited."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Love you too,[/i] said Wagner."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the receiver go down."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back to the counter. He didn’t sit. He stood across it from her with the board under his arm and his face wet, and the boy on the counter between them, and he picked the boy up and held him, the whole small weight of him,"
+  },
+  {
+   "t": "narrate",
+   "text": "pajamas and crust and all, against his chest, and put his face down in the boy’s hair and breathed in, a long breath, the way you breathe in before you step off the end of a pier."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he gave him back to Pearl."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re a better man than he is,” Pearl said. She didn’t know she was going to say it until she did. “Than your friend. You know that. You’re a better man than him. You never lied to anybody.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Wagner shook his head."
+  },
+  {
+   "t": "narrate",
+   "text": "“I lied to her,” he said. “Just now. Every week.” He wiped his face with the back of his wrist. “I never said I was out with the boys and a girl at a diner, and the girl’s got my kid. I said I was keeping them out of trouble.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed, a terrible laugh. “Who was keeping me out of trouble, Pearl?”"
+  },
+  {
+   "t": "say",
+   "char": "Pearl",
+   "expr": "neutral",
+   "text": "Nobody. That was the trouble."
+  },
+  {
+   "t": "narrate",
+   "text": "He went out the door with the board under his arm. She watched him through the window. He didn’t go down the waterfront toward the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "He went up onto the seawall, at the slip, and put the board down, and stood on it, and pushed off, and rode the wall in the dark, the whole length of it, low, knees bent, arms out,"
+  },
+  {
+   "t": "narrate",
+   "text": "with the bay black behind him and the lights of Front Street going by, and she heard the wheels on the concrete like a train going a long way off, and she held her breath at the bench, at the lip you couldn’t see, and he went over it clean."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end, at the breakwater, he popped the board up and caught it, and stood there looking at the copper fish turning on the end in the wind."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he walked out along the breakwater to the pier, and out along the pier past the Gaunt Man’s shed, and into the fog, where the other two were waiting, and she couldn’t see him anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "Pearl raised the boy in the room above the diner. It seemed like the place."
+  },
+  {
+   "t": "narrate",
+   "text": "She told him everything, when he was old enough."
+  },
+  {
+   "t": "narrate",
+   "text": "Who his father was and where he went and why he couldn’t come back, and that he hadn’t wanted to go, and that he’d ridden the wall in the dark on the last night and gone over the lip clean. She didn’t tell him about the phone."
+  },
+  {
+   "t": "narrate",
+   "text": "She never told anybody about the phone."
+  },
+  {
+   "t": "narrate",
+   "text": "The board was left on the end of the breakwater, under the copper fish. Wagner had set it down there on its wheels before he walked out along the pier, and nobody moved it, and it stayed there through the winter and the next one,"
+  },
+  {
+   "t": "narrate",
+   "text": "wheels rusting, grip tape going gray, until one spring when Lars was eight he walked out along the breakwater by himself and picked it up and carried it home,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Pearl found him in the morning on the seawall at seven o’clock, falling off it, over and over, on the beach side, twelve feet down onto the sand, getting up,"
+  },
+  {
+   "t": "narrate",
+   "text": "climbing back up the ladder at the slip, falling off again, and she stood at the window of the Missing Link with the pot in her hand and watched him, and didn’t stop him."
+  },
+  {
+   "t": "narrate",
+   "text": "He was looking for the bad spot. She could tell. He was going to fall off it to find out."
+  },
+  {
+   "t": "narrate",
+   "text": "She stocks ginger beer still. Three cases, under the counter. Nobody in Small Wood drinks it. When the supplier asks her why she keeps ordering it, she tells him it’s for a regular, and that he’s late, and that’s the truth."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch7_portraits_that_talk_back"
+  }
+ ]
+}

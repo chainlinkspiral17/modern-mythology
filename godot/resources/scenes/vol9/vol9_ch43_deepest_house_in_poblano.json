@@ -1,0 +1,382 @@
+{
+ "id": "vol9_ch43_deepest_house_in_poblano",
+ "vol": 9,
+ "chapter": 43,
+ "type": "chapter",
+ "title": "The Deepest House in Poblano",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch43_deepest_house_in_poblano.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 5: Nesting Dolls",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "The Deepest House in Poblano",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 9. 06:50. Home. Door open. Not by me."
+  },
+  {
+   "t": "narrate",
+   "text": "The ninth day of a fortnight is the thinnest day in Por Puesto."
+  },
+  {
+   "t": "narrate",
+   "text": "By the ninth day the payday money has gone wherever payday money goes, into the bars and the bus fares and the hands of the women who sell lottery years on the cathedral steps,"
+  },
+  {
+   "t": "narrate",
+   "text": "and what is left in the city’s pockets is lint and keys and the stubs of tickets, and the whole valley walks a little more carefully, as if the pavement might give. The fever had broken in the night. The drums had stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "The streets he rode through at half past six were wet with a rain nobody had heard fall, and the people at the bus stops stood with their collars up and their eyes down, like a congregation after a sermon about money."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not been home for two nights."
+  },
+  {
+   "t": "narrate",
+   "text": "He had spent the first sitting on a bench in the bus terminal under the departure board, which still listed a coach to a town that had been flooded in the eighties, and the second riding, just riding, the long loop of the coast road and back, because a moving man is harder to put to sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "He was so tired that the streetlamps had haloes. He wanted his own bed the way you want water."
+  },
+  {
+   "t": "narrate",
+   "text": "The shoe repairer’s shutter was down. It was never down at that hour."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Abundio had sat in his doorway under the stairs every morning for as long as Stuttgart had rented the rooms, with a mouthful of tacks and a boot on the iron last, hammering, so that the whole building woke to the sound of somebody else’s journey being mended."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning the shutter was down and the padlock was on it and, on the step in front of it, set out neatly as if for a customer, was a single pair of men’s black shoes, polished until they shone like water."
+  },
+  {
+   "t": "narrate",
+   "text": "He lived above the shoe repairer, two streets from the market, in two rooms with a window that looked at another window, and he knew before he reached the top of the stairs that someone had been inside, because the door was standing open the width of a hand and he always, always locked it."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not go in. He stood on the landing and looked through the gap."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been careful. That was the worst of it. A thief turns a room upside down."
+  },
+  {
+   "t": "narrate",
+   "text": "These men had turned it inside out and then folded it back, the way you fold a shirt, so that everything was almost exactly where it had been and nothing was quite right. The mattress lay on the bed a few centimeters askew."
+  },
+  {
+   "t": "narrate",
+   "text": "The drawers were shut but not all the way."
+  },
+  {
+   "t": "narrate",
+   "text": "His books stood on their shelf in their order, but every one of them had been taken down and opened and put back, so that their spines were all very slightly forward of where they had been, like soldiers who have just been told to stand at attention."
+  },
+  {
+   "t": "narrate",
+   "text": "On the kitchen table, where he wrote his logs by the light of the fridge, there was nothing at all. They had taken the pen."
+  },
+  {
+   "t": "narrate",
+   "text": "He made himself look at the rest, from the doorway, the way you make yourself read a bill. The photograph of his mother that stood on the windowsill had been laid face down. Not hidden. Not broken."
+  },
+  {
+   "t": "narrate",
+   "text": "Laid flat on its face, gently, the way you put down a card you have decided not to play, and in Por Puesto there was no telling whether that was a courtesy or a warning, because in Por Puesto they were the same gesture."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside it the little brown bottle that Dra. Benavides had made up for his mother in the last year, heart pills, empty since the funeral,"
+  },
+  {
+   "t": "narrate",
+   "text": "which he had never thrown away because he did not know what you did with a thing like that, had been opened, and the twist of cotton wool pulled out of its neck, and pushed back in."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had stood at his window and held his mother’s empty pills up to the light. Somebody had wanted to know how much they weighed."
+  },
+  {
+   "t": "narrate",
+   "text": "On the shelf above the bed, where the old logs stood, ten school exercise books with their covers gone soft, one for every year he had been riding for Kalb, every book had been taken down and every book had been put back upside down."
+  },
+  {
+   "t": "narrate",
+   "text": "That was all. Every spine upside down, the titles he had written on them in marker, the years, reading from the top of the shelf to the bottom like a sentence written by someone hanging from the ceiling."
+  },
+  {
+   "t": "narrate",
+   "text": "They had read him. All of him. Every parcel he had carried since he was nineteen, every tip, every mango, every note to self. They wanted him to know they had read it and that there was nothing in it, and that the nothing had been noted too."
+  },
+  {
+   "t": "narrate",
+   "text": "He touched his satchel. The zipped pocket against his ribs. The phone with the photographs. The pill, in its twist of paper. The log itself. All there."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been sleeping with the satchel strapped across his chest for three nights, like a man sleeping on a train."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother had started it, the writing down."
+  },
+  {
+   "t": "narrate",
+   "text": "When he was small and could not sleep she would sit on the end of his bed and make him tell her the day in order, [i]first this, then this, then this[/i], and if he left something out she would wait, with her hands folded, until he found it."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A day you can’t count is a day somebody else can spend for you,[/i] she said. She had been a bookkeeper for a hardware merchant in the market for thirty years and had never once, his father said, been out by so much as a nail."
+  },
+  {
+   "t": "narrate",
+   "text": "When she died he had found her last ledger in a kitchen drawer, the household accounts, and on the last page in her neat round hand, under the price of onions,"
+  },
+  {
+   "t": "narrate",
+   "text": "the words [i]pills, Dra. B., paid[/i], and nothing after it, and it was the first time he had understood that a ledger could stop in the middle, the way a person does."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a careful man because she had been a careful woman. He wrote things down because she had. And now somebody had come into his rooms and read ten years of him and turned it all upside down to show that they could."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the stairs, through the open street door, he saw a white shirt cross the end of the alley."
+  },
+  {
+   "t": "narrate",
+   "text": "He went out of his own window."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "You can cross half of the old market quarter of Por Puesto without touching the ground, if you know the roofs, and Stuttgart had known them since he was nine and Timtam,"
+  },
+  {
+   "t": "narrate",
+   "text": "nine too and already a thief, had taught him, the two of them running along the tin and the tiles with stolen mangoes in their shirts while the market women screamed at them from below. The roofs had not changed. He had."
+  },
+  {
+   "t": "narrate",
+   "text": "He was heavier, and slower, and had not done this for twenty years, and when he jumped the gap between the shoe repairer’s and the ironmonger’s he felt the old tiles crack under his heel and for one second hung over the alley with the sky turning."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw it the way you see a page of a comic, every panel at once. Below him, the alley, very narrow, very far. A boy pushing a handcart of empty bottles, looking up, his mouth an O."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman at a brazier frying plantains, not looking up, turning a plantain with her fingers. A dog asleep in a doorway with one ear standing."
+  },
+  {
+   "t": "narrate",
+   "text": "A tile from the roof turning over and over in the air, red side, grey side, red side, falling toward the dog."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the mouth of the alley, very small, a man in a white shirt so pressed it had corners, walking toward the stairs Stuttgart had just come down, not looking up. They never looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "A man who has never had to climb does not think of roofs."
+  },
+  {
+   "t": "narrate",
+   "text": "The tile hit the cobbles beside the dog and burst. The dog did not wake."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he was over. Then he was running along the ridge of the ironmonger’s roof with his satchel slapping against his ribs, the way the boy’s palms slapped the road."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he was down a drainpipe into the courtyard behind the saint shop, among the plaster virgins drying in the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "There were forty of them, in rows on planks laid across trestles, the height of a child, every one in the same blue robe with the same hands folded, and none of them had faces yet. The saint maker painted the faces last."
+  },
+  {
+   "t": "narrate",
+   "text": "The faces were the hard part. Forty smooth white ovals turned up to the morning, waiting, and among them, on an upturned bucket, with a brush of three hairs and a saucer of brown paint, sat old Severiano,"
+  },
+  {
+   "t": "narrate",
+   "text": "who had been giving virgins their eyes in that courtyard since before the tunnel was dug, and who looked up now at a grown man dropping off his drainpipe in a torn trouser leg with tile dust in his hair, and looked down again, and gave the next virgin her left eye."
+  },
+  {
+   "t": "narrate",
+   "text": "In Poblano you did not see a man come down off a roof. It was not done. It was like seeing a man come out of a confessional: you looked at your work until he had gone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Morning, Don Severiano.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Mind the Dolorosas,” said the saint maker, without looking up. “They’re wet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart minded the Dolorosas."
+  },
+  {
+   "t": "narrate",
+   "text": "He went between the rows sideways, with his satchel held against his chest, and forty blank faces watched him go, and he thought, for no reason, of sixty children in a queue under a floodlight with their faces turned up to a nurse holding out a paper cup,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then he was out of the rows, and he was knocking on the back door of a pharmacy the size of a cupboard, and Dra. Benavides was opening it in her dressing gown with a lollipop already in her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "She took one look at him and put the lollipop in her pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "“They came to your flat,” she said. Not a question."
+  },
+  {
+   "t": "narrate",
+   "text": "“How did you know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because they came here first.” She glanced past him, up at the roofs. “Last night. Two of them. They wanted to buy a reagent kit. I told them I’d run out. They looked at my bottles for a long time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She pulled him inside, into the dark among the shelves, and shut the door. “You can’t stay here. This is the first place they’ll look. They’ve already looked.”"
+  },
+  {
+   "t": "narrate",
+   "text": "In the brown light of the shop he saw what she meant. Every bottle on the top shelf, the reagents, the blue ones and the other blue ones, had been turned to face the wall, so that only their bare backs showed, a row of glass shoulders."
+  },
+  {
+   "t": "narrate",
+   "text": "“I did that,” she said, following his eyes. “Before they came. So they couldn’t read the labels.” She snorted. “They read them anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "They took them down one at a time and turned them round and read them and put them back facing the wall again, the way I’d had them. Very considerate. Men like that can read anything backwards. It’s the only way they ever read.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She went behind the counter and came back with half a bread roll on a saucer and a glass of water with a spoon of sugar stirred into it, the thing she gave to old women who fainted in the queue."
+  },
+  {
+   "t": "narrate",
+   "text": "“Eat that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not hungry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re white as a Dolorosa. Eat it.” She watched him eat it the way she watched a child take a dose. “They asked about you,” she said. “Not by name. They don’t use names. They asked whether I had a regular delivery boy. Tall."
+  },
+  {
+   "t": "narrate",
+   "text": "Serious. A German father. They asked whether he ever brought me anything he hadn’t been asked to bring.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What did you say?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I said every boy who has ever worked for Kalb has brought me something he wasn’t asked to bring, because Kalb never remembers to send the insulin.” She took the empty saucer. “Which is true. You learn that, in a pharmacy."
+  },
+  {
+   "t": "narrate",
+   "text": "The safest lie is a true thing told at the wrong size.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where, then?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it for the length of a breath."
+  },
+  {
+   "t": "narrate",
+   "text": "“The professor’s,” she said. “The yellow door with the brass hand. Three streets from here. It’s the deepest house in Poblano. Your mother used to say you could hide a cathedral in it and lose it again by Tuesday.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She took off her glasses and looked at him with her naked tired eyes. “He’s hidden worse than you. Go. Tell him I sent you. Tell him it’s the delivery boy. He’ll understand.”"
+  },
+  {
+   "t": "narrate",
+   "text": "At the door, with her hand already on the bolt, she stopped, and took the lollipop back out of her dressing gown pocket, and put it in the breast pocket of his shirt, behind the pen he did not have."
+  },
+  {
+   "t": "narrate",
+   "text": "“You were four,” she said. “The first time. Your mother brought you in for something for your ears and you bit my finger and I gave you a lollipop so you’d let go. You’ve been coming back for the lollipop ever since."
+  },
+  {
+   "t": "narrate",
+   "text": "Twenty-five years. I should have charged you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Put it on my account.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t have an account. Your mother paid cash.” She drew the bolt. Her eyes went up the courtyard wall to the roofs, and down to the gate, and to him. “Go the long way. Not the long way you think. The long way they think. Stuttgart. Don’t run.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“My father says running is a confession.”"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "Your father. is the only honest man in that market and the worst liar in the city. Don’t run."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch43_deepest_house_in_poblano_b"
+  }
+ ]
+}

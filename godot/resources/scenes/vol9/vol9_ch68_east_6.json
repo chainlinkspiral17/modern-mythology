@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch68_east_6",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Then the van turned onto the road."
+  },
+  {
+   "t": "narrate",
+   "text": "From the roof rack the road looked the way it had looked from the sky on the night of the parade: long and grey and smooth, running away from the city in one curve toward the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "But it was different from above a van than from above the clouds. It was closer. The white line in the center went under the rack in a flicker."
+  },
+  {
+   "t": "narrate",
+   "text": "The guardrails went by on either side like the ribs of something very large that was letting them pass."
+  },
+  {
+   "t": "narrate",
+   "text": "They passed the stump of the Mother’s Tree in its square of mud, with the candles burnt out around it and the flowers wilted and the lollipop still there."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird looked at it. Her sister looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "They did not sing. Birds do not mourn the way people do."
+  },
+  {
+   "t": "narrate",
+   "text": "But the place above the keel, where the flock lives, knew that this was where the nest had been, and that the Mother had been old and failing, and that the tree had held the hill and the rain and the birds, and that now it was a stump, and the road went over it."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere in the branches, when the tree came down, her mother had stopped being anywhere in particular and started being everywhere in the leaves. The young grey bird had never known which. She did not know now."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the stump going by under the guardrail, and at the hill beyond it with the grove still standing at the top, and she let it be both, which is a thing birds can do and people mostly cannot."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_7"
+  }
+ ]
+}

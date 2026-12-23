@@ -1,0 +1,356 @@
+{
+ "id": "vol9_ch46_night_ward_b",
+ "vol": 9,
+ "chapter": 46,
+ "type": "chapter",
+ "title": "The Night Ward",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch46_night_ward.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The children’s ward is long and dim and very quiet. There is a sound sixty-one sleeping children make together, and it is not a sound I want to describe, because if I describe it I will hear it again."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a night nurse at a desk with a lamp. She looked up when I came in."
+  },
+  {
+   "t": "narrate",
+   "text": "I did not hide. I have spent four years learning that hiding is what other people do around me. I walked straight up the middle of the ward to her desk, in my white dress, with my face uncovered, and I stood in her lamplight and looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "She tried. I will say that for her. She tried to meet my eyes, the way you try to look at the sun. Then her gaze slid to my chin, and to my shoulder, and to the floor, and stayed there, and she put her hand flat on the desk as if the desk were tipping."
+  },
+  {
+   "t": "narrate",
+   "text": "Her badge said ENF. ROSAURA. There was a crossword on the desk under her hand, half done, in pen, and a thermos with a picture of a cartoon dog on it, the kind you buy for a child and then use yourself because the child grew up."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the thing about the people who work in places like this. They bring thermoses. They do the crossword. They are somebody’s aunt."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m taking one,” I said. “You won’t remember which.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I walked to the end of the ward, to the window, to the cot where a tall girl lay with one arm hanging down over the rail and her fingers almost touching the floor. I had seen her through the door on the first day."
+  },
+  {
+   "t": "narrate",
+   "text": "She had not moved. I don’t think anyone had moved her arm in three days; there was a red line across the inside of it where the rail had pressed."
+  },
+  {
+   "t": "narrate",
+   "text": "In the cot beside hers the twins lay curled together like one animal, and I stood over them longer than I should have. I put my hand on them."
+  },
+  {
+   "t": "narrate",
+   "text": "They were warm, and their breathing was slow and exactly matched, in and out together, as if one of them were breathing for both. I could not carry three. I could not, if I am honest, carry two."
+  },
+  {
+   "t": "narrate",
+   "text": "I pulled the blanket up over the bare foot that had come out, and I said to them, in my head, in the voice I use for the mirrors, [i]wait.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "On the other side of Lupe’s cot there was a boy. Nine, perhaps, or ten. Thin. His eyes were open. Not open: a slit, a line of wet light under each lid, the way a cat’s eyes look when it is pretending to sleep in the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "He was watching me. He did not move anything but his eyes, and his eyes moved to my face and stayed there."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not look away. Not once."
+  },
+  {
+   "t": "narrate",
+   "text": "I put my finger to my lips. The slit of light blinked once, slowly, which I took for yes."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I put my arms under Lupe and lifted her out of the cot, and her hanging arm swung against my hip like the empty sleeve of a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "The nurse did not argue. She did not get up. When I walked back down the ward with Lupe on my hip, she was still looking at the floor, and I don’t think she ever saw the girl at all."
+  },
+  {
+   "t": "narrate",
+   "text": "She only saw that something terrible had passed her desk and she had not had to look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "That is what they made me for. They thought they were making a face to sell a road."
+  },
+  {
+   "t": "narrate",
+   "text": "They made a face nobody can stand to watch, and then they hung it on the front of a building full of things nobody can stand to watch, and they never once asked whether those two things might know each other."
+  },
+  {
+   "t": "narrate",
+   "text": "As the ward door swung to behind me I heard her start to cry. Very quietly. The way you cry at a desk at work, with your hand over your mouth, so that nobody in the next room will know. I don’t know who she was crying for."
+  },
+  {
+   "t": "narrate",
+   "text": "I like to think it was the girl. I think it was the crossword, and the thermos, and all the nights she had sat at that desk and not looked, and would go on not looking, and knew it."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe was heavier than she looked and lighter than she should be. She woke halfway down the back stairs. She did not scream."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at my face from very close, closer than anyone has looked in four years except Miriam’s fingers, and she frowned the way children frown at a sum."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the lady on the billboard,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You look different up close.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Worse?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it. “No,” she said. “Just more.” And then: “The twins are still in there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I can only carry one. Someone else is coming for them.” I did not know if this was true. I said it the way you put a coin under a pillow."
+  },
+  {
+   "t": "narrate",
+   "text": "The guard at the back gate was a Planchado. Pressed shirt, the card on a cord round his neck."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood up from his stool with his hand on his hip, and I walked toward him, and I did not slow down, and I saw it happen to him the way it happened to the nurse: the eyes going, the head turning as if something had struck it, the hand coming up not to stop me but to shield his own face."
+  },
+  {
+   "t": "narrate",
+   "text": "He stepped back against the wall. He let us through. As we passed I heard him say, very quietly, to nobody, “Not tonight. Not tonight.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "It is a long way from the clinic to Calle Vidrio on foot with a child on your hip and a pillowcase over your shoulder, and I went the long way, by the avenue with no name, because the short way goes past the front of the clinic, under the place where they will hang my face."
+  },
+  {
+   "t": "narrate",
+   "text": "The city on the ninth night was very quiet. The fever had gone out of it and left it weak and clear-eyed, like a patient sitting up for the first time."
+  },
+  {
+   "t": "narrate",
+   "text": "The bars were shut, or half shut, with their shutters down to the height of a man’s chest and light coming out underneath and the sound of dominoes. Outside one of them a drunk was sitting on the curb, singing to a dog."
+  },
+  {
+   "t": "narrate",
+   "text": "A moto went by and its headlight swept over us, and the drunk saw my face in it, in that one second, white dress and white face and a child in my arms, and he stopped singing and crossed himself."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, because he was drunk and honest and could not decide, he crossed himself again, the other way, and went back to his song."
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you a ghost?” said Lupe, against my neck."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The nurse thought you were.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The nurse is very tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about that for half a block. “Where are we going?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To a blind woman’s house.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Does she have food?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She has everything,” I said. “In boxes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "A por puesto passed us going down the hill, empty, its sliding door open, and the girl in the door was not singing. She only looked at me."
+  },
+  {
+   "t": "narrate",
+   "text": "Everyone who looks at me looks away, and she did not, she looked at me the whole length of the van going past as if I were a fare she was writing down, and then it turned the corner and I heard her start up again, very low, [i]Vidrio, Poblano, La Costilla[/i], as if I had reminded her of something."
+  },
+  {
+   "t": "narrate",
+   "text": "I carried Lupe up Calle Vidrio in the dark, past the laundromat, where a green chair stood out on the pavement with nobody on it and a saucer over a glass, past the shuttered TropiArepa, to Miriam’s narrow house."
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam was in the doorway before I knocked, in her moth-eaten coat, holding a strip of negatives against her chest like a crucifix."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two heartbeats,” she said. “Who’s the other one?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A girl from under the highway. And sixty-one folders.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Miriam put out her hand, and found Lupe’s face, and read it with her fingertips, slowly, the way she reads mine every morning. Lupe let her."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "Are you checking if I’m real?"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "I’m checking who I’m having breakfast with. Faces change in the night."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re blind.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Since before you were born.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe looked from Miriam to me, and back. “Then how do you know what she looks like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t,” said Miriam. “I know what she feels like. It’s better. It lies less.” Her fingers stopped at the girl’s chin. “You’re hungry. You’re very thin."
+  },
+  {
+   "t": "narrate",
+   "text": "You’ve been carrying something heavy for a long time, two somethings, I can feel it in your shoulders. Come in. Chupa, the bread. And warm the milk.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I warmed the milk."
+  },
+  {
+   "t": "narrate",
+   "text": "There was honey in a jar in the cupboard, dark, from the bees that live in the wall of the church at the top of the street, and Miriam made me put a spoon of it in the cup the way you would for a child with fever."
+  },
+  {
+   "t": "narrate",
+   "text": "Lupe held the cup in both hands and looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Milk and honey,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s good for you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s what Torso’s ticket is for,” said Lupe, very seriously, to the cup. “The land of it. He says it’s at the end of the road. I told him if he didn’t find it by payday we’d sell it.” She drank. Her eyes closed, and opened, and closed. “Don’t let me sleep.”"
+  },
+  {
+   "t": "say",
+   "char": "Miriam",
+   "expr": "neutral",
+   "text": "Nobody sleeps. Not in this house. Not tonight."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Miriam found the pillowcase, and the weight of the paper in it, and her mouth set into the line it makes when she is about to be very brave about something."
+  },
+  {
+   "t": "narrate",
+   "text": "“The writer was here,” she said. “He took the ledger to the professor’s girl. He left me these.” She pressed the negatives against her coat. “So now there are three piles of paper in this city that could knock it down. And one of them is a child.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She made me get the DESFILE box down from the top shelf of the hall cupboard, where it has sat taped shut for as long as I have lived here,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she slit the old tape with her thumbnail and laid the strips of negatives in it, one by one, counting them under her breath, and closed it, and had me put it back. Not hidden."
+  },
+  {
+   "t": "narrate",
+   "text": "Exactly where it was, with the year on the tape facing out."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where they look first is where they’ve already looked,” she said. “Fifty years, and nobody ever opened it but me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I went upstairs to wash. In the bathroom the mirror was uncovered, because Miriam doesn’t need to cover it, because Miriam can’t see it. I stood in front of it with a towel in my hands for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I hung the towel over it, the way I always do, and I washed my face in the dark, and I went down to sit with the girl."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Day 9. Night.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch47_everybody_stays_awake"
+  }
+ ]
+}

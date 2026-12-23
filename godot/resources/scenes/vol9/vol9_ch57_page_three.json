@@ -1,0 +1,92 @@
+{
+ "id": "vol9_ch57_page_three",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE THREE",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE THREE",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. THE TRUCK NOSING INTO THE PARADE. A COMMITTEE MAN IN A SASH RUNS ALONGSIDE WAVING HIS ARMS. THE STAR (A WOMAN IN TINFOIL) LOOKS BACK OVER HER SHOULDER AT THEM. THE MOON (A DOG AND A WOLF) DOES NOT CARE."
+  },
+  {
+   "t": "narrate",
+   "text": "COMMITTEE MAN: You are not on the list!"
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: (off) We’re on the walls!"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. THE COMMITTEE MAN, JOGGING, SQUINTING AT LÁZARO’S POTATO PERMIT HELD OUT TO HIM OVER THE SIDE OF THE TRUCK. CLOSE ON HIS EYES. CLOSE ON THE BACKWARDS EAGLE. A BEAT PANEL. YOU CAN HEAR HIM DECIDING HE DOESN’T GET PAID ENOUGH FOR THIS."
+  },
+  {
+   "t": "narrate",
+   "text": "COMMITTEE MAN: …Float eighteen."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: Float eighteen."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. WIDE. THE TRUCK IS IN. THE PARADE CLOSES AROUND IT LIKE WATER."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Song one. “Fourteen Days.” Loud."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. THE BAND HITS. BIG SOUND EFFECT ACROSS THE PANEL, HAND-LETTERED, JAGGED: [i]KRANGGG.[/i] PEOPLE IN THE CROWD TURN. A GOAT-HEADED MAN SPILLS HIS RUM."
+  },
+  {
+   "t": "narrate",
+   "text": "LYRIC (in a ragged balloon with no tail, because it comes from everywhere):"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]fourteen days and the rent comes due,\nfourteen days and they’re coming for you,\ncount the vans and count the fares,\ncount the children on the stairs.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. WILMER, ON HIS FEET ON THE CRATE, BOTH COWBELLS ABOVE HIS HEAD, EYES CLOSED, IN TOTAL ECSTASY, PLAYING IN A DIFFERENT TIME SIGNATURE FROM EVERYONE ELSE."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Now."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 6. SMALL. INSET. A FLAT-SHIRTED MAN IN THE CROWD, NOT DANCING. TALKING INTO HIS WRIST."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_four"
+  }
+ ]
+}

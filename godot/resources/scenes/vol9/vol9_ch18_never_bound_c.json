@@ -1,0 +1,38 @@
+{
+ "id": "vol9_ch18_never_bound_c",
+ "vol": 9,
+ "chapter": 18,
+ "type": "chapter",
+ "title": "Never Bound",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch18_never_bound.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table this morning:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. You asked him too soon. Don’t ask again. Watch where he looks.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch19_unfinished"
+  }
+ ]
+}

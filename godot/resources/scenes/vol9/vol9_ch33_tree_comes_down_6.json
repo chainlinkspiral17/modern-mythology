@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch33_tree_comes_down_6",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "6.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The first machine touched the Mother’s Tree, and the tree did not fall. It leaned, the way an old woman leans on a wall to listen to her grandchildren argue. It leaned for a long time. The men shouted. Gris’s mother sat in the low nest and did not move."
+  },
+  {
+   "t": "narrate",
+   "text": "Around the trunk the other birds of the grove went up all at once, the finches and the doves and the grackles with their oily green shoulders and the small brown ones whose names Gris never learned,"
+  },
+  {
+   "t": "narrate",
+   "text": "a whole sky of them going up together out of every branch, and wheeled once over the grove, crying, and came down again on the trees with ribbons on them, and sat in rows on the branches of the kept trees, and watched."
+  },
+  {
+   "t": "narrate",
+   "text": "Birds are practical. A bird knows which trees have ribbons. Gris’s mother did not go up."
+  },
+  {
+   "t": "narrate",
+   "text": "She was the only bird in the grove still sitting on the Mother’s Tree, and she sat in the lowest place on it, in the nest everyone said was too low, as though height had never been the point."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_7"
+  }
+ ]
+}

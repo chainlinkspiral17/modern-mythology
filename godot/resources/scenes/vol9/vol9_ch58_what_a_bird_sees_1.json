@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_1",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "What a Bird Sees",
+   "sub": "Stopover 6: Carne Calle Valle · 1.",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "A bird does not see the colors you see. A bird sees more of them."
+  },
+  {
+   "t": "narrate",
+   "text": "There is a color beyond violet that has no name in any human language, and a bird sees it as plainly as you see red, and it is painted on things you think are plain: on flowers,"
+  },
+  {
+   "t": "narrate",
+   "text": "on feathers, on the backs of certain beetles, on the faces of birds who to you look exactly alike and to each other look as different as a jaguar from a moon."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird had always seen it. She had not known there was anything to know."
+  },
+  {
+   "t": "narrate",
+   "text": "On the evening of the parade, flying over the city with her sister, she understood for the first time that the city was painted in it too."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_2"
+  }
+ ]
+}

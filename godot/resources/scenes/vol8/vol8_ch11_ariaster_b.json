@@ -1,0 +1,226 @@
+{
+ "id": "vol8_ch11_ariaster_b",
+ "vol": 8,
+ "chapter": 11,
+ "type": "chapter",
+ "title": "Ariaster",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch11_ariaster.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur looked down the pier at the town. At the chapel with its round window, where a girl in a yellow coat stood with her face turned away in two hundred and fifty-six colors,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way she had stood for more than a hundred years, and he understood, for the first time, that the man who designed that window had not been being humble or proud. He had been drawing instructions."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because they love you,” he said. “And they don’t know how to do it without wanting you to be the thing they wanted. Nobody here ever learned how. He never taught them.” He was quiet for a moment. “I’m not sure he knows how either.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The kid wiped her nose on the sleeve of the yellow raincoat, which was still too big for her, and would be for years."
+  },
+  {
+   "t": "narrate",
+   "text": "“This was my mom’s,” she said. “The coat. She said I could have it for in here. She said I’d need something to hide in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur didn’t say anything. He put his hand on the top of her hood, very lightly, the way you’d put a hand on a dog that has come in out of the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "“So you just have to turn around,” she said. “When they look.”"
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I think so. I think that’s the trick. I think that’s why the window’s like that."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it with great seriousness."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s a sad trick,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "It is. It’s a really sad trick."
+  },
+  {
+   "t": "narrate",
+   "text": "The last time she came as a child, she was sixteen by her own count, and too old for the raincoat, and she wore it anyway, with the sleeves only rolled once now, and the blue gone out of her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "She came up the pier from the sea end in the fog at nine in the morning the way she always had, and he was at the rail, and she stood beside him and looked at the town for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not going to come for a while,” she said. “I think. I’ve got school. And it’s—it’s hard. Here. Turning around all the time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Mom’s sick.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur hadn’t known that. He looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“She says it’s fine,” she said. “It’s not fine.” She held the compass in both hands."
+  },
+  {
+   "t": "narrate",
+   "text": "It had gone dull over the years, the brass worn smooth, the little square steps at its edges almost gone, as if it had been handled so much it had rounded off. “I want to give this back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not mine.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It was in your box.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It was in my box for you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Well, I’m done with it for a while,” said the kid, who was not a kid anymore, “and I want it somewhere I know where it is.” She held it out. “Please.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He took it. It was warm from her hands. The needle twitched, and swung, and settled, and pointed at her, and stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s your name?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "“I never asked,” she said. “In nine years. I just called you the Gaunt Man in my head like everybody. That’s rude. What’s your name?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had asked him in Small Wood. In twenty-three years of his life and nearly a hundred of the town’s."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man had asked, once, in the first week, and Arthur had told him, and the old man had forgotten it by morning, along with everything else. Kelly Lund had called him by somebody else’s, and he had let her."
+  },
+  {
+   "t": "narrate",
+   "text": "The town had a shape for him and didn’t care what was in it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Arthur,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out strange."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out of his mouth on the end of the pier in the fog like a word in a language he had grown up speaking and hadn’t used in years, and he felt it go out over the water, and the gulls on the rail didn’t move, and the wind didn’t turn, and nothing happened at all."
+  },
+  {
+   "t": "narrate",
+   "text": "It was just a name. Somebody had asked him for it and he had said it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Arthur,” said the girl. She tried it. “That’s a plain name.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. He laughed so hard he had to hold on to the rail, and she laughed too, without knowing why, and the gulls lifted off all at once and went up crying into the fog,"
+  },
+  {
+   "t": "narrate",
+   "text": "and somewhere far down the waterfront, in the room above the Missing Link where Pearl Pruitt’s boy had been born, a woman began to sing over a beat like a heart."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said, when he could. “It is. It’s a good one.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She went back down the pier toward the sea end and into the fog. She didn’t turn around. That was the trick."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched her go until there was nothing to watch, and then he went into the shed, and opened the chest, which opened for him now, and put the compass back in the dark, on the dark, where it lay twitching like a dog dreaming."
+  },
+  {
+   "t": "narrate",
+   "text": "And he closed the lid, and banked the plain wood around it, and sat down on it with the cat."
+  },
+  {
+   "t": "narrate",
+   "text": "Out there it was 4:51 in the morning in the back office of the Driftwood Motel."
+  },
+  {
+   "t": "narrate",
+   "text": "In a minute he would bring up the menu and quit, and take the band off, and he would be a fifty-year-old man with a three-legged dog on his foot and a Sunday strip due at noon, and he would draw it, and it would be the best one he had done in a year, and he would not hate it."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat a little longer. The cat purred. The fog came and went."
+  },
+  {
+   "t": "narrate",
+   "text": "Down the long pier the town went about its morning, the Missing Link and the Theater and the coast store under the crab with its eyes still faintly red, and the chapel, and the window, and the girl in the window with her face turned away, so that nobody would kneel."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought he would draw her. In the strip. Just once. Small, in the corner of a Sunday, a girl in a yellow raincoat at the end of a pier with her back to the reader. His readers would think it was a metaphor."
+  },
+  {
+   "t": "narrate",
+   "text": "They would be right."
+  },
+  {
+   "t": "narrate",
+   "text": "/"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch12_shift_change"
+  }
+ ]
+}

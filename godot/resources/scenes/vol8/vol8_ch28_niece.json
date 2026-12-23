@@ -1,0 +1,660 @@
+{
+ "id": "vol8_ch28_niece",
+ "vol": 8,
+ "chapter": 28,
+ "type": "chapter",
+ "title": "The Niece",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch28_niece.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Niece",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Teo Ortega was six years old the first time he met his cousin, and he hated her for about four minutes, which was how long it took her to show him the thing with the ants."
+  },
+  {
+   "t": "narrate",
+   "text": "She came on a Sunday. He was at his grandmother’s house on Larkspur, the way he was every Sunday, because his mother worked doubles at the hospital on Saturdays and slept on Sundays until two,"
+  },
+  {
+   "t": "narrate",
+   "text": "and his father took his older brother Benny to Little League, and somebody had to watch Teo, and Grandma Dee always said [i]bring him, bring him, I’ll put him to work.[/i] She put him to work. She had him set the table."
+  },
+  {
+   "t": "narrate",
+   "text": "Six plates, six forks, six glasses, every Sunday, even though it was just the two of them, him and her, and sometimes his mother later."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d asked about it once, the six, and she’d said [i]never mind, just set it,[/i] in the voice that meant it was a grown-up thing, so he set it. He liked setting it. He liked getting the forks straight."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d showed him how: the bottom of the fork lined up with the bottom of the plate, and the plate one thumb from the edge of the table. Her mother had showed her. Her mother had been very particular about forks."
+  },
+  {
+   "t": "narrate",
+   "text": "He was on the fifth fork when the kitchen door opened without a knock and his great-aunt came in."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew her. Sort of. She’d been at Christmas once, a long time ago, when he was four, and he’d sat in her lap because her coat was wet and he’d wanted to know why, and she’d told him she walked through the ocean,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he’d believed her, and then Benny told him later she was lying, there’s no ocean in Houston, dummy, it’s like an hour to Galveston, and Teo had punched him. He’d got in trouble. It had been worth it."
+  },
+  {
+   "t": "narrate",
+   "text": "She was in the same coat. Yellow. Wet. And she had a kid with her."
+  },
+  {
+   "t": "narrate",
+   "text": "A girl. Littler than him, or the same size."
+  },
+  {
+   "t": "narrate",
+   "text": "In a yellow coat too, a small one, dripping on the linoleum, and black shoes with a strap and a button, the kind girls wore to church, and she had freckles and a crooked nose and she was standing behind her mother’s leg holding on to the coat and looking at the table."
+  },
+  {
+   "t": "narrate",
+   "text": "At the six places."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi, Dee,” his great-aunt said, over his head."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother was at the stove. She’d turned around with the spoon in her hand. Teo watched her face do something he’d never seen it do. It went young."
+  },
+  {
+   "t": "narrate",
+   "text": "It went, for a second, like a little kid’s face, like Benny’s face on Christmas morning, and then it went the regular way again, and then it crumpled, and she put the spoon down on the counter without looking and it fell on the floor and she didn’t pick it up."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "You brought her."
+  },
+  {
+   "t": "narrate",
+   "text": "“He said I could.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“[i]He said.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Dee. Please. Not today.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother looked at the girl. The girl looked back at her from behind the coat."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi, baby,” said his grandmother, very softly, the way she talked to the cat. “Hi, Aria.”"
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "Hi."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m your Tía Dee.”"
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "I know. You’re the one on the step."
+  },
+  {
+   "t": "narrate",
+   "text": "He hated her because she sat in his chair."
+  },
+  {
+   "t": "narrate",
+   "text": "Not his chair. He didn’t have a chair."
+  },
+  {
+   "t": "narrate",
+   "text": "But he always sat in the same one when it was just him and Grandma Dee, on the side by the window, because you could see the carport and the old bike out the window, the rusty one with the wasps’ nest, and he liked to watch the wasps."
+  },
+  {
+   "t": "narrate",
+   "text": "And the girl walked straight past all the other places and climbed up into that one, on her knees, the way little kids did, and put her hands flat on the table on either side of the plate, and looked out the window at the bike."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "That’s my chair."
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "No it’s not. It’s my mommy’s."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at his great-aunt. She was standing in the doorway with her hand over her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s okay,” his great-aunt said. “It’s okay, mija. You can sit there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So he hated her. He sat across from her, in the place in front of the stove, and stared at her, and she didn’t care. She was looking at everything. The plates. The forks. The cabinets."
+  },
+  {
+   "t": "narrate",
+   "text": "The calendar from Alvarado Tire & Brake on the wall by the phone, with the picture of a tire on it. She looked at everything the way you look at something on the TV, Teo thought, something you’d heard about."
+  },
+  {
+   "t": "narrate",
+   "text": "She reached out and touched the fork in front of her, very carefully, with one finger, as if it might be hot."
+  },
+  {
+   "t": "narrate",
+   "text": "“This is the real one,” she said."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "The real what?"
+  },
+  {
+   "t": "narrate",
+   "text": "“The real table. I’ve seen it. I’ve seen it in my sleep. But this is the real one.” She touched the plate. “Mommy, it’s the real one.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know, baby.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Teo didn’t know what she was talking about. He decided she was weird. He decided to say so."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re weird,” he said."
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "I know. Do you want to see the ants?"
+  },
+  {
+   "t": "narrate",
+   "text": "There were ants in the carport."
+  },
+  {
+   "t": "narrate",
+   "text": "There were always ants in the carport, little red ones that bit, that came up out of the crack in the concrete by the drain and went in a line to the old bike and up the frame and into the seat where the wasps were, and nobody had ever figured out what they were doing up there."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo had watched them a hundred times."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl took him out there by the hand. She didn’t ask. She just took his hand, the way you’d take a little kid’s hand, even though he was bigger, and pulled him out the kitchen door into the heat, and squatted down by the drain in her church shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Watch,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She put her finger on the concrete, in the line of ants. Not on them. Next to them. And drew a circle. Slowly. With her fingertip, in the dust on the concrete, a circle about as big as a plate around the place where the ants came out of the crack."
+  },
+  {
+   "t": "narrate",
+   "text": "And the ants went round it."
+  },
+  {
+   "t": "narrate",
+   "text": "All of them. The whole line. They came up out of the crack and instead of going straight to the bike they went round. Round the inside of the circle she’d drawn. Round and round."
+  },
+  {
+   "t": "narrate",
+   "text": "A ring of red ants going round in the dust in the carport in the heat, like water going round a drain, like the old bike going round the tree in the stories his grandmother told when she’d had a glass of wine at Thanksgiving."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo stared."
+  },
+  {
+   "t": "narrate",
+   "text": "“How’d you do that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” said the girl. “It just happens. Everything goes round when I’m here.” She looked up at him. Her eyes were a color he didn’t have a crayon for. “It’s because of my mommy. She went round the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "So now everything goes round when I come. That’s what my daddy says.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s your daddy?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s old,” she said. “He lives in a glass house. He made all this.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Made what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She waved her hand. The carport. The bike. The ants going round. The heat coming up off the concrete, and the freeway at the end of the street, and the sky, white and huge. Everything."
+  },
+  {
+   "t": "narrate",
+   "text": "“This,” she said. “Houston.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Teo looked at her for a long time. Then he squatted down beside her and put his own finger on the concrete, and drew a circle, the same size, around nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing happened."
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "It only works for me. Sorry."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "That’s okay."
+  },
+  {
+   "t": "narrate",
+   "text": "And it was. He didn’t hate her anymore. He’d stopped hating her somewhere around the second time the ants went round, and he would never quite start again, in thirty years, though there were times he’d try."
+  },
+  {
+   "t": "narrate",
+   "text": "They stayed two hours."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the girl’s mother said they had to go, and his grandmother cried, which Teo had never seen, not even when Grandpa Marcus’s mother died, and the girl stood in the kitchen doorway in her yellow coat, which was dry now, and looked back at the table, at the six places, and said:"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s that one for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was pointing at the sixth place. At the end. Where nobody sat."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother wiped her face with the dishtowel."
+  },
+  {
+   "t": "narrate",
+   "text": "“That one’s for you, baby,” she said. “That’s been for you a long time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked at it. Then she walked back across the kitchen in her church shoes and climbed up into the chair at the end, the sixth chair, and sat there, on her knees, with her hands flat on the table, for about ten seconds."
+  },
+  {
+   "t": "narrate",
+   "text": "Very serious. Like in church. Then she climbed down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay,” she said. “Now I sat in it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And they went out the front door and up the street toward the freeway, the two yellow coats, the big one and the little one, holding hands, and Teo stood at the window with his grandmother and watched them go,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when they were out of sight his grandmother went down the hall to the back room, the empty one, with the stain on the wall, and shut the door, and he heard her in there for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "When he went back out to the carport, the ants were still going round."
+  },
+  {
+   "t": "narrate",
+   "text": "They went round for six days. His grandmother called him on the phone on Wednesday to tell him. Then on the seventh day they went back to the bike."
+  },
+  {
+   "t": "narrate",
+   "text": "The second time, he was eighteen, and she was ten, and that was the worst one."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know that, then. He’d know it later, the way you know which year of your life was the bad one only after you’re out of it."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the year his father left, and his mother moved them into the apartment on Airline over the laundromat, and Benny joined the Army and went to Fort Hood and then to somewhere he couldn’t say,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Teo dropped out of Waltrip in February of his senior year and went to work for a man named Fermín who did AC repair out of a van,"
+  },
+  {
+   "t": "narrate",
+   "text": "because he was good with his hands and he couldn’t stand to sit still in a classroom and his grandmother had told him, for years, that his great-grandfather had done AC, Ray Moreau, [i]the best there was, mijo, he could fix anything that blew[/i], and Teo thought maybe it was in the blood."
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t. He was bad at it. He was bad at it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "He was at his grandmother’s that Sunday because he’d come to fix her unit in the back room. It had been running for thirty-six years. Nonstop."
+  },
+  {
+   "t": "narrate",
+   "text": "Grandma Dee paid the electric on it every month and wouldn’t let anybody turn it off, and it had finally started making a noise like a coffee can full of bolts, and she’d called him."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Your great-grandfather would have had it fixed in ten minutes,[/i] she said on the phone. He’d been at it for three hours."
+  },
+  {
+   "t": "narrate",
+   "text": "He was flat on his back on the floor of the empty room with the cover off the unit and his hands black to the wrists,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he was sweating through his shirt even with the cold coming out of it, and he was swearing, quietly, in English and in Spanish, at the compressor, when somebody said from the door:"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re doing it wrong.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He sat up and hit his head on the windowsill."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a girl in the doorway. Ten, eleven. Skinny. In a yellow raincoat, wet, and jeans, and sneakers, white ones. Freckles. A crooked nose."
+  },
+  {
+   "t": "narrate",
+   "text": "Her hair was cut short, like a boy’s, and it was a color he didn’t have a name for, dark, or not dark, and her eyes were the color he’d never had a crayon for, and she was looking at the stain on the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re Teo,” she said, still looking at the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "“Aria.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You got big.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah. You didn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him then. “It’s been four years,” she said. “For me.” She came into the room and stood in front of the stain, close, her nose almost touching it. “It’s been twelve for you. Mom says three to one."
+  },
+  {
+   "t": "narrate",
+   "text": "She says that’s the rate. Like money.” She put her hand up flat on the stain, at the height where the knob would have been, the way Teo had seen his grandmother do a hundred times. “It’s cold,” she said. “It’s always cold."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s the ocean. It’s the other side. My side.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How do you know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve touched it from the other side,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "She was right; he was doing it wrong. She didn’t know anything about compressors."
+  },
+  {
+   "t": "narrate",
+   "text": "But she sat down on the floor next to him with her knees up and watched him for ten minutes, and then she said, “Why don’t you just turn it off?” and he said, “Because Grandma won’t let anybody turn it off,” and she said, “Why?” and he said, “I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "Because of your mom. Because of the door. Because it’s been running since your mom left and she thinks if it stops something bad happens,” and Aria said, “What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know. She doesn’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria looked at the unit for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Turn it off,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Teo. Turn it off. I’m here. It’s okay if I’m here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know why he did it. He’d think about it, after."
+  },
+  {
+   "t": "narrate",
+   "text": "He reached up and put his hand on the switch, the old toggle switch Ray Moreau had wired into the wall thirty-six years ago with a little piece of masking tape on it that said in faded pencil [i]DO NOT[/i], and he looked at his cousin, and she nodded, and he turned it off."
+  },
+  {
+   "t": "narrate",
+   "text": "The compressor went [i]clunk[/i], and the fan ran down, slower and slower, and stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "And the house was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo had never heard it quiet. He’d been coming to this house every week since he was born and he had never once heard it without that unit running in the back. It was like taking your hand off your ear."
+  },
+  {
+   "t": "narrate",
+   "text": "It was like the second after a car alarm stops. The whole house rang with it. And under the ringing, very far off, so far that at first he thought it was the freeway, he heard something else."
+  },
+  {
+   "t": "narrate",
+   "text": "A crash. A long slow crash, and a hiss, and another crash."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the stain. Aria was looking at it too. She had her hand on it."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s the ocean,” she said. “That’s what she hears. That’s what Tía Dee’s been keeping out. Every night. Thirty-six years.” She took her hand off the wall and looked at her palm. It was wet."
+  },
+  {
+   "t": "narrate",
+   "text": "“She doesn’t want to hear it, because if she hears it she’ll go through. She thinks. She thinks she’ll go through after my mom. So she keeps it running.” She wiped her hand on her jeans. “Turn it back on. She’s coming.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He turned it back on. The compressor kicked. The fan started. The noise like bolts in a can started up again, worse, and the sound under it was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "A second later his grandmother was in the doorway in her housecoat, sixty-seven years old, holding on to the frame, white in the face."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did it stop?” she said. “Teo. Did it stop?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No, Grandma,” he said. “It’s fine. It’s still going.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him. She looked at Aria, sitting on the floor with her knees up and her wet hand on her jeans, the way her mother had sat, under the tree, against the wall, everywhere. She knew. Teo could see that she knew."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t say anything. She went back down the hall."
+  },
+  {
+   "t": "narrate",
+   "text": "He fixed the unit that afternoon. It was the fan bearing. Aria held the flashlight."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the visit the women came."
+  },
+  {
+   "t": "narrate",
+   "text": "He never knew how they found out. Somebody saw. Somebody always saw, on Larkspur. Mrs. Fontenot’s granddaughter, who lived in the Fontenot house now, or the Nguyens across the street, or somebody’s kid on a bike."
+  },
+  {
+   "t": "narrate",
+   "text": "By five o’clock there were people on the sidewalk in front of the house. Not many. Eight, maybe. Ten."
+  },
+  {
+   "t": "narrate",
+   "text": "Women, mostly, older women, Mexican and Salvadoran and one Vietnamese lady from three streets over that Teo’s grandmother knew from church, and two of them had candles."
+  },
+  {
+   "t": "narrate",
+   "text": "The tall glass ones from the botánica on Airline, the ones with the girl on them, the girl with no face, the clear glass where the face should be. Doña Chela’s candles. Doña Chela had been dead for twenty years."
+  },
+  {
+   "t": "narrate",
+   "text": "Her granddaughter Yesenia ran the shop now, and she was there, on the sidewalk, in the front, holding a candle, lit, in the daylight."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "What do they want?"
+  },
+  {
+   "t": "narrate",
+   "text": "He was at the front window. His grandmother was beside him. Aria was behind them, in the hall, in the dark of the hall, where they’d put her."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "Her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?”"
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother didn’t answer. She was looking at Yesenia’s candle. At the girl on the glass, and the clear place where her face was."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because they’ve been praying for her for sixty years,” his grandmother said. “Since before your mother was born. Since before I was. [i]La niña que viene.[/i] Doña Chela used to sell those candles to women who couldn’t have babies."
+  },
+  {
+   "t": "narrate",
+   "text": "Women whose babies died. Women who wanted something to come. I don’t know where she got it. Nobody knew. She said a man came into the shop once and told her what to put on the glass.” She was quiet. “And now she’s come."
+  },
+  {
+   "t": "narrate",
+   "text": "And they know it. I don’t know how. They just know it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria came out of the hall."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "Mija, no. Stay back."
+  },
+  {
+   "t": "narrate",
+   "text": "But Aria went past them both and opened the front door and went out onto the step. The top step. In the yellow coat."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there, ten years old, skinny, with her short hair and her crooked nose, and looked at the women on the sidewalk, and they looked at her."
+  },
+  {
+   "t": "narrate",
+   "text": "And Yesenia knelt."
+  },
+  {
+   "t": "narrate",
+   "text": "Right there. On the sidewalk on Larkspur Drive, in front of the house, on the hot concrete, in her work clothes, with the candle in both hands. She went down on both knees and looked up at Aria on the step."
+  },
+  {
+   "t": "narrate",
+   "text": "And Teo, at the window, watched her face go."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch28_niece_b"
+  }
+ ]
+}

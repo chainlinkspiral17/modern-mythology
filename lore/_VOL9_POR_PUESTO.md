@@ -1,0 +1,83 @@
+# Vol 9 · Por Puesto — the visual novel
+
+Started 2026-12-23. Andy: "go ahead and look at the latest rough drafts of
+scumm and por puesto on the drive and begin building out the basic text
+version of their visual novels leaving room for all the features and
+improvements we currently have." Then: "por puesto is modern south american
+magickal realism."
+
+Status: **VN text draft 1** (every word of the manuscript is in a scene).
+Nothing here is done; draft 2's targets are at the bottom.
+
+## The source (CANON = THE TEXT)
+
+Drive folder **Por Puesto (Modern Mythology Vol. IX)**. The latest draft is the
+two-part **expanded draft** (Dec 19); the folder's "clean copy (76k words)",
+"working draft with notes" and "outline options" are the earlier version and
+its planning.
+
+| Part | Drive doc | Repo copy | Words |
+|---|---|---|---|
+| Prologue to Stopover 3 (ch 1–32) | `1XF22y0ucZ8ciAzeKluNi0Tl-hZZHUFZKmn4MlEzvZbc` | `lore/manuscripts/vol9_por_puesto/part1_prologue_to_stopover3.md` | 80,396 |
+| Stopover 4 to the Terminus (ch 33–70) | `1MCrskLZ29dTDe-bOrUsuavXbgtzsrXHguKac6jugPss` | `…/part2_stopover4_to_terminus.md` | 113,206 |
+
+Read through the Docs HTML export by `godot/tools/manuscript_ingest.py`
+(italics and numbered lists kept — the set lists, HOW TO BE IN RUTA 99), and
+matched word for word against the plain-text export.
+
+The book's eight stretches: **Prologue: Seat Paid** (ch 1–2) · **Stopover 1:
+Payday** (3–12) · **Stopover 2: Overpass** (13–22) · **Stopover 3: Market**
+(23–32) · **Stopover 4: Fever** (33–42) · **Stopover 5: Nesting Dolls**
+(43–52) · **Stopover 6: Carne Calle Valle** (53–62) · **Terminus: Next Payday**
+(63–70). Each is a part card in the game.
+
+## How the text became scenes (`godot/tools/manuscript_vn.py`)
+
+    python3 godot/tools/manuscript_vn.py lore/manuscripts/vol9_por_puesto [--dry-run|--check]
+
+Same rules as SCUMM (`lore/_VOL8_SCUMM.md`): 70 chapters → **228 scenes** (the
+numbered movements "1." "2." … are scenes with their numeral on the card; the
+`* * *` breaks are short cards, or a new scene after 40 lines), in index.json
+`"9"`, flowing on from vol 8. Prose → `narrate` pages; the lyrics, letters,
+set lists, ledgers and the comic's PAGE ONE … BACK COVER keep their own line
+breaks and bold headers. 153 lines are `say` where the text names the
+speaker (Miriam, Torso, Timtam, Stuttgart, Yaya, "her father", the nurse …);
+**992 narrate pages still hold dialogue**. `--check`: 193,475 words, the only
+ones not in a node are 339 words of bare speech tags. One placeholder `bg` per
+chapter (`assets/backgrounds/vol9_ch<N>_<slug>.jpg`, to be made).
+
+## The look (Andy, 2026-12-23)
+
+"Modern south american magickal realism." Modern — the no-retro rule holds
+for this volume. Draft 1 has the `caliente` skin (SkinDB): a coffee-dark box,
+a marigold rule running into bougainvillea pink, cream Literata type, marigold
+Cinzel plates.
+
+## Draft 2 targets
+
+1. **Stage the dialogue** (as SCUMM's target 1): the 992 prose pages with
+   speech, calls filed in vn.json `"speakers"`.
+2. **Who narrates.** The book speaks in a choral "we" (the tellers at the
+   stand on Avenida Sin Nombre), in first-person "I" sections, and through Gris
+   in the grove. Draft 1 reads all of it as `_narrator_vol9`; a narrator voice
+   per teller is Andy's call (vn.json `"narrators"` takes a chapter's "I").
+3. **Documents as pages.** HOW TO BE IN RUTA 99, the set lists, the letters on
+   the hall table, the delivery logs, the routing on the back of a ministry
+   flyer, the comic RUTA 99 #1 (ten pages and a back cover): inserts or CGs,
+   not narration boxes.
+4. **Songs.** RUTA 99's songs are in the text (Fourteen Days, Arepa Moon, Six
+   Seats, The Kid on the Bumper, Who Paid for the Road …): music direction and
+   cue sheets; any temp track is Andy's to make.
+5. **Places.** One background per location: the van stand under the almond
+   trees, Don Ezequiel's van and the other vans, Poblano, La Costilla, La
+   Hondonada, Barrio Espejo, the Mother's Tree grove, the cemetery of
+   elevators, the market behind the tomato women, San Ramón's church hall, the
+   bar with no name at Los Caños, the hotel on the mountain, Terminal Cielo.
+   The list goes to Andy to generate.
+6. **The look in the frame.** A warm, modern post-process register for vol 9
+   (TripSync has none yet); [mood:] / [shot:] / [air:] / [sfx:] cues; the LOOK;
+   portraits.
+
+## Lessons
+
+See `lore/_VOL8_SCUMM.md` § Lessons — the same converter, the same rules.

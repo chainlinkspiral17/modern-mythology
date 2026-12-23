@@ -1,0 +1,250 @@
+{
+ "id": "vol9_ch53_twenty_two",
+ "vol": 9,
+ "chapter": 53,
+ "type": "chapter",
+ "title": "Twenty-Two",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch53_twenty_two.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Stopover 6: Carne Calle Valle",
+   "sub": "Por Puesto",
+   "duration": 2400
+  },
+  {
+   "t": "interlude",
+   "text": "Twenty-Two",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "On the eve of a parade the masks come out of the cellar under the cathedral, where we sleep. We have slept beside them for fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "They hang on hooks along the wall behind our bumper in canvas bags that smell of camphor and candle smoke, and every year on the eve the committee men come down the ramp with torches and take them off the hooks one by one and carry them up into the light, and we watch, and we count."
+  },
+  {
+   "t": "narrate",
+   "text": "You should know the cellar, since you will not be let into it."
+  },
+  {
+   "t": "narrate",
+   "text": "It runs under the whole nave, low and vaulted, brick the color of dried blood, and it smells of what it has held: camphor, wax, damp, engine oil, the vinegar the sacristan uses on the brass,"
+  },
+  {
+   "t": "narrate",
+   "text": "and under all of it the cold mineral breath of the old river, which still runs somewhere below the floor, the old men say, and can be heard on quiet nights if you put your ear to the drain by the font."
+  },
+  {
+   "t": "narrate",
+   "text": "The committee keeps its things here. Folding chairs. The drums for the Easter procession. A plaster Christ with no arms who is waiting to be repaired and has been waiting since before the devaluation."
+  },
+  {
+   "t": "narrate",
+   "text": "Three hundred candles in crates. And us, at the bottom of the ramp, nose to the wall, where Don Ezequiel parks every night and does not sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "The committee secretary is Don Rufino."
+  },
+  {
+   "t": "narrate",
+   "text": "He is eighty-one and has a pencil behind each ear, one for writing and one for crossing out, and he stands at the foot of the ramp with a clipboard and calls each mask by name as it comes off its hook, as if he were calling the roll at a school."
+  },
+  {
+   "t": "narrate",
+   "text": "The youngest committee man this year is a boy of nineteen named Hilario, a nephew of somebody, who has been told the stories and believes all of them, and who has asked to be excused from carrying the Devil."
+  },
+  {
+   "t": "narrate",
+   "text": "He was not excused."
+  },
+  {
+   "t": "narrate",
+   "text": "There are twenty-two. There have always been twenty-two. There used to be twenty-three."
+  },
+  {
+   "t": "narrate",
+   "text": "We will name them in the order they went up the ramp this evening, the eve, Day 12, because nobody else will write it down and the masks deserve a list. We have had fifty years to learn them. We know which ones creak."
+  },
+  {
+   "t": "narrate",
+   "text": "The Fool. Papier-mâché, grinning, a dog biting at his heel that is part of the mask and barks when the wearer opens his mouth. Worn this year by a butcher’s boy who has never been to the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "The dog has a name, Pulga, and a bite that has been mended with wire, and every year when Don Rufino calls [i]the Fool[/i] it barks before anyone has put the mask on, and the committee men laugh, and Hilario does not."
+  },
+  {
+   "t": "narrate",
+   "text": "The Magician. Four hands, two of them stuffed gloves, holding a cup, a knife, a coin and a stick. The coin is real. Every year someone steals it and every year it is back by morning."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Rufino says it is a coin from the first collection for the first parade, the one that paid for the masks themselves, and that it comes back because it was the only coin in the fund that was ever spent on what it was given for."
+  },
+  {
+   "t": "narrate",
+   "text": "The High Priestess. A veil of black lace over a face of white plaster with no mouth. She is always worn by a woman who will not tell you her name, and she is always the first to dance."
+  },
+  {
+   "t": "narrate",
+   "text": "This year she came down the ramp to collect it herself, in a black dress, before the committee could carry it up, and took it off its hook with both hands and kissed the plaster where the mouth would be, and went up into the light without a word, and Don Rufino wrote nothing down."
+  },
+  {
+   "t": "narrate",
+   "text": "The Empress. Pregnant, crowned with mangoes, carried on a litter. The committee says she is fertility. The market says she is the price of fruit."
+  },
+  {
+   "t": "narrate",
+   "text": "The Emperor. A minister’s face, painted new every year, on a body in a general’s coat. This year the paint is still wet and nobody can agree whose face it is."
+  },
+  {
+   "t": "narrate",
+   "text": "The Hierophant. A bishop with a lottery wheel for a hat. Sor Lotería blesses him on the cathedral steps and he blesses her back and they both pretend not to notice."
+  },
+  {
+   "t": "narrate",
+   "text": "The Lovers. Two heads on one body, kissing, made in the year of the first pageant on the coast. One face was repainted in the 1990s, after a surgery. Nobody remembers which."
+  },
+  {
+   "t": "narrate",
+   "text": "The Chariot. A cart pulled by two men in horse heads, one black, one white, who pull in different directions so that the cart goes in a circle all night. The crowd loves it. It never arrives anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Strength. A girl holding open the jaws of a jaguar. The jaguar is a man. The girl is always played by the smallest dancer in Los Mil Escalones, and she carries him down all three hundred and seventy-three steps."
+  },
+  {
+   "t": "narrate",
+   "text": "The Hermit. An old man with a lantern, walking alone at the very front, looking for something. In the old parade he carried a candle. This year the committee gave him a torch with batteries, and he has refused it."
+  },
+  {
+   "t": "narrate",
+   "text": "We watched him refuse it. He is a retired schoolteacher from Poblano who has walked at the front of the parade for twenty-two years and has never once seen it, because the Hermit does not look back."
+  },
+  {
+   "t": "narrate",
+   "text": "He held the torch in his palm as if weighing a fish, and switched it on, and switched it off, and handed it back to Hilario."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The old Hermit,[/i] he said, [i]walked the whole route with a candle in the year of the old parade, in the wind, in the rain at the end of it, and it never went out. I was eleven. I walked behind him. I watched the flame the whole way.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]If I carry a torch, what am I looking for?[/i] Don Rufino said fire regulations. The Hermit said he would hold the candle in his hand and the fire could regulate itself. They are still arguing. The candle is in his pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "The Wheel of Fortune. A real wheel, a bus wheel, taken off the old Ruta 99 when it was scrapped, with seats bolted to it that children ride as it rolls."
+  },
+  {
+   "t": "narrate",
+   "text": "Justice. Blindfolded, with scales. One pan holds a stone. The other holds a child’s shoe. They balance. Every year someone asks the committee to change this one, and every year the committee says it is traditional."
+  },
+  {
+   "t": "narrate",
+   "text": "It is not traditional. We remember when the shoe was put in the pan. It was the year after the old parade, and it was a girl’s school shoe, black, with a buckle, and nobody on the committee has ever said whose."
+  },
+  {
+   "t": "narrate",
+   "text": "The Hanged Man. Upside down, feet tied to a cross of broom handles, smiling, coins falling out of his pockets. The crowd picks them up. They are always pesos from before the devaluation."
+  },
+  {
+   "t": "narrate",
+   "text": "Death. On stilts, three meters tall, a bone face, handing out sweets. The children run to him first. They always have. Death has the best sweets."
+  },
+  {
+   "t": "narrate",
+   "text": "They are made by the nuns of the convent behind the market, milk and sugar boiled down to a brown fudge and cut into skulls,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the nuns say the secret is that they stir it for exactly as long as it takes to say the names of everyone in the convent who has died, which takes longer every year, which is why the sweets keep getting better."
+  },
+  {
+   "t": "narrate",
+   "text": "Temperance. Two jugs, pouring water from one to the other and never spilling. This year the water is not water. Someone has filled the jugs with milk and honey."
+  },
+  {
+   "t": "narrate",
+   "text": "The Devil. Horns, a road-and-sun badge on his lapel that wasn’t there last year, two small chained figures at his feet in pressed shirts. The committee did not make this one this year. Nobody knows who did. It was on the hook with the others."
+  },
+  {
+   "t": "narrate",
+   "text": "Hilario carried it."
+  },
+  {
+   "t": "narrate",
+   "text": "He carried it the way you carry a pan of hot oil, at arm’s length, with his face turned away, and halfway up the ramp one of the small chained figures in pressed shirts swung on its chain and tapped him on the wrist, and he made a sound we have only ever heard from a brake, and did not drop it."
+  },
+  {
+   "t": "narrate",
+   "text": "We will say that for him. He did not drop it. At the top of the ramp, the sacristan told Don Ezequiel afterward, he handed it to the man who would wear it, a big quiet stevedore from the port road,"
+  },
+  {
+   "t": "narrate",
+   "text": "and went and sat on the cathedral steps with his head between his knees, and Sor Lotería, who was blessing the Hierophant, came over and sold him a year of somebody else’s courage for the price of a coffee, and he bought it."
+  },
+  {
+   "t": "narrate",
+   "text": "The Tower. Cardboard, four stories, painted to look like La Torre Hueca, with tiny people falling from its open floors. It is set alight on purpose at the end of the route and everyone cheers."
+  },
+  {
+   "t": "narrate",
+   "text": "The Star. A naked woman made of tinfoil pouring water into a lake that is a mirror on the ground. The dancers must not step on the mirror. Every year one of them does."
+  },
+  {
+   "t": "narrate",
+   "text": "The Moon. A dog and a wolf howling at a lamp on a pole, and a crayfish crawling out of a puddle that is painted on a sheet. In the old parade the crayfish was alive."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sun. A child on a white horse under a sun with a face. The horse is real. The child is chosen by lottery from the barrios under the highway."
+  },
+  {
+   "t": "narrate",
+   "text": "This year the lottery was not held, because there are no children under the highway any more."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Rufino wrote a question mark on his clipboard beside the Sun, and then crossed it out with the other pencil, and then wrote it again."
+  },
+  {
+   "t": "narrate",
+   "text": "Judgement. An angel with a trumpet, and below him the dead climbing out of their coffins. The coffins are cardboard."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead are the residents of La Hondonada, who volunteer every year, and every year they come up out of their streets in clothes fifty years out of fashion, and every year they say they have done this before."
+  },
+  {
+   "t": "narrate",
+   "text": "The World. A dancer inside a wreath, spinning, and at the four corners of the wreath a lion and a bull and an eagle and a man. When the dancer stops spinning, the parade is over."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch53_twenty_two_b"
+  }
+ ]
+}

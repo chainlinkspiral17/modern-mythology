@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch33_tree_comes_down_3",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The sisters had gone already. They had clawed and beaked their way down and scattered in every waking direction, one to the river, one to the market where the bird seller kept his cages, one nobody knew where."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris had gone east, and east, and east, and come back, because east kept turning out to be a fence."
+  },
+  {
+   "t": "narrate",
+   "text": "The one in the cage she had seen. The other two she had not. A bird does not mourn what it has not seen. That is the mercy in a bird."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris had seen one, and so there was a place under her breastbone, just above the keel, that was shaped exactly like a small grey bird with its head down in the corner of a wooden box, and the place did not go away when she slept, and it did not go away when she sang."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_4"
+  }
+ ]
+}

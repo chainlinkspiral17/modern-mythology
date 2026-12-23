@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_4",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "4.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister saw them too, but less."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister had been a long time in a cage under a blanket, and a bird kept under a blanket forgets some of the colors the way a caged bird forgets the east wind, a little at a time, until what is left is only the colors of seed and of the hand that brings it."
+  },
+  {
+   "t": "narrate",
+   "text": "She flew close, closer than birds fly, a wing’s width away, and every so often she dropped out of the air and landed on something, a lamp, a wire, a shop sign shaped like a shoe, and sat there, looking about her as if waiting to be fed, and then remembered, and came up again."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird did not leave her. Twice she circled back and sat beside her on a wire until the remembering was finished. That is what the place above the keel is for."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_5"
+  }
+ ]
+}

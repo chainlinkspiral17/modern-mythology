@@ -1,0 +1,158 @@
+{
+ "id": "vol8_ch33_one_point_b",
+ "vol": 8,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "One Point",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch33_one_point.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "In the farthest hall the girl stood beside the empty stool."
+  },
+  {
+   "t": "narrate",
+   "text": "The readers at the end of the hall were turning around, one by one, slowly. Not all of them. The Singular were weeping. The Plural were very still. Some of the Turned were laughing, quietly, the way he had laughed, as if they’d caught it."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked down at the Dreamer, on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "“You can have your spot back,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t need it,” the girl said. “I’m too big to sit on the floor.” She looked at the empty stool. “He’ll come back tomorrow. Probably. He always does. Somebody should be here.”"
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "He’ll try to beat it."
+  },
+  {
+   "t": "narrate",
+   "text": "“He can’t. There isn’t any higher.”"
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "I know. He’ll try anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl thought about it, with her head on one side."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good,” she said. “That’s good. Then he’ll have something to do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The order argued about it for seventy years."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular said it was a sacrilege. The Maker’s number had stood at the top of the first cabinet since before Arcadeum was made, and a child had come and put a number over it, and not even her own name."
+  },
+  {
+   "t": "narrate",
+   "text": "They said the halls had flickered at the moment it happened, which was true, and that it was a warning. Some of them said it was the end of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "Brother Halt, who did not remember his name, said [i]is the Old Player the Maker[/i] over and over in the concourse for a week and then stopped saying it and never said anything again."
+  },
+  {
+   "t": "narrate",
+   "text": "The other Singular, the younger ones, said it was a sacrament. They said the Maker had looked upon His daughter and spoken and been glad, and that this was the completion of the first game, and that the number 999,999 was holy, and painted it on their coats."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plural said it was a kid beating her dad at a video game, and that if the order had a single brain in its eleven thousand heads it would go home and leave the two of them alone."
+  },
+  {
+   "t": "narrate",
+   "text": "The Turned said nothing. The Turned had begun to say [i]good game[/i] to one another, in passing, in the aisles, and to mean by it something nobody could quite explain."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst, asked at the lectern, said: “Observation: she stopped at one point. She could have gone on. She had all her lives. She saw where the numbers went after that.” And then, after a long time: “I don’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "I think it was a kindness. I think she left him somewhere to stand.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector catalogued it. Item two, revised. [i]Tide Pool. High score 999,999, E.S.M., year 80. Previous, 999,998, D.N.D., before year 0. Do not reset.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And the Dreamer went back to the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The old man came the next day. He sat down on the stool and put his hands on the controls and played, and the Dreamer sat beside him with its back against the next cabinet over, and didn’t speak."
+  },
+  {
+   "t": "narrate",
+   "text": "He played the way he always had, carefully, the crab across the tide pool and back, for hours. He never got close. He never would. The numbers at the top didn’t change for the rest of his life."
+  },
+  {
+   "t": "narrate",
+   "text": "But at the end of every run now, when the crab went out and the screen went black and the green letters came up at the top, the two lines, the old one under the new one, he would look at them for a moment."
+  },
+  {
+   "t": "narrate",
+   "text": "And his shoulders would come down. And sometimes, not every day, but sometimes, under his breath, with his mouth closed, the Dreamer would hear him laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer kept the place warm. That was all."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been made out of a dream of standing behind someone who wouldn’t turn around, and it had learned, on the floor of the farthest hall, the day of the one point, that sometimes they did. That was enough."
+  },
+  {
+   "t": "narrate",
+   "text": "It would be enough for seventy years."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t know then what it would give up for the girl, later, or what it would forget. It didn’t know any of it."
+  },
+  {
+   "t": "narrate",
+   "text": "It sat on the floor in the green light and listened to the [i]bip[/i], and the old man’s breath, and kept the place warm, and was, for that time, as happy as anything in the halls had ever been."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch34_forty_one_seconds"
+  }
+ ]
+}

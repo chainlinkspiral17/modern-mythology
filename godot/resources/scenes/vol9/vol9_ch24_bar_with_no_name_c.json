@@ -1,0 +1,152 @@
+{
+ "id": "vol9_ch24_bar_with_no_name_c",
+ "vol": 9,
+ "chapter": 24,
+ "type": "chapter",
+ "title": "The Bar With No Name",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The amp had been green. That was what he remembered first, always: the color, a sick hospital green, the paint chipped down to the wood at the corners."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been sixteen."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had turned up at the laundromat one Saturday with it on his back, tied on with a bungee cord from his father’s stall, having carried it on foot from the electronics stalls at the far end of the market,"
+  },
+  {
+   "t": "narrate",
+   "text": "through the whole length of El Mercado de Abajo and up Calle Vidrio in the heat, because he had not had the bus fare left after paying for it. He had set it down by the dryers."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been red to the ears and soaked through and had not said anything at all, and Timtam’s mother had brought him a glass of water and a towel, and Stuttgart had said, to the towel, “It’s yours,” and gone home."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had plugged his mother’s guitar into it that afternoon and played until the woman in the flat upstairs banged on the floor with a broom. It had buzzed. It had a crackle in the bass like frying."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the best thing anyone had ever given him, and he had never said so, because he was sixteen, and then because he was seventeen, and then because it was too late to say it without it meaning something."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, years after, the scooter."
+  },
+  {
+   "t": "narrate",
+   "text": "He had lent the money without being asked, because Stuttgart had lost the job at the bakery and was walking his deliveries, and Timtam had pushed the envelope across the TropiArepa counter and said [i]pay me when you can[/i], and felt generous for a month."
+  },
+  {
+   "t": "narrate",
+   "text": "And Stuttgart had paid. Every first and every fifteenth, in pieces, folded small, for two years."
+  },
+  {
+   "t": "narrate",
+   "text": "And the last piece had been forty short, and folded inside it, on a scrap of delivery docket, in Stuttgart’s square capitals, a single word: AMP."
+  },
+  {
+   "t": "narrate",
+   "text": "He had taken it as an insult. He had been taking it as an insult for ten years. That you could invoice a gift. That you could carry a thing across the city on your back for your friend and then, years later, send him the bill."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood on the step in Los Caños and understood, too late, for the hundredth time, that Stuttgart had not been sending him a bill. He had been telling him that he remembered. That he had never stopped carrying it."
+  },
+  {
+   "t": "narrate",
+   "text": "And that Timtam, who had lent the scooter money and counted every piece of it coming back, had been the one keeping accounts all along."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Nothing you give is a gift.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He called his mother. She answered on the second ring and said she was fine, she was fine, she had seen them, two very boring men in very boring shirts, and she had gone out and offered them a service wash, and they had left."
+  },
+  {
+   "t": "narrate",
+   "text": "“They smelled of starch,” she said. “Like a hotel. Nobody irons like that anymore, love, not even me. You only iron like that if somebody’s paying you to.” A machine thumped behind her, a big one, at the end of its spin. “Is Stuttgart all right?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” said Timtam, which was the first true thing he had said all night."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Yaya came out with two glasses of the owner’s rum and gave him one and sat down beside him on the step, her bare feet on the cold stone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Was that him?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you hang up on him?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Good,” said Yaya. “Now you’ll have to ring him back. That’s how it works with you two. One of you hangs up and the other one carries it round for a week and then you both pretend it was the phone.” She drank. “You played well tonight.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know why.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I do,” she said, and did not tell him, and went back inside, and through the window he could see Lázaro already asleep in the hammock upstairs with one arm hanging down, and hear him, through the floor and the glass and the jukebox, humming along to the bolero in exactly the right key."
+  },
+  {
+   "t": "narrate",
+   "text": "He went inside. He picked up the beer mat with the set list on it and turned it over and wrote, on the back, very small:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]who pays for the seat, who pays for the road,\nwho pays for the friend when the friend’s in the hole,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "and could not, for the life of him, find the next line."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch25_route"
+  }
+ ]
+}

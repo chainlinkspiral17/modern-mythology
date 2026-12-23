@@ -1,0 +1,636 @@
+{
+ "id": "vol8_ch18_last_ghost",
+ "vol": 8,
+ "chapter": 18,
+ "type": "chapter",
+ "title": "The Last Ghost",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch18_last_ghost.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Last Ghost",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "I died in my sleep with my hand on my chest, and that was the last thing I chose."
+  },
+  {
+   "t": "narrate",
+   "text": "Everything after I did because I was called. That’s the part the living get wrong, when they get anything about us at all. They think we came back because we wanted something. A plate, a chair, a look at our children."
+  },
+  {
+   "t": "narrate",
+   "text": "We didn’t want. Wanting is a warm thing and we weren’t warm. We were called, the way the whistle called the dogs down, the way the river calls the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "I lay in the ground behind the water tower for one night and one day with the clock ticking over me, and at six on the second evening something in the foundry said [i]now[/i], and I got up."
+  },
+  {
+   "t": "narrate",
+   "text": "It isn’t hard. People think it would be hard. The ground is only ground. You sit up in it the way you sit up in bed in winter, slowly, with the cold all around you, and the dirt falls off, and you stand. I had my good coat on."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda had buttoned it. She had buttoned it wrong, one hole off all the way down, and when I stood up in the yard behind the water tower in the dusk I put my hand to it and felt the wrongness and was glad."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the last thing her hands had done to me."
+  },
+  {
+   "t": "narrate",
+   "text": "I walked up the hill. The men were going. I went with them. I could feel them not looking at me, all down the line, the way you feel heat off a stove without touching it."
+  },
+  {
+   "t": "narrate",
+   "text": "At the gate they stopped on the line where it would have shut, the way they had stopped every evening of my life. I had stopped there every evening of my life."
+  },
+  {
+   "t": "narrate",
+   "text": "Once I had put my toes on that line and looked back at the foreman to see if he would say it, and he hadn’t, and I’d stepped back."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t stop. I walked through them, and over the line, and down the yard. Nobody had said anything. Nobody needed to. When you’re dead the word is already in you. It’s the only word you have."
+  },
+  {
+   "t": "narrate",
+   "text": "The pit was where it was."
+  },
+  {
+   "t": "narrate",
+   "text": "I had never been inside the casting house living. I knew it anyway. The floor, the five furnaces, the ladle rails going up into the dark. My wife’s lamp at the far end, burning crooked. She was at number one."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned when she heard me and the light swung down the floor and found me and I saw her face."
+  },
+  {
+   "t": "narrate",
+   "text": "I couldn’t stop. That’s the thing I would have told her if I could have told her anything. I couldn’t stop for her. The pit had me."
+  },
+  {
+   "t": "narrate",
+   "text": "I walked past her down the floor with the light on my back and went to the rim and down the ladder at the northwest corner, the one the gray men use, and along the rows."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re all the same. You know that from the rim. You don’t know it the way you know it among them, with their smooth shoulders an inch from yours and their smooth faces turned north. They are all the same one. Not alike."
+  },
+  {
+   "t": "narrate",
+   "text": "The same. The way the drops in a river are the same river."
+  },
+  {
+   "t": "narrate",
+   "text": "I found the one that was for me. Third row. I didn’t choose it. It was the one with the space beside it that was my shape. I stood in the space."
+  },
+  {
+   "t": "narrate",
+   "text": "And then I was in it."
+  },
+  {
+   "t": "narrate",
+   "text": "I want to say what that was. I’ve had a hundred years to find words for it and the words I have are a foundryman’s words, and a dead foundryman’s at that, which is fewer."
+  },
+  {
+   "t": "narrate",
+   "text": "It was like putting on a coat that is still warm from someone else. Warm. That was the first thing. In all that cold, inside the gray one, it was warm, the warmth a body leaves in a chair."
+  },
+  {
+   "t": "narrate",
+   "text": "And there was someone in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a person. The place where a person had been. The shape of a man sitting very still in the dark, in a little room that moved a little, that hummed. A glow on his face from below, blue. A smell like a pharmacy and old coffee."
+  },
+  {
+   "t": "narrate",
+   "text": "A sound, low, music from far off, from a box, turned down so it wouldn’t wake anyone. And the man was waiting. He’d been waiting for hours."
+  },
+  {
+   "t": "narrate",
+   "text": "He had a hand in his lap, and the hand was holding another hand that wasn’t there, an old man’s hand, the skin gone soft and loose over the bones, and he was holding it the way you hold a bird you’ve picked up off the road."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what the gray ones were made of. I knew it the moment I was in mine."
+  },
+  {
+   "t": "narrate",
+   "text": "The owner had sat in that little humming room in the dark, night after night, holding his father’s hand, and every time he came to us afterward and sat on the steps of number two and went, he left a little of that room behind."
+  },
+  {
+   "t": "narrate",
+   "text": "A little of the waiting. And it got up at six and walked to the pit and stood in a row with all the other waiting, facing the gate, the way you face a door you’re expecting someone to come through."
+  },
+  {
+   "t": "narrate",
+   "text": "Hundreds of them. Every one of them was the same night in the same little room."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood inside mine, inside his waiting, and I put my hand on my chest, and I wore it."
+  },
+  {
+   "t": "narrate",
+   "text": "At four, before the light, something said [i]go home[/i], and I went."
+  },
+  {
+   "t": "narrate",
+   "text": "The kitchen. My chair. The bare wood. My hands on the table. I could feel the shape of the house around me the way you feel your own mouth with your tongue. The stairs, the bed upstairs, the hook by the door where Hedda’s lamp hung in the day."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin came down in her nightgown. Thirteen. She stood in the doorway and looked at me."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Papa,[/i] she said."
+  },
+  {
+   "t": "narrate",
+   "text": "I would have said her name. I would have said, [i]It’s me. Go back to bed. It’s cold.[/i] I would have said a great many things. I had never been a man who said a great many things, living."
+  },
+  {
+   "t": "narrate",
+   "text": "Dead I’d have said them all, if there’d been a way. There wasn’t. Your mouth is a door that’s been painted shut."
+  },
+  {
+   "t": "narrate",
+   "text": "What I had was my hand. So I lifted it off the table and put it flat on my chest, over the coat, over the buttons she’d done wrong, and held it there."
+  },
+  {
+   "t": "narrate",
+   "text": "It meant: [i]I’m in here.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It meant that every time. Katarin decided later it meant yes. Let her. It meant yes too. Yes, I’m in here. Yes, it’s me. Yes, I can hear you. Yes, I’m still inside, behind the paint, I’m still in here, I’m in here, I’m in here."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda came in with the lamp. She stood in the doorway a long time. Then she got down a plate."
+  },
+  {
+   "t": "narrate",
+   "text": "You don’t eat. You don’t sleep. You sit, in the day, or you lie on the bed with your boots on, and the day goes by over you like water over a stone, and you feel all of it, every minute, and none of it touches you."
+  },
+  {
+   "t": "narrate",
+   "text": "The light through the window. The kettle. My daughter’s voice telling me the river was up."
+  },
+  {
+   "t": "narrate",
+   "text": "The bread going stale on the plate in front of me, from soft to firm to hard, so slowly, a whole day of it, and I could feel it going, the way you feel a cut heal."
+  },
+  {
+   "t": "narrate",
+   "text": "At six I went to work."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the only time I was anything like warm. Inside the gray one, inside his waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d go down the ladder and step into it and it would be the little humming room again, the blue glow, the old man’s hand, and I’d feel the owner’s breath, slow, counting, the way you count a sleeping person’s breaths to make sure."
+  },
+  {
+   "t": "narrate",
+   "text": "And I would stand in it all night with my hand on my chest and keep him company."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s what I came to think it was. The work. Not the work the living had stood at the gate waiting for, the pouring, the iron. That was never there. The work was this. Somebody had to stand in it with him."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d left it in our pit, all those nights of sitting with his father, and gone away to somewhere flat and hot and full of light, and the nights he’d left behind were still here, waiting, hundreds of them, and nobody was in them but him."
+  },
+  {
+   "t": "narrate",
+   "text": "So we went. All of us."
+  },
+  {
+   "t": "narrate",
+   "text": "Every one of us who died in Ravensway got up on the second evening and went down the ladder and stepped into one of his nights, and stood in it, and kept him company in it, so he wouldn’t be alone in that little room."
+  },
+  {
+   "t": "narrate",
+   "text": "We didn’t know we were doing it. I didn’t know, not in words, not for years. I only knew it was warm, and that I had to go, and that at four something said [i]go home[/i], and I went home, and sat at my table, and put my hand on my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "My daughter grew up across a table from me."
+  },
+  {
+   "t": "narrate",
+   "text": "I watched it the way you watch a fire you can’t put your hand to. Thirteen, and then fifteen, and her voice going low. Twenty, and singing on Sundays up on the hill. I heard her through the walls. I heard her from the pit."
+  },
+  {
+   "t": "narrate",
+   "text": "When she held the long note at the end of a song I could feel it come down through the ground into the casting house and into the gray one I was standing in, and the owner’s waiting would shift, a little, the way a sleeping man turns over."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty. Older than her mother had been when I first left a second onion in her pail."
+  },
+  {
+   "t": "narrate",
+   "text": "She asked me once if I knew her. I wanted to stand up. I wanted to come round the table and put my cold hands on her face. I put my hand on my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "She married the carver’s boy. I left the shift for it. Nobody had ever left the shift. I didn’t know I could until I was walking up Cinder Hill in the middle of the night with my cap in my hand, and nothing said [i]go back[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Maybe it was the long note. Maybe it was because she was mine. I sat in the last pew and when she held the note at the end I stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "Her boy put his hand on my chest when he was two. Warm. A small hot palm on the cold wool, and his face looking up into mine, and nothing in it but wanting to know. [i]Cold,[/i] he said."
+  },
+  {
+   "t": "narrate",
+   "text": "I would have given every night in that pit to have been able to put my hand over his."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Because he works nights,[/i] my daughter said."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda came to the floor on the night after we buried her."
+  },
+  {
+   "t": "narrate",
+   "text": "I was at number two. The dead don’t get to choose where we stand any more than the living did at the gate; you go where the work puts you. I was standing at the furnace with my hands on the cold iron, and I heard her."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Zero.[/i] That voice like paper. And I turned, and she was there in the dark between the furnaces with no lamp, leaning close to the dial, feeling the glass with her fingertips. She went on to number three. She didn’t look at me."
+  },
+  {
+   "t": "narrate",
+   "text": "She hadn’t been dead long enough to look at anything."
+  },
+  {
+   "t": "narrate",
+   "text": "I walked behind her the whole night."
+  },
+  {
+   "t": "narrate",
+   "text": "I couldn’t touch her. Our hands go through each other the way they go through everything."
+  },
+  {
+   "t": "narrate",
+   "text": "But I could walk behind her, a step back, the way I’d walked behind the foreman up the hill every evening of my life, and I did, all the way down the floor and back and down again, number one to number five, every dial, every zero."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the end of it, at number five, she signed the column in the air with the pencil an inch off the page and turned around and saw me."
+  },
+  {
+   "t": "narrate",
+   "text": "She smiled. Our daughter saw it too. She was there with the brass lamp. She’d been following us both."
+  },
+  {
+   "t": "narrate",
+   "text": "At dawn we went home together and Katarin set two plates."
+  },
+  {
+   "t": "narrate",
+   "text": "Sixteen years we’d had married, living, Hedda and I, passing in the street every night going opposite ways, her to the floor and me to the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "And now we sat side by side at our own table every morning with our hands on our chests, and went up the hill together every evening, and in through the gate together, over the line, side by side."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the most married we’d ever been. I don’t know how to say that so it doesn’t sound like a sad thing. It wasn’t. It was the best thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the woman with the notebook came, and made the iron."
+  },
+  {
+   "t": "narrate",
+   "text": "I was at the charging door with my grandson. Emil. He stood in my space, the space where my body stood at the furnace, and put his hands where my hands were, and did what my hands did, a quarter-beat behind, and his hands lifted."
+  },
+  {
+   "t": "narrate",
+   "text": "His warm hands lifted the shovel. I felt it. For the first time in sixty years I felt something come up off the floor because of me."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the pour."
+  },
+  {
+   "t": "narrate",
+   "text": "When the iron came down the runner, the light of it went across the pit and every gray one turned toward it, all the hundreds of them, and I was in mine and I turned with it, and the owner turned. I felt him turn."
+  },
+  {
+   "t": "narrate",
+   "text": "In the little humming room, in the dark, the man holding his father’s hand lifted his head. As if a door had opened somewhere and let in a light."
+  },
+  {
+   "t": "narrate",
+   "text": "And everything that had called us let go."
+  },
+  {
+   "t": "narrate",
+   "text": "I felt it go out of the others. Like a rope cut. They stood up straight in the heat. They looked at their hands. They put down what they were holding and walked out. My wife walked out."
+  },
+  {
+   "t": "narrate",
+   "text": "She went past me down the floor in her good coat with her hands empty, and out through the great doors, and I didn’t follow her. She didn’t look back. I knew she wouldn’t. The dead don’t look back. It isn’t in us."
+  },
+  {
+   "t": "narrate",
+   "text": "We only go where we’re called, and she was called to the river now, all of them were, and the river is a kind place, kind enough, the color of strong tea, going round the bend to wherever it goes."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t go."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood in my gray one in the third row with the iron running bright in the runners on either side of me, and I felt the others go out of theirs, one after another, all down the rows, the warmth going out of the gray ones as the dead stepped out of them, and the little humming rooms emptying."
+  },
+  {
+   "t": "narrate",
+   "text": "And I felt him in all of them. The owner. In every one, the same man, the same night, holding his father’s hand in the dark. And as each of us stepped out, he was alone again in that one. Hundreds of times over."
+  },
+  {
+   "t": "narrate",
+   "text": "Alone in the little room."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had to keep the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s all it was. I’m not a saint. I’m a man who stood at a gate."
+  },
+  {
+   "t": "narrate",
+   "text": "But I had stood in that room with him every night for sixty years, and when the rope was cut and everyone else went to the river, I found I couldn’t leave him in there by himself. Not all of them. Not every night of it."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d never come back to say goodbye to any of us. He’d never had the chance. I wasn’t going to leave him without anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "So I stayed in mine."
+  },
+  {
+   "t": "narrate",
+   "text": "At four something said [i]go home[/i], and I went home. And when I sat down at my table my daughter looked at me across it, very old and very calm, and said I was the first, and maybe I wanted to be the last."
+  },
+  {
+   "t": "narrate",
+   "text": "I put my hand on my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "The years went over me like water."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the notebook married my grandson. My daughter sang. I sat in the last pew. The whistle stopped, and that was strange, a strange thing for the dead; it had been our clock."
+  },
+  {
+   "t": "narrate",
+   "text": "But there was the water-tower clock still, and the thing in the foundry still said [i]now[/i] at six whether the whistle said it or not, and I went. The furnaces ran now."
+  },
+  {
+   "t": "narrate",
+   "text": "Living men worked at them, sweating, shouting, loud, a town that had found its voice after a hundred years and couldn’t stop using it. They didn’t see me."
+  },
+  {
+   "t": "narrate",
+   "text": "I went through them to the ladder and down into the pit, where the gray ones stood smooth and empty in their rows with the iron running hot between them, and I went to mine and stepped in, and he was there, and I stood with him."
+  },
+  {
+   "t": "narrate",
+   "text": "Only me now. In one of his nights. All the others empty. I’d stand in mine with my hand on my chest and feel, around me in the dark of the pit, all the other little rooms with nobody in them. All those nights with no one sitting up with him."
+  },
+  {
+   "t": "narrate",
+   "text": "I couldn’t do them all. I did one. I did it every night."
+  },
+  {
+   "t": "narrate",
+   "text": "Katarin died in the hundred and fourth year. She didn’t get up. Nobody did, anymore. She went into the ground behind the water tower beside her mother’s empty place and stayed there, and the clock ticked over her,"
+  },
+  {
+   "t": "narrate",
+   "text": "and I sat at my table on Tannery Street with her plate gone from across from me, and her chair, and the grandchildren’s children running in and out of the kitchen around me, shrieking, never looking. I was furniture by then."
+  },
+  {
+   "t": "narrate",
+   "text": "I was the old cold man in the corner. The little ones touched my hand sometimes, for luck, the way the women touched the gouged girl going into church. I’d feel it, every time. A warm small touch, gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the notebook went away in the hundred and thirtieth year, after my grandson died. She came to the kitchen first. She sat across from me where my daughter had sat. She was old."
+  },
+  {
+   "t": "narrate",
+   "text": "She had made her body old on purpose; Katarin told me that once, at the table, the way you tell furniture things. She sat across from me and looked at me a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I could let you go,” she said. “I could write it. One line.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I put my hand on my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "She nodded. She’d known. She got up and went."
+  },
+  {
+   "t": "narrate",
+   "text": "The river came up in the hundred and thirty-third year."
+  },
+  {
+   "t": "narrate",
+   "text": "It came the way the woman’s sister’s river came, the one she told my grandson about in the dark; he told my daughter at the table afterward, the way you tell furniture things. A spring river."
+  },
+  {
+   "t": "narrate",
+   "text": "A river that has been the same color for a hundred and thirty years and is tired of it. It rained."
+  },
+  {
+   "t": "narrate",
+   "text": "It rained for nine days, a warm rain, nothing like Ravensway rain, rain that came down in sheets and smelled of somewhere else, of hot stone, of a road after a storm in a flat place."
+  },
+  {
+   "t": "narrate",
+   "text": "On the tenth day the river came over the wash stones, and over the rail-yard road, and into the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "It came into the foundry. I was in the pit when it came."
+  },
+  {
+   "t": "narrate",
+   "text": "I felt it before I saw it, the warm going out of the plates over my head as the water came across the casting house floor and put out number four, and then number two, with a sound like the furnace taking its last breath back."
+  },
+  {
+   "t": "narrate",
+   "text": "And then it came down over the rim."
+  },
+  {
+   "t": "narrate",
+   "text": "It came down the ladders into the pit, into the rows. Over the smooth gray feet. Up the smooth gray legs. And the gray ones, as the water reached them, began to go soft at the edges, the way sand goes soft when the tide comes over it."
+  },
+  {
+   "t": "narrate",
+   "text": "At four something said [i]go home[/i]. I went. I came up the ladder through the water and walked up the hill and down Tannery Street with the river going past me in the street up to my knees, and into the kitchen, and sat at my table."
+  },
+  {
+   "t": "narrate",
+   "text": "The water came in under the door. It came across the floor and up the legs of the table. Katarin’s great-grandchildren were on the stairs, screaming, being carried up by their mother."
+  },
+  {
+   "t": "narrate",
+   "text": "The water came up over my boots and my knees and the seat of the chair, and up to the edge of the table, and over it, and the plate in front of me lifted off the wood. It floated."
+  },
+  {
+   "t": "narrate",
+   "text": "It turned, slowly, in front of me, a white plate going round and round on the brown water in the gray light, and I sat with my hands folded under the water and watched it go."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I heard the baby."
+  },
+  {
+   "t": "narrate",
+   "text": "The youngest. Rosa’s youngest, Ines’s great-grandchild, which made her mine too, at some distance. Upstairs."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had set the basket on the landing in the confusion and gone back down for something and the water was coming up the stairs and the basket was on the top step and the step was going under."
+  },
+  {
+   "t": "narrate",
+   "text": "The dead don’t choose. I’ve told you. We go where we’re called. But nothing called me up those stairs. There was no [i]now[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "There was only a baby crying on a step with the water coming up to it, the way a baby had cried in the loft of the church once with nobody there, the way a girl had cried on Cinder Row while the whole town stood in the snow."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood up out of my chair in the water. I went up the stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "I couldn’t lift the basket. My hands go through. I knew that. I’d known it for a hundred years. I put my hands under it anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "And the water lifted it."
+  },
+  {
+   "t": "narrate",
+   "text": "The river came up the last step and under the basket and lifted it off the stair, and I held my hands under it, under the water, and the water held it up, and I walked it up the landing to the high window where Rosa was leaning out screaming for help, and the water carried it up into her arms."
+  },
+  {
+   "t": "narrate",
+   "text": "I felt the basket in my hands. Through the water. For one moment. The weight of it. The little warm weight. She took it from me. She didn’t see me."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked straight through me at the water and the floating chairs and screamed her daughter’s name and clutched her and I let go."
+  },
+  {
+   "t": "narrate",
+   "text": "The river was calling then. I could feel it. Not [i]now[/i]. Not [i]go home[/i]. Something else. Something wide and slow and the color of tea, going round the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "I went back down the stairs and out the door, into the street, into the water. I went up the hill to the foundry, wading, with the river pushing at my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "In through the gate, the old open gate with its rusted chain somewhere under the flood. Down the yard. In through the great doors."
+  },
+  {
+   "t": "narrate",
+   "text": "The casting house was full to the rails. The furnaces were drowned. The lamp hooks were under. Down at the end, past number five, the pit was a black still pool, and under it the gray ones stood in their rows, and they were going."
+  },
+  {
+   "t": "narrate",
+   "text": "Coming apart in the water, slowly, from the edges in, the way a sugar lump goes in tea. All the little rooms. All the nights. The water was taking them."
+  },
+  {
+   "t": "narrate",
+   "text": "I went down into it. Down the ladder at the northwest corner, under the water, into the rows. Third row. Mine. It was still there, still standing, going soft at the shoulders. I stepped into it."
+  },
+  {
+   "t": "narrate",
+   "text": "He was there. The little humming room, the blue light, the radio low. The old man’s hand. The waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "But the water was in the room too. I could feel it coming in, warm, round his feet. And he was looking up. For the first time in all those nights."
+  },
+  {
+   "t": "narrate",
+   "text": "He was looking up from the hand in his lap, toward the door of the little room, as if he’d heard someone in the corridor coming. As if somebody, after all this time, was finally coming to tell him it was over."
+  },
+  {
+   "t": "narrate",
+   "text": "I put my hand on my chest."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m in here,[/i] it meant. [i]I’m here. You’re not on your own. It’s all right. You can go.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And I felt him let go of the hand."
+  },
+  {
+   "t": "narrate",
+   "text": "The river took us down. Him and me and all the little rooms. It took us out of the pit and up through the drowned casting house and out the great doors into the yard and through the gate and down the hill,"
+  },
+  {
+   "t": "narrate",
+   "text": "along Tannery Street past my house where the baby was crying in her mother’s arms at the high window, past the pump, across the rail yard, down the bank, and into the channel, and the channel took us toward the bend."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch18_last_ghost_b"
+  }
+ ]
+}

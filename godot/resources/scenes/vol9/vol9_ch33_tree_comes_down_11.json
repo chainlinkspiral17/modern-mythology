@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch33_tree_comes_down_11",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "11.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The first night she slept on the roof of a laundromat."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first roof she came to that was warm. She did not choose it. Her wings chose it, the way her feet had once chosen east, because they were tired and the roof breathed."
+  },
+  {
+   "t": "narrate",
+   "text": "Steam came up out of a pipe in the middle of it, smelling of soap and hot cotton and other people’s skins, and the roof under her feet hummed, not like the root, not old, but busily, like a hive, all night long, with the turning of the machines below."
+  },
+  {
+   "t": "narrate",
+   "text": "On the street underneath, two men stood under a lamp in very flat white shirts, and did not move, and did not speak, and did not look up, and Gris, who had never been looked at by men who did not look, sat in the steam with her feathers puffed out and watched them until they went away."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate nothing. She did not know yet where food was in a city. In a grove food is on the ground. In a city everything on the ground belongs to somebody."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_12"
+  }
+ ]
+}

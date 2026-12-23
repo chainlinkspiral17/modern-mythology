@@ -1,0 +1,124 @@
+{
+ "id": "vol9_ch27_live_on_the_news_b",
+ "vol": 9,
+ "chapter": 27,
+ "type": "chapter",
+ "title": "Live on the News",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch27_live_on_the_news.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Her father switched off the projector. He did not switch on the lamp. They sat in the dark with the smell of hot dust."
+  },
+  {
+   "t": "narrate",
+   "text": "“Everyone in the city saw that,” he said. “Everyone who had a television. It was live. Your mother saw it. Miriam was in the crowd with her camera; she’s in the shot at minute four, if you know where to look."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel was stopped at a red light with it playing on a set in a shop window. Half the city saw that figure, that night, at minute nine, for two seconds. And the next morning nobody could remember it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I remember it now.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.” He breathed out. “That’s what happens. When it comes back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She sat with her hands between her knees in the dark. She could still see it. Not the parade; the parade had already begun to blur, the way a dream blurs at the edges when you try to hold it, jaguars into snakes into birds."
+  },
+  {
+   "t": "narrate",
+   "text": "The figure did not blur. It stood in her mind exactly as it had stood under the lamppost, two seconds long and perfectly sharp, as if it had been printed there."
+  },
+  {
+   "t": "narrate",
+   "text": "“Run it again,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“No.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I want to put the camera on it.” She was already reaching for the bag at her feet. “On the wall. Eleven minutes, shutter open, the whole reel in one frame. Every float on top of every other float."
+  },
+  {
+   "t": "narrate",
+   "text": "Everything that moved goes to smoke, and whatever stood still is the only thing left.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His hand found her wrist in the dark. His fingers were dry and smelled of gum arabic and the red."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not in this house,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Because it notices.” He did not let go. “When you look at it long enough, it notices. Your mother looked at it long enough. That’s all I am going to say about that tonight.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She let the bag go. He let her wrist go. In the dark she heard him fold his hands, the small dry sound of it, the way he folded them in church on the two days a year he went."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who is it, Papa?”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was the same question she had asked in the darkroom three nights ago. He did the same thing he had done then. He opened his mouth, and in the dark she could hear him choosing, and then above them, at the top of the house, a floorboard creaked."
+  },
+  {
+   "t": "narrate",
+   "text": "This time he did not stop."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know who it is,” he said. “I know what it’s for. It’s a passenger. It’s been waiting fifty years for a seat. And your mother took its photograph in this house, in the music room, at the piano, before you were born."
+  },
+  {
+   "t": "narrate",
+   "text": "I put that photograph with Miriam’s negatives. In the same place. Where no one will find them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where?”"
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "In the book. that I never bound."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch28_ledger"
+  }
+ ]
+}

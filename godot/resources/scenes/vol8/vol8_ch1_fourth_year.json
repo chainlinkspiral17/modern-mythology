@@ -1,0 +1,206 @@
+{
+ "id": "vol8_ch1_fourth_year",
+ "vol": 8,
+ "chapter": 1,
+ "type": "chapter",
+ "title": "The Room Above the Diner — The fourth year",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The fourth year",
+   "sub": "The Room Above the Diner",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "He left in October."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll would have said he went without a word, except that wasn’t true; he said a great many words that last night, most of them about nothing, and kissed her at the top of the stairs and said [i]see you in the morning,[/i] and in the morning the room was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "Not cleared out. Empty the way a room is when someone has just stepped out of it. The bed was made. The drawings were on the walls."
+  },
+  {
+   "t": "narrate",
+   "text": "The duffel was gone and the coat was gone and the black notebook with the marbled cover was gone, and on the pillow there was nothing at all, not a note,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she stood in the doorway with her hand on the frame and understood, without knowing how she understood it, that this was not a man who had left her. It was a man who had been called away and couldn’t say by what."
+  },
+  {
+   "t": "narrate",
+   "text": "She waited."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first year. She kept the room. She didn’t go into it except to dust. June asked about him every day and then every week and then not at all, and Doll could tell the not-at-all was worse."
+  },
+  {
+   "t": "narrate",
+   "text": "The town went back. That was the thing she hadn’t expected. It took a season, maybe two."
+  },
+  {
+   "t": "narrate",
+   "text": "The harbormaster said [i]tide’s coming in[/i] one morning in January and held out his cup, and Doll poured it, and they both pretended not to notice. Mrs. Kettering stopped talking about Portland."
+  },
+  {
+   "t": "narrate",
+   "text": "The man under the crab put his apron back on."
+  },
+  {
+   "t": "narrate",
+   "text": "Doll caught herself one night saying [i]what can I get you[/i] to an empty diner, to the chairs on the tables, and stood very still behind the counter, and then said, out loud, in the dark, [i]sit down, I’ve got you,[/i] and felt like a fool, and felt better."
+  },
+  {
+   "t": "narrate",
+   "text": "The second year she took the drawings down off the walls, one at a time, carefully, and put them in a box under the bed, because the sun from the window was fading them. She left the one of herself up over the bed."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t know why."
+  },
+  {
+   "t": "narrate",
+   "text": "She went up most nights after close and sat on the edge of the mattress and looked at it, the woman with her wrist at her forehead, laughing at something off the edge of the paper, and tried to remember what it had been."
+  },
+  {
+   "t": "narrate",
+   "text": "The third year she stopped dusting."
+  },
+  {
+   "t": "narrate",
+   "text": "The fourth year June turned thirteen and got her mother’s temper and her father’s jaw and a boyfriend nobody approved of, a Lund, a skinny boy with a cigarette behind his ear who had never smoked one,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Doll found her first gray hair and pulled it out and found two more, and the Sorensen brothers stopped teasing her about the boy upstairs because there was no longer anything funny about it."
+  },
+  {
+   "t": "narrate",
+   "text": "And on a Tuesday morning in that fourth year, in March, with the rain coming sideways off the bay, Doll was behind the counter pouring coffee for the harbormaster when she heard a door open overhead,"
+  },
+  {
+   "t": "narrate",
+   "text": "and footsteps on the boards, and somebody coming down the back stairs two at a time the way only one person she had ever known came down stairs."
+  },
+  {
+   "t": "narrate",
+   "text": "He came through the kitchen door in his socks, with his hair sticking up on one side, yawning, and said, “Sorry, sorry, I slept like the dead, is there still coffee—”"
+  },
+  {
+   "t": "narrate",
+   "text": "And stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "He was the same. That was the first thing, and it was the thing she would think about for the rest of her life. Not a day older. Not a line on him."
+  },
+  {
+   "t": "narrate",
+   "text": "The same boy who’d come in out of the rain with a duffel bag, the same elbows, the same nerve, and he looked at her across the counter, at her face, at the gray she’d stopped pulling out,"
+  },
+  {
+   "t": "narrate",
+   "text": "at June sitting at the end of the counter who had been nine the night he went to bed and was thirteen now and staring at him like he was a ghost, and she watched it land on him. She watched him understand."
+  },
+  {
+   "t": "narrate",
+   "text": "It went across his face like a wave going over a rock."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "How long."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Four years."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on the bottom step of the back stairs, right there in the doorway of the kitchen, the way a man sits down when his knees go. He put his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "The harbormaster, who had never in his life shown interest in anything that wasn’t the tide, put down his cup and quietly left."
+  },
+  {
+   "t": "narrate",
+   "text": "“It was a month,” Dickens said through his hands. “For me. It was one month. I had—there was stuff at home, my dad, I had to—it was one month, Doll.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She came around the counter. She didn’t know what she was going to do until she did it, which was to sit down on the step beside him and put her hand on the back of his neck, the way you’d steady a child who’s been sick."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Well. It was four years here."
+  },
+  {
+   "t": "narrate",
+   "text": "June got up off her stool. She was taller than Doll now, nearly, all knees and anger, and she walked down the length of the counter and stood over him where he sat on the step, and Doll thought for one bad second that her daughter was going to hit him."
+  },
+  {
+   "t": "say",
+   "char": "June",
+   "expr": "neutral",
+   "text": "I did long division. By myself. All of it. I got a hundred on the test and there wasn’t anybody to show."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked up at her. His eyes were wet."
+  },
+  {
+   "t": "say",
+   "char": "Dickens",
+   "expr": "neutral",
+   "text": "Show me now."
+  },
+  {
+   "t": "narrate",
+   "text": "She did."
+  },
+  {
+   "t": "narrate",
+   "text": "She went and got it out of the box under her bed, where she’d kept it, folded in four, for three years, and she brought it down and he read it on the step with his lip between his teeth like it was a letter from the front,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then he said it was the best long division he had ever seen in his life, and June said [i]you’re a liar,[/i] and burst into tears, and he said [i]yes, I am, all the time, but not about this.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Doll forgave him. She has always known that she forgave him too fast, and she has never once been sorry."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch1_eleventh_year"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_2",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the grove it had been on the leaves."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first thing she had ever seen, before she could fly, before she could hold the third step of the east-wind song, sitting stunned at the foot of the Mother’s Tree: the paths."
+  },
+  {
+   "t": "narrate",
+   "text": "Lines of the nameless color laid across the top of the canopy where the old birds flew, worn bright by a thousand mornings, branching and joining and crossing like the cracks in a dry riverbed."
+  },
+  {
+   "t": "narrate",
+   "text": "The young birds learned them the way children learn streets. You did not fly where there was no path. Paths meant someone had been there before and come back."
+  },
+  {
+   "t": "narrate",
+   "text": "When the tree lay down, the paths went with it."
+  },
+  {
+   "t": "narrate",
+   "text": "For days afterward the old birds of the grove flew in circles over the stump looking for a road that was not in the air any more, and some of them gave up and went west after the Cantora,"
+  },
+  {
+   "t": "narrate",
+   "text": "and some of them went down into the city and were not seen again, and the young grey bird went east, and east, and east, along a road that was made of concrete, because it was the only path left that went anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "She had not thought the city had paths of its own. Birds do not think the city has anything. The city is a place where seed falls off carts."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_3"
+  }
+ ]
+}

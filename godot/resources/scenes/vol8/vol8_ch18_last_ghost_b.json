@@ -1,0 +1,54 @@
+{
+ "id": "vol8_ch18_last_ghost_b",
+ "vol": 8,
+ "chapter": 18,
+ "type": "chapter",
+ "title": "The Last Ghost",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch18_last_ghost.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "On the way past the casting house, going out, the water carried me over the steps of number two. They were just under the surface, where the owner had sat with his thermos, where my wife had sat with her lamp, eating an onion, waiting for the light."
+  },
+  {
+   "t": "narrate",
+   "text": "There was something on the top step. Under the water. Sitting very neatly, side by side, toes to the furnace, straps tucked in."
+  },
+  {
+   "t": "narrate",
+   "text": "A pair of small black shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d come back. I don’t know from where. Katarin had kept them on a shelf and one morning they were gone, and nobody said anything, and now here they were, on the step, under the flood, waiting where the owner had waited."
+  },
+  {
+   "t": "narrate",
+   "text": "As if somebody had put them there for a girl to find when she came back. As if they were the one thing in Ravensway the river wasn’t going to take."
+  },
+  {
+   "t": "narrate",
+   "text": "I would have stopped. I didn’t get to stop. The dead don’t. I went past them in the brown water with my hand on my chest, and the bend came, and I went round it."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch19_her_actual_face"
+  }
+ ]
+}

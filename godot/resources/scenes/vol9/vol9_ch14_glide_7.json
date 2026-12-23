@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch14_glide_7",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "7.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "After dark, when the Minister had gone, the Cantora sang the oldest song in the grove, the one about the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "It went like this, as near as a bird can be put into words. Before the city, before the valley had a floor, there was a lake, and the lake was the sky lying down."
+  },
+  {
+   "t": "narrate",
+   "text": "Out of the middle of the lake came one tree, the first, and it pushed the sky up off the water with its top branch, the way a chick pushes up the lid of its egg, and held it there, and the water ran away down the valley and became the river, and the river, much later, became the road."
+  },
+  {
+   "t": "narrate",
+   "text": "The tree has been holding the sky up ever since. That is why its branches spread so wide and its roots grip so hard, and why the birds who nest in it are never quite comfortable. They are living in something that is working."
+  },
+  {
+   "t": "narrate",
+   "text": "Gris looked up at the top of the Mother’s Tree, which went up into the dark further than she could see, and thought that the sky did look a little heavy there, and a little tired, and that the tree did not seem to mind."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_8"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "vol9_ch60_hotel_on_the_mountain",
+ "vol": 9,
+ "chapter": 60,
+ "type": "chapter",
+ "title": "The Hotel on the Mountain",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch60_hotel_on_the_mountain.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Hotel on the Mountain",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 140. Draft. Written the night before the parade, Day 12, and put here, after it, because that is where it goes.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Everyone in Por Puesto knows about the cable car on El Cerro del Ojo, and nobody I have met has ridden it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was built in the years of the oil to carry tourists from the edge of the city up to a hotel on the summit, eleven stories of white concrete with a revolving restaurant and a view of the sea. The tourists stopped coming."
+  },
+  {
+   "t": "narrate",
+   "text": "The hotel closed. The cable car still runs."
+  },
+  {
+   "t": "narrate",
+   "text": "At night, they say, it runs empty, up and down, a little red car swinging on its wire over the jungle, and the people it carries up are the ones who have died that day, going to check in."
+  },
+  {
+   "t": "narrate",
+   "text": "I went up on it at eleven o’clock on the night before the parade, because the letter on the hall table told me to."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. Go and ask it yourself. It’s waiting at the top.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I have done everything the letters have told me since the first night. I have not once seen who leaves them.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]My editor, when I was still in the city where I live, used to say that a writer is a person who does what the page tells him and then pretends it was his idea. I took it for one of his jokes. He did not make many.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I think now it was the only advice he ever gave me that was not about money.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The house was quiet when I left. There was a line of red light under the darkroom door and the smell of fixer on the stairs. The professor’s lamp was off."
+  },
+  {
+   "t": "narrate",
+   "text": "I went down past the piano with my notebook in my coat and opened the yellow door onto Poblano and the noise came in, the way it does here, all at once, like a river that has been leaning on the other side of the wood."
+  },
+  {
+   "t": "narrate",
+   "text": "The city was tuning up. That is the only word for it. On the eve of carnival nobody plays a whole song. A trumpet on a balcony tries three notes and stops."
+  },
+  {
+   "t": "narrate",
+   "text": "A drum on a corner tries a rhythm and another drum two streets away answers it wrong, and the first drum tries again."
+  },
+  {
+   "t": "narrate",
+   "text": "The binders of Poblano had their candles in the windows, one to a pane, and their shutters down and painted with the names of the dead men of their trade, and in front of every shutter somebody’s grandmother sat on a kitchen chair with a fan, watching for something, as if she had been told to."
+  },
+  {
+   "t": "narrate",
+   "text": "I took a van to the foot of the mountain. Not ours. Ours was in the cathedral cellar with the masks, though I did not know that then."
+  },
+  {
+   "t": "narrate",
+   "text": "This was a newer van with a picture of a footballer on the back window and a girl in the door of about fourteen, with braces, who sang her route as if she were bored of every stop on it except one."
+  },
+  {
+   "t": "narrate",
+   "text": "When I said El Cerro del Ojo she stopped singing."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody goes up the Ojo at night,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m not going up. Only to the bottom.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the money in my hand, and then at my face, and then, for some reason, at my shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Keep it,” she said. “Nobody pays to go to the Ojo.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she let me on, and sat on the step with her back to me the whole way, and when I got off at the last stop she did not sing the next one until the van had turned the corner, so that I would not hear where she was going next."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I have now been refused a fare twice in this city. Once by the professor, who would not let me pay for meals. Once by a child with braces. Both times I felt that I had been told something about the price of what I was going to get.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 141. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The station at the bottom was dark and unlocked. A turnstile that took no coins. A car waiting at the platform with its door open, lit from inside by a single bulb."
+  },
+  {
+   "t": "narrate",
+   "text": "On the wall beside the turnstile there was a fare board from the years of the oil, white enamel with black letters, and the fares were in old pesos, from before the devaluation, and somebody long ago had crossed out each fare with a neat line of red paint and written nothing in its place."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside it a poster, sun-bleached to three colors: the hotel on its summit, a couple in white leaning on a balcony rail with cocktails, and across the sky in looping script [i]HOTEL CUMBRE DEL OJO.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Where the city ends and the view begins.[/i] The couple were smiling at each other. Their faces had faded first, the way faces do on old posters, so that they were two pale ovals smiling."
+  },
+  {
+   "t": "narrate",
+   "text": "I got in. The door closed. The car rose."
+  },
+  {
+   "t": "narrate",
+   "text": "I am a man who has spent his life writing things down, and I have no record of that journey except this one: that the city fell away beneath me with all its lights and drums, the barrios tuning up for carnival,"
+  },
+  {
+   "t": "narrate",
+   "text": "the long dark line of the new highway with eighteen tiny children riding down it on boards, and that halfway up I looked at the bench opposite me and saw that there was a dent in the cushion, as if someone were sitting there, and that I did not look again."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: that is not true. I have a record. I wrote four pages in the car, on my knee, without looking.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]When I read them the next morning they were in a hand I did not recognize and they were about a lake, and six people walking around it, and a seventh who walked on the water and left no wake. I have not put them in.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I have put them in the back of the notebook with the pages from the night I wrote the first parade and could not remember the last hour. They are in the same hand. I am not going to think about that until the book is finished.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The car went into cloud. The bulb buzzed. The jungle below was full of eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top the door opened onto a lobby."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 142. Draft.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It was beautiful. I want to say that, because it would be easy to make it frightening, and it was not. Marble floors, cool and clean. Ferns in brass pots."
+  },
+  {
+   "t": "narrate",
+   "text": "A long reception desk of dark wood with a bell on it, and behind it a wall of pigeonholes with keys hanging in them, hundreds of keys, each with a heavy brass tag."
+  },
+  {
+   "t": "narrate",
+   "text": "Through tall windows, the city spread out below like a dropped necklace, and beyond it the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "Above the lobby, through a well in the ceiling, I could see the underside of the revolving restaurant, still turning. Very slowly. A full turn, I worked out later, would take most of a night."
+  },
+  {
+   "t": "narrate",
+   "text": "The tables up there were laid, white cloths, glasses upside down, and the light that came down the well from it moved across the lobby floor as it turned, one long pale bar of light sweeping the marble like the hand of a clock, so that every so often it passed over your feet, and then went on."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nobody behind the desk. There were people in the lobby, in the armchairs, waiting. Not many. An old man in pajamas. A woman holding a handbag on her knees. A boy of about twelve in a football shirt, swinging his feet."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked at me with mild interest, the way people in a waiting room look at whoever comes in, and then looked away."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the handbag looked again."
+  },
+  {
+   "t": "narrate",
+   "text": "She was perhaps sixty, in a good blue dress that had been ironed for something, and she had the handbag clasped on her knees with both hands the way women of her age hold a handbag on a bus, as if the bus might try something."
+  },
+  {
+   "t": "narrate",
+   "text": "“Are you checking in?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” I said. “I don’t think so.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody says yes the first time.” She looked at the pigeonholes. “I was at my daughter’s. We were making the costume for the little one. A sun. Gold card. I bent down to pick up the scissors.” She smoothed the handbag."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’d have liked to see her in it. She’s the sun. She’s riding the horse.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I did not tell her that the lottery for the sun had not been held this year, because there are no children left under the highway to draw it from."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl with the braces had told me, between stops, the way you tell a stranger about the weather."
+  },
+  {
+   "t": "narrate",
+   "text": "I have decided to leave her believing it, here, on this page, because this is the one place in the city where I am allowed to decide anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’ll call me,” she said. “When the room’s ready.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The bar of light from the restaurant came round and passed over her feet, and she closed her eyes as it went, the way you close your eyes when the sun comes out from behind a cloud."
+  },
+  {
+   "t": "narrate",
+   "text": "In the chair nearest the windows, with its back to me, facing out over the city, sat a figure in a long coat."
+  },
+  {
+   "t": "narrate",
+   "text": "I went and sat in the chair beside it."
+  },
+  {
+   "t": "narrate",
+   "text": "As I crossed the lobby the old man in pajamas looked up at me. He had a newspaper folded on his knee, open at the crossword, and a pencil, and he had filled in nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s the restaurant,” he said, as if I had asked. “Up there. It goes round. Every time it comes past the window with the sea in it, I think, now they’ll call me. And it goes on round.” He tapped the newspaper with his pencil."
+  },
+  {
+   "t": "narrate",
+   "text": "“Seven across. [i]What the driver waits for.[/i] Four letters.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I did not know. I said so."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody does,” he said, comfortably. “I’ve been sitting here since lunch. I think it might be a trick question.” And he went back to looking up at the slow white underside of the restaurant, with his pencil ready."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: fare. It is four letters. I did not think of it until I was writing this. I wish I could go back and tell him. I think he would have been disappointed.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch60_hotel_on_the_mountain_b"
+  }
+ ]
+}

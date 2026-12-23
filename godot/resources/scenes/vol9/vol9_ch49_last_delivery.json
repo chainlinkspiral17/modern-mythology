@@ -1,0 +1,256 @@
+{
+ "id": "vol9_ch49_last_delivery",
+ "vol": 9,
+ "chapter": 49,
+ "type": "chapter",
+ "title": "Last Delivery",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch49_last_delivery.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Last Delivery",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]DELIVERY LOG. Day 11. Rider: S. (sub, Zona Centro).[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "08:14. Pickup, yellow door, Poblano. One bag, TropiArepa, paper. No arepas. Customer tip: coffee, a warning."
+  },
+  {
+   "t": "narrate",
+   "text": "08:20. Note: there’s a grey car at the bottom of the hill. It wasn’t there at 08:10."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The trouble with being a delivery boy in a city that wants you dead is that you have to keep making the deliveries. Stop and you’re a man with no reason to be anywhere. Keep moving and you’re furniture."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody looks at the scooter. Nobody looks at the helmet."
+  },
+  {
+   "t": "narrate",
+   "text": "They look at the bag, and the bag says TropiArepa in letters the color of a sunburn, and everybody in Por Puesto has eaten one of those at four in the morning and regretted it, and they look away."
+  },
+  {
+   "t": "narrate",
+   "text": "So I made my rounds."
+  },
+  {
+   "t": "narrate",
+   "text": "I took a real order to the Ministry of Roads, two cheese and one black bean with avocado, and handed it to a security guard under a portrait of the minister holding a pair of scissors,"
+  },
+  {
+   "t": "narrate",
+   "text": "with the ledger pages on my back the whole time, and he signed for it, and I thought: that’s the closest any of these pages has ever come to being delivered."
+  },
+  {
+   "t": "narrate",
+   "text": "The Ministry of Roads is the only building in Zona Centro with a lawn."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a small lawn, behind railings, very green, watered every morning by a man with a hose who is paid to do nothing else, and nobody is allowed to walk on it, and nobody does, and every dog in the city knows it is there."
+  },
+  {
+   "t": "narrate",
+   "text": "The guard was a fat young man from Los Mil Escalones with a gold tooth and a transistor radio in his breast pocket playing the baseball from somewhere it was still last night. He knew me."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody who works a door in Zona Centro knows the delivery riders, the way sailors know the lighthouses."
+  },
+  {
+   "t": "narrate",
+   "text": "“Night staff,” he said, signing. “The minister doesn’t eat. He’s been practicing with the scissors.” He jerked his head at the portrait. “On the ribbons off the gift baskets. There’s a bin full of them in his office, cut in half."
+  },
+  {
+   "t": "narrate",
+   "text": "Red ones, gold ones. He wants to get it in one go on the day. Last time a minister cut a ribbon in this city it took him four goes and the newspaper ran all four.” He gave me back my pen. “You’ve got a car behind you, brother.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Grey. Two shirts. Been parked across the road since you pulled in.” He looked at the bag on my back and then, with great care, at the baseball. “I didn’t see a thing. I’m listening to the game.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I took a real order to the sisters at the market, the tomato women, who still don’t speak to each other and still order separately and still sit at the same table to eat."
+  },
+  {
+   "t": "narrate",
+   "text": "Two of them, the eldest and the middle, at the folding table behind the stall under the tarp, each with her own arepa in its own paper,"
+  },
+  {
+   "t": "narrate",
+   "text": "each paying with her own coins, counted out separately into my hand, the eldest in pesos and the middle in pesos too but she made sure I saw they were different pesos."
+  },
+  {
+   "t": "narrate",
+   "text": "Between them on the table there was a third paper plate with nothing on it. They had been laying a plate for the third one every day for thirty years, I think, and never once said so."
+  },
+  {
+   "t": "narrate",
+   "text": "“Grey car,” said the eldest, to the tomatoes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two shirts,” said the middle, to the sky."
+  },
+  {
+   "t": "narrate",
+   "text": "I said nothing. I gave them their change. When I looked back from the end of the row the eldest had picked up an empty crate and was looking at it, the way you look at a tool."
+  },
+  {
+   "t": "narrate",
+   "text": "I took a real order to a dentist in Barrio de las Antenas who tipped me in lottery tickets."
+  },
+  {
+   "t": "narrate",
+   "text": "They were Sor Lotería’s tickets, the ones she sells on the cathedral steps on the last days of the fortnight, the ones that don’t pay money."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A year,[/i] he said, pressing three of them into my hand, [i]of somebody else’s, that’s what they say, I won these, I don’t want them, my own are plenty long enough, look at me,[/i] and he opened his mouth to show me teeth so perfect they had obviously been somebody else’s too."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the tickets in my shirt pocket behind the forty. I have not scratched them. I do not know whose years they are, and it seems rude."
+  },
+  {
+   "t": "narrate",
+   "text": "The grey car followed me to every one."
+  },
+  {
+   "t": "narrate",
+   "text": "Two men in it. Flat shirts. I could see the creases from the mirror."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "12:40. Note: Lunch. Ate standing up. Car parked across the road from the stand. Flat shirt one ate a pastelito. Flat shirt two watched me eat."
+  },
+  {
+   "t": "narrate",
+   "text": "My father did not look up from the grill. He never does. He knows my scooter by its cough the way he knows a sausage is done by its sound, and he had the arepa on the counter in its twist of paper before I had my helmet off, mustard whether I asked or not."
+  },
+  {
+   "t": "narrate",
+   "text": "“Eat.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I ate."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the aisle the pineapple roof of TropiArepa threw its shadow on the stalls, and under it Nena was at the register and Timtam was not at the grill, and a girl I didn’t know was flipping in his place with her hair in a sock."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the road, beyond the market railings, the grey car sat in the sun with its windows up."
+  },
+  {
+   "t": "narrate",
+   "text": "My father wiped his hands on his apron and looked at the bag on my back. He didn’t touch it. He looked at it the way he looks at a parcel on the scale, the needle swinging, settling."
+  },
+  {
+   "t": "narrate",
+   "text": "“Heavy bag,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Arepas.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Arepas don’t weigh that much.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t say anything. He took a second bratwurst arepa off the grill and wrapped it and put a second twist of paper beside it, sauerkraut, and pushed them across the counter toward me with one finger."
+  },
+  {
+   "t": "narrate",
+   "text": "“For the car,” he said. “The thin one looks hungry. Tell him no charge.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Papa.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A man who has eaten your food,” said my father, in his terrible Spanish, which he has been failing to finish for forty years and which has never once failed to say exactly what he means, “has to decide whether to be ashamed. It slows him down. Go on.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So I walked across the road with a bratwurst arepa in a twist of paper and knocked on the window of the grey car, and it came down, an inch, and then the rest of the way,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the one in the passenger seat, the one who had been watching me eat, looked at the arepa, and at me, and at my father across the road, who was not looking at any of us, who was turning sausages."
+  },
+  {
+   "t": "narrate",
+   "text": "“From the stand,” I said. “No charge. Mustard whether you asked or not.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He took it. I don’t think he meant to. His hand did it, the way your hand takes a flyer in the street. The window went up."
+  },
+  {
+   "t": "narrate",
+   "text": "Through it I watched him hold the arepa on his knee in its paper, not eating it, not putting it down, for the whole time I stood there, and then I went back across the road and finished my lunch, and my father said nothing, in a very honest voice."
+  },
+  {
+   "t": "narrate",
+   "text": "13:05. Timtam can’t take the bag till dark. Back door of the shop, 23:00. He says the walls aren’t ready. I don’t ask which walls. I know which walls."
+  },
+  {
+   "t": "narrate",
+   "text": "16:30. Two cars."
+  },
+  {
+   "t": "narrate",
+   "text": "16:45. Note: Poblano. Not a delivery. Went past Dra. B.’s. Shutter down. CERRADO. Light behind it, and a typewriter going, slow, one finger. Did not stop."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch49_last_delivery_b"
+  }
+ ]
+}

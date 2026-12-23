@@ -1,0 +1,164 @@
+{
+ "id": "vol9_ch56_apron_b",
+ "vol": 9,
+ "chapter": 56,
+ "type": "chapter",
+ "title": "The Apron",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch56_apron.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "11:00. Note: the parade committee has hired one television camera for the broadcast. One. The opening speeches go out live on channel 8 at 18:30, then the ribbon. The cameraman is a Pastrana from Los Mil Escalones. Timtam was at school with his brother."
+  },
+  {
+   "t": "narrate",
+   "text": "11:40. Note: Pastrana says he’ll keep the lens on whoever’s talking loudest. He says that’s his whole job. He says he once kept it on a dog for six minutes because the dog was louder than the minister."
+  },
+  {
+   "t": "narrate",
+   "text": "12:15. Lunch. TropiArepa, back door. Nena gave me a coffee and didn’t charge, which she has never done in her life. She says she doesn’t know anything about anything. She says the pineapple is a disgrace and she’s having it framed."
+  },
+  {
+   "t": "narrate",
+   "text": "13:00. Note: Two flat shirts at the bottom of Calle Vidrio. Two at the yellow door. Two at the market gate. They’re not hiding any more. That’s how you know they’re scared."
+  },
+  {
+   "t": "narrate",
+   "text": "14:20. Note: Timtam’s truck. A flatbed float with RUTA 99 on the side in letters he painted last night and a drum kit chained to the deck. He says it’s legal. It isn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "15:05. Note: Went to the stand. Shutter up. Papa awake, in the kitchen, in his vest, making soup for nobody, which is what he does on holidays. I didn’t go in. I watched him through the gap in the shutter for a minute."
+  },
+  {
+   "t": "narrate",
+   "text": "He tasted the soup and added salt and tasted it again and looked at the hook where the apron hangs, which was empty. Looked at it for a long time. Then he turned the radio up."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the sisters’ lump of coins on the ledge inside the shutter where he keeps his keys, and went before he could turn round."
+  },
+  {
+   "t": "narrate",
+   "text": "16:40. The parade leaves the cathedral. I can hear it from Poblano. Drums first. Then the whole valley."
+  },
+  {
+   "t": "narrate",
+   "text": "17:30. Note: In position. Corner of the avenue, by the lamp post with the bent sign. Row C in the crowd behind me, pretending not to know me, very badly. The butchers are pretending harder. One of them has brought a cleaver and is pretending it’s a fan."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At six o’clock I stood on the corner of the avenue with no name, in my father’s apron, with Benavides’s letter in one pocket and Papa’s ledger in the other and a copy of the professor’s ledger pages folded inside my shirt against my skin,"
+  },
+  {
+   "t": "narrate",
+   "text": "and watched the parade come up it from the cathedral, drums first, the way weather comes."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m not going to tell you about the parade. Everyone else will. One thing only. The Devil came past at ten past six, horns and a road-and-sun badge on his lapel and two little men in pressed shirts on chains at his feet,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the man under the mask was a stevedore I used to deliver insulin to on the port road, and as he passed my corner he turned the great red face toward me and lifted one of the chains an inch, the way you lift a hat. That’s all."
+  },
+  {
+   "t": "narrate",
+   "text": "A big man in a devil’s head saying good evening. I’ve thought about it since more than I’ve thought about the speeches."
+  },
+  {
+   "t": "narrate",
+   "text": "I’ll tell you what I saw, which was two pressed shirts coming through the crowd toward me from the left, fast, and two more from the right, faster, the creases in their sleeves like knives."
+  },
+  {
+   "t": "narrate",
+   "text": "And I’ll tell you what happened next, which was that a woman with a crate of tomatoes on her hip stepped out in front of the first one and dropped the crate. Then a butcher in a bloody apron stepped in front of the second."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the whole of Row C, the fish and the spice and the plantains and the old man who sells padlocks, came up out of the crowd around me like a tide coming in over sand, laughing, dancing, already half drunk on the tomato women’s rum, and linked arms, and turned their backs to me, and faced out."
+  },
+  {
+   "t": "narrate",
+   "text": "A ring. Shoulder to shoulder. Thirty people, then sixty, in carnival paint, in their work clothes, the three tomato sisters right in front of me holding hands for the first time since the funeral."
+  },
+  {
+   "t": "narrate",
+   "text": "One of the flat shirts reached the ring and stopped. He looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "You could see him working it out: that to get through he would have to put his hands on a grandmother in a sequined headdress in front of the whole parade, and that somewhere very close there was a camera."
+  },
+  {
+   "t": "narrate",
+   "text": "And there was. Over the heads of the ring I could see Pastrana on the back of the committee’s pickup with the camera on his shoulder, sweeping the crowd for whoever was loudest."
+  },
+  {
+   "t": "narrate",
+   "text": "The minister was getting up to speak."
+  },
+  {
+   "t": "narrate",
+   "text": "He tapped the microphone, and the tap came out of every loudspeaker on the avenue at once, a dull knock, like somebody at a door who already has the key."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind him the ribbon hung across the top of the on-ramp, red, stretched from rail to rail, and behind that the new road went up into the last of the light on its grey legs with nobody on it."
+  },
+  {
+   "t": "narrate",
+   "text": "The flat shirt in front of the ring was still looking at me over the grandmother’s headdress. He had very pale eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at me the way he must have looked at every one of the children in the cots, not with hate, which would at least have been a kind of attention, but with the patience of a man waiting for a number on a scale to stop moving."
+  },
+  {
+   "t": "narrate",
+   "text": "I have been looked at like that all my life. By inspectors. By customers. By men at service doors signing for parcels without reading the label. It’s how a city looks at a delivery boy. It’s what makes us invisible. I had been counting on it all fortnight."
+  },
+  {
+   "t": "narrate",
+   "text": "Now I needed the opposite."
+  },
+  {
+   "t": "narrate",
+   "text": "I took a breath. I thought about the scale. I thought, Papa, I’m going to say it in your voice. The one you used for customers who didn’t speak the language."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I started to talk, slowly, very loud, and Pastrana’s lens came round like a lighthouse and found me, and stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]18:31. Delivered.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_ruta_99_1_one_night"
+  }
+ ]
+}

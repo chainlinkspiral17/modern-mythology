@@ -1,0 +1,664 @@
+{
+ "id": "vol8_ch38_goodbyes",
+ "vol": 8,
+ "chapter": 38,
+ "type": "chapter",
+ "title": "Goodbyes",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Goodbyes",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "On the roof of the pattern shop Ilka had got as far as forty-one when the old man put his hand on her arm."
+  },
+  {
+   "t": "narrate",
+   "text": "It was dusk. The time for windows. She sat on the tar where she had sat every evening for thirteen years, with her knees up and her mother’s coat around her, and Lutz sat on his bucket facing the town,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the rain came down the way it came down in Ravensway, soft and endless and very fine, so that the lamps on Tannery Street had haloes, and he counted the lit windows aloud and she said them back. Thirty-nine. Thirty-nine."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty. Forty. It went higher every year. There were more people in Ravensway than there had ever been, the living kind, in the new streets past Cinder Row that the iron had built."
+  },
+  {
+   "t": "narrate",
+   "text": "Some nights Lutz got past three hundred and had to start over because a lamp went out at the wrong moment and he lost his place."
+  },
+  {
+   "t": "narrate",
+   "text": "Forty-one, he had said, and she had said it back, and then his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He was looking past the town."
+  },
+  {
+   "t": "narrate",
+   "text": "Past Tannery Street and the rail yard and the last of the lamps, to the bend, where the rail-yard road went round the shoulder of the hill and out of sight, toward wherever the river went and the stone came from."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka looked where he was looking."
+  },
+  {
+   "t": "narrate",
+   "text": "Something was coming round the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "A light. Low down, at the height of a person. Yellow. Not lamp yellow. Too even."
+  },
+  {
+   "t": "narrate",
+   "text": "It came along the road in the rain at a walking pace, past the empty signal box and the coal tipple, and it took Ilka a long moment, because she had been five, because she had seen it only once, in a church doorway, from her mother’s hip, to understand that it was not a light at all."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a coat."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Don’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She had not known she was getting up."
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t count it,” he said. “Some things you don’t count.”"
+  },
+  {
+   "t": "narrate",
+   "text": "By the time Ilka got down the iron stair and into the street, the woman in the coat was at the bottom of Cinder Hill, under the one lamp by the rail yard, where the Professor used to wait."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nobody waiting now. The Professor had been on the steps of number two for eight years, gray all over, smooth, with his box camera folded on the floor plates beside him, and the night shift stepped round him the way you’d step round a post."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman stood under the lamp and pushed her hood back."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka stopped where she was, in the middle of the street, with the rain on her face, and turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "She turned all the way, the way the women at the pump had taught every child in Ravensway to turn since the night in the church, the way you’d turn from a fire."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood with her back to the rail yard and her face to the town and her heart going like the drop hammer."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s all right,” said the woman behind her. “It’s me. You can, if you’re careful. Just don’t want anything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I always want something,” said Ilka, to the street."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman laughed. It was a tired laugh, and kind, and it was not what Ilka had expected a god’s laugh to be, though she had not known, until that moment, that she had expected anything."
+  },
+  {
+   "t": "say",
+   "char": "The Woman",
+   "expr": "neutral",
+   "text": "Me too. That’s the trouble with it. Are you Rosa’s?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You were on her hip. In the door. You put your hand on her chest.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t remember,” said Ilka, which was a lie. She remembered the hand, and the smoothness, and the heat of her own palm. She remembered nothing else of that night but those. She had been building the rest out of other people’s telling for eighteen years."
+  },
+  {
+   "t": "narrate",
+   "text": "“Will you take me to her?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about her mother at the window of the narrow house on Tannery Street with her slate and her smooth gray oval of a face turned toward the hill, every evening, the way the whole town used to stand at the windows facing the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother didn’t wait anymore. Nobody did. But she still turned, at dusk, toward the church on the hill, from habit or from something else, and stood there while Ilka went up to count."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "She can’t talk."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She hums.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know,” said the woman. “I heard. He told me. Somebody told him.” She was quiet. “Will you walk in front of me? I don’t want anybody to see me and get down. I don’t want that to happen again. Not here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So Ilka walked in front. Up Cinder Row in the rain, toward Tannery Street, with the god of Ravensway four steps behind her in a yellow coat, and as she went she called it, the way they called the numbers. Not loud."
+  },
+  {
+   "t": "narrate",
+   "text": "The Ravensway way. [i]Turn round. Turn round. She’s here. Turn round.[/i] And the doors opened."
+  },
+  {
+   "t": "narrate",
+   "text": "One, and then another, and then all of them down both sides of the street, the way doors had opened a hundred and fifty years before for the whistle."
+  },
+  {
+   "t": "narrate",
+   "text": "People came and stood in their doorways in the lamplight, the old women and the foundrymen in their undershirts and the children in their nightclothes, and looked at Ilka coming, and understood, and turned around."
+  },
+  {
+   "t": "narrate",
+   "text": "Every one of them. Every doorway on Cinder Row and Tannery Street. A whole town standing in its open doors with its back to the street, facing into its own kitchens, its own lit rooms, its tables and stoves and unmade beds,"
+  },
+  {
+   "t": "narrate",
+   "text": "while a woman in a yellow coat walked up the middle of the street behind a girl, in the rain, and the only sound was her shoes on the wet stones."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka would tell her own children about it. She would never once get it right. She would say [i]it was like a wedding[/i] and [i]it was like a funeral[/i] and neither was it."
+  },
+  {
+   "t": "narrate",
+   "text": "The nearest she ever came was that it was like the thing you do for someone when they’re getting dressed. You turn round. Not because there’s anything wrong. Because it’s theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother was at the window."
+  },
+  {
+   "t": "narrate",
+   "text": "She had heard. She could still hear."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing in the front room of the narrow house with her back to the street, facing the stove, very straight, with her hands folded in front of her, and her slate on the table, and on the slate, in her neat round choir hand, already written, one word."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Hello.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stopped in the doorway."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka stood aside. She found she didn’t know where to put herself. She went and stood by the stove, facing the wall, the way everyone else in Ravensway was facing their walls, and listened."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Hello, Rosa."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing. Then the hum. Two notes, the second lower. The way you’d say a number back."
+  },
+  {
+   "t": "narrate",
+   "text": "“I said I wouldn’t come back,” said Aria. “I know. I’m sorry. I’m not staying. I just wanted to say goodbye properly. I didn’t, last time. I said it at the door like it was raining and I had somewhere to be.” A pause."
+  },
+  {
+   "t": "narrate",
+   "text": "“I did have somewhere to be. He had about three years. I sat with him. Most of it. You’d have liked him, I think, the last bit. He was funnier at the end. He stopped pretending he was any good at anything except the one game.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The hum. Two notes."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "He’s dead. Two years, for me. Out there. I think it’s longer for you. The birds would have gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka, at the wall, said, “Eight years. The last one went the night of the long note. Lutz wrote none.” She had not meant to speak. It came out of her the way the numbers did."
+  },
+  {
+   "t": "narrate",
+   "text": "“Eight,” said Aria. “Okay.” Her voice did something. “I didn’t know about the long note. What was it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka didn’t know. Nobody knew. The dogs had lain down in the street. Something very far off, sagging in the middle and climbing."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "I think it was the whistle. I think somebody blew it. Somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria didn’t say anything for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Ilka heard a chair scrape. And then a sound she couldn’t place, cloth on cloth, and a breath let out, and she couldn’t stand it, she turned her head, just her head, just far enough to see the edge of the room with the edge of her eye."
+  },
+  {
+   "t": "narrate",
+   "text": "They were sitting back to back."
+  },
+  {
+   "t": "narrate",
+   "text": "On the floor of the front room, in front of the stove, on the rag rug Ilka’s grandmother had made."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother facing the window and the hill, and Aria facing the door and the street, and their backs together, from the shoulders to the waist, the yellow coat against the gray choir dress, leaning."
+  },
+  {
+   "t": "narrate",
+   "text": "The way two children sit in a field when they’re tired and there’s nothing to lean on but each other. Her mother’s head had gone back a little, against Aria’s head. Her mother’s hands were in her lap. So were Aria’s."
+  },
+  {
+   "t": "narrate",
+   "text": "They stayed like that a long time. Ilka turned her face back to the wall and stood and listened to the rain and the stove and the two of them breathing."
+  },
+  {
+   "t": "narrate",
+   "text": "Once her mother hummed. Not the two notes. Something else. A tune. Ilka had never heard her hum a tune, in eighteen years; only the two notes, only the numbers. It was a lullaby. One of the old ones."
+  },
+  {
+   "t": "narrate",
+   "text": "Margit Szabo’s, maybe, or one of the hundreds, the ones the whole town had sung to a girl who wasn’t coming, for a hundred years, in that church on the hill, until she came and asked them to stop. The one about it being all right."
+  },
+  {
+   "t": "narrate",
+   "text": "They were all about it being all right."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her Ilka heard Aria start to cry, very quietly, and her mother go on humming."
+  },
+  {
+   "t": "narrate",
+   "text": "“I want to go up to the church,” Aria said afterward. “Just to look. Then I’ll go.”"
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "There’s nobody there. At night."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They went up Cinder Hill. Ilka in front again, calling, though there were fewer doors on the hill, and fewer people to turn. The church was dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka had the key, because she was the choir mistress now, because someone had to be after her mother couldn’t sing. She let them in and lit the two lamps by the door and stood in the back, facing the font."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard Aria go up the aisle. Past the pews, which still had no kneelers, which never would. Up the step. To the altar, where the cloth was, and on the cloth the shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "The little black shoes. Leather. A strap and a button. A child’s, for a child of six or seven."
+  },
+  {
+   "t": "narrate",
+   "text": "They had come back through the flood, onto the steps of number two, and her mother had found them there and carried them up the hill and put them on the altar, and they had been there ever since,"
+  },
+  {
+   "t": "narrate",
+   "text": "under the bright wall of pictures that the flood had washed the plaster off of: the dark town with its name across the top, and the others, and in the corner, in pencil, [i]for when I can’t sleep.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood in front of the shoes for a long time. Ilka could tell from where her steps had stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’d never fit,” Aria said. “I don’t even remember them. That’s the strange part. Everyone keeps telling me what I was, in here, and out there, and the other places, and I don’t remember any of it."
+  },
+  {
+   "t": "narrate",
+   "text": "I remember a yellow coat, and my mom’s car, and the AC at my aunt’s. That’s all. I’m just me.” A pause. “I’m sorry I don’t remember her. The girl. She sounds brave.”"
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "She was seven. She walked in with the dead."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Yeah. That’s brave."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t touch the shoes. Ilka heard her not touch them; heard the long stillness of a hand held out and then put back in a pocket. Then she came back down the aisle, and Ilka put out the lamps, and they went out into the rain."
+  },
+  {
+   "t": "narrate",
+   "text": "She wanted to see the foundry last. Ilka should have known. Everyone who came to Ravensway from outside wanted to see the foundry last."
+  },
+  {
+   "t": "narrate",
+   "text": "They went down the hill and along the rail-yard road to the gate, which was open, which had been open for sixty years, with the rusted chain lying in the grass where the woman with the notebook had dropped it. Through the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "The stacks black against the night, empty."
+  },
+  {
+   "t": "narrate",
+   "text": "The casting house loud and hot and full of the shift, the living men at the charging doors, the bright iron going down the runners into the pit, and the gray men in the pit, smooth again, the way they’d been before the pour, and not one of them looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "The Professor was on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stopped at the bottom of the steps. Ilka stopped behind her and looked away, at the pit, at the iron, at anything."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Hi."
+  },
+  {
+   "t": "narrate",
+   "text": "The gray man didn’t move. He sat with his elbows on his knees and his face, which was no face, two shallow dishes and a fold, turned toward the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "His box camera was on its tripod on the floor plates beside him, folded, the brass plate on one leg gone green."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” said Aria. “I know who you are. He told me. You’re the year he was the worst. You’re the bit he couldn’t put anywhere.” She went up the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka heard her go up, and sit down, on the top step, beside the gray man, where the owner used to sit, and Hedda Varga with her lamp, and Lutz, once, on the night of the long note. “He’s gone,” Aria said. “He’s not coming."
+  },
+  {
+   "t": "narrate",
+   "text": "You can stop waiting too, if you want. I don’t know if you can. I don’t know what you are.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The gray man didn’t answer. The iron went down the runners. The shift went on."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "I’m going to take your picture. Is that all right? You always wanted to take everybody’s. Nobody ever took yours."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka looked, then. She couldn’t help it."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the steps with the edge of her eye and saw Aria unfold the tripod, carefully, the way you’d unfold something that belonged to someone asleep, and set it up on the top step, and point the box camera, not at the gray man, but past him."
+  },
+  {
+   "t": "narrate",
+   "text": "At the gate. At what he was looking at."
+  },
+  {
+   "t": "narrate",
+   "text": "“There,” she said. “That’s what you were looking at. Now you’ve got it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She pressed the bulb. The shutter made its small sound, like a tongue against teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she folded the tripod up again and laid it on the floor plates beside him where it had been, and sat for a while longer, and put her hand on his gray shoulder, once, and took it away."
+  },
+  {
+   "t": "narrate",
+   "text": "The lamp found her in the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "They were walking back toward the gate, the two of them, Aria in front now, because there was nobody in the foundry yard to turn, and Ilka a few steps behind. It was full dark. The rain had nearly stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "And from the long low building at the back with the roof fallen in, through the broken wall, low to the ground, a light came out."
+  },
+  {
+   "t": "narrate",
+   "text": "A tin lamp’s light. Held low, the way you hold a lamp when you’re looking at the ground."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka stopped dead. Every child in Ravensway had been told about it. Don’t go near the foundry at night. Not because of the dead men, who never hurt anyone. Because of the lamp."
+  },
+  {
+   "t": "narrate",
+   "text": "Because it was looking for someone and had been looking for a very long time and it might, if you were small enough and in the dark, think you were her."
+  },
+  {
+   "t": "narrate",
+   "text": "It came across the yard. Slowly. Stopping and going on. There was no one holding it."
+  },
+  {
+   "t": "narrate",
+   "text": "There was the light, and the circle it made on the wet cinders, and the shape of the light moving as if a hand were swinging it, and nothing else. And with it, very faint, so faint Ilka thought at first it was the rain, a voice."
+  },
+  {
+   "t": "narrate",
+   "text": "Soft. Not loud. The voice of someone calling a child who might be hiding."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ilse.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria had stopped too."
+  },
+  {
+   "t": "narrate",
+   "text": "The light came on across the yard toward her. The circle on the cinders touched her shoes. Climbed her. Her legs, the hem of the yellow coat, her hands, which were at her sides. It stopped at her face."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka couldn’t see her face; she was behind her. She saw the light on the back of Aria’s head, a halo of it in her short wet hair, and she saw the light hold there, steady, the way it had never once in seventy years held anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ilse,[/i] said the voice. Very close now."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria didn’t move for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she said, “Here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Just that. The way a child answers when she’s called in from the dark and has decided, after all, to come."
+  },
+  {
+   "t": "narrate",
+   "text": "The light stayed on her face for another breath. Then it went out. Not faded. Out, the way a lamp goes out when the hand that holds it sets it down at last on a table, and turns the wick, and goes to bed."
+  },
+  {
+   "t": "narrate",
+   "text": "The yard was dark."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka stood in it with her heart going. Behind them the casting house roared."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere, very far off, in the narrow house at the end of Cinder Row, the one that had been empty for sixty years before the flood, the tin lamp hung on its hook by the door, where the family who lived there now had left it, because nobody in Ravensway would have moved it, cold, with no oil in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka went and looked, the next morning. It hadn’t moved. But the hook it hung on had been dusty for seventy years, and in the morning it wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“Was that her?” Aria said, in the dark. “The mother?”"
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Marta. Marta Kos."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t know her name.” Aria was quiet. “I’m glad I said it. I didn’t know if I should. I didn’t know if it was a lie.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She turned around, then, in the dark, so that she was facing Ilka, and Ilka couldn’t see her face at all, there was no light, and she understood that Aria had turned round because of that."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it a lie, if it’s the only thing that lets someone go to bed?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka didn’t know. She said so."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Me neither. He’d have known. He was good at those."
+  },
+  {
+   "t": "narrate",
+   "text": "She left the way she’d come."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of Cinder Hill, under the one lamp, she stopped and pulled her hood up. The whole town was still standing in its doorways."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka could see them, up the street, all down Cinder Row and up Tannery Street, a hundred lit doors and a hundred backs, people who had stood facing their own kitchens for two hours in the rain without being asked twice."
+  },
+  {
+   "t": "narrate",
+   "text": "Not one of them had turned. Not one."
+  },
+  {
+   "t": "narrate",
+   "text": "“Tell them thank you,” said Aria. “Tell them they can go in now. Tell them it was the nicest thing anyone’s done for me in a long time.” She looked up at the pattern shop roof. Ilka didn’t know how she knew to look there. “Tell him too.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I will.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And your mother.” Aria stopped. “No. I told her.”"
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Will you come back?"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Aria. And then, “I said that last time.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You said it to my mother.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I’m saying it to you.” She smiled. Ilka didn’t see it. She heard it. “You don’t need me. You’ve got the windows.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she went along the rail-yard road toward the bend in the yellow coat, past the coal tipple and the empty signal box, until the yellow was the only bright thing in the dark, and then wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka climbed the iron stair. Lutz was on his bucket, facing the town, with his chalk."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you count her?” she said."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch38_goodbyes_b"
+  }
+ ]
+}

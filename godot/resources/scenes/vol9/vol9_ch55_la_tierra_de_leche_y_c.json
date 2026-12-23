@@ -1,0 +1,130 @@
+{
+ "id": "vol9_ch55_la_tierra_de_leche_y_c",
+ "vol": 9,
+ "chapter": 55,
+ "type": "chapter",
+ "title": "La Tierra de Leche y Miel",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch55_la_tierra_de_leche.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "They rode it until the moon was over the mountain."
+  },
+  {
+   "t": "narrate",
+   "text": "Up and down, up and down, pushing the board to the top and riding it down, in pairs, in a train, the twins together on one board that Pelón had stolen from the skaters in the Plaza, Chispa on Torso’s lap, Lupe flat on her back on the concrete, looking at the sky and laughing."
+  },
+  {
+   "t": "narrate",
+   "text": "At midnight Teo found a bucket of the white road paint the workers had left, and they painted their names along the hard shoulder in letters a meter high, all eighteen, and the birds walked through the paint and left little white tracks across every name."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso did his last. He had written his name a hundred times on the map, on the back of cigarette cartons, in the dust on the windows of the vans at the stand: TORSO, in capitals, the way the city said it."
+  },
+  {
+   "t": "narrate",
+   "text": "He painted it on the hard shoulder with the roller Teo held for him, five letters a meter high, and sat back on the board to look. Then he dipped two fingers in the bucket and, below it, much smaller, began another word."
+  },
+  {
+   "t": "narrate",
+   "text": "He got three letters into it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he stopped, and looked at them for a long time, and rubbed them out with the heel of his hand before the paint could dry, and nobody asked, because on the deck you do not ask what somebody started and didn’t finish."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody up there had a word like that."
+  },
+  {
+   "t": "narrate",
+   "text": "The bird came and walked across the smear where the three letters had been, and left her tracks in it, and that was all right. That was better."
+  },
+  {
+   "t": "narrate",
+   "text": "At one o’clock, at the far end, by the chair, Torso stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "The road went on past it, toward the tunnel and the jungle and Terminal Cielo, which is a word on the van’s route board that nobody under the highway had ever seen."
+  },
+  {
+   "t": "narrate",
+   "text": "But the chair was in the middle of the lane, facing back, and the board could not pass it without touching it, and Torso did not want to touch it."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat in front of it for a while on his board, with the city at his back, and the wrapper in his teeth, and the crew strung out behind him on the road, quieter now, tired, happy, kneeling or lying on the warm concrete."
+  },
+  {
+   "t": "narrate",
+   "text": "“Lupe,” he said, without turning round. “You were right. We should have sold it.”"
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "No. We shouldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s a wrapper. They’d have given us nothing.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s why we shouldn’t.” Lupe sat up. “Torso. This is it. Isn’t it? This is the place. The skaters said up, under, road. The grandmother said a field. The engineer said Section 14. This is all of them. This is the land of milk and honey. It’s tonight.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about that. He looked at the city with its lights. He looked at the eighteen names on the hard shoulder with the bird tracks across them."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s only tonight,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Lupe",
+   "expr": "neutral",
+   "text": "So? So is everything."
+  },
+  {
+   "t": "narrate",
+   "text": "In front of him the chair said nothing. The wood of it was very old, older than the school it came from, and someone had carved something on the seat long ago and it had been worn almost flat by everybody who had ever sat there."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso leaned forward and looked at it in the moonlight. A face. An oval. No features."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the wrapper out of his teeth and smoothed it flat on his knee."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he put it back in his strap, against his palm, next to the four pills, and turned the board around, and rode back down the road toward the city and the crew and the opening, and did not look behind him, because he knew the chair would not be there when he did."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch56_apron"
+  }
+ ]
+}

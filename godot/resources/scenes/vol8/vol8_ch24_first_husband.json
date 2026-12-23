@@ -1,0 +1,656 @@
+{
+ "id": "vol8_ch24_first_husband",
+ "vol": 8,
+ "chapter": 24,
+ "type": "chapter",
+ "title": "The First Husband",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch24_first_husband.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The First Husband",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Joel Treviño could change a tire in four minutes and eleven seconds, lug nuts off, wheel off, wheel on, lug nuts torqued in a star,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he could do it at a hundred and five degrees in the bay at Alvarado Tire & Brake with the impact gun screaming and the radio playing Selena and his whole back soaked through, and for most of his life that was the thing about himself he was proudest of."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he married Esther Moreau, and it was that."
+  },
+  {
+   "t": "narrate",
+   "text": "He married her in the twenty-third year of her life, though he’d never have counted it that way, at St. Rose of Lima on a Saturday in October when the heat had finally broken and it was only ninety."
+  },
+  {
+   "t": "narrate",
+   "text": "He wore a gray suit from the Men’s Wearhouse that his mother had paid for and that he never wore again."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther wore her mother’s dress, taken in, and her hair down, which she never wore down, and when she came up the aisle on her father’s arm Joel saw Ray Moreau’s face and understood something about the man that he would spend six years trying to put into words,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was that Ray was walking his daughter up the aisle the way you’d walk someone out of a burning building. Not giving her away. Getting her out."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray shook his hand at the altar. Hard. A tech’s hand, scarred all over from fins, like Joel’s from lug nuts."
+  },
+  {
+   "t": "narrate",
+   "text": "“Take care of her,” Ray said, very low, under the organ. “She’s going to try to go somewhere. Don’t let her go alone.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Joel thought it was a thing fathers said. He’d think about it later."
+  },
+  {
+   "t": "narrate",
+   "text": "They got an apartment off Airline, upstairs, in a building called the Fountain Terrace that had no fountain and no terrace, with a window unit in the bedroom and a ceiling fan in the front room that wobbled on its mount like it was trying to get away."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther’s father came the first week with his tool bag and fixed the window unit without being asked and tightened the fan and stood on the kitchen counter in his boots to look at the thermostat and said, “This is garbage,” and came back the next day with a new one."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel liked him. He was surprised by how much. Ray didn’t talk to you; he talked to whatever you were both looking at, a coil, a fan mount, a Silverado with a bad wheel bearing in the lot at Alvarado’s. It made it easy."
+  },
+  {
+   "t": "narrate",
+   "text": "You could stand side by side with Ray Moreau for an hour with your heads under a hood and come away feeling like you’d had a long conversation about something important, without either of you having said a word about it."
+  },
+  {
+   "t": "narrate",
+   "text": "“She doing okay?” Ray would say, from under the hood."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah. She’s good.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She still doing the French?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Every night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray would grunt. “Okay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was all. That was every time. [i]She still doing the French.[/i] Joel didn’t know why it mattered so much to Ray. He found out later that it was the only question Ray knew how to ask that would tell him if his daughter was still planning to leave."
+  },
+  {
+   "t": "narrate",
+   "text": "She worked at Alvarado’s too, after the wedding. Mr. Alvarado had given her the counter when her mother cut back her days because of her feet."
+  },
+  {
+   "t": "narrate",
+   "text": "So the three of them were there together: Ruth in the back with the ledgers, Esther at the counter in the blue work shirt with ESTHER over the pocket, spelled right, Joel in the bay. Joel liked that."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked being able to look up from a wheel and see her through the glass, talking to a customer, writing up a ticket, pushing a pencil into her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked eating lunch with her on the tailgate of his truck in the shade of the building, tacos from the truck that came at noon, with the freeway roaring at the end of the lot."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked her. That was the thing. People talked about love and he knew he loved her, he would have stepped in front of a bus for her without thinking about it, but under the love, holding it up, was this: he liked her."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked how she didn’t take any crap. He liked how she laughed with her hand over her mouth, like the laugh was something she was trying to keep in and couldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked how she could look at a car pulling into the lot and tell you what was wrong with it before the driver got out. She’d learned that from her father, she said, the summer after the storm, holding the flashlight."
+  },
+  {
+   "t": "narrate",
+   "text": "She could hear it. The pull to one side. The squeal. The thump of a bad CV joint. She’d stand at the counter with her head cocked and say “Front left, inner tie rod,” before the customer opened his mouth, and she was always right."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t like the French. He never said so."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d come home from a double and she’d be at the kitchen table at midnight with the old library book, [i]Le Français Facile[/i], the spine held together with packing tape now, and a notebook, writing in it, sentences, pages of them, and she’d look up at him when he came in and close the notebook."
+  },
+  {
+   "t": "narrate",
+   "text": "Not fast. Not like she was hiding it. Just closing it. Like a door."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s it say?” he asked once."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing. Exercises.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Say some.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it. Then she said, “[i]Je voudrais un billet pour Paris, s’il vous plaît.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I would like a ticket to Paris, please.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Joel laughed. “You want to go to Paris?”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "No. I don’t know. It’s just what’s in the book."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d make a joke. He always made a joke. He’d say [i]Paris, Texas, maybe, I could drive you[/i], and she’d laugh with her hand over her mouth, and he’d go take a shower, and she’d open the notebook again."
+  },
+  {
+   "t": "narrate",
+   "text": "And under the water he’d stand with his eyes shut and think about her voice saying [i]s’il vous plaît[/i] to nobody, at midnight, at their kitchen table,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he’d feel something he didn’t have a word for, a cold place under his ribs, like a draft from a door left open somewhere in the apartment that he couldn’t find."
+  },
+  {
+   "t": "narrate",
+   "text": "They tried for a baby for three years."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t happen. They went to a doctor at Ben Taub and then to another one Esther’s mother found, in the Medical Center, who did tests and more tests and found nothing wrong with either of them."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sometimes it just takes time,” the doctor said, the way they all said it. Esther nodded."
+  },
+  {
+   "t": "narrate",
+   "text": "She held Joel’s hand in the parking garage afterward, on the fourth floor, in the heat, in the truck with the engine running and the air on high, and said, “It’s me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not you. He said there’s nothing wrong.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know what he said.” She was looking out the windshield at the concrete wall. “It’s me. It’s not something wrong. It’s just me. I’m not. I’m not built for it. Not here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What does that mean? Not here?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Delia got pregnant."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had married Marcus Ruiz the summer before, who worked the bay with Joel, a quiet heavyset guy with a ponytail who could rebuild a transmission blindfolded and cried at every movie,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they’d moved into the apartment over the shop that Mr. Alvarado rented out cheap to whoever was working for him. Delia got pregnant the first month. She didn’t tell anybody for a long time, because of Esther."
+  },
+  {
+   "t": "narrate",
+   "text": "She told Joel first, actually, by accident, throwing up behind the building on a Tuesday at ten in the morning with her hair held back in one hand and the other hand against the hot cinder block,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Joel came round the corner with a bag of trash and saw her, and she looked up at him with her face white and wet, and said, “Don’t tell her. Please. Let me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t tell her. Delia did, a week later, at the Moreaus’ kitchen table, on a Sunday, with Ruth and Ray there and Marcus holding Delia’s hand under the table. Joel watched his wife’s face. He was ready for anything. Tears."
+  },
+  {
+   "t": "narrate",
+   "text": "Anger. Esther getting up and walking out of the house and down the street in the heat. He’d been ready for a week."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther smiled."
+  },
+  {
+   "t": "narrate",
+   "text": "It was real. That was the thing that undid him, later, thinking about it. It wasn’t a brave smile, a smile put on."
+  },
+  {
+   "t": "narrate",
+   "text": "Her whole face opened up across the table at her sister and she got up and went around and put her arms around Delia from behind, around her shoulders, and put her face in her sister’s hair and said, “Dee."
+  },
+  {
+   "t": "narrate",
+   "text": "Oh, Dee,” and Delia started crying, and Ruth started crying, and Ray got up and went out to the carport and stood under the live oak with his back to the house."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel went out after him."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in the carport in the heat. Ray had his hands in his pockets. He was looking up into the tree."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "She’s happy for her. That’s good. That’s good, right?"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray didn’t say anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s happy,” he said finally, “because now Delia’s got somebody. Now there’s somebody else in the house.” He looked at Joel, and his face was terrible. “She’s making sure there’s somebody to leave everybody with.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The baby was a girl. Marisol."
+  },
+  {
+   "t": "narrate",
+   "text": "She was born in the spring and Esther held her at the hospital at Northwest, in the room with the window that looked out at the freeway, standing by the window with the baby against her shoulder and swaying, side to side, slowly, the way women do, as if she’d been doing it her whole life."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel stood in the door and watched her."
+  },
+  {
+   "t": "narrate",
+   "text": "She was looking at the baby’s face. Just looking at it."
+  },
+  {
+   "t": "narrate",
+   "text": "The baby was asleep, red and crumpled and furious even asleep, and Esther looked at its face for a long time with her own face very close to it, and Joel heard her say something, very low, not to him, not to Delia in the bed, to the baby."
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody made you too.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know what it meant. He’d think about it later, too. He thought about a lot of things later."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw the man in the fifth year."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know he was seeing anything."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a Thursday in August and a dark green Volvo pulled into the lot at Alvarado’s with a flat on the rear passenger side, a nail, Joel could see it from the bay, and a man got out and went into the office. Joel was on a Tahoe."
+  },
+  {
+   "t": "narrate",
+   "text": "He finished it. When he came out to the Volvo the man was standing by it in the shade of the building with his hands in his pockets."
+  },
+  {
+   "t": "narrate",
+   "text": "He was young. Twenty-five, maybe. Thin, dark hair thin at the front. Dark shirt. White sneakers so clean Joel noticed them. He looked tired."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what Joel would remember first, before anything else: how tired the man looked, like he’d been awake for a week."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Nail. I can plug it or I can patch it. Patch is better."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Patch it. Thanks."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel jacked it up. He had the wheel off in a minute and the tire off the rim in two and he was down on one knee on the hot concrete finding the nail with his fingers when he noticed the man wasn’t looking at him."
+  },
+  {
+   "t": "narrate",
+   "text": "The man was looking through the window of the office, through the glass, at the counter. At Esther. At Esther writing up a ticket with a pencil in her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "And Esther was looking back."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing very still at the counter with the pencil in her hand and she was looking out the window at the man by the Volvo, and her face was a face Joel had never seen on her. Not in five years."
+  },
+  {
+   "t": "narrate",
+   "text": "Not on their wedding day, not in the hospital with Marisol on her shoulder, not ever. It was the face of somebody who’d been holding her breath for a very long time and had just, without meaning to, let it out."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel patched the tire. He didn’t remember doing it. He put the wheel back on and torqued the lug nuts in a star and let the jack down and stood up and the man was still looking at Esther and Esther was still looking at the man."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Forty."
+  },
+  {
+   "t": "narrate",
+   "text": "The man turned. He looked at Joel. And Joel saw, in the tired face, that the man knew exactly who he was. Not his name off the shirt. Who he was."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw the man know it, and saw something go across his face that Joel couldn’t read, something that looked like guilt and something that looked like jealousy and something that looked, worst of all, like pity."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "Thank you."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid in cash, two twenties, from his pocket. They were new bills. Very new. Joel would remember that. They were so new they stuck together."
+  },
+  {
+   "t": "narrate",
+   "text": "He got in the Volvo and drove away. Esther came out of the office a minute later and stood in the lot in the heat and watched the road where the car had gone."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Who was that?"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t turn around."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nobody,” she said. “Somebody I knew.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He came back. Not often. A few times a year. Never to the shop again. But Joel started to see him."
+  },
+  {
+   "t": "narrate",
+   "text": "At the H-E-B on a Saturday, in the produce, by the limes, alone. At the bus stop on Airline in front of the old Fiesta, which was a Family Dollar now."
+  },
+  {
+   "t": "narrate",
+   "text": "Once in the parking lot of the Fountain Terrace, at two in the morning, when Joel couldn’t sleep and went down to sit in his truck and listen to the radio, standing under the one light by the dumpsters looking up at their window."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel got out of the truck. The man saw him, and lifted one hand, not a wave, just a hand held up, and walked away into the dark."
+  },
+  {
+   "t": "narrate",
+   "text": "He was always the same. That was what Joel couldn’t get past. Five years. Six. Joel was getting a gut. His hair was going at the crown. Esther had a line between her eyebrows now that hadn’t been there at the wedding."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia’s baby was walking, then talking. Ray had a stent put in. And the man was the same. The same shirt, or the same kind. The same sneakers, white. The same face, twenty-five, maybe, tired."
+  },
+  {
+   "t": "narrate",
+   "text": "But not exactly the same. That was the other thing. He’d changed. Not his face. Something else. Joel couldn’t put his finger on it for a long time and then one night he could."
+  },
+  {
+   "t": "narrate",
+   "text": "The man had been in the parking lot of St. Rose after the Christmas Eve Mass, standing by the Volvo in the cold, which in Houston meant fifty-five degrees. Esther saw him. Joel saw her see him."
+  },
+  {
+   "t": "narrate",
+   "text": "And the man, from across the lot, said something to her. Not loud. Just enough to carry in the quiet after the bells."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it in French."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel didn’t know what it was. He didn’t know any French. But he knew the sound of it. He’d heard it every night at his kitchen table for six years, in his wife’s voice, at midnight, to nobody."
+  },
+  {
+   "t": "narrate",
+   "text": "And now here it was coming out of this man’s mouth across a church parking lot, easy, fluent, like he’d been born in it. Like he’d learned it from her."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing he’d become. Joel understood it in the parking lot of St. Rose, with his breath going up in the cold."
+  },
+  {
+   "t": "narrate",
+   "text": "Everything she’d ever told him in the dark, at twenty, in the booth at the Whataburger, everything she’d wanted, he’d gone away and become. The French. The somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d taken all of it, every secret she’d ever said out loud, and gone off wherever he went and turned himself into it, and come back wearing it."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther didn’t answer him. She walked to the truck and got in and shut the door and looked straight ahead through the windshield, and Joel got in beside her, and started the engine,"
+  },
+  {
+   "t": "narrate",
+   "text": "and they drove home on Airline in silence with the Christmas lights going by on the houses, and at a red light at Tidwell she said, very quietly, without looking at him, “I’m sorry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“For what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "He found the notebooks in the closet in March."
+  },
+  {
+   "t": "narrate",
+   "text": "He wasn’t looking. He was looking for the shoebox with the title to the truck in it, because he was going to trade it in, and the shoebox was on the top shelf of her side of the closet,"
+  },
+  {
+   "t": "narrate",
+   "text": "behind her winter sweaters, the two she owned, and when he pulled it down a stack of spiral notebooks came down with it and hit the floor and spilled open."
+  },
+  {
+   "t": "narrate",
+   "text": "They were the French. He knew that much. Six years of it. Pages and pages in her small square handwriting, the same handwriting as on the tickets at the shop, ESTHER over the pocket."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t read French. He sat down on the closet floor anyway with the notebooks around him and turned the pages."
+  },
+  {
+   "t": "narrate",
+   "text": "He couldn’t read it. But he could read the first words of things. Every page started the same way."
+  },
+  {
+   "t": "narrate",
+   "text": "Every single page in every one of the notebooks, six years of them, the same two words at the top, and then a blank where a name would go, a line, like the blank on a form, and then the rest."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Cher[/i] ______,"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t have to know French. He knew what a letter looked like."
+  },
+  {
+   "t": "narrate",
+   "text": "Hundreds of them. To nobody. To a line. Every night at their kitchen table at midnight after he came home from a double and went to take a shower,"
+  },
+  {
+   "t": "narrate",
+   "text": "she’d sat there with the old taped-up library book and written a letter in a language he didn’t speak to a man whose name she wouldn’t even write down, and closed the notebook when he came in, not fast, just closing it, like a door."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat on the closet floor until it got dark. He didn’t turn on the light."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t hit her. He would want that understood, later, by everyone. By her family. By himself. He’d grown up in a house where men hit and he’d sworn on his grandmother’s Bible, the one she’d read at him, that he never would, and he never did."
+  },
+  {
+   "t": "narrate",
+   "text": "He hit the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "She came home from her mother’s at nine and he was standing in the bedroom with the notebooks on the bed, all of them, spread out, open to the first pages,"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Cher[/i] ______, [i]Cher[/i] ______, [i]Cher[/i] ______, and she stopped in the doorway and looked at them and then at him and her face went white."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "Who is he?"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who is he, Es? The guy with the Volvo. The guy in the lot. The guy at the shop. Who is he? He hasn’t gotten one day older in six years. I’ve been watching. I’m not stupid. I’ve been watching him."
+  },
+  {
+   "t": "narrate",
+   "text": "He hasn’t gotten one day older and he talks to you in French in a church parking lot. Who is he?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t tell you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You can’t tell me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t,” she said. “I’m sorry. You wouldn’t believe me. Nobody would. I don’t believe me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was when he hit the wall. Once. With his right hand, his torquing hand, closed, next to the door, by her head but not near it, a foot away, and the drywall went in around his knuckles like paper and he felt two of them go,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he stood there with his hand in the wall and the white dust coming down on his boots and her standing in the doorway not moving, not even flinching, looking at him with that face."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you love him?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” she said. “I think I was made to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She moved back to Larkspur Drive in April. Into her old room, with the window unit her father had fixed. Joel stayed at the Fountain Terrace."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to work with his hand in a splint and changed tires left-handed for six weeks, slow, seven minutes, eight, and Mr. Alvarado didn’t say anything, and Marcus didn’t say anything,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Delia came down from the apartment over the shop every day at noon with two plates of whatever she’d made and sat on the tailgate of his truck with him in the shade of the building and didn’t say anything either."
+  },
+  {
+   "t": "narrate",
+   "text": "Marisol on her hip. Then on the tailgate between them, eating rice with her fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth stopped coming to the shop. Her feet, she said. Joel knew it wasn’t her feet."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray came by the Fountain Terrace once, in May. He stood at the door with his tool bag. Joel let him in."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray went into the bedroom and looked at the hole in the wall by the door, the shape of a fist, and set down his tool bag, and took out a putty knife and a tub of compound and a square of mesh, and patched it. Didn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Feathered it out, three coats, waited between them, sat on the edge of the bed while it dried. Sanded it. Joel stood in the door and watched him."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch24_first_husband_b"
+  }
+ ]
+}

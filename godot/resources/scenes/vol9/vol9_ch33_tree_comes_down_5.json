@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch33_tree_comes_down_5",
+ "vol": 9,
+ "chapter": 33,
+ "type": "chapter",
+ "title": "The Tree Comes Down",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "The Tree Comes Down",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "A bird’s life is unsubtle and mean and their song is ever sweet."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora sang anyway. She sang the east wind and then a song Gris had never heard, which was the song of the lake that was there before the city, and the song of the walkers before the birds,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the song of the first parade, when the people came over the mountain from the east and put on the faces of animals and danced around this very tree and gave it a name the Cantora would not sing."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a long song. It went on while the machines were turned off and turned on again and the men stood in a ring and argued with their hands."
+  },
+  {
+   "t": "narrate",
+   "text": "In it there were six walkers in faces that were not their faces, a jaguar and a bird and a snake and a moon and a mirror and a mountain, going round and round the trunk."
+  },
+  {
+   "t": "narrate",
+   "text": "In it there was a seventh face with nothing on it at all, lying in the grass at the roots, where Gris’s nest was now, and the song went very quiet over that part, the way a bird goes quiet when the Minister is in the next tree."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the song came up out of the quiet, rising, in three steps, and held at the top, and did not slide down."
+  },
+  {
+   "t": "narrate",
+   "text": "It stopped there, at the top, held, and the Cantora let it go, and it hung over the grove in the grey air for a long time after she had stopped, like the black breath of the machines, and did not fade."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the Cantora stopped singing and flew, without ceremony, west, and did not come back."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_6"
+  }
+ ]
+}

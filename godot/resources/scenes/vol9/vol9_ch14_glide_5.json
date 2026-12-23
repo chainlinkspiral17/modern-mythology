@@ -1,0 +1,52 @@
+{
+ "id": "vol9_ch14_glide_5",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Practice made her hungry, and hunger made her a hunter."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate a beetle with a back like a green stone, which fought. She ate the soft white grubs in the rotten branch by the path."
+  },
+  {
+   "t": "narrate",
+   "text": "She ate, on the second evening, part of a lizard that something else had killed and left in the sun, which was pained and dead and rotten and the best thing she had ever eaten, and she stood over it with her wings half open, the way her mother stood over the nest, daring the grove to argue."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother watched her eat with the long slow stare. Her mother ate almost nothing now. When Gris brought her a grub she looked at it for a long time, as though trying to remember what it was for, and then ate it to be polite."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_6"
+  }
+ ]
+}

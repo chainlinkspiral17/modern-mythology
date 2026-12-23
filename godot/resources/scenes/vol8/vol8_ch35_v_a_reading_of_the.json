@@ -1,0 +1,100 @@
+{
+ "id": "vol8_ch35_v_a_reading_of_the",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — V. A Reading of the Turned",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "V. A Reading of the Turned",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Read from the lectern by Oro, of the fortieth hall, speedrunner, in the hundred-and-fifty-second year. Oro was very old by then and could not stand for long, and asked that a chair be brought, and read seated.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It is the shortest commentary in this collection. The compiler has given it entire.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I’m not going to read it."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m sorry. I know you asked. I know I’m on the list."
+  },
+  {
+   "t": "narrate",
+   "text": "I sat in the gap on the middle bench for ninety years with my back to this lectern and I’m sitting at it now, facing you, which I said I never would, because Ellery’s gone and somebody on the middle bench has to come up here and say something, and I’m the oldest, and that’s how it works."
+  },
+  {
+   "t": "narrate",
+   "text": "But I’m not going to read it. Not the Singular way or the Plural way or Pell’s way with the lens. I’m not going to count the columns."
+  },
+  {
+   "t": "narrate",
+   "text": "I went to the farthest hall once. When I was young. I ran there, actually; I ran the whole way in under a day, because I was fast then and stupid, and I wanted to see the old man for myself,"
+  },
+  {
+   "t": "narrate",
+   "text": "and I got to the end of the last aisle and saw him on the stool with the Dreamer on the floor beside him and the crab going across the tide pool, [i]bip, bip[/i], and I turned around and ran all the way back. I didn’t stop to look."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t know why, then. I thought I was scared."
+  },
+  {
+   "t": "narrate",
+   "text": "I know why now."
+  },
+  {
+   "t": "narrate",
+   "text": "It was his. That’s all. It was a man sitting with the one thing he was sure he was good at, with someone who loved him next to him on the floor, and it wasn’t mine to look at. Ellery knew that."
+  },
+  {
+   "t": "narrate",
+   "text": "She went at the end and turned her back on him and came home and told me, and she was so happy, I’d never seen her so happy, and she said [i]it isn’t ours, Oro, it never was, we just live here[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "So I’m not going to read it. Whatever’s on that screen. Whatever the word is, the four letters, if Pell’s right, and Pell’s usually right. I don’t want to know. It’s not addressed to me."
+  },
+  {
+   "t": "narrate",
+   "text": "Good game, everybody."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s all."
+  },
+  {
+   "t": "narrate",
+   "text": "[i][There are no glosses on this commentary. The compiler notes that several copies have the last line underlined, in many hands.][/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_vi_an_unsigned_reading"
+  }
+ ]
+}

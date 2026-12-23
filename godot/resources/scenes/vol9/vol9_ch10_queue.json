@@ -1,0 +1,386 @@
+{
+ "id": "vol9_ch10_queue",
+ "vol": 9,
+ "chapter": 10,
+ "type": "chapter",
+ "title": "The Queue",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch10_queue.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Queue",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 1. EVENING RUN. 17:30. Collect from back room. 6 parcels. Señor Kalb on phone. Signed manifest with phone in other hand. 17:35. Parcel 15. Clínica del Puente. Label: Vitaminas Infantiles, 2 kg."
+  },
+  {
+   "t": "narrate",
+   "text": "Second clinic parcel today. (Morning one was not on the manifest until after I took it.)"
+  },
+  {
+   "t": "narrate",
+   "text": "His father’s scale was older than he was."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood at the back of the bratwurst stall, iron, with a brass pan and a dial that read up to ten kilos, and it had weighed every sausage his father had sold in thirty years and been wrong, his father said, exactly once, in 1989, out of political conviction."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had asked him once what conviction."
+  },
+  {
+   "t": "narrate",
+   "text": "His father had said that a scale which never lies is not a scale but a priest, and that he had not come all the way from the flat country to be weighed by a priest, and had gone back to his grill."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the closest the old man had ever come to talking about the country he had left."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put the parcel in the pan. The needle swung, wavered, settled."
+  },
+  {
+   "t": "narrate",
+   "text": "Three kilos and four hundred grams."
+  },
+  {
+   "t": "narrate",
+   "text": "“What is it?” said his father, wiping his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“Vitamins.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His father looked at the dial and then at his son and then back at the dial, the way he looked at a customer who said they had paid already. For less than a second his eyes went to the shelf under the counter where he kept his accounts, and came back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Vitamins don’t weigh that much,” he said. “Lies weigh that much.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s sealed.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“So is a coffin.” The old man took the parcel out of the pan and put it into Stuttgart’s hands and closed Stuttgart’s fingers around it with his own greasy ones. “Deliver it. Don’t open it."
+  },
+  {
+   "t": "narrate",
+   "text": "And then come home and tell me nothing, so that when they ask me I can say nothing in a very honest voice.”"
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the aisle Stuttgart looked back in the scooter’s mirror."
+  },
+  {
+   "t": "narrate",
+   "text": "His father had the accounts book out on the counter and was writing in it with the stub of pencil he kept behind his ear for the sausage orders, slowly, pressing hard, the way he wrote everything, as if the paper might argue."
+  },
+  {
+   "t": "narrate",
+   "text": "A number. Stuttgart could tell it was a number by the shape of the hand. He assumed it was sausages. In thirty years it had always been sausages."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother would have opened the parcel."
+  },
+  {
+   "t": "narrate",
+   "text": "She had read every label that came into the house out loud, the shampoo and the rat poison and the small print on the lottery tickets, in the voice of a woman reading the charges at a trial."
+  },
+  {
+   "t": "narrate",
+   "text": "She had kept her heart pills in a tobacco tin with a ship on the lid and counted them every night on the kitchen table like a rosary, one for the morning, one for the night, one for luck, and at the end,"
+  },
+  {
+   "t": "narrate",
+   "text": "when the walk to Poblano got too long for her, it was Stuttgart who fetched them from Dra. Benavides’ cupboard and carried them home in his shirt pocket, over his heart, which his mother said was the proper place to carry medicine."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not thought about that in years. He thought about it now, with the clinic’s parcel heavy between his knees, and he did not like where the thought sat."
+  },
+  {
+   "t": "narrate",
+   "text": "On the way out of the market he passed the long wall behind the butchers’ row."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam was up on a crate in the last of the light with a can in each hand, putting the shine on a pair of sunglasses that belonged to a pineapple, his hair tied up in the sock, his whole back moving with the can the way a conductor’s back moves."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not turn round. He must have heard the scooter; everybody in the market knew the scooter."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not turn, and Stuttgart did not slow, and the forty sat between them in the air of the aisle like a third person neither of them would introduce."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Overpaid[/i], Stuttgart thought, the way he had thought it every payday for twelve years, and then, because he was tired and the parcel was heavy and the pineapple was very good, he thought something he did not usually let himself think,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was that when they were nine and had been caught on the ironmonger’s roof with mangoes in their shirts, it was Timtam who had said it was all his idea, and taken the beating for both of them, and never once asked to be paid back for that."
+  },
+  {
+   "t": "narrate",
+   "text": "17:58. Parcel 16. Bar La Ballena, Calle de los Tambores. Rehydration salts, 40 sachets. Barman signed with a lime in his mouth. Said: tomorrow the whole city is thirsty. 18:06. Parcel 17. Sr. Olmedo, Poblano. Insulin. Not home."
+  },
+  {
+   "t": "narrate",
+   "text": "Neighbor signed (Sra. Olmedo, former wife, same building, two floors down, says she still keeps his key “for the funeral”). 18:14. Parcels 18 and 19. Hotel Las Palmas, rooms by the hour."
+  },
+  {
+   "t": "narrate",
+   "text": "Aspirin, condoms, one bottle of something for the nerves. Clerk tried to tip me in tokens for a room. Refused."
+  },
+  {
+   "t": "narrate",
+   "text": "The evening was coming down over the valley like a slow dirty curtain."
+  },
+  {
+   "t": "narrate",
+   "text": "On the hills the lights were going on house by house, and the drums of the payday parades had started somewhere down in Poblano, low and steady, the way a heart starts again after a shock."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart rode up the hill toward the overpass with the parcel between his knees and the city’s money going past him in the other direction, toward the bars and the dance floors and the vans, everybody rich for one night."
+  },
+  {
+   "t": "narrate",
+   "text": "The queue outside the clinic went around the corner."
+  },
+  {
+   "t": "narrate",
+   "text": "He had seen it in the morning. In the morning it had been children, mostly, in ones and twos, from La Costilla and the stairs barrios and the ravines where the houses were held up by faith. In the evening it was longer."
+  },
+  {
+   "t": "narrate",
+   "text": "It was children in groups, in crews, holding hands, holding each other’s shirts. There was a mother with a baby. There was a grandfather holding a boy on his shoulders."
+  },
+  {
+   "t": "narrate",
+   "text": "FREE VITAMINS FOR A HEALTHY CITY, said the banner, lit now by a floodlight, and under it the little road running into the little sun."
+  },
+  {
+   "t": "narrate",
+   "text": "The queue was quiet. That was the thing he noticed, standing there with the parcel against his hip."
+  },
+  {
+   "t": "narrate",
+   "text": "Sixty children on payday night in Por Puesto and none of them shouting, none of them fighting, none of them running off to see the drums."
+  },
+  {
+   "t": "narrate",
+   "text": "A generator coughed behind the clinic and the floodlight dimmed and brightened with it, so that the whole line seemed to breathe in and out together. Moths went round the lamp in the shape of a crown."
+  },
+  {
+   "t": "narrate",
+   "text": "A man with a cart was selling pink cotton candy along the line, and nobody bought any, because nobody in the line had any money, and he went on walking up and down beside them anyway, like a man in a dream who has forgotten what he came for."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman near the corner touched his sleeve. She had a baby asleep against her neck and a boy of five or six holding the hem of her skirt, and she looked at the pharmacy’s green cross on his satchel and then at his face."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re the German’s boy,” she said. “From Kalb’s.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Are they good?” She nodded at the door, at the cups. “The vitamins. You bring them. Are they good?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked down at the box in his arms. It said what it said. VITAMINAS INFANTILES. 2 KG."
+  },
+  {
+   "t": "narrate",
+   "text": "“I only carry them,” he said, and heard how it sounded, and wished he had said anything else."
+  },
+  {
+   "t": "narrate",
+   "text": "She nodded as if he had said yes. People in Por Puesto heard yes in most things, if they needed to. She shifted the baby to her other shoulder and moved up one place in the line."
+  },
+  {
+   "t": "narrate",
+   "text": "At the far corner, under a streetlight that had died, a man in a white shirt stood with his hands behind his back."
+  },
+  {
+   "t": "narrate",
+   "text": "The shirt was ironed so flat it looked painted on, and the man was not sweating in it, though the whole hill was sweating. He was not in the queue and he was not waiting for anyone. His lips were moving."
+  },
+  {
+   "t": "narrate",
+   "text": "It took Stuttgart a moment to understand that he was counting the children, the way Stuttgart counted parcels on the rack, so that nothing would go missing between the counter and the door."
+  },
+  {
+   "t": "narrate",
+   "text": "The children at the front came out of the clinic door with paper cups. Each cup had one white pill in it. A nurse in a blue mask stood at the door and watched each child swallow, the way a priest watches you take the host, and only then let them go."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart parked the scooter against the wall. He carried the parcel to the side door, the delivery door, which was the same door as in the morning, with the same nurse behind it who signed [i]Dr. R.[/i] in the same looping hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not ask about the doctor this time. He was a careful man."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her the corridor ran back into the building, white, very clean, smelling of bleach and of something sweet over the bleach, strawberries or bubble gum, the smell they put in children’s medicine so that it goes down."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere along it a radio was playing a lullaby, the old one about the little boat, turned down low, on a loop. He did not ask about that either."
+  },
+  {
+   "t": "narrate",
+   "text": "He held out the clipboard and she signed and he took it back and he turned to go and that was when he saw the boy."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy was in the queue, near the front, sitting on a skateboard. He had no legs. His hands were wrapped in strips of black rubber."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind him stood a smaller girl, seven at most, with both hands on his shoulders, ready to push, and a tall girl with a sleeping toddler on each hip who stood with her chin up and looked at the clinic door the way Stuttgart’s father looked at the scale."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the boy from the morning, the one who had been gone from under La Costilla before Stuttgart could see his face. Stuttgart saw it now."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy was not looking at the ground, the way the other children were looking at the ground, tired, patient, hungry. He was looking up."
+  },
+  {
+   "t": "narrate",
+   "text": "His chin was out and his eyes were clear, and he was looking up at the floodlit banner, at the little road running into the little sun, with an expression Stuttgart could not read at all, and then the boy turned his head, as if he had been called, and looked straight at Stuttgart."
+  },
+  {
+   "t": "narrate",
+   "text": "It was only a second."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had been looked at by policemen and by dogs and by his father across thirty years of grill smoke, and he knew the look of someone weighing him. This was that."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy was weighing him the way his father weighed meat, by feel and by insult, and Stuttgart had the cold feeling, standing there with the clipboard in his hand, that he had come up light."
+  },
+  {
+   "t": "narrate",
+   "text": "The tall girl nudged the boy’s board with her foot. The queue moved. The nurse in the blue mask held out a paper cup."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy took it."
+  },
+  {
+   "t": "narrate",
+   "text": "He tipped it into his mouth with his head back, like an old man taking a shot of rum at a wedding, and gave the cup back, and the nurse nodded once, and the small girl pushed him on past the floodlight into the dark beyond it."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not look back. None of them looked back. The nurse was already holding out the next cup."
+  },
+  {
+   "t": "narrate",
+   "text": "The city had come off its hinges while he was standing in the queue."
+  },
+  {
+   "t": "narrate",
+   "text": "On the overpass above Avenida Sin Nombre two men were fighting with their shirts off, slowly, the way men fight in water, and a crowd stood around them holding beer bottles up to the light to see better."
+  },
+  {
+   "t": "narrate",
+   "text": "In the Plaza of the Liberators somebody had set a sofa on fire and people were sitting on other sofas around it, watching it burn as if it were the television."
+  },
+  {
+   "t": "narrate",
+   "text": "A van went past with a girl hanging out of the door singing the route over the noise, and a drunk ran beside it for a block holding out a note and shouting that he would pay for two, for two, for his brother who was dead."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart took the long way, under the on-ramps and not over them, the way everyone who had lived through a payday took the long way,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the whole city kept handing him things as he passed, a flyer, a cup of something, a baby once, for one terrible second, before its mother laughed and took it back."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart rode home through the parades with his hands not quite steady on the handlebars, and at the bratwurst stall his father was hosing down the grill in the light of the one bulb and did not look up."
+  },
+  {
+   "t": "say",
+   "char": "His Father",
+   "expr": "neutral",
+   "text": "Nothing?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing,” said Stuttgart, in a very honest voice."
+  },
+  {
+   "t": "narrate",
+   "text": "He climbed the stairs to his two rooms above the shoe repairer and did not turn on the light."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat at the kitchen table and opened the fridge door for the light instead, the way he always did when he wrote up the day, because a lamp could be seen from the street and a fridge could not. The cold came out over his knees."
+  },
+  {
+   "t": "narrate",
+   "text": "Across the alley, in the window that looked at his window the way two drunks look at each other across a bar, a woman was ironing a white shirt by the blue light of a television. She pressed it. She turned it."
+  },
+  {
+   "t": "narrate",
+   "text": "She pressed it again, and again, long after it must have been flat, as if she were trying to iron it into something thinner than cloth."
+  },
+  {
+   "t": "narrate",
+   "text": "18:40. Parcel 15. Clínica del Puente. Signed “Dr. R.” Actual weight: 3.4 kg (Papa’s scale). Difference: 1.4 kg. Unknown. 18:42. Queue: approx. 60 children. Each given one pill. Watched swallowing. 18:43. Boy on a skateboard."
+  },
+  {
+   "t": "narrate",
+   "text": "No legs. Looked at me. 18:55. Parcel 20. Sor Inmaculada, Convent of the Descalzas, Poblano. Sleeping tablets. Signed with a cross. 21:30. Home. Note to self: find out what a kilo and a half of nothing is for."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch11_developer"
+  }
+ ]
+}

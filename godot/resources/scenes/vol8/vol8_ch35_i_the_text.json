@@ -1,0 +1,88 @@
+{
+ "id": "vol8_ch35_i_the_text",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — I. The Text",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "I. The Text",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The text is short."
+  },
+  {
+   "t": "narrate",
+   "text": "It is given here entire, as the readers who went to the farthest hall in the days after the dark copied it down, standing at the end of the aisle with their backs half turned, because the keeper who sits on the floor there would not move and they did not like to come closer."
+  },
+  {
+   "t": "narrate",
+   "text": "On the screen of the oldest cabinet, in green, on black, in the middle of the screen:"
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR"
+  },
+  {
+   "t": "narrate",
+   "text": "Under it, a cursor, square, that does not blink."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing else. The high score table is gone from the screen; the tide pool is gone; the crab is gone. The cabinet hums. It is warm to the hand, though no reader has been permitted to put a hand on it, and the keeper on the floor says so, and is believed."
+  },
+  {
+   "t": "narrate",
+   "text": "To the text the readers add four facts, which every commentary below accepts, and which are not in dispute."
+  },
+  {
+   "t": "narrate",
+   "text": "First: that on the day the text appeared the Old Player came to the farthest hall at the usual hour and sat and played, and in the middle of a run his hands came off the controls, and he did not leave in the usual way."
+  },
+  {
+   "t": "narrate",
+   "text": "Second: that after his hands came off the controls the crab on the screen went on dodging the stars without him for forty-one seconds."
+  },
+  {
+   "t": "narrate",
+   "text": "Third: that every screen in Arcadeum then went dark for forty-one seconds."
+  },
+  {
+   "t": "narrate",
+   "text": "Fourth: that the Collector’s catalogue now holds a card, in the Collector’s hand, which reads [i]Item: last. Location: known.[/i] And that the Collector, asked where, says nothing, and pushes its cart, and that the cart no longer squeaks."
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, in a Plural hand: The fourth fact is not a fact about the text. It is a fact about the Collector.][/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i][Gloss, under it, in a Singular hand: Everything is a fact about the Collector.][/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch35_ii_the_reading_of_the"
+  }
+ ]
+}

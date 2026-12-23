@@ -1,0 +1,100 @@
+{
+ "id": "vol9_ch57_page_one",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE ONE",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE ONE",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. SPLASH. THE AVENUE WITH NO NAME IN THE LAST GOLD OF THE AFTERNOON, FROM ABOVE, LIKE A BIRD WOULD SEE IT. THE PARADE IS A RIVER OF LIGHT COMING ROUND THE CATHEDRAL. TWENTY-TWO GIANT MASKS AT THE FRONT."
+  },
+  {
+   "t": "narrate",
+   "text": "BEHIND THEM, TINY, A FLATBED TRUCK WITH A DRUM KIT CHAINED TO IT AND FOUR IDIOTS ON THE BACK."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Por Puesto. Day 13. 16:40."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Every band in the world wants to play the biggest room in town."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Tonight the room is the town."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. CLOSE ON THE TRUCK’S DOOR. HAND-PAINTED, STILL WET: RUTA 99. UNDERNEATH, SMALLER: [i]NO ENCORE.[/i] UNDER THAT, MUCH OLDER, HALF SCRUBBED OFF, THE TRUCK’S REAL LIFE: [i]CARNES FINAS HERMANOS OCHOA. MERCADO DE ABAJO. PUESTO 14.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. YAYA BEHIND THE KIT, STICKS UP, GRINNING LIKE A SKULL. SHE IS WEARING THE DEVIL’S HORNS FROM A JOKE SHOP. LÁZARO WITH THE BASS, SWEATING, LOOKING AT A CLIPBOARD."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: The permit says we’re float eighteen. Between the Star and the Moon."
+  },
+  {
+   "t": "narrate",
+   "text": "YAYA: We don’t have a permit."
+  },
+  {
+   "t": "narrate",
+   "text": "LÁZARO: I made one."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 4. TIMTAM AT THE FRONT OF THE FLATBED, GUITAR ON, ONE BOOT ON THE MONITOR. FLOUR ON HIS FACE FROM THE TROPIAREPA. PAINT TO HIS ELBOWS. HE LOOKS LIKE A SAINT IN A BAD MOOD."
+  },
+  {
+   "t": "narrate",
+   "text": "TIMTAM: Then we’re float eighteen."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 5. SMALL. THE FOURTH IDIOT. WILMER, LÁZARO’S COUSIN, WHO OWNS THE TRUCK, OR WHOSE MOTHER DOES, SITTING ON AN UPTURNED MEAT CRATE WITH A COWBELL IN EACH HAND. HE HAS BEEN TOLD HE IS IN THE BAND. NOBODY HAS TOLD HIM WHEN TO PLAY."
+  },
+  {
+   "t": "narrate",
+   "text": "WILMER: Now?"
+  },
+  {
+   "t": "narrate",
+   "text": "EVERYONE: No."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: the truck smells of thirty years of pork. Draw the flies. The flies are on the guest list."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_page_two"
+  }
+ ]
+}

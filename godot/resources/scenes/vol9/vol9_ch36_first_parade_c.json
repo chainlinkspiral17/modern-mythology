@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch36_first_parade_c",
+ "vol": 9,
+ "chapter": 36,
+ "type": "chapter",
+ "title": "The First Parade",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch36_first_parade.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Page 77. Draft. A list, because I am afraid of the alternative, which is a conclusion.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Things I have written down in Por Puesto that I cannot account for:"
+  },
+  {
+   "t": "narrate",
+   "text": "1. A white card with this address on it, in a hand I do not recognize, that I do not remember being given.\n2. A seat in the airport van, in the tunnel, in the dark, that took the weight of someone sitting down when nobody did."
+  },
+  {
+   "t": "narrate",
+   "text": "3. Letters on the hall table, addressed to me at a house I did not know I would live in, that arrive when the door is locked and the hall is empty.\n4. The shape of a hand in the dust on a piano, and a shape on the bench beside it, leaving room."
+  },
+  {
+   "t": "narrate",
+   "text": "5. That everyone I meet in this city already knows that I write."
+  },
+  {
+   "t": "narrate",
+   "text": "6. A story about a lake, a tree and six people walking, in my hand, in a paler ink than my pen makes, that I have no memory of composing, and that the professor says is better made than his wife’s."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I left the seventh line empty. It seemed wrong to fill it. I have been looking at it for an hour.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Letter, on the hall table. I sat up all night by the door to see who brought it. Nobody came. It was there when I looked down.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Mark. Now you know whose seat it is. Keep writing.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch37_face_of_the_new_road"
+  }
+ ]
+}

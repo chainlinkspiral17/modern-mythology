@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_5",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "5.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "There were other threads that were not people’s."
+  },
+  {
+   "t": "narrate",
+   "text": "The dogs of the avenue had threads that ran in short angry loops from one bin to the next and back."
+  },
+  {
+   "t": "narrate",
+   "text": "The pigeons under the market gate had threads like knotted string, so tangled that there was no telling one pigeon’s from the next, and the pigeons did not seem to mind."
+  },
+  {
+   "t": "narrate",
+   "text": "The grackles from the cathedral roof had none at all that she could see, which is how grackles like it."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the cathedral roof, on the ridge between the two bell towers, sat the Minister."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come down from the grove when the grove came down. Everyone had."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat with his tail around his feet and his eyes half shut, watching the birds along the tops of the gold walls the way a man watches money he cannot reach, and his thread ran from his paws in a perfect circle around the roof and back to where he sat, and went nowhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been everywhere he was ever going to go. He knew it, the way cats know things. It did not trouble him."
+  },
+  {
+   "t": "narrate",
+   "text": "He washed one paw and watched the birds, and the young grey bird flew over him low and slow, once, on purpose, so that he would have to look up, and he did."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_6"
+  }
+ ]
+}

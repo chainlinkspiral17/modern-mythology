@@ -1,0 +1,360 @@
+{
+ "id": "vol9_ch56_apron",
+ "vol": 9,
+ "chapter": 56,
+ "type": "chapter",
+ "title": "The Apron",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch56_apron.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Apron",
+   "sub": "Stopover 6: Carne Calle Valle",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]DELIVERY LOG. Day 13. Rider: S. (off shift. Personal.)[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "06:00. Pickup: one apron, Papa’s, from the hook behind the shop counter. Condition: grease. Smell: onions, 1994 to present."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The stand was shut for carnival and Papa was asleep upstairs, the way he sleeps on the one day a year he lets himself, with the radio on."
+  },
+  {
+   "t": "narrate",
+   "text": "I let myself in at dawn on the day of the opening, through the shutter that sticks, into the smell of my father, which is cold fat and mustard and the floor cleaner he buys in bulk from a man in the market who swore it was German."
+  },
+  {
+   "t": "narrate",
+   "text": "I stood at the bottom of the stairs for a minute and listened to him. The radio, low. A bolero about a woman who left on a train, which is all boleros."
+  },
+  {
+   "t": "narrate",
+   "text": "Under it the snore, the one I have known all my life, two notes, in and out, like a man sawing a very small piece of wood very carefully."
+  },
+  {
+   "t": "narrate",
+   "text": "When I was a kid I used to lie awake in the room up there and time my breathing to it, because if I was breathing with him I wasn’t lying awake on my own. I didn’t go up. A man asleep on carnival morning has earned it."
+  },
+  {
+   "t": "narrate",
+   "text": "And I didn’t want him to see me in the shop at six, because he would have asked why, and I would have told him, and he would have made me breakfast while I did, and I would have had to watch his face."
+  },
+  {
+   "t": "narrate",
+   "text": "Everything was where he always leaves it. The bratwurst arepa sign with the spelling mistake he refuses to fix because the mistake was what the customers recognized. The radio tuned to the station that plays boleros all night. The scale."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d come for the apron. I stood in front of the scale instead."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s an old one, iron, with a brass pan and a dial that reads up to ten kilos. He has weighed meat on it every morning for thirty years. Then, this year, he started weighing parcels. Small brown ones that came in through the back."
+  },
+  {
+   "t": "narrate",
+   "text": "I asked him once and he said [i]a favor for Kalb[/i] and turned up the radio, and I didn’t ask again, because I was twenty-nine and had better things to do than ask my father about favors."
+  },
+  {
+   "t": "narrate",
+   "text": "There’s a ledger under the counter where he wrote the weights. It’s the old shop book, green cloth, with a stain on the cover the shape of Africa. My mother started it."
+  },
+  {
+   "t": "narrate",
+   "text": "The first two hundred pages are hers, in blue ballpoint, in a hand that leans forward as if it were late for something: onions, flour, sausage casings, gas, the rent, the man who came to fix the grill, the price of mustard going up and up through the bad years like a fever chart."
+  },
+  {
+   "t": "narrate",
+   "text": "She kept the books for the stand from the day they opened it until the month she died, and she wrote the last entry sitting at that counter with her pills in a twist of paper beside her, the ones Dra. Benavides sold her at cost, and the entry was for two kilos of onions, and it isn’t finished."
+  },
+  {
+   "t": "narrate",
+   "text": "The pen stops in the middle of the price. After that the hand changes."
+  },
+  {
+   "t": "narrate",
+   "text": "After that it’s his: square, slow, every figure written as if it were being carved, columns ruled with the edge of the meat cleaver because he could never find the ruler."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirteen years of sausages in his hand, since I was sixteen. Then, at the back, this year, a different column."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d found it once before, on a night I was too tired to read anything, and not understood it, and put it back."
+  },
+  {
+   "t": "narrate",
+   "text": "I read it again in the grey light from the shutter, with the noise of the city waking up for carnival behind me, and this time I understood it. A column of numbers. Three point four. Two point nine. Three point one."
+  },
+  {
+   "t": "narrate",
+   "text": "A child is about that, at birth. A child’s sleep, measured in pills, is about that, by the box. Kalb sent them through Papa’s shop because nobody looks at a sausage stand."
+  },
+  {
+   "t": "narrate",
+   "text": "Papa weighed them because he was a careful man, and wrote them down because he was a careful man, and stopped, in the last month, because he was a careful man who had worked out what he was weighing."
+  },
+  {
+   "t": "narrate",
+   "text": "The last line in the ledger isn’t a number. It’s in German, which he has not once spoken to me since I was six."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Nicht mehr.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "No more."
+  },
+  {
+   "t": "narrate",
+   "text": "In my line of work you get a feeling for the moment a man decided something. It’s in the handwriting."
+  },
+  {
+   "t": "narrate",
+   "text": "A signature on a delivery slip by a man who is about to leave his wife looks different from his signature the week before; it presses harder; it goes through to the next sheet. My father’s [i]Nicht mehr[/i] went through three pages."
+  },
+  {
+   "t": "narrate",
+   "text": "I could feel it with my thumb on the back of the paper, two words in German standing up out of the columns like the bones of a hand."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d written it and then he’d gone on weighing sausages, every morning, the same as always, for a month, and said nothing, and turned up the radio when I came in."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s the thing nobody tells you about careful men. They don’t make speeches. They stop. And then they wait to see if anybody notices they’ve stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "I hadn’t noticed. I was busy. I was making deliveries."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the ledger in my pocket. I didn’t ask his permission. He’d have given it, and then he’d have had to know he’d given it."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the apron off the hook and put it on. It was too big at the chest and too short at the knee. It always had been. I’d worn it every summer from age twelve and he’d always said I’d grow into it."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "07:30. Dra. Benavides. Pharmacy, Poblano. Delivered: nothing. Collected: a letter."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d typed it up overnight on the machine in her cupboard. A page and a half. The reagent test from Day 4, what the pill was and what it does to a body that weighs three kilos or thirty. Her name and her license number at the bottom. Signed."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’ll take my license,” she said, “if I’m lucky.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And if you’re not?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She gave me a lollipop out of the jar by the till, the way she has since I was four, and didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "The pharmacy is a cupboard. Everybody in Poblano says so, and they’re right."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s a cupboard with a counter and a till and a jar of lollipops and three thousand small drawers going up to the ceiling, each one labeled in her hand, and a step-ladder on wheels, and her, in a white coat over a black dress, with her hair in a bun so tight it looks like a decision."
+  },
+  {
+   "t": "narrate",
+   "text": "She’s been there forty years. She knew my mother before I did. She was the one who sat with her, at the end, in the back room of the stand, and held her wrist and counted, and then stopped counting."
+  },
+  {
+   "t": "narrate",
+   "text": "“Read it,” she said. “Before you take it. I want you to know what you’re carrying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I read it standing at the counter. Most of it was chemistry, and I skipped the chemistry. One paragraph I read twice. [i]In a child of normal weight this dose produces a sleep from which the child can be woken with difficulty.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]In a child of low weight, the dose is the same. The sleep is not.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "That’s the sentence. The rest is just to stop them saying I don’t know my business."
+  },
+  {
+   "t": "narrate",
+   "text": "“They’ll say you’re lying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“They can say I’m lying. They can’t say I didn’t sign it.” She closed the jar. “Your mother used to come in here and buy her pills and tell me about you. Every week. What you ate. What you broke."
+  },
+  {
+   "t": "narrate",
+   "text": "That you were going to be something careful. A surveyor. An accountant. She thought it was a compliment. I always told her, careful isn’t a job. Careful is what you do while you’re waiting for the job to find you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I put the letter in my pocket. I put the lollipop in the other one."
+  },
+  {
+   "t": "narrate",
+   "text": "“It found me,” I said."
+  },
+  {
+   "t": "say",
+   "char": "Dra. Benavides",
+   "expr": "neutral",
+   "text": "It found you. on a holiday, when you were tired. It always does. Go on. I’m opening."
+  },
+  {
+   "t": "narrate",
+   "text": "09:15. The market. Delivered: the plan."
+  },
+  {
+   "t": "narrate",
+   "text": "The tomato women were at their stalls, all three, which never happens."
+  },
+  {
+   "t": "narrate",
+   "text": "The third one hardly ever comes in; she does the books from home, the others say, and they say it the way people talk about a sister who has done something unforgivable. I told them what I needed. A ring of people. Arms linked."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere near the ribbon, near the camera. Enough people that two men in flat shirts can’t get through them without making a scene on national television."
+  },
+  {
+   "t": "narrate",
+   "text": "The eldest tomato woman looked at the middle one. The middle one looked at the third. None of them spoke."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the third one, the one who does the books, took off her reading glasses and said, “Your father gave us credit for nine years when the market fire took our stock. Nine years. He never wrote it down.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He wrote everything down.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Not that,” she said. “He wrote nothing down about us. That’s how we knew he meant it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The middle sister reached across the tomatoes and took the eldest one’s hand. I don’t think either of them meant to. I think their hands just did it, the way your hand finds the light switch in your own house in the dark."
+  },
+  {
+   "t": "say",
+   "char": "The Eldest",
+   "expr": "neutral",
+   "text": "How many people?"
+  },
+  {
+   "t": "narrate",
+   "text": "“As many as you can.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“We can do the whole of Row C,” she said. “And the butchers. The butchers owe us.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I asked about the fire. I’d heard of it all my life without hearing it. It was the year I was born, give or take, and in the market everything that happened before you could remember it is a story about someone else."
+  },
+  {
+   "t": "narrate",
+   "text": "The eldest told it, and the other two corrected her. A gas bottle in the fried-fish stall, at night, in the dry season. Row C went up like paper."
+  },
+  {
+   "t": "narrate",
+   "text": "The sisters lost everything, the tomatoes and the scales and the awning their mother had sewn, and the cash box, which melted, so that afterward they had a lump of silver and copper the size of a fist with the coins all run together in it and couldn’t spend any of it."
+  },
+  {
+   "t": "narrate",
+   "text": "The bank wouldn’t lend. The association wouldn’t lend. The man who rents the stalls wanted the rent. And my father, who had been in the city five years and still couldn’t ask for a stamp at the post office,"
+  },
+  {
+   "t": "narrate",
+   "text": "came round from the butchers’ row with a crate of onions and a crate of flour and a bag of sausages and put them down on the ashes of their stall and said, in his Spanish, [i]Pay me when it is not hard.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "The Middle Sister",
+   "expr": "neutral",
+   "text": "It was hard for nine years."
+  },
+  {
+   "t": "say",
+   "char": "The Eldest",
+   "expr": "neutral",
+   "text": "He never asked once."
+  },
+  {
+   "t": "narrate",
+   "text": "The third said nothing. She’d gone back to her reading glasses."
+  },
+  {
+   "t": "narrate",
+   "text": "But I saw her open her bag and take out a lump of something wrapped in a handkerchief and put it on the counter between the tomatoes, and unwrap it, and it was the fist of melted coins, silver and copper, all run together, and she pushed it across the counter to me without a word."
+  },
+  {
+   "t": "narrate",
+   "text": "“I can’t take that.”"
+  },
+  {
+   "t": "say",
+   "char": "The Third Sister",
+   "expr": "neutral",
+   "text": "It’s not for you. Give it to him. Tell him it’s the first payment. Tell him it’s not hard any more."
+  },
+  {
+   "t": "narrate",
+   "text": "The man who sells padlocks, Don Ulises, who had been listening from the next stall with a key in his teeth, took the key out and said, “The padlocks are in,” and went to tell the spice row."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch56_apron_b"
+  }
+ ]
+}

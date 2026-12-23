@@ -1,0 +1,256 @@
+{
+ "id": "vol9_ch50_who_paid_for_the_road_c",
+ "vol": 9,
+ "chapter": 50,
+ "type": "chapter",
+ "title": "Who Paid for the Road",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch50_who_paid_for_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]ZINE PAGE, folded into eighths, left in every van on the 99 route the next morning:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[b]RUTA 99 PRESENTS: THE LEDGER TOUR[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "Come see the walls before the city paints them. MARKET (two walls). LA COSTILLA (pillars 4 through 11). CLÍNICA DEL PUENTE (front steps). TROPIAREPA (the pineapple is back, sorry Nena)."
+  },
+  {
+   "t": "narrate",
+   "text": "If you see two men in very flat shirts, they are fans. Do not give them autographs."
+  },
+  {
+   "t": "narrate",
+   "text": "This is not art. This is a receipt."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "They did the highway pillars last, at the hour before the sky goes grey."
+  },
+  {
+   "t": "narrate",
+   "text": "The pillars of La Costilla stood in a row under the broken edge of the deck, eight of them, wide as houses, and the crew were awake on the broken deck above them, keeping watch in pairs, and Torso had come down the trunk of the fallen tree to see."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat on his board at the foot of pillar four with a young grey bird on his shoulder and watched Timtam work."
+  },
+  {
+   "t": "narrate",
+   "text": "Up on the deck, black against the stars, two small heads looked over the edge of the broken concrete, then pulled back, then two more, changing places, the watch going round."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody up there was singing under their breath to stay awake, a tourist song from the Plaza, and somebody else was telling them to shut up, and the bird on Torso’s shoulder turned her head toward the singing and made a small dry sound of disapproval, like a key turned in a lock."
+  },
+  {
+   "t": "narrate",
+   "text": "The ground under La Costilla had been swept. That was the strange thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had played a show under here once, years ago, for the crew and the dogs and two old men with a bottle, and he remembered it as a whole town of cardboard,"
+  },
+  {
+   "t": "narrate",
+   "text": "hammocks strung between the pillars, cooking fires, a shrine made of bottle caps, a television that got one channel and showed it to everybody. Now there was nothing. Bare dirt raked into lines by the trucks. A child’s sandal."
+  },
+  {
+   "t": "narrate",
+   "text": "A single wooden spoon. The pillars stood in the swept ground like the legs of an animal that had eaten everything around it and was waiting to be fed again."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "What does it say?"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam told him."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso was quiet for a while. “My map,” he said, “has a lot of those names on it. They’re streets.”"
+  },
+  {
+   "t": "say",
+   "char": "Timtam",
+   "expr": "neutral",
+   "text": "Yeah. That’s how it works. First they pay for the street. Then they name it after themselves."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso took the map out of his strap and unfolded it on his knee. It was on the back of a clinic flyer now, gone soft as cloth, drawn and redrawn in three kinds of pen, and he held it up to the wet pillar so that Timtam could see."
+  },
+  {
+   "t": "narrate",
+   "text": "Streets in capitals. The market. Ofelia’s stall with a mango on it. The storm drain with a circle round it. The gap, two cliffs facing each other."
+  },
+  {
+   "t": "narrate",
+   "text": "And all over it, along the edges of the streets, in his small careful hand, the names the city had given them, which were the names on the wall."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I thought they were dead people. Streets are named after dead people. Ofelia said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Some of them are dead.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“But they did this first.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” said Timtam. He looked at the map for a long time. He had been in more towns than he could count and two countries and a cockfight pit and he had never seen a map like it. It had no north. It had UP. “You’ve been everywhere,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "I’ve been here. You’ve been everywhere. Lupe says you’ve been to the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "“Lots of seas. Same sea, mostly, from different ends.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s it like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam thought about lying. He had been asked that in a lot of towns, by a lot of kids at the edge of a lot of crowds, and he had a lot of answers, and they were all good, and they all got a laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s like the end of a road,” he said, “except it keeps going. You stand there and you think, that’s it, that’s as far as anyone can get. And then a boat goes past.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso folded the map up again, carefully, along its old folds, and put it back against his palm."
+  },
+  {
+   "t": "narrate",
+   "text": "He gave Torso a can of gold. Torso had never painted anything bigger than a cigarette carton."
+  },
+  {
+   "t": "narrate",
+   "text": "He paddled to the foot of pillar five, reached up as far as his arm could reach, which was not far, and at the very bottom of the pillar, below all the names,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the height of a child or a dog or a bird, he wrote: [i]LA TIERRA DE LECHE Y MIEL, THIS WAY,[/i] and an arrow pointing up at the broken deck."
+  },
+  {
+   "t": "narrate",
+   "text": "His hand shook on the downstroke of the arrow and he went back over it until it was straight. Gold ran down his wrist into the inner tube on his palm, and he let it."
+  },
+  {
+   "t": "narrate",
+   "text": "When he was done he sat back on the board and looked at it with his chin out, the way he looks at the tourists, and the bird on his shoulder leaned forward and looked at it too."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam did not touch it up. You don’t touch up somebody else’s tag. That’s the first rule, older than any of the others."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s the best thing on the wall,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s spelled right?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s spelled right.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Lupe will say it isn’t.” Torso wiped his hand on the pillar, which left a gold print the size of a small boy’s palm beside the arrow, five fingers and a smear. He looked at it, and decided to keep it. “Lupe says a lot of things.”"
+  },
+  {
+   "t": "narrate",
+   "text": "When the sun came over the mountain the walls were wet and gold and the city was waking up to read them."
+  },
+  {
+   "t": "narrate",
+   "text": "The first reader was a street sweeper."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam watched her from the curb: a woman in an orange vest with a broom of tied twigs, coming down the avenue the way she must have come down it every morning for twenty years, sweeping a little ahead of herself, not looking up."
+  },
+  {
+   "t": "narrate",
+   "text": "She reached pillar four and stopped sweeping. She leaned on the broom."
+  },
+  {
+   "t": "narrate",
+   "text": "She read down the pillar from the top, and then she read pillar five, and then she bent, slowly, the way a woman bends whose back has been sweeping for twenty years, and read the arrow, and looked up where it pointed,"
+  },
+  {
+   "t": "narrate",
+   "text": "at the broken edge of the deck with the children’s heads along it like a row of birds, and then she went on sweeping, a little faster, and when she passed Timtam on the curb she said, without stopping, [i]about time,[/i] to nobody, to the broom."
+  },
+  {
+   "t": "narrate",
+   "text": "After her came a man with a cart of coconuts, and a schoolgirl in a uniform two sizes too big, and three men from the bus depot in their overalls who read it aloud to each other and argued about the zeroes."
+  },
+  {
+   "t": "narrate",
+   "text": "By six there were twenty people standing in the swept dirt under La Costilla with their heads tipped back. Nobody was taking down the names. Nobody needed to."
+  },
+  {
+   "t": "narrate",
+   "text": "You do not need to copy down a thing that is written on the legs of the road you take to work."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam took a photo for the band’s page. Then he took a photo of Torso’s arrow. Then he sat down on the curb with paint to his elbows and texted Stuttgart: [i]Show’s over. Tell me we’re square.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The reply took four minutes, which was long enough to be honest."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]We were never square,[/i] Stuttgart wrote. [i]That’s why it worked.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_1"
+  }
+ ]
+}

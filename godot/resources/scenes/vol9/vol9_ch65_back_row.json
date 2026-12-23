@@ -1,0 +1,228 @@
+{
+ "id": "vol9_ch65_back_row",
+ "vol": 9,
+ "chapter": 65,
+ "type": "chapter",
+ "title": "Back Row",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch65_back_row.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Back Row",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[b]DELIVERY LOG. Day 14. Rider: S. Final entry.[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "[b]RUTA 99. SET LIST. ONE SEAT ONLY.[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Hang Up (acoustic)\n2. Forty (new)\n3. Six Seats (finally)"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "05:10. Woke. Location: Papa’s kitchen, floor, under the counter, in the apron. Condition: stiff. Radio: boleros, low, a woman singing that she would wait for him until the sea ran dry, which is a long time, but she sounded like she meant it."
+  },
+  {
+   "t": "narrate",
+   "text": "I slept down here because I couldn’t think of anywhere else I was allowed to sleep. My flat has a door with a boot print on it. The professor’s house has a writer in every chair."
+  },
+  {
+   "t": "narrate",
+   "text": "And the shop is the only place in Por Puesto where I have never once been asked what I’m carrying."
+  },
+  {
+   "t": "narrate",
+   "text": "I lay there for a while and looked at the underside of the counter. There’s a drawing on it, in pencil, gone silver with grease. A woman’s profile, very quick, three lines and a smudge."
+  },
+  {
+   "t": "narrate",
+   "text": "I did it when I was eight, lying exactly here, the summer my mother was sick, while the two of them argued above me about money in two languages that were never going to meet."
+  },
+  {
+   "t": "narrate",
+   "text": "She came round the counter and found it and didn’t say anything. She just lay down on the floor beside me in her good dress and looked at it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "At nine I was the one who fetched her pills. Every first and fifteenth, on the bus to Poblano with the money folded in my shoe, to the cupboard pharmacy between the dead bookbinder’s and the shop that sells only saints."
+  },
+  {
+   "t": "narrate",
+   "text": "Dra. Benavides counted the pills out into a brown envelope and gave them to me with a lollipop, and I rode home with the envelope inside my shirt against my skin, where nobody could get it without taking all of me."
+  },
+  {
+   "t": "narrate",
+   "text": "That was my first delivery. That was where I learned the job: the distance between the counter and the door, and not looking inside, and getting there."
+  },
+  {
+   "t": "narrate",
+   "text": "The pills were fine. Benavides sold them at cost. It was her heart that wasn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "I have been delivering ever since. I didn’t know until this morning, under the counter, that I had never stopped trying to get that envelope home in time."
+  },
+  {
+   "t": "narrate",
+   "text": "06:30. The city’s out with white paint. Every wall in the market. Every pillar on La Costilla."
+  },
+  {
+   "t": "narrate",
+   "text": "Men in orange overalls with rollers on long poles, the same ones who laid the road, working in pairs, very fast, as if the gold would bite them. By nine the butchers’ wall was white."
+  },
+  {
+   "t": "narrate",
+   "text": "By ten you could only read the names if you knew where they’d been."
+  },
+  {
+   "t": "narrate",
+   "text": "I watched one of them do the stretch by the plantain stall. Young. Younger than me."
+  },
+  {
+   "t": "narrate",
+   "text": "He did the first coat with his face turned away, the way you’d mop up after a dog, and then on the second coat he stopped, with the roller up, and read a name that was still showing through, and moved his lips."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he painted it out. Then he stood there. His partner said something to him and he started again, slower."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t matter. I’ll tell you why it didn’t matter."
+  },
+  {
+   "t": "narrate",
+   "text": "07:10. Every lamp post on the avenue has a photograph taped to it. Black and white, A4, cheap copy-shop paper."
+  },
+  {
+   "t": "narrate",
+   "text": "A wall with gold names on it, in a long exposure, and the faint grey ghosts of a crowd reading it, and along the top of the wall a row of birds. Maribel’s."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had copied it a thousand times overnight and put it up everywhere: on the lamp posts, the bus shelters, the shutters of Kalb’s pharmacy, which is shut, with a chain on it, and a notice from the Ministry of Health that nobody had to read to understand."
+  },
+  {
+   "t": "narrate",
+   "text": "Under every photograph, in marker: [i]RECEIPT.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know who did it. Timtam says it wasn’t him. Timtam is a liar. But he was in Papa’s kitchen at seven with flour on his face, so I believe him about this one."
+  },
+  {
+   "t": "narrate",
+   "text": "07:25. Kalb’s. Stood in front of the shutter for the length of a cigarette I didn’t smoke."
+  },
+  {
+   "t": "narrate",
+   "text": "The chain is new, galvanized, as thick as my wrist, through both handles of the shutter and round the drainpipe. The padlock is the size of a hymn book. Somebody has already stuck a photograph on it with chewing gum."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the shutter, in the dark, are the back room and the shelf of brown boxes and the scale nobody ever used, because Señor Kalb signed manifests without reading them and weighed nothing, which I used to think was laziness."
+  },
+  {
+   "t": "narrate",
+   "text": "I took the log out of my satchel. This one. The delivery log. Three years of pages: times, addresses, signatures, tips, the weight of everything I’ve ever carried for that man. I thought about posting it through the letterbox."
+  },
+  {
+   "t": "narrate",
+   "text": "I thought about burning it on the step, which would have been a gesture, and I’m not a man for gestures, and the step is wet."
+  },
+  {
+   "t": "narrate",
+   "text": "I put it back in the satchel. A careful man keeps his records. Somebody might want to weigh them."
+  },
+  {
+   "t": "narrate",
+   "text": "07:40. Note: the satchel is lighter without anything in it to deliver. I keep putting my hand on it to check it’s there."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam, in the zine he gave out on the van that morning, his last issue, a single sheet folded into eighths:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The band’s staying. Yaya and Lázaro got a residency at TropiArepa, Thursday nights, Nena takes forty percent and calls it a gift. They’ll be good. They’re better without me, honestly. I only ever had five songs and one of them was about a pineapple."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m going because I’ve been on the road with a band that was always traveling for nine years and it never once went anywhere. Today it does."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m going because I owe somebody forty and he owes me forty and we’ve decided to spend it."
+  },
+  {
+   "t": "narrate",
+   "text": "The pineapple stays. Don’t let them paint over the pineapple."
+  },
+  {
+   "t": "narrate",
+   "text": "THINGS I AM LEAVING BEHIND (AN INVENTORY, BECAUSE HE SAYS I NEVER WRITE ANYTHING DOWN): One guitar, my mum’s, with a sticker on it from a port in Western Australia."
+  },
+  {
+   "t": "narrate",
+   "text": "It came over on a boat with a boyfriend and the boyfriend didn’t make it. Going back to her. One bin bag. Not mine. Lázaro, it’s in the walk-in, behind the cheese. Eleven towns."
+  },
+  {
+   "t": "narrate",
+   "text": "We played every one of them twice and nobody in any of them can remember our name. That’s fine. We can’t remember theirs. A spatula, bent. Nena says I owe her a spatula. Nena, you owe me nine years of grill burns. Call it square."
+  },
+  {
+   "t": "narrate",
+   "text": "Every wall in the market quarter. They’re white now. That’s fine too. It means they read them. You don’t paint over a thing nobody read."
+  },
+  {
+   "t": "narrate",
+   "text": "CORRECTIONS: In issue four we said Ruta 99 was named after the bus route. This was true. We also said the bus route went to every town in the region. This was a lie. It never went to the one on the other side of the mountain. Nothing did. Until today."
+  },
+  {
+   "t": "narrate",
+   "text": "WHO PAID FOR THE ROAD: You did. Every peso, every mask, every drink, every payday since before your mum was born. Turns out you get to ride on it."
+  },
+  {
+   "t": "narrate",
+   "text": "LAST LYRIC, NO TUNE YET: [i]kid on the bumper don’t pay no fare,\nthe road that he’s looking for wasn’t there,\nso he stuck out his chin and he waited a while,\nand they built it right under him, mile after mile.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch65_back_row_b"
+  }
+ ]
+}

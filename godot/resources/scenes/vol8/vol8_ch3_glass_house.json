@@ -1,0 +1,662 @@
+{
+ "id": "vol8_ch3_glass_house",
+ "vol": 8,
+ "chapter": 3,
+ "type": "chapter",
+ "title": "The Glass House",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch3_glass_house.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Glass House",
+   "sub": "Small Wood",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The night Lars Pruitt drowned, the Sorensen brothers were on the same boat with him, and they came home and he didn’t, and that is the whole of it, and it is also not the whole of it, and Nils Sorensen spent the next eight years of his life in the space between those two things."
+  },
+  {
+   "t": "narrate",
+   "text": "They had gone out for the pots in a southwester because Lars said they could beat it, and Per said they couldn’t, and Nils said nothing, because Nils always said nothing until he could see which way his brother was going to fall and then fell the other."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t beat it."
+  },
+  {
+   "t": "narrate",
+   "text": "The [i]Marit[/i] took a sea over the stern at the mouth of the bay a little after two in the morning and Lars went with it, and Nils had him, for a moment, by the collar of his slicker, and then didn’t, and then the next sea came and there was nothing to have."
+  },
+  {
+   "t": "narrate",
+   "text": "They looked for him until the light came."
+  },
+  {
+   "t": "narrate",
+   "text": "Per held the wheel and Nils stood in the stern with the boat hook, and neither of them said anything, and when they turned for home at last with the tide, Per said it, quietly, to the windshield, not to Nils."
+  },
+  {
+   "t": "narrate",
+   "text": "“I told you so.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It wasn’t cruel. That was the thing nobody understood afterward. It was the only thing he could find in himself to say. It was like the bucket you bail with when the pump is gone: wrong, and too small, and in your hand."
+  },
+  {
+   "t": "narrate",
+   "text": "And Nils, standing in the stern with the boat hook still in his fist and the water going off him, said it back."
+  },
+  {
+   "t": "narrate",
+   "text": "“I told you so.”"
+  },
+  {
+   "t": "narrate",
+   "text": "They said it to each other for eight years. Everybody in Small Wood knew it. They said it on the slip, mending nets. They said it at the Missing Link, in front of Doll Pruitt, God help them, who had to pour their coffee."
+  },
+  {
+   "t": "narrate",
+   "text": "They said it about the weather and the price of crab and which of them had been born first, which was the oldest argument they had: their mother had died without settling it and their father had said only that it had been a long night and he’d been drunk for most of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Per said [i]I told you so[/i] when it rained. Nils said [i]I told you so[/i] when it didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "It passed between them like a bucket, back and forth, back and forth, and neither of them could have told you what it meant anymore, and neither of them could stop."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the boy came to town, and on the second or third day he walked down to the slip where they were mending, and stood and listened to them say it at each other twice, and then he said:"
+  },
+  {
+   "t": "narrate",
+   "text": "“Told him what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "They both looked up at him. He was holding a paper cup of Doll’s coffee and he had his collar turned up against the wind and he looked about twelve."
+  },
+  {
+   "t": "narrate",
+   "text": "“You keep saying you told each other,” he said. “What did you tell him?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Per opened his mouth. He was the talker. He always had the next thing ready."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils watched him reach for it and not find it, and watched his brother’s face go a color Nils had never seen it go, a kind of gray-white, like a gull’s belly,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then Per put down the needle and the twine and got up off the upturned crate and walked away down the slip and out along the breakwater in the wind, all the way to the copper fish at the end, and stood there."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils looked at the boy."
+  },
+  {
+   "t": "narrate",
+   "text": "“That it was too rough to go out,” Nils said. It came out of him like a stone out of a shoe. “He told me. The night Lars went. He told me it was too rough and I didn’t back him up. I didn’t say anything. I never say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "And he’s been telling me ever since, and I’ve been telling him back, because if I didn’t, he’d have to know I knew.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy didn’t say anything for a while. He drank his coffee."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he said, “That’s the saddest thing I ever heard,” and his eyes were wet, and Nils thought, [i]who is this kid,[/i] and also, under that, [i]he means it,[/i] and that was the first time Nils Sorensen ever liked anybody he couldn’t understand."
+  },
+  {
+   "t": "narrate",
+   "text": "The brothers didn’t say it to each other again. Not once."
+  },
+  {
+   "t": "narrate",
+   "text": "They found, in the weeks after, that without it they didn’t have much to say at all, and they mended nets side by side in silence like two old men in a church, and that was worse for a while, and then it was better."
+  },
+  {
+   "t": "narrate",
+   "text": "In the sixth year the boy bought the empty lot on the top of the north hill."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody knew who from. There had never been an owner, as far as anyone knew. The lot had always been empty the way the booth by the window at the Missing Link was always empty, a thing kept for someone."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a crooked fence post in the middle of it that nobody had put there, and grass, and the wind. He came down from the town hall with a deed in his hand and the ink still wet."
+  },
+  {
+   "t": "narrate",
+   "text": "The town hall had a council that had never once met."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils had been to the town hall once in his life, for his marriage license, and the clerk had stamped it without looking up, and he remembered thinking that the clerk’s hand had moved the way a hand moves in a dream, a beat ahead of the stamp."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy went straight to the slip. He offered them more money than the [i]Marit[/i] made in three years to build him a house."
+  },
+  {
+   "t": "say",
+   "char": "Per",
+   "expr": "neutral",
+   "text": "What kind of house?"
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Glass."
+  },
+  {
+   "t": "narrate",
+   "text": "Per laughed. “We’re fishermen.”"
+  },
+  {
+   "t": "say",
+   "char": "Per",
+   "expr": "neutral",
+   "text": "You built the boat shed.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "Our father built the boat shed. We held the boards.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "That’s all I need. Somebody to hold the boards."
+  },
+  {
+   "t": "narrate",
+   "text": "They went home and asked Marit."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils’s wife was a practical woman who had married the quiet Sorensen on purpose, and the boat was named after her because Nils had asked her what to name it and she had said [i]name it something that pays,[/i] and then had laughed at her own joke for a week."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard the number and sat down at the kitchen table. Their son Anders, who was four, crawled under the table and sat on her feet."
+  },
+  {
+   "t": "say",
+   "char": "Marit",
+   "expr": "neutral",
+   "text": "What’s the catch."
+  },
+  {
+   "t": "say",
+   "char": "Nils",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "say",
+   "char": "Marit",
+   "expr": "neutral",
+   "text": "There’s always a catch.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "say",
+   "char": "Nils",
+   "expr": "neutral",
+   "text": "I know.",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him across the table for a long time, the way she did when she was deciding whether he was lying to her, which he never was, because he never said enough to lie."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do it,” she said. “And don’t let your brother do anything stupid.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The glass came in on trucks nobody saw arrive."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first odd thing, and Nils noticed it and put it away, the way you put a strange shell in your pocket on the beach to look at later."
+  },
+  {
+   "t": "narrate",
+   "text": "Great flat crates of it, stacked at the bottom of the north road at dawn, with no tire tracks in the mud around them and no driver and no bill of lading."
+  },
+  {
+   "t": "narrate",
+   "text": "The crates were stenciled with words in a language Nils didn’t know, and then he looked closer and saw that it wasn’t a language."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the same three letters over and over, [i]D N D, D N D, D N D,[/i] in a stencil so fine it looked printed."
+  },
+  {
+   "t": "narrate",
+   "text": "Half the town worked on it in the end."
+  },
+  {
+   "t": "narrate",
+   "text": "The men of Small Wood carried the glass up the hill pane by pane on their backs with leather straps and padded shoulders, singing, because there was nothing else to do with that much weight but sing."
+  },
+  {
+   "t": "narrate",
+   "text": "They sang the songs off the Missing Link jukebox, the new ones that weren’t on the cards, because those were the ones they knew now. The women brought food up in baskets. The children were paid a quarter to pick up nails."
+  },
+  {
+   "t": "narrate",
+   "text": "Mrs. Kettering came up on the third week in a hat nobody had seen before, a hat with a feather in it, and announced that she had bought it in Portland, though everybody knew she’d never been, and nobody argued."
+  },
+  {
+   "t": "narrate",
+   "text": "The baker made a cake in the shape of the house for the day they raised the frame, a house of sugar glass, and it shattered when they tried to cut it, and everybody said that was good luck, though nobody knew why."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the happiest summer of Nils Sorensen’s life."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know that until much later, and when he did know it he was ashamed, because of how it ended, and then he was ashamed of being ashamed, and then he was old and it didn’t matter anymore and he let himself have it."
+  },
+  {
+   "t": "narrate",
+   "text": "The work. The weight on his back and the strap biting into his shoulder and the long walk up in the early light with the bay going from black to pewter to silver below."
+  },
+  {
+   "t": "narrate",
+   "text": "His brother ahead of him on the road with a pane on his back, singing off-key. Marit at the top with a thermos."
+  },
+  {
+   "t": "narrate",
+   "text": "Anders running between the men with his hands full of nails, shouting [i]a quarter, a quarter,[/i] as if it were the name of a game."
+  },
+  {
+   "t": "narrate",
+   "text": "Per was happy too. Nils could see it."
+  },
+  {
+   "t": "narrate",
+   "text": "Per had been the talker all their lives and he talked again now, the way he had before Lars, about everything, the weather and the price of crab and the boy on the hill and what he was going to do with his share."
+  },
+  {
+   "t": "narrate",
+   "text": "He was going to buy a car. He had never had a car."
+  },
+  {
+   "t": "narrate",
+   "text": "Small Wood had a dozen and they all seemed to drive the same four blocks, but Per wanted one with a top that came down, and he talked about it on the road every morning as if it were already in the boat shed, red, with white seats."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils didn’t tell him there was no road out of Small Wood long enough to drive a car like that on."
+  },
+  {
+   "t": "narrate",
+   "text": "He had figured that out years ago, on his own, walking south along the beach one spring until the beach just stopped being a beach, the sand going smooth and gray and then not quite there, like a word on the tip of your tongue, and he had turned around and walked home and never told anybody."
+  },
+  {
+   "t": "narrate",
+   "text": "Per could have his car. Per could drive it up and down Front Street with the top down, and wave."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy worked harder than any of them. He was everywhere. He carried glass with the men and he drew with the women and he ran a string line along the foundations at dusk with his tongue between his teeth."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid on Fridays from a fold of the green bills with the crowned woman on them, and there was always more in the fold than there had been the week before."
+  },
+  {
+   "t": "narrate",
+   "text": "And he did a thing that Nils watched him do for three months before he understood it."
+  },
+  {
+   "t": "narrate",
+   "text": "He built it twice."
+  },
+  {
+   "t": "narrate",
+   "text": "He built the house they could see, the one going up on the hill pane by pane, with their hands and their backs and their songs. And he built another one, at night, alone, that they couldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils found that out the first night he couldn’t sleep, in August, and walked up the north road in the dark to look at the frame by moonlight because he liked to,"
+  },
+  {
+   "t": "narrate",
+   "text": "and found the boy sitting cross-legged on the slab in the middle of it with the black notebook open on his knee and his eyes shut, and his hand moving in the air. Small movements. Like a man feeling for something on a high shelf."
+  },
+  {
+   "t": "narrate",
+   "text": "And everywhere the hand went, the house they had built in the day grew a little more right."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils didn’t have a better way to say it, then or ever. A joint they had fought with all afternoon would sit flush. A pane that had gone in with a hairline crack at one corner would be whole."
+  },
+  {
+   "t": "narrate",
+   "text": "A beam that was a quarter inch out of true would be true. Nothing moved. He watched for it. Nothing ever moved. It was just that when he looked away and looked back, it had been right all along."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood in the dark at the edge of the slab for a long time, and the boy didn’t know he was there, and Nils thought about telling Per, and didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning they went up the hill with their straps and their songs and carried the glass, and the joint that had been wrong was right, and Per said [i]would you look at that, we’re better carpenters than we thought,[/i] and laughed, and Nils laughed too."
+  },
+  {
+   "t": "narrate",
+   "text": "The house was strange inside. Everybody who worked on it said so, after, and everybody said it a different way."
+  },
+  {
+   "t": "narrate",
+   "text": "The baker said it was warm in winter and cool in summer without any heat, which was true."
+  },
+  {
+   "t": "narrate",
+   "text": "Abernathy from the Theater said the sound inside was wrong, that you could hear somebody whisper from the far end of the long room as if they were at your ear, and that you couldn’t hear somebody shouting from three feet away if they were angry, which was also true."
+  },
+  {
+   "t": "narrate",
+   "text": "Marit said it was the only house she had ever been in where she didn’t want to clean anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils said nothing, because Nils said nothing, but what he noticed was this: the rooms weren’t always the same size."
+  },
+  {
+   "t": "narrate",
+   "text": "He noticed it with his feet. He had paced every room in that house while it was going up, to check the boy’s string lines."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew them the way he knew the deck of the [i]Marit.[/i] The room at the northeast corner, the one the boy said would be the study, was fourteen paces by eleven. He had paced it a dozen times."
+  },
+  {
+   "t": "narrate",
+   "text": "One afternoon in September, when the walls were all in but the last, Nils went into it to measure for the desk, and it was fourteen paces by eleven,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the boy came in behind him and stood in the doorway and said [i]I think this is going to be where I think,[/i] and Nils paced it again, out of habit, and it was nineteen."
+  },
+  {
+   "t": "narrate",
+   "text": "He stopped in the middle of the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy was looking at him from the doorway with an odd, embarrassed face."
+  },
+  {
+   "t": "say",
+   "char": "The Boy",
+   "expr": "neutral",
+   "text": "It does that. Sorry. I should’ve said. The room becomes what you want it to be."
+  },
+  {
+   "t": "narrate",
+   "text": "“What I want it to be?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Well. What I want it to be. Mostly.” He came in and sat down on a crate of hinges. “What do you want it to be?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nils looked around. The glass walls, the bay beyond them going silver in the afternoon, the light coming in white off the water."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it the way he thought about everything, slowly, until he was sure, and the boy waited, which almost nobody ever did."
+  },
+  {
+   "t": "say",
+   "char": "Nils",
+   "expr": "neutral",
+   "text": "Smaller."
+  },
+  {
+   "t": "narrate",
+   "text": "And it was. Not much. A pace. He felt it. The walls didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "It was just that the room was a little more the size of a wheelhouse, and the bay outside was a little closer, and the light came in a little more the way it came in through the salt-scummed windows of the [i]Marit[/i] at four in the morning when you were going out and everybody was still alive."
+  },
+  {
+   "t": "narrate",
+   "text": "He had to sit down too, then. He sat on the crate of hinges next to the boy, and neither of them said anything for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t think I like it,” Nils said at last."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said the boy. “Me neither. Not really.” He rubbed his face. “But I can’t stop doing it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Per fell from the frame in the last week of August."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the high corner, the one that looks out over the bay. The last pane of the long west wall."
+  },
+  {
+   "t": "narrate",
+   "text": "Per was up on the scaffold reaching for the strap, and Nils was below, holding the line, and the boy was at the bottom of the hill, at the Missing Link, because it was a Saturday and he had promised June Pruitt he would watch her play in the summer recital at the chapel."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils thought about that afterward more than he wanted to. That the boy wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "That if he had been there, standing at the top of the hill with his hand moving in the air, it would not have happened, or it would have happened and then not have, the way a joint that was wrong had been right all along."
+  },
+  {
+   "t": "narrate",
+   "text": "A gust came off the water. The kind that comes up out of nowhere in late summer and is gone before you can name it."
+  },
+  {
+   "t": "narrate",
+   "text": "Per looked down at Nils just before. Nils would swear to that for the rest of his life. His brother looked down at him from the scaffold, with the big pane of glass swinging out on its strap beside him, catching the whole sky, and opened his mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils never knew what he was going to say."
+  },
+  {
+   "t": "narrate",
+   "text": "He would spend the next fifty years trying to work it out, and would decide, depending on the day, that it was [i]hold on,[/i] or [i]let go,[/i] or [i]I told you so,[/i] the old thing, the bucket, back in Per’s hand for one last time."
+  },
+  {
+   "t": "narrate",
+   "text": "Some days he thought it was the last one and he was glad, because it meant Per had forgiven him. Some days he thought it was the last one and he couldn’t breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "The pane didn’t break. That was another thing he thought about afterward."
+  },
+  {
+   "t": "narrate",
+   "text": "Per went down and the strap went with him and the big pane of glass came down after him, end over end, and landed on the grass of the north hill on its edge,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stood there, upright, rocking a little, perfectly whole, with the whole bay in it, and Per was under it on the grass, and he wasn’t whole at all."
+  },
+  {
+   "t": "narrate",
+   "text": "There had never been a funeral in Small Wood that anybody remembered."
+  },
+  {
+   "t": "narrate",
+   "text": "People had died. Lars Pruitt had died. But Lars had never come home, not really."
+  },
+  {
+   "t": "narrate",
+   "text": "What came home in the tarp on the deck of somebody else’s boat, two days later, was buried by the minister on a gray morning with nobody there but Doll and the child and the Sorensen boys,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it had been over so fast that afterward Nils couldn’t remember a word that was said, or where the grave was, exactly, on the bluff, though he’d stood at it. Other people had simply stopped being there. Old Gerd who sold bait."
+  },
+  {
+   "t": "narrate",
+   "text": "The twins who used to fly kites. You noticed one day that you hadn’t seen them in a while, and you asked, and nobody could quite say, and after a time you forgot that you had asked. Nils had thought that was how it was everywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "He had thought that was what dying was."
+  },
+  {
+   "t": "narrate",
+   "text": "Per didn’t stop being there. Per was there on the grass of the north hill, under the glass, with his eyes open, and everybody saw him. The whole town came. They had all been on the hill that day."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood around in a ring with their hats in their hands and their mouths open, and some of the children screamed, and Marit came and took Anders away down the hill with her hand over his eyes,"
+  },
+  {
+   "t": "narrate",
+   "text": "and Nils knelt on the grass beside his brother and put his palm flat on Per’s chest, the way you’d hold down a sail in a wind."
+  },
+  {
+   "t": "narrate",
+   "text": "They buried him on the bluff behind the chapel four days later, and the whole town came to that too, more people than Nils knew lived in Small Wood, and the minister, who had never in his life been asked to explain a death to a crowd,"
+  },
+  {
+   "t": "narrate",
+   "text": "stood at the head of the hole with his book open and couldn’t find the place, and turned the pages back and forth with his hands shaking, and in the end closed the book and said, [i]I don’t know what this is for,[/i] and wept."
+  },
+  {
+   "t": "narrate",
+   "text": "And everybody understood him. That was the strange part. Nils could see it go through the crowd like wind through grass."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever stood at a grave in Small Wood and been asked to understand it, and now they all had, at once, and they didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy stood at the back. Apart. In his coat, with his hands in his pockets. He didn’t come forward. People noticed. Nils noticed."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils, standing at the hole with his cap crushed in both hands, looked up once across the crowd and saw the boy’s face, and it was the face of somebody watching a house burn that he had built himself, with the doors locked from the inside."
+  },
+  {
+   "t": "narrate",
+   "text": "That night he went up to the glass house, which was finished now except for the one high pane, and he didn’t come down. The light was on all night up there. Not lamplight."
+  },
+  {
+   "t": "narrate",
+   "text": "A blue light, cold, that came on all at once at about ten o’clock and lit the whole hill and the clouds over it. People saw it from all over town. They stood in their yards and looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils stood at his kitchen window with Marit’s hand on the back of his neck and watched it."
+  },
+  {
+   "t": "narrate",
+   "text": "At about two in the morning the light went white. Then it went blue again."
+  },
+  {
+   "t": "narrate",
+   "text": "Then it flickered, like a bulb about to go, and every light in Small Wood flickered with it, every lamp and porch light and the neon in the Missing Link and the marquee on the Theater, and the bell buoy out on the bay, which had rung every night of Nils’s life, stopped ringing."
+  },
+  {
+   "t": "narrate",
+   "text": "It was silent for eleven minutes. Marit counted them on the kitchen clock. Then the buoy rang once, and the lights came back, and the blue light on the hill stayed on until dawn."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning the boy came down the north road gray in the face. He looked older than Nils had ever seen him, though when Nils looked closer, afterward, there wasn’t a line on him."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked straight down Front Street and out onto the slip, where Nils was sitting on an upturned bucket staring at the water, because Nils had not known where else to go, and the boy stood in front of him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I tried,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "Nils looked up at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“I tried to bring him back,” the boy said. “All night. I thought I could. I’ve always been able to. I can fix anything here. I fixed the joints. I fixed the pane with the crack."
+  },
+  {
+   "t": "narrate",
+   "text": "I know you saw me, I know you came up that night, I didn’t say anything because—” He stopped. His voice was coming apart. “I looked everywhere for him. Everywhere I keep things."
+  },
+  {
+   "t": "narrate",
+   "text": "I looked in every—I found the night Lars went, I found the boat, I found you holding him by the collar. I found Per when he was six, on this slip, crying because you’d dropped his crab. I found every day of him, Nils."
+  },
+  {
+   "t": "narrate",
+   "text": "I couldn’t find where he went. There’s nowhere for him to go. I never made anywhere for anybody to go.” He was crying now, standing on the slip with his arms at his sides like a child. “I’m sorry. I’m so sorry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Nils stood up off the bucket and hit him in the mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never hit anybody in his life. He was the quiet Sorensen."
+  },
+  {
+   "t": "narrate",
+   "text": "He felt it go up his arm into his shoulder like a strap pulling tight under weight, and he felt the boy’s lip split under his knuckles, and the boy went down on the planks of the slip and stayed there, and let him."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch3_glass_house_b"
+  }
+ ]
+}

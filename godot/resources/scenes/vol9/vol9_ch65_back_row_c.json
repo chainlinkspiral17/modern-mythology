@@ -1,0 +1,212 @@
+{
+ "id": "vol9_ch65_back_row_c",
+ "vol": 9,
+ "chapter": 65,
+ "type": "chapter",
+ "title": "Back Row",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch65_back_row.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "11:30. Pickup. Market gate. Two passengers."
+  },
+  {
+   "t": "narrate",
+   "text": "We got in at the market. Timtam had a guitar case with no guitar in it, only clothes, because the guitar was his mother’s and had gone home. I had a satchel and a helmet I wasn’t going to need. La Colectora looked at us both in the door and held out her hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Two,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam took out a fold of notes and gave it to me. Forty. The forty I’d counted out on the professor’s kitchen table on Day 9, the one he’d folded in half and buttoned into my shirt pocket over my heart and called a loan."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t know he’d had it back. I don’t know when he took it. I check my pockets all the time. It’s a professional habit."
+  },
+  {
+   "t": "narrate",
+   "text": "Then I took out a fold of notes and gave it to him. Forty. Twelve years of the same forty, going back and forth between us like a ball against a wall. Neither of us has ever been sure whose it is."
+  },
+  {
+   "t": "narrate",
+   "text": "We each paid the other’s fare."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora wrote it in her exercise book. I saw the page over her shoulder. Seven lines. The first had something written on it that I couldn’t read upside down. On the second and third she wrote, in her round schoolgirl hand, [i]Each other’s.[/i]"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam:[/i] “So that’s it. We’re square.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stuttgart:[/i] “We were never square.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam:[/i] “That’s what I said.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam:[/i] “What’s in the bag?”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stuttgart:[/i] “An arepa and a tomato.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam:[/i] “Whose?”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stuttgart:[/i] “Mine.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Timtam:[/i] “Half?”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Stuttgart:[/i] “That’s forty you owe me.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The back row. Torso in the front, next to the driver, with something stapled to the sun visor above him. He turned round when we got in and looked at us, and nodded, once, like a man nodding to the other men at a bar."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam leaned forward between the seats."
+  },
+  {
+   "t": "narrate",
+   "text": "“Kid on the bumper,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Painter."
+  },
+  {
+   "t": "narrate",
+   "text": "“You never paid me for that ride. Forty kilometers an hour on La Tia’s bumper through the morning traffic. I’ve been meaning to send you a bill.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso pointed up at the sun visor without looking at it. “Season ticket.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam looked at the wrapper for a long time. Then he sat back. “Fair,” he said, which is a word I have never once heard him use about anything."
+  },
+  {
+   "t": "narrate",
+   "text": "I had something in my shirt pocket. Not the forty. A lollipop, red, the cheap kind on a paper stem, that Benavides gave me yesterday out of the jar by the till instead of answering a question. I leaned forward and held it out over the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso took it. He looked at it the way you look at a coin you think might be foreign. Then he unwrapped it, slowly, because the unwrapping is part of it, and held the wrapper up to the windscreen and turned it over."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing printed on the inside. Just waxed paper."
+  },
+  {
+   "t": "narrate",
+   "text": "He laughed. I hadn’t heard him laugh before. It was a much bigger sound than he is."
+  },
+  {
+   "t": "narrate",
+   "text": "“Good,” he said, and put the lollipop in his cheek, and folded the plain wrapper into a square the size of a stamp, and put it away anyway."
+  },
+  {
+   "t": "narrate",
+   "text": "We sat at the back. Not talking. That’s how we talk."
+  },
+  {
+   "t": "narrate",
+   "text": "The van went up Calle Vidrio past the laundromat, and Timtam’s mother was in the window folding blankets, and she looked up and saw him and put down the blanket and put both her hands flat on the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "He put his hand flat on the van window. Neither of them moved them until the van turned the corner."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t look out of my side. My side was the way back to the shop."
+  },
+  {
+   "t": "narrate",
+   "text": "11:44. Stop: Calle Vidrio, a narrow house two doors up from the laundromat. Two passengers. One blind, in a moth-eaten coat. One with the face off the billboard, no scarf, no glasses."
+  },
+  {
+   "t": "narrate",
+   "text": "I’ve seen hard men in the market flinch at that face. Nobody in this van did. Torso turned round in the front and looked at her the way he’d looked at us, and that was all."
+  },
+  {
+   "t": "narrate",
+   "text": "11:46. Note: I’ve delivered to that house every fortnight for three years. Eye drops. I’ve never once seen the housekeeper’s face. I saw it now. I’m not going to write down what it looks like. I’ll write down that she looked back."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Song three, “Six Seats,” as Timtam sang it under his breath in the back row with no guitar, which was the only time it was ever performed:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]one for the kid with the ticket in his hand,\none for the friend who wouldn’t understand,\none for the face that the city couldn’t take,\none for the eyes that stayed open for its sake,\none for the girl who keeps the shutter wide,[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]and one for whoever’s sitting there beside.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He sang it twice. The second time I came in on the last line, very badly, a beat late, which is how we’ve always done everything together."
+  },
+  {
+   "t": "narrate",
+   "text": "11:51. End of shift. Mileage: unknown. Tip: none. Customer comment: [i]took you long enough.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Off the clock. For good."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch66_two_seats_to_the_coast"
+  }
+ ]
+}

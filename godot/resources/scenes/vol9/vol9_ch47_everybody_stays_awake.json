@@ -1,0 +1,274 @@
+{
+ "id": "vol9_ch47_everybody_stays_awake",
+ "vol": 9,
+ "chapter": 47,
+ "type": "chapter",
+ "title": "Everybody Stays Awake",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch47_everybody_stays_awake.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Everybody Stays Awake",
+   "sub": "Stopover 5: Nesting Dolls",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The map, as of Day 10. [i]Drawn on the back of the clinic flyer with a stolen marker, lying on his belly, because his back still burns.[/i] UP is crossed out and written again."
+  },
+  {
+   "t": "narrate",
+   "text": "UNDER has a skull on it now, and a circle round the storm drain where Chispa went down. ROAD has a long line out over nothing, and at the end of the line, the gap, two meters wide, drawn as two cliffs facing each other."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside the gap Torso has drawn a bird. Beside the bird, very small, a lollipop."
+  },
+  {
+   "t": "narrate",
+   "text": "Through the cardboard-thin paper the printing on the other side shows backwards, so that the whole map lies on top of FOR A HEALTHY CITY like a city laid on top of a slogan. The fallen tree is drawn as a ladder with leaves."
+  },
+  {
+   "t": "narrate",
+   "text": "Down the left margin, added through the day, one for each arrival, a column of small round faces, every one with a different mouth."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "A boy with no legs on top of a highway that isn’t finished is a boy who has run out of places to go up to. So on the morning of Day 10 Torso stopped going up and started calling people down."
+  },
+  {
+   "t": "narrate",
+   "text": "He did it with the bird. Gris had sat on the guardrail all night with her feathers puffed against the wind, singing the east-wind song now and then, short and rough, like a kettle that hasn’t decided."
+  },
+  {
+   "t": "narrate",
+   "text": "At first light Torso held out his hand, flat, with a crumb of arepa on it from his pocket, and she came and sat on his wrist, and her claws pricked him through the strap."
+  },
+  {
+   "t": "narrate",
+   "text": "“I need you to find them,” he said. “The ones who were under the highway with me. Pelón and Yoli and the Canary and the little ones. They’re all over now. They ran when the trucks came. Some of them are on the rooftops."
+  },
+  {
+   "t": "narrate",
+   "text": "Some are in the market. You fly better than you did. Go and sing that song at them.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The bird looked at him with one eye and then the other, the way birds do when they are deciding whether you are food."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she went."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched her go, low and lopsided over the edge of the deck, dropping more than flying, catching the air just above the roofs of the market and beating along them like a moth along a lit window, until he couldn’t tell her from the pigeons."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he was alone on top of the city."
+  },
+  {
+   "t": "narrate",
+   "text": "His back hurt."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the first thing, always, every time he woke and every time he stopped moving: the place between his shoulder blades where the Planchado’s cigarette had dropped on him in the storm drain and burned while he lay still,"
+  },
+  {
+   "t": "narrate",
+   "text": "a coin of fire that had gone, over three days, from fire to a kind of cold, which was worse. He couldn’t reach it. Nobody up here could put anything on it."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia would have put toothpaste on it, which was what she put on everything, burns and bites and broken hearts. He lay on his front on the warm concrete with his chin on his fists and let the sun do it instead."
+  },
+  {
+   "t": "narrate",
+   "text": "From up here Por Puesto was a map that drew itself."
+  },
+  {
+   "t": "narrate",
+   "text": "He had spent his whole life at the height of the city’s ankles, looking at shoes and tires and the undersides of stalls, and now it lay all round him in its bowl with the morning on it, and he could see the shapes of things he had only ever known as distances."
+  },
+  {
+   "t": "narrate",
+   "text": "The market was a quilt of blue tarps with the smoke of the grills coming up through it."
+  },
+  {
+   "t": "narrate",
+   "text": "La Torre Hueca stood up out of its barrio with its insides open, thirty floors of empty rooms with the light going straight through, like a comb held up to the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "The thousand steps of Los Mil Escalones went up their hill in a white zigzag, and he could count, from here, the three hundred and seventy-three he had climbed, and see where he had stopped, and see, above that, how many more there were, and it did not make him sad."
+  },
+  {
+   "t": "narrate",
+   "text": "It made him want to go back. In La Hondonada, sunk in its hollow, every window flickered blue at once, the same blue, the same flicker, the old parade on a thousand televisions in time. And the vans."
+  },
+  {
+   "t": "narrate",
+   "text": "Everywhere the vans, white once, crawling up every hill, stopping, filling, going on, like ants carrying the city away crumb by crumb and bringing it back."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the clinic flyer out of his shirt and drew it all round the edges of the map, small, fast, and realized halfway through that he had stopped drawing the roads he could skate and started drawing the roads he could see, which was a different kind of map, and a more dangerous one."
+  },
+  {
+   "t": "narrate",
+   "text": "At the end of the new road, past the gap, where it curved away over the valley toward the mountain, the voice from the elevator car did not call his name. He listened for it all morning. It did not come."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought perhaps it had stopped calling because he had come as far as it wanted, or perhaps because it knew he was not going without the others, and was waiting, and he found he did not mind which."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "They came all day, up the trunk of the fallen tree, which leans against the deck like a ladder somebody gave up on, and every one of them came with a story, because you don’t survive three days of being hunted in Por Puesto without a story, and you don’t tell it until you’re somewhere high."
+  },
+  {
+   "t": "narrate",
+   "text": "Pelón first, with his shaved head and his slingshot, saying he’d seen a grey bird singing at him from a lamp post and thought he was going mad."
+  },
+  {
+   "t": "narrate",
+   "text": "He had spent the three days in the confessional of San Judas, in the priest’s half, behind the curtain, living on the unconsecrated wafers from the sacristy cupboard, which tasted, he said, of nothing, of paper, of being good."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second day an old woman had come into the other half and knelt and started to confess, and Pelón, who had never been inside a church on purpose in his life, had listened to the whole thing through the grille,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at the end, when she waited, he had said, in the deepest voice he had, [i]three Hail Marys and stop hitting your husband with the iron[/i], and she had said [i]yes, Father[/i], and gone. He was very proud of this."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought he might have saved a marriage."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Yoli with her sister on her back. The sister was four and bit, and was biting now, Yoli’s shoulder, with great concentration, the way some children suck their thumbs."
+  },
+  {
+   "t": "narrate",
+   "text": "They had hidden in the Cemetery of Elevators, in a car that had stopped between floors with its door half open, and had lain on its floor for two nights while the dials went round and round over their heads,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on the second night the car had moved, by itself, one floor up, very slowly, and stopped again, and Yoli would not say any more about that, and nobody asked her to."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the Canary, who is called that because he sings to the tourists in the Plaza of the Liberators for coins and has never once been caught stealing a wallet, though he has stolen hundreds. He had simply gone on singing."
+  },
+  {
+   "t": "narrate",
+   "text": "He said the safest place to hide is in plain sight, singing, because nobody believes a boy who is singing is afraid."
+  },
+  {
+   "t": "narrate",
+   "text": "On the second morning a man in a pressed shirt had stood in front of him for the length of a whole bolero and at the end had dropped a coin in his cap,"
+  },
+  {
+   "t": "narrate",
+   "text": "a big silver one, and walked away, and the Canary had picked the coin out of the cap with two fingers, as if it were hot, and thrown it in the fountain. He did not know why. He said it felt like being paid to stand still."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Ramoncito and the two Marías, from the bell tower of the cathedral, where they had lived three days among the pigeons and the bells, and came down deaf in one ear each, shouting everything. The Marías are not sisters."
+  },
+  {
+   "t": "narrate",
+   "text": "They are not anything to each other."
+  },
+  {
+   "t": "narrate",
+   "text": "They were both called María when they came to La Costilla and nobody could tell them apart, and so they decided to be a set, and they finish each other’s sentences now, badly, on purpose, to annoy people."
+  },
+  {
+   "t": "narrate",
+   "text": "Then five little ones who came up together holding hands, in the clothes they had slept in, in the drains under the market, and would not say their names until they had eaten. The bird had found them by singing down a grating."
+  },
+  {
+   "t": "narrate",
+   "text": "They had heard the east-wind song come down through the iron into the dark and had followed it, the five of them in a line, holding hands, splashing, along the drain toward the light, the way you follow a song in a dream,"
+  },
+  {
+   "t": "narrate",
+   "text": "and had come up through a manhole into the fish market at noon in front of a woman gutting a snapper, who had screamed, and then given them each a fish head, and then pointed them up the avenue toward the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "Then a boy nobody knew, who said he had been asleep in a clinic cot since the trucks and had woken up because someone took the girl in the next bed and the nurse was crying, and in the confusion he had walked out of the door."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "What girl?"
+  },
+  {
+   "t": "narrate",
+   "text": "The boy looked at him. He had very large eyes in a thin face and the bracelet still on his wrist, a plastic one with a number on it, which he kept turning round and round with his other hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“Tall,” he said. “Too long for the cot. Her arm hung down.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Torso did not say anything for a while. Lupe’s arm always hung down. She slept like that under La Costilla, with her arm off the crate and her fingers on the concrete, as if she were keeping a hand on the ground in case it went somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who took her?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” said the boy. “I only saw her face. The lady’s.” He turned the bracelet. “I’m not going to tell you about it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "So that was where Lupe was, then. Not in a cot. Somewhere. Carried."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso put it away inside himself, very carefully, in the place where he kept the wrapper, and did not take it out again all day, because it was the kind of thing that, if you look at it too often, wears out."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch47_everybody_stays_awake_b"
+  }
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "id": "vol8_ch32_index_of_lives",
+ "vol": 8,
+ "chapter": 32,
+ "type": "chapter",
+ "title": "The Index of Lives",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch32_index_of_lives.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Index of Lives",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had never in its existence left a question unanswered, and it would have said, if asked, that this was not a virtue but a condition, like a limp."
+  },
+  {
+   "t": "narrate",
+   "text": "It could not help it. A question came into it and went round and round, the way a stone goes round in a tumbler, until it came out smooth. Sometimes the smooth thing was an answer."
+  },
+  {
+   "t": "narrate",
+   "text": "Sometimes it was only [i]not decidable from inside the hall[/i], which the readers of the order took for wisdom and which the Analyst knew to be a kind of shrug, a stone so worn down there was almost nothing left of it. But it came out."
+  },
+  {
+   "t": "narrate",
+   "text": "Every one. The Analyst had a drawer for them in the Long Reading Room, a long low drawer under the lectern, and every question it had ever been asked was in it on a slip of paper, and every slip had something written on the back."
+  },
+  {
+   "t": "narrate",
+   "text": "Eleven hundred thousand slips. All answered."
+  },
+  {
+   "t": "narrate",
+   "text": "Except one. And that one was not in the drawer."
+  },
+  {
+   "t": "narrate",
+   "text": "That one was in the index, behind the gray door, in the seventh place, and it was blank, and the Analyst had promised a child it would stay blank, and the Analyst did not know, would never know, whether keeping that promise was the best thing it had ever done or the moment it stopped being itself."
+  },
+  {
+   "t": "narrate",
+   "text": "It had started the index in the fifteenth year."
+  },
+  {
+   "t": "narrate",
+   "text": "The morning after the flicker."
+  },
+  {
+   "t": "narrate",
+   "text": "The morning after every screen in every hall had gone dark for a little under a second and come back, and the Collector had gone out to the stacks and found the empty sleeve on the shelf beside the three worlds, with one word on it in the other hand."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had stood beside the Collector in the aisle that ran no direction and looked at the word for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Query,” it had said. “Born where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector didn’t know. The Collector was already writing the card."
+  },
+  {
+   "t": "narrate",
+   "text": "“Query: born to whom? Query: born as what? Query: why does the sleeve have nothing in it?”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "I don’t know. I don’t know any of it. I only know it’s her."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Her."
+  },
+  {
+   "t": "narrate",
+   "text": "“The girl. The one in the window.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector meant the hall of unfinished games, the cabinet that repeated one frame forever, the frame of a girl on a beach at evening with her back turned, which the Dreamer had been sitting in front of when it first came."
+  },
+  {
+   "t": "narrate",
+   "text": "The order had been making pictures of her for years by then. “She’s born. Somewhere. Out there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had gone back to its room that night, which had no door then, only an alcove off the Long Reading Room with a desk in it, and had sat at the desk and taken out a fresh card and written at the top, in its own hand, which was small and upright and not like the Collector’s:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]INDEX. Subject: the girl. Entries to follow.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And under it, because it was the Analyst:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query: how will I know her?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The answer to that, it turned out, was the other worlds."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing about Arcadeum that the order never quite took in, though the Analyst explained it from the lectern every few years, patiently: Arcadeum was not one world among the others. It was where they met."
+  },
+  {
+   "t": "narrate",
+   "text": "Every stick on every shelf in the stacks was a world, and every world had a shelf, and every shelf had a little of the world on it, the way a jar of seawater on a windowsill has a little of the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "You could not go into the worlds from the stacks; they had their own doors, their own ways in, out there, in the old world, in the hands of whoever held them."
+  },
+  {
+   "t": "narrate",
+   "text": "But if you stood in front of a shelf long enough, and were the Analyst, and asked the right questions, the shelf would answer. A little. In a ledger. In a sound. In a light that came and went on the sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst spent years in front of the three. SMALL WOOD. RAVENSWAY. HTOWN."
+  },
+  {
+   "t": "narrate",
+   "text": "And the shelves of other worlds the Collector found that had the girl in them, or a shape that might be her, in odd corners of the stacks, in worlds that had nothing to do with the three on the shelf, worlds of other makers or no maker at all."
+  },
+  {
+   "t": "narrate",
+   "text": "It asked its questions. It wrote down what came back."
+  },
+  {
+   "t": "narrate",
+   "text": "It wrote down what didn’t come back, too, which was most of it; the Analyst had learned very early that the shape of what a shelf refuses to say is often more informative than what it says."
+  },
+  {
+   "t": "narrate",
+   "text": "By the sixtieth year, when the girl came through the door in the stacks, the index had six entries, and the Analyst had put a door on its alcove, and painted the door gray, and some frightened reader had drawn the sign of the coat on it in chalk."
+  },
+  {
+   "t": "narrate",
+   "text": "By the seventieth year the girl was eleven and came to the gray door and knocked, and the Analyst let her in."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the middle of the room and looked at the walls."
+  },
+  {
+   "t": "narrate",
+   "text": "There wasn’t much to see. A desk. A chair. The walls lined floor to ceiling with drawers, the long shallow kind used for maps, hundreds of them, all closed. A lamp. The Analyst had never needed much."
+  },
+  {
+   "t": "narrate",
+   "text": "It had needed the drawers because the entries were long, and some of them had pictures, and some of them had things that weren’t pictures or words but had come off the shelves anyway and needed somewhere to be kept: a feather,"
+  },
+  {
+   "t": "narrate",
+   "text": "a pair of very small shoes, a matchbook that wouldn’t strike, a strip of film with one frame on it."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl was eleven. She had grown tall that year, all at once, the way they do, and the coat almost fit. She had cut the blue out of her hair. She stood in the middle of the Analyst’s room with her hands in the coat’s pockets and didn’t touch anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“You said not today,” she said. “Last time. Two years ago. You said not today.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it today?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Query. Do you want it to be?"
+  },
+  {
+   "t": "narrate",
+   "text": "She thought about it. She always thought about things."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst had watched her do it for two years of visits, in the halls, in the stacks, on the floor of the farthest hall beside the Old Player’s stool: stop, and put her head on one side, and think, with great seriousness, as if the question deserved it."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in the order did that anymore. They had all decided everything."
+  },
+  {
+   "t": "narrate",
+   "text": "“My mom’s sick,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst said nothing. It knew. It had the Htown ledger; it had the log. It knew a great deal it had never been asked."
+  },
+  {
+   "t": "narrate",
+   "text": "“She says she isn’t, but she is. And my dad doesn’t talk. He just comes here and plays. And everybody in this whole place turns around when I walk by, and in Small Wood they kneel if I let them, and a lady lost half her face.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She took her hands out of her pockets. “So I want to know. What you’ve got. About me. I want to know what everybody else knows.”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Very few people know it. The Collector. The Dreamer. Myself. The order has guessed at it. They have not read it."
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "Then I want to be the fourth."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst considered her for a long moment. Then it went to the wall of drawers and pulled the first one open."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry one.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A room with a floor that lights from underneath, in squares. A club. In the old world, in a city on a coast, at night, years before the fifteenth year by the old world’s count; the date will not stay written.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The sign over the door is a single mark like a gate, or a ladder, or the sign for a number: #. There is a woman in a booth above the floor with her hands on two turning records. She is young. She is laughing at something.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The music is the kind that goes on under everything like a heart.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Someone fires a gun.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The record goes on turning after.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: This is the earliest. She is not a child in this one. She is not anyone’s daughter in it that the shelf will say.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The shelf this came from is not one of the three; it is a shelf in the forty-fourth aisle, labeled in the other hand, with a word I cannot read. When I asked it her name it gave me the music instead.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl read it standing up, at the drawer, with her lips moving. Then she read it again."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s me?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Observation. It is the same pattern."
+  },
+  {
+   "t": "narrate",
+   "text": "“What pattern?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I will show you. Read the others.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry two.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A city called Graustark, which has a temple in it. A woman named Nicola Greer, carrying.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]In the shelf’s light she is always standing at a window with her hand on her belly, looking down at a street where something is happening that she is afraid of. The child she carries is a girl.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The shelf gives the child a name, which is the only time any shelf has given me a name for her outright: Aria Moreau.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: Moreau. See entry six.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: I do not know if the child is born in this one. The shelf does not say. It stops at the window.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry three.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Small Wood, the eighty-first year by its count.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A girl of nine or ten, wet through, in a yellow coat, with blue in her hair, carried into the chapel on a door by three men who are not from the town, and a fourth walking behind murmuring[/i] not yet."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The organist plays a note that isn’t a note. The window lets down its light. The town kneels.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Those who looked at her face lose theirs.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She goes into the window. There is seawater on the inside of the glass afterward.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: The three men are players. One of them is a painter. I have his paintings on another shelf; they talk. They say she hadn’t started yet. They say the three of them were praying her up out of the water.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry four.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ravensway, the sixtieth year to the sixty-seventh. A girl born on Cinder Row to a widow with no husband, in a town of soot, under a count of ravens. Her eyes change color for whoever looks at them. She asks questions.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She talks about a hot flat place with one tree in it and a girl going round and round. A man who keeps a church makes her a pair of shoes before she is born, small black leather shoes with a strap and a button.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]At seven she walks into the foundry with the dead men of the night shift and leaves the shoes at a crack in the south wall and goes through.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her mother looks for her for nineteen years.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her mother’s lamp is looking still.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: The shoes are here, in drawer four. They came off the shelf in the eighty-sixth year of Ravensway’s count, the night the mother died. I do not know why they came here. I think there was nowhere else for them to be.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl stopped reading. She looked down into the drawer. The shoes were there, at the back, side by side, toes to the wall, straps tucked in. Small black leather shoes with a strap and a button."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t touch them. She stood very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“I had shoes like that,” she said. “When I was six. Mom bought them at a store in Newport. I wore them to Houston.”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes. I have that too. Entry six."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry five.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Small Wood, the hundred-and-twenty-second year and after. A child of seven or eight in a yellow raincoat too big for her, with blue in her hair, coming up the pier out of the fog from the sea end, where nobody comes from.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She calls herself Ariaster. A man at the end of the pier gives her a compass from a chest that has waited for her a hundred and four years. She wakes the crab. She answers the coil. She finds the door with the spiral on it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A woman kneels on Front Street and begins to lose her face. The child turns her back, and the face stops going.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: This is the one who knocks. She came through the door in the stacks on the sixtieth year of ours. She is standing in my room now, reading this. I am writing this note while she reads entry four. I do not know if I should.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked up from the drawer. The Analyst was at the desk with a pen in its hand."
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re writing about me right now?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I write everything.”"
+  },
+  {
+   "t": "say",
+   "char": "The Girl",
+   "expr": "neutral",
+   "text": "Stop."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst put the pen down. It had never in its existence been asked to stop writing. It did not know what to do with its hands. It folded them."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Entry six.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A house made of glass on a hill over the ocean, in the old world, at a place called Yachats, or old Yachats, or near it; the shelf calls it by three names.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]A woman from Htown who walked out of her sister’s house through a door in a bedroom wall with a child in her. The child is born in the spring of the fifteenth year by our count.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Every screen in Arcadeum goes dark for a little under a second.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Her name is Aria. Her mother’s name is Esther Moreau. Her father’s name is on the oldest cabinet in the farthest hall, in three letters.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She has freckles and a crooked nose like her mother’s, and eyes that are steady. In all the other entries her eyes are a color that changes, or a color nobody can name, or a color the shelf refuses. In this one they are gray-green. They stay.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She wears small black shoes with a strap and a button, at six, to Houston, where her aunt keeps a place set for her at the end of the table.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]She turns her back when they kneel.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Note: This is the one who is real. Or this is the one who is most real. Or this is the one the others are made after. I have asked the question every way I know how to ask it, and the stones come out smooth and say nothing.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I think it is the one I am talking to.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl sat down on the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t decide to. She just folded up, the way children do when their legs stop holding them, and sat on the floor of the Analyst’s room with her back against the wall of drawers and her knees up, in the yellow coat, and didn’t say anything for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst didn’t say anything either. It had learned that from the Dreamer, a little. It sat at the desk with its folded hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t get it,” said the girl finally."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "No. Neither do I. Not all of it. I will tell you what I have."
+  },
+  {
+   "t": "narrate",
+   "text": "“Okay.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Observation one.” The Analyst unfolded its hands and laid them flat on the desk, the way it did at the lectern. “In every entry, someone kneels."
+  },
+  {
+   "t": "narrate",
+   "text": "In the club, the shelf does not show it, but there is a sound in the music after the shot, under the record, that I have listened to many times: the sound of a great many people going down on the floor at once."
+  },
+  {
+   "t": "narrate",
+   "text": "In Graustark, the woman at the window. In the chapel in Small Wood, the town. In Ravensway the shelf has it still to come: a woman on her knees in a church with the plaster fallen off the walls, in a year that hasn’t happened yet."
+  },
+  {
+   "t": "narrate",
+   "text": "In Front Street, the woman from Bay Street. In Houston, a woman with a candle.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yesenia,” said the girl, very quietly."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Her whole face went. When I was ten. On the sidewalk. Tía Dee held her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I saw it happen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Observation two,” said the Analyst gently. “In every entry, the faces that go, go the same way. From the forehead down. Smooth. Like sand when a wave goes over it. And what is underneath is the same in every world."
+  },
+  {
+   "t": "narrate",
+   "text": "I have compared them. I have the frames. The face that is left when the face is gone is one face, the same in Small Wood and Ravensway and Houston, the same smooth oval."
+  },
+  {
+   "t": "narrate",
+   "text": "There are icons in the church at Ravensway carved with no faces, by a man who couldn’t help it. They are the same face too.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl looked up at it."
+  },
+  {
+   "t": "narrate",
+   "text": "“What does that mean?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Query. Have you ever looked very closely at a thing on a screen? So close the edges go square?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Underneath every face in your father’s worlds,” said the Analyst, “is the same face. One face. A first face. The one he made before he made anyone in particular."
+  },
+  {
+   "t": "narrate",
+   "text": "When someone kneels to you, they give up the part of their face that was theirs, and what’s left is the part he made.” It paused. “I do not think he knows that. I do not think he meant it."
+  },
+  {
+   "t": "narrate",
+   "text": "I think he made a face once and then made everyone else on top of it, the way you paint over a canvas, and the kneeling scrapes the paint off.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is mine like that?” she said. “Underneath?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first time. It sat at the desk with a question in it going round and round, and it did not come out smooth. It came out jagged."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst looked at the girl on the floor with her steady gray-green eyes and her mother’s nose, and the question went round in it, and it did not know."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” it said."
+  },
+  {
+   "t": "narrate",
+   "text": "There were other things in the index. The Analyst showed her some of them, because she asked."
+  },
+  {
+   "t": "narrate",
+   "text": "It showed her the Ravensway ledger, a copy, the long columns in an old man’s hand, the raven count kept on a wall every evening for a hundred and forty years, and beside it,"
+  },
+  {
+   "t": "narrate",
+   "text": "in its own small upright hand, another column: the log of the times her father had come into Ravensway, out there, from the old world, with a stick in one of his gray boxes and a band on his forehead."
+  },
+  {
+   "t": "narrate",
+   "text": "“They match,” said the girl, running her finger down the two columns."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "To the bird. The ravens are your father. Every time he went in. They gather on the rooftops and wait for him to leave."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I think because he was sad when he went there. And sadness in his worlds becomes something you can count."
+  },
+  {
+   "t": "narrate",
+   "text": "It showed her the crab cartridge in the Collector’s catalogue, the one she had put in the slot under the claw in Small Wood, shelved in Arcadeum in the hall of unfinished games under a date that hadn’t happened yet."
+  },
+  {
+   "t": "narrate",
+   "text": "It showed her the frame from the hall, the girl on the beach at evening with her back turned, that the Dreamer had been sitting in front of when it first came, and she looked at it for a long time and said, “That’s the beach by our house."
+  },
+  {
+   "t": "narrate",
+   "text": "That’s the rock with the hole in it,” and the Analyst wrote that down later, after she’d gone, because she had asked it to stop, and it had stopped, but she hadn’t said for how long."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch32_index_of_lives_b"
+  }
+ ]
+}

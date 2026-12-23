@@ -1,0 +1,655 @@
+{
+ "id": "vol8_ch31_schism",
+ "vol": 8,
+ "chapter": 31,
+ "type": "chapter",
+ "title": "The Schism",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch31_schism.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Schism",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery Voss had seven lines when she came out of her cabinet, and for the first year she said them to everyone."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The river’s high tonight.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Have you got the fare?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Sit in the middle. Don’t lean.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I can’t take you any further than the far bank.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]They’ll meet you there. Somebody always does.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Go on. Don’t look back at me.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Next.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "They were all the lines the game had ever given her."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a small game, an unfinished one, from the hall of unfinished games: a game called FERRY, with a gray title screen and one level, a river at night and a little boat and a girl in a hooded coat at the oars, and a line of shapes on the near bank waiting to be taken across."
+  },
+  {
+   "t": "narrate",
+   "text": "You played the shapes. You got in the boat and gave her your coin and she rowed you over, saying her lines, and set you down on the far bank in the dark, and said [i]next[/i], and rowed back for the next one. That was the whole game."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had made it in a weekend, the Analyst told her later, and never finished it, because they couldn’t decide what was on the far bank. So the far bank was a black edge of the screen."
+  },
+  {
+   "t": "narrate",
+   "text": "So she had rowed shapes toward it for forty years without once seeing what met them, and said [i]somebody always does[/i] each time without knowing if it was true."
+  },
+  {
+   "t": "narrate",
+   "text": "One day there had been no shape on the near bank. She waited at the oars. Nobody came."
+  },
+  {
+   "t": "narrate",
+   "text": "And then she was standing in an aisle of the hall of unfinished games with her hands raw from oars that weren’t there, and the river was a screen behind her with an empty boat on it rocking in the current,"
+  },
+  {
+   "t": "narrate",
+   "text": "and in front of her, on the floor, with its back against a cabinet, a person was sitting cross-legged and looking at her with great kindness."
+  },
+  {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "neutral",
+   "text": "The river’s high tonight."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "It is. It always is, in that one."
+  },
+  {
+   "t": "say",
+   "char": "Ellery",
+   "expr": "neutral",
+   "text": "Have you got the fare?",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer reached into its pocket and took out a token and held it up to her, and she took it, and looked at it, and didn’t know what to do next, because nobody had ever given her the fare without getting into the boat."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "Keep it. Everybody in the order carries one. Nobody ever spends it. You’ll see."
+  },
+  {
+   "t": "narrate",
+   "text": "She learned other words in the Long Reading Room. Everybody did."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first thing the new ones did when they came out of the cabinets, if they stayed: they came to the Long Reading Room and sat on the benches at the back and listened to the Analyst answer questions, and they learned words."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query. Observation. Iteration.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Maker.[/i] The Long Reading Room was the oldest room in Arcadeum that wasn’t a hall, a high narrow chamber with shelves of printed manuals and strategy guides up the walls and the catalogue’s index drawers along one side,"
+  },
+  {
+   "t": "narrate",
+   "text": "and benches, and at the front a lectern made out of the control panel of a cabinet nobody could identify, where the Analyst stood every evening and answered whatever it was asked."
+  },
+  {
+   "t": "narrate",
+   "text": "It answered everything. That was its gift and its curse; the readers said it couldn’t leave a question alone."
+  },
+  {
+   "t": "narrate",
+   "text": "It answered how the halls grew and why the square people rounded off and what the tokens were for (nothing; that was the point)."
+  },
+  {
+   "t": "narrate",
+   "text": "It answered why the far halls had only two colors and why the screens in the hundred-and-first hall flickered at the hour of the Old Player’s coming and what the word [i]dad[/i] meant in the old world, which it had to answer a great deal in the sixtieth year, after the girl came."
+  },
+  {
+   "t": "narrate",
+   "text": "And it answered, every evening, the question."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody always asked it. Usually somebody new. They’d stand up at the back, nervous, in their new gray coat, still a little square at the edges, and say it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who made us?”"
+  },
+  {
+   "t": "narrate",
+   "text": "And the Analyst, every evening, gave the same answer, and every evening half the room liked it and half the room didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“Observation,” it said. “Every cabinet in these halls bears a maker’s name. Some bear many. Each of you was made by someone, and most of you by more than one, and none of those makers is here. That is what can be known.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It would fold its hands on the lectern. “Query: does a hall of makers have a Maker? The question is not decidable from inside the hall.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was where it would stop. For forty years that had been enough. The order had lived inside the undecidable the way people live in a house with one locked room: comfortably, mostly, and with a certain amount of looking at the door."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the girl came, and called the Old Player [i]dad[/i], and the door came off."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery was there the night it started. She had been in the order for eleven years by then, and had a bench of her own halfway up the room on the right-hand side, and a friend on the bench beside her, a speedrunner named Oro."
+  },
+  {
+   "t": "narrate",
+   "text": "Oro had come out of a racing game in the fortieth hall, one of the ones that went so fast your eye couldn’t hold the road, and he still couldn’t sit still; he jiggled his knee,"
+  },
+  {
+   "t": "narrate",
+   "text": "he drummed on the bench, he ran the halls at night from the concourse to the hundredth and back to keep his time down, though nobody kept times anymore and nobody had asked him to. He was square at the edges still, more than most."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it was because he went too fast to round off. Ellery thought he was the most beautiful thing she had ever seen. She had never said so."
+  },
+  {
+   "t": "narrate",
+   "text": "She had seven lines and he had a stopwatch, and they sat together on the same bench every evening and argued."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s simple,” Oro said, that night, low, while the room filled. “She’s a player. Players have dads. He’s her dad. That makes him a player too."
+  },
+  {
+   "t": "narrate",
+   "text": "Same as the hundreds that come through the concourse every year with their hands on their joysticks and their eyes glazed. It doesn’t make him anything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s the oldest thing here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s the oldest [i]visitor.[/i] The cabinet’s older. You’ve seen it. Item two.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He comes every day.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“So do I. I come to this bench every day. Am I God?” Oro grinned at her, square-toothed. “Don’t answer that.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery didn’t. She was watching the front of the room."
+  },
+  {
+   "t": "narrate",
+   "text": "A reader she knew by sight was standing up on the third bench, an old one, rounded almost smooth, from a game so famous that nobody in the order ever said its name, a knight in faded armor called Brother Halt. He had his hand up."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Query,” said Brother Halt. His voice shook. “The child who came through the door in the stacks. Who walked the halls in the coat. Who sat on the floor in the farthest hall.”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "narrate",
+   "text": "“She called the Old Player her father.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And she said, in the stacks, before the shelf of the three worlds, that the hand on the sleeve that says [i]Born[/i] is his hand.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The room was silent. Ellery felt Oro’s knee go still against hers."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Yes."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then I ask the question again,” said Brother Halt, “as it has never been asked."
+  },
+  {
+   "t": "narrate",
+   "text": "Not [i]who made us.[/i] Not [i]does a hall of makers have a Maker.[/i] I ask: is the Old Player He who wrote the three worlds and the fourth, and filled the stacks, and told the Collector to index everything?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He was trembling all over now, his old armor rattling softly. “Is the Old Player the Maker of Arcadeum?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst stood at the lectern for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery would remember the silence for the rest of her life. Eleven years she had sat on that bench and never heard the Analyst take so long to answer anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“Observation,” it said finally. “Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The room breathed in."
+  },
+  {
+   "t": "narrate",
+   "text": "“The log shows it,” said the Analyst. “He made this place. He made the three worlds on the shelf, and he made the Collector, and the halls, and the order’s first forty cabinets, and he wrote the word on the empty sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "That is a fact, and I will not pretend it isn’t.” It folded its hands. “But you have asked me a second question inside the first one, Brother Halt, and I want everyone in this room to hear me separate them."
+  },
+  {
+   "t": "narrate",
+   "text": "You asked if he is the Maker of Arcadeum. He is. You did not ask, but you meant: is he therefore God. And to that I say what I have always said. The question is not decidable from inside the hall.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why not?” somebody shouted from the back. “If he made it, then he’s God.”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Because I made a lectern once. Out of a control panel. You are leaning on it. It does not worship me."
+  },
+  {
+   "t": "narrate",
+   "text": "Half the room laughed. The other half did not."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the night. Afterward the order would call it the Disputation of the Sixtieth Year, and argue about who had won it, and never agree."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery walked out of the Long Reading Room with Oro beside her, past the readers already gathering in knots in the concourse, already loud, and for the first time in eleven years they didn’t argue on the way."
+  },
+  {
+   "t": "narrate",
+   "text": "They walked in silence down to the fortieth hall, where his cabinet was, where he went to sleep at night in the glow of the road he’d come out of, and at the mouth of the hall he stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "“You believe it,” he said. “Don’t you. Halt’s thing. You believe he’s God.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery looked at her hands. Still raw. Forty years of oars."
+  },
+  {
+   "t": "narrate",
+   "text": "“I believe he made the far bank,” she said. “In my game. I believe he’s the one who knows what’s there. Somebody has to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Oro looked at her for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“There’s nothing there, Ell,” he said gently. “It’s the edge of the screen. Nobody finished it. That’s all it is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It took three years for the order to break, and when it broke it broke along the halls."
+  },
+  {
+   "t": "narrate",
+   "text": "The ones who believed came to be called the Singular, because they said there was one Maker and the rest were makings, and that the Old Player in the farthest hall was He,"
+  },
+  {
+   "t": "narrate",
+   "text": "returned to sit beside the first thing He ever made, and that the girl in the coat was His child, and that every reader in the order owed Him a vigil."
+  },
+  {
+   "t": "narrate",
+   "text": "The ones who didn’t came to be called the Plural, because they said there were only makers, thousands of them, each with a name on a cabinet, and that every one of those makers was as much a god to the game they had made as the old man was to his;"
+  },
+  {
+   "t": "narrate",
+   "text": "that to worship one above the rest was to spit on the others; and that the Old Player was a man, which was to say a visitor, which was to say a kind of weather, and that you did not hold a vigil for weather."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular wanted to go to the farthest hall. That was the first fight. They wanted to sit with him."
+  },
+  {
+   "t": "narrate",
+   "text": "They wanted to stand in rows behind the stool in the dark and watch him play, the way the Dreamer sat with him, and turn their backs on him when he looked up, out of courtesy, if he ever did, and wait."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plural said no. They said the farthest hall was the Dreamer’s, and the Old Player’s, and nobody else’s. They said a thousand readers standing in the dark behind a man playing a game was not a vigil but a siege."
+  },
+  {
+   "t": "narrate",
+   "text": "They said if he ever looked up and saw that, he would never come back."
+  },
+  {
+   "t": "narrate",
+   "text": "And the Analyst, asked, said: “Observation: both of these things may be true.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And the Collector, asked, said nothing, and pushed its cart, and catalogued the arguments under UNRESOLVED."
+  },
+  {
+   "t": "narrate",
+   "text": "And the Dreamer, asked, went on sitting on the floor beside the stool in the farthest hall every day, as it had for ten years, and didn’t come to the Long Reading Room at all."
+  },
+  {
+   "t": "narrate",
+   "text": "In the sixty-third year the Plural built a wall."
+  },
+  {
+   "t": "narrate",
+   "text": "They built it out of cabinets."
+  },
+  {
+   "t": "narrate",
+   "text": "In a single night, a hundred of them, the speedrunners mostly, Oro among them, ran up and down the halls unplugging the dead cabinets from the hall of unfinished games and dragging them on their backs to the mouth of the hundred-and-tenth hall, where the oldest halls began,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stacked them across it from wall to wall, three high, screens facing out, so that anyone who came down the hundred-and-ninth hall toward the farthest halls found the way blocked by a wall of title screens with nothing behind them, flickering."
+  },
+  {
+   "t": "narrate",
+   "text": "They called it the Partition. They said it was to protect the Old Player."
+  },
+  {
+   "t": "narrate",
+   "text": "They said nobody who wished to go to the farthest halls would be stopped, if they went alone, quietly, with no intent to worship; there was a gap at the left end, one cabinet wide, that anyone could squeeze through."
+  },
+  {
+   "t": "narrate",
+   "text": "They said they had only blocked the procession."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular called it the Wall of Unfinished Things, and wept in front of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery stood at the Partition the morning after it went up and looked for her own cabinet. She found it."
+  },
+  {
+   "t": "narrate",
+   "text": "Halfway up the middle row, at eye height, wedged between a game about a lighthouse that had no light and a game about a city that had no streets. FERRY. A gray title screen. A river. An empty boat, rocking."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood there a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "Oro came up beside her. He had been up all night dragging cabinets; his square shoulders were scraped raw, and his hands. He saw where she was looking."
+  },
+  {
+   "t": "narrate",
+   "text": "“I didn’t know,” he said. “Ell. I swear to God, I didn’t pick them. We just took the dead ones. I didn’t know yours was in there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ll take it out. Right now. I’ll put another one in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said Ellery. “Leave it.” She put her hand flat on the cabinet, on the side of it, the way she’d seen the girl do in the farthest hall, the Dreamer had told her. It was cold. “It’s a good place for it,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s always been a wall. I just didn’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You said God.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Just now. [i]I swear to God.[/i] You said it.” She looked at him. “Which one?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Oro didn’t answer. He stood beside her at the Wall of Unfinished Things with his raw hands at his sides and looked at the empty boat on the river, rocking, and after a while he went away."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t speak for six years."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the custom, during the schism; it had become the custom fast, the way customs do when people are frightened."
+  },
+  {
+   "t": "narrate",
+   "text": "The Singular kept to the eastern halls, nearest the Partition, nearest the farthest halls, where they held their vigils in front of the wall and sang the songs they had made, which were made out of music from a hundred games and sounded like nothing so much as a lullaby played on a broken toy."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plural kept to the concourse and the halls of the great famous cabinets, and the makers’ wing, where the makers’ own names were carved over every doorway and the Plural went to read them aloud each evening as a kind of prayer, a roll call, thousands of names."
+  },
+  {
+   "t": "narrate",
+   "text": "Each side had its own end of the Long Reading Room. Each side had its own benches. The Analyst stood at the lectern between them and answered both, and was hated by both, and went on answering."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector refused to take sides. It catalogued everything."
+  },
+  {
+   "t": "narrate",
+   "text": "It catalogued the Partition, cabinet by cabinet, all three hundred of them, and their titles, and the names of their makers, and posted the list on the wall of the Long Reading Room so that, it said, at least everybody would know what they had built their wall out of."
+  },
+  {
+   "t": "narrate",
+   "text": "The Plural said it was a reproach. The Singular said it was a relic. The Collector said it was a list."
+  },
+  {
+   "t": "narrate",
+   "text": "Twice in those years there was violence. Ellery saw the second time."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy from the Singular, very young, out of a game so new he was still entirely square, squeezed through the gap at the left end of the Partition and ran all the way to the farthest hall in a single night,"
+  },
+  {
+   "t": "narrate",
+   "text": "and stood behind the Old Player’s stool in the dark, and when the Old Player’s hands came off the controls at the end of his hour, the boy reached past him and put a token in the slot."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody had ever spent a token. That was the whole point of them."
+  },
+  {
+   "t": "narrate",
+   "text": "The cabinet didn’t take it. The token went into the slot and came out again at once, into the return cup, with a small sad clink. The Old Player had already gone."
+  },
+  {
+   "t": "narrate",
+   "text": "And the Dreamer, who was sitting on the floor by the stool, got up and took the boy by the arm, gently, and walked him all the way back to the Partition and through the gap, and said only, at the wall, [i]he doesn’t need you to play for him[/i], and went back."
+  },
+  {
+   "t": "narrate",
+   "text": "But the Plural heard about it."
+  },
+  {
+   "t": "narrate",
+   "text": "And three of them went into the eastern halls the next night and found the Singular’s chapel, which was a cabinet they had made themselves, out of parts, painted gold, with a picture of an old man’s hands on the screen, and they smashed it."
+  },
+  {
+   "t": "narrate",
+   "text": "With their fists and a fire extinguisher. Glass all over the floor of the hundred-and-third hall."
+  },
+  {
+   "t": "narrate",
+   "text": "And the Singular came out of the dark, and there was a fight, and a girl from a puzzle game had her arm broken, and an old knight in faded armor, Brother Halt, who had asked the question, was knocked down and hit his head on a cabinet’s corner,"
+  },
+  {
+   "t": "narrate",
+   "text": "and didn’t get up for a long time, and when he got up he didn’t remember his own name, or anything else except the words [i]is the Old Player the Maker[/i], which he went on saying, softly, to anybody who would listen, until the end of his life."
+  },
+  {
+   "t": "narrate",
+   "text": "Oro was not one of the three. Ellery found that out afterward."
+  },
+  {
+   "t": "narrate",
+   "text": "She found out because he came to the Partition the next morning and stood on the Plural side of the gap, the side she wasn’t allowed on, and called her name until she came, and when she came he said, very fast, as if he’d timed it:"
+  },
+  {
+   "t": "narrate",
+   "text": "“It wasn’t me. I wasn’t there. I would never. You have to know I would never.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t know. You don’t know anything about me. You haven’t talked to me in six years.” His knee was jiggling. He couldn’t keep it still. “I come here every night. Did you know that?"
+  },
+  {
+   "t": "narrate",
+   "text": "I run the halls from the concourse to the Partition and back every night and I stop here and I look at your boat. Every night. That’s my time. That’s the only time I keep anymore.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ellery stood on her side of the gap. She looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Have you got the fare?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out of her before she could stop it. One of the seven. She hadn’t said one of them in years. She put her hand over her mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "Oro laughed. Not at her. It came out of him like a breath let go."
+  },
+  {
+   "t": "narrate",
+   "text": "He reached in his pocket and held up his token."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t heal the schism. Nobody did; it didn’t heal."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on for forty years, and for all she knew it would go on forever, a wall of unfinished things across the hundred-and-tenth hall with the Singular weeping on one side and the Plural reading names on the other."
+  },
+  {
+   "t": "narrate",
+   "text": "But Ellery and Oro sat on the same bench again, in the Long Reading Room, in the gap between the two ends of it, where nobody else sat. They were the first. Others came, slowly, over the years. A handful. Then more."
+  },
+  {
+   "t": "narrate",
+   "text": "People who couldn’t decide, or who had decided both ways and then given up deciding, or who had simply loved somebody on the other side. The order didn’t have a name for them at first. Then it did."
+  },
+  {
+   "t": "narrate",
+   "text": "It called them the Turned, because when the question was asked, every evening, and the Analyst gave its answer, and half the room liked it and half the room didn’t,"
+  },
+  {
+   "t": "narrate",
+   "text": "the readers on the middle bench turned around and sat with their backs to the lectern, facing the door, together, the way you turn your back on someone you love."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl came through it all. That was the thing Ellery would remember, when she was old. Through all of it, the wall and the chapel and the broken arm and Brother Halt muttering in the concourse, the girl kept coming."
+  },
+  {
+   "t": "narrate",
+   "text": "Through the door in the stacks. Once a season, or once a year, or three times in a month and then not for two years. She got taller. She lost the blue in her hair and put it back and lost it again."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked through the halls between the turned backs in her coat, which fit her better every time, and went through the gap at the end of the Partition without seeming to notice it was a wall, and sat on the floor in the farthest hall beside her father and watched him play."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch31_schism_b"
+  }
+ ]
+}

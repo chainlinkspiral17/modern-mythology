@@ -1,0 +1,72 @@
+{
+ "id": "vol9_ch57_page_ten",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — PAGE TEN",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "PAGE TEN",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. SPLASH. THE BIGGEST PANEL IN THE BOOK. THE WHOLE PARADE AT THE FOOT OF THE NEW HIGHWAY, THE MINISTER UP AT THE RIBBON WITH HIS SCISSORS, THE TWENTY-TWO MASKS, THE CANDLES AT THE STUMP,"
+  },
+  {
+   "t": "narrate",
+   "text": "THE BIRDS ON THE WALLS, THE BAND ON A TRUCK SO FULL OF PEOPLE IT IS SINKING ON ITS SPRINGS, AND EVERY SINGLE PERSON IN THE PANEL HAS THEIR MOUTH OPEN, SINGING."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Song five. “Who Paid For the Road.”"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: No encore. We’ll be gone."
+  },
+  {
+   "t": "narrate",
+   "text": "LYRIC (lettered huge, across the whole sky, in the professor’s red and gold capitals):"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]WHO PAID FOR THE ROAD, WHO PAID FOR THE ROAD,\nWHO PAID FOR THE CONCRETE AND WHO PAID THE TOLL,\nFOURTEEN DAYS AND THE MONEY RUNS OUT,\nCARNE, CALLE, VALLE, NOW SAY IT OUT LOUD.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. VERY SMALL, IN THE BOTTOM CORNER. AT THE EDGE OF THE CROWD, A FIGURE IN A LONG COAT WITH A SMOOTH PALE OVAL FOR A FACE. NOT SINGING. HOLDING OUT A COIN."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: don’t point at this one. If they see it, they see it."
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: TO BE CONTINUED. (It won’t be.)"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch57_back_cover"
+  }
+ ]
+}

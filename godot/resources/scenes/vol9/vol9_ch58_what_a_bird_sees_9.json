@@ -1,0 +1,84 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_9",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "9.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "At the foot of the ramp, beside the stump, with its engine off and its doors open, stood the van."
+  },
+  {
+   "t": "narrate",
+   "text": "It had no thread at all."
+  },
+  {
+   "t": "narrate",
+   "text": "She circled it twice to be sure. Every person in the city had one, even the dogs had one, even the Minister had his little circle. The van had none."
+  },
+  {
+   "t": "narrate",
+   "text": "Instead, every thread she could see that came near it went in at one of its doors and out at the other, the long ones and the short ones, the grey and the bright, the way the paths of the canopy had gone through the Mother’s Tree,"
+  },
+  {
+   "t": "narrate",
+   "text": "so that you could not have said, looking down, whether the van was standing in the middle of the city’s threads or the threads were the van, laid out along the streets to dry."
+  },
+  {
+   "t": "narrate",
+   "text": "On its dashboard three small figures were turned away from the road, toward an empty seat in the back. The girl on the step was writing something in a book. The old man at the wheel had his eyes open."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird landed on the stump."
+  },
+  {
+   "t": "narrate",
+   "text": "The candles were warm under her feet. There were flowers, and a lollipop going soft in the heat, and the smell of wax and wet earth and sap still rising from the cut, as if the tree had not yet heard."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked for a thread in the stump. There was none. There was no thread in the mud around it or in the roots that the trucks had not yet pulled."
+  },
+  {
+   "t": "narrate",
+   "text": "The place above the keel went quiet, the way it goes quiet in the moment before a storm, and she understood, as much as a bird understands anything, that what had lived in this tree had not gone anywhere a thread could follow."
+  },
+  {
+   "t": "narrate",
+   "text": "It was everywhere in the branches. The branches were everywhere. That was all."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister landed beside her and pressed close. They sat on the stump together for the length of one drum roll, and then they flew."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_10"
+  }
+ ]
+}

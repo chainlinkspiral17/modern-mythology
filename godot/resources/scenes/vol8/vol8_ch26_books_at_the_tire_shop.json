@@ -1,0 +1,660 @@
+{
+ "id": "vol8_ch26_books_at_the_tire_shop",
+ "vol": 8,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "The Books at the Tire Shop",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch26_books_at_the_tire.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Books at the Tire Shop",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth Moreau kept the books for Alvarado Tire & Brake for forty-one years, and for the last three of them she did it with a fistula in her left arm that hummed when you put your hand on it, like a refrigerator, like something in the walls of a house at night,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she did it on Tuesdays and Thursdays and Saturdays because Mondays and Wednesdays and Fridays she sat in a recliner on the North Freeway feeder road from six in the morning until ten with her blood going out of her and coming back in."
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t have to come in, Miss Ruth,” said Rudy Alvarado. He said it every Tuesday. He was the son."
+  },
+  {
+   "t": "narrate",
+   "text": "He was fifty-four years old and she had known him since he was in diapers in a playpen behind the counter, and he still called her Miss Ruth, and he still couldn’t look at her arm. “It’s all on the computer. Angie does it."
+  },
+  {
+   "t": "narrate",
+   "text": "You know Angie does it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know Angie does it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“So you don’t have to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know I don’t have to,” said Ruth, and sat down at the desk in the office behind the counter, where she had sat since before he could walk, and opened the ledger."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a green ledger. Columnar. Twelve columns, the kind you bought at Office Depot in the aisle nobody went down anymore, with the red line down the left margin and the faint blue grid."
+  },
+  {
+   "t": "narrate",
+   "text": "She bought them herself now, because the shop had stopped buying them when Rudy put the computers in. She had forty-one of them."
+  },
+  {
+   "t": "narrate",
+   "text": "They were on the shelf above the desk, in order, their spines lettered in her own hand in black marker, and the oldest ones had gone soft and brown at the edges from the heat and the hands and the smell of the place,"
+  },
+  {
+   "t": "narrate",
+   "text": "which was rubber and grease and burnt coffee and the sweetish chemical smell of the tire sealant that got into everything, into her clothes and her hair and the paper."
+  },
+  {
+   "t": "narrate",
+   "text": "When she opened an old one at home it still smelled of the shop. When she opened one at the shop it smelled of nothing, because everything there smelled the same."
+  },
+  {
+   "t": "narrate",
+   "text": "She copied the day. That was what she did."
+  },
+  {
+   "t": "narrate",
+   "text": "Angie entered it all into the computer, every ticket, every part, every tire, every alignment and brake job and oil change, and the computer added it up and printed it out and sent it to the accountant on Gessner,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then on Tuesdays and Thursdays and Saturdays Ruth Moreau came in and took the printout and wrote the whole thing again by hand, in pencil, in the green ledger. Line by line. Every ticket."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody asked her why. Rudy had asked once, the first year, carefully, the way you’d ask somebody about their religion."
+  },
+  {
+   "t": "narrate",
+   "text": "“So I’ll know,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Know what, Miss Ruth?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“If it’s right.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The computer does it right.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then it won’t take me long,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "It took her four hours. It took her longer, now, with the arm. The arm got tired."
+  },
+  {
+   "t": "narrate",
+   "text": "She held the pencil the way the nuns had taught her at Holy Ghost in Opelousas nearly seventy years ago, with her wrist off the paper, and her wrist didn’t stay off the paper the way it used to. But the numbers came out."
+  },
+  {
+   "t": "narrate",
+   "text": "They always came out. She would get to the bottom of the column and add it in her head, the way she’d always done, and look at the printout, and it would be the same. Every day. The computer did it right."
+  },
+  {
+   "t": "narrate",
+   "text": "That wasn’t why she came."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d started doing books at nineteen. Not for the shop: for her father."
+  },
+  {
+   "t": "narrate",
+   "text": "Antoine Batiste had a filling station on the Lafayette highway outside Opelousas, two pumps and a garage bay and a cooler of Barq’s, and he couldn’t add, or said he couldn’t, and she had sat in the little office behind the bay from the time she was eleven doing it for him."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d liked it. She’d liked that it came out. She’d liked that you could put a whole month into a column of figures, a whole month of men coming in hot and angry with their radiators boiling over,"
+  },
+  {
+   "t": "narrate",
+   "text": "and a whole month of her father laughing with them in the bay, and her mother in the back of the house cooking, and her brothers fighting in the yard, all of it, and add it up, and get a number at the bottom."
+  },
+  {
+   "t": "narrate",
+   "text": "And the number was the month. And it was right. Nobody could argue with it."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother spoke French to her father. That was the other thing."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth would think about it at the end, more than she’d thought about it in sixty years: that she’d grown up in a house where her parents had a language that was only theirs."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father’s French was Creole, from the prairie, from his own mother’s kitchen, the French of Opelousas and Eunice and Mamou that nobody in the city could understand."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother’s was something else, something stiff and clean and old-fashioned, from the convent school in Hue where the sisters had taught it to her before the war and before the boat and before Louisiana."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d met at a church dance in Lafayette in a hall with a tin roof, Ruth’s mother nineteen and her father twenty-three, and they had nothing, no language,"
+  },
+  {
+   "t": "narrate",
+   "text": "she had six words of English and he had none of hers, and he’d said something to her in his grandmother’s French as a joke, a stupid thing, and she’d answered him."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the story. Ruth’s mother told it every Christmas. He said something stupid and she answered him and that was that. Forty years. Six children."
+  },
+  {
+   "t": "narrate",
+   "text": "And the whole forty years they talked to each other in French, his and hers, the two of them fitting together like two halves of something broken, and none of their children ever learned it. They didn’t want them to."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a poor people’s language, her father said, a language for getting beat at school. Speak English. Be American."
+  },
+  {
+   "t": "narrate",
+   "text": "And then he’d turn to her mother at the stove and say something soft in French and her mother would laugh, and Ruth at the kitchen table with her homework would understand about half of it, the way you understand a radio in the next room, and pretend she didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d never spoken it. Not one sentence, in her life."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d married Ray Moreau, whose grandfather had been French from somewhere and whose father was from Laredo and whose mother’s people were Czech farmers from out by Schulenburg, and he didn’t have a word of anything but English and Spanish and the language of compressors."
+  },
+  {
+   "t": "narrate",
+   "text": "They’d moved to Houston. She’d got the job with old Mr. Alvarado. She’d had the girls."
+  },
+  {
+   "t": "narrate",
+   "text": "And then at night, when Esther was twelve, thirteen, fourteen, Ruth would get up to use the bathroom and stand in the hall outside her older daughter’s door and hear her talking."
+  },
+  {
+   "t": "narrate",
+   "text": "In French."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "Mama. Mama. You’re doing it again."
+  },
+  {
+   "t": "narrate",
+   "text": "“Doing what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You’re adding. You’re moving your lips.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was in the recliner. It was Friday. The clinic was a long low building on the feeder road with a parking lot full of cracked asphalt and a sign out front with a kidney on it, a cartoon kidney, smiling, and inside it was cold,"
+  },
+  {
+   "t": "narrate",
+   "text": "cold the way nowhere in Houston was cold, and there were twenty-two recliners in two rows with twenty-two people in them under blankets with their arms out and their blood going round through the machines. Ruth had counted."
+  },
+  {
+   "t": "narrate",
+   "text": "She counted everything. The nurses were kind. The television in the corner was always on the Spanish channel and nobody ever changed it."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman in the next chair was named Gladys and had been coming for nine years and had no legs below the knees and told the same joke every Friday,"
+  },
+  {
+   "t": "narrate",
+   "text": "about a priest and a parrot, and laughed at the end of it every time as if she’d never heard it before, and Ruth laughed too, every time, because it was the least she could do."
+  },
+  {
+   "t": "narrate",
+   "text": "“I wasn’t adding.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You were. You were adding Gladys’s lines on the machine. I watched you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth looked at the machine beside the next recliner. The numbers on it. Pressure. Flow. Time remaining."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "She’s going to be done before me. She came in after me."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m just saying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia sat beside her in the plastic chair the clinic gave you, the chair for the family, with her purse in her lap and her phone in her hand, and her face was tired. Ruth looked at her daughter’s face. Forty-two years old."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia had always looked older than she was. Even at four she’d looked like a little old lady, frowning, worried, with her hands folded."
+  },
+  {
+   "t": "narrate",
+   "text": "Now she had the gray coming in at the temples that she didn’t color, and the lines between her eyebrows from frowning, and Marcus’s ring on her finger and Marisol in the tenth grade at Waltrip,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she came every Friday, and every Monday, and every Wednesday, and sat in the plastic chair for four hours while the blood went out of her mother and came back in. Every time. She’d missed two in three years. Once for the flu."
+  },
+  {
+   "t": "narrate",
+   "text": "Once when Marisol had her appendix out."
+  },
+  {
+   "t": "narrate",
+   "text": "She was always the one."
+  },
+  {
+   "t": "narrate",
+   "text": "“You don’t have to come, Dee.”"
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "I know I don’t have to."
+  },
+  {
+   "t": "narrate",
+   "text": "The thing about the books was that they always came out."
+  },
+  {
+   "t": "narrate",
+   "text": "That was what she’d tell Delia, at the end. She’d try to tell her."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d try to explain it, why she’d gone in on Tuesdays and Thursdays and Saturdays with the arm humming, why she’d copied out a computer printout by hand for three years when the computer did it right. It wasn’t the shop."
+  },
+  {
+   "t": "narrate",
+   "text": "It was that the shop came out. You could add it and it came out. Every day."
+  },
+  {
+   "t": "narrate",
+   "text": "And nothing else in her life had come out since she was thirty-one years old, since a Tuesday in March in the maternity ward at Hermann Hospital, and she’d been carrying it ever since, the way you carry a number in your head that you can’t put down."
+  },
+  {
+   "t": "narrate",
+   "text": "The bill."
+  },
+  {
+   "t": "narrate",
+   "text": "It had come in April. She’d been home three weeks with the baby and the baby had been no trouble at all, which was its own kind of trouble, a baby that didn’t cry,"
+  },
+  {
+   "t": "narrate",
+   "text": "that lay in the bassinet in the front room and looked at the ceiling with its eyes open and its little fists open and its face, already, at three weeks, that look of listening. Ray had been out on calls."
+  },
+  {
+   "t": "narrate",
+   "text": "It was spring and the units were coming on all over Houston and breaking, and he was out from six in the morning until ten at night, and she was alone in the house on Larkspur Drive with the baby and the mail."
+  },
+  {
+   "t": "narrate",
+   "text": "The bill came from the hospital, in a long envelope with a window in it. She’d been dreading it."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t have insurance, not real insurance, not the kind that paid for a baby; Ray was self-employed and they’d been putting money in a coffee can for eight months,"
+  },
+  {
+   "t": "narrate",
+   "text": "twenty dollars a week, thirty when they could, and they had four hundred and twelve dollars in the can and she knew a baby cost more than four hundred and twelve dollars. She’d sat down at the kitchen table to open it."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d had the coffee can on the table beside it, and a pencil, and the back of an envelope to figure on."
+  },
+  {
+   "t": "narrate",
+   "text": "The bill was for two thousand, one hundred and eighty-six dollars and forty cents. Itemized. The delivery room. The doctor. The two nights. The nursery. The circumcision line struck through because it was a girl."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the bottom, under the total, stamped in red, crooked, the way a clerk stamps something at the end of a long day:"
+  },
+  {
+   "t": "narrate",
+   "text": "PAID IN FULL"
+  },
+  {
+   "t": "narrate",
+   "text": "And under that, in ballpoint, in a handwriting she didn’t know:"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Cash. Friend of the family.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I called them."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The hospital. That afternoon. I called the billing office. I sat on the floor in the hall with the phone, because the cord didn’t reach the kitchen, and the baby on a blanket next to me, and I called them."
+  },
+  {
+   "t": "narrate",
+   "text": "And I said there’s a mistake, I have a bill here that says it’s paid, and nobody paid it. And the woman went away and came back and said no, ma’am, it was paid. In cash. At the window. The day you were discharged. By a gentleman.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What gentleman?”"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "That’s what I said. What gentleman. And she said she didn’t know, ma’am, she wasn’t there, but it says friend of the family. And I said what did he look like. And she laughed. She said ma’am, I don’t know, I’m in billing."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia was looking at her."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a Wednesday. Ruth was in the recliner."
+  },
+  {
+   "t": "narrate",
+   "text": "Gladys wasn’t there; Gladys hadn’t been there for two weeks, and nobody had said why, and Ruth had stopped looking at her empty chair, and the woman who had it now was young, younger than Delia, a heavy girl with braids and headphones who slept the whole four hours."
+  },
+  {
+   "t": "narrate",
+   "text": "The Spanish channel. A man with a gold microphone, on the television, on a stage with dancers. Ruth’s blood going out through a tube in her arm and round through the machine and back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why are you telling me this, Mama?”"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "Because I’m going to die."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t Mama me. I’m seventy-four and my kidneys are gone and the doctor said on Monday what she said, and you were there. You heard her. We don’t have to pretend.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t say anything. She looked at her hands."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I never told your father. About the bill. I told him I’d worked out a payment plan with them. Twenty a week."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I took twenty a week out of the grocery money for nine years, Dee, and I put it in the coffee can, and I told him it was going to the hospital. Nine years. Do you know how much that is?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Nine thousand three hundred and sixty dollars. I know. I added it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Where is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“In the can,” said Ruth. “Where do you think? I never spent it. I never knew who to give it to.” She closed her eyes. “I wanted to pay him back. I always wanted to pay him back. You can’t owe somebody for a baby. You can’t."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s not right. I’ve carried it forty-three years, Delia. That number. Two thousand one hundred and eighty-six dollars and forty cents. I’ve added it to every column I ever wrote.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She’d seen him. That was the other part, the part she told Delia on the last Saturday, in her own bed, at home, when she’d stopped going to the clinic."
+  },
+  {
+   "t": "narrate",
+   "text": "The day after Esther was born. In the hallway outside the nursery at Hermann, at night, because she couldn’t sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d got up out of the bed in the ward in her gown and walked down the hall with her hand on the wall, the way you walk two days after, bent over, and gone to the nursery window to look at her baby."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the middle of the night. There was nobody in the hall but her. The nurses were at their station around the corner."
+  },
+  {
+   "t": "narrate",
+   "text": "And there were twelve bassinets behind the glass, in two rows, under the yellow lights, with twelve babies in them, crying and sleeping and waving their hands,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at the end of the second row, in the corner, with a pink card on the end of the bassinet that just said MOREAU, GIRL, because they hadn’t named her yet, was hers."
+  },
+  {
+   "t": "narrate",
+   "text": "And there was a man at the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "Young. Thin. Dark hair, thin at the front. White sneakers. He was standing at the nursery window with his hands at his sides, looking at the bassinet in the corner, and he was crying."
+  },
+  {
+   "t": "narrate",
+   "text": "Not loud. He wasn’t making any sound. He was just standing there with his face wet, very still, the way a man stands at a grave."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d thought he was a father. That was what she thought. She’d thought he was some poor young father whose baby was sick, or worse, and she felt so sorry for him, standing there in the middle of the night."
+  },
+  {
+   "t": "narrate",
+   "text": "She’d come up beside him at the glass. She’d been raised in Opelousas; you didn’t walk past somebody crying."
+  },
+  {
+   "t": "narrate",
+   "text": "“Which one’s yours, honey?” she’d said."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d looked at her. He’d looked at her for a long time, as if he knew her, as if he’d been waiting for her to come down the hall. And then he’d looked back through the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "“The one at the end,” he said. “With no name yet.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth looked. At the corner. At the pink card. MOREAU, GIRL."
+  },
+  {
+   "t": "narrate",
+   "text": "“That one’s mine,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” he said. “I know. I’m sorry.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And he had turned and walked away down the hall, past the nurses’ station, around the corner, and gone. She’d stood at the glass in her gown with her hand on the wall and her heart going. She had told herself she’d misheard."
+  },
+  {
+   "t": "narrate",
+   "text": "She had told herself he was confused, grieving, he’d lost a baby and couldn’t stand it and had picked out somebody else’s to cry over. She had gone back to bed. She had told herself a lot of things."
+  },
+  {
+   "t": "narrate",
+   "text": "And three weeks later the bill came, PAID IN FULL, [i]friend of the family[/i], and she sat on the floor in the hall with the phone and the baby on the blanket beside her looking at the ceiling with her eyes open, listening, listening, and Ruth had known."
+  },
+  {
+   "t": "narrate",
+   "text": "Not what. Not who. She’d never know who. But she’d known, sitting on the floor of the hall, that something had come into her house that she couldn’t add."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "You should have told. You should have told somebody."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Daddy.”"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "And what would your father have done? He’d have gone out looking for him. With a tire iron. He’d have driven every street in Houston. And he’d have found him, Dee. Your father finds things. And then what?"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t answer. Ruth watched her daughter’s face. Delia knew. Ruth could see that Delia knew. Ray had found him."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray had found him twenty-six years ago at a bus shelter in the dark after the storm, and come home at one in the morning and sat in the carport for an hour,"
+  },
+  {
+   "t": "narrate",
+   "text": "and never said one word about it to anybody, and Ruth had lain awake in their bed listening to the van’s engine tick as it cooled and had known, the way she knew things. And had never asked."
+  },
+  {
+   "t": "narrate",
+   "text": "Because what would she have done with the answer?"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "I gave her the diary."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No. You don’t know. Listen to me.” Ruth turned her head on the pillow. It was hard now, turning her head. “I gave her the diary when she was twelve because I heard her at night. Talking. In French. To somebody. Praying."
+  },
+  {
+   "t": "narrate",
+   "text": "I’d stand in the hall and listen to my daughter praying in my mother’s French to somebody, and it wasn’t God."
+  },
+  {
+   "t": "narrate",
+   "text": "I knew how you prayed to God in French, Dee, I’d heard it every night of my life till I was eighteen, my mother on her knees on the floor of her bedroom saying the [i]Je vous salue Marie[/i]. This wasn’t that. This was [i]tu[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "You don’t say [i]tu[/i] to God. You say [i]tu[/i] to a boy.” She stopped. Her breath was short. “I thought, she needs somewhere to put it. Somewhere that isn’t him. So I bought her a diary. With a lock."
+  },
+  {
+   "t": "narrate",
+   "text": "I thought if she had a place to put it down, a place that was only hers, she wouldn’t have to say it to him every night.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And then the key.”"
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "And then the key. And she hit you. And I let her. I let everybody think you took it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Mama, it doesn’t matter.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“It does matter. It matters to me. I’m adding it up.” Ruth’s hand moved on the blanket, the hand with the fistula, the hand that hummed."
+  },
+  {
+   "t": "narrate",
+   "text": "“I let everybody think you took it because I knew you didn’t, and I knew who did, and I couldn’t say who did without saying all of it. So I let you carry it. Twenty years. That’s in the column too. That’s on me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia was crying now. Quietly. The way she’d always cried, since she was little, with her mouth closed and her face red and her hands in her lap. Ruth watched her."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch26_books_at_the_tire_shop_b"
+  }
+ ]
+}

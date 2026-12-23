@@ -1,0 +1,440 @@
+{
+ "id": "vol9_ch29_los_planchados",
+ "vol": 9,
+ "chapter": 29,
+ "type": "chapter",
+ "title": "Los Planchados",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch29_los_planchados.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Los Planchados",
+   "sub": "Stopover 3: Market",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "FARMACIA KALB. DELIVERY LOG. DAY 5. 07:30. Collect from back room. 11 parcels. Señor Kalb signed the manifest with his eyes on the racing page. 09:10. Clínica del Puente. 1 box “Vitaminas Infantiles”. Label weight 2 kg."
+  },
+  {
+   "t": "narrate",
+   "text": "Actual 3.4 kg. Signed: “Dr. R.” (no Dr. R. on staff list). 09:40. Sra. Miriam, Calle Vidrio. 1 bottle eye drops. Paid cash. Tipped. Asked after my father’s sausages. 10:15. Do not make the 10:15."
+  },
+  {
+   "t": "narrate",
+   "text": "The two men in pressed shirts were at the end of the fish aisle when Stuttgart saw them, and they were not looking at fish."
+  },
+  {
+   "t": "narrate",
+   "text": "The 10:15 was at the end of the fish aisle. It had been at the end of the fish aisle every fifth day of every fortnight for six years."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Abelardo, who sold snapper and grouper off a slab of ice that wept onto his shoes, took one box of blood-pressure tablets and one tube of ointment for a rash he would not describe,"
+  },
+  {
+   "t": "narrate",
+   "text": "and paid in coins that smelled of the sea, and told Stuttgart which of the morning’s fish had been caught that morning and which had been caught by its grandfather. It was on the manifest."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been on every manifest Stuttgart had ever carried for Farmacia Kalb."
+  },
+  {
+   "t": "narrate",
+   "text": "Anybody who had read one would know that at a quarter past ten on the fifth day of the fortnight the delivery boy stood at the end of the fish aisle with his back to a wall of ice and nowhere to go but forward."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody had read one."
+  },
+  {
+   "t": "narrate",
+   "text": "The market called them Los Planchados, the Ironed Ones, because nothing ever creased on them, not their shirts and not their faces."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been walking El Mercado de Abajo for three days now, slow, the way men walk in a place they intend to buy. They never bought anything."
+  },
+  {
+   "t": "narrate",
+   "text": "They stopped at stalls and asked the price of things and nodded at the answer as if the answer had confirmed a suspicion."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had grown up in this market. He knew it the way you know the inside of your own mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "He had learned to count here, making change at his father’s stall, where his father, who had come from somewhere cold forty years ago and never warmed up, sold bratwurst folded inside arepas and called it fusion."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew which alleys went through and which ones only pretended to."
+  },
+  {
+   "t": "narrate",
+   "text": "He knew that the market rearranged itself every payday, the stalls drifting like boats on a slow tide, so that a man who had walked it on Monday could be lost in it by Friday."
+  },
+  {
+   "t": "narrate",
+   "text": "He was counting on that."
+  },
+  {
+   "t": "narrate",
+   "text": "He was also counting on something he had not known he knew until this morning, which was that a man carrying a secret walks differently from a man carrying parcels. He had felt it at Miriam’s door."
+  },
+  {
+   "t": "narrate",
+   "text": "He had stood on the step on Calle Vidrio with the eye drops in their paper bag and looked at the doorframe, the way he always did, and the housekeeper in the green scarf had taken the bag and looked at the street,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way she always did, and from the kitchen at the back of that narrow house of boxes the blind woman had called out, not about sausages first, but this: [i]The German’s boy is standing like a man with a stone in his shoe.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ask him what he’s carrying.[/i] The housekeeper had not asked."
+  },
+  {
+   "t": "narrate",
+   "text": "She had held the bag against her chest and, for the first time in all the fortnights he had been delivering to that door, turned her head an inch toward him without lifting her eyes, the way you turn toward a sound in another room."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Miriam had asked after his father’s sausages, and paid, and tipped too much, and the door had closed, and he had stood on the step for a moment with his hand flat on the outside of his satchel, over the zipped pocket, as if the pill might have heard."
+  },
+  {
+   "t": "narrate",
+   "text": "He turned left at the tomato women, the three sisters who had not spoken to each other since a funeral in 1994 and who sold the same tomatoes at three prices. The third sister hardly ever came in."
+  },
+  {
+   "t": "narrate",
+   "text": "She did the books from home, the other two said, in the tone people use for a sister who has done something unforgivable with a set of books. She was in today."
+  },
+  {
+   "t": "narrate",
+   "text": "She sat on an upturned crate behind the smallest pyramid of tomatoes with a ledger open on her knees, and that alone should have told him that the market knew something was walking through it."
+  },
+  {
+   "t": "narrate",
+   "text": "He ducked under a hanging curtain of rubber sandals. He did not run. Running was a confession, his father said, about everything."
+  },
+  {
+   "t": "narrate",
+   "text": "He walked the way a man walks who has a delivery to make, his satchel against his hip, the pill in its twist of paper zipped into the inside pocket against his ribs, where it had ridden since La Costilla, weighing nothing, weighing more every hour."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s a sedative,[/i] she had said, under the lamp, with the jeweler’s glass screwed into her eye. [i]Strong. Pediatric dose, if you hate the child.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]It’s been pressed to look like a vitamin.[/i] She had looked at him over her glasses for a long time. [i]Who are you delivering for, Stuttgart?[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Dra. Benavides had looked at him over those glasses before."
+  },
+  {
+   "t": "narrate",
+   "text": "She had looked at him that way across his mother’s kitchen table, the year his mother was dying, when she came on Sundays with the heart pills in a brown bag and a red lollipop for him in her coat pocket,"
+  },
+  {
+   "t": "narrate",
+   "text": "as though he were still nine, and counted the pills into the dish shaped like a fish that his mother kept by the sink."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother had made a joke every Sunday about the fish dish, that it was the only fish in the house that ever got fed. Benavides had laughed every Sunday as if it were new."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart had learned from her, without either of them meaning it, that the people who tell you the truth about what you are swallowing are the ones who laugh at your mother’s jokes."
+  },
+  {
+   "t": "narrate",
+   "text": "He was delivering for Señor Kalb, who signed every manifest without reading it, who had a laminated photograph of himself shaking hands with a minister above the register,"
+  },
+  {
+   "t": "narrate",
+   "text": "and who paid on the first and the fifteenth like everyone in this city, so that every man in Por Puesto lived his life in fourteen-day pieces and could not see past the end of one."
+  },
+  {
+   "t": "narrate",
+   "text": "He went past the money-changers’ corner, where four men in short sleeves stood under a single umbrella with their wads of notes held against their bellies like hymnals,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the oldest of them whistled two notes as he passed, the notes they used for [i]police[/i], and then, after a look at what was coming behind him, a third note that they had never needed before and invented on the spot."
+  },
+  {
+   "t": "narrate",
+   "text": "He went past the boy who sold holy cards from a shoebox, San Cristóbal and the Virgin of the Valley and a small brown saint that nobody could name, two for the price of one on the fifth day, because on the fifth day everyone wanted more saints than they could pay for."
+  },
+  {
+   "t": "narrate",
+   "text": "He went past the knife grinder, El Afilador, who pedaled his wheel at the mouth of the spice row and blew a pan pipe every quarter hour so that the stallholders could tell the time by him,"
+  },
+  {
+   "t": "narrate",
+   "text": "and who blew it now at twenty past ten, which was the wrong time, long and loud, so that every head in the spice row came up at once and then went carefully down again."
+  },
+  {
+   "t": "narrate",
+   "text": "In the glass of a phone repair stall he saw the Planchados turn left at the tomato women."
+  },
+  {
+   "t": "narrate",
+   "text": "The second sister looked up as they passed and said, quite loudly, “Ten thousand,” to nobody, which was a warning, and the first sister said, “Eight,” which meant hurry, and the third said nothing at all, which meant she had already decided to forgive the other two if he got away."
+  },
+  {
+   "t": "narrate",
+   "text": "He went through the butchers’ row at a pace that was not running."
+  },
+  {
+   "t": "narrate",
+   "text": "At the very end of it, where the row met the aisle, his father was at the grill under the sign that said FUSSION with one S too many. The old man did not look up."
+  },
+  {
+   "t": "narrate",
+   "text": "He had his back to the aisle and his tongs in his hand and the morning’s sausages lined up on the flat-top like a congregation,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he did not look up when his son went past at a pace that was not running, and he did not look up when two pairs of very clean shoes came down the row twenty meters behind."
+  },
+  {
+   "t": "narrate",
+   "text": "He reached under the counter instead and took out the hose he used every evening at closing, and turned the tap, and began, at half past ten in the morning, for the first time in forty years, to wash down the concrete in front of his stall."
+  },
+  {
+   "t": "narrate",
+   "text": "The water ran out across the aisle, grey with fat and onion skins. The two men stopped at the edge of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart, ducking under the TropiArepa flap, saw them in the corner of his eye standing side by side at the rim of the spreading puddle, looking down at their shoes, at the sharp unbroken crease of their trousers, at the dirty water, like two cats at the edge of a bath."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the grill his father went on hosing, slowly, thoroughly, in the very honest manner of a man who has nothing to tell anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "The meat hung in red ranks like an argument."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Carne, calle, valle[/i], he thought, for no reason, a chant from school, the meat and the street and the valley, and he came out the far end into the smoke of the grills where TropiArepa had its stand under a tin roof painted with a pineapple in sunglasses."
+  },
+  {
+   "t": "narrate",
+   "text": "Nena was at the register. She saw his face and did not ask. She lifted the flap of the counter with one finger and tilted her head toward the back."
+  },
+  {
+   "t": "narrate",
+   "text": "The kitchen was a box of heat. The flat-top hissed. A radio on a shelf played salsa through a speaker that had been dying since the last government."
+  },
+  {
+   "t": "narrate",
+   "text": "On a nail by the back door hung an apron, faded orange, the name tag still pinned to the strap: TIMTAM, and under it, in Timtam’s handwriting, [i]ask me about my band[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart put it on."
+  },
+  {
+   "t": "narrate",
+   "text": "It smelled of him."
+  },
+  {
+   "t": "narrate",
+   "text": "Not of Timtam exactly, but of the life Timtam lived in it: corn flour and burned cheese and the turpentine he used to get the spray paint off his hands at five in the morning before a shift, and under all of it, faintly, the laundromat on Calle Vidrio, the hot clean smell of other people’s sheets."
+  },
+  {
+   "t": "narrate",
+   "text": "It was too short in the body. Timtam had always been the shorter one and had always stood as if he were the taller, and his apron had been cut, by Nena, with a pair of kitchen scissors, to the length of his opinion of himself."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not spoken to Timtam since the phone call. Before that, not since payday, when a spatula raised across the aisle had passed for conversation."
+  },
+  {
+   "t": "narrate",
+   "text": "Twelve years ago Timtam had lent him the money for a scooter, and Stuttgart had paid it back in pieces, one payday at a time, and somewhere around the ninth piece they had both stopped being sure who owed whom."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the trouble with fortnights. They chopped a friendship into installments until neither of you could remember what the whole had cost."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembered what it had cost. That was the other trouble."
+  },
+  {
+   "t": "narrate",
+   "text": "The scooter had been a wreck from the police auction at the bus depot, sold by the kilo, and Timtam’s father, the bus mechanic from Poblano, had rebuilt it over three Sundays in the yard behind the laundromat with chicken wire and two-by-fours and parts from the dead buses of the Ruta 99,"
+  },
+  {
+   "t": "narrate",
+   "text": "so that to this day the scooter’s horn played the first two notes of the old Ruta 99 horn, and old women at bus stops all over the city still looked up when Stuttgart went past, expecting a bus."
+  },
+  {
+   "t": "narrate",
+   "text": "Timtam had stood in the yard all three Sundays handing his father the wrong tools. Stuttgart had stood beside him handing his father the right ones."
+  },
+  {
+   "t": "narrate",
+   "text": "That had been the arrangement since they were nine years old and caught together on the ironmonger’s roof, Timtam with a can of paint and Stuttgart with the ladder, and the arrangement had held for twenty years,"
+  },
+  {
+   "t": "narrate",
+   "text": "right up until the night on the phone when Stuttgart had said the one thing in Spanish that his father’s Spanish could never have said, quietly, precisely, like a man setting a parcel down on a doorstep and walking away: [i]Nothing you give is a gift.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He picked up the spatula. He scraped the grill. He bent his head over the smoke."
+  },
+  {
+   "t": "narrate",
+   "text": "Through the pass he watched the Planchados arrive at the counter."
+  },
+  {
+   "t": "narrate",
+   "text": "They had walked round the puddle. He could see it on their shoes, which were dry, and in their faces, which were not angry, because nothing about them was ever angry. They had simply gone the long way, the way water goes round a stone, and that was worse."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them asked Nena the price of an arepa. She told him. He nodded, as if she had confirmed a suspicion."
+  },
+  {
+   "t": "narrate",
+   "text": "The other one looked past her into the kitchen, at the cook in the orange apron with his back half turned, and Stuttgart felt the look land between his shoulder blades like a hand."
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "He’s new. He’s terrible. You want cheese?"
+  },
+  {
+   "t": "narrate",
+   "text": "The man did not want cheese."
+  },
+  {
+   "t": "narrate",
+   "text": "He put both his hands flat on the counter, on the sticky steel where a thousand customers a day leaned to shout their orders, and left them there, and Stuttgart, glancing once through the pass, saw that the palms of the man’s hands were perfectly smooth."
+  },
+  {
+   "t": "narrate",
+   "text": "Not clean. Smooth. No lines on them at all, not the life line or the heart line or the long crease that every market woman in Por Puesto will read for you for a coin."
+  },
+  {
+   "t": "narrate",
+   "text": "Palms like the front of a shirt that has just come off the board."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart looked down at the grill and did not look up again."
+  },
+  {
+   "t": "narrate",
+   "text": "The radio played."
+  },
+  {
+   "t": "narrate",
+   "text": "A man shouted for two cheese and one black bean from the aisle, and Nena shouted it through to the kitchen, and Stuttgart made it, badly, with his back to the pass, and burned the cheese, and slid the plates out under the heat lamp with the edge of the spatula,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the man in the aisle took them and said [i]you’ve burned the cheese[/i], and Nena said [i]he’s new[/i], and the man with no lines on his hands stood at the counter through all of it, not ordering, listening to the cheese being burned as if it were a confession he had come a long way to hear."
+  },
+  {
+   "t": "narrate",
+   "text": "After a while that lasted the length of a song, they left."
+  },
+  {
+   "t": "narrate",
+   "text": "Stuttgart kept scraping the grill until the song was over and another had started."
+  },
+  {
+   "t": "narrate",
+   "text": "Nena came through from the front and stood beside him with her arms folded and watched the aisle through the gap in the shutter until the white shirts had gone round the corner by the fish, and then a little longer."
+  },
+  {
+   "t": "narrate",
+   "text": "“Your father’s flooded the whole row,” she said. “Abelardo’s ice is floating.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The sisters are speaking to each other. Two of them. In numbers, but still.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She took a cloth off her shoulder and wiped the steel where the man had put his hands, slowly, all of it, and then looked at the cloth as if she expected to find something on it, and threw it in the bin."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t want to know,” she said. “Keep the apron. Bring it back clean. He’ll notice.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s in the mountains.”"
+  },
+  {
+   "t": "say",
+   "char": "Nena",
+   "expr": "neutral",
+   "text": "He notices from the mountains. That boy notices from the moon."
+  },
+  {
+   "t": "narrate",
+   "text": "He took his phone out with a hand that was not as steady as the hand of a man in a story, and found Timtam’s name, and wrote: [i]I’m wearing your apron. I need you to paint something for me.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at it for a long time before he sent it. It had no full stop at the end."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first message he had sent anyone in his life without one, and he could not decide whether that made it more honest or less, and in the end he sent it as it was and watched the single grey tick sit there on the screen,"
+  },
+  {
+   "t": "narrate",
+   "text": "alone, going nowhere, somewhere up a road in the mountains where there was no signal and a bus called La Tia was parked outside a town nobody had heard of."
+  },
+  {
+   "t": "narrate",
+   "text": "10:15. Did not make the 10:15. 10:52. TropiArepa. 1 apron, borrowed. Owed. 10:58. Text to T. Not delivered. 11:30. Abelardo’s tablets left with Nena, to go round by the back. 11:31. Note to self: they know the manifest."
+  },
+  {
+   "t": "narrate",
+   "text": "Change the route. Tell Papa nothing, in a very honest voice."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch30_barrier_line"
+  }
+ ]
+}

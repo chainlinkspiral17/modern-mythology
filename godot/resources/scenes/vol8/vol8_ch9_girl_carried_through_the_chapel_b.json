@@ -1,0 +1,108 @@
+{
+ "id": "vol8_ch9_girl_carried_through_the_chapel_b",
+ "vol": 8,
+ "chapter": 9,
+ "type": "chapter",
+ "title": "The Girl Carried Through the Chapel",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch9_girl_carried_through_the.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Bea",
+   "expr": "neutral",
+   "text": "I’m not."
+  },
+  {
+   "t": "narrate",
+   "text": "It surprised her to hear it. It was true."
+  },
+  {
+   "t": "narrate",
+   "text": "There were thirty-one of them, in the end, who lost their faces in the chapel that Sunday."
+  },
+  {
+   "t": "narrate",
+   "text": "The town calls them the Smooth, when it calls them anything, which isn’t often, because the town finds it difficult to look at them, and what the town finds difficult to look at it stops seeing."
+  },
+  {
+   "t": "narrate",
+   "text": "They live in their houses and go to the Missing Link and buy taffy at the coast store under the crab, and people serve them and sell to them and pass them in the street, and can’t remember, afterward, who they served."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re not gone. They’re harder than gone. They’re there, and nobody can hold them."
+  },
+  {
+   "t": "narrate",
+   "text": "Bea doesn’t mind. She lived forty-one years being looked at by a whole town on Sunday mornings, all those faces turned up to the loft, and it’s restful, being someone the eye slides off."
+  },
+  {
+   "t": "narrate",
+   "text": "She and Hester Brandt live together now, in the house on Gull Lane where Bea was born. Bea’s mother died the winter after. Hester came to the funeral, and stood at the back, and afterward she came to the house, and didn’t leave."
+  },
+  {
+   "t": "narrate",
+   "text": "They don’t see each other, exactly. Not the way they used to. Bea can’t see Hester’s face, because there isn’t one, and Hester can’t see hers. But they know each other’s hands."
+  },
+  {
+   "t": "narrate",
+   "text": "They know each other’s voices and the way each of them breathes in her sleep, and the sound of Hester’s brown coat going on in the hall at a quarter to six in the morning, out of habit, before she remembers that she doesn’t go to the chapel anymore, and takes it off again, and comes back to bed."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why did you kneel?” Bea asked her once, in the dark. “All those years. Every morning.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Hester was quiet a long time. Her hand was in Bea’s."
+  },
+  {
+   "t": "narrate",
+   "text": "“So I wouldn’t look up at the loft,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "The chapel has a new organist now. A boy, a Sorensen. He plays in the ordinary keys."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody can find the other one anymore, and after a while nobody remembers that there was one, and the bell in the tower rings the hours over the town in a key that isn’t there,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the town doesn’t hear it, the way it doesn’t hear the coil or the buoy or the paintings, and on Sundays the congregation sings along behind the boy like a boat behind a tug, and doesn’t kneel."
+  },
+  {
+   "t": "narrate",
+   "text": "The window is the same. The girl in the yellow coat stands in her field with her face turned away. Some mornings there’s seawater on the inside of the glass. Nobody knows where it comes from."
+  },
+  {
+   "t": "narrate",
+   "text": "The minister had the sill replaced twice, and then gave up, and now there’s a tin cup on the sill under the girl, and somebody empties it every morning before the candles are lit."
+  },
+  {
+   "t": "narrate",
+   "text": "It’s Bea. Every morning at six. She can’t find the stair to the loft. But she can find the cup."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch10_made_woman"
+  }
+ ]
+}

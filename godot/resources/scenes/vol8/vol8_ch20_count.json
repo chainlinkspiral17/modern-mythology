@@ -1,0 +1,665 @@
+{
+ "id": "vol8_ch20_count",
+ "vol": 8,
+ "chapter": 20,
+ "type": "chapter",
+ "title": "The Count",
+ "part": "Part II: Ravensway",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch20_count.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Count",
+   "sub": "Ravensway",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "On the first morning there was nothing on the stacks, and Lutz sat on his bucket and looked at them, and that was the first count."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know it was the first. Nobody in Ravensway knew anything was the first."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come up the iron stair on the outside of the pattern shop in the dark the way he would come up it every morning for the rest of it, with a stub of chalk in his fist and his knees aching the way old knees ache,"
+  },
+  {
+   "t": "narrate",
+   "text": "and sat down on the upturned bucket on the flat tar roof, and looked at the seven stacks against the paling sky, the way you’d look at a clock you’d been told to watch."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing on them."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat. The sky went from black to iron to the color of dishwater. Below him in the yard the dead cranes came up out of the dark, and the long roof of the casting house, and the chained gate."
+  },
+  {
+   "t": "narrate",
+   "text": "Down on Tannery Street a door opened and closed. He heard a woman’s boots go round the north side of the fence, past the slag, toward the gap, carrying a lamp."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the light was up and the stacks were empty, and he took the chalk and knelt on the tar and wrote, very carefully, in the corner by the stair, the only number he had."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know it was a zero. He didn’t know yet what a number was for. He only knew it was what he had seen, and that his hand wanted to put it down."
+  },
+  {
+   "t": "narrate",
+   "text": "That night the whistle went at six. And at some hour after midnight, though he wasn’t there to see it, a young man in a thin coat and white shoes sat down for the first time on the steps of the second furnace in the casting house and put his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning there was one raven on the third stack."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka asked him how old he was. She was ten. She was the first person in a hundred and fifty years who had climbed the iron stair to the roof of the pattern shop, and she had done it because her mother could no longer call the number back."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had a smooth face."
+  },
+  {
+   "t": "narrate",
+   "text": "It had been smooth for five years, since the night the girl in the yellow coat came to the church and the whole of Ravensway started to kneel and Rosa Halasz went down first so the rest of them wouldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz had heard about it on the roof the way he heard about everything, through the morning, through the way the women at the pump stood. Rosa couldn’t speak after."
+  },
+  {
+   "t": "narrate",
+   "text": "But on the first morning after, she had stood in the street below the pattern shop with her bucket and her smooth gray oval of a face turned up to him, and hummed. Two notes, the second lower. The way you’d say a number back."
+  },
+  {
+   "t": "narrate",
+   "text": "And she had done it every morning since. A hum, two notes, up to the roof from the street."
+  },
+  {
+   "t": "narrate",
+   "text": "But it wasn’t saying it. He’d felt the difference every morning for five years like a stone in a boot. A count has to be said twice by two people or it isn’t a count."
+  },
+  {
+   "t": "narrate",
+   "text": "Hedda Varga had known that, eighty years ago, and Katarin after her, calling up from the yard at first light with their lamps. A hum was kind. It wasn’t a number."
+  },
+  {
+   "t": "narrate",
+   "text": "So the girl had climbed up. Rosa’s daughter."
+  },
+  {
+   "t": "narrate",
+   "text": "The baby the river had lifted into her mother’s arms, now ten and thin and long-legged and asking questions the way her great-grandmother Ines used to, the way nobody else in Ravensway ever had."
+  },
+  {
+   "t": "narrate",
+   "text": "She came up the iron stair at dawn in her nightdress and her mother’s coat and stood on the tar behind him and said, “What’s the number?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He told her. It was nineteen."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nineteen,” she said back."
+  },
+  {
+   "t": "narrate",
+   "text": "And it was a count again."
+  },
+  {
+   "t": "narrate",
+   "text": "“How old are you?” Ilka said, on the second morning, sitting on the tar with her knees up."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz thought about it. Nobody had ever asked him. He found that he didn’t know. He found he had never once wondered."
+  },
+  {
+   "t": "narrate",
+   "text": "“Old,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Older than the church?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Older than the foundry?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked down at the yard. The cranes. The roof of the casting house. The gate, open, with its chain rusted into the grass in front of it, where the foreman had dropped it the night he turned the key."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” he said. “Maybe not. Maybe the same.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Older than the river?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer for a long time. The sky was going from iron to dishwater."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the yard, a shift was changing, real men with real voices coming out of the casting house in the gray, tired and black to the elbows and loud, and other men going in. The chimneys on four of the seven stacks were smoking."
+  },
+  {
+   "t": "narrate",
+   "text": "On the lips of all seven, against the smoke, the ravens sat hunched, black, still. He counted them again, from habit, though he had counted them already."
+  },
+  {
+   "t": "narrate",
+   "text": "“There was nothing on the stacks the first morning,” he said. “I remember that. There’s nothing before that I remember. I came up the stair and sat down and there was nothing on them. And then there was one.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at his chalky fingers. “I don’t think there was a river before that morning. I don’t think there was anything. I think he made the stair, and the bucket, and me, and told me to sit.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Told you to sit and what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Count.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Count what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the girl. She was looking at the stacks with her grandmother’s eyes, the asking eyes, the ones that wanted to know what was inside a thing."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Him. I think."
+  },
+  {
+   "t": "narrate",
+   "text": "He had always known it. That was the truth, and on the roof in the mornings with the girl beside him he found, for the first time in a hundred and fifty years, that he wanted to say it out loud."
+  },
+  {
+   "t": "narrate",
+   "text": "It went up when the quiet man was in town. Everyone knew that much. Hedda Varga had known it, calling the number up from the yard. [i]Forty-four. Forty-four. He’s here, then.[/i] The town had decided from it that the man owned the mill."
+  },
+  {
+   "t": "narrate",
+   "text": "But what the town hadn’t known, what Lutz had never said, was that it wasn’t only that it went up when he was there. It went up [i]because[/i] he was there. One raven for every time he came."
+  },
+  {
+   "t": "narrate",
+   "text": "Every single night he sat down on the steps of number two, there was one more on the stacks the next morning, and the nights he didn’t come, one would go. Not die. Lutz never saw one die."
+  },
+  {
+   "t": "narrate",
+   "text": "They would simply not be there at first light, the way a man is not at the gate who has stopped coming."
+  },
+  {
+   "t": "narrate",
+   "text": "He had kept the count of every night the owner came to Ravensway. That was what the chalk on the tar was. A hundred and fifty years of rows across the roof, faded to nothing at the far edge, every number a night or a lack of one."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known it on the first morning, when there was nothing and then there was one."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known it the winter Hedda Varga’s mother died and the count fell to nine, because the owner was gone two months that winter and had come back thin and worse."
+  },
+  {
+   "t": "narrate",
+   "text": "He had known it the night the Varga baby was born on the floor, when the count went to sixty-eight, the most there had ever been, because the man had come every night that winter and stayed until the light."
+  },
+  {
+   "t": "narrate",
+   "text": "And he had known it when the count fell after the owner stopped coming. Thirty-one. Twenty-eight. Twenty-six. And held. For years. And then fell again, a raven at a time, a season at a time, as if the birds were tired of waiting."
+  },
+  {
+   "t": "narrate",
+   "text": "Nineteen. Sixteen. One morning with only four, four ravens on seven stacks, and that morning the mothers kept their children in."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Then why did it go up again?"
+  },
+  {
+   "t": "narrate",
+   "text": "Because it had. That was the part Lutz had never understood and had never told anyone, not even Hedda’s daughter with her brass lamp, not even the woman with the notebook who had made the iron."
+  },
+  {
+   "t": "narrate",
+   "text": "It had gone up."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the notebook had come down the line on the stone car in the eighty-eighth year, and he had looked down at her from the roof and counted four, and said it, and been disappointed, because she wasn’t him."
+  },
+  {
+   "t": "narrate",
+   "text": "And the next morning it was four. And the morning after. She wasn’t him; she didn’t count."
+  },
+  {
+   "t": "narrate",
+   "text": "But in the second year after she came, one morning in spring, it was five."
+  },
+  {
+   "t": "narrate",
+   "text": "He had sat on his bucket and counted it three times. Five. And the next week six."
+  },
+  {
+   "t": "narrate",
+   "text": "And then, slowly, over the years of the woman’s mending, over the years of the iron and the pour and the dead going into the river and the whistle stopping and the town getting loud, the count went up. Not fast."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the way it had gone up when the owner sat on the steps every night. A raven a season. A raven every few months. Seven. Eleven. Twenty."
+  },
+  {
+   "t": "narrate",
+   "text": "By the hundred and twentieth year it was over forty again, as many as there had ever been in the owner’s time, and by the year of the flood it was fifty-two, more than at any time but the night of the Varga baby, and the owner hadn’t set foot in Ravensway in a hundred years."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Then who was it?"
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz looked at the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "“Him,” he said. “Still him. I don’t know how. He wasn’t here. He never came. Nobody saw him on the steps, nobody saw him on the hill. But they came, one at a time.” He was quiet. “I think he was looking. From wherever he was."
+  },
+  {
+   "t": "narrate",
+   "text": "I think he was looking in at us. At her, at what she was doing. Through a crack, maybe. The way the Cinder Row girl went through a crack. I think every time he looked, I got one.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Every night?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Not every night. But a lot of nights.” Lutz turned the chalk in his fingers. “A lot of nights, for forty years, somebody was looking in at us from the dark and not saying anything. That’s what I counted.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The girl thought about that. She was a Ravensway girl, under the asking. She knew how to not say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "“Like the birds,” she said finally."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Like the birds."
+  },
+  {
+   "t": "narrate",
+   "text": "After the flood it fell."
+  },
+  {
+   "t": "narrate",
+   "text": "He came up the iron stair on the first morning you could walk on the tar without sliding, with the river going down in the streets below and the town washed clean and stinking, and the sky over the stacks was blue. Blue."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never seen it blue. He sat down on his bucket and couldn’t count for a long time because he was looking at the blue. And when he counted, it was thirty-one."
+  },
+  {
+   "t": "narrate",
+   "text": "From fifty-two. In nine days."
+  },
+  {
+   "t": "narrate",
+   "text": "He came down the stair, which he never did, and walked to the pump and stood among the women and told them, because he couldn’t keep it on the roof. [i]It was always forty when he came.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Now it’s going the other way.[/i] He didn’t know what it meant."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know then that the owner was in a bed somewhere, and couldn’t really talk anymore, and kept asking for his wife, and wasn’t looking in at anyone now, because he couldn’t, because his eyes were shut most of the day and the crack had closed."
+  },
+  {
+   "t": "narrate",
+   "text": "The girl in the yellow coat told the choir mistress that, in the vestry. The choir mistress told her cousin. Lutz heard it from the women at the pump the way he heard everything."
+  },
+  {
+   "t": "narrate",
+   "text": "The night after the girl in the yellow coat went away down the rail-yard road for the last time, it was twenty-four."
+  },
+  {
+   "t": "narrate",
+   "text": "And after that it kept falling."
+  },
+  {
+   "t": "narrate",
+   "text": "One a week, at first. Then one every few days. Ilka came up every morning and sat on the tar in her mother’s coat, and he counted, and told her, and she said it back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Seventeen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Seventeen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Fifteen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Fifteen.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He chalked them on the tar in a new row, at the end of a hundred and fifty years of rows, near the edge of the roof where it dropped to the yard. He had always written small. He wrote smaller now. He didn’t want to come to the edge."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "What happens when it gets to none?"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Mama says you’ll stop. She wrote it. On the slate. She said when it’s none, you’ll stop, because there won’t be anything to count, and you’ll come down the stair and you won’t go up again."
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "Your mother’s very clever."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "Is she right?",
+   "speaker_guess": "turn"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the stacks. Eleven, that morning. Eleven ravens on seven stacks against a blue sky, with the smoke from the foundry going up past them, and the shift changing in the yard below, loud. A town that was alive."
+  },
+  {
+   "t": "narrate",
+   "text": "A town with a voice, that sang in church on Sundays now with its faces forward, facing the altar and the bright wall and the little shoes, and didn’t sway, or swayed only a little, out of habit, the way an old man’s foot keeps time."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know,” he said. “I’ve never been to none.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He went to see the Professor."
+  },
+  {
+   "t": "narrate",
+   "text": "He had never in a hundred and fifty years gone to see anyone."
+  },
+  {
+   "t": "narrate",
+   "text": "He went down the iron stair at noon, which he had never done, and walked through Ravensway in the middle of the day, which he had never done, and people stopped in the street to look at him, the oldest man in town walking past the pump in daylight with chalk on his fingers."
+  },
+  {
+   "t": "narrate",
+   "text": "He went down the rail-yard road to the river, where the Professor set up his tripod most days, by the wash stones, pointing it up at the stacks."
+  },
+  {
+   "t": "narrate",
+   "text": "The Professor wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz found him in the casting house. He was sitting on the steps of number two."
+  },
+  {
+   "t": "narrate",
+   "text": "He hadn’t sat there since the seventy-second year."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz knew; he’d seen the man come out through the gap on the night he stood up, a thin young man in a slick coat, giggling, waving his fingers at nothing, and he had seen him every day since in the town with his camera, and never once going back up the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "But he was on the steps now. With his elbows on his knees."
+  },
+  {
+   "t": "narrate",
+   "text": "With his face in his hands, the way the old stories said the owner used to sit, and the box camera on its tripod folded on the floor plates beside him, and the shift going on around him, loud, hot, the living men at the charging doors not seeing him at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz stood at the foot of the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "The Professor lifted his head. He wasn’t giggling. His eyes were still. They were the owner’s eyes, and they were very tired, and they were wet."
+  },
+  {
+   "t": "narrate",
+   "text": "“Hi, Lutz,” he said. “You came down.”"
+  },
+  {
+   "t": "say",
+   "char": "Lutz",
+   "expr": "neutral",
+   "text": "It’s going to none."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What happens when it gets there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Professor looked at him for a long time. Then he looked down at his own hands, at the color in them, the color of a man’s hands, that had come up out of the gray over a century of nights. He turned them over."
+  },
+  {
+   "t": "narrate",
+   "text": "“He goes,” he said. “Out there. Not here. There. He’s nearly gone already. He can’t look in anymore. That’s why they’re leaving.” He tipped his head at the roof, at the stacks above it, at the birds."
+  },
+  {
+   "t": "narrate",
+   "text": "“When there’s none, it means he’s not anywhere anymore. Not even somewhere he could look from.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Professor smiled. It was not a giggle. It was a small tired smile, and it was, Lutz thought, the first time he had ever seen that face look its age."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m some of him,” the Professor said. “The happy bit. Remember? She said that. The girl in the coat. You’re just some of him.” He looked at his hands again. “I don’t think there’s a happy bit of somebody who isn’t anywhere.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He put his face back in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz stood at the foot of the steps of number two with the shift going on around him, the heat and the shouting and the bright iron in the runners, and he did a thing he had never done. He climbed the steps."
+  },
+  {
+   "t": "narrate",
+   "text": "His knees ached the way old knees ache."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down beside the Professor on the top step, where the owner had sat with his thermos, where Hedda Varga had sat with her lamp and her onion, where the little black shoes had come to rest under the flood."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat there until the light came, though there were no windows in the casting house and the light was only the light of the shift changing at the great doors. And then he went home, up the iron stair, to his roof, and counted."
+  },
+  {
+   "t": "narrate",
+   "text": "Nine."
+  },
+  {
+   "t": "narrate",
+   "text": "It went to three in the hundred and forty-seventh year. And held."
+  },
+  {
+   "t": "narrate",
+   "text": "Three ravens. One on the second stack, one on the fourth, one on the seventh, at the far end, the tallest, the one nearest the bend. They sat there through a whole season, hunched, black, not moving. Lutz counted them every morning and Ilka said it back."
+  },
+  {
+   "t": "narrate",
+   "text": "“Three.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Three.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The town knew. Of course it knew. It always had, without anyone saying. The women at the pump looked up at the stacks in the mornings now, all of them, the way they used to look up the hill at the gate."
+  },
+  {
+   "t": "narrate",
+   "text": "Men coming off the night shift stopped in the yard, black to the elbows, and looked up and counted under their breath, and went home."
+  },
+  {
+   "t": "narrate",
+   "text": "Somebody, Lutz never learned who, began to leave things on the iron stair at the foot of the pattern shop. A loaf. A jar of plums. A pair of gray wool socks, hand-knitted, rolled into a ball."
+  },
+  {
+   "t": "narrate",
+   "text": "Things the town had left for the owner once, a hundred and forty years before, on the step of the casting house, when they decided he owned the mill. Lutz didn’t know what to do with them. He left them on the stair."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka took the plums."
+  },
+  {
+   "t": "narrate",
+   "text": "On a morning in the autumn of the hundred and forty-eighth year he came up the iron stair and there was one."
+  },
+  {
+   "t": "narrate",
+   "text": "On the seventh stack. The tall one. The one nearest the bend."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on his bucket. He didn’t count. He didn’t need to."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat and looked at it, the one bird, black against the blue, with the smoke going up past it, and it sat on the lip of the stack with its feathers puffed against the cold and looked back at him, or seemed to, across the whole width of the yard."
+  },
+  {
+   "t": "narrate",
+   "text": "Ilka came up the stair behind him in her mother’s coat and stood on the tar."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s the number?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“One,” he said."
+  },
+  {
+   "t": "say",
+   "char": "Ilka",
+   "expr": "neutral",
+   "text": "One."
+  },
+  {
+   "t": "narrate",
+   "text": "Down in the street, at the pump, Rosa stood with her bucket and her smooth face turned up to the roof, and hummed. Two notes. The second lower."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside her, and behind her, in the street, at the pump, at the doors of Tannery Street, at the foot of the iron stair with their loaves and their plums, there were others. Dozens."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole of Ravensway, it looked like, in the cold, in their coats, come out at first light without anyone telling them, and standing in the street below the pattern shop with their faces turned up."
+  },
+  {
+   "t": "narrate",
+   "text": "“One,” they said. Not loud. Not together. In pieces, the Ravensway way, from all over the street, a word here and a word there, until it had been said by everyone."
+  },
+  {
+   "t": "narrate",
+   "text": "He stayed on the roof that day. He had never stayed on the roof past the light. He sat on his bucket through the morning and the noon and the afternoon and watched the one raven on the seventh stack, and it didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "At six o’clock, by the water-tower clock, there was no whistle, because there hadn’t been a whistle for fifty years. But the dogs of Ravensway lay down in the street anyway, all of them, at once, as if they’d heard something."
+  },
+  {
+   "t": "narrate",
+   "text": "Lutz heard it too. He didn’t know what it was. Something very far off."
+  },
+  {
+   "t": "narrate",
+   "text": "Something like a long note, sagging in the middle and climbing, coming up from somewhere outside the bend, from past where the river went and the stone came from and the girl in the yellow coat had walked away into the dark."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch20_count_b"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "vol9_ch52_last_doll_b",
+ "vol": 9,
+ "chapter": 52,
+ "type": "chapter",
+ "title": "The Last Doll",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch52_last_doll.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "At the Calle Vidrio stop a woman with a face that language has nowhere to put got in with a blind woman on her arm and a child on her hip and a pillowcase full of green folders,"
+  },
+  {
+   "t": "narrate",
+   "text": "and sat in the third row, and the child looked out of the window at the gold walls going past and read the names aloud, because she was eleven and had been to school until last year and was proud of it."
+  },
+  {
+   "t": "narrate",
+   "text": "We felt the van go quiet around the woman."
+  },
+  {
+   "t": "narrate",
+   "text": "You will know the feeling if you have ever ridden with us at the hour when a pickpocket gets in: the passengers do not look, and the not-looking has a weight, and the weight sits in the aisle like a sack of cement."
+  },
+  {
+   "t": "narrate",
+   "text": "There were four others aboard by then, a man with a rooster in a shoebox and two schoolboys and a grandmother going to her daughter’s with a cake on her knees, and they all found something to look at through the opposite window."
+  },
+  {
+   "t": "narrate",
+   "text": "All but the grandmother. The grandmother looked."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked straight at the woman’s face for one whole stop, the way the very old look at things, as if there is not much time left and they would rather not waste it on politeness, and then she reached across the aisle and patted the woman’s knee twice and went back to her rosary."
+  },
+  {
+   "t": "narrate",
+   "text": "The woman paid three fares. Hers, the blind woman’s and the child’s. La Colectora took the coins and did not count them, which she does for nobody, and wrote in her book, and we saw what she wrote: [i]Vidrio. Three.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Paid in full,[/i] and under it, smaller, a thing she writes for almost nobody: [i]on time.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]What does it say?[/i] the blind woman asked, at every wall."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Read it to me.[/i] And the child read it to her, name by name, getting the long ones wrong and correcting herself, and the blind woman listened with her head tipped toward the window as if the names were weather coming, and once, at a name halfway up a wall by the laundromat, she said, [i]Oh.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Him. I photographed his daughter. She came second,[/i] and said nothing else for three stops."
+  },
+  {
+   "t": "narrate",
+   "text": "The others got off before La Costilla, the man with the rooster and the two schoolboys and, last, the grandmother with her rosary, some of them at stops that were not theirs, because a van with that face in it is a van in which people find they have arrived."
+  },
+  {
+   "t": "narrate",
+   "text": "At Poblano nobody got in, but the yellow door was open, and a woman stood in it with a camera, and a man in a dressing gown stood behind her, and as we passed she lifted the camera and opened the shutter, and we felt it, the way you feel a hand on your roof."
+  },
+  {
+   "t": "narrate",
+   "text": "At La Costilla we stopped for the wrestlers."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Los Gemelos Calavera have ridden with us for thirty years."
+  },
+  {
+   "t": "narrate",
+   "text": "They pay the fare in silver from their purses, both of them, exactly, and sit at the back in their masks, one black with a white skull, one white with a black one, and they never speak, and the passengers who know who they are give them the whole back row."
+  },
+  {
+   "t": "narrate",
+   "text": "In the ring they lose on purpose to whoever the promoter says. Outside the ring, the barrios say, they settle debts. Nobody has ever told us what debts."
+  },
+  {
+   "t": "narrate",
+   "text": "The barrios tell stories, of course."
+  },
+  {
+   "t": "narrate",
+   "text": "They say a moneylender in Los Mil Escalones once woke to find his ledger on his kitchen table soaked in milk, every page, so that the ink had run and the debts had floated off the lines and gathered in the bottom of the book in a blue puddle,"
+  },
+  {
+   "t": "narrate",
+   "text": "and two silver capes hanging on the back of his door, and that he never lent another peso and ended his life selling ice cream."
+  },
+  {
+   "t": "narrate",
+   "text": "They say a landlord in Barrio de las Antenas who put a family out in the rain found his own front door bricked up the next morning with his family inside it, all of them asleep and well and very surprised, and the bricks laid so neatly that the mason’s guild came to admire them."
+  },
+  {
+   "t": "narrate",
+   "text": "They say the twins have never once in thirty years taken off their masks, not to eat, not to sleep, and that underneath the masks there is only another mask, a white skull on black and a black skull on white, all the way down."
+  },
+  {
+   "t": "narrate",
+   "text": "We do not know if any of this is true. We know they pay exactly."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning they did not get on. They got off."
+  },
+  {
+   "t": "narrate",
+   "text": "We had not seen them get on. We are a van. We notice."
+  },
+  {
+   "t": "narrate",
+   "text": "But there they were, in our back row, at the La Costilla stop, standing, and they climbed down past the child on the woman’s hip, and one of them stopped and put a finger on the child’s nose, gently, the way you press a bell, and the child said, [i]the twins,[/i] and the wrestler nodded once."
+  },
+  {
+   "t": "narrate",
+   "text": "Then they walked up the hill toward the Clínica del Puente, two big men in silver capes in the first light, side by side, not hurrying."
+  },
+  {
+   "t": "narrate",
+   "text": "We did not see what happened at the clinic. We are a van. We stay on the route. We know only what the passengers told each other on the way back down an hour later: that the back gate was open and the guard was nowhere,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the night nurse was sitting at her desk looking at the floor, and two wrestlers in skull masks walked the length of the children’s ward and came out carrying two sleeping boys, one each,"
+  },
+  {
+   "t": "narrate",
+   "text": "wrapped in clinic blankets, one small foot bare and twitching as if it were dancing; and that they set the twins down at the gate of La Costilla,"
+  },
+  {
+   "t": "narrate",
+   "text": "where an old woman with a hammock on her shoulder and little Chispa holding her hand was waiting, as if she had been told; and that when the old woman turned to thank them there was nobody there."
+  },
+  {
+   "t": "narrate",
+   "text": "The debts Los Gemelos Calavera settle, it turns out, are owed to children."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "At Los Mil Escalones the figure who rides at the end was waiting at the stop."
+  },
+  {
+   "t": "narrate",
+   "text": "We saw it plainly this time, in daylight, for the first time in fifty years: a long coat, a smooth pale oval where a face should be, money held out in one hand. It did not get in."
+  },
+  {
+   "t": "narrate",
+   "text": "It stood at the bottom of the three hundred and seventy-three steps and held out its fare to La Colectora, and she looked at the fare, and she looked at the van, and she said, in the voice she uses for drunks and ministers, [i]Not yet.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]We’re full.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "We were not full. Two passengers and a child. It knew that."
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you what it is like, being looked at by a thing with no face. It is like a pothole you have driven over ten thousand times, on a road you know in your axles, and one morning it is deeper."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing has changed and everything is lower. Every bolt in us felt the weight of that fare held out in the air. Our engine missed a beat."
+  },
+  {
+   "t": "narrate",
+   "text": "The blind woman in the third row turned her head toward the door before anyone had told her there was anything to turn toward, and the woman beside her put an arm across the child, the way you put an arm across a child when the bus brakes."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora did not move from the door. She held the rail with one hand and her book against her chest with the other, and we could feel through the floor that her knees were shaking, and we could hear that her voice was not."
+  },
+  {
+   "t": "narrate",
+   "text": "She is twelve or thirteen. Nobody has asked."
+  },
+  {
+   "t": "narrate",
+   "text": "She has said no to drunks and ministers and a general once, and a man with a knife, and a woman who wanted to pay for her dead husband to ride beside her, and she has never once said no to a fare that was exact."
+  },
+  {
+   "t": "narrate",
+   "text": "This one was exact. We could see the coins. Old ones, from before the devaluation, the kind the Hanged Man drops in the parade."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Not yet,[/i] she had said. Not [i]no.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "It lowered its hand. It did not leave."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard the saints turned, all three of them, with a small sound like a coin settling, and faced the sixth seat, which was empty, and the place beside it where there is no seat at all, which was emptier."
+  },
+  {
+   "t": "narrate",
+   "text": "The Ice Boy’s place in the front row said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not ridden with us since Day 8, when he climbed the fallen tree onto the deck, but the front row had kept what he left behind: a puddle on the seat the shape of a boy sitting down, and a drip running steadily off the edge of the seat onto the floor, keeping time."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel put us in gear."
+  },
+  {
+   "t": "narrate",
+   "text": "Tomorrow, said the drip. Tomorrow. Tomorrow."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]End of Stopover 5.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch53_twenty_two"
+  }
+ ]
+}

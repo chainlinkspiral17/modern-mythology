@@ -1,0 +1,284 @@
+{
+ "id": "vol9_ch12_accursed_fortnight",
+ "vol": 9,
+ "chapter": 12,
+ "type": "chapter",
+ "title": "The Accursed Fortnight",
+ "part": "Stopover 1: Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch12_accursed_fortnight.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Accursed Fortnight",
+   "sub": "Stopover 1: Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "Once every two weeks the city gets paid, and once every two weeks it forgets what it was paid for."
+  },
+  {
+   "t": "narrate",
+   "text": "We drive it. We know."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel has driven every payday night for fifty years without closing his eyes, and La Colectora has sung over all of them since she was old enough to hang from the door, and we can tell you that on payday night Por Puesto is not a city."
+  },
+  {
+   "t": "narrate",
+   "text": "It is a fever. The dust or churn or fever that grips the city comes up out of the valley floor at sunset like heat off a road, and by ten o’clock the whole place is running a temperature."
+  },
+  {
+   "t": "narrate",
+   "text": "On payday the debts come home. A man gets on at Mercado who has owed La Colectora a fare since the eleventh day of the last fortnight, and he pays it without being asked, with a note so new it cracks,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she takes the school exercise book out of the front of her dress and finds his name among the others in her round convent hand and draws a line through it, neat, the way the nuns taught her to cross out a sum that has been carried."
+  },
+  {
+   "t": "narrate",
+   "text": "By midnight there are thirty lines through thirty names. By the eleventh day there will be thirty new names under them. The book is never empty."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora says that is how you know it is a true book: a false one would let you finish."
+  },
+  {
+   "t": "narrate",
+   "text": "The overpasses go first. They always go first. The accursed fortnight leaves them broken by inebriated chaos and overt violence, and the functioning folk avoid those on-ramps and shortcuts, and so do we."
+  },
+  {
+   "t": "narrate",
+   "text": "We take the long way, the old way, through the streets that were there before the highways, the ones that bend around churches and dead trees and the corners where somebody was shot in 1972 and nobody has driven straight across since."
+  },
+  {
+   "t": "narrate",
+   "text": "The diesel buses are out, the big ones, held together by chicken wire and two-by-fours, and the street vendors lean into their windows and hand up stacks of things to sell further down the line, so that the whole city is passing itself from hand to hand like a bucket in a fire."
+  },
+  {
+   "t": "narrate",
+   "text": "The Widow of Seven Weddings gets on at San Judas at a quarter past eleven, in her dress, with her lilies. The groom did not come. The groom has never come."
+  },
+  {
+   "t": "narrate",
+   "text": "She sits in the second row and arranges her train over the seat beside her, and La Colectora says nothing, because the Widow always pays for two."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the only exception, and it is not really one, because the Widow’s second fare is never for the air. It is for a man who was promised, and a promise has weight; Don Ezequiel feels it in the steering."
+  },
+  {
+   "t": "narrate",
+   "text": "Other fares we do not take."
+  },
+  {
+   "t": "narrate",
+   "text": "On Avenida Sin Nombre at half past eleven a drunk runs beside us for a whole block with a note held up in his fist, shouting that he will pay for two, for two, for his brother, his little brother who died at Easter and who always rode with him on payday and who would want to ride tonight."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora leans out of the door and looks at him with great kindness and does not take the money. You cannot pay for the empty air beside you. Not even on payday. Not even for a brother."
+  },
+  {
+   "t": "narrate",
+   "text": "He falls behind us at the corner and stands in the road with the note still up, the way the drowning hold up a hand, and the cars go round him."
+  },
+  {
+   "t": "narrate",
+   "text": "Two girls get on at Puente in matching dresses, singing, one of them barefoot with her shoes in her hand, and they sing all the way to Escalones in two voices, a third apart, because on payday the drunks sing in pairs."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the old rule and the city keeps it without remembering why. A boy pays his fare with a gold tooth."
+  },
+  {
+   "t": "narrate",
+   "text": "A grandmother pays with a lottery ticket that has already lost, and La Colectora takes it, because the grandmother says it was lucky once and the luck may have worn into the paper. The Sleeping Salesman sleeps."
+  },
+  {
+   "t": "narrate",
+   "text": "The back bench smells of rum and orange peel and the burnt-sugar smoke from the grills, and the floor is a map of the night in bottle caps."
+  },
+  {
+   "t": "narrate",
+   "text": "Here is the city at midnight on the first payday, as we see it from the road."
+  },
+  {
+   "t": "narrate",
+   "text": "In Poblano a woman is standing in a red room under the stairs, holding a photograph up to a bulb, looking for a face that isn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "Above her, at the top of the house, a man is lying awake in a bed that is not his, listening to the floorboards, writing in the dark on a page he cannot see, and what he writes is [i]she has it too[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "Between them, on the middle floor, an old man sits at a long table under a green lamp with a brush made of three hairs, painting a capital M in red and gold, over and over, on scrap paper, and throwing every one away."
+  },
+  {
+   "t": "narrate",
+   "text": "In El Mercado de Abajo a pineapple in sunglasses is drying on the wall behind the butchers’ row. Behind the shutters of TropiArepa three people are playing a song that has no words except the first four lines."
+  },
+  {
+   "t": "narrate",
+   "text": "On the other side of the aisle an old German is asleep on a stool beside a cold grill, and his son is sitting at the kitchen table at home writing in a delivery log, by the light of the fridge, [i]find out what a kilo and a half of nothing is for[/i]."
+  },
+  {
+   "t": "narrate",
+   "text": "On Calle Vidrio a woman whose face makes the pigeons lift is sitting on the edge of a blind woman’s bed in the dark, because the blind woman asked her to, because the blind woman says the dark is quieter at this hour and she wants company in it."
+  },
+  {
+   "t": "narrate",
+   "text": "Neither of them is speaking. In the hall cupboard, on the top shelf, a box marked DESFILE sits very still, the way a dog sits when it knows its name has been said in another room."
+  },
+  {
+   "t": "narrate",
+   "text": "Three doors down, in the laundromat, the Australian woman is folding sheets for the hotels that rent their rooms by the hour, by the light of the dryers, and singing to herself in English about a river that only runs in the wet,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on a shelf behind her a bus mechanic’s old route cap hangs on a nail beside a guitar case that is no longer there, because her son has taken the guitar into the market to play it in a kitchen."
+  },
+  {
+   "t": "narrate",
+   "text": "And elsewhere, everywhere, the city keeps its own vigil."
+  },
+  {
+   "t": "narrate",
+   "text": "In Señor Kalb’s pharmacy, with the shutters down, a large soft man sits under a photograph of himself and a minister and a pair of scissors, talking on the telephone, and in forty minutes he says [i]yes[/i] eleven times and [i]no[/i] not once."
+  },
+  {
+   "t": "narrate",
+   "text": "In a room above a dry cleaner whose name has worn off its sign, men are ironing white shirts for the morning, one shirt each, without speaking, under a bare bulb, and the steam rises off the boards and hangs under the ceiling like the breath of something large that is asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "At the far end of El Mercado de Abajo, by the gate where the buses turn, a blanket has been thrown over a wall of cages,"
+  },
+  {
+   "t": "narrate",
+   "text": "and under the blanket a hundred birds are dreaming the government’s old slogans backward, and one of them, small and grey and caught this week, is not dreaming, and is not talking, and is facing the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "Outside the Clínica del Puente the floodlight is off. The queue has gone home."
+  },
+  {
+   "t": "narrate",
+   "text": "The paper cups lie in the gutter where the children dropped them, white, hundreds, like confetti after a wedding nobody came to, and a dog is going from one to the next, licking each one, finding nothing, going on."
+  },
+  {
+   "t": "narrate",
+   "text": "At her fruit stall in the market Doña Ofelia sleeps sitting up with a knife in her lap and a mango in her hand, the way she has slept every payday for thirty years, because on payday the city steals fruit,"
+  },
+  {
+   "t": "narrate",
+   "text": "and because she likes to be awake at once if a child comes to the stall hungry, and because, she says, a woman who sleeps lying down in this city may as well be lying in the road."
+  },
+  {
+   "t": "narrate",
+   "text": "In La Hondonada, which is lower than the rest of the city and gets the news late, every television is showing the parade. The old one."
+  },
+  {
+   "t": "narrate",
+   "text": "It has been showing it every night for fifty years, and the people sit in front of their sets in clothes fifty years out of fashion and tell each other that this year the floats are better."
+  },
+  {
+   "t": "narrate",
+   "text": "On El Cerro del Ojo the cable car goes up empty and comes down empty, all night, on the hour, and the hotel at the top of it has every one of its windows lit, and nobody has ever seen anyone check out."
+  },
+  {
+   "t": "narrate",
+   "text": "Under La Costilla, on a nest of cardboard, a crew of children is asleep, heavy, deep, the sleep of a white pill swallowed under a floodlight, and only one of them is awake."
+  },
+  {
+   "t": "narrate",
+   "text": "He lies on his board with his hands behind his head and a waxed paper wrapper flat on his chest, rising and falling, and looks up at the broken end of the highway against the stars, where the rebar curls like fingers, and thinks about a road that goes somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "Under the rubber strap on his left palm, folded into a twist of waxed paper, is the white pill the nurse watched him swallow. He held it against his gum until he was past the floodlight. He does not know yet what it is for."
+  },
+  {
+   "t": "narrate",
+   "text": "He only knows that the nurse wanted it inside him, and that is reason enough to keep it outside."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the grove on the hill above the city, under the oldest tree in the valley, a chick a few dozen days old is asleep under her mother’s wing, and a man’s yellow tape lies coiled in the grass by the trunk where he forgot it, measuring nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "We pass them all. We pass every one of them tonight without stopping. They do not know us yet. They do not know each other."
+  },
+  {
+   "t": "narrate",
+   "text": "They do not know that on the next payday they will be sitting knee to knee in six seats with their bags on their laps and their whole lives shoved in beside them, arguing over the armrest."
+  },
+  {
+   "t": "narrate",
+   "text": "Don Ezequiel knows. He has been counting them for fifty years, the way a man counts the weight in his steering."
+  },
+  {
+   "t": "narrate",
+   "text": "This is how he stays awake. He chews coffee beans from a paper twist in his shirt pocket, one every kilometer, so that by the end of a payday night his mouth is black and his heart is going like a sewing machine."
+  },
+  {
+   "t": "narrate",
+   "text": "He keeps the radio between two stations, where a bolero and a football match and the forecast for the fishing boats all come through at once and none of them can lull him."
+  },
+  {
+   "t": "narrate",
+   "text": "At red lights he slaps his own cheek, lightly, the way you wake a child for school."
+  },
+  {
+   "t": "narrate",
+   "text": "And when even that fails, at the hour after three when the road goes soft at the edges and the streetlights begin to lean toward each other, La Colectora sits on the step by his knee and reads him the debts out of her exercise book,"
+  },
+  {
+   "t": "narrate",
+   "text": "name after name, every fare owed and every fare paid, in the voice other girls use for prayers, because a list of what people owe each other is the only thing in Por Puesto that has never once put anyone to sleep."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard the three saints face forward. The Widow of Seven Weddings sleeps against the window with her lilies in her lap."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top of Escalones, where the road becomes stairs, the headlights pick out for a moment a figure standing at an empty stop with money in its hand and nobody beside it, and La Colectora, who is thirteen and afraid of nothing, takes hold of Don Ezequiel’s sleeve."
+  },
+  {
+   "t": "narrate",
+   "text": "He does not slow down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not yet,” he says. “That one rides at the end.”"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]End of Stopover 1.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch13_thousand_steps"
+  }
+ ]
+}

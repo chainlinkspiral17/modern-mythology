@@ -1,0 +1,198 @@
+{
+ "id": "vol8_ch24_first_husband_b",
+ "vol": 8,
+ "chapter": 24,
+ "type": "chapter",
+ "title": "The First Husband",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch24_first_husband.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "When it was done, Ray stood back and looked at it. You couldn’t tell. You couldn’t tell there’d ever been anything there."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s not you,” Ray said, to the wall."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m telling you anyway. It’s not you. You were the best thing that ever happened to her. You were the only thing in her whole life she ever picked that was just. Here.” He put the putty knife back in his bag. “I hoped."
+  },
+  {
+   "t": "narrate",
+   "text": "When she married you. I thought, okay. Okay. She picked somebody who’s here. Maybe that’s it. Maybe she’s staying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Joel couldn’t say anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray picked up his tool bag. At the door he stopped, and put his scarred hand on Joel’s shoulder, once, hard, and took it away."
+  },
+  {
+   "t": "narrate",
+   "text": "“I told you,” he said. “At the church. Don’t let her go alone.” He looked at the patched wall. “I don’t think that was something anybody could do.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The papers came in September. He signed them at the kitchen table at the Fountain Terrace, at midnight, after a double, with the ceiling fan wobbling on its mount over his head. She hadn’t asked for anything. The truck was his."
+  },
+  {
+   "t": "narrate",
+   "text": "The apartment was his. The furniture, what there was."
+  },
+  {
+   "t": "narrate",
+   "text": "At the bottom of the last page, under the line for her signature, which she’d already signed, ESTHER, small and square, she’d written something else in pencil, very faint, like she’d thought about erasing it and hadn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]I’m sorry. You were the only one who never knew anything about me. That was the best part.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He folded it and put it in the shoebox with the title to the truck."
+  },
+  {
+   "t": "narrate",
+   "text": "He kept working at Alvarado’s. For a long time. Mr. Alvarado died and his son took over and put in computers and Joel learned them. Marcus moved on to a Ford dealership in Katy."
+  },
+  {
+   "t": "narrate",
+   "text": "New techs came, young ones, who changed tires in five minutes and change and thought they were fast. Joel got it down to four minutes and three seconds once, when he was forty, and nobody saw."
+  },
+  {
+   "t": "narrate",
+   "text": "He married again, a woman named Brenda who cut hair in a shop on Airline two doors from the old Fiesta, who talked all the time, about everything,"
+  },
+  {
+   "t": "narrate",
+   "text": "and who knew nothing about anything that wasn’t in front of her, and who he loved, and who loved him, and who never once in their life together closed a notebook when he came into a room."
+  },
+  {
+   "t": "narrate",
+   "text": "Years after, Delia Ruiz brought her car into the shop. It was the eleventh or twelfth year after, he thought."
+  },
+  {
+   "t": "narrate",
+   "text": "She was heavier and grayer and she had three kids now and the youngest was in the back seat of the minivan in a car seat, kicking,"
+  },
+  {
+   "t": "narrate",
+   "text": "and she came into the bay herself to tell him it was pulling to the left and he said, before she finished, “Front left, inner tie rod,” and she stopped and looked at him."
+  },
+  {
+   "t": "say",
+   "char": "Delia",
+   "expr": "neutral",
+   "text": "She used to do that."
+  },
+  {
+   "t": "say",
+   "char": "Joel",
+   "expr": "neutral",
+   "text": "I know. I learned it off her."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood in the bay in the heat with the impact guns going and the radio playing something he didn’t know, something new, and neither of them said anything for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“How is she?” Joel said finally."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia looked out the bay door at the lot, at the feeder road, at the freeway going on and on at the end of it."
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s gone,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel’s heart stopped. “Gone. Like.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No. Not like that. Gone. She left.” Delia’s face did something. “A long time ago now. A couple of years after you. She went with him.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Went where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Delia didn’t answer for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Out,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Joel stood there with the torque wrench in his hand. He thought about the notebooks. [i]Cher[/i] ______. He thought about the man in the lot at St. Rose saying something in French in the cold."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about Esther at their kitchen table at midnight saying [i]I would like a ticket to Paris, please[/i] to nobody, and himself in the shower afterward with his eyes shut, feeling the draft from a door left open somewhere in the apartment that he couldn’t find."
+  },
+  {
+   "t": "narrate",
+   "text": "“Austin?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "It came out before he could stop it. A joke. He always made a joke."
+  },
+  {
+   "t": "narrate",
+   "text": "And Delia Ruiz looked at him across the bay with her face crumpling, and laughed, with her hand over her mouth, the way her sister used to, a laugh she was trying to keep in and couldn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "And Joel laughed too, and then he had to turn around and put his hand flat on the hood of the minivan and stand there for a minute with his back to her."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” Delia said, behind him, wiping her eyes. “Yeah. Austin. They got hills.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did the tie rod. It was the inner one, on the front left. He’d known it would be. He didn’t charge her."
+  },
+  {
+   "t": "narrate",
+   "text": "When she pulled out of the lot he stood in the bay door and watched the minivan go up onto the feeder road and merge and disappear into the traffic,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then he went back to the next car, because there was always a next car, and there was a nail in it, rear passenger side, and he knelt on the hot concrete and found it with his fingers."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch25_door"
+  }
+ ]
+}

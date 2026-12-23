@@ -1,0 +1,426 @@
+{
+ "id": "vol8_ch28_niece_b",
+ "vol": 8,
+ "chapter": 28,
+ "type": "chapter",
+ "title": "The Niece",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch28_niece.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "He would never be able to say it right. He tried, later, to a girlfriend, to a priest once, to a counselor at the VA when he went with Benny."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d say [i]it smoothed out.[/i] He’d say [i]like a sheet when you pull it tight.[/i] He’d say [i]like a pond when the wind stops.[/i] None of it was right."
+  },
+  {
+   "t": "narrate",
+   "text": "Yesenia Castillo was kneeling on the sidewalk looking up at his cousin’s face, and she had a face, a round tired forty-year-old face with a mole by her mouth and gold hoops in her ears, and then she was looking at his cousin’s face and she didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "The eyes, and the mouth, and the mole, all of it, went, the way writing goes on a fogged mirror when you breathe on it. There was nothing there. A smooth pale oval, in the late light, turned up toward the step."
+  },
+  {
+   "t": "narrate",
+   "text": "And the candle in her hands, the glass girl with no face. The same."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody screamed. That was the thing he’d remember. Nobody on the sidewalk screamed."
+  },
+  {
+   "t": "narrate",
+   "text": "Two of the other women went down on their knees too, slowly, and one of them crossed herself, and the Vietnamese lady from three streets over put her hands together and bowed, very low, but didn’t kneel, and didn’t look up, and her face stayed."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria was crying on the step."
+  },
+  {
+   "t": "narrate",
+   "text": "“Stop it,” she said. “Stop it. Stop it. Get up. Please get up. I didn’t do anything. Please don’t look at me.”"
+  },
+  {
+   "t": "narrate",
+   "text": "And she turned around and ran back in the house, past Teo and his grandmother, down the hall, into the back room, and slammed the door, and he heard her in there, crying, over the sound of the unit."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother went out on the step. She was sixty-seven."
+  },
+  {
+   "t": "narrate",
+   "text": "She went down the steps holding the rail, slowly, one at a time, and across the yard in her housecoat to the sidewalk, and got down on her bad knees on the concrete beside Yesenia Castillo, who had no face, and put her arms around her."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know, mija,” Teo heard her say. “I know. I know. It’s all right. Come inside. Come inside and sit down. I’ll make you something.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Yesenia never got it back. Her face. She went on running the botánica for thirty years with no face, and her customers got used to it, and her husband stayed with her, which Teo always thought said something about the man."
+  },
+  {
+   "t": "narrate",
+   "text": "She said she didn’t mind. She said she could see fine."
+  },
+  {
+   "t": "narrate",
+   "text": "She said, once, when Teo went in to buy a candle for his grandmother’s grave, that it was like having a window where your face used to be, and sometimes, at night, she could see out of it into somewhere else. A beach. Rain."
+  },
+  {
+   "t": "narrate",
+   "text": "A house made of glass. She said it was peaceful. She said she’d been praying for that girl her whole life, and her grandmother before her, and she’d seen her, finally, and it was worth it."
+  },
+  {
+   "t": "say",
+   "char": "Teo",
+   "expr": "neutral",
+   "text": "Worth your face?"
+  },
+  {
+   "t": "narrate",
+   "text": "The smooth place where Yesenia’s face had been turned toward him."
+  },
+  {
+   "t": "narrate",
+   "text": "“What else was I going to give her?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "The third time, he was thirty, and she was fourteen, and she came alone."
+  },
+  {
+   "t": "narrate",
+   "text": "He was at the house because he was always at the house by then."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother was seventy-nine and couldn’t drive anymore and couldn’t do the stairs at the clinic and couldn’t do a lot of things, and Teo had his own business now,"
+  },
+  {
+   "t": "narrate",
+   "text": "Ortega Heating & Air, two vans and a guy named Luis and a sign on Airline his daughter had picked the colors for, and he came by every day at lunch. He brought his daughter, Ruthie, on Sundays. Ruthie was five. She set the table."
+  },
+  {
+   "t": "narrate",
+   "text": "Six places. His grandmother had showed her the forks."
+  },
+  {
+   "t": "narrate",
+   "text": "The kitchen door opened without a knock."
+  },
+  {
+   "t": "narrate",
+   "text": "And it was his cousin, alone, in the big yellow coat. Her mother’s coat. Too big for her, hanging off her shoulders, wet, with the sleeves rolled up three times. She was fourteen. She was taller than her mother had been."
+  },
+  {
+   "t": "narrate",
+   "text": "She had her hair long now, past her shoulders, and it was wet, plastered down, and she had a backpack, and she was furious. Teo could see it from across the kitchen. She was so angry she was shaking."
+  },
+  {
+   "t": "narrate",
+   "text": "“She can’t come,” Aria said. “She’s in the hospital again. She can’t get out of bed this time. So she sent me.” She dropped the backpack on the floor. “She made me promise."
+  },
+  {
+   "t": "narrate",
+   "text": "She made me promise I’d come and sit at the table and eat whatever you made and say hi from her. So. Hi from her.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother was at the table. She’d been folding napkins. She put the napkin down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Come here, baby,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t want to.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. Come here anyway.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria stood in the doorway for a long time. Ruthie was standing by the counter with a handful of forks, staring at her. Teo didn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "Then Aria crossed the kitchen and knelt down on the linoleum by her great-aunt’s chair, and put her head in the old woman’s lap, the way, Teo would learn later, her mother had once knelt by Ray Moreau’s chair in the front room; and his grandmother put her hand on her niece’s wet hair."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "There you are. There you are."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria cried. A long time. Ruthie came over, finally, with the forks still in her hand, and stood next to her, and patted her on the back, the way she’d seen grown-ups do it. Pat, pat, pat. Very serious."
+  },
+  {
+   "t": "say",
+   "char": "Ruthie",
+   "expr": "neutral",
+   "text": "It’s okay. It’s okay. We have a place for you. It’s at the end."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the afternoon his grandmother told the story about the can."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo had never heard it. He’d been in that house every week of his life and he had never heard it, and he sat at the table with his coffee getting cold and listened. His great-grandmother Ruth, who he’d never met."
+  },
+  {
+   "t": "narrate",
+   "text": "The hospital bill. [i]Paid in full, cash, friend of the family.[/i] Nine years of twenties out of the grocery money. The Maxwell House can on the top shelf of the hall closet, behind the Christmas decorations."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Balance: let him come and get it.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother told it straight, at first. The way you’d tell about a death. And then she got to the last line, the slip of green ledger paper, [i]let him come and get it[/i], and she said it in her mother’s voice, flat, Louisiana,"
+  },
+  {
+   "t": "narrate",
+   "text": "the voice of a woman adding a column, and Aria looked up from her plate and said “[i]What?[/i]” and his grandmother said it again, [i]let him come and get it[/i], and Aria started to laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "And then his grandmother started to laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "And they couldn’t stop. The two of them."
+  },
+  {
+   "t": "narrate",
+   "text": "Seventy-nine and fourteen, at the kitchen table, in the house on Larkspur, with Ruthie looking from one to the other with her mouth open, and Teo sitting there with his cold coffee, and the unit running in the back room."
+  },
+  {
+   "t": "narrate",
+   "text": "They laughed until his grandmother was wheezing and had to hold on to the edge of the table, and Aria had her face down on her arms on the tablecloth with her shoulders shaking, and every time one of them stopped the other one would say [i]let him come and get it[/i] and they’d start again."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo had never seen his grandmother laugh like that. Not once in thirty years. It went on for ten minutes."
+  },
+  {
+   "t": "narrate",
+   "text": "It went on until it wasn’t laughing anymore, quite, and Teo got up and went and stood by the sink with his back to them for a while, because it seemed like a thing he shouldn’t watch."
+  },
+  {
+   "t": "narrate",
+   "text": "When it was over his grandmother wiped her eyes with a napkin and said, “It’s still there.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The can?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The can. The money. All of it. Nine thousand three hundred and sixty dollars. I never touched it.” She folded the napkin. “Nobody ever came.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria was quiet for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“He can’t come,” she said. “He’s sick too. Not like Mom. Different. He’s old, out there. He just sits. He sits in the glass house all day by her bed and doesn’t say anything. He used to talk all the time. Now he just sits.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at her hands on the tablecloth. “He doesn’t make anything anymore. He used to make everything. Now he just sits there and watches her sleep.”"
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother looked at her for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then you take it to him,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo got it down. He was the only one tall enough; his grandmother couldn’t do a stepladder anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "He moved the Christmas decorations, the box of lights, the plastic Nativity with the missing donkey, the wreath, and there it was, at the back of the top shelf in the hall closet, in the dark, because the bulb in the hall had been out since before he was born."
+  },
+  {
+   "t": "narrate",
+   "text": "A Maxwell House can. The old kind. Metal. The blue gone gray."
+  },
+  {
+   "t": "narrate",
+   "text": "It was heavy. He hadn’t expected that. He brought it down and put it on the kitchen table, in the middle, between the six places, and they all looked at it. His grandmother. His daughter. His cousin. Him."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother opened it. The plastic lid had gone brittle and cracked when she pulled it off."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside: the bundles of twenties in their rubber bands, with the little green slips rolled round them, and on top, folded, the hospital bill. Itemized. And the last slip of green ledger paper, clipped to it, in pencil."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother didn’t read it out loud. She didn’t have to. She put the lid back on."
+  },
+  {
+   "t": "narrate",
+   "text": "“Give him that,” she said. “Tell him it’s from Ruth Moreau. Tell him she kept the books. Tell him it came out.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Aria put her hands on the can."
+  },
+  {
+   "t": "narrate",
+   "text": "“Will it work?” she said. “Can I take things out? I don’t know if you can take things out.”"
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "Your mother took a French book. And a diary. And you."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria looked at her."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "You were in her. When she went. Through that door. My mother saw. My mother set a place for you that Sunday. You’ve been coming out of this house your whole life, baby. You can take a coffee can."
+  },
+  {
+   "t": "narrate",
+   "text": "She left at dark. She put the can in the backpack, and the backpack on her back, and stood in the kitchen doorway in her mother’s coat, and looked at the table, at the six places,"
+  },
+  {
+   "t": "narrate",
+   "text": "and at Ruthie, who had fallen asleep with her head on the tablecloth at the end, in the sixth chair, the baby’s chair, Aria’s chair, with her mouth open."
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "She’s in my seat."
+  },
+  {
+   "t": "say",
+   "char": "His Grandmother",
+   "expr": "neutral",
+   "text": "She’s keeping it warm."
+  },
+  {
+   "t": "narrate",
+   "text": "Aria smiled. It was the first time Teo had seen her smile that day. It changed her whole face. She had her mother’s smile, his grandmother would say later. Exactly her mother’s. Crooked, like the nose."
+  },
+  {
+   "t": "narrate",
+   "text": "“Bye, Tía.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Don’t say that.”"
+  },
+  {
+   "t": "say",
+   "char": "Aria",
+   "expr": "neutral",
+   "text": "Okay. Okay. I won’t."
+  },
+  {
+   "t": "narrate",
+   "text": "And she went out the front door, and down the steps, and Teo went out on the step after her and watched her walk down Larkspur toward the freeway in the big yellow coat with the backpack bumping on her back, under the streetlights coming on, and she didn’t look back."
+  },
+  {
+   "t": "narrate",
+   "text": "She got to the end of the block, under the last light, where the street ran into the feeder road, and stopped for a second, and put her hand out to the side, flat, in the air, as if there were a wall there, a wall nobody else could see, and felt along it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she found whatever she was feeling for, and went through it, and was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "Teo stood on the step for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "When he went back in, his grandmother was sitting at the table with her hand flat on the tablecloth where the can had been. There was a ring on the cloth. A wet ring, round, the size of the bottom of a coffee can. Cold."
+  },
+  {
+   "t": "narrate",
+   "text": "“Grandma.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know, mijo.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She’s not coming back.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” said his grandmother. “I don’t think she is.” She looked at the ring on the tablecloth. “I think she’s grown up now. I think that was the last time she was a kid here.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She smoothed the cloth with her hand, round the wet ring, carefully, the way you’d smooth a child’s hair. “Go get your daughter. She’ll get a crick in her neck.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He picked Ruthie up out of the sixth chair. She didn’t wake. She was hot and heavy and smelled like the kitchen."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood there holding her against his shoulder, in his grandmother’s kitchen, in the house on Larkspur, with the unit running in the back room and the freeway going at the end of the street, and the ring on the tablecloth slowly drying, and the six places set."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you want me to clear?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "His grandmother looked at the table."
+  },
+  {
+   "t": "narrate",
+   "text": "“Leave it,” she said. “Leave it set.”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch29_place_at_the_table"
+  }
+ ]
+}

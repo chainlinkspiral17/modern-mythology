@@ -1,0 +1,646 @@
+{
+ "id": "vol8_ch39_last_visit",
+ "vol": 8,
+ "chapter": 39,
+ "type": "chapter",
+ "title": "The Last Visit",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch39_last_visit.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Last Visit",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The coil has not stopped talking in nine years, and I have written down every word of it, which is how I know I am getting old: I have started to enjoy the repeats."
+  },
+  {
+   "t": "narrate",
+   "text": "It used to be quiet. That is what the first ledgers say, the nine green ones in the bread box with the red columns nobody ever used, in a hand I am fairly sure is mine and fairly sure isn’t. Weeks would go by."
+  },
+  {
+   "t": "narrate",
+   "text": "A southwest wind, a cold night, the bronze ticking as it cooled, and then, if you were lucky, if you had your ear on it at the right minute, a man’s voice, very small and far off, saying something to nobody. [i]No. Left.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Further left. The light’s wrong on the water. Mom, I’m busy. Okay.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Save.[/i] The sculptor wrote it all down, the date and the hour and the direction of the wind, for eighteen years, and then for eighty-some more nobody heard anything at all,"
+  },
+  {
+   "t": "narrate",
+   "text": "and then one night a child said [i]Dad?[/i] and another night the same child, older, with her mouth against the cold metal, said [i]I’m here.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "And then nine years ago it started and it didn’t stop. All of it at once, all the time, every voice it had ever caught, over and over, like a radio left on in an empty house with the dial slipping."
+  },
+  {
+   "t": "narrate",
+   "text": "I sit out in the side yard in the evenings with a blanket over my knees and listen to a dead man tell himself to save, and a little girl ask for her father, and the same little girl answer, and the dead man again, [i]no, left, further left[/i], until it is so dark I can’t see the page."
+  },
+  {
+   "t": "narrate",
+   "text": "I write it all down. I’m on the two hundred and fortieth ledger. I’ve run out of green ones."
+  },
+  {
+   "t": "narrate",
+   "text": "These days I use whatever the coast store has, which is mostly composition books with the black-and-white marbling, and this month, which has been a bad one, a child’s spelling tablet with the lines very far apart."
+  },
+  {
+   "t": "narrate",
+   "text": "My name is Wren. In town they call me Hill, the way they have always called whoever has the yard, and the coil, and the rag in the back pocket and the red bandana."
+  },
+  {
+   "t": "narrate",
+   "text": "Agnes Halvorsen started that, they say, the second-grade teacher, who used to come up for supper on Tuesdays and called the sculptor Hill because the sculptor was always up one. Agnes Halvorsen died in the fifty-third year."
+  },
+  {
+   "t": "narrate",
+   "text": "That is a hundred and fifty years ago. I can tell you what she served on Tuesdays, which was a fish chowder with too much pepper and a soda bread that she said was her mother’s and was, I happen to know, out of a magazine."
+  },
+  {
+   "t": "narrate",
+   "text": "I can tell you the sound her glasses made when she took them off and set them on the oilcloth."
+  },
+  {
+   "t": "narrate",
+   "text": "I can tell you the night she cried in my kitchen over the last square on her chart, the one she named Almost Dusk, because she had run out of names and the box from the supply catalogue had run out of colors and she understood, for the first time, that someone had given us only so many."
+  },
+  {
+   "t": "narrate",
+   "text": "I wasn’t born yet. That’s the thing. By the parish book, which the minister keeps and nobody reads, I was born in the hundred and thirtieth year to a woman named Della Hill who mended nets and a father who is not in the book."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t remember my mother. I remember Agnes Halvorsen’s chowder."
+  },
+  {
+   "t": "narrate",
+   "text": "I asked Arthur about it once, at the end of the pier. He is the only person I know who has a life outside, and I thought he might have an explanation, the way people from outside always seem to have explanations."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it for a long time with his two sticks of plain wood in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“I think it’s a seat,” he said. “I think he made seats. The sculptor, the shopkeeper, the woman at the diner. And whoever sits in one gets the cushion warm from the last one.” He looked at me. “I think you’ve got a very old cushion, Wren.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I liked that. I wrote it in the ledger, though the coil didn’t say it, which is against the rules."
+  },
+  {
+   "t": "narrate",
+   "text": "The town is coming apart, and I should say how, because someday somebody will want to know, and the ledgers are about the coil, and the coil doesn’t care."
+  },
+  {
+   "t": "narrate",
+   "text": "It started with the colors. Agnes’s chart is on my kitchen wall, or a copy of it; the first one went into the ground with her. Two hundred and fifty-six squares in her careful second-grade hand, a name under every one. Gull."
+  },
+  {
+   "t": "narrate",
+   "text": "Tide Pool. Pier-Post. Crab-Eye. Doll’s Apron. Almost Dusk. And about twenty years ago, by my count, the squares started to go gray. Not on the chart. In the town."
+  },
+  {
+   "t": "narrate",
+   "text": "You’d look for Crab-Eye, the particular red of the two beer bottles the coast store crab has for eyes, and the crab’s eyes would be the color of wet newspaper, and so would anything else in town that had been that red, a stop sign, a child’s boot, a lobster buoy on the Marit’s old mooring."
+  },
+  {
+   "t": "narrate",
+   "text": "All at once. One color, every place it was, gone to gray in a night."
+  },
+  {
+   "t": "narrate",
+   "text": "I keep track. I put an X through the square on the chart. I’ve got fifty-eight left."
+  },
+  {
+   "t": "narrate",
+   "text": "The last to go was Doll’s Apron, a blue, and the whole of Front Street woke up the next morning with its windows faded and its sky a shade lighter and the little stripe on the awning of the Missing Link gone to nothing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the girl who works the counter there now, whose name is also Doll, the fourth one, stood out on the sidewalk in her apron looking up at the awning with her hands on her hips."
+  },
+  {
+   "t": "narrate",
+   "text": "“Well,” she said, “that’s annoying.”"
+  },
+  {
+   "t": "narrate",
+   "text": "That was all anybody said. That’s the town for you."
+  },
+  {
+   "t": "narrate",
+   "text": "There is one color in Small Wood that has never been on the chart and never will be: the violet-gold on the gull with the bad leg that stands by my gate,"
+  },
+  {
+   "t": "narrate",
+   "text": "which the first sculptor made on purpose to be wrong and which the sculptor’s ledger says was a two hundred and fifty-seventh color, a color he didn’t give us. Its name won’t stay written. I have tried."
+  },
+  {
+   "t": "narrate",
+   "text": "Every time I write it in the ledger it is gone by morning, the paper clean, as if I’d written in water. It is the brightest thing in town now. Children come up the hill to look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "On a gray day, which is most days, you can see it from the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "The streets loop. That came next."
+  },
+  {
+   "t": "narrate",
+   "text": "You go north on Front Street past the Theater and the bookstore and the empty shopping center and at the end, where the road used to bend up toward the north hill and the glass house,"
+  },
+  {
+   "t": "narrate",
+   "text": "you find you are coming into the south end of Front Street again, past the coast store and the crab, as if you’d gone round a corner you never turned."
+  },
+  {
+   "t": "narrate",
+   "text": "The Pell boy, who is the ninth Pell to stand in the coast store in his great-great-grandfather’s apron, tried to drive it once in his father’s van to see how far it went. He drove for an afternoon."
+  },
+  {
+   "t": "narrate",
+   "text": "He came back at dusk with half a tank used and said he’d passed the crab a hundred and twelve times and it had said the same thing to him every time."
+  },
+  {
+   "t": "narrate",
+   "text": "“What did it say?” I asked him."
+  },
+  {
+   "t": "narrate",
+   "text": "“Nothing. It’s a crab.” He looked at me. “It looked worried, though. Every time. You’d think after a hundred times it’d stop being surprised.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The glass house on the north hill you can still see, but you can’t get to anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "It sits up there over the bay where it has always sat, with its one empty frame at the high corner of the west wall where the last pane never went in, and its other panes, lately, going. Not breaking. Going up."
+  },
+  {
+   "t": "narrate",
+   "text": "A pane comes out of its frame, quietly, in the night, and lifts, and goes up into the fog over the hill like a kite with no string, catching the light, and doesn’t come down."
+  },
+  {
+   "t": "narrate",
+   "text": "Anders Sorensen’s great-grandson, who mends the nets now and who says he can steer by that house the way his people always have, says there are eleven panes gone. He says when they’re all gone he’ll steer by the frame."
+  },
+  {
+   "t": "narrate",
+   "text": "Doors open on the wrong years. That’s the one people mind. You go to the Missing Link for a coffee and push the door and it is the first winter, the very first, before anybody had a name."
+  },
+  {
+   "t": "narrate",
+   "text": "The light is wrong, a flat lovely winter light the town hasn’t had in two hundred years, and the stools are new, and the woman at the counter is the first Doll, Doll Pruitt herself, young,"
+  },
+  {
+   "t": "narrate",
+   "text": "with her wrist up at her forehead the way she stood in the drawing he made of her, and she looks up at you and says, [i]What can I get you,[/i] in a voice that is just the line and nothing behind it, the way everybody talked before he came and asked us things."
+  },
+  {
+   "t": "narrate",
+   "text": "And you say coffee, and she pours it, and you drink it, and it tastes like nothing, like the idea of coffee, and when you go back out the door it’s this year again and the coffee is still in your mouth."
+  },
+  {
+   "t": "narrate",
+   "text": "The young ones think it’s funny. They go through the doors on purpose."
+  },
+  {
+   "t": "narrate",
+   "text": "There’s a door on Gull Lane, a plain one in a fence, that opens on a summer night in the seventy-seventh year, when the three strangers were in town and Pearl Pruitt kept the diner open till two,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the teenagers go through it in pairs on Saturday nights and come back with candy floss that’s a color we don’t have anymore."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t go through. I went once. The door to my own kitchen opened, one morning in the spring, on a Tuesday in the fifty-first year, and Agnes Halvorsen was at my table with her glasses off, crying over the chart,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the sculptor was at the stove with their back to me, in the bandana, putting the kettle on, and I stood in the doorway in my bandana with the rag in my back pocket and the sculptor turned around and it was me."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know how else to say it. It was my face. Younger. And the sculptor looked at me in the doorway the way you’d look at somebody who had come in without knocking, and said, very politely, [i]Lost, are we?[/i] And I closed the door."
+  },
+  {
+   "t": "narrate",
+   "text": "And when I opened it again it was my kitchen, this year, with the chart on the wall with its X’s, and the kettle cold."
+  },
+  {
+   "t": "narrate",
+   "text": "I have not told anybody that. I’m telling it now because I’m old and the coil is loud and I’ve stopped being sure there’s a difference between writing a thing down and saying it."
+  },
+  {
+   "t": "narrate",
+   "text": "And the faces. I left the faces for last because they are the worst and because I don’t understand them."
+  },
+  {
+   "t": "narrate",
+   "text": "There were thirty-one of the Smooth after the chapel, in the eighty-first year, when the three men carried the wet girl on the Gaunt Man’s shed door and the town knelt."
+  },
+  {
+   "t": "narrate",
+   "text": "Thirty-one people who looked at her face and wanted and lost their own, smooth from the forehead down, like sand when a wave goes over it."
+  },
+  {
+   "t": "narrate",
+   "text": "More after, here and there, one at a time, in the years she came as a child, before she learned to turn. The woman from Bay Street, half of her. The Smooth from that first Sunday are long dead, of age, the regular way."
+  },
+  {
+   "t": "narrate",
+   "text": "There are four left, from the later years. Old, in the home behind the chapel, sitting in the sun when there’s sun, with their smooth faces turned up to it."
+  },
+  {
+   "t": "narrate",
+   "text": "About ten years ago their faces started to come back."
+  },
+  {
+   "t": "narrate",
+   "text": "Not their own. That’s the part."
+  },
+  {
+   "t": "narrate",
+   "text": "You’d go to visit, and old Hester Brandt’s great-niece, who lost hers at nineteen in the hundred and thirtieth year and is ninety now, would turn her smooth face to you from her chair, and there’d be something in it. A shadow."
+  },
+  {
+   "t": "narrate",
+   "text": "A nose, coming up through the smoothness like a stone coming up through sand at low tide. And over the months, eyes. A mouth. A face, filling in. And it wasn’t hers. I had known her face."
+  },
+  {
+   "t": "narrate",
+   "text": "She used to give me barley sugar out of her apron when I was small. It was a man’s face. Long, tired, kind of homely. Thinning at the front, at the temples."
+  },
+  {
+   "t": "narrate",
+   "text": "A face I knew from the drawings in the bookstore window, and from the window in the chapel, if you look at the man painted very small at the bottom of it, at the edge of the water, the one nobody ever notices."
+  },
+  {
+   "t": "narrate",
+   "text": "His. Every one of them. All four of the Smooth have his face now."
+  },
+  {
+   "t": "narrate",
+   "text": "And it isn’t only them. That’s what I’ve started to see, the last few years, and I wish I hadn’t. You look at anybody in town long enough. The fourth Doll. The ninth Pell. The minister."
+  },
+  {
+   "t": "narrate",
+   "text": "Me, in the mirror over the sink, in the morning, before I’ve got the bandana on. You look, and under the face, the way you see the grain under a stain, if the light’s flat enough, if the colors are going: him."
+  },
+  {
+   "t": "narrate",
+   "text": "The same face under all of us, coming up as the rest wears thin. As if he only had the one and he’d been lending it out."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur told me Dean was dead about eight years ago, by our count. Not quite two of his. He told me at the rail, on a morning with no wind."
+  },
+  {
+   "t": "narrate",
+   "text": "He doesn’t come much now."
+  },
+  {
+   "t": "narrate",
+   "text": "He’s sixty-five out there, he says, which he says is old for out there and young for here, and he’s been playing this stick for thirty-seven years of his life, and his body, his town body, the Gaunt Man, stands at the end of the pier with the two pieces of plain wood whether he’s in it or not."
+  },
+  {
+   "t": "narrate",
+   "text": "You get so you can tell. When he’s out, the eyes are all right, but nobody’s behind them. They look at the water. When he’s in, they look at you."
+  },
+  {
+   "t": "narrate",
+   "text": "“He died in the glass house,” Arthur said. “The real one. Up at Yachats. At four in the morning, playing a video game. Which is about right.” He turned the wood in his hands. “His daughter found him. Aria. You remember.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I said I remembered. The whole town remembered then. That was before it started forgetting."
+  },
+  {
+   "t": "narrate",
+   "text": "“I went up after,” Arthur said. “To help clear it. She asked me. There wasn’t anybody else, really. Some cousins in Houston she wasn’t sure he’d ever met. We packed up the house for a week. You wouldn’t believe what was in there."
+  },
+  {
+   "t": "narrate",
+   "text": "Sticks. Drawers of them, in waxed paper. And the boxes, the first ones, that he soldered in a garage the year he made this town. He gave them to his friends first, then to the people at his company. They sell a plastic one now."
+  },
+  {
+   "t": "narrate",
+   "text": "Every kid in Newport wants one for Christmas. Notebooks back to when he was fourteen. A crab he drew in tenth grade that I framed for him in 2007, which is how I got into all this, which I think he planned.” He was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "“The front door. You know about the front door?”"
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s driftwood. The real house."
+  },
+  {
+   "t": "narrate",
+   "text": "The front door’s one slab of old-growth cedar that he and I hauled up off the beach below it the year he built it, because he said a glass house ought to have one thing in it you couldn’t see through. It took us all day."
+  },
+  {
+   "t": "narrate",
+   "text": "I threw my back out. He laughed so hard he had to sit down in the sand.” Arthur smiled. “And when he built this town, the copy on the north hill, he gave it the same door. Rendered. The way everything here is."
+  },
+  {
+   "t": "narrate",
+   "text": "I never thought about it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He reached into the pocket of the old coat, the coat that was Jay’s before it was his, and took something out and showed me."
+  },
+  {
+   "t": "narrate",
+   "text": "A splinter. Gray. As long as my finger, and thin, and soft at the edges where it had been handled."
+  },
+  {
+   "t": "narrate",
+   "text": "“The door on the hill split,” he said. “Last winter. When the panes started going. I went up before the road started looping. And it had split down the middle, the whole door, from the top, like a log does when it’s dried wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "And inside it, in the middle, all the way through, there was this.” He turned it in the flat light. “Plain. Real. The only plain wood I have ever found inside anything he made."
+  },
+  {
+   "t": "narrate",
+   "text": "He put a piece of the real door in the middle of the fake one. So it would hold, I guess. So there’d be one true thing in the house.”"
+  },
+  {
+   "t": "narrate",
+   "text": "I asked if I could hold it. He let me. And I’ll tell you what happens when you hold plain wood in Small Wood, which only the Gaunt Man and a few children who bring it to him for a dollar have ever known: you remember."
+  },
+  {
+   "t": "narrate",
+   "text": "For a moment. Not what’s yours here. What’s under. I held that splinter of the door of a house up the coast from a town I have never seen, and for one breath I knew my mother’s face. Della Hill. Her hands in the nets."
+  },
+  {
+   "t": "narrate",
+   "text": "A crooked front tooth. Then it was gone, and I gave him back the wood."
+  },
+  {
+   "t": "say",
+   "char": "Arthur",
+   "expr": "neutral",
+   "text": "I’m going to give it to her. If she comes. I don’t think she will. But she said she might. One more time, she said. She’s doing a round."
+  },
+  {
+   "t": "narrate",
+   "text": "I asked him once, around then, what it was like out there. Getting old with a stick. He laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "“It gets hot,” he said. “The box. The one he made me. That’s how I know it’s old. It’s older than anything I own. When I turn it on, now, it gets so hot I have to put it in front of a fan. A little desk fan."
+  },
+  {
+   "t": "narrate",
+   "text": "I’ve got it on a dish towel so it doesn’t scratch the table.” He shook his head. “That’s why everything’s slow in here. Did you know that? It’s slowing down. It’s not you. It’s the stick. It’s like an old man walking."
+  },
+  {
+   "t": "narrate",
+   "text": "It still gets there. It just stops more.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it going to stop?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked at the water for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said. “Someday. Everything does. He never made anything that didn’t.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Then he said, “Tell me my name, Wren.”"
+  },
+  {
+   "t": "narrate",
+   "text": "It was the first time he’d asked. It wasn’t the last."
+  },
+  {
+   "t": "narrate",
+   "text": "He had started forgetting, the last few years, the way he said Jay forgot, before him, the way anyone who stays in the Gaunt Man’s seat long enough forgets: his mother’s face, a door, which hand. He held the plain wood more now."
+  },
+  {
+   "t": "narrate",
+   "text": "He said it helped. But sometimes he’d come in at dawn and stand at the rail for a long time with the eyes looking at you, and then he’d say it. [i]Tell me my name.[/i] And I would. And he’d nod, and say, [i]right, plain,[/i] and be all right."
+  },
+  {
+   "t": "narrate",
+   "text": "“Arthur,” I said."
+  },
+  {
+   "t": "narrate",
+   "text": "“Right,” he said. “Plain.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The coil stopped talking on a Tuesday, at nine in the morning, in the fog."
+  },
+  {
+   "t": "narrate",
+   "text": "I was at the kitchen table with my coffee and the window open so I could hear it, the way I always had the window open, and it was in the middle of [i]no, left, further left[/i], for the forty-thousandth time, and it stopped. Not slowly."
+  },
+  {
+   "t": "narrate",
+   "text": "In the middle of [i]left[/i]. The way a man stops talking when somebody walks into the room he wasn’t expecting."
+  },
+  {
+   "t": "narrate",
+   "text": "I sat there with the cup halfway up."
+  },
+  {
+   "t": "narrate",
+   "text": "It was so quiet. I had forgotten. Nine years of it, and before that I don’t know how long, all my life, the ticking of the bronze and the whispering, and now nothing. The fog. A gull. The bell buoy, once."
+  },
+  {
+   "t": "narrate",
+   "text": "I put the cup down and went out into the yard in my socks and put my ear on the coil. Cold. Nothing. Not a breath."
+  },
+  {
+   "t": "narrate",
+   "text": "And I knew. Don’t ask me how. The cushion knew, I think, the warm seat, all the sculptors who’d sat in it, every one who’d stood at this fence and watched the pier."
+  },
+  {
+   "t": "narrate",
+   "text": "I put my boots on and went down the hill."
+  },
+  {
+   "t": "narrate",
+   "text": "She was coming up the pier from the sea end. Where nobody comes from."
+  },
+  {
+   "t": "narrate",
+   "text": "I saw her from the foot of Front Street, through the fog, a long way off: a person, walking, at the far end where the planks go out into the gray and stop. Yellow. Of course yellow."
+  },
+  {
+   "t": "narrate",
+   "text": "Arthur was at the rail, and his body went straight, the way it did when he was in, and he put down one of his pieces of wood on the rail very carefully, and she came up to him out of the fog and stood beside him."
+  },
+  {
+   "t": "narrate",
+   "text": "I don’t know what they said. I was too far. I stood at the foot of the pier with my hand on the post and watched them stand together at the rail looking at the town,"
+  },
+  {
+   "t": "narrate",
+   "text": "the old tall man in the old coat and the woman in the yellow coat with her hood down, and I’ll tell you what I noticed, and what I couldn’t stop noticing, standing there: nobody was looking at her."
+  },
+  {
+   "t": "narrate",
+   "text": "The fourth Doll came out of the Missing Link with a bucket of mop water and threw it in the gutter and looked straight up the pier and went back in."
+  },
+  {
+   "t": "narrate",
+   "text": "The ninth Pell was sweeping in front of the coast store under the crab with its gray eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "Two of the net-mender’s children went by me on bikes, laughing, going round the loop for the fun of it, and one of them looked at her, at the end of the pier, a woman in a yellow coat, and said to the other, [i]player,[/i] and they pedaled on."
+  },
+  {
+   "t": "narrate",
+   "text": "They didn’t know her."
+  },
+  {
+   "t": "narrate",
+   "text": "A hundred years we prayed for her, in that chapel, under that window. Thirty-one people gave their faces in one Sunday. A woman from Bay Street gave half of hers on the sidewalk for the wanting."
+  },
+  {
+   "t": "narrate",
+   "text": "The Smooth sat in the sun behind the chapel for a century waiting for their faces back and got his instead."
+  },
+  {
+   "t": "narrate",
+   "text": "And now she was here, at the end of the pier, in the coat, with her face uncovered, and the town looked at her the way it looks at weather."
+  },
+  {
+   "t": "narrate",
+   "text": "It had forgotten. That’s what the colors going were, and the streets looping, and the doors. Not falling down. Forgetting."
+  },
+  {
+   "t": "narrate",
+   "text": "A town is a kind of remembering and this one was old and getting tired of it, the way Arthur was, the way the stick was, getting hot on a dish towel in front of a fan."
+  },
+  {
+   "t": "narrate",
+   "text": "It had remembered her for two hundred years and it had set her down."
+  },
+  {
+   "t": "narrate",
+   "text": "She came down the pier. She walked right past me. Her hood was down and she didn’t turn away from anybody, because nobody was looking, and I looked. I couldn’t help it."
+  },
+  {
+   "t": "narrate",
+   "text": "I’m old, and I’d been watching that window my whole life and all the lives under my life. I looked at her face."
+  },
+  {
+   "t": "narrate",
+   "text": "Nothing happened to mine."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a face. A woman’s, under thirty. A crooked nose, as if somebody had broken it once and she’d let it set. Freckles. Eyes the gray-green of the bay on a day we don’t get anymore. Tired."
+  },
+  {
+   "t": "narrate",
+   "text": "And, as she went past me, as she saw me looking, a little surprised, and then, all at once, something I would not have expected from a god, which was relief. Like someone setting down a bag they had been carrying a long way."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t want anything. I think that was it. I was too old, or the town was, or I had already been given what I’d wanted, which was the coil going quiet so I could hear her come."
+  },
+  {
+   "t": "narrate",
+   "text": "She walked the whole town. I followed her at a distance; nobody minded."
+  },
+  {
+   "t": "narrate",
+   "text": "She went up Front Street past the Theater, which was showing the same matinee it had been showing since before anyone, to nobody, and she stopped and read the marquee for a while and laughed."
+  },
+  {
+   "t": "narrate",
+   "text": "She went into the bookstore and stood at the window where his drawings had hung and came out without anything."
+  },
+  {
+   "t": "narrate",
+   "text": "She went past the arcade under Sharp, where old Lars Pruitt’s great-grandson runs the machines now and the oldest cabinet in the back still has D N D at the top of its list,"
+  },
+  {
+   "t": "narrate",
+   "text": "under J A C, under L A R, and she went down the stairs and stood in front of that cabinet with her hands in her coat pockets for a long time and didn’t put anything in."
+  },
+  {
+   "t": "narrate",
+   "text": "She went round the loop. At the north end, where Front Street turns into itself, she stopped and put her hand out flat in the air at the place where the road starts over, as if there were a wall there. Felt along it."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she shook her head, the way you shake your head at an old dog that’s done something it always does, and turned and walked back the other way."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to the home behind the chapel."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t go in. I stood at the window, the side one, the one that looks into the sun room. The four of them were there in their chairs in the flat light, with their faces. His faces. Hester Brandt’s great-niece and the others."
+  },
+  {
+   "t": "narrate",
+   "text": "And Aria came in and stood in the middle of the room and looked at them, all four, and I saw her see it. I saw her see whose face it was."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t turn around."
+  },
+  {
+   "t": "narrate",
+   "text": "She went to Hester Brandt’s great-niece, the oldest, and knelt down beside the chair, not like that, not the chapel way, the way you’d kneel beside a chair to be the same height as someone, and put her hand on the old woman’s cheek."
+  },
+  {
+   "t": "narrate",
+   "text": "On his cheek. The thin, tired cheek, with the stubble that wasn’t there, that you could almost see."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch39_last_visit_b"
+  }
+ ]
+}

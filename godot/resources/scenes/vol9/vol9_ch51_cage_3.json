@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch51_cage_3",
+ "vol": 9,
+ "chapter": 51,
+ "type": "chapter",
+ "title": "The Cage",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "The Cage",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the nest they had been four."
+  },
+  {
+   "t": "narrate",
+   "text": "Four eggs, four chicks, four beaks in the crook of the roots a hand’s height off the ground, and the one who would be caught was the first to hatch and the first to walk and the first to look over the rim of the nest at the world and decide it was for her."
+  },
+  {
+   "t": "narrate",
+   "text": "She was the loud one. She ate before the others and ate more. She pushed the young grey bird out of the warm middle every night and was pushed back every morning."
+  },
+  {
+   "t": "narrate",
+   "text": "When the Cantora came up from the city and sang the van and the market and the fried dough, it was the loud one who leaned out of the nest to hear it, so far that their mother had to pin her down with a foot."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird remembers her mostly as warmth on one side. That is what a sister is, in a nest. Warmth on one side, and a heartbeat that is not yours but is fast like yours, and a smell of dust that is your smell too."
+  },
+  {
+   "t": "narrate",
+   "text": "When the four of them climbed down out of the nest and scattered, the loud one went the way the Cantora flew, down the hill, toward the noise. She went to the market because the songs had been about the market."
+  },
+  {
+   "t": "narrate",
+   "text": "Birds are like that. They go where the song says. That is how a bird is caught."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch51_cage_4"
+  }
+ ]
+}

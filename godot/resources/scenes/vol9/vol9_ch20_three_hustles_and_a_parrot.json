@@ -1,0 +1,332 @@
+{
+ "id": "vol9_ch20_three_hustles_and_a_parrot",
+ "vol": 9,
+ "chapter": 20,
+ "type": "chapter",
+ "title": "Three Hustles and a Parrot",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch20_three_hustles_and_a.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Three Hustles and a Parrot",
+   "sub": "Stopover 2: Overpass",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "[i]From Torso’s map, third entry, drawn that night on the cigarette carton, small, to save room:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "MERCADO: TOURISTS (pink, rich, sad. Twenty). BIRD SELLER (parrots. Thieves. One eye. NOT TRANSFERABLE). OFELIA (asked where Chispa was)."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the bottom of the carton, by La Costilla, a hill drawn as a line going up, and beside it: LONG. WAIT AT THE BOTTOM FOR SOMETHING GOING UP."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He was alone that day, which was the first wrong thing."
+  },
+  {
+   "t": "narrate",
+   "text": "The crew had not come down off the slab in the morning. They had not come down at all."
+  },
+  {
+   "t": "narrate",
+   "text": "When Torso let go of the bus’s bumper at the market gate and paddled in, there was no Chispa behind him to push through the thick of the crowd, no Lupe walking behind with a twin on each hip and her hands open, no twins doing their dance that was half cumbia and half a fit."
+  },
+  {
+   "t": "narrate",
+   "text": "There was Torso, at knee height, in a forest of legs, on a board, and the legs did not part for one boy the way they parted for a crew. He had to go round. He had never had to go round."
+  },
+  {
+   "t": "narrate",
+   "text": "Doña Ofelia saw him from behind her pyramid of mangoes and stopped slicing."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s your engine?” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "Chispa. She meant Chispa. Everyone in the market called Chispa his engine, which Chispa pretended to hate."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sleeping.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“At this hour? The sun’s been up three hours.” Ofelia looked at him, and then up the hill toward La Costilla, and then at the knife in her hand, as though the knife had said something."
+  },
+  {
+   "t": "narrate",
+   "text": "She dropped him a slice of mango without looking, the way she always did. “Tell her I asked. Tell Lupe too. Tell them Ofelia says nobody sleeps in the daytime unless they’re dead or rich.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He ate the mango. It was very good. It did not make the morning less wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "The first hustle was a tourist, and it was not Torso’s fault."
+  },
+  {
+   "t": "narrate",
+   "text": "She was standing in the middle of the market with a backpack the size of a refrigerator and a map held upside down, and she was so pink, and so lost,"
+  },
+  {
+   "t": "narrate",
+   "text": "and so plainly the kind of person who had come to Por Puesto because a book had told her it was [i]authentic[/i], that Torso felt it would be rude not to."
+  },
+  {
+   "t": "narrate",
+   "text": "He rolled up to her and looked up. She looked down."
+  },
+  {
+   "t": "narrate",
+   "text": "She did the thing, the quick sad softening, and reached for her purse, and Torso said, in his best English, which he had learned entirely from the labels on imported shampoo, “No money. You want see La Tierra de Leche y Miel?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She had read about it. Of course she had. It was in her book, on page two hundred and eleven, in a box headed LEGENDS OF THE VALLEY."
+  },
+  {
+   "t": "narrate",
+   "text": "She read it to him, there, in the aisle, crouching down with the book open on her knee so that he could see, although he could not read it, and a woman selling plastic buckets shouted at her to move and she did not hear."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Ask any skater in Por Puesto,[/i] she read, slowly, in her English, [i]and they will tell you about a mythical skatepark of perfect concrete, said to appear only once,[/i] and here she looked at him with her eyes full, [i]to those who truly believe.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Yes. Silky smooth. For all types."
+  },
+  {
+   "t": "narrate",
+   "text": "He took her on a tour. It lasted forty minutes. He showed her the bowl where the city’s first skatepark had been, which was a dry fountain in front of the Ministry of Roads."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed her the rail where the legendary grind had happened, which was a banister outside a dentist."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed her a wall where somebody had sprayed LECHE Y MIEL and an arrow, which he had sprayed himself the year before with a stolen can, and which he now explained was a secret sign left by the skaters of the old days to guide the worthy."
+  },
+  {
+   "t": "narrate",
+   "text": "He was good at it. He had not known he was good at it."
+  },
+  {
+   "t": "narrate",
+   "text": "Without the crew behind him, the words came out of him on their own, the way the slap of his palms came out of the road, and he found that he could feel her wanting it, the way you feel a slope under a board before you see it, and lean into the want, and go."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed her a puddle in the shape of a bowl, which he said was the old skaters’ holy water, and she dipped her fingers in it."
+  },
+  {
+   "t": "narrate",
+   "text": "He showed her a crack in the pavement outside the cathedral, which he said had been made by a famous skater falling from the bell tower and living, and she photographed it from four sides. He charged her extra for the photographs."
+  },
+  {
+   "t": "narrate",
+   "text": "He charged her extra for the puddle."
+  },
+  {
+   "t": "narrate",
+   "text": "In front of the Ministry of Roads a guard in a peaked cap came out to see what she was photographing, and Torso told the guard, in Spanish, that she was a foreign engineer come to inspect the fountain for cracks,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the guard saluted her, and she saluted back without knowing why, and Torso had to go behind a parked car for a minute until he could breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "At the last wall, under the arrow, she cried."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not understand it then. He thought about it later, lying on the slab, and understood it a little."
+  },
+  {
+   "t": "narrate",
+   "text": "Her book had told her the city would break her heart, and she had come all this way for it to break, and it had not, not once, not in the whole of the market, and then here it was, finally, at the end of a lie told by a boy with no legs, the thing she had paid for."
+  },
+  {
+   "t": "narrate",
+   "text": "She gave him twenty dollars and wept a little. He felt bad about it for nearly a block."
+  },
+  {
+   "t": "narrate",
+   "text": "The second hustle was not a hustle, and it went wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "He was passing the Bird Seller at the corner of the spice row, a thin man with a cage on his back the size of a wardrobe full of parrots, green and blue and yellow,"
+  },
+  {
+   "t": "narrate",
+   "text": "who shouted slogans from the government’s old billboards in the wrong order and backwards, so that the whole corner rang with [i]CITY HEALTHY A FOR[/i] and [i]TOMORROW BUILDS ROAD THE[/i]. Torso liked the parrots. He stopped to listen."
+  },
+  {
+   "t": "narrate",
+   "text": "He liked the Bird Seller too, in the way you like a dog that has bitten other people."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller had a face like a knife that has been sharpened so often there is hardly any of it left, and he wore three hats, one on top of the other,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when he set the wardrobe down at the corner of the spice row it stood taller than he did, a tower of wire and wood and screaming color, with small cages hung on its outside like the balconies of a building."
+  },
+  {
+   "t": "narrate",
+   "text": "In one of the smallest, low down, near the ground, near Torso, there was a bird that was not green or blue or yellow. It was grey."
+  },
+  {
+   "t": "narrate",
+   "text": "It was small and grey and young, and it sat in the corner of its cage with its head down and its feathers pulled in tight, and it was the only bird on the whole wardrobe that was not talking. Torso looked at it."
+  },
+  {
+   "t": "narrate",
+   "text": "It looked at him with one round black eye, and then away, the way the crew looked away from the nurse’s cup."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the wrapper out from under the strap on his palm, the way he had started doing twenty times a day, just to look at the gold letters,"
+  },
+  {
+   "t": "narrate",
+   "text": "and a green parrot with one eye put its head out between the bars and took the wrapper out of his fingers as neatly as a pickpocket and went back inside the cage with it."
+  },
+  {
+   "t": "say",
+   "char": "Torso",
+   "expr": "neutral",
+   "text": "Hey."
+  },
+  {
+   "t": "say",
+   "char": "The Parrot",
+   "expr": "neutral",
+   "text": "WRAPPER. GATE AT PRESENT."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller turned. He looked down at Torso, and at the parrot, and at the gold-printed wrapper in the parrot’s beak, and his eyes did something quick and greedy and then something slow and careful."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s a parrot’s property now,” he said. “Law of the market.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The third hustle was a trade."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso had twenty dollars from a weeping tourist. The Bird Seller had a parrot with a ticket in its beak. A deal, it seemed to Torso, was a shape both of them could see."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not offer the twenty dollars. That was the first rule Lupe had taught him: never offer what they can see you have."
+  },
+  {
+   "t": "narrate",
+   "text": "He offered instead to tell the Bird Seller where the government men in ironed shirts had been asking about him that morning, which was a lie, and the Bird Seller laughed at him, three hats bobbing, and said that the government men had better things to do than ask about a poor man with some birds."
+  },
+  {
+   "t": "narrate",
+   "text": "So Torso told him the truth."
+  },
+  {
+   "t": "narrate",
+   "text": "This is the thing about being looked down at all day by people who think you will not remember. You remember."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman buying onions on payday, with her purse open and her mouth open, telling the boy on the board about her husband, because the boy on the board was only a boy on a board, and his face was turned up to her like a saucer to rain."
+  },
+  {
+   "t": "narrate",
+   "text": "Her husband. Her husband’s brother. Her sister, who had married a man who sold birds."
+  },
+  {
+   "t": "narrate",
+   "text": "And where the bird man had been drinking last payday, until three in the morning, and with whom, and what the whom had been wearing, which was not very much."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso said it all back, word for word, in the onion woman’s own voice, which he did very well."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller went a very interesting color. It started at his neck and went up under all three hats."
+  },
+  {
+   "t": "narrate",
+   "text": "The negotiation went on for a while after that. It involved several of the parrots, who had opinions. A blue one shouted [i]PAY YOUR TAXES[/i] in the right order for once, which seemed to shock even the parrots."
+  },
+  {
+   "t": "narrate",
+   "text": "A yellow one said [i]DEBT[/i] over and over, sadly, as if it were the name of a friend who had moved away. The one-eyed parrot said nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "It held the wrapper in its beak and watched Torso with its one eye, and the grey bird in the little cage at the bottom watched him too, and Torso had the strange feeling,"
+  },
+  {
+   "t": "narrate",
+   "text": "the feeling you get on a board on a slope just before you find out whether you can stop, that the two of them were the only ones on that corner who knew what the thing in the beak was for."
+  },
+  {
+   "t": "narrate",
+   "text": "In the end Torso gave him ten dollars and a promise, and the Bird Seller reached into the cage and said something to the one-eyed parrot in a language that was not Spanish, and the parrot dropped the wrapper into his palm, slightly damp."
+  },
+  {
+   "t": "narrate",
+   "text": "“Not transferable,” said the parrot, perfectly clearly, as Torso rolled away. “NOT TRANSFERABLE.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not look back at the grey bird. He thought about it all the way across the market, the small grey shape with its head down, the only quiet thing on that whole screaming corner."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he made himself stop, because he had a crew asleep in broad daylight to worry about, and a ticket to somewhere, and not room in his hands for one more thing."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch20_three_hustles_and_a_parrot_b"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "vol8_ch8_game",
+ "vol": 8,
+ "chapter": 8,
+ "type": "chapter",
+ "title": "Crab Claw Chaos — THE GAME",
+ "part": "Part I: Small Wood",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "THE GAME",
+   "sub": "Crab Claw Chaos",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "It was a terrible game. That was the first thing. It was the worst game he had ever played, and he played it every night for four years."
+  },
+  {
+   "t": "narrate",
+   "text": "You were a crab. A small red cartoon crab with its claws up. You started on a beach, at the bottom of the screen, and the beach was Small Wood’s beach, he knew it instantly,"
+  },
+  {
+   "t": "narrate",
+   "text": "the shape of the breakwater and the copper fish at the end and the pier running out into a pixelated gray fog, all of it in big square blocks of color like a child’s drawing done on graph paper. And you had to get somewhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The game didn’t tell you where. There were no instructions. You just went, sideways, the way crabs go, and things happened, and most of them killed you."
+  },
+  {
+   "t": "narrate",
+   "text": "The gulls killed you. The tide killed you."
+  },
+  {
+   "t": "narrate",
+   "text": "A tall thin figure at the end of the pier, gray, with a stick in each hand, didn’t kill you, but if you got too close he gave you a piece of wood, and you had to carry it, and it slowed you down, and then the gulls killed you."
+  },
+  {
+   "t": "narrate",
+   "text": "The seawall killed you, at a place past the bench where there was a lip you couldn’t see. Lars died at the lip forty-one times before he laughed out loud and went around it."
+  },
+  {
+   "t": "narrate",
+   "text": "And the town moved. That was what kept him coming back. Each screen was Small Wood, square and blocky and wrong, but it wasn’t the Small Wood of now. The first screen was the beach with no glass house on the north hill."
+  },
+  {
+   "t": "narrate",
+   "text": "The second screen had the glass house but no frame for the last pane, just glass, all of it, whole, and a tiny figure on the scaffold at the high corner, and if you got the crab up the north hill fast enough the figure didn’t fall."
+  },
+  {
+   "t": "narrate",
+   "text": "It just stood there. It waved. Lars had stood in front of the pane of glass that leaned against the Sorensen boat shed with old Anders a hundred times, and seen the figure in it reaching for the strap,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he played that screen until four in the morning, over and over, getting the crab up the hill in time, watching the tiny man wave."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a screen with the Missing Link and the blue neon on and a woman behind the counter with her wrist at her forehead."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a screen with three dance floors and a booth at the top where a figure in headphones nodded his head."
+  },
+  {
+   "t": "narrate",
+   "text": "There was a screen with a boat on a mooring and its cabin lights on and music coming off it, a tinny chiptune version of something like a war in a cathedral, and Lars sat in front of that one with his hands off the controls for an hour, just listening."
+  },
+  {
+   "t": "narrate",
+   "text": "And there were screens he didn’t know. A town of black brick and smokestacks under a sky like a bruise, where something with a lot of wings went across the top of the screen in a long line, counting."
+  },
+  {
+   "t": "narrate",
+   "text": "A city so flat the whole screen was one color, tan, crossed with gray lines, and one tree, and the crab could go around and around the trunk of the tree forever and nothing would happen."
+  },
+  {
+   "t": "narrate",
+   "text": "A great hall full of shelves that went up off the top of the screen, and cabinets like the black one in rows, and the crab walking between them very small, and a voice,"
+  },
+  {
+   "t": "narrate",
+   "text": "a real one, not chiptune, a man’s voice saying a single word in the dark of the arcade so suddenly that Lars jumped back from the cabinet and knocked over a stool."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Query.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t go back to that screen for a month."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch8_phone"
+  }
+ ]
+}

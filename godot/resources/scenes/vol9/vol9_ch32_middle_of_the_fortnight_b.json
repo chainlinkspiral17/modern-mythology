@@ -1,0 +1,182 @@
+{
+ "id": "vol9_ch32_middle_of_the_fortnight_b",
+ "vol": 9,
+ "chapter": 32,
+ "type": "chapter",
+ "title": "The Middle of the Fortnight",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch32_middle_of_the_fortnight.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "The wrestlers get on at the foot of La Torre Hueca at noon."
+  },
+  {
+   "t": "narrate",
+   "text": "Los Gemelos Calavera ride to every fight together, in their masks, the black one with the white skull and the white one with the black skull, so that nobody has ever been sure which is which or whether, under the masks, they are twins at all."
+  },
+  {
+   "t": "narrate",
+   "text": "They fight on the thirtieth floor of the Hollow Tower every seventh night, in a ring with no ropes on a floor with no outer walls, so that the crowd stands right at the edge with nothing between them and the city but air, and every fall the wrestlers take is a fall toward the drop."
+  },
+  {
+   "t": "narrate",
+   "text": "Today two men in the back row are arguing. One owes the other money, and it is the sixth day."
+  },
+  {
+   "t": "narrate",
+   "text": "It is the oldest argument in the city, the one that every payday ends in, and it starts low and then rises, the way the hills go up around the valley, and La Colectora turns round to stop it, and Los Gemelos Calavera get there first."
+  },
+  {
+   "t": "narrate",
+   "text": "They do not fight. They never fight on the van. They simply stand on either side of the two men in the back row, the black skull and the white skull, and fold their arms, and look down."
+  },
+  {
+   "t": "narrate",
+   "text": "And the two men look up at them, and then at each other, and one of them takes out his last coins and the other one takes them, and the argument goes out of the van like air out of a tire."
+  },
+  {
+   "t": "narrate",
+   "text": "“Settled,” says the black skull."
+  },
+  {
+   "t": "narrate",
+   "text": "“Settled,” says the white."
+  },
+  {
+   "t": "narrate",
+   "text": "They get off at the next stop and walk away up the hill toward the Tower, and we think, not for the first time, that Por Puesto would be a better city if everyone in it were made to sit between two masked men every seventh day and settle up."
+  },
+  {
+   "t": "narrate",
+   "text": "The man who was paid gets off at the stop after, at the market."
+  },
+  {
+   "t": "narrate",
+   "text": "The man who paid stays on to the end of the route, and sits there in the back row with his empty hands on his knees, and as the van turns at the stand for the long run back up the avenue he begins, very quietly, to laugh."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora asks him what is funny. He says it is the first time in twelve years that he has owed nobody anything, and he does not know what to do with his hands."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The Ice Boy steps aboard at the second stop in the afternoon with his block on his shoulder, as he has every day of this fortnight and every day of the eleven years before it, and stands by the sliding door, and steps off at the fourth."
+  },
+  {
+   "t": "narrate",
+   "text": "The floor where he stood is dry. It is always dry. We have never known it to be otherwise."
+  },
+  {
+   "t": "narrate",
+   "text": "But today, when La Colectora kneels to look, the way she looks every time, the way you look under a bed in a house where you were once afraid, there is a fine white frost on the metal in the shape of two bare feet,"
+  },
+  {
+   "t": "narrate",
+   "text": "and it does not melt in the afternoon sun coming in through the door, and it is still there at the end of the route when we stop at the stand, perfect, every toe."
+  },
+  {
+   "t": "narrate",
+   "text": "She draws it in the back of the book, under OWED, in the column where nothing has ever been owed before. She does not know why."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she draws a small line under it, and under the line, in pencil, very small, the number two, and puts a question mark after it, and then rubs the question mark out."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We pass them all again that night, as the sixth day runs down into the seventh. We pass them as we always do, without stopping, at the speed of a van in traffic, which is the speed of a city’s attention."
+  },
+  {
+   "t": "narrate",
+   "text": "A man on a delivery scooter riding the long way round with a zipped pocket against his ribs, whose horn, when he leans on it at a crossing,"
+  },
+  {
+   "t": "narrate",
+   "text": "plays the first two notes of a bus that stopped running years ago, so that an old woman waiting at the corner lifts her hand to it out of habit and then lowers it. An old German hosing down a grill that is already clean."
+  },
+  {
+   "t": "narrate",
+   "text": "A pharmacist in Poblano who has turned her sign to CERRADO and sits behind the blind in the brown light, with a jar of lollipops and a cloth-bound book, not reading it."
+  },
+  {
+   "t": "narrate",
+   "text": "A man who signs everything, drinking alone in a bar on the coast road, with his back to the sea."
+  },
+  {
+   "t": "narrate",
+   "text": "A bus called La Tia parked outside a house in the mountains where a band is playing a wedding with no bride, and the guests are dancing anyway, and the bride’s mother is crying, and nobody is sure which way."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy lying awake under the end of a road with his hand on a smaller girl’s chest, and around him sixty children breathing in the same slow time, like a single animal asleep in the shade of a single bone."
+  },
+  {
+   "t": "narrate",
+   "text": "A woman whose face makes the pigeons lift, standing very still in front of a mirror wearing a pillowcase, with her palm flat against the place where a face would be."
+  },
+  {
+   "t": "narrate",
+   "text": "A blind woman on the edge of a bed, counting backwards from ten under her breath and stopping, on purpose, at three. A woman in a red room under the stairs, pinning up a print of a figure with no face."
+  },
+  {
+   "t": "narrate",
+   "text": "A man at the top of a house writing [i]who paid my seat[/i] by the light of a candle. An old man under a green lamp with a brush made of three hairs, not painting anything at all."
+  },
+  {
+   "t": "narrate",
+   "text": "A fruit seller asleep on her cart with her feet up, one wheel still squeaking in her dreams. A bird seller asleep with a cage beside his bed, and in the cage a grey bird awake."
+  },
+  {
+   "t": "narrate",
+   "text": "A kind old doctor in a white coat in a white room under an overpass, writing numbers on plastic bracelets with a marker, one after another, very neatly, and blowing on each number so it will dry."
+  },
+  {
+   "t": "narrate",
+   "text": "And in the grove on the hill, behind a fence of wire diamonds, a small grey bird singing the east wind three hundred times, and holding it, on the three hundred and first, at the top."
+  },
+  {
+   "t": "narrate",
+   "text": "Midnight. The middle of the fortnight. Seven days to go. The city turns over in its sleep and lies on its other side."
+  },
+  {
+   "t": "narrate",
+   "text": "On the dashboard, for the first time in the fortnight, the three saints are not facing forward. They are facing each other, as if conferring."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]End of Stopover 3.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch33_tree_comes_down_1"
+  }
+ ]
+}

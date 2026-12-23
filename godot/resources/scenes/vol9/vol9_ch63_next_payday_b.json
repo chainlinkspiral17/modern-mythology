@@ -1,0 +1,270 @@
+{
+ "id": "vol9_ch63_next_payday_b",
+ "vol": 9,
+ "chapter": 63,
+ "type": "chapter",
+ "title": "Next Payday",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch63_next_payday.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Payday came up the avenue around us like a tide coming in over flats."
+  },
+  {
+   "t": "narrate",
+   "text": "It comes the same way every fortnight, and it is never the same."
+  },
+  {
+   "t": "narrate",
+   "text": "First the shutters: the bakery, the pawnshop, the Caja de Pagos on the corner of the Calle de los Plateros, where the city’s own workers queue at a barred window for their envelopes. By seven the queue went round the block."
+  },
+  {
+   "t": "narrate",
+   "text": "Street sweepers in their orange, still sweeping up last night’s petals as they waited, so that the queue moved forward on a clean path of its own making."
+  },
+  {
+   "t": "narrate",
+   "text": "Nurses, two of them from the Clínica del Puente, standing a little apart from the others with their arms folded, not talking."
+  },
+  {
+   "t": "narrate",
+   "text": "A man from the Ministry of Roads in a tie, who looked at the gold names on the walls opposite and then at the pavement and then at nothing, and did not take off his badge, and did not straighten it either."
+  },
+  {
+   "t": "narrate",
+   "text": "At the pawnshop they came out the other way, in reverse, holding what they had pawned on the eighth day of the fortnight when the money ran out, and had come back today to buy back with the money that had come in: a guitar, a christening gown in tissue paper,"
+  },
+  {
+   "t": "narrate",
+   "text": "a sewing machine carried in two arms like a sleeping dog, a set of false teeth in a jar, a wedding ring, which the woman who had bought it back put on immediately, there on the step, and then took off, and looked at, and put in her purse instead."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind the counter the pawnbroker wrote each one in his book, the paid ones, crossing them out with a ruler. He has a book too. Everyone in Por Puesto has a book."
+  },
+  {
+   "t": "narrate",
+   "text": "Children went past with their first coins of the fortnight hot in their fists, to the kiosk for sweets, and every one of them, without exception,"
+  },
+  {
+   "t": "narrate",
+   "text": "stopped at the corner and looked at the photograph taped to the lamp post there, a wall of gold names and a row of birds, and read the word under it, slowly, moving their lips, [i]RECEIPT[/i], and went on to buy their sweets."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning, for the first time any of us could remember, the city looked up from counting its envelopes to see what it had been paid for."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "The other riders came, as they do on payday, and paid, and got off where they get off."
+  },
+  {
+   "t": "narrate",
+   "text": "The Widow of Seven Weddings got in at the stand in her dress, which was grey with ash from the Tower, and asked for the church of San Judas, and sat in the second row with her bouquet on her knees."
+  },
+  {
+   "t": "narrate",
+   "text": "At the church she did not get off. She sat looking at its doors, and then she took off her veil and folded it and put it in her handbag, and said to La Colectora, “Take me home, please. I’ve changed my mind.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She paid the fare both ways. Nobody had ever seen her go home."
+  },
+  {
+   "t": "narrate",
+   "text": "We took her. It is on the Calle de los Plateros, it turns out, above a shop that mends clocks, a narrow blue door we have passed ten thousand times."
+  },
+  {
+   "t": "narrate",
+   "text": "She got out and stood on the step with her key in her hand and the bouquet under her arm, the plastic lilies, and looked at the door as she had looked at the church, and we waited, because you wait. Then she opened it."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere above the clock shop, a window we had never seen open was open, and a curtain was going in and out of it in the morning air like something breathing."
+  },
+  {
+   "t": "narrate",
+   "text": "The Sleeping Salesman woke up."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been asleep on our back bench for fourteen days with his sample case open on his lap, the clinic’s vitamins in their rows of little white boxes with the road and the sun on the lids."
+  },
+  {
+   "t": "narrate",
+   "text": "At the market stop he opened his eyes and looked at his case and looked out of the window at the gold names on the butchers’ wall, and closed the case, very gently, the way you close a coffin, and got off, and left it on the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora threw it in the bin at the corner without opening it."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood on the pavement for a moment in the crumpled suit he had slept in for a fortnight, blinking, a man of about fifty with a good face going to seed, and he turned round to the van and said, through the open door, the first words anyone had ever heard him say awake:"
+  },
+  {
+   "t": "narrate",
+   "text": "“What day is it?”"
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "Payday."
+  },
+  {
+   "t": "narrate",
+   "text": "He nodded, as if this were the answer he had been afraid of and also the one he wanted, and felt in his jacket, and found nothing, and felt in the other side, and found nothing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and La Colectora said, “You’re paid up,” which she has never said to anyone, and he walked away into the market without his case, with his hands in his empty pockets, looking at everything."
+  },
+  {
+   "t": "narrate",
+   "text": "The Bird Seller got in at the gate with his wall of cages on a handcart, all of them empty, all their little wire doors open. The one-eyed parrot was on his shoulder."
+  },
+  {
+   "t": "narrate",
+   "text": "He paid, and sat with the cages beside him, and said nothing for three stops."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the parrot, which recites the government’s slogans backwards, opened its beak and said something nobody had ever heard it say, which was not backwards,"
+  },
+  {
+   "t": "narrate",
+   "text": "and was not a slogan, and was the east-wind song, very badly, the way a parrot sings a song it has only heard once from a young grey bird at dawn. The Bird Seller began to cry."
+  },
+  {
+   "t": "narrate",
+   "text": "He got off at the next stop and walked away with the empty cages bumping behind him."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "All morning La Colectora kept her fare book open on her knee."
+  },
+  {
+   "t": "narrate",
+   "text": "She has kept a fare book for fifty years. It is a school exercise book, the kind with a cardboard cover, and when one fills she starts another, and she keeps them all, nobody knows where."
+  },
+  {
+   "t": "narrate",
+   "text": "In it she writes every fare anyone has ever owed us. Not the paid ones. Only the owed."
+  },
+  {
+   "t": "narrate",
+   "text": "The page for this fortnight was full: the boy from the market who rode to the clinic on Day 4 and never paid; the drunk who gave us a button; the minister’s driver, who said he would pay us later, which is what the minister’s driver always says."
+  },
+  {
+   "t": "narrate",
+   "text": "At half past nine the drunk came back."
+  },
+  {
+   "t": "narrate",
+   "text": "We did not know him. A drunk on a payday night and the same man sober on a payday morning are two different passengers and should pay two different fares."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a big man in a clean shirt with his hair wet from the tap and the expression of someone who has been told what he did by his wife, and he came up to the door at the stand and held out a coin, a real one, current, and said, “I believe I owe you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora looked in her book. She looked at him."
+  },
+  {
+   "t": "narrate",
+   "text": "“You gave us a button,” she said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I know.” He went red. “It was off my good jacket. She’s been on at me all morning. Is there any chance…”"
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora put her hand in her pouch, among the coins of fifty years, and felt about without looking, and brought out a button, a brown one, horn, with four holes, and gave it to him, and took the coin, and drew a line through his name with her ruler."
+  },
+  {
+   "t": "narrate",
+   "text": "He held the button in his palm as if it were a tooth he had lost as a child and been given back."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s been in there with all that money,” he said."
+  },
+  {
+   "t": "say",
+   "char": "La Colectora",
+   "expr": "neutral",
+   "text": "It’s been in there with everybody’s."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody came for the boy who went to the clinic. Nobody came for the minister’s driver. She did not cross them out. She did not need to. They were on a page that was finished."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning she turned to a clean page, and drew seven lines down it with a ruler, like seats."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not write any names. She wrote at the top of the page, in her round schoolgirl hand: [i]Terminal Cielo. Day 14.[/i] And under it, at the head of the seventh line: [i]Paid.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Then she licked her pencil and waited."
+  },
+  {
+   "t": "narrate",
+   "text": "She had counted them on the first payday, from this same stand, in the dark, before any of them knew they were coming: a girl with a camera,"
+  },
+  {
+   "t": "narrate",
+   "text": "a boy who moves on his hands, two men from the market who were not speaking, a woman whose face makes the pigeons lift, an old woman who cannot see and does not need to. Six."
+  },
+  {
+   "t": "narrate",
+   "text": "We heard her count them under her breath, the way she counts the coins in her pouch, by feel. We did not know then that she was not counting passengers. She was counting what was owed."
+  },
+  {
+   "t": "narrate",
+   "text": "This morning, at ten to eleven, with the book on her knee and the pencil behind her ear, she counted again, under her breath, the same six, in the same order, and then she stopped,"
+  },
+  {
+   "t": "narrate",
+   "text": "and looked down the avenue toward Poblano, toward a yellow door and a top-floor window, and counted one more, and did not say it aloud, and did not write it down."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch63_next_payday_c"
+  }
+ ]
+}

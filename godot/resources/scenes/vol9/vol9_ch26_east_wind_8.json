@@ -1,0 +1,68 @@
+{
+ "id": "vol9_ch26_east_wind_8",
+ "vol": 9,
+ "chapter": 26,
+ "type": "chapter",
+ "title": "East Wind",
+ "part": "Stopover 3: Market",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch26_east_wind.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "8.",
+   "sub": "East Wind",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "In the late afternoon a man came up the hill on the other side of the fence with a wardrobe on his back."
+  },
+  {
+   "t": "narrate",
+   "text": "It was not a wardrobe. It was a cage, tall and wooden, full of birds, green and blue and yellow, so many that the cage seemed to be made of feathers with a little wood in between to hold them. The birds in the cage were talking."
+  },
+  {
+   "t": "narrate",
+   "text": "Not singing. Talking, in the loud flat voices of the men in orange, saying words in the wrong order."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]CITY HEALTHY A FOR.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]TOMORROW BUILDS ROAD THE.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]GATE AT PRESENT.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "On top of the cage, tied on with string, there was a small cage with nothing in it, and its door was open."
+  },
+  {
+   "t": "narrate",
+   "text": "The man set the cage down by the fence and took out a long net on a pole and began, very patiently, to look up into the trees on the other side of the wire."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch26_east_wind_9"
+  }
+ ]
+}

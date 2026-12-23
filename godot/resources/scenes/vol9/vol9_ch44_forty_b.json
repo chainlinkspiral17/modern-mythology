@@ -1,0 +1,130 @@
+{
+ "id": "vol9_ch44_forty_b",
+ "vol": 9,
+ "chapter": 44,
+ "type": "chapter",
+ "title": "Forty",
+ "part": "Stopover 5: Nesting Dolls",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch44_forty.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[b]THE LEDGER TOUR. ROUTING (draft, back of a ministry flyer, Day 9):[/b]"
+  },
+  {
+   "t": "narrate",
+   "text": "1. Market, behind the butchers’ row (the pineapple wall, they owe me a wall)\n2. Market, behind the tomato women (ask first, they bite)\n3. La Costilla, the pillars, as many as there are cans"
+  },
+  {
+   "t": "narrate",
+   "text": "4. Clínica del Puente, front steps (risers, one line a step, like the Plaza)\n5. TropiArepa (Nena will kill me, then she’ll want a cut)"
+  },
+  {
+   "t": "narrate",
+   "text": "Load in after dark. Two nights for the prints, one night for the walls. Nobody sleeps. Primer from Yaya, she knows a church. Lázaro does the second wall, he can’t do capitals but he can do straight. Gold for the names."
+  },
+  {
+   "t": "narrate",
+   "text": "RED FOR THE CAPITALS, like the book. No signature. If they ask who did it, it was the city."
+  },
+  {
+   "t": "narrate",
+   "text": "Encore: none. We’ll be gone."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "He walked home the same way, past the white rectangles, in the late afternoon, and at the right angle the jaguar’s cap was coming up through the grey like a bruise."
+  },
+  {
+   "t": "narrate",
+   "text": "On Calle Vidrio the two men in pressed shirts were standing on either side of the green chair, looking at the laundromat, not at him. He crossed the road to them. He did not decide to."
+  },
+  {
+   "t": "narrate",
+   "text": "His feet did it, the way they found the stage in the dark in towns he’d never played."
+  },
+  {
+   "t": "narrate",
+   "text": "They watched him come. They had the faces the market had described, pleasant and smooth and without anything in them, faces that had been ironed with the shirts. Up close they were younger than he’d thought."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them had a shaving cut on his jaw, very small, carefully dabbed, and Timtam found that this was the most frightening thing about them, that they bled, that they were careful about it."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat down on the green chair."
+  },
+  {
+   "t": "narrate",
+   "text": "It was still warm from the sun. He had lifted the glass of water off the seat first and set it down on the pavement beside the chair leg, under its saucer."
+  },
+  {
+   "t": "narrate",
+   "text": "It was full again; his mother must have filled it after they drank it at eleven, so that it would be there for them tomorrow."
+  },
+  {
+   "t": "narrate",
+   "text": "He sat with his elbows on his knees and the can of red rattling in his jacket and looked across the road through the steamy window at his mother, folding, and after a while she looked up and saw him sitting in the chair she had put out for the men who were watching her,"
+  },
+  {
+   "t": "narrate",
+   "text": "between the two of them, and she put her hand over her mouth, and then, slowly, the way she had once done for a boy on a bumper, she took it away and waved."
+  },
+  {
+   "t": "narrate",
+   "text": "He waved back."
+  },
+  {
+   "t": "narrate",
+   "text": "Neither of the Planchados moved."
+  },
+  {
+   "t": "narrate",
+   "text": "They stood one on each side of him like the two thieves, and the street went past, and the vans went up the hill singing, and after the length of a song, a long one, with a bridge, Timtam stood up and said, very politely, “Thanks for keeping my seat,” and went in to help her fold."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Written on the back of a TropiArepa order pad, left on the kitchen table:[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]who pays for the friend when the friend’s in the hole,\nyou do, you idiot, you pay with the whole.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "(Bad. Fix later. Keep the idiot.)"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch45_humboldt"
+  }
+ ]
+}

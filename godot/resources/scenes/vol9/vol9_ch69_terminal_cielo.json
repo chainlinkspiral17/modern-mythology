@@ -1,0 +1,230 @@
+{
+ "id": "vol9_ch69_terminal_cielo",
+ "vol": 9,
+ "chapter": 69,
+ "type": "chapter",
+ "title": "Terminal Cielo",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch69_terminal_cielo.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Terminal Cielo",
+   "sub": "Terminus: Next Payday",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "We have carried this city for fifty years. We know its weight better than anyone. We know what a market woman weighs with her crates and what a minister weighs with his conscience, which is less than you would think."
+  },
+  {
+   "t": "narrate",
+   "text": "We know what the dead weigh. They weigh something. Not much. The weight of a coat."
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you what they weighed this morning, the six, because Don Ezequiel felt every gram of it in the steering and nobody else will ever write it down."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy in the front seat weighed what a boy weighs, less what the city never gave him, plus a margarine tub of black beans and a lollipop in his cheek."
+  },
+  {
+   "t": "narrate",
+   "text": "The two in the back row weighed exactly the same, to the gram, which both of them would deny, and which we checked twice on the hill out of the market, and which came out the same both times."
+  },
+  {
+   "t": "narrate",
+   "text": "The blind woman weighed nineteen years of dark and half an arepa from 1981. The woman beside her weighed less than she had the day before by the weight of a scarf, a hat and a pair of glasses, and more by the weight of a moon."
+  },
+  {
+   "t": "narrate",
+   "text": "The one with the print on her knees weighed what a camera weighs with its eye open, which is more than a camera with its cap on, though no scale in the world would show it."
+  },
+  {
+   "t": "narrate",
+   "text": "At the yellow door in Poblano we waited for the last fare."
+  },
+  {
+   "t": "narrate",
+   "text": "The writer did not come down. He stood at the window beside the door, the window of the room with the piano, with his bag packed at his feet and his notebook open in his hand."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora looked up at him, for the first time in fourteen days, properly, the way she looks at a passenger she will never see again."
+  },
+  {
+   "t": "narrate",
+   "text": "We had been carrying him in our second row since the airport, since the tunnel, since the lights went out and something sat down beside him on the first day and he did not know what it was."
+  },
+  {
+   "t": "narrate",
+   "text": "In the window above him, the library window, an old man stood with his hand flat on a red book, not waving."
+  },
+  {
+   "t": "narrate",
+   "text": "The street was very quiet. The candles in every window had burned down to their saucers. A shutter painted with a dead bookbinder’s name rattled once in the wind and was still."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere down the hill a radio was playing a bolero about a woman who would wait until the sea ran dry. La Colectora did not sing."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood on the step with her exercise book open on her forearm and her pencil in her hand and waited, and we waited with her,"
+  },
+  {
+   "t": "narrate",
+   "text": "the way we have waited at a thousand stops for a fare that was running for us down the street with one hand up, except that this fare was standing perfectly still behind a pane of glass, and was not going to run."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not get in."
+  },
+  {
+   "t": "narrate",
+   "text": "We felt the passenger come out of the house instead."
+  },
+  {
+   "t": "narrate",
+   "text": "Out of the room where he stood, as if it had been standing at his shoulder all fortnight; down the hall, past the table where the letters are left; through the yellow door and across the step he had not taken."
+  },
+  {
+   "t": "narrate",
+   "text": "A cold breath, a weight like a coat being laid across a seat."
+  },
+  {
+   "t": "narrate",
+   "text": "It sat down in the last seat, beside the woman with the print on her knees, and the seat sank by the width of a breath, and the saints on the dashboard turned, all three, with a small sound like a coin settling, away from the house and toward the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "La Colectora looked at the seventh line in her exercise book. It had said [i]Paid[/i] since the morning. Now, under it, in her round schoolgirl hand, though she had not moved the pencil, it said: [i]One face. His. Kept.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She closed the book."
+  },
+  {
+   "t": "narrate",
+   "text": "The writer stayed at the window. He would stay there, he would write later, until we were smaller than a word. Don Ezequiel put us in gear."
+  },
+  {
+   "t": "narrate",
+   "text": "Seven fares. Six bodies. Full."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody in the van said anything for two streets."
+  },
+  {
+   "t": "narrate",
+   "text": "Then the painter in the back row leaned forward, very slightly, toward the woman in the middle, and said, without looking at the seat beside her, “Is it there?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” said the woman with the print."
+  },
+  {
+   "t": "narrate",
+   "text": "“What’s it like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She did not answer. She did not look either. She looked straight ahead, at the back of the boy’s head and the wrapper on the sun visor and the road coming at the windscreen, and her hand on the camera strap was very still."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the woman by the window who answered, because the blind woman had asked her to, under her breath, with a hand on her arm: [i]describe it to me.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s sitting up very straight,” she said. “Like a man in church who isn’t sure he’s allowed. It has its hands on its knees. Its coat is good wool, old, worn at the cuffs. There’s nothing where its face is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She was quiet a moment. “It’s looking out of the window. I think it’s looking at the city. I think it’s the first time it’s seen it from inside.”"
+  },
+  {
+   "t": "say",
+   "char": "The Blind Woman",
+   "expr": "neutral",
+   "text": "Does it frighten you?"
+  },
+  {
+   "t": "narrate",
+   "text": "The woman with the face thought about it, honestly, the way she does everything now."
+  },
+  {
+   "t": "narrate",
+   "text": "“No,” she said. “It’s the only one in here who’s never stared at me.”"
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "We went up the on-ramp past the place where the ribbon had been."
+  },
+  {
+   "t": "narrate",
+   "text": "There was nothing on the road but us. The barrier was up. The minister had not come back."
+  },
+  {
+   "t": "narrate",
+   "text": "The consortium had not sent the first official car, the one with the flags on its wings that was supposed to cross the road at noon for the cameras."
+  },
+  {
+   "t": "narrate",
+   "text": "It was parked at the bottom of the ramp with its engine off and its driver asleep at the wheel, and on its windscreen someone had taped a photograph of a wall with gold names on it and the word [i]RECEIPT.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "So we were the first."
+  },
+  {
+   "t": "narrate",
+   "text": "At the top of the ramp, where the map still flapped on the guardrail, the crew stood on the hard shoulder beside eighteen white names with bird tracks walking through them: a crowd of children waving, and an old woman with a hammock on her shoulder, and a very small girl with both fists in the air."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy in the front seat did not wave back. He held his hand flat against the window until they were gone."
+  },
+  {
+   "t": "narrate",
+   "text": "The first vehicle over the finished highway of Por Puesto was a fifty-year-old van with three saints on the dashboard, a lollipop wrapper stapled to the sun visor, two grey birds on the roof rack, and seven fares."
+  },
+  {
+   "t": "narrate",
+   "text": "We will tell you what we saw, because they were too busy looking to remember."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch69_terminal_cielo_b"
+  }
+ ]
+}

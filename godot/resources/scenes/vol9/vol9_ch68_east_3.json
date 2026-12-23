@@ -1,0 +1,76 @@
+{
+ "id": "vol9_ch68_east_3",
+ "vol": 9,
+ "chapter": 68,
+ "type": "chapter",
+ "title": "East",
+ "part": "Terminus: Next Payday",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "3.",
+   "sub": "East",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "At the street where the round machines turn behind the windows it took two more."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird did not know what the machines were."
+  },
+  {
+   "t": "narrate",
+   "text": "She knew they turned, and that the windows were warm, and that a woman stood behind one of them with both hands flat on the glass, as if the glass were the side of a nest, and that the van slowed for her without stopping, the way a branch bends for a wind it knows."
+  },
+  {
+   "t": "narrate",
+   "text": "From up here the young grey bird could see the threads again."
+  },
+  {
+   "t": "narrate",
+   "text": "She had seen them first on the evening of the parade, from high over the avenue: a mark on every person in the color that has no name, a track, running back from each of them to the place they had come from."
+  },
+  {
+   "t": "narrate",
+   "text": "Six of them had run the other way, forward, out of the crowd and up the road toward the mountain, brighter than the others, too far to follow."
+  },
+  {
+   "t": "narrate",
+   "text": "Now four of the six were under her, in the van, through the metal. The boy’s, which came out of his palm. The two that crossed and recrossed each other like vines on one pillar."
+  },
+  {
+   "t": "narrate",
+   "text": "And when the van stopped two doors up and the woman with the face and the blind woman got in, two more, one at a mouth, which was moving, and one very old and grey, which had been lying on the ground for nineteen years and was lifting."
+  },
+  {
+   "t": "narrate",
+   "text": "They did not run back. They ran forward, all of them, out of the front of the van, along the road, ahead of the bumper."
+  },
+  {
+   "t": "narrate",
+   "text": "The van was not following the road. It was following them. The way a needle follows its thread."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch68_east_4"
+  }
+ ]
+}

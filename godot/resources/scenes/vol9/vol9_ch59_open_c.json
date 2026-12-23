@@ -1,0 +1,202 @@
+{
+ "id": "vol9_ch59_open_c",
+ "vol": 9,
+ "chapter": 59,
+ "type": "chapter",
+ "title": "Open",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch59_open.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "say",
+   "char": "Her Father",
+   "expr": "neutral",
+   "text": "I came to Por Puesto in the year of that parade."
+  },
+  {
+   "t": "narrate",
+   "text": "She was not listening."
+  },
+  {
+   "t": "narrate",
+   "text": "She was watching the row of old clothes at the foot of the ramp, and the ring of market people around Stuttgart a little way off, and the truck with the band on it so full of people it was sinking, and the minister climbing the steps of the on-ramp to the ribbon."
+  },
+  {
+   "t": "narrate",
+   "text": "Below her the drums had found the beat of the chorus from the walls, and the whole avenue was singing it."
+  },
+  {
+   "t": "narrate",
+   "text": "She would tell herself later that she had heard him. She hadn’t."
+  },
+  {
+   "t": "narrate",
+   "text": "She would read his words years afterwards on a contact sheet, under a magnifying glass, in the grain of a print where his mouth was moving, and not be able to make them out, and decide what they were."
+  },
+  {
+   "t": "narrate",
+   "text": "The camera heard him. It hears everything that stays long enough."
+  },
+  {
+   "t": "narrate",
+   "text": "“I was apprenticed to a binder in a grey country of rain,” he said. “And I came here with my tools in a suitcase because a man from the Fund wrote to my master and said they needed someone who could make a ledger that would last."
+  },
+  {
+   "t": "narrate",
+   "text": "And on my first night your mother took my photograph. She was eighteen. She was standing on a roof."
+  },
+  {
+   "t": "narrate",
+   "text": "I was walking past underneath with my suitcase and the parade was going by and she held the shutter open and I walked straight through the picture. She said afterwards I was the only person in it who wasn’t there."
+  },
+  {
+   "t": "narrate",
+   "text": "She said I came out as a man-shaped gap.” He laughed. “I said, then you’ll have to keep me. So you can fill me in.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He looked round at the tar, the parapet, the water tank, the hatch, as if he had only now noticed where he was sitting."
+  },
+  {
+   "t": "narrate",
+   "text": "“This roof,” he said. “I think it was this roof. There was a hat shop under it. She wouldn’t tell me for a year whether she’d meant to catch me or I’d just been in the way. Then she said both."
+  },
+  {
+   "t": "narrate",
+   "text": "She said that’s what a long exposure is. Everything that was meant and everything that was in the way, and you can’t get one out without the other.” He turned his empty coffee cup in his hands. “I didn’t want to be in a picture."
+  },
+  {
+   "t": "narrate",
+   "text": "I didn’t want to be in this city. I was going to bind their book and take their money and get on the first bus. I had the ticket. I kept it for years in my wallet, the bus ticket, until it went soft. I never used it."
+  },
+  {
+   "t": "narrate",
+   "text": "I think she knew I wouldn’t. I think that’s why she kept the shutter open.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The minister reached the ribbon."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel watched the scissors go up."
+  },
+  {
+   "t": "narrate",
+   "text": "At the edge of the crowd, by a lamp post, she saw Mark with his notebook, writing without looking down."
+  },
+  {
+   "t": "narrate",
+   "text": "And beside him, very close, standing still the way only something that has stood still for fifty years can stand, a figure in a long coat with a smooth pale oval for a face."
+  },
+  {
+   "t": "narrate",
+   "text": "She did not need to check the camera. She knew it was in. It had been in every picture. It would be in this one more than any other, because it was the one thing in the whole avenue that had not moved once since the first drum."
+  },
+  {
+   "t": "narrate",
+   "text": "Mark did not look up at the roof. He did not look at the figure beside him either. He wrote."
+  },
+  {
+   "t": "narrate",
+   "text": "She remembered him in the doorway of the music room on the first night with his pencil behind his ear, not looking at her, looking at the bench,"
+  },
+  {
+   "t": "narrate",
+   "text": "and saying [i]do you see that too[/i] in a voice that was not quite a question, and how she had hated him a little for seeing it, because she had come all the way home to be the only one. She did not hate him now."
+  },
+  {
+   "t": "narrate",
+   "text": "She found that she was sorry for him, standing there in the moving crowd with the only still thing in the city at his elbow like a dog, writing it all down, the way you would be sorry for a man who is the only sober person at a wedding."
+  },
+  {
+   "t": "narrate",
+   "text": "Further up, in the moving crowd, she saw Chupa."
+  },
+  {
+   "t": "narrate",
+   "text": "Chupa with her scarf off, with Miriam on her arm, walking up the avenue toward the ramp with her face lifted to the lamps, talking, talking, and Miriam’s head turned to her, drinking it in. They did not stand still."
+  },
+  {
+   "t": "narrate",
+   "text": "They would not be in the picture."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel found that she minded that more than anything else that evening, and could not have said why, and then could: because it was the first time in four years that anyone had been able to look at Chupa, and the camera was going to miss it."
+  },
+  {
+   "t": "narrate",
+   "text": "So she looked, instead. She stood up from the tripod and looked, with her own eyes, at a quarter of a second, the old way, for as long as Chupa was in sight, which was not long."
+  },
+  {
+   "t": "narrate",
+   "text": "The scissors closed."
+  },
+  {
+   "t": "narrate",
+   "text": "From the far end of the empty deck came a sound like rain on a tin roof."
+  },
+  {
+   "t": "narrate",
+   "text": "Her father stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not stood up once since the first drum."
+  },
+  {
+   "t": "narrate",
+   "text": "He got out of the folding chair the way old men do, in stages, one hand on his knee and one on the parapet, and then he stood with both hands flat on the warm stone of the parapet the way she had seen him lay a hand flat on a book when the glue was setting,"
+  },
+  {
+   "t": "narrate",
+   "text": "and looked up the road at the children going onto it, very small, the boy on his board at the front and the others behind him like a tail, and the two grey birds over the white line."
+  },
+  {
+   "t": "narrate",
+   "text": "He did not say anything. He did not need to."
+  },
+  {
+   "t": "narrate",
+   "text": "He was standing still, and she was standing still, and the camera was taking them both, the old man and the woman on the roof behind the lens, where a photographer can never be in her own picture except as a shadow;"
+  },
+  {
+   "t": "narrate",
+   "text": "and she thought, without wanting to, of her mother on this same tar fifty years ago, holding a shutter open over a young man with a suitcase, and of how long it takes, sometimes, to fill somebody in."
+  },
+  {
+   "t": "narrate",
+   "text": "Maribel did not close the shutter. Not yet."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood beside her father and let it all in, the children and the road and the masks and the old clothes and the gap where a young man with a suitcase had walked through the parade fifty years ago, and whatever else this city had been keeping a seat for, open, open, open."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch60_hotel_on_the_mountain"
+  }
+ ]
+}

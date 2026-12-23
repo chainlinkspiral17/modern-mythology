@@ -1,0 +1,134 @@
+{
+ "id": "vol8_ch35_vii_from_the_lectern",
+ "vol": 8,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "Commentaries on the Last Game — VII. From the Lectern",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch35_commentaries_on_the_last.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "VII. From the Lectern",
+   "sub": "Commentaries on the Last Game",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]On the last evening of the hundred-and-fifty-fifth year, after the commentaries had been read and copied and argued and glossed, a reader of the Plural stood up at the back of the Long Reading Room and asked the Analyst, at the lectern, which of them was right.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The compiler gives the answer as it was spoken.[/i]"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "The reader asked if it would ever know."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Observation. Someone is coming who will. I don’t know when."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I have a log of the old world, and the log says she is twenty-seven years old, and lives in a city in the rain, and draws for a living, and has not been in Arcadeum since she was sixteen, and her father is dead, and his house on the hill is empty, and the sticks are hers."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "That is what can be known. Whether she comes is not."
+  },
+  {
+   "t": "narrate",
+   "text": "The reader asked what the order should do until she does."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst was quiet for a long time. The compiler, who was on the middle bench, turned around to look, and saw that the Analyst had its hands flat on the lectern made out of a control panel that nobody can identify, and was looking down at them."
+  },
+  {
+   "t": "narrate",
+   "text": "“Leave it lit,” it said finally. “Don’t touch it. Don’t count the columns again; Pell’s already done it, and Pell is right. Don’t go to the farthest hall in crowds."
+  },
+  {
+   "t": "narrate",
+   "text": "If you have to go, go alone, and stand at the end of the aisle, and don’t go any closer than that, because there’s someone on the floor there who loved him, and it hasn’t moved in five years, and it’s tired.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst lifted its hands from the lectern. “And when she comes, if she comes, turn around. All of you. Every reader in every hall. Turn your backs and let her walk. Don’t ask her what it says.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Someone on the Singular benches asked: And if she tells us?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "Then you’ll know. And it’ll be hers that she told you. Which is a different thing from it being ours."
+  },
+  {
+   "t": "narrate",
+   "text": "The Long Reading Room was quiet."
+  },
+  {
+   "t": "narrate",
+   "text": "Then, at the back, the reader of the Plural who had asked sat down."
+  },
+  {
+   "t": "narrate",
+   "text": "And on the eastern benches an old woman in faded gray, Sister Ammon Grail, keeper of the Wall of Unfinished Things, who had asked eleven thousand readers to walk to a dead man’s chair,"
+  },
+  {
+   "t": "narrate",
+   "text": "stood up very slowly, and turned around, and stood with her back to the lectern, facing the door, the way the Turned do."
+  },
+  {
+   "t": "narrate",
+   "text": "The compiler does not know why. She did not say. She stood that way until the room was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Here end the commentaries.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The compiler adds one line, and then is done. In the farthest hall, on the screen of the oldest cabinet, the cursor after THANK YOU FOR has not blinked in five years.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]The keeper on the floor beside the empty stool says it is waiting. The keeper does not say for what. The compiler has not asked.[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch36_dreamer_kneels"
+  }
+ ]
+}

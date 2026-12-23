@@ -1,0 +1,64 @@
+{
+ "id": "vol9_ch58_what_a_bird_sees_10",
+ "vol": 9,
+ "chapter": 58,
+ "type": "chapter",
+ "title": "What a Bird Sees",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch58_what_a_bird_sees.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "10.",
+   "sub": "What a Bird Sees",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "Birds do not think about this. Birds think about seeds and cats and the angle of the sun."
+  },
+  {
+   "t": "narrate",
+   "text": "The young grey bird saw the threads the way she saw the color on her sister’s breast, which was a different color from hers, which she had always known and never needed to understand."
+  },
+  {
+   "t": "narrate",
+   "text": "She did one thing because of them."
+  },
+  {
+   "t": "narrate",
+   "text": "She flew up the new road to where the boy was waiting, and landed on the white line, and walked along it a little way, and looked back at him."
+  },
+  {
+   "t": "narrate",
+   "text": "Her sister did the same."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy looked at them. He looked at the white line, running away up the road under their feet. Then he looked back down at the avenue, where the parade was coming, and the minister was lifting his scissors."
+  },
+  {
+   "t": "narrate",
+   "text": "She saw his thread brighten."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_11"
+  }
+ ]
+}

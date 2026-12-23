@@ -1,0 +1,274 @@
+{
+ "id": "vol8_ch22_freon_b",
+ "vol": 8,
+ "chapter": 22,
+ "type": "chapter",
+ "title": "Freon",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch22_freon.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him. Then she got up and went and got the soap."
+  },
+  {
+   "t": "narrate",
+   "text": "He watched her paint it on the joints with the little brush, one after another, slowly, the way he’d taught her that morning, kneeling in the dirt behind somebody’s house in Oak Forest with her face six inches from the coil,"
+  },
+  {
+   "t": "narrate",
+   "text": "and when she found it, the little froth of bubbles growing and shrinking on a brazed joint like something breathing, she sat back on her heels and looked at it and said, “Oh,” in a voice he’d never heard her use."
+  },
+  {
+   "t": "narrate",
+   "text": "A voice like she’d found something she’d lost."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "There it is."
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "There it is."
+  },
+  {
+   "t": "narrate",
+   "text": "He let her braze it."
+  },
+  {
+   "t": "narrate",
+   "text": "He held the torch steady over her hands and let her feed the rod in, and she did it, and it held, and when they went into the kitchen afterward and stood by the vent over the sink and the first cold air came out of it like a breath,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the old woman who lived there sat down at her kitchen table and put her face in her hands and cried, Esther stood next to him and didn’t say anything and he saw her face, and it was the face from the pool."
+  },
+  {
+   "t": "narrate",
+   "text": "The face from the curb. Listening. Very still."
+  },
+  {
+   "t": "narrate",
+   "text": "“Daddy,” she said, on the fifth day, in the van, on the feeder road, with the power starting to come back in patches across the city, a street of lights here and a dark street there, like a board somebody was filling in."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did you ever want to live somewhere else?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He drove."
+  },
+  {
+   "t": "narrate",
+   "text": "“Laredo,” he said. “Every day. Every single day for twenty years. I’d wake up and the first thing I’d think was, I could go back. I could put everything in the van and drive down 59 and be there by dinner. I could see my mother.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why didn’t you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about it."
+  },
+  {
+   "t": "narrate",
+   "text": "“First I couldn’t,” he said. “I didn’t have the money. Then I met your mom. Then I had the business. Then I had you.” He looked at her across the seat. “Then one morning I woke up and the first thing I thought wasn’t Laredo."
+  },
+  {
+   "t": "narrate",
+   "text": "It was, I wonder if the Fontenots’ compressor’s going to make it through August. And I lay there in bed and I thought, well. I guess that’s that.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "That’s sad."
+  },
+  {
+   "t": "narrate",
+   "text": "“Is it?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t answer. She was looking out the window at the city, at the patches of light and dark, the freeway going on and on beside them in the afternoon heat, flat to the edge of the world."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s sad if you meant to go,” she said. “It’s not sad if you didn’t.”"
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "I meant to."
+  },
+  {
+   "t": "narrate",
+   "text": "“Then it’s sad,” said Esther, and turned on the radio."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t come with him again. The power came back on the fourteenth day, all at once, at four in the afternoon, and every window unit on Larkspur Drive kicked on at the same moment with a sound like a hundred people sighing,"
+  },
+  {
+   "t": "narrate",
+   "text": "and that night Esther went to work at the Whataburger on the feeder road and didn’t come home till two, and the next morning when Ray asked if she wanted to hold the light she said, “I’m tired, Daddy,” and went back to bed."
+  },
+  {
+   "t": "narrate",
+   "text": "He went alone. He went alone for the rest of it. He took the generator off the van and put it back in the shed."
+  },
+  {
+   "t": "narrate",
+   "text": "He cut up the two limbs that had come down on the carport and stacked them by the fence for firewood they’d never burn, because in Houston you didn’t, and Ruth said they looked like bones."
+  },
+  {
+   "t": "narrate",
+   "text": "He hammered the dent out of the van’s hood. It never came all the way out."
+  },
+  {
+   "t": "narrate",
+   "text": "He saw the man once more that year. Across the parking lot of the Whataburger, at night, through the windshield, coming out the glass doors as Ray pulled in to pick up his daughter. Dark shirt. White sneakers."
+  },
+  {
+   "t": "narrate",
+   "text": "The man saw the van and stopped, and they looked at each other across the lot, and the man raised one hand, not a wave, just a hand, held up, the way you’d show somebody you weren’t holding anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Then he walked off into the dark behind the dumpsters and Esther came out the glass doors in her orange-and-white uniform with her hair pulled tight, and got in the van, and didn’t say anything, and neither did he."
+  },
+  {
+   "t": "narrate",
+   "text": "Her window unit died at the end of October. Ray knew it would."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a GE he’d pulled out of a job in Montrose years ago and rebuilt in the carport and put in her window the summer she turned ten, and it had been making a noise since the storm, a rattle in the fan motor like a loose tooth."
+  },
+  {
+   "t": "narrate",
+   "text": "It died at one in the morning. He heard it from his bed. The rattle, then a clunk, then nothing, and the house going quiet around the silence where it had been. He lay there. Beside him Ruth was asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "He listened to the house, the refrigerator, the freeway at the end of the street, the long low sound that never stopped."
+  },
+  {
+   "t": "narrate",
+   "text": "He got up."
+  },
+  {
+   "t": "narrate",
+   "text": "He got the tool bag out of the van in the dark and went down the hall in his undershirt and opened his daughter’s door. She was asleep."
+  },
+  {
+   "t": "narrate",
+   "text": "She was lying on top of the sheet on her side with her face to the wall and her hair down on the pillow, sweating already, her T-shirt stuck to her back. The room was already warming up."
+  },
+  {
+   "t": "narrate",
+   "text": "In Houston at the end of October at one in the morning it was eighty degrees."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the cover off the unit with a screwdriver, quietly, by the light of the flashlight held in his teeth, the way he’d done it ten thousand times in other people’s houses. It was the fan motor. He’d known it was."
+  },
+  {
+   "t": "narrate",
+   "text": "He had one in the van. He’d had one in the van for a month."
+  },
+  {
+   "t": "narrate",
+   "text": "He took the old one out and put the new one in, kneeling on her carpet in the dark with the flashlight in his teeth, and tightened the set screw on the fan blade, and put the cover back on, and plugged it in, and turned it on."
+  },
+  {
+   "t": "narrate",
+   "text": "It came on. A hum. Then the fan. Then the first cold air."
+  },
+  {
+   "t": "narrate",
+   "text": "“Daddy?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He took the flashlight out of his teeth. She’d turned over. She was looking at him in the dark from the bed with her eyes half open."
+  },
+  {
+   "t": "narrate",
+   "text": "“Go back to sleep, baby,” he said. “It died. I fixed it. It’ll be cold in a minute.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at the unit, at the little green light on the front of it. She lay very still on top of the sheet with the cold air starting to come across the room toward her."
+  },
+  {
+   "t": "narrate",
+   "text": "“He says it’s never going to be cold here,” she said. Her voice was thick with sleep. “He says he made it so it would always be hot, because he wanted me to want to leave.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray knelt on the carpet with the screwdriver in one hand and the flashlight in the other."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who says?” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She didn’t answer. Her eyes were closing. The cold air reached her and he saw her pull the sheet up over her shoulder, the way she used to when she was small, and turn her face into the pillow."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’ll be cold in a minute,” Ray said again."
+  },
+  {
+   "t": "narrate",
+   "text": "He stayed there on his knees on her carpet in the dark for a long time after she was asleep. Until his knees hurt too much and he had to get up."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood by the window with his hand flat on the top of the unit, feeling it run, the hum of it, the compressor kicking on, the heart of the thing taking the heat in and pushing it out into the night, where it would be somebody else’s problem."
+  },
+  {
+   "t": "narrate",
+   "text": "The baby sleeps. For a while."
+  },
+  {
+   "t": "narrate",
+   "text": "That was all he could fix. He knew it then, standing at the window with his hand on the unit and his daughter asleep behind him. He’d know it every day after. The coil, the leak, the fan motor in the dark. Not the rest of it."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the heat. Nobody fixes heat."
+  },
+  {
+   "t": "narrate",
+   "text": "All you can do is move it, for a while, from one room to another, and stand in the doorway and feel the cold come out, and watch the face of the one you did it for, and hope that for a little while it’s enough to make them want to stay."
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch23_man_at_the_whataburger"
+  }
+ ]
+}

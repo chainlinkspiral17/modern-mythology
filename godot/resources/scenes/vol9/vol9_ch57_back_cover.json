@@ -1,0 +1,80 @@
+{
+ "id": "vol9_ch57_back_cover",
+ "vol": 9,
+ "chapter": 57,
+ "type": "chapter",
+ "title": "RUTA 99 #1 (One Night Only) — BACK COVER",
+ "part": "Stopover 6: Carne Calle Valle",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch57_ruta_99_1_one.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "BACK COVER",
+   "sub": "RUTA 99 #1 (One Night Only)",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Lettering note: do this one like the ads in the back of the old ones. The X-ray specs. The sea monkeys. The muscles in ten days. Cheap red ink, bad registration, a coupon with a dotted line.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 1. A SMILING FAMILY OF FOUR IN 1950S CLOTHES, DRAWN BADLY, STANDING IN A FIELD THAT IS FLOWING WITH WHITE AND GOLD. BEES THE SIZE OF DOGS. A COW WITH A HALO. A ROAD RUNNING STRAIGHT INTO A SMILING SUN."
+  },
+  {
+   "t": "narrate",
+   "text": "HEADLINE: SEND NO MONEY!*"
+  },
+  {
+   "t": "narrate",
+   "text": "HEADLINE: YOUR VERY OWN LAND OF MILK AND HONEY!"
+  },
+  {
+   "t": "narrate",
+   "text": "COPY: Amaze your neighbors! Never sleep again! Just clip the coupon and your seat will be HELD for you, FREE, by our friendly drivers, until the VERY LAST FARE IS PAID!"
+  },
+  {
+   "t": "narrate",
+   "text": "SMALL PRINT: *Fare already paid by your children. Allow fifty years for delivery. Not valid in La Costilla, La Hondonada, Los Mil Escalones, Barrio Espejo, or anywhere anyone lives."
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 2. THE COUPON, WITH A DOTTED LINE AND A LITTLE PAIR OF SCISSORS."
+  },
+  {
+   "t": "narrate",
+   "text": "COUPON: NAME: ______ ROUTE: ______ SEATS: 6 7 (circle one) I OWE: ______"
+  },
+  {
+   "t": "narrate",
+   "text": "Panel 3. IN THE BOTTOM CORNER OF THE COUPON, IN PENCIL, IN SOMEBODY ELSE’S HANDWRITING, ROUND AND CAREFUL, LIKE A SCHOOLGIRL’S:"
+  },
+  {
+   "t": "narrate",
+   "text": "HANDWRITING: [i]Paid.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "CAPTION: Lettering note: I didn’t write that. It was on receipt eleven when I turned it over. I’m leaving it in."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch58_what_a_bird_sees_1"
+  }
+ ]
+}

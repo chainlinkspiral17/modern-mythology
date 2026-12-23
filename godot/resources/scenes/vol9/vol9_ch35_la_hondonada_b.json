@@ -1,0 +1,222 @@
+{
+ "id": "vol9_ch35_la_hondonada_b",
+ "vol": 9,
+ "chapter": 35,
+ "type": "chapter",
+ "title": "La Hondonada",
+ "part": "Stopover 4: Fever",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch35_la_hondonada.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 1 second. Subject: a lane in La Hondonada, children in masks.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 4 seconds. Subject: an old man in a doorway, a television behind him.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 30 seconds. Subject: the stairway going down, from the bottom.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Exposure: 3 hours. Subject: the square at the bottom of La Hondonada. Tripod on the rim of a dry fountain. Shutter open from two in the afternoon until five, when the light went.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "She did not know why she did the last one. Nobody holds a shutter open for three hours. On ordinary film it would burn to white; the sky would eat everything."
+  },
+  {
+   "t": "narrate",
+   "text": "She had a neutral density filter of her mother’s, dark as a welding glass, and she screwed it on, and opened the shutter, and sat on the rim of the fountain and waited, and watched."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy in a jaguar mask came and stood in front of the lens almost at once, very close, the mask a hand’s breadth from the glass, looking down the barrel of it as though there were something to see in there."
+  },
+  {
+   "t": "narrate",
+   "text": "“What are you taking?”"
+  },
+  {
+   "t": "say",
+   "char": "Maribel",
+   "expr": "neutral",
+   "text": "Everything."
+  },
+  {
+   "t": "narrate",
+   "text": "The boy thought about this. “Then you need longer,” he said, and went away."
+  },
+  {
+   "t": "narrate",
+   "text": "The square was ordinary. A church with its doors shut. A bakery. A lamppost. People crossing. Children chasing a dog that would not be caught. A smell of bread and drains. An old woman selling cigarettes one at a time from a tray."
+  },
+  {
+   "t": "narrate",
+   "text": "Over everything, from every window, the sound of the parade."
+  },
+  {
+   "t": "narrate",
+   "text": "At three o’clock, every television in La Hondonada turned up its own volume at once."
+  },
+  {
+   "t": "narrate",
+   "text": "Nobody touched them. Maribel saw the people in the doorways nearest the square start, and turn, and look at their sets, and not get up."
+  },
+  {
+   "t": "narrate",
+   "text": "The drums came out of every window at double the strength, and the announcer’s voice, which she could never quite make out, went up into a shout, and the whole hollow rang with it,"
+  },
+  {
+   "t": "narrate",
+   "text": "the walls and the balconies and the water in the dry fountain that was not there, so that the rim she was sitting on buzzed under her like a struck glass."
+  },
+  {
+   "t": "narrate",
+   "text": "The pigeons went up off the church all together, and wheeled, and came down again on the same ledge in the same order. Then the sound settled, louder than before, and stayed louder, and nobody turned it down."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought of her mother’s darkroom, the red light, the timer ticking on the shelf beside the calendar that said March."
+  },
+  {
+   "t": "narrate",
+   "text": "She thought of the one long exposure her mother had made of her, when she was five and ill with a fever of her own, asleep in her parents’ bed with the curtains drawn: one hour, on the old plate camera, while her mother sat on the end of the bed and held her ankle through the blanket."
+  },
+  {
+   "t": "narrate",
+   "text": "In the print the room was soft and full of ghosts, her father coming in and going out a dozen times with cups of water, the curtain moving, the light from the door; and only the child in the bed was sharp, sharp as glass, because only the child had not moved at all."
+  },
+  {
+   "t": "narrate",
+   "text": "Her mother had kept it on the darkroom wall for the rest of her life with a note pinned under it in the slanting capitals: [i]What stays still, stays.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "Around four o’clock, she noticed that the people crossing the square were wearing masks."
+  },
+  {
+   "t": "narrate",
+   "text": "Not all of them. Not at first. One or two, then more. A man with the head of a jaguar crossing with his shopping. A woman in a mask of feathers."
+  },
+  {
+   "t": "narrate",
+   "text": "A boy in a snake’s face, a mirror-faced girl, a stilt-walker so tall his head was among the balconies."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at them with her own eyes and they were real, they were there, they were walking across the square in the strange green afternoon light as if it were the most ordinary thing in the world."
+  },
+  {
+   "t": "narrate",
+   "text": "Then she looked again and they were not. The man with the shopping had his own face. The woman had a headscarf. The boy was a boy."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked away and looked back. Masks. Away and back. Faces."
+  },
+  {
+   "t": "narrate",
+   "text": "She stopped looking. She sat on the rim of the fountain with her eyes closed and her hand on the camera and listened to the drums, and the shutter stayed open, taking it all in."
+  },
+  {
+   "t": "narrate",
+   "text": "Once, near the end, with her eyes still closed, she felt something pass very close in front of her, between her and the lens. Not a person."
+  },
+  {
+   "t": "narrate",
+   "text": "A change in the air, the way the air changes in a room when someone you cannot see has stood up."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere above her, at the edge of the square, a small bird went round the rooftops in a long clumsy glide, crying, and did not land."
+  },
+  {
+   "t": "narrate",
+   "text": "At five the light went. She closed the shutter."
+  },
+  {
+   "t": "narrate",
+   "text": "[i]One hundred and eighty minutes[/i], she said, aloud, to nobody, and then, because she could not help it, [i]ten thousand eight hundred Poblano[/i], and Doña Eulalia, in her doorway on the far side of the square, lifted her cold cup to her as if in a toast."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "She developed it that night. It took her an hour to get the print right, because the negative was so dense it was almost black."
+  },
+  {
+   "t": "narrate",
+   "text": "Somewhere in the middle of the hour, through the darkroom door, she heard her father on the stairs. He did not knock."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not knocked on that door since she was fourteen and had shouted at him through it that a darkroom was a darkroom and not a confessional."
+  },
+  {
+   "t": "narrate",
+   "text": "She heard him stop outside, and stand there, and set something down on the tiles, and go away. She knew what it was without opening the door: a cup of coffee, which would be cold by the time she came out,"
+  },
+  {
+   "t": "narrate",
+   "text": "and on a saucer beside it one of the small hard almond biscuits from the bakery on the corner that her mother used to buy for the two of them on Sundays and that nobody had bought in six years."
+  },
+  {
+   "t": "narrate",
+   "text": "She stood in the red light with her hands in the developer and did not open the door. Not yet. There was something coming up in the tray."
+  },
+  {
+   "t": "narrate",
+   "text": "When it came up out of the developer the square was full."
+  },
+  {
+   "t": "narrate",
+   "text": "Every inch of it. Three hours of the present had laid down nothing but a faint grey mist, the ordinary people walking through too fast to leave a mark."
+  },
+  {
+   "t": "narrate",
+   "text": "But underneath the mist, sharp, solid, laid down by something that had stood perfectly still for three hours, was the parade. The old one."
+  },
+  {
+   "t": "narrate",
+   "text": "Jaguars and birds and snakes and gold and chrome and stilt-walkers and drums and a float shaped like a mountain with a mirror-faced woman on top, crammed into the little square from wall to wall, all of them facing the camera, all of them absolutely still."
+  },
+  {
+   "t": "narrate",
+   "text": "And at the front of them, closest to the lens, in its long coat, with its pale smooth oval of a face, holding something low in one hand that might have been money, stood the passenger."
+  },
+  {
+   "t": "narrate",
+   "text": "It was nearer than it had been in the overpass print. It was nearer than it had been at the piano."
+  },
+  {
+   "t": "narrate",
+   "text": "It was coming."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch36_first_parade"
+  }
+ ]
+}

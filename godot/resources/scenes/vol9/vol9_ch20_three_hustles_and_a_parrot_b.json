@@ -1,0 +1,94 @@
+{
+ "id": "vol9_ch20_three_hustles_and_a_parrot_b",
+ "vol": 9,
+ "chapter": 20,
+ "type": "chapter",
+ "title": "Three Hustles and a Parrot",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch20_three_hustles_and_a.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "It was late afternoon by then and the hill back up to La Costilla was long, and Torso’s palms were raw under the rubber, and he did what he always did when his palms were raw, which was to wait at the bottom of the hill for something going up."
+  },
+  {
+   "t": "narrate",
+   "text": "He was good at waiting. He had been waiting for things going up all his life."
+  },
+  {
+   "t": "narrate",
+   "text": "The trick was to sit where the drivers could not see you until it was too late to mind, behind the bus shelter, by the drain, with your board pointed uphill and your hands ready, and to choose."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the trucks; the trucks went too fast and did not care. Not the taxis; the taxi drivers shouted. Not the vans, never the vans, because the girls in the doors would see you and sing at you and the whole van would know."
+  },
+  {
+   "t": "narrate",
+   "text": "A scooter was best. A scooter going slow, with a load on, with a rider who was thinking about something else."
+  },
+  {
+   "t": "narrate",
+   "text": "A delivery scooter came, slowly, with a satchel and a tower of parcels bungeed to the rack, and the rider in a pharmacy shirt with his head down. Torso grabbed the back of the rack."
+  },
+  {
+   "t": "narrate",
+   "text": "The scooter wobbled. The rider looked back. Torso looked up."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the man from the clinic queue. The one who had looked at him under the floodlight, two nights ago, holding a clipboard, with an expression Torso had not been able to read and had thought about since."
+  },
+  {
+   "t": "narrate",
+   "text": "He was looking at Torso now with the same expression, and this time, at fifteen kilometers an hour going uphill with a boy hanging off the back of his scooter, Torso could read it."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the look of someone who has been searching for a thing all day and has just found it holding on to his bike."
+  },
+  {
+   "t": "narrate",
+   "text": "The man didn’t stop. He didn’t shake Torso off. He changed down a gear, carefully, so the scooter would not jerk, and rode up the hill toward La Costilla at the speed of a boy’s raw hands."
+  },
+  {
+   "t": "narrate",
+   "text": "The city came down past them the other way. A woman on a balcony beating a rug. A dog asleep on a car roof."
+  },
+  {
+   "t": "narrate",
+   "text": "The smell of the clinic, faint and sweet, as they passed the bottom of the overpass, and the banner, and the floodlight not lit yet, and the first children already sitting on the curb under it, waiting for the night’s cups."
+  },
+  {
+   "t": "narrate",
+   "text": "Torso watched the back of the man’s neck. It was sunburnt in a line where the collar of the pharmacy shirt stopped, and the man kept it very still, like someone carrying something that might spill."
+  },
+  {
+   "t": "narrate",
+   "text": "When they reached the top, under the broken end of the highway, he put his feet down and turned around on the seat."
+  },
+  {
+   "t": "narrate",
+   "text": "“My name’s Stuttgart,” he said. “Did you swallow the vitamin?”"
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch21_under_the_tongue"
+  }
+ ]
+}

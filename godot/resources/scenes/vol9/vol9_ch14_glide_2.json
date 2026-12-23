@@ -1,0 +1,56 @@
+{
+ "id": "vol9_ch14_glide_2",
+ "vol": 9,
+ "chapter": 14,
+ "type": "chapter",
+ "title": "Glide",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "2.",
+   "sub": "Glide",
+   "duration": 1600
+  },
+  {
+   "t": "narrate",
+   "text": "The first sister she found was at the river, at the bottom of the grove where the water came down off the mountain brown and fast."
+  },
+  {
+   "t": "narrate",
+   "text": "The sister was standing on a stone in the middle of the current, very still, watching the water for something that moved. She did not turn when Gris called. She had become a river bird. River birds do not turn."
+  },
+  {
+   "t": "narrate",
+   "text": "The second sister Gris did not find. The Cantora said the second sister had gone down to the market and been caught by the Bird Seller, a man with a cage on his back full of parrots who said the wrong things in the wrong order."
+  },
+  {
+   "t": "narrate",
+   "text": "The Cantora said this as if it were a song, which was the only way she said anything, and Gris listened to the song and did not know whether her sister was in it or only the shape of her."
+  },
+  {
+   "t": "narrate",
+   "text": "The third sister nobody had seen at all. That was the one Gris thought about at night."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch14_glide_3"
+  }
+ ]
+}

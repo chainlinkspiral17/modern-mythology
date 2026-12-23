@@ -1,0 +1,656 @@
+{
+ "id": "vol8_ch22_freon",
+ "vol": 8,
+ "chapter": 22,
+ "type": "chapter",
+ "title": "Freon",
+ "part": "Part III: Htown",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch22_freon.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "Freon",
+   "sub": "Htown",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "The secret of the business, Ray Moreau told every apprentice he ever had, and he had six over twenty-two years and only one of them stayed, was that you never win. You don’t fix heat. Nobody fixes heat. Heat is the house."
+  },
+  {
+   "t": "narrate",
+   "text": "Heat is the ground and the sky and the brick and the shingles and the dog lying on the porch and the woman calling you at six in the morning saying her baby can’t sleep. All you do is move it."
+  },
+  {
+   "t": "narrate",
+   "text": "You take it out of one place and put it somewhere else, outside, where it’s somebody else’s problem, and you do it with a machine that’s trying every minute of every day to break, and when it breaks they call you."
+  },
+  {
+   "t": "narrate",
+   "text": "“So what’s the point?” the apprentices always said."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Point is the baby sleeps. For a while."
+  },
+  {
+   "t": "narrate",
+   "text": "He was in an attic in Spring Branch in August when it started to rain."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know it yet. In an attic you don’t know anything."
+  },
+  {
+   "t": "narrate",
+   "text": "It was a hundred and forty-one degrees by the thermometer clipped to his shirt pocket and he was on his knees on two joists with his flashlight in his teeth and his face six inches from the evaporator coil,"
+  },
+  {
+   "t": "narrate",
+   "text": "and the insulation was coming up around him in a pink haze that stuck to the sweat on his arms and his neck and the backs of his hands, and the only thing in the world was the coil. It had a leak. He’d found it with the soap."
+  },
+  {
+   "t": "narrate",
+   "text": "A little froth of bubbles on a U-bend, growing and shrinking with each breath of the system like something alive. He sat back on his heels in the dark with the flashlight beam on it and watched it breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d been doing this since he was nineteen. He was fifty-one."
+  },
+  {
+   "t": "narrate",
+   "text": "He had come up from Laredo at nineteen with forty dollars and an uncle’s phone number and he had gone into his first attic the second day, in July, and come down the ladder twenty minutes later and vomited in the customer’s azaleas, and gone back up."
+  },
+  {
+   "t": "narrate",
+   "text": "He had been going back up for thirty-two years. His knees were shot. His lungs, Ruth said, were full of fiberglass, which was why he coughed at night."
+  },
+  {
+   "t": "narrate",
+   "text": "His hands were a map of little white scars from the fins on condensers, which cut you like paper, a thousand times a summer."
+  },
+  {
+   "t": "narrate",
+   "text": "He loved it. He’d never told anyone that. Not Ruth. It wasn’t the kind of thing you said. But he loved the attic and the coil and the leak breathing in the flashlight beam, because it was a problem that was the size of a problem."
+  },
+  {
+   "t": "narrate",
+   "text": "You could see it. You could put your finger on it."
+  },
+  {
+   "t": "narrate",
+   "text": "You could fix it, for a while, and go down the ladder and stand in the customer’s kitchen and feel the first cold air come out of the vent over the sink like a breath, and watch the woman close her eyes."
+  },
+  {
+   "t": "narrate",
+   "text": "He was brazing the leak when he heard it on the roof. A sound like gravel thrown. Then a roar."
+  },
+  {
+   "t": "narrate",
+   "text": "When he came down the ladder an hour later the street outside was a river."
+  },
+  {
+   "t": "narrate",
+   "text": "It rained nine inches that afternoon. It did that sometimes."
+  },
+  {
+   "t": "narrate",
+   "text": "The sky would go the color of a bruise over the Galleria at two o’clock and by four the bayous were over their banks and the underpasses on the freeways were lakes with the roofs of cars showing in them,"
+  },
+  {
+   "t": "narrate",
+   "text": "and by six it was over and the sun came out like nothing had happened and the whole city steamed."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray drove home on the feeder road with the water up to the hubcaps, slowly, in the van, with the wipers going and the radio telling him which freeways were closed, which was all of them. He thought about the girls."
+  },
+  {
+   "t": "narrate",
+   "text": "He always thought about the girls in weather. He thought about Delia, who was sixteen and had her learner’s permit and drove like his mother, with both hands at the top of the wheel and her nose six inches from the glass."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought about Esther."
+  },
+  {
+   "t": "narrate",
+   "text": "He always ended up thinking about Esther."
+  },
+  {
+   "t": "narrate",
+   "text": "He came round the corner onto Larkspur Drive and the street was underwater, curb to curb, brown, with the lids of somebody’s trash cans floating down it. The live oak in the front yard stood in a pond."
+  },
+  {
+   "t": "narrate",
+   "text": "The ring around it that Esther had worn with that bicycle years ago was gone under the water, but he knew where it was."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d tried to fill it in once with topsoil, two summers after she stopped riding, and the rain had washed it out again in a month, and the ring had come back, and he’d left it."
+  },
+  {
+   "t": "narrate",
+   "text": "The house was dry. He built it up on blocks himself, a foot higher than code, the year they bought it, because he’d seen what water did."
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth was in the kitchen with the ledgers and a candle going on the windowsill, a white one from Chela’s, though the power was on."
+  },
+  {
+   "t": "narrate",
+   "text": "Delia was on the floor of the front room with her math homework spread around her and the television going."
+  },
+  {
+   "t": "narrate",
+   "text": "“Where’s Es?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth didn’t look up. “Work.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“In this?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“She went at two. Before it started.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Somebody drive her?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ruth looked up then. Over the reading glasses, the way she did. Ray knew the look. Twenty-three years of marriage, he knew all her looks, and this one said [i]don’t[/i]."
+  },
+  {
+   "t": "say",
+   "char": "Ruth",
+   "expr": "neutral",
+   "text": "She took the bus."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d seen the man for the first time two summers before."
+  },
+  {
+   "t": "narrate",
+   "text": "He had not told Ruth. He’d started to, in bed, in the dark, with the window unit going, three or four times, and every time his mouth had shut on it, the way your hand stops on its own when you reach for a pan you know is hot."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know why. It wasn’t anything. That was what he told himself. It was nothing, a young man talking to a girl, it was the oldest nothing in the world."
+  },
+  {
+   "t": "narrate",
+   "text": "It was at the public pool on Airline, the one behind the library, where Esther had a job that summer, the summer she was fifteen, handing out the towels and checking the bracelets."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray had pulled into the lot in the van at noon on a Tuesday to bring her the lunch she’d forgotten. A paper sack with a sandwich in it. Ruth had made it."
+  },
+  {
+   "t": "narrate",
+   "text": "And he had sat in the van with the engine running and the air on high, the sack on the seat beside him, and seen her through the chain-link."
+  },
+  {
+   "t": "narrate",
+   "text": "She was sitting on the curb by the gate in her red staff shirt. And there was a young man sitting beside her."
+  },
+  {
+   "t": "narrate",
+   "text": "He was thin. Dark hair, thin at the front, though he couldn’t have been more than twenty-five. He had on a dark shirt and jeans and white sneakers, clean, so white that Ray noticed them across the lot."
+  },
+  {
+   "t": "narrate",
+   "text": "He was sitting with his elbows on his knees, the way you sit when you’re tired, and he was talking, and Esther was listening."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the thing. Esther was listening. Ray had never in fifteen years seen his older daughter listen to anyone like that."
+  },
+  {
+   "t": "narrate",
+   "text": "She was turned toward the young man on the curb with her whole body, and her face was very still, the way it went when she did her French."
+  },
+  {
+   "t": "narrate",
+   "text": "And then the young man said something, and she laughed, and put her hand over her mouth, and Ray, sitting in the van with the sack on the seat, felt something go cold in his stomach that had nothing to do with the air on high."
+  },
+  {
+   "t": "narrate",
+   "text": "He got out and walked across the lot with the sack. By the time he got to the gate the young man was gone."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who was that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Who?” Esther took the sack."
+  },
+  {
+   "t": "narrate",
+   "text": "“The boy. On the curb.”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "Nobody. Some guy. He was asking for directions."
+  },
+  {
+   "t": "narrate",
+   "text": "“To where?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him. That look of hers. The wrong question in the wrong language."
+  },
+  {
+   "t": "narrate",
+   "text": "“I don’t know, Daddy,” she said. “Somewhere else.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He saw him again the next summer at the bus stop."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray was coming home from a job in Oak Forest, on Airline, at dusk, and he slowed at the light by the bus shelter in front of the Fiesta, and there he was. On the bench in the shelter. Same dark shirt. Same white sneakers."
+  },
+  {
+   "t": "narrate",
+   "text": "Same thin hair at the front. Sitting with his elbows on his knees, alone, looking at the traffic."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray sat at the light and stared at him."
+  },
+  {
+   "t": "narrate",
+   "text": "It was the same man. Not a man who looked like him. The same."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray had a memory for faces; you did, in his business, you went into a thousand kitchens a year and the next summer the same woman opened the door and you’d better say her name. He knew faces. And this face hadn’t moved. Not a day."
+  },
+  {
+   "t": "narrate",
+   "text": "Not a line. A year of Houston summer, a year of anything, and the man on the bench was exactly the man on the curb, down to the way he held his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "The light changed. Somebody behind him leaned on a horn. Ray drove on."
+  },
+  {
+   "t": "narrate",
+   "text": "He told himself it was nothing. He told himself all the way home."
+  },
+  {
+   "t": "narrate",
+   "text": "But that night in bed with the window unit going he lay awake beside Ruth and did what he always did when he couldn’t sleep, which was to go through a system in his head, a whole system, from the thermostat to the condenser, every part, until he was tired enough to stop."
+  },
+  {
+   "t": "narrate",
+   "text": "And when he got to the compressor, the heart of it, the part that takes the refrigerant in cool and pushes it out hot, he found he was thinking instead about the young man’s hands. How still they were."
+  },
+  {
+   "t": "narrate",
+   "text": "How they didn’t have a single scar."
+  },
+  {
+   "t": "narrate",
+   "text": "The storm came at the end of that next summer, in September, when Esther was seventeen, and took the power from the whole city for fourteen days."
+  },
+  {
+   "t": "narrate",
+   "text": "Not the rain. A real one. A storm with a name, out of the Gulf, that came up over Galveston at night and over the bay and over the whole flat city all at once like a hand coming down on a table."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray sat up through it in the front room with Ruth and the girls and a battery radio and a gallon of water in every pot in the house and listened to the live oak in the front yard scream."
+  },
+  {
+   "t": "narrate",
+   "text": "He thought it was going to come down on the roof. All night he thought so. He sat on the floor with Delia’s head in his lap and listened to the tree and didn’t breathe."
+  },
+  {
+   "t": "narrate",
+   "text": "It didn’t come down. In the morning it was still standing, stripped, half its leaves gone, two big limbs down across the carport and the hood of the van, but standing."
+  },
+  {
+   "t": "narrate",
+   "text": "Every other tree in the neighborhood, the few there were, the little Bradford pears people had planted in the strips by the curb, were down or broken in half. Fences were down. Roofs were off."
+  },
+  {
+   "t": "narrate",
+   "text": "The street was full of shingles and glass. And there was no power. Anywhere."
+  },
+  {
+   "t": "narrate",
+   "text": "The whole of Houston, five million people, in the dark and the heat, with the sky over it for once not white but blue, scrubbed, like a sky somewhere else."
+  },
+  {
+   "t": "narrate",
+   "text": "He worked for fourteen days without sleeping more than three hours at a stretch."
+  },
+  {
+   "t": "narrate",
+   "text": "Everybody needed him. That was the thing about being Ray Moreau, after a storm. Nobody had power, so nobody had air, and in September in Houston that was not a discomfort, that was old people dying in their beds. He went to them."
+  },
+  {
+   "t": "narrate",
+   "text": "He went to the old ladies on Larkspur Drive and the next street and the next, the ones whose husbands had died and whose children were in Dallas,"
+  },
+  {
+   "t": "narrate",
+   "text": "and he took the generator off the back of the van and ran their window units for an hour each, one house after another, round and round the neighborhood like a man walking a floor at three in the morning."
+  },
+  {
+   "t": "narrate",
+   "text": "He hooked up the church’s generator to the fellowship hall and turned it into a cooling center. He climbed on roofs. He sweated through every shirt he had and Ruth washed them in a bucket in the bathtub and hung them on the fence."
+  },
+  {
+   "t": "narrate",
+   "text": "And at night Esther wasn’t home."
+  },
+  {
+   "t": "narrate",
+   "text": "He found the man on the ninth night."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d been at the church, at the cooling center, till midnight, and he was driving home on the feeder road in the van with the windows down because there was no point in running the air, there was no point in anything, his whole body was one ache."
+  },
+  {
+   "t": "narrate",
+   "text": "The city was black. He’d never seen it black. No streetlights, no signs, no stoplights, just the van’s headlights on the road ahead and, for the first time in his life in Houston, stars. Thousands of them. The whole sky full."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d forgotten. He’d grown up under them in Laredo and he’d forgotten there were so many."
+  },
+  {
+   "t": "narrate",
+   "text": "The bus shelter in front of the Fiesta was dark. The Fiesta was dark. But there was someone sitting on the bench."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray stopped the van. He put it in park in the middle of the feeder road, because there was nobody else on it, and left the engine running and the headlights on the shelter, and got out."
+  },
+  {
+   "t": "narrate",
+   "text": "The man didn’t move. He sat on the bench in the headlights with his elbows on his knees. Dark shirt. White sneakers. Thin hair at the front. He looked up into the light and Ray saw his face and it was the same face. The same exactly. Three summers."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Where’s my daughter?"
+  },
+  {
+   "t": "narrate",
+   "text": "The man looked at him for a long time. Then he said, “Home. She’s home. She got home an hour ago. She’s asleep.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How would you know that?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The man didn’t answer."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray came closer."
+  },
+  {
+   "t": "narrate",
+   "text": "He stood in his own headlights in front of the bus shelter with his shadow thrown huge across the bench and the man on it, and he could smell himself, sweat and fiberglass and the sweet chemical smell of the refrigerant, and he could smell the man, too, and the man smelled of nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "Of nothing at all. Not sweat, though it was ninety degrees at midnight with no power in the city. Not soap. Nothing."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "How old are you?"
+  },
+  {
+   "t": "narrate",
+   "text": "“Older than I look,” the man said. “Younger than you.” He rubbed his face with both hands. “I’m sorry. I know how this looks.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“How does it look?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Like I’m some guy hanging around your kid.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Aren’t you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The man laughed. It wasn’t a good laugh. It was the laugh of somebody who hasn’t slept in a long time either."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yeah,” he said. “I guess I am.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I’ve seen you three summers,” Ray said. “At the pool. Here. Now. Three summers. You haven’t changed your shirt.” His voice did something he didn’t expect. “You haven’t changed your face. You haven’t got one day older. What is that? What are you?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The man looked up at him. He had tired eyes. Red at the rims. Ray had seen eyes like that on men coming off a double in a hospital, on men at a funeral, on himself, in the van mirror, on the fourth day after the storm."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I’m not going to hurt her."
+  },
+  {
+   "t": "narrate",
+   "text": "“That’s not what I asked.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“I know. I’m sorry. It’s the only answer I’ve got that’s true.” He looked away, up, at the stars. “I didn’t think it would be like this. I thought I’d come and she’d see me and she’d know. That’s stupid. I know that’s stupid."
+  },
+  {
+   "t": "narrate",
+   "text": "I made it so she’d grow up and she’s growing up and she doesn’t know anything. Why would she. Why would she know anything.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Made what?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The man didn’t answer. He sat on the bench in the headlights and looked up at the sky."
+  },
+  {
+   "t": "narrate",
+   "text": "“I turned it,” he said, after a while, very quietly. “The storm. It was going to come in over Freeport and go right over this street. Right over your house. I turned it a little. I couldn’t stop it. I’m not."
+  },
+  {
+   "t": "narrate",
+   "text": "I can’t do much anymore, I’m so tired. But I turned it a little. So the tree would stay up.”"
+  },
+  {
+   "t": "narrate",
+   "text": "Ray stood in the road."
+  },
+  {
+   "t": "narrate",
+   "text": "He wanted to hit him."
+  },
+  {
+   "t": "narrate",
+   "text": "He’d never hit anyone in his life, not since he was a boy in Laredo, and he stood in front of the bus shelter with his fists closed and wanted to put one of them through this young man’s still, unscarred, unaging face."
+  },
+  {
+   "t": "narrate",
+   "text": "He wanted it more than he had ever wanted anything. And at the same time he was thinking about the tree. The live oak in the front yard, screaming all night over the roof, with Delia’s head in his lap."
+  },
+  {
+   "t": "narrate",
+   "text": "Every other tree in the neighborhood down. And theirs standing."
+  },
+  {
+   "t": "say",
+   "char": "Ray",
+   "expr": "neutral",
+   "text": "Stay away from her."
+  },
+  {
+   "t": "narrate",
+   "text": "The man looked at him. And Ray saw that he was going to say no, and saw that it was going to cost him to say it, and saw him say it anyway."
+  },
+  {
+   "t": "say",
+   "char": "The Man",
+   "expr": "neutral",
+   "text": "I can’t. I’m sorry. That’s the one thing I can’t."
+  },
+  {
+   "t": "narrate",
+   "text": "Ray got back in the van. He sat behind the wheel with his hands shaking so hard he couldn’t put it in drive. In the headlights the man sat on the bench in the bus shelter and didn’t move. Then he put his face in his hands."
+  },
+  {
+   "t": "narrate",
+   "text": "When Ray looked up again, after he’d got the van in gear, after he’d sat there for a minute breathing, the bench was empty."
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t tell Ruth."
+  },
+  {
+   "t": "narrate",
+   "text": "He lay in bed beside her in the heat with no window unit and no fan and the whole city dark outside, and went through a system in his head, the whole thing, thermostat to condenser, and couldn’t get past the compressor."
+  },
+  {
+   "t": "narrate",
+   "text": "He kept thinking about the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "In the morning he went out and looked at it. Stripped and broken and standing. Two limbs down on the van. He put his hand on the trunk."
+  },
+  {
+   "t": "narrate",
+   "text": "The bark was rough and warm already, at seven in the morning, and under his hand it was just a tree. He didn’t know what he’d thought it would be."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther came out on the porch in a T-shirt, barefoot, with her hair down, which she never wore down."
+  },
+  {
+   "t": "narrate",
+   "text": "“Daddy?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t turn around. He stood with his hand on the trunk."
+  },
+  {
+   "t": "narrate",
+   "text": "“You were out late,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“I was at Krystal’s. Her mom has a generator.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He nodded. He knew it was a lie. He knew, the way he knew where a leak was before he found it with the soap, by the sound the system made. He didn’t say anything. He took his hand off the tree."
+  },
+  {
+   "t": "narrate",
+   "text": "“You want to come with me today?” he said. “I’ve got eleven houses. I could use somebody to hold the light.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know why he said it. She hadn’t come with him on a call since she was nine. She’d hated it. She’d hated the attics and the heat and the smell and sitting in the van for hours with nothing to do."
+  },
+  {
+   "t": "narrate",
+   "text": "Esther looked at him from the porch. Then she went inside, and came back out in jeans and her sneakers with her hair pulled back tight, and got in the van."
+  },
+  {
+   "t": "narrate",
+   "text": "She was good at it."
+  },
+  {
+   "t": "narrate",
+   "text": "That was the part he’d think about for the rest of his life. That’s what he’d remember, of all of it, when he remembered her. Not the bicycle or the French or the night she went."
+  },
+  {
+   "t": "narrate",
+   "text": "The five days after the storm when his older daughter rode in the van with him from house to house in the heat and held the flashlight and handed him the gauges and,"
+  },
+  {
+   "t": "narrate",
+   "text": "by the third day, was hooking them up herself, the blue to the low side and the red to the high, and reading the pressures out to him before he asked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Sixty-eight on the low,” she’d say, kneeling by the condenser in somebody’s backyard with the sweat running into her eyes. “Two-twenty on the high. That’s low, right? It’s undercharged?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Could be undercharged. Could be the metering device. What’s the line feel like?”"
+  },
+  {
+   "t": "narrate",
+   "text": "She’d put her hand on the suction line, the fat one, the way he’d showed her. “Cold. Not cold enough. Sweating, but not a lot.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“So?”"
+  },
+  {
+   "t": "say",
+   "char": "Esther",
+   "expr": "neutral",
+   "text": "So it’s undercharged. There’s a leak."
+  },
+  {
+   "t": "say",
+   "char": "Doll",
+   "expr": "neutral",
+   "text": "Where?"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch22_freon_b"
+  }
+ ]
+}

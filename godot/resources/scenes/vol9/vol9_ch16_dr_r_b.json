@@ -1,0 +1,216 @@
+{
+ "id": "vol9_ch16_dr_r_b",
+ "vol": 9,
+ "chapter": 16,
+ "type": "chapter",
+ "title": "Dr. R.",
+ "part": "Stopover 2: Overpass",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ch16_dr_r.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "narrate",
+   "text": "Señor Kalb was on the phone when Stuttgart got back. Señor Kalb was always on the phone."
+  },
+  {
+   "t": "narrate",
+   "text": "He was a large soft man with a gold watch that was too small for his wrist, and above the register of the pharmacy hung a laminated photograph of him shaking hands with a minister in front of a ribbon,"
+  },
+  {
+   "t": "narrate",
+   "text": "the minister holding a pair of scissors as long as his forearm, both men smiling at something behind the camera."
+  },
+  {
+   "t": "narrate",
+   "text": "Farmacia Kalb stood on the high side of the market, where the market became a street with a name, and it had glass doors that opened by themselves, the only doors in the quarter that did, so that old women came in to watch them open and went out again without buying anything."
+  },
+  {
+   "t": "narrate",
+   "text": "Inside it was white and cold and very bright, and everything on the shelves had a name in English. Stuttgart had worked there six years."
+  },
+  {
+   "t": "narrate",
+   "text": "He had taken the job the month his mother died, because Kalb had come to the funeral, which he had not expected, and offered it to him at the graveside, in a low voice, with a hand on his shoulder, as though offering condolences, and because Kalb paid on the first and the fifteenth."
+  },
+  {
+   "t": "narrate",
+   "text": "Kalb had given him a key to the back door in his first week, so that he could load his parcels before opening, and had never asked for it back. Six years. A hundred and fifty-six paydays."
+  },
+  {
+   "t": "narrate",
+   "text": "In all that time Stuttgart had never once seen him read a manifest, and never once seen him put the phone down for longer than it took to pick it up again."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s Dr. R.?” Stuttgart said, when Kalb put the phone down."
+  },
+  {
+   "t": "narrate",
+   "text": "Kalb looked at him the way a man looks at a step that has moved."
+  },
+  {
+   "t": "narrate",
+   "text": "“A customer,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "“He’s not on the clinic board.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then he’s a private customer.” Kalb picked the phone up again, although nobody had called. “You deliver, Stuttgart. You don’t read. That’s why I like you. Your father reads. Look where it got him. Sausages.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He did not dial at once. He held the phone against his chest, the way a priest holds a book, and looked at Stuttgart over it with his soft kind eyes, and took a sugared almond from the glass dish beside the register and ate it, and did not offer the dish."
+  },
+  {
+   "t": "narrate",
+   "text": "“You look tired,” he said. “Don’t get tired, Stuttgart. Tired men start counting things."
+  },
+  {
+   "t": "narrate",
+   "text": "And then they can’t stop, and they count everything, and they find that it never adds up, and they become very unhappy, and I have to find somebody new.” He smiled. “And you are so good at the stairs at La Torre Hueca.”"
+  },
+  {
+   "t": "narrate",
+   "text": "He dialed. Stuttgart stood there for a moment, looking at the photograph. In the background behind the ribbon, small, out of focus, was a hoarding with a logo on it: a road running into a sun."
+  },
+  {
+   "t": "interlude",
+   "text": "* * *",
+   "sub": "",
+   "duration": 900
+  },
+  {
+   "t": "narrate",
+   "text": "Dra. Benavides kept a pharmacy so small it was really a cupboard with a counter, on a corner in Poblano between a bookbinder’s that had been shut for thirty years and a shop that sold only saints. She had been his mother’s friend."
+  },
+  {
+   "t": "narrate",
+   "text": "They had met the week his mother came to Por Puesto, a foreigner too, younger than his father and with even less Spanish,"
+  },
+  {
+   "t": "narrate",
+   "text": "when she had walked into this cupboard with her hand over her mouth asking for something for the seasickness that had followed her off the boat, and Benavides had sold it to her and then refused to let her leave until she could ask for it properly."
+  },
+  {
+   "t": "narrate",
+   "text": "They had been friends from that afternoon. They had once been thrown out of the same dance hall on the same night for the same thing, which neither of them would ever tell him."
+  },
+  {
+   "t": "narrate",
+   "text": "She had sold his mother her heart pills, at the end, at cost, and had come to the funeral in a hat, a black one with a small net veil that she wore as if it were a flag she had captured."
+  },
+  {
+   "t": "narrate",
+   "text": "She had given Stuttgart a lollipop every time he came in since he was four years old, and she still did, although he was twenty-nine."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembered being four in here."
+  },
+  {
+   "t": "narrate",
+   "text": "He remembered the stool, which was the same stool, and his mother on it with her bag on her knees, and the two women talking over his head in the low fast Spanish his mother only ever spoke properly in this shop,"
+  },
+  {
+   "t": "narrate",
+   "text": "and laughing, and stopping when he looked up, and Benavides reaching down into the jar without looking and putting a lollipop in his hand as though paying a toll. He remembered the last time, too, though he tried not to."
+  },
+  {
+   "t": "narrate",
+   "text": "His mother on the same stool, the bag on her knees, not laughing, and Benavides counting pills into a brown bottle one by one on the white tile, and saying the number of each one under her breath like a rosary."
+  },
+  {
+   "t": "narrate",
+   "text": "She gave him one now. A red one, the cheap kind on a paper stem."
+  },
+  {
+   "t": "narrate",
+   "text": "“What does a vitamin weigh,” he said."
+  },
+  {
+   "t": "narrate",
+   "text": "She looked at him over her glasses. “Which vitamin?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“A children’s one. A box of them. Say a box that says two kilos.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Then it weighs two kilos,” she said. “Give or take the cardboard. Maybe two point one.” She was quiet for a moment. “Why?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t answer. He unwrapped the lollipop. The wrapper was waxed paper, printed with a cartoon bull in sunglasses, and on the inside there was nothing at all, and he was surprised to find that he had looked."
+  },
+  {
+   "t": "narrate",
+   "text": "Behind her, in the window of the saint shop next door, the plaster saints stood on their shelves in the afternoon light: the virgins in their blue, the hearts on fire, a San Cristóbal with a child on his shoulder and a staff in his hand, wading a river that had dried up long ago."
+  },
+  {
+   "t": "narrate",
+   "text": "One of them, a small dark virgin with a chipped nose, had been placed so that she looked straight through the gap between the two shop windows at Benavides’s counter, and had been looking at it, as far as Stuttgart knew, his whole life."
+  },
+  {
+   "t": "narrate",
+   "text": "“If you were going to put something else in a box of children’s vitamins,” he said slowly, “so that it weighed more. What would it be?”"
+  },
+  {
+   "t": "narrate",
+   "text": "Dra. Benavides took off her glasses. She folded them. She set them on the counter between them, beside the jar of lollipops, very precisely, the way you set down something that might go off."
+  },
+  {
+   "t": "narrate",
+   "text": "“More pills,” she said. “Different pills. Pressed to look the same. That’s what I’d do, if I were a criminal and not a pharmacist.” She looked at him for a long time. “Who are you delivering for, Stuttgart?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Kalb.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And who is Kalb delivering for?”"
+  },
+  {
+   "t": "narrate",
+   "text": "He didn’t know. That was the honest answer and he gave it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Bring me one,” she said. “Don’t open a box. Don’t steal anything. Find a child who’s been given one and hasn’t swallowed it. Children never swallow anything they’re told to. Bring me one, and I’ll tell you what it is.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She put her glasses back on, and was a pharmacist again. “And then you’ll have to decide whether you wish you didn’t know.”"
+  },
+  {
+   "t": "narrate",
+   "text": "She reached for the jar, and took out a second lollipop, a green one, and put it in his hand and closed his fingers over it, without a word, as though he were four years old and it were for later, for the walk home, for being good."
+  },
+  {
+   "t": "narrate",
+   "text": "13:20. Poblano. Dra. B. Not a delivery. 13:21. Note to self: find a child who didn’t swallow."
+  },
+  {
+   "t": "jump",
+   "scene": "vol9_ch16_dr_r_c"
+  }
+ ]
+}

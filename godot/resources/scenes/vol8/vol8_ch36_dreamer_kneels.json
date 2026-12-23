@@ -1,0 +1,700 @@
+{
+ "id": "vol8_ch36_dreamer_kneels",
+ "vol": 8,
+ "chapter": 36,
+ "type": "chapter",
+ "title": "The Dreamer Kneels",
+ "part": "Part IV: Arcadeum",
+ "nodes": [
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ch36_dreamer_kneels.jpg"
+  },
+  {
+   "t": "hide",
+   "pos": "left"
+  },
+  {
+   "t": "hide",
+   "pos": "center"
+  },
+  {
+   "t": "hide",
+   "pos": "right"
+  },
+  {
+   "t": "interlude",
+   "text": "The Dreamer Kneels",
+   "sub": "Arcadeum",
+   "duration": 2200
+  },
+  {
+   "t": "narrate",
+   "text": "It is sitting on a floor."
+  },
+  {
+   "t": "narrate",
+   "text": "That is the first thing. A floor, hard, a little warm, the way a floor is warm where someone has been sitting on it for a long time."
+  },
+  {
+   "t": "narrate",
+   "text": "It is sitting with its back against something tall that hums, and its knees are drawn up, and its arms are around its knees, and it does not know why it is sitting this way. It seems like the way it has always sat."
+  },
+  {
+   "t": "narrate",
+   "text": "There is green light. It comes from in front of it, from a screen, on a tall wooden box with a crab painted on the top. On the screen there are words. It can read them."
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR"
+  },
+  {
+   "t": "narrate",
+   "text": "It doesn’t know what that means. It looks at the words for a long time. There is a square of green after them that doesn’t move."
+  },
+  {
+   "t": "narrate",
+   "text": "Beside the box there is a stool. Nobody is on it."
+  },
+  {
+   "t": "narrate",
+   "text": "It doesn’t know who is supposed to be on it. It looks at the stool and feels something, very far down, the way you feel a step in the dark that isn’t there, a little lurch, and then nothing. The stool is just a stool."
+  },
+  {
+   "t": "narrate",
+   "text": "There are two people standing at the end of the row. Tall. In long gray coats. One of them has ink on its hands and is holding the handle of a cart. The other has its hands folded."
+  },
+  {
+   "t": "narrate",
+   "text": "They are looking at it with an expression it doesn’t recognize. It looks back at them politely and waits for one of them to say something, because they seem to know it, and it doesn’t want to be rude."
+  },
+  {
+   "t": "narrate",
+   "text": "“Do you know where you are?” says the one with the folded hands."
+  },
+  {
+   "t": "narrate",
+   "text": "It thinks."
+  },
+  {
+   "t": "narrate",
+   "text": "“On a floor,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "They sit down with it."
+  },
+  {
+   "t": "narrate",
+   "text": "That seems to surprise the one with the cart, the sitting; it lowers itself to the floor with great care, like something that has not sat on a floor in a very long time, and arranges its long coat, and looks at the stool, and looks away."
+  },
+  {
+   "t": "narrate",
+   "text": "The one with the folded hands sits more easily. They sit on either side of it, close, with their backs against the humming boxes, and for a while nobody says anything, and the green light is on all three of them."
+  },
+  {
+   "t": "narrate",
+   "text": "“We’re going to tell you some things,” says the one with the folded hands. “You can stop us. Whenever you like.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“All right.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You won’t remember them. Probably. We’ll tell you anyway.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“All right,” it says. It thinks that is kind."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m the Analyst,” says the one with the folded hands. “This is the Collector.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Hello,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector makes a sound. Small. It puts one of its ink-stained hands over its mouth and keeps it there."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "And you’re the Dreamer."
+  },
+  {
+   "t": "narrate",
+   "text": "It thinks about that. It turns the word over. [i]Dreamer.[/i] It doesn’t feel like anything. It feels like a word for a coat that’s hanging on a hook somewhere in a house it used to live in."
+  },
+  {
+   "t": "narrate",
+   "text": "“All right,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst tells it about the halls."
+  },
+  {
+   "t": "narrate",
+   "text": "It tells it there are eleven million cabinets, more or less, and that they go in every direction, and up, and that they grow by themselves."
+  },
+  {
+   "t": "narrate",
+   "text": "It tells it about the stacks, and the shelves, and the three gray sticks on the shelf that runs no direction."
+  },
+  {
+   "t": "narrate",
+   "text": "It tells it about the order, and the gray coats, and the tokens nobody spends, and the wall of dead cabinets across the hundred-and-tenth hall, and the readers who turn their backs."
+  },
+  {
+   "t": "narrate",
+   "text": "It tells it all of this patiently, in a voice that sounds as if it has told it many times before to many people, at a lectern, and the Dreamer listens and nods and finds it interesting, the way you find a story interesting about a town you’ve never been to."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "And you. came in the eleventh year. Out of a dream."
+  },
+  {
+   "t": "narrate",
+   "text": "“Whose?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst looks at the Collector. The Collector has taken its hand from its mouth. It is looking at the stool."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "His."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer looks at the stool too, because they are both looking at it. Nobody is on it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Who’s he?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector doesn’t answer. It gets up off the floor, slowly, and goes to the stool, and stands beside it, and puts one ink-stained hand flat on the seat. It stands like that for a while."
+  },
+  {
+   "t": "narrate",
+   "text": "“He sat here,” it says. “For a hundred years. Every day. He was very old. He played the crab.” It nods at the screen. “You sat where you’re sitting. Next to him. On the floor. Every day. For a hundred years. You didn’t talk."
+  },
+  {
+   "t": "narrate",
+   "text": "You just sat. You kept the place warm.” Its voice does something. “That’s what they called you. In the old language. The one who keeps the place warm.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer looks at the floor it’s sitting on. It is warm. It thought it was warm because it had been sitting there."
+  },
+  {
+   "t": "narrate",
+   "text": "It puts its hand flat on it, beside itself, in the place where an old man’s feet would have been, if he’d been on the stool, and it feels the warmth, and it feels the lurch again, the step that isn’t there, deeper this time, almost a fall."
+  },
+  {
+   "t": "narrate",
+   "text": "And then nothing."
+  },
+  {
+   "t": "narrate",
+   "text": "“I’m sorry,” it says. “I don’t remember him.”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "I know. That’s all right. That’s what you gave."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "Gave to who?"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst unfolds its hands."
+  },
+  {
+   "t": "narrate",
+   "text": "“To her,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "They tell it about her in pieces, taking turns, the way people tell a story they both lived through and neither can tell alone."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector tells about the door. A small wooden door at the back of a shelf in the stacks, with a spiral on it, that hadn’t been there and then was, and a knock, three times, a small fist, in the sixtieth year."
+  },
+  {
+   "t": "narrate",
+   "text": "A child on the other side in a coat too big for her, with a compass, and blue in her hair."
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst tells about the index. Six drawers and a seventh, empty. A child sitting on the floor of its room with her back against the drawers, asking it not to write the seventh, and it hasn’t, and it won’t, and it doesn’t know any more what anything means."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector tells about the one point. A token in the slot, and two players, and an old man laughing under his breath, and a girl at the stick with her mother’s initials."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer listens. It is a good story. It can tell it is a good story by the way the two of them tell it, the Collector’s ink-stained hands moving, the Analyst’s voice going thin in places like a wire."
+  },
+  {
+   "t": "narrate",
+   "text": "It listens to all of it and nods, and once, at the part about the laughing, it smiles, without knowing why, because something in it seems to know that a laugh like that, under the breath, in a dark hall, is a rare thing."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "You were there. For the one point. You were on the floor. You told her to put the token in. You told her he’d never been asked."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did I?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "That was clever of me."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector makes the sound again."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "And then he died."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer waits."
+  },
+  {
+   "t": "narrate",
+   "text": "“Ten years ago. In the hundred-and-fiftieth year. On that stool."
+  },
+  {
+   "t": "narrate",
+   "text": "Out there, in a glass house on a hill, his breath stopped, and in here his hands came off the controls, and the crab went on without him for forty-one seconds, and then every screen in Arcadeum went dark.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst nods at the cabinet. “And that came up. And it’s been there ever since."
+  },
+  {
+   "t": "narrate",
+   "text": "And you have been sitting there, in that place, with your back against that cabinet, for ten years, looking at it, and you didn’t speak to anyone, and you didn’t move.”"
+  },
+  {
+   "t": "narrate",
+   "text": "THANK YOU FOR, says the screen."
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "What does it mean?"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "It’s the end of a letter. He wrote a letter. At the end. For her. Somewhere in here. And the last line came out on this screen because this is where he was sitting when he ran out of breath. And nobody could find the rest."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "The Collector looked for eleven days. The order has been arguing about it for ten years. They’ve written commentaries."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "I didn’t look. Not after the eleven days. I knew you knew."
+  },
+  {
+   "t": "narrate",
+   "text": "“How did I know?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“You dream what he dreamed,” says the Analyst. “You told me so, once, a long time ago. You didn’t mean to. And he dreamed where he put it. The last night."
+  },
+  {
+   "t": "narrate",
+   "text": "He put it there and went to sleep in his chair and dreamed it, and you dreamed it too, and you knew.” The Analyst looks at it. “And you didn’t tell us. For ten years. Because it wasn’t ours. And you knew that, too.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer thinks about this. It’s strange to be told what you knew. It’s like being told the plot of a book you read once and can’t remember, and finding that you agree with all your opinions about it."
+  },
+  {
+   "t": "narrate",
+   "text": "“So I waited for her,” it says slowly."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And she came.”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "Yes. Four days ago."
+  },
+  {
+   "t": "narrate",
+   "text": "They tell it about the four days ago very carefully. The Dreamer can tell this is the part that matters. They slow down. They look at each other before they say each thing."
+  },
+  {
+   "t": "narrate",
+   "text": "She came in where he used to come in. That was the first thing. Not through the little door in the stacks. That had been for when she was a child, through Small Wood, through the pier and the man with the wood."
+  },
+  {
+   "t": "narrate",
+   "text": "This time the screens in the hundred-and-first hall flickered, the way they had flickered for a hundred years at the hour of the Old Player’s coming, and the whole order felt it, every reader in every hall, and went still, and thought: he’s back."
+  },
+  {
+   "t": "narrate",
+   "text": "For one moment eleven thousand readers in gray coats thought the old man had come back from the dead to sit on the stool. The Singular fell on their faces in the eastern halls. Even some of the Plural."
+  },
+  {
+   "t": "narrate",
+   "text": "And then they saw who was walking."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She was twenty-nine. By her count. She had her mother’s coat on. It fit. She’d cut her hair short. She had a stick in her hand, one of his, in its sleeve, the one for here, with its name written on the sleeve and crossed out."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She must have found it in the glass house. On his desk. She walked through the hundred-and-first hall the way he used to, from nowhere, already walking. And every reader in the halls turned their back."
+  },
+  {
+   "t": "narrate",
+   "text": "“All of them?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "All of them. The Singular and the Plural and the Turned. Eleven thousand. I told them to turn, five years ago, from the lectern, and they remembered."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "She walked from the hundred-and-first hall to here between eleven thousand turned backs. It took her most of a day. Nobody spoke. Nobody looked. I’ve never heard the halls so quiet. You could hear her shoes."
+  },
+  {
+   "t": "narrate",
+   "text": "“And then she came here.”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "And then she came here. And you were sitting where you’re sitting. And she stood at the end of the aisle where we’re standing. And she looked at the screen."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "She knew what it was. Before anyone told her. She stood at the end of the aisle and read it, THANK YOU FOR, and she knew. She said, [i]he never finished anything.[/i] Not angry. Just as if it were a fact about him, like his height."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "Then she looked at you."
+  },
+  {
+   "t": "narrate",
+   "text": "“At me?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“At your face. She’d never looked at it before. In twenty years of visits. None of us had ever let her, and she’d learned not to. But she looked at you, there, on the floor, and you looked up at her, and she said, [i]you know where it is.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer waits."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "And you said yes."
+  },
+  {
+   "t": "narrate",
+   "text": "“And she said, [i]will you tell me?[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“And you said, [i]I can’t.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Why couldn’t I?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Analyst is quiet for a moment."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because a dream isn’t a thing you can say,” it says. “You told her that. You said it to her, and to us, at the end of the aisle, and it was the longest thing anyone had heard you say in a hundred and fifty years."
+  },
+  {
+   "t": "narrate",
+   "text": "You said a dream is not a set of directions."
+  },
+  {
+   "t": "narrate",
+   "text": "You said you could tell her it was a beach, and a rock with a hole in it, and a girl with her back turned, but that you couldn’t tell her [i]where[/i], because in the dream there wasn’t a where."
+  },
+  {
+   "t": "narrate",
+   "text": "There was only the feeling of standing behind her. You said if you tried to say it, it would come out as words, and the words would be wrong, the way all the commentaries were wrong."
+  },
+  {
+   "t": "narrate",
+   "text": "You said the only way to give her a dream was to give her the whole thing. All of it. Everything you’d ever dreamed. Every night he ever slept.”"
+  },
+  {
+   "t": "say",
+   "char": "The Dreamer",
+   "expr": "neutral",
+   "text": "And how do you do that?"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector looks at the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "“You kneel,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer knows the rule. It doesn’t remember learning it, but it knows it, the way you know which hand you write with. Nobody kneels to her. Whoever kneels to her, and looks at her face, and wants, loses their face."
+  },
+  {
+   "t": "narrate",
+   "text": "And everything under it. Everything that was theirs. What’s left is the face he made first, the one under all the others."
+  },
+  {
+   "t": "narrate",
+   "text": "“I knew that,” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” says the Analyst. “You knew it. You said so. You said, [i]I know what it costs.[/i] And she said, [i]don’t.[/i] She said it the way she said it to me, about the seventh drawer. [i]Please don’t.[/i] She was crying."
+  },
+  {
+   "t": "narrate",
+   "text": "She said she didn’t need it, she’d go without it, she’d go home, it was all right, he never finished anything, she was used to it.” The Analyst’s voice goes very thin. “And you said, [i]it isn’t for you.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What wasn’t?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“The kneeling. You said it wasn’t for her. You said everyone who’d ever knelt to her had knelt to get something, to have her be the thing they wanted. You said you didn’t want anything. You’d had everything."
+  },
+  {
+   "t": "narrate",
+   "text": "You’d had a hundred years on a floor next to someone who didn’t need you to talk. You said you were kneeling for him. So the letter could get where it was going.” The Analyst stops. “You said, [i]I’m the one who keeps the place warm.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "[i]Let me keep it warm one more time. Then you can have it.[/i]”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer sits on the warm floor and listens to the person with the folded hands tell it what it said, and it doesn’t remember any of it, and it believes all of it. It sounds right. It sounds like something it would say."
+  },
+  {
+   "t": "narrate",
+   "text": "“And then?”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "And then you got up off the floor. For the first time in ten years. Slowly. Your knees were stiff. You’d been sitting so long. You got up and you walked to the end of the aisle, to her, and you stood in front of her."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "And she didn’t turn around. That’s the thing I’ll never understand. She’d turned around her whole life. In Small Wood and in Houston and here. For anyone who looked at her that way."
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "She knew the trick; she knew it better than any of us. She could have turned her back on you and you couldn’t have done it. And she didn’t. She stood there with her face wet and she looked at you, and she let you."
+  },
+  {
+   "t": "narrate",
+   "text": "“Why?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "I don’t know. Query. I don’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "“I do,” says the Collector, quietly."
+  },
+  {
+   "t": "narrate",
+   "text": "They both look at it."
+  },
+  {
+   "t": "narrate",
+   "text": "“Because you asked her,” says the Collector. “Nobody else ever did. In a hundred and fifty years. All of them, the ones who knelt, in the chapel and on Front Street and the sidewalk in Houston, they just went down."
+  },
+  {
+   "t": "narrate",
+   "text": "They never asked. You asked her if you could.” It looks at its ink-stained hands. “You said, [i]may I[/i], and she said yes. And she held your hands. Both of them. While you did it.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer looks at its own hands."
+  },
+  {
+   "t": "narrate",
+   "text": "They’re there. Two hands, in its lap, on its knees. It doesn’t know what they looked like before. It turns them over. It doesn’t know."
+  },
+  {
+   "t": "narrate",
+   "text": "“What happened to my face?” it says."
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector and the Analyst look at each other."
+  },
+  {
+   "t": "narrate",
+   "text": "“It’s the first face,” says the Analyst gently. “The one he made before he made anyone. Smooth. Like the icons in the church at Ravensway. Like the woman with the candle in Houston. It’s not ugly. It’s very calm. It looks like someone listening.”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Dreamer puts one hand up and touches it. Its own face. Smooth, from the forehead down. Cool. It doesn’t feel like anything. It doesn’t miss anything. It touches it the way you’d touch the side of a cabinet, to see if it’s warm."
+  },
+  {
+   "t": "narrate",
+   "text": "“And she got it?” it says. “What I knew?”"
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "Yes. We saw it go. It went out of you into her through your hands. We couldn’t see what it was. Light, a little. And a smell. Salt. And her face changed."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "She stood there holding your hands and her face changed, the way a face changes when you remember something you didn’t know you’d forgotten. And she said, [i]oh.[/i] Very quietly. [i]Oh. It’s the beach.[/i]"
+  },
+  {
+   "t": "narrate",
+   "text": "“Which beach?”"
+  },
+  {
+   "t": "say",
+   "char": "The Analyst",
+   "expr": "neutral",
+   "text": "The one by her house. With the rock. The one with the hole in it."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "And then she let go of your hands. and you sat down. Right there, at the end of the aisle, on the floor. And then you got up again, and came back here, to your place. You didn’t seem to know why."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "You just came back and sat down where you’ve always sat. And she stood at the end of the aisle and watched you do it, and she was crying so hard she couldn’t stand up straight."
+  },
+  {
+   "t": "narrate",
+   "text": "“Did she say anything?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“Yes,” says the Collector. “Before she went. She knelt down beside you.” It holds up a hand before the Dreamer can say anything. “Not like that. Not to you. Next to you. On the floor."
+  },
+  {
+   "t": "narrate",
+   "text": "The way he used to sit, the way you sat, side by side. With her back against the cabinet. And she sat there a long time. And then she said thank you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To me?”"
+  },
+  {
+   "t": "narrate",
+   "text": "“To you.”"
+  },
+  {
+   "t": "narrate",
+   "text": "“What did I say?”"
+  },
+  {
+   "t": "narrate",
+   "text": "The Collector is quiet. It looks at the Analyst. The Analyst looks at the stool."
+  },
+  {
+   "t": "say",
+   "char": "The Collector",
+   "expr": "neutral",
+   "text": "You said. [i]who are you?[/i]"
+  },
+  {
+   "t": "jump",
+   "scene": "vol8_ch36_dreamer_kneels_b"
+  }
+ ]
+}

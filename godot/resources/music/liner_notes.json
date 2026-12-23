@@ -4221,12 +4221,53 @@
     "aria"
    ],
    "lore": "A single hand-bell strike, then a held silence of three seconds, then again. Aria's signature.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face_b",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch29_place_at_the_table",
+     "title": "The Place at the Table"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch37_letter_b",
+     "title": "The Letter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes",
+     "title": "Goodbyes"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes_b",
+     "title": "Goodbyes"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Aria",
+   "heard_in": "",
+   "quote": {
+    "text": "He’s not happy. He’s in a bed. He’s in a bed and he can’t really talk anymore and he keeps asking for my mom.",
+    "who": "Aria",
+    "scene": "vol8_ch19_her_actual_face",
+    "scene_title": "Her Actual Face"
+   },
    "art": [
     "res://assets/cg/sleeve_vol7_aria_theme.jpg",
-    "res://assets/gallery/aria.png"
+    "res://assets/backgrounds/vol8_ch19_her_actual_face.jpg",
+    "res://assets/backgrounds/vol8_ch29_place_at_the_table.jpg",
+    "res://assets/backgrounds/vol8_ch37_letter.jpg",
+    "res://assets/backgrounds/vol8_ch38_goodbyes.jpg",
+    "res://assets/vn/plates/chapter_v8_ch19.jpg"
    ],
    "mood": {
     "palette": "fog",
