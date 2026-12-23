@@ -90,7 +90,11 @@ touching code:
    grungy and colourful in greens, oranges, pinks and purples (tropical
    birds and frogs for colour), never yellow-washed; creepy jungle masks
    and statues among the religious iconography; mazelike streets, "las
-   ramblas on drugs". Where each passage happens is `places.json` beside the
+   ramblas on drugs"; "hazy and smoky and full of life in motion and
+   interrupted" (smoke in the air, not a soft filter; faceless blurred
+   passers-by, subject `crowd`). SCUMM: never clean or normal — quirky,
+   weird, full of tics that grow the longer the game runs; each place has
+   its own written direction (`pictures.json` beside the manuscript). Where each passage happens is `places.json` beside the
    manuscript; `manuscript_pictures.py` lists the pictures as roster entries
    (styles `scumm` / `porpuesto`) for Andy to generate. Andy's own reference
    art is on the Drive (the 2024 `SCUMM` and `por puesto` folders; ids in

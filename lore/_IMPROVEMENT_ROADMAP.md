@@ -3845,7 +3845,9 @@ in it; no haze, grain or nostalgia. Then the palette and motifs (Andy: "grungy a
 colorful … greens and oranges and pinks and purples", "tropical birds and frogs for
 color reference", "creepy jungle masks and statues mixed with religious
 iconography", "the streets are mazelike, unreal, las ramblas on drugs"): draft 3
-of the style carries them; no yellow cast. Draft 3 target: Andy's next batch read
+of the style carries them; no yellow cast. Then "hazy and smoky and full of life
+in motion and interrupted": smoke in the air (not a soft filter), and the vol 9
+pictures take subject `crowd` — faceless passers-by blurred by their motion. Draft 3 target: Andy's next batch read
 against it; a vol 9 post-process grade that carries the same fever (Draft 2
 target 6 in the vol 9 doc).
 

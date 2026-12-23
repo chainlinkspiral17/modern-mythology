@@ -95,7 +95,12 @@ or amber cast; creepy jungle masks and carved statues among saints, virgins,
 sacred hearts, ex-votos, candles and shrines, wherever a place would hold them.
 And "the streets are mazelike, unreal, las ramblas on drugs": a street, market
 or stair is a maze — a promenade bending back on itself, stalls and awnings
-crowding in, alleys and steps that should not connect.
+crowding in, alleys and steps that should not connect. And "hazy and smoky and
+full of life in motion and interrupted": the haze is smoke in the air (grills,
+exhaust, incense, candle soot), not a soft filter on the picture; the pictures
+take subject `crowd` (vn.json `picture_subject`): anonymous passers-by blurred by
+their own motion, faceless, never in focus or looking out, caught mid-act and cut
+off — none of them one of the story's people, who are drawn as portraits.
 
 ## Draft 3 — the places (2026-12-23)
 
