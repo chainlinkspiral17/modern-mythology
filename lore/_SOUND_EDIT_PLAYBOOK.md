@@ -468,6 +468,14 @@ Drive and measured (ffmpeg ebur128 + band filters):
   there and wrote no levels, and said so in one easily missed line. It now uses
   the static build that get_ffmpeg.sh fetches into ~/.local/share/ffmpeg-static,
   as the voice importer already did. One finder for a tool the whole kit needs.
+- 389 vol 6 takes made on the Deck were on the Drive but had never been pulled
+  to the Machine, so those lines played silent. `drive-pull voice` fetched them;
+  the pull never replaces a file the machine already has. The last 12 broken
+  lines were Sam's in the Kwik Stop, kept as new .mp3 takes whose files exist
+  nowhere. In a scene numbered off its lines, the same number in another format
+  is ANOTHER line's take, so AudioMgr.play_voice now plays a key's exact file or
+  nothing. The studio no longer counts that other file as the line's take, and
+  the 12 keys are cleared, so they show as never voiced and need new takes.
 
 ## TEMPLATE
 

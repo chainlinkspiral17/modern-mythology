@@ -3852,7 +3852,12 @@ the lost takes back on the machine that holds them (md5 against the pre-KEEP
 Drive manifest), and voice_in_game.py counts a shared take as broken. On the
 Machine: all 147 lines repaired, every restored take's md5 = that line's pre-KEEP
 take, 0 shared after. sound_survey.py had found no ffmpeg there (none on the
-system) and measured nothing; it now takes get_ffmpeg.sh's static build. Next:
+system) and measured nothing; it now takes get_ffmpeg.sh's static build. Then
+`drive-pull voice` brought the 389 Deck-era takes the Machine had never pulled
+(those lines were silent), and the last 12 broken lines (Sam, vol6_ch15_kwik_stop
+60 89 204 206 220 221 223 249 302 308 310 366: kept .mp3 takes whose files exist
+nowhere) were cleared to never-voiced. AudioMgr.play_voice now plays a key's
+exact file or nothing (the other-format fallback played another line's take). Next:
 sound_survey.py on the Machine for the new takes' levels; per-speaker tone matching
 (a narrator bus) if the chain's shelf is not enough by ear.
 

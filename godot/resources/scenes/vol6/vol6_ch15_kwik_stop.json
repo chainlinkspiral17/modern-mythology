@@ -323,8 +323,7 @@
       "t": "say",
       "char": "Sam",
       "text": "Jen!",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/060.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -496,8 +495,7 @@
       "t": "say",
       "char": "Sam",
       "text": "What is it? It's really pretty. Dying, but pretty.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/089.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -1155,8 +1153,7 @@
       "t": "say",
       "char": "Sam",
       "text": "I — okay, I overheard. Sorry. The store's really small. Like, acoustically.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/204.mp3"
+      "expr": "neutral"
     },
     {
       "t": "narrate",
@@ -1167,8 +1164,7 @@
       "t": "say",
       "char": "Sam",
       "text": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But I have one twenty in my wallet. It's mine, not the store's. You can have it. It's not — it's not enough to fix any of it.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/206.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -1251,15 +1247,13 @@
       "t": "say",
       "char": "Sam",
       "text": "[shot:closeup sam]Because my dad — something happened to my dad this spring. And when he finally needed help, it didn't come from the people he knew. It came from people he didn't.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/220.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "I've spent this whole summer watching how that worked out for him.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/221.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -1272,8 +1266,7 @@
       "t": "say",
       "char": "Sam",
       "text": "So this is the help I can give. Take it or don't. I'm not going to remember this conversation in a week. You shouldn't either.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/223.mp3"
+      "expr": "neutral"
     },
     {
       "t": "narrate",
@@ -1422,8 +1415,7 @@
       "t": "say",
       "char": "Sam",
       "text": "[shot:closeup sam]Yeah?",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/249.mp3"
+      "expr": "neutral"
     },
     {
       "t": "narrate",
@@ -1727,8 +1719,7 @@
       "t": "say",
       "char": "Sam",
       "text": "Yeah. It's my wallet. I'm allowed to have a wallet.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/302.mp3"
+      "expr": "neutral"
     },
     {
       "t": "narrate",
@@ -1767,8 +1758,7 @@
       "t": "say",
       "char": "Sam",
       "text": "[shot:closeup sam]Okay. Once a summer. Got it.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/308.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -1781,8 +1771,7 @@
       "t": "say",
       "char": "Sam",
       "text": "I'm good. I'm weird. But good.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/310.mp3"
+      "expr": "neutral"
     },
     {
       "t": "say",
@@ -2093,8 +2082,7 @@
       "t": "say",
       "char": "Sam",
       "text": "Always do, Jen.",
-      "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/366.mp3"
+      "expr": "neutral"
     },
     {
       "t": "hide",

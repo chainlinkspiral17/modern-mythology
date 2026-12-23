@@ -99,15 +99,36 @@ def _scene_file(scene_id):
 _SCAN = {}
 
 
+_NAMED = {}
+
+
+def _named_by_scene(scene_id):
+    """Every take a scene's lines name (cached like _SCAN)."""
+    if scene_id not in _NAMED:
+        f = _scene_file(scene_id)
+        names = set()
+        try:
+            for n in json.loads(f.read_text(encoding="utf-8")).get("nodes") or []:
+                if isinstance(n, dict) and n.get("voice"):
+                    names.add(n["voice"])
+        except (OSError, ValueError, AttributeError):
+            pass
+        _NAMED[scene_id] = names
+    return _NAMED[scene_id]
+
+
 def _take_on_disk(scene_id, index, node):
-    """The line's current take: its "voice" key when that file is there,
-    else whatever NNN.<ext> the voice folder holds (voice_common's order)."""
+    """The line's current take: its "voice" key when that file is there. A key
+    whose file is gone is NO take (2026-12-23: the folder's NNN.<other ext> is,
+    in a scene numbered off its lines, another line's take). A line with no key
+    takes the folder's NNN.<ext> only when no other line names that file."""
     v = (node or {}).get("voice") or ""
-    if v and (VC.REPO / v).is_file():
-        return v
+    if v:
+        return v if (VC.REPO / v).is_file() else ""
     if scene_id not in _SCAN:
         _SCAN[scene_id] = VC.scan_voice_dir(scene_id)
-    return _SCAN[scene_id].get(index, "")
+    hit = _SCAN[scene_id].get(index, "")
+    return "" if hit and hit in _named_by_scene(scene_id) else hit
 
 
 def _pending(scene_id, index):
@@ -169,6 +190,7 @@ def _speaker(vmap, chain):
 
 def cast():
     _SCAN.clear()
+    _NAMED.clear()
     vmap = _vmap()
     rew = _rewrites()
     out = {}
@@ -195,6 +217,7 @@ def performance(key):
     (a character with no voice of its own falls to the narrator), and chorus
     lines it is one of the speakers of (flagged; their take is the chorus's)."""
     _SCAN.clear()
+    _NAMED.clear()
     vmap = _vmap()
     rew = _rewrites()
     lines = []
@@ -222,6 +245,7 @@ def scene_lines(scene_id):
     """Every voiced line of ONE scene, in the performance's shape (the Voice
     Studio's scene view: KEEP ALL puts a scene's new takes in the game too)."""
     _SCAN.clear()
+    _NAMED.clear()
     vmap = _vmap()
     rew = _rewrites()
     lines = []
@@ -248,6 +272,7 @@ def needs(vol=None, what="both", key=None, summary_only=False):
     (`key`: the voice that reads it). The summary counts every volume, and every
     voice within the chosen volume, so the page can offer them with numbers."""
     _SCAN.clear()
+    _NAMED.clear()
     vmap = _vmap()
     rew = _rewrites()
     chars = vmap.get("characters", {})

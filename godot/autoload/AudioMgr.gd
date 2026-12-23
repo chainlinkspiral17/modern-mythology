@@ -1016,6 +1016,14 @@ const PHONE_MAKEUP_DB := 4.0
 func play_voice(src: String, phone: bool = false) -> void:
 	if src == "":
 		return
+	# (2026-12-23) a line's key names its take EXACTLY. _load_audio's fallback
+	# to the same number in another format is for the music catalog; for a
+	# voice it is another line's take wherever a scene's takes are numbered
+	# off its lines (most of vol 6): a key whose file is not on this machine
+	# plays nothing, never somebody else's words.
+	var path: String = "res://" + src.trim_prefix("res://")
+	if not (ResourceLoader.exists(path) or FileAccess.file_exists(ProjectSettings.globalize_path(path))):
+		return
 	var stream := _load_audio(src)
 	if stream:
 		_voice.bus = PHONE_BUS if (phone and AudioServer.get_bus_index(PHONE_BUS) != -1) else "Voice"
