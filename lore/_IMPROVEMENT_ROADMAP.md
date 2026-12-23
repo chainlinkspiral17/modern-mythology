@@ -3835,6 +3835,75 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 838: the user's merge landed; the Tarot Gauntlet line came with it.**
+The Steam Machine's merge (merge_user_work.py) kept all 113 of the user's take
+changes and flagged 82 takes recorded against words that have changed since
+(REWRITTEN in the Voice Studio's 1c). The user's local branch was
+claude/tarot-gauntlet-playtest, so its 22 Tarot Gauntlet commits (another session's
+play-test work) are now on the working branch too. The full suite on the combined
+tree: only the accepted failures, after one fix — lambda_capture_check read three
+`score =` lines in TarotGauntletGame.gd's card picker as writes inside multi-line
+lambdas (they were the if-bodies after them); each lambda's answer is now a named
+bool first. Also: the user's checkout predated the voice_replaced/ ignore line, so
+336 archived takes (16.5 MB) were committed; left tracked on purpose (untracking
+them from here would delete them from the user's disk on the next pull).
+
+**2026-12-23 · pass 837: merge_user_work.py — the pull over the user's Voice Studio work.**
+The user's pull stopped: their Steam Machine had kept Voice Studio takes into 11
+vol 6 scene files and voice IDs into the voice map, which the branch had since
+rewritten (drafts 6-24). A plain merge would leave conflict markers in scene JSON.
+`godot/tools/merge_user_work.py` merges key by key — the branch's file as the
+base, the user's "voice" keys (import_voice_dropins.patch_text) and voice IDs on
+top, backup + voice_map.js rebuilt, voice_rewrites merged — and marks every take
+whose words the branch changed since as REWRITTEN for the Voice Studio's 1c.
+Tested on a copy of the user's state (a08b7aee + 186 kept Sam takes + two voice-ID
+edits): 504 takes kept, every word the branch's, 95 lines flagged, vol 7
+untouched. CLAUDE.md points at it.
+
+**2026-12-23 · pass 836: names made unique, dates settled (vol 6 drafts 23-24, vol 7 draft 10).**
+Andy: "There are three Eileens and the story notes that. Change a Don. Fix the
+extra Kowalski and Henderson to unused names. Settle the other dates and names so
+it's logical." The Eileens stay. Renamed: the NexCorp coordinator F. Thomas Ackerly
+(voice key `ackerly`, the same voice ID — his takes stand, so they are not queued
+for re-takes), Brent Novak, Centro's Merle (was Don) and Vernon (was Carl, Jesse's
+drummer's name), Sam's fake contact Dr. Nakamura (Dr. Patel is the real doctor).
+Settled (drafted in parallel, each decision recorded in the knots files): vol 6 —
+two-a-days Thursday and Ch 17-20 Friday Aug 21 2026 on the real calendar, the
+Foxhole hours, Bianca's father's radio, Frasier's thirty years, the June routing
+line, Marcus Diaz, Rick bought the shop in 1990, Sam's car 2025 …; vol 7 — Finn's
+apartment, the crow's two years, Brandon's October 8 2050, Eddvard Halvorsen
+1959-2042, Olaf's cabin begun 2010, Marit 80, Roy 47, Hans since 2019, Aud's diner
+since 2031 (the history doc follows), Kestrel Mountain's 1990s original and 2034
+rebuild, Marina meeting Tem this week, Kai and Nate's signature. Both knots files
+now have nothing open; kept on purpose: the Eileens, the two Estuary 7 copies, the
+book's weekdays in 2052.
+
+**2026-12-23 · pass 835: the knots, resolved (vol 6 draft 22, vol 7 draft 9).**
+Andy: "Go ahead with your fixes." Every proposal in `lore/_VOL6_KNOTS.md` and the
+proposed vol 7 knots, applied: Jesse seventeen; Diego sixteen (junior year); the
+Millers on Meadowlark (not "the Marin house on Elm"); the Hendersons two doors
+down; Diego Ramos (not Diaz/Garcia); Ben's pickup, not the Civic (Jesse's) — Ch 13's
+shot and Ch 19's opening set move to `vehicle_cab` (the applier learned BG edits);
+Daisy a golden mutt; Linda seventy-one; twelve weeks; Diego's father in San Luis
+Potosí; Lubbock; vol 7: Lena's first cabin summer, her apartment on Hemlock (she
+walks), three Grind years, four Board Lords years. 46 lines. Still open: vol 6's
+names-used-twice and the NexCorp Henderson; vol 7's unproposed knots (dates and
+names: Brandon's death, Tem's grandmother, Eddvard's surname, Olaf's cabin …).
+Note: `build_vehicle_cab.py`'s comment still says ch19 is in the Civic.
+
+**2026-12-23 · pass 834: Voice Studio 1c — every line that needs a voice.**
+Andy: "In the voice tool make a section like the character redub, but for all the
+changed or lines needing voice." A new panel under 1b: every line whose words were
+REWRITTEN after its take (voice_rewrites.json) and every line NEVER VOICED, by
+volume (each listed with its counts) and voice (likewise), in 1b's table — each new
+take saved at once, KEEP / Discard / Restore, Keep all. Generate reads each line in
+its own voice (renderEleven's resolution); the confirm names how many lines per
+voice and the characters it will cost, and skips lines whose voice has no ID.
+`voice_recast.needs()`, Hero Studio `GET /api/voice/needs` (restart Hero Studio
+after the pull). Also fixed, for 1b too: a row's take / WORDS REWRITTEN / new-take
+players were built before the row was in the page and only showed after a click.
+Browser-tested against a running Hero Studio (vol 6: 2,782 rewritten lines in 3 s).
+
 **2026-12-22 · pass 833: vol 7, Land of Milk and Honey — the history and the whole dialogue pass.**
 Andy: "then Land of Milk and Honey once it's all done", after his vol 7 notes
 (`lore/_VOL7_VOICES.md`). First the history he asked for — `lore/_VOL7_HISTORY.md`,

@@ -79,7 +79,7 @@
     },
     {
       "char": "aud",
-      "text": "[beat:hit][shot:closeup aud]I'm the third watcher in this town and Hans has been telling me for thirty years.",
+      "text": "[beat:hit][shot:closeup aud]I'm the third watcher in this town and Hans has been telling me for twenty years.",
       "t": "say"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "char": "aud",
-      "text": "Hans has known I'm the third since '46 when I came up from Coos Bay and bought this diner from the woman who had run it for thirty years before me.",
+      "text": "Hans has known I'm the third since '31 when I came up from Coos Bay and bought this diner from the woman who had run it for thirty years before me.",
       "t": "say"
     },
     {
@@ -138,7 +138,7 @@
     },
     {
       "char": "aud",
-      "text": "I have had Hans's word for thirty years. Hans has kept it.",
+      "text": "I have had Hans's word for twenty years. Hans has kept it.",
       "t": "say"
     },
     {
@@ -207,7 +207,7 @@
     },
     {
       "char": "aud",
-      "text": "[shot:closeup person]Because Marina was the foundation's piece. The foundation's been Marina's to bring. I've been retired twenty-two years. I've been at this diner thirty.",
+      "text": "[shot:closeup person]Because Marina was the foundation's piece. The foundation's been Marina's to bring. I've been retired twenty-two years. I've been at this diner twenty-one.",
       "t": "say"
     },
     {
@@ -269,7 +269,7 @@
       "t": "narrate"
     },
     {
-      "text": "He ate slowly. The leek soup was the soup Aud had been making the same careful way since '46 — the cream, the salt, the leeks she'd cut at five this morning before the first customer.",
+      "text": "He ate slowly. The leek soup was the soup Aud had been making the same careful way since '31 — the cream, the salt, the leeks she'd cut at five this morning before the first customer.",
       "t": "narrate"
     },
     {
@@ -277,7 +277,7 @@
       "t": "narrate"
     },
     {
-      "text": "The pie was the kind of pie a person who had been at a diner for thirty years could make from frozen salmonberries and have it taste like the pie she had made at the start of the season.",
+      "text": "The pie was the kind of pie a person who had been at a diner for twenty years could make from frozen salmonberries and have it taste like the pie she had made at the start of the season.",
       "t": "narrate"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "char": "aud",
-      "text": "Hans was right. You are clear. I have been at this counter looking at people for thirty years. I know what clear looks like.",
+      "text": "Hans was right. You are clear. I have been at this counter looking at people for twenty years. I know what clear looks like.",
       "t": "say"
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "char": "aud",
-      "text": "[shot:closeup aud]Once. In '52. The year I retired. The foundation gave me a Kestrel Mountain stick at my retirement dinner. Marina wouldn't have known this — it was a kind of pension.",
+      "text": "[shot:closeup aud]Once. In '30. The year I retired. The foundation gave me a Kestrel Mountain stick at my retirement dinner. Marina wouldn't have known this — it was a kind of pension.",
       "t": "say"
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "char": "aud",
-      "text": "I played it once in '52 in my apartment in Eugene the night I moved out of my office. I went into the mountain. I went up the path. I came to the second station. I sat at the stream. I did not cross the plank.",
+      "text": "I played it once in '30 in my apartment in Eugene the night I moved out of my office. I went into the mountain. I went up the path. I came to the second station. I sat at the stream. I did not cross the plank.",
       "t": "say"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "char": "aud",
-      "text": "by what I am still figuring out — the imprint of an old monk who had been at the experience since 2034 and had been at the second station for some number of years.",
+      "text": "by what I am still figuring out — the imprint of an old monk who had been at the experience since the first edition and had been at the second station for some number of years.",
       "t": "say"
     },
     {
@@ -424,7 +424,7 @@
     },
     {
       "char": "aud",
-      "text": "The slow-stick does the work the slow-stick is going to do. It's not for everybody. It's for the person who needs the work. You needed it on Wednesday. The work happened. You're different. You're different the way I was different in '52.",
+      "text": "The slow-stick does the work the slow-stick is going to do. It's not for everybody. It's for the person who needs the work. You needed it on Wednesday. The work happened. You're different. You're different the way I was different in '30.",
       "t": "say"
     },
     {
@@ -548,7 +548,7 @@
     },
     {
       "char": "wren",
-      "text": "Yeah. After the bus dropped me off. I wanted to go this morning but Mom needed me to watch my brother until ten. I went after school.",
+      "text": "Yeah. After lunch. I wanted to go this morning but Mom needed me to watch my brother until ten, and then she needed me till lunch.",
       "t": "say"
     },
     {
@@ -695,7 +695,7 @@
       "t": "narrate"
     },
     {
-      "text": "He hadn't noticed, until Wren walked in, how many people in this town had been to that wall today. Margaret first thing. Jameson and Hannes before her. Wren after school. Probably others by now.",
+      "text": "He hadn't noticed, until Wren walked in, how many people in this town had been to that wall today. Margaret first thing. Jameson and Hannes before her. Wren after lunch. Probably others by now.",
       "t": "narrate"
     },
     {
@@ -764,7 +764,7 @@
       "t": "narrate"
     },
     {
-      "text": "Three years running the shop and he had never once closed early on a Saturday. He closed early on this one because it was the kind of day a man closes early on. The Saturday before the Sunday Roy was coming.",
+      "text": "Four years running the shop and he had never once closed early on a Saturday. He closed early on this one because it was the kind of day a man closes early on. The Saturday before the Sunday Roy was coming.",
       "t": "narrate"
     },
     {

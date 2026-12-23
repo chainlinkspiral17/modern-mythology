@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
+      "text": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for nineteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/011.ogg"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "t": "narrate",
-      "text": "For sixteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine.",
+      "text": "For nineteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/013.ogg"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "t": "narrate",
-      "text": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For sixteen weeks she has slept on hers and left his alone.",
+      "text": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For twelve weeks she has slept on hers and left his alone.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/015.ogg"
     },
     {
@@ -467,7 +467,7 @@
       "char": "Sam",
       "text": "Mom? ...Mom. What is happening.",
       "expr": "surprised",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/091.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/092.mp3"
     },
     {
       "t": "say",
@@ -501,7 +501,7 @@
       "char": "Sam",
       "text": "It's a Monday. It's a MONDAY, Mom.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/097.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/098.mp3"
     },
     {
       "t": "say",
@@ -515,7 +515,7 @@
       "char": "Sam",
       "text": "You don't make French toast on a Monday. That's, like, a rule. You made the rule.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/099.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/100.mp3"
     },
     {
       "t": "say",
@@ -529,7 +529,7 @@
       "char": "Sam",
       "text": "Mom. Are you dying? You can tell me.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/101.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/102.mp3"
     },
     {
       "t": "say",
@@ -558,7 +558,7 @@
       "char": "Sam",
       "text": "Oh my God. Mom. This is really, really good.",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/106.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/107.mp3"
     },
     {
       "t": "say",
@@ -572,7 +572,7 @@
       "char": "Sam",
       "text": "Did you even sleep?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/108.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/109.mp3"
     },
     {
       "t": "narrate",
@@ -606,7 +606,7 @@
       "char": "Sam",
       "text": "Are you having any?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/114.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/115.mp3"
     },
     {
       "t": "say",
@@ -620,7 +620,7 @@
       "char": "Sam",
       "text": "[shot:closeup person]Sit with me. I'll wait.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/116.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/117.mp3"
     },
     {
       "t": "say",
@@ -634,7 +634,7 @@
       "char": "Sam",
       "text": "[shot:closeup person_b]Mom. Sit. The pan can survive two minutes without you. I'll literally wait. Look at me waiting.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/118.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/119.mp3"
     },
     {
       "t": "narrate",
@@ -671,7 +671,7 @@
       "char": "Sam",
       "text": "Mom.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/125.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/126.mp3"
     },
     {
       "t": "say",
@@ -685,7 +685,7 @@
       "char": "Sam",
       "text": "[shot:closeup person]You haven't sat in your chair in like two months.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/127.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/128.mp3"
     },
     {
       "t": "narrate",
@@ -704,7 +704,7 @@
       "char": "Sam",
       "text": "It's fine. It's good. I'm just — I noticed. I notice things now. It's a whole problem.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/130.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/131.mp3"
     },
     {
       "t": "say",
@@ -718,7 +718,7 @@
       "char": "Sam",
       "text": "Cool. Okay. Cool.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/132.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/133.mp3"
     },
     {
       "t": "narrate",
@@ -735,7 +735,7 @@
       "char": "Sam",
       "text": "Are you — are you okay, Mom? Like, actually?",
       "expr": "thinking",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/135.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/136.mp3"
     },
     {
       "t": "narrate",
@@ -773,7 +773,7 @@
       "char": "Sam",
       "text": "[shot:closeup person_b]Mom. Can I tell you something? Don't freak out.",
       "expr": "thinking",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/141.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/142.mp3"
     },
     {
       "t": "say",
@@ -787,7 +787,7 @@
       "char": "Sam",
       "text": "I've been — I've been thinking about college.",
       "expr": "thinking",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/143.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/144.mp3"
     },
     {
       "t": "narrate",
@@ -806,7 +806,7 @@
       "char": "Sam",
       "text": "Not, like, now. Senior year. Applications in the fall. I've been thinking — not about which one. About whether to go. At all. Leave, I mean.",
       "expr": "thinking",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/146.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/147.mp3"
     },
     {
       "t": "narrate",
@@ -825,7 +825,7 @@
       "char": "Sam",
       "text": "[shot:closeup person]What.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/149.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/150.mp3"
     },
     {
       "t": "say",
@@ -844,7 +844,7 @@
       "char": "Sam",
       "text": "Mom!",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/152.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/153.mp3"
     },
     {
       "t": "say",
@@ -877,7 +877,7 @@
       "char": "Sam",
       "text": "[shot:closeup person]What if — what if I want to stay? What if I just like it here? It could happen. People like Texas.",
       "expr": "thinking",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/157.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/158.mp3"
     },
     {
       "t": "say",
@@ -932,7 +932,7 @@
       "char": "Sam",
       "text": "...Okay. Okay, Mom.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/166.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/167.mp3"
     },
     {
       "t": "say",
@@ -946,7 +946,7 @@
       "char": "Sam",
       "text": "Mom.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/168.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/169.mp3"
     },
     {
       "t": "say",
@@ -960,7 +960,7 @@
       "char": "Sam",
       "text": "I love you.",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/170.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/171.mp3"
     },
     {
       "t": "say",
@@ -1039,7 +1039,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down to Texas in the move from Lubbock in 1989 and that has, in the years since, lived in three different houses with her.",
+      "text": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down from Lubbock in the move in 1989 and that has, in the years since, lived in three different houses with her.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/186.ogg"
     },
     {
@@ -1213,7 +1213,7 @@
       "char": "Sam",
       "text": "Mom. I'm out. Eight to four. Don't do anything crazy while I'm gone, like make waffles.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/220.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/221.mp3"
     },
     {
       "t": "narrate",
@@ -1232,7 +1232,7 @@
       "char": "Sam",
       "text": "I know. I'll go around through Magnolia.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/223.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/224.mp3"
     },
     {
       "t": "say",
@@ -1246,7 +1246,7 @@
       "char": "Sam",
       "text": "Mom.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/225.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/226.mp3"
     },
     {
       "t": "say",
@@ -1260,7 +1260,7 @@
       "char": "Sam",
       "text": "Thanks for the French toast.",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/227.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/228.mp3"
     },
     {
       "t": "narrate",
@@ -1295,7 +1295,7 @@
       "char": "Sam",
       "text": "Going. I'm going.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/233.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/234.mp3"
     },
     {
       "t": "narrate",

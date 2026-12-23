@@ -1,7 +1,7 @@
 {
   "_comment": "voice_ids.py keeps this: the cast's ElevenLabs voice IDs, a flat copy of voice_map.json's voice_id fields. Do not hand-edit.",
-  "updated": "2026-12-14 21:09:44",
-  "source": "voice studio (saved from the page)",
+  "updated": "2026-12-22 19:41:32",
+  "source": "merge: the user's voice IDs with the branch's",
   "ids": {
     "_chorus": "HK3xkNbHTfHbcqlp7mXo",
     "_narrator": "t7JYIPCZ9tqGj3BqKOaA",
@@ -14,6 +14,7 @@
     "_walkon_male": "GZQASZOiepkmMNLGnxqT",
     "_walkon_older": "6u6JbqKdaQy89ENzLSju",
     "abuela": "aYQAm4rWuigkeuRA5i92",
+    "ackerly": "u0N5vipO1xdFCMMAXH08",
     "air": "fA4eSDsx5xNZ1RV7zEu5",
     "alberto": "iHlehG75dGoTFETT7zgs",
     "andy": "vh1xOwPrBYsoo22SZueX",
@@ -128,7 +129,7 @@
     "rick": "qiIL62sOWUkHwxfeC0u5",
     "ron": "hIru3zkEJ3dBYHTbMy2V",
     "russell": "GlLKN8gKPpScsRIImeN1",
-    "sam": "1f9RnWpv02KEl4foblDC",
+    "sam": "ogwqBH5bbF03DSbNiRNN",
     "sammy": "G0RZSqf0FzZfBKnZHkqH",
     "sams_mom": "30Bu3NdpCkBMOF2yyBwC",
     "sams_mother": "30Bu3NdpCkBMOF2yyBwC",

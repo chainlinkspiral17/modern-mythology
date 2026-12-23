@@ -598,7 +598,7 @@
     },
     {
       "char": "lena",
-      "text": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is a block. Come over. Eat soup. Sleep on the couch. Drive up tomorrow.",
+      "text": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is four blocks. Come over. Eat soup. Sleep on the couch. Drive up tomorrow.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/097.mp3"

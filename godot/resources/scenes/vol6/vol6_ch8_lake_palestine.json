@@ -612,21 +612,21 @@
       "char": "Sam",
       "text": "Dad. I've been angry at you all week. I'm still angry. I'm going to be angry for a really long time. And I love you. I've loved you my whole life. Those are both true. At the same time. It's awful.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/098.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/098.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "But I'm not stopping. There were other kids, Dad. You just said it. Kids whose parents drew the wrong attention. Somebody has to say their names out loud.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/099.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/099.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "If you won't, I will. That's the part where I'm okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/100.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/100.mp3"
     },
     {
       "t": "narrate",

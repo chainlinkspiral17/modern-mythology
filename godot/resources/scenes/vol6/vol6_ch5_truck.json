@@ -194,20 +194,20 @@
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Patel. It's a whole thing.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/030.ogg"
+   "text": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Nakamura. It's a whole thing.",
+   "voice": "assets/audio/voice/vol6_ch5_truck/030.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He said my dad — quote — does what he's told and keeps the town quiet while he does it. He said Dad's not the bad guy. He's the middle. Which, cool. Love being the daughter of the middle.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/031.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/031.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He said my dad's figuring out which side of the road he's on. And Ramirez is — I think he's okay? He's outside the subdivision. The PSA can't touch him.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/032.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/032.mp3"
   },
   {
    "t": "narrate",
@@ -218,19 +218,19 @@
    "t": "say",
    "char": "Sam",
    "text": "And then last night at dinner my dad tells me about a safe deposit box. Bank of New Auburn. Live Oak. Box 287. Key's in a tin in his sock drawer. Like a spy movie, except it's my dad. And his socks.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/034.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/034.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He said if anything happens to him, it's all in the box. He said when he answers for it, that's his choice. He said he's not dying. He said he loves me. Then he got a text and left.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/035.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He came home at midnight and talked to my mom in the kitchen till it got light. They're supposed to tell me this morning — today — what he decided. And they didn't. So I'm just — waiting. In a truck. With you guys.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/036.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/036.mp3"
   },
   {
    "t": "say",

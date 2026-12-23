@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
+   "text": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house, two doors down on Meadowlark, Jesse is at the kitchen table finishing Thursday's enchiladas, heated up, at the table where his father was sitting.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/006.mp3"
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:diego_bedroom_night][shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
+   "text": "[view:diego_bedroom_night][shot:insert phone]At the Ramos house on Ashberry, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/011.mp3"
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup bianca]At the Marin house on Elm, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019.",
+   "text": "[shot:closeup bianca]At the Miller house on Meadowlark, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/015.mp3"
   },
   {

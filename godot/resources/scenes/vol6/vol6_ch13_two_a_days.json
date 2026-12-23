@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "Two-a-Days",
-   "sub": "Mid-August — New Auburn High School",
+   "sub": "Thursday — New Auburn High School",
    "duration": 2000
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets out of the Civic.",
+   "text": "He gets out of the truck.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/017.mp3"
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
+   "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Novak's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg"
   },
   {
@@ -904,12 +904,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the Civic.",
+   "text": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the truck.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/167.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert truck]The Civic is parked four spaces down from Coach K's truck. The truck is still there.",
+   "text": "[shot:insert truck]His truck is parked four spaces down from Coach K's. Coach K's is still there.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/168.ogg"
   },
   {
@@ -919,7 +919,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben, on his way to the Civic, does not interrupt them.",
+   "text": "Ben, on his way to the truck, does not interrupt them.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/170.mp3"
   },
   {

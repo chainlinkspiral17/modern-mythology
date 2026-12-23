@@ -129,7 +129,7 @@
     },
     {
       "char": "mateo",
-      "text": "[shot:closeup person]My dad knew. My dad got it off Tess in 2034. He was twenty. He skated it from 2034 to 2018 and then he hung it on the wall because he didn't want to break it.",
+      "text": "[shot:closeup person]My dad knew. My dad got it off Tess in 2034. He was twenty. He skated it from 2034 to 2048 and then he hung it on the wall because he didn't want to break it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -250,11 +250,11 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup hans]Around half past twelve Hans came across from the bakery. Hans was sixty-eight. He'd been the baker on Hemlock since 1991.",
+      "text": "[shot:closeup hans]Around half past twelve Hans came across from the bakery. Hans was sixty-eight. He'd been the baker on Hemlock since 2019.",
       "t": "narrate"
     },
     {
-      "text": "He had known Kai's grandmother Margit — no relation to the thrift Margit — since the two of them had come up the coast in the late eighties and ended up in Smolvud in the same season. Margit had died in 2049.",
+      "text": "He had known Kai's grandmother Margit — no relation to the thrift Margit — since the two of them had come up the coast a little before 2020 and ended up in Smolvud in the same season. Margit had died in 2049.",
       "t": "narrate"
     },
     {

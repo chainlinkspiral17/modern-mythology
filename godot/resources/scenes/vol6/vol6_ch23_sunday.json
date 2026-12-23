@@ -645,7 +645,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the back of the Civic. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
+   "text": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the bed of the truck. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/114.mp3"
   },
   {
@@ -734,7 +734,7 @@
   {
    "t": "say",
    "char": "Linda",
-   "text": "[shot:closeup linda]I have, in seventy-eight years, watched many friendships of seventeen-year-olds.",
+   "text": "[shot:closeup linda]I have, in seventy-one years, watched many friendships of seventeen-year-olds.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/128.mp3"
   },
@@ -1204,7 +1204,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert porch_light]Carlos sent me the radio you used to listen to on the porch in the early years. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out.",
+   "text": "[shot:insert porch_light]Carlos sent me my father's radio — the one he was working on when he died, the one Carlos finished. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/204.mp3"
   },
   {
@@ -1219,7 +1219,7 @@
   },
   {
    "t": "narrate",
-   "text": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2023. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do.",
+   "text": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2025. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/207.mp3"
   },
   {
@@ -1239,7 +1239,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in May and that she has been using since.",
+   "text": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in June and that she has been using since.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/211.mp3"
   },
   {

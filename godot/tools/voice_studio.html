@@ -167,6 +167,24 @@
       </div>
     </div>
 
+    <div class="step" id="needStep">
+      <h2>1c · Every line that needs a voice</h2>
+      <p>Every line whose words were REWRITTEN after its take, and every line with NO take yet — in one volume or all of them, for every voice or one. Like 1b: each new take is saved at once and waits beside the game until you KEEP it (the take it replaces is kept too). Generate reads each line in its own voice. Needs Hero Studio running.</p>
+      <select id="needVol"><option value="">— the volumes load from Hero Studio —</option></select>
+      <label><input type="checkbox" id="needRew" checked> words REWRITTEN (the take says the old words)</label>
+      <label><input type="checkbox" id="needMissing"> NEVER VOICED (no take yet)</label>
+      <select id="needVoice" style="margin-top:4px"><option value="">every voice</option></select>
+      <div style="margin-top:6px"><button id="needLoadBtn">Find the lines</button></div>
+      <p id="needStatus" class="status"></p>
+      <div id="needActions" style="display:none">
+        <div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap">
+          <button id="needGenAll" class="primary">Generate new takes</button>
+          <button id="needKeepAll">Keep all new takes</button>
+        </div>
+        <p class="status">Each row has its own ⚡ Generate (and Generate from here →); this button does every line in the list. Each line is read in its own voice from the voice map below; a line whose voice has no ID is skipped and named. To record or upload instead, pick that method in 2.</p>
+      </div>
+    </div>
+
     <div class="step">
       <h2>2 · Pick a method</h2>
       <label><input type="radio" name="mode" value="record" checked> Record yourself (mic)</label>
@@ -390,6 +408,7 @@ $('sceneFile').addEventListener('change', async (e) => {
     scene = json;
     perf = null;
     $('perfActions').style.display = 'none';
+    $('needActions').style.display = 'none';
     lines = [];
     json.nodes.forEach((node, i) => {
       if (!VOICE_KINDS.has(node.t)) return;
@@ -437,8 +456,10 @@ $('sceneFile').addEventListener('change', async (e) => {
 function renderScene() {
   $('sceneInfo').style.display = 'flex';
   const asPerf = perf && perf.key;
-  $('sceneIdPill').textContent = asPerf ? `performance · ${perf.key}` : (scene ? scene.id : perf.scene);
-  $('sceneTitlePill').textContent = asPerf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : ((scene && scene.title) || '—');
+  const asNeeds = perf && perf.mode === 'needs';
+  $('sceneIdPill').textContent = asNeeds ? `needs a voice · ${perf.label}` : asPerf ? `performance · ${perf.key}` : (scene ? scene.id : perf.scene);
+  $('sceneTitlePill').textContent = asNeeds ? `${new Set(lines.map(l => l.scene)).size} scenes · ${new Set(lines.map(l => l.speaker)).size} voice(s)`
+    : asPerf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : ((scene && scene.title) || '—');
   $('lineCountPill').textContent = `${lines.length} lines`;
   updateRecordedCount();
 
@@ -450,8 +471,9 @@ function renderScene() {
 
     const idxTd = document.createElement('td');
     idxTd.className = 'idx';
-    idxTd.textContent = (perf && perf.key) ? `${line.scene} · ${String(line.index).padStart(3, '0')}` : String(line.index).padStart(3, '0');
-    if (perf && perf.key) idxTd.style.whiteSpace = 'normal';
+    const many = perf && (perf.key || perf.mode === 'needs');
+    idxTd.textContent = many ? `${line.scene} · ${String(line.index).padStart(3, '0')}` : String(line.index).padStart(3, '0');
+    if (many) idxTd.style.whiteSpace = 'normal';
     tr.appendChild(idxTd);
 
     const kindTd = document.createElement('td');
@@ -480,6 +502,10 @@ function renderScene() {
     tbody.appendChild(tr);
   });
   $('linesTable').style.display = 'table';
+  // (2026-12-23) a row's take / WORDS REWRITTEN / new-take players were built
+  // before the row was in the page, so they only appeared after a click: draw
+  // them now that every row is there
+  if (perf) lines.forEach((_, i) => refreshPerfRow(i));
 }
 
 function buildActionWidget(listIdx) {
@@ -545,6 +571,17 @@ function updateRecordedCount() {
 function currentMode() {
   const r = document.querySelector('input[name=mode]:checked');
   return r ? r.value : 'record';
+}
+
+// (2026-12-23, the user, on 1c: "not seeing the generate option") the page
+// opens on RECORD, so a whole-book list showed a mic button on every row (and
+// "Requested device not found" on a machine with no mic). A list for re-taking
+// — 1b's performance, 1c's lines that need a voice — opens on ElevenLabs, so
+// every row has its own Generate; pick Record or Upload in 2 to switch back.
+function useElevenForLists() {
+  const radio = document.querySelector('input[name=mode][value=eleven]');
+  if (radio && !radio.checked) radio.checked = true;
+  $('elevenPanel').style.display = 'block';
 }
 
 document.querySelectorAll('input[name=mode]').forEach(r => {
@@ -1279,7 +1316,9 @@ async function loadPerformance(key) {
       `${lines.filter(l => l.take_url).length} have a take in the game · ${waiting} new take(s) waiting · ${p.chars} characters to speak`;
     $('perfStatus').className = 'status good';
     $('perfActions').style.display = '';
+    $('needActions').style.display = 'none';
     $('helpBanner').style.display = 'none';
+    useElevenForLists();
     $('exportBtn').disabled = true;
     renderScene();
     buildVoiceMap();
@@ -1406,10 +1445,12 @@ function refreshPerfRow(listIdx) {
   }
 }
 
+function kst() { return (perf && perf.mode === 'needs') ? $('needStatus') : $('perfStatus'); }
+
 async function keepTakes(idxs) {
   const items = idxs.filter(i => lines[i].pending_url).map(i => ({ scene: lines[i].scene, index: lines[i].index }));
-  if (!items.length) { $('perfStatus').textContent = 'no new takes are waiting'; return; }
-  $('perfStatus').textContent = `putting ${items.length} new take(s) in the game …`;
+  if (!items.length) { kst().textContent = 'no new takes are waiting'; return; }
+  kst().textContent = `putting ${items.length} new take(s) in the game …`;
   try {
     const j = await hsJson('/api/voice/keep', { method: 'POST', body: JSON.stringify({ items }),
                                                 headers: { 'Content-Type': 'application/json' } });
@@ -1428,14 +1469,14 @@ async function keepTakes(idxs) {
       }
       refreshPlayer(i);
     });
-    $('perfStatus').textContent = `${(j.kept || []).length} take(s) in the game` +
+    kst().textContent = `${(j.kept || []).length} take(s) in the game` +
       ((j.failed || []).length ? ` · ${(j.failed || []).length} not kept (see the lines)` : '') +
       ' · play.sh re-imports them; SAVE in Hero Studio puts them on the Drive';
-    $('perfStatus').className = (j.failed || []).length ? 'status warn' : 'status good';
+    kst().className = (j.failed || []).length ? 'status warn' : 'status good';
     updateKeepAll();
   } catch (e) {
-    $('perfStatus').textContent = 'KEEP failed: ' + e.message;
-    $('perfStatus').className = 'status bad';
+    kst().textContent = 'KEEP failed: ' + e.message;
+    kst().className = 'status bad';
   }
 }
 
@@ -1489,6 +1530,146 @@ $('perfGenAll').addEventListener('click', async () => {
   }
 });
 loadCast();
+
+// ── EVERY LINE THAT NEEDS A VOICE (2026-12-22) ────────────────────────────
+// The user: "In the voice tool make a section like the character redub, but
+// for all the changed or lines needing voice." Hero Studio (voice_recast.needs)
+// lists every line whose words were rewritten after its take
+// (voice_rewrites.json) and every line with no take, by volume and voice; the
+// table, the saved-at-once new takes and KEEP are 1b's.
+let _needTimer = null, needSummary = null;
+function needCounts(c) { return `${c.rewritten} rewritten · ${c.missing} never voiced`; }
+async function loadNeedSummary(vol) {
+  try {
+    const j = await hsJson('/api/voice/needs?summary=1&vol=' + encodeURIComponent(vol || 'all'));
+    needSummary = j.summary;
+    const sel = $('needVol');
+    if (!vol) {
+      const keep = sel.value;
+      sel.innerHTML = '';
+      const vols = Object.keys(j.summary.vols).sort((a, b) => +a - +b);
+      const tot = { rewritten: 0, missing: 0 };
+      vols.forEach(v => {
+        const c = j.summary.vols[v]; tot.rewritten += c.rewritten; tot.missing += c.missing;
+        const o = document.createElement('option'); o.value = v; o.textContent = `Volume ${v} — ${needCounts(c)}`; sel.appendChild(o);
+      });
+      const o = document.createElement('option'); o.value = 'all'; o.textContent = `Every volume — ${needCounts(tot)}`; sel.appendChild(o);
+      // the volume with the most rewritten lines first: that's the work waiting
+      const best = vols.slice().sort((a, b) => j.summary.vols[b].rewritten - j.summary.vols[a].rewritten)[0];
+      sel.value = keep || best || 'all';
+      $('needStatus').textContent = `${tot.rewritten} line(s) rewritten after their take · ${tot.missing} never voiced, in ${vols.length} volumes.`;
+      $('needStatus').className = 'status';
+      if (sel.value !== 'all') return loadNeedSummary(sel.value);
+    }
+    const vsel = $('needVoice');
+    const keepV = vsel.value;
+    vsel.innerHTML = '<option value="">every voice</option>';
+    (j.summary.voices || []).forEach(r => {
+      const o = document.createElement('option'); o.value = r.key;
+      o.textContent = `${r.key} — ${needCounts(r)}` + (r.voice_id ? '' : ' · NO VOICE ID');
+      vsel.appendChild(o);
+    });
+    if (keepV) vsel.value = keepV;
+  } catch (e) {
+    $('needStatus').textContent = 'Hero Studio is not running, so the lines cannot be read — start it: bash godot/tools/hero_studio.sh (this tries again every 10 s)';
+    $('needStatus').className = 'status bad';
+    clearTimeout(_needTimer);
+    _needTimer = setTimeout(() => loadNeedSummary(), 10000);
+  }
+}
+
+async function loadNeeds() {
+  const vol = $('needVol').value || 'all';
+  const rew = $('needRew').checked, mis = $('needMissing').checked;
+  if (!rew && !mis) { $('needStatus').textContent = 'tick REWRITTEN, NEVER VOICED, or both'; $('needStatus').className = 'status warn'; return; }
+  const what = rew && mis ? 'both' : rew ? 'rewritten' : 'missing';
+  const voice = $('needVoice').value;
+  $('needStatus').textContent = 'finding every line that needs a voice …';
+  $('needStatus').className = 'status';
+  try {
+    const p = await hsJson(`/api/voice/needs?vol=${encodeURIComponent(vol)}&what=${what}&voice=${encodeURIComponent(voice)}`);
+    const label = (vol === 'all' ? 'every volume' : `volume ${vol}`) + (voice ? ` · ${voice}` : '') +
+      (what === 'both' ? '' : what === 'rewritten' ? ' · rewritten' : ' · never voiced');
+    perf = { key: '', mode: 'needs', label, voice_id: '', lines: p.lines };
+    scene = null;
+    lines = p.lines.map(l => ({
+      index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
+      charKey: l.chain[0], chain: l.chain, text: l.text, speaker: l.speaker, need: l.need,
+      scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
+      audioBlob: null, audioUrl: null, status: '',
+    }));
+    const r = lines.filter(l => l.need === 'rewritten').length;
+    $('needStatus').textContent = `${label}: ${lines.length} line(s) — ${r} rewritten, ${lines.length - r} never voiced · ` +
+      `${lines.filter(l => l.pending_url).length} new take(s) waiting · ${p.chars} characters to speak` +
+      (lines.length > 3000 ? ' · a long list: pick one voice to make it shorter' : '');
+    $('needStatus').className = 'status good';
+    $('needActions').style.display = '';
+    $('perfActions').style.display = 'none';
+    $('helpBanner').style.display = 'none';
+    useElevenForLists();
+    $('exportBtn').disabled = true;
+    renderScene();
+    buildVoiceMap();
+    updateKeepAll();
+  } catch (e) {
+    $('needStatus').textContent = 'Could not read the lines: ' + e.message;
+    $('needStatus').className = 'status bad';
+  }
+}
+
+// the voice a line will be generated in — renderEleven's own resolution
+function voiceKeyFor(line) {
+  const chain = line.chain.slice();
+  const known = voiceMeta.known || [];
+  if (chain.length === 1 && !known.includes(chain[0])) {
+    narratorChain(line.sceneObj || scene).forEach(k => { if (!chain.includes(k)) chain.push(k); });
+  }
+  return chain.find(k => (voiceMap[k] || '').trim()) || '';
+}
+
+$('needVol').addEventListener('change', () => loadNeedSummary($('needVol').value));
+$('needLoadBtn').addEventListener('click', loadNeeds);
+$('needKeepAll').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
+$('needGenAll').addEventListener('click', async () => {
+  if (!perf || perf.mode !== 'needs') return;
+  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url);
+  if (!todo.length) { $('needStatus').textContent = 'every line already has a new take waiting'; return; }
+  if (!$('elevenKey').value.trim()) { $('needStatus').textContent = 'paste the ElevenLabs API key first (ElevenLabs method)'; return; }
+  const go = todo.filter(i => voiceKeyFor(lines[i]));
+  const skipped = todo.filter(i => !voiceKeyFor(lines[i]));
+  if (!go.length) { $('needStatus').textContent = `none of these ${todo.length} line(s) has a voice ID in the voice map yet`; return; }
+  const byVoice = {};
+  go.forEach(i => { const k = voiceKeyFor(lines[i]); byVoice[k] = (byVoice[k] || 0) + 1; });
+  const chars = go.reduce((n, i) => n + speakableText(lines[i].text).length, 0);
+  const top = Object.entries(byVoice).sort((a, b) => b[1] - a[1]);
+  const list = top.slice(0, 12).map(([k, n]) => `  ${k}: ${n}`).join('\n') + (top.length > 12 ? `\n  … and ${top.length - 12} more voices` : '');
+  const noIds = [...new Set(skipped.map(i => lines[i].charKey))];
+  if (!window.confirm(`Generate ${go.length} new take(s) — ${chars} characters — each in its own voice:\n${list}` +
+                      (skipped.length ? `\n\nSkipped, no voice ID yet: ${skipped.length} line(s) (${noIds.slice(0, 8).join(', ')}${noIds.length > 8 ? ' …' : ''})` : '') +
+                      `\n\nElevenLabs charges for every one. Each is saved as it arrives and waits for KEEP.`)) return;
+  const radio = document.querySelector('input[name=mode][value=eleven]');
+  if (radio && !radio.checked) { radio.checked = true; $('elevenPanel').style.display = 'block'; renderScene(); }
+  let done = 0, failed = 0;
+  for (const i of go) {
+    const row = $(`row-${i}`);
+    if (row) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    try {
+      lines[i].status = 'generating…'; lines[i].statusClass = 'warn'; refreshPlayer(i);
+      const blob = await renderEleven(lines[i]);
+      lines[i].audioBlob = blob; lines[i].audioUrl = null;
+      await onNewTake(i);
+      done++;
+    } catch (err) {
+      lines[i].status = 'Failed: ' + err.message; lines[i].statusClass = 'bad'; failed++;
+      refreshPlayer(i);
+    }
+    $('needStatus').textContent = `generated ${done} of ${go.length}` + (failed ? ` · ${failed} failed` : '') +
+      (skipped.length ? ` · ${skipped.length} skipped (no voice ID)` : '') + ' — listen, then Keep all new takes';
+    await new Promise(r => setTimeout(r, 200));
+  }
+});
+loadNeedSummary();
 
 // Restore voice map + imported aliases on page load: this browser's copy,
 // then the repo's (which the page also writes back to)

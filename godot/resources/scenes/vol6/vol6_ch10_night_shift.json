@@ -81,7 +81,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "Carl again. Carl's been stacking like that since June. Carl stacks like he's mad at the cans.",
+      "text": "Vernon again. Vernon's been stacking like that since June. Vernon stacks like he's mad at the cans.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/014.mp3"
     },
@@ -95,7 +95,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "I told Jessa. Jessa told Don. Don told Carl. Carl will learn by September. Carl is fifty-eight years old, Diego. Don't hold your breath, baby.",
+      "text": "I told Jessa. Jessa told Merle. Merle told Vernon. Vernon will learn by September. Vernon is fifty-eight years old, Diego. Don't hold your breath, baby.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/016.mp3"
     },
@@ -230,7 +230,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "[shot:closeup person]Carl.",
+      "text": "[shot:closeup person]Vernon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/042.mp3"
     },
@@ -681,7 +681,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "Friday's gonna be a BIGGER thing. Day side's sending Carl and Don and Patty. Patty's good. Carl and Don are not. We're gonna be carrying.",
+      "text": "Friday's gonna be a BIGGER thing. Day side's sending Vernon and Merle and Patty. Patty's good. Vernon and Merle are not. We're gonna be carrying.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/125.mp3"
     },
@@ -1420,14 +1420,14 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "Yeah. Carl.",
+      "text": "Yeah. Vernon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/263.mp3"
     },
     {
       "t": "say",
       "char": "Diego",
-      "text": "Carl.",
+      "text": "Vernon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/264.mp3"
     },

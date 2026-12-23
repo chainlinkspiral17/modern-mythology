@@ -437,7 +437,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sheet]Marcus turns when Ben gets out of the Civic and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good.",
+      "text": "[shot:insert sheet]Marcus turns when Ben gets out of the truck and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/079.mp3"
     },
     {
@@ -490,7 +490,7 @@
     },
     {
       "t": "narrate",
-      "text": "Underneath his name: (LeBlanc). Which is Diaz — first name Marcus, but he goes by his last name because the team already has a Marcus.",
+      "text": "Underneath his name: (Diaz). First name Marcus, but he goes by his last name because the team already has a Marcus.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/089.mp3"
     },
     {
@@ -699,7 +699,7 @@
     },
     {
       "t": "narrate",
-      "text": "He walks back to the Civic.",
+      "text": "He walks back to the truck.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/124.mp3"
     },
     {
@@ -739,7 +739,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the Civic into the little lot behind the shed.",
+      "text": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the truck into the little lot behind the shed.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/132.mp3"
     },
     {
@@ -1280,7 +1280,7 @@
     {
       "t": "say",
       "char": "Coach Dale",
-      "text": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four. Game's at six. Be ready.",
+      "text": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four-thirty. Game's at six. Be ready.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/216.mp3"
     },

@@ -2757,7 +2757,7 @@
    "old": "[shot:insert phone]She took the card out of her apron. She saved the number under Dr. Patel. Dr. Patel was not her pediatrician. Dr. Patel was, in fact, a character in a book she had been assigned in ninth grade.",
    "take": "assets/audio/voice/vol6_ch4_kwik_stop/048.ogg",
    "at": "2026-12-22",
-   "new": "[shot:insert phone]She takes the card out and saves the number under Dr. Patel. Dr. Patel isn't her pediatrician. Dr. Patel is a character from a book she read in ninth grade."
+   "new": "[shot:insert phone]She takes the card out and saves the number under Dr. Nakamura. Dr. Nakamura isn't her pediatrician. Dr. Nakamura is a character from a book she read in ninth grade."
   },
   "vol6_ch4_kwik_stop#49": {
    "old": "She had chosen the name because the character had, in the book, been trustworthy in the specific way you needed a doctor in a book to be trustworthy: she had noticed a thing and said the thing and not, in saying it, needed to be thanked.",
@@ -3475,19 +3475,19 @@
   },
   "vol6_ch5_truck#30": {
    "old": "[shot:closeup sam]Detective Hernando Ramirez, NAPD. Came into the Kwik Stop Wednesday. Told me the PSA deleted my missing-persons report. Gave me a fake-name card. Told me to save him as Dr. Patel.",
-   "take": "assets/audio/voice/vol6_ch5_truck/030.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/030.mp3",
    "at": "2026-12-22",
-   "new": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Patel. It's a whole thing."
+   "new": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Nakamura. It's a whole thing."
   },
   "vol6_ch5_truck#31": {
    "old": "Told me my dad is — and I am quoting — doing what he is told, and he is good at keeping the town quiet while he does it. He is not, as far as I can tell, the bad guy in this.",
-   "take": "assets/audio/voice/vol6_ch5_truck/031.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/031.mp3",
    "at": "2026-12-22",
    "new": "He said my dad — quote — does what he's told and keeps the town quiet while he does it. He said Dad's not the bad guy. He's the middle. Which, cool. Love being the daughter of the middle."
   },
   "vol6_ch5_truck#32": {
    "old": "He is realizing that he may have to decide which side of the road he is standing on. Ramirez is — he's a good guy. He's off the books on this. He's outside the subdivision's PSA jurisdiction.",
-   "take": "assets/audio/voice/vol6_ch5_truck/032.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/032.mp3",
    "at": "2026-12-22",
    "new": "He said my dad's figuring out which side of the road he's on. And Ramirez is — I think he's okay? He's outside the subdivision. The PSA can't touch him."
   },
@@ -3499,19 +3499,19 @@
   },
   "vol6_ch5_truck#34": {
    "old": "And. Last night at dinner my dad — my dad told me about a safe deposit box at the Bank of New Auburn on Live Oak. Box number 287. The key is in his sock drawer.",
-   "take": "assets/audio/voice/vol6_ch5_truck/034.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/034.mp3",
    "at": "2026-12-22",
    "new": "And then last night at dinner my dad tells me about a safe deposit box. Bank of New Auburn. Live Oak. Box 287. Key's in a tin in his sock drawer. Like a spy movie, except it's my dad. And his socks."
   },
   "vol6_ch5_truck#35": {
    "old": "He said if anything happens to him, what I need to know is in that box. He said he is choosing the accounting. He is not dying. He said I love you. He left at seven-thirty to handle something.",
-   "take": "assets/audio/voice/vol6_ch5_truck/035.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/035.mp3",
    "at": "2026-12-22",
    "new": "He said if anything happens to him, it's all in the box. He said when he answers for it, that's his choice. He said he's not dying. He said he loves me. Then he got a text and left."
   },
   "vol6_ch5_truck#36": {
    "old": "He came home at midnight and talked to my mom in the kitchen for four hours. I am going to be told in the morning — this morning, today — what he decided. I have not been told yet.",
-   "take": "assets/audio/voice/vol6_ch5_truck/036.ogg",
+   "take": "assets/audio/voice/vol6_ch5_truck/036.mp3",
    "at": "2026-12-22",
    "new": "He came home at midnight and talked to my mom in the kitchen till it got light. They're supposed to tell me this morning — today — what he decided. And they didn't. So I'm just — waiting. In a truck. With you guys."
   },
@@ -4405,13 +4405,13 @@
   },
   "vol6_ch6_kwik_stop_text#15": {
    "old": "[shot:closeup sam~]I do not know how this morning will end. I know my father is, right now, choosing the worse and harder thing. I know Diego is somewhere west of me being driven, at this moment, by a man whose name I do not know.",
-   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/015.ogg",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/015.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam~]I don't know how this morning ends. I don't know where my father is. I know Diego's somewhere west of me in the back of somebody's van. And I know my dad left the house at five in the morning without his coffee. He has never once in my life left without his coffee."
   },
   "vol6_ch6_kwik_stop_text#16": {
    "old": "I know the four of my friends are at their stations doing the small ordinary work of being teenagers in a Texas town on a Friday in late May.",
-   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/016.ogg",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/016.mp3",
    "at": "2026-12-22",
    "new": "And my friends are all at their posts, doing the small ordinary work of being teenagers in a Texas town on a Friday in late May. Like it's a heist movie. Except in a heist movie you get to know the plan."
   },
@@ -5078,13 +5078,13 @@
   },
   "vol6_ch8_courthouse#104": {
    "old": "The older system has its reasons. The older system has been running my father since 2017 and is, today, offering my father an exit. The older system is not, in any human sense, on a side.",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/104.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/104.mp3",
    "at": "2026-12-22",
    "new": "He lied for them. He put his hand up and lied — about me, about Mom, about Diego — to keep them happy. And they're taking him anyway."
   },
   "vol6_ch8_courthouse#105": {
    "old": "The older system is, in some sense, the chessboard, and the chessboard is, today, rearranging itself in a way I am not equipped, at seventeen, to understand.",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/105.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/105.mp3",
    "at": "2026-12-22",
    "new": "The older system isn't on a side. It's the board. And today the board is moving my dad, and I'm seventeen, and I don't even know what game this is."
   },
@@ -5096,13 +5096,13 @@
   },
   "vol6_ch8_courthouse#107": {
    "old": "I will be okay because the people in the gallery on my side now include my mother, Detective Ramirez, four friends my own age, three additional adults I have, this past week, met, my grandmother on my mother's side from beyond the grave, and — she now realizes,",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/107.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/107.mp3",
    "at": "2026-12-22",
    "new": "But I'm not alone in this room. On my side: my mom. Detective Ramirez. Four friends my own age who aren't even here. Three grown-ups I met this week. My grandma, from beyond the actual grave. And — she realizes,"
   },
   "vol6_ch8_courthouse#108": {
    "old": "looking at the third row of the gallery directly across the aisle from her own row, where a silver-haired woman in a gray wool coat has, at some point during the recess, quietly seated herself — at least one woman she has never met but whose face she now recognizes from Maya's description of Miriam.",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/108.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/108.mp3",
    "at": "2026-12-22",
    "new": "looking across the aisle at the third row on the other side, where a silver-haired woman in a gray wool coat has quietly sat down sometime during the recess — at least one woman she's never met but knows from Maya's description. Miriam."
   },
@@ -5168,13 +5168,13 @@
   },
   "vol6_ch8_courthouse#131": {
    "old": "Whatever he is going to be, in the next five years or ten or however many, he is going to be alive. He is going to be a witness. He is going to be in a place I do not know the address of. He is going to come home, eventually.",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/131.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/131.mp3",
    "at": "2026-12-22",
    "new": "He lied. Under oath. In front of me and Mom and Judge Halverson and God. And they took him anyway. Wherever he's going, I don't get the address."
   },
   "vol6_ch8_courthouse#132": {
    "old": "Or I am going to be told, eventually, where to go. The older system, today, has chosen to keep him.",
-   "take": "assets/audio/voice/vol6_ch8_courthouse/132.ogg",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/132.mp3",
    "at": "2026-12-22",
    "new": "He's alive. He'll stay alive — they need him. The older system, today, has decided to keep him."
   },
@@ -5588,19 +5588,19 @@
   },
   "vol6_ch8_lake_palestine#98": {
    "old": "Dad. I have been angry at you all week. I am still angry. I am going to be angry for a long time. I want you to know that. But I also — I love you. I have loved you my whole life.",
-   "take": "assets/audio/voice/vol6_ch8_lake_palestine/098.ogg",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/098.mp3",
    "at": "2026-12-22",
    "new": "Dad. I've been angry at you all week. I'm still angry. I'm going to be angry for a really long time. And I love you. I've loved you my whole life. Those are both true. At the same time. It's awful."
   },
   "vol6_ch8_lake_palestine#99": {
    "old": "I am not, this morning, going to pretend that the love stopped because the anger started. They are — they are doing two things, in two parts of me, at the same time. I am going to live with both of them for a while.",
-   "take": "assets/audio/voice/vol6_ch8_lake_palestine/099.ogg",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/099.mp3",
    "at": "2026-12-22",
    "new": "But I'm not stopping. There were other kids, Dad. You just said it. Kids whose parents drew the wrong attention. Somebody has to say their names out loud."
   },
   "vol6_ch8_lake_palestine#100": {
    "old": "That is going to be the part where I am okay.",
-   "take": "assets/audio/voice/vol6_ch8_lake_palestine/100.ogg",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/100.mp3",
    "at": "2026-12-22",
    "new": "If you won't, I will. That's the part where I'm okay."
   },
@@ -5704,25 +5704,25 @@
   },
   "vol6_ch8_miller_truck#13": {
    "old": "[shot:closeup sam~]This is not, Sam realizes, the silence she had expected.",
-   "take": "assets/audio/voice/vol6_ch8_miller_truck/013.ogg",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/013.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam~]This isn't the silence Sam was braced for."
   },
   "vol6_ch8_miller_truck#14": {
    "old": "She had expected, this morning, a careful adult silence — the kind silence is when two people know there is a conversation to have and have chosen, for the moment, not to start it. This silence is different.",
-   "take": "assets/audio/voice/vol6_ch8_miller_truck/014.ogg",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/014.mp3",
    "at": "2026-12-22",
    "new": "She'd expected the careful grown-up kind — two people who both know there's a conversation coming and have both decided not to start it. It's not that."
   },
   "vol6_ch8_miller_truck#15": {
    "old": "This silence is the silence of two people who have been doing the same drive together since one of them was five — to the same lake, in the same truck,",
-   "take": "assets/audio/voice/vol6_ch8_miller_truck/015.ogg",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/015.mp3",
    "at": "2026-12-22",
    "new": "It's the silence of two people who've done this same drive together since one of them was five — same lake, same truck,"
   },
   "vol6_ch8_miller_truck#16": {
    "old": "on countless Sunday mornings before whichever Little League season or fishing trip had been the day's official excuse — and who do not, at this hour and on this drive, need to fill it.",
-   "take": "assets/audio/voice/vol6_ch8_miller_truck/016.ogg",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/016.mp3",
    "at": "2026-12-22",
    "new": "a hundred Sunday mornings with a Little League season or a fishing trip for an excuse — and who don't, on this road at this hour, have to fill it."
   },
@@ -5938,7 +5938,7 @@
   },
   "vol6_ch7_safehouse#22": {
    "old": "Graciela. Tell him. Tell him I love him. Tell him he should not have been carrying me. Tell him I have been carrying him too. Tell him — tell him Monday.",
-   "take": "assets/audio/voice/vol6_ch7_safehouse/020.mp3",
+   "take": "assets/audio/voice/vol6_ch7_safehouse/022.mp3",
    "at": "2026-12-22",
    "new": "Graciela — tell him I love him. Tell him he's an idiot for carrying me, he's such an idiot. Tell him I've been carrying him too. Tell him — tell him Monday. Tell him Monday."
   },
@@ -5986,13 +5986,13 @@
   },
   "vol6_ch9_safehouse#35": {
    "old": "Diego. That was Friday morning. About an hour before they got you out. I was at the Kwik Stop. I was at the counter. I — I did press my hand to my own forehead, in the bathroom on my break, because I had a headache.",
-   "take": "assets/audio/voice/vol6_ch9_safehouse/035.ogg",
+   "take": "assets/audio/voice/vol6_ch9_safehouse/035.mp3",
    "at": "2026-12-22",
    "new": "Diego. That was Friday morning. About an hour before they got you out. I was at the Kwik Stop, on my break, in the bathroom, with my hand on my own forehead because I had the worst headache of my life."
   },
   "vol6_ch9_safehouse#36": {
    "old": "And while I was pressing, I — I thought about you. I thought, I hope he can feel this. I didn't know — I don't know how to talk about this stuff yet. But I felt it go somewhere.",
-   "take": "assets/audio/voice/vol6_ch9_safehouse/036.ogg",
+   "take": "assets/audio/voice/vol6_ch9_safehouse/036.mp3",
    "at": "2026-12-22",
    "new": "And I was thinking about you. I was thinking, I hope he can feel this. Which is a crazy thing to think. I don't know how to talk about this stuff yet. But I felt it go somewhere."
   },
@@ -7860,13 +7860,13 @@
    "old": "Carl again, probably. Carl has been stacking like that since June.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/014.mp3",
    "at": "2026-12-22",
-   "new": "Carl again. Carl's been stacking like that since June. Carl stacks like he's mad at the cans."
+   "new": "Vernon again. Vernon's been stacking like that since June. Vernon stacks like he's mad at the cans."
   },
   "vol6_ch10_night_shift#16": {
    "old": "I've told Jessa. Jessa has told Don. Don has told Carl. Carl will, by September, learn. Carl is fifty-eight years old, Diego. Don't hold your breath.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/016.mp3",
    "at": "2026-12-22",
-   "new": "I told Jessa. Jessa told Don. Don told Carl. Carl will learn by September. Carl is fifty-eight years old, Diego. Don't hold your breath, baby."
+   "new": "I told Jessa. Jessa told Merle. Merle told Vernon. Vernon will learn by September. Vernon is fifty-eight years old, Diego. Don't hold your breath, baby."
   },
   "vol6_ch10_night_shift#18": {
    "old": "[shot:insert pallet]Diego parks the hand truck. He starts pulling cases of stewed tomatoes off the pallet and onto the lower shelf. The store is, at three-fourteen AM, doing the quiet of a building that has not had a customer since eleven.",
@@ -7896,7 +7896,7 @@
    "old": "[shot:closeup person]Yeah.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/042.mp3",
    "at": "2026-12-22",
-   "new": "[shot:closeup person]Carl."
+   "new": "[shot:closeup person]Vernon."
   },
   "vol6_ch10_night_shift#43": {
    "old": "You had the corner wide. Good.",
@@ -7986,7 +7986,7 @@
    "old": "Friday is going to be a bigger thing. Day side is sending Carl and Don and Patty. Patty is good. Carl and Don are not. We're going to be carrying.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/125.mp3",
    "at": "2026-12-22",
-   "new": "Friday's gonna be a BIGGER thing. Day side's sending Carl and Don and Patty. Patty's good. Carl and Don are not. We're gonna be carrying."
+   "new": "Friday's gonna be a BIGGER thing. Day side's sending Vernon and Merle and Patty. Patty's good. Vernon and Merle are not. We're gonna be carrying."
   },
   "vol6_ch10_night_shift#128": {
    "old": "Diego, at the door, does not say anything. Diego, this summer, is the kind of worker on the team who does not, on his five-AM break, contribute to the inventory complaining. He knows he doesn't have to.",
@@ -8100,7 +8100,7 @@
    "old": "Yeah.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/264.mp3",
    "at": "2026-12-22",
-   "new": "Carl."
+   "new": "Vernon."
   },
   "vol6_ch10_night_shift#266": {
    "old": "BT was on the dock with you on second break.",
@@ -9114,7 +9114,7 @@
    "old": "[shot:establish_b]They talk about the small things that two women in their late forties talk about, in a kitchen, on a Monday morning, when they have decided, together, that this is going to be one of the hours in which they do not perform anything.",
    "take": "assets/audio/voice/vol6_ch11_eileen/095.mp3",
    "at": "2026-12-22",
-   "new": "[shot:establish_b]They talk about the small things two women in their late forties talk about in a kitchen on a Monday morning, once they've decided, together, that for one hour they aren't performing anything."
+   "new": "[shot:establish_b]They talk about the small things two women talk about in a kitchen on a Monday morning, once they've decided, together, that for one hour they aren't performing anything."
   },
   "vol6_ch11_eileen#98": {
    "old": "[shot:insert doorway]At eight forty-six Eileen leaves.",
@@ -9174,13 +9174,13 @@
    "old": "She has thought, for sixteen years, that she would, eventually, repaint that ceiling. She has not. She is, she suspects, not going to.",
    "take": "assets/audio/voice/vol6_ch11_kitchen/013.ogg",
    "at": "2026-12-22",
-   "new": "For sixteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine."
+   "new": "For nineteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine."
   },
   "vol6_ch11_kitchen#15": {
    "old": "She does not, in the getting up, make the bed. The bed is a queen. There is a side that is hers and a side that has, since June, not been used. She has, for sixteen weeks, been sleeping on her side and not on his.",
    "take": "assets/audio/voice/vol6_ch11_kitchen/015.ogg",
    "at": "2026-12-22",
-   "new": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For sixteen weeks she has slept on hers and left his alone."
+   "new": "She doesn't make the bed. It's a queen: her side, and a side nobody has used since June. For twelve weeks she has slept on hers and left his alone."
   },
   "vol6_ch11_kitchen#16": {
    "old": "She does not, in the morning, pull his side of the comforter up. She does not pull her own up either. The bed stays open.",
@@ -9394,25 +9394,25 @@
   },
   "vol6_ch11_kitchen#92": {
    "old": "Mom.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/091.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/092.mp3",
    "at": "2026-12-22",
    "new": "Mom? ...Mom. What is happening."
   },
   "vol6_ch11_kitchen#98": {
    "old": "It's a Monday.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/097.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/098.mp3",
    "at": "2026-12-22",
    "new": "It's a Monday. It's a MONDAY, Mom."
   },
   "vol6_ch11_kitchen#100": {
    "old": "You don't make French toast on a Monday.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/099.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/100.mp3",
    "at": "2026-12-22",
    "new": "You don't make French toast on a Monday. That's, like, a rule. You made the rule."
   },
   "vol6_ch11_kitchen#102": {
    "old": "Mom.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/101.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/102.mp3",
    "at": "2026-12-22",
    "new": "Mom. Are you dying? You can tell me."
   },
@@ -9424,7 +9424,7 @@
   },
   "vol6_ch11_kitchen#107": {
    "old": "Mom. This is — this is really good.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/106.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/107.mp3",
    "at": "2026-12-22",
    "new": "Oh my God. Mom. This is really, really good."
   },
@@ -9436,7 +9436,7 @@
   },
   "vol6_ch11_kitchen#109": {
    "old": "Did you sleep?",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/108.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/109.mp3",
    "at": "2026-12-22",
    "new": "Did you even sleep?"
   },
@@ -9460,7 +9460,7 @@
   },
   "vol6_ch11_kitchen#119": {
    "old": "[shot:closeup person_b]Mom. Sit with me. The pan can wait two minutes. I'll wait two minutes. Sit.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/118.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/119.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup person_b]Mom. Sit. The pan can survive two minutes without you. I'll literally wait. Look at me waiting."
   },
@@ -9472,19 +9472,19 @@
   },
   "vol6_ch11_kitchen#131": {
    "old": "It's okay. I just — I just noticed.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/130.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/131.mp3",
    "at": "2026-12-22",
    "new": "It's fine. It's good. I'm just — I noticed. I notice things now. It's a whole problem."
   },
   "vol6_ch11_kitchen#133": {
    "old": "Okay.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/132.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/133.mp3",
    "at": "2026-12-22",
    "new": "Cool. Okay. Cool."
   },
   "vol6_ch11_kitchen#136": {
    "old": "Are you — are you doing okay, Mom.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/135.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/136.mp3",
    "at": "2026-12-22",
    "new": "Are you — are you okay, Mom? Like, actually?"
   },
@@ -9508,31 +9508,31 @@
   },
   "vol6_ch11_kitchen#142": {
    "old": "[shot:closeup person_b]Mom. I want to tell you something.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/141.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/142.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup person_b]Mom. Can I tell you something? Don't freak out."
   },
   "vol6_ch11_kitchen#144": {
    "old": "I have been — I have been thinking about college.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/143.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/144.mp3",
    "at": "2026-12-22",
    "new": "I've been — I've been thinking about college."
   },
   "vol6_ch11_kitchen#147": {
    "old": "Not — not soon. Senior year. Applications in the fall. I have been — I have been thinking. Not about which one. About — about whether to leave.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/146.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/147.mp3",
    "at": "2026-12-22",
    "new": "Not, like, now. Senior year. Applications in the fall. I've been thinking — not about which one. About whether to go. At all. Leave, I mean."
   },
   "vol6_ch11_kitchen#150": {
    "old": "[shot:closeup person]Yeah.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/149.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/150.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup person]What."
   },
   "vol6_ch11_kitchen#153": {
    "old": "Mom.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/152.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/153.mp3",
    "at": "2026-12-22",
    "new": "Mom!"
   },
@@ -9556,7 +9556,7 @@
   },
   "vol6_ch11_kitchen#158": {
    "old": "[shot:closeup person]What if — what if I want to stay.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/157.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/158.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup person]What if — what if I want to stay? What if I just like it here? It could happen. People like Texas."
   },
@@ -9592,7 +9592,7 @@
   },
   "vol6_ch11_kitchen#167": {
    "old": "Okay, Mom.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/166.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/167.mp3",
    "at": "2026-12-22",
    "new": "...Okay. Okay, Mom."
   },
@@ -9640,7 +9640,7 @@
   },
   "vol6_ch11_kitchen#221": {
    "old": "Mom. I'm out. Eight to four.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/220.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/221.mp3",
    "at": "2026-12-22",
    "new": "Mom. I'm out. Eight to four. Don't do anything crazy while I'm gone, like make waffles."
   },
@@ -9658,7 +9658,7 @@
   },
   "vol6_ch11_kitchen#234": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch11_kitchen/233.mp3",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/234.mp3",
    "at": "2026-12-22",
    "new": "Going. I'm going."
   },
@@ -10308,7 +10308,7 @@
    "old": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he had brought. He walks out to the Civic at eleven thirty-six.",
    "take": "assets/audio/voice/vol6_ch13_two_a_days/167.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the Civic."
+   "new": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the truck."
   },
   "vol6_ch14_live_oak#6": {
    "old": "[trip:1.2][mood:night]He takes the back road. He takes the back road that goes past the strip mall on Live Oak Street, the way he has been taking the back road past the strip mall on Live Oak Street, every Wednesday and every Friday and most Mondays, since late June.",
@@ -10716,7 +10716,7 @@
    "old": "The back roads are the ones he has been taking, all summer, for the small eleven minutes of being in a moving vehicle with his attention to himself, and also for the small fact that the back roads go past two of the addresses he has been tracking on the map.",
    "take": "assets/audio/voice/vol6_ch14_substation_nine/042.ogg",
    "at": "2026-12-22",
-   "new": "He's taken the back roads all summer, for the eleven minutes of being in a moving car alone with his own head — and because the back roads go past two of the addresses on the map."
+   "new": "He's taken the back roads all summer, for the twenty-two minutes of being in a moving car alone with his own head — and because the back roads go past two of the addresses on the map."
   },
   "vol6_ch14_substation_nine#49": {
    "old": "He had, in late July, registered that the unit at the rear of the strip mall — the one whose front-facing storefront window has been papered over since the previous tenant,",
@@ -11068,19 +11068,19 @@
   },
   "vol6_ch15_kwik_stop#55": {
    "old": "[shot:closeup sam]Jen. Two people. Car broke down in the lot. They're going to come in.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/053.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/055.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]Jen. Incoming. Two people, their car just died in the lot. They're about to come in. I can feel it."
   },
   "vol6_ch15_kwik_stop#58": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/056.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/058.mp3",
    "at": "2026-12-22",
    "new": "I'm good. Go."
   },
   "vol6_ch15_kwik_stop#60": {
    "old": "Jen.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/058.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/060.mp3",
    "at": "2026-12-22",
    "new": "Jen!"
   },
@@ -11092,19 +11092,19 @@
   },
   "vol6_ch15_kwik_stop#79": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/077.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/079.mp3",
    "at": "2026-12-22",
    "new": "Yeah. I saw. It's — steaming."
   },
   "vol6_ch15_kwik_stop#86": {
    "old": "Oh.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/084.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/086.mp3",
    "at": "2026-12-22",
    "new": "Oh. Oh, wow."
   },
   "vol6_ch15_kwik_stop#89": {
    "old": "What kind of car is it.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/087.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/089.mp3",
    "at": "2026-12-22",
    "new": "What is it? It's really pretty. Dying, but pretty."
   },
@@ -11122,67 +11122,67 @@
   },
   "vol6_ch15_kwik_stop#204": {
    "old": "I — I overheard. I'm sorry. The store is small.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/202.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/204.mp3",
    "at": "2026-12-22",
    "new": "I — okay, I overheard. Sorry. The store's really small. Like, acoustically."
   },
   "vol6_ch15_kwik_stop#206": {
    "old": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But — I have one twenty in my wallet. It's mine. It's not the store's. You can have it. It's not — it's not enough to do any of what you need to do.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/204.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/206.mp3",
    "at": "2026-12-22",
    "new": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But I have one twenty in my wallet. It's mine, not the store's. You can have it. It's not — it's not enough to fix any of it."
   },
   "vol6_ch15_kwik_stop#207": {
    "old": "But it might be enough to — to get a motel tonight. Eat. Make a call from somewhere with AC. I'm — I'm offering it because I can. You don't have to take it. You don't have to talk about it.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/205.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/207.mp3",
    "at": "2026-12-22",
    "new": "But it might get you a motel tonight. Food. A phone call from somewhere with AC. I'm offering because I can. You don't have to take it. You don't have to talk about it."
   },
   "vol6_ch15_kwik_stop#208": {
    "old": "You can just — take it, if you want, and figure the rest out from there.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/206.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/208.mp3",
    "at": "2026-12-22",
    "new": "You can just take it, if you want, and figure the rest out from there. Okay. I'm done. That was the whole speech."
   },
   "vol6_ch15_kwik_stop#220": {
    "old": "[shot:closeup sam]Because my dad — my dad had a thing happen to him, last year, and the help he needed at the time was the kind of help that does not, generally, come from people you know. It came from people he didn't know.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/218.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/220.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]Because my dad — something happened to my dad this spring. And when he finally needed help, it didn't come from the people he knew. It came from people he didn't."
   },
   "vol6_ch15_kwik_stop#221": {
    "old": "I have been, this whole summer, watching how that worked out for him.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/219.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/221.mp3",
    "at": "2026-12-22",
    "new": "I've spent this whole summer watching how that worked out for him."
   },
   "vol6_ch15_kwik_stop#222": {
    "old": "I think — I think I have learned, this summer, that sometimes you give the help you can give to the people who happen to be in front of you, and you don't get to know what they do with it, and you don't get to ask.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/220.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/222.mp3",
    "at": "2026-12-22",
    "new": "I think I've learned that sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask."
   },
   "vol6_ch15_kwik_stop#223": {
    "old": "So this is — this is the help I can give. You can take it or not take it. I'm not — I'm not going to remember this conversation in a week. You shouldn't either.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/221.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/223.mp3",
    "at": "2026-12-22",
    "new": "So this is the help I can give. Take it or don't. I'm not going to remember this conversation in a week. You shouldn't either."
   },
   "vol6_ch15_kwik_stop#233": {
    "old": "There's a motel called the Cypress on the eastern edge of town, off the Linden exit. Forty-five a night. They take cash. The owner is a guy named Hal — different Hal, not the one in New Auburn — he's, he's quiet.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/231.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/233.mp3",
    "at": "2026-12-22",
    "new": "There's a motel called the Cypress on the east edge of town, off the Linden exit. Forty-five a night. They take cash. The owner's a guy named Hal — different Hal, not the one in New Auburn — he's quiet."
   },
   "vol6_ch15_kwik_stop#234": {
    "old": "He won't ask questions. There's a bus station two blocks west of the motel. The bus to Atlanta runs once a day, leaves at six AM, takes about twenty hours, costs about eighty per person if you buy at the counter.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/232.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/234.mp3",
    "at": "2026-12-22",
    "new": "He won't ask questions. There's a bus station two blocks west of it. The Atlanta bus leaves once a day, six AM, about twenty hours, about eighty a person if you buy at the counter."
   },
   "vol6_ch15_kwik_stop#235": {
    "old": "I don't know the exact number. The Greyhound site will.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/233.ogg",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/235.mp3",
    "at": "2026-12-22",
    "new": "Don't quote me on the number. The Greyhound site will know. I just — know a lot of bus facts now, apparently."
   },
@@ -11206,25 +11206,25 @@
   },
   "vol6_ch15_kwik_stop#249": {
    "old": "[shot:closeup sam]Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/247.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/249.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]Yeah?"
   },
   "vol6_ch15_kwik_stop#254": {
    "old": "Okay.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/252.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/254.mp3",
    "at": "2026-12-22",
    "new": "Okay. That's — good. That's smart."
   },
   "vol6_ch15_kwik_stop#258": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/256.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/258.mp3",
    "at": "2026-12-22",
    "new": "Yeah?"
   },
   "vol6_ch15_kwik_stop#264": {
    "old": "[shot:closeup sam]Okay. Thanks for saying.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/262.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/264.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]Okay. Thanks for saying. Seriously."
   },
@@ -11248,43 +11248,43 @@
   },
   "vol6_ch15_kwik_stop#292": {
    "old": "Tow came. Truck took the car. They walked to the Cypress.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/287.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/292.mp3",
    "at": "2026-12-22",
    "new": "Tow came. Car's gone. They walked to the Cypress. It's two miles. In this. I know."
   },
   "vol6_ch15_kwik_stop#295": {
    "old": "[shot:closeup sam]Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/290.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/295.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]...Yeah?"
   },
   "vol6_ch15_kwik_stop#302": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/297.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/302.mp3",
    "at": "2026-12-22",
    "new": "Yeah. It's my wallet. I'm allowed to have a wallet."
   },
   "vol6_ch15_kwik_stop#305": {
    "old": "Yeah.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/300.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/305.mp3",
    "at": "2026-12-22",
    "new": "I know, I know."
   },
   "vol6_ch15_kwik_stop#308": {
    "old": "[shot:closeup sam]Okay.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/303.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/308.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]Okay. Once a summer. Got it."
   },
   "vol6_ch15_kwik_stop#310": {
    "old": "I'm good.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/305.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/310.mp3",
    "at": "2026-12-22",
    "new": "I'm good. I'm weird. But good."
   },
   "vol6_ch15_kwik_stop#312": {
    "old": "Okay.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/307.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/312.mp3",
    "at": "2026-12-22",
    "new": "Okay. Thanks, Jen."
   },
@@ -11302,19 +11302,19 @@
   },
   "vol6_ch15_kwik_stop#350": {
    "old": "[shot:closeup sam]ok. couple from oakland broke down in the lot. helped them out. was a thing.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/345.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/350.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup sam]ok!! weird. a couple from oakland broke down in the lot. i helped. it was a whole thing"
   },
   "vol6_ch15_kwik_stop#352": {
    "old": "i think so. they're at the cypress tonight. bus tomorrow.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/347.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/352.mp3",
    "at": "2026-12-22",
    "new": "i think so? they're at the cypress tonight. bus tomorrow. atlanta"
   },
   "vol6_ch15_kwik_stop#355": {
    "old": "yeah. i think so. i'll tell you later.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/350.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/355.mp3",
    "at": "2026-12-22",
    "new": "yeah. i think. i'll tell you later. in person. it's a later story"
   },
@@ -11326,7 +11326,7 @@
   },
   "vol6_ch15_kwik_stop#366": {
    "old": "Yeah, Jen.",
-   "take": "assets/audio/voice/vol6_ch15_kwik_stop/361.mp3",
+   "take": "assets/audio/voice/vol6_ch15_kwik_stop/366.mp3",
    "at": "2026-12-22",
    "new": "Always do, Jen."
   },
@@ -12942,7 +12942,7 @@
    "old": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette, at eleven-thirty, is at the window.",
    "take": "assets/audio/voice/vol6_ch23_sleep/126.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette is at the window."
+   "new": "[shot:insert window~]The Geller porch light at the end of Meadowlark Circle is on. Don's silhouette is at the window."
   },
   "vol6_ch23_sleep#133": {
    "old": "In a different cul-de-sac, the Henderson living room light goes off at eleven-eighteen. Eileen and Jim climb the stairs together.",
@@ -12954,7 +12954,7 @@
    "old": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed at eleven-oh-two, has gotten up at eleven-thirty for a glass of water, is downstairs, has not yet gone back up.",
    "take": "assets/audio/voice/vol6_ch23_sleep/142.mp3",
    "at": "2026-12-22",
-   "new": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed, has gotten up again for a glass of water, is downstairs, has not yet gone back up."
+   "new": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Miller house has the kitchen light still on. Bianca, who had gone to bed, has gotten up again for a glass of water, is downstairs, has not yet gone back up."
   },
   "vol6_ch23_sunday#16": {
    "old": "Thank you, abuela.",
@@ -13578,7 +13578,7 @@
    "old": "[shot:insert coffee_maker]The Cuisinart is still on, running its own pot on the counter in the small ambient hum of a household appliance that has been running on every morning of the past sixteen weeks. The two coffees coexist.",
    "take": "assets/audio/voice/vol6_ch17_table/043.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for sixteen weeks. The two coffees coexist. Nobody mentions it."
+   "new": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for twelve weeks. The two coffees coexist. Nobody mentions it."
   },
   "vol6_ch17_table#45": {
    "old": "Not the canning. Peggy herself. Peggy is, by Eileen's telling, sixty-eight. Peggy had been a teacher — elementary school, second grade, for thirty-one years at the same school in New Auburn. Peggy had retired three years ago.",
@@ -14280,7 +14280,7 @@
    "old": "I stopped when I had Jesse. I have not touched one in twenty years.",
    "take": "assets/audio/voice/vol6_ch17_table/212.mp3",
    "at": "2026-12-22",
-   "new": "I stopped when I had Jesse. I haven't touched one in twenty years."
+   "new": "I stopped when I had Jesse. I haven't touched one in seventeen years."
   },
   "vol6_ch17_table#214": {
    "old": "You have one in the house.",
@@ -14364,7 +14364,7 @@
    "old": "No. I knew, at six, the names of the parts. I have not — I have not done anything with that in forty-two years.",
    "take": "assets/audio/voice/vol6_ch17_table/233.mp3",
    "at": "2026-12-22",
-   "new": "No. At six I knew the names of the parts. I haven't done anything with that in forty-two years."
+   "new": "No. At six I knew the names of the parts. I haven't done anything with that in fifty-four years."
   },
   "vol6_ch17_table#235": {
    "old": "Why is the radio the thing.",
@@ -14458,7 +14458,7 @@
   },
   "vol6_ch17_table#266": {
    "old": "Hi.",
-   "take": "assets/audio/voice/vol6_ch17_table/265.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/266.mp3",
    "at": "2026-12-22",
    "new": "Oh. Hi. There are — a lot of people."
   },
@@ -14470,7 +14470,7 @@
   },
   "vol6_ch17_table#268": {
    "old": "I see. Hi, Eileen. Hi, Anita.",
-   "take": "assets/audio/voice/vol6_ch17_table/267.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/268.mp3",
    "at": "2026-12-22",
    "new": "Hi, Eileen. Hi, Anita. Is this — is this a coven? It's okay if it's a coven."
   },
@@ -14488,7 +14488,7 @@
   },
   "vol6_ch17_table#272": {
    "old": "Ben knows about that?",
-   "take": "assets/audio/voice/vol6_ch17_table/271.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/272.mp3",
    "at": "2026-12-22",
    "new": "Ben knows about that? How does Ben know about that?"
   },
@@ -14500,7 +14500,7 @@
   },
   "vol6_ch17_table#274": {
    "old": "Yeah. I helped them a little. Gave them — gave them a twenty.",
-   "take": "assets/audio/voice/vol6_ch17_table/273.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/274.mp3",
    "at": "2026-12-22",
    "new": "I helped them a little. Gave them a — gave them a twenty."
   },
@@ -14512,7 +14512,7 @@
   },
   "vol6_ch17_table#276": {
    "old": "Okay, maybe more than a twenty.",
-   "take": "assets/audio/voice/vol6_ch17_table/275.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/276.mp3",
    "at": "2026-12-22",
    "new": "Okay, maybe more than a twenty. Maybe significantly more than a twenty."
   },
@@ -14530,7 +14530,7 @@
   },
   "vol6_ch17_table#279": {
    "old": "Thanks, Anita.",
-   "take": "assets/audio/voice/vol6_ch17_table/278.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/279.mp3",
    "at": "2026-12-22",
    "new": "...Thanks, Anita."
   },
@@ -14542,7 +14542,7 @@
   },
   "vol6_ch17_table#283": {
    "old": "Okay.",
-   "take": "assets/audio/voice/vol6_ch17_table/282.mp3",
+   "take": "assets/audio/voice/vol6_ch17_table/283.mp3",
    "at": "2026-12-22",
    "new": "Okay. Bye. Love you. Bye."
   },
@@ -15462,13 +15462,13 @@
    "old": "The two things, in the Civic, sit beside each other in his interior. Neither pushes the other out.",
    "take": "assets/audio/voice/vol6_ch19_chains/007.mp3",
    "at": "2026-12-22",
-   "new": "In the Civic the two things sit side by side inside him. Neither one pushes the other out."
+   "new": "In the truck the two things sit side by side inside him. Neither one pushes the other out."
   },
   "vol6_ch19_chains#8": {
    "old": "The Civic drives.",
    "take": "assets/audio/voice/vol6_ch19_chains/008.mp3",
    "at": "2026-12-22",
-   "new": "The Civic, at least, knows the way."
+   "new": "The truck, at least, knows the way."
   },
   "vol6_ch19_chains#10": {
    "old": "[sfx:vn_pull_in 0.4]He pulls into the Kowalski driveway at one fifty-three.",
@@ -15684,7 +15684,7 @@
    "old": "He gets in the Civic. He drives.",
    "take": "assets/audio/voice/vol6_ch19_chains/103.mp3",
    "at": "2026-12-22",
-   "new": "He gets in the Civic and drives."
+   "new": "He gets in the truck and drives."
   },
   "vol6_ch19_chains#110": {
    "old": "[shot:closeup gracie]His mother is at the kitchen with Gracie, helping Gracie with the second-to-last page of the sticker activity book. Gracie, when Ben comes in, looks up.",
@@ -15738,7 +15738,7 @@
    "old": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. The dinner Anita has made is — Bianca had, by the four-thirty-table arrangement, sent over a cinnamon coffee cake that Eileen had brought yesterday and that the Kowalskis are, this evening, having for dessert.",
    "take": "assets/audio/voice/vol6_ch19_chains/129.mp3",
    "at": "2026-12-22",
-   "new": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. For dessert there's a cinnamon coffee cake — Eileen brought it to Bianca's four-thirty table yesterday, and Bianca sent it over."
+   "new": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. For dessert there's a cinnamon coffee cake — Eileen brought it to Bianca's four-thirty table this morning, and Bianca sent it over."
   },
   "vol6_ch19_chains#131": {
    "old": "[shot:insert dinner]Anita has made enchiladas for the main. The enchiladas are — Anita's enchiladas, the recipe she does it with. Ben eats two. Gracie eats one. Bill, who has come in from the weeds, eats three.",
@@ -16176,7 +16176,7 @@
    "old": "[shot:insert sheet]Marcus, who turns when Ben gets out of the Civic, gives Ben a small thumbs-up that is, by Marcus's unmistakable register, the yeah man of a teammate who has already read the sheet and who is signaling Ben that the read is going to be good.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/079.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert sheet]Marcus turns when Ben gets out of the Civic and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good."
+   "new": "[shot:insert sheet]Marcus turns when Ben gets out of the truck and gives him a little thumbs-up — unmistakably the yeah man of a teammate who's already read the sheet and is telling you the read is going to be good."
   },
   "vol6_ch19_depthchart#84": {
    "old": "He does not, on the cross, run.",
@@ -16200,7 +16200,7 @@
    "old": "In parentheses below his name: (LeBlanc). Which is Diaz, whose first name is Marcus but who goes by his surname because the team already has a Marcus.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/089.mp3",
    "at": "2026-12-22",
-   "new": "Underneath his name: (LeBlanc). Which is Diaz — first name Marcus, but he goes by his last name because the team already has a Marcus."
+   "new": "Underneath his name: (Diaz). First name Marcus, but he goes by his last name because the team already has a Marcus."
   },
   "vol6_ch19_depthchart#90": {
    "old": "He registers his name. He registers the parentheses. He does not, in registering, do anything externally.",
@@ -16320,7 +16320,7 @@
    "old": "He turns. He goes back to the Civic.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/124.mp3",
    "at": "2026-12-22",
-   "new": "He walks back to the Civic."
+   "new": "He walks back to the truck."
   },
   "vol6_ch19_depthchart#126": {
    "old": "He does not, on the drive, immediately know where he is going.",
@@ -16356,7 +16356,7 @@
    "old": "[shot:insert shed]Ben, on instinct that he does not, in the moment, examine, pulls the Civic into the small lot behind the shed.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/132.mp3",
    "at": "2026-12-22",
-   "new": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the Civic into the little lot behind the shed."
+   "new": "[shot:insert shed]On an instinct he doesn't stop to look at, Ben pulls the truck into the little lot behind the shed."
   },
   "vol6_ch19_depthchart#133": {
    "old": "He parks. He gets out. He walks to the open shed door.",
@@ -16680,7 +16680,7 @@
    "old": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through is at four. Game is at six. Be ready.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/216.mp3",
    "at": "2026-12-22",
-   "new": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four. Game's at six. Be ready."
+   "new": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four-thirty. Game's at six. Be ready."
   },
   "vol6_ch19_depthchart#217": {
    "old": "Yeah.",
@@ -17220,7 +17220,7 @@
    "old": "The AI has been, on three separate evenings in the past three weeks, addressing me by [wave amp=6 freq=2]a name only my grandmother used[/wave], that I have never spoken aloud in front of any AI or any person who has, since 2019, been alive.",
    "take": "assets/audio/voice/vol7_ch1_morning/162.mp3",
    "at": "2026-12-22",
-   "new": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2019."
+   "new": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2039."
   },
   "vol7_ch1_morning#163": {
    "old": "The AI has been doing this in a way that — by every measurement I know how to make — should not be possible inside the closed system the AI is supposed to be.",
@@ -17244,7 +17244,7 @@
    "old": "I am not going to tell you the name. Not because I do not trust you. Because the name is the name and the name has stayed inside me since 2019 and I want it to stay there. I am telling you that the AI has been using it.",
    "take": "assets/audio/voice/vol7_ch1_morning/167.mp3",
    "at": "2026-12-22",
-   "new": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2019, and I want it to stay there. I'm telling you the AI has been using it."
+   "new": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2039, and I want it to stay there. I'm telling you the AI has been using it."
   },
   "vol7_ch1_morning#168": {
    "old": "I am telling you that I do not know how the AI got it.",
@@ -18620,6 +18620,282 @@
    "take": "assets/audio/voice/vol7_ch4_finn/123.mp3",
    "at": "2026-12-22",
    "new": "[shot:establish]He left a little after five."
+  },
+  "vol6_ch11_eileen#125": {
+   "old": "She thinks, this morning, about all of it — about Mike, about Sammy, about her mother, about her father, about the radio, about Eileen at the kitchen table at five AM tomorrow, about the shape her life has, in the past sixteen weeks,",
+   "take": "assets/audio/voice/vol6_ch11_eileen/125.ogg",
+   "at": "2026-12-23",
+   "new": "She thinks, this morning, about all of it — about Mike, about Sammy, about her mother, about her father, about the radio, about Eileen at the kitchen table at five AM tomorrow, about the shape her life has, in the past twelve weeks,"
+  },
+  "vol6_ch11_kitchen#187": {
+   "old": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down to Texas in the move from Lubbock in 1989 and that has, in the years since, lived in three different houses with her.",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/186.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert wicker]It has, against the back wall, a wicker chair that had been her mother's and that had come down from Lubbock in the move in 1989 and that has, in the years since, lived in three different houses with her."
+  },
+  "vol6_ch13_home#13": {
+   "old": "[shot:insert daisy]Daisy, the family's twelve-year-old golden, is at Bill's feet.",
+   "take": "assets/audio/voice/vol6_ch13_home/013.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert daisy]Daisy, the family's twelve-year-old golden mutt, is at Bill's feet."
+  },
+  "vol6_ch13_home#60": {
+   "old": "[view:vehicle_cab_civic][mood:day_bright][shot:closeup ben~]In the Civic he sits for a count with both hands on the wheel.",
+   "take": "assets/audio/voice/vol6_ch13_home/060.mp3",
+   "at": "2026-12-23",
+   "new": "[view:vehicle_cab][mood:day_bright][shot:closeup ben~]In the truck he sits for a count with both hands on the wheel."
+  },
+  "vol6_ch13_two_a_days#17": {
+   "old": "He gets out of the Civic.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/017.mp3",
+   "at": "2026-12-23",
+   "new": "He gets out of the truck."
+  },
+  "vol6_ch13_two_a_days#168": {
+   "old": "[shot:insert truck]The Civic is parked four spaces down from Coach K's truck. The truck is still there.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/168.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert truck]His truck is parked four spaces down from Coach K's. Coach K's is still there."
+  },
+  "vol6_ch13_two_a_days#170": {
+   "old": "Ben, on his way to the Civic, does not interrupt them.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/170.mp3",
+   "at": "2026-12-23",
+   "new": "Ben, on his way to the truck, does not interrupt them."
+  },
+  "vol6_ch14_live_oak#11": {
+   "old": "He thinks, briefly: I am, at twenty, going to play a venue.",
+   "take": "assets/audio/voice/vol6_ch14_live_oak/011.mp3",
+   "at": "2026-12-23",
+   "new": "He thinks, briefly: I am, at seventeen, going to play a venue. A real one. With a bar I can't drink at."
+  },
+  "vol6_ch14_substation_nine#116": {
+   "old": "He thinks: Em is doing, at eighteen, the thing I should, at twenty, have been doing in this band all summer.",
+   "take": "assets/audio/voice/vol6_ch14_substation_nine/114.mp3",
+   "at": "2026-12-23",
+   "new": "He thinks: Em is doing, at eighteen, the thing I should, at seventeen, have been doing in this band all summer."
+  },
+  "vol6_ch19_chains#97": {
+   "old": "[shot:establish]Ben walks to the Civic.",
+   "take": "assets/audio/voice/vol6_ch19_chains/096.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:establish]Ben walks to the truck."
+  },
+  "vol6_ch20_bridge#27": {
+   "old": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since 2023 and who is,",
+   "take": "assets/audio/voice/vol6_ch20_bridge/027.mp3",
+   "at": "2026-12-23",
+   "new": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,"
+  },
+  "vol6_ch20_bridge#28": {
+   "old": "at twenty, beginning to learn the difference between a thing he wrote that he likes and a thing he wrote that is, by the small objective measure songs have, good — sounds good.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/028.mp3",
+   "at": "2026-12-23",
+   "new": "at seventeen, beginning to learn the difference between a thing he wrote that he likes and a thing he wrote that is, by the small objective measure songs have, good — sounds good."
+  },
+  "vol6_ch20_bridge#80": {
+   "old": "The song is the song. Tomorrow night at nine PM he is going to play it at The Foxhole. He is twenty. He is going to play, at twenty, the first song he has written that is the song. He has a band.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/080.mp3",
+   "at": "2026-12-23",
+   "new": "The song is the song. Tomorrow night at nine PM he is going to play it at The Foxhole. He is seventeen. He is going to play, at seventeen, the first song he has written that is the song. He has a band."
+  },
+  "vol6_ch20_bridge#224": {
+   "old": "He is, this Friday at ten-fifteen PM, twenty years old. The asymmetry is also the data. The data is what the next ten years of his life is going to be made of. He is okay with that.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/223.mp3",
+   "at": "2026-12-23",
+   "new": "He is seventeen years old, this Friday night. The asymmetry is also the data. The data is what the next ten years of his life is going to be made of. He is okay with that."
+  },
+  "vol6_ch20_prints#68": {
+   "old": "You are twenty. The work you did this summer is going to — is going to be the thing that people in this town remember as the moment somebody finally said something out loud.",
+   "take": "assets/audio/voice/vol6_ch20_prints/068.mp3",
+   "at": "2026-12-23",
+   "new": "You are seventeen. The work you did this summer is going to — is going to be the thing that people in this town remember as the moment somebody finally said something out loud."
+  },
+  "vol6_ch21_porch#44": {
+   "old": "A neighbor's porch light, three doors down, is also on. Two miles away, across Bianca Marin's cul-de-sac, Don Geller's porch light will come on at five oh-two, the way Bianca has watched it come on every morning since June.",
+   "take": "assets/audio/voice/vol6_ch21_porch/044.mp3",
+   "at": "2026-12-23",
+   "new": "A neighbor's porch light, three doors down, is also on. Two miles away, across Meadowlark Circle, Don Geller's porch light will come on at five oh-two, the way Bianca has watched it come on every morning since June."
+  },
+  "vol6_ch22_inventory#63": {
+   "old": "He is going to give his father, who is somewhere in Nuevo León doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/063.mp3",
+   "at": "2026-12-23",
+   "new": "He is going to give his father, who is somewhere in San Luis Potosí doing something Diego does not know how to find out about, three chances to read a letter from his son before Diego asks the son's question."
+  },
+  "vol6_ch22_inventory#197": {
+   "old": "Diego is going to senior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/197.mp3",
+   "at": "2026-12-23",
+   "new": "Diego is going to junior year in three weeks. Diego does not need to be the one who carries the team's social weight about a man who has done nothing wrong since he got here."
+  },
+  "vol6_ch22_sunday#6": {
+   "old": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/006.mp3",
+   "at": "2026-12-23",
+   "new": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house, two doors down on Meadowlark, Jesse is at the kitchen table finishing Thursday's enchiladas, heated up, at the table where his father was sitting."
+  },
+  "vol6_ch22_sunday#11": {
+   "old": "[view:diego_bedroom_night][shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/011.mp3",
+   "at": "2026-12-23",
+   "new": "[view:diego_bedroom_night][shot:insert phone]At the Ramos house on Ashberry, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone."
+  },
+  "vol6_ch22_sunday#15": {
+   "old": "[shot:closeup bianca]At the Marin house on Elm, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019.",
+   "take": "assets/audio/voice/vol6_ch22_sunday/015.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:closeup bianca]At the Miller house on Meadowlark, Bianca is on the back porch with the cordless on the patio table beside her. She is not, this hour, on the line with anyone. She is wearing the green terrycloth robe Mike gave her in 2019."
+  },
+  "vol6_ch23_sleep#152": {
+   "old": "[shot:establish]In a different cul-de-sac, the Garcia house — Diego's grandmother's house — is dark. Diego is asleep. His grandmother, who had been on the porch with her rosary as she has been since 1979, is in her bed. The rosary is on her nightstand. The eyes are closed.",
+   "take": "assets/audio/voice/vol6_ch23_sleep/152.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:establish]In a different cul-de-sac, the Ramos house — Diego's grandmother's house — is dark. Diego is asleep. His grandmother, who had been on the porch with her rosary as she has been since 1979, is in her bed. The rosary is on her nightstand. The eyes are closed."
+  },
+  "vol6_ch23_sunday#114": {
+   "old": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the back of the Civic. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/114.mp3",
+   "at": "2026-12-23",
+   "new": "[mood:dusk][shot:establish]Ben drives Linda back to the porch with the wicker chair in the bed of the truck. Maya rides in the passenger seat. At the Caldwell porch Linda gets out. Maya helps her up the steps and into the wicker."
+  },
+  "vol6_ch23_sunday#128": {
+   "old": "[shot:closeup linda]I have, in seventy-eight years, watched many friendships of seventeen-year-olds.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/128.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:closeup linda]I have, in seventy-one years, watched many friendships of seventeen-year-olds."
+  },
+  "vol7_ch1_morning#11": {
+   "old": "The window had not had a curtain in any of the three summers she had been coming up to this cabin and she did not, this morning, want one. The light was the right light.",
+   "take": "assets/audio/voice/vol7_ch1_morning/011.mp3",
+   "at": "2026-12-23",
+   "new": "The window had not had a curtain all this summer, the summer she had started coming up to this cabin, and she did not, this morning, want one. The light was the right light."
+  },
+  "vol7_ch3_apartment#82": {
+   "old": "Because the painting isn't coming. Because I've been at the Daily Grind for two and a half years and I'm very good at it and it isn't what I'm doing.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/082.mp3",
+   "at": "2026-12-23",
+   "new": "Because the painting isn't coming. Because I've been at the Daily Grind for three years and I'm very good at it and it isn't what I'm doing."
+  },
+  "vol6_ch0_prelude#90": {
+   "old": "[panel:off]A man named Henderson — F. Thomas Henderson, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/090.mp3",
+   "at": "2026-12-23",
+   "new": "[panel:off]A man named Ackerly — F. Thomas Ackerly, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone."
+  },
+  "vol6_ch10_night_shift#263": {
+   "old": "Yeah. Carl.",
+   "take": "assets/audio/voice/vol6_ch10_night_shift/263.mp3",
+   "at": "2026-12-23",
+   "new": "Yeah. Vernon."
+  },
+  "vol6_ch13_two_a_days#28": {
+   "old": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg",
+   "at": "2026-12-23",
+   "new": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Novak's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out."
+  },
+  "vol6_ch22_inventory#32": {
+   "old": "Carl from day side has already mis-stacked, by Marisol's count, eleven cases on cereal — Marisol counted them when she walked past at five —",
+   "take": "assets/audio/voice/vol6_ch22_inventory/032.mp3",
+   "at": "2026-12-23",
+   "new": "Vernon from day side has already mis-stacked, by Marisol's count, eleven cases on cereal — Marisol counted them when she walked past at five —"
+  },
+  "vol6_ch22_inventory#33": {
+   "old": "and this is going to be a Monday-morning conversation between Jessa and Don the day-side manager that has, by Diego's understanding of the long arc, happened before and will happen again. Jessa runs the night. Don runs the day.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/033.mp3",
+   "at": "2026-12-23",
+   "new": "and this is going to be a Monday-morning conversation between Jessa and Merle the day-side manager that has, by Diego's understanding of the long arc, happened before and will happen again. Jessa runs the night. Merle runs the day."
+  },
+  "vol6_ch22_inventory#34": {
+   "old": "Jessa has been losing the argument about Carl in a slow careful way for four months. Diego is sixteen and has not been here long enough to know how it ends.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/034.mp3",
+   "at": "2026-12-23",
+   "new": "Jessa has been losing the argument about Vernon in a slow careful way for four months. Diego is sixteen and has not been here long enough to know how it ends."
+  },
+  "vol6_ch11_kitchen#11": {
+   "old": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/011.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for nineteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,"
+  },
+  "vol6_ch12_cosmic#18": {
+   "old": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had, Rick says, heard something in — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
+   "take": "assets/audio/voice/vol6_ch12_cosmic/018.ogg",
+   "at": "2026-12-23",
+   "new": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one Rick bought at a 1994 estate sale because, he says, he heard something in it — chimes in its small dry way. The fluorescent tubes overhead are not yet on."
+  },
+  "vol6_ch12_porch#50": {
+   "old": "By the time he was twenty he had decided not to be an accountant. By the time he was twenty-five he had opened the comic shop with the money his uncle left him. I have known Rick Pelfrey for forty-nine years, sweetheart.",
+   "take": "assets/audio/voice/vol6_ch12_porch/050.ogg",
+   "at": "2026-12-23",
+   "new": "By the time he was twenty he had decided not to be an accountant. By the time he was twenty-five he had bought the comic shop with the money his uncle left him. I have known Rick Pelfrey for forty-nine years, sweetheart."
+  },
+  "vol6_ch20_bridge#219": {
+   "old": "He just had a sixty-three-minute conversation with a working DJ. The conversation was about lighting cues and bass on the back wall and the song that goes forty minutes into her set. The conversation was not friendly.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/218.mp3",
+   "at": "2026-12-23",
+   "new": "He just spent an hour and a half in a conversation with a working DJ. The conversation was about lighting cues and bass on the back wall and the song that goes forty minutes into her set. The conversation was not friendly."
+  },
+  "vol6_ch21_cosmic#10": {
+   "old": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had heard something in — chimes its small dry chime.",
+   "take": "assets/audio/voice/vol6_ch21_cosmic/010.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one Rick bought at a 1994 estate sale because he heard something in it — chimes its small dry chime."
+  },
+  "vol6_ch22_foxhole#104": {
+   "old": "Grid Failure opens with the bass figure Nate has been playing since 2024. The bass figure goes for four bars. Then Carl comes in on the kick. Then Jesse comes in with the rhythm guitar — open chords, downstroke, the way the song wants. Then Em.",
+   "take": "assets/audio/voice/vol6_ch22_foxhole/104.mp3",
+   "at": "2026-12-23",
+   "new": "Grid Failure opens with the bass figure Nate has been playing since the spring. The bass figure goes for four bars. Then Carl comes in on the kick. Then Jesse comes in with the rhythm guitar — open chords, downstroke, the way the song wants. Then Em."
+  },
+  "vol6_ch22_foxhole#229": {
+   "old": "He sleeps at one fifteen.",
+   "take": "assets/audio/voice/vol6_ch22_foxhole/227.mp3",
+   "at": "2026-12-23",
+   "new": "He's asleep by half past one."
+  },
+  "vol6_ch23_sunday#204": {
+   "old": "[shot:insert porch_light]Carlos sent me the radio you used to listen to on the porch in the early years. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/204.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert porch_light]Carlos sent me my father's radio — the one he was working on when he died, the one Carlos finished. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out."
+  },
+  "vol6_ch23_sunday#207": {
+   "old": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2023. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/207.mp3",
+   "at": "2026-12-23",
+   "new": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2025. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do."
+  },
+  "vol6_ch23_sunday#211": {
+   "old": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in May and that she has been using since.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/211.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in June and that she has been using since."
+  },
+  "vol6_ch3_coda#21": {
+   "old": "[shot:insert envelope]Rick reads the note twice. He folds it. He puts it back in the envelope. He puts the envelope in the small fireproof box under the desk — the one the store was sold with in 1984 and that Rick has never, in forty-two years, opened for its official purpose.",
+   "take": "assets/audio/voice/vol6_ch3_coda/021.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert envelope]Rick reads the note twice. He folds it. He puts it back in the envelope. He puts the envelope in the small fireproof box under the desk — the one the store came with when Rick bought it in 1990 and that he has never, in thirty-six years, opened for its official purpose."
+  },
+  "vol6_ch6_maya_bedroom#11": {
+   "old": "[shot:closeup person]for me. i have been in this warehouse for ten years and the warehouse and i have, in some ways, become the same thing. i don't know if i can leave. i don't know if i want to. i don't know if i should. but you asked. nobody has, in some time, asked. it meant something to me. i wanted you to know.",
+   "take": "assets/audio/voice/vol6_ch6_maya_bedroom/011.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:closeup person]for me. i have been in this warehouse for almost thirty years and the warehouse and i have, in some ways, become the same thing. i don't know if i can leave. i don't know if i want to. i don't know if i should. but you asked. nobody has, in some time, asked. it meant something to me. i wanted you to know."
+  },
+  "vol6_ch9_safehouse#63": {
+   "old": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned them indefinitely — tells him about the imps.",
+   "take": "assets/audio/voice/vol6_ch9_safehouse/062.mp3",
+   "at": "2026-12-23",
+   "new": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned her grandmother indefinitely — tells him about the imps."
+  },
+  "vol7_ch2_afternoon#97": {
+   "old": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is a block. Come over. Eat soup. Sleep on the couch. Drive up tomorrow.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/097.mp3",
+   "at": "2026-12-23",
+   "new": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is four blocks. Come over. Eat soup. Sleep on the couch. Drive up tomorrow."
   }
  }
 }

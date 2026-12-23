@@ -7,65 +7,43 @@
 
 ## Open
 
-1. **Jesse's age.** Twenty in the second half — ch14_live_oak #11, ch14_substation_nine
-   #116, ch20_bridge #27–28, #80, #224, ch20_prints #68 (Jim: "You are twenty."),
-   ch17_table #213 (Eileen: "I stopped when I had Jesse … twenty years"), and the
-   Foxhole show is 21+. The first half has him at Sam's lunch table "for two years"
-   (ch5_garage), and Andy's own notes say "his teenage emotions" and "ben should be a
-   teen with the rest of the kids". The voice pass already made two lines seventeen
-   (ch2_pit_stop_kitchen #44, which had also made him "twenty, taller than Ben";
-   ch22_foxhole #185, the beer). PROPOSED: seventeen everywhere; the 21+ flyer stays
-   (the band plays it; the bartender pours him the beer anyway).
-2. **Diego's age.** Sixteen throughout the second half (ch10 night_shift #129, ch10_home
-   #31, ch16_el_rancho #194, ch16_dawn #76, ch22_inventory #34, #196, #255, #289
-   "dieciséis") and "starting senior year". The first half never states it (Sam's
-   boyfriend; Sam is seventeen). PROPOSED: keep sixteen (the text never says
-   otherwise), change "senior year" to "junior year" — or seventeen everywhere if
-   Andy prefers him Sam's age.
-3. **The Millers' house.** 1428 Meadowlark Circle in the first half (many scenes);
-   "the Marin house on Elm" / "the Marin cul-de-sac" in ch21_porch #44, ch22_sunday #15,
-   ch23_sleep #126, #142 ("Bianca Marin"). Could be deliberate — Bianca back to her
-   maiden name and a smaller house after the sentencing — but ch11 still has her at
-   the same kitchen table in "Mike's chair". PROPOSED: Meadowlark and Miller
-   throughout (or Andy confirms the move).
-4. **The Hendersons' house.** Meadowlark Circle, two doors from the Millers (ch5, the
-   prelude as fixed) vs "on Magnolia" (ch22_sunday #6). PROPOSED: Meadowlark.
-5. **Diego's surname / house.** Ramos at 892 Ashberry (throughout) vs "the Diaz house
-   at the end of Magnolia loop" (ch22_sunday #11) and "the Garcia house — Diego's
-   grandmother's" (ch23_sleep #152). PROPOSED: Ramos, Ashberry.
-6. **Ben's vehicle.** A truck with a bench seat (the first half, many scenes) vs "the
-   Civic" (ch13_two_a_days #17, #167, ch13_home #60, ch23_sunday #114; F's note says
-   the Civic is Jesse's). PROPOSED: Ben's truck.
-7. **Daisy.** "a mutt" (ch5_radio) vs "the family's twelve-year-old golden" (ch13_home
-   #13). PROPOSED: "a twelve-year-old golden mutt".
-8. **Linda Caldwell's age.** Seventy-one (ch7_hospital), nineteen in 1976 so ~69
-   (ch8_hospital_318), seventy-eight (ch23_sunday #128). PROPOSED: seventy-one; Room
-   318's "I was nineteen" becomes "twenty-one".
-9. **Weeks since Mike left.** "Sixteen weeks" (ch11_kitchen #15, ch11_eileen #125) in
-   mid-August is about twelve, and ch11_kitchen's own count says twelve. PROPOSED:
-   twelve.
-10. **Bianca's age.** Her mother died "in Bianca's junior year, spring of 1987" (born
-    ~1966, ~60 now) vs "two women in their late forties" (ch11_eileen #95). PROPOSED:
-    "two women pushing sixty" — or Andy moves the 1987 date.
-11. **Diego's father.** "somewhere in Nuevo León" (ch22_inventory #63) vs "San Luis
-    Potosí since 2017" (#259, #311). PROPOSED: San Luis Potosí.
-12. **"Came down to Texas" from Lubbock** (ch11_kitchen #187) — Lubbock is in Texas.
-    PROPOSED: "came down from Lubbock".
-13. **Names used twice.** Two Eileens (Henderson; Kazantzakis, Coach K's wife — the
-    text makes a point of it, ch13 #93/#96), two Dons (Geller the neighbor; Centro's
-    day manager), and the football captain is "Brent Kowalski", Ben's surname, no
-    relation stated. PROPOSED: leave (Andy's call if intended).
-14. **The van's NexCorp man** is "F. Thomas Henderson" (the prelude) — Jesse's family's
-    surname, a different person and voice. PROPOSED: leave unless Andy wants a new
-    surname.
-15. Small ones, PROPOSED leave: Maya bikes home in ch12 though Miriam loaned the
-    Subaru; the Friday practice plays the Tuesday/Thursday song (ch13); the Foxhole
-    hour count (63 minutes vs an hour and a half, ch20); the radio's provenance in
-    Bianca's letter (ch23_sunday #204) vs her father's radio (ch22_bianca); Frasier's
-    "ten years in the warehouse" vs Thomas mentioning him in 1999; the two Dr. Patels
-    (Ramirez's saved name and the real safehouse doctor — maybe a wink).
+Nothing open (2026-12-23). The three Eileens (Henderson; Kazantzakis, Coach K's
+wife; Eileen Murchison, Don Murchison's daughter) are deliberate — the story notes
+it (Bill, ch19_chains #144).
 
 ## Resolved by Andy
+
+- **2026-12-23, "Change a Don. Fix the extra Kowalski and Henderson to unused
+  names. Settle the other dates and names so it's logical."**
+  - Names (vol 6 draft 23): the NexCorp field coordinator is F. Thomas Ackerly
+    (voice key `ackerly`, the same voice ID `henderson` had — his takes stand);
+    the football captain is Brent Novak; Centro's day-side manager is Merle (Don
+    Geller the neighbor and Don Murchison keep theirs); Centro's Carl is Vernon
+    (Carl is Jesse's drummer); Sam saves Ramirez as "Dr. Nakamura" (Dr. Patel is the
+    real safehouse doctor).
+  - Dates and small knots (vol 6 draft 24): the Subaru is loaned to Maya's
+    grandmother (Maya bikes to work); two-a-days is Thursday, Ch 17-20 Friday Aug 21
+    2026, Vinton and the Foxhole Saturday Aug 22; the Foxhole: 63 minutes for three
+    cues, an hour and a half in the venue; Carlos sends Bianca her father's radio;
+    Frasier almost thirty years in the warehouse; the Alabama routing line written
+    down in June; Jesse asleep by half past one; the backup tight end is Marcus Diaz;
+    the walk-through at four-thirty; the coffee cake "this morning"; twenty-two
+    minutes to Nate's; Rick BOUGHT the shop in 1990 (the box came with it; he bought
+    the bell himself in 1994); the Millers nineteen years in the house; Bianca
+    fifty-four years from six; Grid Failure's bass "since the spring"; Sam's car
+    bought in 2025.
+
+- **2026-12-23, "Go ahead with your fixes" — the proposals, applied in
+  `godot/tools/vol6_voice/draft22_knots.py`:** Jesse is seventeen everywhere (the
+  21+ Foxhole flyer stays; the bartender serves him anyway); Diego is sixteen and
+  starting junior year; the Millers live at 1428 Meadowlark Circle (no "Marin house
+  on Elm"); the Hendersons two doors down on Meadowlark (not Magnolia — Magnolia
+  stays a street with a bakery and a postal annex); Diego Ramos on Ashberry (no
+  Diaz / Garcia); Ben drives his green pickup in Ch 13, 19 and 23 (the Civic is
+  Jesse's; Ch 13's shot and Ch 19's opening set moved to the `vehicle_cab`
+  pickup); Daisy is a twelve-year-old golden mutt; Linda is seventy-one (twenty-one
+  in 1976); twelve weeks since Mike left (Ch 11, Ch 17); no stated age for the two
+  women at Eileen's table; Diego's father in San Luis Potosí; "down from Lubbock".
 
 - The darkroom is Mr. Henderson's (Jesse's dad), not Rick Salazar's (2026-12-22).
 - Ben Kowalski is seventeen, not the diner's fifty-four-year-old owner (2026-12-22).

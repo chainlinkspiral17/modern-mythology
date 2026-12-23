@@ -70,7 +70,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert daisy]Daisy, the family's twelve-year-old golden, is at Bill's feet.",
+   "text": "[shot:insert daisy]Daisy, the family's twelve-year-old golden mutt, is at Bill's feet.",
    "voice": "assets/audio/voice/vol6_ch13_home/013.ogg"
   },
   {
@@ -358,7 +358,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:vehicle_cab_civic][mood:day_bright][shot:closeup ben~]In the Civic he sits for a count with both hands on the wheel.",
+   "text": "[view:vehicle_cab][mood:day_bright][shot:closeup ben~]In the truck he sits for a count with both hands on the wheel.",
    "voice": "assets/audio/voice/vol6_ch13_home/060.mp3"
   },
   {

@@ -5688,18 +5688,23 @@ func _next_goal_card() -> String:
 			if steps_visitor:
 				var p: int = clampi(int((_visitors_state[vid] as Dictionary).get("progress", 0)), 0, 3)
 				var want: String = ["greet", "listen", "deliver", "sit_with"][p]
-				if _effects_find(effs, func(e: Dictionary) -> bool:
-						return String(e.get("kind", "")) == "advance_visitor_step" and String(e.get("step", "")) == want):
+				# (2026-12-23) each lambda's answer is named first: a score written on the line
+				# after a multi-line lambda read as a write inside it (lambda_capture_check)
+				var steps_it: bool = _effects_find(effs, func(e: Dictionary) -> bool:
+						return String(e.get("kind", "")) == "advance_visitor_step" and String(e.get("step", "")) == want)
+				if steps_it:
 					score = maxi(score, 80)
-			if _effects_find(effs, func(e: Dictionary) -> bool:
+			var targets_it: bool = _effects_find(effs, func(e: Dictionary) -> bool:
 					return String(e.get("kind", "")) == "advance_visitor_step" and e.has("target") \
-						and (String(e.get("target", "")) == vid or String(e.get("target", "")).begins_with("any_at"))):
+						and (String(e.get("target", "")) == vid or String(e.get("target", "")).begins_with("any_at")))
+			if targets_it:
 				score = maxi(score, 75)
-		if score < 70 and _effects_find(effs, func(e: Dictionary) -> bool:
+		var sets_needed: bool = score < 70 and _effects_find(effs, func(e: Dictionary) -> bool:
 				if String(e.get("kind", "")) != "set_flag":
 					return false
 				var k: String = String(e.get("key", ""))
-				return k != "" and wc.has("require_" + k) and not _flag_or_meta_true(k)):
+				return k != "" and wc.has("require_" + k) and not _flag_or_meta_true(k))
+		if sets_needed:
 			score = 70
 		var cost: int = int(card.get("time_cost", 1))
 		if score > best_score or (score == best_score and score > 0 and cost < best_cost):

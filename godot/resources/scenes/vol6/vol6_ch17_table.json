@@ -253,7 +253,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for sixteen weeks. The two coffees coexist. Nobody mentions it.",
+      "text": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for twelve weeks. The two coffees coexist. Nobody mentions it.",
       "voice": "assets/audio/voice/vol6_ch17_table/043.mp3"
     },
     {
@@ -1344,7 +1344,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I stopped when I had Jesse. I haven't touched one in twenty years.",
+      "text": "I stopped when I had Jesse. I haven't touched one in seventeen years.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/212.mp3"
     },
@@ -1489,7 +1489,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "No. At six I knew the names of the parts. I haven't done anything with that in forty-two years.",
+      "text": "No. At six I knew the names of the parts. I haven't done anything with that in fifty-four years.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/233.mp3"
     },
@@ -1696,7 +1696,7 @@
       "char": "Sam",
       "text": "Oh. Hi. There are — a lot of people.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/265.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/266.mp3"
     },
     {
       "t": "say",
@@ -1710,7 +1710,7 @@
       "char": "Sam",
       "text": "Hi, Eileen. Hi, Anita. Is this — is this a coven? It's okay if it's a coven.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/267.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/268.mp3"
     },
     {
       "t": "say",
@@ -1736,7 +1736,7 @@
       "char": "Sam",
       "text": "Ben knows about that? How does Ben know about that?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/271.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/272.mp3"
     },
     {
       "t": "say",
@@ -1750,7 +1750,7 @@
       "char": "Sam",
       "text": "I helped them a little. Gave them a — gave them a twenty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/273.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/274.mp3"
     },
     {
       "t": "narrate",
@@ -1762,7 +1762,7 @@
       "char": "Sam",
       "text": "Okay, maybe more than a twenty. Maybe significantly more than a twenty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/275.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/276.mp3"
     },
     {
       "t": "say",
@@ -1781,7 +1781,7 @@
       "char": "Sam",
       "text": "...Thanks, Anita.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/278.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/279.mp3"
     },
     {
       "t": "say",
@@ -1805,7 +1805,7 @@
       "char": "Sam",
       "text": "Okay. Bye. Love you. Bye.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/282.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/283.mp3"
     },
     {
       "t": "narrate",

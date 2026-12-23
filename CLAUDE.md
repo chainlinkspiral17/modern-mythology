@@ -276,6 +276,12 @@ under the page's address and port; Hero Studio's move from :8765 to :8877
   commit -m "work on the Deck"` then pull), and only `git checkout --
   godot/project.godot`, the one file Godot rewrites on every open.
   `godot/tools/restore_stash.py` puts a stash's files back safely.
+  When the user's own tool work (Voice Studio takes in scene files, voice IDs)
+  blocks a pull of a branch that rewrote the same files, don't hand them a merge
+  to resolve: commit their work, fetch, and run `godot/tools/merge_user_work.py`
+  (taken from FETCH_HEAD with `git show`) — it merges the branch over their work
+  key by key (their "voice" keys and voice IDs win, the branch's words win) and
+  marks the takes whose words changed since as REWRITTEN (2026-12-23).
 - The voice IDs: `godot/tools/voice_ids.py` (voice_map.json +
   voice_ids_backup.json); recovery, exact first: `browser_storage_scan.py`
   (reads every browser profile's localStorage FILES on disk, Chromium

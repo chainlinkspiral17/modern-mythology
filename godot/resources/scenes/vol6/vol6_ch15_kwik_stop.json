@@ -291,7 +291,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Jen. Incoming. Two people, their car just died in the lot. They're about to come in. I can feel it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/053.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/055.mp3"
     },
     {
       "t": "narrate",
@@ -310,7 +310,7 @@
       "char": "Sam",
       "text": "I'm good. Go.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/056.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/058.mp3"
     },
     {
       "t": "say",
@@ -324,7 +324,7 @@
       "char": "Sam",
       "text": "Jen!",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/058.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/060.mp3"
     },
     {
       "t": "say",
@@ -390,7 +390,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Sure. The cold ones are in the back cooler. Door on the left.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/070.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/072.mp3"
     },
     {
       "t": "say",
@@ -431,7 +431,7 @@
       "char": "Sam",
       "text": "Yeah. I saw. It's — steaming.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/077.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/079.mp3"
     },
     {
       "t": "say",
@@ -450,7 +450,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Where you trying to get to.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/080.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/082.mp3"
     },
     {
       "t": "say",
@@ -464,7 +464,7 @@
       "char": "Sam",
       "text": "How far were you?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/082.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/084.mp3"
     },
     {
       "t": "say",
@@ -478,7 +478,7 @@
       "char": "Sam",
       "text": "Oh. Oh, wow.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/084.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/086.mp3"
     },
     {
       "t": "narrate",
@@ -497,7 +497,7 @@
       "char": "Sam",
       "text": "What is it? It's really pretty. Dying, but pretty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/087.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/089.mp3"
     },
     {
       "t": "say",
@@ -550,7 +550,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Yeah. There's a guy in New Auburn. Bobby's. They tow and they do European cars sometimes — not often, but they have a guy. He's the only one in the area I'd send a Peugeot to. They're not cheap.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/096.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/098.mp3"
     },
     {
       "t": "say",
@@ -564,7 +564,7 @@
       "char": "Sam",
       "text": "Can I — can I get you their number?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/098.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/100.mp3"
     },
     {
       "t": "say",
@@ -605,7 +605,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]There's an outlet at the table by the window if you and your —",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/105.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/107.mp3"
     },
     {
       "t": "narrate",
@@ -624,7 +624,7 @@
       "char": "Sam",
       "text": "If you and Lucy want to come in. The AC is on. The table's open. Bobby's is going to take an hour, hour and a half to get out here. You don't want to be at the car in this heat for that.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/108.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/110.mp3"
     },
     {
       "t": "narrate",
@@ -643,7 +643,7 @@
       "char": "Sam",
       "text": "Yeah. Take your time.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/111.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/113.mp3"
     },
     {
       "t": "hide",
@@ -1144,7 +1144,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Hey.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/200.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/202.mp3"
     },
     {
       "t": "narrate",
@@ -1156,7 +1156,7 @@
       "char": "Sam",
       "text": "I — okay, I overheard. Sorry. The store's really small. Like, acoustically.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/202.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/204.mp3"
     },
     {
       "t": "narrate",
@@ -1168,21 +1168,21 @@
       "char": "Sam",
       "text": "[beat:still][shot:closeup sam]I don't know your situation. I'm not going to pretend I do. But I have one twenty in my wallet. It's mine, not the store's. You can have it. It's not — it's not enough to fix any of it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/204.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/206.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "But it might get you a motel tonight. Food. A phone call from somewhere with AC. I'm offering because I can. You don't have to take it. You don't have to talk about it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/205.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/207.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "You can just take it, if you want, and figure the rest out from there. Okay. I'm done. That was the whole speech.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/206.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/208.mp3"
     },
     {
       "t": "narrate",
@@ -1252,28 +1252,28 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Because my dad — something happened to my dad this spring. And when he finally needed help, it didn't come from the people he knew. It came from people he didn't.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/218.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/220.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "I've spent this whole summer watching how that worked out for him.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/219.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/221.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "I think I've learned that sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/220.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/222.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "So this is the help I can give. Take it or don't. I'm not going to remember this conversation in a week. You shouldn't either.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/221.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/223.mp3"
     },
     {
       "t": "narrate",
@@ -1312,7 +1312,7 @@
       "char": "Sam",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/228.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/230.mp3"
     },
     {
       "t": "narrate",
@@ -1329,21 +1329,21 @@
       "char": "Sam",
       "text": "There's a motel called the Cypress on the east edge of town, off the Linden exit. Forty-five a night. They take cash. The owner's a guy named Hal — different Hal, not the one in New Auburn — he's quiet.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/231.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/233.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "He won't ask questions. There's a bus station two blocks west of it. The Atlanta bus leaves once a day, six AM, about twenty hours, about eighty a person if you buy at the counter.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/232.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/234.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "Don't quote me on the number. The Greyhound site will know. I just — know a lot of bus facts now, apparently.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/233.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/235.mp3"
     },
     {
       "t": "narrate",
@@ -1367,7 +1367,7 @@
       "char": "Sam",
       "text": "You don't have to. Drink your water.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/237.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/239.mp3"
     },
     {
       "t": "say",
@@ -1423,7 +1423,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Yeah?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/247.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/249.mp3"
     },
     {
       "t": "narrate",
@@ -1456,7 +1456,7 @@
       "char": "Sam",
       "text": "Okay. That's — good. That's smart.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/252.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/254.mp3"
     },
     {
       "t": "say",
@@ -1470,7 +1470,7 @@
       "char": "Sam",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/254.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/256.mp3"
     },
     {
       "t": "say",
@@ -1484,7 +1484,7 @@
       "char": "Sam",
       "text": "Yeah?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/256.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/258.mp3"
     },
     {
       "t": "narrate",
@@ -1503,7 +1503,7 @@
       "char": "Sam",
       "text": "Mark. I told Lucy not to.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/259.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/261.mp3"
     },
     {
       "t": "say",
@@ -1522,7 +1522,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Okay. Thanks for saying. Seriously.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/262.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/264.mp3"
     },
     {
       "t": "narrate",
@@ -1662,7 +1662,7 @@
       "char": "Sam",
       "text": "Tow came. Car's gone. They walked to the Cypress. It's two miles. In this. I know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/287.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/292.mp3"
     },
     {
       "t": "narrate",
@@ -1681,7 +1681,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]...Yeah?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/290.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/295.mp3"
     },
     {
       "t": "say",
@@ -1700,7 +1700,7 @@
       "char": "Sam",
       "text": "Yeah.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/293.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/298.mp3"
     },
     {
       "t": "say",
@@ -1714,7 +1714,7 @@
       "char": "Sam",
       "text": "One twenty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/295.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/300.mp3"
     },
     {
       "t": "say",
@@ -1728,7 +1728,7 @@
       "char": "Sam",
       "text": "Yeah. It's my wallet. I'm allowed to have a wallet.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/297.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/302.mp3"
     },
     {
       "t": "narrate",
@@ -1747,7 +1747,7 @@
       "char": "Sam",
       "text": "I know, I know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/300.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/305.mp3"
     },
     {
       "t": "say",
@@ -1768,7 +1768,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]Okay. Once a summer. Got it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/303.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/308.mp3"
     },
     {
       "t": "say",
@@ -1782,7 +1782,7 @@
       "char": "Sam",
       "text": "I'm good. I'm weird. But good.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/305.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/310.mp3"
     },
     {
       "t": "say",
@@ -1796,7 +1796,7 @@
       "char": "Sam",
       "text": "Okay. Thanks, Jen.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/307.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/312.mp3"
     },
     {
       "t": "hide",
@@ -1991,7 +1991,7 @@
       "char": "Sam",
       "text": "[shot:closeup sam]ok!! weird. a couple from oakland broke down in the lot. i helped. it was a whole thing",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/345.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/350.mp3"
     },
     {
       "t": "say",
@@ -2007,7 +2007,7 @@
       "char": "Sam",
       "text": "i think so? they're at the cypress tonight. bus tomorrow. atlanta",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/347.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/352.mp3"
     },
     {
       "t": "say",
@@ -2028,7 +2028,7 @@
       "char": "Sam",
       "text": "yeah. i think. i'll tell you later. in person. it's a later story",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/350.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/355.mp3"
     },
     {
       "t": "say",
@@ -2044,7 +2044,7 @@
       "char": "Sam",
       "text": "love you.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/352.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/357.mp3"
     },
     {
       "t": "narrate",
@@ -2094,7 +2094,7 @@
       "char": "Sam",
       "text": "Always do, Jen.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/361.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/366.mp3"
     },
     {
       "t": "hide",

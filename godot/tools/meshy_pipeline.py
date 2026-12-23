@@ -3802,6 +3802,15 @@ def make_handler(runner, roster_path):
                 import voice_recast
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
                 return self._json(voice_recast.scene_lines((q.get("id") or [""])[0]))
+            if p == "/api/voice/needs":
+                # (2026-12-22) the Voice Studio's NEEDS A VOICE panel: every line
+                # rewritten after its take, or with no take, by volume / voice
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                g = lambda k: (q.get(k) or [""])[0]  # noqa: E731
+                return self._json(voice_recast.needs(vol=g("vol") or None, what=g("what") or "both",
+                                                     key=g("voice") or None,
+                                                     summary_only=g("summary") == "1"))
             if p == "/api/voice/performance":
                 import voice_recast
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
