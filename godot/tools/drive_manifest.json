@@ -42280,6 +42280,11 @@
    "md5": "fe63b9393d08fd150dfb05771c426171",
    "size": 53541
   },
+  "godot/assets/audio/voice/vol6_ch10_home/068.mp3": {
+   "at": "2026-12-23T16:29:47+00:00",
+   "md5": "c44f2d9d65aac8de9614bc9b5cc86a88",
+   "size": 112475
+  },
   "godot/assets/audio/voice/vol6_ch10_home/069.mp3": {
    "at": "2026-10-01T20:00:08+00:00",
    "md5": "fc15af60a91d94cf504497683c74927f",
@@ -42309,6 +42314,11 @@
    "at": "2026-10-01T20:00:08+00:00",
    "md5": "207beda8657e10ecb6a1473f63ec94ff",
    "size": 275061
+  },
+  "godot/assets/audio/voice/vol6_ch10_home/074k.mp3": {
+   "at": "2026-12-23T16:29:47+00:00",
+   "md5": "162904fb682fb8c711fe7ca3816d4b6f",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch10_home/075.ogg": {
    "at": "2026-10-01T22:49:41+00:00",
@@ -42369,6 +42379,11 @@
    "at": "2026-10-01T20:00:08+00:00",
    "md5": "3c2594a67902ee954cfbef944f1b8b0c",
    "size": 36824
+  },
+  "godot/assets/audio/voice/vol6_ch10_home/090k.mp3": {
+   "at": "2026-12-23T16:29:47+00:00",
+   "md5": "398a80af9adca3d33ef7da5494f3f2e6",
+   "size": 24285
   },
   "godot/assets/audio/voice/vol6_ch10_home/091.mp3": {
    "at": "2026-10-01T20:00:08+00:00",
@@ -44960,6 +44975,11 @@
    "md5": "a7f71310be687438888e655f02d44e3e",
    "size": 18852
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/088k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "882314bcf83ac7987f013275b5d9706d",
+   "size": 199410
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/089.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "4b8112b206a9e9128322599b37a73857",
@@ -44979,6 +44999,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "c67ef87141e76f668b0a2e421431fe94",
    "size": 15090
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/093k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "77a247a783ce46532317ca28c15d5480",
+   "size": 8821
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/094.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45010,6 +45035,11 @@
    "md5": "0a0a901d5160d1bfbd7fd92ce973443c",
    "size": 31808
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/099k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "7823ab89dd5c11cf5ecaf8206b215e0b",
+   "size": 10075
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/100.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "fdf183d3892ad5ba517107506d8e910c",
@@ -45019,6 +45049,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "a88d3f1189be2a2c0037c65cdcd95064",
    "size": 10075
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/101k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "04b924cb09f0594fee56e3c20452f868",
+   "size": 11328
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/102.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
@@ -45034,6 +45069,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "0aa784570a663862c925b2962c08d979",
    "size": 56050
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/104k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "ce4d25462f16feddeae9c3029445249c",
+   "size": 97010
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/105.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45070,6 +45110,11 @@
    "md5": "ba10be32453ef5eee37d95e8aa1f1965",
    "size": 15090
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/111k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "164b4756d812aa7d4b069f9cae26d09d",
+   "size": 95756
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/112.ogg": {
    "at": "2026-10-01T22:50:43+00:00",
    "md5": "2490a919831f07eaab18e1aa017750c8",
@@ -45100,6 +45145,11 @@
    "md5": "1dbbe97d21f9f7c9c0ab412455ce0285",
    "size": 25539
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/116k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "eccdb75ca437bd455e817bf63ee81d0a",
+   "size": 29301
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/117.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "26237e66fd3fdec31cf3e8280b4df3da",
@@ -45110,6 +45160,11 @@
    "md5": "46d0576fc8d1fa73ef81618c42283663",
    "size": 91995
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/118k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "8dc6a19a9de6194a269d18d3fde565a2",
+   "size": 38078
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/119.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "1c62900eca662fb1deb6ba21c1e5f889",
@@ -45119,6 +45174,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "376d8eafa6abcd18572da819554f94d1",
    "size": 39332
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/120k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "cb8ac3a631814817d0d27e4c158f1668",
+   "size": 25539
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/121.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45165,6 +45225,11 @@
    "md5": "f59129a405219b159cc2d322ff7ed741",
    "size": 17598
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/129k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "b84ea6aa2594da3f2ba4dd9cc60f84ca",
+   "size": 25539
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/130.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "166bc9ec1b9ffeac22d288f973439f73",
@@ -45180,6 +45245,11 @@
    "md5": "1bd2f700ad25b7bf6a699fda3ef954e7",
    "size": 11328
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/132k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "0bf417c09bee54a30f097e8742d4843e",
+   "size": 54796
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/133.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "b0f0ccfec98c9027f59443c1f7c17b24",
@@ -45189,6 +45259,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "ed57d1a67917d02159ccf56826ca55c9",
    "size": 43511
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/134k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "3519822b639f5cbe310f3ffa3651e436",
+   "size": 18852
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/135.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45204,6 +45279,11 @@
    "at": "2026-10-01T22:50:43+00:00",
    "md5": "fdd1439e7e845412bfac64bf5c6dfeb3",
    "size": 122041
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/137k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "efc6e2fe6e59fb17f9a504cd71df5f30",
+   "size": 31808
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/138.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
@@ -45235,6 +45315,11 @@
    "md5": "898230b60ec245bde1cc35e46ee809cb",
    "size": 31808
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/141k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "42b4392321c593cfb403cc95811ff2ba",
+   "size": 16344
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/142.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "374242dec8e590c9ad22e4f6aa890b3a",
@@ -45245,6 +45330,11 @@
    "md5": "15ecbc73934d79440e9d67bce975fb6a",
    "size": 46019
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/143k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "fbd0a8e7772035c5ca0c3a874234fb9a",
+   "size": 8821
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/144.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "4343d80366b769a965d370517de0b71e",
@@ -45254,6 +45344,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "8cad6ae5dd23c57a2b97a4b22fbbf383",
    "size": 7567
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/145k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "d231aca25989474f3c13c6a68df7ef37",
+   "size": 41839
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/146.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45270,6 +45365,11 @@
    "md5": "d8206356387b7a7e41c2f9b7b64b8176",
    "size": 8821
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/148k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "2297dff9b02421a8d3877675aad8054d",
+   "size": 18852
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/149.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "5290feccf3e276235453df5844fee703",
@@ -45284,6 +45384,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "e4da1f07a0d8c4f4c3ffaae7a09ec494",
    "size": 16344
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/151k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "8dfb64da8b9d5e5372d095f87c249a54",
+   "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/152.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45330,6 +45435,11 @@
    "md5": "6f91f0a2bf743d86398f949bc886c7d0",
    "size": 48527
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/157k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "fb9f2465f02c503eb6e7876b2ec78b41",
+   "size": 29301
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/158.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "f2277da2f75c69f36a7eafe2d8a5e413",
@@ -45360,6 +45470,11 @@
    "md5": "6bc94a368e337a09937100a15b08dfdc",
    "size": 148023
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/161k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "43f6dd1d976468821a0edc30c9d4392e",
+   "size": 15090
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/162.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "4e7a871fd6b524d3c4986e511864ff90",
@@ -45385,6 +45500,11 @@
    "md5": "0057e159160d26e54a85539721ace93e",
    "size": 20106
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/165k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "e464c57e717b4ef42e630e0d5de0d7a2",
+   "size": 20106
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/166.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "40428ec60df82d837fe17031cb6747ad",
@@ -45399,6 +45519,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "3bc5b4247a3e4695f3811d369dd3ac8a",
    "size": 10075
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/168k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "126a6ece82ded8365a82f72dc9976761",
+   "size": 11328
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/169.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
@@ -45419,6 +45544,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "60bd84378df826e4669ac7c527480723",
    "size": 24285
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/172k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "34d412e8cacde9ae359aca2fb53e384e",
+   "size": 20106
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/173.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -45478,6 +45608,11 @@
   "godot/assets/audio/voice/vol6_ch11_kitchen/183.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "81c3e3e3b32cb5679d38bd331841efd8",
+   "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/183k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "43fdd25e7dee62cff36f6a6f27e8ef45",
    "size": 28047
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/185.ogg": {
@@ -45559,6 +45694,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "4672af206a384b9acbce9c317da96aaa",
    "size": 15090
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/199k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "9c19fba513b8bfab8d76856c0adbad23",
+   "size": 24285
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/200.ogg": {
    "at": "2026-10-01T22:50:43+00:00",
@@ -45680,6 +45820,11 @@
    "md5": "cb49f9bac0eb580cb8d54dddccef992e",
    "size": 63991
   },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/222k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "379fd3949cba9584040b9c3164b31553",
+   "size": 20106
+  },
   "godot/assets/audio/voice/vol6_ch11_kitchen/223.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "4125f77598268fb5ecb06e51e5c7bce5",
@@ -45693,6 +45838,11 @@
   "godot/assets/audio/voice/vol6_ch11_kitchen/225.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "0a9de1adeba06fb87aba203fb2cf1b84",
+   "size": 11328
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/225k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "a5505fc460cc15cb35761353867b98da",
    "size": 11328
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/226.mp3": {
@@ -45714,6 +45864,11 @@
    "at": "2026-10-01T20:03:42+00:00",
    "md5": "e57b6e90fddd2414570af2576c47e174",
    "size": 12582
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/229k.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "22baa651feaf930c442c161f02a07f92",
+   "size": 20106
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/230.mp3": {
    "at": "2026-12-23T06:26:01+00:00",
@@ -45739,6 +45894,11 @@
    "at": "2026-12-23T06:26:01+00:00",
    "md5": "a010cfb3e09eb4b6f06bfc7c560d1c93",
    "size": 39331
+  },
+  "godot/assets/audio/voice/vol6_ch11_kitchen/235.mp3": {
+   "at": "2026-12-23T16:29:59+00:00",
+   "md5": "2bad676b45bc43c0a1d466474afb8aef",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch11_kitchen/236.mp3": {
    "at": "2026-10-01T20:03:42+00:00",
@@ -49315,6 +49475,11 @@
    "md5": "f7e58fd0d169bad42b38131305c533fc",
    "size": 40586
   },
+  "godot/assets/audio/voice/vol6_ch14_live_oak/116.mp3": {
+   "at": "2026-12-23T16:30:03+00:00",
+   "md5": "f7e58fd0d169bad42b38131305c533fc",
+   "size": 40586
+  },
   "godot/assets/audio/voice/vol6_ch14_live_oak/117.mp3": {
    "at": "2026-10-01T20:08:38+00:00",
    "md5": "2620157c6f6a71e531bc0fb872a1a68f",
@@ -49404,6 +49569,11 @@
    "at": "2026-10-01T20:08:38+00:00",
    "md5": "52d70230f917f212171812c111cbdc41",
    "size": 125431
+  },
+  "godot/assets/audio/voice/vol6_ch14_live_oak/135k.mp3": {
+   "at": "2026-12-23T16:30:03+00:00",
+   "md5": "bf1997c669625119c74a33af77f14797",
+   "size": 74022
   },
   "godot/assets/audio/voice/vol6_ch14_live_oak/136.ogg": {
    "at": "2026-10-01T22:51:54+00:00",
@@ -49825,6 +49995,11 @@
    "md5": "93d9c1d9fcee76758a7b457f19c9a245",
    "size": 28047
   },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/066k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "bd63d576a314f794ca30dcfd12fb9e9c",
+   "size": 18852
+  },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/067.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "d801900cdab19eb94681c3bdb0ec44f4",
@@ -49859,6 +50034,11 @@
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "c6158ce87e75505bd6dfa8b0ef0b62a8",
    "size": 23031
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/073k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "b79befacb6eab1f90c005b5d3afdeb7a",
+   "size": 36824
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/077.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
@@ -49895,10 +50075,20 @@
    "md5": "22c393421ead62fa06af7771c46269a4",
    "size": 213621
   },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/083k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "3a8de7e991cb6e0d4cbec6c719d42061",
+   "size": 23031
+  },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/084.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "1ef3a399659536f1caaf9ed6233be4cc",
    "size": 216128
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/084k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "697612f0998115d5cff81dae45c5a34a",
+   "size": 12582
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/085.mp3": {
    "at": "2026-12-23T06:26:55+00:00",
@@ -49929,6 +50119,11 @@
    "at": "2026-10-01T22:52:14+00:00",
    "md5": "d6941fb53a20ee79287fefae696b780e",
    "size": 210754
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/089k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "828a4e7b5949d94a04ed662d3e9ad704",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/090.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
@@ -49990,10 +50185,20 @@
    "md5": "66829109fa9c3c2632827e6f544dfc9b",
    "size": 23031
   },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/101k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "6db709c39a8bcf74d3da30f7fdc48ba8",
+   "size": 59812
+  },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/102.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "3d08be32dd2136349bc04d2327eff016",
    "size": 46019
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/102k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "fddf1ed56da77aba13116c47bfdf989a",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/103.mp3": {
    "at": "2026-12-23T06:26:55+00:00",
@@ -50009,6 +50214,11 @@
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "dd4f05186794839ccdbc00c9974eb9fe",
    "size": 59812
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/105k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "5df620b5640a445991b62e00fc8f1413",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/106.mp3": {
    "at": "2026-12-23T06:26:55+00:00",
@@ -50075,6 +50285,11 @@
    "md5": "6a1f7f519dfe916c708b229b344a6390",
    "size": 260850
   },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/115k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "07361f4b7022a31b6f0b7077487e0499",
+   "size": 33062
+  },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/116.mp3": {
    "at": "2026-12-23T06:26:55+00:00",
    "md5": "e16c52a305bee399c793004c9c543107",
@@ -50099,6 +50314,11 @@
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "c07477458a36093ad4ea254800063bee",
    "size": 18852
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/120k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "5e0948bb5fbbbc7cb1294ea5dba3c5e5",
+   "size": 28047
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/121.ogg": {
    "at": "2026-10-01T22:52:14+00:00",
@@ -50145,6 +50365,11 @@
    "md5": "a3689bbfd6ac3f2db5bdb51d97434200",
    "size": 154688
   },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/129k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "3a48adfb9f44a7f1bc171ad56e096308",
+   "size": 38078
+  },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/130.ogg": {
    "at": "2026-10-01T22:52:14+00:00",
    "md5": "a3c3efe310ac2c1b277519ca7fb10f4b",
@@ -50184,6 +50409,11 @@
    "at": "2026-10-01T22:52:14+00:00",
    "md5": "299549319d85022d711be550f16172eb",
    "size": 117538
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/136k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "f4c5e9be7e806b86ae36c870e2ec716a",
+   "size": 17598
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/137.mp3": {
    "at": "2026-12-23T06:26:55+00:00",
@@ -50274,6 +50504,11 @@
    "at": "2026-10-01T20:09:32+00:00",
    "md5": "941d8a59380827e5aa99b07821a55a5f",
    "size": 86979
+  },
+  "godot/assets/audio/voice/vol6_ch14_substation_nine/157k.mp3": {
+   "at": "2026-12-23T16:30:09+00:00",
+   "md5": "849418fcd6d90dc11145675bffaaf9d1",
+   "size": 33062
   },
   "godot/assets/audio/voice/vol6_ch14_substation_nine/158.mp3": {
    "at": "2026-10-01T20:09:32+00:00",
@@ -50775,6 +51010,11 @@
    "md5": "5790060dfa44fbd8feae6ed970a2be4d",
    "size": 36824
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/057k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "56b24d5f6f4b9294caddfb6765632d9f",
+   "size": 100772
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/058.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "6bf61c6bb343945f23a72b82eb23ac27",
@@ -50895,6 +51135,11 @@
    "md5": "5af474872334db53c5f7c3ed54562b69",
    "size": 10075
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/081k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "6de6daf27d382f293985bf47a87ed538",
+   "size": 121252
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/082.mp3": {
    "at": "2026-12-23T06:27:08+00:00",
    "md5": "aba6fce6c2b10877af4470f69e3a4f00",
@@ -50929,6 +51174,11 @@
    "at": "2026-10-01T22:52:51+00:00",
    "md5": "0d4aaf1d6dcb181ed7e178cf85781257",
    "size": 119654
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/088k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "338c07f0ff821acf311998ac1837287f",
+   "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/089.ogg": {
    "at": "2026-10-01T22:52:51+00:00",
@@ -51040,6 +51290,11 @@
    "md5": "bd4ccc6cd98fbb4cdb3892b26c501c39",
    "size": 24285
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/109k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "522dbd7974dcee5dded55e6944f3fbd2",
+   "size": 26793
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/110.mp3": {
    "at": "2026-12-23T06:27:08+00:00",
    "md5": "c2860ababa949a3b005fa146c2676c22",
@@ -51048,6 +51303,11 @@
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/111.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "51f836bd5345a3723f80bd580403deb2",
+   "size": 21359
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/112.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "1d3a94414aca393c148935173a0c7120",
    "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/113.mp3": {
@@ -51064,6 +51324,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "ffb564d07a678b1f7f598d2c81a606c6",
    "size": 26793
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/115k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "4509f51e64f7830ea33ddd733d093b6e",
+   "size": 16344
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/116.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -51289,6 +51554,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "270416adad869189f7479cb69669ca78",
    "size": 10075
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/162k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "4289be2317c1ecea3b0a7bcd97363ae3",
+   "size": 56050
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/163.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -51525,10 +51795,20 @@
    "md5": "a7873b938943a590c79128b23cf27fac",
    "size": 21359
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/209k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "f44f52be8f4b7a55c3121708980a40f8",
+   "size": 47273
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/210.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "b757211d6216c06cbb5b11e3d250aebc",
    "size": 20106
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/210k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "f40299737c2e410a88f0d78e551c0d58",
+   "size": 59812
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/211.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -51600,6 +51880,11 @@
    "md5": "d3cb8a844560c6dbbaa549fe15b414bb",
    "size": 88218
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/224k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "6a7f953980f066da28e32b16edc8de5a",
+   "size": 35570
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/225.ogg": {
    "at": "2026-10-01T22:52:51+00:00",
    "md5": "fbd70ade23565922425784d9278fb298",
@@ -51670,10 +51955,20 @@
    "md5": "b0573ae6e747e4dcc54956d58abc28a3",
    "size": 54796
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/236k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "3a912b6be7eb2dafe53fd7f3f343dd3c",
+   "size": 44765
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/237.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "7154583a32a151e9ddd172e8c61d0839",
    "size": 30555
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/237k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "64b0c6f54e195f426d34684f5fe23231",
+   "size": 35570
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/238.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -51694,6 +51989,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "f34694c42215d3144e8e62a0def7d613",
    "size": 30555
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/241k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "624573dc68614e386f764063e284705f",
+   "size": 20106
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/242.ogg": {
    "at": "2026-10-01T22:52:51+00:00",
@@ -51724,6 +52024,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "d96fb2ff5c9c861b752af7ebb825e498",
    "size": 16344
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/246k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "f93270076c0b6b70b960bcef414dbadb",
+   "size": 125431
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/247.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -51795,6 +52100,11 @@
    "md5": "6c49f617d374031285a921cef3319eda",
    "size": 188125
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/260k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "05900d90d689e429e8851731774e44ff",
+   "size": 24285
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/261.mp3": {
    "at": "2026-12-23T06:27:08+00:00",
    "md5": "89465a2e76ed979dff69f16aa88f79c3",
@@ -51810,6 +52120,11 @@
    "md5": "f116cb3029fa7866e83e95348146768b",
    "size": 11328
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/263k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "8ce38abff942a91b992042a3f9dd5b59",
+   "size": 54796
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/264.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "375f4e821cf9dba2f4d6e74c378555a0",
@@ -51824,6 +52139,11 @@
    "at": "2026-10-01T22:52:51+00:00",
    "md5": "3aed134049889f84aff1045f7c45c7bf",
    "size": 117418
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/266k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "375f4e821cf9dba2f4d6e74c378555a0",
+   "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/267.mp3": {
    "at": "2026-12-23T06:27:08+00:00",
@@ -51960,6 +52280,11 @@
    "md5": "f1fa141ef9cd1a687bc34cb0f81604e6",
    "size": 15090
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/294k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "4179e4312c83ea7a9ab02b920ae76a8f",
+   "size": 12582
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/295.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "f8330fd25eed6aee7e992f9fb2063de5",
@@ -51974,6 +52299,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "a72001be1ec3c4efee2c4f05e29381c5",
    "size": 5059
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/297k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "6f3bde0b648ea96f0d47b77d7db44bbd",
+   "size": 59812
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/298.mp3": {
    "at": "2026-12-23T06:27:08+00:00",
@@ -52004,6 +52334,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "f4d58ec5bcfdbbdd06d7798b2f9ab033",
    "size": 8821
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/303k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "21b89f96d1a39f06769094224efc80b5",
+   "size": 31808
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/304.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -52070,6 +52405,11 @@
    "md5": "35ea7dec77fc99e1f129954a1eaef2e6",
    "size": 130840
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/317k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "f67b108f02a9e7a183ab7277bcad56eb",
+   "size": 54796
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/318.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "158bf467b861d331f3d456d78473b282",
@@ -52109,6 +52449,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "e37b52b18c3b1f452f74ae2b38b6be32",
    "size": 43511
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/325k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "e78eb56662d572f88cc110388ccfc6bb",
+   "size": 31808
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/326.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -52280,10 +52625,20 @@
    "md5": "2ceec4c2b078184cba82a82daf1ba35f",
    "size": 18852
   },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/360k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "80e4494aad6ef4a8011744232d12d11c",
+   "size": 267119
+  },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/361.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "abc955f7dee00de1bd2cb35da4857c35",
    "size": 17598
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/362.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "cc36913185b7fd859a39313f26ffc96f",
+   "size": 18852
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/364.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -52314,6 +52669,11 @@
    "at": "2026-10-01T20:12:22+00:00",
    "md5": "d6076a77fcdbda71ee49b92cc7f8b885",
    "size": 31808
+  },
+  "godot/assets/audio/voice/vol6_ch15_kwik_stop/369k.mp3": {
+   "at": "2026-12-23T16:30:20+00:00",
+   "md5": "6b026273c42705fa7960d88fe3254866",
+   "size": 34316
   },
   "godot/assets/audio/voice/vol6_ch15_kwik_stop/370.mp3": {
    "at": "2026-10-01T20:12:22+00:00",
@@ -52475,6 +52835,11 @@
    "md5": "e5335eee399d922b020621e44cacd455",
    "size": 56050
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/037k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "05a94499503f0f81eff50d08df04ec97",
+   "size": 11328
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/038.mp3": {
    "at": "2026-12-23T06:27:13+00:00",
    "md5": "7a83e570e352ce8f8492876feaad8075",
@@ -52484,6 +52849,11 @@
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "ff70b1ae359c45da3433f843a11b6793",
    "size": 21359
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/039k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "0fbe4716ca29c2fe9855be69b9895263",
+   "size": 10075
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/042.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
@@ -52545,6 +52915,11 @@
    "md5": "8faa0036ba030454f8c2ee0970ea39cf",
    "size": 17597
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/054.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "703e221ff713a89080b85f23ff24a3c6",
+   "size": 65245
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/055.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "92286f44baa09fef4cef41a7f3fb29b7",
@@ -52590,6 +52965,11 @@
    "md5": "6a6822cb17ac3aca8bafc53bb1393bd5",
    "size": 227831
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/064k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "b3ba8bb7c9065b8ae3e09dc3290d226f",
+   "size": 17598
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/065.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "c84d1188bb1a498ab19d810bf4d5f0e8",
@@ -52599,6 +52979,11 @@
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "c983754c191a57a89d82947f8de24258",
    "size": 53542
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/066k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "c84d1188bb1a498ab19d810bf4d5f0e8",
+   "size": 117490
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/067.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
@@ -52700,6 +53085,11 @@
    "md5": "e6c5610a884da940f27c87967b790398",
    "size": 30554
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/087.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "d69e74bec13edae2100b2e44aae16eab",
+   "size": 271299
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/088.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "16e46a33cd6063cfe57eb588812661b3",
@@ -52785,6 +53175,11 @@
    "md5": "d9df4e5e78e0df7ad9c256fe35b348d2",
    "size": 17598
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/104k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "7a38a135e731055af70804f0ec40578e",
+   "size": 10075
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/105.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "ccdba09ebf328be031b47c22549546d8",
@@ -52794,6 +53189,11 @@
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "bc7d52d689d04babcd15eba11238fb51",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/106k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "ccdba09ebf328be031b47c22549546d8",
+   "size": 36824
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/107.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
@@ -52930,6 +53330,11 @@
    "md5": "3d350cba8d06e8cfa7c09a5e0b14c20b",
    "size": 29301
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/136k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "a7ab406e59c6fcbd6318f311a51f856d",
+   "size": 11328
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/137.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "780c8df0a5864bcef2402ceb94731c99",
@@ -52975,6 +53380,11 @@
    "md5": "b89bc9f69349a61d984aa9fa299382ea",
    "size": 12582
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/145k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "53cb5928982bcd1978f0c16d99ead57b",
+   "size": 114982
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/146.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "419ae21e0b95e60a75907fbfeea69336",
@@ -52995,6 +53405,11 @@
    "md5": "8e99ecda6c23c928610f317a519bd5f7",
    "size": 52288
   },
+  "godot/assets/audio/voice/vol6_ch16_dawn/151k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "fe51340419a83996bb2448f432c45f63",
+   "size": 166391
+  },
   "godot/assets/audio/voice/vol6_ch16_dawn/152.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "425f72f7b481b936848b15babe74aade",
@@ -53014,6 +53429,11 @@
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "7f13f09189856c45928846826afc4cb0",
    "size": 38078
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/155k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "0a393767d1cf07cd0e71caa0024052cb",
+   "size": 132955
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/156.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
@@ -53048,6 +53468,11 @@
   "godot/assets/audio/voice/vol6_ch16_dawn/162.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "3c8f91c3d004f037889d716b21bc49d9",
+   "size": 25539
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/162k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "552e8cea79e2dcad377943e6cf6d4a65",
    "size": 25539
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/163.ogg": {
@@ -53089,6 +53514,11 @@
    "at": "2026-10-01T20:13:37+00:00",
    "md5": "e19d9a877eba20403222452fe340de3d",
    "size": 54796
+  },
+  "godot/assets/audio/voice/vol6_ch16_dawn/171k.mp3": {
+   "at": "2026-12-23T16:30:26+00:00",
+   "md5": "a7ed32c96f816f38179a86899f56ea00",
+   "size": 25539
   },
   "godot/assets/audio/voice/vol6_ch16_dawn/172.mp3": {
    "at": "2026-10-01T20:13:37+00:00",
@@ -55505,6 +55935,11 @@
    "md5": "dcaed23bd45361da1e618b5f0b6fc7b8",
    "size": 221144
   },
+  "godot/assets/audio/voice/vol6_ch17_table/094k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "d049a83046ae2e606ec5255358b77c30",
+   "size": 17598
+  },
   "godot/assets/audio/voice/vol6_ch17_table/095.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "79b0f96d24ff001fe5c4866b0f3cb3d1",
@@ -55520,6 +55955,11 @@
    "md5": "1929cf220b13044265a7a018046c9200",
    "size": 13836
   },
+  "godot/assets/audio/voice/vol6_ch17_table/097k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "537822280a6e6e450499f9745ebfeb29",
+   "size": 17598
+  },
   "godot/assets/audio/voice/vol6_ch17_table/098.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "86288b37fb042f89b4701339381d39f2",
@@ -55534,6 +55974,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "cb5e780831767d1d2d068e3cbf85845c",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/100k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "26b852b63c735753cec57c5513f59f03",
+   "size": 11328
   },
   "godot/assets/audio/voice/vol6_ch17_table/101.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55565,6 +56010,11 @@
    "md5": "6b82a7f5226cede6f83666e1dece6db6",
    "size": 29301
   },
+  "godot/assets/audio/voice/vol6_ch17_table/106k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "2fb5aebfa078df8491ab4c0174038789",
+   "size": 33062
+  },
   "godot/assets/audio/voice/vol6_ch17_table/107.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "69ac027218037fa6ab5e45aec21954fa",
@@ -55579,6 +56029,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "024f8ea13912ca9dd7d121cdc36ee087",
    "size": 72768
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/109k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "7daccd6e313c37fffe354bd9fdcc011c",
+   "size": 31808
   },
   "godot/assets/audio/voice/vol6_ch17_table/110.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55600,6 +56055,11 @@
    "md5": "a827a3c37e32e9f8b80f71781619ecf6",
    "size": 43511
   },
+  "godot/assets/audio/voice/vol6_ch17_table/113k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "971d742b147b645728d4e5d803c94274",
+   "size": 29301
+  },
   "godot/assets/audio/voice/vol6_ch17_table/114.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "1a503795945cebe28b6a4fe1d8244fad",
@@ -55615,6 +56075,11 @@
    "md5": "ba3ab88b3e85a05fe02d5b5d20ab3800",
    "size": 283838
   },
+  "godot/assets/audio/voice/vol6_ch17_table/116k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "442fe05b2111ea0e003035deaf5dd4e8",
+   "size": 41839
+  },
   "godot/assets/audio/voice/vol6_ch17_table/117.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "df572d166891833050b7ee961e1f9cbb",
@@ -55629,6 +56094,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "4b69cbc50e83ee880cdb257df36caab6",
    "size": 18852
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/119k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "1b44519583ebb52bf16cbf67146ad6ee",
+   "size": 15090
   },
   "godot/assets/audio/voice/vol6_ch17_table/120.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55665,6 +56135,11 @@
    "md5": "9de0b7a8cb2b0b62dcacc8dca30b90ef",
    "size": 262104
   },
+  "godot/assets/audio/voice/vol6_ch17_table/126k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "c18f4eddbf6b0d9609ac65374572be4d",
+   "size": 28047
+  },
   "godot/assets/audio/voice/vol6_ch17_table/127.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "0b4c3cf4708a76ace4716c665924995f",
@@ -55695,6 +56170,11 @@
    "md5": "bde87bd2737f0cdd5894c7e2d1484dfb",
    "size": 23031
   },
+  "godot/assets/audio/voice/vol6_ch17_table/132k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "51e352c91355358c8f8067d1e19d3bca",
+   "size": 39332
+  },
   "godot/assets/audio/voice/vol6_ch17_table/133.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "cb49a385173badf07e79e98a2062d121",
@@ -55710,6 +56190,11 @@
    "md5": "441b9ed38d32ffffae571bb0167622ca",
    "size": 125430
   },
+  "godot/assets/audio/voice/vol6_ch17_table/135k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "163ecc9d102023645dcc94f3caf35c4b",
+   "size": 117490
+  },
   "godot/assets/audio/voice/vol6_ch17_table/136.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "a4bc8ddec9a051c52b87dc0c9158d777",
@@ -55719,6 +56204,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "48a742ea2f7a12245527178951abeb73",
    "size": 123759
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/137k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "5e89670e5828e7445e904dbe14b3e3f6",
+   "size": 28047
   },
   "godot/assets/audio/voice/vol6_ch17_table/138.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55760,6 +56250,11 @@
    "md5": "b12146892248e7780a2e798d7f384279",
    "size": 6313
   },
+  "godot/assets/audio/voice/vol6_ch17_table/145k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "80b09532d0cb408b081800a4fd147332",
+   "size": 10075
+  },
   "godot/assets/audio/voice/vol6_ch17_table/146.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "1a3d1b69ae434beb519a654df5a5efae",
@@ -55770,6 +56265,11 @@
    "md5": "72f7c7a7327632200d4114e222f4b7a2",
    "size": 205679
   },
+  "godot/assets/audio/voice/vol6_ch17_table/147k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "8668e2b339f285acfeebb910626ae10b",
+   "size": 15090
+  },
   "godot/assets/audio/voice/vol6_ch17_table/148.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "4a3d5c5225aad0ea645e69f877f81dc8",
@@ -55779,6 +56279,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "b914faba2f1857fb7104863b5ee51a20",
    "size": 24285
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/149k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "4a3d5c5225aad0ea645e69f877f81dc8",
+   "size": 17598
   },
   "godot/assets/audio/voice/vol6_ch17_table/150.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55794,6 +56299,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "d7203fe86a2a0478f6e2eeb683219b72",
    "size": 300556
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/152k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "c63b5d213e94d29983e9d95714e1ae01",
+   "size": 17598
   },
   "godot/assets/audio/voice/vol6_ch17_table/153.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55819,6 +56329,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "a70bd186e6900e4b2e9ea0973f343875",
    "size": 20106
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/157k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "1d3fb9f57bfbe1c15206490f3a7376ba",
+   "size": 30555
   },
   "godot/assets/audio/voice/vol6_ch17_table/158.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55865,6 +56380,11 @@
    "md5": "107e8baa39e2293f61d9ad206ce80e89",
    "size": 13836
   },
+  "godot/assets/audio/voice/vol6_ch17_table/166k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "e5323b1516a940e26cc1127133a0c3c8",
+   "size": 8821
+  },
   "godot/assets/audio/voice/vol6_ch17_table/167.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "fef610c7f58a868abc3379414ac65660",
@@ -55874,6 +56394,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "e5e2d13f2ccdac58468db55368f9c625",
    "size": 358235
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/168k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "fef610c7f58a868abc3379414ac65660",
+   "size": 8821
   },
   "godot/assets/audio/voice/vol6_ch17_table/169.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
@@ -55899,6 +56424,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "4048a9da240b8a0a1939fa59618cc57c",
    "size": 11328
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/173k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "a12b9936d4c5a77b10df932bf1419038",
+   "size": 53542
   },
   "godot/assets/audio/voice/vol6_ch17_table/174.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55940,6 +56470,11 @@
    "md5": "f9c6c576eab0f731edbd9ee4294d4210",
    "size": 118744
   },
+  "godot/assets/audio/voice/vol6_ch17_table/181k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "32e30624edc661118c8391ece2308639",
+   "size": 20106
+  },
   "godot/assets/audio/voice/vol6_ch17_table/182.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "94f3d774dd69b84d96dcdbab938fe489",
@@ -55975,6 +56510,11 @@
    "md5": "a51e37323c1f5b8a86a621d4a9f2d17b",
    "size": 25539
   },
+  "godot/assets/audio/voice/vol6_ch17_table/188k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "5797cc0f298cb85a34aa1330ed847941",
+   "size": 16344
+  },
   "godot/assets/audio/voice/vol6_ch17_table/189.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "b88ece2f1ee05f918704c5bc9c1c311d",
@@ -55984,6 +56524,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "93a16fbb3ae454162391ed195979a266",
    "size": 195648
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/190k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "b88ece2f1ee05f918704c5bc9c1c311d",
+   "size": 17598
   },
   "godot/assets/audio/voice/vol6_ch17_table/191.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -55995,6 +56540,11 @@
    "md5": "01c848d4f0016ac0ff8b00ab3a07b012",
    "size": 21359
   },
+  "godot/assets/audio/voice/vol6_ch17_table/192k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "d3b768c2d2f528537f7761b97621adf9",
+   "size": 12582
+  },
   "godot/assets/audio/voice/vol6_ch17_table/193.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "4b4bd9eeb2d6175173de01c6669598ca",
@@ -56005,6 +56555,11 @@
    "md5": "8f7cd5bb3d48be34db1154d15b4c1c2a",
    "size": 80292
   },
+  "godot/assets/audio/voice/vol6_ch17_table/194k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "4b4bd9eeb2d6175173de01c6669598ca",
+   "size": 28047
+  },
   "godot/assets/audio/voice/vol6_ch17_table/195.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "602b03eb2c81aa85c46522115dddedb2",
@@ -56014,6 +56569,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "d9f48ef66fb9d9877e375d04157f619d",
    "size": 33062
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/196k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "602b03eb2c81aa85c46522115dddedb2",
+   "size": 16344
   },
   "godot/assets/audio/voice/vol6_ch17_table/197.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56029,6 +56589,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "daf3c7da60e0dc36b0281551119ed8dc",
    "size": 51035
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/199k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "cde800a602a1a53285a909cb4514b1ae",
+   "size": 26793
   },
   "godot/assets/audio/voice/vol6_ch17_table/200.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56049,6 +56614,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "cb0d82d68c2db4f7237c7583ac66359a",
    "size": 17598
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/203k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "28ca921ce419fff58bbfdf8e39ca5405",
+   "size": 25539
   },
   "godot/assets/audio/voice/vol6_ch17_table/204.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56120,6 +56690,11 @@
    "md5": "04350ed8c4ca34e04b144968e2b7b58b",
    "size": 253327
   },
+  "godot/assets/audio/voice/vol6_ch17_table/217k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "b05333f3b73e3aad208e9572fda7a2f1",
+   "size": 33062
+  },
   "godot/assets/audio/voice/vol6_ch17_table/218.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "2ea1ee461a5233ced83e46d437dd345a",
@@ -56140,6 +56715,11 @@
    "md5": "090fbe25c69f1f5fb057823ecd2c95d5",
    "size": 88233
   },
+  "godot/assets/audio/voice/vol6_ch17_table/221k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "84896a6bf3c7cec3d9cfe53b24450b32",
+   "size": 26793
+  },
   "godot/assets/audio/voice/vol6_ch17_table/222.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "61213c7a6feaacf974513c5954ea0cba",
@@ -56149,6 +56729,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "23242db2d1b0f672fcbb638b6b17575f",
    "size": 24285
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/223k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "61213c7a6feaacf974513c5954ea0cba",
+   "size": 10075
   },
   "godot/assets/audio/voice/vol6_ch17_table/224.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56169,6 +56754,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "0782e214b298a563f8dd10006b6b1476",
    "size": 137970
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/227k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "e88c2362938057ddf5cb47952fdfb12a",
+   "size": 33062
   },
   "godot/assets/audio/voice/vol6_ch17_table/228.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56215,6 +56805,11 @@
    "md5": "ebcab6ceada42b8be191b8fd6c92570e",
    "size": 267119
   },
+  "godot/assets/audio/voice/vol6_ch17_table/236k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "ea3010b9ed2d661879a1ea16a4dd29e2",
+   "size": 17598
+  },
   "godot/assets/audio/voice/vol6_ch17_table/237.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "39a4a8a595a7284e700e510e13cb9ef1",
@@ -56229,6 +56824,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "da47d8743fe6defc5eb26e3cf8528714",
    "size": 23031
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/239k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "953f5b5b8a24129514757cacf404360c",
+   "size": 34316
   },
   "godot/assets/audio/voice/vol6_ch17_table/240.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56270,6 +56870,11 @@
    "md5": "d431adba0621118bacd1b8611a7859cc",
    "size": 226159
   },
+  "godot/assets/audio/voice/vol6_ch17_table/247k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "1bab8a79d1bf256a4edd66d6b6c186ab",
+   "size": 17598
+  },
   "godot/assets/audio/voice/vol6_ch17_table/248.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "76d546967a2d585039280aff47a053a5",
@@ -56290,6 +56895,11 @@
    "md5": "8b6239afffb22deb0dcf2c51ec2a3a55",
    "size": 67753
   },
+  "godot/assets/audio/voice/vol6_ch17_table/251k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "037bcf910b3374a1c8463fa69ea4576a",
+   "size": 49781
+  },
   "godot/assets/audio/voice/vol6_ch17_table/252.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "6e18beadf06079401b688a2d34630804",
@@ -56299,6 +56909,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "7846eb5b9dd19e3e5561acc58a5c9a79",
    "size": 77784
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/253k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "6e18beadf06079401b688a2d34630804",
+   "size": 23031
   },
   "godot/assets/audio/voice/vol6_ch17_table/254.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56319,6 +56934,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "94da2198d5ce4d5dbab8f36816e83da4",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/257k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "660b0b2ecaa29f34b8569cb351654054",
+   "size": 17598
   },
   "godot/assets/audio/voice/vol6_ch17_table/258.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56355,6 +56975,11 @@
    "md5": "8dcaf0a881a240ffd70de35ca977bd24",
    "size": 23031
   },
+  "godot/assets/audio/voice/vol6_ch17_table/264k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "f51081cc37abf63fcab9171142dca25b",
+   "size": 31808
+  },
   "godot/assets/audio/voice/vol6_ch17_table/265.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "5ceed91ae72c8028ab61b8a2f9ce1dde",
@@ -56389,6 +57014,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "3547548a9a1d162e545f745c6207497c",
    "size": 20106
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/271k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "f74e61abeb8fa9924847a5c553f3bef5",
+   "size": 34316
   },
   "godot/assets/audio/voice/vol6_ch17_table/272.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56440,6 +57070,11 @@
    "md5": "4dd8f236766c26b3552f55ee002fdff7",
    "size": 38078
   },
+  "godot/assets/audio/voice/vol6_ch17_table/281k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "4325281eeb45c356823a4549bc5b2cb8",
+   "size": 21359
+  },
   "godot/assets/audio/voice/vol6_ch17_table/282.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "50aeb46411913e60c5e84623de77d222",
@@ -56490,6 +57125,11 @@
    "md5": "f27d5b08ee99ebfa3db1f2bda3ab7353",
    "size": 18852
   },
+  "godot/assets/audio/voice/vol6_ch17_table/291k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "dd9675cb7c2a9f679ecdd3ea8fffb61a",
+   "size": 26793
+  },
   "godot/assets/audio/voice/vol6_ch17_table/292.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "c95d81e46fcfa8fa7266c579c2a7c8a3",
@@ -56515,6 +57155,11 @@
    "md5": "e76c2c610e4362ccda0fe99ebc3936ce",
    "size": 232847
   },
+  "godot/assets/audio/voice/vol6_ch17_table/296k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "bf15e88de691f0bf356f1f5fa3d9fffe",
+   "size": 18852
+  },
   "godot/assets/audio/voice/vol6_ch17_table/297.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "436a6da406142a620fdbfc4cdb319f57",
@@ -56535,6 +57180,11 @@
    "md5": "484815974302b52d07f46478cc8caaf3",
    "size": 148419
   },
+  "godot/assets/audio/voice/vol6_ch17_table/300k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "a3782ecfbab5f3142cfdf833199b11fb",
+   "size": 28047
+  },
   "godot/assets/audio/voice/vol6_ch17_table/301.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "def48c45b9860df3037df156781a760f",
@@ -56544,6 +57194,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "40653da1236a2a02e58ddbc3bfa35153",
    "size": 17598
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/302k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "def48c45b9860df3037df156781a760f",
+   "size": 35570
   },
   "godot/assets/audio/voice/vol6_ch17_table/303.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56580,6 +57235,11 @@
    "md5": "8d19b50b855d2178e8b2006c8be5ecd7",
    "size": 166391
   },
+  "godot/assets/audio/voice/vol6_ch17_table/310k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "990c5f9fa1de97b3350fa4f9ba83d338",
+   "size": 18852
+  },
   "godot/assets/audio/voice/vol6_ch17_table/311.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "c86779e412c22ab8508a32967359c8ae",
@@ -56589,6 +57249,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "34ea37394053c0c27fcf717b037e95cd",
    "size": 218636
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/312k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "c86779e412c22ab8508a32967359c8ae",
+   "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch17_table/313.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
@@ -56604,6 +57269,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "c2ef2793ff2a87d063e1865b5b928c34",
    "size": 58558
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/315k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "9fb616b38d8a9f101bd0b650b826de61",
+   "size": 21359
   },
   "godot/assets/audio/voice/vol6_ch17_table/316.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56640,6 +57310,11 @@
    "md5": "03b7d87816ae107375a67d2bb0656dcf",
    "size": 8821
   },
+  "godot/assets/audio/voice/vol6_ch17_table/322k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "4edffa6dcfd798a241f5800e7e240e43",
+   "size": 11328
+  },
   "godot/assets/audio/voice/vol6_ch17_table/323.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "09ed9e38fe458a5e49157fddd28206a6",
@@ -56659,6 +57334,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "a7acbae2fe9ca8310b02c2fe4d9932ba",
    "size": 18852
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/326k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "01eda40b523f800ffd2d57eb396d4938",
+   "size": 23031
   },
   "godot/assets/audio/voice/vol6_ch17_table/327.mp3": {
    "at": "2026-10-01T20:18:58+00:00",
@@ -56690,6 +57370,11 @@
    "md5": "b07219d0bed944be139616ab257e3d99",
    "size": 95756
   },
+  "godot/assets/audio/voice/vol6_ch17_table/334k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "f53be8f6d39d6668b645d460b5c507ef",
+   "size": 24285
+  },
   "godot/assets/audio/voice/vol6_ch17_table/335.mp3": {
    "at": "2026-12-23T06:27:35+00:00",
    "md5": "3d35ea470d611caab86e85f6252df6b9",
@@ -56704,6 +57389,11 @@
    "at": "2026-10-01T20:18:58+00:00",
    "md5": "e5cdb33674a5ae9e7583cb890b417be8",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch17_table/337k.mp3": {
+   "at": "2026-12-23T16:30:38+00:00",
+   "md5": "e29f1fff58b2c9885504b6d98a9be870",
+   "size": 29301
   },
   "godot/assets/audio/voice/vol6_ch18_letter/005.mp3": {
    "at": "2026-10-01T20:19:43+00:00",
@@ -77320,6 +78010,11 @@
    "md5": "b3361e5339d111abf2204170ac39cf6b",
    "size": 20106
   },
+  "godot/assets/audio/voice/vol6_ch6_boyd/031k.mp3": {
+   "at": "2026-12-23T16:30:43+00:00",
+   "md5": "e9b0f94a4969e006f8b410ca02913059",
+   "size": 208605
+  },
   "godot/assets/audio/voice/vol6_ch6_boyd/032.mp3": {
    "at": "2026-10-01T20:47:48+00:00",
    "md5": "33fd71801e4caa56d6bbde9aef0e8fec",
@@ -77329,6 +78024,11 @@
    "at": "2026-12-23T06:33:00+00:00",
    "md5": "e74ce0e5163f52af0ef792be57363f66",
    "size": 99517
+  },
+  "godot/assets/audio/voice/vol6_ch6_boyd/034.mp3": {
+   "at": "2026-12-23T16:30:43+00:00",
+   "md5": "ac85a328c90e8dbc98b088aea2a86398",
+   "size": 52288
   },
   "godot/assets/audio/voice/vol6_ch6_fueling_station/005.ogg": {
    "at": "2026-10-01T22:58:28+00:00",
@@ -79100,6 +79800,11 @@
    "md5": "0cccca4140ad0593479062266ac22abc",
    "size": 11327
   },
+  "godot/assets/audio/voice/vol6_ch6_sam_bedroom/024.mp3": {
+   "at": "2026-12-23T16:30:47+00:00",
+   "md5": "b8700d1e1ddde0cefeb1b8ea87986738",
+   "size": 48527
+  },
   "godot/assets/audio/voice/vol6_ch6_sam_bedroom/026.ogg": {
    "at": "2026-10-01T22:59:50+00:00",
    "md5": "5bacc41735f11dea5f74129be42d7cc1",
@@ -79230,6 +79935,11 @@
    "md5": "d9c9dda6b76138393c4af130c691db81",
    "size": 123509
   },
+  "godot/assets/audio/voice/vol6_ch6_tome/016k.mp3": {
+   "at": "2026-12-23T16:30:50+00:00",
+   "md5": "d36cb15aad43b556000f246b6877ab6e",
+   "size": 26793
+  },
   "godot/assets/audio/voice/vol6_ch6_tome/017.mp3": {
    "at": "2026-12-23T06:34:16+00:00",
    "md5": "0869be0430074c4e0aaca182d560fd4a",
@@ -79249,6 +79959,11 @@
    "at": "2026-10-01T20:52:04+00:00",
    "md5": "cdc4aa4ea7a27ea6ca104ae9d8b17f73",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch6_tome/019k.mp3": {
+   "at": "2026-12-23T16:30:50+00:00",
+   "md5": "810242926b84b6e7979d136bfa1c8c00",
+   "size": 18852
   },
   "godot/assets/audio/voice/vol6_ch6_tome/020.mp3": {
    "at": "2026-10-01T20:52:04+00:00",
@@ -81579,6 +82294,11 @@
    "at": "2026-10-01T20:55:39+00:00",
    "md5": "42599c0c12d8b8fdd9f6af9df234e7a0",
    "size": 90741
+  },
+  "godot/assets/audio/voice/vol6_ch7_safehouse/030k.mp3": {
+   "at": "2026-12-23T16:30:54+00:00",
+   "md5": "8cf23fe5e59062ad6a0d6247d02925e0",
+   "size": 24285
   },
   "godot/assets/audio/voice/vol6_ch7_safehouse/031.mp3": {
    "at": "2026-12-23T06:34:57+00:00",
@@ -85560,6 +86280,11 @@
    "md5": "ca1d8915752a51edfa895c38396e5902",
    "size": 11328
   },
+  "godot/assets/audio/voice/vol6_ch9_safehouse/082k.mp3": {
+   "at": "2026-12-23T16:30:59+00:00",
+   "md5": "983ce3f598d9e72e415460c6459325c9",
+   "size": 47273
+  },
   "godot/assets/audio/voice/vol6_ch9_safehouse/083.mp3": {
    "at": "2026-12-23T06:36:31+00:00",
    "md5": "acc8c76161b1de2fd99d0a77925af478",
@@ -85570,6 +86295,11 @@
    "md5": "1503417168efe6b5172be3b04aa4b541",
    "size": 33062
   },
+  "godot/assets/audio/voice/vol6_ch9_safehouse/084k.mp3": {
+   "at": "2026-12-23T16:30:59+00:00",
+   "md5": "bf20c67b817025cff11edd48caf735bb",
+   "size": 104951
+  },
   "godot/assets/audio/voice/vol6_ch9_safehouse/085.mp3": {
    "at": "2026-12-23T06:36:31+00:00",
    "md5": "3360c856cb9ecf1d5f7afd39f1c9b212",
@@ -85579,6 +86309,11 @@
    "at": "2026-10-01T21:00:11+00:00",
    "md5": "d8d7b05d66754b5944de494cd73b0825",
    "size": 28047
+  },
+  "godot/assets/audio/voice/vol6_ch9_safehouse/086k.mp3": {
+   "at": "2026-12-23T16:30:59+00:00",
+   "md5": "8f62fd996d577177af52f78e1a1d83d6",
+   "size": 283838
   },
   "godot/assets/audio/voice/vol6_ch9_safehouse/087.mp3": {
    "at": "2026-10-01T21:00:11+00:00",
