@@ -56,7 +56,9 @@ Cinzel plates.
 ## Draft 2 targets
 
 1. **Stage the dialogue** (as SCUMM's target 1): the 992 prose pages with
-   speech, calls filed in vn.json `"speakers"`.
+   speech, calls filed in vn.json `"speakers"`. Andy's ruling holds here too
+   (2026-12-23, "Keep it as narration"): a tag that carries manner stays
+   narration.
 2. **Who narrates.** The book speaks in a choral "we" (the tellers at the
    stand on Avenida Sin Nombre), in first-person "I" sections, and through Gris
    in the grove. Draft 1 reads all of it as `_narrator_vol9`; a narrator voice

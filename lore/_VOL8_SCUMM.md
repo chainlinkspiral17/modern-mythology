@@ -106,10 +106,13 @@ chart of them running out over two hundred years. Draft 1 has:
    speaker from the scene (an agent or a reader per chapter, the words kept,
    `--check` after), filing the calls in vn.json `"speakers"` (first 60
    characters of the paragraph → name) so a re-ingest keeps them, as chapter
-   1's pilot does. The mixed paragraphs need Andy's rule first: a tag that
-   carries manner ("“That’s awful,” said the boy, delighted.") — spoken by the
-   character with the manner left to the expression, or kept as narration?
-   Check the 12 `speaker_guess` lines.
+   1's pilot does. Check the 12 `speaker_guess` lines.
+   **RULED (Andy, 2026-12-23): a tag that carries manner stays narration.**
+   Asked whether "“That’s awful,” said the boy, delighted." should be the boy
+   speaking with the delight left to his expression, or kept as narration:
+   "Keep it as narration." So a paragraph becomes `say` only when the words
+   around the speech are a bare tag (or whole sentences after it, kept as
+   narration); every mixed paragraph stays prose, every word kept.
 2. **Places.** One background per location, not per chapter: the Missing Link
    and the room upstairs, the coast store under the plaster crab, the Theater,
    the glass house on the hill, the pier and seawall, the chapel, Gull Lane,

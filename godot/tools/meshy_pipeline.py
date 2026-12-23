@@ -473,6 +473,12 @@ GIT_SAVE_PATHS = [
     "godot/tools/browser_rescue",        # what voice_rescue.py brought back from a browser
     "godot/tools/voice_import_report.md",
     "godot/tools/audio_sent.json",
+    # (2026-12-23) what KEEP changes besides the scene key: the REWRITTEN flags
+    # it clears and the levels table it drops a re-taken line from — left out
+    # of SAVE, they stayed stale on the branch and a later pull that touched
+    # them would have stopped on the user's own edits
+    "godot/tools/voice_rewrites.json",
+    "godot/resources/audio/voice_levels.json",
     # big files live on Google Drive, not in git (2026-09-30, the user:
     # "I don't want to crowd up git with large models and files") — even
     # a model git already tracks is not re-committed when it changes

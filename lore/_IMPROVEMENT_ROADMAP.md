@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 840: did the takes make it into the game? (voice_in_game.py) · Andy's narration ruling.**
+The user: "much of the audio for vol 6 updated, up to ch 19. double check it made
+it into the game." Nothing had reached the branch or the Drive yet (no SAVE since
+the merge), so the check has to run where the takes are: `godot/tools/voice_in_game.py
+--vol 6 --chapters 0-19` reads the user's own files and says, chapter by chapter,
+which lines play a kept take, which new takes are still waiting for KEEP, which
+still say old words, and which are broken (a key naming a missing file; a file
+newer than its Godot import), and whether the exported build predates the newest
+take. SAVE now also commits voice_rewrites.json and voice_levels.json (KEEP edits
+both; left out, they went stale on the branch and could block a later pull).
+And Andy's ruling for the vol 8/9 staging: a speech tag that carries manner ("said
+the boy, delighted") stays narration — "Keep it as narration."
+
 **2026-12-23 · pass 839: vols 8 and 9 — the text, draft 1 (SCUMM, Por Puesto).**
 Andy: "look at the latest rough drafts of scumm and por puesto on the drive and
 begin building out the basic text version of their visual novels leaving room
