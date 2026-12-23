@@ -3848,7 +3848,11 @@ real brands or game titles); `subject_places` names no props; the vol 8–9
 entries say their name once (`manuscript_pictures.py --refresh` rewrote the 298
 it had written). Draft 3 targets: re-run the ones with a name sign (the
 Arcadeum's halls first), read the rest against their passages; curate each place's quotes so none describes a person (the pit's gray
-men, the Arcadeum's readers) when the picture is people-free.
+men, the Arcadeum's readers) when the picture is people-free. And the
+topology (Andy: "topology of small wood and various locales aren't consistent
+so far. I'm going to generate everything and we'll work from there"): a map
+per world from the manuscript (`sees` / `beside` in places.json) fed to the
+prompts of the pictures that disagree, once the whole set exists.
 
 **2026-12-23 · pass 844: vols 8–9 draft 3 — the places; the reference art on the Drive.**
 Andy asked whether the text versions of vols 8 and 9 were progressing; then:

@@ -216,6 +216,16 @@ generate. Claude generates nothing.
    [mood:] grade over one picture.
 3. **The 256-color pass** (Draft 2 target 3) over the generated pictures, so
    every frame quantizes the same way.
+3b. **Topology.** Andy, 2026-12-23: "topology of small wood and various locales
+   aren't consistent so far. I'm going to generate everything and we'll work
+   from there." Each picture was prompted alone, so Small Wood's geography
+   (Front Street, the Missing Link and the room above it, the pier and the
+   seawall, the chapel and its bluff, the glass house on the north hill, Gull
+   Lane, the coast store) differs frame to frame. Once the full set is made: a
+   map per world read from the manuscript (what is next to what, what each
+   window and doorway looks onto, which way the water lies), written into
+   places.json as each place's `sees` / `beside`, and carried into the prompts
+   of the pictures that disagree; then re-run only those.
 4. Everything else in the Draft 2 list still stands (music, voices, direction).
 
 ## Lessons
