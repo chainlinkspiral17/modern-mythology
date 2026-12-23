@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 834: Voice Studio 1c — every line that needs a voice.**
+Andy: "In the voice tool make a section like the character redub, but for all the
+changed or lines needing voice." A new panel under 1b: every line whose words were
+REWRITTEN after its take (voice_rewrites.json) and every line NEVER VOICED, by
+volume (each listed with its counts) and voice (likewise), in 1b's table — each new
+take saved at once, KEEP / Discard / Restore, Keep all. Generate reads each line in
+its own voice (renderEleven's resolution); the confirm names how many lines per
+voice and the characters it will cost, and skips lines whose voice has no ID.
+`voice_recast.needs()`, Hero Studio `GET /api/voice/needs` (restart Hero Studio
+after the pull). Also fixed, for 1b too: a row's take / WORDS REWRITTEN / new-take
+players were built before the row was in the page and only showed after a click.
+Browser-tested against a running Hero Studio (vol 6: 2,782 rewritten lines in 3 s).
+
 **2026-12-22 · pass 833: vol 7, Land of Milk and Honey — the history and the whole dialogue pass.**
 Andy: "then Land of Milk and Honey once it's all done", after his vol 7 notes
 (`lore/_VOL7_VOICES.md`). First the history he asked for — `lore/_VOL7_HISTORY.md`,

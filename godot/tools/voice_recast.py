@@ -36,6 +36,11 @@ on the Drive with the voice lines (DRIVE_DIRS).
 
     python3 godot/tools/voice_recast.py cast
     python3 godot/tools/voice_recast.py lines <voice key>
+    python3 godot/tools/voice_recast.py needs [<vol>]   (rewritten / never voiced)
+
+The Voice Studio's NEEDS A VOICE panel (1c) uses needs(): every line whose
+words were rewritten after its take, and every line with no take, by volume or
+voice — the redub's table, generate (each line in its own voice) and KEEP.
 """
 import json
 import re
@@ -232,6 +237,52 @@ def scene_lines(scene_id):
             "rewritten": f"{sid}#{i}" in rew,
         })
     return {"scene": scene_id, "lines": lines}
+
+
+def needs(vol=None, what="both", key=None, summary_only=False):
+    """Every line that NEEDS A VOICE (2026-12-22, the user: "In the voice tool
+    make a section like the character redub, but for all the changed or lines
+    needing voice"): its words were REWRITTEN after its take
+    (voice_rewrites.json), or it has NO take at all. In every scene, or one
+    volume (`vol`), one need (`what`: rewritten | missing | both), one voice
+    (`key`: the voice that reads it). The summary counts every volume, and every
+    voice within the chosen volume, so the page can offer them with numbers."""
+    _SCAN.clear()
+    vmap = _vmap()
+    rew = _rewrites()
+    chars = vmap.get("characters", {})
+    want_vol = None if vol in (None, "", "all") else str(vol)
+    lines = []
+    vols, voices = {}, {}
+    for sid, v, i, n, k, chain in _iter_lines(vmap):
+        take = _take_on_disk(sid, i, n)
+        need = "rewritten" if f"{sid}#{i}" in rew else ("missing" if not take else "")
+        if not need:
+            continue
+        who = _speaker(vmap, chain)
+        c = vols.setdefault(str(v), {"rewritten": 0, "missing": 0})
+        c[need] += 1
+        if want_vol is not None and str(v) != want_vol:
+            continue
+        w = voices.setdefault(who, {"key": who, "rewritten": 0, "missing": 0,
+                                    "voice_id": bool(((chars.get(who) or {}).get("voice_id") or "").strip())})
+        w[need] += 1
+        if summary_only or (what in ("rewritten", "missing") and need != what) or (key and who != key):
+            continue
+        pend = _pending(sid, i)
+        lines.append({
+            "scene": sid, "vol": v, "index": i, "kind": n["t"], "char": n.get("char") or "",
+            "text": n.get("text", ""), "chain": chain, "role": "own", "speaker": who,
+            "take": take, "take_url": ("/" + take) if take else "",
+            "pending": pend, "pending_url": ("/" + pend) if pend else "",
+            "replaced": len(_replaced(sid, i)),
+            "rewritten": need == "rewritten", "need": need,
+        })
+    summary = {"vols": vols,
+               "voices": sorted(voices.values(), key=lambda r: (-(r["rewritten"] + r["missing"]), r["key"]))}
+    return {"mode": "needs", "vol": want_vol or "all", "what": what, "voice": key or "",
+            "summary": summary, "lines": lines,
+            "chars": sum(len(VC.speakable_text(l["text"])) for l in lines)}
 
 
 def _node(scene_id, index):
