@@ -181,7 +181,7 @@
           <button id="needGenAll" class="primary">Generate new takes</button>
           <button id="needKeepAll">Keep all new takes</button>
         </div>
-        <p class="status">Generate uses the ElevenLabs method and each line's own voice in the voice map below; a line whose voice has no ID is skipped and named. Record / Upload work line by line.</p>
+        <p class="status">Each row has its own ⚡ Generate (and Generate from here →); this button does every line in the list. Each line is read in its own voice from the voice map below; a line whose voice has no ID is skipped and named. To record or upload instead, pick that method in 2.</p>
       </div>
     </div>
 
@@ -571,6 +571,17 @@ function updateRecordedCount() {
 function currentMode() {
   const r = document.querySelector('input[name=mode]:checked');
   return r ? r.value : 'record';
+}
+
+// (2026-12-23, the user, on 1c: "not seeing the generate option") the page
+// opens on RECORD, so a whole-book list showed a mic button on every row (and
+// "Requested device not found" on a machine with no mic). A list for re-taking
+// — 1b's performance, 1c's lines that need a voice — opens on ElevenLabs, so
+// every row has its own Generate; pick Record or Upload in 2 to switch back.
+function useElevenForLists() {
+  const radio = document.querySelector('input[name=mode][value=eleven]');
+  if (radio && !radio.checked) radio.checked = true;
+  $('elevenPanel').style.display = 'block';
 }
 
 document.querySelectorAll('input[name=mode]').forEach(r => {
@@ -1307,6 +1318,7 @@ async function loadPerformance(key) {
     $('perfActions').style.display = '';
     $('needActions').style.display = 'none';
     $('helpBanner').style.display = 'none';
+    useElevenForLists();
     $('exportBtn').disabled = true;
     renderScene();
     buildVoiceMap();
@@ -1595,6 +1607,7 @@ async function loadNeeds() {
     $('needActions').style.display = '';
     $('perfActions').style.display = 'none';
     $('helpBanner').style.display = 'none';
+    useElevenForLists();
     $('exportBtn').disabled = true;
     renderScene();
     buildVoiceMap();
