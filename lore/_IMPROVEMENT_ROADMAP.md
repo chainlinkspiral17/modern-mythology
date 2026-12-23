@@ -3849,7 +3849,10 @@ index in scenes whose takes are numbered one off, and moved the next line's file
 aside. KEEP/RESTORE are fixed (voice_recast.py: a line's own file only, never a
 name another line uses, archives named by the line); voice_repair_shared.py puts
 the lost takes back on the machine that holds them (md5 against the pre-KEEP
-Drive manifest), and voice_in_game.py counts a shared take as broken. Next:
+Drive manifest), and voice_in_game.py counts a shared take as broken. On the
+Machine: all 147 lines repaired, every restored take's md5 = that line's pre-KEEP
+take, 0 shared after. sound_survey.py had found no ffmpeg there (none on the
+system) and measured nothing; it now takes get_ffmpeg.sh's static build. Next:
 sound_survey.py on the Machine for the new takes' levels; per-speaker tone matching
 (a narrator bus) if the chain's shelf is not enough by ear.
 

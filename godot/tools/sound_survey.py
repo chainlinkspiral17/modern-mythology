@@ -26,8 +26,10 @@ WHERE THE FILES ARE. It changes no recording. It writes two files:
     python3 godot/tools/sound_survey.py vol6       # one volume's report rows
     python3 godot/tools/sound_survey.py --no-audio # the script-side counts only
 
-Needs ffmpeg for the audio half (the Deck has it; without it the audio
-columns are left out and no levels are written). Measurements are cached
+Needs ffmpeg for the audio half: the system's, else the static build
+get_ffmpeg.sh fetches once into ~/.local/share/ffmpeg-static (the Steam
+Machine has no system ffmpeg). Without one the audio columns are left out
+and no levels are written. Measurements are cached
 by file size and time in godot/tools/.sound_survey_cache.json (ignored by
 git), so a second run only measures what changed. Stdlib only.
 """
@@ -113,10 +115,32 @@ def passages(nodes):
 
 # ── audio ────────────────────────────────────────────────────────────────
 
+FFMPEG = None
+
+
+def find_ffmpeg():
+    """(2026-12-23) The system's ffmpeg, else the static build get_ffmpeg.sh
+    keeps in ~/.local/share/ffmpeg-static (fetched once, no root). The Steam
+    Machine has no system ffmpeg, so the survey measured nothing there and
+    the levels table was never written for the new takes."""
+    hit = shutil.which("ffmpeg")
+    if hit:
+        return hit
+    for p in (Path.home() / ".local" / "share" / "ffmpeg-static" / "ffmpeg", Path.home() / ".local" / "bin" / "ffmpeg"):
+        if p.exists():
+            return str(p)
+    try:
+        out = subprocess.run(["bash", str(GODOT / "tools" / "get_ffmpeg.sh")], capture_output=True, text=True,
+                             timeout=900).stdout.strip().splitlines()
+        return out[-1] if out and Path(out[-1]).exists() else None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
 def measure(path):
     """{dur, lufs, peak, mean, lead, tail} for one recording, by ffmpeg."""
     r = subprocess.run(
-        ["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
+        [FFMPEG or "ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
          "silencedetect=noise=-45dB:d=0.08,ebur128=peak=true,volumedetect", "-f", "null", "-"],
         capture_output=True, text=True, errors="replace").stderr
     out = {}
@@ -243,7 +267,9 @@ def write_levels(meas):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     only = set(args) or None
-    audio = "--no-audio" not in sys.argv and shutil.which("ffmpeg") is not None
+    global FFMPEG
+    FFMPEG = None if "--no-audio" in sys.argv else find_ffmpeg()
+    audio = FFMPEG is not None
     if "--no-audio" not in sys.argv and not audio:
         print("  no ffmpeg here: the script-side counts only (no levels written)")
 

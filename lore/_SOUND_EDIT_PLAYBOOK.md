@@ -462,6 +462,12 @@ Drive and measured (ffmpeg ebur128 + band filters):
 - An archive name must say whose take it is. The old KEEP filed the next line's
   take under this line's number, so RESTORE would have brought back the wrong
   words. Archives are now named by the line, and the repair renames the old ones.
+- Run on the Machine the same day, the repair gave all 147 lines their own takes
+  back. Each restored file's md5 matched that line's take before the KEEPs.
+- The Steam Machine has no system ffmpeg, so sound_survey.py measured nothing
+  there and wrote no levels, and said so in one easily missed line. It now uses
+  the static build that get_ffmpeg.sh fetches into ~/.local/share/ffmpeg-static,
+  as the voice importer already did. One finder for a tool the whole kit needs.
 
 ## TEMPLATE
 
