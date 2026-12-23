@@ -2525,6 +2525,11 @@ def art_suffix(roster, entry, short=False):
             and not lettering and not body):
         words = (style.get("scene2d_words_short") if short else "") or style.get("scene2d_words", "")
         suffix = words.strip() or suffix
+        # (2026-12-23) the city's own language: Por Puesto writes in Spanish
+        # (its first batch put English posters on a Venezuelan street)
+        lang = (entry.get("words_language") or "").strip()
+        if lang:
+            suffix = suffix.replace("English", lang)
     if short and len(body) > 380:
         cut = max(body.rfind("\n", 0, 380), body.rfind(". ", 0, 380))
         body = body[:cut + 1 if cut > 120 else 380].rstrip() + " …"

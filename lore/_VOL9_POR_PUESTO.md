@@ -111,6 +111,14 @@ on a side wall — and the text's own furnishings (the three saints, the taped r
 vinyl, the bottle-cap rosary, EL QUE PAGA MANDA, the drum kit where the seventh row
 was).
 
+**The first full batch (read 2026-12-23):** the vans came out right (dashboard across
+the front, wheel on the left, the saints, EL QUE PAGA MANDA); the look landed (wet,
+colourful, saints and candles, smoky streets with blurred passers-by). Two faults,
+fixed in the prompts: the posters were in English (the city writes in Spanish now:
+vn.json `picture_language`, the entries' `words_language`), and nearly every picture
+carried the model's stock "A BRIGHTER TOMORROW" poster (named and refused, the one
+phrase). The van's route board carries La Colectora's stops.
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

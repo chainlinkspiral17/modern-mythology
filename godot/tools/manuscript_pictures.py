@@ -54,7 +54,7 @@ TOOL_PROMPT = re.compile(r"^(.+?(, (by day|at night|at dusk|at dawn))?\. |(By da
 TAIL_DIRECTED = "The quoted words come first: the direction dresses the place and never contradicts them."
 # the fields --refresh rewrites
 OWNED = ("name", "tag", "style", "setting", "subject", "scenes", "prompt", "prompt_name", "prompt_mode", "canon",
-         "notes", "prompt_by_tool")
+         "notes", "prompt_by_tool", "words_language")
 
 
 def prompt_sha(prompt):
@@ -97,6 +97,7 @@ def pictures(folder):
     worlds = cfg.get("worlds", {})
     style = cfg.get("picture_style", "")
     subject = cfg.get("picture_subject", "places")      # vol 9: "crowd" — life in motion, faceless
+    language = cfg.get("picture_language", "")            # vol 9: "Spanish" — the city's own writing
     # the personality pass (2026-12-23, Andy on SCUMM: "the prompter needs a
     # personality pass, the imagined small wood needs a boost, more detail and
     # history and life"): a written direction per place, beside the manuscript
@@ -125,6 +126,8 @@ def pictures(folder):
             }
             if style:
                 e["style"] = style
+            if language:
+                e["words_language"] = language
             setting = worlds.get(p.get("world", ""), "")
             if setting:
                 e["setting"] = setting

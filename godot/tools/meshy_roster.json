@@ -152,8 +152,8 @@
     "scumm_short": "Full-screen 16:9 background, a 256-colour LucasArts/Sierra SVGA graphic adventure room of the early 1990s, set in {setting}: {name}. Dithered limited palette, crisp outlines, painterly pixel shading, warm practicals in indigo nights; never clean or normal: quirky, weird, full of tics, never a parody; no interface, no text box.",
     "porpuesto": "A single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in {setting}: {name}. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) — seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples — the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) — with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography — saints, virgins, sacred hearts, ex-votos, candles, little shrines — watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal — Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky — grill smoke, exhaust, incense and candle soot hanging in the light — humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.",
     "porpuesto_short": "Full-screen 16:9 background, modern South American magical realism, set in {setting}: {name}. Today's city as a half-awake fever dream leaning to nightmare, with something lovely in it. Grungy and colourful: stained, peeling, wet surfaces in jungle greens, oranges, hot pinks, purples (poison-dart frog and macaw colours), never a yellow cast; creepy jungle masks and statues among saints and shrines; streets a maze, Las Ramblas on drugs; hazy, smoky air full of life in motion, interrupted; sharp painting, no nostalgic filter.",
-    "scene2d_words": "No captions or labels about the picture, no watermark, no border. Words that belong in the world — signs, papers, pages, screens, spines, labels, packaging, posters, calendars — are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would — on its outside front, or a window sign that reads correctly from the street — never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own.",
-    "scene2d_words_short": "Words in the world are real readable English, as much as the real thing carries, and make sense where they are. No sign naming the place inside itself: homes and rooms carry none; a business's name only on its outside front. No real brands or game titles.",
+    "scene2d_words": "No captions or labels about the picture, no watermark, no border. Words that belong in the world — signs, papers, pages, screens, spines, labels, packaging, posters, calendars — are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would — on its outside front, or a window sign that reads correctly from the street — never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own. And not the stock poster about a brighter, better or cleaner tomorrow: that line has turned up in nearly every picture and means nothing here.",
+    "scene2d_words_short": "Words in the world are real readable English, as much as the real thing carries, and make sense where they are. No sign naming the place inside itself: homes and rooms carry none; a business's name only on its outside front. No real brands or game titles; no stock 'brighter tomorrow' poster.",
     "subject_crowd": "The story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion — passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know — and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own."
   },
   "entries": [
@@ -74299,7 +74299,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Ezequiel’s van — inside",
-      "prompt_by_tool": "b29e16798961"
+      "prompt_by_tool": "b29e16798961",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ezequiel_van_day",
@@ -74355,7 +74356,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Ezequiel’s van — inside",
-      "prompt_by_tool": "6d85f2b1d1f5"
+      "prompt_by_tool": "6d85f2b1d1f5",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_grove",
@@ -74419,7 +74421,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_grove_dawn",
@@ -74477,7 +74480,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_grove_night",
@@ -74531,7 +74535,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree",
@@ -74594,7 +74599,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 19 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Mother’s Tree — the low nest",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_dusk",
@@ -74649,7 +74655,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 19 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Mother’s Tree — the low nest",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_night",
@@ -74705,7 +74712,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 19 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Mother’s Tree — the low nest",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_the_van",
@@ -74735,7 +74743,7 @@
         "vol9_ch67_binding_c",
         "vol9_ch69_terminal_cielo"
       ],
-      "prompt": "By day. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "By day. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74765,7 +74773,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "4dde50a78941"
+      "prompt_by_tool": "8dc281fde50a",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_the_van_dawn",
@@ -74793,7 +74802,7 @@
         "vol9_ch62_morning_after_b",
         "vol9_ch62_morning_after_c"
       ],
-      "prompt": "At dawn. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "At dawn. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74823,7 +74832,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "8e147dea3406"
+      "prompt_by_tool": "15961513ac04",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_the_van_night",
@@ -74847,7 +74857,7 @@
         "vol9_ch42_what_the_road_carries",
         "vol9_ch42_what_the_road_carries_b"
       ],
-      "prompt": "At night. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "At night. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74877,7 +74887,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "9163781fdba4"
+      "prompt_by_tool": "61f66e733f63",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_house",
@@ -74936,7 +74947,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 16 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam’s house on Calle Vidrio",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_house_dawn",
@@ -74990,7 +75002,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 16 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam’s house on Calle Vidrio",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_house_night",
@@ -75046,7 +75059,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 16 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam’s house on Calle Vidrio",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_darkroom",
@@ -75108,7 +75122,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 14 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Her mother’s darkroom, the cupboard under the stairs",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_darkroom_day",
@@ -75162,7 +75177,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 14 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Her mother’s darkroom, the cupboard under the stairs",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_costilla_deck_edge",
@@ -75218,7 +75234,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_costilla_deck_edge_dusk",
@@ -75273,7 +75290,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_costilla_deck_edge_night",
@@ -75328,7 +75346,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_house_hall",
@@ -75388,7 +75407,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The hall of the house of books",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_house_hall_night",
@@ -75444,7 +75464,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The hall of the house of books",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_poblano_street",
@@ -75506,7 +75527,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Poblano — the bookbinders’ street and the yellow door",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_poblano_street_night",
@@ -75560,7 +75582,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Poblano — the bookbinders’ street and the yellow door",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_costilla",
@@ -75619,7 +75642,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 10 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Costilla — under the broken highway",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_costilla_night",
@@ -75673,7 +75697,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 10 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Costilla — under the broken highway",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_lavanderia_sydney",
@@ -75733,7 +75758,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 10 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "LAVANDERÍA SYDNEY, the laundromat on Calle Vidrio",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_lavanderia_sydney_night",
@@ -75787,7 +75813,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 10 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "LAVANDERÍA SYDNEY, the laundromat on Calle Vidrio",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_music_room",
@@ -75842,7 +75869,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 9 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The music room in her father’s house",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_music_room_day",
@@ -75896,7 +75924,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 9 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The music room in her father’s house",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_tropiarepa",
@@ -75953,7 +75982,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 9 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "TropiArepa",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_tropiarepa_day",
@@ -76008,7 +76038,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 9 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "TropiArepa",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_bird_seller_stall",
@@ -76068,7 +76099,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 8 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Bird Seller at the corner of the spice row",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_house_kitchen",
@@ -76129,7 +76161,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 8 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The kitchen of the house of books",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_avenue_ribbon_onramp",
@@ -76196,7 +76229,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue with no name, at the foot of the on-ramp",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_avenue_ribbon_onramp_day",
@@ -76250,7 +76284,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue with no name, at the foot of the on-ramp",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_butchers_wall",
@@ -76305,7 +76340,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long wall behind the butchers’ row",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_butchers_wall_dawn",
@@ -76359,7 +76395,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long wall behind the butchers’ row",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_butchers_wall_night",
@@ -76413,7 +76450,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long wall behind the butchers’ row",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_avenida_sin_nombre",
@@ -76468,7 +76506,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Avenida Sin Nombre, the parade route",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinica_del_puente",
@@ -76526,7 +76565,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Clínica del Puente",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_grove_edge",
@@ -76584,7 +76624,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The edge of the grove, above the valley",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mercado_de_abajo",
@@ -76641,7 +76682,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "El Mercado de Abajo — the rows",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_new_road_deck",
@@ -76699,7 +76741,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — the top of the on-ramp and the empty deck",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_new_road_deck_dawn",
@@ -76753,7 +76796,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — the top of the on-ramp and the empty deck",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_the_stand",
@@ -76808,7 +76852,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The stand on Avenida Sin Nombre",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_the_stand_day",
@@ -76862,7 +76907,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The stand on Avenida Sin Nombre",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_costilla_pillars",
@@ -76919,7 +76965,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 5 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The pillars of La Costilla — the swept ground",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_farmacia_kalb",
@@ -76976,7 +77023,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 5 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Farmacia Kalb",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_los_canos_bar_step",
@@ -77031,7 +77079,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 5 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Los Caños — the street and the step outside the Bar With No Name",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_benavides_pharmacy",
@@ -77087,7 +77136,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Dra. Benavides’ pharmacy in Poblano",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_escalones_steps",
@@ -77143,7 +77193,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Los Mil Escalones — the barrio of stairs",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_father_stall",
@@ -77200,7 +77251,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "His father's stall in the market",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_fussion_stall",
@@ -77251,7 +77303,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "FUSSION — the stall at the end of the butchers’ row",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_highway_hoardings",
@@ -77306,7 +77359,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The road up to the overpass, between the hoardings",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_tia",
@@ -77356,7 +77410,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Tia, the band’s bus — inside",
-      "prompt_by_tool": "d468a48451b6"
+      "prompt_by_tool": "d468a48451b6",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mark_room",
@@ -77413,7 +77468,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The room at the top of the house",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_row_c",
@@ -77470,7 +77526,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The tomato women’s stall in the market",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mothers_tree_stump",
@@ -77527,7 +77584,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The stump of the Mother’s Tree on the hill",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_papas_sausage_stand",
@@ -77583,7 +77641,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Papa’s stand — the sausage shop",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_professor_library",
@@ -77641,7 +77700,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The professor’s library — the workbench",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_sky_over_avenue",
@@ -77701,7 +77761,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Over the avenue — what a bird sees",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_van_depot",
@@ -77756,7 +77817,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cellar under the cathedral — the van’s depot",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_anselmo_office",
@@ -77810,7 +77872,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Her father's office, on the middle floor of the house of books",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_barrio_espejo",
@@ -77865,7 +77928,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Barrio Espejo — the glass street",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_escalones_foot",
@@ -77920,7 +77984,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The foot of Los Mil Escalones",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_grove_river",
@@ -77975,7 +78040,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The river at the bottom of the grove",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_house_mirrors",
@@ -78029,7 +78095,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's house of covered mirrors — the hall",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_kitchen",
@@ -78084,7 +78151,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's house — the kitchen table",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_stuttgart_rooms",
@@ -78139,7 +78207,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Stuttgart’s two rooms above the shoe repairer",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_tropiarepa_roof",
@@ -78194,7 +78263,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roof of TropiArepa",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_van_roof_rack",
@@ -78238,7 +78308,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van’s roof rack",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_bar_with_no_name",
@@ -78288,7 +78359,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Bar With No Name, Los Caños",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_calle_vidrio",
@@ -78334,7 +78406,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Calle Vidrio",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_calle_vidrio_pavement",
@@ -78388,7 +78461,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Calle Vidrio — the pavement opposite the laundromat",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_rest_room",
@@ -78437,7 +78511,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The white room in the clinic where I can rest",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_empty_elevator_car",
@@ -78490,7 +78565,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The empty car at the bottom of the stack",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_hondonada_lanes",
@@ -78544,7 +78620,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Hondonada — the sunken barrio and its lanes",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_last_overpass",
@@ -78597,7 +78674,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The overpass her mother shot last, out over Avenida Sin Nombre",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_laundromat_yard",
@@ -78647,7 +78725,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The yard behind the laundromat",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_corner",
@@ -78702,7 +78781,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market corner where the money-changers stand",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_stop",
@@ -78751,7 +78831,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market stop",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_miriam_bedroom",
@@ -78793,7 +78874,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's room",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mountain_road_tunnel",
@@ -78849,7 +78931,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The road up the mountain — the tunnel mouth",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_new_road",
@@ -78903,7 +78986,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — Section 14, Leche y Miel",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_playa_reinas",
@@ -78957,7 +79041,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Playa de las Reinas",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_poblano_candle_street",
@@ -79012,7 +79097,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Poblano — the street of candles and binderies",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_roads_of_the_air",
@@ -79062,7 +79148,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roads of the air, over the hill and the valley",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_vialsol_fence",
@@ -79104,7 +79191,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The VIALSOL fence along the bottom of the road",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_airport_terminal",
@@ -79153,7 +79241,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The airport terminal, on the far side of the mountain",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_avenue_roadworks",
@@ -79202,7 +79291,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The bottom of the avenue, along the works",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_barrios_carnival_night",
@@ -79243,7 +79333,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The barrios on carnival night — the walk back to Poblano",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_black_car",
@@ -79292,7 +79383,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The black car with dark windows, down the avenue to the clinic",
-      "prompt_by_tool": "d07e492e7eed"
+      "prompt_by_tool": "d07e492e7eed",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_candle_shop",
@@ -79342,7 +79434,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The candle shop at the bottom of the bookbinders' street",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_carnival_eve_streets",
@@ -79387,7 +79480,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The streets on the eve of the parade",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_cathedral_roof",
@@ -79428,7 +79522,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cathedral roof",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_cathedral_steps",
@@ -79481,7 +79576,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cathedral — the cellar mouth and the steps",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_celestino_office",
@@ -79526,7 +79622,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Dr. Celestino's office in the clinic",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_cementerio_de_ascensores",
@@ -79575,7 +79672,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "El Cementerio de Ascensores",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_chupa_long_way",
@@ -79624,7 +79722,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long way round Barrio Espejo",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_city_bus",
@@ -79665,7 +79764,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The bus from Calle Vidrio",
-      "prompt_by_tool": "091c1fe82e76"
+      "prompt_by_tool": "091c1fe82e76",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_city_from_air",
@@ -79714,7 +79814,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Por Puesto from the air — the rooftops",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_city_rooftops",
@@ -79763,7 +79864,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roofs of the city, across the valley",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_back_gate",
@@ -79804,7 +79906,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The clinic’s back stairs and back gate",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_childrens_ward",
@@ -79853,7 +79956,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The children’s ward",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_cot_ward",
@@ -79906,7 +80010,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long room of cots under the end of the overpass",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_front_steps",
@@ -79955,7 +80060,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The front steps of the Clínica del Puente",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_green_corridor",
@@ -80008,7 +80114,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The clinic’s old house — the green corridor",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_lobby",
@@ -80053,7 +80160,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Clínica del Puente — the lobby",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_records_room",
@@ -80094,7 +80202,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The records room at the end of the green corridor",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_clinic_room",
@@ -80135,7 +80244,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Chupa’s room at the clinic",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_coast_mothers_door",
@@ -80176,7 +80286,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Chupa’s mother’s door on the coast",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_costilla_hill",
@@ -80217,7 +80328,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The hill back up to La Costilla",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_fallen_tree",
@@ -80266,7 +80378,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The fallen Mother’s Tree — the trunk",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_fermin_stationers",
@@ -80311,7 +80424,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Fermín’s back room at the stationer’s",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_first_lake_tree",
@@ -80364,7 +80478,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The lake in the valley and the first tree, before the city",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_footballer_van",
@@ -80405,7 +80520,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The newer van with the footballer on the back window",
-      "prompt_by_tool": "25b9440e2ff6"
+      "prompt_by_tool": "25b9440e2ff6",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_green_bowls",
@@ -80458,7 +80574,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The concrete bowls in the landslip",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_grove_canopy",
@@ -80499,7 +80616,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove — the canopy of the Mother’s Tree",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_hat_shop_corner",
@@ -80544,7 +80662,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The corner by the hat shop — the night of the old parade",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_herminia_kitchen",
@@ -80585,7 +80704,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Doña Herminia's kitchen, Pie de Monte",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_highway_over_city",
@@ -80638,7 +80758,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new highway — the whole city seen from the road",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_hotel_cumbre_lobby",
@@ -80693,7 +80814,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Hotel Cumbre del Ojo — the lobby",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_kalb_office",
@@ -80742,7 +80864,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Kalb's office, a cupboard behind the dispensary",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_hondonada_lip",
@@ -80787,7 +80910,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The lip of La Hondonada",
-      "prompt_by_tool": "7f7b75edbe26"
+      "prompt_by_tool": "7f7b75edbe26",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_la_hondonada_square",
@@ -80840,7 +80964,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Hondonada — the square at the bottom, with the dry fountain",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_laundromat_roof",
@@ -80881,7 +81006,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roof of a laundromat",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_leche_wall",
@@ -80918,7 +81044,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The wall with LECHE Y MIEL and an arrow",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_los_canos_road",
@@ -80971,7 +81098,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road up to Los Caños, aboard La Tia",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_maribel_room",
@@ -81012,7 +81140,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Maribel’s room, full of books",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_alleys",
@@ -81057,7 +81186,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market alleys",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_avenue",
@@ -81094,7 +81224,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue outside the market",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_entrance",
@@ -81131,7 +81262,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market entrance, at the curb",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_kiosk",
@@ -81168,7 +81300,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The kiosk at the corner of the market",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_quarter_roofs",
@@ -81213,7 +81346,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roofs of the old market quarter",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_market_tarps_above",
@@ -81262,7 +81396,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market from the roof rack — a field of blue",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ministry_fountain",
@@ -81299,7 +81434,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The dry fountain in front of the Ministry of Roads",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ministry_of_roads",
@@ -81340,7 +81476,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Ministry of Roads",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mountain_cloud",
@@ -81386,7 +81523,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The shoulder of the mountain — into the cloud",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_mountain_tunnel",
@@ -81427,7 +81565,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The tunnel through the mountain",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_new_highway",
@@ -81472,7 +81611,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new highway out of the valley",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ofelia_cart",
@@ -81517,7 +81657,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Doña Ofelia’s cart",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ojo_cable_car",
@@ -81562,7 +81703,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cable car up El Cerro del Ojo",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_ojo_cable_station",
@@ -81611,7 +81753,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cable car station at the foot of El Cerro del Ojo",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_old_road_jungle",
@@ -81652,7 +81795,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road down through the jungle",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_old_road_shoulder",
@@ -81705,7 +81849,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road over the shoulder of the mountain, aboard La Tia",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_old_streets_plateros",
@@ -81750,7 +81895,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old streets, the Calle de los Plateros",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_papas_room_upstairs",
@@ -81787,7 +81933,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Papa’s room above the stand",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_placido_lean_to",
@@ -81832,7 +81979,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Plácido’s lean-to behind the fish market",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_plaza_liberators",
@@ -81881,7 +82029,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Plaza of the Liberators and the Liberator’s Steps",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_poblano_descent",
@@ -81926,7 +82075,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The descent from Poblano to Calle Vidrio",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_saint_shop_courtyard",
@@ -81971,7 +82121,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The courtyard behind the saint shop",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_san_ramon_hall",
@@ -82008,7 +82159,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "San Ramón — the church hall",
-      "prompt_by_tool": "e887ec85d102"
+      "prompt_by_tool": "e887ec85d102",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_san_ramon_square",
@@ -82049,7 +82201,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "San Ramón — the square",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_sea_beyond_mountain",
@@ -82095,7 +82248,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The far side of the mountain — the sea",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_sin_nombre_red_light",
@@ -82140,7 +82294,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The red light at the foot of Avenida Sin Nombre",
-      "prompt_by_tool": "1b7e14280020"
+      "prompt_by_tool": "1b7e14280020",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_terminal_cielo",
@@ -82189,7 +82344,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Terminal Cielo — where the road stops at the edge of the blue",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_timtam_walls",
@@ -82242,7 +82398,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Timtam’s walls through the market quarter",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_tunnel_mouth",
@@ -82291,7 +82448,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The valley from the mouth of the tunnel",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_valley_edge",
@@ -82328,7 +82486,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The edge of the valley, coming down off the mountain",
-      "prompt_by_tool": "9f272a296302"
+      "prompt_by_tool": "9f272a296302",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_widow_blue_door",
@@ -82365,7 +82524,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The widow’s blue door, Calle de los Plateros",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     },
     {
       "slug": "vol9_wilmer_scrap_cart",
@@ -82414,7 +82574,8 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Wilmer's scrap cart, Rosalía, crossing the city",
-      "prompt_by_tool": "c647fc10de07"
+      "prompt_by_tool": "c647fc10de07",
+      "words_language": "Spanish"
     }
   ]
 }

@@ -132,6 +132,11 @@ the 2026-10-27 complaint again.
   where the camera sits, which way it looks, the dashboard across the front
   under the windshield, the wheel on the driving side, and "never on a side
   wall". Por Puesto's `pictures.json` carries it for every van, bus and car.
+- A model has ruts: gpt-image put "A BRIGHTER / CLEANER / BETTER TOMORROW" on a
+  poster in nearly every background of two volumes. Name the one phrase and
+  refuse it; don't widen it into "no slogans" (that stripped the text once).
+- Writing in the world is in the world's language: Por Puesto's is Spanish
+  (`words_language`), not the prompt's English.
 
 ### 2026-10-27 · words in the world are written out in full (pass 190)
 
