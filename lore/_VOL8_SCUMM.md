@@ -216,18 +216,19 @@ generate. Claude generates nothing.
    [mood:] grade over one picture.
 3. **The 256-color pass** (Draft 2 target 3) over the generated pictures, so
    every frame quantizes the same way.
-3a. **Re-run list (review of the first 35, 2026-12-23).** Keep: the casting-house
-   floor, the church nave and pit (Andy passed them), the pier's end, the
-   Larkspur front yard (all three hours), the glass house on the north hill,
-   the pattern-shop roof, Tannery Street at dawn, the glass-house study (both),
-   the Cinder Hill church (both). Re-run (made-up signs, slogans, names): the
-   Missing Link counter (both), booth and the room above it (both), the Moreau
-   kitchen, Hedda's kitchen, the farthest hall, the sculptor's yard (both — the
-   day one puts the Missing Link's neon beside the yard gate), the Long Reading
-   Room (both), the chapel ("St. Brigid's", in no scene), the foundry gate
-   (both), the pattern-shop roof at dusk, Tannery Street, Esther's room (both),
-   the Fountain Terrace, the Arcadeum's halls. The commonest invention was a
-   "brighter / stronger / kinder tomorrow" motto; `scene2d_words` now names it.
+3a. **Re-run list (review of the first 35, 2026-12-23), by Andy's rule: a sign
+   that doesn't make sense where it is.** Clear: the room above the Missing Link
+   (both — the diner's own sign inside a residence), the Fountain Terrace (its
+   name hung across the apartment doorway), the Missing Link counter at night
+   (the window neon reads forwards from inside, "The The MISSING LINK"), the
+   sculptor's yard by day (the Missing Link's neon beside the yard gate), the
+   Arcadeum's halls (its own name across its hall; real game marquees), Tannery
+   Street (the foundry's name on a water tower in the wrong street). Andy's call:
+   the counter by day (forward-reading window neon), the chapel ("St. Brigid's"
+   on its own noticeboard — a name no scene gives), and the homes with the town's
+   name as decor (Hedda's kitchen calendar "RAVENSWAY", the Moreau kitchen's
+   "HOUSTON" postcard, Esther's room's "HOUSTON" poster and tote). Everything
+   else in the 35 stands; slogans and made-up shop names are world text, fine.
 3b. **Topology.** Andy, 2026-12-23: "topology of small wood and various locales
    aren't consistent so far. I'm going to generate everything and we'll work
    from there." Each picture was prompted alone, so Small Wood's geography

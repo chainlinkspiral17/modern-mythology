@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 845b: rich text back; only the senseless sign goes.** The
+stricter wording came back with no text at all — Andy: "it went too far, now no
+text. I was referring to signs inside a locale for a locale itself, when it was
+just a residence and such … things that don't make sense." `scene2d_words` is
+the full world-text line again plus one rule: every word makes sense where it
+is; a home or room never carries a sign naming itself; a business's name only
+where a real one hangs. The narrower re-run list is in `lore/_VOL8_SCUMM.md`.
+
 **2026-12-23 · pass 845: the picture's name is not a sign.**
 The user: "image generations are doing a lot of the thing where a sign is
 generated within or in the wrong spot a locale with it's name." The first 35

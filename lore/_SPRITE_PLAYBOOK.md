@@ -103,27 +103,30 @@ chunky, era-appropriate.
 
 ## Recent lessons
 
-### 2026-12-23 · a name in the prompt comes back as a sign (pass 845)
+### 2026-12-23 · a sign that doesn't make sense where it is (pass 845)
 
 The user: "image generations are doing a lot of the thing where a sign is
-generated within or in the wrong spot a locale with it's name." The first vol 8
-batch (gpt-image) hung "ARCADEUM — A LIBRARY OF GAMES" across the hall, lifted
-from the `{setting}` line, with invented banners ("PLAY MORE BE KIND") and real
-game marquees (SPACE QUEST, DOOM) around it. (The user passed the casting-house
-floor, the church nave and the pit, whose "RAVENSWAY IRON WORKS" sits on the
-works' own wall: a name on the thing it names, where it would hang, is fine.) The closing line ("words that belong in the
-world … as much of it as the real thing carries") read as an invitation to
-letter the place's name. Every picture also carried the coat on a hook and the
-mug the `subject_places` line gave as examples.
-- An example in a prompt is an order: `subject_places` names no props now.
+generated within or in the wrong spot a locale with it's name." Then, after a
+first fix: "it went too far, now no text. I was referring to signs inside a
+locale for a locale itself, when it was just a residence and such … things
+that don't make sense." The defect is narrow: the room above the diner with a
+lit "The Missing Link / DINER" on its windowsill, an apartment with "FOUNTAIN
+TERRACE" hung across the doorway, the diner's neon reading forwards from inside,
+the Missing Link's neon on the sculptor's gate. The fix that forbade names,
+mottos and any writing the text didn't name stripped the pictures bare, which is
+the 2026-10-27 complaint again.
 - A background or CG with no `lettering`/`text_body` closes with
-  `style.scene2d_words`: every name in the prompt is a label, never a sign; no
-  slogan or motto; writing only where the description names it, where it puts
-  it; no real brands or game titles. Inserts with lettering keep the full
-  meta-text closing line (the 2026-10-27 lesson below still holds for them).
-- Say the name once. manuscript_pictures.py's prompt no longer repeats it, and
+  `style.scene2d_words`: the full rich world-text line (2026-10-27) plus one
+  rule — every word makes sense where it is; a home, room, yard or hallway
+  never carries a sign naming itself; a business's name hangs only where a
+  real one would (its outside front, a window sign that reads from the street).
+  No real brands or game titles (make up your own).
+- Fix the defect the user names, not the family it might belong to. A rule
+  wider than the complaint removes what the user wanted (here: all the text).
+- An example in a prompt is an order: `subject_places` no longer names a coat
+  and a mug (every frame had them).
+- Say the name once: manuscript_pictures.py's prompt no longer repeats it, and
   `prompt_name` drops the "(night)" tag.
-- Re-run a batch made under the old wording rather than patching it by hand.
 
 ### 2026-10-27 · words in the world are written out in full (pass 190)
 
