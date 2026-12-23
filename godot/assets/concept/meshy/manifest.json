@@ -43465,5 +43465,147 @@
     "kind": "scene2d",
     "input": "godot/assets/concept/meshy/vol8_fountain_terrace/front.png",
     "output": "godot/assets/backgrounds/vol8_fountain_terrace.jpg"
+  },
+  {
+    "at": "2026-12-23T18:38:56+00:00",
+    "stage": "image",
+    "slug": "vol8_water_tower_yard",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The yard behind the water tower (the churchyard) (day) like this: the yard behind the water tower \u2026 the three elms in the churchyard \u2026 the stone with no dates \u2026 the snow came down on the box while the men lowered it \u2026 Additional direction: The yard behind the water tower (the churchyard), by day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: The yard behind the water tower (the churchyard) (day). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_water_tower_yard/vol8_water_tower_yard_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T18:39:02+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_water_tower_yard",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_water_tower_yard/front.png",
+    "output": "godot/assets/backgrounds/vol8_water_tower_yard.jpg"
+  },
+  {
+    "at": "2026-12-23T18:39:20+00:00",
+    "stage": "image",
+    "slug": "vol8_alvarado_tire_brake",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Alvarado Tire & Brake on the feeder road \u2014 the bay and the lot (day) like this: the bay at Alvarado Tire & Brake with the impact gun screaming \u2026 see her through the glass, talking to a customer \u2026 on the tailgate of his truck in the shade of the building \u2026 the freeway roaring at the end of the lot \u2026 down on one knee on the hot concrete \u2026 looked out the bay door at the lot, at the feeder road \u2026 Additional direction: Alvarado Tire & Brake on the feeder road \u2014 the bay and the lot, by day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Htown \u2014 Houston, Texas: flat and hot, under the freeways: Alvarado Tire & Brake on the feeder road \u2014 the bay and the lot (day). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_alvarado_tire_brake/vol8_alvarado_tire_brake_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T18:39:33+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_alvarado_tire_brake",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_alvarado_tire_brake/front.png",
+    "output": "godot/assets/backgrounds/vol8_alvarado_tire_brake.jpg"
+  },
+  {
+    "at": "2026-12-23T18:39:50+00:00",
+    "stage": "image",
+    "slug": "vol8_arcade_under_sharp",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes The arcade under Sharp (night) like this: the arcade on Front Street and then the one under Sharp \u2026 he stayed down there with the cabinets all night, with the backs off and the guts out and his face lit up green \u2026 the black cabinet in the corner of the arcade under Sharp \u2026 the ten lines of glowing green letters at the top of the screen \u2026 sitting on the floor with his back against the black cabinet \u2026 the back of the arcade by the stairs \u2026 Additional direction: The arcade under Sharp, at night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: The arcade under Sharp (night). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_arcade_under_sharp/vol8_arcade_under_sharp_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T18:40:09+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_arcade_under_sharp",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_arcade_under_sharp/front.png",
+    "output": "godot/assets/backgrounds/vol8_arcade_under_sharp.jpg"
+  },
+  {
+    "at": "2026-12-23T18:40:29+00:00",
+    "stage": "image",
+    "slug": "vol8_cinder_row",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Cinder Row, past the tracks (night), like this: the row of narrow houses past the tracks where the widows lived \u2026 a narrow house with one window lit upstairs \u2026 The shutters banged open \u2026 the lamps going away in a long line over the snow \u2026 There were eleven houses on the row and the walls were thin \u2026 the bottom of Cinder Hill, under the one lamp by the rail yard \u2026 Additional direction: Cinder Row, past the tracks, at night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: Cinder Row, past the tracks (night). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_cinder_row/vol8_cinder_row_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T18:40:33+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_cinder_row",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_cinder_row/front.png",
+    "output": "godot/assets/backgrounds/vol8_cinder_row.jpg"
+  },
+  {
+    "at": "2026-12-23T18:41:42+00:00",
+    "stage": "image",
+    "slug": "vol8_front_street",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Front Street (day) like this: find her waiting on the bench outside in her red rubber boots \u2026 down Front Street and along the waterfront and up the hill and back \u2026 He had his easel in the middle of Front Street \u2026 the diner in the morning with the blue neon not yet on and the window full of light \u2026 They stood in the doorways of the Missing Link and the Theater and the coast store \u2026 went down on her knees on the wet asphalt in front of the Missing Link \u2026 Additional direction: Front Street, by day. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Small Wood, a small town on the Oregon coast \u2014 a coastal town of 256 colors: Front Street (day). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_front_street/vol8_front_street_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-23T18:41:51+00:00",
+    "stage": "scene2d",
+    "slug": "vol8_front_street",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol8_front_street/front.png",
+    "output": "godot/assets/backgrounds/vol8_front_street.jpg"
+  },
+  {
+    "at": "2026-12-23T18:42:11+00:00",
+    "stage": "image",
+    "slug": "vol8_margit_house",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Margit Szabo's house (night) like this: lay with her ear against the wall in the dark \u2026 a low voice that came through the plaster as if through water \u2026 She sat at her kitchen table for a week of evenings \u2026 the backs of her mother\u2019s old recipe cards \u2026 The far wall, the one toward the rail yard \u2026 Additional direction: Margit Szabo's house, at night. The place itself, as the quoted words give it; nothing they do not.\nA single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in Ravensway, an iron-foundry town on a tea-colored river: Margit Szabo's house (night). Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a screen, a sign); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era \u2014 warm, uncanny, a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.\nThis is a BACKGROUND the story plays over: the place itself, an establishing view at eye height, no people in it unless the description puts them there, no one looking at the camera; keep the lower third calm and uncluttered (the dialogue box sits there).\nThis picture shows the PLACE and its OBJECTS only: no people anywhere in it \u2014 no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol8_margit_house/vol8_margit_house_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
