@@ -82,6 +82,11 @@ def where_used(vol):
     return out
 
 
+def unmarked(t):
+    """The map's "(chosen)" marks are for the next reader, not the painter."""
+    return re.sub(r"\s*\(chosen\)", "", t or "").strip()
+
+
 def excerpt(t):
     t = t.strip()
     return t if re.search(r"[.!?”…]$", t) else t + " …"
@@ -102,9 +107,14 @@ def pictures(folder):
     # personality pass, the imagined small wood needs a boost, more detail and
     # history and life"): a written direction per place, beside the manuscript
     try:
-        directions = json.loads((folder / "pictures.json").read_text(encoding="utf-8")).get("directions", {})
+        pictures_json = json.loads((folder / "pictures.json").read_text(encoding="utf-8"))
+        directions = pictures_json.get("directions", {})
+        # the map pass (2026-12-23, Andy: "topology of small wood and various
+        # locales aren't consistent so far"): where each place sits in its
+        # world's one map, and what is seen from it; it wins over a direction
+        topology = pictures_json.get("topology", {})
     except (OSError, ValueError):
-        directions = {}
+        directions, topology = {}, {}
     out = []
     for slug, p in places.get("places", {}).items():
         if slug not in pics:
@@ -138,7 +148,12 @@ def pictures(folder):
                 # the prompt does not repeat it: a name said three times came back
                 # painted on a sign ("ARCADEUM — A LIBRARY OF GAMES")
                 "prompt": (HOUR[hour].capitalize() + ". " if hour else "")
-                          + ((directions[slug].strip() + " " + TAIL_DIRECTED) if directions.get(slug) else TAIL),
+                          + ((directions[slug].strip() + " ") if directions.get(slug) else "")
+                          + (("Where it sits (the town's one map; where anything above disagrees, this wins): "
+                              + unmarked(topology[slug]["where"]) + " What is seen from it: "
+                              + unmarked(topology[slug]["sees"]) + " ")
+                             if topology.get(slug) else "")
+                          + (TAIL_DIRECTED if directions.get(slug) else TAIL),
                 "prompt_name": p["name"],
                 "prompt_mode": "append",
                 "canon": canon,

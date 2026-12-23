@@ -175,6 +175,26 @@ the diner, Esther's room, the Varga landing) are painted in the state most
 arrivals see, with a tic carrying the other; the real brands in some place names
 (Whataburger, Fiesta) are written around.
 
+## Draft 5 — one map per world (2026-12-23)
+
+Andy: "topology of small wood and various locales aren't consistent so far."
+Three readers (on `lore/manuscripts/TOPOLOGY_BRIEF.md`) read Small Wood (with the
+real Oregon town kept apart, and Yachats), Ravensway and Htown for where things
+are, and settled one map for each (`maps` in `lore/manuscripts/vol8_scumm/
+pictures.json`): what the text fixes is binding; where it is silent they chose,
+marked "(chosen)". Every place has a `where` and a `sees` from its map
+(`topology`), and the prompt carries them after the direction, as the town's one
+map that wins where anything above disagrees (110 places; the Arcadeum keeps no
+map — its halls are not a town). Some of what the text fixes: the diner and the
+pier's end a quarter mile apart at opposite ends of the waterfront, the coast
+store at the south end, the chapel's round window facing the bay; Ravensway's
+gate at the top of Tannery Street with the pattern shop on its right; the
+Larkspur house room by room, the feeder road and Airline in order. The readers'
+knots where the text disagrees with itself (the bronze gull's post, the bend's
+compass, the casting-house doors, the gate chain's sixty years, Esther's window
+seen from the front yard, the Fiesta shelter on the feeder road) are in their
+notes in the roadmap entry, pass 847 — the author's call, nothing changed.
+
 ## Open knots (flag, don't fix — the author's call)
 
 1. Dean's year: the text sends him "away to college in the fall of 1997"; the

@@ -1,5 +1,5 @@
 {
- "_doc": "The personality pass (2026-12-23): a written art direction per place — history you can see, life without people, tics that grow the longer the game runs (Part I a few, Part IV riddled), each part in its register (Small Wood boosted, Ravensway ominous, Htown as it is, every Arcadeum hall its own). Written by four readers from the manuscript on the brief in lore/manuscripts/PERSONALITY_BRIEF.md; texture may be invented, never plot. manuscript_pictures.py puts each into its pictures' prompts.",
+ "_doc": "The personality pass (2026-12-23): a written art direction per place — history you can see, life without people, tics that grow the longer the game runs (Part I a few, Part IV riddled), each part in its register (Small Wood boosted, Ravensway ominous, Htown as it is, every Arcadeum hall its own). Written by four readers from the manuscript on the brief in lore/manuscripts/PERSONALITY_BRIEF.md; texture may be invented, never plot. manuscript_pictures.py puts each into its pictures' prompts. `maps`: one map per world (2026-12-23, Andy: \"topology of small wood and various locales aren't consistent so far\"), read from the manuscript on lore/manuscripts/TOPOLOGY_BRIEF.md; where the text is silent the readers chose, marked (chosen). `topology`: each place's `where` and `sees` from that map, which win over a direction where they disagree.",
  "directions": {
   "agnes_house_gull_lane": "A schoolteacher's small house on Gull Lane, thick with books, tea things and lesson papers. In the front room, pinned over a worn sofa, a chart of two hundred and fifty-six painted squares in sixteen rows of sixteen, each lettered underneath in a careful teacher's hand; past its last corner, alone in the white of the wall, one small square of violet-gold with nothing written under it. A tall roll of butcher paper leans in a corner. A jar on the sill holds crayons all worn down to exactly the same length. Through the kitchen doorway, a table set for two with fish and potatoes, a teacup turned on its saucer. One pane of the front window holds the blue of dusk whatever the hour. Lamplight, and a quiet made for sitting without talking.",
   "airline_cemetery": "Chain-link around a flat plot off Airline, the grass burned to straw, plastic flowers faded to pastels in every vase. One huge pecan holds the only shade, and the families have staked it: a folding lawn chair chained to its trunk, pecan shells cracked and left on headstone ledges. Under it a plain stone with an extra line cut so small and close the letters touch. Every plastic bouquet has faded on the same side, whichever way its grave faces; the fence's diamonds come up one short where they meet at the gate; the dates on the stones are in years no calendar holds; one sprinkler ticks away over a single family's plot, and the grass there is straw like the rest. Glaring white heat, the shade the only mercy.",
@@ -125,5 +125,452 @@
   "whataburger_booth": "Inside the orange A-frame on the overnight: orange-and-white everything, mopped twice a shift, booth vinyl split and re-split over years of overnights. Booth six by the window has the crack the manager keeps meaning to tape. On its table stands a big cup of water, full and sweating, its ice never melting. Napkin dispensers, a tray return, a trash can by the door with a balled-up foil wrapper on the floor a yard short of it. Every clock in the place reads ten past one. Booth six alone has a little lamp of its own on the table, lit, like a restaurant that takes reservations. No logo anywhere. Hard fluorescent white inside; beyond the glass, the feeder road, the freeway and the dark.",
   "whataburger_lot": "The lot of an all-night burger place on the feeder road, the only lit thing for a mile: an orange A-frame standing in the dark like a boat, its glass doors laying a long white rug of light across the asphalt. The asphalt has been patched in so many generations of black it reads like a map. Dumpsters in a cinder-block pen at the back, a mop bucket left out by the side door. At the far edge of the lot stands a second A-frame, dark, the same shape exactly, the size of a doghouse. The tall roadside sign is lit and completely blank. The dark behind the dumpsters has a clean hard edge, as if it were cut out with scissors. Night, or the first gray light; the freeway roaring at the end of the lot either way.",
   "yachats_beach": "A real coast as a dream keeps it: wet sand holding the last of the light, kelp ropes and a silvered driftwood log at the wrack line, weathered wooden steps coming down the bluff from a house of glass whose windows burn gold above. Out in the shallows stands the black rock with its hole worn clean through, the sea breathing in and out of it. Through the hole the sky is a different sky, midday blue; the waves come in on the left and go out on the right; the steps stop a stride above the sand, over nothing; there are no footprints anywhere, not even at the water's edge. Evening, cold and tender, the whole beach holding its breath."
+ },
+ "maps": {
+  "Small Wood": "Small Wood faces west onto a bay, the bar at its mouth, a bell buoy on the water. Front Street runs north–south along the waterfront behind the seawall, which runs from the slip (south end) to the breakwater (north end), the beach twelve feet below. On the land side (sides chosen), going north: the coast store under the plaster crab at the south end, the Missing Link facing the slip (chosen), the Theater, the old Hennessey bookstore, the empty shopping center, and Sharp at the north end (chosen), where the north road bends up to the glass house atop the north hill. The pier is at the north end, a quarter mile from the diner at the other end; the breakwater's tip, with the copper fish, meets the pier partway out (chosen), and from the bar the fish lines up with the empty frame high on the glass house's west wall. The harbor and the Marit's mooring lie between slip and breakwater. The beach runs from under the pier south below the seawall and goes thin at its far south end. The chapel stands past the coast store on the south bluff (chosen), doors toward street and hill (chosen), round window over the altar facing the bay; the graves and the home are behind it, bay side. The sculptor's yard looks down from the hill inland over the south end, up a gorse path from the chapel, Gull Lane below (chosen). The real Small Wood, Oregon, is a separate map, seen under the town from the low-tide shelf: a shorter pier, a white shed, a small cartoon crab over a store by the pier, a north road running down to the water (in Small Wood it loops), Highway 101. The real glass house is up the coast at Yachats.",
+  "Ravensway": "Ravensway lies on one bank of a slow tea-colored river that flows toward the bend, where it turns out of sight behind the bluffs. Seen from the river looking inland (chosen frame): the foundry hill on the right, Cinder Hill on the left, and between their feet the flat rail yard by the water. The rail-yard road runs along the bank from the foot of the foundry hill past the wash stones (chosen: just downstream of Tannery Street), the rail yard, the one lamp at the bottom of Cinder Hill, the coal tipple and the empty signal box, and round the shoulder of Cinder Hill at the bend; the rail line comes in round that shoulder (chosen) and down its grade into the yard. Tannery Street climbs straight up the foundry hill (chosen): cobbles, narrow houses both sides, the pump and the water tower near the bottom (tower on the right going up, chosen) with the old churchyard behind it; the cinder path runs behind the left-hand houses (chosen). At the top, the gate in the foundry's north fence, the pattern shop beside it on the right, the slag heap and the gap to the left (chosen). The long yard runs between dead cranes to the windowless casting house, its great doors facing the gate (chosen); the seven stacks stand in a row across the back, the tallest at the left end, nearest the bend; the dead buildings stand round the yard, the fallen-roof one at the back. Cinder Row lies past the tracks along Cinder Hill's foot, facing the rail yard (chosen); the church crowns Cinder Hill, doors facing down to the river (chosen). After the pour, new streets spread past Cinder Row toward the bend (chosen). The layout never moves; only the light changes.",
+  "Htown": "Htown is flat to the edge of the world under a white sky. The freeway, six lanes each way, runs through it with a feeder road on each side (one North Freeway throughout, chosen); from Larkspur the sun sets behind it. Larkspur Drive runs straight into the near feeder road: one-story houses all alike, brick fronts, siding sides, carports, chain-link, window units, and one tree, the Moreaus' live oak, the only green for four blocks. The Moreau house stands on the last block, several houses up from the corner streetlight. On its front step facing the street, the freeway end is to your right, the carport on the left, the Fontenots next door on the right (all chosen); the Nguyens live across the street. Inside (chosen): front room at the front on the carport side, kitchen behind it on the carport; a dark hall from the front door toward the freeway side, bathroom and front bedroom on its street side, hall closet, Delia's back bedroom and Esther's back corner room on its back side. A short ride along the feeder road, behind the Moreaus' row, the overpass curves over the freeway toward Airline (chosen); the other way, a dark stretch: the Whataburger alone, then Alvarado Tire & Brake, then the dialysis clinic (chosen order). Across the freeway, a few blocks off and alongside it, runs Airline (chosen side): from the overpass road, the library with the pool behind, the Fiesta's bus shelter two miles from the house, the botánica at Tidwell, Ortega's sign, the cemetery, Oak Village, then Oak Forest (chosen order); the Fountain Terrace this side of Tidwell, St. Rose beyond (chosen). Northwest is up the freeway, Spring Branch and the Medical Center across town, the stacked interchange toward downtown's towers (chosen); refineries lie east."
+ },
+ "topology": {
+  "agnes_house_gull_lane": {
+   "where": "A house on Gull Lane, the lane that climbs from the south end of Front Street toward the hill (chosen); the sculptor walks down the hill to it on Tuesdays and back up alone at ten.",
+   "sees": "Inside: the kitchen table, and the front room with the chart over the sofa and the violet-gold scrap beside it. The front window looks onto the lane, the hill rising above it (chosen)."
+  },
+  "airline_cemetery": {
+   "where": "Off Airline across the freeway, out past the botánica and Ortega's sign: a flat cemetery inside a chain-link fence, plastic flowers on the graves, one big pecan tree. Delia's stone stands in its shade, in dry grass.",
+   "sees": "The pecan's shade overhead; low stones and plastic flowers baking in the sun around it; the chain-link fence with the car pulled up beside it; Airline's low shops beyond (chosen)."
+  },
+  "airline_public_pool": {
+   "where": "The public pool on Airline, across the freeway from Larkspur, behind the library: water inside a chain-link fence, a gate with a curb beside it, the library's parking lot outside the fence.",
+   "sees": "From the curb by the gate: the parking lot, the library, Airline beyond, the heat coming up off all of it. Behind, through the chain-link, the pool and the towel stand (chosen)."
+  },
+  "alvarado_office": {
+   "where": "Ruth's desk at Alvarado Tire & Brake on the near feeder road: a small office behind the counter, the shelf above the desk holding forty-one green ledgers, spines lettered in black marker, the oldest gone soft and brown.",
+   "sees": "No window of its own (chosen). Through the doorway, the counter and the shop's glass front onto the lot, the feeder road and the freeway; the bays' impact guns through the wall."
+  },
+  "alvarado_tire_brake": {
+   "where": "Alvarado Tire & Brake on the near feeder road, along from the Whataburger (chosen): open bays, the glass-fronted counter office beside them (chosen), the apartment upstairs, a concrete lot out to the road.",
+   "sees": "Out the bay door: the lot, the feeder road, the freeway roaring at the end of it. From the bay, the counter through the glass; the building's shade along one side, for tailgate lunches."
+  },
+  "arcade_under_sharp": {
+   "where": "The basement under Sharp, at the north end of Front Street (chosen end); stairs at the back of the room climb up into the street.",
+   "sees": "No windows (chosen): rows of cabinets, backs off, faces lit green; the black cabinet in the corner with its ten green lines; the stairs going up to the street door."
+  },
+  "attic_spring_branch": {
+   "where": "The attic over a customer's house in Spring Branch, across town from Larkspur: low rafters, joists to kneel on, pink insulation, the evaporator coil, the ladder down through the hatch.",
+   "sees": "Nothing outside, no window (chosen): only the flashlight beam on the coil and the froth of bubbles on its U-bend, the pink haze hanging in the light, the roof deck close overhead with the rain loud on it."
+  },
+  "back_bedroom": {
+   "where": "Delia's old room, the back bedroom on Larkspur: on the back side of the hall, sharing a wall with Esther's corner room (chosen); her old bed and the trundle bed Ray built.",
+   "sees": "One small window in the back wall with its unit (chosen), onto the backyard, the chain-link and the shed (chosen); Esther's unit running through the wall; the door onto the dark hall."
+  },
+  "beach_below_pier": {
+   "where": "The beach under the pier at the north end of the waterfront, running south below the seawall, past the slip and under the chapel bluff (chosen), to its thin far south end.",
+   "sees": "Pier pilings and planks overhead, the seawall twelve feet high on the land side, the bay on the other; silver driftwood along the high-tide line; far south, the sand going smooth and gray, then not quite there."
+  },
+  "botanica_airline": {
+   "where": "The botánica on Airline at the corner of Tidwell, across the freeway: a narrow shop in a strip center with half its letters out, a washateria on one side, a check-cashing place on the other.",
+   "sees": "Inside, the glass counter and Doña Chela's stool, the top shelf behind lined with tall candles, the faceless girls among them. Out the front glass: the strip center's lot, Airline's traffic, the Tidwell corner (chosen)."
+  },
+  "casting_house_floor": {
+   "where": "The long windowless shed at the end of the yard: great doors in the north end facing the gate (chosen), five furnaces in a row, number one nearest them, the pit at the south end; the small door near the pit end (chosen).",
+   "sees": "Ladle rails vanish into the roof's dark; water threads down at the north end. From number two's steps: the doors, the gate, the road to the bend."
+  },
+  "casting_house_pit": {
+   "where": "Sunk ten feet into the floor at the south end of the casting house, past number five; an iron ladder at each corner (the gray ones use the northwest), floor plates between it and the south wall.",
+   "sees": "The gray men in rows of ten face north, up the shed toward the great doors and the gate. Nail-marks score the pit wall; behind, the blank south wall and its crack."
+  },
+  "chapel_bluff": {
+   "where": "The burial ground on the bluff behind the chapel, on its bay side, at the south end of town (chosen side).",
+   "sees": "Above the graves, the chapel's west wall with the round window; below, the drop to the beach and the bay; north along the shore, the seawall, the harbor, the pier and the north hill, small and gray (chosen)."
+  },
+  "chapel_exterior": {
+   "where": "The bench against the chapel's street wall beside its double doors, which face Front Street and the hill (chosen); the round window is at the far end, over the bay.",
+   "sees": "Across the street, the gorse path starts up the hill to the sculptor's yard (chosen); the coast store's crab is just down the street (chosen). The bay is behind the chapel, out of sight: you hear the bell buoy."
+  },
+  "chapel_home_sunroom": {
+   "where": "The home behind the chapel, on the bluff on its bay side beside the graves (chosen); its sun room has a side window you can look in at from outside.",
+   "sees": "Inside, four chairs in the flat light, faces turned up; the sun room's glass looks out over the bay (chosen)."
+  },
+  "chapel_interior": {
+   "where": "Inside the chapel on the south bluff: altar and great round window at the bay end, double doors at the back opening onto Front Street (chosen), windows along both walls.",
+   "sees": "The round window faces the bay: colored glass, the girl, candles on its sill; at the very end, plain glass showing real fog over the bay and a gull. Through the open back doors, gray morning and the street."
+  },
+  "chapel_organ_loft": {
+   "where": "A narrow loft at the front of the chapel, by the altar end where the organ has always stood, up a narrow stair behind the vestry (chosen placement).",
+   "sees": "Over the rail, the aisle and pews down to the double doors at the back; the round window close beside; too high an angle to see a face on the aisle floor; organ pipes rising into the dark under the roof."
+  },
+  "church_altar_wall": {
+   "where": "Behind the altar and its steps, at the uphill end of the church farthest from the doors (chosen); plaster until the flood, then a shell-gray surface nearly to the beams.",
+   "sees": "Door-sized bright pictures in rows, the dark Ravensway one bottom left with its pencilled note; the little shoes on the altar cloth, toes to the wall, lamps beneath. Turned round: pews, niches, the oak doors and loft."
+  },
+  "church_nave": {
+   "where": "The body of the church atop Cinder Hill, from Gregor's oak doors, facing down toward the rail yard and river (chosen), to the altar; the empty loft over the doors, the font at the back.",
+   "sees": "Kneeler-less pews, lamps, dark beams and slate; seven niches of smooth stone girls, the gouged one by the doors (chosen). Arched leaded windows look toward Tannery Street one side, the bend the other (chosen)."
+  },
+  "church_vestry": {
+   "where": "A small room off the altar end of the church, its door opening into the nave (chosen): a table with the lamp and the stacked order slips, a coat hook by the door.",
+   "sees": "One window, rain on it at night, facing across the rail yard toward the lamps of Tannery Street and the dark foundry hill (chosen). Through the shut door, the nave where the congregation waits."
+  },
+  "cinder_hill_church": {
+   "where": "The top of Cinder Hill above the rail yard: first bare clinker, thistle and one dead hawthorn, then the stone church, doors facing down the hill (chosen), two lamps beside them, narrow houses near.",
+   "sees": "Below, the rail yard where the stone cars stop at the hill's foot, the river beyond; from the doors, left, Tannery Street climbing to the stacks; right, the road round this hill to the bend."
+  },
+  "cinder_row": {
+   "where": "Eleven narrow, thin-walled houses past the tracks along Cinder Hill's foot, facing the rail yard (chosen), running from the one lamp at the hill's bottom, where the Kos house ends the row (chosen), toward Tannery Street.",
+   "sees": "In front, the rail yard and the river; left across the yard, Tannery Street's lamps climbing to the foundry. At the lamp end, the path up to the church, the road to the bend."
+  },
+  "coast_store_crab": {
+   "where": "At the south end of Front Street on the land side (chosen side), just short of the chapel bluff; the big faded red plaster crab sits over the door, claws raised like a boxer.",
+   "sees": "From the step: Front Street, the seawall and the bay; north, the waterfront running a quarter mile to the pier, from whose end the crab's eyes can be seen; south, the chapel on its bluff (chosen)."
+  },
+  "dialysis_clinic": {
+   "where": "A long low building on the North Freeway feeder road, past Alvarado's (chosen): cracked-asphalt lot, a smiling cartoon kidney on the sign out front. Inside, cold: twenty-two recliners in two rows.",
+   "sees": "People under blankets, machines beside each chair, the plastic family chair, the television in the corner on the Spanish channel. Windows on the lot, blinds down (chosen): slats of sign, feeder road, freeway."
+  },
+  "doll_house_bed": {
+   "where": "Doll Pruitt's own house, not the diner (the diner building's only bed is upstairs), on the streets behind Front Street (chosen).",
+   "sees": "A dark bedroom with June asleep; rain loud on the roof and the window (chosen). The waterfront and the diner's neon are out of sight from here (chosen)."
+  },
+  "esther_bedroom": {
+   "where": "Esther's room on Larkspur: the back corner room on the freeway side, last door on the hall's back side. The side wall beyond the bed backs onto the side yard, chain-link, the Fontenots' carport.",
+   "sees": "One window, in the back wall, the unit in its lower half: the backyard, and over the roofs the overpass's truck lights (chosen). Once, in the side wall, a white door: wet step, green grass, rain."
+  },
+  "faust_bookstore": {
+   "where": "The old Hennessey bookstore on Front Street, north of the Theater and south of the empty shopping center, on the land side (side chosen); stove at the back, the room with the round window upstairs.",
+   "sees": "Through the front window, Front Street, the seawall and the bay (chosen); inside, canvases, paint and take-out bags stacked so deep you can't see the floor."
+  },
+  "feeder_road": {
+   "where": "The near feeder road, from the van: Ray's road home to the end of Larkspur, beside the freeway, past lots and low buildings, overpasses rising off it.",
+   "sees": "The freeway on one side, close, going on and on, flat to the edge of the world; lots and roofs on the other (chosen). In the flood, water to the hubcaps, underpasses turned lakes; in the blackout, only headlights."
+  },
+  "feeder_road_overpass": {
+   "where": "The overpass a short ride along the near feeder road from Larkspur's end, on the back-yard side of the Moreaus' row (chosen): a long concrete curve over the freeway toward Airline.",
+   "sees": "From the top railing: six lanes each way below; downtown's towers gray in the haze one way; roofs, parking lots, water towers, a Fiesta sign, freeways looping far off; back toward Larkspur, the one green tree."
+  },
+  "fence_gap": {
+   "where": "In the foundry's north fence, left of the gate as seen from Tannery Street, past the slag heap where the cinder path comes up (chosen): a last post alone in the clinker, six yards of air, fence again.",
+   "sees": "Through it, the long yard between the dead cranes to the casting house's small door. Behind, the slag heap, the backs of Tannery Street, the church across the rail yard (chosen)."
+  },
+  "fiesta_back_lot": {
+   "where": "The dark lot behind the Fiesta on Airline, closed since the storm, a few blocks from the freeway; it runs back from Airline behind the store, the Volvo parked at its back end (chosen).",
+   "sees": "The store's dark back wall (chosen), empty asphalt, one orange light buzzing on a pole at the far end by Airline, where a truck goes by; the freeway heard, unseen, a few blocks off."
+  },
+  "fiesta_bus_shelter": {
+   "where": "The bus shelter on Airline in front of the Fiesta (later a Family Dollar), at a light, across the freeway: two miles from Larkspur on foot, past the library and the pool.",
+   "sees": "From the bench: Airline's traffic, the light, the Fiesta's front and sign behind; the 44 stops here. In the blackout, nothing lit: the van's headlights in the empty road, the sky full of stars."
+  },
+  "fish_market_dumpster": {
+   "where": "In the alley behind the old fish market, a step off Front Street near the slip at the south end (chosen).",
+   "sees": "Inside the dumpster: dark, collapsed crates, wet newspaper gone to paste, a rotted crab pot. From the alley: rusting walls and, at its mouth, a slice of Front Street (chosen)."
+  },
+  "foundry_dead_buildings": {
+   "where": "The dark buildings round the yard: the pattern shop by the gate; the cupola house, coal shed and offices up their iron stair (chosen: inside the yard); at the back, the long low building with the fallen roof.",
+   "sees": "Inside, a century's dust with small stocking-prints. Through the broken wall: the yard and the casting house. From the town below, the searching lamp shows moving through them."
+  },
+  "foundry_gate": {
+   "where": "At the top of cobbled Tannery Street, in the north fence: the barred gate, chained, later open, its rusted chain in the grass at the line where it would shut; the pattern shop on its right, the gap on its left (chosen).",
+   "sees": "Through the bars: dead cranes, the long casting-house roof, seven stacks. Turned round: Tannery Street running down, the rail yard and river, the church to the right."
+  },
+  "foundry_yard": {
+   "where": "The long cinder yard from the gate, between the dead cranes, to the casting house's great doors (chosen); a siding holds the ore and coke cars, the boiler house with whistle and iron ladder by the casting house (chosen).",
+   "sees": "The seven stacks across the back, the dead buildings round them, the fallen-roof one where Marta's lamp comes out; at the front, the open gate and the town below."
+  },
+  "fountain_terrace": {
+   "where": "Esther and Joel's upstairs apartment at the Fountain Terrace, just off Airline on the near side of Tidwell (chosen); no fountain, no terrace. Front room with a wobbling ceiling fan, kitchen table, bedroom with a window unit.",
+   "sees": "Their window looks down on the parking lot: the one light by the dumpsters, Joel's truck, Airline's traffic past the lot's end (chosen). In the bedroom, the fist-shaped hole by the door."
+  },
+  "front_street": {
+   "where": "The main street, north–south behind the seawall: coast store and crab at the south end, then the Missing Link, Theater, bookstore, empty shopping center, and Sharp at the north end (chosen), where the north road bends uphill.",
+   "sees": "From its middle: shopfronts on the land side, seawall and bay on the other; north, the pier and the glass house on its hill; south, the crab and the chapel on its bluff."
+  },
+  "glass_house_kitchen": {
+   "where": "The kitchen of the glass house on top of the north hill, on the side that faces down the north road (chosen).",
+   "sees": "Glass walls running with rain; Beatriz's chair by the window looks down the north road to the end of Front Street, the pier and the bay (chosen); behind her, the table and the stove."
+  },
+  "glass_house_room": {
+   "where": "A room in the real glass house on a hill over the ocean at Yachats, up the coast from the real Small Wood: the old world, not the game.",
+   "sees": "Through the open window, the sound of the sea, and below, the beach with the holed black rock in the shallows (chosen); inside, the chair, the gray box, the small table with the green ledger slip."
+  },
+  "glass_house_round_room": {
+   "where": "Beatriz's small room at the top of the glass house stairs, once a closet; solid-walled, unlike the rest of the house (chosen), with one round window.",
+   "sees": "Through the round window, down the hill over the town roofs to the waterfront and the bay (chosen); inside, the narrow bed, the chair by the window, the shelf with the cigar box."
+  },
+  "glass_house_study": {
+   "where": "The study at the northeast corner of the glass house on the north hill, with the long desk and the screen.",
+   "sees": "Through the house's glass, the bay to the west going silver in the afternoon, light coming in white off the water; through its own north and east glass, the hilltop grass falling away (chosen)."
+  },
+  "gull_lane_door": {
+   "where": "On Gull Lane, between the Victorian house and the concrete block: a weathered wooden door set in a fence, with a spiral on it and a heavy knocker.",
+   "sees": "Shut: the lane and the two buildings either side. Open: purple light around the frame, and shelves going up past anything you can imagine."
+  },
+  "halasz_doorstep": {
+   "where": "Gregor Halasz's front step, partway up the left-hand side of Tannery Street going up (chosen); the door opens into a hall with coat hooks, Tibor's carving shed behind the house (chosen side).",
+   "sees": "The wet cobbles and the doors across the street; uphill, the gate and the dark foundry; downhill, the pump, the water tower and the rail yard."
+  },
+  "hedda_kitchen": {
+   "where": "The back room on the ground floor of the Varga house, high on the right-hand side of Tannery Street going up (chosen): stove, bench, table, the clock on the shelf, the pail by the door.",
+   "sees": "One window, above the roofs of the lower Tannery Street houses, going brown to blue to black at dusk, gray at dawn. Through the door, the hall, stairs and street door."
+  },
+  "hermann_nursery": {
+   "where": "The hallway outside the nursery at Hermann Hospital, across town from Larkspur (chosen): a long window of glass onto the nursery, the nurses' station around the corner, the ward down the hall.",
+   "sees": "Through the glass, twelve bassinets in two rows under yellow lights; at the end of the second row, in the corner, the pink card MOREAU, GIRL. The hall empty both ways at night; no outside window (chosen)."
+  },
+  "hospital_garage": {
+   "where": "The parking garage at the Medical Center, across town from Larkspur (chosen), fourth floor: Joel's truck nosed in against a concrete wall, engine running, air on high, in the heat.",
+   "sees": "Through the windshield, only the concrete wall, close. Around the truck the low concrete ceiling and other parked cars; the open side of the deck lets in white heat and glare (chosen)."
+  },
+  "humming_room": {
+   "where": "Not in the town: inside every gray one in the pit, entered by stepping into one (Pavel's, third row). A little dark room that moves a little and hums, smelling of pharmacy and old coffee.",
+   "sees": "No view out: a blue glow from below on the waiting man's face, a radio low, his hand holding an old man's hand; at the end he looks up toward the room's door."
+  },
+  "interchange_top_ramp": {
+   "where": "The shoulder at the top of the highest ramp of the big interchange, five freeways stacked six high, far from Larkspur toward downtown (chosen); the Volvo stopped, hazards on.",
+   "sees": "Ramps looping below like dropped ribbons; trucks roaring past, rocking the car; downtown's towers in the haze; refineries off to the east, flares like candles; lights to the edge of the world."
+  },
+  "kos_bedroom": {
+   "where": "Upstairs front of the narrow house at the end of Cinder Row, by the one lamp at the bottom of Cinder Hill (chosen): the bed, the shuttered window; the tin lamp on its hook by the door below.",
+   "sees": "Through the shutters, the frozen rail yard just below, the river beyond; left across the yard, Tannery Street and, up the far hill, the dead foundry buildings where the searching light moves."
+  },
+  "kos_kitchen": {
+   "where": "The ground-floor kitchen at the back of the narrow house at the end of Cinder Row (chosen): Andras's chair at the bare-wood table, the stove, the cupboard; the bolted street door on the rail-yard side.",
+   "sees": "Gray light through one window onto the bare slope of Cinder Hill behind the row, the church above (chosen). Through the house, the street door to the Row."
+  },
+  "larkspur_back_room": {
+   "where": "The back room on Larkspur, the one that used to have the stain: Esther's old back corner room on the freeway side, last door on the hall's back side; Teo sleeps here now.",
+   "sees": "The old unit in the back window, its switch under brown tape, DO NOT; through the glass, the backyard and dusk over the roofs toward the freeway (chosen). The side wall is plain eggshell white now."
+  },
+  "larkspur_front_step": {
+   "where": "The Moreaus' front step on Larkspur: steps with a rail up to the porch under its roof, the front door and its two-tone bell behind; the live oak twenty feet out, carport side.",
+   "sees": "The yard and the oak, cicadas loud in it; heat coming off the street in waves; to the right, several houses down, the last streetlight at the feeder road, the freeway, the sun going down behind it."
+  },
+  "larkspur_front_yard": {
+   "where": "The Moreaus' dead front yard: the live oak twenty feet from the step on the carport side, limbs over the carport and roof, a bike ring worn round its trunk; chain-link.",
+   "sees": "The same houses up and down, the Nguyens' across the street, the sidewalk heaved by roots; to the right, the end of the block, the feeder road, the freeway, truck lights sweeping under the overpass."
+  },
+  "library_steps": {
+   "where": "The front steps of the library on Airline, across the freeway from Larkspur, between the Fiesta and the way home; the public pool sits behind the building.",
+   "sees": "From the top step: Airline in front with its traffic and heat, the library's parking lot to one side (chosen), the pool's chain-link showing round the side of the building (chosen)."
+  },
+  "low_tide_shelf": {
+   "where": "A shelf of wet rock below the pier at the north end, uncovered only at the year's lowest tide, where the town is thin.",
+   "sees": "Down through the water, faint and wobbling, the real town: a shorter pier, a white shed, a small cartoon crab over a store, strange cars, gray bands in a shop window, and the real north road running down to the water."
+  },
+  "lund_house_gull_lane": {
+   "where": "The Lund house on Gull Lane, the lane climbing from the south end of Front Street toward the hill (chosen); Bea was born in it and later lives there with Hester.",
+   "sees": "Inside: the sink, the upright in the front room, the hall where the brown coat goes on. The front window looks onto the lane (chosen); the chapel is a short walk away (chosen)."
+  },
+  "margit_house": {
+   "where": "The lowest house on the left-hand side of Tannery Street going up (chosen): one wall shared with the Benedeks' uphill, the far brick end wall toward the rail yard and Cinder Row.",
+   "sees": "The front window looks onto the foot of Tannery Street and the pump (chosen). The far wall is blank (chosen): Cinder Row, across the frozen rail yard, comes through the plaster as sound, not sight."
+  },
+  "marit_cabin": {
+   "where": "The small cabin below deck on the Marit, on her mooring in the harbor off the seawall (chosen: midway between the slip and the breakwater).",
+   "sees": "The narrow bunk against the bulkhead, rain drumming on the deck overhead; through small portholes (chosen), the harbor water and the lights along Front Street."
+  },
+  "missing_link_booth": {
+   "where": "The booth by the Missing Link's front window that nobody sits in; the painting of the diner hangs on the wall over it, beside the real window.",
+   "sees": "Through the window, Front Street, the seawall bench and the harbor (chosen). From the register you can see the painted window and the real one side by side."
+  },
+  "missing_link_counter": {
+   "where": "Inside the Missing Link, on the land side of Front Street at the south end of the waterfront, facing the slip (chosen); the kitchen door at the back opens on the back stairs.",
+   "sees": "Through the front windows, across Front Street, the seawall, the slip and the harbor, rain coming sideways off the bay; behind the register, the shelf with the bronze hands."
+  },
+  "missing_link_front": {
+   "where": "The view from the middle of Front Street at its south end, the seawall and the bay at your back, facing the diner on the land side.",
+   "sees": "The diner front: blue neon in the window, the window full of morning, the door with its bell, the bench outside, the striped awning. To the right, farther south, the coast store's crab (chosen); the hill above the roofs."
+  },
+  "missing_link_phone_booth": {
+   "where": "At the back of the Missing Link by the restrooms, the far end from the front door.",
+   "sees": "No window (chosen): a black, heavy dial phone in a booth with a folding door. Through the door left half open, the length of the diner to the counter and the front windows."
+  },
+  "moreau_bathroom": {
+   "where": "The bathroom on Larkspur, off the dark hall on the street side, partway down, before Esther's door and the front bedroom at the end (chosen): a tub, a sink, a tile floor.",
+   "sees": "The door, open a crack, onto the dark hall with its dead bulb; further down the hall, Esther's door and the front bedroom's door closing the end (chosen). A small frosted window high over the tub (chosen)."
+  },
+  "moreau_carport": {
+   "where": "The carport along the Moreau house's side away from the freeway (chosen): concrete slab, drain and crack, the kitchen door and window on the house wall, the old maroon bike against a post.",
+   "sees": "Out the open front, under the oak's limbs: the yard, the street, and to the right the block's end and the freeway, a huge white sky. Ants climb the bike from the drain."
+  },
+  "moreau_front_room": {
+   "where": "The front room on Larkspur, front of the house on the carport side, kitchen behind, the front door opening at the head of the dark hall (chosen). Ray's chair, later Teo's; the TV; carpet.",
+   "sees": "The front window onto the porch, the live oak close outside, the walk, the street and the Nguyens' house across it; to the right, down the block, the freeway end (chosen)."
+  },
+  "moreau_hall": {
+   "where": "The hall on Larkspur, its bulb out for decades: it runs from the front door, by the front room and kitchen, toward the freeway side of the house, linoleum underfoot (chosen).",
+   "sees": "On the back side, the hall closet first, then Delia's back bedroom, then Esther's door last; on the street side, the bathroom; the front bedroom's door closing the far end (chosen). Light only from the front room behind."
+  },
+  "moreau_kitchen": {
+   "where": "The kitchen on Larkspur, behind the front room on the carport side (chosen): linoleum, stove, sink, the table under the fluorescent ring set for six (later seven), the Alvarado calendar by the phone.",
+   "sees": "The window over the sink, by the table and Esther's chair, and the screen door both give on the carport: the old maroon bike against its post, the drain where the ants come up."
+  },
+  "moreau_parents_bedroom": {
+   "where": "Ruth and Ray's room, the front bedroom on Larkspur: the front corner on the freeway side, its door closing the hall's far end (chosen); the bed, the lamp and the chair beside it.",
+   "sees": "One window onto the front yard, the live oak off to the left by the carport, and the street; the curtain moves when it's open. To the right, down the block, the last streetlight (chosen)."
+  },
+  "nils_kitchen": {
+   "where": "Nils and Marit Sorensen's kitchen, in a house on the inland streets of town (chosen), with a window that faces up toward the north hill.",
+   "sees": "From the kitchen window, the north hill over the roofs and the glass house on top, lit blue all night; inside, the table and the kitchen clock."
+  },
+  "north_hill_glass_house": {
+   "where": "The top of the north hill, up the north road from the north end of Front Street: the glass house, its long west wall and empty high-corner frame over the bay, the crooked fence post and gate in the grass.",
+   "sees": "Below to the west, the bay going black, pewter, silver; the pier and the copper fish under the hill (chosen); the town strung south along the shore."
+  },
+  "northwest_hospital_room": {
+   "where": "A room in the hospital at Northwest, out along the freeway from Larkspur, on an upper floor (chosen): Delia in the bed, the door to the hall, Esther at the window with the baby.",
+   "sees": "The window looks out at the freeway: lanes of traffic going both ways below, the flat city beyond under a white sky (chosen)."
+  },
+  "oak_forest_backyard": {
+   "where": "Behind a customer's house in Oak Forest, out along Airline beyond the Fiesta (chosen), days after the storm: bare dirt, the condenser on its slab against the house's back wall.",
+   "sees": "The back wall with its kitchen window (chosen); the yard and a storm-battered fence (chosen); overhead, for once, not a white sky but a scrubbed blue one."
+  },
+  "oak_village_room": {
+   "where": "Yesenia's room at the Oak Village home on Airline, second floor, on the side of the building that faces its parking lot and the freeway a few blocks off (chosen).",
+   "sees": "The window: the parking lot below, heat shimmering off the cars, the freeway beyond them. Inside, her chair by the window, the cold of the AC; the door to the stairs behind her."
+  },
+  "ocampo_kitchen": {
+   "where": "The Ocampos' kitchen, in a house on the streets behind Front Street (chosen), with a back door where boys knock and the stairs close by.",
+   "sees": "Through the back door, a wet back lane in the rain (chosen); inside, the stove, the table, and the stairs with the banisters Beatriz listens through."
+  },
+  "pattern_shop_roof": {
+   "where": "The flat tar roof of the long low pattern shop beside the gate, on its right as seen from Tannery Street (chosen); the iron stair runs down its outer wall to the street, the far edge drops to the yard.",
+   "sees": "Facing the stacks: yard, cranes, casting-house roof, seven stacks, the tallest at the left, nearest the bend. Facing the town: Tannery Street, Cinder Row, the church right, the bend."
+  },
+  "pier7_shed": {
+   "where": "The shed at the end of the long pier, Pier 7, at the north end of the waterfront; its door opens onto the planks back toward town (chosen).",
+   "sees": "No window (chosen): the cat on the barnacled sea chest, plain wood banked round it, the newsprint strip and the pier painting over the chest, the coat on the door. Through the doorway, fog and the planks."
+  },
+  "pier_end": {
+   "where": "The end of the long pier at the north end of the waterfront, angled to look back down the town (chosen); past the shed and rail the planks run into gray and stop.",
+   "sees": "Looking back: Front Street's lights, the dark glass house on the north hill near at the left, the crab's eyes and the diner a quarter mile off, the chapel's round window at the far end. Seaward, fog."
+  },
+  "rail_yard": {
+   "where": "The flat at the foot of Cinder Hill, between Cinder Row and the river, where the tracks come in from the bend and the cars stop level with the hill's foot; the one lamp stands at the hill's bottom.",
+   "sees": "Inland: Cinder Hill behind the Row, the church on top; to the right, Tannery Street's faint lamps climbing to the gate, the pattern-shop roof and the stacks. Behind, the river."
+  },
+  "rail_yard_road": {
+   "where": "The bank road from the foot of the foundry hill, where Tannery Street comes down, past the wash stones, the rail yard, the lamp at Cinder Hill's foot, the coal tipple and the empty signal box, to the bend.",
+   "sees": "On the water side the river, often in fog; inland, the stacks black on the foundry hill, Tannery Street's lamps, the searching lamp in the dead buildings; ahead, the bend."
+  },
+  "real_driftwood_motel_office": {
+   "where": "The back office of the Driftwood Motel in the real Small Wood, Oregon; the text gives no street (chosen: on Highway 101).",
+   "sees": "A desk with a lamp, a paper cup and the gray box; through the window, right outside, the buzzing red vacancy sign with half its letters dead; a three-legged dog asleep on the floor."
+  },
+  "real_elks_lodge": {
+   "where": "The Elks Lodge on the real Front Street of the real Small Wood, Oregon, a short walk from the real pier.",
+   "sees": "Inside, the hall with the lights up after the wedding, cake gone to crumbs, cables at the back; outside, the real Front Street in fog toward the head of the pier (chosen)."
+  },
+  "real_garage_apartment": {
+   "where": "A garage apartment behind the cedar-shake tavern on the 101, in the real Small Wood, Oregon.",
+   "sees": "Inside: the kitchen table, the recliner, rain loud on the tin roof. Out the window, the back of the tavern in the rain (chosen); no sea in view (chosen)."
+  },
+  "real_heceta_frame": {
+   "where": "Heceta Frame & Matting on Highway 101 in the real Small Wood, Oregon: counter and register at the front, the mat-cutting room at the back.",
+   "sees": "From the counter, the corkboard of comic strips by the register and, through the front door and window, Highway 101 in the rain (chosen)."
+  },
+  "real_pier": {
+   "where": "The pier of the real Small Wood, Oregon, shorter than Small Wood's; near its foot, where the real north road comes down to the water, stand a white shed and a store with a small cartoon crab.",
+   "sees": "At its head the sign COOS BAY, GATEWAY TO THE DEEP BLUE, graffiti under it. From the rail, fog over the real bay where the planks stop; behind, the real town."
+  },
+  "river_road_bend": {
+   "where": "Past Cinder Row the bank road runs on as the river road, the river on your left walking toward the bend, to where road and rail line go round the shoulder of Cinder Hill.",
+   "sees": "The tea-colored river sliding toward the bend and out of sight behind the bluffs; the rail line coming round the same shoulder. Looking back: Cinder Row, the rail yard, Tannery Street climbing to the foundry."
+  },
+  "room_above_diner": {
+   "where": "The room over the Missing Link at the south end of the waterfront, up the back stairs from the diner's kitchen.",
+   "sees": "From its window: the harbor, the Marit on her mooring, and the end of the pier where the fog comes in, at the far end of the waterfront. Inside, walls of drawings, the made bed, Doll's picture over it."
+  },
+  "room_over_bookstore": {
+   "where": "A room over the old Hennessey bookstore on Front Street, between the Theater and the empty shopping center.",
+   "sees": "Its round window looks across Front Street to the seawall and the bay (chosen); inside, the table, the bed with the bookstore's cat on it, and the doorway to the stair."
+  },
+  "rosas_front_room": {
+   "where": "The front room of the narrow house on Tannery Street (chosen: the old Varga house, high on the right going up): the stove on the back wall by the hall doorway (chosen), Rosa's slate on the table, the rag rug.",
+   "sees": "The street window looks across Tannery Street, over the roofs opposite, to Cinder Hill and its church (chosen). The back doorway leads through the hall to the street door."
+  },
+  "sculptor_kitchen": {
+   "where": "The kitchen of the sculptor's house on the hill above the south end of town (chosen); its door, with the step, opens on the side yard where the coil stands.",
+   "sees": "Through the open window, the side yard and the coil; from the step, the town spread out below, Front Street's lights, the Theater marquee, the diner's blue neon, the bay beyond. Inside, the bread box and the chart."
+  },
+  "sculptors_yard": {
+   "where": "The sculptor's side yard on the hill above the south end (chosen), up the gorse path from the chapel; the iron kelp gate hangs at the corner post where the violet-gold gull stands (chosen).",
+   "sees": "Below: the chapel on its bluff, the crab, the diner's blue neon, Front Street's lights, the Theater marquee, the bay, far off the pier with a tall shape at the rail; Almost Dusk over the Theater."
+  },
+  "seawall": {
+   "where": "The seawall, two feet wide, on the bay side of Front Street from the slip at the south end to the breakwater at the north, the beach twelve feet below.",
+   "sees": "One side, the beach and the bay going silver; the other, Front Street's shopfronts and the diner's window. North, the copper fish turning at the breakwater's tip. Just past the bench opposite the diner, the hidden lip (chosen)."
+  },
+  "sharp_club": {
+   "where": "Sharp, the club at the north end of Front Street (chosen end), near where the north road bends uphill; three dance floors, a bowling alley, and the arcade downstairs.",
+   "sees": "On the top floor, through the glass ceiling, the stars over the bay; from the deejay booth at the top of the stairs, the whole top floor and its dancers."
+  },
+  "sorensen_boat_shed": {
+   "where": "The Sorensen boat shed beside the slip at the south end of the waterfront (chosen); the fallen pane leans on its harbor-facing wall beside the door.",
+   "sees": "Facing the pane, the harbor is at your back; in the glass, the bay of that August afternoon, the north hill and the glass house, a tiny figure reaching on the scaffold. From the door, the slip and the moorings."
+  },
+  "south_wall_crack": {
+   "where": "In the casting house's south end wall of old black brick, beyond the pit across a strip of floor plates: a narrow crack from the floor to a child's head height.",
+   "sees": "Facing it: brick rising into the dark, nothing at all inside the crack, no window. Turned round: the pit, and past it the length of the floor and the five furnaces to the great doors."
+  },
+  "st_rose_church": {
+   "where": "St. Rose of Lima, the family's parish, just off Airline across the freeway, out past Tidwell (chosen): a long nave of pews, a center aisle up to the altar, an organ.",
+   "sees": "From the aisle, pews on either side and the altar ahead; tall side windows letting in the white light (chosen). The Moreaus' pew, and two pews behind it, the young man sitting alone."
+  },
+  "st_rose_lot": {
+   "where": "The parking lot beside St. Rose, just off Airline (chosen), after the Christmas Eve Mass: fifty-five degrees, cold for Houston, quiet after the bells.",
+   "sees": "The lit church front on one side (chosen); parked cars and the green Volvo across the lot; beyond, Airline and the houses along it strung with Christmas lights."
+  },
+  "tannery_street": {
+   "where": "The cobbled street climbing straight up the foundry hill from the rail-yard road to the gate (chosen): narrow houses both sides, the pump and water tower near the bottom, the cinder path behind the left-hand houses.",
+   "sees": "Up: the gate, Lutz on the pattern-shop roof, the stacks behind. Down: the rail yard and river, Cinder Row and the church to the right, the road to the bend. Lamps both sides."
+  },
+  "teo_house_spring_branch": {
+   "where": "Teo's house in Spring Branch, across town from Larkspur, where the family eats now: a long table off the kitchen (chosen), a corner of the room where Yesenia sits.",
+   "sees": "The table set with many places and one more at the empty end; the kitchen door, Teo watching from it; Yesenia in the corner with her unlit candle; February light at the windows (chosen)."
+  },
+  "the_marit": {
+   "where": "Nils Sorensen's boat, on her mooring in the harbor between the slip and the breakwater (chosen); the night Lars drowned she was out at the mouth of the bay.",
+   "sees": "From her deck at the mooring: the seawall and Front Street, the slip and diner to the south, the breakwater, copper fish and pier to the north, the glass house above. At the bay mouth, dark sea."
+  },
+  "the_slip": {
+   "where": "The planked slip at the south end of the waterfront, where the seawall begins, across Front Street from the Missing Link (chosen), with pilings and a ladder down to the beach.",
+   "sees": "From its end, across the harbor water, the Marit on her mooring; north along the seawall, the breakwater and the pier a quarter mile off; behind, the diner's door."
+  },
+  "varga_bedroom": {
+   "where": "Upstairs at the front of the Varga house, over the front room, up the stairs from the hall (chosen): the big bed, Pavel's side where he lay all day with his boots on.",
+   "sees": "The window looks across the street to the roofs opposite and the church on Cinder Hill (chosen); up the street, the gate and the dark foundry buildings where the searching lamp moves at night."
+  },
+  "varga_front_room": {
+   "where": "The street-side ground-floor room of the Varga house, high on the right-hand side of Tannery Street going up (chosen), off the hall; chairs along its walls; later Rosa's front room.",
+   "sees": "Its window looks straight onto Tannery Street: the men walking up to the gate beneath it at six, the doors opposite and, over their roofs, Cinder Hill and the church (chosen)."
+  },
+  "varga_landing": {
+   "where": "The top of the Varga stairs, which rise from the hall beside the kitchen (chosen); the landing runs to the high front window (chosen), the basket on the top step as the flood rose.",
+   "sees": "Down the stairwell, brown water climbing the steps, chairs floating in the kitchen below. From the high window, Tannery Street running with the river, the roofs opposite, Cinder Hill."
+  },
+  "volvo_freeways": {
+   "where": "Inside the old dark green Volvo, square as a box, out on the city's loops and spokes at night (610, the Beltway, 59, 45, I-10 to the Energy Corridor), far from Larkspur.",
+   "sees": "Through the windshield and the open windows: lit lanes curving ahead, ramps and overpasses, the city flat and lit in every direction, downtown's towers in the haze; Esther's feet on the dash."
+  },
+  "wash_stones": {
+   "where": "Flat stones at the water's edge below the rail-yard road, just downstream of the foot of Tannery Street (chosen); the women wash here and the Professor sets his tripod.",
+   "sees": "Facing the water, the river moves left to right toward the bend, bluffs on the far bank (chosen). Behind, Tannery Street climbs to the foundry and the stacks; inland left, the rail yard and the church."
+  },
+  "water_tower_yard": {
+   "where": "Behind the water tower, which stands on the cobbles near the foot of Tannery Street, right side going up, by the pump (chosen): the churchyard, three elms, the stone with no dates, above the river (chosen).",
+   "sees": "Above, the tower's iron ladder and clock. Between the elms, the river below and, beyond the street, Cinder Hill and its church (chosen); up the street, the gate and stacks."
+  },
+  "whataburger_booth": {
+   "where": "Booth six at the Whataburger on the near feeder road, the window booth with the cracked vinyl, in the orange A-frame on its dark stretch, along from Larkspur away from the overpass (chosen).",
+   "sees": "Through the window: the lit lot, the feeder road and the freeway beyond it, then the dark. Inside: the counter, the glass doors, the trash can by the door."
+  },
+  "whataburger_lot": {
+   "where": "The Whataburger's lot on the near feeder road: the orange A-frame, the only lit thing for a mile either way, glass doors in front, dumpsters at the dark back edge.",
+   "sees": "The lit A-frame and its glass doors; the dark behind the dumpsters; the feeder road dark both ways and the freeway roaring at the end of the lot; at dawn, first gray light."
+  },
+  "yachats_beach": {
+   "where": "The beach below the real glass house at Yachats (Aria: the beach by our house), up the coast in the old world; dreamed, at evening.",
+   "sees": "Past a girl at the water's edge with her back turned: wet sand, and a black rock in the shallows with a hole the sea goes in and out of. The house on its hill is behind the viewer, out of frame (chosen)."
+  }
  }
 }

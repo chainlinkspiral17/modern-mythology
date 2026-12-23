@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 847: one map per world (SCUMM); the batch read.** Andy:
+"topology of small wood and various locales aren't consistent so far." Maps for
+Small Wood (the real town kept apart), Ravensway and Htown, read from the text on
+`lore/manuscripts/TOPOLOGY_BRIEF.md`, live in `lore/manuscripts/vol8_scumm/
+pictures.json` (`maps`, `topology`); each of 110 places' prompts carries where it
+sits and what is seen from it, winning over its direction. All 137 SCUMM pictures
+were generated before passes 846–847 landed: re-run the whole set. The readers'
+knots (text against itself, author's call): Small Wood — the bronze gull on the
+corner post (ch 2) or at the gate (ch 39); the slip and breakwater touching (ch 3)
+or the seawall between them (ch 6); the round window seen from the hill (ch 39)
+though it faces the bay. Ravensway — the bend south (ch 13) or north (elsewhere);
+the casting-house lamp "at the far end, at number one" from the great doors (ch
+16, 18) against the pit past number five (the flood); the Kos house lived in (ch
+17) or "empty for sixty years" (ch 20, 38); who dropped the gate chain and when
+(ch 13/20 against ch 38); Rosa's front room facing both the window and the street.
+Htown — Esther's back-corner window seen from the front yard (ch 21); the Fiesta
+shelter on the feeder road (ch 22) or on Airline (elsewhere). Draft 6 targets:
+Andy's SCUMM re-run read against direction and map; the Arcadeum's halls as a
+plan of their own if wanted.
+
 **2026-12-23 · pass 846: SCUMM's personality pass.** Andy: "too clean, too
 normal … quirky and weird and full of weird tics, the longer it is running";
 "the prompter needs a personality pass, the imagined small wood needs a boost,
