@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 837: merge_user_work.py — the pull over the user's Voice Studio work.**
+The user's pull stopped: their Steam Machine had kept Voice Studio takes into 11
+vol 6 scene files and voice IDs into the voice map, which the branch had since
+rewritten (drafts 6-24). A plain merge would leave conflict markers in scene JSON.
+`godot/tools/merge_user_work.py` merges key by key — the branch's file as the
+base, the user's "voice" keys (import_voice_dropins.patch_text) and voice IDs on
+top, backup + voice_map.js rebuilt, voice_rewrites merged — and marks every take
+whose words the branch changed since as REWRITTEN for the Voice Studio's 1c.
+Tested on a copy of the user's state (a08b7aee + 186 kept Sam takes + two voice-ID
+edits): 504 takes kept, every word the branch's, 95 lines flagged, vol 7
+untouched. CLAUDE.md points at it.
+
 **2026-12-23 · pass 836: names made unique, dates settled (vol 6 drafts 23-24, vol 7 draft 10).**
 Andy: "There are three Eileens and the story notes that. Change a Don. Fix the
 extra Kowalski and Henderson to unused names. Settle the other dates and names so
