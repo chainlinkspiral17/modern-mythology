@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch64_fare.jpg"
+   "src": "assets/backgrounds/vol9_new_road_deck.jpg"
   },
   {
    "t": "hide",
@@ -123,6 +123,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenue_ribbon_onramp_day.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+   "src": "assets/backgrounds/vol8_pattern_shop_roof_dusk.jpg"
   },
   {
    "t": "hide",
@@ -95,6 +95,10 @@
    "char": "Lutz",
    "expr": "serious",
    "text": "Don’t count it. Some things you don’t count."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
   },
   {
    "t": "narrate",
@@ -247,6 +251,10 @@
   {
    "t": "narrate",
    "text": "The nearest she ever came was that it was like the thing you do for someone when they’re getting dressed. You turn round. Not because there’s anything wrong. Because it’s theirs."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rosas_front_room.jpg"
   },
   {
    "t": "narrate",
@@ -407,6 +415,10 @@
    "text": "Good."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They went up Cinder Hill. Ilka in front again, calling, though there were fewer doors on the hill, and fewer people to turn. The church was dark."
   },
@@ -471,6 +483,10 @@
   {
    "t": "narrate",
    "text": "She didn’t touch the shoes. Ilka heard her not touch them; heard the long stillness of a hand held out and then put back in a pocket. Then she came back down the aisle, and Ilka put out the lamps, and they went out into the rain."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_yard.jpg"
   },
   {
    "t": "narrate",
@@ -703,6 +719,10 @@
   {
    "t": "narrate",
    "text": "She left the way she’d come."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
   },
   {
    "t": "narrate",

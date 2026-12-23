@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch31_small_print.jpg"
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "hide",
@@ -33,6 +33,10 @@
   {
    "t": "narrate",
    "text": "She has already turned back to her book."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house_mirrors.jpg"
   },
   {
    "t": "narrate",
@@ -65,6 +69,10 @@
   {
    "t": "narrate",
    "text": "Tonight I touch each one through the cotton as I pass, and the glass under the cloth is cold, colder than the night, the way a face is cold when you kiss it in a coffin."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -137,6 +145,10 @@
    "char": "Miriam",
    "expr": "serious",
    "text": "Then take the pillowcase off the mirror in the hall, before you go. Look at yourself once. So you know what you’re taking in there. So you know what to bring back out."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house_mirrors.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch32_index_of_lives.jpg"
+   "src": "assets/backgrounds/vol8_analysts_room.jpg"
   },
   {
    "t": "hide",
@@ -299,6 +299,10 @@
   {
    "t": "narrate",
    "text": "And on the back, where the answer went, it wrote nothing, and put the slip in the drawer, and closed it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_long_reading_room_dusk.jpg"
   },
   {
    "t": "narrate",

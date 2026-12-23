@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch32_index_of_lives.jpg"
+   "src": "assets/backgrounds/vol8_analysts_room.jpg"
   },
   {
    "t": "hide",
@@ -59,6 +59,10 @@
   {
    "t": "narrate",
    "text": "It had started the index in the fifteenth year."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_three_worlds_shelf.jpg"
   },
   {
    "t": "narrate",
@@ -119,6 +123,10 @@
    "char": "The Collector",
    "expr": "warm",
    "text": "She’s born. Somewhere. Out there."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_analysts_room.jpg"
   },
   {
    "t": "narrate",

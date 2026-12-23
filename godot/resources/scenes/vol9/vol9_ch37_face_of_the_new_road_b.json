@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch37_face_of_the_new.jpg"
+   "src": "assets/backgrounds/vol9_clinic_rest_room.jpg"
   },
   {
    "t": "hide",
@@ -75,6 +75,10 @@
   {
    "t": "narrate",
    "text": "I spit the pill into my scarf. Then I take my nightdress out of my bag and hang it over the mirror by its straps, and smooth the cotton flat, and only when it is covered do I open the door."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_cot_ward.jpg"
   },
   {
    "t": "narrate",
@@ -189,6 +193,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_rest_room.jpg"
   },
   {
    "t": "narrate",

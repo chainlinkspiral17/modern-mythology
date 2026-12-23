@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch39_last_visit.jpg"
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "hide",
@@ -29,6 +29,10 @@
   {
    "t": "narrate",
    "text": "Then she shook her head, the way you shake your head at an old dog that’s done something it always does, and turned and walked back the other way."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_home_sunroom.jpg"
   },
   {
    "t": "narrate",
@@ -61,6 +65,10 @@
   {
    "t": "narrate",
    "text": "They stayed like that. I watched them through the glass until I felt like a thief, and then I went and sat on the bench in front of the chapel and waited."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_exterior.jpg"
   },
   {
    "t": "narrate",
@@ -147,6 +155,10 @@
    "char": "Aria",
    "expr": "tired",
    "text": "Can I hear it? I know it’s quiet. I’d like to see it. One more time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard_day.jpg"
   },
   {
    "t": "narrate",
@@ -429,6 +441,10 @@
    "text": "I’ll manage."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_exterior.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I didn’t go in the chapel with her. Nobody did. She went in at dusk and the door shut behind her, and I sat on the bench outside where I had sat in the afternoon and listened, and heard nothing. No organ."
   },
@@ -439,6 +455,10 @@
   {
    "t": "narrate",
    "text": "She was in there a long time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",
@@ -467,6 +487,10 @@
   {
    "t": "narrate",
    "text": "I sat in the front pew and looked at it until the coil started up again behind the hill, faint, through the walls, a woman’s voice saying [i]okay[/i] to nobody, and then I went home."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",
@@ -639,6 +663,10 @@
   {
    "t": "narrate",
    "text": "I write it down. The date and the hour and the wind."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_low_tide_shelf.jpg"
   },
   {
    "t": "narrate",

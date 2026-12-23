@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch4_man_who_pays_for.jpg"
+   "src": "assets/backgrounds/vol8_real_elks_lodge.jpg"
   },
   {
    "t": "hide",
@@ -91,6 +91,10 @@
    "text": "Jay had five years on the boy he’d been, and some of the five were in his face, and Dean, standing there with his hands in the pockets of a coat that was too big for him in the arms, didn’t have a day."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_real_pier.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They walked out to the end of the pier afterward because it was one in the morning and there was nowhere else in Small Wood to walk to at one in the morning."
   },
@@ -157,6 +161,10 @@
    "text": "They walked to the end of the pier. It took longer than it should have."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sharp_club.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Sharp was the best job Jay Rose ever had."
   },
@@ -215,6 +223,10 @@
    "text": "and it was a woman singing in a language that wasn’t any language over a beat like a heart, and Kelly Lund stood at the edge of the booth with her mouth open until it ended, and said [i]where did you get that,[/i] and he said [i]I think it was for you.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_over_bookstore.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They had a room over the bookstore with a round window and a cat that belonged to the bookstore and slept on their bed out of contempt. She told him everything about Small Wood that Dean had never thought to ask."
   },
@@ -245,6 +257,10 @@
   {
    "t": "narrate",
    "text": "It was the only lie he ever told her, and he didn’t know it was one."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sharp_club.jpg"
   },
   {
    "t": "narrate",
@@ -291,6 +307,10 @@
    "text": "After that he only played the white sleeves."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_over_bookstore.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The fourth thing was which hand he wrote with."
   },
@@ -307,6 +327,10 @@
   {
    "t": "narrate",
    "text": "It took him a moment to know she was talking to him."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_beach_below_pier.jpg"
   },
   {
    "t": "narrate",
@@ -345,6 +369,10 @@
    "text": "Every one of them was a piece of a world nobody had dreamed, and nobody in Small Wood could see the difference, and he could, and it was the only thing he could see anymore that was his."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier7_shed.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He moved out to the shed at the end of the pier, at Pier 7, in the twenty-ninth year, the night Kelly Lund stood in the doorway of the room over the bookstore with her coat on and said a name over and over,"
   },
@@ -359,6 +387,10 @@
   {
    "t": "narrate",
    "text": "[i]Don’t open it.[/i] Jay didn’t open it. He put the plain wood around it on the floor, the way you’d bank a fire."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_real_heceta_frame.jpg"
   },
   {
    "t": "narrate",
@@ -529,6 +561,10 @@
    "text": "Jay Rose, he remembered later, had gone to Los Angeles the year he graduated and come back to deejay weddings, and then one October had stopped being anywhere at all, and his mother still put a notice in the paper every year."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_real_garage_apartment.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He slid the stick into the gray box on the kitchen table in the garage apartment behind the cedar-shake tavern at three in the morning, with the rain on the roof, and put the band on, and lay back in the recliner."
   },
@@ -543,6 +579,10 @@
   {
    "t": "narrate",
    "text": "He could feel that, faintly, the way you feel your own voice in your chest: the fog was his fog, the planks were the planks he would have pictured, and under them, like a smell in an old coat, was everyone who had stood here before him."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",
@@ -641,6 +681,10 @@
    "char": "Jay",
    "expr": "warm",
    "text": "That’s good. Keep it that way. Don’t stay."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier7_shed.jpg"
   },
   {
    "t": "narrate",

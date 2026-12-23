@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+   "src": "assets/backgrounds/vol9_los_canos_road.jpg"
   },
   {
    "t": "hide",
@@ -123,6 +123,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_los_canos_bar_step.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Los Caños was a town of eight hundred people and one bar, high in the mountains on the road to the coast, in a fold of the hills so steep that the houses had been built clinging to each other, and the bar had no name because, the owner said, everyone knew where it was."
   },
@@ -187,6 +191,10 @@
    "char": "Yaya",
    "expr": "serious",
    "text": "Well, now we have to be good."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_bar_with_no_name.jpg"
   },
   {
    "t": "narrate",

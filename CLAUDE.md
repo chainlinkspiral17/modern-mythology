@@ -84,7 +84,13 @@ touching code:
    (`--check` proves every word is in a node). SCUMM's look is Andy's
    deliberate exception to the no-retro rule: "256 color lucasarts/sierra
    graphic adventure video game from the 1990s." Por Puesto is "modern
-   south american magickal realism" — modern, the rule holds.
+   south american magickal realism" — modern, the rule holds — with
+   "weird, magickal, 1960s inspired visuals" (its colour and light, not a
+   period filter). Where each passage happens is `places.json` beside the
+   manuscript; `manuscript_pictures.py` lists the pictures as roster entries
+   (styles `scumm` / `porpuesto`) for Andy to generate. Andy's own reference
+   art is on the Drive (the 2024 `SCUMM` and `por puesto` folders; ids in
+   the two volume docs).
 11. If planning NEW slowsticks or building the deferred early
    ones, `lore/_SLOWSTICK_CATALOG_ROADMAP.md` — full plans for
    Estuary 1 + 2 and six imagined sticks, plus the canon lattice

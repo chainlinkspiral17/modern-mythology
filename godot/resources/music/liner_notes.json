@@ -4283,11 +4283,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_aria_theme.jpg",
-    "res://assets/backgrounds/vol8_ch19_her_actual_face.jpg",
-    "res://assets/backgrounds/vol8_ch28_niece.jpg",
-    "res://assets/backgrounds/vol8_ch29_place_at_the_table.jpg",
-    "res://assets/backgrounds/vol8_ch30_new_inquiry.jpg",
-    "res://assets/backgrounds/vol8_ch31_schism.jpg"
+    "res://assets/backgrounds/vol8_church_altar_wall.jpg",
+    "res://assets/backgrounds/vol8_teo_house_spring_branch.jpg",
+    "res://assets/backgrounds/vol8_analysts_room.jpg",
+    "res://assets/backgrounds/vol8_arcadeum_halls.jpg",
+    "res://assets/backgrounds/vol8_farthest_hall.jpg"
    ],
    "mood": {
     "palette": "fog",

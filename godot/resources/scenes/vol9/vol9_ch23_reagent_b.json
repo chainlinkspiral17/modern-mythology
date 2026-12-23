@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch23_reagent.jpg"
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "hide",
@@ -113,6 +113,10 @@
    "text": "They had been seen outside a laundromat on Calle Vidrio, looking in at an Australian woman folding sheets, for nine minutes, without speaking."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_old_streets_plateros.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Stuttgart rode back to the market by the long way, by the old streets that bent around churches and dead trees, the way the vans went on payday nights. He did not look behind him. His father said looking behind you was a confession."
   },
@@ -141,6 +145,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch64_fare.jpg"
+   "src": "assets/backgrounds/vol9_new_road_deck_dawn.jpg"
   },
   {
    "t": "hide",
@@ -111,6 +111,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_new_road_deck.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch24_first_husband.jpg"
+   "src": "assets/backgrounds/vol8_alvarado_tire_brake.jpg"
   },
   {
    "t": "hide",
@@ -41,6 +41,10 @@
    "text": "Then he married Esther Moreau, and it was that."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_st_rose_church.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He married her in the twenty-third year of her life, though he’d never have counted it that way, at St. Rose of Lima on a Saturday in October when the heat had finally broken and it was only ninety."
   },
@@ -67,6 +71,10 @@
   {
    "t": "narrate",
    "text": "Joel thought it was a thing fathers said. He’d think about it later."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fountain_terrace.jpg"
   },
   {
    "t": "narrate",
@@ -137,6 +145,10 @@
    "text": "That was all. That was every time. [i]She still doing the French.[/i] Joel didn’t know why it mattered so much to Ray. He found out later that it was the only question Ray knew how to ask that would tell him if his daughter was still planning to leave."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_alvarado_tire_brake.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She worked at Alvarado’s too, after the wedding. Mr. Alvarado had given her the counter when her mother cut back her days because of her feet."
   },
@@ -167,6 +179,10 @@
   {
    "t": "narrate",
    "text": "She could hear it. The pull to one side. The squeal. The thump of a bad CV joint. She’d stand at the counter with her head cocked and say “Front left, inner tie rod,” before the customer opened his mouth, and she was always right."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fountain_terrace.jpg"
   },
   {
    "t": "narrate",
@@ -253,6 +269,10 @@
    "text": "They tried for a baby for three years."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hospital_garage.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It didn’t happen. They went to a doctor at Ben Taub and then to another one Esther’s mother found, in the Medical Center, who did tests and more tests and found nothing wrong with either of them."
   },
@@ -335,6 +355,10 @@
    "text": "Don’t tell her. Please. Let me."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He didn’t tell her. Delia did, a week later, at the Moreaus’ kitchen table, on a Sunday, with Ruth and Ray there and Marcus holding Delia’s hand under the table. Joel watched his wife’s face. He was ready for anything. Tears."
   },
@@ -369,6 +393,10 @@
    "text": "Joel went out after him."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_carport.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They stood in the carport in the heat. Ray had his hands in his pockets. He was looking up into the tree."
   },
@@ -399,6 +427,10 @@
    "text": "She’s making sure there’s somebody to leave everybody with."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_northwest_hospital_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The baby was a girl. Marisol."
   },
@@ -427,6 +459,10 @@
   {
    "t": "narrate",
    "text": "He didn’t know what it meant. He’d think about it later, too. He thought about a lot of things later."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_alvarado_tire_brake.jpg"
   },
   {
    "t": "narrate",
@@ -561,6 +597,10 @@
    "text": "But not exactly the same. That was the other thing. He’d changed. Not his face. Something else. Joel couldn’t put his finger on it for a long time and then one night he could."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_st_rose_lot.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The man had been in the parking lot of St. Rose after the Christmas Eve Mass, standing by the Volvo in the cold, which in Houston meant fifty-five degrees. Esther saw him. Joel saw her see him."
   },
@@ -615,6 +655,10 @@
   {
    "t": "narrate",
    "text": "She didn’t answer."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fountain_terrace.jpg"
   },
   {
    "t": "narrate",

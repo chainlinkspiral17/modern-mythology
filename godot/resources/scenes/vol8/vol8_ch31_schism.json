@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch31_schism.jpg"
+   "src": "assets/backgrounds/vol8_ferry_river.jpg"
   },
   {
    "t": "hide",
@@ -81,6 +81,10 @@
    "text": "So she had rowed shapes toward it for forty years without once seeing what met them, and said [i]somebody always does[/i] each time without knowing if it was true."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_unfinished_games_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "One day there had been no shape on the near bank. She waited at the oars. Nobody came."
   },
@@ -119,6 +123,10 @@
    "char": "The Dreamer",
    "expr": "warm",
    "text": "Keep it. Everybody in the order carries one. Nobody ever spends it. You’ll see."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_long_reading_room.jpg"
   },
   {
    "t": "narrate",
@@ -395,6 +403,10 @@
    "text": "Half the room laughed. The other half did not."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcadeum_halls.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That was the night. Afterward the order would call it the Disputation of the Sixtieth Year, and argue about who had won it, and never agree."
   },
@@ -481,6 +493,10 @@
   {
    "t": "narrate",
    "text": "And the Dreamer, asked, went on sitting on the floor beside the stool in the farthest hall every day, as it had for ten years, and didn’t come to the Long Reading Room at all."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_partition.jpg"
   },
   {
    "t": "narrate",
@@ -629,6 +645,10 @@
    "text": "The Plural said it was a reproach. The Singular said it was a relic. The Collector said it was a list."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Twice in those years there was violence. Ellery saw the second time."
   },
@@ -653,6 +673,10 @@
    "text": "And the Dreamer, who was sitting on the floor by the stool, got up and took the boy by the arm, gently, and walked him all the way back to the Partition and through the gap, and said only, at the wall, [i]he doesn’t need you to play for him[/i], and went back."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_singular_chapel.jpg"
+  },
+  {
    "t": "narrate",
    "text": "But the Plural heard about it."
   },
@@ -671,6 +695,10 @@
   {
    "t": "narrate",
    "text": "and didn’t get up for a long time, and when he got up he didn’t remember his own name, or anything else except the words [i]is the Old Player the Maker[/i], which he went on saying, softly, to anybody who would listen, until the end of his life."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_partition.jpg"
   },
   {
    "t": "narrate",

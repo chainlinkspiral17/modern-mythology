@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch49_last_delivery.jpg"
+   "src": "assets/backgrounds/vol9_father_stall.jpg"
   },
   {
    "t": "hide",
@@ -85,6 +85,10 @@
    "text": "A big black thing with a man on it in a pressed shirt and no helmet, because Los Planchados don’t wear helmets, because their heads are the one thing they’ve never had to protect."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_alleys.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At 22:40 I went into the market."
   },
@@ -139,6 +143,10 @@
   {
    "t": "narrate",
    "text": "Through the back of the fishmonger’s tent, which smelled of a whole ocean dying. Out the other side, onto the avenue, where the second car was waiting, and turned on its lights, and rolled toward me."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_avenue.jpg"
   },
   {
    "t": "narrate",

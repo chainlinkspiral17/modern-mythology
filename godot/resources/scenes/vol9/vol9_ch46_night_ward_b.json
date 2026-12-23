@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch46_night_ward.jpg"
+   "src": "assets/backgrounds/vol9_clinic_childrens_ward.jpg"
   },
   {
    "t": "hide",
@@ -123,6 +123,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_back_gate.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Lupe was heavier than she looked and lighter than she should be. She woke halfway down the back stairs. She did not scream."
   },
@@ -197,6 +201,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenida_sin_nombre.jpg"
   },
   {
    "t": "narrate",
@@ -277,6 +285,10 @@
   {
    "t": "narrate",
    "text": "Everyone who looks at me looks away, and she did not, she looked at me the whole length of the van going past as if I were a fare she was writing down, and then it turned the corner and I heard her start up again, very low, [i]Vidrio, Poblano, La Costilla[/i], as if I had reminded her of something."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house_night.jpg"
   },
   {
    "t": "narrate",

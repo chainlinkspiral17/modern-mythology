@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 844: vols 8–9 draft 3 — the places; the reference art on the Drive.**
+Andy asked whether the text versions of vols 8 and 9 were progressing; then:
+"there is south american dreamlink magical realism art inspired by venezuela on
+the drive … weird, magickal, 1960s inspired visuals" and "scumm also has a lot
+of concept art on there … as well as videos". Draft 3 shipped:
+- **Places.** Eight readers (four per book, on `lore/manuscripts/PLACES_BRIEF.md`)
+  read both books for where each passage happens: SCUMM 124 places / 480
+  arrivals, Por Puesto 138 / 451, each with the manuscript's own words for it
+  (checked word for word) and the hour; the readers' names for one place folded
+  together by hand. `places.json` beside each manuscript; `manuscript_vn.py` puts
+  the place's picture where the reader arrives (a `bg` node, or the scene's
+  opening picture). Every scene of both books opens on a named place now; the
+  engine's place transitions play the changes.
+- **Pictures for Andy to make.** `manuscript_pictures.py` wrote 298 Hero Studio
+  roster entries (137 SCUMM, 161 Por Puesto; one per place at its usual hour,
+  another hour where the text goes there twice), most-visited first, with two new
+  looks in the roster: `scumm` (256-colour LucasArts/Sierra SVGA, from Andy's
+  2024 concept stills in the Drive's SCUMM folder) and `porpuesto` (modern
+  magical realism in 1960s film colour, from the 2024 `por puesto` Runway clips).
+  GameEngine.hour_fallback shows a place's own picture until its other hour is
+  made. Claude generated nothing.
+Draft 4 targets: Andy generates the top of each list; read each picture against
+its passages in the game; weed the hour variants of windowless rooms; the
+256-colour pass for SCUMM and the warm register for Por Puesto over them.
+
+**2026-12-23 · pass 843: the Tarot Gauntlet play-test branch merged.**
+Andy: "the branch of tarot gauntlet improvements needs to be merged or
+managed." `claude/tarot-gauntlet-playtest` (14 commits: engine rule fixes, the
+bot playing to win, the medium and hard scenarios tightened, aimed cameras for
+the setup-added spaces, rooms and portraits from the VN) merged cleanly into the
+working branch; the full suite on the merged tree passed but for the accepted
+failures. Gauntlet work lands on the working branch from here (or merges the
+same way).
+
 **2026-12-23 · pass 842: the sound pass, draft 13 — the voice chain; KEEP was crossing lines.**
 The user: "do a sound engineer pass on the new audio tracks, cleaning them up and
 making them cohesive." Measured 20 new vol 6 takes from the Drive (loudness -21 to

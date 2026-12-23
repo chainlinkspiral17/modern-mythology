@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch12_accursed_fortnight.jpg"
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "hide",
@@ -121,6 +121,10 @@
    "text": "Here is the city at midnight on the first payday, as we see it from the road."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In Poblano a woman is standing in a red room under the stairs, holding a photograph up to a bulb, looking for a face that isn’t there."
   },
@@ -133,12 +137,20 @@
    "text": "Between them, on the middle floor, an old man sits at a long table under a green lamp with a brush made of three hairs, painting a capital M in red and gold, over and over, on scrap paper, and throwing every one away."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_butchers_wall_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In El Mercado de Abajo a pineapple in sunglasses is drying on the wall behind the butchers’ row. Behind the shutters of TropiArepa three people are playing a song that has no words except the first four lines."
   },
   {
    "t": "narrate",
    "text": "On the other side of the aisle an old German is asleep on a stool beside a cold grill, and his son is sitting at the kitchen table at home writing in a delivery log, by the light of the fridge, [i]find out what a kilo and a half of nothing is for[/i]."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house_night.jpg"
   },
   {
    "t": "narrate",
@@ -149,12 +161,20 @@
    "text": "Neither of them is speaking. In the hall cupboard, on the top shelf, a box marked DESFILE sits very still, the way a dog sits when it knows its name has been said in another room."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_lavanderia_sydney_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Three doors down, in the laundromat, the Australian woman is folding sheets for the hotels that rent their rooms by the hour, by the light of the dryers, and singing to herself in English about a river that only runs in the wet,"
   },
   {
    "t": "narrate",
    "text": "and on a shelf behind her a bus mechanic’s old route cap hangs on a nail beside a guitar case that is no longer there, because her son has taken the guitar into the market to play it in a kitchen."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",
@@ -205,6 +225,10 @@
    "text": "On El Cerro del Ojo the cable car goes up empty and comes down empty, all night, on the hour, and the hotel at the top of it has every one of its windows lit, and nobody has ever seen anyone check out."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_costilla_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Under La Costilla, on a nest of cardboard, a crew of children is asleep, heavy, deep, the sleep of a white pill swallowed under a floodlight, and only one of them is awake."
   },
@@ -223,6 +247,10 @@
   {
    "t": "narrate",
    "text": "And in the grove on the hill above the city, under the oldest tree in the valley, a chick a few dozen days old is asleep under her mother’s wing, and a man’s yellow tape lies coiled in the grass by the trunk where he forgot it, measuring nothing."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",

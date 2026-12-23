@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch50_who_paid_for_the.jpg"
+   "src": "assets/backgrounds/vol9_butchers_wall_night.jpg"
   },
   {
    "t": "hide",
@@ -165,6 +165,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_front_steps.jpg"
   },
   {
    "t": "narrate",

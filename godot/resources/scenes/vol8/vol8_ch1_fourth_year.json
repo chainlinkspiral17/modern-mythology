@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+   "src": "assets/backgrounds/vol8_room_above_diner_day.jpg"
   },
   {
    "t": "hide",
@@ -57,6 +57,10 @@
    "text": "That was the first year. She kept the room. She didn’t go into it except to dust. June asked about him every day and then every week and then not at all, and Doll could tell the not-at-all was worse."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The town went back. That was the thing she hadn’t expected. It took a season, maybe two."
   },
@@ -71,6 +75,10 @@
   {
    "t": "narrate",
    "text": "Doll caught herself one night saying [i]what can I get you[/i] to an empty diner, to the chairs on the tables, and stood very still behind the counter, and then said, out loud, in the dark, [i]sit down, I’ve got you,[/i] and felt like a fool, and felt better."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_above_diner.jpg"
   },
   {
    "t": "narrate",
@@ -95,6 +103,10 @@
   {
    "t": "narrate",
    "text": "and Doll found her first gray hair and pulled it out and found two more, and the Sorensen brothers stopped teasing her about the boy upstairs because there was no longer anything funny about it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter_day.jpg"
   },
   {
    "t": "narrate",

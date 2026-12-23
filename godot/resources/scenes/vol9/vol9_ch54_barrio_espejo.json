@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch54_barrio_espejo.jpg"
+   "src": "assets/backgrounds/vol9_chupa_long_way.jpg"
   },
   {
    "t": "hide",
@@ -65,6 +65,10 @@
    "text": "I have not looked at the sky in four years either. The sky is very nearly a mirror. On some mornings, over the mountain, it is one."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_barrio_espejo.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The houses there are faced with mirrored glass. Some rich man’s idea, in the years of the oil, to build a barrio for his workers that would reflect the mountain and the sky and make the city look twice as large."
   },
@@ -95,6 +99,10 @@
   {
    "t": "narrate",
    "text": "I have never believed it. I have also never stood still there at dusk."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "narrate",

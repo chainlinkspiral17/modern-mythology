@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "hide",
@@ -225,6 +225,10 @@
    "text": "It’s yours. It always was. I was just keeping it for somebody."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_above_diner.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She keeps it still. She’s eighty-one."
   },
@@ -235,6 +239,10 @@
   {
    "t": "narrate",
    "text": "in the winter, her great-granddaughter Pearl crept up the back stairs on a dare and came down white-faced and swore she’d heard music up there, low, through the door, a woman singing over a beat like a heart."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",

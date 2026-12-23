@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch10_made_woman.jpg"
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
   },
   {
    "t": "hide",
@@ -69,6 +69,10 @@
    "text": "Ninety-eight years old, Beatriz stood on the step of the glass house in her apron with a ring of thirty-one keys in her pocket and watched him come up the north road with the woman, and she thought, [i]you look like a person.[/i] She had never once in her life thought that about him before."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She had known he was coming for three days. The house told her. It started on the Saturday: the rooms, which had been the sizes Beatriz wanted them for fifty years, began to go back to the sizes he wanted."
   },
@@ -91,6 +95,10 @@
   {
    "t": "narrate",
    "text": "For two. She knew that too. She didn’t know how."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
   },
   {
    "t": "narrate",
@@ -217,6 +225,10 @@
   {
    "t": "narrate",
    "text": "He had seen the seawater on the inside of the glass. He had seen the tin cup on the sill."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -653,6 +665,10 @@
    "text": "You’re the only person in any of his places who didn’t look. You keep it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They left in the morning. Beatriz stood on the step of the glass house in her apron with the rain coming down and watched them go down the north road, the two of them, slowly, because Esther couldn’t go fast, his arm through hers."
   },
@@ -665,6 +681,10 @@
    "text": "Then they went on down toward the waterfront and the pier and the fog, and she couldn’t see them anymore."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The rooms went back that afternoon. Not to his sizes. To hers. The long room got short enough to cross. The desk moved its inch at a time back to where she had always kept it."
   },
@@ -675,6 +695,10 @@
   {
    "t": "narrate",
    "text": "Then she did a thing she hadn’t done in twenty years, because of her knees. She went down the north road herself, very slowly, with her stick, and along Front Street in the rain, and into the chapel."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",

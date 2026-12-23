@@ -2050,6 +2050,21 @@ static func resolve_bg(src: String, scene_id: String = "") -> String:
 	return src
 
 
+# (2026-12-23) The places pass of vols 8-9 names a place's picture at
+# another hour (…_night.jpg) once the text goes there often enough. Until
+# that picture is made, the place's own picture stands in for it — the
+# place at the wrong hour, never an empty screen.
+static func hour_fallback(src: String) -> String:
+	var re: RegEx = RegEx.create_from_string("_(day|night|dusk|dawn)(\\.[a-z]+)$")
+	var m: RegExMatch = re.search(src)
+	if m == null or ResourceLoader.exists("res://" + src) or FileAccess.file_exists("res://" + src):
+		return src
+	var base: String = src.substr(0, m.get_start()) + m.get_string(2)
+	if ResourceLoader.exists("res://" + base) or FileAccess.file_exists("res://" + base):
+		return base
+	return src
+
+
 func _place_of(src: String) -> String:
 	src = resolve_bg(src, _scene_id)
 	if not src.begins_with("3d:"):
@@ -2457,6 +2472,7 @@ func _do_bg(n: Dictionary) -> void:
 			_bg_frame.queue_redraw()
 		print("[GameEngine] BG  %s  → suppressed (composition active)" % src)
 		return
+	src = hour_fallback(src)
 	var path := "res://" + src
 	var via: String = "missing"
 	if ResourceLoader.exists(path):

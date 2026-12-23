@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch51_cage.jpg"
+   "src": "assets/backgrounds/vol9_city_from_air.jpg"
   },
   {
    "t": "hide",
@@ -47,6 +47,10 @@
   {
    "t": "narrate",
    "text": "The cats are everywhere and nowhere. You learn the shapes of the places they sit. A gap under a car. The top of a wall in shade. The dark inside a doorway, which is a cat even when it is not."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mothers_tree_stump.jpg"
   },
   {
    "t": "narrate",

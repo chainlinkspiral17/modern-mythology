@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch22_freon.jpg"
+   "src": "assets/backgrounds/vol8_attic_spring_branch.jpg"
   },
   {
    "t": "hide",
@@ -103,6 +103,10 @@
    "text": "He was brazing the leak when he heard it on the roof. A sound like gravel thrown. Then a roar."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_feeder_road.jpg"
+  },
+  {
    "t": "narrate",
    "text": "When he came down the ladder an hour later the street outside was a river."
   },
@@ -135,6 +139,10 @@
    "text": "He always ended up thinking about Esther."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He came round the corner onto Larkspur Drive and the street was underwater, curb to curb, brown, with the lids of somebody’s trash cans floating down it. The live oak in the front yard stood in a pond."
   },
@@ -145,6 +153,10 @@
   {
    "t": "narrate",
    "text": "He’d tried to fill it in once with topsoil, two summers after she stopped riding, and the rain had washed it out again in a month, and the ring had come back, and he’d left it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -213,6 +225,10 @@
   {
    "t": "narrate",
    "text": "He didn’t know why. It wasn’t anything. That was what he told himself. It was nothing, a young man talking to a girl, it was the oldest nothing in the world."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_airline_public_pool.jpg"
   },
   {
    "t": "narrate",
@@ -299,6 +315,10 @@
    "text": "I don’t know, Daddy. Somewhere else."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fiesta_bus_shelter.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He saw him again the next summer at the bus stop."
   },
@@ -347,6 +367,10 @@
    "text": "How they didn’t have a single scar."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_front_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The storm came at the end of that next summer, in September, when Esther was seventeen, and took the power from the whole city for fourteen days."
   },
@@ -361,6 +385,10 @@
   {
    "t": "narrate",
    "text": "He thought it was going to come down on the roof. All night he thought so. He sat on the floor with Delia’s head in his lap and listened to the tree and didn’t breathe."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
   },
   {
    "t": "narrate",
@@ -407,6 +435,10 @@
    "text": "He found the man on the ninth night."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_feeder_road.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He’d been at the church, at the cooling center, till midnight, and he was driving home on the feeder road in the van with the windows down because there was no point in running the air, there was no point in anything, his whole body was one ache."
   },
@@ -417,6 +449,10 @@
   {
    "t": "narrate",
    "text": "He’d forgotten. He’d grown up under them in Laredo and he’d forgotten there were so many."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fiesta_bus_shelter.jpg"
   },
   {
    "t": "narrate",
@@ -639,6 +675,10 @@
    "text": "He kept thinking about the tree."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In the morning he went out and looked at it. Stripped and broken and standing. Two limbs down on the van. He put his hand on the trunk."
   },
@@ -689,6 +729,10 @@
   {
    "t": "narrate",
    "text": "Esther looked at him from the porch. Then she went inside, and came back out in jeans and her sneakers with her hair pulled back tight, and got in the van."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_oak_forest_backyard.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch1_room_above_the_diner.jpg"
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "hide",
@@ -195,6 +195,10 @@
    "text": "He had never known. He had been worried his whole life and had never once been told what about."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_doll_house_bed.jpg"
+  },
+  {
    "t": "say",
    "char": "June",
    "expr": "worried",
@@ -227,6 +231,10 @@
    "text": "Doll lay awake a long time after June slept. She thought about it, the way you think about a noise in the house: whether it was something, whether to get up. In the end she didn’t get up."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_above_diner.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He was a terrible tenant and the best thing that had happened to her in eight years. He came and went at every hour."
   },
@@ -253,6 +261,10 @@
   {
    "t": "narrate",
    "text": "She didn’t know she did that with her wrist. She didn’t know she laughed like that. She sat on the edge of his bed with the clean sheets in her lap and looked at it until she heard June calling her from the bottom of the stairs."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",

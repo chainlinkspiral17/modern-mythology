@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch22_freon.jpg"
+   "src": "assets/backgrounds/vol8_oak_forest_backyard.jpg"
   },
   {
    "t": "hide",
@@ -121,6 +121,10 @@
   {
    "t": "narrate",
    "text": "The face from the curb. Listening. Very still."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_feeder_road.jpg"
   },
   {
    "t": "say",
@@ -243,6 +247,10 @@
    "text": "He hammered the dent out of the van’s hood. It never came all the way out."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_lot.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He saw the man once more that year. Across the parking lot of the Whataburger, at night, through the windshield, coming out the glass doors as Ray pulled in to pick up his daughter. Dark shirt. White sneakers."
   },
@@ -253,6 +261,10 @@
   {
    "t": "narrate",
    "text": "Then he walked off into the dark behind the dumpsters and Esther came out the glass doors in her orange-and-white uniform with her hair pulled tight, and got in the van, and didn’t say anything, and neither did he."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom.jpg"
   },
   {
    "t": "narrate",

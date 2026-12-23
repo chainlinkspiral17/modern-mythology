@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch21_one_tree.jpg"
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
   },
   {
    "t": "hide",
@@ -357,6 +357,10 @@
    "text": "I don’t know yet. Somewhere with more than one tree."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Their mother did the books for Alvarado Tire & Brake on the feeder road, and the books came home with her."
   },
@@ -429,6 +433,10 @@
   {
    "t": "narrate",
    "text": "And a little click at the end of it, every night, the key turning in the brass lock."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_botanica_airline.jpg"
   },
   {
    "t": "narrate",
@@ -553,6 +561,10 @@
   {
    "t": "narrate",
    "text": "But Delia saw, on the way out, that Esther had turned at the door and was looking back up at the top shelf, at the row of girls with their clear glass faces, and that her own face had gone very still, the way it went when she was doing the French."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -713,6 +725,10 @@
   {
    "t": "narrate",
    "text": "And Esther went into her room with the locked diary and shut the door and didn’t come out the next day, or the next, and when she came out on the third day she walked past Delia in the hall as if she were a piece of furniture."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_night.jpg"
   },
   {
    "t": "narrate",

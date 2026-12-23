@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch9_girl_carried_through_the.jpg"
+   "src": "assets/backgrounds/vol8_lund_house_gull_lane.jpg"
   },
   {
    "t": "hide",
@@ -31,6 +31,10 @@
   {
    "t": "narrate",
    "text": "Bea Lund’s father stopped singing the year the new bell went into the chapel, before she was born, and she grew up in a house where a man hummed under his breath at the sink and then caught himself and stopped, every night, like somebody stepping back from the edge of a pier."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",
@@ -59,6 +63,10 @@
   {
    "t": "narrate",
    "text": "like a picture hung a quarter inch off level, and Tomas Lund stood there with his mouth open and nothing coming out, and sat down, and never stood up to sing again."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
   },
   {
    "t": "narrate",
@@ -103,6 +111,10 @@
    "text": "She found it when she was fourteen."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The chapel was always open. It was the kind of chapel you could go into on a Tuesday afternoon with the light coming through the round window over the altar and nobody there, and sit in the back pew, and nobody would ask you why."
   },
@@ -125,6 +137,10 @@
   {
    "t": "narrate",
    "text": "Bea didn’t kneel. She didn’t pray. She didn’t know what you were supposed to pray to the girl for. She sat in the back pew and looked at the window and waited, the way you’d wait for somebody to turn around."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_organ_loft.jpg"
   },
   {
    "t": "narrate",
@@ -269,6 +285,10 @@
    "text": "Bea thought about that look for thirty-two years."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_lund_house_gull_lane.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t tell anybody. There was nobody to tell."
   },
@@ -279,6 +299,10 @@
   {
    "t": "narrate",
    "text": "because her mother couldn’t stand the other one, and on Sundays Bea climbed the narrow stair to the loft and put her finger in the crack between the keys and the whole town turned its face up."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",
@@ -295,6 +319,10 @@
   {
    "t": "narrate",
    "text": "He looked at the girl in the yellow coat for a long time with his brush in his hand, and then he packed up his easel and went out, and the painting he made of the chapel had the window in it very small, done in a few strokes, so you could barely see there was a girl in it at all."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_organ_loft.jpg"
   },
   {
    "t": "narrate",
@@ -381,6 +409,10 @@
   {
    "t": "narrate",
    "text": "In his own voice. Bea said no, and he went back down the stair."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",

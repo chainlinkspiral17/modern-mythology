@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+   "src": "assets/backgrounds/vol9_bar_with_no_name.jpg"
   },
   {
    "t": "hide",
@@ -59,6 +59,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_los_canos_bar_step.jpg"
   },
   {
    "t": "narrate",

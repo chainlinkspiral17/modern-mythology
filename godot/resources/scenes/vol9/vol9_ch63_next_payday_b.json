@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch63_next_payday.jpg"
+   "src": "assets/backgrounds/vol9_the_stand_day.jpg"
   },
   {
    "t": "hide",
@@ -77,6 +77,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The other riders came, as they do on payday, and paid, and got off where they get off."
   },
@@ -99,6 +103,10 @@
    "text": "She paid the fare both ways. Nobody had ever seen her go home."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_widow_blue_door.jpg"
+  },
+  {
    "t": "narrate",
    "text": "We took her. It is on the Calle de los Plateros, it turns out, above a shop that mends clocks, a narrow blue door we have passed ten thousand times."
   },
@@ -109,6 +117,10 @@
   {
    "t": "narrate",
    "text": "Somewhere above the clock shop, a window we had never seen open was open, and a curtain was going in and out of it in the morning air like something breathing."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van.jpg"
   },
   {
    "t": "narrate",
@@ -181,6 +193,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_stand_day.jpg"
   },
   {
    "t": "narrate",

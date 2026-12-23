@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch48_receipts.jpg"
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "hide",
@@ -39,6 +39,10 @@
   {
    "t": "narrate",
    "text": "Her mother’s apron still hung on the hook behind the door. Her mother’s handwriting was still on the bottles, in grease pencil, [i]fixer, stop, do not drink this Anselmo.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -157,6 +161,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "narrate",

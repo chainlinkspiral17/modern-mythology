@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch33_tree_comes_down.jpg"
+   "src": "assets/backgrounds/vol9_city_rooftops.jpg"
   },
   {
    "t": "hide",
@@ -47,6 +47,10 @@
   {
    "t": "narrate",
    "text": "A roof painted with a great yellow fruit wearing dark glasses, which she landed on and fell off, because she did not trust it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mercado_de_abajo.jpg"
   },
   {
    "t": "narrate",

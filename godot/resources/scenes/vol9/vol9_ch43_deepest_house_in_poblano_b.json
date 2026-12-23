@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch43_deepest_house_in_poblano.jpg"
+   "src": "assets/backgrounds/vol9_poblano_candle_street.jpg"
   },
   {
    "t": "hide",
@@ -99,6 +99,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The brass hand on the yellow door was a woman’s hand holding a small brass ball. When he lifted it and let it fall, the knock went in a long way, as though the house were deeper than the street."
   },
@@ -127,6 +131,10 @@
   {
    "t": "narrate",
    "text": "He went in. She shut the yellow door behind him, and the brass hand knocked once, by itself, as it swung to."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
   },
   {
    "t": "narrate",
@@ -183,6 +191,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "narrate",

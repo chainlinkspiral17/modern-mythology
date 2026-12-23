@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch42_what_the_road_carries.jpg"
+   "src": "assets/backgrounds/vol9_sin_nombre_red_light.jpg"
   },
   {
    "t": "hide",
@@ -93,6 +93,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The Ice Boy gets on at three in the morning at the foot of the clinic, with his block of ice on his shoulder in its towel, and stands by the sliding door the way he always does, and for the first time in eleven years La Colectora sees that the ice is melting."
   },
@@ -143,6 +147,10 @@
    "text": "It’s nearly time."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_vialsol_fence.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He gets off at the next stop, which is the foot of the new highway, under the gap where the old road and the new road do not yet meet. He walks to the fence. He does not stop at the fence."
   },
@@ -163,6 +171,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van_dawn.jpg"
   },
   {
    "t": "narrate",

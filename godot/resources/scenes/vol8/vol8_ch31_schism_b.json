@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch31_schism.jpg"
+   "src": "assets/backgrounds/vol8_the_partition.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
    "text": "It went on for forty years, and for all she knew it would go on forever, a wall of unfinished things across the hundred-and-tenth hall with the Singular weeping on one side and the Plural reading names on the other."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_long_reading_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "But Ellery and Oro sat on the same bench again, in the Long Reading Room, in the gap between the two ends of it, where nobody else sat. They were the first. Others came, slowly, over the years. A handful. Then more."
   },
@@ -69,6 +73,10 @@
   {
    "t": "narrate",
    "text": "She walked through the halls between the turned backs in her coat, which fit her better every time, and went through the gap at the end of the Partition without seeming to notice it was a wall, and sat on the floor in the farthest hall beside her father and watched him play."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_partition.jpg"
   },
   {
    "t": "narrate",
@@ -149,6 +157,10 @@
   {
    "t": "narrate",
    "text": "He couldn’t run anymore, but he still kept his time: every night, the concourse to the Partition, at a walk. He held her token for her while she squeezed through. She told him she’d be back."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",

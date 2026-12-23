@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch5_housekeeper.jpg"
+   "src": "assets/backgrounds/vol8_ocampo_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -113,6 +113,10 @@
    "text": "She followed him all that first winter. She couldn’t have said why. He was the most interesting thing that had ever happened in Small Wood, and she was eight, and those were reasons enough."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_front_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He let her. He seemed to like it. He would come out of the Missing Link in the morning and find her waiting on the bench outside in her red rubber boots, and he would say [i]ready?[/i] as if they had arranged it,"
   },
@@ -137,6 +141,10 @@
    "text": "[i]do we still have the feather?[/i] and she would produce it, and he would look at it and nod and say [i]good, good, hang on to that, you never know,[/i] and walk on."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_coast_store_crab.jpg"
+  },
+  {
    "t": "narrate",
    "text": "And sometimes, you did know. That was the strange part."
   },
@@ -155,6 +163,10 @@
   {
    "t": "narrate",
    "text": "He opened it and walked through it and closed it behind him and stood on the other side looking at the lot, and Beatriz, outside, said [i]you could have just walked around,[/i] and he said [i]I know, but I wanted to see if it worked.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_seawall.jpg"
   },
   {
    "t": "narrate",
@@ -195,6 +207,10 @@
   {
    "t": "narrate",
    "text": "He laughed so hard he nearly fell off the seawall, and the wind turned, and she felt it turn, and she was proud of herself for weeks."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
   },
   {
    "t": "narrate",
@@ -319,6 +335,10 @@
   {
    "t": "narrate",
    "text": "He was so good at everything that every failure in the town was measured against him, and every one of them was the failure’s own fault, and the failures piled up quietly in the corners of people’s lives like the drifts of sand behind the dunes."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study_night.jpg"
   },
   {
    "t": "narrate",
@@ -531,6 +551,10 @@
    "text": "Then she won’t. Then at least it’ll be real."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That spring the window went into the chapel."
   },
@@ -611,6 +635,10 @@
   {
    "t": "narrate",
    "text": "It was the only time Beatriz ever heard him say there was something he didn’t get to decide, and she thought about it for the rest of her life, and she was never sure whether it was the humblest thing he ever said or the proudest."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study_night.jpg"
   },
   {
    "t": "narrate",
@@ -695,6 +723,10 @@
   {
    "t": "narrate",
    "text": "He died in the fifty-fourth year and she went to the funeral and sat in the back of the chapel under the girl with her face turned away and didn’t pray to anything."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",

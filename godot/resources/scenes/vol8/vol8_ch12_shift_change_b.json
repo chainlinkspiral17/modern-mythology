@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch12_shift_change.jpg"
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "hide",
@@ -233,6 +233,10 @@
    "text": "She never told him. She never told anyone. She thought he must know. She thought there was a great deal he must know."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Pavel Varga stood at the gate."
   },
@@ -269,12 +273,20 @@
    "text": "he took one hand off the bars and put it flat against his chest, over his coat, and held it there, and she walked around to the gap with her face burning in the cold."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They married in the nineteenth year in the yard behind the water tower, because Ravensway had no church yet. Old Lutz said the words, which were very few. She wore her mother’s coat. The quiet man wasn’t there."
   },
   {
    "t": "narrate",
    "text": "He was gone that whole season. She didn’t know if he would have come."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -295,6 +307,10 @@
   {
    "t": "narrate",
    "text": "In the twenty-second year she was forty-two years old by the stone and she was carrying a child, which the old women of Tannery Street said was not possible and then said, more quietly, was a sign."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -449,6 +465,10 @@
    "text": "Katarin. Hi. Hi, Katarin."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
+  },
+  {
    "t": "narrate",
    "text": "When Hedda carried her out of the casting house at first light, wrapped in the quiet man’s coat, Old Lutz was standing at the edge of the pattern-shop roof with his chalk in his hand, and he didn’t call down a number."
   },
@@ -473,12 +493,20 @@
    "text": "Sixty-eight."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church.jpg"
+  },
+  {
    "t": "narrate",
    "text": "By the time the twenty-fourth year came, the town had paid for a church, or he had paid for it, or the two had become the same thing, and it stood on Cinder Hill above the rail yard with its doors not yet hung."
   },
   {
    "t": "narrate",
    "text": "She hadn’t been inside it. Others would tell that. She heard the singing from it sometimes on her way to the gap, women’s voices, low and slow, songs that went up and down like a hand on a back."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",

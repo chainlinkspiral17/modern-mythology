@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch59_open.jpg"
+   "src": "assets/backgrounds/vol9_tropiarepa_roof.jpg"
   },
   {
    "t": "hide",
@@ -45,6 +45,10 @@
    "char": "Nena",
    "expr": "neutral",
    "text": "For the walls. Get the walls in. I want people to see we were on the route."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tropiarepa_day.jpg"
   },
   {
    "t": "narrate",
@@ -105,6 +109,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tropiarepa_roof.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch37_face_of_the_new.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house_mirrors.jpg"
   },
   {
    "t": "hide",
@@ -49,6 +49,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -115,6 +119,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_black_car.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The clinic beside the overpass has two doors. The front, where the children queue. And the side, where the parcels go in. They take me in by neither."
   },
@@ -167,6 +175,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_celestino_office.jpg"
   },
   {
    "t": "narrate",

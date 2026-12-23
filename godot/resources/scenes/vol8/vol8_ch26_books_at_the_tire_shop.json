@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch26_books_at_the_tire.jpg"
+   "src": "assets/backgrounds/vol8_alvarado_office.jpg"
   },
   {
    "t": "hide",
@@ -237,6 +237,10 @@
    "text": "In French."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_dialysis_clinic.jpg"
+  },
+  {
    "t": "say",
    "char": "Delia",
    "expr": "neutral",
@@ -381,6 +385,10 @@
    "text": "It was spring and the units were coming on all over Houston and breaking, and he was out from six in the morning until ten at night, and she was alone in the house on Larkspur Drive with the baby and the mail."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The bill came from the hospital, in a long envelope with a window in it. She’d been dreading it."
   },
@@ -415,6 +423,10 @@
   {
    "t": "narrate",
    "text": "[i]Cash. Friend of the family.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_dialysis_clinic.jpg"
   },
   {
    "t": "say",
@@ -553,6 +565,10 @@
    "text": "She’d seen him. That was the other part, the part she told Delia on the last Saturday, in her own bed, at home, when she’d stopped going to the clinic."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hermann_nursery.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The day after Esther was born. In the hallway outside the nursery at Hermann, at night, because she couldn’t sleep."
   },
@@ -639,6 +655,10 @@
   {
    "t": "narrate",
    "text": "Not what. Not who. She’d never know who. But she’d known, sitting on the floor of the hall, that something had come into her house that she couldn’t add."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_parents_bedroom.jpg"
   },
   {
    "t": "say",

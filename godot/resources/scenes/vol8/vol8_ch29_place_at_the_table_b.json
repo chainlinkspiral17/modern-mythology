@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch29_place_at_the_table.jpg"
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -159,6 +159,10 @@
    "text": "He went down the hall in the dark under the dead bulb, past the closet, to the back room, and the door was open, and the cold was gone, and the house rang with the quiet the way it had rung the day he was eighteen and turned the switch with his cousin’s hand on the wall."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "His grandmother was in the chair. A kitchen chair; she must have carried it down the hall herself, in the night, a step at a time, with both hands."
   },
@@ -213,6 +217,10 @@
   {
    "t": "narrate",
    "text": "That was all. Just Houston."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_teo_house_spring_branch.jpg"
   },
   {
    "t": "narrate",

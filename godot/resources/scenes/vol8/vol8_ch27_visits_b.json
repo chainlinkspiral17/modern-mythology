@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch27_visits.jpg"
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -257,6 +257,10 @@
    "text": "Her sister was forty-seven. She was the big sister now. She’d been the big sister, she understood, standing there, her whole life. Since the step. Since the carpet. Since the dark hall. She’d been the big sister the whole time."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_dusk.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The last time was in the yard."
   },
@@ -443,6 +447,10 @@
   {
    "t": "narrate",
    "text": "They’d said everything else."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_night.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch24_bar_with_no_name.jpg"
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
   },
   {
    "t": "hide",
@@ -69,6 +69,10 @@
   {
    "t": "narrate",
    "text": "He had taken it as an insult. He had been taking it as an insult for ten years. That you could invoice a gift. That you could carry a thing across the city on your back for your friend and then, years later, send him the bill."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_los_canos_bar_step.jpg"
   },
   {
    "t": "narrate",

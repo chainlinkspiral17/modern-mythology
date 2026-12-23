@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch43_deepest_house_in_poblano.jpg"
+   "src": "assets/backgrounds/vol9_stuttgart_rooms.jpg"
   },
   {
    "t": "hide",
@@ -185,6 +185,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_quarter_roofs.jpg"
+  },
+  {
    "t": "narrate",
    "text": "You can cross half of the old market quarter of Por Puesto without touching the ground, if you know the roofs, and Stuttgart had known them since he was nine and Timtam,"
   },
@@ -229,6 +233,10 @@
    "text": "Then he was down a drainpipe into the courtyard behind the saint shop, among the plaster virgins drying in the sun."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_saint_shop_courtyard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "There were forty of them, in rows on planks laid across trestles, the height of a child, every one in the same blue robe with the same hands folded, and none of them had faces yet. The saint maker painted the faces last."
   },
@@ -265,6 +273,10 @@
   {
    "t": "narrate",
    "text": "and then he was out of the rows, and he was knocking on the back door of a pharmacy the size of a cupboard, and Dra. Benavides was opening it in her dressing gown with a lollipop already in her hand."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_benavides_pharmacy.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
   },
   {
    "t": "hide",
@@ -105,6 +105,10 @@
    "text": "And she went along the rail-yard road toward the bend in the yellow coat, past the coal tipple and the empty signal box, until the yellow was the only bright thing in the dark, and then wasn’t."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Ilka climbed the iron stair. Lutz was on his bucket, facing the town, with his chalk."
   },
@@ -167,6 +171,10 @@
    "text": "It was the only photograph ever taken in Ravensway with nobody in it facing the camera. Ilka hung it in the church, under the bright wall, beside the shoes."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In Houston it was a Sunday, and ninety-eight degrees in the shade of the live oak, and Ruthie Ortega was setting the table."
   },
@@ -225,6 +233,10 @@
   {
    "t": "narrate",
    "text": "The doorbell rang."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_step.jpg"
   },
   {
    "t": "narrate",
@@ -305,6 +317,10 @@
    "char": "Ruthie",
    "expr": "warm",
    "text": "I know whose it is. Come in anyway."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_front_room.jpg"
   },
   {
    "t": "narrate",
@@ -399,6 +415,10 @@
    "char": "Her Father",
    "expr": "happy",
    "text": "He kept the sign."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -503,6 +523,10 @@
    "char": "Her Father",
    "expr": "neutral",
    "text": "That’s a hell of a way to pay a bill."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_airline_cemetery.jpg"
   },
   {
    "t": "narrate",
@@ -611,6 +635,10 @@
    "char": "Aria",
    "expr": "neutral",
    "text": "If that’s all right. Then I’ll go."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_oak_village_room.jpg"
   },
   {
    "t": "narrate",

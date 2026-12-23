@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch49_last_delivery.jpg"
+   "src": "assets/backgrounds/vol9_ministry_of_roads.jpg"
   },
   {
    "t": "hide",
@@ -145,6 +145,10 @@
    "text": "I didn’t see a thing. I’m listening to the game."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_row_c.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I took a real order to the sisters at the market, the tomato women, who still don’t speak to each other and still order separately and still sit at the same table to eat."
   },
@@ -209,6 +213,10 @@
   {
    "t": "narrate",
    "text": "12:40. Note: Lunch. Ate standing up. Car parked across the road from the stand. Flat shirt one ate a pastelito. Flat shirt two watched me eat."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_father_stall.jpg"
   },
   {
    "t": "narrate",

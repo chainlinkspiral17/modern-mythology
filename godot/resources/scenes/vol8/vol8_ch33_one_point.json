@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch33_one_point.jpg"
+   "src": "assets/backgrounds/vol8_yachats_beach.jpg"
   },
   {
    "t": "hide",
@@ -49,6 +49,10 @@
    "text": "very close, and not being able to make them turn around, and not wanting them to, because if they turned around you’d have to be someone."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_unfinished_games_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Then the dream ended, because he woke, out there, in the glass house on the hill, and the Dreamer was sitting on the floor of the hall of unfinished games in front of a cabinet that showed the same beach, the same girl, the same frame forever."
   },
@@ -83,6 +87,10 @@
   {
    "t": "narrate",
    "text": "He wanted to be next to something."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",

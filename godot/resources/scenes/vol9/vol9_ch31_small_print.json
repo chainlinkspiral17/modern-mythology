@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch31_small_print.jpg"
+   "src": "assets/backgrounds/vol9_ezequiel_van_day.jpg"
   },
   {
    "t": "hide",
@@ -83,6 +83,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_costilla.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the end of La Costilla there are children asleep."
   },
@@ -129,6 +133,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
   },
   {
    "t": "narrate",

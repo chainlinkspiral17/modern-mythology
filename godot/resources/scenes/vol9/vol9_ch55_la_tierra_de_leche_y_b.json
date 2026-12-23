@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch55_la_tierra_de_leche.jpg"
+   "src": "assets/backgrounds/vol9_costilla_deck_edge_dusk.jpg"
   },
   {
    "t": "hide",
@@ -121,6 +121,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_new_road.jpg"
   },
   {
    "t": "narrate",

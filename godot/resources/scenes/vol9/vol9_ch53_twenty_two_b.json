@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch53_twenty_two.jpg"
+   "src": "assets/backgrounds/vol9_van_depot.jpg"
   },
   {
    "t": "hide",
@@ -37,6 +37,10 @@
   {
    "t": "narrate",
    "text": "It rode on a wooden chair on a cart pulled by six men, and the six men wore the gourd masks from before the lake was drained: the jaguar, the bird, the snake, the moon, the mirror and the mountain."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_escalones_foot.jpg"
   },
   {
    "t": "narrate",
@@ -85,6 +89,10 @@
   {
    "t": "narrate",
    "text": "He has not closed them since. We have not asked him to."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_van_depot.jpg"
   },
   {
    "t": "narrate",

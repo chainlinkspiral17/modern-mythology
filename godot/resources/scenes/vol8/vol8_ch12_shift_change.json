@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch12_shift_change.jpg"
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -59,6 +59,10 @@
    "text": "Then the whistle. It came up from the foundry like something being pulled out of the ground by its root, one long note that sagged in the middle and climbed again, and every dog in Ravensway lay down."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She heard the doors. Up and down the street the doors opened together, and the men came out in their work clothes and their caps, carrying pails like hers, and walked up the hill. They didn’t talk. They never talked."
   },
@@ -73,6 +77,10 @@
   {
    "t": "narrate",
    "text": "Then they turned and walked back down and went inside, and ate their suppers out of their pails at their kitchen tables, and went to bed."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fence_gap.jpg"
   },
   {
    "t": "narrate",
@@ -113,6 +121,10 @@
   {
    "t": "narrate",
    "text": "Then she walked down the long yard between the dead cranes to the casting house, and put her shoulder to the small door, and went in."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -179,6 +191,10 @@
    "char": "Her Father",
    "expr": "serious",
    "text": "Write what you see. That’s the job. Somebody’s got to write what they see."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -257,6 +273,10 @@
   {
    "t": "narrate",
    "text": "She said it to them, at the end of her round, the way her father had. And then she went and sat on the steps of number two with the lamp beside her and her pail on her knees, and ate the onion, and waited for the light."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -453,6 +473,10 @@
    "text": "Sorry. Sorry. I didn’t mean that. Forget it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t forget it. She took it home that morning and set it on the kitchen table next to the empty pail and looked at it while the kettle boiled. Tuesday. She tried to remember a Tuesday."
   },
@@ -463,6 +487,10 @@
   {
    "t": "narrate",
    "text": "She could not, sitting there with the light coming gray through the window, have told anyone what day it was, or what day it had been yesterday, and it seemed to her for the first time that she had never needed to."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -589,6 +617,10 @@
    "text": "She kept them the way her mother had kept buttons, in a tin, without knowing what they’d ever be for."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It was Old Lutz who first said he owned the mill."
   },
@@ -663,6 +695,10 @@
    "text": "It’s his mill. That’s what it is. The owner’s come back to see what’s left."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "By the end of the week the whole of Tannery Street was saying it, in the way Ravensway said things, without anybody saying them. The women at the pump looked up the hill."
   },
@@ -673,6 +709,10 @@
   {
    "t": "narrate",
    "text": "Somebody left a loaf on the step of the casting house, and somebody else a jar of plums, and somebody else, Hedda never learned who, a pair of wool socks, gray, hand-knitted, rolled into a ball."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -705,6 +745,10 @@
    "char": "The Quiet Man",
    "expr": "thinking",
    "text": "I didn’t make anyone who knits."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
   },
   {
    "t": "narrate",

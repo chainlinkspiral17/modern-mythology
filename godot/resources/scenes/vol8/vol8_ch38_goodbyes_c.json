@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch38_goodbyes.jpg"
+   "src": "assets/backgrounds/vol8_oak_village_room.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
    "char": "Yesenia",
    "expr": "warm",
    "text": "Somebody has to. Light me a candle on your way out. There’s one in the drawer. The girl with no face. I’m the last one who makes them, and I can’t make them anymore."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_step.jpg"
   },
   {
    "t": "narrate",
@@ -107,6 +111,10 @@
   {
    "t": "narrate",
    "text": "Then she heard it stop."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_back_room.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch47_everybody_stays_awake.jpg"
+   "src": "assets/backgrounds/vol9_costilla_deck_edge.jpg"
   },
   {
    "t": "hide",
@@ -93,6 +93,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_costilla_deck_edge_night.jpg"
   },
   {
    "t": "narrate",

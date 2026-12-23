@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch37_letter.jpg"
+   "src": "assets/backgrounds/vol8_beach_cabinet.jpg"
   },
   {
    "t": "hide",
@@ -395,6 +395,10 @@
   {
    "t": "narrate",
    "text": "The Analyst watched them walk. It found it did not need to measure whether the rock got any closer. It knew it would not. It found that it did not want it to."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",

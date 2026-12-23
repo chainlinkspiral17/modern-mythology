@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch29_los_planchados.jpg"
+   "src": "assets/backgrounds/vol9_mercado_de_abajo.jpg"
   },
   {
    "t": "hide",
@@ -209,6 +209,10 @@
    "text": "He went through the butchers’ row at a pace that was not running."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_father_stall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the very end of it, where the row met the aisle, his father was at the grill under the sign that said FUSSION with one S too many. The old man did not look up."
   },
@@ -243,6 +247,10 @@
   {
    "t": "narrate",
    "text": "[i]Carne, calle, valle[/i], he thought, for no reason, a chant from school, the meat and the street and the valley, and he came out the far end into the smoke of the grills where TropiArepa had its stand under a tin roof painted with a pineapple in sunglasses."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tropiarepa_day.jpg"
   },
   {
    "t": "narrate",

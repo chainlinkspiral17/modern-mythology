@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch35_la_hondonada.jpg"
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "hide",
@@ -119,6 +119,10 @@
    "text": "[i]Exposure: 1/125. Subject: none. Shutter not released.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mercado_de_abajo.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The market was open and nobody was buying. People stood at the stalls holding things, mangoes, a fish, a pair of sandals, and turning them over in their hands as though trying to remember what they were for."
   },
@@ -147,6 +151,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_hondonada_lanes.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch25_route.jpg"
+   "src": "assets/backgrounds/vol9_avenida_sin_nombre.jpg"
   },
   {
    "t": "hide",
@@ -131,6 +131,10 @@
    "text": "I don’t say anything. I feel my face under the scarf, the way you feel a bruise."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_playa_reinas.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I was Miss Carnival at fifteen, at Playa de las Reinas, on a float shaped like a shell."
   },
@@ -165,6 +169,10 @@
   {
    "t": "narrate",
    "text": "I did not know, then, that I had been seen. You never know. That is what being seen is."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenida_sin_nombre.jpg"
   },
   {
    "t": "say",

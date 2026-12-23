@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch6_six_years.jpg"
+   "src": "assets/backgrounds/vol8_missing_link_counter_day.jpg"
   },
   {
    "t": "hide",
@@ -173,6 +173,10 @@
    "text": "[i]He always did like a good handoff.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_faust_bookstore.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The tall one was John Faust. He was the one who talked. He talked to everybody, about everything, in long loops that came back to where they started by a different road."
   },
@@ -197,6 +201,10 @@
    "text": "though there wasn’t really traffic in Small Wood, and people stood behind him and watched, and he talked to them over his shoulder the whole time."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcade_under_sharp.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The one with the beard was Jacob. He was quieter."
   },
@@ -219,6 +227,10 @@
   {
    "t": "narrate",
    "text": "He lived on the [i]Marit.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_marit.jpg"
   },
   {
    "t": "narrate",
@@ -255,6 +267,10 @@
   {
    "t": "narrate",
    "text": "And he skated the seawall."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_seawall.jpg"
   },
   {
    "t": "narrate",
@@ -327,6 +343,10 @@
   {
    "t": "narrate",
    "text": "There was one now."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter_day.jpg"
   },
   {
    "t": "narrate",
@@ -407,6 +427,10 @@
   {
    "t": "narrate",
    "text": "Everybody knew. It was in the walls. It was in the bronze hands on the shelf behind the register, so full of things people had put in them over eighty years that you couldn’t see the hands at all. It was in the room upstairs."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",
@@ -499,6 +523,10 @@
    "text": "Can I hear it?"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_above_diner.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She took him up. She hadn’t been in the room in a year. She unlocked the door and pushed it open and it was the way it always was, the made bed, the box of drawings underneath, the one picture still pinned over the bed,"
   },
@@ -543,6 +571,10 @@
    "text": "He drew you, Pearl. Eighty years before. That’s you."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t sleep that night. She lay in her own bed on Bay Street and thought about it until the light came,"
   },
@@ -561,6 +593,10 @@
   {
    "t": "narrate",
    "text": "She knew about the phone."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",
@@ -617,6 +653,10 @@
   {
    "t": "narrate",
    "text": "Then he’d hang up and come back to the counter and sit down, and Pearl would put a ginger beer in front of him without asking, and neither of them would say anything, and after a while the dinner people would go back to their pie."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_marit_cabin.jpg"
   },
   {
    "t": "say",
@@ -697,6 +737,10 @@
   {
    "t": "narrate",
    "text": "In the second year she found out what they were there for."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "narrate",

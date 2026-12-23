@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+   "src": "assets/backgrounds/vol8_arcade_under_sharp.jpg"
   },
   {
    "t": "hide",
@@ -99,6 +99,10 @@
   {
    "t": "narrate",
    "text": "J A C."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_coast_store_crab.jpg"
   },
   {
    "t": "narrate",
@@ -259,6 +263,10 @@
    "text": "No."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fish_market_dumpster.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He went back to the alley behind the old fish market. Toby followed him, worried. The heat wave had broken years ago and the dumpster smelled like nothing now, like rust and rain."
   },
@@ -307,6 +315,10 @@
    "char": "Lars",
    "expr": "happy",
    "text": "Somebody who doesn’t mind putting their head in a dumpster."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcade_under_sharp.jpg"
   },
   {
    "t": "narrate",

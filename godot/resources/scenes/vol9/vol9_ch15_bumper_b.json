@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch15_bumper.jpg"
+   "src": "assets/backgrounds/vol9_new_highway.jpg"
   },
   {
    "t": "hide",
@@ -63,6 +63,10 @@
    "text": "5. The Kid on the Bumper (one line. Not enough. Next town.)"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_san_ramon_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "San Ramón was a church and a square and a road through the square, and the church hall was where the town kept everything it did not know what to do with: the folding chairs, the Christmas crib, a wheelchair with one wheel, the band."
   },
@@ -73,6 +77,10 @@
   {
    "t": "narrate",
    "text": "The women danced with each other and the men watched the women and the children ran between the chairs, and at the end an old couple asked for a bolero the band did not know, and Timtam played it anyway, wrong, and they danced to it wrong, and it was perfect."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_san_ramon_square.jpg"
   },
   {
    "t": "narrate",
@@ -141,6 +149,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_tia.jpg"
   },
   {
    "t": "narrate",

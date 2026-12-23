@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch60_hotel_on_the_mountain.jpg"
+   "src": "assets/backgrounds/vol9_hotel_cumbre_lobby.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
    "text": "I remember the car, and the bulb, and the dent in the cushion opposite, which was empty now, and the city coming up to meet me with all its lights."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_barrios_carnival_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the bottom the turnstile turned for me without a coin."
   },
@@ -65,6 +69,10 @@
   {
    "t": "narrate",
    "text": "Her mother looked at me as if I might be dangerous, and I suppose I was, a stranger staring at a child at three in the morning with his notebook open, and I said [i]she’s beautiful[/i], and the mother softened, and said [i]her grandmother made it[/i], and I went on before I could say anything else."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_professor_library.jpg"
   },
   {
    "t": "narrate",

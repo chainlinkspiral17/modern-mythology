@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch14_lullabies.jpg"
+   "src": "assets/backgrounds/vol8_margit_house.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
   {
    "t": "narrate",
    "text": "The tune went up three steps and came down four and then did it again, and every time it came down Margit felt something in her chest come down with it and settle, like a coat being laid over a chair."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_wash_stones.jpg"
   },
   {
    "t": "narrate",
@@ -167,6 +171,10 @@
    "text": "Then make more."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_margit_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She tried to make a hymn."
   },
@@ -233,6 +241,10 @@
   {
    "t": "narrate",
    "text": "She took it to Abel Crane the next evening anyway, at the church, where the doors still hadn’t come, and stood in the doorless doorway and sang it to him in a thin voice that went up into the dark of the nave and came back down off the beams like dust."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",
@@ -415,6 +427,10 @@
    "text": "and it seemed to her that the shallow dishes of their eyes were filling and emptying, filling and emptying, as if they were very slowly blinking. As if they were very slowly falling asleep."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_margit_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "After that, she wrote them all the time."
   },
@@ -469,6 +485,10 @@
   {
    "t": "narrate",
    "text": "[i]Hush, my darling. Close.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_vestry.jpg"
   },
   {
    "t": "narrate",
@@ -537,6 +557,10 @@
   {
    "t": "narrate",
    "text": "Crane didn’t answer. But the next Sunday, when he stood up at the front in his black coat to say his few words before the singing, he said, for the first time, “When she comes, she will be small,” and Margit, standing with her choir, had to look at the floor."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_margit_house.jpg"
   },
   {
    "t": "narrate",
@@ -609,6 +633,10 @@
   {
    "t": "narrate",
    "text": "[i]Mama doesn’t know.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",

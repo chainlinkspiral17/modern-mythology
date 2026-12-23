@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch17_pour.jpg"
+   "src": "assets/backgrounds/vol8_oneironautics_studio.jpg"
   },
   {
    "t": "hide",
@@ -149,6 +149,10 @@
    "text": "I don’t know what I mean. Play it at night."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rail_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She came in on a flatcar."
   },
@@ -197,6 +201,10 @@
    "text": "She took it out and held it, the way you hold a flashlight in a strange house."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
+  },
+  {
    "t": "narrate",
    "text": "There was an old man on a roof."
   },
@@ -227,6 +235,10 @@
    "text": "She learned it the way she learned any broken build. She walked it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ines_apartment.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She walked it for a week of nights. Seven nights of her own, outside, sitting in the dark of her apartment on Division Street with the rain on the windows and the gray box warm on the desk; nearly a month of theirs."
   },
@@ -241,6 +253,10 @@
   {
    "t": "narrate",
    "text": "She’d seen the old forum posts about Dean’s worlds, the ones the studio pretended didn’t exist, about the shapes he left where he’d been."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
   },
   {
    "t": "narrate",
@@ -273,6 +289,10 @@
   {
    "t": "narrate",
    "text": "And on the fourth night she went round the north side of the foundry fence, because she’d seen a light go that way at dusk, and found the place where the fence stopped, and went through, and down the yard, and in at a small door, and met Katarin Varga."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -351,6 +371,10 @@
    "char": "Katarin",
    "expr": "neutral",
    "text": "You’ll meet him. He likes new people."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rail_yard_road.jpg"
   },
   {
    "t": "narrate",
@@ -509,6 +533,10 @@
    "text": "The flash went off. The fog lit up white from the inside. When Ines could see again he was folding up the tripod and walking away down the rail-yard road into the dark, giggling, with the camera under his arm."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_oneironautics_studio.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t tell Dean. She thought about it."
   },
@@ -523,6 +551,10 @@
   {
    "t": "narrate",
    "text": "She went back in that night. And the next. And she started to fix it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
   },
   {
    "t": "narrate",
@@ -543,6 +575,10 @@
   {
    "t": "narrate",
    "text": "an old woman with a pail, put down the pail and stand there in the light with her face tipped up and her eyes closed, like someone standing in the sun."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fence_gap.jpg"
   },
   {
    "t": "narrate",
@@ -567,6 +603,10 @@
   {
    "t": "narrate",
    "text": "She wrote that down too. In English, in her own hand. [i]Some broken things are load-bearing.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",

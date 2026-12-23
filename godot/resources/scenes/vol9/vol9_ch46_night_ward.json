@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch46_night_ward.jpg"
+   "src": "assets/backgrounds/vol9_clinic_room.jpg"
   },
   {
    "t": "hide",
@@ -137,6 +137,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_green_corridor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The clinic is a house that has eaten other houses. You can feel the old walls inside the new ones, the way you can feel bone through a cheek."
   },
@@ -195,6 +199,10 @@
   {
    "t": "narrate",
    "text": "A door with a brass 7 on it that does not open, and under the door, at night, a line of light."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_records_room.jpg"
   },
   {
    "t": "narrate",

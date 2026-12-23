@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch42_what_the_road_carries.jpg"
+   "src": "assets/backgrounds/vol9_the_van.jpg"
   },
   {
    "t": "hide",
@@ -97,6 +97,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van_night.jpg"
   },
   {
    "t": "narrate",

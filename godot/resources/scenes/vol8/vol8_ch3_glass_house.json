@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch3_glass_house.jpg"
+   "src": "assets/backgrounds/vol8_the_marit.jpg"
   },
   {
    "t": "hide",
@@ -71,6 +71,10 @@
    "char": "Nils",
    "expr": "sad",
    "text": "I told you so."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
   },
   {
    "t": "narrate",
@@ -163,6 +167,10 @@
    "text": "They found, in the weeks after, that without it they didn’t have much to say at all, and they mended nets side by side in silence like two old men in a church, and that was worse for a while, and then it was better."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In the sixth year the boy bought the empty lot on the top of the north hill."
   },
@@ -181,6 +189,10 @@
   {
    "t": "narrate",
    "text": "Nils had been to the town hall once in his life, for his marriage license, and the clerk had stamped it without looking up, and he remembered thinking that the clerk’s hand had moved the way a hand moves in a dream, a beat ahead of the stamp."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
   },
   {
    "t": "narrate",
@@ -227,6 +239,10 @@
    "text": "That’s all I need. Somebody to hold the boards."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_nils_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They went home and asked Marit."
   },
@@ -271,6 +287,10 @@
    "char": "Marit",
    "expr": "serious",
    "text": "Do it. And don’t let your brother do anything stupid."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
   },
   {
    "t": "narrate",
@@ -409,6 +429,10 @@
    "text": "In the morning they went up the hill with their straps and their songs and carried the glass, and the joint that had been wrong was right, and Per said [i]would you look at that, we’re better carpenters than we thought,[/i] and laughed, and Nils laughed too."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The house was strange inside. Everybody who worked on it said so, after, and everybody said it a different way."
   },
@@ -529,6 +553,10 @@
    "text": "But I can’t stop doing it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Per fell from the frame in the last week of August."
   },
@@ -617,6 +645,10 @@
    "text": "and Nils knelt on the grass beside his brother and put his palm flat on Per’s chest, the way you’d hold down a sail in a wind."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_bluff.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They buried him on the bluff behind the chapel four days later, and the whole town came to that too, more people than Nils knew lived in Small Wood, and the minister, who had never in his life been asked to explain a death to a crowd,"
   },
@@ -641,6 +673,10 @@
    "text": "Nils, standing at the hole with his cap crushed in both hands, looked up once across the crowd and saw the boy’s face, and it was the face of somebody watching a house burn that he had built himself, with the doors locked from the inside."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_nils_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That night he went up to the glass house, which was finished now except for the one high pane, and he didn’t come down. The light was on all night up there. Not lamplight."
   },
@@ -663,6 +699,10 @@
   {
    "t": "narrate",
    "text": "It was silent for eleven minutes. Marit counted them on the kitchen clock. Then the buoy rang once, and the lights came back, and the blue light on the hill stayed on until dawn."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
   },
   {
    "t": "narrate",

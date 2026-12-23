@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch11_ariaster.jpg"
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "hide",
@@ -237,6 +237,10 @@
    "text": "He stopped laughing."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier7_shed.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The chest was in the shed where it had always been. The cat was on it."
   },
@@ -415,6 +419,10 @@
    "text": "Oh."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He walked her down the pier. It seemed like the thing to do. She went ahead of him with the compass held out in front of her in both hands like a kid with a sparkler, and he followed with his two sticks, and the fog came and went around them."
   },
@@ -463,6 +471,10 @@
    "text": "The fog in front of them on the pier, between them and the town, shimmered, the colors in it bleeding, the gray going green and purple and white at the edges, and for a second, in the middle of it, like a picture on a sheet hung up in the wind, there was a room."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_real_driftwood_motel_office.jpg"
+  },
+  {
    "t": "narrate",
    "text": "A small room. An office. A desk with a lamp on it and a paper cup and a small gray box with a cord running up out of it, and a window with a buzzing sign outside it, red, half the letters dead."
   },
@@ -473,6 +485,10 @@
   {
    "t": "narrate",
    "text": "And a man in the chair behind the desk, leaned back in a flannel shirt with a soft gray band across his forehead, a thin man, gaunt, with three days of stubble and dark circles under his eyes, not moving, his eyes closed, his hands loose in his lap as if he had fallen asleep there."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",
@@ -609,6 +625,10 @@
    "text": "watched her solve Small Wood the way you’d watch somebody do a jigsaw puzzle you had been staring at for most of your life without ever being able to find the edge pieces."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_coast_store_crab.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She found the cartridge in the dumpster behind the old fish market, in a heat wave, because a Pell boy told her she wouldn’t put her head in. She put it in the slot under the crab’s left claw. The whole town heard the crab hum."
   },
@@ -633,6 +653,10 @@
    "text": "looking toward the crab, and that when someone asked him what was wrong, he said, [i]nothing, nothing, it’s just somebody finally put their head in.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She found the sculptor on the hill, the very old one, the one nobody remembered being young, and stood at the fence, and the sculptor wiped their hands on the rag and said, [i]Lost, are we?[/i]"
   },
@@ -653,6 +677,10 @@
    "text": "The kid said it. Into the coil. With her mouth against the metal. [i]I’m here.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_gull_lane_door.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She found the door on Gull Lane. The weathered wooden one between the Victorian house and the concrete block that nobody in Small Wood had ever noticed was there, the one with the spiral on it that matched the one on her compass."
   },
@@ -667,6 +695,10 @@
   {
    "t": "narrate",
    "text": "She came out six hours later, by the town’s clock, with her eyes very wide and her hands shaking, and walked straight down Front Street and out along the pier to the rail and stood next to Arthur and didn’t say anything for a long time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "say",
@@ -687,6 +719,10 @@
   {
    "t": "narrate",
    "text": "Arthur didn’t say anything. He didn’t have a line for that one, and he was glad."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "narrate",

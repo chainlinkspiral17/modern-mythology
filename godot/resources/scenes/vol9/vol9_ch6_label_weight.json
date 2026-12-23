@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch6_label_weight.jpg"
+   "src": "assets/backgrounds/vol9_farmacia_kalb.jpg"
   },
   {
    "t": "hide",
@@ -57,6 +57,10 @@
    "text": "That morning he had signed Stuttgart’s manifest with his coffee in the other hand and his eyes on the television in the corner, where a woman in a yellow hard hat was standing on a stretch of new highway, smiling, explaining something with her arms."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mercado_de_abajo.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Stuttgart came through the back alleys of El Mercado de Abajo at a quarter to eight with the scooter idling under him and fourteen parcels bungeed to the rack in a tower that leaned, like the city, slightly west."
   },
@@ -87,6 +91,10 @@
   {
    "t": "narrate",
    "text": "and the whole market smelled of coffee and blood and the first oranges, and it was, he thought, as close to happy as Por Puesto ever got before nine."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_fussion_stall.jpg"
   },
   {
    "t": "narrate",
@@ -247,6 +255,10 @@
    "text": "Left with the cat at the desk. Cat signed (paw, ink pad, desk clerk’s idea of a joke)."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_calle_vidrio.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Calle Vidrio was all glass in the mornings, the shop windows and the bottle walls of the old houses and the laundromat with its row of round portholes, and the sun came down the street and bounced from one side to the other like a ball nobody was allowed to catch."
   },
@@ -261,6 +273,10 @@
   {
    "t": "narrate",
    "text": "He had not seen her face. He had the feeling, riding away, that this was a courtesy she had done him, and that he had done her the same one back, and that it was the most honest transaction he would make all day."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_highway_hoardings.jpg"
   },
   {
    "t": "narrate",
@@ -339,6 +355,10 @@
    "text": "The label on parcel 9 said: VITAMINAS INFANTILES. 2 KG. CLÍNICA DEL PUENTE. ATN: DR. R."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_costilla.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He pulled the scooter over at the bottom of the overpass, in the shade of La Costilla, where the unfinished highway ended in the air and the children lived beneath it."
   },
@@ -377,6 +397,10 @@
   {
    "t": "narrate",
    "text": "Below him, in the shade, the children were waking up in their cardboard, and one of them, a boy with no legs, was already gone, a slap of hands on the on-ramp and then nothing."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
   },
   {
    "t": "narrate",
@@ -431,6 +455,10 @@
   {
    "t": "narrate",
    "text": "He rode away. He did not look back. He was a careful man."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_highway_hoardings.jpg"
   },
   {
    "t": "narrate",

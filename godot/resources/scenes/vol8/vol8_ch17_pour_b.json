@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch17_pour.jpg"
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "hide",
@@ -103,6 +103,10 @@
    "text": "sleeping in the narrow room on Cinder Row that Katarin had found for her, the room where a widow had lived, he stood in the casting house with the brass lamp and watched the dead, and in the morning he told her."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The ore came on the rail line. She wrote it in and it came, the way the stone had come for the church, a string of cars rolling down the grade from the north with no engine, stacked with red rock. The coke came after."
   },
@@ -151,6 +155,10 @@
    "text": "The last part was a word."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She found it in the log. She’d been reading it on the nights she couldn’t write, sitting on the steps of number two with the brass lamp beside her while Katarin did her rounds,"
   },
@@ -177,6 +185,10 @@
   {
    "t": "narrate",
    "text": "She opened the notebook to a clean page and wrote it. One word, in the engine’s script, under the gate, where the order would have been."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
   },
   {
    "t": "narrate",
@@ -249,6 +261,10 @@
    "text": "Ines stood at the gate and watched them go and didn’t know until Emil came back and took her arm that she was shaking."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They lit number two first."
   },
@@ -309,6 +325,10 @@
   {
    "t": "narrate",
    "text": "She wrote it in the log. The first number in it that wasn’t zero."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -393,8 +413,16 @@
    "text": "past the houses where their places were set, past the pump, across the rail yard, and down the bank to the river, and into it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_river_road_bend.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They walked into the river. The tea-colored river. They walked in up to their knees, their waists, their shoulders, and went on walking, slowly, toward the bend, and the river closed over them one by one without a ripple, and was the river."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -409,12 +437,20 @@
    "text": "Not all the dead went. One stayed."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street_dawn.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Ines found that out at dawn, walking back to Cinder Row through a town where the lamps were bright and the air was warm for the first time in anyone’s memory and smelled like a struck match, like a church after the candles go out."
   },
   {
    "t": "narrate",
    "text": "She passed Katarin’s house on Tannery Street. The window was lit. She looked in."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -459,6 +495,10 @@
    "text": "Pavel Varga lifted one hand off the table and laid it flat on his chest and held it there."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She stopped the whistle in the ninety-fifth year."
   },
@@ -487,6 +527,10 @@
    "text": "That evening at six the whistle didn’t go, and the dogs of Ravensway stood up in the street and looked around, puzzled, wagging, as if somebody had called them and then changed their mind."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She married Emil Halasz that summer, in the church, under the six smooth girls and the one whose face had been gouged out and worn smooth again by a century of women’s fingers. Katarin sang. The congregation swayed."
   },
@@ -509,6 +553,10 @@
   {
    "t": "narrate",
    "text": "In the hundred and fifth year of Ravensway she was fifty by her body and the town’s calendar, and outside, on Division Street, in the rain, she was thirty-seven, and her mother in Fall River called every Sunday and asked why she sounded so tired."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_kos_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -575,6 +623,10 @@
    "text": "She logged out the last time in the hundred and thirtieth year."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t decide to. It was Emil’s death that decided it, the winter before, in the bed in the narrow room, quietly, with his hand on her chest. He did not get up out of the ground behind the water tower. Nobody did, anymore."
   },
@@ -593,6 +645,10 @@
   {
    "t": "narrate",
    "text": "Pavel Varga was still at the table on Tannery Street. He would be, she thought, a long time yet."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -621,6 +677,10 @@
   {
    "t": "narrate",
    "text": "Then she closed her eyes."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_ines_apartment.jpg"
   },
   {
    "t": "narrate",

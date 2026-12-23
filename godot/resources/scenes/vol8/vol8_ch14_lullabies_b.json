@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch14_lullabies.jpg"
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "hide",
@@ -177,6 +177,10 @@
    "text": "Then we’ll have made a church for somebody who didn’t want one. And we’ll have to decide what to do about that."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_margit_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In the sixtieth year, in the winter, at two in the morning, a baby cried on Cinder Row."
   },
@@ -197,6 +201,10 @@
    "text": "She got up. She put on her coat over her nightgown. She was seventy years old and her knees were bad and she went out into the snow in her slippers and found, in the street, that she was not the only one."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They were coming out of their doors. All up and down Tannery Street, in the dark, in coats over nightclothes, with lamps. Ruzena Halasz, bent nearly double now. The Mráz sisters."
   },
@@ -211,6 +219,10 @@
   {
    "t": "narrate",
    "text": "Nobody had told them. Nobody had called them. They had heard it through their walls."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
   },
   {
    "t": "narrate",

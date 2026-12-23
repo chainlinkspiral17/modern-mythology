@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch4_low_nest.jpg"
+   "src": "assets/backgrounds/vol9_mothers_tree.jpg"
   },
   {
    "t": "hide",
@@ -49,12 +49,20 @@
    "text": "Sometimes in the middle of walking she forgot she was walking and stopped, and Gris walked into her tail. Sometimes she pecked a pebble three times, slowly, as if it had once been a seed and might be persuaded to be one again."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_grove_edge.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The path home went past the place where the grove ended and the hill began to fall toward the valley, and there the ground was different. It was harder. It had been flattened by something that was not rain."
   },
   {
    "t": "narrate",
    "text": "Gris stopped to peck it, and it tasted of nothing, of stone that had been made instead of found, and her mother tapped her on the back of the head, twice, and walked on."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mothers_tree.jpg"
   },
   {
    "t": "narrate",

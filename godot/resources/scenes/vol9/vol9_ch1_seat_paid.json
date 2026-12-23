@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch1_seat_paid.jpg"
+   "src": "assets/backgrounds/vol9_the_stand.jpg"
   },
   {
    "t": "hide",
@@ -81,6 +81,10 @@
   {
    "t": "narrate",
    "text": "When the van turns toward trouble the saints turn with it. When trouble turns toward the van the saints turn first."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",
@@ -197,6 +201,10 @@
    "text": "There was one time, they say, when a van left with a seat empty."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_escalones_steps.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It was a payday. It is always a payday in these stories, because on payday the city is drunk on its own money and does things it will not remember."
   },
@@ -235,6 +243,10 @@
   {
    "t": "narrate",
    "text": "still driving, still looking for the sixth fare, and that it would take anyone who stood alone at a stop with money in their hand and nobody beside them."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_stand.jpg"
   },
   {
    "t": "narrate",

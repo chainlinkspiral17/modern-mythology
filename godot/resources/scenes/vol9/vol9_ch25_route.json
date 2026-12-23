@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch25_route.jpg"
+   "src": "assets/backgrounds/vol9_avenida_sin_nombre.jpg"
   },
   {
    "t": "hide",
@@ -103,6 +103,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "This morning, before we came out, she read my face."
   },
@@ -193,6 +197,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenida_sin_nombre.jpg"
   },
   {
    "t": "narrate",

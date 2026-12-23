@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+   "src": "assets/backgrounds/vol9_van_roof_rack.jpg"
   },
   {
    "t": "hide",
@@ -35,6 +35,10 @@
   {
    "t": "narrate",
    "text": "At the market it took two more, and the roof rack sank by the width of a feather."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_tarps_above.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch44_forty.jpg"
+   "src": "assets/backgrounds/vol9_laundromat_yard.jpg"
   },
   {
    "t": "hide",
@@ -39,6 +39,10 @@
   {
    "t": "narrate",
    "text": "[i]Yellow door, Poblano. Brass hand. Come alone. Bring nothing you’d mind losing.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
   },
   {
    "t": "narrate",
@@ -137,6 +141,10 @@
    "text": "Bring nothing you’d mind losing, so he brought nothing, except that he could not leave the house without a can in his jacket any more than his mother could leave it without a peg in her pocket, so he brought a can of red, three-quarters full, which rattled when he walked."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_timtam_walls.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He walked. It was twenty minutes from Calle Vidrio to Poblano through the market quarter, and he took the way that went past his walls, because he always did, the way some men take the way that goes past the houses of women they used to love."
   },
@@ -181,6 +189,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "narrate",

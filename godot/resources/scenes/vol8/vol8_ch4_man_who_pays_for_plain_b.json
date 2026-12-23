@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch4_man_who_pays_for.jpg"
+   "src": "assets/backgrounds/vol8_real_garage_apartment.jpg"
   },
   {
    "t": "hide",
@@ -55,6 +55,10 @@
    "text": "And while he was out, he was still there."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That took him a long time to understand. When he quit to the menu and took the band off, he didn’t vanish from the pier. The town told him so, when he came back. [i]You stood at the rail all winter,[/i] they said. [i]You didn’t move.[/i]"
   },
@@ -69,6 +73,10 @@
   {
    "t": "narrate",
    "text": "from three in the morning in Oregon, it was like waking up standing, with salt in his collar and a stiffness in his knees that took him a day to walk off, a day that was an hour of his life."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier7_shed.jpg"
   },
   {
    "t": "narrate",
@@ -101,6 +109,10 @@
   {
    "t": "narrate",
    "text": "Barnaby had his chin on Arthur’s slipper, and Arthur sat there until it got light, and then drew a strip with no jokes in it at all, a silent one, four panels of a pier in the fog with nobody on it, and it got more letters than anything he had ever drawn."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",

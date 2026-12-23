@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch23_man_at_the_whataburger.jpg"
+   "src": "assets/backgrounds/vol8_whataburger_booth.jpg"
   },
   {
    "t": "hide",
@@ -131,6 +131,10 @@
    "text": "She poured the water out. She held the cup a minute first, over the sink. She didn’t know why. It was just a cup of water. It was cold."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_airline_public_pool.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She’d been fifteen at the pool."
   },
@@ -239,6 +243,10 @@
    "text": "She saw him six more times before she was nineteen. She kept count. She was a counter, like Delia; it ran in the family. Six times in four years, never more than a few minutes, always somewhere ordinary, always alone, always the same."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fiesta_bus_shelter.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The bus stop on Airline in front of the Fiesta, at dusk, when she was sixteen, coming home from school. He was on the bench. She sat down on the other end of it and waited for the 44 and neither of them said anything for ten minutes."
   },
@@ -259,6 +267,10 @@
   {
    "t": "narrate",
    "text": "She had written it in the diary, once, the first week, before she lost the key, a whole page about it, and then locked it, and then the key was gone."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_library_steps.jpg"
   },
   {
    "t": "narrate",
@@ -371,6 +383,10 @@
   {
    "t": "narrate",
    "text": "She thought her father might be doing that anyway. She’d seen his face."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_booth.jpg"
   },
   {
    "t": "narrate",
@@ -555,6 +571,10 @@
    "text": "She didn’t ask what he meant. She thought she might know."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_lot.jpg"
+  },
+  {
    "t": "narrate",
    "text": "And at the end of the second month, on a Thursday, at four in the morning, after the woman in the bathrobe had come and gone,"
   },
@@ -565,6 +585,10 @@
   {
    "t": "narrate",
    "text": "She did it. She would always want that understood, later, by herself if nobody else. She was nineteen and she kissed him. He stood very still and let her, as if he were afraid that if he moved she would break, or he would."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_volvo_freeways.jpg"
   },
   {
    "t": "narrate",
@@ -589,6 +613,10 @@
   {
    "t": "narrate",
    "text": "around and around, the way she’d ridden around the tree, and she sat with her feet on the dash and watched the city go by in lights."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_interchange_top_ramp.jpg"
   },
   {
    "t": "say",
@@ -719,6 +747,10 @@
    "char": "Dickens",
    "expr": "neutral",
    "text": "Out. With me. Out of here."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_lot.jpg"
   },
   {
    "t": "narrate",

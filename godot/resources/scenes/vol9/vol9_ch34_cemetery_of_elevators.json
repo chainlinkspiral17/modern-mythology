@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch34_cemetery_of_elevators.jpg"
+   "src": "assets/backgrounds/vol9_la_costilla.jpg"
   },
   {
    "t": "hide",
@@ -229,6 +229,10 @@
    "char": "Don Wilmer",
    "expr": "warm",
    "text": "Not police. Not priests. Not the shirts. God doesn’t look in a scrap cart, Rosalía. That’s why He made us."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_wilmer_scrap_cart.jpg"
   },
   {
    "t": "narrate",

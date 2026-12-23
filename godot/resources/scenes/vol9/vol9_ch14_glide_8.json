@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+   "src": "assets/backgrounds/vol9_mothers_tree.jpg"
   },
   {
    "t": "hide",
@@ -51,6 +51,10 @@
   {
    "t": "narrate",
    "text": "She knew how many there were by the feel of walking past them, the way you know how many steps there are by the ache in your legs."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_grove_edge.jpg"
   },
   {
    "t": "narrate",

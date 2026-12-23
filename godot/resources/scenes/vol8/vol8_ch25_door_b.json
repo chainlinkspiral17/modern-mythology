@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch25_door.jpg"
+   "src": "assets/backgrounds/vol8_esther_bedroom.jpg"
   },
   {
    "t": "hide",
@@ -69,6 +69,10 @@
   {
    "t": "narrate",
    "text": "Because there was the French book."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_back_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -179,6 +183,10 @@
    "text": "As long as it wasn’t goodbye, Delia was still sitting on the step in the shade of the porch roof between ten and two with a Bomb Pop melting down her wrist, counting, and her sister was still going round."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The stain on the wall never came out."
   },
@@ -209,6 +217,10 @@
   {
    "t": "narrate",
    "text": "He closed the wall back up. He painted it. The stain came back. After that he left it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",

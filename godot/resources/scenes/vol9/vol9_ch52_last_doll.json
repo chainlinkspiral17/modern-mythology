@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch52_last_doll.jpg"
+   "src": "assets/backgrounds/vol9_the_van_dawn.jpg"
   },
   {
    "t": "hide",
@@ -41,6 +41,10 @@
    "text": "[i]Mercado, Vidrio, Poblano, La Costilla, Escalones, all the way, all the way.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_van_depot.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Before the first route there is always the reading of the book. You will not have seen it. Nobody is awake to see it but us."
   },
@@ -71,6 +75,10 @@
   {
    "t": "narrate",
    "text": "Then she closed the book and stood up in the door and Don Ezequiel put the thermos down and we went up the ramp into Day 12."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_stop.jpg"
   },
   {
    "t": "narrate",

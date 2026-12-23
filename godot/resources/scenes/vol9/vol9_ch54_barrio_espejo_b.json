@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch54_barrio_espejo.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "hide",
@@ -69,6 +69,10 @@
    "text": "He looks back. Up. With his chin out. Like it’s their problem."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_costilla_pillars.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the foot of the on-ramp under La Costilla the dusk was coming down blue and the carnival lamps were coming on in strings along the avenue,"
   },
@@ -111,6 +115,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_carnival_eve_streets.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I walked to Barrio Espejo in the mask at dusk. I walked straight, not the long way. The streets were already full: it was Day 12, the eve, and the barrios were rehearsing. On every corner someone was trying on a face."
   },
@@ -143,6 +151,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_barrio_espejo.jpg"
   },
   {
    "t": "narrate",

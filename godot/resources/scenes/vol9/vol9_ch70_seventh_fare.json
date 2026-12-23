@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch70_seventh_fare.jpg"
+   "src": "assets/backgrounds/vol9_music_room_day.jpg"
   },
   {
    "t": "hide",
@@ -117,8 +117,16 @@
    "text": "[i]Page 213. Draft.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I walked through the house this afternoon, room by room, the way you walk through a house you have rented when you are about to give back the key, looking for what you have left."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_darkroom_day.jpg"
   },
   {
    "t": "narrate",
@@ -131,6 +139,10 @@
   {
    "t": "narrate",
    "text": "On the hook behind the door there were two aprons now, one old and stiff with chemicals and one newer, folded over it, the same size."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -147,6 +159,10 @@
   {
    "t": "narrate",
    "text": "I put them on the shelf in a row, handles the same way, and stood and looked at them for a while, and then I turned one of them round, I do not know why, so that it faced the others."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room_day.jpg"
   },
   {
    "t": "narrate",
@@ -167,6 +183,10 @@
   {
    "t": "narrate",
    "text": "I sat in the middle of a dead woman’s piano bench in an empty house in a city at the end of a fortnight and nothing sat down beside me, and nothing touched my cheek, and nothing at all waited at my shoulder, for the first time since the tunnel, and I found I did not know how to sit without it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
   },
   {
    "t": "narrate",
@@ -197,6 +217,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_professor_library.jpg"
   },
   {
    "t": "narrate",

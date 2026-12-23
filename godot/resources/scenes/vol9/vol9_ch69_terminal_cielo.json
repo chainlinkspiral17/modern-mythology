@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch69_terminal_cielo.jpg"
+   "src": "assets/backgrounds/vol9_the_van.jpg"
   },
   {
    "t": "hide",
@@ -55,6 +55,10 @@
   {
    "t": "narrate",
    "text": "The one with the print on her knees weighed what a camera weighs with its eye open, which is more than a camera with its cap on, though no scale in the world would show it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "narrate",
@@ -135,6 +139,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Nobody in the van said anything for two streets."
   },
@@ -205,6 +213,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_new_road_deck.jpg"
   },
   {
    "t": "narrate",

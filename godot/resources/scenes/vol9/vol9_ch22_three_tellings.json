@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch22_three_tellings.jpg"
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "hide",
@@ -119,6 +119,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_escalones_steps.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The grandmother got on at Escalones, at the bottom of the stairs, with a basket of washing on her head."
   },
@@ -137,6 +141,10 @@
   {
    "t": "narrate",
    "text": "The grandmother came down the last flight sideways, one hand on the rail and the basket steady on her head as a bell in a tower, and stepped off the bottom step into the van without stopping, the way people do who have been getting into vans since before there were doors."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",

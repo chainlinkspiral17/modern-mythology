@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch34_forty_one_seconds.jpg"
+   "src": "assets/backgrounds/vol8_first_hall.jpg"
   },
   {
    "t": "hide",
@@ -117,6 +117,10 @@
    "text": "After the ninety-fifth year they stopped giving it away."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He came more slowly. The Collector timed it, from the moment the screens in the hundred-and-first hall flickered, which was how the order always knew he had come in, to the moment he reached the stool."
   },
@@ -185,6 +189,10 @@
    "text": "On the last day he came in at the usual hour, and the screens in the hundred-and-first hall flickered, and the Dreamer went to meet him."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_three_worlds_shelf.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The Collector was in the stacks, at the shelf. It went there sometimes before he came, to look at the sleeves. There were five now."
   },
@@ -215,6 +223,10 @@
   {
    "t": "narrate",
    "text": "The Collector stood at the shelf and looked at them and felt the screens flicker, far off, through the floor. And then it went to the farthest hall, with the cart, because it was the last day, though it didn’t know it yet; it only knew that it wanted to go."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",
@@ -321,6 +333,10 @@
    "text": "The space went on."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Out there, the Analyst would say afterward, reading the log, it was ten minutes past four in the morning in a room in a glass house on a hill over the ocean, and a man in a chair had one of his gray boxes in his lap with a stick in it and the band on his forehead,"
   },
@@ -339,6 +355,10 @@
   {
    "t": "narrate",
    "text": "The log stopped there. It didn’t stop the way it stopped when he quit to the menu. It stopped the way a sentence stops in the middle when the person writing it is called away."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",
@@ -513,6 +533,10 @@
    "text": "It looked at the card. It looked at the screen. THANK YOU FOR."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_three_worlds_shelf.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Then it went back to the stacks. It didn’t take the cart. It left the cart in the farthest hall, at the end of the aisle, where the girl had once helped it find it,"
   },
@@ -545,6 +569,10 @@
    "text": "[i]A. M.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcadeum_halls.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It went to find the last game."
   },
@@ -575,6 +603,10 @@
   {
    "t": "narrate",
    "text": "It took eleven days. It looked at every cabinet that had appeared in the last fifty years and checked its card, and every one had a card, and every card was in its own small square hand, and every one was in its proper place."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_first_hall.jpg"
   },
   {
    "t": "narrate",

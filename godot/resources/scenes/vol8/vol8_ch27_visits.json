@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch27_visits.jpg"
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -269,6 +269,10 @@
    "text": "I didn’t know if you’d let me in."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_front_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Their father let her in. That was the thing Delia would never forgive her for, of all the things, and she knew it wasn’t fair and she couldn’t help it."
   },
@@ -305,6 +309,10 @@
   {
    "t": "narrate",
    "text": "And her sister walked in from Airline with her coat wet and knelt down, and their father said [i]there you are[/i], and that was all it took."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -467,6 +475,10 @@
    "text": "[i]I’m fixing it.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_parents_bedroom_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Esther came on a Tuesday at noon."
   },
@@ -539,6 +551,10 @@
   {
    "t": "narrate",
    "text": "Ray closed his eyes. He kept patting her back."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_parents_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -635,6 +651,10 @@
   {
    "t": "narrate",
    "text": "She didn’t come for the funeral. Delia knew she wouldn’t. She wasn’t angry about that one; she’d seen her face."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",

@@ -106,5 +106,16 @@
   "Mr. Abernathy": "m"
  },
  "descriptors": {},
- "_note_bg": "Andy, 2026-12-23: not the vol 2 SCUMM chapter's VGA pictures for this volume (\"no, don't use that, I don't think I liked that, for scumm\"). Every chapter names its own picture to make."
+ "_note_bg": "Andy, 2026-12-23: not the vol 2 SCUMM chapter's VGA pictures for this volume (\"no, don't use that, I don't think I liked that, for scumm\"). Draft 3: a picture per place (places.json), drawn in the `scumm` look; Andy's own 2024 concept stills on the Drive (SCUMM/stills) are the reference.",
+ "picture_style": "scumm",
+ "worlds": {
+  "Small Wood": "Small Wood, a small town on the Oregon coast — a coastal town of 256 colors",
+  "the real Small Wood, Oregon": "the real town on the Oregon coast that Small Wood was made from",
+  "Ravensway": "Ravensway, an iron-foundry town on a tea-colored river",
+  "Htown": "Htown — Houston, Texas: flat and hot, under the freeways",
+  "Htown (Houston)": "Htown — Houston, Texas: flat and hot, under the freeways",
+  "Arcadeum": "the Arcadeum, a library of games",
+  "The old world (Yachats)": "the old world: Yachats, on the Oregon coast",
+  "The outside world": "the world outside the games"
+ }
 }

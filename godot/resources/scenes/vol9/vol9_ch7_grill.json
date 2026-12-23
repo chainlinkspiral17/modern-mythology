@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch7_grill.jpg"
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
   },
   {
    "t": "hide",
@@ -157,6 +157,10 @@
    "text": "Go on. Go and set fire to the cheese."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tropiarepa_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He flipped grill food at the TropiArepa fast food joint five days a week and on paydays six, because on paydays the whole market ate like it was the last day of the world."
   },
@@ -285,6 +289,10 @@
    "text": "In the end he drew the shirt, very carefully, every flat inch of it, and left the face blank, and that was right."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_butchers_wall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At five the grill went cold and the market started packing itself into tarps, and Timtam went out to the long wall behind the butchers’ row with a bag of spray cans and began a pineapple."
   },
@@ -351,6 +359,10 @@
   {
    "t": "narrate",
    "text": "Yaya found him there at seven with her drumsticks in her back pocket. Lázaro came at half past with his bass in a bin bag because the case had been stolen in a town on the coast and the bin bag, he said, was a better disguise."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tropiarepa.jpg"
   },
   {
    "t": "narrate",

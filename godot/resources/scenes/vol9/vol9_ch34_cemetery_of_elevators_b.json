@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch34_cemetery_of_elevators.jpg"
+   "src": "assets/backgrounds/vol9_cementerio_de_ascensores.jpg"
   },
   {
    "t": "hide",
@@ -111,6 +111,10 @@
   {
    "t": "narrate",
    "text": "Then he went away up the hill with his cart, talking, and did not come back."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_empty_elevator_car.jpg"
   },
   {
    "t": "narrate",

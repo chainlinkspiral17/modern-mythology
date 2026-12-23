@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch15_places_set_for_the.jpg"
+   "src": "assets/backgrounds/vol8_varga_front_room.jpg"
   },
   {
    "t": "hide",
@@ -49,6 +49,10 @@
    "text": "Katarin had watched her do it. Two slices of rye, the lard, the onion in newspaper. One onion. Hedda had stood a long time with the second onion in her hand and then put it back in the bin."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The whistle went. The dogs lay down."
   },
@@ -83,6 +87,10 @@
   {
    "t": "narrate",
    "text": "and it turned out that when your dead father walked past your window with his coat buttoned wrong you did exactly what the town had taught you, which was to stand very still and watch, and wait for someone else to say what it was."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -171,6 +179,10 @@
    "text": "At six he got up and went out with the others to the gate. At dawn he came home. In between, she learned, he went in."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That was the thing that frightened the town more than his walking. Not that he was dead. Ravensway had always been a place where you didn’t ask what things were."
   },
@@ -189,6 +201,10 @@
   {
    "t": "narrate",
    "text": "The men watched him go. Katarin heard it from the Mráz brothers’ wives at the pump, said the Ravensway way, in pieces, with long gaps where the words should have been. [i]Just walked in. Like it was nothing. Like somebody’d told him.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -223,6 +239,10 @@
    "char": "Hedda",
    "expr": "serious",
    "text": "And at four, when it’s time, before the light, it comes up the ladder. Him. With his face. And the smooth one’s still standing in the row without one. And he walks home."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
   },
   {
    "t": "narrate",
@@ -263,6 +283,10 @@
   {
    "t": "narrate",
    "text": "Nobody said that. Nobody said anything. But in every house where somebody had died, there was a place set at the table, and nobody touched it, and the bread on it went stale, and was cleared, and was set again."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -323,6 +347,10 @@
    "text": "She thought for a long time he wasn’t going to move. Then the hand came up off the table, slowly, and laid itself flat on his chest, and held there."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She married Tibor Halasz in the forty-eighth year, in the church, under the six smooth girls and the one gouged, because Ravensway had a church now and had for twenty years."
   },
@@ -369,6 +397,10 @@
   {
    "t": "narrate",
    "text": "Then he walked out, back up the hill, back through the gate, back to work."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -463,6 +495,10 @@
    "text": "Take it. You were born holding it. Everybody says."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "So Katarin took it. She went the next night around the north side, past the slag, through the place where the fence stopped, and lit it in the gap out of the wind, and went in,"
   },
@@ -547,12 +583,20 @@
    "text": "And she thought she saw, at the very edge of it, where the jaw met the ear, the faintest flush, the faintest tint, as if something were coming up from far down under the surface of a pond."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_varga_bedroom.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Her mother died in the sixty-sixth year, in winter, in the big bed, with Katarin holding one hand and nobody holding the other, because the other was the side of the bed where her father lay all day with his boots on and his eyes closed, and you couldn’t hold his hand."
   },
   {
    "t": "narrate",
    "text": "Hedda died at noon. Pavel lay beside her the whole time, cold, not breathing, and didn’t move."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
   },
   {
    "t": "narrate",
@@ -593,6 +637,10 @@
   {
    "t": "narrate",
    "text": "Nobody said anything. Abel Crane closed his eyes."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -647,6 +695,10 @@
   {
    "t": "narrate",
    "text": "She smiled."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",

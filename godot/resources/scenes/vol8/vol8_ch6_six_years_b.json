@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch6_six_years.jpg"
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "hide",
@@ -79,6 +79,10 @@
    "text": "She saw them do it a week later."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It was at dusk, the sky over the Theater going the color Miss Halvorsen’s chart used to call Almost Dusk, before the colors started going wrong."
   },
@@ -131,6 +135,10 @@
    "text": "Then, at four, so long after the others that she had stopped breathing, Wagner, gasping, his hair plastered over his face, and he looked up at the end of the pier and saw her standing there, and his face did something she would see in her dreams for the rest of her life."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They swam in. They came up the ladder at the slip one after the other, streaming, and sat down on the planks with their backs against the pilings, and nobody said anything. Pearl stood over Wagner."
   },
@@ -177,6 +185,10 @@
   {
    "t": "narrate",
    "text": "Joan spoke to her once."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_marit_cabin.jpg"
   },
   {
    "t": "narrate",
@@ -291,6 +303,10 @@
    "text": "Pearl did forget. She forgot for three years."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_room_above_diner.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The boy was born in the seventy-ninth year, in March, in the room above the diner."
   },
@@ -387,6 +403,10 @@
   {
    "t": "narrate",
    "text": "That was all she would ever say. When everybody else went down, she remembered, and stood up."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",
@@ -521,6 +541,10 @@
    "text": "Nobody. That was the trouble."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_seawall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He went out the door with the board under his arm. She watched him through the window. He didn’t go down the waterfront toward the pier."
   },
@@ -575,6 +599,10 @@
   {
    "t": "narrate",
    "text": "He was looking for the bad spot. She could tell. He was going to fall off it to find out."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",

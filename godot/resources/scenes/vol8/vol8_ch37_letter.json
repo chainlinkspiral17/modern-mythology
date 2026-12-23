@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch37_letter.jpg"
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "hide",
@@ -93,6 +93,10 @@
   {
    "t": "narrate",
    "text": "The Analyst had answered every question it had ever been asked. This one it found it had answered before she finished asking it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_unfinished_games_hall.jpg"
   },
   {
    "t": "narrate",
@@ -197,6 +201,10 @@
    "char": "Aria",
    "expr": "warm",
    "text": "No. Don’t."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_beach_cabinet.jpg"
   },
   {
    "t": "narrate",

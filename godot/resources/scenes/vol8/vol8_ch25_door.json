@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch25_door.jpg"
+   "src": "assets/backgrounds/vol8_moreau_bathroom.jpg"
   },
   {
    "t": "hide",
@@ -105,6 +105,10 @@
   {
    "t": "narrate",
    "text": "Her sister’s voice. In the dark hall. Close. Right outside the door."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_dusk.jpg"
   },
   {
    "t": "narrate",
@@ -277,6 +281,10 @@
   {
    "t": "narrate",
    "text": "She hadn’t told anyone. Who would she tell?"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_bathroom.jpg"
   },
   {
    "t": "say",
@@ -491,6 +499,10 @@
    "text": "Nobody. Get out of the tub. You’re a prune."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_back_bedroom.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She put Marisol to bed in the back bedroom, her own old room, in the trundle bed their father had built that summer she was eleven, and lay down beside her on top of the covers until she was asleep. It didn’t take long."
   },
@@ -543,6 +555,10 @@
    "text": "She got up."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t decide to. She was standing in the hall in her bare feet before she knew she’d moved. The hall was dark. The bulb was out."
   },
@@ -561,6 +577,10 @@
   {
    "t": "narrate",
    "text": "Delia put her hand on the knob of her sister’s door. It was cold. She opened it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom.jpg"
   },
   {
    "t": "narrate",

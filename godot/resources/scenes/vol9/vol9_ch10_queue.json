@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch10_queue.jpg"
+   "src": "assets/backgrounds/vol9_fussion_stall.jpg"
   },
   {
    "t": "hide",
@@ -145,6 +145,10 @@
    "text": "He had not thought about that in years. He thought about it now, with the clinic’s parcel heavy between his knees, and he did not like where the thought sat."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_butchers_wall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "On the way out of the market he passed the long wall behind the butchers’ row."
   },
@@ -181,6 +185,10 @@
    "text": "Aspirin, condoms, one bottle of something for the nerves. Clerk tried to tip me in tokens for a room. Refused."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_highway_hoardings.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The evening was coming down over the valley like a slow dirty curtain."
   },
@@ -191,6 +199,10 @@
   {
    "t": "narrate",
    "text": "Stuttgart rode up the hill toward the overpass with the parcel between his knees and the city’s money going past him in the other direction, toward the bars and the dance floors and the vans, everybody rich for one night."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
   },
   {
    "t": "narrate",
@@ -383,6 +395,10 @@
    "text": "and the whole city kept handing him things as he passed, a flyer, a cup of something, a baby once, for one terrible second, before its mother laughed and took it back."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_fussion_stall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Stuttgart rode home through the parades with his hands not quite steady on the handlebars, and at the bratwurst stall his father was hosing down the grill in the light of the one bulb and did not look up."
   },
@@ -401,6 +417,10 @@
   {
    "t": "narrate",
    "text": "He said it in a very honest voice."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_stuttgart_rooms.jpg"
   },
   {
    "t": "narrate",

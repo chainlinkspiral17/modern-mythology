@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch66_two_seats_to_the.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house_night.jpg"
   },
   {
    "t": "hide",
@@ -49,6 +49,10 @@
    "text": "She has died in the night, and the house knows, and is waiting for me to come down and find her."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I went down. She was sitting at the kitchen table in her coat in the dark, with the DESFILE box in front of her and her hands flat on the lid, the way she sits when she is about to tell me something I won’t like."
   },
@@ -63,6 +67,10 @@
    "char": "Chupa",
    "expr": "hurt",
    "text": "My mother won’t see me."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_coast_mothers_door.jpg"
   },
   {
    "t": "narrate",
@@ -91,6 +99,10 @@
   {
    "t": "narrate",
    "text": "When I left she said, [i]come back when,[/i] and did not finish, and I have spent four years deciding which word she meant to put after it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_kitchen.jpg"
   },
   {
    "t": "say",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch19_unfinished.jpg"
+   "src": "assets/backgrounds/vol9_last_overpass.jpg"
   },
   {
    "t": "hide",
@@ -59,6 +59,10 @@
   {
    "t": "narrate",
    "text": "The prints were in a box in the darkroom. Maribel had looked at them every night since she came home."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_darkroom_day.jpg"
   },
   {
    "t": "narrate",
@@ -125,6 +129,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_last_overpass.jpg"
   },
   {
    "t": "narrate",

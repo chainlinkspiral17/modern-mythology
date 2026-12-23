@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch5_housekeeper.jpg"
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "hide",
@@ -31,12 +31,20 @@
    "text": "You couldn’t pray to somebody whose father hadn’t met her yet. It seemed to Beatriz like praying to a letter that hadn’t been written."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The glass house stayed as he left it. She made sure of that. The desk where it was. The empty frame at the high corner of the long west wall. His cup on the desk, washed, upside down on a cloth."
   },
   {
    "t": "narrate",
    "text": "The screen, under the rag she had folded over it in the twenty-sixth year, which she never lifted."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_round_room.jpg"
   },
   {
    "t": "narrate",
@@ -61,6 +69,10 @@
   {
    "t": "narrate",
    "text": "It was the only room in the glass house that had ever been hers, and the house had made it for her because she had wanted it without knowing, the way it did, and she was grateful, and she was angry, and she never told anybody either."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_study.jpg"
   },
   {
    "t": "narrate",
@@ -141,6 +153,10 @@
   {
    "t": "narrate",
    "text": "She left the rag on the screen. Under it, faintly, through the cloth, she could see the white of the heat, and the slow movement of something going around and around in a circle, and she didn’t look."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_glass_house_round_room.jpg"
   },
   {
    "t": "narrate",

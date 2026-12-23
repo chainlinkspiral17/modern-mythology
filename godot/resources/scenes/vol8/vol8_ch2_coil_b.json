@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch2_coil.jpg"
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "hide",
@@ -27,6 +27,10 @@
    "char": "The Sculptor",
    "expr": "neutral",
    "text": "I don’t know."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_agnes_house_gull_lane.jpg"
   },
   {
    "t": "narrate",
@@ -81,6 +85,10 @@
    "char": "Agnes",
    "expr": "warm",
    "text": "It’s ours. It doesn’t need to be on anything."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "narrate",

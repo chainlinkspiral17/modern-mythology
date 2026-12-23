@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch20_count.jpg"
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
   },
   {
    "t": "hide",
@@ -53,6 +53,10 @@
   {
    "t": "narrate",
    "text": "“One,” they said. Not loud. Not together. In pieces, the Ravensway way, from all over the street, a word here and a word there, until it had been said by everyone."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof_dusk.jpg"
   },
   {
    "t": "narrate",
@@ -107,6 +111,10 @@
    "text": "Lutz sat on his bucket with the chalk in his fist."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In the casting house that night, a foundryman named Benedek, on his way past number two to the charging door, stopped and looked at the steps."
   },
@@ -133,6 +141,10 @@
   {
    "t": "narrate",
    "text": "[i]One man on the steps. Not ours.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
   },
   {
    "t": "narrate",

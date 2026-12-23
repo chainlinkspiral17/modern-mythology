@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch13_thousand_steps.jpg"
+   "src": "assets/backgrounds/vol9_la_costilla.jpg"
   },
   {
    "t": "hide",
@@ -171,6 +171,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_plaza_liberators.jpg"
   },
   {
    "t": "narrate",

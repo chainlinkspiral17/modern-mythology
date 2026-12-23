@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch16_ilse.jpg"
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "hide",
@@ -29,6 +29,10 @@
    "text": "I don’t know."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "In the sixty-seventh year, at six o’clock on an evening in late autumn, Ilse walked up the hill with the men."
   },
@@ -47,6 +51,10 @@
   {
    "t": "narrate",
    "text": "and in the middle of them, small, smaller than any of them, no pail, in a gray wool dress and a pair of black leather shoes with a strap and a button, her daughter."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate_dusk.jpg"
   },
   {
    "t": "narrate",
@@ -87,6 +95,10 @@
   {
    "t": "narrate",
    "text": "The girl didn’t turn."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -149,6 +161,10 @@
   {
    "t": "narrate",
    "text": "and Katarin ran with the lamp, and the light went swinging down the shed ahead of them, and the dead men at their furnaces turned their heads all together and watched the girl go past."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_south_wall_crack.jpg"
   },
   {
    "t": "narrate",
@@ -215,6 +231,10 @@
    "text": "She went through the gate like a foundryman. Nobody stopped her. Katarin Varga stopped trying after the first year, and walked her rounds with the brass lamp, and read the zeros, and let Marta go where she went."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_dead_buildings.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Where she went was everywhere. The casting house. The pattern shop. The dead offices up the iron stair."
   },
@@ -255,6 +275,10 @@
    "text": "She never found the girl who made them."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She asked the man on the steps, once. In the second year after. He was nearly all color by then, all but the face, sitting on the steps of number two in Hedda Varga’s father’s rags with the smooth gray oval turned to the gate."
   },
@@ -281,6 +305,10 @@
    "text": "Marta never spoke to him again."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_dead_buildings.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She died on the floor in the eighty-sixth year, on a night in March, in the long building with the fallen roof, kneeling by a small fresh footprint in the dust with her hand flat inside it."
   },
@@ -291,6 +319,10 @@
   {
    "t": "narrate",
    "text": "She was forty-eight years old. Her hair had gone white in the second year after Ilse and she looked twice her age. Katarin closed her eyes. She took the shoes out of the apron pockets, one and then the other, and held them."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
   },
   {
    "t": "narrate",
@@ -311,6 +343,10 @@
   {
    "t": "narrate",
    "text": "Her grave stayed shut. Her house stayed empty. Andras came home at dawn and sat at his table alone, in front of a plate nobody filled."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_dead_buildings.jpg"
   },
   {
    "t": "narrate",

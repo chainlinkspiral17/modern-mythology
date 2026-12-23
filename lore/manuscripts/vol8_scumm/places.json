@@ -1,0 +1,3536 @@
+{
+ "_doc": "Where each passage happens (draft 3, 2026-12-23): read from the manuscript by the places pass (lore/manuscripts/PLACES_BRIEF.md); manuscript_vn.py puts a `bg` for the place where the reader arrives. `text` is the manuscript's own words for the place (checked word for word); they are what an artist paints from.",
+ "places": {
+  "agnes_house_gull_lane": {
+   "name": "Agnes Halvorsen's house on Gull Lane",
+   "world": "Small Wood",
+   "text": [
+    "her kitchen table on Gull Lane",
+    "her front room with the chart pinned up on the wall over the sofa",
+    "two hundred and fifty-six squares, in sixteen rows of sixteen",
+    "in the white space past the corner, by itself",
+    "the little square of violet-gold"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "airline_cemetery": {
+   "name": "The cemetery off Airline (Delia's grave under the pecan tree)",
+   "world": "Htown (Houston)",
+   "text": [
+    "the cemetery off Airline with the chain-link fence and the plastic flowers",
+    "the one big pecan tree",
+    "DELIA MOREAU RUIZ.",
+    "in the dry grass",
+    "A coffee can. Metal. The old kind. The blue gone gray."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "airline_public_pool": {
+   "name": "The public pool on Airline, behind the library",
+   "world": "Htown",
+   "text": [
+    "the public pool on Airline, the one behind the library",
+    "seen her through the chain-link",
+    "sitting on the curb by the gate in her red staff shirt"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "alvarado_office": {
+   "name": "Alvarado Tire & Brake — the office behind the counter",
+   "world": "Htown",
+   "text": [
+    "the desk in the office behind the counter",
+    "It was a green ledger. Columnar. Twelve columns",
+    "the red line down the left margin and the faint blue grid",
+    "They were on the shelf above the desk, in order, their spines lettered in her own hand in black marker",
+    "the oldest ones had gone soft and brown at the edges"
+   ],
+   "times": []
+  },
+  "alvarado_tire_brake": {
+   "name": "Alvarado Tire & Brake on the feeder road — the bay and the lot",
+   "world": "Htown",
+   "text": [
+    "the bay at Alvarado Tire & Brake with the impact gun screaming",
+    "see her through the glass, talking to a customer",
+    "on the tailgate of his truck in the shade of the building",
+    "the freeway roaring at the end of the lot",
+    "down on one knee on the hot concrete",
+    "looked out the bay door at the lot, at the feeder road"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "analysts_room": {
+   "name": "The Analyst’s room (the index, behind the gray door)",
+   "world": "Arcadeum",
+   "text": [
+    "a plain one, painted gray, with the sign of the coat drawn on it in chalk",
+    "an alcove off the Long Reading Room with a desk in it",
+    "The walls lined floor to ceiling with drawers, the long shallow kind used for maps",
+    "A desk. A chair.",
+    "A lamp."
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "arcade_under_sharp": {
+   "name": "The arcade under Sharp",
+   "world": "Small Wood",
+   "text": [
+    "the arcade on Front Street and then the one under Sharp",
+    "he stayed down there with the cabinets all night, with the backs off and the guts out and his face lit up green",
+    "the black cabinet in the corner of the arcade under Sharp",
+    "the ten lines of glowing green letters at the top of the screen",
+    "sitting on the floor with his back against the black cabinet",
+    "the back of the arcade by the stairs"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "arcadeum_halls": {
+   "name": "The halls of Arcadeum",
+   "world": "Arcadeum",
+   "text": [
+    "Hall after hall of cabinets standing in rows under low dark ceilings",
+    "their screens glowing in the dimness like the windows of a city seen from a hill at night",
+    "the floors were worn into shallow troughs by the feet of the faithful",
+    "The readers of the order, in their gray coats, looked up from the cabinets",
+    "a thousand turned backs in the glow of the screens"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "attic_spring_branch": {
+   "name": "An attic in Spring Branch",
+   "world": "Htown",
+   "text": [
+    "on his knees on two joists with his flashlight in his teeth",
+    "his face six inches from the evaporator coil",
+    "the insulation was coming up around him in a pink haze",
+    "A little froth of bubbles on a U-bend"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "back_bedroom": {
+   "name": "The back bedroom — Delia's old room",
+   "world": "Htown",
+   "text": [
+    "the back bedroom, her own old room",
+    "the trundle bed their father had built that summer she was eleven",
+    "on top of the covers of her old bed"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "beach_below_pier": {
+   "name": "The beach below the pier",
+   "world": "Small Wood",
+   "text": [
+    "the beach at low tide, below the pier",
+    "The driftwood that came up at the high-tide line was silver and twisted and perfect",
+    "at the far south end, jammed under a rock, where the sand went smooth and gray and then not quite there"
+   ],
+   "times": []
+  },
+  "beach_cabinet": {
+   "name": "The beach cabinet (the first in the hall of unfinished games)",
+   "world": "Arcadeum",
+   "text": [
+    "plain wood, painted once a very dark blue and never painted again",
+    "the side art was not printed but drawn, in pencil, by hand: waves",
+    "A beach at evening. Wet sand. A black rock out in the shallows with a hole worn through it.",
+    "the two small figures, side by side, along the wet edge of the sand",
+    "a dead cabinet across the aisle",
+    "the token, flat and small, on the paint beside the stick"
+   ],
+   "times": []
+  },
+  "botanica_airline": {
+   "name": "The botánica on Airline",
+   "world": "Htown",
+   "text": [
+    "between a washateria and a place that cashed checks, in a strip center with half its letters out",
+    "Tall glass ones, a foot high, with saints on the side",
+    "behind the glass counter on a stool",
+    "a butterscotch out of a jar that never seemed to empty",
+    "the row of girls with their clear glass faces"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "casting_house_floor": {
+   "name": "The casting house — the floor",
+   "world": "Ravensway",
+   "text": [
+    "The furnaces stood in a row down the length of the shed, five of them",
+    "numbered in white paint gone the color of milk teeth",
+    "the ladle rails ran off into the dark of the roof",
+    "the water came down in a fine thread",
+    "the log that hung by its string from a hook at number five",
+    "the whole shed was bright as noon now"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "casting_house_pit": {
+   "name": "The pit, at the south end of the casting house",
+   "world": "Ravensway",
+   "text": [
+    "A long rectangle sunk in the ground, ten feet down, with iron ladders at each corner",
+    "They stood in rows of ten, facing north, toward the gate",
+    "the color of wet cement, of the underside of a mushroom, of a sky about to snow",
+    "a slight rise for a nose, two shallow dishes for eyes",
+    "marks on the wall of the pit",
+    "a thick bright rope, white at the center and orange at the edges"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "chapel_bluff": {
+   "name": "The bluff behind the chapel",
+   "world": "Small Wood",
+   "text": [
+    "They buried him on the bluff behind the chapel",
+    "stood at the head of the hole with his book open",
+    "on a gray morning"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "chapel_exterior": {
+   "name": "The chapel — the bench out front",
+   "world": "Small Wood",
+   "text": [
+    "the bench in front of the chapel",
+    "She put her head back against the chapel wall.",
+    "the chapel with its round window",
+    "Just the fog against the windows and the bell buoy once out in the bay."
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "chapel_home_sunroom": {
+   "name": "The home behind the chapel — the sun room",
+   "world": "Small Wood",
+   "text": [
+    "in the home behind the chapel, sitting in the sun when there’s sun",
+    "the one that looks into the sun room",
+    "The four of them were there in their chairs in the flat light",
+    "with their smooth faces turned up to it"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "chapel_interior": {
+   "name": "The chapel — the round window",
+   "world": "Small Wood",
+   "text": [
+    "a great round window of colored glass over the altar",
+    "A girl in a yellow coat, standing in a field of what might have been flowers or might have been stars, with blue hair",
+    "A candle on the windowsill under the girl, then a row of them",
+    "the light coming through the girl and falling on the floor between them in two hundred and fifty-six colors",
+    "every pew, people standing at the back and along the walls under the windows",
+    "the doors at the back of the chapel opened, both of them, all the way, and the morning came in, gray, and wet",
+    "the round window over the altar",
+    "The leading, the glass, the two hundred and fifty-six colors he gave us",
+    "The sea. The beach. The small painted man at the bottom edge",
+    "there was clear glass. Plain glass."
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "chapel_organ_loft": {
+   "name": "The chapel — the organ loft",
+   "world": "Small Wood",
+   "text": [
+    "a narrow stair behind the vestry, and a narrow loft with a rail",
+    "the organ, which was older than anybody, with three keyboards and a wall of stops with names on little ivory tags",
+    "pipes going up into the dark under the roof like the ribs of something enormous lying on its back",
+    "stood at the rail of the loft"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "church_altar_wall": {
+   "name": "The church — the wall of bright places behind the altar",
+   "world": "Ravensway",
+   "text": [
+    "A flat gray surface, smooth, slightly shining, like the inside of a shell",
+    "pinned in rows, from the floor nearly to the beams, were pictures",
+    "They were each the size of a door",
+    "pulled it down in great slabs that lay across the altar steps in heaps",
+    "The wall of bright places stood behind the altar every Sunday now with the lamps lit under it",
+    "set them on the cloth, side by side, toes to the wall of bright pictures"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "church_nave": {
+   "name": "The church on Cinder Hill — the nave",
+   "world": "Ravensway",
+   "text": [
+    "walked up the nave between the lamps",
+    "stood in their niches along the nave with brown water-lines across their stone knees",
+    "Seven girls, in robes, standing",
+    "the front row of the new pews",
+    "the dark beams, the slate",
+    "like the girls were standing just under the surface of a pond"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "church_vestry": {
+   "name": "The church on Cinder Hill — the vestry",
+   "world": "Ravensway",
+   "text": [
+    "in the vestry, with the lamp between them and a stack of order slips",
+    "with his hands folded on the order slips",
+    "with the lamp between them on the table and the rain on the window and her yellow coat dripping on a hook"
+   ],
+   "times": []
+  },
+  "cinder_hill_church": {
+   "name": "The church on Cinder Hill — outside (and the bare hillside before it)",
+   "world": "Ravensway",
+   "text": [
+    "it stood on Cinder Hill above the rail yard with its doors not yet hung",
+    "the slope of Cinder Hill above the tracks",
+    "the clinker and the thistle and the one dead hawthorn",
+    "the black shapes of them against the stars, the empty arches where the windows would go",
+    "a string of flatcars, rolling slowly, no engine, no lamps, no man on the brake",
+    "The doors stood under their tarpaulin with snow on top of them",
+    "The church was dark.",
+    "lit the two lamps by the door",
+    "Past the pews, which still had no kneelers",
+    "To the altar, where the cloth was, and on the cloth the shoes."
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "cinder_row": {
+   "name": "Cinder Row, past the tracks",
+   "world": "Ravensway",
+   "text": [
+    "the row of narrow houses past the tracks where the widows lived",
+    "a narrow house with one window lit upstairs",
+    "The shutters banged open",
+    "the lamps going away in a long line over the snow",
+    "There were eleven houses on the row and the walls were thin",
+    "the bottom of Cinder Hill, under the one lamp by the rail yard",
+    "People came and stood in their doorways in the lamplight",
+    "A whole town standing in its open doors with its back to the street",
+    "the only sound was her shoes on the wet stones",
+    "a hundred lit doors and a hundred backs"
+   ],
+   "times": [
+    "dusk",
+    "night"
+   ]
+  },
+  "coast_store_crab": {
+   "name": "The coast store under the big plaster crab",
+   "world": "Small Wood",
+   "text": [
+    "outside the coast store under the big plaster crab",
+    "came out onto his step with his apron in his hands",
+    "Toby Pell was behind the counter in his father’s faded apron",
+    "It was painted a faded, industrial red, and its claws were raised up over the door the way the cartoon crab’s were, like a boxer",
+    "its eyes were two dull glass domes the color of a beer bottle",
+    "a small dark cavity, just large enough for something thin and square to slide into"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "dialysis_clinic": {
+   "name": "The dialysis clinic on the feeder road",
+   "world": "Htown",
+   "text": [
+    "a long low building on the feeder road with a parking lot full of cracked asphalt",
+    "a sign out front with a kidney on it, a cartoon kidney, smiling",
+    "twenty-two recliners in two rows with twenty-two people in them under blankets",
+    "The television in the corner was always on the Spanish channel",
+    "the plastic chair the clinic gave you"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "doll_house_bed": {
+   "name": "Doll's house — in bed",
+   "world": "Small Wood",
+   "text": [
+    "in bed, with the rain on the roof",
+    "Doll lay awake a long time after June slept"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "esther_bedroom": {
+   "name": "Esther's room",
+   "world": "Htown",
+   "text": [
+    "The drawers were out of the dresser and upside down on the floor",
+    "the sheet pulled tight and the pillow square at the top",
+    "A real door. White. Painted, with the paint a little thick on the panels",
+    "A wet stone step. A strip of grass, very green.",
+    "A water stain, on the wall, the shape of a door.",
+    "The wall in front of her was white. Just white."
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "farthest_hall": {
+   "name": "The farthest hall (TIDE POOL, the Old Player’s stool)",
+   "world": "Arcadeum",
+   "text": [
+    "the light on the screens was a single soft green on black",
+    "the cabinets were wood, real wood, with veneer peeling at the corners and cigarette burns on the control panels",
+    "A cabinet of fake woodgrain with a black-and-blue side panel, gone pale with years",
+    "a marquee across the top with a crab on it",
+    "The farthest hall was dark and green and very quiet."
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "faust_bookstore": {
+   "name": "Faust's shop — the old Hennessey bookstore",
+   "world": "Small Wood",
+   "text": [
+    "He rented the old Hennessey bookstore",
+    "so many canvases and cans of paint and jars of brushes and bags of take-out from the Missing Link that you couldn’t see the floor",
+    "Canvases stacked to the ceiling"
+   ],
+   "times": []
+  },
+  "feeder_road": {
+   "name": "The feeder road, from the van",
+   "world": "Htown",
+   "text": [
+    "the water up to the hubcaps",
+    "the underpasses on the freeways were lakes with the roofs of cars showing in them",
+    "No streetlights, no signs, no stoplights, just the van’s headlights on the road ahead",
+    "a street of lights here and a dark street there, like a board somebody was filling in",
+    "the freeway going on and on beside them in the afternoon heat, flat to the edge of the world"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "feeder_road_overpass": {
+   "name": "The overpass over the freeway",
+   "world": "Htown",
+   "text": [
+    "The overpass went over the freeway in a long curve",
+    "six lanes each way, already full, a river of metal and glass and heat",
+    "the towers stood up gray in the haze",
+    "Roofs and roofs and roofs and parking lots",
+    "Water towers. A Fiesta sign.",
+    "the color of the inside of a light bulb"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "fence_gap": {
+   "name": "The gap in the north fence",
+   "world": "Ravensway",
+   "text": [
+    "along the north side, past the slag heap",
+    "the last post standing alone in the clinker with nothing strung from it",
+    "six yards on the fence began again",
+    "the cinder path behind the houses",
+    "She stood in the dark behind the slag heap"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "ferry_river": {
+   "name": "FERRY — the river at night (a game in the hall of unfinished games)",
+   "world": "Arcadeum",
+   "text": [
+    "a river at night and a little boat and a girl in a hooded coat at the oars",
+    "a line of shapes on the near bank waiting to be taken across",
+    "the far bank was a black edge of the screen",
+    "a gray title screen and one level"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "fiesta_back_lot": {
+   "name": "The dark lot behind the Fiesta on Airline",
+   "world": "Htown",
+   "text": [
+    "the dark lot behind the Fiesta on Airline, the one that had been closed since the storm",
+    "One light on a pole at the far end, buzzing, orange",
+    "The rest was dark"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "fiesta_bus_shelter": {
+   "name": "The bus shelter in front of the Fiesta",
+   "world": "Htown",
+   "text": [
+    "the bus shelter in front of the Fiesta",
+    "On the bench in the shelter",
+    "The bus shelter in front of the Fiesta was dark. The Fiesta was dark.",
+    "his shadow thrown huge across the bench"
+   ],
+   "times": [
+    "dusk",
+    "night"
+   ]
+  },
+  "first_hall": {
+   "name": "The first hall (the catalogue)",
+   "world": "Arcadeum",
+   "text": [
+    "the first hall with forty cabinets and a broom",
+    "Leaning against the wall by the token booth, a plain push broom with a red handle",
+    "the first drawer of the first cabinet of the catalogue",
+    "a little over eleven million drawers"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "fish_market_dumpster": {
+   "name": "The dumpster behind the old fish market",
+   "world": "Small Wood",
+   "text": [
+    "the dumpster behind the old fish market",
+    "had sat in the alley rusting the whole time",
+    "The inside of the dumpster was dark and hot and full of collapsed crates and wet newspapers gone to paste and a crab pot with the netting rotted out of it",
+    "the dumpster smelled like nothing now, like rust and rain"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "foundry_dead_buildings": {
+   "name": "The dead buildings of the foundry — the pattern shop, the cupola house, the long building with the fallen roof",
+   "world": "Ravensway",
+   "text": [
+    "The dead offices up the iron stair",
+    "the long low building at the back with the roof fallen in",
+    "in the dust of a century that nobody had walked through, there were footprints",
+    "a small fresh footprint in the dust",
+    "through the broken wall"
+   ],
+   "times": [
+    "dawn",
+    "night"
+   ]
+  },
+  "foundry_gate": {
+   "name": "The foundry gate, at the top of the hill",
+   "world": "Ravensway",
+   "text": [
+    "Their boots made one sound on the cobbles",
+    "the foundry gate, which had been chained shut since before any of them were born",
+    "stood there in a crowd with their pails, looking through the bars at the yard",
+    "the church clock that wasn’t a church clock, the one on the water tower",
+    "at the dead cranes and the long roof of the casting house and the seven stacks against the sky",
+    "the chain rusted where it had fallen, and grass grew up through the links"
+   ],
+   "times": [
+    "dawn",
+    "dusk",
+    "night"
+   ]
+  },
+  "foundry_yard": {
+   "name": "The foundry yard",
+   "world": "Ravensway",
+   "text": [
+    "the long yard between the dead cranes",
+    "a string of cars rolling down the grade from the north with no engine, stacked with red rock",
+    "the cars of ore and coke behind her",
+    "the iron ladder on the side of the boiler house",
+    "with the rusted chain lying in the grass",
+    "The stacks black against the night, empty.",
+    "the bright iron going down the runners into the pit",
+    "the long low building at the back with the roof fallen in",
+    "the circle it made on the wet cinders"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "fountain_terrace": {
+   "name": "The Fountain Terrace — the apartment off Airline",
+   "world": "Htown",
+   "text": [
+    "a building called the Fountain Terrace that had no fountain and no terrace",
+    "a ceiling fan in the front room that wobbled on its mount like it was trying to get away",
+    "a window unit in the bedroom",
+    "the drywall went in around his knuckles like paper",
+    "the white dust coming down on his boots",
+    "the hole in the wall by the door, the shape of a fist"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "front_street": {
+   "name": "Front Street",
+   "world": "Small Wood",
+   "text": [
+    "find her waiting on the bench outside in her red rubber boots",
+    "down Front Street and along the waterfront and up the hill and back",
+    "He had his easel in the middle of Front Street",
+    "the diner in the morning with the blue neon not yet on and the window full of light",
+    "They stood in the doorways of the Missing Link and the Theater and the coast store",
+    "went down on her knees on the wet asphalt in front of the Missing Link",
+    "the little stripe on the awning of the Missing Link",
+    "past the Theater and the bookstore and the empty shopping center",
+    "past the coast store and the crab",
+    "the crab’s eyes would be the color of wet newspaper"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "glass_house_kitchen": {
+   "name": "The glass house — the kitchen",
+   "world": "Small Wood",
+   "text": [
+    "at the kitchen table in the glass house, with a pencil",
+    "Esther stood at the stove behind him",
+    "Beatriz, in her chair by the window",
+    "with the onions going in the pan",
+    "over the rain on the glass"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "glass_house_room": {
+   "name": "The glass house on the hill over the ocean — his room",
+   "world": "The old world (Yachats)",
+   "text": [
+    "a room in a glass house on a hill over the ocean",
+    "a man in a chair had one of his gray boxes in his lap",
+    "The window was open. You could hear the sea.",
+    "a slip of green ledger paper on the table beside the chair"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "glass_house_round_room": {
+   "name": "The glass house — Beatriz's room at the top of the stairs",
+   "world": "Small Wood",
+   "text": [
+    "the small room at the top of the stairs, the one that had been a closet",
+    "It had a window, a round one, and a narrow bed, and a chair by the window",
+    "a shelf with a cigar box on it",
+    "her room with the round window and the cigar box"
+   ],
+   "times": []
+  },
+  "glass_house_study": {
+   "name": "The glass house — the study",
+   "world": "Small Wood",
+   "text": [
+    "The room at the northeast corner, the one the boy said would be the study",
+    "The glass walls, the bay beyond them going silver in the afternoon, the light coming in white off the water",
+    "he sat at the long desk with his screen lit blue and his face close to it",
+    "sitting on the floor with her back against the glass and her knees up",
+    "His cup on the desk, washed, upside down on a cloth",
+    "The screen, under the rag she had folded over it"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "gull_lane_door": {
+   "name": "The door on Gull Lane",
+   "world": "Small Wood",
+   "text": [
+    "The weathered wooden one between the Victorian house and the concrete block",
+    "the one with the spiral on it that matched the one on her compass",
+    "the door filled up with a purple light around the frame",
+    "inside there were shelves that went up past the top of anything Arthur could imagine"
+   ],
+   "times": []
+  },
+  "halasz_doorstep": {
+   "name": "Gregor Halasz's door, on Tannery Street",
+   "world": "Ravensway",
+   "text": [
+    "backed against the coat hooks with her hand over her mouth",
+    "the quiet man on the step, in the rain, with no hat",
+    "Gregor stood on his own step in the rain with the door shut behind him"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "hedda_kitchen": {
+   "name": "The Varga house on Tannery Street — the kitchen",
+   "world": "Ravensway",
+   "text": [
+    "standing at the stove with her coat on",
+    "the clock on the shelf, the kettle cooling",
+    "the window going from brown to blue to black above the roofs of Tannery Street",
+    "a white plate going round and round on the brown water in the gray light",
+    "the light coming gray through the window",
+    "his cap on the table beside him and his pail beside that"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk"
+   ]
+  },
+  "hermann_nursery": {
+   "name": "The nursery window at Hermann Hospital",
+   "world": "Htown",
+   "text": [
+    "In the hallway outside the nursery at Hermann",
+    "twelve bassinets behind the glass, in two rows, under the yellow lights",
+    "a pink card on the end of the bassinet that just said MOREAU, GIRL"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "hospital_garage": {
+   "name": "The hospital parking garage, fourth floor",
+   "world": "Htown",
+   "text": [
+    "the parking garage afterward, on the fourth floor",
+    "looking out the windshield at the concrete wall"
+   ],
+   "times": []
+  },
+  "humming_room": {
+   "name": "The little humming room (the owner's night, inside the gray ones)",
+   "world": "Ravensway",
+   "text": [
+    "in a little room that moved a little, that hummed",
+    "A glow on his face from below, blue",
+    "music from far off, from a box, turned down so it wouldn’t wake anyone",
+    "the hand was holding another hand that wasn’t there, an old man’s hand",
+    "The little humming room, the blue light, the radio low"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "ines_apartment": {
+   "name": "Ines's apartment on Division Street",
+   "world": "The outside world",
+   "text": [
+    "a mug of tea going cold beside her and the rain coming down",
+    "sitting in the dark of her apartment on Division Street with the rain on the windows and the gray box warm on the desk",
+    "the clock on the stove",
+    "the dark window, at her own reflection in it"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "interchange_top_ramp": {
+   "name": "The top of the highest interchange",
+   "world": "Htown",
+   "text": [
+    "the big one where five freeways came together in ramps stacked six high",
+    "looping over each other in the dark like somebody had dropped a handful of ribbons from the sky",
+    "The towers downtown standing up in the haze",
+    "The refineries off to the east with their flares going like candles",
+    "Lights and lights and lights to the edge of the world"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "kos_bedroom": {
+   "name": "The narrow house at the end of Cinder Row — the bedroom",
+   "world": "Ravensway",
+   "text": [
+    "Marta alone on the bed and her dead husband lying beside her with his eyes closed",
+    "the cold room",
+    "saw their lamps on the ceiling",
+    "threw the shutters open",
+    "the tin lamp on its hook by the door that nobody touched",
+    "the other light, the searching one, moving low through the dead buildings across the yard"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "kos_kitchen": {
+   "name": "The narrow house at the end of Cinder Row — the kitchen",
+   "world": "Ravensway",
+   "text": [
+    "the narrow house at the end of Cinder Row",
+    "sat down in his chair at the kitchen table",
+    "Marta was standing at the stove",
+    "the light was gray through the window",
+    "his hands folded on the bare wood"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "larkspur_back_room": {
+   "name": "The house on Larkspur — the back room (the old window unit)",
+   "world": "Htown (Houston)",
+   "text": [
+    "the back room, the one that used to have the stain",
+    "Window unit, older than Ruthie, older than her father",
+    "a strip of masking tape across the switch",
+    "DO NOT",
+    "the unit was off, and the room was quiet"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "larkspur_front_step": {
+   "name": "The house on Larkspur — the front door and step",
+   "world": "Htown (Houston)",
+   "text": [
+    "that cheap two-tone buzz",
+    "The sun was going down behind the freeway",
+    "the heat was coming up off the street the way it did at that hour, in waves",
+    "the cicadas were going in the live oak loud enough to hurt",
+    "under the streetlights just coming on"
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "larkspur_front_yard": {
+   "name": "Larkspur Drive — the front yard and the one tree",
+   "world": "Htown",
+   "text": [
+    "the only tree on Larkspur Drive",
+    "brick on the front and siding on the sides",
+    "a perfect brown circle three inches deep, like the tree was standing in the middle of a record",
+    "two big limbs down across the carport and the hood of the van",
+    "its roots had pushed the sidewalk up in a long slow wave",
+    "the streetlights came on down Larkspur one by one"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "library_steps": {
+   "name": "The library steps",
+   "world": "Htown",
+   "text": [
+    "sitting on the top step with a book he wasn’t reading",
+    "She stood on the library steps with the books in her arms"
+   ],
+   "times": []
+  },
+  "long_reading_room": {
+   "name": "The Long Reading Room",
+   "world": "Arcadeum",
+   "text": [
+    "a high narrow chamber with shelves of printed manuals and strategy guides up the walls",
+    "the catalogue’s index drawers along one side, and benches",
+    "a lectern made out of the control panel of a cabinet nobody could identify"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "low_tide_shelf": {
+   "name": "The low-tide shelf below the pier (the real town, under)",
+   "world": "Small Wood",
+   "text": [
+    "the wet rock at the bottom of the year’s lowest water",
+    "Faint, wobbling, like a picture through moving water.",
+    "The shorter pier. The white shed. The crab, red, with its claws up, grinning.",
+    "a row of soft gray bands on little stands",
+    "the north road, the one that in Small Wood only loops back on itself"
+   ],
+   "times": []
+  },
+  "lund_house_gull_lane": {
+   "name": "The Lund house on Gull Lane",
+   "world": "Small Wood",
+   "text": [
+    "a man hummed under his breath at the sink",
+    "played the hymns on the upright in the front room",
+    "the sound of Hester’s brown coat going on in the hall at a quarter to six in the morning"
+   ],
+   "times": []
+  },
+  "margit_house": {
+   "name": "Margit Szabo's house",
+   "world": "Ravensway",
+   "text": [
+    "lay with her ear against the wall in the dark",
+    "a low voice that came through the plaster as if through water",
+    "She sat at her kitchen table for a week of evenings",
+    "the backs of her mother’s old recipe cards",
+    "The far wall, the one toward the rail yard"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "marit_cabin": {
+   "name": "The Marit — the cabin",
+   "world": "Small Wood",
+   "text": [
+    "They were lying in the narrow bunk in the cabin",
+    "with the rain on the deck over their heads and the boat moving on her mooring like something breathing",
+    "sitting up beside her in the dark with his back against the bulkhead"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "missing_link_booth": {
+   "name": "The Missing Link — the booth by the window nobody sits in",
+   "world": "Small Wood",
+   "text": [
+    "on the wall over the booth by the window that nobody sits in",
+    "If you stand in the right place by the register you can see me and the real window behind me at the same time",
+    "when the Missing Link is closed and the chairs are up on the tables",
+    "set it on the table of the booth nobody sits in, right under me, where it steamed in the cold"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "missing_link_counter": {
+   "name": "The Missing Link — the counter",
+   "world": "Small Wood",
+   "text": [
+    "on the third stool from the door",
+    "with the chairs up on the tables and the rain on the windows",
+    "the neon in the window buzzing",
+    "danced between the booths",
+    "the shelf behind the register",
+    "with the rain coming sideways off the bay",
+    "a flat lovely winter light the town hasn’t had in two hundred years",
+    "the stools are new",
+    "the woman at the counter is the first Doll, Doll Pruitt herself, young"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "missing_link_front": {
+   "name": "The Missing Link from Front Street",
+   "world": "Small Wood",
+   "text": [
+    "a tall man in the middle of Front Street with an easel and a coffee going cold on the curb beside him",
+    "You’re the window under it full of morning",
+    "You’re the door with the bell over it and the bench outside",
+    "the chrome strip along the counter that you can see through the window if you look"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "missing_link_phone_booth": {
+   "name": "The Missing Link — the phone booth at the back",
+   "world": "Small Wood",
+   "text": [
+    "The phone was in the booth at the back of the Missing Link, by the restrooms",
+    "It was black and heavy, with a dial",
+    "He pulled the folding door half closed",
+    "He picked up the receiver. It was heavy and cold."
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "moreau_bathroom": {
+   "name": "The bathroom on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "on her knees on the bathroom floor",
+    "Her knees hurt on the tile",
+    "The bathroom door was open a crack",
+    "the hall beyond it was dark"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "moreau_carport": {
+   "name": "The carport on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "the crack in the concrete by the drain",
+    "went in a line to the old bike and up the frame and into the seat where the wasps were",
+    "A ring of red ants going round in the dust in the carport in the heat",
+    "the sky, white and huge"
+   ],
+   "times": []
+  },
+  "moreau_front_room": {
+   "name": "The front room on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "her math homework spread around her and the television going",
+    "a battery radio and a gallon of water in every pot in the house",
+    "Ray was in his chair in the front room",
+    "knelt down on the carpet by his chair",
+    "asleep in his chair in the front room with the TV on",
+    "The Astros, losing.",
+    "his bad hand in his lap"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "moreau_hall": {
+   "name": "The dark hall on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "the bulb in the hall fixture had been out for a month",
+    "The hall was dark. The bulb was out.",
+    "a thin gray line along the floor",
+    "the top shelf of the hall closet behind the Christmas decorations",
+    "A Maxwell House can, the old kind, metal, the blue gone gray"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "moreau_kitchen": {
+   "name": "The kitchen on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "the table under the fluorescent ring",
+    "the windowsill over the kitchen sink",
+    "the window over the sink looking out on the carport and the old maroon bicycle",
+    "rusted solid now, with its tires gone to cracked black rubber and a wasps’ nest in the seat",
+    "Six places on the table between them",
+    "The calendar from Alvarado Tire & Brake on the wall by the phone, with the picture of a tire on it",
+    "Seven places. Seven plates, seven forks, seven glasses.",
+    "The bottom of the fork lined up with the bottom of the plate",
+    "They ate at the kitchen table.",
+    "the rice and the chicken and the green beans"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "moreau_parents_bedroom": {
+   "name": "Ruth and Ray's bedroom on Larkspur Drive",
+   "world": "Htown",
+   "text": [
+    "the room on Larkspur Drive with the window onto the front yard and the live oak and the street",
+    "She read it in the lamp by the bed",
+    "the chair by the bed",
+    "the window was open, and the curtain was moving"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "nils_kitchen": {
+   "name": "Nils and Marit's kitchen",
+   "world": "Small Wood",
+   "text": [
+    "sat down at the kitchen table",
+    "crawled under the table and sat on her feet",
+    "Nils stood at his kitchen window",
+    "Marit counted them on the kitchen clock",
+    "the blue light on the hill stayed on until dawn"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "north_hill_glass_house": {
+   "name": "The glass house on the north hill",
+   "world": "Small Wood",
+   "text": [
+    "There was a crooked fence post in the middle of it",
+    "Great flat crates of it, stacked at the bottom of the north road at dawn",
+    "the long walk up in the early light with the bay going from black to pewter to silver below",
+    "sitting cross-legged on the slab in the middle of it",
+    "with the big pane of glass swinging out on its strap beside him, catching the whole sky",
+    "there is a frame up there with nothing in it, at the high corner where Per was reaching"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "northwest_hospital_room": {
+   "name": "The hospital at Northwest — the room with the window",
+   "world": "Htown",
+   "text": [
+    "the room with the window that looked out at the freeway",
+    "standing by the window with the baby against her shoulder and swaying"
+   ],
+   "times": []
+  },
+  "oak_forest_backyard": {
+   "name": "Behind somebody's house in Oak Forest",
+   "world": "Htown",
+   "text": [
+    "kneeling by the condenser in somebody’s backyard",
+    "kneeling in the dirt behind somebody’s house in Oak Forest",
+    "the little froth of bubbles growing and shrinking on a brazed joint"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "oak_village_room": {
+   "name": "Yesenia's room at the Oak Village home",
+   "world": "Htown (Houston)",
+   "text": [
+    "on the second floor, in a room with a window that faced the parking lot",
+    "in a chair by the window in a pink housecoat",
+    "the heat shimmering off the cars and the freeway beyond it"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "ocampo_kitchen": {
+   "name": "The Ocampos' kitchen",
+   "world": "Small Wood",
+   "text": [
+    "her mother was at the stove",
+    "the way she said it to any boy who came to the back door",
+    "he stood in the doorway with his hair wet from the rain",
+    "sat him down at the table with a plate of arepas",
+    "Beatriz sat on the stairs and listened to all of it through the banisters"
+   ],
+   "times": []
+  },
+  "oneironautics_studio": {
+   "name": "The Oneironautics studio",
+   "world": "The outside world",
+   "text": [
+    "set it on her desk at the studio after everyone else had gone home",
+    "one of the gray boxes from the locked cabinet in his office",
+    "with its headband coiled on top",
+    "his door shut at the end of the hall"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "pattern_shop_roof": {
+   "name": "The pattern-shop roof, where Lutz counts the ravens",
+   "world": "Ravensway",
+   "text": [
+    "the iron stair on the outside of the pattern shop to the flat roof",
+    "on his bucket against the blue sky",
+    "the seven stacks against the paling sky",
+    "Tannery Street going up the slope, and Cinder Row past the rail yard",
+    "The chalk marks went back across the tar in rows",
+    "hunched on the lips of the stacks like burnt paper",
+    "She sat on the tar",
+    "Lutz sat on his bucket facing the town",
+    "soft and endless and very fine, so that the lamps on Tannery Street had haloes",
+    "Past Tannery Street and the rail yard and the last of the lamps, to the bend"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "pier7_shed": {
+   "name": "The shed at the end of the pier, Pier 7",
+   "world": "Small Wood",
+   "text": [
+    "a cat asleep on a sea chest so crusted with barnacles it looked like a rock",
+    "the floor all around the chest was banked with wood, the plain kind, hundreds of pieces, stacked as carefully as a library",
+    "held up with a rusted nail, there was a sheet of newsprint gone soft and brown with salt",
+    "The old man’s coat was hanging on the back of the door"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "pier_end": {
+   "name": "The end of the pier",
+   "world": "Small Wood",
+   "text": [
+    "in a fog that smelled of the real bay and something sweeter",
+    "with the planks under his boots and the rail wet under his hand",
+    "at the very end, there was a shed, and a man",
+    "the lights of Front Street and the dark glass house on the north hill and the chapel with its round window",
+    "the gulls lifted off the rail all at once and went up crying",
+    "coming up the pier out of the fog from the wrong end, from the sea end",
+    "the far end where the planks go out into the gray and stop",
+    "Arthur was at the rail",
+    "the old tall man in the old coat",
+    "I stood at the foot of the pier with my hand on the post"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "rail_yard": {
+   "name": "The rail yard at the foot of Cinder Hill",
+   "world": "Ravensway",
+   "text": [
+    "a railway car rolling slowly down a grade in the dark, with no engine and no lamp and no brakeman, between bluffs",
+    "Street lamps along a slope of narrow houses",
+    "little coins of orange with nothing around them",
+    "Seven tall stacks stood up against a sky that was only a shade less black than the ground",
+    "in a rail yard, at the foot of a hill with something on top of it that might have been a church",
+    "by the rail yard, under the one lamp there"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "rail_yard_road": {
+   "name": "The rail-yard road, by the river and the foot of the foundry hill",
+   "world": "Ravensway",
+   "text": [
+    "He walked home along the rail-yard road",
+    "The stacks were black against a sky that was barely less black",
+    "The lamps on Tannery Street were burning so low you could have looked straight into them",
+    "as they came up past the foot of the foundry hill",
+    "a man standing on the riverbank with a box camera on a wooden tripod",
+    "a white burst that lit up the fog from inside like a lamp in milk"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "real_driftwood_motel_office": {
+   "name": "The back office of the Driftwood Motel",
+   "world": "the real Small Wood, Oregon",
+   "text": [
+    "A desk with a lamp on it and a paper cup and a small gray box with a cord running up out of it",
+    "a window with a buzzing sign outside it, red, half the letters dead",
+    "A dog on the floor, asleep, a wiry three-legged dog with one ear up and one ear down",
+    "a man in the chair behind the desk, leaned back in a flannel shirt with a soft gray band across his forehead",
+    "with the vacancy sign buzzing"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "real_elks_lodge": {
+   "name": "The Elks Lodge on the real Front Street",
+   "world": "the real Small Wood, Oregon",
+   "text": [
+    "the Elks Lodge on the real Front Street of the real Small Wood, Oregon",
+    "coiling cables at the back of the hall with the lights up and the cake gone to crumbs"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "real_garage_apartment": {
+   "name": "Arthur's garage apartment behind the cedar-shake tavern",
+   "world": "the real Small Wood, Oregon",
+   "text": [
+    "the kitchen table in the garage apartment behind the cedar-shake tavern",
+    "with the rain on the roof",
+    "lay back in the recliner",
+    "with the rain on the tin roof"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "real_heceta_frame": {
+   "name": "Heceta Frame & Matting on Highway 101",
+   "world": "the real Small Wood, Oregon",
+   "text": [
+    "cutting mat board in the back room of Heceta Frame & Matting on Highway 101",
+    "the strips Arthur had pinned to the corkboard by the register",
+    "put the drawing down on the counter"
+   ],
+   "times": []
+  },
+  "real_pier": {
+   "name": "The pier in the real Small Wood",
+   "world": "the real Small Wood, Oregon",
+   "text": [
+    "The fog was in",
+    "the sign at the head of the pier said what it had always said, COOS BAY, GATEWAY TO THE DEEP BLUE",
+    "He opened it on the rail"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "river_road_bend": {
+   "name": "The river and the bend",
+   "world": "Ravensway",
+   "text": [
+    "on the river road, south, toward the bend where the river turned out of sight behind the bluffs",
+    "The river stayed the color of strong tea",
+    "the river closed over them one by one without a ripple",
+    "On the tenth day the river came over the wash stones, and over the rail-yard road, and into the yard"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "room_above_diner": {
+   "name": "The room above the Missing Link",
+   "world": "Small Wood",
+   "text": [
+    "the walls covered, every inch, with drawings and maps and lists in a small cramped hand",
+    "It was pinned up by itself, over the bed",
+    "The bed was made. The drawings were on the walls.",
+    "gone brown at the corners like the edge of a burned pie",
+    "the made bed, the box of drawings underneath",
+    "He sat in the window of the room above the diner every night"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "room_over_bookstore": {
+   "name": "The room over the bookstore",
+   "world": "Small Wood",
+   "text": [
+    "a room over the bookstore with a round window",
+    "a cat that belonged to the bookstore and slept on their bed out of contempt",
+    "He sat down at the table in the room over the bookstore",
+    "stood in the doorway of the room over the bookstore with her coat on"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "rosas_front_room": {
+   "name": "The narrow house on Tannery Street — the front room",
+   "world": "Ravensway",
+   "text": [
+    "the front room of the narrow house",
+    "facing the stove, very straight, with her hands folded in front of her",
+    "her slate on the table",
+    "on the rag rug Ilka’s grandmother had made",
+    "the yellow coat against the gray choir dress"
+   ],
+   "times": []
+  },
+  "sculptor_kitchen": {
+   "name": "The sculptor's house on the hill — the kitchen",
+   "world": "Small Wood",
+   "text": [
+    "the ledgers in the bread box",
+    "green clothbound account books from the stationer on Front Street",
+    "the kitchen table with the bread box open and empty in front of them",
+    "the step outside the door",
+    "Agnes’s chart is on my kitchen wall",
+    "Two hundred and fifty-six squares in her careful second-grade hand",
+    "the chart on the wall with its X’s, and the kettle cold",
+    "I was at the kitchen table with my coffee and the window open",
+    "set them on the oilcloth"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "sculptors_yard": {
+   "name": "The sculptor's yard — the Whispering Coil",
+   "world": "Small Wood",
+   "text": [
+    "The coil stood in the middle of the side yard on its iron foot",
+    "a tall bronze spiral wound tight at the center and loosening outward like a fern that had decided against it",
+    "The iron gate of the yard itself, with its pattern of kelp",
+    "put them on the workbench under the lamp",
+    "the lights of Front Street and the Theater marquee and the blue neon in the window of the Missing Link",
+    "The gull stands on the corner post of the sculptor’s fence",
+    "the tall bronze spiral wound tight at the center and loosening outward",
+    "in the middle of the side yard on its iron foot",
+    "the gull with the bad leg, violet and gold",
+    "up the path through the gorse, to the yard with the fence"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "seawall": {
+   "name": "The seawall",
+   "world": "Small Wood",
+   "text": [
+    "sitting on the seawall in March eating a piece of taffy from the coast store",
+    "swinging her red boots against the wall",
+    "two feet wide, with the beach on one side twelve feet down and Front Street on the other",
+    "with the bay behind him going silver in the early light",
+    "with the bay black behind him and the lights of Front Street going by",
+    "the copper fish turning on the end in the wind"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "sharp_club": {
+   "name": "Sharp, the club at the end of Front Street",
+   "world": "Small Wood",
+   "text": [
+    "It’s got three dance floors",
+    "on the highest of its three floors, under a glass ceiling that showed the stars over the bay",
+    "a booth that hadn’t been there before, with two turntables and crates of records",
+    "a laugh you could hear over the bass on the second floor"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "singular_chapel": {
+   "name": "The Singular’s chapel (the hundred-and-third hall)",
+   "world": "Arcadeum",
+   "text": [
+    "a cabinet they had made themselves, out of parts, painted gold",
+    "a picture of an old man’s hands on the screen",
+    "Glass all over the floor of the hundred-and-third hall"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "sorensen_boat_shed": {
+   "name": "The Sorensen boat shed",
+   "world": "Small Wood",
+   "text": [
+    "stands against the wall of the Sorensen boat shed",
+    "took the nets down off the wall of the boat shed",
+    "stood in the door of the boat shed with the pane of glass beside him",
+    "Salt doesn’t scum it and the gulls don’t use it"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "south_wall_crack": {
+   "name": "The crack in the south wall of the casting house",
+   "world": "Ravensway",
+   "text": [
+    "the wall of the casting house went up into the dark",
+    "It was brick, old brick, black with a century of a heat that had never been",
+    "a narrow black crack where two courses of brick had parted",
+    "set them side by side on the floor with the toes pointing at the wall"
+   ],
+   "times": []
+  },
+  "st_rose_church": {
+   "name": "St. Rose of Lima",
+   "world": "Htown",
+   "text": [
+    "came up the aisle on her father’s arm",
+    "Ray shook his hand at the altar",
+    "two pews behind her family at St. Rose"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "st_rose_lot": {
+   "name": "The parking lot of St. Rose",
+   "world": "Htown",
+   "text": [
+    "the parking lot of St. Rose after the Christmas Eve Mass",
+    "standing by the Volvo in the cold",
+    "his breath going up in the cold"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "tannery_street": {
+   "name": "Tannery Street",
+   "world": "Ravensway",
+   "text": [
+    "Up and down the street the doors opened together",
+    "The women at the pump looked up the hill",
+    "a clear white light that made faces look like faces",
+    "He came down the Tannery Street hill from the top",
+    "at the pump, the doors, the water tower",
+    "She stood at the end of Tannery Street at first light"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "teo_house_spring_branch": {
+   "name": "Teo's house in Spring Branch",
+   "world": "Htown",
+   "text": [
+    "at Teo’s house in Spring Branch, where the family came to eat",
+    "she stood at the end of the table with one more plate in her hand",
+    "sat in the corner with a candle she didn’t light"
+   ],
+   "times": []
+  },
+  "the_marit": {
+   "name": "The Marit",
+   "world": "Small Wood",
+   "text": [
+    "took a sea over the stern at the mouth of the bay a little after two in the morning",
+    "Per held the wheel and Nils stood in the stern with the boat hook",
+    "said it, quietly, to the windshield",
+    "She had sat on her mooring in the harbor for longer than Pearl had been alive, going green at the waterline",
+    "He pulled up the rotten planks of the deck and put down new ones"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "the_partition": {
+   "name": "The Partition (the Wall of Unfinished Things)",
+   "world": "Arcadeum",
+   "text": [
+    "stacked them across it from wall to wall, three high, screens facing out",
+    "a wall of title screens with nothing behind them, flickering",
+    "a gap at the left end, one cabinet wide",
+    "A gray title screen. A river. An empty boat, rocking."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "the_slip": {
+   "name": "The slip",
+   "world": "Small Wood",
+   "text": [
+    "They said it on the slip, mending nets",
+    "out along the breakwater in the wind, all the way to the copper fish at the end",
+    "sitting on an upturned bucket staring at the water",
+    "went down on the planks of the slip",
+    "sat down on the planks with their backs against the pilings",
+    "stood at the end of the slip and looked across the water"
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "the_stacks": {
+   "name": "The stacks",
+   "world": "Arcadeum",
+   "text": [
+    "Shelves that went up into the dark past where the eye could follow",
+    "Gray sticks the size of a stick of gum in waxed-paper sleeves, millions of them",
+    "the cart with the squeaking front wheel",
+    "the dim glow coming in through the far door from the halls"
+   ],
+   "times": []
+  },
+  "three_worlds_shelf": {
+   "name": "The shelf that runs no direction (the three worlds, the little door)",
+   "world": "Arcadeum",
+   "text": [
+    "A shelf at eye height in an aisle that didn’t run in any direction the others did",
+    "three gray sticks. SMALL WOOD. RAVENSWAY. HTOWN.",
+    "a card tacked to the shelf edge with a pin",
+    "A small wooden door, weathered, gray, the paint long gone off it",
+    "carved into the middle of the wood, a spiral, very fine",
+    "A thin purple light ran all the way around the frame of the door."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "unfinished_games_hall": {
+   "name": "The hall of unfinished games",
+   "world": "Arcadeum",
+   "text": [
+    "cabinets with a title screen and nothing behind it",
+    "cabinets with a first level and then a wall",
+    "a frame of a girl on a beach at evening with her back turned",
+    "the river was a screen behind her with an empty boat on it rocking in the current"
+   ],
+   "times": []
+  },
+  "varga_bedroom": {
+   "name": "The Varga house — the big bed",
+   "world": "Ravensway",
+   "text": [
+    "in the big bed",
+    "the side of the bed where her father lay all day with his boots on and his eyes closed"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "varga_front_room": {
+   "name": "The Varga house — the front room",
+   "world": "Ravensway",
+   "text": [
+    "standing at the glass in the front room with her forehead against it",
+    "women from Tannery Street sitting in chairs along the walls with their hands in their laps"
+   ],
+   "times": []
+  },
+  "varga_landing": {
+   "name": "The Varga house — the stairs and the landing",
+   "world": "Ravensway",
+   "text": [
+    "the water was coming up the stairs and the basket was on the top step",
+    "the high window where Rosa was leaning out screaming for help",
+    "the water and the floating chairs"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "volvo_freeways": {
+   "name": "The Volvo on the freeways at night",
+   "world": "Htown",
+   "text": [
+    "An old Volvo, dark green, square as a box",
+    "the windows down and the radio low",
+    "she sat with her feet on the dash and watched the city go by in lights"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "wash_stones": {
+   "name": "The wash stones by the river",
+   "world": "Ravensway",
+   "text": [
+    "the wash stones by the river",
+    "the river, the color of strong tea, moving slowly past the wash stones toward the bend",
+    "stood behind her on the bank in his black coat",
+    "where the Professor set up his tripod most days, by the wash stones, pointing it up at the stacks"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "water_tower_yard": {
+   "name": "The yard behind the water tower (the churchyard)",
+   "world": "Ravensway",
+   "text": [
+    "the yard behind the water tower",
+    "the three elms in the churchyard",
+    "the stone with no dates",
+    "the snow came down on the box while the men lowered it"
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "whataburger_booth": {
+   "name": "The Whataburger on the feeder road — inside, booth six",
+   "world": "Htown",
+   "text": [
+    "booth six by the window, the one with the crack in the vinyl",
+    "looked out the window at the feeder road and the freeway and the dark",
+    "the big cup, with ice",
+    "the name tag that said ESTHER"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "whataburger_lot": {
+   "name": "The Whataburger on the feeder road — the parking lot",
+   "world": "Htown",
+   "text": [
+    "an orange A-frame in the dark",
+    "the only lit thing for a mile in either direction except the freeway, like a boat",
+    "coming out the glass doors",
+    "the dark behind the dumpsters",
+    "by the dumpsters in the first gray light",
+    "the freeway roaring at the end of the lot"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "yachats_beach": {
+   "name": "The beach by her house (the rock with the hole in it), dreamed",
+   "world": "The old world (Yachats)",
+   "text": [
+    "a beach at evening, wet sand",
+    "a black rock out in the shallows with a hole worn through it that the sea went in and out of",
+    "a girl standing at the edge of the water with her back turned"
+   ],
+   "times": [
+    "dusk"
+   ]
+  }
+ },
+ "chapters": {
+  "1": {
+   "|Doll Pruitt had kept the room above the Missing Link empty f": {
+    "place": "missing_link_counter"
+   },
+   "It went on like that all winter. He talk|Is that good? June asked her that night, in bed, with the ra": {
+    "place": "doll_house_bed",
+    "time": "night"
+   },
+   "Doll lay awake a long time after June sl|He was a terrible tenant and the best thing that had happene": {
+    "place": "room_above_diner"
+   },
+   "There was one of her. It was pinned up b|He fixed the jukebox, which had been broken since before she": {
+    "place": "missing_link_counter"
+   },
+   "He makes it a game, she said. Like there|And he talked to Doll. That was the thing. Late, after close": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "She was thirty-six. He was too young, an|In the spring he went up the hill to the sculptor’s yard and": {
+    "place": "missing_link_counter"
+   },
+   "She kept them on the shelf behind the re|He left in October. Doll would have said he went without a w": {
+    "place": "room_above_diner",
+    "time": "day"
+   },
+   "That was the first year. She kept the ro|The town went back. That was the thing she hadn’t expected. ": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "The town went back. That was the thing s|The second year she took the drawings down off the walls, on": {
+    "place": "room_above_diner",
+    "time": "night"
+   },
+   "The fourth year June turned thirteen and|And on a Tuesday morning in that fourth year, in March, with": {
+    "place": "missing_link_counter",
+    "time": "day"
+   },
+   "Doll forgave him. She has always known t|By the eleventh year there was hardly anybody in Small Wood ": {
+    "place": "missing_link_counter"
+   },
+   "That was the year she found the other dr|She wasn’t looking. She would swear to that, later, to herse": {
+    "place": "room_above_diner",
+    "time": "day"
+   },
+   "She closed the notebook and put it back |She was forty-seven. She looked at herself in the mirror ove": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "It was the first lie she ever told him. |Doll Pruitt was fifty-three and her knees hurt in the cold a": {
+    "place": "missing_link_counter"
+   },
+   "He was gone more than he was here, now. |She asked him, one night in that seventeenth year, where he ": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "It’s yours, she said. It always was. I w|She keeps it still. She’s eighty-one. The bed is made and th": {
+    "place": "room_above_diner"
+   },
+   "She keeps it still. She’s eighty-one. Th|When the little ones ask Doll about the man who lived above ": {
+    "place": "missing_link_counter"
+   }
+  },
+  "2": {
+   "|The sculptor kept the ledgers in the bread box, because the ": {
+    "place": "sculptor_kitchen"
+   },
+   "There were nine of them by the spring th|It didn’t say much. It didn’t say anything most days. The co": {
+    "place": "sculptors_yard"
+   },
+   "There were hundreds of them. The sculpto|On Tuesdays the sculptor went down the hill to have supper w": {
+    "place": "agnes_house_gull_lane",
+    "time": "night"
+   },
+   "That was the life. A long life, made of |Then in the spring of the year after the boy came to Small W": {
+    "place": "sculptors_yard"
+   },
+   "He learned to sweat a joint and pour a m|The sculptor watched him with a feeling they didn’t have a w": {
+    "place": "agnes_house_gull_lane",
+    "time": "night"
+   },
+   "He said, ‘I only gave you two hundred an|The sculptor walked home up the hill that night in the dark ": {
+    "place": "sculptors_yard",
+    "time": "night"
+   },
+   "Every piece of wax the sculptor had ever|They didn’t ask him about it. They were a coward about some ": {
+    "place": "sculptors_yard",
+    "time": "day"
+   },
+   "I think I did, he said. I think I made i|The sculptor went inside the house and shut the door.": {
+    "place": "sculptor_kitchen"
+   },
+   "They didn’t come out for two days. They |On the first night Agnes came up the hill with a covered dis": {
+    "place": "sculptor_kitchen",
+    "time": "night"
+   },
+   "Come out, said Agnes. You’ve let the pot|They came out. They ate the cold potatoes on the step side b": {
+    "place": "sculptors_yard",
+    "time": "night"
+   },
+   "Then they began, slowly, to polish it. B|The boy didn’t come up the hill again for two weeks. When he": {
+    "place": "sculptors_yard"
+   },
+   "I don’t know, said the sculptor.|They took it down the hill that Tuesday, wrapped in a towel,": {
+    "place": "agnes_house_gull_lane",
+    "time": "night"
+   },
+   "It’s ours, she said. It doesn’t need to |The gull stands on the corner post of the sculptor’s fence. ": {
+    "place": "sculptors_yard"
+   },
+   "They are very old now. They don’t know h|Then in the hundred and twelfth year, on a night in October ": {
+    "place": "sculptors_yard",
+    "time": "night"
+   }
+  },
+  "3": {
+   "|The night Lars Pruitt drowned, the Sorensen brothers were on": {
+    "place": "the_marit",
+    "time": "night"
+   },
+   "I told you so.|They said it to each other for eight years. Everybody in Sma": {
+    "place": "the_slip"
+   },
+   "The brothers didn’t say it to each other|In the sixth year the boy bought the empty lot on the top of": {
+    "place": "north_hill_glass_house"
+   },
+   "Nobody knew who from. There had never be|The boy went straight to the slip. He offered them more mone": {
+    "place": "the_slip"
+   },
+   "That’s all I need, said the boy. Somebod|They went home and asked Marit. Nils’s wife was a practical ": {
+    "place": "nils_kitchen"
+   },
+   "Do it, she said. And don’t let your brot|The glass came in on trucks nobody saw arrive.": {
+    "place": "north_hill_glass_house",
+    "time": "dawn"
+   },
+   "That was the first odd thing, and Nils n|Half the town worked on it in the end. The men of Small Wood": {
+    "place": "north_hill_glass_house",
+    "time": "day"
+   },
+   "He built it twice.|He built the house they could see, the one going up on the h": {
+    "place": "north_hill_glass_house",
+    "time": "night"
+   },
+   "He stood in the dark at the edge of the |The house was strange inside. Everybody who worked on it sai": {
+    "place": "glass_house_study",
+    "time": "day"
+   },
+   "No, said the boy. Me neither. Not really|Per fell from the frame in the last week of August.": {
+    "place": "north_hill_glass_house",
+    "time": "day"
+   },
+   "Per didn’t stop being there. Per was the|They buried him on the bluff behind the chapel four days lat": {
+    "place": "chapel_bluff"
+   },
+   "The boy stood at the back. Apart. In his|That night he went up to the glass house, which was finished": {
+    "place": "nils_kitchen",
+    "time": "night"
+   },
+   "It was silent for eleven minutes. Marit |In the morning the boy came down the north road gray in the ": {
+    "place": "the_slip",
+    "time": "day"
+   },
+   "After a while he felt the boy sit up bes|The last pane of the long west wall was never put in.": {
+    "place": "north_hill_glass_house"
+   },
+   "The boy offered. Many times, over the ye|The pane that fell stands against the wall of the Sorensen b": {
+    "place": "sorensen_boat_shed",
+    "time": "day"
+   }
+  },
+  "4": {
+   "|The last wedding Jay Rose ever played was at the Elks Lodge ": {
+    "place": "real_elks_lodge",
+    "time": "night"
+   },
+   "Jay looked up. He hadn’t seen Dean in fi|They walked out to the end of the pier afterward because it ": {
+    "place": "real_pier",
+    "time": "night"
+   },
+   "They walked to the end of the pier. It t|Sharp was the best job Jay Rose ever had.": {
+    "place": "sharp_club",
+    "time": "night"
+   },
+   "Kelly Lund was twenty-four and worked da|They had a room over the bookstore with a round window and a": {
+    "place": "room_over_bookstore"
+   },
+   "It was the only lie he ever told her, an|In the eighteenth year, when Dean came up to the booth at th": {
+    "place": "sharp_club",
+    "time": "night"
+   },
+   "The first thing to go was his mother’s f|The fourth thing was which hand he wrote with. He sat down a": {
+    "place": "room_over_bookstore"
+   },
+   "It took him a moment to know she was tal|He started going down to the beach at low tide, below the pi": {
+    "place": "beach_below_pier"
+   },
+   "He understood, after the fifth piece or |He moved out to the shed at the end of the pier, at Pier 7, ": {
+    "place": "pier7_shed",
+    "time": "night"
+   },
+   "He moved out to the shed at the end of t|In the real Small Wood, in the spring of 2007, Arthur Finch ": {
+    "place": "real_heceta_frame"
+   },
+   "Dean picked up the frame and paid for it|He slid the stick into the gray box on the kitchen table in ": {
+    "place": "real_garage_apartment",
+    "time": "night"
+   },
+   "He slid the stick into the gray box on t|He was standing on it. That was the thing he could never get": {
+    "place": "pier_end"
+   },
+   "Huh, said the man. He took it back, care|Inside the shed there was a cat asleep on a sea chest so cru": {
+    "place": "pier7_shed"
+   },
+   "Plain, he said at last. I think it was s|Arthur played it for twenty years.": {
+    "place": "real_garage_apartment",
+    "time": "night"
+   },
+   "And while he was out, he was still there|That took him a long time to understand. When he quit to the": {
+    "place": "pier_end"
+   },
+   "That took him a long time to understand.|The old man stopped being there in the sixtieth year.": {
+    "place": "pier7_shed",
+    "time": "night"
+   },
+   "Arthur sat down on the barnacled chest w|He started paying for the wood that spring. In there. The ol": {
+    "place": "pier_end"
+   },
+   "But he kept the wood. He banked it aroun|In the sixty-first year, on a gray morning in March, an old ": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "He is still out there, at the end of the|The chest is still shut. The cat is still on it. Every so of": {
+    "place": "pier_end",
+    "time": "night"
+   }
+  },
+  "5": {
+   "|The Ocampos were the only family in Small Wood who spoke Spa": {
+    "place": "ocampo_kitchen"
+   },
+   "She followed him all that first winter. |He let her. He seemed to like it. He would come out of the M": {
+    "place": "front_street",
+    "time": "day"
+   },
+   "He gave her things to hold. That was her|And sometimes, you did know. That was the strange part. The ": {
+    "place": "coast_store_crab"
+   },
+   "And sometimes, you did know. That was th|She asked him once, sitting on the seawall in March eating a": {
+    "place": "seawall"
+   },
+   "He laughed so hard he nearly fell off th|She started keeping his house the year she turned fourteen, ": {
+    "place": "glass_house_study",
+    "time": "day"
+   },
+   "Nobody blamed Dickens Dean. That was the|Beatriz told him. She was the only one who would. She told h": {
+    "place": "glass_house_study",
+    "time": "night"
+   },
+   "Then she won’t, he said. Then at least i|That spring the window went into the chapel.": {
+    "place": "chapel_interior",
+    "time": "day"
+   },
+   "It was the only time Beatriz ever heard |He left in the eighteenth year. He told her the night before": {
+    "place": "glass_house_study",
+    "time": "night"
+   },
+   "She never married. There was a man, once|The town prayed. It started small and got bigger. A candle o": {
+    "place": "chapel_interior"
+   },
+   "She didn’t pray to the girl. She was the|The glass house stayed as he left it. She made sure of that.": {
+    "place": "glass_house_study"
+   },
+   "The glass house stayed as he left it. Sh|The rooms changed for her. She had expected that. He had alw": {
+    "place": "glass_house_round_room"
+   },
+   "She slept in that room for the rest of h|In the twenty-sixth year, eight years after he left, the scr": {
+    "place": "glass_house_study"
+   },
+   "She left the rag on the screen. Under it|She went upstairs to her room with the round window and the ": {
+    "place": "glass_house_round_room"
+   }
+  },
+  "6": {
+   "|The first thing he ever asked Pearl Pruitt for was a ginger ": {
+    "place": "missing_link_counter",
+    "time": "day"
+   },
+   "They moved into the town as if it had be|The tall one was John Faust. He was the one who talked. He t": {
+    "place": "faust_bookstore"
+   },
+   "The tall one was John Faust. He was the |The one with the beard was Jacob. He was quieter. He had a s": {
+    "place": "arcade_under_sharp",
+    "time": "night"
+   },
+   "He lived on the Marit.|She was Nils Sorensen’s old boat, the one that went out the ": {
+    "place": "the_marit"
+   },
+   "And he skated the seawall.|That was the thing everybody in Small Wood remembered about ": {
+    "place": "seawall",
+    "time": "day"
+   },
+   "There was one now.|He came in every morning after he’d skated the wall, sweaty,": {
+    "place": "missing_link_counter",
+    "time": "day"
+   },
+   "She did know. Everybody in Small Wood kn|She told him about the room upstairs in August. She didn’t m": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "Can I hear it? he said.|She took him up. She hadn’t been in the room in a year. She ": {
+    "place": "room_above_diner",
+    "time": "night"
+   },
+   "No, he said. I mean she looks like you, |She didn’t sleep that night. She lay in her own bed on Bay S": {
+    "place": "the_slip",
+    "time": "day"
+   },
+   "She knew about the phone.|She had always known. He told her the first week, at the cou": {
+    "place": "missing_link_counter"
+   },
+   "Then he’d hang up and come back to the c|How much later? she asked him once, on the boat, at night, w": {
+    "place": "marit_cabin",
+    "time": "night"
+   },
+   "In the second year she found out what th|She found out because Faust told her. Faust told everybody e": {
+    "place": "front_street",
+    "time": "day"
+   },
+   "She saw them do it a week later.|It was at dusk, the sky over the Theater going the color Mis": {
+    "place": "pier_end",
+    "time": "dusk"
+   },
+   "She waited. A minute. Two. She counted, |They swam in. They came up the ladder at the slip one after ": {
+    "place": "the_slip",
+    "time": "dusk"
+   },
+   "Joan spoke to her once.|That was in the third year, on the boat, in the middle of th": {
+    "place": "marit_cabin",
+    "time": "night"
+   },
+   "Pearl did forget. She forgot for three y|The boy was born in the seventy-ninth year, in March, in the": {
+    "place": "room_above_diner"
+   },
+   "That was the thing nobody had to say and|Wagner knew it best. He sat in the window of the room above ": {
+    "place": "room_above_diner",
+    "time": "night"
+   },
+   "They left in the eighty-first year. In t|The last night, Wagner came into the Missing Link at eight i": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "Nobody, said Pearl. That was the trouble|He went out the door with the board under his arm. She watch": {
+    "place": "seawall",
+    "time": "night"
+   },
+   "She told him everything, when he was old|The board was left on the end of the breakwater, under the c": {
+    "place": "seawall",
+    "time": "day"
+   },
+   "He was looking for the bad spot. She cou|She stocks ginger beer still. Three cases, under the counter": {
+    "place": "missing_link_counter"
+   }
+  },
+  "7": {
+   "|I am the Missing Link at seven in the morning on the ninth o": {
+    "place": "missing_link_front",
+    "time": "day"
+   },
+   "There are a hundred and nine of us. I kn|He painted every building on Front Street and then every bui": {
+    "place": "missing_link_booth"
+   },
+   "The glass house doesn’t talk. He painted|The pier talks to me most. The end of the pier, with the she": {
+    "place": "missing_link_booth",
+    "time": "night"
+   },
+   "The woman who runs the diner is called P|Pearl doesn’t like me much. That’s fair. I was rude to her t": {
+    "place": "missing_link_booth",
+    "time": "day"
+   },
+   "That wasn’t true. I made it up. You can |The boy believed me. He was three. He went and told Pearl th": {
+    "place": "missing_link_booth",
+    "time": "night"
+   },
+   "And then he went out and rode the wall i|The tall one left the bookstore full. Canvases stacked to th": {
+    "place": "faust_bookstore"
+   },
+   "The tall one left the bookstore full. Ca|The town stopped listening to us, after. That was the hardes": {
+    "place": "missing_link_booth"
+   },
+   "He grinned. It was Pearl’s grin. It went|One night in the ninety-fourth year, about three in the morn": {
+    "place": "missing_link_booth",
+    "time": "night"
+   },
+   "I don’t know if it was him. I think it w|In the morning Pearl came in at five to open, and turned on ": {
+    "place": "missing_link_booth",
+    "time": "dawn"
+   }
+  },
+  "8": {
+   "|Lars Pruitt found the cartridge in the summer of the ninety-": {
+    "place": "fish_market_dumpster",
+    "time": "day"
+   },
+   "You owe me a dollar, said Lars.|There was only one machine in Small Wood old enough to take ": {
+    "place": "arcade_under_sharp",
+    "time": "night"
+   },
+   "Somebody had beaten him. The man who mad|It was a terrible game. That was the first thing. It was the": {
+    "place": "arcade_under_sharp",
+    "time": "night"
+   },
+   "He didn’t go back to that screen for a m|The phone in the booth at the back of the Missing Link had r": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "Go on, she said. Very quietly. It’s not |He went back to the booth. He pulled the folding door half c": {
+    "place": "missing_link_phone_booth",
+    "time": "night"
+   },
+   "He never found out what the words were. |When he came out of the booth his mother was behind the coun": {
+    "place": "missing_link_counter",
+    "time": "night"
+   },
+   "When he came out of the booth his mother|He finished the game in the ninety-ninth year. He was twenty": {
+    "place": "arcade_under_sharp",
+    "time": "night"
+   },
+   "J A C.|He went to the coast store the next morning at nine. He didn": {
+    "place": "coast_store_crab",
+    "time": "day"
+   },
+   "No, said Lars.|He went back to the alley behind the old fish market. Toby f": {
+    "place": "fish_market_dumpster",
+    "time": "day"
+   },
+   "Somebody who doesn’t mind putting their |He ran the arcade under Sharp for forty years. He never told": {
+    "place": "arcade_under_sharp"
+   }
+  },
+  "9": {
+   "|Bea Lund’s father stopped singing the year the new bell went": {
+    "place": "lund_house_gull_lane"
+   },
+   "Bea Lund’s father stopped singing the ye|Tomas Lund had been the best voice in Small Wood. Everybody ": {
+    "place": "chapel_interior"
+   },
+   "Tomas Lund had been the best voice in Sm|He started again in the end, a little, after the man left to": {
+    "place": "north_hill_glass_house",
+    "time": "dusk"
+   },
+   "She found it when she was fourteen.|The chapel was always open. It was the kind of chapel you co": {
+    "place": "chapel_interior",
+    "time": "day"
+   },
+   "Bea didn’t kneel. She didn’t pray. She d|That afternoon the old organist had left the loft unlocked. ": {
+    "place": "chapel_organ_loft",
+    "time": "day"
+   },
+   "Bea thought about that look for thirty-t|She didn’t tell anybody. There was nobody to tell. She lived": {
+    "place": "lund_house_gull_lane"
+   },
+   "She didn’t tell anybody. There was nobod|The three strangers came in the seventy-fifth year. Everybod": {
+    "place": "chapel_interior"
+   },
+   "The three strangers came in the seventy-|The one with the skateboard came once too. He came on a Sund": {
+    "place": "chapel_organ_loft"
+   },
+   "But the skateboard one was blinking, and|They brought her in on a Sunday in the autumn of the eighty-": {
+    "place": "chapel_interior",
+    "time": "dawn"
+   },
+   "The girl went into the window. That’s wh|The three men left town the next week. The skateboard one ro": {
+    "place": "chapel_interior",
+    "time": "day"
+   },
+   "Bea doesn’t mind. She lived forty-one ye|She and Hester Brandt live together now, in the house on Gul": {
+    "place": "lund_house_gull_lane"
+   },
+   "So I wouldn’t look up at the loft, she s|The chapel has a new organist now. A boy, a Sorensen. He pla": {
+    "place": "chapel_interior"
+   }
+  },
+  "10": {
+   "|He came back in the ninetieth year, and he had aged.": {
+    "place": "north_hill_glass_house"
+   },
+   "Ninety-eight years old, Beatriz stood on|She had known he was coming for three days. The house told h": {
+    "place": "glass_house_study"
+   },
+   "For two. She knew that too. She didn’t k|She met them at the door. He stopped on the step below her, ": {
+    "place": "north_hill_glass_house"
+   },
+   "He went to the chapel. He went on the fi|He sat at the kitchen table that night with his face in his ": {
+    "place": "glass_house_kitchen",
+    "time": "night"
+   },
+   "Beatriz, in her chair by the window, wat|They talked in Spanish, Beatriz and Esther, in the afternoon": {
+    "place": "glass_house_kitchen",
+    "time": "day"
+   },
+   "And she put her arms around Beatriz Ocam|On the last night she gave Esther the key.": {
+    "place": "glass_house_kitchen",
+    "time": "night"
+   },
+   "I don’t need to read it, said Esther. I |They left in the morning. Beatriz stood on the step of the g": {
+    "place": "north_hill_glass_house",
+    "time": "day"
+   },
+   "They left in the morning. Beatriz stood |The rooms went back that afternoon. Not to his sizes. To her": {
+    "place": "glass_house_study",
+    "time": "day"
+   },
+   "Then she did a thing she hadn’t done in |It was empty. It was the middle of a Wednesday. The candles ": {
+    "place": "chapel_interior",
+    "time": "day"
+   },
+   "The window was the same as it had always|Beatriz Ocampo died that summer, in the room at the top of t": {
+    "place": "glass_house_round_room"
+   }
+  },
+  "11": {
+   "|She came in at nine in the morning, in the fog, on a Saturda": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "He stopped laughing.|The chest was in the shed where it had always been. The cat ": {
+    "place": "pier7_shed",
+    "time": "day"
+   },
+   "Oh, said the kid softly.|He walked her down the pier. It seemed like the thing to do.": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "It was only for a second. The fog in fro|A small room. An office. A desk with a lamp on it and a pape": {
+    "place": "real_driftwood_motel_office",
+    "time": "night"
+   },
+   "A small room. An office. A desk with a l|Then it snapped back. The fog was the fog. The pier was the ": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "She came back. Not every day; not every |She found the cartridge in the dumpster behind the old fish ": {
+    "place": "coast_store_crab"
+   },
+   "She found the cartridge in the dumpster |She found the sculptor on the hill, the very old one, the on": {
+    "place": "sculptors_yard",
+    "time": "night"
+   },
+   "She found the sculptor on the hill, the |She found the door on Gull Lane. The weathered wooden one be": {
+    "place": "gull_lane_door"
+   },
+   "She found the door on Gull Lane. The wea|There’s a library, she said finally. Of everything he ever m": {
+    "place": "pier_end"
+   },
+   "Arthur didn’t say anything. He didn’t ha|The town wanted her. That was the hardest part to watch, and": {
+    "place": "front_street"
+   },
+   "She turned her back on the woman, right |I didn’t mean to, she said.": {
+    "place": "pier_end"
+   },
+   "It is, said Arthur. It’s a really sad tr|The last time she came as a child, she was sixteen by her ow": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "Yeah, he said, when he could. It is. It’|She went back down the pier toward the sea end and into the ": {
+    "place": "pier7_shed"
+   }
+  },
+  "12": {
+   "|The whistle went at six, and at twenty to six Hedda was alre": {
+    "place": "hedda_kitchen",
+    "time": "dusk"
+   },
+   "Then the whistle. It came up from the fo|She heard the doors. Up and down the street the doors opened": {
+    "place": "foundry_gate",
+    "time": "night"
+   },
+   "She heard the doors. Up and down the str|Hedda went around.": {
+    "place": "fence_gap",
+    "time": "night"
+   },
+   "She lit the lamp in the gap, out of the |The cold of the floor came up through her boots. It was a co": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Write what you see, he said. That’s the |Then the pit.": {
+    "place": "casting_house_pit",
+    "time": "night"
+   },
+   "Good night, she said to them, at the end|The night the quiet man came she was nineteen, by her own co": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "He made a sound. It wasn’t a laugh. You |She didn’t forget it. She took it home that morning and set ": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "She didn’t forget it. She took it home t|He came back.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Hedda drank the coffee and didn’t ask wh|It was Old Lutz who first said he owned the mill.": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   },
+   "It goes up when he’s here, Lutz said. Fo|By the end of the week the whole of Tannery Street was sayin": {
+    "place": "tannery_street"
+   },
+   "By the end of the week the whole of Tann|She gave them to him. He held the socks in both hands for a ": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "I didn’t, he said, and turned them over |The years went the way years went in Ravensway, which is to ": {
+    "place": "water_tower_yard"
+   },
+   "The years went the way years went in Rav|The quiet man was on the steps of number two.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "She never told him. She never told anyon|Pavel Varga stood at the gate.": {
+    "place": "foundry_gate",
+    "time": "night"
+   },
+   "She didn’t know how. Her pail sat by her|They married in the nineteenth year in the yard behind the w": {
+    "place": "water_tower_yard"
+   },
+   "They married in the nineteenth year in t|Pavel never asked her about the floor. He would hear the whi": {
+    "place": "hedda_kitchen"
+   },
+   "In the twenty-second year she was forty-|She worked through it. There was nothing else to do. She wal": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Katarin, he said. Hi. Hi, Katarin.|When Hedda carried her out of the casting house at first lig": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   },
+   "Sixty-eight, Hedda called back.|By the time the twenty-fourth year came, the town had paid f": {
+    "place": "cinder_hill_church"
+   },
+   "By the time the twenty-fourth year came,|The quiet man came less. When he came, he didn’t bring the t": {
+    "place": "casting_house_floor",
+    "time": "night"
+   }
+  },
+  "13": {
+   "|Gregor Halasz had carried the key to the gate on a bootlace ": {
+    "place": "foundry_gate"
+   },
+   "That was the job. He did it well. He had|The first time Gregor saw the quiet man in daylight the man ": {
+    "place": "cinder_hill_church",
+    "time": "day"
+   },
+   "Gregor didn’t tell the men. He didn’t te|That evening at six he walked up the hill at the front of th": {
+    "place": "foundry_gate"
+   },
+   "The next evening at six they walked up a|He came back a month later, at night, to Gregor’s door.": {
+    "place": "halasz_doorstep",
+    "time": "night"
+   },
+   "When do we start? Gregor said.|They built it at night.": {
+    "place": "cinder_hill_church",
+    "time": "night"
+   },
+   "He only got angry once.|It was in the tenth year of building. The walls were up and ": {
+    "place": "church_nave",
+    "time": "night"
+   },
+   "The first one, the one with the gouged f|Tibor tried to leave in the twelfth year of building.": {
+    "place": "river_road_bend",
+    "time": "day"
+   },
+   "Ruzena found his bed empty and his tools|At noon Tibor came walking into Ravensway from the north.": {
+    "place": "tannery_street",
+    "time": "day"
+   },
+   "The last time, Gregor went to the quiet |He found him in the church, near midnight, sitting in the fr": {
+    "place": "church_nave",
+    "time": "night"
+   },
+   "I can’t do that either. Not anymore. I’m|The doors were the last of it.": {
+    "place": "cinder_hill_church"
+   },
+   "Gregor didn’t answer.|He walked home along the rail-yard road with Tibor at two in": {
+    "place": "rail_yard_road",
+    "time": "night"
+   },
+   "Now.|Tibor went. Gregor heard him knocking, down Tannery Street, ": {
+    "place": "foundry_gate",
+    "time": "night"
+   }
+  },
+  "14": {
+   "|Nobody in Ravensway sang except to babies, and there were al": {
+    "place": "margit_house",
+    "time": "night"
+   },
+   "She heard them through the wall of the h|The baby died in the spring. Mrs. Benedek didn’t sing after ": {
+    "place": "wash_stones"
+   },
+   "Then make more, said Abel Crane.|She tried to make a hymn.": {
+    "place": "margit_house"
+   },
+   "She sat up and looked at what she’d writ|Crane stood in the middle of the floor with his hands folded": {
+    "place": "church_nave"
+   },
+   "The church was full.|They came up Cinder Hill in the dusk after the gate, after s": {
+    "place": "church_nave",
+    "time": "dusk"
+   },
+   "She kept singing. Her voice was shaking.|After that, she wrote them all the time.": {
+    "place": "margit_house"
+   },
+   "Hush, my darling. Close.|Crane and she argued about them. It was the only arguing eit": {
+    "place": "church_vestry"
+   },
+   "Crane didn’t answer. But the next Sunday|The strange words began in the thirty-eighth year.": {
+    "place": "margit_house"
+   },
+   "Mama doesn’t know.|The congregation swayed to them as they swayed to all the ot": {
+    "place": "church_nave"
+   },
+   "Then we’ll have made a church, she said,|In the sixtieth year, in the winter, at two in the morning, ": {
+    "place": "margit_house",
+    "time": "night"
+   },
+   "She got up. She put on her coat over her|They were coming out of their doors. All up and down Tannery": {
+    "place": "tannery_street",
+    "time": "night"
+   },
+   "They were coming out of their doors. All|They stopped in the snow in front of the last house on the r": {
+    "place": "cinder_row",
+    "time": "night"
+   }
+  },
+  "15": {
+   "|Her father died in the thirty-fifth year, in the week of the": {
+    "place": "varga_front_room"
+   },
+   "Katarin saw it from the window. She was |The whistle went. The dogs lay down. Up and down the street ": {
+    "place": "tannery_street"
+   },
+   "Katarin didn’t scream. She would wonder |She went into the kitchen. Her mother was standing at the ta": {
+    "place": "hedda_kitchen"
+   },
+   "Go to bed, Hedda said. I’m going to work|He came home at dawn.": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "At six he got up and went out with the o|That was the thing that frightened the town more than his wa": {
+    "place": "foundry_gate"
+   },
+   "The men watched him go. Katarin heard it|Her mother told her the rest, years later, when Katarin was ": {
+    "place": "casting_house_pit"
+   },
+   "On the smooth one. Where there wasn’t on|He was the first. He wasn’t the last.": {
+    "place": "foundry_gate"
+   },
+   "Nobody said that. Nobody said anything. |She grew up with him at breakfast.": {
+    "place": "hedda_kitchen"
+   },
+   "She thought for a long time he wasn’t go|She married Tibor Halasz in the forty-eighth year, in the ch": {
+    "place": "church_nave"
+   },
+   "Then he walked out, back up the hill, ba|Emil was born in the fifty-eighth year, in her bed, in the o": {
+    "place": "hedda_kitchen"
+   },
+   "Take it. You were born holding it. Every|So Katarin took it. She went the next night around the north": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "She sat back on her heels and looked up |Her mother died in the sixty-sixth year, in winter, in the b": {
+    "place": "varga_bedroom",
+    "time": "day"
+   },
+   "Her mother died in the sixty-sixth year,|They buried her behind the water tower beside the stone with": {
+    "place": "water_tower_yard",
+    "time": "day"
+   },
+   "Nobody said anything. Abel Crane closed |That night she went to the floor. She didn’t know what she’d": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "She smiled.|At dawn they walked home together, the living one with the l": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "Katarin poured the tea.|By the seventieth year there were more places set in Ravensw": {
+    "place": "tannery_street",
+    "time": "dawn"
+   },
+   "The gate stood open. The living men walk|And the man on the steps of number two was nearly finished.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   }
+  },
+  "16": {
+   "|Marta Kos did not set a place for her husband.": {
+    "place": "kos_kitchen",
+    "time": "dawn"
+   },
+   "She was carrying a child.|She sat on the edge of the bed one night with her hands on h": {
+    "place": "kos_bedroom",
+    "time": "night"
+   },
+   "She hadn’t. She knew it the way she knew|The street knew. Of course it did. The women at the pump loo": {
+    "place": "cinder_row"
+   },
+   "Mrs. Cerny took her fingers away. It’s h|The girl was born in the sixtieth year, in winter, at two in": {
+    "place": "kos_bedroom",
+    "time": "night"
+   },
+   "She named the girl Ilse. It wasn’t anybo|Ilse grew fast.": {
+    "place": "kos_kitchen"
+   },
+   "And for the church, when Abel Crane came|He came in the sixty-second year. He was so old by then he c": {
+    "place": "cinder_row"
+   },
+   "So one night Marta pretended to sleep. S|Ilse went up the hill. Not by Tannery Street but by the back": {
+    "place": "fence_gap",
+    "time": "night"
+   },
+   "Marta followed.|She had never been inside. Almost nobody living had. The col": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "I don’t know, Ilse said.|In the sixty-seventh year, at six o’clock on an evening in l": {
+    "place": "tannery_street",
+    "time": "dusk"
+   },
+   "Marta was at the stove. She heard the wh|The living men stopped at the line in the road, the way they": {
+    "place": "foundry_gate",
+    "time": "dusk"
+   },
+   "The girl didn’t turn.|The dead men went in through the great doors at the end of t": {
+    "place": "casting_house_floor"
+   },
+   "Then she turned and walked off down the |At the south end, past the pit, the wall of the casting hous": {
+    "place": "south_wall_crack"
+   },
+   "Every night after that, for nineteen yea|Where she went was everywhere. The casting house. The patter": {
+    "place": "foundry_dead_buildings",
+    "time": "night"
+   },
+   "She never found the girl who made them.|She asked the man on the steps, once. In the second year aft": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Marta never spoke to him again.|She died on the floor in the eighty-sixth year, on a night i": {
+    "place": "foundry_dead_buildings",
+    "time": "night"
+   },
+   "Katarin Varga found her at dawn, coming |They buried Marta Kos behind the water tower beside Andras’s": {
+    "place": "water_tower_yard"
+   },
+   "Her grave stayed shut. Her house stayed |But that night, in the casting house, Katarin Varga on her r": {
+    "place": "foundry_dead_buildings",
+    "time": "night"
+   }
+  },
+  "17": {
+   "|The stick came to Ines Rocha in a waxed paper sleeve in the ": {
+    "place": "oneironautics_studio"
+   },
+   "Ravensway, he said. Play it at night. It|She came in on a flatcar.": {
+    "place": "rail_yard",
+    "time": "night"
+   },
+   "She climbed down. She had a notebook in |There was an old man on a roof.": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   },
+   "She learned it the way she learned any b|She walked it for a week of nights. Seven nights of her own,": {
+    "place": "ines_apartment",
+    "time": "night"
+   },
+   "She walked it for a week of nights. Seve|She walked Tannery Street and Cinder Row and the rail-yard r": {
+    "place": "tannery_street"
+   },
+   "And on the fourth night she went round t|Katarin was sixty-six. She was standing at the second of fiv": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "You’ll meet him, Katarin said. He likes |She met him the next night, on the rail-yard road, in the fo": {
+    "place": "rail_yard_road",
+    "time": "night"
+   },
+   "The flash went off. The fog lit up white|She didn’t tell Dean. She thought about it. She sat at her d": {
+    "place": "oneironautics_studio",
+    "time": "day"
+   },
+   "She went back in that night. And the nex|She started with the lamps. That was easy; that was a number": {
+    "place": "tannery_street"
+   },
+   "She started with the lamps. That was eas|Then the fence. She went to the place on the north side wher": {
+    "place": "fence_gap"
+   },
+   "She wrote that down too. In English, in |Emil Halasz caught her in the casting house on the twentieth": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Emil worked beside her. He couldn’t read|The ore came on the rail line. She wrote it in and it came, ": {
+    "place": "foundry_yard"
+   },
+   "The last part was a word.|She found it in the log. She’d been reading it on the nights": {
+    "place": "casting_house_floor"
+   },
+   "She opened the notebook to a clean page |Then she went and stood at the gate.": {
+    "place": "foundry_gate"
+   },
+   "Ines stood at the gate and watched them |They lit number two first.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "She wrote it in the log. The first numbe|The pour was at four in the morning.": {
+    "place": "casting_house_pit",
+    "time": "night"
+   },
+   "They walked past her toward the great do|They walked into the river. The tea-colored river. They walk": {
+    "place": "river_road_bend",
+    "time": "dawn"
+   },
+   "They walked into the river. The tea-colo|In the pit behind her the gray men stood in the light of the": {
+    "place": "casting_house_pit"
+   },
+   "Not all the dead went. One stayed.|Ines found that out at dawn, walking back to Cinder Row thro": {
+    "place": "tannery_street",
+    "time": "dawn"
+   },
+   "Ines found that out at dawn, walking bac|Katarin was at the table with her hands around a cup. Emil w": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "Pavel Varga lifted one hand off the tabl|She stopped the whistle in the ninety-fifth year.": {
+    "place": "foundry_yard",
+    "time": "day"
+   },
+   "That evening at six the whistle didn’t g|She married Emil Halasz that summer, in the church, under th": {
+    "place": "church_nave"
+   },
+   "She was thirty-three when she came in. I|Her sister’s name was Graça. Ines had never said it in Raven": {
+    "place": "kos_bedroom",
+    "time": "night"
+   },
+   "She logged out the last time in the hund|She didn’t decide to. It was Emil’s death that decided it, t": {
+    "place": "water_tower_yard"
+   },
+   "Pavel Varga was still at the table on Ta|She went to the casting house on her last night. It was runn": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "Then she closed her eyes.|She opened them on Division Street, in the dark, in the rain": {
+    "place": "ines_apartment",
+    "time": "night"
+   }
+  },
+  "18": {
+   "|I died in my sleep with my hand on my chest, and that was th": {
+    "place": "water_tower_yard",
+    "time": "dusk"
+   },
+   "It isn’t hard. People think it would be |I walked up the hill. The men were going. I went with them. ": {
+    "place": "foundry_gate",
+    "time": "dusk"
+   },
+   "I didn’t stop. I walked through them, an|The pit was where it was.": {
+    "place": "casting_house_floor"
+   },
+   "I couldn’t stop. That’s the thing I woul|They’re all the same. You know that from the rim. You don’t ": {
+    "place": "casting_house_pit"
+   },
+   "I want to say what that was. I’ve had a |And there was someone in it.": {
+    "place": "humming_room",
+    "time": "night"
+   },
+   "At four, before the light, something sai|The kitchen. My chair. The bare wood. My hands on the table.": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "You don’t eat. You don’t sleep. You sit,|At six I went to work.": {
+    "place": "casting_house_pit"
+   },
+   "We didn’t know we were doing it. I didn’|My daughter grew up across a table from me.": {
+    "place": "hedda_kitchen"
+   },
+   "Because he works nights, my daughter sai|Hedda came to the floor on the night after we buried her.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "She smiled. Our daughter saw it too. She|At dawn we went home together and Katarin set two plates.": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "Sixteen years we’d had married, living, |Then the woman with the notebook came, and made the iron.": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "I was at the charging door with my grand|And then the pour.": {
+    "place": "casting_house_pit",
+    "time": "night"
+   },
+   "I couldn’t do them all. I did one. I did|Katarin died in the hundred and fourth year. She didn’t get ": {
+    "place": "hedda_kitchen"
+   },
+   "She nodded. She’d known. She got up and |The river came up in the hundred and thirty-third year.": {
+    "place": "river_road_bend"
+   },
+   "It came the way the woman’s sister’s riv|It came into the foundry. I was in the pit when it came. I f": {
+    "place": "casting_house_pit"
+   },
+   "At four something said go home. I went. |The water came in under the door. It came across the floor a": {
+    "place": "hedda_kitchen",
+    "time": "dawn"
+   },
+   "The water came in under the door. It cam|Then I heard the baby.": {
+    "place": "varga_landing",
+    "time": "dawn"
+   },
+   "I went back down the stairs and out the |The casting house was full to the rails. The furnaces were d": {
+    "place": "casting_house_floor"
+   },
+   "The casting house was full to the rails.|I went down into it. Down the ladder at the northwest corner": {
+    "place": "casting_house_pit"
+   },
+   "I went down into it. Down the ladder at |He was there. The little humming room, the blue light, the r": {
+    "place": "humming_room"
+   },
+   "And I felt him let go of the hand.|The river took us down. Him and me and all the little rooms.": {
+    "place": "river_road_bend"
+   },
+   "The river took us down. Him and me and a|On the way past the casting house, going out, the water carr": {
+    "place": "casting_house_floor"
+   },
+   "They’d come back. I don’t know from wher|I would have stopped. I didn’t get to stop. The dead don’t. ": {
+    "place": "river_road_bend"
+   }
+  },
+  "19": {
+   "|When the river went down, the church had a new back wall.": {
+    "place": "cinder_hill_church",
+    "time": "day"
+   },
+   "It stood. Gregor Halasz’s great oak door|The pews were wrecked. The floor was a skin of drying silt t": {
+    "place": "church_nave",
+    "time": "day"
+   },
+   "The pews were wrecked. The floor was a s|And behind the altar, where there had always been a plain pl": {
+    "place": "church_altar_wall",
+    "time": "day"
+   },
+   "for when I can’t sleep. D.|She told no one at first. That was the Ravensway in her. The": {
+    "place": "hedda_kitchen",
+    "time": "day"
+   },
+   "She hadn’t seen him go. She didn’t know |Clean was the word everyone used. The women at the pump, sta": {
+    "place": "tannery_street",
+    "time": "day"
+   },
+   "Thirty-one, he said, to nobody. It was a|The shoes were on the steps of number two.": {
+    "place": "casting_house_floor"
+   },
+   "She knew what they were. Everyone on Tan|She took the shoes up to the church in the morning. She clea": {
+    "place": "church_altar_wall",
+    "time": "day"
+   },
+   "No, said Zsuzsa. We knew he owned it. Th|The girl came in the hundred and thirty-eighth year, on a Su": {
+    "place": "church_nave"
+   },
+   "Hi, she said. Sorry. Sorry, don’t stop. |Her name was Aria. She told Rosa that after the service, in ": {
+    "place": "church_vestry"
+   },
+   "Yeah, she said. That sounds like him. Th|Professor Vane was waiting for her in the rain at the bottom": {
+    "place": "rail_yard",
+    "time": "night"
+   },
+   "Vane didn’t say anything. He just held o|She came back four more times that year. Rosa didn’t know ho": {
+    "place": "church_nave"
+   },
+   "Aria turned and went out into the rain.|She came back once more, the fourth time, and that time she ": {
+    "place": "church_altar_wall"
+   },
+   "Yeah, she said. Yeah. I know. I used to |The church was full that night. Fuller than Rosa had ever se": {
+    "place": "church_nave",
+    "time": "night"
+   },
+   "Aria didn’t come back after that.|She told Rosa she wouldn’t, at the door, in the rain, with h": {
+    "place": "cinder_hill_church"
+   },
+   "It’s better, Aria said. If I’m not here.|She went down Cinder Hill in the rain in her yellow coat. At": {
+    "place": "rail_yard",
+    "time": "night"
+   },
+   "She went down Cinder Hill in the rain in|In the morning, on the roof of the pattern shop, Old Lutz co": {
+    "place": "pattern_shop_roof",
+    "time": "day"
+   }
+  },
+  "20": {
+   "|On the first morning there was nothing on the stacks, and Lu": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   },
+   "I don’t know, he said. I’ve never been t|He went to see the Professor.": {
+    "place": "wash_stones",
+    "time": "day"
+   },
+   "The Professor wasn’t there.|Lutz found him in the casting house. He was sitting on the s": {
+    "place": "casting_house_floor"
+   },
+   "Nine.|It went to three in the hundred and forty-seventh year. And ": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   },
+   "One, they said. Not loud. Not together. |He stayed on the roof that day. He had never stayed on the r": {
+    "place": "pattern_shop_roof",
+    "time": "dusk"
+   },
+   "Lutz sat on his bucket with the chalk in|In the casting house that night, a foundryman named Benedek,": {
+    "place": "casting_house_floor",
+    "time": "night"
+   },
+   "One man on the steps. Not ours.|In the morning Lutz came up the iron stair.": {
+    "place": "pattern_shop_roof",
+    "time": "dawn"
+   }
+  },
+  "21": {
+   "|The summer Delia Moreau was eleven it was a hundred and thre": {
+    "place": "larkspur_front_yard",
+    "time": "day"
+   },
+   "I don’t know yet, she said. Somewhere wi|Their mother did the books for Alvarado Tire & Brake on the ": {
+    "place": "moreau_kitchen"
+   },
+   "Delia had been jealous for one day. Then|On Saturdays their mother took them to the botánica on Airli": {
+    "place": "botanica_airline",
+    "time": "day"
+   },
+   "Their mother bought a white one, the pla|The key went missing on the twentieth of July.": {
+    "place": "esther_bedroom",
+    "time": "night"
+   },
+   "Afterward, nobody said Delia was lying. |Delia went out to the tree that night at two in the morning.": {
+    "place": "larkspur_front_yard",
+    "time": "night"
+   },
+   "And then she thought, for the first time|She took the bike out at dawn.": {
+    "place": "larkspur_front_yard",
+    "time": "dawn"
+   },
+   "She didn’t decide not to. She just came |At the top she stopped.": {
+    "place": "feeder_road_overpass",
+    "time": "dawn"
+   },
+   "Delia stood there until the sun was all |When she went in, Esther was at the kitchen table with a bow": {
+    "place": "moreau_kitchen",
+    "time": "day"
+   }
+  },
+  "22": {
+   "Point is the baby sleeps, Ray said. For |He was in an attic in Spring Branch in August when it starte": {
+    "place": "attic_spring_branch",
+    "time": "day"
+   },
+   "He was brazing the leak when he heard it|When he came down the ladder an hour later the street outsid": {
+    "place": "feeder_road",
+    "time": "day"
+   },
+   "He always ended up thinking about Esther|He came round the corner onto Larkspur Drive and the street ": {
+    "place": "larkspur_front_yard",
+    "time": "day"
+   },
+   "He came round the corner onto Larkspur D|The house was dry. He built it up on blocks himself, a foot ": {
+    "place": "moreau_kitchen"
+   },
+   "He had not told Ruth. He’d started to, i|It was at the public pool on Airline, the one behind the lib": {
+    "place": "airline_public_pool",
+    "time": "day"
+   },
+   "I don’t know, Daddy, she said. Somewhere|He saw him again the next summer at the bus stop.": {
+    "place": "fiesta_bus_shelter",
+    "time": "dusk"
+   },
+   "He told himself it was nothing. He told |The storm came at the end of that next summer, in September,": {
+    "place": "moreau_front_room",
+    "time": "night"
+   },
+   "Not the rain. A real one. A storm with a|It didn’t come down. In the morning it was still standing, s": {
+    "place": "larkspur_front_yard",
+    "time": "day"
+   },
+   "He found the man on the ninth night.|He’d been at the church, at the cooling center, till midnigh": {
+    "place": "feeder_road",
+    "time": "night"
+   },
+   "He’d been at the church, at the cooling |The bus shelter in front of the Fiesta was dark. The Fiesta ": {
+    "place": "fiesta_bus_shelter",
+    "time": "night"
+   },
+   "He didn’t tell Ruth. He lay in bed besid|In the morning he went out and looked at it. Stripped and br": {
+    "place": "larkspur_front_yard",
+    "time": "day"
+   },
+   "Esther looked at him from the porch. The|She was good at it.": {
+    "place": "oak_forest_backyard",
+    "time": "day"
+   },
+   "He let her braze it. He held the torch s|Daddy, she said, on the fifth day, in the van, on the feeder": {
+    "place": "feeder_road",
+    "time": "day"
+   },
+   "He went alone. He went alone for the res|He saw the man once more that year. Across the parking lot o": {
+    "place": "whataburger_lot",
+    "time": "night"
+   },
+   "Then he walked off into the dark behind |Her window unit died at the end of October. Ray knew it woul": {
+    "place": "esther_bedroom",
+    "time": "night"
+   }
+  },
+  "23": {
+   "|He came in at ten past one, every time, and sat in booth six": {
+    "place": "whataburger_booth",
+    "time": "night"
+   },
+   "She poured the water out. She held the c|She’d been fifteen at the pool.": {
+    "place": "airline_public_pool",
+    "time": "day"
+   },
+   "She saw him six more times before she wa|The bus stop on Airline in front of the Fiesta, at dusk, whe": {
+    "place": "fiesta_bus_shelter",
+    "time": "dusk"
+   },
+   "She did. She dreamed about a house made |The library steps, when she was seventeen. Before the storm.": {
+    "place": "library_steps"
+   },
+   "She thought her father might be doing th|He came every night she worked, after that first Tuesday in ": {
+    "place": "whataburger_booth",
+    "time": "night"
+   },
+   "She didn’t ask what he meant. She though|And at the end of the second month, on a Thursday, at four i": {
+    "place": "whataburger_lot",
+    "time": "dawn"
+   },
+   "She did it. She would always want that u|He had a car.": {
+    "place": "volvo_freeways",
+    "time": "night"
+   },
+   "He drove the freeways. That was what the|Look, he said, one night. He’d driven them up onto the highe": {
+    "place": "interchange_top_ramp",
+    "time": "night"
+   },
+   "Out, said Dickens. With me. Out of here.|He got worse after that. More anxious. More intense. He came": {
+    "place": "whataburger_lot",
+    "time": "night"
+   },
+   "Because I made you to, he said.|She didn’t sleep that day. She lay on top of the sheet in he": {
+    "place": "esther_bedroom",
+    "time": "day"
+   },
+   "She stopped. She couldn’t. She knelt the|He parked in the dark lot behind the Fiesta on Airline, the ": {
+    "place": "fiesta_back_lot",
+    "time": "night"
+   },
+   "He didn’t come back.|Not that week. Not that month. Not that summer. Ten past one": {
+    "place": "whataburger_booth",
+    "time": "night"
+   },
+   "It was so quiet. That was what she’d rem|In August a man came in at seven in the morning at the end o": {
+    "place": "whataburger_booth",
+    "time": "day"
+   },
+   "I know, said Esther. I know. I’m sorry. |She walked him out to his truck. It was a white Silverado wi": {
+    "place": "whataburger_lot",
+    "time": "day"
+   }
+  },
+  "24": {
+   "|Joel Treviño could change a tire in four minutes and eleven ": {
+    "place": "alvarado_tire_brake"
+   },
+   "Joel Treviño could change a tire in four|He married her in the twenty-third year of her life, though ": {
+    "place": "st_rose_church",
+    "time": "day"
+   },
+   "Joel thought it was a thing fathers said|They got an apartment off Airline, upstairs, in a building c": {
+    "place": "fountain_terrace"
+   },
+   "That was all. That was every time. She s|She worked at Alvarado’s too, after the wedding. Mr. Alvarad": {
+    "place": "alvarado_tire_brake",
+    "time": "day"
+   },
+   "He liked her. That was the thing. People|He didn’t like the French. He never said so. He’d come home ": {
+    "place": "fountain_terrace",
+    "time": "night"
+   },
+   "They tried for a baby for three years.|It didn’t happen. They went to a doctor at Ben Taub and then": {
+    "place": "hospital_garage"
+   },
+   "Delia had married Marcus Ruiz the summer|He didn’t tell her. Delia did, a week later, at the Moreaus’": {
+    "place": "moreau_kitchen"
+   },
+   "Joel went out after him.|They stood in the carport in the heat. Ray had his hands in ": {
+    "place": "moreau_carport"
+   },
+   "She’s happy, he said finally, because no|The baby was a girl. Marisol. She was born in the spring and": {
+    "place": "northwest_hospital_room"
+   },
+   "He didn’t know what it meant. He’d think|He saw the man in the fifth year.": {
+    "place": "alvarado_tire_brake",
+    "time": "day"
+   },
+   "But not exactly the same. That was the o|The man had been in the parking lot of St. Rose after the Ch": {
+    "place": "st_rose_lot",
+    "time": "night"
+   },
+   "She didn’t answer.|He found the notebooks in the closet in March.": {
+    "place": "fountain_terrace"
+   },
+   "He hit the wall.|She came home from her mother’s at nine and he was standing ": {
+    "place": "fountain_terrace",
+    "time": "night"
+   },
+   "I don’t know, she said. I think I was ma|She moved back to Larkspur Drive in April. Into her old room": {
+    "place": "alvarado_tire_brake",
+    "time": "day"
+   },
+   "Ruth stopped coming to the shop. Her fee|Ray came by the Fountain Terrace once, in May. He stood at t": {
+    "place": "fountain_terrace"
+   },
+   "I told you, he said. At the church. Don’|The papers came in September. He signed them at the kitchen ": {
+    "place": "fountain_terrace",
+    "time": "night"
+   },
+   "He married again, a woman named Brenda w|Years after, Delia Ruiz brought her car into the shop. It wa": {
+    "place": "alvarado_tire_brake"
+   }
+  },
+  "25": {
+   "|The night her sister left, Delia Ruiz was on her knees on th": {
+    "place": "moreau_bathroom",
+    "time": "night"
+   },
+   "Her sister’s voice. In the dark hall. Cl|Esther had been living at home for three years. Since the di": {
+    "place": "larkspur_front_yard",
+    "time": "dusk"
+   },
+   "She hadn’t told anyone. Who would she te|You called me the devil, the man said, in the dark hall, whe": {
+    "place": "moreau_bathroom",
+    "time": "night"
+   },
+   "Nobody, said Delia. Get out of the tub. |She put Marisol to bed in the back bedroom, her own old room": {
+    "place": "back_bedroom",
+    "time": "night"
+   },
+   "She got up.|She didn’t decide to. She was standing in the hall in her ba": {
+    "place": "moreau_hall",
+    "time": "night"
+   },
+   "Delia put her hand on the knob of her si|The room was empty.": {
+    "place": "esther_bedroom",
+    "time": "night"
+   },
+   "Because there was the French book.|She found it that afternoon, after the police had gone, unde": {
+    "place": "back_bedroom",
+    "time": "day"
+   },
+   "As long as she didn’t know what it said,|The stain on the wall never came out.": {
+    "place": "esther_bedroom"
+   },
+   "He closed the wall back up. He painted i|Delia set a place for her sister at Sunday dinner that week.": {
+    "place": "moreau_kitchen"
+   }
+  },
+  "26": {
+   "|Ruth Moreau kept the books for Alvarado Tire & Brake for for": {
+    "place": "alvarado_office"
+   },
+   "In French.|Mama, said Delia. Mama. You’re doing it again.": {
+    "place": "dialysis_clinic",
+    "time": "day"
+   },
+   "It had come in April. She’d been home th|The bill came from the hospital, in a long envelope with a w": {
+    "place": "moreau_kitchen"
+   },
+   "Cash. Friend of the family.|I called them, Ruth said.": {
+    "place": "dialysis_clinic",
+    "time": "day"
+   },
+   "She’d seen him. That was the other part,|The day after Esther was born. In the hallway outside the nu": {
+    "place": "hermann_nursery",
+    "time": "night"
+   },
+   "And three weeks later the bill came, PAI|You should have told, said Delia. You should have told someb": {
+    "place": "moreau_parents_bedroom"
+   },
+   "There was the letter.|Ruth asked for it on the second-to-last night. She’d known a": {
+    "place": "moreau_parents_bedroom",
+    "time": "night"
+   },
+   "She gave the book back. She never said a|She died on a Thursday. In the morning. Not at the clinic; a": {
+    "place": "moreau_parents_bedroom",
+    "time": "day"
+   },
+   "Then she counted one more, and stopped.|The coffee can was on the top shelf of the hall closet behin": {
+    "place": "moreau_hall"
+   }
+  },
+  "27": {
+   "|The first time her sister came back, Delia hit her.": {
+    "place": "moreau_kitchen"
+   },
+   "I didn’t know if you’d let me in.|Their father let her in. That was the thing Delia would neve": {
+    "place": "moreau_front_room"
+   },
+   "Delia stood in the doorway and watched. |She went into the kitchen and did the dishes. There weren’t ": {
+    "place": "moreau_kitchen"
+   },
+   "Ray had had a stroke in March and anothe|Esther came on a Tuesday at noon.": {
+    "place": "moreau_parents_bedroom",
+    "time": "day"
+   },
+   "Ray closed his eyes. He kept patting her|He died that night. At three in the morning. With both of th": {
+    "place": "moreau_parents_bedroom",
+    "time": "night"
+   },
+   "She didn’t come for the funeral. Delia k|But the next time, two years later, three, Delia didn’t know": {
+    "place": "moreau_kitchen"
+   },
+   "Delia stood there with her hand on her s|The last time was in the yard.": {
+    "place": "larkspur_front_yard",
+    "time": "dusk"
+   },
+   "And Esther leaned over, slowly, and put |When Delia woke up it was dark, and she was alone under the ": {
+    "place": "larkspur_front_yard",
+    "time": "night"
+   }
+  },
+  "28": {
+   "|Teo Ortega was six years old the first time he met his cousi": {
+    "place": "moreau_kitchen"
+   },
+   "I know, said the girl. Do you want to se|There were ants in the carport. There were always ants in th": {
+    "place": "moreau_carport"
+   },
+   "That’s okay, said Teo. And it was. He di|They stayed two hours. Then the girl’s mother said they had ": {
+    "place": "moreau_kitchen"
+   },
+   "He didn’t know that, then. He’d know it |He was at his grandmother’s that Sunday because he’d come to": {
+    "place": "esther_bedroom",
+    "time": "day"
+   },
+   "That was the visit the women came.|He never knew how they found out. Somebody saw. Somebody alw": {
+    "place": "larkspur_front_yard",
+    "time": "day"
+   },
+   "What else was I going to give her? she s|The third time, he was thirty, and she was fourteen, and she": {
+    "place": "moreau_kitchen"
+   },
+   "Okay, said Aria. Okay. I won’t.|And she went out the front door, and down the steps, and Teo": {
+    "place": "larkspur_front_yard",
+    "time": "dusk"
+   },
+   "Teo stood on the step for a long time.|When he went back in, his grandmother was sitting at the tab": {
+    "place": "moreau_kitchen"
+   }
+  },
+  "29": {
+   "|At ninety-one Delia Ruiz had outlived everybody she’d ever a": {
+    "place": "moreau_kitchen"
+   },
+   "He went in through the kitchen door. The|His grandmother was in the chair. A kitchen chair; she must ": {
+    "place": "esther_bedroom",
+    "time": "day"
+   },
+   "That was all. Just Houston.|Ruthie set the table that Sunday, after the funeral, at Teo’": {
+    "place": "teo_house_spring_branch"
+   }
+  },
+  "30": {
+   "|The Collector’s first memory was of being told what to do, a": {
+    "place": "first_hall"
+   },
+   "There had been a broom. It remembered th|The halls had grown since then. That was the first thing any": {
+    "place": "arcadeum_halls"
+   },
+   "They went in every direction. They went |And the stacks. Behind the halls, through a door at the back": {
+    "place": "the_stacks"
+   },
+   "And the stacks. Behind the halls, throug|Three of the sleeves in the stacks were in a different hand.": {
+    "place": "three_worlds_shelf"
+   },
+   "The others came the way the halls came. |The Dreamer came last, in the eleventh year, and nobody ever": {
+    "place": "unfinished_games_hall"
+   },
+   "The Dreamer came last, in the eleventh y|And then the others. The ones who stepped out of the cabinet": {
+    "place": "arcadeum_halls"
+   },
+   "It did not get tired in the body. It had|So it was on the floor of the stacks that day, in the aisle ": {
+    "place": "three_worlds_shelf"
+   },
+   "That’s my dad’s writing, said the child.|On the way out of the stacks they passed the Analyst’s door.": {
+    "place": "analysts_room"
+   },
+   "The child thought about it. Then she sho|The needle of the compass would not leave her alone. It swun": {
+    "place": "arcadeum_halls"
+   },
+   "She noticed. She was nine; she noticed e|The farthest hall was very far. They walked for what would h": {
+    "place": "farthest_hall"
+   },
+   "She came back. The Collector catalogued |That night, when she had gone back through the little door i": {
+    "place": "first_hall",
+    "time": "night"
+   },
+   "Came, year 60. Knocked. Sat on the floor|It looked at the card for a long time. Then it went and foun": {
+    "place": "long_reading_room",
+    "time": "night"
+   },
+   "Yes, said the Analyst. And the Dreamer l|The Collector didn’t answer. It went back out into the halls": {
+    "place": "arcadeum_halls",
+    "time": "night"
+   }
+  },
+  "31": {
+   "|Ellery Voss had seven lines when she came out of her cabinet": {
+    "place": "ferry_river",
+    "time": "night"
+   },
+   "They were all the lines the game had eve|One day there had been no shape on the near bank. She waited": {
+    "place": "unfinished_games_hall"
+   },
+   "Keep it, said the Dreamer. Everybody in |She learned other words in the Long Reading Room. Everybody ": {
+    "place": "long_reading_room",
+    "time": "night"
+   },
+   "Half the room laughed. The other half di|That was the night. Afterward the order would call it the Di": {
+    "place": "arcadeum_halls",
+    "time": "night"
+   },
+   "And the Dreamer, asked, went on sitting |In the sixty-third year the Plural built a wall.": {
+    "place": "the_partition"
+   },
+   "The Collector refused to take sides. It |Twice in those years there was violence. Ellery saw the seco": {
+    "place": "farthest_hall"
+   },
+   "The cabinet didn’t take it. The token we|But the Plural heard about it. And three of them went into t": {
+    "place": "singular_chapel",
+    "time": "night"
+   },
+   "But the Plural heard about it. And three|Oro was not one of the three. Ellery found that out afterwar": {
+    "place": "the_partition",
+    "time": "day"
+   },
+   "They didn’t heal the schism. Nobody did;|But Ellery and Oro sat on the same bench again, in the Long ": {
+    "place": "long_reading_room"
+   },
+   "The girl came through it all. That was t|Once, when Ellery was on her own at the Partition, the girl ": {
+    "place": "the_partition"
+   },
+   "It took her a long time. Her knees were |The farthest hall was dark and green and very quiet. The Old": {
+    "place": "farthest_hall"
+   }
+  },
+  "32": {
+   "|The Analyst had never in its existence left a question unans": {
+    "place": "analysts_room"
+   },
+   "It had started the index in the fifteent|The morning after the flicker. The morning after every scree": {
+    "place": "three_worlds_shelf",
+    "time": "day"
+   },
+   "The girl. The one in the window. The Col|The Analyst had gone back to its room that night, which had ": {
+    "place": "analysts_room",
+    "time": "night"
+   },
+   "And on the back, where the answer went, |Then it went out into the Long Reading Room, where the eveni": {
+    "place": "long_reading_room",
+    "time": "dusk"
+   }
+  },
+  "33": {
+   "|The Dreamer dreamed what he dreamed. That was all it was, an": {
+    "place": "yachats_beach",
+    "time": "dusk"
+   },
+   "It had come into Arcadeum on a night in |Then the dream ended, because he woke, out there, in the gla": {
+    "place": "unfinished_games_hall"
+   },
+   "It knew him better than anything in Arca|So the Dreamer sat next to him. On the floor, with its back ": {
+    "place": "farthest_hall"
+   }
+  },
+  "34": {
+   "|The Collector had a card for every day the Old Player came, ": {
+    "place": "first_hall"
+   },
+   "After the ninety-fifth year they stopped|He came more slowly. The Collector timed it, from the moment": {
+    "place": "farthest_hall"
+   },
+   "On the last day he came in at the usual |The Collector was in the stacks, at the shelf. It went there": {
+    "place": "three_worlds_shelf"
+   },
+   "The Collector stood at the shelf and loo|It took him an hour and a quarter to get there. The Collecto": {
+    "place": "farthest_hall"
+   },
+   "The space went on.|Out there, the Analyst would say afterward, reading the log,": {
+    "place": "glass_house_room",
+    "time": "night"
+   },
+   "The log stopped there. It didn’t stop th|In the farthest hall the old man’s hands came off the contro": {
+    "place": "farthest_hall"
+   },
+   "It looked at the card. It looked at the |Then it went back to the stacks. It didn’t take the cart. It": {
+    "place": "three_worlds_shelf"
+   },
+   "A. M.|It went to find the last game.": {
+    "place": "arcadeum_halls"
+   },
+   "The Collector went through the halls. Al|And on the eleventh day it went back to the first hall, to t": {
+    "place": "first_hall"
+   },
+   "And filed it in the catalogue in the pro|It went back down to the farthest hall that night. It couldn": {
+    "place": "farthest_hall",
+    "time": "night"
+   }
+  },
+  "35": {
+   "|Gathered in the Long Reading Room between the hundred-and-fi": {
+    "place": "long_reading_room"
+   },
+   "Gathered in the Long Reading Room betwee|The text is short. It is given here entire, as the readers w": {
+    "place": "farthest_hall"
+   },
+   "[Gloss, under it, in a Singular hand: Ev|Read from the lectern by Sister Ammon Grail, of the eastern ": {
+    "place": "long_reading_room"
+   },
+   "[Gloss, in a third hand, very small, whi|Read from the lectern by Quillon Fairweather, of the makers’": {
+    "place": "long_reading_room"
+   },
+   "[Gloss, in the same hand, lower: Nobody |Read from the lectern by Pell Ostrander, of no faction, form": {
+    "place": "long_reading_room"
+   },
+   "[Gloss, under it, in the same unknown ha|Read from the lectern by Oro, of the fortieth hall, speedrun": {
+    "place": "long_reading_room"
+   },
+   "[There are no glosses on this commentary|Found on the lectern on the morning of the first day of the ": {
+    "place": "long_reading_room",
+    "time": "day"
+   },
+   "[Gloss, under it, in the same small upri|On the last evening of the hundred-and-fifty-fifth year, aft": {
+    "place": "long_reading_room",
+    "time": "dusk"
+   }
+  },
+  "36": {
+   "|It is sitting on a floor.": {
+    "place": "farthest_hall"
+   }
+  },
+  "37": {
+   "|She asked it to come.": {
+    "place": "farthest_hall"
+   },
+   "The Analyst had answered every question |The hall of unfinished games was not far from the farthest h": {
+    "place": "unfinished_games_hall"
+   },
+   "No, she said. Don’t.|The beach was the first cabinet in the hall. The Collector h": {
+    "place": "beach_cabinet"
+   },
+   "The Analyst watched them walk. It found |After a while, which the Collector would tell it afterward h": {
+    "place": "farthest_hall"
+   }
+  },
+  "38": {
+   "|On the roof of the pattern shop Ilka had got as far as forty": {
+    "place": "pattern_shop_roof",
+    "time": "dusk"
+   },
+   "Don’t count it, he said. Some things you|By the time Ilka got down the iron stair and into the street": {
+    "place": "cinder_row",
+    "time": "dusk"
+   },
+   "Ilka would tell her own children about i|Her mother was at the window.": {
+    "place": "rosas_front_room"
+   },
+   "Good.|They went up Cinder Hill. Ilka in front again, calling, thou": {
+    "place": "cinder_hill_church",
+    "time": "night"
+   },
+   "She didn’t touch the shoes. Ilka heard h|She wanted to see the foundry last. Ilka should have known. ": {
+    "place": "foundry_yard",
+    "time": "night"
+   },
+   "She left the way she’d come.|At the bottom of Cinder Hill, under the one lamp, she stoppe": {
+    "place": "cinder_row",
+    "time": "night"
+   },
+   "And she went along the rail-yard road to|Ilka climbed the iron stair. Lutz was on his bucket, facing ": {
+    "place": "pattern_shop_roof",
+    "time": "night"
+   },
+   "The plate in the Professor’s camera, whe|In Houston it was a Sunday, and ninety-eight degrees in the ": {
+    "place": "moreau_kitchen",
+    "time": "day"
+   },
+   "The doorbell rang.|Nobody rang the doorbell on Larkspur. People knocked or they": {
+    "place": "larkspur_front_step",
+    "time": "day"
+   },
+   "I know whose it is, said Ruthie. Come in|Her father woke up when they came through the front room. He": {
+    "place": "moreau_front_room",
+    "time": "day"
+   },
+   "Luis’s kid kept it, said her father, and|They ate at the kitchen table. The boys were at their dad’s.": {
+    "place": "moreau_kitchen",
+    "time": "day"
+   },
+   "That’s a hell of a way to pay a bill, he|After dinner Aria asked to see the grave.": {
+    "place": "airline_cemetery",
+    "time": "day"
+   },
+   "One more, said Aria, in the car. If that|Yesenia Castillo was ninety-seven and lived in the Oak Villa": {
+    "place": "oak_village_room",
+    "time": "day"
+   },
+   "Somebody has to, said Yesenia. Light me |She left from the front step, the way she’d left at fourteen": {
+    "place": "larkspur_front_step",
+    "time": "dusk"
+   },
+   "Then she heard it stop.|She went in. She went down the hall and stood in the doorway": {
+    "place": "larkspur_back_room",
+    "time": "dusk"
+   }
+  },
+  "39": {
+   "|The coil has not stopped talking in nine years, and I have w": {
+    "place": "sculptors_yard"
+   },
+   "I wasn’t born yet. That’s the thing. By |I asked Arthur about it once, at the end of the pier. He is ": {
+    "place": "pier_end"
+   },
+   "I liked that. I wrote it in the ledger, |The town is coming apart, and I should say how, because some": {
+    "place": "front_street"
+   },
+   "The glass house on the north hill you ca|Doors open on the wrong years. That’s the one people mind. Y": {
+    "place": "missing_link_counter",
+    "time": "day"
+   },
+   "The young ones think it’s funny. They go|I don’t go through. I went once. The door to my own kitchen ": {
+    "place": "sculptor_kitchen",
+    "time": "day"
+   },
+   "I have not told anybody that. I’m tellin|And the faces. I left the faces for last because they are th": {
+    "place": "chapel_home_sunroom"
+   },
+   "And it isn’t only them. That’s what I’ve|Arthur told me Dean was dead about eight years ago, by our c": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "Right, he said. Plain.|The coil stopped talking on a Tuesday, at nine in the mornin": {
+    "place": "sculptor_kitchen",
+    "time": "day"
+   },
+   "I put my boots on and went down the hill|She was coming up the pier from the sea end. Where nobody co": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "I didn’t want anything. I think that was|She walked the whole town. I followed her at a distance; nob": {
+    "place": "front_street",
+    "time": "day"
+   },
+   "She went round the loop. At the north en|She went to the home behind the chapel.": {
+    "place": "chapel_home_sunroom",
+    "time": "day"
+   },
+   "They stayed like that. I watched them th|She came out after an hour and saw me on the bench and came ": {
+    "place": "chapel_exterior",
+    "time": "day"
+   },
+   "That’s when he died, she said. I bet. It|So we went up the hill. Her and me, in the fog, up the path ": {
+    "place": "sculptors_yard",
+    "time": "day"
+   },
+   "I’ll manage, I said.|I didn’t go in the chapel with her. Nobody did. She went in ": {
+    "place": "chapel_exterior",
+    "time": "dusk"
+   },
+   "She was in there a long time.|When she came out it was dark, and she didn’t say anything a": {
+    "place": "chapel_interior",
+    "time": "day"
+   },
+   "I sat in the front pew and looked at it |She went out on the pier the last morning. Nine o’clock, in ": {
+    "place": "pier_end",
+    "time": "day"
+   },
+   "I write it down. The date and the hour a|At the lowest tide of the year, in what I make the two hundr": {
+    "place": "low_tide_shelf"
+   },
+   "Then the tide turned and the water came |I went home. I put the kettle on. I sat in the side yard wit": {
+    "place": "sculptors_yard"
+   }
+  }
+ }
+}

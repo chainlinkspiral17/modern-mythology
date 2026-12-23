@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch8_crab_claw_chaos.jpg"
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "hide",
@@ -67,6 +67,10 @@
    "char": "Pearl",
    "expr": "softening",
    "text": "Go on. It’s not for me."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_phone_booth.jpg"
   },
   {
    "t": "narrate",
@@ -225,6 +229,10 @@
   {
    "t": "narrate",
    "text": "Some days he decided it was the last one and he couldn’t breathe."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter.jpg"
   },
   {
    "t": "narrate",

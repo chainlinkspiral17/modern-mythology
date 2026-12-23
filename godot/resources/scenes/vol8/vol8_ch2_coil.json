@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch2_coil.jpg"
+   "src": "assets/backgrounds/vol8_sculptor_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -39,6 +39,10 @@
   {
    "t": "narrate",
    "text": "They wrote across the columns in pencil. They wrote the date, and the hour, and the direction of the wind, and then whatever the coil had said."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "narrate",
@@ -97,6 +101,10 @@
    "text": "They had a theory, for a while, that the coil was a kind of radio and caught the voices of ships out past the bar, and they built a second, smaller coil to test it, and the second coil sat in the yard for six years whispering nothing at all, and they melted it down for a heron."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_agnes_house_gull_lane.jpg"
+  },
+  {
    "t": "narrate",
    "text": "On Tuesdays the sculptor went down the hill to have supper with Agnes Halvorsen, who taught the second grade."
   },
@@ -151,6 +159,10 @@
   {
    "t": "narrate",
    "text": "That was the life. A long life, made of metal and Tuesdays and the ledgers in the bread box. The sculptor had never thought to want anything else, in the same way they had never thought to wonder where the hill came from."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "narrate",
@@ -253,6 +265,10 @@
    "text": "He had a way of looking at a piece he was making as if it were already finished and he was only uncovering it, the way you’d brush sand off something buried on the beach."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_agnes_house_gull_lane.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The sculptor watched him with a feeling they didn’t have a word for, and tried several out at Agnes’s table on Tuesday nights. Envy, which was close. Wonder, which was closer. Agnes listened with her chin on her hand."
   },
@@ -325,6 +341,10 @@
    "text": "He said, ‘I only gave you two hundred and fifty-six.’"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The sculptor walked home up the hill that night in the dark and stood in the yard by the coil for an hour, and it said nothing."
   },
@@ -351,6 +371,10 @@
   {
    "t": "narrate",
    "text": "They turned his scraps over under the lamp and over again. Smooth as glass. As if he’d worked it with gloves on. As if he’d worked it with his hands from somewhere else."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard_day.jpg"
   },
   {
    "t": "narrate",
@@ -485,6 +509,10 @@
    "text": "I think I did. I think I made it. A long time ago. I’m sorry."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptor_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The sculptor went inside the house and shut the door."
   },
@@ -575,6 +603,10 @@
    "char": "Agnes",
    "expr": "warm",
    "text": "Come out. You’ve let the potatoes go cold twice."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "narrate",

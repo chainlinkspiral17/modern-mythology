@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch7_portraits_that_talk_back.jpg"
+   "src": "assets/backgrounds/vol8_missing_link_front.jpg"
   },
   {
    "t": "hide",
@@ -97,6 +97,10 @@
   {
    "t": "narrate",
    "text": "There are a hundred and nine of us. I know because we count."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_booth.jpg"
   },
   {
    "t": "narrate",
@@ -429,6 +433,10 @@
    "text": "And then he went out and rode the wall in the dark, and the pier watched him walk out past the shed into the fog, and told me, and I told the others, and nobody said anything for the rest of the night. A hundred and nine of us, holding still."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_faust_bookstore.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The tall one left the bookstore full. Canvases stacked to the ceiling. Some finished, most not."
   },
@@ -443,6 +451,10 @@
   {
    "t": "narrate",
    "text": "The Theater calls them the attic and won’t listen to them. I listen. Somebody should."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_booth.jpg"
   },
   {
    "t": "narrate",

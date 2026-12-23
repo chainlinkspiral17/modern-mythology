@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch3_glass_house.jpg"
+   "src": "assets/backgrounds/vol8_the_slip.jpg"
   },
   {
    "t": "hide",
@@ -103,6 +103,10 @@
    "text": "That the quiet Sorensen and the boy who could fix anything sat on the slip with the tide going in and out and couldn’t fix it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_north_hill_glass_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The last pane of the long west wall was never put in."
   },
@@ -121,6 +125,10 @@
   {
    "t": "narrate",
    "text": "The fishermen use it to steer by now. [i]Line up the empty window with the copper fish,[/i] they tell the young ones, [i]and you’re clear of the bar.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sorensen_boat_shed.jpg"
   },
   {
    "t": "narrate",

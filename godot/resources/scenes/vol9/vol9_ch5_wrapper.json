@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch5_wrapper.jpg"
+   "src": "assets/backgrounds/vol9_la_costilla.jpg"
   },
   {
    "t": "hide",
@@ -115,6 +115,10 @@
   {
    "t": "narrate",
    "text": "They always catch up. He is their totem, their mascot pet, their broken half-brother, and they need him at the front where the tourists can see him."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_corner.jpg"
   },
   {
    "t": "narrate",

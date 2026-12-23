@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch60_hotel_on_the_mountain.jpg"
+   "src": "assets/backgrounds/vol9_house_hall_night.jpg"
   },
   {
    "t": "hide",
@@ -83,6 +83,10 @@
    "text": "I went down past the piano with my notebook in my coat and opened the yellow door onto Poblano and the noise came in, the way it does here, all at once, like a river that has been leaning on the other side of the wood."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street_night.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The city was tuning up. That is the only word for it. On the eve of carnival nobody plays a whole song. A trumpet on a balcony tries three notes and stops."
   },
@@ -93,6 +97,10 @@
   {
    "t": "narrate",
    "text": "The binders of Poblano had their candles in the windows, one to a pane, and their shutters down and painted with the names of the dead men of their trade, and in front of every shutter somebody’s grandmother sat on a kitchen chair with a fan, watching for something, as if she had been told to."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_footballer_van.jpg"
   },
   {
    "t": "narrate",
@@ -147,6 +155,10 @@
    "text": "[i]Page 141. Draft.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ojo_cable_station.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The station at the bottom was dark and unlocked. A turnstile that took no coins. A car waiting at the platform with its door open, lit from inside by a single bulb."
   },
@@ -161,6 +173,10 @@
   {
    "t": "narrate",
    "text": "[i]Where the city ends and the view begins.[/i] The couple were smiling at each other. Their faces had faded first, the way faces do on old posters, so that they were two pale ovals smiling."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ojo_cable_car.jpg"
   },
   {
    "t": "narrate",
@@ -189,6 +205,10 @@
   {
    "t": "narrate",
    "text": "The car went into cloud. The bulb buzzed. The jungle below was full of eyes."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_hotel_cumbre_lobby.jpg"
   },
   {
    "t": "narrate",

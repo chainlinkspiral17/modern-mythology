@@ -35,9 +35,21 @@ speaker is speaking, give it over to a character, take out the he saids and
 such" — so a revised manuscript can be ingested and converted again without
 losing them (a call that no longer matches a paragraph is named).
 
-What draft 1 leaves room for, and does not do: per-location backgrounds and
-3D views (each chapter has one placeholder `bg`, named in vn.json or after
-the chapter), [mood:] / [shot:] / [air:] / [sfx:] cues, music (the
+The places pass (draft 3) files where each passage happens the same way:
+places.json beside the manuscript names the places (the manuscript's own
+words for each, which a picture is painted from) and, per chapter, the
+paragraph (its stage_key) where the reader arrives in one, at an hour of the
+day. The converter puts the place's picture there — a `bg` node, or the
+scene's opening picture when nothing has been said in it yet; a chapter's
+opening before its first named place shows that first place. One picture per
+place, painted at the hour the text most often visits it; another hour gets
+its own picture once the text goes there VARIANT_MIN times
+(assets/backgrounds/vol<N>_<place>[_<hour>].jpg). manuscript_pictures.py
+lists them as roster entries for the user to generate.
+
+What drafts 1-3 leave room for, and do not do: 3D views (a chapter with no
+named place keeps one placeholder `bg`, named in vn.json or after the
+chapter), [mood:] / [shot:] / [air:] / [sfx:] cues, music (the
 MusicDirector's direction.json), portraits and expressions, voices (no line
 has a take: the Voice Studio's 1c lists them all as NEVER VOICED), choices.
 
@@ -210,6 +222,43 @@ def line_pages(text):
     if cur:
         pages.append("\n".join(cur))
     return _balance(pages)
+
+
+# ── where it happens (draft 3) ───────────────────────────────────────────────
+
+VARIANT_MIN = 2      # another hour of a place gets its own picture once the text goes there this often
+
+
+def load_places(folder):
+    try:
+        return json.loads((Path(folder) / "places.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def place_pictures(places):
+    """{place: {"base": hour, "variants": [hours], "count": n}} — one picture
+    per place, painted at the hour the text most often visits it ("" when it
+    never says); another hour gets its own once it is visited VARIANT_MIN
+    times."""
+    from collections import Counter
+    counts = {}
+    for ch in sorted(places.get("chapters", {}), key=int):
+        for v in places["chapters"][ch].values():
+            counts.setdefault(v["place"], Counter())[v.get("time", "")] += 1
+    out = {}
+    for slug, c in counts.items():
+        timed = Counter({t: n for t, n in c.items() if t})
+        base = timed.most_common(1)[0][0] if timed else ""
+        out[slug] = {"base": base, "count": sum(c.values()),
+                     "variants": sorted(t for t, n in timed.items() if t != base and n >= VARIANT_MIN)}
+    return out
+
+
+def place_src(prefix, slug, hour, pics):
+    if hour and hour in pics.get(slug, {}).get("variants", ()):
+        return f"assets/backgrounds/{prefix}_{slug}_{hour}.jpg"
+    return f"assets/backgrounds/{prefix}_{slug}.jpg"
 
 
 # ── who is speaking ──────────────────────────────────────────────────────────
@@ -425,10 +474,15 @@ def build_volume(cfg, folder):
     skip_parts = set(cfg.get("skip_parts", []))
     part_short = cfg.get("part_short", {})
     bgs = cfg.get("chapter_bg", {})
+    places = load_places(folder)
+    pics = place_pictures(places)
+    arrivals = places.get("chapters", {})
+    arrived = set()
     scenes = []                   # dicts
     cur = None
     state = {"part": None, "part_card_due": False, "chapter": None, "chapter_title": "",
-             "chapter_card_due": False, "section": None, "section_n": 0}
+             "chapter_card_due": False, "section": None, "section_n": 0,
+             "place_src": None, "chapter_first_scene": 0}
     used_ids = set()
     words_in = []
 
@@ -449,7 +503,8 @@ def build_volume(cfg, folder):
         title = state["chapter_title"]
         if section_title and not re.fullmatch(r"\d+\.?", section_title):
             title = f"{title} — {section_title}"
-        bg = bgs.get(str(ch)) or f"assets/backgrounds/{prefix}_ch{ch}_{slug(state['chapter_title'], 4)}.jpg"
+        bg = (state["place_src"] or bgs.get(str(ch))
+              or f"assets/backgrounds/{prefix}_ch{ch}_{slug(state['chapter_title'], 4)}.jpg")
         nodes = [{"t": "bg", "src": bg}, {"t": "hide", "pos": "left"}, {"t": "hide", "pos": "center"},
                  {"t": "hide", "pos": "right"}]
         part_label = part_short.get(state["part"] or "", state["part"] or "")
@@ -482,6 +537,31 @@ def build_volume(cfg, folder):
         if cur is None or cur.get("_closed"):
             new_scene()
 
+    def arrive(md_para):
+        """The places pass: the reader arrives somewhere at this paragraph."""
+        key = stage_key(state["chapter"], state.get("prev_md", ""), md_para).split("|", 1)[1]
+        hit = arrivals.get(str(state["chapter"]), {}).get(key)
+        if not hit:
+            return
+        arrived.add(f"{state['chapter']}|{key}")
+        src = place_src(prefix, hit["place"], hit.get("time", ""), pics)
+        if src == state["place_src"]:
+            return
+        first = state["place_src"] is None
+        state["place_src"] = src
+        if first:
+            # the chapter's opening, before its first named place, is there too
+            for sc in scenes[state["chapter_first_scene"]:]:
+                if sc["nodes"] and sc["nodes"][0].get("t") == "bg":
+                    sc["nodes"][0]["src"] = src
+            return
+        if cur is None or cur.get("_closed") or cur["_text"] >= MAX_TEXT_NODES:
+            return               # the next scene opens on it
+        if cur["_text"] == 0:
+            cur["nodes"][0]["src"] = src
+            return
+        cur["nodes"].append({"t": "bg", "src": src})
+
     def add(node):
         ensure_scene()
         if cur["_text"] >= MAX_TEXT_NODES and node.get("t") in ("narrate", "say") and node.get("_para_start"):
@@ -510,6 +590,8 @@ def build_volume(cfg, folder):
                 state["chapter_title"] = title
                 state["chapter_card_due"] = True
                 state["prev_md"] = ""
+                state["place_src"] = None
+                state["chapter_first_scene"] = len(scenes)
                 cur = None
                 words_in.append((n, title))
                 continue
@@ -531,11 +613,13 @@ def build_volume(cfg, folder):
                 continue
             if kind == "bold":
                 words_in.append((state["chapter"], text))
+                arrive(text)
                 for i, pg in enumerate(prose_pages("[b]" + markup(text) + "[/b]")):
                     add({"t": "narrate", "text": pg, "_para_start": i == 0})
                 continue
             if kind in ("list", "lines"):
                 words_in.append((state["chapter"], text))
+                arrive(text)
                 for i, pg in enumerate(line_pages(markup(text))):
                     add({"t": "narrate", "text": pg, "_para_start": i == 0})
                 ensure_scene()
@@ -543,6 +627,7 @@ def build_volume(cfg, folder):
                 continue
             # a paragraph
             words_in.append((state["chapter"], text))
+            arrive(text)
             ensure_scene()
             sp = cur["_speakers"]
             prev_md, state["prev_md"] = state.get("prev_md", ""), text
@@ -596,6 +681,10 @@ def build_volume(cfg, folder):
         if not s.get("part"):
             s.pop("part", None)
     stale = sorted(set(cast.staging) - cast.used)
+    lost = [f"{ch}|{k}" for ch, e in arrivals.items() for k in e if f"{ch}|{k}" not in arrived]
+    if lost:
+        print(f"   {len(lost)} place arrival(s) match no paragraph now (the manuscript changed?): "
+              + "; ".join(lost[:5]))
     return scenes, words_in, stale
 
 

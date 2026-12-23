@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch39_last_visit.jpg"
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "hide",
@@ -97,6 +97,10 @@
    "text": "I don’t remember my mother. I remember Agnes Halvorsen’s chowder."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I asked Arthur about it once, at the end of the pier. He is the only person I know who has a life outside, and I thought he might have an explanation, the way people from outside always seem to have explanations."
   },
@@ -123,6 +127,10 @@
   {
    "t": "narrate",
    "text": "I liked that. I wrote it in the ledger, though the coil didn’t say it, which is against the rules."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "narrate",
@@ -241,6 +249,10 @@
    "text": "Anders Sorensen’s great-grandson, who mends the nets now and who says he can steer by that house the way his people always have, says there are eleven panes gone. He says when they’re all gone he’ll steer by the frame."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_missing_link_counter_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Doors open on the wrong years. That’s the one people mind. You go to the Missing Link for a coffee and push the door and it is the first winter, the very first, before anybody had a name."
   },
@@ -269,6 +281,10 @@
    "text": "and the teenagers go through it in pairs on Saturday nights and come back with candy floss that’s a color we don’t have anymore."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptor_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I don’t go through. I went once. The door to my own kitchen opened, one morning in the spring, on a Tuesday in the fifty-first year, and Agnes Halvorsen was at my table with her glasses off, crying over the chart,"
   },
@@ -287,6 +303,10 @@
   {
    "t": "narrate",
    "text": "I have not told anybody that. I’m telling it now because I’m old and the coil is loud and I’ve stopped being sure there’s a difference between writing a thing down and saying it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_home_sunroom.jpg"
   },
   {
    "t": "narrate",
@@ -347,6 +367,10 @@
   {
    "t": "narrate",
    "text": "The same face under all of us, coming up as the rest wears thin. As if he only had the one and he’d been lending it out."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",
@@ -559,6 +583,10 @@
    "text": "Right. Plain."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptor_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The coil stopped talking on a Tuesday, at nine in the morning, in the fog."
   },
@@ -589,6 +617,10 @@
   {
    "t": "narrate",
    "text": "I put my boots on and went down the hill."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "narrate",
@@ -673,6 +705,10 @@
   {
    "t": "narrate",
    "text": "I didn’t want anything. I think that was it. I was too old, or the town was, or I had already been given what I’d wanted, which was the coil going quiet so I could hear her come."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch69_terminal_cielo.jpg"
+   "src": "assets/backgrounds/vol9_highway_over_city.jpg"
   },
   {
    "t": "hide",
@@ -175,6 +175,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mountain_road_tunnel.jpg"
   },
   {
    "t": "narrate",

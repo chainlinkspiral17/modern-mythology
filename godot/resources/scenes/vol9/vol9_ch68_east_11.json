@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+   "src": "assets/backgrounds/vol9_mountain_cloud.jpg"
   },
   {
    "t": "hide",
@@ -55,6 +55,10 @@
   {
    "t": "narrate",
    "text": "East was where the people in the first song had come from, walking, over the mountain, to sit down by the lake and weep."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_sea_beyond_mountain.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch23_reagent.jpg"
+   "src": "assets/backgrounds/vol9_father_stall.jpg"
   },
   {
    "t": "hide",
@@ -107,6 +107,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He delivered the three parcels to the clinic at ten past eight. The nurse at the side door signed [i]Dr. R.[/i] in the looping hand. The queue had not started yet."
   },
@@ -145,6 +149,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Poblano at noon is a quarter that has gone to sleep with its eyes open."
   },
@@ -171,6 +179,10 @@
   {
    "t": "narrate",
    "text": "They were never asleep."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_benavides_pharmacy.jpg"
   },
   {
    "t": "narrate",

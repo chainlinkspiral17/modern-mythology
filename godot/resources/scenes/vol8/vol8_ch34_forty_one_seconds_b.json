@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch34_forty_one_seconds.jpg"
+   "src": "assets/backgrounds/vol8_first_hall.jpg"
   },
   {
    "t": "hide",
@@ -127,6 +127,10 @@
   {
    "t": "narrate",
    "text": "And filed it in the catalogue in the proper place, where the order could find it if they looked, and closed the drawer."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",

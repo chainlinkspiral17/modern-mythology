@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch16_ilse.jpg"
+   "src": "assets/backgrounds/vol8_kos_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -157,6 +157,10 @@
    "text": "She was carrying a child."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_kos_bedroom.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She sat on the edge of the bed one night with her hands on her belly and Andras lying beside her with his boots on and his eyes closed, not breathing, a year dead, and she said it out loud to the dark, because there was nobody else to say it to."
   },
@@ -173,6 +177,10 @@
   {
    "t": "narrate",
    "text": "She counted on her fingers. She counted again. It came out wrong every time. It came out as if the child had simply arrived in her, the way snow arrives on a sill."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
   },
   {
    "t": "narrate",
@@ -205,6 +213,10 @@
   {
    "t": "narrate",
    "text": "She went back across the row."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_kos_bedroom.jpg"
   },
   {
    "t": "narrate",
@@ -261,6 +273,10 @@
   {
    "t": "narrate",
    "text": "She named the girl Ilse. It wasn’t anybody’s name. She’d never heard it. It came into her mouth when she shut the window, already worn smooth, as if someone somewhere had been saying it for a long time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_kos_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -429,6 +445,10 @@
    "text": "And for the church, when Abel Crane came, they were gold."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_row.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He came in the sixty-second year. He was so old by then he could barely walk, a tall dry stick of a man in a black coat gone green at every seam, and he came down Cinder Row alone with a cane and stood on Marta’s step and knocked."
   },
@@ -581,6 +601,10 @@
    "text": "So one night Marta pretended to sleep. She lay with her head on her arms and her eyes open a crack and watched her daughter move the chair and climb it and draw the bolt, so quietly, and slip out, and Marta counted to fifty and went after her."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fence_gap.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Ilse went up the hill. Not by Tannery Street but by the back way, the cinder path behind the houses, and along the north side of the foundry fence past the slag, to the place where the fence stopped. Marta had never seen it."
   },
@@ -595,6 +619,10 @@
   {
    "t": "narrate",
    "text": "Marta followed."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",

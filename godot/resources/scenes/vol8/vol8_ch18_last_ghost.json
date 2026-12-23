@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch18_last_ghost.jpg"
+   "src": "assets/backgrounds/vol8_water_tower_yard.jpg"
   },
   {
    "t": "hide",
@@ -57,6 +57,10 @@
    "text": "It was the last thing her hands had done to me."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate_dusk.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I walked up the hill. The men were going. I went with them. I could feel them not looking at me, all down the line, the way you feel heat off a stove without touching it."
   },
@@ -71,6 +75,10 @@
   {
    "t": "narrate",
    "text": "I didn’t stop. I walked through them, and over the line, and down the yard. Nobody had said anything. Nobody needed to. When you’re dead the word is already in you. It’s the only word you have."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -91,6 +99,10 @@
   {
    "t": "narrate",
    "text": "I walked past her down the floor with the light on my back and went to the rim and down the ladder at the northwest corner, the one the gray men use, and along the rows."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -115,6 +127,10 @@
   {
    "t": "narrate",
    "text": "It was like putting on a coat that is still warm from someone else. Warm. That was the first thing. In all that cold, inside the gray one, it was warm, the warmth a body leaves in a chair."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_humming_room.jpg"
   },
   {
    "t": "narrate",
@@ -155,6 +171,10 @@
   {
    "t": "narrate",
    "text": "At four, before the light, something said [i]go home[/i], and I went."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -205,6 +225,10 @@
    "text": "The bread going stale on the plate in front of me, from soft to firm to hard, so slowly, a whole day of it, and I could feel it going, the way you feel a cut heal."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At six I went to work."
   },
@@ -239,6 +263,10 @@
   {
    "t": "narrate",
    "text": "We didn’t know we were doing it. I didn’t know, not in words, not for years. I only knew it was warm, and that I had to go, and that at four something said [i]go home[/i], and I went home, and sat at my table, and put my hand on my chest."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -281,6 +309,10 @@
    "text": "[i]Because he works nights,[/i] my daughter said."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Hedda came to the floor on the night after we buried her."
   },
@@ -317,6 +349,10 @@
    "text": "She smiled. Our daughter saw it too. She was there with the brass lamp. She’d been following us both."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At dawn we went home together and Katarin set two plates."
   },
@@ -333,6 +369,10 @@
    "text": "It was the most married we’d ever been. I don’t know how to say that so it doesn’t sound like a sad thing. It wasn’t. It was the best thing."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Then the woman with the notebook came, and made the iron."
   },
@@ -343,6 +383,10 @@
   {
    "t": "narrate",
    "text": "His warm hands lifted the shovel. I felt it. For the first time in sixty years I felt something come up off the floor because of me."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -445,6 +489,10 @@
    "text": "I couldn’t do them all. I did one. I did it every night."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Katarin died in the hundred and fourth year. She didn’t get up. Nobody did, anymore. She went into the ground behind the water tower beside her mother’s empty place and stayed there, and the clock ticked over her,"
   },
@@ -479,6 +527,10 @@
    "text": "She nodded. She’d known. She got up and went."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_river_road_bend.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The river came up in the hundred and thirty-third year."
   },
@@ -497,6 +549,10 @@
   {
    "t": "narrate",
    "text": "On the tenth day the river came over the wash stones, and over the rail-yard road, and into the yard."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
   },
   {
    "t": "narrate",
@@ -519,6 +575,10 @@
    "text": "At four something said [i]go home[/i]. I went. I came up the ladder through the water and walked up the hill and down Tannery Street with the river going past me in the street up to my knees, and into the kitchen, and sat at my table."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The water came in under the door. It came across the floor and up the legs of the table. Katarin’s great-grandchildren were on the stairs, screaming, being carried up by their mother."
   },
@@ -529,6 +589,10 @@
   {
    "t": "narrate",
    "text": "It turned, slowly, in front of me, a white plate going round and round on the brown water in the gray light, and I sat with my hands folded under the water and watched it go."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_varga_landing.jpg"
   },
   {
    "t": "narrate",
@@ -587,6 +651,10 @@
    "text": "In through the gate, the old open gate with its rusted chain somewhere under the flood. Down the yard. In through the great doors."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The casting house was full to the rails. The furnaces were drowned. The lamp hooks were under. Down at the end, past number five, the pit was a black still pool, and under it the gray ones stood in their rows, and they were going."
   },
@@ -595,8 +663,16 @@
    "text": "Coming apart in the water, slowly, from the edges in, the way a sugar lump goes in tea. All the little rooms. All the nights. The water was taking them."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_pit.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I went down into it. Down the ladder at the northwest corner, under the water, into the rows. Third row. Mine. It was still there, still standing, going soft at the shoulders. I stepped into it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_humming_room.jpg"
   },
   {
    "t": "narrate",
@@ -621,6 +697,10 @@
   {
    "t": "narrate",
    "text": "And I felt him let go of the hand."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_river_road_bend.jpg"
   },
   {
    "t": "narrate",

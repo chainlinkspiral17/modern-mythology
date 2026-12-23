@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch62_morning_after.jpg"
+   "src": "assets/backgrounds/vol9_avenue_ribbon_onramp.jpg"
   },
   {
    "t": "hide",
@@ -49,6 +49,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mothers_tree_stump.jpg"
   },
   {
    "t": "narrate",
@@ -135,6 +139,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_cathedral_steps.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the cathedral the masks were back on their hooks. Twenty-two. The committee men had carried them down the ramp at three in the morning, drunk, singing, and hung them up, and gone home. The twenty-third hook was still empty."
   },
@@ -157,6 +165,10 @@
   {
    "t": "narrate",
    "text": "The gold names were still on the walls. The birds were not. They had gone at dawn, all at once, toward the mountain."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van_dawn.jpg"
   },
   {
    "t": "narrate",

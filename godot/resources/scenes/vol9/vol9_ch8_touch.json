@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch8_touch.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house_dawn.jpg"
   },
   {
    "t": "hide",
@@ -291,6 +291,10 @@
    "text": "She knows it will rain by the way the boxes smell. She knows, she says, when a photograph in one of them has started to fade, because the house gets very slightly lighter."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At nine the doorbell rings. It is the German’s son with Miriam’s eye drops, the delivery boy from the pharmacy, a long serious young man with a scooter and a satchel and a face that has learned to expect nothing."
   },
@@ -325,6 +329,10 @@
    "text": "I hear him wait on the step, and a small dry sound like a pencil, as if he were writing down what had happened, although nothing had."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_calle_vidrio.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At eleven Miriam sends me to the market for mangoes and I take the bus."
   },
@@ -351,6 +359,10 @@
   {
    "t": "narrate",
    "text": "So I stand at the stop on Calle Vidrio in my green scarf and my wide hat, like a widow in a telenovela, and when the bus comes I get on and pay and I find a seat, and then it starts."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_city_bus.jpg"
   },
   {
    "t": "narrate",
@@ -429,6 +441,10 @@
    "text": "At the next stop the man beside the mother stands up and gives me his seat, although I already have a seat, and gets off, although I can see from his bag and his shoes that his stop is miles away. I let him go. I put my sunglasses back on. I buy the mangoes."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mercado_de_abajo.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The mango man at the bottom of the market is called Abilio, and he has sold me mangoes for four years without once lifting his eyes above my hands. I used to think this was kindness. Now I think he simply prefers fruit."
   },
@@ -459,6 +475,10 @@
   {
    "t": "narrate",
    "text": "I do not ask him what he means. I count my change twice, which I never do, and walk back up the hill with the bag against my chest, warm, heavy, smelling of the coast."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "narrate",

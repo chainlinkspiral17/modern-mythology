@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch20_three_hustles_and_a.jpg"
+   "src": "assets/backgrounds/vol9_market_corner.jpg"
   },
   {
    "t": "hide",
@@ -143,6 +143,10 @@
    "text": "Yes. Silky smooth. For all types."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ministry_fountain.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He took her on a tour. It lasted forty minutes. He showed her the bowl where the city’s first skatepark had been, which was a dry fountain in front of the Ministry of Roads."
   },
@@ -183,6 +187,10 @@
    "text": "and the guard saluted her, and she saluted back without knowing why, and Torso had to go behind a parked car for a minute until he could breathe."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_leche_wall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the last wall, under the arrow, she cried."
   },
@@ -201,6 +209,10 @@
   {
    "t": "narrate",
    "text": "The second hustle was not a hustle, and it went wrong."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_bird_seller_stall.jpg"
   },
   {
    "t": "narrate",

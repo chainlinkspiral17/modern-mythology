@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch28_ledger.jpg"
+   "src": "assets/backgrounds/vol9_house_hall_night.jpg"
   },
   {
    "t": "hide",
@@ -181,6 +181,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "narrate",

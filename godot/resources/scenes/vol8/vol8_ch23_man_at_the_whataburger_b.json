@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch23_man_at_the_whataburger.jpg"
+   "src": "assets/backgrounds/vol8_whataburger_lot.jpg"
   },
   {
    "t": "hide",
@@ -45,6 +45,10 @@
    "text": "Because I made you to."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She didn’t sleep that day. She lay on top of the sheet in her room in the heat with the window unit her father had fixed going full blast and looked at the ceiling and thought about it. [i]I made you to.[/i] She thought about the tree."
   },
@@ -63,6 +67,10 @@
   {
    "t": "narrate",
    "text": "She stopped. She couldn’t. She knelt there in the cold air from the unit with her hands together and her mouth open and nothing came out, because she knew, now, kneeling there, who would hear it."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fiesta_back_lot.jpg"
   },
   {
    "t": "narrate",
@@ -191,6 +199,10 @@
   {
    "t": "narrate",
    "text": "He didn’t come back."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_booth.jpg"
   },
   {
    "t": "narrate",
@@ -377,6 +389,10 @@
    "char": "Esther",
    "expr": "warm",
    "text": "I know. I know. I’m sorry. Austin’s nice."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_whataburger_lot.jpg"
   },
   {
    "t": "narrate",

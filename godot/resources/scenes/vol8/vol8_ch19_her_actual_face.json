@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch19_her_actual_face.jpg"
+   "src": "assets/backgrounds/vol8_cinder_hill_church.jpg"
   },
   {
    "t": "hide",
@@ -49,12 +49,20 @@
    "text": "It stood. Gregor Halasz’s great oak doors had held. The flood had come halfway up them and gone down and left a line on the wood, brown, perfectly level, like a mark on a measuring stick. She pushed one leaf open on its pins and went in."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The pews were wrecked. The floor was a skin of drying silt that cracked under her boots. The six smooth girls stood in their niches along the nave with brown water-lines across their stone knees, and the seventh, the gouged one,"
   },
   {
    "t": "narrate",
    "text": "the one whose forehead had been worn smooth again by a hundred years of women’s fingers, stood in the first niche with a long strand of river weed hanging off her folded hands like a rosary."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_altar_wall.jpg"
   },
   {
    "t": "narrate",
@@ -113,6 +121,10 @@
    "text": "[i]for when I can’t sleep. D.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She told no one at first. That was the Ravensway in her. The other side of her, her grandmother Ines’s side, the side that asked questions and wrote things down in a book, wanted to run down the hill shouting. She didn’t."
   },
@@ -139,6 +151,10 @@
   {
    "t": "narrate",
    "text": "She hadn’t seen him go. She didn’t know where he’d gone. Nobody in Ravensway asked where the dead went; you’d only have been told [i]the river[/i], and now the river had come and taken the last of them, and the town was clean."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
   },
   {
    "t": "narrate",
@@ -185,6 +201,10 @@
    "text": "I don’t know what it means when it goes the other way."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The shoes were on the steps of number two."
   },
@@ -215,6 +235,10 @@
   {
    "t": "narrate",
    "text": "She had seen it every night of her life until the flood. She went to the window that night after Benedek left, and looked, and it wasn’t there."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_altar_wall.jpg"
   },
   {
    "t": "narrate",
@@ -277,6 +301,10 @@
    "char": "Zsuzsa",
    "expr": "hurt",
    "text": "We’re something he did at night."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",
@@ -367,6 +395,10 @@
    "char": "Aria",
    "expr": "worried",
    "text": "Hi. Sorry. Sorry, don’t stop. I just wanted to hear."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_vestry.jpg"
   },
   {
    "t": "narrate",
@@ -475,6 +507,10 @@
    "char": "Aria",
    "expr": "sad",
    "text": "He made a whole world where I didn’t have a choice about being prayed to, so that I’d have a choice about my face. That’s so him I can’t even."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rail_yard.jpg"
   },
   {
    "t": "narrate",
@@ -623,6 +659,10 @@
    "text": "Vane didn’t say anything. He just held on."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She came back four more times that year. Rosa didn’t know how much time that was outside."
   },
@@ -691,6 +731,10 @@
   {
    "t": "narrate",
    "text": "Aria turned and went out into the rain."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_altar_wall.jpg"
   },
   {
    "t": "narrate",

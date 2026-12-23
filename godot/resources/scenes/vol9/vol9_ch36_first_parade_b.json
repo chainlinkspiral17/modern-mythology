@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch36_first_parade.jpg"
+   "src": "assets/backgrounds/vol9_house_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -201,6 +201,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
+  },
+  {
    "t": "narrate",
    "text": "[i]Page 76. Draft.[/i]"
   },
@@ -223,6 +227,10 @@
   {
    "t": "narrate",
    "text": "the way you stand in a doorway when you have forgotten why you came to it, and a woman sitting on her step putting on lipstick without a mirror, carefully, over and over, a little more each time, until her mouth was enormous."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_candle_shop.jpg"
   },
   {
    "t": "narrate",

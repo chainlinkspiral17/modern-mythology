@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch62_morning_after.jpg"
+   "src": "assets/backgrounds/vol9_the_van_dawn.jpg"
   },
   {
    "t": "hide",
@@ -93,6 +93,10 @@
    "text": "She spoke from the door, without turning round, and they both stopped, because she remembers everything, and she had been watching it on the little television in the window of the cigarette kiosk across from the stump, with the sound turned down, the whole time, counting."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_row_c.jpg"
+  },
+  {
    "t": "narrate",
    "text": "As we pulled away from the market stop we passed Row C, and the tomato women were opening."
   },
@@ -127,6 +131,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_hondonada_lip.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the lip of La Hondonada, where the road tips down into the sunken streets, the televisions were on in every window, as they are always on, showing the old parade."
   },
@@ -157,6 +165,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At Calle Vidrio nobody got in."
   },
@@ -183,6 +195,10 @@
   {
    "t": "narrate",
    "text": "La Colectora leaned out of the door as we went past and called to her, in the voice she keeps for the very old and the very stubborn, [i]buenos días, señora,[/i] and the woman lifted her nail scissors without looking round, which is the Calle Vidrio for good morning."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
   },
   {
    "t": "narrate",

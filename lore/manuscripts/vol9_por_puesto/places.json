@@ -1,0 +1,3968 @@
+{
+ "_doc": "Where each passage happens (draft 3, 2026-12-23): read from the manuscript by the places pass (lore/manuscripts/PLACES_BRIEF.md); manuscript_vn.py puts a `bg` for the place where the reader arrives. `text` is the manuscript's own words for the place (checked word for word); they are what an artist paints from.",
+ "places": {
+  "airport_terminal": {
+   "name": "The airport terminal, on the far side of the mountain",
+   "world": "Por Puesto",
+   "text": [
+    "one long room with a roof like a folded newspaper",
+    "A baggage belt turning with nothing on it",
+    "A shrine to the saint of lost luggage, with candles and one child’s sandal",
+    "A departures board on which every destination had been written in chalk",
+    "A clock stopped at twenty past four."
+   ],
+   "times": []
+  },
+  "anselmo_office": {
+   "name": "Her father's office, on the middle floor of the house of books",
+   "world": "Por Puesto",
+   "text": [
+    "The stairs in her father’s house are stone at the bottom and wood at the top",
+    "under the worktable among the offcuts of leather and the curls of shaved paper",
+    "held it under the green lamp",
+    "the tall cupboard in the corner of the office, the one with the glass doors painted over from the inside",
+    "On the white wall above the shelves, a square of light bloomed, flickered, filled with grain",
+    "with two arms for the reels like the antlers of a small deer"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "avenida_sin_nombre": {
+   "name": "Avenida Sin Nombre, the parade route",
+   "world": "Por Puesto",
+   "text": [
+    "The bunting already strung across the avenue between the lampposts, red and gold",
+    "The stands of folding chairs chained to the railings",
+    "The empty plinths where the old statues stood",
+    "There are bolts sticking out of the top. Four each. Rusted.",
+    "They line their windows with black velvet",
+    "the end of La Costilla sticking out over the road with its rebar curling",
+    "The bars were shut, or half shut, with their shutters down to the height of a man’s chest and light coming out underneath",
+    "Outside one of them a drunk was sitting on the curb, singing to a dog",
+    "A moto went by and its headlight swept over us"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "avenue_ribbon_onramp": {
+   "name": "The avenue with no name, at the foot of the on-ramp",
+   "world": "Por Puesto",
+   "text": [
+    "the ribbon hung across the top of the on-ramp, red, stretched from rail to rail",
+    "the new road went up into the last of the light on its grey legs with nobody on it",
+    "with the names still gold on the pillars underneath it",
+    "the lamp post with the bent sign",
+    "wet ash, spilled rum, and the sweet rot of a million crushed petals",
+    "Every lamp post on the avenue has a photograph taped to it"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk"
+   ]
+  },
+  "avenue_roadworks": {
+   "name": "The bottom of the avenue, along the works",
+   "world": "Por Puesto",
+   "text": [
+    "the street lamps are on one side only, and the dark side belongs to the works",
+    "the hoardings with the road and the sun on them, the stacked pipes",
+    "the yellow machines asleep with their buckets on the ground",
+    "the orange flags along the fence lit one after another and went out",
+    "Paper cups were blowing along the gutter in the wind from the east"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "bar_with_no_name": {
+   "name": "The Bar With No Name, Los Caños",
+   "world": "Por Puesto",
+   "text": [
+    "a stage the size of a door laid flat",
+    "a ceiling hung with fishing nets",
+    "a jukebox by the toilets, red and chrome, with its back panel held on by a neat rusted cage of chicken wire",
+    "came in through the open door off the mountain and made the room steam",
+    "a room above the bar with two beds and a hammock"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "barrio_espejo": {
+   "name": "Barrio Espejo — the glass street",
+   "world": "Por Puesto",
+   "text": [
+    "The houses there are faced with mirrored glass",
+    "the tape has been painted silver so that the mending reflects too, badly, in long grey stripes",
+    "the mountain upside down in the high windows, the sky going violet",
+    "The calm children of Barrio Espejo sat on their glass doorsteps",
+    "the old iron lamps the rich man put in",
+    "the light ran into the panes and doubled and doubled again"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "barrios_carnival_night": {
+   "name": "The barrios on carnival night — the walk back to Poblano",
+   "world": "Por Puesto",
+   "text": [
+    "people were dancing in the street at three in the morning in half their costumes",
+    "a man with a jaguar’s head and no shirt",
+    "a girl in a gold card sun holding her mother’s hand"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "benavides_pharmacy": {
+   "name": "Dra. Benavides’ pharmacy in Poblano",
+   "world": "Por Puesto",
+   "text": [
+    "a pharmacy so small it was really a cupboard with a counter",
+    "a bookbinder’s that had been shut for thirty years",
+    "beside the jar of lollipops",
+    "the plaster saints stood on their shelves in the afternoon light",
+    "With the blind down the light in the shop went the brown of old tea",
+    "the pharmacy was a cupboard with a counter",
+    "a wall of small wooden drawers with brass handles and labels in a hand nobody wrote anymore",
+    "the jar of lollipops",
+    "a white tile under the lamp",
+    "a whole shelf of plaster virgins and bleeding hearts"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "bird_seller_stall": {
+   "name": "The Bird Seller at the corner of the spice row",
+   "world": "Por Puesto",
+   "text": [
+    "a cage on his back the size of a wardrobe full of parrots",
+    "a tower of wire and wood and screaming color",
+    "small cages hung on its outside like the balconies of a building",
+    "at the far end of the market, by the gate where the buses turn",
+    "a wall of cages, small ones stacked on large ones",
+    "he throws a blanket over the wall and goes to sleep in a hammock strung behind it",
+    "with the one-eyed parrot on his chest like a brooch",
+    "the Bird Seller’s awning",
+    "the gutter of the fishmonger’s roof"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "black_car": {
+   "name": "The black car with dark windows, down the avenue to the clinic",
+   "world": "Por Puesto",
+   "text": [
+    "A car comes for me on Calle Vidrio, black, with a driver in a pressed white shirt",
+    "The car has dark windows",
+    "the glass beside me turns into a mirror",
+    "A jaguar sitting on a step drinking a soda through a straw",
+    "a door with no sign on it at all, painted the same white as the wall"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "butchers_wall": {
+   "name": "The long wall behind the butchers’ row",
+   "world": "Por Puesto",
+   "text": [
+    "the long wall behind the butchers’ row",
+    "A pineapple in sunglasses, smoking a cigar, leaning on a lamppost",
+    "the mountain and the broken overpasses and the vans going up the hillsides like ants",
+    "The vans in a white so thick it stood off the wall.",
+    "a long evening shadow running away from it down the wall",
+    "The stalls are shrouded in blue tarps tied down with rope",
+    "the alleys are the bones of the place with the meat stripped off",
+    "Primer first, a long white rectangle like a page",
+    "the capitals big and red and gold, the lower case in black",
+    "a flashlight and a machete wrapped in newspaper"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "calle_vidrio": {
+   "name": "Calle Vidrio",
+   "world": "Por Puesto",
+   "text": [
+    "Calle Vidrio was all glass in the mornings",
+    "the shop windows and the bottle walls of the old houses",
+    "the sun came down the street and bounced from one side to the other",
+    "props the door open with a brick from seven in the morning"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "calle_vidrio_pavement": {
+   "name": "Calle Vidrio — the pavement opposite the laundromat",
+   "world": "Por Puesto",
+   "text": [
+    "against the wall of the shuttered locksmith’s",
+    "the green one with the split seat that customers sat on to wait for the spin",
+    "with a saucer over it against the flies, a glass of water",
+    "looked across the road through the steamy window at his mother, folding",
+    "the vans went up the hill singing",
+    "a laundromat with a hand-painted sign that said SERVICE WASH BY THE KILO and a drawing of a sock"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "candle_shop": {
+   "name": "The candle shop at the bottom of the bookbinders' street",
+   "world": "Por Puesto",
+   "text": [
+    "the shop is very dark",
+    "among the bundles of white candles hanging by their wicks, hang strings of dried gourds, hundreds of them",
+    "jaguars and birds and snakes and moons, and little mirrors glued into the faces of some",
+    "They knock together when the door opens with a sound like rain on a tin roof",
+    "On the shelf behind the counter, alone, on a folded cloth, there was one more gourd"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "carnival_eve_streets": {
+   "name": "The streets on the eve of the parade",
+   "world": "Por Puesto",
+   "text": [
+    "On every corner someone was trying on a face",
+    "A man with the head of a goat argued with his wife about the price of goat heads",
+    "Three girls in skeleton paint practiced a dance",
+    "A boy with antlers sold me a lollipop"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "cathedral_roof": {
+   "name": "The cathedral roof",
+   "world": "Por Puesto",
+   "text": [
+    "on the ridge between the two bell towers",
+    "The grackles from the cathedral roof",
+    "watching the birds along the tops of the gold walls"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "cathedral_steps": {
+   "name": "The cathedral — the cellar mouth and the steps",
+   "world": "Por Puesto",
+   "text": [
+    "At the cathedral the masks were back on their hooks. Twenty-two.",
+    "asleep on the cellar ramp with the World’s wreath round his neck like a horse collar",
+    "the Tower lay where it had burned, a black square of cardboard ash with a fire hose curled beside it like a sleeping snake",
+    "Somebody had put Death’s stilts against a lamp post",
+    "The Chariot’s cart was on its side in a doorway",
+    "At the foot of the cathedral steps Los Gemelos Calavera were waiting for us"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "celestino_office": {
+   "name": "Dr. Celestino's office in the clinic",
+   "world": "Por Puesto",
+   "text": [
+    "There is no sea out of this window, only the grey underside of the overpass and the orange flags along the new road",
+    "the whole wall of his office is a mirror. Floor to ceiling.",
+    "He sits in the corner in a white chair in his white coat",
+    "a photograph in a silver frame, turned so that a visitor can see it"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "cementerio_de_ascensores": {
+   "name": "El Cementerio de Ascensores",
+   "world": "Por Puesto",
+   "text": [
+    "the elevators were dumped on a slope behind the stadium, hundreds of them",
+    "steel boxes with brass buttons and mirrored walls and little folding seats for the operators",
+    "a hillside of boxes, one on top of the other, with ladders and walkways and laundry",
+    "every box still had its row of numbered buttons",
+    "a car that was once a hotel’s, with red velvet walls gone the color of liver"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "chupa_long_way": {
+   "name": "The long way round Barrio Espejo",
+   "world": "Por Puesto",
+   "text": [
+    "Down the alley behind the bakery where the only glass is the bottoms of broken bottles",
+    "the little square with the dry fountain",
+    "a pillar faced with mirrored tiles beside its door",
+    "a brown dog with one white ear",
+    "the pavement lifts over a tree root"
+   ],
+   "times": []
+  },
+  "city_bus": {
+   "name": "The bus from Calle Vidrio",
+   "world": "Por Puesto",
+   "text": [
+    "A small boy across the aisle in a school uniform",
+    "for the length of its shadow the window beside me turns black and full",
+    "full of shutters and wires and a man selling brooms"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "city_from_air": {
+   "name": "Por Puesto from the air — the rooftops",
+   "world": "Por Puesto",
+   "text": [
+    "The tin roofs are good in the morning and bad by noon",
+    "The water tanks on the roofs of Poblano",
+    "The cathedral is good and full of grackles",
+    "Every cable that runs between two poles is a perch",
+    "the tarps beneath her were blue and the wet walls were gold"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "city_rooftops": {
+   "name": "The roofs of the city, across the valley",
+   "world": "Por Puesto",
+   "text": [
+    "Tin roofs, which burn your feet by noon",
+    "Tile roofs, which are old and full of moss",
+    "Flat concrete roofs with water tanks on them, black, in rows, like a herd of something asleep",
+    "Roofs where children were flying kites made of plastic bags",
+    "A roof painted with a great yellow fruit wearing dark glasses"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "clinic_back_gate": {
+   "name": "The clinic’s back stairs and back gate",
+   "world": "Por Puesto",
+   "text": [
+    "She woke halfway down the back stairs",
+    "The guard at the back gate was a Planchado",
+    "He stood up from his stool with his hand on his hip"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "clinic_childrens_ward": {
+   "name": "The children’s ward",
+   "world": "Por Puesto",
+   "text": [
+    "The children’s ward is long and dim and very quiet",
+    "There is a night nurse at a desk with a lamp",
+    "a thermos with a picture of a cartoon dog on it",
+    "a tall girl lay with one arm hanging down over the rail",
+    "In the cot beside hers the twins lay curled together like one animal"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "clinic_cot_ward": {
+   "name": "The long room of cots under the end of the overpass",
+   "world": "Por Puesto",
+   "text": [
+    "a wing where the lights are lower and bluer",
+    "rows and rows, the kind of metal cots they have in hospitals for children, with rails",
+    "a long room that must run right under the end of the overpass",
+    "Someone has tucked every blanket in at exactly the same angle, tight, hospital corners",
+    "one cot with a girl in it, eleven perhaps",
+    "I step back behind a pillar"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "clinic_front_steps": {
+   "name": "The front steps of the Clínica del Puente",
+   "world": "Por Puesto",
+   "text": [
+    "a flight of fourteen steps up to the Clínica del Puente from the road",
+    "painted white every year for the inspectors, with a blue handrail",
+    "asleep in his booth with his cap over his face and a radio on his chest",
+    "One name on each riser, in red and gold",
+    "the clinic beside the overpass with its floodlight on"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "clinic_green_corridor": {
+   "name": "The clinic’s old house — the green corridor",
+   "world": "Por Puesto",
+   "text": [
+    "the tiles change from white to old green",
+    "the doors have brass numbers instead of plastic ones",
+    "An old man in a doctor’s coat, in oils gone brown as gravy, with a gold frame",
+    "A room with tiered wooden benches going up in a horseshoe around a bare tiled floor with a drain in the middle",
+    "A cupboard of glass jars with nothing in them but a little cloudy water",
+    "A door with a brass 7 on it that does not open, and under the door, at night, a line of light"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "clinic_lobby": {
+   "name": "Clínica del Puente — the lobby",
+   "world": "Por Puesto",
+   "text": [
+    "in white plastic letters pushed into black felt",
+    "The chairs were molded blue plastic, bolted together in rows on steel rails",
+    "On a television high in one corner a telenovela played with the sound off",
+    "a poster of a sleeping child with its cheek on its hands"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "clinic_records_room": {
+   "name": "The records room at the end of the green corridor",
+   "world": "Por Puesto",
+   "text": [
+    "The room is lined with green steel drawers",
+    "the kind that roll out on runners and boom when they hit the end",
+    "sixty-one green folders"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "clinic_rest_room": {
+   "name": "The white room in the clinic where I can rest",
+   "world": "Por Puesto",
+   "text": [
+    "leads me down a white corridor toward a room where I can rest",
+    "a bed with a white cover and a white chair and a window onto the white wall of the next building",
+    "a mirror in a plain white frame",
+    "The plaster under it is still powdered",
+    "watch the light go blue in the window and then orange from the lamps along the new road"
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "clinic_room": {
+   "name": "Chupa’s room at the clinic",
+   "world": "Por Puesto",
+   "text": [
+    "They have hung a mirror in my room at the clinic, and I have hung my nightdress over it",
+    "he sits on the edge of the bed",
+    "I spat it into the hem of the curtain"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "clinica_del_puente": {
+   "name": "Clínica del Puente",
+   "world": "Por Puesto",
+   "text": [
+    "a white box beside the overpass with a blue cross on the door",
+    "a line of children outside it that went around the corner",
+    "FREE VITAMINS FOR A HEALTHY CITY, said the banner, lit now by a floodlight",
+    "a corridor painted the green of hospitals everywhere and a row of blue plastic chairs",
+    "a second door with a small round window in it",
+    "Moths went round the lamp in the shape of a crown.",
+    "somebody had swept the paper cups from the night before into a single drift against the wall, a white dune of them",
+    "It goes along the front of the building and round the corner and down the side street out of sight",
+    "A nurse in a blue mask at the door, handing out paper cups",
+    "A banner across the front of the building: FREE VITAMINS FOR A HEALTHY CITY, and a little picture of a road running into a sun"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "coast_mothers_door": {
+   "name": "Chupa’s mother’s door on the coast",
+   "world": "Por Puesto",
+   "text": [
+    "walked up from the beach past the old pageant stages rusting in the sand",
+    "My mother opened the door the width of the chain",
+    "the glass case in the front room, where my sashes still were"
+   ],
+   "times": []
+  },
+  "costilla_deck_edge": {
+   "name": "The highway deck at the broken end of La Costilla",
+   "world": "Por Puesto",
+   "text": [
+    "on the highway deck, on the concrete that hummed now too",
+    "sitting at the very edge, looking out across the gap",
+    "The old deck ran away from him behind, cracked and weedy",
+    "a slot of empty air with the avenue far below",
+    "the new section went on, pale and grey and new, and smooth",
+    "the whole of Por Puesto lay below him in its bowl going blue",
+    "the only shade was under the crown of the fallen tree, where its leaves had gone brown and papery",
+    "a plain wooden seat and four legs and a hole in the back for lifting"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "costilla_hill": {
+   "name": "The hill back up to La Costilla",
+   "world": "Por Puesto",
+   "text": [
+    "the hill back up to La Costilla was long",
+    "behind the bus shelter, by the drain, with your board pointed uphill",
+    "A woman on a balcony beating a rug. A dog asleep on a car roof."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "costilla_pillars": {
+   "name": "The pillars of La Costilla — the swept ground",
+   "world": "Por Puesto",
+   "text": [
+    "The pillars of La Costilla stood in a row under the broken edge of the deck, eight of them, wide as houses",
+    "Bare dirt raked into lines by the trucks",
+    "the walls were wet and gold",
+    "the broken edge of the deck with the children’s heads along it like a row of birds",
+    "the carnival lamps were coming on in strings along the avenue",
+    "a hammock strung between two pillars"
+   ],
+   "times": [
+    "dawn",
+    "dusk"
+   ]
+  },
+  "darkroom": {
+   "name": "Her mother’s darkroom, the cupboard under the stairs",
+   "world": "Por Puesto",
+   "text": [
+    "a cupboard that had been a coal hole when the house still burned coal",
+    "labeled in her mother’s slanting capitals. DEV. STOP. FIX.",
+    "The red bulb still worked.",
+    "a calendar from a tire shop in Poblano",
+    "A waterfall somewhere in the south, too blue",
+    "the negatives hanging like long dark ribbons, the two prints pinned and dripping",
+    "the red light, the timer ticking on the shelf beside the calendar that said March",
+    "She stood in the red light with her hands in the developer",
+    "set something down on the tiles",
+    "at the sink under the red light with the tap running"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "empty_elevator_car": {
+   "name": "The empty car at the bottom of the stack",
+   "world": "Por Puesto",
+   "text": [
+    "an empty car at the bottom of the stack, near the stadium wall, with its mirrors cracked and its brass buttons gone green",
+    "laid her on the operator’s seat",
+    "In the cracked mirrors there were a hundred boys with no legs and a hundred sleeping girls",
+    "The little light in the ceiling came on by itself",
+    "The needle on the dial above the doors",
+    "the doors, very slowly, slid open on the dark of the hillside"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "escalones_foot": {
+   "name": "The foot of Los Mil Escalones",
+   "world": "Por Puesto",
+   "text": [
+    "It stood at the bottom of the three hundred and seventy-three steps",
+    "Los Mil Escalones going up the far hill in a zigzag of lamps",
+    "The thousand steps of Los Mil Escalones went up their hill in a white zigzag",
+    "parked at the foot of Los Mil Escalones with our door open",
+    "on the cart was a chair, a plain wooden chair",
+    "A whole avenue of people stopped singing all at once",
+    "the stop at the bottom of the three hundred and seventy-three steps",
+    "the steps going up into the grey",
+    "The first shutters went up on the steps",
+    "A woman came down all three hundred and seventy-three of them with a basket of bread on her head"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "escalones_steps": {
+   "name": "Los Mil Escalones — the barrio of stairs",
+   "world": "Por Puesto",
+   "text": [
+    "it drove up toward Escalones where the road becomes stairs",
+    "one on top of the other like children climbing on a father",
+    "concrete and brick and old railway sleepers",
+    "There are shrines at the landings with saints in them made of soap.",
+    "There are radios on every windowsill",
+    "where the stairs went on into the cloud with nobody on them",
+    "a wall of small lights going up into the cloud, one window above another",
+    "the stairs between them lit by single bulbs on wires",
+    "the whole hill looks like a tall building with its front taken off",
+    "Washing hangs across the steps from house to house"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "ezequiel_van": {
+   "name": "Don Ezequiel’s van — inside",
+   "world": "Por Puesto",
+   "text": [
+    "on its dashboard stands a row of plastic saints",
+    "Six seats behind the driver, in three rows of two",
+    "a red vinyl that has been mended with so many colors of tape",
+    "A rosary of bottle caps swinging from the mirror.",
+    "A sticker on the ceiling",
+    "The sliding door does not slide.",
+    "knee to knee in the dark with their bags on their laps and the city sliding past",
+    "the color of every wall in the city",
+    "On the dashboard the three saints faced forward",
+    "The Sleeping Salesman was on the back bench with his sample case open"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "fallen_tree": {
+   "name": "The fallen Mother’s Tree — the trunk",
+   "world": "Por Puesto",
+   "text": [
+    "The trunk came down from the raw stump on the hill at a long slant, thick as a van",
+    "the great grey body of the tree made a road of its own",
+    "Ants ran along the bark in a black ribbon",
+    "Orchids grew in the forks, tight and pale, like ears",
+    "woven of grass and hair and a strip of blue plastic bag"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "farmacia_kalb": {
+   "name": "Farmacia Kalb",
+   "world": "Por Puesto",
+   "text": [
+    "a narrow green front with a gold cross in the window",
+    "a back room that smelled of cardboard, menthol and floor polish",
+    "the television in the corner",
+    "a laminated photograph of him shaking hands with a minister",
+    "it had glass doors that opened by themselves",
+    "Inside it was white and cold and very bright",
+    "under the laminated photograph of himself and the minister and the ribbon",
+    "In the day it was white and bright and smelled of talc",
+    "with the shutters down and the street lamp coming through the slats in stripes",
+    "The shelves stood in the stripes of light like people in a queue"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "father_stall": {
+   "name": "His father's stall in the market",
+   "world": "Por Puesto",
+   "text": [
+    "His father was lighting the grill, crouched in front of it with a twist of newspaper",
+    "The scale stood where it always stood, at the back, iron and brass",
+    "the old ring it had worn in the counter",
+    "the first onions on the plancha",
+    "under the sign that said FUSSION with one S too many",
+    "the morning’s sausages lined up on the flat-top like a congregation",
+    "he had the arepa on the counter in its twist of paper",
+    "Across the aisle the pineapple roof of TropiArepa threw its shadow on the stalls",
+    "beyond the market railings, the grey car sat in the sun with its windows up",
+    "My father wiped his hands on his apron"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "fermin_stationers": {
+   "name": "Don Fermín’s back room at the stationer’s",
+   "world": "Por Puesto",
+   "text": [
+    "the back room of a stationer’s in the arcade behind the cathedral",
+    "kept the boxes that nobody else wanted",
+    "Paper so old the boxes had gone soft",
+    "a cheap black ledger with a red spine"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "first_lake_tree": {
+   "name": "The lake in the valley and the first tree, before the city",
+   "world": "Por Puesto",
+   "text": [
+    "It lay in the bowl of the mountains the way milk lies in a saucer",
+    "White in the mornings with mist. Green at noon.",
+    "At night so black that the stars went into it and did not come out",
+    "on the shoulder of the mountain where the cloud sits, there grew a single tree",
+    "Its branches went up into the cloud",
+    "The lake held the whole thing upside down in its black water"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "footballer_van": {
+   "name": "The newer van with the footballer on the back window",
+   "world": "Por Puesto",
+   "text": [
+    "a newer van with a picture of a footballer on the back window",
+    "a girl in the door of about fourteen, with braces",
+    "sat on the step with her back to me the whole way"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "fussion_stall": {
+   "name": "FUSSION — the stall at the end of the butchers’ row",
+   "world": "Por Puesto",
+   "text": [
+    "the stall at the end of the butchers’ row",
+    "FUSSION, said the hand-painted sign, with one S too many",
+    "the steel of the grill hood",
+    "iron, with a brass pan and a dial that read up to ten kilos",
+    "hosing down the grill in the light of the one bulb"
+   ],
+   "times": [
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "green_bowls": {
+   "name": "The concrete bowls in the landslip",
+   "world": "Por Puesto",
+   "text": [
+    "a landslip had taken the jungle off a slope and left it bare, raw red earth",
+    "it went down into the hillside in a long, perfect, sweeping bowl",
+    "with moss in its seams and ferns growing from its lip",
+    "a chain of them going down the hill into the green and out of sight",
+    "The rain ran down the inside of the first bowl in a thin white sheet",
+    "long grey lines, faint, curving down the inside of the bowl"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "grove_canopy": {
+   "name": "The grove — the canopy of the Mother’s Tree",
+   "world": "Por Puesto",
+   "text": [
+    "Lines of the nameless color laid across the top of the canopy where the old birds flew",
+    "branching and joining and crossing like the cracks in a dry riverbed",
+    "sitting stunned at the foot of the Mother’s Tree"
+   ],
+   "times": []
+  },
+  "grove_edge": {
+   "name": "The edge of the grove, above the valley",
+   "world": "Por Puesto",
+   "text": [
+    "where the grove ended and the hill began to fall toward the valley",
+    "It had been flattened by something that was not rain.",
+    "the city spread out below her in the haze like the inside of a broken egg",
+    "a line of thin stakes driven into the ground",
+    "the valley lay below like a dog asleep after a fight",
+    "each with a strip of orange cloth on top"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "grove_river": {
+   "name": "The river at the bottom of the grove",
+   "world": "Por Puesto",
+   "text": [
+    "where the water came down off the mountain brown and fast",
+    "standing on a stone in the middle of the current",
+    "The grove went down to the water in steps of root and stone",
+    "the brown water went past with leaves in it, and a plastic bottle",
+    "the light came in low under the canopy",
+    "the water came down brown and fast off the mountain",
+    "her first sister standing on her stone in the middle of the current",
+    "It ran along the bank, the near side of the water, a long way in both directions"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "hat_shop_corner": {
+   "name": "The corner by the hat shop — the night of the old parade",
+   "world": "Por Puesto",
+   "text": [
+    "we were nearly new, our white still white",
+    "driving us home empty along the avenue after the last of the floats had gone up the hill",
+    "a red light at the corner by the hat shop",
+    "everybody he knew was wearing a mask"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "herminia_kitchen": {
+   "name": "Doña Herminia's kitchen, Pie de Monte",
+   "world": "Por Puesto",
+   "text": [
+    "the wedding cake was on the kitchen table under a dish towel",
+    "cutting it for breakfast in slabs the size of roof tiles",
+    "the radio on the shelf above the sink"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "highway_hoardings": {
+   "name": "The road up to the overpass, between the hoardings",
+   "world": "Por Puesto",
+   "text": [
+    "sheets of painted metal two men high",
+    "families in clean cars on a white road, a child holding a balloon, a river",
+    "a sun painted so yellow it looked hot to touch",
+    "men in orange vests sat in the shade of a truck eating arepas out of paper",
+    "the word showed through it like a bruise",
+    "Broken bottles in the gutters of the on-ramps, glittering."
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "highway_over_city": {
+   "name": "The new highway — the whole city seen from the road",
+   "world": "Por Puesto",
+   "text": [
+    "From the road you can see the whole city",
+    "down the long row of pillars the gold names showed through the fresh white paint like bones through skin",
+    "only the empty cardboard was left on the swept ground under the highway",
+    "La Torre Hueca with its insides open to the weather",
+    "Barrio Espejo, its mirrored houses throwing the sky back at the sky",
+    "Headlights. Small, yellow, old-fashioned, the lights of a van built before we were."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "hotel_cumbre_lobby": {
+   "name": "Hotel Cumbre del Ojo — the lobby",
+   "world": "Por Puesto",
+   "text": [
+    "Marble floors, cool and clean. Ferns in brass pots.",
+    "A long reception desk of dark wood with a bell on it",
+    "a wall of pigeonholes with keys hanging in them, hundreds of keys, each with a heavy brass tag",
+    "the city spread out below like a dropped necklace, and beyond it the sea",
+    "the underside of the revolving restaurant, still turning",
+    "one long pale bar of light sweeping the marble like the hand of a clock"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "house_hall": {
+   "name": "The hall of the house of books",
+   "world": "Por Puesto",
+   "text": [
+    "down the hall, past the stairs, into the house of books",
+    "the professor’s books go up the walls into the ceiling",
+    "the cupboard under the stairs, her mother’s darkroom, the old coal hole",
+    "The stairs are books with planks laid over them.",
+    "a row of identical black ledgers on the shelf",
+    "the long case in the hall, the one beside the front door",
+    "the bottom shelf of the long case in the hall, on the left, where the ledgers are",
+    "cheap, black, the kind you buy in a stationer’s for keeping accounts, with red spines and marbled edges",
+    "the closed door of the music room, where the piano is",
+    "the brass hand on the front door"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "house_kitchen": {
+   "name": "The kitchen of the house of books",
+   "world": "Por Puesto",
+   "text": [
+    "making coffee badly in her mother’s pot",
+    "The coffee pot began to hiss on the stove",
+    "the kitchen filled with the smell of burnt coffee and gas",
+    "I made coffee in her mother’s pot",
+    "the shutters painted with dead bookbinders’ names",
+    "the chairs, the dresser, the floor, the top of the stove, which was cold",
+    "the kitchen was paved with broken roads",
+    "Forty prints, ten by eight, black and white",
+    "Now there is a raw place in the sky where the tree was",
+    "down two steps, with a window onto a courtyard"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk"
+   ]
+  },
+  "kalb_office": {
+   "name": "Kalb's office, a cupboard behind the dispensary",
+   "world": "Por Puesto",
+   "text": [
+    "Kalb’s office was a cupboard behind the dispensary, with a desk and a filing cabinet",
+    "on the wall, a second copy of the photograph from above the register",
+    "in a green folder with no label",
+    "sat on the floor of Kalb’s office in the dark with the phone light on the paper",
+    "He saw its headlights come through the slats of the shutter and walk across the ceiling of the dispensary"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "la_costilla": {
+   "name": "La Costilla — under the broken highway",
+   "world": "Por Puesto",
+   "text": [
+    "the long rib of concrete where the highway stops in the air over Avenida Sin Nombre",
+    "a heap of cardboard and blankets and one stolen hammock",
+    "the rebar curls out of the broken edge like the fingers of someone who let go",
+    "a broken pipe at the foot of pillar six",
+    "The pigeons that live in the rebar at the end of the deck",
+    "the big flat slab where the highway’s shadow fell at nine o’clock",
+    "under the broken end of the highway, in the long shade of La Costilla",
+    "The cardboard was laid in overlapping squares, like tiles",
+    "Somebody had chalked lines on the concrete around the edge of the camp, a big rough rectangle",
+    "looking up at the broken end of the highway against the stars"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "la_hondonada_lanes": {
+   "name": "La Hondonada — the sunken barrio and its lanes",
+   "world": "Por Puesto",
+   "text": [
+    "a sunken barrio at the bottom of the valley, below the market",
+    "You reach it by a stairway that goes down instead of up",
+    "The houses are old, older than Poblano, with wooden balconies leaning over the lanes",
+    "in every window of every house, day and night, a television is on",
+    "Children played in the lanes in masks",
+    "the open doorway of a pink house, with three televisions behind her on a sideboard"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "la_hondonada_lip": {
+   "name": "The lip of La Hondonada",
+   "world": "Por Puesto",
+   "text": [
+    "where the road tips down into the sunken streets",
+    "the televisions were on in every window, as they are always on, showing the old parade",
+    "asleep, every one of them, in their chairs in front of their sets, in their old clothes",
+    "their coffins from Judgement propped against the walls"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "la_hondonada_square": {
+   "name": "La Hondonada — the square at the bottom, with the dry fountain",
+   "world": "Por Puesto",
+   "text": [
+    "Tripod on the rim of a dry fountain",
+    "A church with its doors shut. A bakery. A lamppost.",
+    "An old woman selling cigarettes one at a time from a tray",
+    "The pigeons went up off the church all together",
+    "the strange green afternoon light",
+    "a woman sitting on the rim of the fountain beside a thing on three thin legs"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "la_tia": {
+   "name": "La Tia, the band’s bus — inside",
+   "world": "Por Puesto",
+   "text": [
+    "a drum kit bolted to the floor where the seventh row had been",
+    "taped to the ceiling above the driver’s seat",
+    "her sandals hung by their straps from the mirror",
+    "the maps nobody used and the cassette that had been jammed in the tape deck",
+    "a sheet of photocopied paper gone soft as cloth"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "last_overpass": {
+   "name": "The overpass her mother shot last, out over Avenida Sin Nombre",
+   "world": "Por Puesto",
+   "text": [
+    "the great grey arms of concrete reaching out from one barrio toward the next",
+    "ran out over Avenida Sin Nombre for two hundred meters and stopped",
+    "the boys who sold glue from a bucket at the on-ramp",
+    "a little fig tree no taller than her shin with three leaves on it",
+    "the whole valley going blue, and the lights coming on in the hills, and the vans",
+    "forty small marks in rows of ten"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "laundromat_roof": {
+   "name": "The roof of a laundromat",
+   "world": "Por Puesto",
+   "text": [
+    "Steam came up out of a pipe in the middle of it, smelling of soap and hot cotton",
+    "the roof under her feet hummed",
+    "two men stood under a lamp in very flat white shirts"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "laundromat_yard": {
+   "name": "The yard behind the laundromat",
+   "world": "Por Puesto",
+   "text": [
+    "spent four years rebuilding her in the yard behind the laundromat",
+    "painted along her side in Timtam’s hand, in letters as tall as a child: RUTA 99",
+    "He laid his palm flat on the grille, between the headlights",
+    "asleep across the back seat of La Tia in the yard behind the laundromat",
+    "in the yard behind it a bus with letters as tall as a child along its side"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "lavanderia_sydney": {
+   "name": "LAVANDERÍA SYDNEY, the laundromat on Calle Vidrio",
+   "world": "Por Puesto",
+   "text": [
+    "letters that had been red and had been sun-bleached to a sort of shy pink",
+    "eight machines in a row with round glass doors like the portholes of the boat",
+    "walking in was like walking into a room full of slowly rolling eyes",
+    "at the back behind the counter with her feet up on a box of soap powder",
+    "it was the brightest window on the street, all white tile and steam",
+    "the big front-loaders turning like the eyes of a row of patient animals",
+    "two cigarette ends lay side by side, ground out exactly parallel",
+    "that table by the dryers",
+    "the machines turning behind the steam",
+    "the machines going round and round in their windows like a row of moons"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "leche_wall": {
+   "name": "The wall with LECHE Y MIEL and an arrow",
+   "world": "Por Puesto",
+   "text": [
+    "a wall where somebody had sprayed LECHE Y MIEL and an arrow",
+    "At the last wall, under the arrow, she cried."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "los_canos_bar_step": {
+   "name": "Los Caños — the street and the step outside the Bar With No Name",
+   "world": "Por Puesto",
+   "text": [
+    "in a fold of the hills so steep that the houses had been built clinging to each other",
+    "walked as if the street were tilted, which it was",
+    "sat on the step outside with the guitar on his knees and his breath smoking in the mountain cold",
+    "Below him in the dark the road wound down the mountain toward the city",
+    "he could see the lights of Por Puesto in its valley",
+    "her bare feet on the cold stone"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "los_canos_road": {
+   "name": "The old road up to Los Caños, aboard La Tia",
+   "world": "Por Puesto",
+   "text": [
+    "It was cloud forest up there. Trees with beards.",
+    "Ferns as tall as a man growing out of the cliff on the inside of every bend",
+    "the cloud filling the valley below so thickly that the road seemed to be running along the edge of a sheet of paper",
+    "a little shrine at the edge of the drop, a tin box on a post with plastic flowers and a photograph and a candle in a jar",
+    "the little tin San Cristóbal that hung from the mirror",
+    "its load of oranges spilled down the slope like a landslide of small suns"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "maribel_room": {
+   "name": "Maribel’s room, full of books",
+   "world": "Por Puesto",
+   "text": [
+    "so that the bed stood in a narrow canyon of spines",
+    "a slot of grey light between an encyclopedia and a run of law reports",
+    "a clean towel, folded square, and a candle"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "mark_room": {
+   "name": "The room at the top of the house",
+   "world": "Por Puesto",
+   "text": [
+    "narrow and white and has a slope in the ceiling",
+    "A desk under the window, already stacked with somebody else’s books",
+    "the water tanks and the television aerials and the laundry",
+    "three overpasses stand in the haze with their ends broken off in the air",
+    "at night the city is a tray of embers somebody has been blowing on",
+    "someone has left one candle burning among a hundred unlit ones",
+    "under the eaves, a thread of light under the door of the room at the top of the house",
+    "writing by the light of a candle in a house made of books"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "market_alleys": {
+   "name": "The market alleys",
+   "world": "Por Puesto",
+   "text": [
+    "Blue tarps tied over everything, the alleys dark, the cats on patrol",
+    "the Bird Seller’s wall, under its blanket",
+    "the tarps lit up like the sails of boats",
+    "every stall laid out for business with nobody behind it, the tomatoes in their pyramids, the meat on its hooks"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "market_avenue": {
+   "name": "The avenue outside the market",
+   "world": "Por Puesto",
+   "text": [
+    "Out the other side, onto the avenue",
+    "in the middle of the avenue under a streetlight"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "market_corner": {
+   "name": "The market corner where the money-changers stand",
+   "world": "Por Puesto",
+   "text": [
+    "the market crowd at the corner where the money-changers stand",
+    "From down here, the market is a forest of legs.",
+    "an umbrella that was once the colors of a futbol team",
+    "a tin box painted green with a hatch the size of a letterbox",
+    "Plastic bags swinging at the height of his face, full of onions and bleach and fish.",
+    "from behind her pyramid of mangoes"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "market_entrance": {
+   "name": "The market entrance, at the curb",
+   "world": "Por Puesto",
+   "text": [
+    "At the market entrance Yaya pulled in to the curb",
+    "the first customers starting to queue at TropiArepa behind him"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "market_kiosk": {
+   "name": "The kiosk at the corner of the market",
+   "world": "Por Puesto",
+   "text": [
+    "the old man sold lollipops and single cigarettes and batteries that might work",
+    "the bananas were going brown"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "market_quarter_roofs": {
+   "name": "The roofs of the old market quarter",
+   "world": "Por Puesto",
+   "text": [
+    "running along the tin and the tiles",
+    "Below him, the alley, very narrow, very far",
+    "A woman at a brazier frying plantains",
+    "running along the ridge of the ironmonger’s roof"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "market_row_c": {
+   "name": "The tomato women’s stall in the market",
+   "world": "Por Puesto",
+   "text": [
+    "at the folding table behind the stall under the tarp",
+    "each with her own arepa in its own paper",
+    "Between them on the table there was a third paper plate with nothing on it",
+    "The tomato women were at their stalls, all three",
+    "reached across the tomatoes",
+    "the fish and the spice and the plantains and the old man who sells padlocks",
+    "so many tomatoes that the trestle bowed",
+    "the other two stalls standing bare on either side with their tarps folded",
+    "the account book on her knees and her reading glasses on a cord"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "market_stop": {
+   "name": "The market stop",
+   "world": "Por Puesto",
+   "text": [
+    "forty people at the stop",
+    "They were standing with their backs to the road, reading the wall",
+    "The names were gold. Above them, in a long row, birds.",
+    "with a tray of tripe on his head",
+    "had set her crate down on the pavement"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "market_tarps_above": {
+   "name": "The market from the roof rack — a field of blue",
+   "world": "Por Puesto",
+   "text": [
+    "The market from a roof rack is a field of blue",
+    "The tarps over the stalls go on in every direction like water, patched and puddled and sagging",
+    "through it the gold names showed the way the veins show in the back of a leaf held up to the sun",
+    "by the gate where the buses turn, there was a corner with nothing in it",
+    "A few seed husks. A feather, green, from a parakeet who was somewhere else now."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "mercado_de_abajo": {
+   "name": "El Mercado de Abajo — the rows",
+   "world": "Por Puesto",
+   "text": [
+    "the back alleys of El Mercado de Abajo",
+    "The stalls were still drifting into place.",
+    "who sold the white cheese in leaves of banana",
+    "the whole market smelled of coffee and blood and the first oranges",
+    "sold snapper and grouper off a slab of ice that wept onto his shoes",
+    "He ducked under a hanging curtain of rubber sandals",
+    "four men in short sleeves stood under a single umbrella with their wads of notes held against their bellies like hymnals",
+    "The meat hung in red ranks like an argument",
+    "through the gaps in the tarps, into a river of heads and hands and smoke",
+    "a row of sacks of spice the colors of the sunset"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "ministry_fountain": {
+   "name": "The dry fountain in front of the Ministry of Roads",
+   "world": "Por Puesto",
+   "text": [
+    "a dry fountain in front of the Ministry of Roads",
+    "a guard in a peaked cap"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "ministry_of_roads": {
+   "name": "The Ministry of Roads",
+   "world": "Por Puesto",
+   "text": [
+    "under a portrait of the minister holding a pair of scissors",
+    "the only building in Zona Centro with a lawn",
+    "a small lawn, behind railings, very green, watered every morning by a man with a hose"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "miriam_bedroom": {
+   "name": "Miriam's room",
+   "world": "Por Puesto",
+   "text": [
+    "One in Miriam’s room inside the wardrobe door, which she has not opened in nineteen years",
+    "I sit on the edge of Miriam’s bed",
+    "with the shutters still closed against the fever and the strip of light under them gone the color of weak tea"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "miriam_house": {
+   "name": "Miriam’s house on Calle Vidrio",
+   "world": "Por Puesto",
+   "text": [
+    "The house on Calle Vidrio is narrow and tall and full of boxes",
+    "every mirror in it wears a pillowcase",
+    "thousands of tiny people standing on their heads in the dark",
+    "the grey light coming in over the sink",
+    "I keep a dish towel over the television",
+    "a box marked DESFILE",
+    "It was on her kitchen table, under the window, on a cloth",
+    "the light of Miriam’s bare bulb",
+    "down the slope of the street, I could just see the green chair outside the laundromat",
+    "There was honey in a jar in the cupboard, dark"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "miriam_house_mirrors": {
+   "name": "Miriam's house of covered mirrors — the hall",
+   "world": "Por Puesto",
+   "text": [
+    "with the mirrors all wearing their pillowcases",
+    "The long one in the hall",
+    "The round one over the kitchen sink, with a crack across it like a hair",
+    "the silver tray, on the sideboard in the dining room",
+    "a household of tall narrow people standing very still against the walls with their faces covered",
+    "The cotton is the cheap white kind from the market, washed so many times it has gone thin"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "miriam_kitchen": {
+   "name": "Miriam's house — the kitchen table",
+   "world": "Por Puesto",
+   "text": [
+    "at the kitchen table, after the coffee and before anything else",
+    "I sit on the low stool. She stands over me.",
+    "my back to the covered mirror over the basin",
+    "put it back over the mirror by touch",
+    "sitting at the kitchen table in her coat in the dark, with the DESFILE box in front of her",
+    "The kitchen, over the sink: the window, and the street, and the back of the laundromat sign two doors down, the letters reversed"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "mothers_tree": {
+   "name": "The Mother’s Tree — the low nest",
+   "world": "Por Puesto",
+   "text": [
+    "a hand’s height off the ground in the crook of two roots",
+    "the Mother’s Tree went up and up",
+    "twigs, moss, the hair of a dog, a strip of red thread",
+    "its leaves stayed green in the dry season",
+    "The ultraviolet patterns lay across the treetops in great slow wheels.",
+    "great grey loops, like the backs of animals swimming in earth",
+    "four beaks in the crook of the roots a hand’s height off the ground",
+    "pushed the young grey bird out of the warm middle every night"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "mothers_tree_grove": {
+   "name": "The grove of the Mother's Tree, behind the new fence",
+   "world": "Por Puesto",
+   "text": [
+    "wire twisted into small diamonds, and it went all the way round the grove",
+    "the roots of the Mother’s Tree",
+    "the low nest behind her in the crook of the roots",
+    "the orange flags moving along the fence like a row of small fires",
+    "where the fence ran across the top of the hill and the city lay below",
+    "a gate that opened in the middle like a beak"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "mothers_tree_stump": {
+   "name": "The stump of the Mother’s Tree on the hill",
+   "world": "Por Puesto",
+   "text": [
+    "the square of churned mud where the Mother’s Tree had stood",
+    "the fence of small diamonds lying flat where the tree had crushed it",
+    "a man in orange asleep in the cab of a yellow machine with his boots out of the window",
+    "The stump was white at the top where the saw had been and dark at the edges where the rain had been",
+    "a cloud going round and round over the stump like a dog that has lost the house",
+    "At the foot of the ramp, beside the stump, with its engine off and its doors open, stood the van",
+    "The candles were warm under her feet",
+    "There were flowers, and a lollipop going soft in the heat",
+    "the smell of wax and wet earth and sap still rising from the cut",
+    "the stump of the Mother’s Tree in its square of mud, with the candles burnt out around it and the flowers wilted and the lollipop still there"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  "mountain_cloud": {
+   "name": "The shoulder of the mountain — into the cloud",
+   "world": "Por Puesto",
+   "text": [
+    "The trees on the shoulder of the mountain were taller than the Mother’s Tree and older than the city",
+    "red ones and black ones and one with a beak as long as its body",
+    "Then the trees got shorter. Then they got wet. Then there was cloud.",
+    "Only white, and cold, and her sister’s wingbeats somewhere to the left"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "mountain_road_tunnel": {
+   "name": "The road up the mountain — the tunnel mouth",
+   "world": "Por Puesto",
+   "text": [
+    "The mountain came up on the left like a green wave about to break",
+    "In it, ahead, was a black mouth, the tunnel",
+    "The old road came up out of the jungle beside the new one, cracked, with trees growing through it",
+    "concrete bowls in a row, half full of rainwater, and bees at the rim of every one",
+    "a boy stood on the hard shoulder with a block of ice in his arms",
+    "The water ran out of it across the new road, white, thick, like milk, and behind the milk something gold and slow, like honey"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "mountain_tunnel": {
+   "name": "The tunnel through the mountain",
+   "world": "Por Puesto",
+   "text": [
+    "We went into the tunnel.",
+    "In the tunnel the lights went out",
+    "It is about a minute, the dark."
+   ],
+   "times": []
+  },
+  "music_room": {
+   "name": "The music room in her father’s house",
+   "world": "Por Puesto",
+   "text": [
+    "the dusty wind coming through the western window",
+    "the candle left out to drip over photographs",
+    "dust on the lid had grown thick enough to hold the shape of a hand",
+    "the parade bleeding in through the batik",
+    "the only room in the house without a lock",
+    "the batik hung over the glass with the street light behind it",
+    "its pattern of birds stood out dark on a field of dull gold",
+    "Her mother’s bench",
+    "her back against the piano’s leg",
+    "a line of yellow light under the music room door"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "new_highway": {
+   "name": "The new highway out of the valley",
+   "world": "Por Puesto",
+   "text": [
+    "It climbed out of the valley on tall grey legs, still pale from the forms",
+    "Somebody had stuck a line of orange flags along its edge",
+    "the city fell away behind them into its bowl of smoke",
+    "the gold grass of the mountain shoulders, where the cloud sits"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "new_road": {
+   "name": "The new road — Section 14, Leche y Miel",
+   "world": "Por Puesto",
+   "text": [
+    "empty, dark, smooth as a skating rink, ran the road",
+    "the slope ran gently down from the top of La Costilla toward the mountain, a single long curve",
+    "flying just above the white line",
+    "they painted their names along the hard shoulder in letters a meter high",
+    "the chair was in the middle of the lane, facing back",
+    "On either side the city went past, all its lights, all its drums, below him for once"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "new_road_deck": {
+   "name": "The new road — the top of the on-ramp and the empty deck",
+   "world": "Por Puesto",
+   "text": [
+    "far up the road at the end of the empty deck",
+    "landed on the white line",
+    "the ribbon was down, in two pieces, in the gutter at the top of the on-ramp",
+    "Along the hard shoulder in letters a meter high, in white road paint, there were eighteen names",
+    "seventeen children were asleep in a heap on the warm concrete, under one hammock",
+    "where the map still flapped on the guardrail"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk"
+   ]
+  },
+  "ofelia_cart": {
+   "name": "Doña Ofelia’s cart",
+   "world": "Por Puesto",
+   "text": [
+    "the way she lifted the cloth off a tray of fruit",
+    "the pot she kept under the cart for sunburned tourists",
+    "the broken end of La Costilla stuck out over the road",
+    "laid across it like a giant’s arm across a pillow, the fallen crown of the Mother’s Tree"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "ojo_cable_car": {
+   "name": "The cable car up El Cerro del Ojo",
+   "world": "Por Puesto",
+   "text": [
+    "a little red car swinging on its wire over the jungle",
+    "the city fell away beneath me with all its lights and drums",
+    "a dent in the cushion, as if someone were sitting there",
+    "The car went into cloud. The bulb buzzed. The jungle below was full of eyes."
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "ojo_cable_station": {
+   "name": "The cable car station at the foot of El Cerro del Ojo",
+   "world": "Por Puesto",
+   "text": [
+    "The station at the bottom was dark and unlocked",
+    "A turnstile that took no coins",
+    "A car waiting at the platform with its door open, lit from inside by a single bulb",
+    "a fare board from the years of the oil, white enamel with black letters",
+    "a poster, sun-bleached to three colors"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "old_road_jungle": {
+   "name": "The old road down through the jungle",
+   "world": "Por Puesto",
+   "text": [
+    "inside something green and breathing, so dense that the light comes through it in pieces",
+    "The trees close over the road.",
+    "Vines hang down and brush the roof of the bus. Everything drips."
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "old_road_shoulder": {
+   "name": "The old road over the shoulder of the mountain, aboard La Tia",
+   "world": "Por Puesto",
+   "text": [
+    "the orange cones of the closed highway stood in a row like a queue of men waiting to be told something",
+    "a shrine on a post, a little tin box with a glass front and a plastic saint inside it",
+    "a road the width of a bus and a half, with a wall of rock on one side and nothing on the other but the sky",
+    "patched with newer tarmac in shapes like the countries on a map nobody had finished",
+    "someone had put a row of whitewashed stones where it used to be",
+    "a bare shoulder of mountain with the grass bleached gold and the sky enormous"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "old_streets_plateros": {
+   "name": "The old streets, the Calle de los Plateros",
+   "world": "Por Puesto",
+   "text": [
+    "the old streets that bent around churches and dead trees",
+    "In the dark glass of a closed bank",
+    "In the chrome of a parked ice-cream cart",
+    "six men carrying a small coffin and a brass band playing a cumbia very slowly"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "papas_room_upstairs": {
+   "name": "Papa’s room above the stand",
+   "world": "Por Puesto",
+   "text": [
+    "lie awake in the room up there",
+    "sitting on the edge of his bed with the radio on, boleros"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "papas_sausage_stand": {
+   "name": "Papa’s stand — the sausage shop",
+   "world": "Por Puesto",
+   "text": [
+    "the shutter that sticks",
+    "The bratwurst arepa sign with the spelling mistake",
+    "an old one, iron, with a brass pan and a dial that reads up to ten kilos",
+    "the hook behind the shop counter",
+    "the grey light from the shutter",
+    "There’s a drawing on it, in pencil, gone silver with grease"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "placido_lean_to": {
+   "name": "Don Plácido’s lean-to behind the fish market",
+   "world": "Por Puesto",
+   "text": [
+    "the old man who fixed bicycles in the lean-to behind the fish market",
+    "slept under his own workbench with a cat called Herminia",
+    "living then on a blanket by the market gate",
+    "a can with a long thin spout"
+   ],
+   "times": []
+  },
+  "playa_reinas": {
+   "name": "Playa de las Reinas",
+   "world": "Por Puesto",
+   "text": [
+    "pageant stages stand in the sand rusting like the skeletons of animals too big to bury",
+    "play cards on the runways where the queens used to walk",
+    "My mother kept my sashes in a glass case.",
+    "a car, a long white one, at the end of our street",
+    "on a float shaped like a shell",
+    "the lights on the float were so hot that the glue on the sequins softened",
+    "the whole beach road a single wave",
+    "Standing under a palm tree in the dark beyond the lights"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "plaza_liberators": {
+   "name": "The Plaza of the Liberators and the Liberator’s Steps",
+   "world": "Por Puesto",
+   "text": [
+    "built for statues and was now used for grinding the statues’ plinths",
+    "an empty plinth with bolts sticking out of it like the stumps of teeth",
+    "a bronze handrail as thick as a man’s arm, polished gold by fifty years of hands",
+    "the rail ended in a bronze curl like a fern",
+    "the steps went up twenty meters of pink marble"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "poblano_candle_street": {
+   "name": "Poblano — the street of candles and binderies",
+   "world": "Por Puesto",
+   "text": [
+    "The candle makers were putting out their trays on the steps",
+    "the smoke of the testing wicks hung in the street at the height of a man’s face",
+    "The shutters of the old binderies were still down",
+    "in letters gone pale as the inside of a shell",
+    "behind a bald mannequin head wearing a black mantilla",
+    "a two-meter poster, freshly pasted on the side of the post office"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "poblano_descent": {
+   "name": "The descent from Poblano to Calle Vidrio",
+   "world": "Por Puesto",
+   "text": [
+    "the street tips and narrows and the houses lean together over it until their balconies almost touch",
+    "the washing lines go across from balcony to balcony",
+    "you walk the last of it under a ceiling of other people’s shirts",
+    "a handcart under an umbrella printed with the face of a minister from three governments ago"
+   ],
+   "times": []
+  },
+  "poblano_street": {
+   "name": "Poblano — the bookbinders’ street and the yellow door",
+   "world": "Por Puesto",
+   "text": [
+    "the candle-maker on the corner of Calle de los Pabilos",
+    "It was the same yellow, the yellow of yolk",
+    "the brass hand on it, the woman’s hand holding its small brass ball",
+    "The bookbinders’ shutters rolled down and painted with dead men’s names.",
+    "candles burning in the windows in full daylight",
+    "plaster virgins and plaster martyrs with their price tags tied round their necks",
+    "The streets are narrow and bent, built for mules and processions",
+    "the old houses lean their balconies together overhead so that the sky is a crooked blue crack",
+    "Half the shutters are painted with the names of bookbinders who are dead",
+    "a shop that sold only saints"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "professor_library": {
+   "name": "The professor’s library — the workbench",
+   "world": "Por Puesto",
+   "text": [
+    "sitting at his workbench with a stack of loose folio leaves in front of him",
+    "a skin of dark red leather, so soft that the lamplight went into it instead of off it",
+    "The library smelled of hide glue and beeswax and the hot iron he uses to set the tooling",
+    "bone folders, a lying press, a sewing frame strung with linen cords, a pot of paste with a brush standing in it",
+    "The long table under the window",
+    "the desk by the window and a stack of paper and a pen that belonged to his wife"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "dusk"
+   ]
+  },
+  "roads_of_the_air": {
+   "name": "The roads of the air, over the hill and the valley",
+   "world": "Por Puesto",
+   "text": [
+    "the paths that the older birds flew and that only birds can see, lit up around her like streets",
+    "They ran down the hill in long bright threads like water finding its way",
+    "the roofs and the smoke and the sea of lights going out in the dawn",
+    "Below her the Mother’s Tree lay down across the grove and across the fence and across the end of the unfinished highway",
+    "its crown resting on the broken concrete edge where the rebar curled like fingers"
+   ],
+   "times": [
+    "dawn"
+   ]
+  },
+  "saint_shop_courtyard": {
+   "name": "The courtyard behind the saint shop",
+   "world": "Por Puesto",
+   "text": [
+    "among the plaster virgins drying in the sun",
+    "in rows on planks laid across trestles",
+    "every one in the same blue robe with the same hands folded",
+    "Forty smooth white ovals turned up to the morning"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "san_ramon_hall": {
+   "name": "San Ramón — the church hall",
+   "world": "Por Puesto",
+   "text": [
+    "the folding chairs, the Christmas crib, a wheelchair with one wheel",
+    "the children ran between the chairs"
+   ],
+   "times": []
+  },
+  "san_ramon_square": {
+   "name": "San Ramón — the square",
+   "world": "Por Puesto",
+   "text": [
+    "San Ramón was a church and a square and a road through the square",
+    "two boys sitting on the church wall with one bicycle between them",
+    "an old man playing dominoes alone under the square’s one streetlight"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "sea_beyond_mountain": {
+   "name": "The far side of the mountain — the sea",
+   "world": "Por Puesto",
+   "text": [
+    "a slope of jungle going down and down",
+    "flat and blue and endless and moving",
+    "the road came out of the tunnel like a thread out of a needle, and ran along the edge of the blue, and stopped",
+    "the line where the blue of the sea and the blue of the sky had agreed to stop arguing"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "sin_nombre_red_light": {
+   "name": "The red light at the foot of Avenida Sin Nombre",
+   "world": "Por Puesto",
+   "text": [
+    "with the parade going by on the cross street",
+    "a television in the window of an electrical shop on the corner",
+    "everyone in the street was wearing a mask",
+    "under a lamppost"
+   ],
+   "times": [
+    "night"
+   ]
+  },
+  "sky_over_avenue": {
+   "name": "Over the avenue — what a bird sees",
+   "world": "Por Puesto",
+   "text": [
+    "From high up, over the avenue, in the long light before dark",
+    "every person in the parade had a faint mark on them in the color that has no name",
+    "a lamp, a wire, a shop sign shaped like a shoe",
+    "up past the gold names on the pillars",
+    "the smoke and the noise and the smell of fried dough and candle wax and paint",
+    "Death on his stilts"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "stuttgart_rooms": {
+   "name": "Stuttgart’s two rooms above the shoe repairer",
+   "world": "Por Puesto",
+   "text": [
+    "his two rooms above the shoe repairer",
+    "opened the fridge door for the light instead",
+    "a woman was ironing a white shirt by the blue light of a television",
+    "a single pair of men’s black shoes, polished until they shone like water",
+    "two rooms with a window that looked at another window",
+    "The mattress lay on the bed a few centimeters askew",
+    "On the kitchen table, where he wrote his logs by the light of the fridge",
+    "ten school exercise books with their covers gone soft"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "terminal_cielo": {
+   "name": "Terminal Cielo — where the road stops at the edge of the blue",
+   "world": "Por Puesto",
+   "text": [
+    "the place where the road stops at the edge of the blue, where the concrete simply ends, a clean straight edge, the way a page ends",
+    "only light coming up off the water, so bright that you cannot tell where the sea stops and the sky begins",
+    "It smells of salt and hot concrete and something sweet underneath",
+    "The air is full of small white birds that we do not have names for",
+    "Don Ezequiel stopped us at the edge, with our bumper over nothing"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "the_stand": {
+   "name": "The stand on Avenida Sin Nombre",
+   "world": "Por Puesto",
+   "text": [
+    "a length of curb on the east side of the avenue",
+    "almond trees that drop their leaves on the roofs of the vans",
+    "in yellow paint worn down to a rumor, are the numbers of the bays",
+    "The vans line up nose to tail with their engines ticking.",
+    "in the warm shadow of the engines, sleep the dogs of the stand",
+    "at the head of the line with its sliding door open",
+    "the vans of Por Puesto line up nose to tail on payday, engines ticking",
+    "the old men sit on upturned crates under the lamp post",
+    "the shutters of the pawnshop on the corner, which are polished every payday",
+    "the sky, which was going from the grey of a dirty plate to the blue of a clean one"
+   ],
+   "times": [
+    "dawn",
+    "day"
+   ]
+  },
+  "the_van": {
+   "name": "The van",
+   "world": "Por Puesto",
+   "text": [
+    "This one is white, or was, with a sliding door and three saints on the dashboard",
+    "On the back bench the Sleeping Salesman sleeps",
+    "stands by the sliding door the way he always does",
+    "Water runs from the towel onto the vinyl",
+    "a puddle on the seat the shape of a boy sitting down",
+    "the saints on our dashboard",
+    "San Cristóbal with the child on his shoulder, his paint worn off at the knees",
+    "toward the empty sixth seat in our back",
+    "La Colectora sat on the step with her pouch in her lap",
+    "It lists our stops in black on yellow, one after another, down the board"
+   ],
+   "times": [
+    "dawn",
+    "day",
+    "night"
+   ]
+  },
+  "timtam_walls": {
+   "name": "Timtam’s walls through the market quarter",
+   "world": "Por Puesto",
+   "text": [
+    "a long white rectangle, the city’s primer so fresh it still smelled",
+    "painted out in municipal grey two years ago",
+    "the jaguar’s cap coming up through the grey like a bruise",
+    "eleven meters of mermaids in hairnets rolling cigars on their thighs",
+    "painted over in forty different colors",
+    "A street of white rectangles"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "tropiarepa": {
+   "name": "TropiArepa",
+   "world": "Por Puesto",
+   "text": [
+    "under the tin roof with the pineapple in sunglasses painted on it",
+    "the line went out past the pineapple sign and into the aisle",
+    "the flat-top was so hot the air above it shook like a curtain",
+    "by the napkin dispenser",
+    "the stacked crates of plantains and the cold flat-top and the smell of old oil",
+    "Yaya on upturned paint buckets and a cymbal she’d taken off a wrecked car",
+    "its stand under a tin roof painted with a pineapple in sunglasses",
+    "The kitchen was a box of heat. The flat-top hissed.",
+    "A radio on a shelf played salsa",
+    "On a nail by the back door hung an apron, faded orange"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "tropiarepa_roof": {
+   "name": "The roof of TropiArepa",
+   "world": "Por Puesto",
+   "text": [
+    "The roof of TropiArepa is flat and tarred and smells of fried dough",
+    "the whole of the avenue with no name from the cathedral to the foot of the on-ramp",
+    "the new highway rising out of La Costilla on its grey legs",
+    "weighted its legs with three crates of empty soda bottles",
+    "the tar, the parapet, the water tank, the hatch",
+    "the carnival lamps would come on string by string"
+   ],
+   "times": [
+    "day",
+    "dusk"
+   ]
+  },
+  "tunnel_mouth": {
+   "name": "The valley from the mouth of the tunnel",
+   "world": "Por Puesto",
+   "text": [
+    "a bowl of light and smoke, hills furred with houses built on houses",
+    "the broken arms of overpasses reaching across the gaps and stopping in the air",
+    "towers that were never finished standing with their insides open to the weather",
+    "the mountain, green-black, wearing a cloud on its head like a hat",
+    "the vans, white once, climbing"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "valley_edge": {
+   "name": "The edge of the valley, coming down off the mountain",
+   "world": "Por Puesto",
+   "text": [
+    "on the edge of the valley, with the whole fevered city spread out below them in its bowl of lights",
+    "all the way down the mountain and into the lit streets"
+   ],
+   "times": [
+    "dusk"
+   ]
+  },
+  "van_depot": {
+   "name": "The cellar under the cathedral — the van’s depot",
+   "world": "Por Puesto",
+   "text": [
+    "It runs under the whole nave, low and vaulted, brick the color of dried blood",
+    "They hang on hooks along the wall behind our bumper in canvas bags",
+    "A plaster Christ with no arms",
+    "Three hundred candles in crates",
+    "La Colectora sits on the step of the sliding door in the cellar",
+    "under the last bare bulb"
+   ],
+   "times": [
+    "dawn",
+    "dusk"
+   ]
+  },
+  "van_roof_rack": {
+   "name": "The van’s roof rack",
+   "world": "Por Puesto",
+   "text": [
+    "A roof rack is a good place for a bird",
+    "rode the van’s roof rack out of La Costilla with their feathers flat in the wind",
+    "On the third bar from the front, in the rust, there were scratches"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "vialsol_fence": {
+   "name": "The VIALSOL fence along the bottom of the road",
+   "world": "Por Puesto",
+   "text": [
+    "chain-link and wire, VIALSOL every twenty meters",
+    "in an orange vest too big for him",
+    "on a folding chair under a beach umbrella that said a brand of beer"
+   ],
+   "times": [
+    "day",
+    "night"
+   ]
+  },
+  "widow_blue_door": {
+   "name": "The widow’s blue door, Calle de los Plateros",
+   "world": "Por Puesto",
+   "text": [
+    "above a shop that mends clocks, a narrow blue door",
+    "a window we had never seen open was open, and a curtain was going in and out of it in the morning air"
+   ],
+   "times": [
+    "day"
+   ]
+  },
+  "wilmer_scrap_cart": {
+   "name": "Don Wilmer's scrap cart, Rosalía, crossing the city",
+   "world": "Por Puesto",
+   "text": [
+    "two iron wheels on the gravel, unoiled",
+    "laid her in the cart on a bed of old electrical cable",
+    "covered both of them with a sheet of corrugated iron, propped on two paint tins so that it made a roof",
+    "the swept ground under the road with the marks of the brooms in the dust",
+    "the stadium wall with its peeling footballers"
+   ],
+   "times": [
+    "day"
+   ]
+  }
+ },
+ "chapters": {
+  "1": {
+   "|They say in Por Puesto that the city was not founded but fil": {
+    "place": "the_stand",
+    "time": "dawn"
+   },
+   "The oldest van at the stand belongs to D|Inside, the van is the same as every van in the valley and l": {
+    "place": "ezequiel_van"
+   },
+   "There was one time, they say, when a van|It was a payday. It is always a payday in these stories, bec": {
+    "place": "escalones_steps"
+   },
+   "Nobody saw it crash. Nobody saw it stop.|That is why in Por Puesto you never wait for a van alone. Th": {
+    "place": "the_stand"
+   }
+  },
+  "2": {
+   "|We know them already, the six, the way the city knows everyo": {
+    "place": "ezequiel_van"
+   },
+   "He says a lot of things. He has not slep|The sky over the mountain goes from black to the grey of a d": {
+    "place": "the_stand",
+    "time": "dawn"
+   }
+  },
+  "3": {
+   "Exposure: as long as she could hold it.|The night was a greyscale in the pall of Poblano. Maribel he": {
+    "place": "music_room",
+    "time": "night"
+   },
+   "Length, the oh so comfortable sprawl & s|She was summoned back to meet the stranger who’d come lookin": {
+    "place": "house_hall",
+    "time": "night"
+   },
+   "Everybody in this house isn’t family, Ma|She went back to the piano.": {
+    "place": "music_room",
+    "time": "night"
+   },
+   "She wrote it down on the back of her wri|She had come up from the coast bus at four that afternoon, t": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "He looked at her. He did not say six yea|It did. It had always had books in it, but now it was books,": {
+    "place": "maribel_room",
+    "time": "day"
+   },
+   "It did. It had always had books in it, b|On the way down she had passed the cupboard under the stairs": {
+    "place": "music_room",
+    "time": "day"
+   },
+   "On the way down she had passed the cupbo|Downstairs the front door opened again and the noise of the ": {
+    "place": "music_room",
+    "time": "night"
+   },
+   "They did not see Maribel in the dark of |She stood at the western window with the dust coming through": {
+    "place": "poblano_street",
+    "time": "night"
+   },
+   "She had been seeing it for a year. That |Behind her someone sat down at the piano.": {
+    "place": "music_room",
+    "time": "night"
+   }
+  },
+  "4": {
+   "|Gris was four or so dozen days old and already off exploring": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "A bird’s life is unsubtle and mean and t|Her mother walked her home the way a storm walks a leaf. Eve": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "Her mother was very old. Gris did not kn|The path home went past the place where the grove ended and ": {
+    "place": "grove_edge",
+    "time": "day"
+   },
+   "The path home went past the place where |The nest was where it always was, a hand’s height off the gr": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "Above the nest the Mother’s Tree went up|In the afternoon the Cantora came back from the city.": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "Then she sang the van again, from the be|The sisters had gone in every waking direction and Gris trie": {
+    "place": "grove_edge",
+    "time": "day"
+   },
+   "She did not miss her sisters. She did no|At dusk the Minister came.": {
+    "place": "mothers_tree",
+    "time": "dusk"
+   },
+   "Gris’s mother settled again. She was sha|Then it was the hour when the grove comes home.": {
+    "place": "mothers_tree",
+    "time": "dusk"
+   },
+   "There was no song for it. Gris could tel|After dark a man came up the path with a lamp and a long yel": {
+    "place": "mothers_tree",
+    "time": "night"
+   }
+  },
+  "5": {
+   "|Torso is a skaterboy sin piernas. He has heard every word th": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "He paddles on his hands across pavement |Payday is a good day for the work. The work is this. Chispa,": {
+    "place": "market_corner",
+    "time": "day"
+   }
+  },
+  "6": {
+   "FARMACIA KALB. DELIVERY LOG. DAY 1. PAYD|On payday the market woke up rich and went to bed poor, and ": {
+    "place": "farmacia_kalb",
+    "time": "day"
+   },
+   "Farmacia Kalb stood at the top of the ma|Stuttgart came through the back alleys of El Mercado de Abaj": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "This morning it was Doña Rosaura, who so|He had grown up here. His parents were expatriates who marri": {
+    "place": "fussion_stall",
+    "time": "day"
+   },
+   "08:10. Parcels 1 to 4. Mercado (various)|Calle Vidrio was all glass in the mornings, the shop windows": {
+    "place": "calle_vidrio",
+    "time": "day"
+   },
+   "Calle Vidrio was all glass in the mornin|The parcel for the clinic was the ninth. He had packed it la": {
+    "place": "highway_hoardings",
+    "time": "day"
+   },
+   "The label on parcel 9 said: VITAMINAS IN|He pulled the scooter over at the bottom of the overpass, in": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "Above him, at the broken edge of the dec|The clinic was a white box beside the overpass with a blue c": {
+    "place": "clinica_del_puente",
+    "time": "day"
+   },
+   "He rode away. He did not look back. He w|But careful is a thing you do with your hands, his father sa": {
+    "place": "highway_hoardings",
+    "time": "day"
+   }
+  },
+  "7": {
+   "RUTA 99. REHEARSAL. BACK OF TROPIAREPA. |Timtam’s mother named him after a biscuit.": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   },
+   "Because that’s where you’ll be if you ar|He flipped grill food at the TropiArepa fast food joint five": {
+    "place": "tropiarepa",
+    "time": "day"
+   },
+   "Timtam drew him that afternoon on the ba|At five the grill went cold and the market started packing i": {
+    "place": "butchers_wall",
+    "time": "dusk"
+   },
+   "Yaya found him there at seven with her d|They rehearsed in the TropiArepa kitchen with the shutters d": {
+    "place": "tropiarepa",
+    "time": "night"
+   }
+  },
+  "8": {
+   "|Miriam wakes at five because she says the dark is quieter th": {
+    "place": "miriam_house",
+    "time": "dawn"
+   },
+   "I dust around it. I have stood under it |At nine the doorbell rings. It is the German’s son with Miri": {
+    "place": "miriam_house",
+    "time": "day"
+   },
+   "He has a careful face, the little I let |At eleven Miriam sends me to the market for mangoes and I ta": {
+    "place": "calle_vidrio",
+    "time": "day"
+   },
+   "So I stand at the stop on Calle Vidrio i|It starts with the child. It is always a child first, becaus": {
+    "place": "city_bus",
+    "time": "day"
+   },
+   "At the next stop the man beside the moth|The mango man at the bottom of the market is called Abilio, ": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "I do not ask him what he means. I count |When I get home Miriam reads my face again, the way she alwa": {
+    "place": "miriam_house",
+    "time": "day"
+   }
+  },
+  "9": {
+   "Page 1. Draft. Do not show anyone.|I came into Por Puesto on the first payday of the month by p": {
+    "place": "airport_terminal"
+   },
+   "At the terminal the vans were lined up n|We waited forty minutes for the van to fill. I learned later": {
+    "place": "ezequiel_van"
+   },
+   "I closed the notebook without reading wh|Por Puesto fills a long valley under a jungle mountain. From": {
+    "place": "tunnel_mouth",
+    "time": "day"
+   },
+   "Page 2.|The van let me off in Poblano at a corner where the shutters": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "Everyone who comes to this door is looki|I paid him. He wrote the amount in a ledger, in red ink, wit": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "Page 3.|The room at the top of the house is narrow and white and has": {
+    "place": "mark_room",
+    "time": "day"
+   },
+   "The room at the top of the house is narr|The professor gave me the rules on the stairs. Meals at nine": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "I saw the bench. I want that on paper be|I was in the doorway of the music room with the pencil behin": {
+    "place": "music_room",
+    "time": "night"
+   },
+   "She did not say what it was. I did not a|It is after midnight. I am lying on the bed in the room wher": {
+    "place": "mark_room",
+    "time": "night"
+   }
+  },
+  "10": {
+   "FARMACIA KALB. DELIVERY LOG. DAY 1. EVEN|His father’s scale was older than he was. It stood at the ba": {
+    "place": "fussion_stall",
+    "time": "dusk"
+   },
+   "His mother would have opened the parcel.|On the way out of the market he passed the long wall behind ": {
+    "place": "butchers_wall",
+    "time": "dusk"
+   },
+   "17:58. Parcel 16. Bar La Ballena, Calle |The evening was coming down over the valley like a slow dirt": {
+    "place": "highway_hoardings",
+    "time": "dusk"
+   },
+   "The evening was coming down over the val|The queue outside the clinic went around the corner.": {
+    "place": "clinica_del_puente",
+    "time": "night"
+   },
+   "The city had come off its hinges while h|Stuttgart rode home through the parades with his hands not q": {
+    "place": "fussion_stall",
+    "time": "night"
+   },
+   "Nothing, said Stuttgart, in a very hones|He climbed the stairs to his two rooms above the shoe repair": {
+    "place": "stuttgart_rooms",
+    "time": "night"
+   }
+  },
+  "11": {
+   "Exposure: three hours in red light.|Her mother’s darkroom was under the stairs, in a cupboard th": {
+    "place": "darkroom",
+    "time": "night"
+   }
+  },
+  "12": {
+   "|Once every two weeks the city gets paid, and once every two ": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "Here is the city at midnight on the firs|In Poblano a woman is standing in a red room under the stair": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "In Poblano a woman is standing in a red |In El Mercado de Abajo a pineapple in sunglasses is drying o": {
+    "place": "butchers_wall",
+    "time": "night"
+   },
+   "In El Mercado de Abajo a pineapple in su|On Calle Vidrio a woman whose face makes the pigeons lift is": {
+    "place": "miriam_house",
+    "time": "night"
+   },
+   "On Calle Vidrio a woman whose face makes|Three doors down, in the laundromat, the Australian woman is": {
+    "place": "lavanderia_sydney",
+    "time": "night"
+   },
+   "Three doors down, in the laundromat, the|And elsewhere, everywhere, the city keeps its own vigil.": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "On El Cerro del Ojo the cable car goes u|Under La Costilla, on a nest of cardboard, a crew of childre": {
+    "place": "la_costilla",
+    "time": "night"
+   },
+   "And in the grove on the hill above the c|We pass them all. We pass every one of them tonight without ": {
+    "place": "ezequiel_van",
+    "time": "night"
+   }
+  },
+  "13": {
+   "|The crew held court on the morning of the second day under L": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "He folded the wrapper into a square the |He asked the skaters first. That was obvious.": {
+    "place": "plaza_liberators",
+    "time": "day"
+   },
+   "The skaters laughed at him. Torso did no|Los Mil Escalones is a barrio made only of stairs.": {
+    "place": "escalones_steps",
+    "time": "day"
+   },
+   "I’m not alone, said Torso.|They went down. It was getting dark, and it was a long way, ": {
+    "place": "escalones_steps",
+    "time": "dusk"
+   }
+  },
+  "14": {
+   "|The sisters did not come back. Gris understood this on the s": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "She went looking for them anyway, becaus|The first sister she found was at the river, at the bottom o": {
+    "place": "grove_river"
+   },
+   "The third sister nobody had seen at all.|Gris went back down to the river, to stand near the one who ": {
+    "place": "grove_river",
+    "time": "day"
+   },
+   "When she left, her sister did not turn. |She practiced.": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "The Cantora watched from three branches |Practice made her hungry, and hunger made her a hunter.": {
+    "place": "mothers_tree"
+   },
+   "Her mother watched her eat with the long|The Minister came at dusk, as he always came, and sat at the": {
+    "place": "mothers_tree",
+    "time": "dusk"
+   },
+   "Gris’s mother rose in the low nest and m|After dark, when the Minister had gone, the Cantora sang the": {
+    "place": "mothers_tree",
+    "time": "night"
+   },
+   "Gris looked up at the top of the Mother’|In the night the orange flags came.": {
+    "place": "mothers_tree"
+   },
+   "Gris walked along the line of flags from|At the edge of the grove the line of flags did not stop. It ": {
+    "place": "grove_edge"
+   },
+   "At the edge of the grove the line of fla|The flags pointed at the tree. The highway pointed at the fl": {
+    "place": "grove_edge"
+   },
+   "Gris did not know what this meant. She k|There were other marks in the soft earth that morning. The M": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "There were other marks in the soft earth|The Cantora went to look.": {
+    "place": "mothers_tree",
+    "time": "dawn"
+   },
+   "The song had a hole in it again, the sam|Later that morning the men came back to look at what they ha": {
+    "place": "grove_edge",
+    "time": "day"
+   },
+   "Birds do not tie. Gris had never seen an|On the third day the city was quiet.": {
+    "place": "grove_edge",
+    "time": "day"
+   },
+   "The drums had stopped in the night. The |In the afternoon it rained. The rain came over the mountain ": {
+    "place": "mothers_tree",
+    "time": "day"
+   },
+   "In the afternoon it rained. The rain cam|At night Gris thought about the third sister.": {
+    "place": "mothers_tree",
+    "time": "night"
+   },
+   "The first was a river bird. The second w|That night she climbed back into the low nest and her mother": {
+    "place": "mothers_tree",
+    "time": "night"
+   }
+  },
+  "15": {
+   "RUTA 99. REGIONAL RUN. ELEVEN TOWNS, FOU|The bus was called La Tia, the Auntie, because she was old a": {
+    "place": "la_tia"
+   },
+   "LA TIA. HOUSE RULES. (Back cover of RUTA|They loaded her in the yard before it was light. Timtam’s fa": {
+    "place": "laundromat_yard",
+    "time": "dawn"
+   },
+   "His mother looked at La Tia, at the chic|They left at seven in the morning on the third day of the fo": {
+    "place": "la_tia",
+    "time": "day"
+   },
+   "The boy heard her. Timtam saw him hear h|At the market entrance Yaya pulled in to the curb, slowly, a": {
+    "place": "market_entrance",
+    "time": "day"
+   },
+   "The boy nodded, as if this were a contra|Timtam got back on the bus. Yaya pulled out. Lázaro, who had": {
+    "place": "la_tia",
+    "time": "day"
+   },
+   "Timtam picked up the guitar. He wrote, o|They went out of the city by the new road, the highway, beca": {
+    "place": "new_highway",
+    "time": "day"
+   },
+   "RUTA 99. SAN RAMÓN. CHURCH HALL. SET LIS|San Ramón was a church and a square and a road through the s": {
+    "place": "san_ramon_hall"
+   },
+   "San Ramón was a church and a square and |Afterward, as he had promised the boy, he asked.": {
+    "place": "san_ramon_square",
+    "time": "night"
+   },
+   "Then he heard it, said the old man, and |That night Timtam lay on the front seat of La Tia in the squ": {
+    "place": "la_tia",
+    "time": "night"
+   }
+  },
+  "16": {
+   "FARMACIA KALB. DELIVERY LOG. DAY 2. 07:3|His father was splitting sausages when Stuttgart came down t": {
+    "place": "fussion_stall",
+    "time": "day"
+   },
+   "I forget it, said his father. That is th|There is a board in the lobby of every clinic in Por Puesto ": {
+    "place": "clinic_lobby",
+    "time": "day"
+   },
+   "Stuttgart picked up the shoe. He put it |The nurse at the side door signed for both parcels. Dr. R., ": {
+    "place": "clinica_del_puente",
+    "time": "day"
+   },
+   "09:40. Sr. Cardona. La Torre Hueca, floo|He rode it the long way, between drops, past the overpasses.": {
+    "place": "highway_hoardings",
+    "time": "day"
+   },
+   "He rode it the long way, between drops, |Señor Kalb was on the phone when Stuttgart got back. Señor K": {
+    "place": "farmacia_kalb",
+    "time": "day"
+   },
+   "He dialed. Stuttgart stood there for a m|Dra. Benavides kept a pharmacy so small it was really a cupb": {
+    "place": "benavides_pharmacy",
+    "time": "day"
+   },
+   "13:20. Poblano. Dra. B. Not a delivery. |That night he sat at the kitchen table in his flat above the": {
+    "place": "stuttgart_rooms",
+    "time": "night"
+   }
+  },
+  "17": {
+   "|In Miriam’s house every mirror wears a pillowcase. I put the": {
+    "place": "miriam_house"
+   },
+   "It is not only the mirrors. A house is f|I grew up by the beach, at Playa de las Reinas, where the ol": {
+    "place": "playa_reinas"
+   },
+   "Miriam does not see me at all. She learn|Today she wants books.": {
+    "place": "miriam_house",
+    "time": "day"
+   },
+   "You’d be surprised, says Miriam, what pe|I wear the long scarf to go out, the green one, and the wide": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "I watch her book instead of the window. |Poblano smells of candle smoke and dust and the glue they us": {
+    "place": "poblano_street",
+    "time": "day"
+   }
+  },
+  "18": {
+   "Page 31. Draft.|She came for the Humboldt.": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "Page 34. Draft.|The books in my bag are not mine.": {
+    "place": "mark_room",
+    "time": "night"
+   }
+  },
+  "19": {
+   "Exposure: 30 seconds, f/16, tripod on a |The overpasses of Por Puesto were built to join the hills to": {
+    "place": "last_overpass"
+   },
+   "Maribel’s mother had photographed all of|She looked at them again that afternoon, the second of the f": {
+    "place": "darkroom",
+    "time": "day"
+   },
+   "On the evening of the second day she wen|It rose out of the hillside above La Costilla and ran out ov": {
+    "place": "last_overpass",
+    "time": "dusk"
+   },
+   "He did not answer. He was looking very h|She developed it at two in the morning, under the stairs, in": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "Lampposts do not move. Maribel looked at|In the morning Mark was in the kitchen. He was making coffee": {
+    "place": "house_kitchen",
+    "time": "day"
+   }
+  },
+  "20": {
+   "MERCADO: TOURISTS (pink, rich, sad. Twen|He was alone that day, which was the first wrong thing.": {
+    "place": "market_corner",
+    "time": "day"
+   },
+   "Yes, said Torso. Silky smooth. For all t|He took her on a tour. It lasted forty minutes. He showed he": {
+    "place": "ministry_fountain",
+    "time": "day"
+   },
+   "He was good at it. He had not known he w|At the last wall, under the arrow, she cried.": {
+    "place": "leche_wall",
+    "time": "day"
+   },
+   "The second hustle was not a hustle, and |He was passing the Bird Seller at the corner of the spice ro": {
+    "place": "bird_seller_stall",
+    "time": "day"
+   },
+   "He did not look back at the grey bird. H|It was late afternoon by then and the hill back up to La Cos": {
+    "place": "costilla_hill",
+    "time": "day"
+   }
+  },
+  "21": {
+   "|The boy did not answer the question. He looked at Stuttgart ": {
+    "place": "la_costilla",
+    "time": "day"
+   }
+  },
+  "22": {
+   "|On the third night of the fortnight three people got into Do": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "The Bird Seller was aboard for all three|The grandmother got on at Escalones, at the bottom of the st": {
+    "place": "escalones_steps",
+    "time": "night"
+   },
+   "Escalones at night is a wall of small li|She sat in the front row and arranged her skirt and said to ": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "She got off at Poblano. She did not pay.|Between Poblano and the Plaza the van ran with nobody talkin": {
+    "place": "avenue_roadworks",
+    "time": "night"
+   },
+   "Don Ezequiel drove with his wrists over |The skater got on at the Plaza of the Liberators, a boy with": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "The skater got out at the next stop, qui|The engineer got on at the clinic, at the foot of the overpa": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "He got off in Poblano, at the corner whe|So that is three. A field that was poured over. A pipe in a ": {
+    "place": "ezequiel_van",
+    "time": "night"
+   }
+  },
+  "23": {
+   "|FARMACIA KALB. DELIVERY LOG. DAY 4. 07:30. 12 parcels. 3 for": {
+    "place": "father_stall",
+    "time": "day"
+   },
+   "Then you know more than the scale. His f|He delivered the three parcels to the clinic at ten past eig": {
+    "place": "clinica_del_puente",
+    "time": "day"
+   },
+   "At twelve-thirty he crossed into Poblano|Poblano at noon is a quarter that has gone to sleep with its": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "Benavides’s pharmacy was between a binde|She shut the pharmacy to do it. She turned the sign on the d": {
+    "place": "benavides_pharmacy",
+    "time": "day"
+   },
+   "At the door she gave him a lollipop. Red|When he came out into the white noon the two men were at the": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "The market had a name for them by the en|Stuttgart rode back to the market by the long way, by the ol": {
+    "place": "old_streets_plateros",
+    "time": "day"
+   },
+   "13:35. Not followed (?). 13:36. Followed|At dusk he rode down Calle Vidrio on the way to his last dro": {
+    "place": "lavanderia_sydney",
+    "time": "dusk"
+   }
+  },
+  "24": {
+   "|RUTA 99. LOS CAÑOS. BAR WITH NO NAME. SET LIST (written on a": {
+    "place": "los_canos_road",
+    "time": "day"
+   },
+   "The night before, in San Ramón, they had|Los Caños was a town of eight hundred people and one bar, hi": {
+    "place": "los_canos_bar_step"
+   },
+   "The owner nodded, as if that settled som|It had a stage the size of a door laid flat. It had a ceilin": {
+    "place": "bar_with_no_name",
+    "time": "night"
+   },
+   "But mostly, he thought afterward, it was|Between sets he went round the room and asked.": {
+    "place": "bar_with_no_name",
+    "time": "night"
+   },
+   "A boy of about nine who was supposed to |Afterward the owner gave them rum and arepas and a room abov": {
+    "place": "los_canos_bar_step",
+    "time": "night"
+   },
+   "Then his phone rang.|It was Stuttgart. Stuttgart did not call people. Stuttgart s": {
+    "place": "los_canos_bar_step",
+    "time": "night"
+   },
+   "He stood on the step in the cold for a l|The amp had been green. That was what he remembered first, a": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   },
+   "He had taken it as an insult. He had bee|He stood on the step in Los Caños and understood, too late, ": {
+    "place": "los_canos_bar_step",
+    "time": "night"
+   },
+   "I don’t know, said Timtam, which was the|Yaya came out with two glasses of the owner’s rum and gave h": {
+    "place": "los_canos_bar_step",
+    "time": "night"
+   }
+  },
+  "25": {
+   "|Describe it, says Miriam.": {
+    "place": "avenida_sin_nombre",
+    "time": "day"
+   },
+   "Better, says Miriam. Go on.|This morning, before we came out, she read my face.": {
+    "place": "miriam_kitchen",
+    "time": "day"
+   },
+   "One day you will, she said, and let go o|We walk. I keep my eyes off the shop windows. A city is a ho": {
+    "place": "avenida_sin_nombre",
+    "time": "day"
+   },
+   "Miriam does not care. Miriam has not car|I photographed this street, she says, at the corner where th": {
+    "place": "avenida_sin_nombre",
+    "time": "day"
+   },
+   "I don’t say anything. I feel my face und|I was Miss Carnival at fifteen, at Playa de las Reinas, on a": {
+    "place": "playa_reinas",
+    "time": "night"
+   },
+   "I did not know, then, that I had been se|Ramos, says Miriam. The partner. I could never get a good pi": {
+    "place": "avenida_sin_nombre",
+    "time": "day"
+   },
+   "Ramos, says Miriam. The partner. I could|We walk on. The avenue goes down toward the market and the v": {
+    "place": "avenida_sin_nombre",
+    "time": "day"
+   },
+   "Now he’s sorry, says Miriam. Which means|We go home the long way. On Calle Vidrio, outside the Austra": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   }
+  },
+  "26": {
+   "|The fence came on the fifth day. It was made of wire twisted": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "The fence came on the fifth day. It was |It came up the hill in the morning on the shoulders of men i": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "Among them was the man with the yellow t|By the afternoon the grove had learned the fence.": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "Gris learned it last, and worst.|She walked down to the river. It was the walk she made every": {
+    "place": "grove_river",
+    "time": "day"
+   },
+   "River birds do not turn. Gris had known |The Cantora was not troubled by the fence. The Cantora flew ": {
+    "place": "mothers_tree_grove"
+   },
+   "Then she sang the shortest song she knew|The Cantora sang other songs that day too, the ones she brou": {
+    "place": "mothers_tree_grove"
+   },
+   "Gris did not understand the song. She un|The east wind song goes like this. It cannot be written down": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "The Cantora answered with the walking so|It came out wrong in many ways.": {
+    "place": "mothers_tree_grove"
+   },
+   "In the evening her mother laid it there |In the late afternoon a man came up the hill on the other si": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "The man set the cage down by the fence a|Gris saw her sister.": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "NOT TRANSFERABLE.|The man with the net looked up. He looked at Gris on the far": {
+    "place": "mothers_tree_grove",
+    "time": "day"
+   },
+   "The small cage on top swung as he walked|The Minister came at dusk, as he always came. He did not com": {
+    "place": "mothers_tree_grove",
+    "time": "dusk"
+   },
+   "Her mother made the old sound. The Minis|When it was full dark Gris walked to the edge of the grove, ": {
+    "place": "mothers_tree_grove",
+    "time": "night"
+   },
+   "She did not sing the song well. She sang|That night Gris sang the east wind song three hundred times.": {
+    "place": "mothers_tree_grove",
+    "time": "night"
+   }
+  },
+  "27": {
+   "|Exposure: 24 frames a second, 11 minutes.": {
+    "place": "anselmo_office",
+    "time": "dusk"
+   },
+   "He put the print down. He got up. He wen|It was a sixteen-millimeter projector, grey, the kind school": {
+    "place": "anselmo_office"
+   },
+   "Then the camera swung away, and the para|Her father switched off the projector. He did not switch on ": {
+    "place": "anselmo_office"
+   }
+  },
+  "28": {
+   "|Page 58. Draft.": {
+    "place": "house_hall",
+    "time": "night"
+   },
+   "There is no entry for its delivery. Ther|Page 59. Draft.": {
+    "place": "house_kitchen"
+   },
+   "Note: she did not cry. I want to write t|Page 60. Draft. Do not show anyone. Especially not her.": {
+    "place": "mark_room",
+    "time": "night"
+   },
+   "Note: maybe that is the wrong question. |Letter, on the hall table at dawn:": {
+    "place": "house_hall",
+    "time": "dawn"
+   }
+  },
+  "29": {
+   "|FARMACIA KALB. DELIVERY LOG. DAY 5. 07:30. Collect from back": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "FARMACIA KALB. DELIVERY LOG. DAY 5. 07:3|The two men in pressed shirts were at the end of the fish ai": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "He went through the butchers’ row at a p|At the very end of it, where the row met the aisle, his fath": {
+    "place": "father_stall",
+    "time": "day"
+   },
+   "The meat hung in red ranks like an argum|Nena was at the register. She saw his face and did not ask. ": {
+    "place": "tropiarepa",
+    "time": "day"
+   }
+  },
+  "30": {
+   "|From Torso’s map, the inside of the cigarette carton, as of ": {
+    "place": "la_costilla",
+    "time": "night"
+   }
+  },
+  "31": {
+   "|Miriam wants to see the end of the route.": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "On the dashboard, among the plastic sain|At the end of La Costilla there are children asleep.": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "We walk on.|There is a queue outside the clinic. It is the longest queue": {
+    "place": "clinica_del_puente",
+    "time": "dusk"
+   },
+   "The old man smiles at me. It is a very g|We go home in the dark, in the van, and Miriam does not name": {
+    "place": "ezequiel_van",
+    "time": "night"
+   },
+   "We go home in the dark, in the van, and |That night, at home, with the mirrors all wearing their pill": {
+    "place": "miriam_house_mirrors",
+    "time": "night"
+   },
+   "In the dark, in their pillowcases, they |Then I sit on the edge of Miriam’s bed and let her read my f": {
+    "place": "miriam_bedroom",
+    "time": "night"
+   },
+   "Then take the pillowcase off the mirror |I go into the hall. I stand in front of the mirror in its pi": {
+    "place": "miriam_house_mirrors",
+    "time": "night"
+   }
+  },
+  "32": {
+   "|On the sixth day the money runs out.": {
+    "place": "ezequiel_van"
+   },
+   "He has not slept in fifty years, and on |Sor Lotería gets on at the church of San Judas at nine in th": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "This morning the ninth ticket goes to th|The Bird Seller gets on at the foot of the spice row at half": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "The parrots go quiet for the rest of the|The wrestlers get on at the foot of La Torre Hueca at noon.": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "The man who was paid gets off at the sto|The Ice Boy steps aboard at the second stop in the afternoon": {
+    "place": "ezequiel_van",
+    "time": "day"
+   },
+   "She draws it in the back of the book, un|We pass them all again that night, as the sixth day runs dow": {
+    "place": "ezequiel_van",
+    "time": "night"
+   }
+  },
+  "33": {
+   "|The machines came into the grove before light, yellow and pa": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "On a stump at the edge of the grove the |The Mother’s Tree stood at the center of the grove the way t": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "That morning she was not staring. That m|The sisters had gone already. They had clawed and beaked the": {
+    "place": "mothers_tree_grove"
+   },
+   "The one in the cage she had seen. The ot|The men with the machines wore orange. They spoke into their": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "One of them came close. He was the man w|A bird’s life is unsubtle and mean and their song is ever sw": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "Then the Cantora stopped singing and fle|The first machine touched the Mother’s Tree, and the tree di": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "Around the trunk the other birds of the |This is the part the grove still tells.": {
+    "place": "mothers_tree_grove",
+    "time": "dawn"
+   },
+   "It was not a peck. It was not the tap on|Gris fell.": {
+    "place": "roads_of_the_air",
+    "time": "dawn"
+   },
+   "They were not where she had thought they|She flew. Not well. Not east. Up.": {
+    "place": "roads_of_the_air",
+    "time": "dawn"
+   },
+   "On his stump at the edge of the grove th|On the first afternoon, before she had learned anything, she": {
+    "place": "la_hondonada_lanes",
+    "time": "day"
+   },
+   "In the middle of the hollow there was a |The first night she slept on the roof of a laundromat.": {
+    "place": "laundromat_roof",
+    "time": "night"
+   },
+   "She ate nothing. She did not know yet wh|On the second day she flew badly from roof to roof across th": {
+    "place": "city_rooftops",
+    "time": "day"
+   },
+   "She learned the roofs. Tin roofs, which |She flew over the market. She looked down into it from above": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "Then a hawk came out of the white sky ov|She landed, eventually, after two days and a night of flying": {
+    "place": "costilla_deck_edge"
+   }
+  },
+  "34": {
+   "|The trucks came under La Costilla an hour before dawn on the": {
+    "place": "la_costilla",
+    "time": "dawn"
+   },
+   "And up on the hill above the city, as th|The trucks went. The light came. Torso lay in the drain and ": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "Nobody looks in a scrap cart, he told th|They went across the city like that, for the whole of the mo": {
+    "place": "wilmer_scrap_cart",
+    "time": "day"
+   },
+   "They went across the city like that, for|El Cementerio de Ascensores is a barrio built from the eleva": {
+    "place": "cementerio_de_ascensores",
+    "time": "day"
+   },
+   "Then he went away up the hill with his c|It was an empty car at the bottom of the stack, near the sta": {
+    "place": "empty_elevator_car",
+    "time": "day"
+   },
+   "That evening a girl of about Lupe’s age |At midnight the car began to hum.": {
+    "place": "empty_elevator_car",
+    "time": "night"
+   }
+  },
+  "35": {
+   "|Exposure: the whole afternoon.": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "She took the camera. She went down.|Poblano was wrong all the way down. The candle shops had the": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "Exposure: 1/125. Subject: none. Shutter |The market was open and nobody was buying. People stood at t": {
+    "place": "mercado_de_abajo",
+    "time": "day"
+   },
+   "Her mother’s theory had a second part, w|La Hondonada is a sunken barrio at the bottom of the valley,": {
+    "place": "la_hondonada_lanes",
+    "time": "day"
+   },
+   "The one at the edge. Doña Eulalia did no|Exposure: 1 second. Subject: a lane in La Hondonada, childre": {
+    "place": "la_hondonada_square",
+    "time": "day"
+   },
+   "At five the light went. She closed the s|She developed it that night. It took her an hour to get the ": {
+    "place": "darkroom",
+    "time": "night"
+   }
+  },
+  "36": {
+   "|Page 74. Draft. I did not plan to write this. It came out of": {
+    "place": "first_lake_tree"
+   },
+   "Note: the last two pages are in my hand.|Page 75. Draft.": {
+    "place": "house_kitchen",
+    "time": "dawn"
+   },
+   "Write that down too, he said, without tu|Page 76. Draft.": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "The street of the bookbinders goes down |At the bottom, by the square, there is a shop that sells can": {
+    "place": "candle_shop",
+    "time": "day"
+   },
+   "Note: I left the seventh line empty. It |Letter, on the hall table. I sat up all night by the door to": {
+    "place": "house_hall",
+    "time": "night"
+   }
+  },
+  "37": {
+   "|The flowers come every year on the date, white roses, a grea": {
+    "place": "miriam_house_mirrors",
+    "time": "day"
+   },
+   "The flowers come every year on the date,|Before I go, Miriam reads my face.": {
+    "place": "miriam_bedroom",
+    "time": "day"
+   },
+   "Not yet.|The clinic beside the overpass has two doors. The front, whe": {
+    "place": "black_car",
+    "time": "day"
+   },
+   "Miriam was right. I would know that smel|Dr. Celestino has not changed. That is the horror of it. He ": {
+    "place": "celestino_office",
+    "time": "day"
+   },
+   "In the corner the quiet one smiles at me|I tell them I need to think. They say of course. They say I ": {
+    "place": "clinic_rest_room",
+    "time": "day"
+   },
+   "I spit the pill into my scarf. Then I ta|The corridor goes on past my room, past a fire door, into a ": {
+    "place": "clinic_cot_ward",
+    "time": "day"
+   },
+   "They go out.|I go back to my room. I lie on the bed with my eyes open, un": {
+    "place": "clinic_rest_room",
+    "time": "dusk"
+   }
+  },
+  "38": {
+   "|RUTA 99. REGIONAL RUN. REVISED. El Peñón (road closed) / Cum": {
+    "place": "herminia_kitchen",
+    "time": "day"
+   },
+   "They took the old road. Not the highway,|The old road begins as if it had been expecting them.": {
+    "place": "old_road_shoulder",
+    "time": "day"
+   },
+   "For them, said his father. They all got |The jungle begins all at once.": {
+    "place": "old_road_jungle",
+    "time": "day"
+   },
+   "Yaya stopped.|There was a gap in the trees on the left, where a landslip h": {
+    "place": "green_bowls",
+    "time": "day"
+   },
+   "The bird with the three rising notes fol|When they came out on the far side, at dusk, on the edge of ": {
+    "place": "valley_edge",
+    "time": "dusk"
+   },
+   "Yaya did not slow down.|They came into the city at nine. The streets were full and s": {
+    "place": "lavanderia_sydney",
+    "time": "night"
+   }
+  },
+  "39": {
+   "|FARMACIA KALB. DELIVERY LOG. DAY 7. 07:30. No clinic parcels": {
+    "place": "farmacia_kalb",
+    "time": "day"
+   },
+   "07:50. Sra. Paredes, Poblano. Blood pres|La Costilla was gone.": {
+    "place": "la_costilla",
+    "time": "day"
+   },
+   "09:40. Doña O. Trucks. 4. Children aslee|At noon he went to his father’s stall, because it was noon a": {
+    "place": "father_stall",
+    "time": "day"
+   },
+   "12:10. Papa. 1 arepa. Paid (not by me). |Señor Kalb left the pharmacy at six every evening to drink i": {
+    "place": "farmacia_kalb",
+    "time": "night"
+   },
+   "The pharmacy at night was a different bu|Kalb’s office was a cupboard behind the dispensary, with a d": {
+    "place": "kalb_office",
+    "time": "night"
+   }
+  },
+  "40": {
+   "|The map, as of Day 8. Drawn on the inside of a cigarette car": {
+    "place": "ofelia_cart",
+    "time": "day"
+   },
+   "Up, he said.|He did his shopping first, because a boy who goes up anythin": {
+    "place": "market_kiosk",
+    "time": "day"
+   },
+   "He had six coins left from before the tr|Then he went round the end of the fence.": {
+    "place": "vialsol_fence",
+    "time": "day"
+   },
+   "The trunk came down from the raw stump o|Torso had never climbed a tree. He climbed this one.": {
+    "place": "fallen_tree",
+    "time": "day"
+   },
+   "Somewhere along the way the inner tube o|At dusk he came out of the leaves of the crown onto the deck": {
+    "place": "costilla_deck_edge",
+    "time": "dusk"
+   },
+   "He ate one of the bananas. He kept the o|The bird landed just after dark.": {
+    "place": "costilla_deck_edge",
+    "time": "night"
+   }
+  },
+  "41": {
+   "Exposure: one night, no camera.|She did not take a photograph that night. It was the first n": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "He came to her room at midnight. He had |Not to his office. To the music room. To the piano.": {
+    "place": "music_room",
+    "time": "night"
+   }
+  },
+  "42": {
+   "|You think we are a van. We are a van. We are also older than": {
+    "place": "the_van"
+   },
+   "Six seats. Six fares. Six bodies. And th|On the eighth night the fever peaks, and we drive.": {
+    "place": "the_van",
+    "time": "night"
+   },
+   "On the back bench the Sleeping Salesman |Don Ezequiel has not slept since the night of the old parade": {
+    "place": "sin_nombre_red_light",
+    "time": "night"
+   },
+   "That is fifty years. We have carried him|The Ice Boy gets on at three in the morning at the foot of t": {
+    "place": "the_van",
+    "time": "night"
+   },
+   "It’s nearly time, he says.|He gets off at the next stop, which is the foot of the new h": {
+    "place": "vialsol_fence",
+    "time": "night"
+   },
+   "We watch the Ice Boy climb toward them u|At dawn, at the stand on Avenida Sin Nombre, Don Ezequiel tu": {
+    "place": "the_van",
+    "time": "dawn"
+   }
+  },
+  "43": {
+   "He had not been home for two nights. He |The shoe repairer’s shutter was down. It was never down at t": {
+    "place": "stuttgart_rooms",
+    "time": "day"
+   },
+   "He went out of his own window.|You can cross half of the old market quarter of Por Puesto w": {
+    "place": "market_quarter_roofs",
+    "time": "day"
+   },
+   "Then he was over. Then he was running al|There were forty of them, in rows on planks laid across tres": {
+    "place": "saint_shop_courtyard",
+    "time": "day"
+   },
+   "Stuttgart minded the Dolorosas. He went |She took one look at him and put the lollipop in her pocket.": {
+    "place": "benavides_pharmacy",
+    "time": "day"
+   },
+   "Your father, said Dra. Benavides, is the|Three streets. He walked them the way you walk in a dream wh": {
+    "place": "poblano_candle_street",
+    "time": "day"
+   },
+   "Then it was gone up the hill, and the ye|The brass hand on the yellow door was a woman’s hand holding": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "He went in. She shut the yellow door beh|The hall was books. The walls were books, going up into the ": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "Put the kettle on, Maribel, he said. He’|The kitchen was at the back of the house, down two steps, wi": {
+    "place": "house_kitchen",
+    "time": "day"
+   }
+  },
+  "44": {
+   "RUTA 99. HOMECOMING SHOW. CANCELLED. (Re|Stuttgart’s text came at noon on the ninth day, while Timtam": {
+    "place": "laundromat_yard",
+    "time": "day"
+   },
+   "Yellow door, Poblano. Brass hand. Come a|He read it three times. Then he got up and went into the lau": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   },
+   "Bring nothing you’d mind losing, so he b|He walked. It was twenty minutes from Calle Vidrio to Poblan": {
+    "place": "timtam_walls",
+    "time": "day"
+   },
+   "So they have to, he had said to a kid on|The professor’s house was dark inside and smelled of glue an": {
+    "place": "house_kitchen",
+    "time": "day"
+   },
+   "He’s writing everyone down, said the wom|Stuttgart told it from the beginning. The boxes that weighed": {
+    "place": "house_kitchen",
+    "time": "day"
+   },
+   "Encore: none. We’ll be gone.|He walked home the same way, past the white rectangles, in t": {
+    "place": "calle_vidrio_pavement",
+    "time": "day"
+   }
+  },
+  "45": {
+   "Page 91. Draft.|Everyone looks in the piano. The letter was right. I looked ": {
+    "place": "house_hall"
+   },
+   "Page 92. Draft.|I walked. I have been in this city nine days and I have not ": {
+    "place": "poblano_descent"
+   },
+   "Poblano to Calle Vidrio is a descent, li|On Calle Vidrio, opposite a laundromat with a hand-painted s": {
+    "place": "calle_vidrio_pavement"
+   },
+   "The house on Calle Vidrio is narrow and |Everyone in this city knows that about me, and I have told n": {
+    "place": "miriam_house"
+   },
+   "Note: I counted the lines four times by |The photograph was the last thing in the board. A print, eig": {
+    "place": "miriam_house"
+   },
+   "Take the rest to his daughter, she said.|Letter, on the hall table when I got back. I was gone three ": {
+    "place": "house_hall"
+   }
+  },
+  "46": {
+   "|They have hung a mirror in my room at the clinic, and I have": {
+    "place": "clinic_room"
+   },
+   "At night I walk.|The clinic is a house that has eaten other houses. You can f": {
+    "place": "clinic_green_corridor",
+    "time": "night"
+   },
+   "There are other things in the old house.|The records room is at the end of the green corridor. It is ": {
+    "place": "clinic_records_room",
+    "time": "night"
+   },
+   "A pillowcase of sixty-one children weigh|The children’s ward is long and dim and very quiet. There is": {
+    "place": "clinic_childrens_ward",
+    "time": "night"
+   },
+   "As the ward door swung to behind me I he|Lupe was heavier than she looked and lighter than she should": {
+    "place": "clinic_back_gate",
+    "time": "night"
+   },
+   "The guard at the back gate was a Plancha|It is a long way from the clinic to Calle Vidrio on foot wit": {
+    "place": "avenida_sin_nombre",
+    "time": "night"
+   },
+   "A por puesto passed us going down the hi|I carried Lupe up Calle Vidrio in the dark, past the laundro": {
+    "place": "miriam_house",
+    "time": "night"
+   }
+  },
+  "47": {
+   "|The map, as of Day 10. Drawn on the back of the clinic flyer": {
+    "place": "costilla_deck_edge",
+    "time": "day"
+   },
+   "The map, as of Day 10. Drawn on the back|A boy with no legs on top of a highway that isn’t finished i": {
+    "place": "costilla_deck_edge",
+    "time": "dawn"
+   },
+   "At the end of the new road, past the gap|They came all day, up the trunk of the fallen tree, which le": {
+    "place": "costilla_deck_edge",
+    "time": "day"
+   },
+   "So that was where Lupe was, then. Not in|At five o’clock Doña Ofelia came.": {
+    "place": "costilla_deck_edge",
+    "time": "day"
+   },
+   "They were tired.|The trouble with being hunted by people who want you asleep ": {
+    "place": "costilla_deck_edge",
+    "time": "night"
+   },
+   "He didn’t know why he said it. He felt i|Around three in the morning the city lights began to go out ": {
+    "place": "costilla_deck_edge",
+    "time": "night"
+   }
+  },
+  "48": {
+   "Exposure: forty minutes a page. Twenty-t|The darkroom was her mother’s, and for six years Maribel had": {
+    "place": "darkroom"
+   },
+   "The darkroom was her mother’s, and for s|Mark brought the leaves at dusk. He came in through the yell": {
+    "place": "house_kitchen",
+    "time": "dusk"
+   },
+   "I’m going to, she said. Twenty-two times|On the night of Day 9 she took the calendar down.": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "It passed. Most things do, if you give t|A copy photograph should be quick. A flat page, even light, ": {
+    "place": "darkroom"
+   },
+   "She did not think about it now. She thou|Her father came down at one in the morning with two coffees.": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "Exposure: forty minutes. Leaf three.|In the bottom right-hand corner of the third leaf, very smal": {
+    "place": "darkroom"
+   },
+   "The ninth leaf was the tunnel and the la|There was one shop in Por Puesto that still sold paper for t": {
+    "place": "fermin_stationers",
+    "time": "day"
+   },
+   "She came in for a box and I didn’t have |Maribel carried the paper home through Poblano in the white ": {
+    "place": "poblano_candle_street",
+    "time": "day"
+   },
+   "Exposure: forty minutes. Leaf fourteen.|She noticed it on the fourteenth leaf, the one with the clin": {
+    "place": "darkroom"
+   }
+  },
+  "49": {
+   "So I made my rounds.|I took a real order to the Ministry of Roads, two cheese and": {
+    "place": "ministry_of_roads",
+    "time": "day"
+   },
+   "Grey. Two shirts. Been parked across the|I took a real order to the sisters at the market, the tomato": {
+    "place": "market_row_c",
+    "time": "day"
+   },
+   "12:40. Note: Lunch. Ate standing up. Car|My father did not look up from the grill. He never does. He ": {
+    "place": "father_stall",
+    "time": "day"
+   },
+   "By dark there were three cars and a moto|At 22:40 I went into the market.": {
+    "place": "market_alleys",
+    "time": "night"
+   },
+   "Through the back of the fishmonger’s ten|This is where in the films the hero does something with the ": {
+    "place": "market_avenue",
+    "time": "night"
+   },
+   "He waved me on.|23:02. Delivered, TropiArepa, front counter. Recipient: Y., ": {
+    "place": "tropiarepa",
+    "time": "night"
+   },
+   "23:10. Note to self: Papa, the scale in |Timtam came out through the kitchen door with paint already ": {
+    "place": "tropiarepa",
+    "time": "night"
+   }
+  },
+  "50": {
+   "The power tonight was eleven cans of spr|They loaded in at half past eleven, in the TropiArepa kitche": {
+    "place": "tropiarepa",
+    "time": "night"
+   },
+   "Timtam did not join in. He was reading t|Maribel had printed the ledger pages in her mother’s darkroo": {
+    "place": "tropiarepa",
+    "time": "night"
+   },
+   "Nena left the light on, said Timtam. And|The market at two in the morning is a different country. The": {
+    "place": "butchers_wall",
+    "time": "night"
+   },
+   "Doesn’t matter. It rhymes. Timtam shook |The clinic was the dangerous one, and they did it fastest.": {
+    "place": "clinic_front_steps",
+    "time": "night"
+   },
+   "No, said Yaya. She’s been waiting for so|The pineapple took twenty minutes. He had painted it twice i": {
+    "place": "tropiarepa",
+    "time": "night"
+   },
+   "This is not art. This is a receipt.|They did the highway pillars last, at the hour before the sk": {
+    "place": "costilla_pillars",
+    "time": "dawn"
+   }
+  },
+  "51": {
+   "|The boy with no legs had come down the fallen tree in the da": {
+    "place": "costilla_pillars",
+    "time": "dawn"
+   },
+   "She knew that wind. The Cantora had sung|Birds do not think about their sisters. Birds think about se": {
+    "place": "costilla_pillars",
+    "time": "dawn"
+   },
+   "She left the boy’s shoulder. He made a n|In the nest they had been four. Four eggs, four chicks, four": {
+    "place": "mothers_tree"
+   },
+   "When the four of them climbed down out o|The city from the air at dawn is not the city from the groun": {
+    "place": "city_from_air",
+    "time": "dawn"
+   },
+   "The cats are everywhere and nowhere. You|Over the market the east wind caught her under the wings and": {
+    "place": "mothers_tree_stump",
+    "time": "dawn"
+   },
+   "Then she let the wind turn her again, an|The Bird Seller keeps his stall at the far end of the market": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "The three-note song stopped.|The Bird Seller has two hands, and the birds in his wall kno": {
+    "place": "bird_seller_stall"
+   },
+   "The birds in the wall had learned the wo|Cages in Por Puesto are not locked. Why would you lock a cag": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "The young grey bird hooked her beak unde|She did not open her sister’s cage first. Her sister’s cage ": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "The twelfth door was her sister’s.|The Minister came at the eighth door.": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "He was a patient cat. He could wait for |Her sister did not come out.": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "Then her sister hopped once, onto the si|They went up together, the two of them, straight up, the way": {
+    "place": "bird_seller_stall",
+    "time": "dawn"
+   },
+   "The hook would come undone in time. Hook|What happened next the market would tell for years.": {
+    "place": "butchers_wall",
+    "time": "dawn"
+   },
+   "Nobody painted the walls that morning. Y|From the top of a wall, the people are small and they all lo": {
+    "place": "butchers_wall",
+    "time": "dawn"
+   },
+   "A woman lifted a small girl up, under th|The young grey bird and her sister did not sit on the walls.": {
+    "place": "costilla_pillars",
+    "time": "dawn"
+   }
+  },
+  "52": {
+   "|We ran the first route of Day 12 the way we have run it for ": {
+    "place": "the_van",
+    "time": "dawn"
+   },
+   "We ran the first route of Day 12 the way|Before the first route there is always the reading of the bo": {
+    "place": "van_depot",
+    "time": "dawn"
+   },
+   "Then she closed the book and stood up in|And at the first stop, the market, nobody got in.": {
+    "place": "market_stop",
+    "time": "dawn"
+   },
+   "Nobody laughed at the last one. That is |We read it too. We have read every wall in this city. We rea": {
+    "place": "market_stop",
+    "time": "dawn"
+   },
+   "One paid with a note so large that La Co|At the Calle Vidrio stop a woman with a face that language h": {
+    "place": "the_van",
+    "time": "dawn"
+   },
+   "At La Costilla we stopped for the wrestl|Los Gemelos Calavera have ridden with us for thirty years. T": {
+    "place": "the_van",
+    "time": "dawn"
+   },
+   "The debts Los Gemelos Calavera settle, i|At Los Mil Escalones the figure who rides at the end was wai": {
+    "place": "escalones_foot",
+    "time": "day"
+   },
+   "It lowered its hand. It did not leave.|On the dashboard the saints turned, all three of them, with ": {
+    "place": "the_van",
+    "time": "day"
+   }
+  },
+  "53": {
+   "|On the eve of a parade the masks come out of the cellar unde": {
+    "place": "van_depot",
+    "time": "dusk"
+   },
+   "That is twenty-two.|The twenty-third hook is at the end of the row, nearest to o": {
+    "place": "van_depot",
+    "time": "dusk"
+   },
+   "The twenty-third hook is at the end of t|We were there. We were new that year, white the way milk is ": {
+    "place": "escalones_foot",
+    "time": "night"
+   },
+   "He has not closed them since. We have no|After that parade the mask was not put back on its hook. The": {
+    "place": "van_depot",
+    "time": "dusk"
+   }
+  },
+  "54": {
+   "|For four years I have gone the long way round Barrio Espejo.": {
+    "place": "chupa_long_way"
+   },
+   "A city is a house with a thousand mirror|The houses there are faced with mirrored glass. Some rich ma": {
+    "place": "barrio_espejo"
+   },
+   "The glass is old now. It has cracked in |On the eve of the parade Miriam put a mask in my hands.": {
+    "place": "miriam_house"
+   },
+   "On the eve of the parade Miriam put a ma|It came out of the DESFILE box in her hall cupboard, the one": {
+    "place": "miriam_house"
+   },
+   "You know what. Go to Barrio Espejo. I’ll|First I took the girl back to her road.": {
+    "place": "miriam_house",
+    "time": "day"
+   },
+   "He looks back, said Lupe. Up. With his c|At the foot of the on-ramp under La Costilla the dusk was co": {
+    "place": "costilla_pillars",
+    "time": "dusk"
+   },
+   "I stood at the foot of the ramp for a lo|I walked to Barrio Espejo in the mask at dusk. I walked stra": {
+    "place": "carnival_eve_streets",
+    "time": "dusk"
+   },
+   "Then I turned into the glass street.|There were a hundred of me.": {
+    "place": "barrio_espejo",
+    "time": "dusk"
+   },
+   "I took the mask off.|I am not going to describe what I saw. I have spent four yea": {
+    "place": "barrio_espejo",
+    "time": "dusk"
+   },
+   "Then she went back across the glass road|I got home after dark. Miriam was where I had left her. She ": {
+    "place": "miriam_house",
+    "time": "night"
+   }
+  },
+  "55": {
+   "The map, as of the night of Day 12. The |Day 12 on the deck was long and hot and hungry, and nobody s": {
+    "place": "costilla_deck_edge",
+    "time": "day"
+   },
+   "It sat where it had sat since Day 10, on|The trucks came at four in the afternoon with the last secti": {
+    "place": "costilla_deck_edge",
+    "time": "day"
+   },
+   "Torso divided it into fourteen pieces. H|Lupe says he was born on the board. She says it the way she ": {
+    "place": "placido_lean_to"
+   },
+   "He still has the can. There is not much |He oiled the wheels at dusk, on the deck, with the last of i": {
+    "place": "costilla_deck_edge",
+    "time": "dusk"
+   },
+   "Still going.|At dusk the city lit its carnival lamps.": {
+    "place": "costilla_deck_edge",
+    "time": "dusk"
+   },
+   "Torso took the marker out of his strap a|They went in a line, the way they cross the avenue. Torso fi": {
+    "place": "new_road",
+    "time": "night"
+   },
+   "The Hermit, he shouted, as Torso went pa|They rode it until the moon was over the mountain. Up and do": {
+    "place": "new_road",
+    "time": "night"
+   }
+  },
+  "56": {
+   "|DELIVERY LOG. Day 13. Rider: S. (off shift. Personal.)": {
+    "place": "papas_sausage_stand",
+    "time": "dawn"
+   },
+   "I took the apron off the hook and put it|07:30. Dra. Benavides. Pharmacy, Poblano. Delivered: nothing": {
+    "place": "benavides_pharmacy",
+    "time": "day"
+   },
+   "It found you, said Dra. Benavides, on a |09:15. The market. Delivered: the plan.": {
+    "place": "market_row_c",
+    "time": "day"
+   },
+   "14:20. Note: Timtam’s truck. A flatbed f|15:05. Note: Went to the stand. Shutter up. Papa awake, in t": {
+    "place": "papas_sausage_stand",
+    "time": "day"
+   },
+   "16:40. The parade leaves the cathedral. |17:30. Note: In position. Corner of the avenue, by the lamp ": {
+    "place": "avenue_ribbon_onramp"
+   },
+   "17:30. Note: In position. Corner of the |At six o’clock I stood on the corner of the avenue with no n": {
+    "place": "avenue_ribbon_onramp",
+    "time": "dusk"
+   }
+  },
+  "57": {
+   "|Written by Timtam on the back of eleven TropiArepa receipts,": {
+    "place": "avenue_ribbon_onramp"
+   }
+  },
+  "58": {
+   "|A bird does not see the colors you see. A bird sees more of ": {
+    "place": "sky_over_avenue",
+    "time": "dusk"
+   },
+   "On the evening of the parade, flying ove|In the grove it had been on the leaves.": {
+    "place": "grove_canopy"
+   },
+   "She had not thought the city had paths o|Not the walls. The gold on the walls was gold to her as it w": {
+    "place": "sky_over_avenue",
+    "time": "dusk"
+   },
+   "The dogs of the avenue had threads that |And on the cathedral roof, on the ridge between the two bell": {
+    "place": "cathedral_roof",
+    "time": "dusk"
+   },
+   "He had come down from the grove when the|The people’s threads were not all the same, either.": {
+    "place": "sky_over_avenue",
+    "time": "dusk"
+   },
+   "But the seventh thread lay very close to|At the foot of the ramp, beside the stump, with its engine o": {
+    "place": "mothers_tree_stump",
+    "time": "dusk"
+   },
+   "She did one thing because of them.|She flew up the new road to where the boy was waiting, and l": {
+    "place": "new_road_deck",
+    "time": "dusk"
+   },
+   "The young grey bird did not sing it for |The drums came up the avenue like weather.": {
+    "place": "sky_over_avenue",
+    "time": "dusk"
+   }
+  },
+  "59": {
+   "|Exposure: from the first drum to the fall of the ribbon. Abo": {
+    "place": "tropiarepa_roof"
+   },
+   "The roof of TropiArepa is flat and tarre|That had been at three, in the kitchen, with the flat-top al": {
+    "place": "tropiarepa",
+    "time": "day"
+   },
+   "Maribel had not known about the hat shop|She set the tripod on the parapet and weighted its legs with": {
+    "place": "tropiarepa_roof",
+    "time": "day"
+   },
+   "They were going into the picture.|Nena came up the ladder at a quarter past six with a plate o": {
+    "place": "tropiarepa_roof",
+    "time": "dusk"
+   }
+  },
+  "60": {
+   "|Page 140. Draft. Written the night before the parade, Day 12": {
+    "place": "house_hall",
+    "time": "night"
+   },
+   "The house was quiet when I left. There w|The city was tuning up. That is the only word for it. On the": {
+    "place": "poblano_street",
+    "time": "night"
+   },
+   "The city was tuning up. That is the only|I took a van to the foot of the mountain. Not ours. Ours was": {
+    "place": "footballer_van",
+    "time": "night"
+   },
+   "Page 141. Draft.|The station at the bottom was dark and unlocked. A turnstile": {
+    "place": "ojo_cable_station",
+    "time": "night"
+   },
+   "On the wall beside the turnstile there w|I got in. The door closed. The car rose.": {
+    "place": "ojo_cable_car",
+    "time": "night"
+   },
+   "The car went into cloud. The bulb buzzed|At the top the door opened onto a lobby.": {
+    "place": "hotel_cumbre_lobby",
+    "time": "night"
+   },
+   "I do not remember going back down. I rem|At the bottom the turnstile turned for me without a coin. Th": {
+    "place": "barrios_carnival_night",
+    "time": "night"
+   },
+   "At the bottom the turnstile turned for m|When I got back to the house in Poblano it was nearly dawn a": {
+    "place": "professor_library",
+    "time": "dawn"
+   }
+  },
+  "61": {
+   "|And at the top of the on-ramp where the new highway rose out": {
+    "place": "avenue_ribbon_onramp",
+    "time": "dusk"
+   }
+  },
+  "62": {
+   "|A city after carnival smells of the same three things everyw": {
+    "place": "avenue_ribbon_onramp",
+    "time": "dawn"
+   },
+   "We will tell you what we saw, and what t|We saw some of the night. Not much. A van sees what passes i": {
+    "place": "mothers_tree_stump",
+    "time": "night"
+   },
+   "The woman nodded and went on. We did not|At the cathedral the masks were back on their hooks. Twenty-": {
+    "place": "cathedral_steps",
+    "time": "dawn"
+   },
+   "The gold names were still on the walls. |At the foot of the cathedral steps Los Gemelos Calavera were": {
+    "place": "the_van",
+    "time": "dawn"
+   },
+   "Four, said La Colectora, from the door, |As we pulled away from the market stop we passed Row C, and ": {
+    "place": "market_row_c",
+    "time": "dawn"
+   },
+   "It was the price. One price. For the fir|At the lip of La Hondonada, where the road tips down into th": {
+    "place": "la_hondonada_lip",
+    "time": "dawn"
+   },
+   "Nobody waved. Nobody was at the windows.|At Calle Vidrio nobody got in. But the laundromat was open, ": {
+    "place": "lavanderia_sydney",
+    "time": "dawn"
+   },
+   "La Colectora leaned out of the door as w|At the corner of the Clínica del Puente the doors were stand": {
+    "place": "clinica_del_puente",
+    "time": "dawn"
+   },
+   "Nobody had seen Dr. Celestino since the |At La Costilla the road was open.": {
+    "place": "new_road_deck",
+    "time": "dawn"
+   },
+   "The old woman lifted her ladle, a little|At Los Mil Escalones, the stop at the bottom of the three hu": {
+    "place": "escalones_foot",
+    "time": "dawn"
+   },
+   "And Don Ezequiel, for the first time in |We will tell you, now that he cannot hear us, why he stopped": {
+    "place": "hat_shop_corner",
+    "time": "night"
+   },
+   "That is our version. He tells it differe|We did not move. La Colectora sat on the step with her pouch": {
+    "place": "the_van",
+    "time": "dawn"
+   }
+  },
+  "63": {
+   "|The stand on the avenue with no name is where the vans of Po": {
+    "place": "the_stand",
+    "time": "dawn"
+   },
+   "So it’s today, he said.|Payday came up the avenue around us like a tide coming in ov": {
+    "place": "the_stand",
+    "time": "day"
+   },
+   "This morning, for the first time any of |The other riders came, as they do on payday, and paid, and g": {
+    "place": "the_van",
+    "time": "day"
+   },
+   "The Widow of Seven Weddings got in at th|We took her. It is on the Calle de los Plateros, it turns ou": {
+    "place": "widow_blue_door",
+    "time": "day"
+   },
+   "We took her. It is on the Calle de los P|The Sleeping Salesman woke up.": {
+    "place": "the_van",
+    "time": "day"
+   },
+   "The Bird Seller got in at the gate with |All morning La Colectora kept her fare book open on her knee": {
+    "place": "the_stand",
+    "time": "day"
+   }
+  },
+  "64": {
+   "|The map, final version. Pinned to the guardrail at the top o": {
+    "place": "new_road_deck",
+    "time": "dawn"
+   },
+   "The two grey birds slept on the guardrai|The first mother came up the ramp at seven.": {
+    "place": "new_road_deck",
+    "time": "day"
+   },
+   "It said FAST, said Lupe. It still says i|The van came up the avenue at a quarter past eleven, from th": {
+    "place": "avenue_ribbon_onramp",
+    "time": "day"
+   },
+   "Then she wrote something in her exercise|They lifted him in. The front seat, the one beside Don Ezequ": {
+    "place": "the_van",
+    "time": "day"
+   }
+  },
+  "65": {
+   "|DELIVERY LOG. Day 14. Rider: S. Final entry.": {
+    "place": "papas_sausage_stand"
+   },
+   "I have been delivering ever since. I did|06:30. The city’s out with white paint. Every wall in the ma": {
+    "place": "butchers_wall",
+    "time": "day"
+   },
+   "It didn’t matter. I’ll tell you why it d|07:10. Every lamp post on the avenue has a photograph taped ": {
+    "place": "avenue_ribbon_onramp",
+    "time": "day"
+   },
+   "I don’t know who did it. Timtam says it |07:25. Kalb’s. Stood in front of the shutter for the length ": {
+    "place": "farmacia_kalb",
+    "time": "day"
+   },
+   "WHO PAID FOR THE ROAD: You did. Every pe|09:00. Papa.": {
+    "place": "papas_room_upstairs",
+    "time": "day"
+   },
+   "Then he got up and went downstairs and o|09:20. Note: at the counter he made one bratwurst arepa, fol": {
+    "place": "papas_sausage_stand",
+    "time": "day"
+   },
+   "09:35. Note: FUSSION. One S too many. I |10:05. Market, Row C. The scooter.": {
+    "place": "market_row_c",
+    "time": "day"
+   },
+   "10:40. Note: on foot. I don’t know how t|11:05. Calle Vidrio. The laundromat. Waited outside.": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   },
+   "Timtam came out and kissed the top of he|11:30. Pickup. Market gate. Two passengers.": {
+    "place": "the_van",
+    "time": "day"
+   }
+  },
+  "66": {
+   "|Miriam decided in the night.": {
+    "place": "miriam_house",
+    "time": "night"
+   },
+   "I woke at four because the house was qui|I went down. She was sitting at the kitchen table in her coa": {
+    "place": "miriam_kitchen",
+    "time": "night"
+   },
+   "My mother won’t see me.|I had gone home once. Four years ago, eight weeks after the ": {
+    "place": "coast_mothers_door"
+   },
+   "She did not close the door. I want to be|Your mother hasn’t seen you. That’s not the same. She turned": {
+    "place": "miriam_kitchen",
+    "time": "night"
+   },
+   "I knew you in this house, said Miriam. T|When it was light I uncovered the mirrors.": {
+    "place": "miriam_house",
+    "time": "dawn"
+   },
+   "The towel stayed folded on the bathroom |At ten I took the key two doors down to the laundromat. The ": {
+    "place": "lavanderia_sydney",
+    "time": "day"
+   },
+   "My son’s going today too, she said. On t|In the hall, on the way out, Miriam stopped by the mirror. I": {
+    "place": "miriam_house",
+    "time": "day"
+   },
+   "Good, said Miriam. That’s what I thought|The van came up Calle Vidrio a little before noon, with the ": {
+    "place": "the_van",
+    "time": "day"
+   }
+  },
+  "67": {
+   "|Exposure: none. For once she did not open the shutter. She o": {
+    "place": "darkroom",
+    "time": "night"
+   },
+   "Then she sat on the stool under the red |Her father had been at his workbench all night.": {
+    "place": "professor_library",
+    "time": "day"
+   },
+   "They did not hug, because they are not a|The van was there. The girl in the doorway held out her hand": {
+    "place": "the_van",
+    "time": "day"
+   }
+  },
+  "68": {
+   "|A roof rack is a good place for a bird. It is high, so cats ": {
+    "place": "van_roof_rack",
+    "time": "day"
+   },
+   "At the market it took two more, and the |The market from a roof rack is a field of blue. The tarps ov": {
+    "place": "market_tarps_above",
+    "time": "day"
+   },
+   "Then she stopped, in the middle of the t|At the street where the round machines turn behind the windo": {
+    "place": "van_roof_rack",
+    "time": "day"
+   },
+   "The van was not following the road. It w|In the old quarter of candles it took one more.": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "Then he lowered his head and went back t|And then something else sat down inside it that weighed almo": {
+    "place": "van_roof_rack",
+    "time": "day"
+   },
+   "The young grey bird felt the old Cantora|Then the van turned onto the road.": {
+    "place": "new_road_deck",
+    "time": "day"
+   },
+   "From the roof rack the road looked the w|They passed the stump of the Mother’s Tree in its square of ": {
+    "place": "mothers_tree_stump",
+    "time": "day"
+   },
+   "Somewhere in the branches, when the tree|The road climbed. The city fell away behind. The air changed": {
+    "place": "mountain_road_tunnel",
+    "time": "day"
+   },
+   "Then they turned, and went over the moun|It was a long way up.": {
+    "place": "mountain_cloud",
+    "time": "day"
+   },
+   "East had always turned out to be a fence|She flew east now, up over the green shoulder of the mountai": {
+    "place": "sea_beyond_mountain",
+    "time": "day"
+   }
+  },
+  "69": {
+   "|We have carried this city for fifty years. We know its weigh": {
+    "place": "the_van",
+    "time": "day"
+   },
+   "The boy in the front seat weighed what a|At the yellow door in Poblano we waited for the last fare.": {
+    "place": "poblano_street",
+    "time": "day"
+   },
+   "Seven fares. Six bodies. Full.|Nobody in the van said anything for two streets.": {
+    "place": "the_van",
+    "time": "day"
+   },
+   "No, she said. It’s the only one in here |We went up the on-ramp past the place where the ribbon had b": {
+    "place": "new_road_deck",
+    "time": "day"
+   },
+   "We will tell you what we saw, because th|We went over the stump of the Mother’s Tree, which is under ": {
+    "place": "highway_over_city",
+    "time": "day"
+   },
+   "The woman with the print on her knees lo|The road climbed. The city fell away.": {
+    "place": "mountain_road_tunnel",
+    "time": "day"
+   },
+   "Then he stepped aside, and we went on.|We went into the tunnel.": {
+    "place": "mountain_tunnel"
+   },
+   "Below us, down a long slope of jungle, w|Terminal Cielo is not a terminal. We had always thought it w": {
+    "place": "terminal_cielo",
+    "time": "day"
+   }
+  },
+  "70": {
+   "|Page 212. Draft.": {
+    "place": "music_room",
+    "time": "day"
+   },
+   "Page 213. Draft.|I walked through the house this afternoon, room by room, the": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "I walked through the house this afternoo|The darkroom under the stairs was open. It has never been op": {
+    "place": "darkroom",
+    "time": "day"
+   },
+   "The darkroom under the stairs was open. |In the kitchen there were cups. Seven of them, on the table ": {
+    "place": "house_kitchen",
+    "time": "day"
+   },
+   "In the kitchen there were cups. Seven of|The piano in the music room has its lid shut, and under the ": {
+    "place": "music_room",
+    "time": "day"
+   },
+   "Nothing happened. I want that on the rec|In the hall, on my way back up the stairs, I stopped at the ": {
+    "place": "house_hall",
+    "time": "day"
+   },
+   "Note: Do not explain the passenger. Ever|The professor is in the library, illuminating. He is doing t": {
+    "place": "professor_library",
+    "time": "day"
+   },
+   "Page 1. Final. Show everyone.|So. The light is going. Down in the street the vans are lini": {
+    "place": "professor_library",
+    "time": "dusk"
+   }
+  }
+ }
+}

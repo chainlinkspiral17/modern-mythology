@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch24_first_husband.jpg"
+   "src": "assets/backgrounds/vol8_fountain_terrace.jpg"
   },
   {
    "t": "hide",
@@ -65,6 +65,10 @@
    "text": "I don’t know. I think I was made to."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_alvarado_tire_brake.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She moved back to Larkspur Drive in April. Into her old room, with the window unit her father had fixed. Joel stayed at the Fountain Terrace."
   },
@@ -83,6 +87,10 @@
   {
    "t": "narrate",
    "text": "Ruth stopped coming to the shop. Her feet, she said. Joel knew it wasn’t her feet."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_fountain_terrace.jpg"
   },
   {
    "t": "narrate",
@@ -187,6 +195,10 @@
   {
    "t": "narrate",
    "text": "and who knew nothing about anything that wasn’t in front of her, and who he loved, and who loved him, and who never once in their life together closed a notebook when he came into a room."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_alvarado_tire_brake.jpg"
   },
   {
    "t": "narrate",

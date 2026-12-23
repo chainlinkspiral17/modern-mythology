@@ -114,6 +114,45 @@ chart of them running out over two hundred years. Draft 1 has:
   is 195,000 words of reading);
 - no pictures yet (see the backgrounds note above).
 
+**The reference (found 2026-12-23).** Andy: "scumm also has a lot of concept art
+on there … as well as videos." The Drive's `SCUMM` folder (2024,
+`1AjwbNY8mnnD3snY1AV4l9VfdLXlpBS_E`) holds Andy's **SCUMM Game Design Document**
+(`1DQkouKo7glmq2GnXbckCGi2J0PoAtOWypveG6wEUDO8`: "a circular journey to the
+psychedelic spiral center … It should feel like a fever dream of old-school
+VGA/SVGA and FMV graphic adventures of the 80s and 90s and just maybe early
+aughts"), ~96 concept stills (`stills`, `1wIQYcX1y96v_cI4KFW2rqGNBUTLVB8co`,
+prompt "scumm svga graphics lucasarts sierra graphic adventure …"; a few more in
+`modern mythology build001`) and five Runway batches animating them (`video`,
+`1C8vuvLcghiU9LqVfuSdEON0g738Qcbkx`). What they share: hand-pixelled SVGA
+painting, a limited palette with ordered dithering in skies and shadow, crisp
+dark outlines; deep indigo-and-violet nights lit by one warm yellow practical
+(a CRT, a lamp); coral-and-teal dithered dusks; fir, fog and weathered wood; a
+giant plaster crab on a green-board coast store; an attic of shelves round a
+knotted stone idol — uncanny, warm, a little psychedelic. These, not the vol 2
+VGA set, are the register; the `scumm` style in the roster says it in words.
+
+## Draft 3 — the places (2026-12-23)
+
+A picture per place, not per chapter. Four readers (one per part, on
+`lore/manuscripts/PLACES_BRIEF.md`) read the book for where each passage
+happens: 124 places, 480 arrivals, each place with the manuscript's own words
+for it (checked word for word) and the hour the text names. The two readers'
+names for one place were folded together (the sculptor's kitchen, the house on
+Larkspur, the pier). They live in `lore/manuscripts/vol8_scumm/places.json`;
+`manuscript_vn.py` puts the place's picture where the reader arrives (a `bg`
+node; the scene's opening picture when nothing has been said in it yet; a
+chapter's opening before its first named place shows that first place). The
+engine's place-change transitions (dissolve / fade / flash, from the text around
+it) play them. Every one of the 92 scenes now opens on a named place.
+
+One picture per place, painted at the hour the text most often visits it;
+another hour gets its own picture once the text goes there twice (137 pictures:
+124 places + 13 other hours). Until an hour's picture is made, the place's own
+picture stands in (GameEngine.hour_fallback). `manuscript_pictures.py` wrote
+them into the Hero Studio roster (tag `vol8 · BG · …`, style `scumm`, subject
+places, the manuscript's words as `canon`), most-visited first, for Andy to
+generate. Claude generates nothing.
+
 ## Open knots (flag, don't fix — the author's call)
 
 1. Dean's year: the text sends him "away to college in the fall of 1997"; the
@@ -166,6 +205,19 @@ chart of them running out over two hundred years. Draft 1 has:
    narrator voice is Andy's call. Cast keys come from the nameplates above.
 6. **Direction.** [mood:] / [shot:] / [air:] / [sfx:] cues, the LOOK, portraits.
 
+## Draft 4 targets
+
+1. **Pictures.** Andy generates the top of the list in Hero Studio (the
+   casting-house floor, the Missing Link counter, Larkspur's kitchen, the pier,
+   Hedda's kitchen, the farthest hall, the sculptor's yard …); then read each
+   against its passages in the game and re-word the ones that miss.
+2. **Weed the hours.** A windowless room (the casting-house pit, the stacks)
+   needs no second hour; drop those variants from the list, or make the hour a
+   [mood:] grade over one picture.
+3. **The 256-color pass** (Draft 2 target 3) over the generated pictures, so
+   every frame quantizes the same way.
+4. Everything else in the Draft 2 list still stands (music, voices, direction).
+
 ## Lessons
 
 - A Docs plain-text export loses italics; read the HTML export.
@@ -177,3 +229,6 @@ chart of them running out over two hundred years. Draft 1 has:
   looked right in samples and were wrong about one time in four (the quiet
   man's lines given to Pavel, a child's to the Analyst) — narration calls
   people by descriptors a name table cannot see.
+- Readers in parallel name the same place differently ("the sculptor's kitchen"
+  / "the sculptor's house on the hill — the kitchen"). Merge the slugs by hand
+  before anything is named after them (`places.json` is the merged result).

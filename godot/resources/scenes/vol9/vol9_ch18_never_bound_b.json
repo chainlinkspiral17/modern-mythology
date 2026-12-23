@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch18_never_bound.jpg"
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
   },
   {
    "t": "hide",
@@ -115,6 +115,10 @@
   {
    "t": "narrate",
    "text": "[i]Page 34. Draft.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mark_room.jpg"
   },
   {
    "t": "narrate",

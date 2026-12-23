@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch16_dr_r.jpg"
+   "src": "assets/backgrounds/vol9_fussion_stall.jpg"
   },
   {
    "t": "hide",
@@ -91,6 +91,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinic_lobby.jpg"
+  },
+  {
    "t": "narrate",
    "text": "There is a board in the lobby of every clinic in Por Puesto with the names of the doctors on it, in white plastic letters pushed into black felt, the kind of board that churches use for hymn numbers. It is the law."
   },
@@ -149,6 +153,10 @@
   {
    "t": "narrate",
    "text": "Stuttgart picked up the shoe. He put it on the chair by the girl’s foot. The mother looked at him then, for the first time, with an expression he could not read, and he went out to the side door with the parcels, because that was where he belonged."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_clinica_del_puente.jpg"
   },
   {
    "t": "narrate",
@@ -219,6 +227,10 @@
   {
    "t": "narrate",
    "text": "Calle de los Plateros, Poblano. Eye ointment, Sra. Lugo. Every window in her house had a sheet over it. Like Sra. Miriam’s mirrors. Did not ask."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_highway_hoardings.jpg"
   },
   {
    "t": "narrate",

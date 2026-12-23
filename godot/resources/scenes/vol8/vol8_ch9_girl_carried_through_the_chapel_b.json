@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch9_girl_carried_through_the.jpg"
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "hide",
@@ -93,6 +93,10 @@
    "text": "Bea doesn’t mind. She lived forty-one years being looked at by a whole town on Sunday mornings, all those faces turned up to the loft, and it’s restful, being someone the eye slides off."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_lund_house_gull_lane.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She and Hester Brandt live together now, in the house on Gull Lane where Bea was born. Bea’s mother died the winter after. Hester came to the funeral, and stood at the back, and afterward she came to the house, and didn’t leave."
   },
@@ -129,6 +133,10 @@
    "char": "Hester",
    "expr": "neutral",
    "text": "So I wouldn’t look up at the loft."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_chapel_interior.jpg"
   },
   {
    "t": "narrate",

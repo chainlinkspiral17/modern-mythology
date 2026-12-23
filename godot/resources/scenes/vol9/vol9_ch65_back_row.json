@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch65_back_row.jpg"
+   "src": "assets/backgrounds/vol9_papas_sausage_stand.jpg"
   },
   {
    "t": "hide",
@@ -91,6 +91,10 @@
    "text": "I have been delivering ever since. I didn’t know until this morning, under the counter, that I had never stopped trying to get that envelope home in time."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_butchers_wall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "06:30. The city’s out with white paint. Every wall in the market. Every pillar on La Costilla."
   },
@@ -119,6 +123,10 @@
    "text": "It didn’t matter. I’ll tell you why it didn’t matter."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenue_ribbon_onramp_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "07:10. Every lamp post on the avenue has a photograph taped to it. Black and white, A4, cheap copy-shop paper."
   },
@@ -137,6 +145,10 @@
   {
    "t": "narrate",
    "text": "I don’t know who did it. Timtam says it wasn’t him. Timtam is a liar. But he was in Papa’s kitchen at seven with flour on his face, so I believe him about this one."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_farmacia_kalb.jpg"
   },
   {
    "t": "narrate",

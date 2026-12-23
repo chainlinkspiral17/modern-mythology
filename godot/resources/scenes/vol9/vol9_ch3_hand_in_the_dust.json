@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch3_hand_in_the_dust.jpg"
+   "src": "assets/backgrounds/vol9_music_room.jpg"
   },
   {
    "t": "hide",
@@ -77,6 +77,10 @@
   {
    "t": "narrate",
    "text": "Familial, Fatima of the falls, an ancient other voice inviting you to stay."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall_night.jpg"
   },
   {
    "t": "narrate",
@@ -197,6 +201,10 @@
    "text": "She heard her mother’s voice come out of her own mouth, dry as a page, and saw from the way Mark’s eyes moved that he had heard something too, and was the kind of man who would write it down."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She went back to the piano."
   },
@@ -227,6 +235,10 @@
   {
    "t": "narrate",
    "text": "She wrote it down on the back of her wrist in ballpoint. She would copy it into the notebook later. Her mother had taught her that: write the exposure down before you know whether it matters, because by the time you know, you will have forgotten."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "narrate",
@@ -283,6 +295,10 @@
    "text": "He stepped aside."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_maribel_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "It did. It had always had books in it, but now it was books, floor to ceiling, so that the bed stood in a narrow canyon of spines, and the window had become a slot of grey light between an encyclopedia and a run of law reports."
   },
@@ -293,6 +309,10 @@
   {
    "t": "narrate",
    "text": "She looked at the towel for a long time and wondered who had folded it, because her father had never folded anything in his life but paper."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room_day.jpg"
   },
   {
    "t": "narrate",
@@ -313,6 +333,10 @@
   {
    "t": "narrate",
    "text": "The hand came while she was upstairs looking at the towel."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room.jpg"
   },
   {
    "t": "narrate",
@@ -361,6 +385,10 @@
   {
    "t": "narrate",
    "text": "They did not see Maribel in the dark of the music room. That was all right. She had learned young how to be furniture."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street_night.jpg"
   },
   {
    "t": "narrate",
@@ -425,6 +453,10 @@
   {
    "t": "narrate",
    "text": "on the coast bus coming up the mountain with the jungle pressing at the windows, that if the thing at the edge of her pictures was following her, she might as well bring it home and see whether it knew the way."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room.jpg"
   },
   {
    "t": "narrate",

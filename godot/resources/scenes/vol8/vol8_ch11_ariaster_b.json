@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch11_ariaster.jpg"
+   "src": "assets/backgrounds/vol8_front_street.jpg"
   },
   {
    "t": "hide",
@@ -61,6 +61,10 @@
   {
    "t": "narrate",
    "text": "The kid stood with her back to her until the woman got up off her knees and stumbled away down the street, and then the kid walked all the way out to the end of the pier without turning around once, and came and stood next to Arthur at the rail, and cried."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier_end.jpg"
   },
   {
    "t": "say",
@@ -305,6 +309,10 @@
    "char": "Arthur",
    "expr": "happy",
    "text": "Yeah. It is. It’s a good one."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pier7_shed.jpg"
   },
   {
    "t": "narrate",

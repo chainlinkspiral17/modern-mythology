@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch66_two_seats_to_the.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "hide",
@@ -73,6 +73,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van.jpg"
   },
   {
    "t": "narrate",

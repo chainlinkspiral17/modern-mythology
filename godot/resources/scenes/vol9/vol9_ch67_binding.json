@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch67_binding.jpg"
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "hide",
@@ -85,6 +85,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_professor_library.jpg"
   },
   {
    "t": "narrate",

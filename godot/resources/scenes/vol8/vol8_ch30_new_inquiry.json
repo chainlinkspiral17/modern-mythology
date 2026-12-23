@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch30_new_inquiry.jpg"
+   "src": "assets/backgrounds/vol8_first_hall.jpg"
   },
   {
    "t": "hide",
@@ -71,6 +71,10 @@
    "text": "and the Collector took it out sometimes and looked at it, in the way that the scholars of the order took out the old texts in the Long Reading Room and looked at them, to remember what it had been like to begin."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcadeum_halls.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The halls had grown since then. That was the first thing anybody learned about Arcadeum, and the last thing anybody understood: the halls grew."
   },
@@ -111,6 +115,10 @@
    "text": "cabinets with a first level and then a wall, cabinets that ran fine for four minutes and then began, very gently, to repeat a single frame forever."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_the_stacks.jpg"
+  },
+  {
    "t": "narrate",
    "text": "And the stacks. Behind the halls, through a door at the back of the hundred-and-ninth hall that most of the order had never gone through, the stacks."
   },
@@ -129,6 +137,10 @@
   {
    "t": "narrate",
    "text": "It would come down a row in the stacks with its cart, the cart with the squeaking front wheel that it had never fixed because it liked to be heard coming, and find a new stick on a shelf that had been empty an hour before, and its own handwriting on the sleeve."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_three_worlds_shelf.jpg"
   },
   {
    "t": "narrate",
@@ -159,6 +171,10 @@
    "text": "and the Analyst had listened to all of it and at the end said [i]Observation: you do not know,[/i] and the Collector had loved it from that moment and had never forgiven it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_unfinished_games_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The Dreamer came last, in the eleventh year, and nobody ever saw it come."
   },
@@ -173,6 +189,10 @@
   {
    "t": "narrate",
    "text": "THIRD, and then crossed that out and written FRIEND, and then crossed that out and written nothing, and left the card blank, which it had never done before or since."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcadeum_halls.jpg"
   },
   {
    "t": "narrate",
@@ -225,6 +245,10 @@
   {
    "t": "narrate",
    "text": "It got tired the way a catalogue gets tired, at the edges, in the cross-references. There were too many [i]see alsos.[/i] Everything had begun to refer to everything else."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_three_worlds_shelf.jpg"
   },
   {
    "t": "narrate",
@@ -421,6 +445,10 @@
    "text": "That’s my dad’s writing."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_analysts_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "On the way out of the stacks they passed the Analyst’s door."
   },
@@ -491,6 +519,10 @@
    "text": "The child thought about it. Then she shook her head, and the needle swung off the door, and she went on."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_arcadeum_halls.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The needle of the compass would not leave her alone. It swung off her when she walked and settled on things, briefly, the way a dog’s nose goes from one smell to the next,"
   },
@@ -557,6 +589,10 @@
   {
    "t": "narrate",
    "text": "The Collector’s ink-stained fingers had never been held by anybody. It didn’t know what to do. It went on pushing the cart one-handed, badly, the front wheel squeaking, down the long aisle, between the turned backs."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_farthest_hall.jpg"
   },
   {
    "t": "narrate",

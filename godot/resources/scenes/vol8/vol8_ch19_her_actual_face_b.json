@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch19_her_actual_face.jpg"
+   "src": "assets/backgrounds/vol8_church_altar_wall.jpg"
   },
   {
    "t": "hide",
@@ -97,6 +97,10 @@
    "char": "Aria",
    "expr": "sad",
    "text": "I thought it was just a dream. I thought for years it was just a dream I had."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",
@@ -271,6 +275,10 @@
    "text": "Aria didn’t come back after that."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She told Rosa she wouldn’t, at the door, in the rain, with her yellow coat on and the hood up. Rosa stood in the doorway with her smooth face."
   },
@@ -309,6 +317,10 @@
    "text": "I think he’d like that. I think he’s been waiting for somebody to do that for about thirty years."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rail_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "She went down Cinder Hill in the rain in her yellow coat."
   },
@@ -319,6 +331,10 @@
   {
    "t": "narrate",
    "text": "He stood under the lamp and watched her go along the rail-yard road toward the bend, until the yellow of her coat was the only bright thing in the dark, and then was gone."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
   },
   {
    "t": "narrate",

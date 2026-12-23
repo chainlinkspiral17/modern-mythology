@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch28_niece.jpg"
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -257,6 +257,10 @@
    "text": "I know. Do you want to see the ants?"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_carport.jpg"
+  },
+  {
    "t": "narrate",
    "text": "There were ants in the carport."
   },
@@ -377,6 +381,10 @@
    "text": "And it was. He didn’t hate her anymore. He’d stopped hating her somewhere around the second time the ants went round, and he would never quite start again, in thirty years, though there were times he’d try."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They stayed two hours."
   },
@@ -457,6 +465,10 @@
   {
    "t": "narrate",
    "text": "It wasn’t. He was bad at it. He was bad at it for a long time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_esther_bedroom_day.jpg"
   },
   {
    "t": "narrate",
@@ -721,6 +733,10 @@
   {
    "t": "narrate",
    "text": "That was the visit the women came."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
   },
   {
    "t": "narrate",

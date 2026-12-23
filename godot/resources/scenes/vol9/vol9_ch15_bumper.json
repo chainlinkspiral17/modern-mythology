@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch15_bumper.jpg"
+   "src": "assets/backgrounds/vol9_la_tia.jpg"
   },
   {
    "t": "hide",
@@ -73,6 +73,10 @@
    "text": "6. You pay your own beer and your own fare. The road you pay with songs. [i](T., four in the morning, Puerto Sal, the year the fish market caught fire.)[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_laundromat_yard.jpg"
+  },
+  {
    "t": "narrate",
    "text": "They loaded her in the yard before it was light."
   },
@@ -123,6 +127,10 @@
   {
    "t": "narrate",
    "text": "His mother looked at La Tia, at the chicken wire and the two-by-fours and the drum kit and the washing machine that might or might not be somewhere in her engine, and said nothing in the Australian way, which is louder than speaking."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_tia.jpg"
   },
   {
    "t": "narrate",
@@ -259,6 +267,10 @@
    "text": "He lifted his free hand off the road for one second, the way you lift a hand to a neighbor, and the girl in the door of the van lifted hers back, and the van pulled away up the hill with its sliding door open and three small saints on its dashboard all facing straight ahead."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_entrance.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the market entrance Yaya pulled in to the curb, slowly, and the boy let go of the bumper, and rolled, and spun once on his board, and stopped."
   },
@@ -363,6 +375,10 @@
   {
    "t": "narrate",
    "text": "The boy nodded, as if this were a contract. He folded the wrapper back into its square and slid it under the rubber and was gone, slap slap slap, into the market, before Timtam could ask his name."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_la_tia.jpg"
   },
   {
    "t": "narrate",

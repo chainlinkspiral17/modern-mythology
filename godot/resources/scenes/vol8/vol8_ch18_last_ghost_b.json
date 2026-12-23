@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch18_last_ghost.jpg"
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "hide",
@@ -41,6 +41,10 @@
   {
    "t": "narrate",
    "text": "As if somebody had put them there for a girl to find when she came back. As if they were the one thing in Ravensway the river wasn’t going to take."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_river_road_bend.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch56_apron.jpg"
+   "src": "assets/backgrounds/vol9_market_row_c.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
    "text": "14:20. Note: Timtam’s truck. A flatbed float with RUTA 99 on the side in letters he painted last night and a drum kit chained to the deck. He says it’s legal. It isn’t."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_papas_sausage_stand.jpg"
+  },
+  {
    "t": "narrate",
    "text": "15:05. Note: Went to the stand. Shutter up. Papa awake, in the kitchen, in his vest, making soup for nobody, which is what he does on holidays. I didn’t go in. I watched him through the gap in the shutter for a minute."
   },
@@ -57,6 +61,10 @@
   {
    "t": "narrate",
    "text": "16:40. The parade leaves the cathedral. I can hear it from Poblano. Drums first. Then the whole valley."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_avenue_ribbon_onramp.jpg"
   },
   {
    "t": "narrate",

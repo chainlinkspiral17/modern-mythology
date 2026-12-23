@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch13_quiet_man.jpg"
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "hide",
@@ -133,6 +133,10 @@
    "text": "The first one, the one with the gouged face, they left in the first niche. Nobody suggested moving her. In later years the women would touch the rough place on her forehead on their way in, for luck, until it was worn as smooth as the others."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_river_road_bend.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Tibor tried to leave in the twelfth year of building."
   },
@@ -155,6 +159,10 @@
   {
    "t": "narrate",
    "text": "Ruzena found his bed empty and his tools gone and stood in the kitchen with her hands at her sides, not crying, just standing, as if she were waiting for the whistle."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street.jpg"
   },
   {
    "t": "narrate",
@@ -209,6 +217,10 @@
   {
    "t": "narrate",
    "text": "The last time, Gregor went to the quiet man."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",
@@ -303,6 +315,10 @@
    "text": "This is all I’ve got left. This is it. This is the last thing I’m building here."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The doors were the last of it."
   },
@@ -385,6 +401,10 @@
    "text": "Gregor didn’t answer."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_rail_yard_road.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He walked home along the rail-yard road with Tibor at two in the morning. The town was dark. The stacks were black against a sky that was barely less black."
   },
@@ -423,6 +443,10 @@
    "char": "Gregor",
    "expr": "serious",
    "text": "Now."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
   },
   {
    "t": "narrate",

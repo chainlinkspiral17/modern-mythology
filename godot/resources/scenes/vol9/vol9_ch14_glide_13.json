@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch14_glide.jpg"
+   "src": "assets/backgrounds/vol9_grove_edge.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
   {
    "t": "narrate",
    "text": "The Cantora sang that this was what happened after the fever: the city lay down for a few days and forgot what it had done, and then got up and did it again."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mothers_tree.jpg"
   },
   {
    "t": "narrate",

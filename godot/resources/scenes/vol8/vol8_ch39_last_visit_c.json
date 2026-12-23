@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch39_last_visit.jpg"
+   "src": "assets/backgrounds/vol8_low_tide_shelf.jpg"
   },
   {
    "t": "hide",
@@ -25,6 +25,10 @@
   {
    "t": "narrate",
    "text": "Then the tide turned and the water came in over the shelf and the picture went."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_sculptors_yard.jpg"
   },
   {
    "t": "narrate",

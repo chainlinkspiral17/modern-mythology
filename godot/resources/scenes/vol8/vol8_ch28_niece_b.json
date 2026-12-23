@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch28_niece.jpg"
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
   },
   {
    "t": "hide",
@@ -187,6 +187,10 @@
    "char": "Yesenia",
    "expr": "neutral",
    "text": "What else was I going to give her?"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",
@@ -503,6 +507,10 @@
    "text": "Okay. Okay. I won’t."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_dusk.jpg"
+  },
+  {
    "t": "narrate",
    "text": "And she went out the front door, and down the steps, and Teo went out on the step after her and watched her walk down Larkspur toward the freeway in the big yellow coat with the backpack bumping on her back, under the streetlights coming on, and she didn’t look back."
   },
@@ -517,6 +525,10 @@
   {
    "t": "narrate",
    "text": "Teo stood on the step for a long time."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",

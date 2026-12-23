@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch48_receipts.jpg"
+   "src": "assets/backgrounds/vol9_poblano_candle_street.jpg"
   },
   {
    "t": "hide",
@@ -25,6 +25,10 @@
   {
    "t": "narrate",
    "text": "[i]Exposure: forty minutes. Leaf fourteen.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "narrate",

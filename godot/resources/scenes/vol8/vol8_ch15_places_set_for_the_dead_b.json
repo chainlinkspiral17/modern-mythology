@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch15_places_set_for_the.jpg"
+   "src": "assets/backgrounds/vol8_hedda_kitchen.jpg"
   },
   {
    "t": "hide",
@@ -35,6 +35,10 @@
   {
    "t": "narrate",
    "text": "Katarin poured the tea."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_tannery_street_dawn.jpg"
   },
   {
    "t": "narrate",
@@ -67,6 +71,10 @@
   {
    "t": "narrate",
    "text": "The gate stood open. The living men walked up to it at six and stood on the line until seven and walked down, fewer every year, old men now, the young ones’ fathers. The dead walked through them and in."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",

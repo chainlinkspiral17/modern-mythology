@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch20_count.jpg"
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
   },
   {
    "t": "hide",
@@ -511,6 +511,10 @@
    "text": "I don’t know. I’ve never been to none."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_wash_stones.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He went to see the Professor."
   },
@@ -529,6 +533,10 @@
   {
    "t": "narrate",
    "text": "The Professor wasn’t there."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_casting_house_floor.jpg"
   },
   {
    "t": "narrate",
@@ -651,6 +659,10 @@
   {
    "t": "narrate",
    "text": "Nine."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_pattern_shop_roof.jpg"
   },
   {
    "t": "narrate",

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch32_middle_of_the_fortnight.jpg"
+   "src": "assets/backgrounds/vol9_ezequiel_van_day.jpg"
   },
   {
    "t": "hide",
@@ -155,6 +155,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",

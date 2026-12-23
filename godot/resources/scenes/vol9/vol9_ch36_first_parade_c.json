@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch36_first_parade.jpg"
+   "src": "assets/backgrounds/vol9_candle_shop.jpg"
   },
   {
    "t": "hide",
@@ -55,6 +55,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall_night.jpg"
   },
   {
    "t": "narrate",

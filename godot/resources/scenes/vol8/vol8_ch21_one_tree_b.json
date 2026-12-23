@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch21_one_tree.jpg"
+   "src": "assets/backgrounds/vol8_larkspur_front_yard_night.jpg"
   },
   {
    "t": "hide",
@@ -57,6 +57,10 @@
   {
    "t": "narrate",
    "text": "That every circle around the tree had been one more lap of a track that was going somewhere Delia couldn’t see, and Delia was sitting in the middle of it, in the dirt, and was always going to be."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_larkspur_front_yard.jpg"
   },
   {
    "t": "narrate",
@@ -111,6 +115,10 @@
    "text": "Along the feeder road on the shoulder, with the cars going past her, close, honking, all the way to the foot of the overpass, where she got off and walked the bike up the long concrete slope because she couldn’t pedal it up."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_feeder_road_overpass.jpg"
+  },
+  {
    "t": "narrate",
    "text": "At the top she stopped."
   },
@@ -153,6 +161,10 @@
   {
    "t": "narrate",
    "text": "and into the front yard, and leaned it against the trunk of the live oak exactly where Esther had left it, with the front wheel in the groove."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_moreau_kitchen.jpg"
   },
   {
    "t": "narrate",

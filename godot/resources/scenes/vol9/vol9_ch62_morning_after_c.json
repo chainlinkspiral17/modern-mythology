@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch62_morning_after.jpg"
+   "src": "assets/backgrounds/vol9_new_road_deck_dawn.jpg"
   },
   {
    "t": "hide",
@@ -63,6 +63,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_escalones_foot.jpg"
   },
   {
    "t": "narrate",
@@ -135,6 +139,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_hat_shop_corner.jpg"
+  },
+  {
    "t": "narrate",
    "text": "We will tell you, now that he cannot hear us, why he stopped."
   },
@@ -175,6 +183,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_the_van_dawn.jpg"
   },
   {
    "t": "narrate",

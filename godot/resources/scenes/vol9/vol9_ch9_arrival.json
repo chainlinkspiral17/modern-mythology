@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch9_arrival.jpg"
+   "src": "assets/backgrounds/vol9_airport_terminal.jpg"
   },
   {
    "t": "hide",
@@ -83,6 +83,10 @@
   {
    "t": "narrate",
    "text": "I chose the van whose girl sang the best, a thin child with a voice like a car alarm, and I paid her, and she looked at the money and then at me and said one word, [i]uno[/i], as if it were a question, and I said yes, one, just me, and she shrugged and let me in."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van.jpg"
   },
   {
    "t": "narrate",
@@ -169,6 +173,10 @@
    "text": "I closed the notebook without reading what I had written in the dark. I have not read it since. It is in the inside pocket of my jacket as I write this, against my ribs, and it is heavier than paper has any right to be."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_tunnel_mouth.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Por Puesto fills a long valley under a jungle mountain."
   },
@@ -187,6 +195,10 @@
   {
    "t": "narrate",
    "text": "[i]Page 2.[/i]"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "narrate",
@@ -265,6 +277,10 @@
    "text": "Most of them are looking for the same one. It isn’t here. You can stay anyway. There’s a room at the top of the house. You’ll pay me for it, in advance, and then you can stay until your work is complete."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I paid him. He wrote the amount in a ledger, in red ink, with a capital like a saint’s."
   },
@@ -293,6 +309,10 @@
    "text": "[i]Page 3.[/i]"
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mark_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "The room at the top of the house is narrow and white and has a slope in the ceiling that I have hit my head on four times since noon. A bed."
   },
@@ -303,6 +323,10 @@
   {
    "t": "narrate",
    "text": "The window looks out over the roofs of Poblano, the water tanks and the television aerials and the laundry, toward the mountain, and between here and the mountain three overpasses stand in the haze with their ends broken off in the air, like arms held out to someone who did not come."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
   },
   {
    "t": "narrate",
@@ -353,6 +377,10 @@
    "text": "I saw the bench. I want that on paper before I can talk myself out of it."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I was in the doorway of the music room with the pencil behind my ear, because the professor had sent me to find her, and she was at the window with her back to me and her camera up, and the piano was behind her with its lid closed."
   },
@@ -379,6 +407,10 @@
   {
    "t": "narrate",
    "text": "She did not say what [i]it[/i] was. I did not ask. Neither of us wanted to be the one who gave it a shape."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mark_room.jpg"
   },
   {
    "t": "narrate",

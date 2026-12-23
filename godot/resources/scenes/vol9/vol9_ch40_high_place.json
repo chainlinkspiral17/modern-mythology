@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch40_high_place.jpg"
+   "src": "assets/backgrounds/vol9_ofelia_cart.jpg"
   },
   {
    "t": "hide",
@@ -211,6 +211,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_kiosk.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He did his shopping first, because a boy who goes up anything without shopping first comes down it faster than he went."
   },
@@ -229,6 +233,10 @@
   {
    "t": "narrate",
    "text": "The sixth coin he put under his tongue, the way Chispa taught him, because a boy with one coin is a boy who can still buy something on the way back down."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_vialsol_fence.jpg"
   },
   {
    "t": "narrate",
@@ -253,6 +261,10 @@
   {
    "t": "narrate",
    "text": "The trunk came down from the raw stump on the hill at a long slant, thick as a van, and the crown lay on the broken end of the deck, and between the two, the great grey body of the tree made a road of its own."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_fallen_tree.jpg"
   },
   {
    "t": "narrate",
@@ -313,6 +325,10 @@
   {
    "t": "narrate",
    "text": "Somewhere along the way the inner tube on his left palm tore, and he felt the wrapper under it, against his skin, damp with sweat, and held his fist closed around it and climbed one-handed for a while until he could tie the strap again with his teeth."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_costilla_deck_edge_dusk.jpg"
   },
   {
    "t": "narrate",

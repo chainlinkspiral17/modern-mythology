@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch39_second_doll.jpg"
+   "src": "assets/backgrounds/vol9_father_stall.jpg"
   },
   {
    "t": "hide",
@@ -111,6 +111,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_farmacia_kalb.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Señor Kalb left the pharmacy at six every evening to drink in a bar on the coast road, and he had given Stuttgart a key to the back door six years ago so he could load his parcels before opening, and had never asked for it back, because Kalb never thought about anything he had already signed."
   },
@@ -133,6 +137,10 @@
   {
    "t": "narrate",
    "text": "The fridge where Kalb kept the insulin hummed to itself in a corner. On the counter, the jar of free lollipops that Kalb had copied from Dra. Benavides, and that nobody ever took, because Kalb’s lollipops were the wrong color."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_kalb_office.jpg"
   },
   {
    "t": "narrate",

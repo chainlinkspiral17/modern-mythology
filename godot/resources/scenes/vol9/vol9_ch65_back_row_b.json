@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch65_back_row.jpg"
+   "src": "assets/backgrounds/vol9_papas_room_upstairs.jpg"
   },
   {
    "t": "hide",
@@ -89,6 +89,10 @@
    "text": "Then he got up and went downstairs and opened the shop, because it was payday, and people would want breakfast."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_papas_sausage_stand.jpg"
+  },
+  {
    "t": "narrate",
    "text": "09:20. Note: at the counter he made one bratwurst arepa, folded it in paper, put mustard on it without asking, and put it in my satchel. He didn’t say [i]eat.[/i] He didn’t have to. It’s the first thing I’ve delivered in three years that I know the weight of."
   },
@@ -101,6 +105,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_market_row_c.jpg"
   },
   {
    "t": "narrate",
@@ -165,6 +173,10 @@
    "text": "* * *",
    "sub": "",
    "duration": 900
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_lavanderia_sydney.jpg"
   },
   {
    "t": "narrate",

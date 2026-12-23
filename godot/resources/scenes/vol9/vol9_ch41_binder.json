@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch41_binder.jpg"
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "hide",
@@ -81,6 +81,10 @@
   {
    "t": "narrate",
    "text": "She went."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_music_room.jpg"
   },
   {
    "t": "narrate",

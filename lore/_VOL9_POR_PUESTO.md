@@ -57,6 +57,43 @@ for this volume. Draft 1 has the `caliente` skin (SkinDB): a coffee-dark box,
 a marigold rule running into bougainvillea pink, cream Literata type, marigold
 Cinzel plates.
 
+**Then (2026-12-23):** "there is south american dreamlink magical realism art
+inspired by venezuela on the drive, which should be looked at for inspiration.
+weird, magickal, 1960s inspired visuals." On the Drive, the `por puesto` folder
+(2024, `1LcWAcOb7IDUjNmhgp4V90QhWbrbjpXFj`) holds ~45 Runway Gen-2 clips
+("chainlinkspiral_por_…", "…_an_a…"); no stills were found beside them (ask Andy
+if there is a folder of them). What they share: the colour of 1960s film —
+Kodachrome warmth, ochre-and-saffron skies, teal-green shadow, soft grain, a
+little fade; hillside barrios of painted houses stacked up a green mountain, a
+bell tower in the haze; a young woman with a 1960s bouffant reading among
+stacked books and comics against a peeling teal wall; a crowd in yellow and
+green with bird-beaked carnival masks. Weird and magickal, played straight. The
+`porpuesto` style in the roster says it in words: 1960s-inspired colour and
+light at full modern resolution, never a damaged-film filter (the story itself
+stays modern).
+
+## Draft 3 — the places (2026-12-23)
+
+As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on
+`lore/manuscripts/PLACES_BRIEF.md` found 138 places and 451 arrivals (after
+folding the readers' names for one place together: Don Ezequiel's van, the
+house of books and its hall and kitchen, the darkroom, the laundromat on Calle
+Vidrio, the Mother's Tree and its stump, the stand on Avenida Sin Nombre …), in
+`lore/manuscripts/vol9_por_puesto/places.json`. Every one of the 233 scenes opens
+on a named place. 161 pictures (138 places + 23 other hours) are in the Hero
+Studio roster (tag `vol9 · BG · …`, style `porpuesto`), most-visited first, for
+Andy to generate.
+
+## Draft 4 targets
+
+1. **Pictures.** Andy generates the top of the list (Don Ezequiel's van, the
+   Mother's Tree grove and nest, the van, Miriam's house, the darkroom, La
+   Costilla's deck, the house of books, Poblano's street …); then read each in
+   the game against its passages.
+2. **Weed the hours** (the darkroom has no daylight); the warm post-process
+   register (Draft 2 target 6) over the pictures.
+3. The rest of the Draft 2 list stands.
+
 ## Draft 2 targets
 
 1. **Stage the dialogue** (as SCUMM's target 1): the 992 prose pages with

@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch48_receipts.jpg"
+   "src": "assets/backgrounds/vol9_darkroom.jpg"
   },
   {
    "t": "hide",
@@ -171,6 +171,10 @@
    "duration": 900
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_fermin_stationers.jpg"
+  },
+  {
    "t": "narrate",
    "text": "There was one shop in Por Puesto that still sold paper for the darkroom, and it was not a shop."
   },
@@ -235,6 +239,10 @@
    "char": "Don Fermín",
    "expr": "warm",
    "text": "Pay me when she does."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_candle_street.jpg"
   },
   {
    "t": "narrate",

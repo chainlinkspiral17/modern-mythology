@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch68_east.jpg"
+   "src": "assets/backgrounds/vol9_new_road_deck.jpg"
   },
   {
    "t": "hide",
@@ -43,6 +43,10 @@
   {
    "t": "narrate",
    "text": "The guardrails went by on either side like the ribs of something very large that was letting them pass."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_mothers_tree_stump.jpg"
   },
   {
    "t": "narrate",

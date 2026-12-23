@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch17_books_for_a_blind.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "hide",
@@ -67,6 +67,10 @@
   {
    "t": "narrate",
    "text": "and if one has fallen in the night I pick it up without raising my eyes above the frame and put it back by feel, the way you would cover a sleeping child."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_playa_reinas.jpg"
   },
   {
    "t": "narrate",
@@ -157,6 +161,10 @@
    "text": "Miriam does not see me at all. She learned my face the first day, with her fingertips, slowly, the way you read a letter in the dark, and when she was done she said, “Well. You’ve been busy,” and asked me to make the coffee stronger."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
+  },
+  {
    "t": "narrate",
    "text": "Today she wants books."
   },
@@ -227,6 +235,10 @@
    "text": "You’d be surprised what people tell a man who is writing things down."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_ezequiel_van_day.jpg"
+  },
+  {
    "t": "narrate",
    "text": "I wear the long scarf to go out, the green one, and the wide hat and the sunglasses that make me look like a widow from a telenovela, and in Por Puesto that is camouflage. I take the van from the stop on Calle Vidrio."
   },
@@ -265,6 +277,10 @@
   {
    "t": "narrate",
    "text": "On the dashboard, three plaster saints face forward through the windscreen, toward the road, and the driver, an old man with his eyes very wide open, drives as though he has been awake for a long time and intends to go on."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_poblano_street.jpg"
   },
   {
    "t": "narrate",

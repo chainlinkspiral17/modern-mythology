@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol8_ch13_quiet_man.jpg"
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
   },
   {
    "t": "hide",
@@ -63,6 +63,10 @@
   {
    "t": "narrate",
    "text": "That was the job. He did it well. He had never in his life been late to the gate."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church.jpg"
   },
   {
    "t": "narrate",
@@ -277,6 +281,10 @@
    "text": "Gregor didn’t tell the men. He didn’t tell Ruzena. He went home and sat at his table and ate his supper out of his pail, which was what he always did, though it was noon, and Ruzena watched him from the stove and didn’t ask."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_foundry_gate.jpg"
+  },
+  {
    "t": "narrate",
    "text": "That evening at six he walked up the hill at the front of the men and stood at the bars, and for the first time in his life he did not look through them at the yard. He looked down at his hands on the iron."
   },
@@ -421,6 +429,10 @@
    "text": "He had never felt them think before. It was like standing in front of a stove."
   },
   {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_halasz_doorstep.jpg"
+  },
+  {
    "t": "narrate",
    "text": "He came back a month later, at night, to Gregor’s door."
   },
@@ -513,6 +525,10 @@
    "char": "Gregor",
    "expr": "serious",
    "text": "When do we start?"
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_cinder_hill_church_night.jpg"
   },
   {
    "t": "narrate",
@@ -681,6 +697,10 @@
   {
    "t": "narrate",
    "text": "He only got angry once."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol8_church_nave.jpg"
   },
   {
    "t": "narrate",

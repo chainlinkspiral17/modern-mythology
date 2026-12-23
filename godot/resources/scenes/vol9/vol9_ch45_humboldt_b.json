@@ -8,7 +8,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "assets/backgrounds/vol9_ch45_humboldt.jpg"
+   "src": "assets/backgrounds/vol9_miriam_house.jpg"
   },
   {
    "t": "hide",
@@ -231,6 +231,10 @@
    "char": "Miriam",
    "expr": "serious",
    "text": "Take the rest to his daughter. She can see. I can’t."
+  },
+  {
+   "t": "bg",
+   "src": "assets/backgrounds/vol9_house_hall.jpg"
   },
   {
    "t": "narrate",
