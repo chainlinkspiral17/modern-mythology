@@ -22,7 +22,7 @@ chapter by chapter:
 and, at the end, whether an exported build is older than the newest take
 (an export carries the takes it was built with — rebuild to ship new ones).
 
-    python3 godot/tools/voice_in_game.py --vol 6 [--chapters 0-19] [--since 2026-12-22] [--list]
+    python3 godot/tools/voice_in_game.py --vol 6 [--chapters 0-19] [--since 2026-12-22] [--list] [--list-old]
 """
 import argparse
 import json
@@ -50,7 +50,8 @@ def main(argv):
     ap.add_argument("--vol", type=int, required=True)
     ap.add_argument("--chapters", default="", help="e.g. 0-19")
     ap.add_argument("--since", default="", help="count takes changed since this day (YYYY-MM-DD); default: the last 3 days")
-    ap.add_argument("--list", action="store_true", help="name every line that is waiting, has old words or is broken")
+    ap.add_argument("--list", action="store_true", help="name every line that is waiting or broken")
+    ap.add_argument("--list-old", action="store_true", help="also name every line that still says old words")
     a = ap.parse_args(argv)
     rng = chapter_range(a.chapters)
     since = (datetime.strptime(a.since, "%Y-%m-%d").timestamp() if a.since
@@ -133,9 +134,10 @@ def main(argv):
                   f"until it is rebuilt (bash godot/tools/build_steam_machine.sh).")
         else:
             print(f"BUILD: {e.relative_to(VC.REPO.parent)} is newer than every take — it carries them.")
-    if a.list and problems:
+    shown = [p for p in problems if (a.list and p[0] != "old words") or (a.list_old and p[0] == "old words")]
+    if shown:
         print()
-        for kind, sid, i, why in problems:
+        for kind, sid, i, why in shown:
             print(f"  {kind:<13} {sid} #{i} · {why}")
     return 0
 
