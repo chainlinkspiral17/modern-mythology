@@ -1,10 +1,12 @@
 # THE SUPPLY SKIFF by hand: enter the delivery and the amendments, give the boy three silences to ask in
-# (his name comes with the third), log him, then at six: thank Jules as he ships his oars, the radio check, the lamp, out.
+# (his name comes with the third), log him, keep the radio and the wick busy every turn (the quiet
+# adds up two a turn), then at six: thank Jules as he ships his oars, the radio check, the lamp, out.
 #   --script res://tools/gauntlet_routes/hermit_the_supply_skiff.txt --only hermit/the_supply_skiff --seed 1
 # Ends "RESULT · won" on turn 8.
 go writing_desk
 play log
 play tend_lamp
+play signal
 end
 until action
 pick 1
@@ -12,20 +14,30 @@ go pier
 play wait
 go writing_desk
 play log
+play signal
+play tend_lamp
 end
 until action
 play wait
 play log
+play signal
+play tend_lamp
 end
 until action
 play wait
 play log
-end
-until action
+play signal
 play tend_lamp
 end
 until action
 play log
+play signal
+play tend_lamp
+end
+until action
+play log
+play signal
+play tend_lamp
 end
 until action
 go pier
@@ -33,6 +45,7 @@ play thank_jules
 go writing_desk
 play signal
 play tend_lamp
+play log
 go door
 end
 until action
