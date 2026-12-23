@@ -972,14 +972,27 @@ def drive_push():
     return {"ok": True, "steps": steps}
 
 
-def drive_pull():
-    """Fetch every model and picture this checkout lacks from the Drive."""
+# (2026-12-23) never pulled: a waiting take that is on the Drive but not here was
+# KEPT or DISCARDED here, and pulling it back would make it wait again (KEEP ALL
+# would then put an old take over the new one)
+DRIVE_PULL_SKIP = {"godot/tools/voice_takes"}
+
+
+def drive_pull(only=None):
+    """Fetch every model, picture and voice take this checkout lacks from the
+    Drive (never replacing a file it has). `only`: names that pick the folders
+    (e.g. ["voice"] → godot/assets/audio/voice)."""
     import subprocess
     rc = _rclone()
     if not rc:
         return {"ok": False, "steps": ["rclone is not installed — run: bash godot/tools/drive_setup.sh"]}
     steps = []
-    for d in DRIVE_DIRS:
+    dirs = [d for d in DRIVE_DIRS if d not in DRIVE_PULL_SKIP]
+    if only:
+        dirs = [d for d in dirs if any(d.endswith("/" + o) or d.endswith(o) for o in only)]
+        if not dirs:
+            return {"ok": False, "steps": [f"no Drive folder matches {only}: " + ", ".join(DRIVE_DIRS)]}
+    for d in dirs:
         dst = REPO.parent / d
         dst.mkdir(parents=True, exist_ok=True)
         # (_full/ holds the untouched originals of slimmed models: kept on
@@ -990,7 +1003,7 @@ def drive_pull():
         if r.returncode and "directory not found" not in (r.stderr or ""):
             steps.append(f"pull failed for {d}: {(r.stderr or r.stdout)[-300:]}")
             return {"ok": False, "steps": steps}
-    steps.append(f"pulled from {DRIVE_REMOTE}: every model and picture this checkout lacked")
+    steps.append(f"pulled from {DRIVE_REMOTE}: every file this checkout lacked in " + ", ".join(dirs))
     return {"ok": True, "steps": steps}
 
 
@@ -4388,7 +4401,9 @@ def main():
                    help="re-cut from the _full/ original by REBUILDING it (welded, fused when it is a pile of parts, new "
                         "texture coordinates, maps baked from the original): for a model the locked cut distorted. "
                         "A model in shards is rebuilt without being asked.")
-    sub.add_parser("drive-pull", help="download the models and pictures this checkout lacks from Google Drive")
+    p = sub.add_parser("drive-pull", help="download the models, pictures and voice takes this checkout lacks from "
+                                          "Google Drive (never replacing a file it has)")
+    p.add_argument("only", nargs="*", help="only these folders, by the end of their path (e.g. voice)")
     p = sub.add_parser("maps", help="make every installed model's map files its OWN pictures (a re-cut, re-made or "
                                     "pulled model kept the maps it was first given) — tools/play.sh runs it")
     p.add_argument("slugs", nargs="*", help="only these (default: every installed model)")
@@ -4421,7 +4436,8 @@ def main():
         if args.cmd != "drive-pull":
             n = len(drive_pending())
             print(f"{n} model/picture file(s) to put on Google Drive" + (" — this can take a few minutes" if n > 5 else ""), flush=True)
-        res = {"save": git_save_push, "drive-push": drive_push, "drive-pull": drive_pull}[args.cmd]()
+        res = (drive_pull(getattr(args, "only", None) or None) if args.cmd == "drive-pull"
+               else {"save": git_save_push, "drive-push": drive_push}[args.cmd]())
         for step in res["steps"]:
             print(step)
         print("OK" if res["ok"] else "NOT OK")
