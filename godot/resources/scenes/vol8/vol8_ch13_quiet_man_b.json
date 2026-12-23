@@ -146,7 +146,7 @@
   },
   {
    "t": "narrate",
-   "text": "He packed his tools and two loaves in a sack and walked out of Ravensway one morning on the river road, south, toward the bend where the river turned out of sight behind the bluffs and where the rail line came from."
+   "text": "He packed his tools and two loaves in a sack and walked out of Ravensway one morning on the river road, north, toward the bend where the river turned out of sight behind the bluffs and where the rail line came from."
   },
   {
    "t": "narrate",
@@ -166,7 +166,7 @@
   },
   {
    "t": "narrate",
-   "text": "At noon Tibor came walking into Ravensway from the north."
+   "text": "At noon Tibor came walking into Ravensway from the south."
   },
   {
    "t": "narrate",
@@ -184,7 +184,7 @@
    "t": "say",
    "char": "Tibor",
    "expr": "worried",
-   "text": "I went south. I went south, Dad. I didn’t turn. I kept the river on my left the whole way. I went round the bend. I went round it."
+   "text": "I went north. I went north, Dad. I didn’t turn. I kept the river on my left the whole way. I went round the bend. I went round it."
   },
   {
    "t": "say",

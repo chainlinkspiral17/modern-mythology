@@ -261,6 +261,47 @@ def place_src(prefix, slug, hour, pics):
     return f"assets/backgrounds/{prefix}_{slug}.jpg"
 
 
+# ── errata (2026-12-23) ──────────────────────────────────────────────────────
+
+class Errata:
+    """Andy: "fix contradictions." errata.json beside the manuscript holds the
+    smallest edits that make the text agree with itself ({file, old, new,
+    why}); they are applied here, paragraph by paragraph, as the text is read,
+    so a re-ingest from the Drive keeps them. The staging and place files stay
+    keyed on the paragraph as ingested (the key is taken before the fix), and a
+    staged line takes the same fix. An edit whose `old` is gone is reported
+    (Andy carried it into the draft, or the passage changed)."""
+
+    def __init__(self, folder):
+        try:
+            data = json.loads((Path(folder) / "errata.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            data = {}
+        self.edits = [e for e in data.get("edits", []) if e.get("old") and "new" in e]
+        self.applied = set()
+
+    def fix(self, text, fname):
+        for i, e in enumerate(self.edits):
+            if e.get("file") == fname and e["old"] in text:
+                text = text.replace(e["old"], e["new"], 1)
+                self.applied.add(i)
+        return text
+
+    def fix_line(self, text):
+        """A staged line (part of a paragraph): the same edits, wherever they fall."""
+        for e in self.edits:
+            if e["old"] in text:
+                text = text.replace(e["old"], e["new"], 1)
+            # a staged line without its speech tag needs the edit in that form
+            for old, new in e.get("staged", []):
+                if old in text:
+                    text = text.replace(old, new, 1)
+        return text
+
+    def missing(self):
+        return [e for i, e in enumerate(self.edits) if i not in self.applied]
+
+
 # ── who is speaking ──────────────────────────────────────────────────────────
 
 def fingerprint(md_para):
@@ -476,6 +517,7 @@ def build_volume(cfg, folder):
     bgs = cfg.get("chapter_bg", {})
     places = load_places(folder)
     pics = place_pictures(places)
+    errata = Errata(folder)
     arrivals = places.get("chapters", {})
     arrived = set()
     scenes = []                   # dicts
@@ -574,7 +616,9 @@ def build_volume(cfg, folder):
 
     for fname in cfg["files"]:
         md = (folder / fname).read_text(encoding="utf-8")
-        for kind, text in blocks_of(md):
+        for kind, orig in blocks_of(md):
+            # `orig` keys the staging and place calls; `text` is what is shown
+            text = errata.fix(orig, fname)
             if kind == "part":
                 if text in skip_parts:
                     continue
@@ -597,7 +641,7 @@ def build_volume(cfg, folder):
                 continue
             if state["chapter"] is None:
                 continue             # front matter before the first chapter
-            if kind == "para" and plain(markup(text)) in skip:
+            if kind == "para" and plain(markup(orig)) in skip:
                 continue
             if kind == "section":
                 new_scene(text)
@@ -613,13 +657,13 @@ def build_volume(cfg, folder):
                 continue
             if kind == "bold":
                 words_in.append((state["chapter"], text))
-                arrive(text)
+                arrive(orig)
                 for i, pg in enumerate(prose_pages("[b]" + markup(text) + "[/b]")):
                     add({"t": "narrate", "text": pg, "_para_start": i == 0})
                 continue
             if kind in ("list", "lines"):
                 words_in.append((state["chapter"], text))
-                arrive(text)
+                arrive(orig)
                 for i, pg in enumerate(line_pages(markup(text))):
                     add({"t": "narrate", "text": pg, "_para_start": i == 0})
                 ensure_scene()
@@ -627,16 +671,17 @@ def build_volume(cfg, folder):
                 continue
             # a paragraph
             words_in.append((state["chapter"], text))
-            arrive(text)
+            arrive(orig)
             ensure_scene()
             sp = cur["_speakers"]
-            prev_md, state["prev_md"] = state.get("prev_md", ""), text
-            segs = cast.staged(state["chapter"], prev_md, text)
+            prev_md, state["prev_md"] = state.get("prev_md", ""), orig
+            segs = cast.staged(state["chapter"], prev_md, orig)
             if isinstance(segs, list) and segs:
                 # the staging pass's reading: speech to its speaker, the tags
                 # gone, the narration around it kept (Andy, 2026-12-23)
                 for seg in segs:
                     kind_s, body = seg[0], seg[-1] if seg[0] == "narrate" else seg[2]
+                    body = errata.fix_line(body)
                     if kind_s == "say":
                         who_s = cast.names.get(seg[1], seg[1])      # one nameplate per person
                         expr = seg[3] if len(seg) > 3 and seg[3] else "neutral"
@@ -681,6 +726,10 @@ def build_volume(cfg, folder):
         if not s.get("part"):
             s.pop("part", None)
     stale = sorted(set(cast.staging) - cast.used)
+    gone = errata.missing()
+    if gone:
+        print(f"   {len(gone)} erratum/errata found no text to fix (carried into the draft already, or the "
+              "passage changed): " + "; ".join(f"ch {e.get('chapter')}: {e['old'][:40]}" for e in gone[:5]))
     lost = [f"{ch}|{k}" for ch, e in arrivals.items() for k in e if f"{ch}|{k}" not in arrived]
     if lost:
         print(f"   {len(lost)} place arrival(s) match no paragraph now (the manuscript changed?): "

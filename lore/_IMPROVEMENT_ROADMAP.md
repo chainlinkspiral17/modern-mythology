@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 849: the manuscripts' contradictions fixed (errata).** Andy:
+"fix contradictions." 22 edits in SCUMM and 3 in Por Puesto
+(`lore/manuscripts/<vol>/errata.json`, on `lore/manuscripts/ERRATA_BRIEF.md`),
+applied by `manuscript_vn.py` as it reads, keyed so the staging and place calls
+still match; 19 scenes rewritten. The list is in the two volume docs. Left for
+Andy: TropiArepa's pineapple (roof or shutter) and roof (tin or tarred), ch 6–67.
+Andy may carry the errata into his Drive drafts; they then report as applied.
+
 **2026-12-23 · pass 848: Por Puesto's Virgins turn into Aria.** Andy: "about 50
 percent too many virgens … one is basically every scene. Perhaps if more of the
 Virgens looked like Aria, or did so as the narrative progressed, that'd be more

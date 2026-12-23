@@ -131,6 +131,11 @@ young woman (the open yellow rain slicker for a cloak, face a little turned away
 — the girl in the yellow coat with blue hair who stands in SCUMM's chapel window.
 Pictures by step: 57 / 41 / 33 / 30.
 
+**Errata (2026-12-23, "fix contradictions"):** `lore/manuscripts/vol9_por_puesto/errata.json`
+— her mother's darkroom has one calendar, the bakery's waterfall, above the enlarger (ch 11,
+19). Left with reasons: the avenue's two names (ch 45 says they are one), and TropiArepa,
+whose pineapple and roof disagree across ch 6–67 (flagged for Andy, not fixed).
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

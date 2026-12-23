@@ -94,7 +94,10 @@ touching code:
    interrupted" (smoke in the air, not a soft filter; faceless blurred
    passers-by, subject `crowd`). SCUMM: never clean or normal — quirky,
    weird, full of tics that grow the longer the game runs; each place has
-   its own written direction (`pictures.json` beside the manuscript). Where each passage happens is `places.json` beside the
+   its own written direction (`pictures.json` beside the manuscript).
+   The manuscripts' own contradictions are fixed by `errata.json` beside
+   each (Andy: "fix contradictions"): the smallest edits, applied by
+   `manuscript_vn.py` as it reads, so a re-ingest keeps them. Where each passage happens is `places.json` beside the
    manuscript; `manuscript_pictures.py` lists the pictures as roster entries
    (styles `scumm` / `porpuesto`) for Andy to generate. Andy's own reference
    art is on the Drive (the 2024 `SCUMM` and `por puesto` folders; ids in

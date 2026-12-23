@@ -1,0 +1,37 @@
+{
+ "_doc": "Errata (2026-12-23, Andy: \"fix contradictions\"): the smallest edits that make the manuscript agree with itself, made by copy-editing readers on lore/manuscripts/ERRATA_BRIEF.md (the majority reading wins; what reads as deliberate is left, with the reason). manuscript_vn.py applies them to the text as it reads it, so a re-ingest from the Drive keeps them; an edit whose `old` no longer occurs is reported. Andy may carry them into his Drive draft; then they report as already applied.",
+ "edits": [
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 11,
+   "old": "On the back of the door hung a calendar from a tire shop in Poblano, still on the month her mother died.",
+   "new": "On the wall above the enlarger hung a calendar from the bakery on the corner, still on the month her mother died.",
+   "why": "One cupboard, one calendar told two ways: ch 11 hangs it on the back of the door from a tire shop, ch 19 on the wall above the enlarger on a rusted nail from the bakery on the corner; two calendars won’t do, because the later chapters know only ‘the calendar in the darkroom’ (ch 35) that she finally takes down in ch 48 — from ‘the only nail at the right height’, to hang a leaf ‘flat against the wall, under the copy lamp’, paying off ch 19’s nail — and that lies face down in ch 70, which would leave ch 11’s ‘She did not take it down’ on a second calendar never paid off; so the book means one calendar on the wall, ch 11 moves it there, and of the two shops, split one to one, the later telling’s bakery on the corner (where the mother bought the Sunday almond biscuits, ch 35) is kept.",
+   "touches_opening": true
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 11,
+   "old": "Then he turned his head and saw her mother’s calendar on the back of the door, the waterfall gone black in the red light",
+   "new": "Then he turned his head and saw her mother’s calendar above the enlarger, the waterfall gone black in the red light",
+   "why": "Same calendar, ch 11’s second mention: her father sees it ‘on the back of the door’, but it hangs on the wall above the enlarger (chs 19 and 48, as in the edit above), so he sees it there; the waterfall and his two-finger touch stay."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 19,
+   "old": "a free one from the bakery on the corner, a picture of a mountain, stopped in March",
+   "new": "a free one from the bakery on the corner, a picture of a waterfall, stopped in March",
+   "why": "Same calendar, ch 19’s side: ‘a picture of a mountain’ stands alone against ch 11’s waterfall, named three times (‘A waterfall somewhere in the south, too blue’, ‘the waterfall went black’, ‘the waterfall gone black in the red light’), so the picture is a waterfall."
+  }
+ ],
+ "left": [
+  {
+   "left": "Item 7 (Por Puesto): Avenida Sin Nombre / the avenue with no name; El Mercado de Abajo / the market / the corner of the market; the stand; the masks.",
+   "why": "No real slips: ‘the avenue with no name’ is Avenida Sin Nombre in English and ch 45 says so (‘Everyone in this city calls it the avenue with no name’); ‘the stand’ is always the vans’ curb on that avenue, except where Stuttgart’s father’s sausage stand at the end of the butchers’ row is plainly meant (chs 49, 56, 69, matching ch 6’s stall and its misspelt FUSSION sign); El Mercado de Abajo, ‘the market’, the stop ‘Mercado’, ‘the market quarter’ and ‘the corner of the market’ (the money-changers, the kiosk) are one market and its parts; and the masks hang twenty-two on their hooks in the cellar under the cathedral every time, the empty twenty-third hook and the faceless oldest mask being deliberate (‘There are twenty-two. There have always been twenty-two. There used to be twenty-three.’)."
+  },
+  {
+   "left": "Item 7 aside, outside my list (flagged, not fixed): TropiArepa’s pineapple and roof.",
+   "why": "A real knot, but in the stall’s geography, not its name, and too big for a one-word fix: the pineapple is painted on TropiArepa’s roof in chs 6, 7, 29 and 49 and is still there faded on the roof’s water tank in ch 57 (‘MY FIRST PINEAPPLE’), but ch 50 says it was on ‘the TropiArepa shutter’, that the city painted it out, and has Timtam repaint it ‘on the shutter’; and the stall’s ‘tin roof’ in the market aisle (chs 6, 29) is a ‘flat and tarred’ roof with a parapet over the whole avenue in chs 57, 59, 61 and 67, while ch 46 passes ‘the shuttered TropiArepa’ on Calle Vidrio — for Andy, or a pass that owns TropiArepa."
+  }
+ ]
+}

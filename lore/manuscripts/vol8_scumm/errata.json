@@ -1,0 +1,187 @@
+{
+ "_doc": "Errata (2026-12-23, Andy: \"fix contradictions\"): the smallest edits that make the manuscript agree with itself, made by copy-editing readers on lore/manuscripts/ERRATA_BRIEF.md (the majority reading wins; what reads as deliberate is left, with the reason). manuscript_vn.py applies them to the text as it reads it, so a re-ingest from the Drive keeps them; an edit whose `old` no longer occurs is reported. Andy may carry them into his Drive draft; then they report as already applied.",
+ "edits": [
+  {
+   "file": "part1_small_wood.md",
+   "chapter": 2,
+   "old": "The gull stands on the corner post of the sculptor’s fence. It’s stood there for more than a hundred years.",
+   "new": "The gull stands on the gatepost of the sculptor’s fence. It’s stood there for more than a hundred years.",
+   "why": "Ch 2 puts the Lame Gull on the corner post of the fence, but ch 39 has it at the gate three times (it ‘stands by my gate’, ‘standing at the gate’, Aria comes ‘through the gate, past the gull’), and ch 2 itself gives the yard an iron gate; the majority and the weightier scene win, so the post becomes the gatepost.",
+   "touches_opening": true
+  },
+  {
+   "file": "part1_small_wood.md",
+   "chapter": 3,
+   "old": "got up off the upturned crate and walked away down the slip and out along the breakwater in the wind, all the way to the copper fish at the end",
+   "new": "got up off the upturned crate and walked away down the waterfront and out along the breakwater in the wind, all the way to the copper fish at the end",
+   "why": "Ch 3 has Per walk ‘down the slip and out along the breakwater’ as if they touched, but ch 6 says twice that the seawall runs the whole waterfront from the slip to the breakwater (Wagner rides it end to end; Lars climbs back up the ladder at the slip); ch 3 stands alone, so Per walks down the waterfront from the slip to the breakwater."
+  },
+  {
+   "file": "part1_small_wood.md",
+   "chapter": 2,
+   "old": "the lights of Front Street and the Theater marquee and the blue neon in the window of the Missing Link, and the bay black beyond it",
+   "new": "the lights of Front Street and the Theater marquee and the blue neon over the Missing Link, and the bay black beyond it",
+   "why": "From the hill above the town the sculptor and Agnes see ‘the blue neon in the window’, but the diner’s window faces the seawall and the bay (ch 6), and the blue neon is the sign above that window (ch 7: ‘you are that sign. You’re the window under it’); putting the neon over the diner matches ch 7 and lets the hill see its glow above the roofs."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 39,
+   "old": "the crab with its newspaper eyes and the chapel with its round window, and the bay going out flat and pale into the fog",
+   "new": "the crab with its newspaper eyes and the chapel with its weathervane, and the bay going out flat and pale into the fog",
+   "why": "The round window is over the altar on the bay wall: Arthur sees it from the pier (ch 11, twice) and its plain glass shows the real bay (ch 39), so from the sculptor’s fence on the hill behind the chapel (the coil is ‘behind’ Wren in the front pew) it cannot be seen; the one hill view gives way, and Aria sees the chapel’s weathervane instead, the sculptor’s own piece (ch 2)."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 37,
+   "old": "They passed one the Analyst knew: a plain cabinet, low, with a little pencil drawing of a boat on the side,",
+   "new": "They passed one the Analyst knew, back from the Partition: a plain cabinet, low, with a little pencil drawing of a boat on the side,",
+   "why": "FERRY is built into the Partition in ch 31 and is still there in the Collector’s sweep after the dark in ch 34, yet in ch 37 the Analyst passes it in the hall of unfinished games; ch 31 is the scene the story leans on and ch 37 cannot be moved, but Ellery died nine years before ch 37 and the tokens have been left for nine years, so a clause saying the cabinet is back from the Partition makes both true."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 37,
+   "old": "and on the screen a gray sea and a dock and a figure waiting on the dock, and the words PRESS START",
+   "new": "and on the screen a gray river and a dock and a figure waiting on the dock, and the words PRESS START",
+   "why": "FERRY is a river game throughout ch 31 (‘a river at night’, ‘The river’s high tonight’, ‘A gray title screen. A river.’, ‘a girl rows people across a river’), but ch 37 shows ‘a gray sea’ on its screen; the river wins, and the dock with a figure waiting on it stays as the near bank with nobody left to row."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 32,
+   "old": "which had no door then, only an alcove off the Long Reading Room with a desk in it, and had sat at the desk",
+   "new": "which had no door then, only an alcove off the stacks with a desk in it, and had sat at the desk",
+   "why": "Ch 32 calls the Analyst’s room an alcove off the Long Reading Room (which opens on the concourse), but ch 30 passes its gray door on the way out of the stacks, drawn on by a reader ‘frightened by how far it was’, and ch 32 itself sends Aria out through the gray door ‘down the aisle and through the stacks’ to the little door; the majority puts the room by the stacks (the later ‘went out into the Long Reading Room’ reads as the walk to the lectern and stays)."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 38,
+   "old": "older than Ruthie, older than her father, with a strip of masking tape across the switch so brown now you could barely read what someone had written on it in marker",
+   "new": "older than Ruthie, older than her father, with another strip of masking tape across the switch so brown now you could barely read what someone had written on it in marker",
+   "why": "In ch 29 Delia peels the pencilled DO NOT tape off the switch and leaves it folded on the windowsill, yet in ch 38 tape is across the switch again, written in marker; ch 29’s strip is the story’s image and ch 38’s ‘someone’ and ‘marker’ already point to a second hand, so one word makes it a replacement strip put on when the unit was turned back on, and pencil (ch 28–29) and marker (ch 38) both stand."
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 13,
+   "old": "walked out of Ravensway one morning on the river road, south, toward the bend where the river turned out of sight behind the bluffs",
+   "new": "walked out of Ravensway one morning on the river road, north, toward the bend where the river turned out of sight behind the bluffs",
+   "why": "Item 1 (bend's compass): everywhere else the bend lies north (the stone and the ore come down the line 'from the north, from the bend', Tibor's last try goes 'north up the rail line' toward it, and the gray men face north to the gate with the town and the bend beyond it), so Tibor's first walk goes north."
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 13,
+   "old": "At noon Tibor came walking into Ravensway from the north.",
+   "new": "At noon Tibor came walking into Ravensway from the south.",
+   "touches_opening": true,
+   "why": "Item 1: having walked north round the bend he comes back in from the other side, the south, which is also where the very next sentence puts him: down Tannery Street from the foundry gate, and the foundry lies south of the town (the pit's gray men face north toward the gate and the town)."
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 13,
+   "old": "“I went south,” Tibor said. “I went south, Dad. I didn’t turn.",
+   "new": "“I went north,” Tibor said. “I went north, Dad. I didn’t turn.",
+   "touches_opening": true,
+   "why": "Item 1: Tibor's own words follow his walk out toward the northern bend; his later tries ('once south by the river, once east, once west, once north up the rail line') then cover all four quarters.",
+   "staged": [
+    [
+     "I went south. I went south, Dad.",
+     "I went north. I went north, Dad."
+    ]
+   ]
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 16,
+   "old": "Katarin Varga’s lamp was at the far end, at number one, just lit",
+   "new": "Katarin Varga’s lamp was at the near end, at number one, just lit",
+   "why": "Item 2 (casting-house doors): the great doors are at the number-one end. Number one stands at the north end and the pit lies 'at the south end, past number five', which is where the flood finds it from the great doors ('Down at the end, past number five'), and the doors look out on the gate (ch 17, 38). So Marta, coming in by the great doors, finds the lamp at the near end, and Ilse goes on from there down the floor past three, four and five to the pit."
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 18,
+   "old": "My wife’s lamp at the far end, burning crooked. She was at number one.",
+   "new": "My wife’s lamp at the near end, burning crooked. She was at number one.",
+   "why": "Item 2: the same slip. The dead go in by the great doors, at the number-one end, and Pavel then 'walked past her down the floor' to the pit, which he could only do if she stood between the door and the pit."
+  },
+  {
+   "file": "part2_ravensway.md",
+   "chapter": 17,
+   "old": "which had become their room, with the tin lamp on its hook by the door that nobody touched",
+   "new": "which had become their room, with the tin lamp on its hook next door that nobody touched",
+   "why": "Item 3 (Kos house): years: Marta dies in 86, Ines takes 'the room where a widow had lived' on Cinder Row (the widows' row, ch 14) in 88 and lives there with Emil until 130, and the flood is 133, so the house that ch 20 and 38 call empty for sixty years can't be her room. The two later chapters (Part II's closing image of the gold window, and the lamp the new family left) outweigh this one clause, so Ines's room is next door to Marta's house and its lamp."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 38,
+   "old": "the one that had been empty for sixty years before the flood, the tin lamp hung on its hook by the door",
+   "new": "the one that had been empty for sixty years until after the flood, the tin lamp hung on its hook by the door",
+   "why": "Item 3: Marta died in the house in the 86th year, only 47 years before the flood in 133, so sixty empty years can only run from her death to someone moving in after the flood (about 146). That is how ch 20 tells it ('empty for sixty years, where somebody had moved in after the flood'), and it fits this chapter's 'seventy years' of dust on the hook (86 to 156)."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 38,
+   "old": "which was open, which had been open for sixty years, with the rusted chain lying in the grass where the woman with the notebook had dropped it",
+   "new": "which was open, which had been open for a hundred and thirty years, with the rusted chain lying in the grass where the foreman had dropped it",
+   "why": "Item 4 (gate chain): Gregor dropped the chain when he turned the key in the 25th year (ch 13; ch 15 says 'since the night the foreman unlocked it'; ch 20 says 'where the foreman had dropped it'), and Ines arrived in 88 to a gate already 'wide open with a rusted chain in the grass' (ch 17). Ch 38 takes place in the 156th year (the long note in 148 plus eight), so the gate has been open 131 years."
+  },
+  {
+   "file": "part4_arcadeum.md",
+   "chapter": 38,
+   "old": "Her mother facing the window and the hill, and Aria facing the door and the street",
+   "new": "Her mother facing the stove and the wall, and Aria facing the door and the street",
+   "why": "Item 5 (Rosa's front room): the front room's window is on the street (Katarin watches the men go up the street from it in ch 15, and Rosa has turned from it 'with her back to the street, facing the stove'), so sitting back to back she can't face it while Aria faces the door. Rosa keeps the way she was already standing, facing the stove and the wall like the rest of the town, and Aria sits facing the door she came in by."
+  },
+  {
+   "file": "part3_htown.md",
+   "chapter": 21,
+   "old": "Esther’s window was lit. The blind was up. And Esther was in it, standing at the glass in her nightgown",
+   "new": "The front window was lit. The blind was up. And Esther was in it, standing at the glass in her nightgown",
+   "why": "Ch 21 has Delia, under the live oak in the front yard, see Esther at her own lit window, but chs 25, 27, 28, 29 and 38 put Esther’s room at the back of the house (its far wall on the side yard, ‘the empty room at the back of the house’, ‘the back room’, and in ch 27 the sisters under the same tree hear its unit ‘faintly, from the back of the house’), so the majority wins and Esther stands at the front window instead, still looking past the tree toward the freeway.",
+   "touches_opening": true
+  },
+  {
+   "file": "part3_htown.md",
+   "chapter": 22,
+   "old": "he was driving home on the feeder road in the van with the windows down because there was no point in running the air",
+   "new": "he was driving home on Airline in the van with the windows down because there was no point in running the air",
+   "why": "On the ninth night Ray meets the man at the Fiesta’s bus shelter while driving home ‘on the feeder road’, but the same chapter has him slow at that shelter coming home ‘on Airline’, and chs 23–24 put it at ‘the bus stop on Airline in front of the Fiesta’, the Fiesta’s back lot ‘on Airline’ with the freeway ‘a few blocks away’, and Esther walking home ‘down Airline … past the bus stop in front of the Fiesta’; the feeder road stands alone, so Ray drives home on Airline."
+  },
+  {
+   "file": "part3_htown.md",
+   "chapter": 22,
+   "old": "He put it in park in the middle of the feeder road, because there was nobody else on it",
+   "new": "He put it in park in the middle of the road, because there was nobody else on it",
+   "why": "The same knot’s second half: Ray stops the van at the Fiesta shelter ‘in the middle of the feeder road’, but the shelter is on Airline everywhere else (see the edit above), so ‘feeder’ goes and ‘the road’ is the Airline he is driving home on, which keeps the paragraph’s opening intact."
+  },
+  {
+   "file": "part3_htown.md",
+   "chapter": 25,
+   "old": "Delia could hear the window unit in Esther’s room, through the wall, the one their father had fixed.",
+   "new": "Delia could hear the window unit in Esther’s room, down the hall, the one their father had fixed.",
+   "why": "From the bathroom Delia hears Esther’s unit ‘through the wall’, but the house the text builds leaves Esther’s room one inside wall, shared with Delia’s back bedroom (where ch 21 and this chapter hear Esther ‘through the wall’), its far wall on the side yard and its door at the end of the hall, and this scene sends the footsteps from the bathroom door ‘down the hall, away from her, toward Esther’s room’; so the layout does not allow it, and from the bathroom the unit is heard down the hall, leaving ‘through the wall’ to the back bedroom."
+  },
+  {
+   "file": "part3_htown.md",
+   "chapter": 27,
+   "old": "In here I’m just tired. Like after a long day. Like after the overnight at the Fiesta. I come in here to rest.",
+   "new": "In here I’m just tired. Like after a long day. Like after the overnight at the Whataburger. I come in here to rest.",
+   "why": "Esther says ‘after the overnight at the Fiesta’, but her overnight was at the Whataburger (ch 22; ch 23: ‘Esther had worked the overnight at the Whataburger on the feeder road since she was seventeen’) and the Fiesta is only ever a store, a bus stop and a back lot; nothing marks this as her memory going, so it is a slip and the Whataburger wins."
+  }
+ ],
+ "left": [
+  {
+   "left": "4. The door on Gull Lane (ch 11: weathered wooden door between the Victorian house and the concrete block; ch 39: ‘a plain one in a fence’)",
+   "why": "Two different doors, not one door described twice: ch 11’s is the spiral-marked door with a heavy knocker that opens on the Arcadeum’s stacks and that nobody in Small Wood had ever noticed; ch 39’s is one of the ordinary doors that have started opening on wrong years (like the Missing Link’s and Wren’s kitchen door), which the town’s teenagers use every Saturday and which opens on a summer night in the seventy-seventh year; ‘a plain one’ sets it apart from the spiral door, so nothing contradicts."
+  },
+  {
+   "left": "5 (part). FERRY in ch 34 (‘past FERRY in the Partition with its empty boat’)",
+   "why": "Ch 34 already names FERRY ‘in the Partition’, beside its ch 31 neighbours the lighthouse with no light and the city with no streets; the sentence is a list of the Collector’s whole route (halls, stacks, the hall of unfinished games, the Partition) in the year 150, before Ellery’s death, so it agrees with ch 31 and with the ch 37 clause that the cabinet has since come back from the Partition."
+  },
+  {
+   "left": "Item 6: the ore cars 'rolling down the grade from the north' into the foundry yard (ch 17)",
+   "why": "Only the gate stands at the top of the hill. The yard falls away from it: every crossing goes 'down the yard' to the casting house (ch 12, 16, 17, 18), and from the gate the men look down into it as the cars 'come into the yard and stop'. The line's way from the bend (between bluffs, 'round the shoulder of the hill') is never drawn, so cars rolling down into that yard are consistent. Changing it to 'up' would leave cars with no engine rolling uphill, a new impossibility."
+  },
+  {
+   "left": "Item 4 (SCUMM ch 26): Ruth sat in the hall with the phone ‘because the cord didn’t reach the kitchen’, though the phone is in the kitchen in ch 25 and ch 28.",
+   "why": "Not a contradiction: Ruth’s call is the spring Esther was born, thirty-two years before Delia phones Marcus from the kitchen with the cord round her fingers (ch 25) and decades more before the calendar ‘on the wall by the phone’ (ch 28); a hall phone then and a kitchen phone later is an ordinary change in a house over a lifetime, and the hall floor does work in the story (Ruth ‘sitting on the floor of the hall’ when she knew something had come into her house, told twice in ch 26, is where she sits down again the morning she finds the stain, ch 25)."
+  }
+ ]
+}

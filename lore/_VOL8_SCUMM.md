@@ -195,6 +195,28 @@ compass, the casting-house doors, the gate chain's sixty years, Esther's window
 seen from the front yard, the Fiesta shelter on the feeder road) are in their
 notes in the roadmap entry, pass 847 — the author's call, nothing changed.
 
+## Errata — the contradictions fixed (2026-12-23)
+
+Andy, on the readers' list of places where the text disagrees with itself: "fix
+contradictions." Three copy-editing readers (on `lore/manuscripts/ERRATA_BRIEF.md`:
+the majority reading wins, the smallest edit, what reads as deliberate is left)
+made 22 edits, in `lore/manuscripts/vol8_scumm/errata.json`; `manuscript_vn.py`
+applies them as it reads the manuscript (so a re-ingest from the Drive keeps
+them, and an edit Andy carries into his draft reports as already there). Among
+them: the gull on the gatepost (ch 2, with ch 39); Per walks "down the
+waterfront" to the breakwater (ch 3); from the hill, the chapel's weathervane and
+the blue neon over the Missing Link (ch 2, 39); FERRY "back from the Partition",
+its screen a gray river (ch 37); the Analyst's alcove off the stacks (ch 32);
+"another strip" of tape (ch 38); Tibor walks north to the bend (ch 13); the
+lamp at the near end of the casting house (ch 16, 18); Ines and Emil's lamp next
+door, the Kos house empty until after the flood (ch 17, 38); the gate open a
+hundred and thirty years, where the foreman dropped the chain (ch 38); Rosa's
+mother facing the stove and the wall (ch 38); "the front window was lit" (ch
+21); Ray on Airline (ch 22); "down the hall" (ch 25); the Whataburger overnight
+(ch 27). Left, with reasons in the file: the two doors on Gull Lane (two doors),
+FERRY in ch 34, the ore cars' grade, the hall phone (ch 26). The two RESERVED
+timeline knots below stay as they are.
+
 ## Open knots (flag, don't fix — the author's call)
 
 1. Dean's year: the text sends him "away to college in the fall of 1997"; the
