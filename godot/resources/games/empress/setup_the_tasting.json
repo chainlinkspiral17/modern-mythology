@@ -24,7 +24,7 @@
   "sanity": 4,
   "sanity_max": 6,
   "stagnation": 2,
-  "stagnation_per_turn": 1,
+  "stagnation_per_turn": 2,
   "doubt": 2,
   "doubt_max": 7,
   "harvest": 1,

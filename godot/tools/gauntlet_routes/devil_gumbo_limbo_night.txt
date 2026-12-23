@@ -13,6 +13,7 @@ until action
 play settle_up
 end
 until action
+play settle_up
 go front_door
 play greet_at_the_door
 end

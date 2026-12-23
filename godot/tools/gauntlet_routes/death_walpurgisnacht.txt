@@ -4,10 +4,12 @@
 # Ends "RESULT · won" on turn 7.
 go ward_4
 play round
+play close_eyes
 end
 until action
 go ward_5
 play round
+play close_eyes
 end
 until action
 go ward_4
@@ -15,22 +17,27 @@ go nurses_station
 go ward_2
 go ward_1
 play round
+play close_eyes
 end
 until action
 go ward_2
 play round
+play close_eyes
 end
 until action
 go nurses_station
 go ward_3
 play round
+play close_eyes
 end
 until action
 play hold_hand
 go nurses_station
 play check_chart
+play close_eyes
 end
 until action
 go ward_2
 go corridor_s
+play close_eyes
 play step_through
