@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 846: SCUMM's personality pass.** Andy: "too clean, too
+normal … quirky and weird and full of weird tics, the longer it is running";
+"the prompter needs a personality pass, the imagined small wood needs a boost,
+more detail and history and life"; "ravensway not feeling as ominous enough. I
+like htown the most. arcadeum feels too samey." Every SCUMM place has its own
+written direction now (`lore/manuscripts/vol8_scumm/pictures.json`, four readers
+on `lore/manuscripts/PERSONALITY_BRIEF.md`): history, life, tics that grow with
+the book; Small Wood boosted, Ravensway ominous, Htown kept, each Arcadeum hall
+its own. All 137 prompts refreshed. Draft 5 targets: Andy's re-runs read against
+the directions; ch 39's decayed Small Wood as its own pictures if wanted; the
+same pass for Por Puesto once its look settles.
+
 **2026-12-23 · pass 845c: Por Puesto's look, draft 2.** Andy, on the first
 pictures: "por puesto doesn't look modern enough, nor dreamlike, magickal enough.
 it looks like a hazy pleasant 1950s dream of south america, this is more a

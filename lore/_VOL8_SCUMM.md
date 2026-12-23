@@ -153,6 +153,28 @@ them into the Hero Studio roster (tag `vol8 · BG · …`, style `scumm`, subjec
 places, the manuscript's words as `canon`), most-visited first, for Andy to
 generate. Claude generates nothing.
 
+## Draft 4 — the personality pass (2026-12-23)
+
+Andy, on the first pictures: "too clean, too normal. it's quirky and weird and
+full of weird tics, the longer it is running" — "the prompter needs a
+personality pass, the imagined small wood needs a boost, more detail and history
+and life" — "ravensway not feeling as ominous enough. I like htown the most.
+arcadeum feels too samey." Four readers (one per part, on
+`lore/manuscripts/PERSONALITY_BRIEF.md`) wrote every one of the 124 places its own
+art direction (104–140 words) from the chapters it appears in: history you can
+see, life without people, and tics that grow with the book (Part I a handful,
+Part IV riddled; none repeated), each part in its register — Small Wood boosted
+(dense, eccentric, two hundred years deep; the real Oregon town plain on
+purpose), Ravensway ominous, Htown as it was, every Arcadeum hall its own
+material and light. They live in `lore/manuscripts/vol8_scumm/pictures.json`;
+`manuscript_pictures.py` puts each into its pictures' prompts (all 137
+refreshed). Texture may be invented, never plot. The readers' open questions:
+places that run to ch 39 have one direction at their early dose (ch 39's decay
+needs its own pictures if wanted); rooms that change over decades (the room above
+the diner, Esther's room, the Varga landing) are painted in the state most
+arrivals see, with a tic carrying the other; the real brands in some place names
+(Whataburger, Fiesta) are written around.
+
 ## Open knots (flag, don't fix — the author's call)
 
 1. Dean's year: the text sends him "away to college in the fall of 1997"; the
