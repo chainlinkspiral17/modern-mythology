@@ -113335,6 +113335,356 @@
    "md5": "8fcf52db2b82b7499c6d4e7f92438ee7",
    "size": 1416650
   },
+  "godot/assets/concept/meshy/vol8_arcadeum_halls/front.png": {
+   "at": "2026-12-23T18:39:02+00:00",
+   "md5": "070d9b15f3250194853107831dcf492c",
+   "size": 2458693
+  },
+  "godot/assets/concept/meshy/vol8_arcadeum_halls/vol8_arcadeum_halls_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:02+00:00",
+   "md5": "070d9b15f3250194853107831dcf492c",
+   "size": 2458693
+  },
+  "godot/assets/concept/meshy/vol8_casting_house_floor/front.png": {
+   "at": "2026-12-23T18:39:08+00:00",
+   "md5": "0068f4a1be606be56b2ed2f1802c708a",
+   "size": 2292696
+  },
+  "godot/assets/concept/meshy/vol8_casting_house_floor/vol8_casting_house_floor_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:08+00:00",
+   "md5": "0068f4a1be606be56b2ed2f1802c708a",
+   "size": 2292696
+  },
+  "godot/assets/concept/meshy/vol8_casting_house_pit/front.png": {
+   "at": "2026-12-23T18:39:14+00:00",
+   "md5": "fe89489edc6c849efb6ebaabb993f46c",
+   "size": 2406410
+  },
+  "godot/assets/concept/meshy/vol8_casting_house_pit/vol8_casting_house_pit_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:14+00:00",
+   "md5": "fe89489edc6c849efb6ebaabb993f46c",
+   "size": 2406410
+  },
+  "godot/assets/concept/meshy/vol8_chapel_interior/front.png": {
+   "at": "2026-12-23T18:39:21+00:00",
+   "md5": "b14ef584c8757acc23a56041324c842e",
+   "size": 2296248
+  },
+  "godot/assets/concept/meshy/vol8_chapel_interior/vol8_chapel_interior_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:21+00:00",
+   "md5": "b14ef584c8757acc23a56041324c842e",
+   "size": 2296248
+  },
+  "godot/assets/concept/meshy/vol8_church_nave/front.png": {
+   "at": "2026-12-23T18:39:27+00:00",
+   "md5": "18ac225aeccfd390d9fb20504f3c77e8",
+   "size": 2313464
+  },
+  "godot/assets/concept/meshy/vol8_church_nave/vol8_church_nave_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:27+00:00",
+   "md5": "18ac225aeccfd390d9fb20504f3c77e8",
+   "size": 2313464
+  },
+  "godot/assets/concept/meshy/vol8_cinder_hill_church/front.png": {
+   "at": "2026-12-23T18:39:33+00:00",
+   "md5": "00e6248cff0691f06e4f10a77306ee43",
+   "size": 3036000
+  },
+  "godot/assets/concept/meshy/vol8_cinder_hill_church/vol8_cinder_hill_church_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:33+00:00",
+   "md5": "00e6248cff0691f06e4f10a77306ee43",
+   "size": 3036000
+  },
+  "godot/assets/concept/meshy/vol8_cinder_hill_church_night/front.png": {
+   "at": "2026-12-23T18:39:40+00:00",
+   "md5": "7d1de476734cbe022b99674e66ac62f0",
+   "size": 2466725
+  },
+  "godot/assets/concept/meshy/vol8_cinder_hill_church_night/vol8_cinder_hill_church_night_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:40+00:00",
+   "md5": "7d1de476734cbe022b99674e66ac62f0",
+   "size": 2466725
+  },
+  "godot/assets/concept/meshy/vol8_esther_bedroom/front.png": {
+   "at": "2026-12-23T18:39:46+00:00",
+   "md5": "8bc5bd8cc46e98eaa7c85f0f443b0971",
+   "size": 1990994
+  },
+  "godot/assets/concept/meshy/vol8_esther_bedroom/vol8_esther_bedroom_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:46+00:00",
+   "md5": "8bc5bd8cc46e98eaa7c85f0f443b0971",
+   "size": 1990994
+  },
+  "godot/assets/concept/meshy/vol8_esther_bedroom_day/front.png": {
+   "at": "2026-12-23T18:39:52+00:00",
+   "md5": "b723fc24107063739ea107a9e4ae4e60",
+   "size": 1867296
+  },
+  "godot/assets/concept/meshy/vol8_esther_bedroom_day/vol8_esther_bedroom_day_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:52+00:00",
+   "md5": "b723fc24107063739ea107a9e4ae4e60",
+   "size": 1867296
+  },
+  "godot/assets/concept/meshy/vol8_farthest_hall/front.png": {
+   "at": "2026-12-23T18:39:58+00:00",
+   "md5": "310a5d07e929135eb1820408861d0ce6",
+   "size": 2162533
+  },
+  "godot/assets/concept/meshy/vol8_farthest_hall/vol8_farthest_hall_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:39:58+00:00",
+   "md5": "310a5d07e929135eb1820408861d0ce6",
+   "size": 2162533
+  },
+  "godot/assets/concept/meshy/vol8_foundry_gate/front.png": {
+   "at": "2026-12-23T18:40:04+00:00",
+   "md5": "079c2cb8dbb3bdbb58a13f861da46015",
+   "size": 2549596
+  },
+  "godot/assets/concept/meshy/vol8_foundry_gate/vol8_foundry_gate_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:04+00:00",
+   "md5": "079c2cb8dbb3bdbb58a13f861da46015",
+   "size": 2549596
+  },
+  "godot/assets/concept/meshy/vol8_foundry_gate_dusk/front.png": {
+   "at": "2026-12-23T18:40:11+00:00",
+   "md5": "d6193f37bfd3e7d4c017430d62f3dc60",
+   "size": 2621982
+  },
+  "godot/assets/concept/meshy/vol8_foundry_gate_dusk/vol8_foundry_gate_dusk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:11+00:00",
+   "md5": "d6193f37bfd3e7d4c017430d62f3dc60",
+   "size": 2621982
+  },
+  "godot/assets/concept/meshy/vol8_fountain_terrace/front.png": {
+   "at": "2026-12-23T18:40:17+00:00",
+   "md5": "75fb81a1859797a56fd2e44c5090a562",
+   "size": 2023995
+  },
+  "godot/assets/concept/meshy/vol8_fountain_terrace/vol8_fountain_terrace_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:17+00:00",
+   "md5": "75fb81a1859797a56fd2e44c5090a562",
+   "size": 2023995
+  },
+  "godot/assets/concept/meshy/vol8_glass_house_study/front.png": {
+   "at": "2026-12-23T18:40:24+00:00",
+   "md5": "1a241b4ed21ccf2bce2a25a60e2608a2",
+   "size": 2455257
+  },
+  "godot/assets/concept/meshy/vol8_glass_house_study/vol8_glass_house_study_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:24+00:00",
+   "md5": "1a241b4ed21ccf2bce2a25a60e2608a2",
+   "size": 2455257
+  },
+  "godot/assets/concept/meshy/vol8_glass_house_study_night/front.png": {
+   "at": "2026-12-23T18:40:30+00:00",
+   "md5": "665207f58c8a1923abd4f1d956c44731",
+   "size": 2264345
+  },
+  "godot/assets/concept/meshy/vol8_glass_house_study_night/vol8_glass_house_study_night_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:30+00:00",
+   "md5": "665207f58c8a1923abd4f1d956c44731",
+   "size": 2264345
+  },
+  "godot/assets/concept/meshy/vol8_hedda_kitchen/front.png": {
+   "at": "2026-12-23T18:40:37+00:00",
+   "md5": "2709a3cb4538073647257ee94c3cdd7b",
+   "size": 2196815
+  },
+  "godot/assets/concept/meshy/vol8_hedda_kitchen/vol8_hedda_kitchen_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:37+00:00",
+   "md5": "2709a3cb4538073647257ee94c3cdd7b",
+   "size": 2196815
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard/front.png": {
+   "at": "2026-12-23T18:40:43+00:00",
+   "md5": "c761fce057107f7f1fa36fbf7bf7f398",
+   "size": 3174378
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard/vol8_larkspur_front_yard_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:43+00:00",
+   "md5": "c761fce057107f7f1fa36fbf7bf7f398",
+   "size": 3174378
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard_dusk/front.png": {
+   "at": "2026-12-23T18:40:49+00:00",
+   "md5": "da9b5ae5440492109d3d950bff85277a",
+   "size": 2684356
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard_dusk/vol8_larkspur_front_yard_dusk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:49+00:00",
+   "md5": "da9b5ae5440492109d3d950bff85277a",
+   "size": 2684356
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard_night/front.png": {
+   "at": "2026-12-23T18:40:55+00:00",
+   "md5": "7ee981d23dfcce61e3c598d98ba4f731",
+   "size": 2578706
+  },
+  "godot/assets/concept/meshy/vol8_larkspur_front_yard_night/vol8_larkspur_front_yard_night_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:40:55+00:00",
+   "md5": "7ee981d23dfcce61e3c598d98ba4f731",
+   "size": 2578706
+  },
+  "godot/assets/concept/meshy/vol8_long_reading_room/front.png": {
+   "at": "2026-12-23T18:41:01+00:00",
+   "md5": "e777f6fdcafaf1ca3b54179b7c88531f",
+   "size": 2297492
+  },
+  "godot/assets/concept/meshy/vol8_long_reading_room/vol8_long_reading_room_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:01+00:00",
+   "md5": "e777f6fdcafaf1ca3b54179b7c88531f",
+   "size": 2297492
+  },
+  "godot/assets/concept/meshy/vol8_long_reading_room_dusk/front.png": {
+   "at": "2026-12-23T18:41:07+00:00",
+   "md5": "373bead0c548e1299533320043cb4d40",
+   "size": 2211684
+  },
+  "godot/assets/concept/meshy/vol8_long_reading_room_dusk/vol8_long_reading_room_dusk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:07+00:00",
+   "md5": "373bead0c548e1299533320043cb4d40",
+   "size": 2211684
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_booth/front.png": {
+   "at": "2026-12-23T18:41:13+00:00",
+   "md5": "759bdc9da6ba72b946f42914296bddc5",
+   "size": 2126280
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_booth/vol8_missing_link_booth_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:13+00:00",
+   "md5": "759bdc9da6ba72b946f42914296bddc5",
+   "size": 2126280
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_counter/front.png": {
+   "at": "2026-12-23T18:41:19+00:00",
+   "md5": "0499b395b5ddc766b1ae4ab4c87879ae",
+   "size": 2390632
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_counter/vol8_missing_link_counter_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:19+00:00",
+   "md5": "0499b395b5ddc766b1ae4ab4c87879ae",
+   "size": 2390632
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_counter_day/front.png": {
+   "at": "2026-12-23T18:41:26+00:00",
+   "md5": "1730122addd171ad60bcf4a7195ae1a3",
+   "size": 2697259
+  },
+  "godot/assets/concept/meshy/vol8_missing_link_counter_day/vol8_missing_link_counter_day_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:26+00:00",
+   "md5": "1730122addd171ad60bcf4a7195ae1a3",
+   "size": 2697259
+  },
+  "godot/assets/concept/meshy/vol8_moreau_kitchen/front.png": {
+   "at": "2026-12-23T18:41:32+00:00",
+   "md5": "3eb2015497fcd1cdb9b757e6d081f325",
+   "size": 2370085
+  },
+  "godot/assets/concept/meshy/vol8_moreau_kitchen/vol8_moreau_kitchen_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:32+00:00",
+   "md5": "3eb2015497fcd1cdb9b757e6d081f325",
+   "size": 2370085
+  },
+  "godot/assets/concept/meshy/vol8_north_hill_glass_house/front.png": {
+   "at": "2026-12-23T18:41:38+00:00",
+   "md5": "d987d723f8bc4e89f7a6ba924e947d6a",
+   "size": 2766415
+  },
+  "godot/assets/concept/meshy/vol8_north_hill_glass_house/vol8_north_hill_glass_house_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:38+00:00",
+   "md5": "d987d723f8bc4e89f7a6ba924e947d6a",
+   "size": 2766415
+  },
+  "godot/assets/concept/meshy/vol8_pattern_shop_roof/front.png": {
+   "at": "2026-12-23T18:41:44+00:00",
+   "md5": "0b000596dc294474cb6bfad6029724f2",
+   "size": 2474260
+  },
+  "godot/assets/concept/meshy/vol8_pattern_shop_roof/vol8_pattern_shop_roof_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:44+00:00",
+   "md5": "0b000596dc294474cb6bfad6029724f2",
+   "size": 2474260
+  },
+  "godot/assets/concept/meshy/vol8_pattern_shop_roof_dusk/front.png": {
+   "at": "2026-12-23T18:41:51+00:00",
+   "md5": "494fdbaa01e52e87a2433d6d4abb2a53",
+   "size": 2538438
+  },
+  "godot/assets/concept/meshy/vol8_pattern_shop_roof_dusk/vol8_pattern_shop_roof_dusk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:51+00:00",
+   "md5": "494fdbaa01e52e87a2433d6d4abb2a53",
+   "size": 2538438
+  },
+  "godot/assets/concept/meshy/vol8_pier_end/front.png": {
+   "at": "2026-12-23T18:41:57+00:00",
+   "md5": "65e3d6ee914325239d9d2d23abda5396",
+   "size": 2707491
+  },
+  "godot/assets/concept/meshy/vol8_pier_end/vol8_pier_end_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:41:57+00:00",
+   "md5": "65e3d6ee914325239d9d2d23abda5396",
+   "size": 2707491
+  },
+  "godot/assets/concept/meshy/vol8_room_above_diner/front.png": {
+   "at": "2026-12-23T18:42:04+00:00",
+   "md5": "70bd1b2227e1d4ad63c77f9f1b23858c",
+   "size": 2411541
+  },
+  "godot/assets/concept/meshy/vol8_room_above_diner/vol8_room_above_diner_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:04+00:00",
+   "md5": "70bd1b2227e1d4ad63c77f9f1b23858c",
+   "size": 2411541
+  },
+  "godot/assets/concept/meshy/vol8_room_above_diner_day/front.png": {
+   "at": "2026-12-23T18:42:11+00:00",
+   "md5": "9e95e5024327fedeba77e39c66457e53",
+   "size": 2558657
+  },
+  "godot/assets/concept/meshy/vol8_room_above_diner_day/vol8_room_above_diner_day_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:11+00:00",
+   "md5": "9e95e5024327fedeba77e39c66457e53",
+   "size": 2558657
+  },
+  "godot/assets/concept/meshy/vol8_sculptors_yard/front.png": {
+   "at": "2026-12-23T18:42:17+00:00",
+   "md5": "9c38139e4dc6db562f77cc099b747293",
+   "size": 2473620
+  },
+  "godot/assets/concept/meshy/vol8_sculptors_yard/vol8_sculptors_yard_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:17+00:00",
+   "md5": "9c38139e4dc6db562f77cc099b747293",
+   "size": 2473620
+  },
+  "godot/assets/concept/meshy/vol8_sculptors_yard_day/front.png": {
+   "at": "2026-12-23T18:42:23+00:00",
+   "md5": "e12033a86987f94d1fd55ee8fab87617",
+   "size": 2976147
+  },
+  "godot/assets/concept/meshy/vol8_sculptors_yard_day/vol8_sculptors_yard_day_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:23+00:00",
+   "md5": "e12033a86987f94d1fd55ee8fab87617",
+   "size": 2976147
+  },
+  "godot/assets/concept/meshy/vol8_tannery_street/front.png": {
+   "at": "2026-12-23T18:42:29+00:00",
+   "md5": "6b6756d60ff363815ace81d6f8cc7086",
+   "size": 2918323
+  },
+  "godot/assets/concept/meshy/vol8_tannery_street/vol8_tannery_street_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:29+00:00",
+   "md5": "6b6756d60ff363815ace81d6f8cc7086",
+   "size": 2918323
+  },
+  "godot/assets/concept/meshy/vol8_tannery_street_dawn/front.png": {
+   "at": "2026-12-23T18:42:35+00:00",
+   "md5": "db6e7745ac2bcaac40de5b63f21013ef",
+   "size": 2558959
+  },
+  "godot/assets/concept/meshy/vol8_tannery_street_dawn/vol8_tannery_street_dawn_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-23T18:42:35+00:00",
+   "md5": "db6e7745ac2bcaac40de5b63f21013ef",
+   "size": 2558959
+  },
   "godot/assets/concept/meshy/wagner/back.png": {
    "at": "2026-12-21T01:47:03+00:00",
    "md5": "3b644db8ed9f5881832ab3490ffa7f52",
