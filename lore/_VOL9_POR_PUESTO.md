@@ -84,6 +84,19 @@ tender patch of gold), shadows that lean wrong, slipping scale, humid glistening
 air — with something lovely caught in it; the 1960s only in the strength of the
 colour, never as haze, grain or nostalgia.
 
+**And the palette and the motifs (same evening):** "it's grungy and colorful and
+not as overwhelmingly yellow, it's greens and oranges and pinks and purples" —
+"tropical birds and frogs for color reference" — "creepy jungle masks and
+statues mixed with religious iconography." Draft 3 of the style: stained,
+peeling, rained-on surfaces in jungle greens, oranges, hot pinks and purples (a
+poison-dart frog's, a macaw's, a toucan's, a tanager's colours — as colour only,
+no birds or frogs unless the text names them), wet black shadow, never a yellow
+or amber cast; creepy jungle masks and carved statues among saints, virgins,
+sacred hearts, ex-votos, candles and shrines, wherever a place would hold them.
+And "the streets are mazelike, unreal, las ramblas on drugs": a street, market
+or stair is a maze — a promenade bending back on itself, stalls and awnings
+crowding in, alleys and steps that should not connect.
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

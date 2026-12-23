@@ -3841,7 +3841,11 @@ it looks like a hazy pleasant 1950s dream of south america, this is more a
 half-awake fever dream nightmare, with some pretty in it." The `porpuesto` style
 now paints today's city as a fever dream leaning to nightmare (wrong, over-rich
 light; shadows that lean wrong; slipping scale; humid air) with something lovely
-in it; no haze, grain or nostalgia. Draft 3 target: Andy's next batch read
+in it; no haze, grain or nostalgia. Then the palette and motifs (Andy: "grungy and
+colorful … greens and oranges and pinks and purples", "tropical birds and frogs for
+color reference", "creepy jungle masks and statues mixed with religious
+iconography", "the streets are mazelike, unreal, las ramblas on drugs"): draft 3
+of the style carries them; no yellow cast. Draft 3 target: Andy's next batch read
 against it; a vol 9 post-process grade that carries the same fever (Draft 2
 target 6 in the vol 9 doc).
 

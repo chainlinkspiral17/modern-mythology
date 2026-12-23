@@ -86,7 +86,11 @@ touching code:
    graphic adventure video game from the 1990s." Por Puesto is "modern
    south american magickal realism" — modern, the rule holds: "a half-awake
    fever dream nightmare, with some pretty in it", never "a hazy pleasant
-   1950s dream of south america" (the 1960s only in the colour's strength). Where each passage happens is `places.json` beside the
+   1950s dream of south america" (the 1960s only in the colour's strength):
+   grungy and colourful in greens, oranges, pinks and purples (tropical
+   birds and frogs for colour), never yellow-washed; creepy jungle masks
+   and statues among the religious iconography; mazelike streets, "las
+   ramblas on drugs". Where each passage happens is `places.json` beside the
    manuscript; `manuscript_pictures.py` lists the pictures as roster entries
    (styles `scumm` / `porpuesto`) for Andy to generate. Andy's own reference
    art is on the Drive (the 2024 `SCUMM` and `por puesto` folders; ids in
