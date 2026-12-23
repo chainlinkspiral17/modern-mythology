@@ -129,8 +129,11 @@ def find_ffmpeg():
     for p in (Path.home() / ".local" / "share" / "ffmpeg-static" / "ffmpeg", Path.home() / ".local" / "bin" / "ffmpeg"):
         if p.exists():
             return str(p)
+    print("  no ffmpeg on this machine: fetching a static build once (~80 MB) …", flush=True)
     try:
-        out = subprocess.run(["bash", str(GODOT / "tools" / "get_ffmpeg.sh")], capture_output=True, text=True,
+        # stdout is the path; stderr (its progress) goes to the terminal, so a
+        # first run that downloads is not a silent wait
+        out = subprocess.run(["bash", str(GODOT / "tools" / "get_ffmpeg.sh")], stdout=subprocess.PIPE, text=True,
                              timeout=900).stdout.strip().splitlines()
         return out[-1] if out and Path(out[-1]).exists() else None
     except (OSError, subprocess.SubprocessError):
@@ -270,6 +273,8 @@ def main():
     global FFMPEG
     FFMPEG = None if "--no-audio" in sys.argv else find_ffmpeg()
     audio = FFMPEG is not None
+    if audio:
+        print(f"  ffmpeg: {FFMPEG}", flush=True)
     if "--no-audio" not in sys.argv and not audio:
         print("  no ffmpeg here: the script-side counts only (no levels written)")
 
