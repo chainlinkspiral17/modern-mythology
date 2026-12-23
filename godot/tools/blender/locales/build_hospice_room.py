@@ -82,13 +82,15 @@ def build_shell():
     # Large window N wall (soft natural light)
     # (the sill at 0.9 — a hospice window over a bed's head; the wall
     # behind the mattress is the spandrel, which the bed rule reads)
-    make_frame_ring("Window_N_Frame", (WIN_X, ROOM_D, 1.70), (2.00, 0.04, 1.60), COL_MEDICAL, bar=0.10)
+    make_frame_ring("Window_N_Frame", (WIN_X, ROOM_D, 1.70), (2.00, 0.04, 1.60), COL_MEDICAL, bar=0.10,
+                    trim={"room_dir": -1, "face_off": -0.10, "stool_out": 0.14,
+                          "color": (0.62, 0.58, 0.54, 1.0)})   # (pass 822) stool (the votive's sill), casing, apron
     make_box("Window_N_Glass", (WIN_X, ROOM_D + 0.0231, 1.70), (1.80, 0.005, 1.40), (0.92, 0.92, 0.86, 0.50))
     make_box("Window_N_Mullion", (WIN_X, ROOM_D - 0.005, 1.70), (0.04, 0.02, 1.40), COL_MEDICAL)
-    # the sill (the votive stands on it), the sheer curtains inside
-    make_box("Window_N_Sill", (WIN_X, ROOM_D - 0.15, 0.88), (2.20, 0.16, 0.04), (0.62, 0.58, 0.54, 1.0))
-    make_box("Window_N_Curtain_L", (WIN_X - 1.12, ROOM_D-0.12, 1.70), (0.30, 0.04, 1.60), COL_LINEN)
-    make_box("Window_N_Curtain_R", (WIN_X + 1.12, ROOM_D-0.12, 1.70), (0.30, 0.04, 1.60), COL_LINEN)
+    # the sheer curtains inside, clear of the casing, down to the stool's
+    # height (pass 822: the loose sill board is the trim's stool now, top 1.00)
+    make_box("Window_N_Curtain_L", (WIN_X - 1.27, ROOM_D - 0.15, 1.75), (0.30, 0.04, 1.50), COL_LINEN)
+    make_box("Window_N_Curtain_R", (WIN_X + 1.27, ROOM_D - 0.15, 1.75), (0.30, 0.04, 1.50), COL_LINEN)
 
 def build_hospital_bed():
     bx, by = 0.0, 4.15          # head to the N wall (2026-09-10)
@@ -194,10 +196,11 @@ def build_hero_props():
     bed, the Book of Common Prayer, the swab dispenser + bent
     straw, the unworn slippers."""
     # The rose (single bloom) in the votive glass on the north sill
-    # (draft 3: on the sill, which exists now — z 0.90)
-    make_lathe("Rose_Votive", (WIN_X, 5.36, 0.90), [(0.0, 0.0), (0.03, 0.0), (0.035, 0.09), (0.0, 0.09)], (0.80, 0.84, 0.86, 0.5), segments=8)
-    make_cyl("Rose_Stem", (WIN_X, 5.36, 1.01), 0.005, 0.14, (0.30, 0.42, 0.28, 1.0), segments=5)
-    make_lathe("Rose_Bloom", (WIN_X, 5.36, 1.08), [(0.0, 0.0), (0.02, 0.005), (0.028, 0.025), (0.022, 0.04), (0.0, 0.045)], (0.94, 0.93, 0.90, 1.0), segments=8)
+    # (draft 3: on the sill, which exists now — z 0.90; pass 822: on the
+    # window's stool, z 1.00)
+    make_lathe("Rose_Votive", (WIN_X, 5.36, 1.00), [(0.0, 0.0), (0.03, 0.0), (0.035, 0.09), (0.0, 0.09)], (0.80, 0.84, 0.86, 0.5), segments=8)
+    make_cyl("Rose_Stem", (WIN_X, 5.36, 1.11), 0.005, 0.14, (0.30, 0.42, 0.28, 1.0), segments=5)
+    make_lathe("Rose_Bloom", (WIN_X, 5.36, 1.18), [(0.0, 0.0), (0.02, 0.005), (0.028, 0.025), (0.022, 0.04), (0.0, 0.045)], (0.94, 0.93, 0.90, 1.0), segments=8)
     # Sink + cabinet + the under-cabinet light, east wall (draft 3: a
     # gooseneck at the basin)
     make_box("Sink_Counter", (2.40, 4.60, 0.45), (0.9, 0.55, 0.90), (0.72, 0.70, 0.66, 1.0))

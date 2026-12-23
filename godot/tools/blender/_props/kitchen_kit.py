@@ -27,7 +27,11 @@ from . import pack_props as _PK
 # POLY HouseAppliances model takes their place (one mesh, palette baked into
 # Col) when the packs are present. A locale can pick another model or opt
 # out before it builds: K.PACK_RANGE = None, or a dict like these.
-USE_PACKS = _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "HouseAppliances"))
+# (2026-12-21) only a real path: under the geometry audits' stubs PACK_ROOT is a
+# stand-in value, and os.path.join raised on import, so every builder that
+# imports the kitchen kit (Cedar Tower among them) went unmeasured
+_PACK_ROOT = getattr(_PK, "PACK_ROOT", None)
+USE_PACKS = isinstance(_PACK_ROOT, (str, bytes, _os.PathLike)) and _os.path.isdir(_os.path.join(_PACK_ROOT, "HouseAppliances"))
 PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (1.0, 1.0, 1.02), "stretch": "box"}
 PACK_FRIDGE = {"src": "HouseAppliances/Prefabs/fridge_01_B.tscn", "desat": 1.0, "tint": (1.7, 1.72, 1.76), "stretch": "box"}
 

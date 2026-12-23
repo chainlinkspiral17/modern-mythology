@@ -34,7 +34,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert curtains]He pulls the regular curtains in his bedroom — not the blackout ones, those are for the Saturday sleep. Today is Friday, and Friday's sleep is the shorter sleep, the one he gets between nine and three before the Friday evening.",
+      "text": "[shot:insert curtains]He pulls the regular curtains — not the blackout ones, those are for the Saturday sleep. Today's Friday, and Friday's sleep is the short one, the one between morning and the middle of the afternoon.",
       "voice": "assets/audio/voice/vol6_ch18_letter/006.mp3"
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "t": "narrate",
-      "text": "The room, in the daylight through the regular curtains, is dimmer than the day outside but not, by mid-August Texas standards, fully dim.",
+      "text": "In the daylight through the regular curtains the room's dimmer than outside, but not, by mid-August Texas standards, anything close to dark.",
       "voice": "assets/audio/voice/vol6_ch18_letter/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "He sleeps at nine.",
+      "text": "He's asleep by nine.",
       "voice": "assets/audio/voice/vol6_ch18_letter/009.mp3"
     },
     {
@@ -59,17 +59,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bale]The dream is the stockroom at two-fifteen, with the fluorescents and the bale and the pile of pallets to his right. He is standing at the bale with his hand on its side, the way he had been standing at the bale in real time.",
+      "text": "[shot:insert bale]It's the stockroom in the middle of the night — the fluorescents and the baler and the pile of pallets on his right. He's standing at the baler with his hand on its side, the way he stood there for real.",
       "voice": "assets/audio/voice/vol6_ch18_letter/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "The dream version of him is registering, again, the absence of the watcher.",
+      "text": "The dream him is noticing, again, that the watcher's gone.",
       "voice": "assets/audio/voice/vol6_ch18_letter/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "The dream version is registering it the way the real him had not been able to in the moment — calmly, with the small calm that comes when a thing has happened once and the body remembers it can.",
+      "text": "The dream him notices it the way the real him couldn't in the moment — calmly, with the small calm that comes once a thing has happened one time and the body remembers it can.",
       "voice": "assets/audio/voice/vol6_ch18_letter/013.mp3"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "t": "narrate",
-      "text": "The dream is, by what he will recognize in the months after this dream, a return.",
+      "text": "The dream is — he'll understand this in the months after — a return.",
       "voice": "assets/audio/voice/vol6_ch18_letter/015.mp3"
     },
     {
@@ -89,12 +89,12 @@
     },
     {
       "t": "narrate",
-      "text": "[view:diego_bedroom][mood:day_bright][shot:closeup diego]He wakes at three eleven.",
+      "text": "[view:diego_bedroom][mood:day_bright][shot:closeup diego]He wakes a little after three.",
       "voice": "assets/audio/voice/vol6_ch18_letter/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert clock]He lies on his back for a minute. The room is dim. The clock on the dresser says three eleven. He has, by the math he is now able to do without effort, slept six hours and eleven minutes.",
+      "text": "[shot:insert clock]He lies on his back for a minute. The room's dim. Six hours of sleep, give or take — he can do that math now without it costing him anything.",
       "voice": "assets/audio/voice/vol6_ch18_letter/018.mp3"
     },
     {
@@ -104,37 +104,37 @@
     },
     {
       "t": "narrate",
-      "text": "[view:diego_bedroom_letter][shot:insert letter]At three forty-five he writes the letter to his father.",
+      "text": "[view:diego_bedroom_letter][shot:insert letter]Later that afternoon he writes the letter to his father.",
       "voice": "assets/audio/voice/vol6_ch18_letter/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pen]He writes at the small desk that has been his desk since he was nine. He writes on a piece of plain white printer paper from the printer in his grandmother's office. He writes in pen — the blue pen his grandmother keeps in the kitchen drawer with the bills.",
+      "text": "[shot:insert pen]He writes at the little desk that's been his desk since he was nine, on a sheet of plain white paper from the printer in his grandmother's office, in pen — the blue one his grandmother keeps in the kitchen drawer with the bills.",
       "voice": "assets/audio/voice/vol6_ch18_letter/021.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert letter]The letter is fourteen lines.",
+      "text": "[shot:insert letter]It's fourteen lines.",
       "voice": "assets/audio/voice/vol6_ch18_letter/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "He does not write what he has been thinking about.",
+      "text": "He doesn't write what he's been thinking about.",
       "voice": "assets/audio/voice/vol6_ch18_letter/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "He does not write: I am thinking about coming to see you.",
+      "text": "He doesn't write: I am thinking about coming to see you.",
       "voice": "assets/audio/voice/vol6_ch18_letter/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "He does not write: I have been carrying something this year.",
+      "text": "He doesn't write: I have been carrying something this year.",
       "voice": "assets/audio/voice/vol6_ch18_letter/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "He does not write: I am sixteen and I am, by some measure I do not entirely understand, starting to get better.",
+      "text": "He doesn't write: I am sixteen and I am, by some measure I do not entirely understand, starting to get better.",
       "voice": "assets/audio/voice/vol6_ch18_letter/026.mp3"
     },
     {
@@ -174,32 +174,32 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup diego]He reads it.",
+      "text": "[shot:closeup diego]He reads it over.",
       "voice": "assets/audio/voice/vol6_ch18_letter/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "He does not change anything.",
+      "text": "He doesn't change a word.",
       "voice": "assets/audio/voice/vol6_ch18_letter/035.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert letter]He folds it. He puts it in a plain white envelope from the box of envelopes his grandmother keeps in the drawer with the bills.",
+      "text": "[shot:insert letter]He folds it and puts it in a plain white envelope from the box his grandmother keeps in the drawer with the bills.",
       "voice": "assets/audio/voice/vol6_ch18_letter/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert envelope]He writes the address on the envelope — the small house in San Luis Potosí his father has been at since 2017, the address his aunt in Monterrey had sent him in July.",
+      "text": "[shot:insert envelope]He writes the address on the front — the little house in San Luis Potosí his father has been at since 2017, the address his aunt in Monterrey sent him in July.",
       "voice": "assets/audio/voice/vol6_ch18_letter/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert envelope]He sets the envelope on the corner of the desk.",
+      "text": "[shot:insert envelope]He leaves the envelope on the corner of the desk.",
       "voice": "assets/audio/voice/vol6_ch18_letter/038.mp3"
     },
     {
       "t": "narrate",
-      "text": "He will mail it Wednesday from the small postal annex on Magnolia, three blocks away, where the international mailbox is by the door and where he can drop the letter without having to interact with the counter.",
+      "text": "He'll mail it Wednesday from the little postal annex on Magnolia, three blocks over, where the international box is right by the door and he can drop it in without talking to anybody at the counter.",
       "voice": "assets/audio/voice/vol6_ch18_letter/039.mp3"
     },
     {
@@ -214,12 +214,12 @@
     },
     {
       "t": "narrate",
-      "text": "The first one is going Wednesday. The second one will go in two weeks. The third one — the one that asks — will go in October.",
+      "text": "The first one goes Wednesday. The second one in two weeks. The third one — the one that asks — in October.",
       "voice": "assets/audio/voice/vol6_ch18_letter/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lamp][sfx:vn_light_switch 0.5]He turns off the lamp. He goes downstairs.",
+      "text": "[shot:insert lamp][sfx:vn_light_switch 0.5]He turns off the lamp and goes downstairs.",
       "voice": "assets/audio/voice/vol6_ch18_letter/043.mp3"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup abuela]His grandmother is in the kitchen making the early dinner. The kitchen smells of onions and the small bay leaf she uses in *caldo*. She is at the stove with her back to him. She does not turn when he comes in.",
+      "text": "[shot:closeup abuela]His grandmother's making the early dinner. The kitchen smells like onions and the bay leaf she puts in *caldo*. She's at the stove with her back to him. She doesn't turn around when he comes in.",
       "voice": "assets/audio/voice/vol6_ch18_letter/046.mp3"
     },
     {
@@ -265,7 +265,7 @@
     {
       "t": "say",
       "char": "abuela",
-      "text": "*I saw the envelope on your desk when I went up at three thirty to put your laundry on the bed. I did not, mijo, read the letter. I saw only the envelope and the address. I am going to ask you one question.*",
+      "text": "*I saw the envelope on your desk when I went up to put your laundry on the bed. I did not read the letter, mijo. I saw only the envelope and the address. I am going to ask you one question.*",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch18_letter/051.mp3"
     },
@@ -312,7 +312,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sits, today, with him — Friday-evening-before-Saturday-inventory is, this week only, a sitting evening, because tonight is the night before the long Saturday.",
+      "text": "She sits with him today — this week only, the night before the long Saturday inventory is a sitting night.",
       "voice": "assets/audio/voice/vol6_ch18_letter/059.mp3"
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, the rest of the evening, ask anything more.",
+      "text": "She doesn't ask anything else, all evening.",
       "voice": "assets/audio/voice/vol6_ch18_letter/067.mp3"
     },
     {

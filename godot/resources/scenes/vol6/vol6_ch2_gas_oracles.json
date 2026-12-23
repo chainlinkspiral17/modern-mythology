@@ -53,22 +53,22 @@
     },
     {
       "t": "narrate",
-      "text": "Sam Miller has the noon-to-eight.",
+      "text": "Sam has the noon-to-eight at the Kwik Stop, and has already checked her phone forty times since she woke up.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "Maya Daigle has Cosmic Comics until five.",
+      "text": "Maya has the comic shop until five, alone, with a long box of back issues and a bad feeling she can't name yet.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jesse Henderson has the Pit Stop Diner, three-to-eleven, closing.",
+      "text": "Jesse is closing at the Pit Stop, three to eleven — eight hours of not thinking about his father's darkroom, if he's lucky.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "Ben Kowalski has the morning prep at the Pit Stop, six-to-two, and an optional double until close if Jesse needs help — which Jesse, without yet knowing it, is going to.",
+      "text": "And Ben has the morning prep at the Pit Stop, six to two, plus an optional double if Jesse needs help — which Jesse, without knowing it yet, is going to.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/012.mp3"
     },
     {
@@ -78,22 +78,22 @@
     },
     {
       "t": "narrate",
-      "text": "His shift supervisor, Skip Donnelly, filed the notation this morning at 08:14 in the small checkbox field the NexCorp employment system provides for such occasions. He did not, in filing it, call Diego's grandmother.",
+      "text": "His shift supervisor, Skip Donnelly, filed the notation first thing this morning in the little checkbox field the NexCorp employment system provides for exactly this. Filing it, he did not call Diego's grandmother.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/014.ogg"
     },
     {
       "t": "narrate",
-      "text": "The small checkbox field is cross-referenced, per NexCorp's HR protocol, to Chief Miller's office at 08:15.",
+      "text": "The little checkbox field is cross-referenced, per NexCorp HR protocol, straight to Chief Miller's office. A minute later.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller]Chief Miller receives the notification.",
+      "text": "[shot:closeup miller]Chief Miller reads the notification.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Chief Miller does not act on it.",
+      "text": "Chief Miller does nothing about it.",
       "voice": "assets/audio/voice/vol6_ch2_gas_oracles/017.mp3"
     },
     {

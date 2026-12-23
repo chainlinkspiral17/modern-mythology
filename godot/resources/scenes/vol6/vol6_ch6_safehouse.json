@@ -56,7 +56,7 @@
     {
       "t": "say",
       "char": "Dr. Patel",
-      "text": "[shot:closeup person]He's going to be okay. He needs forty-eight hours of fluids and quiet. Then he needs his grandmother, his mother, and a lot of soup.",
+      "text": "[shot:closeup person]He's going to be okay. Forty-eight hours of fluids and quiet. Then he needs his grandmother, his mother, and an unreasonable amount of soup.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_safehouse/010.mp3"
     },
@@ -67,7 +67,7 @@
     },
     {
       "t": "narrate",
-      "text": "Hal is in the kitchen, making sandwiches, because Hal is a bookshop owner and that is, in Hal's experience, what one does at a safehouse on a Friday evening.",
+      "text": "Hal is in the kitchen making sandwiches, because Hal owns a bookshop, and in Hal's experience that's what you do at a safehouse on a Friday night.",
       "voice": "assets/audio/voice/vol6_ch6_safehouse/012.ogg"
     },
     {

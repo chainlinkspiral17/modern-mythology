@@ -49,7 +49,7 @@
       "t": "narrate"
     },
     {
-      "text": "Aud came over with the coffee. She did not, on Saturday-busy mornings, do the chair-pulling-out routine she did Tuesday nights. She set the cup in front of him and looked at him for a count.",
+      "text": "Aud came over with the coffee. On a Saturday-busy morning she didn't do the chair-pulling-out routine she did on Tuesday nights — the routine she'd been doing for him since he was a teenager and the back booth was theirs. She set the cup down and looked at him for a long moment.",
       "t": "narrate"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "char": "kai",
-      "text": "You knew about it.",
+      "text": "You knew about it. Of course you knew about it.",
       "t": "say"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "char": "aud",
-      "text": "[beat:hit][shot:closeup aud]I'm the third watcher in this town and Hans has been telling me for thirty years.",
+      "text": "[beat:hit][shot:closeup aud]I'm the third watcher in this town and Hans has been telling me for twenty years.",
       "t": "say"
     },
     {
@@ -98,17 +98,17 @@
     },
     {
       "char": "kai",
-      "text": "You have been the third watcher.",
+      "text": "You're a — you've been a watcher. You. You've been refilling my fries since I was a kid.",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "I have been the third watcher. Tem is the first. Roy is the second. I am the third.",
+      "text": "Who did you think was refilling them, honey? I have been the third watcher. Tem is the first. Roy is the second. I am the third.",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "Hans has known I'm the third since '46 when I came up from Coos Bay and bought this diner from the woman who had run it for thirty years before me.",
+      "text": "Hans has known I'm the third since '31 when I came up from Coos Bay and bought this diner from the woman who had run it for thirty years before me.",
       "t": "say"
     },
     {
@@ -118,7 +118,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Aud. The questions.",
+      "text": "[shot:closeup person_b]Wait. What questions.",
       "t": "say"
     },
     {
@@ -138,12 +138,12 @@
     },
     {
       "char": "aud",
-      "text": "I have had Hans's word for thirty years. Hans has kept it.",
+      "text": "I have had Hans's word for twenty years. Hans has kept it.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]You worked for the foundation.",
+      "text": "[shot:closeup person]You worked for the foundation. You. Aud. Of the pie.",
       "t": "say"
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "char": "kai",
-      "text": "Marina.",
+      "text": "Do you know Marina?",
       "t": "say"
     },
     {
@@ -173,26 +173,26 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Aud.",
+      "text": "[shot:closeup person_b]Aud —",
       "t": "say"
     },
     {
-      "text": "[shot:establish]She gave him a look.",
+      "text": "[shot:establish]She gave him the look — the one he'd been getting across this counter since he was fifteen.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "You're in this.",
+      "text": "You're in this. You've been in this the whole time.",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "I'm in this. Hans told me about Marina on the phone this morning at twelve-twenty when he called to tell me you all had been at the bakery. He said Marina's coming back to the bakery tomorrow morning. He asked if I wanted to come.",
+      "text": "I'm in this. Hans called this morning to tell me you'd all been at the bakery. He said Marina's coming back tomorrow morning. He asked if I'd come.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Are you coming.",
+      "text": "Are you going?",
       "t": "say"
     },
     {
@@ -202,12 +202,12 @@
     },
     {
       "char": "kai",
-      "text": "Why didn't you — why didn't you come to us before.",
+      "text": "Then why didn't you — why didn't you come to us before? Any time. Any Tuesday.",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "[shot:closeup person]Because Marina was the foundation's piece. The foundation's been Marina's to bring. I've been retired twenty-two years. I've been at this diner thirty.",
+      "text": "[shot:closeup person]Because Marina was the foundation's piece. The foundation's been Marina's to bring. I've been retired twenty-two years. I've been at this diner twenty-one.",
       "t": "say"
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "char": "kai",
-      "text": "Tomorrow at the bakery.",
+      "text": "So. Tomorrow. The bakery.",
       "t": "say"
     },
     {
@@ -237,7 +237,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Roy. Great. Roy.",
       "t": "say"
     },
     {
@@ -252,7 +252,7 @@
     },
     {
       "char": "kai",
-      "text": "Aud. Thank you.",
+      "text": "Aud. Thank you. Really.",
       "t": "say"
     },
     {
@@ -269,7 +269,7 @@
       "t": "narrate"
     },
     {
-      "text": "He ate slowly. The soup was the leek Aud made with the kind of careful work she had been doing since '46 — by the cream and the salt and the way she had cut the leeks at the diner this morning at five before the first customer had come in.",
+      "text": "He ate slowly. The leek soup was the soup Aud had been making the same careful way since '31 — the cream, the salt, the leeks she'd cut at five this morning before the first customer.",
       "t": "narrate"
     },
     {
@@ -277,7 +277,7 @@
       "t": "narrate"
     },
     {
-      "text": "The pie was the kind of pie a person who had been at a diner for thirty years could make from frozen salmonberries and have it taste like the pie she had made at the start of the season.",
+      "text": "The pie was the kind of pie a person who had been at a diner for twenty years could make from frozen salmonberries and have it taste like the pie she had made at the start of the season.",
       "t": "narrate"
     },
     {
@@ -285,7 +285,7 @@
       "t": "narrate"
     },
     {
-      "text": "At twelve forty-five Aud brought him a second cup of coffee. She set it down and looked at him.",
+      "text": "A while later Aud brought him a second cup and stood there looking at him.",
       "t": "narrate"
     },
     {
@@ -295,17 +295,17 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "What.",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "You are different than you were Tuesday.",
+      "text": "You're different than you were Tuesday.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I know.",
+      "text": "Yeah. I know. I can feel it. It's weird.",
       "t": "say"
     },
     {
@@ -315,7 +315,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]How do you know.",
+      "text": "[shot:closeup person_b]How do you KNOW all this?",
       "t": "say"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "char": "aud",
-      "text": "Hans was right. You are clear. I have been at this counter looking at people for thirty years. I know what clear looks like.",
+      "text": "Hans was right. You are clear. I have been at this counter looking at people for twenty years. I know what clear looks like.",
       "t": "say"
     },
     {
@@ -340,12 +340,12 @@
     },
     {
       "char": "kai",
-      "text": "Did you ever play.",
+      "text": "Did you ever play?",
       "t": "say"
     },
     {
       "char": "aud",
-      "text": "[shot:closeup aud]Once. In '52. The year I retired. The foundation gave me a Kestrel Mountain stick at my retirement dinner. Marina wouldn't have known this — it was a kind of pension.",
+      "text": "[shot:closeup aud]Once. In '30. The year I retired. The foundation gave me a Kestrel Mountain stick at my retirement dinner. Marina wouldn't have known this — it was a kind of pension.",
       "t": "say"
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "char": "aud",
-      "text": "I played it once in '52 in my apartment in Eugene the night I moved out of my office. I went into the mountain. I went up the path. I came to the second station. I sat at the stream. I did not cross the plank.",
+      "text": "I played it once in '30 in my apartment in Eugene the night I moved out of my office. I went into the mountain. I went up the path. I came to the second station. I sat at the stream. I did not cross the plank.",
       "t": "say"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "char": "aud",
-      "text": "by what I am still figuring out — the imprint of an old monk who had been at the experience since 2034 and had been at the second station for some number of years.",
+      "text": "by what I am still figuring out — the imprint of an old monk who had been at the experience since the first edition and had been at the second station for some number of years.",
       "t": "say"
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "char": "kai",
-      "text": "The monk.",
+      "text": "Wait. A monk.",
       "t": "say"
     },
     {
@@ -394,7 +394,7 @@
     },
     {
       "char": "kai",
-      "text": "Aud.",
+      "text": "Aud. Come on.",
       "t": "say"
     },
     {
@@ -404,7 +404,7 @@
     },
     {
       "char": "kai",
-      "text": "Did the monk tell you anything else.",
+      "text": "Did the monk tell you anything else, or just the diner?",
       "t": "say"
     },
     {
@@ -424,7 +424,7 @@
     },
     {
       "char": "aud",
-      "text": "The slow-stick does the work the slow-stick is going to do. It's not for everybody. It's for the person who needs the work. You needed it on Wednesday. The work happened. You're different. You're different the way I was different in '52.",
+      "text": "The slow-stick does the work the slow-stick is going to do. It's not for everybody. It's for the person who needs the work. You needed it on Wednesday. The work happened. You're different. You're different the way I was different in '30.",
       "t": "say"
     },
     {
@@ -438,7 +438,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]The clear.",
+      "text": "[shot:closeup person_b]This — the clear. What is it.",
       "t": "say"
     },
     {
@@ -479,7 +479,7 @@
       "t": "bg"
     },
     {
-      "text": "He went back to the shop at one twenty-five.",
+      "text": "He went back to the shop at half past one.",
       "t": "narrate"
     },
     {
@@ -487,11 +487,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]At three forty-five Wren came in.",
+      "text": "[shot:establish]At a quarter to four, Wren came in.",
       "t": "narrate"
     },
     {
-      "text": "He had not seen Wren in the shop before.",
+      "text": "He'd never once seen Wren in the shop.",
       "t": "narrate"
     },
     {
@@ -499,12 +499,12 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door]She came in at the bell. She was in her school clothes. Her hair was the blue of Margit's dye. She was carrying her backpack. She was — by Kai's read of her at the door — nervous.",
+      "text": "[shot:insert door]She came in on the bell, in her school clothes, hair the blue of Margit's dye, backpack on. She was — he could tell from the door — nervous.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "Wren.",
+      "text": "Wren. Hey.",
       "t": "say"
     },
     {
@@ -518,12 +518,12 @@
     },
     {
       "char": "wren",
-      "text": "Are you Kai who knows Lena.",
+      "text": "Are you — you're the Kai who knows Lena. Right?",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I am.",
+      "text": "Guilty.",
       "t": "say"
     },
     {
@@ -533,7 +533,7 @@
     },
     {
       "char": "kai",
-      "text": "Wren.",
+      "text": "Did she.",
       "t": "say"
     },
     {
@@ -548,7 +548,7 @@
     },
     {
       "char": "wren",
-      "text": "Yeah. After the bus dropped me off. I wanted to go this morning but Mom needed me to watch my brother until ten. I went after school.",
+      "text": "Yeah. After lunch. I wanted to go this morning but Mom needed me to watch my brother until ten, and then she needed me till lunch.",
       "t": "say"
     },
     {
@@ -582,7 +582,7 @@
     },
     {
       "char": "kai",
-      "text": "She's right.",
+      "text": "She's right. She's annoyingly right a lot.",
       "t": "say"
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Nobody does. That's what the first board's for.",
       "t": "say"
     },
     {
       "char": "wren",
-      "text": "I should take the first.",
+      "text": "So — the first one.",
       "t": "say"
     },
     {
@@ -649,7 +649,7 @@
     },
     {
       "char": "kai",
-      "text": "Take the board. Bring me eight tokens when you have them. Tuesday nights I'm at the diner, back booth at six. Bring them then. You don't have to come in for them.",
+      "text": "Take the board. Bring me the eight when you have them. Tuesday nights I'm at the diner, back booth, six. Have been since I was about your age. Bring them then. You don't have to come in.",
       "t": "say"
     },
     {
@@ -659,7 +659,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "t": "say"
     },
     {
@@ -669,7 +669,7 @@
     },
     {
       "char": "kai",
-      "text": "Wren. Because Lena sent you. Because Margit's is the substrate. Because the town's been doing this thing for some weeks where the things we've been carrying have started coming up to be carried by each other.",
+      "text": "Because Lena sent you. Because Margit's is the substrate. Because this whole town's been doing this thing for weeks where everything we've been carrying comes up to get carried by somebody else.",
       "t": "say"
     },
     {
@@ -683,7 +683,7 @@
     },
     {
       "char": "wren",
-      "text": "Thank you, Kai.",
+      "text": "Thank you, Kai. I'm — thank you.",
       "t": "say"
     },
     {
@@ -695,7 +695,7 @@
       "t": "narrate"
     },
     {
-      "text": "He had not, until Wren had walked in at three forty-five, registered how many people in this town had been at the alley wall today. Margaret at seven. Jameson and Hannes at six twenty-something. Wren after school. Probably others by now.",
+      "text": "He hadn't noticed, until Wren walked in, how many people in this town had been to that wall today. Margaret first thing. Jameson and Hannes before her. Wren after lunch. Probably others by now.",
       "t": "narrate"
     },
     {
@@ -703,11 +703,11 @@
       "t": "narrate"
     },
     {
-      "text": "He registered, on the stool, that the Starfish Nebula mural in Lena's alley was — by what was happening to it today — becoming what the substrate had been clearing the wall for. The substrate had eaten the bottom-left quadrant.",
+      "text": "Sitting there, he understood that the Starfish Nebula in Lena's alley was becoming what the substrate had been clearing the wall for. It had eaten the bottom-left quadrant to make room.",
       "t": "narrate"
     },
     {
-      "text": "Lena had painted the face. The face had been visible since yesterday at eight-something. Town people had been going to the alley.",
+      "text": "Lena had painted the face. The face had been up since yesterday morning. And the town had been going to that alley like it was a shrine.",
       "t": "narrate"
     },
     {
@@ -715,7 +715,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face had been on the wall thirty-one hours by the time Wren had stood at it after school. The face had been on the cedar in Finn's duffel since Thursday morning.",
+      "text": "Thirty-one hours on the wall by the time Wren stood in front of it. On the cedar in Finn's duffel since Thursday morning.",
       "t": "narrate"
     },
     {
@@ -727,7 +727,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face had been at the corner of Lena's alley Friday morning at maybe eight-thirty when the figure in the yellow slicker had walked into the brick.",
+      "text": "At the corner of Lena's alley Friday morning, when the figure in the yellow slicker walked into the brick.",
       "t": "narrate"
     },
     {
@@ -735,7 +735,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bench]The face was — by Kai's read of the day at the bench — the face of a year-long arrival being made visible at the rate the substrate could make it visible.",
+      "text": "[shot:insert bench]The face was — he worked it out at the bench — a year-long arrival being made visible as fast as the substrate could manage it.",
       "t": "narrate"
     },
     {
@@ -743,7 +743,7 @@
       "t": "narrate"
     },
     {
-      "text": "He registered, on the stool, that he had been thinking the face for a count of minutes and had not said her name in his head. He said it in his head now.",
+      "text": "He realized he'd been thinking about the face for minutes without once letting himself say her name, even in his head. So he said it.",
       "t": "narrate"
     },
     {
@@ -756,7 +756,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door]He looked at the door. The bell did not ring. The shop was quiet at four-twenty.",
+      "text": "[shot:insert door]He looked at the door. The bell didn't ring. The shop was quiet.",
       "t": "narrate"
     },
     {
@@ -764,7 +764,7 @@
       "t": "narrate"
     },
     {
-      "text": "He had not, in three years of running the shop, closed early on a Saturday. He closed early on this Saturday because the day was the kind of day a man should close early on. The day was Saturday before the Sunday Roy was coming.",
+      "text": "Four years running the shop and he had never once closed early on a Saturday. He closed early on this one because it was the kind of day a man closes early on. The Saturday before the Sunday Roy was coming.",
       "t": "narrate"
     },
     {
@@ -776,7 +776,7 @@
       "t": "bg"
     },
     {
-      "text": "He walked the four blocks home. The town at four-forty had its Saturday evening shape — kids on boards on the sidewalk by the small market, a woman walking a dog along the seawall above the river, the late-afternoon errands of a coastal town in late August.",
+      "text": "He walked the four blocks home. The town had its Saturday-evening shape — kids on boards on the sidewalk by the small market, a woman walking a dog along the seawall above the river, the last errands of a coastal town in late August.",
       "t": "narrate"
     },
     {
@@ -796,7 +796,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face had — by what Kai could see at four forty-five in the gray-blue of the late afternoon — the quality of being lit from inside Cale had described to him yesterday.",
+      "text": "The face had — in the gray-blue of the late afternoon — the quality of being lit from inside that Cale had described to him yesterday.",
       "t": "narrate"
     },
     {
@@ -818,12 +818,12 @@
     },
     {
       "char": "kai",
-      "text": "I am — I am going to bring Wren. I am going to bring Jameson. I am going to bring Hannes. Lena is going to be here.",
+      "text": "I'm going to bring Wren. And Jameson. And Hannes. Lena'll be here.",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "We are — we are going to stand at the entrance for an hour. We are going to look at you. We are — we are figuring out what to do.",
+      "text": "We're going to stand at the entrance for an hour and look at you. We're — we're figuring out what to do. We're kind of making it up.",
       "t": "say"
     },
     {
@@ -844,7 +844,7 @@
       "t": "narrate"
     },
     {
-      "text": "The lids had been on the closed eyes the way Lena had painted them at eight forty-two yesterday morning. The lids in the four forty-five afternoon were — by Kai's read at the wall — closer together than they had been twenty-four hours ago.",
+      "text": "The lids had been closed the way Lena painted them yesterday morning. Now — he was sure of it — they were closer together than they'd been a day ago.",
       "t": "narrate"
     },
     {
@@ -852,12 +852,12 @@
       "t": "narrate"
     },
     {
-      "text": "He registered the rest.",
+      "text": "He took that in.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Okay. Sleep, then.",
       "t": "say"
     },
     {
@@ -873,7 +873,7 @@
       "t": "hide"
     },
     {
-      "text": "He went to the apartment. He showered. He ate the rest of Hans's bread from the loaf Hans had pressed on him at the bakery in a paper bag at eight twenty-five.",
+      "text": "He went home. He showered. He ate the rest of the bread Hans had pressed on him in a paper bag at the bakery.",
       "t": "narrate"
     },
     {
@@ -881,7 +881,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert drawer]The thermal had been at the bottom of his drawer since Tuesday. He had not, in this week, been near her in his head. He put the thermal on.",
+      "text": "[shot:insert drawer]The thermal had been at the bottom of the drawer since Tuesday. All week he hadn't let himself think about her. He put it on.",
       "t": "narrate"
     },
     {

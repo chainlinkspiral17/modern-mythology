@@ -23,12 +23,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dusk][air:rain_light]Sam gets home from the Kwik Stop at a quarter to seven. The rain has settled into the lighter more ambient variation it always settles into by evening. The driveway is a shallow puddle. She parks.",
+      "text": "[mood:dusk][air:rain_light]By the time Sam gets home the rain has gone soft and steady, the evening kind. The driveway's one big puddle.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/004.ogg"
     },
     {
       "t": "narrate",
-      "text": "She runs the twelve feet from the Corolla to the front door. She comes in soaking.",
+      "text": "She sprints from the Corolla to the front door anyway and comes in dripping.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/005.ogg"
     },
     {
@@ -39,13 +39,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup mrs_miller]Her mother is in the kitchen. Her mother is at the stove. She is making something that smells like chicken cacciatore. Sam's mother's chicken cacciatore is, in the family's informal hierarchy of her mother's cooking, a top-five dish.",
+      "text": "[shot:closeup mrs_miller]Her mom's at the stove. Chicken cacciatore — top-five Mom dish, no question, the one she makes when she's either celebrating or nervous.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/007.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Sammy! You're soaked.",
+      "text": "Sammy! Look at you, you're soaked.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/008.mp3"
     },
     {
@@ -57,7 +57,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah. It's — Mom, it's coming down hard.",
+      "text": "It's biblical out there, Mom. I saw a duck file for asylum.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/010.mp3"
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam goes upstairs. She changes. She comes down.",
+      "text": "Sam goes up, changes, and comes back down, toweling her hair — and stops.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/012.mp3"
     },
     {
@@ -79,51 +79,51 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller]Her father is at the kitchen table. He is not in uniform. He is in jeans and a short-sleeve shirt — the kind of shirt Sam has not, in some years, seen him in on a weekday evening. He has a glass of red wine.",
+      "text": "[shot:closeup miller]Her father's at the table. Not in uniform. Jeans, a short-sleeve shirt — the weekend-dad shirt she hasn't seen on a weekday in years. A glass of red wine he hasn't touched.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/014.ogg"
     },
     {
       "t": "narrate",
-      "text": "He is, when she comes in, looking at nothing in particular. He is looking in the direction of the window, which faces the cul-de-sac, which is dark and full of rain and empty.",
+      "text": "He's looking at the window. At the dark cul-de-sac full of rain. At nothing.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/015.ogg"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Hey, Sammy.",
+      "text": "Sit down, Sam.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/016.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Hey, Dad. You're off early.",
+      "text": "...You're home early. You're never home early.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/017.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Took the evening. Needed a break.",
+      "text": "Took the evening.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/018.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]Oh. Okay.",
+      "text": "[shot:closeup person]Oh. Cool. Great. Love that.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Her mother brings the platter to the table. Pasta. Chicken. Bread she made this afternoon. A salad with the vinaigrette Sam has loved since she was six. They sit. They eat.",
+      "text": "[shot:insert table]Her mom brings the platter. Pasta, chicken, bread she baked this afternoon, the salad with the vinaigrette Sam's loved since she was six. They sit. They eat.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "Her father is quiet for the first seven minutes. Sam is quiet. Her mother does the talking — the sweet light chatter she does when the room is tense in a way Sam cannot, yet, identify the source of.",
+      "text": "Her father doesn't say a word. Sam doesn't either. Her mom talks for all three of them — the bright, light, too-fast chatter she does when a room is tense in a way Sam can't name yet.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/021.ogg"
     },
     {
       "t": "narrate",
-      "text": "The chatter covers the sound of the rain hitting the windows. The chatter covers the small absence of Sam's father's voice.",
+      "text": "The chatter covers the rain on the windows. It covers the hole where her father's voice should be.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/022.ogg"
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller~]At seven-oh-four, her father sets down his fork.",
+      "text": "[shot:closeup miller~]Then her father puts down his fork. Carefully. Like it might go off.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/024.mp3"
     },
     {
@@ -146,35 +146,35 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "...Yeah?",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/026.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "You ever think about —",
+      "text": "You ever think about—",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "He pauses. He looks at his wife. Her mother looks back. Something passes between them that Sam does not catch. Then her father looks at her.",
+      "text": "He stops. Looks at her mom. Her mom looks back. Something passes between them, quick and heavy, and Sam misses it. Then he looks at her.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/028.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "[shot:closeup person]You ever think about where you want to be in, say, five years?",
+      "text": "[shot:closeup person]You ever think about where you want to be in five years?",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam's heart, unexpectedly, speeds up.",
+      "text": "Sam's heart starts going way too fast for a question about five years.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/030.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I'm seventeen, Dad.",
+      "text": "Dad. I'm seventeen. I don't know where I want to be on Friday.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/031.mp3"
     },
     {
@@ -186,30 +186,30 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Five years is a lot.",
+      "text": "Five years is, like, a third of my life.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/033.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "[shot:closeup person_b]I know.",
+      "text": "[shot:closeup person_b]I know, Sam.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/034.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person_b]I haven't — I haven't really thought about it.",
+      "text": "[shot:closeup person_b]I haven't — no. I haven't thought about it. Is this a college thing? This feels like it's not a college thing.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/035.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_glass_down 0.35 @99%]Her father nods. He picks up his wine. He drinks. He sets the glass down.",
+      "text": "[sfx:vn_glass_down 0.35 @99%]He picks up the wine, drinks half of it in one go, and sets the glass down too hard.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/036.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "I'm going to say something that is going to sound strange. I want you to know it is not, I promise you, the beginning of a conversation I am about to have with you that you are not ready for. I am saying it because — because I love you. Okay.",
+      "text": "I'm going to tell you something, and it's going to sound strange. This isn't the start of some talk you're not ready for. You don't ask me about it after. You don't repeat it. You just listen. Can you do that?",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/037.mp3"
     },
     {
@@ -220,47 +220,47 @@
     },
     {
       "t": "narrate",
-      "text": "Her mother puts down her fork.",
+      "text": "Her mom puts her fork down.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/039.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "...I can do that.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/040.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "[shot:closeup person]If anything ever happened to me — anything at all — I want you to know that there is a safe deposit box at the Bank of New Auburn on Live Oak Street, box number 287, and the key is in the blue tin in my sock drawer.",
+      "text": "[shot:closeup person]If anything ever happens to me — anything — there's a safe deposit box at the Bank of New Auburn on Live Oak Street. Box 287. The key's in the blue tin in my sock drawer.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/041.ogg"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Inside the box is everything you need to know about me. Not just the household stuff. The other things. The things I have not told you. I put it all there three years ago. Your mother knows. I am telling you tonight because —",
+      "text": "Everything you'd need to know about me is in that box. Not the house stuff. The other stuff. The things I've never told you. I put it there three years ago. Your mother knows. I'm telling you tonight because—",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/042.ogg"
     },
     {
       "t": "narrate",
-      "text": "He paused. His voice did the thing voices did when a man was trying to keep a thing at a manageable volume, and the thing was, despite his best efforts, moving.",
+      "text": "He stops. His voice does the thing a man's voice does when he's trying to keep something at a manageable volume and it won't stay down.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/043.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Because it has been on my mind this week. I am not dying. I am not sick. I am just — I want you to know.",
+      "text": "Because it's been on my mind this week. I'm not dying. I'm not sick. Don't look at me like that. I just need you to know.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/044.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam]Her mother is looking at her plate. Sam does not, for a long moment, know what to do with her face.",
+      "text": "[shot:closeup sam]Her mom is staring at her plate. Sam has no idea what to do with her face. Her face is doing something without her.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/045.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay, Dad. Thank you for telling me.",
+      "text": "Dad, you're kind of scaring me.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/046.mp3"
     },
     {
@@ -272,45 +272,45 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "What.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/048.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "I have — I have not been the man I wanted to be in all the ways I wanted to be him. I have done some things I am going to have to account for.",
+      "text": "I haven't been the man I wanted to be. Not all the way. I've done some things I'm going to have to answer for. And there are people above me, Sam — people you've never heard of. Pray you never do.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/049.ogg"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "If — when — I do account for them, I want you to know that the accounting was my choice and not something that happened to me. Okay?",
+      "text": "If — when — I answer for it, you remember that I chose to. Nobody made me. You hear me? That part was mine.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/050.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam looks at him. She sees, for the first time in her seventeen years, her father as a man. Not as her father. As a man.",
+      "text": "Sam looks at him, and for the first time in her whole life she sees him — not her dad, not the chief. A man.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/051.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]A tired, frightened, careful man, sitting at his own kitchen table, eating his wife's cacciatore, drinking a glass of red wine, saying the only thing he has figured out how to say in the forty-eight hours since whatever happened to him on Monday happened.",
+      "text": "[shot:insert table]A tired, scared, careful man at his own kitchen table, eating his wife's cacciatore, drinking too fast, saying the only thing he's figured out how to say since whatever happened to him on Monday happened.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/052.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay, Dad.",
+      "text": "...I hear you.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/053.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not say more. She does not have more. He nods, once. Her mother reaches across the table. She takes her father's hand. She holds it for maybe eight seconds. Then she lets go. They finish dinner. Nobody talks about it.",
+      "text": "She doesn't say anything else. She doesn't have anything else. He nods, once. Her mom reaches across and takes his hand and holds it, hard, for a long few seconds, then lets go. They finish dinner. Nobody says anything about any of it.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_phone_buzz @10%]At seven-thirty-one, her father's phone buzzes. He takes it out of his pocket. He looks at the screen. His face does the small careful neutral thing it does now, which Sam has learned, in the past three days, to read.",
+      "text": "[sfx:vn_phone_buzz @10%]Then his phone buzzes. He looks at the screen, and his face goes to the careful, neutral, nothing face — the one Sam has learned to read in three days flat, and hates.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/055.mp3"
     },
     {
@@ -322,12 +322,12 @@
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Of course.",
+      "text": "Of course you do.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/057.mp3"
     },
     {
       "t": "narrate",
-      "text": "He stands. He kisses her mother on the temple. He squeezes Sam's shoulder on the way past. He goes to the mudroom. Sam hears him put on his uniform. Sam hears him leave through the garage. The garage door motor hums. The garage door closes.",
+      "text": "He stands. Kisses her mom on the temple. Squeezes Sam's shoulder on the way past — a little too hard. In the mudroom, the sounds of him putting the uniform back on. Then the garage door, humming up, and down.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/058.mp3"
     },
     {
@@ -336,7 +336,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Sam and her mother sit at the table.",
+      "text": "[shot:establish]Sam and her mom sit at the table with the rain.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/060.mp3"
     },
     {
@@ -354,24 +354,24 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah, Mom.",
+      "text": "Mom, I swear I didn't—",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/063.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "[beat:still]I know you know.",
+      "text": "[beat:still]I know you know, baby.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/064.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup mrs_miller]Sam looks up. Her mother's face is the face of a woman who has been holding something for longer than Sam has been aware there was a something to hold.",
+      "text": "[shot:closeup mrs_miller]Sam looks up. Her mom's face is the face of somebody who's been carrying something since before Sam knew there was anything to carry.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/065.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I know I know.",
+      "text": "...I know that you know that I know. This is so messed up.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/066.mp3"
     },
     {
@@ -383,25 +383,25 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Mom —",
+      "text": "Mom—",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/068.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "I'm sorry it's your father. I'm sorry it's this town. I'm sorry I let you grow up in it. I'm sorry about a lot of things.",
+      "text": "I'm sorry it's your father. I'm sorry it's this town. I'm sorry I let you grow up in it. I'm sorry about so many things, Sam.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/069.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person_b]Mom, don't.",
+      "text": "[shot:closeup person_b]Mom. Don't. Please don't.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/070.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "No, Sammy. Let me. Just for a minute.",
+      "text": "No — let me. Just for a minute. Let me.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/071.mp3"
     },
     {
@@ -412,19 +412,19 @@
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "I don't know everything. I know enough to know I don't know everything. I know he's decided to do something. I don't know what it is. I know he's scared. I know he's going to tell me tonight, when he gets back.",
+      "text": "I don't know everything. I know enough to know I don't. He's decided something. I don't know what. He's scared — I've been married to him twenty years and I've never seen him scared. He's going to tell me tonight when he gets back.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/073.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "And I know that whatever he's decided, you are going to be told first thing in the morning, because your father and I have discussed it and we agree on that one part.",
+      "text": "And whatever it is, you'll hear it first thing in the morning. That's the one thing your father and I agree on. And until then you stay in this house. Do you understand me? You stay in this house.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/074.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "...Okay, Mom. Okay.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/075.mp3"
     },
     {
@@ -436,7 +436,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "I love you too, Mom.",
+      "text": "I love you too.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/077.mp3"
     },
     {
@@ -447,7 +447,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam eats her pasta. It is, it has always been, the best pasta.",
+      "text": "Sam eats her pasta. It's still the best pasta. That's almost the worst part.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/079.mp3"
     },
     {
@@ -460,37 +460,37 @@
     },
     {
       "t": "narrate",
-      "text": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan][sfx:vn_pull_in 0.35 @52%]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
+      "text": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan][sfx:vn_pull_in 0.35 @52%]Outside, the rain keeps on. Late, in the Kwik Stop lot half a mile away, the white sedan pulls in. The reporter and her partner sit in the dark car. Waiting.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/082.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_away 0.35 @9%]At ten-oh-four, the sedan pulls out and drives, without lights, to a position three blocks from the building on the east side of the subdivision that is not currently on any map.",
+      "text": "[sfx:vn_pull_away 0.35 @9%]Later still, it pulls out with its lights off and creeps to a spot three blocks from the building on the east side of the subdivision — the one that isn't on any map.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/083.ogg"
     },
     {
       "t": "narrate",
-      "text": "[view:kwik_stop_lot_night_gone][shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
+      "text": "[view:kwik_stop_lot_night_gone][shot:establish]A white unmarked van pulls into that building's lot. Not long after, it pulls out again.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/084.ogg"
     },
     {
       "t": "narrate",
-      "text": "The van is transporting Diego Ramos from Zone to Zone-G. The transport is being watched. The sedan follows, three vehicles back, into the storm.",
+      "text": "In the van is Diego Ramos, being moved from Zone to Zone-G. Somebody is watching the move. The sedan follows, three cars back, into the storm.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/085.mp3"
     },
     {
       "t": "narrate",
-      "text": "[view:meadowlark_circle_night]At eleven-fifty-one, Chief Miller — who has been at the east-side building since eight-thirty — is back in his truck in his own driveway. He sits. He does not go inside. He is on the phone. At eleven-fifty-five, he hangs up.",
+      "text": "[view:meadowlark_circle_night]Close to midnight, Chief Miller — who has spent the evening at the east-side building — pulls into his own driveway and doesn't get out. He's on the phone. Then he isn't.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/086.ogg"
     },
     {
       "t": "narrate",
-      "text": "He sits in the truck for another sixteen minutes.",
+      "text": "He sits there in the dark truck a long time anyway.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/087.ogg"
     },
     {
       "t": "narrate",
-      "text": "[view:miller_kitchen_ch4_late][shot:insert table]At twelve-oh-eleven, he goes inside. His wife is awake. His wife is in the kitchen. There is coffee. There is, on the kitchen table, the blue tin from his sock drawer. He sits across from her. He begins to talk.",
+      "text": "[view:miller_kitchen_ch4_late][shot:insert table]When he finally goes in, his wife is awake, in the kitchen, with coffee. On the table between them, the blue tin from his sock drawer. He sits down across from her. He starts to talk.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/088.mp3"
     },
     {
@@ -499,12 +499,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:closeup sam]Upstairs, Sam is in her bed, not asleep, hearing only the low murmur of her father's voice through the floor, and her mother's softer replies, and occasionally a long silence, and the rain, which has begun, at last, to ease.",
+      "text": "[mood:night][shot:closeup sam]Upstairs, Sam is lying in bed wide awake, catching only the low murmur of her father's voice through the floor, her mother's softer answers, the long silences in between, and the rain, finally — finally — starting to let up.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/090.mp3"
     },
     {
       "t": "narrate",
-      "text": "She files the sounds. She waits for morning."
+      "text": "She keeps every sound. She waits for morning like it owes her money."
     },
     {
       "t": "bg",
@@ -512,37 +512,37 @@
     },
     {
       "t": "narrate",
-      "text": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere, on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van at three cars' distance through a thunderstorm that is, itself, just easing.",
+      "text": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van through a thunderstorm that's finally starting to ease.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/093.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sedan]In the sedan's backseat, unseen by any observer, a black cat — small, unregistered, the one from Gallatin Avenue, which had walked north toward the cedar scrub on Sunday and had continued west — is asleep.",
+      "text": "[shot:insert sedan]In the sedan's back seat, unseen, a small black cat is asleep — nobody's cat, the one from Gallatin Avenue, the one that walked north into the cedar scrub on Sunday and just kept going west.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/094.ogg"
     },
     {
       "t": "narrate",
-      "text": "The cat had, at some point in the night, chosen to be there. The cat had not, as far as the reporter could determine, ever been invited.",
+      "text": "At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/095.ogg"
     },
     {
       "t": "narrate",
-      "text": "The cat is going to be part of Friday morning's operation, in a way neither Claire nor her partner has yet, this Wednesday night, been made aware of.",
+      "text": "The cat is going to matter on Friday morning, in a way Claire and her partner haven't been told about yet.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/096.ogg"
     },
     {
       "t": "narrate",
-      "text": "The Empress card, reversed, nurtures what she must. Even the uninvited. The rain eases. The van keeps west. The sedan follows.",
+      "text": "The Empress, reversed, nurtures what she must — even the uninvited. The rain eases. The van keeps heading west. The sedan keeps following.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/097.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert van]Diego, in the van, is alive. He is also, in the specific harder meaning of the word, not okay. But he is, as of eleven-fifty-eight PM on Wednesday, being driven toward the only intercept point the network has managed to establish.",
+      "text": "[shot:insert van]Diego, in the van, is alive. He is also, in the hard meaning of the words, not okay. And he's being driven toward the only intercept point the network has managed to set up.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/098.mp3"
     },
     {
       "t": "narrate",
-      "text": "Friday is coming. The five of them, in five different beds, sleep badly. They will need, in the morning, to begin the final compression.",
+      "text": "Friday's coming. Five kids in five beds sleep badly. In the morning, everything starts to close in.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/099.mp3"
     },
     {

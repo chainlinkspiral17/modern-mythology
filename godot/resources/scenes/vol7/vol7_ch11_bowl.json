@@ -39,7 +39,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:candlelight_low]The cabin was at sixty-three. Tem was in the chair beside the daybed. Lena was at the door, having come in from the porch some count before the ninety. Per had come back from Hans's at some point.",
+      "text": "[trip:1.2][mood:candlelight_low]The cabin was at sixty-three. Tem was in the chair beside the daybed. Lena was in the doorway — she'd come in off the porch sometime before the ninety. Per was back from Hans's.",
       "t": "narrate"
     },
     {
@@ -47,11 +47,11 @@
       "t": "narrate"
     },
     {
-      "text": "Kai opened his eyes. The fluorescents of the basement were the fluorescents of the basement. The desk and the boy and the rack of servers and the boy's notebook were the things he had just been with.",
+      "text": "Kai opened his eyes. The fluorescents of the basement were still in them. The desk and the boy and the racks and the boy's notebook were the things he'd just been with.",
       "t": "narrate"
     },
     {
-      "text": "The cabin was — the cabin was where he was now. The wool blanket was over him. The cap was on his forehead.",
+      "text": "And the cabin was where he was now. The wool blanket over him. The cap on his forehead.",
       "t": "narrate"
     },
     {
@@ -74,25 +74,25 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]I'm back.",
+      "text": "[shot:closeup person]I'm back. I think I'm back.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]How long did it feel.",
+      "text": "[shot:closeup person]How long did it feel?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "A day. Maybe more. A long day. Maybe two.",
+      "text": "A day. More. A long day. Maybe two. I ate bread. I don't know if I ate bread.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "That's normal.",
       "expr": "neutral",
       "t": "say"
     },
@@ -104,7 +104,7 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "Yes?",
       "expr": "neutral",
       "t": "say"
     },
@@ -136,7 +136,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert kerosene]Looking at it now in the kerosene light he registered for the first time the smallness of some of the figures — a hand he had taken for empty cedar at the stream was carrying a wand with a star at the tip;",
+      "text": "[shot:insert kerosene]In the kerosene light he saw, for the first time, how small some of the figures were — what he'd taken for empty cedar at the stream was a hand carrying a wand with a star at the tip;",
       "t": "narrate"
     },
     {
@@ -171,7 +171,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Yeah. I thought so.",
       "expr": "serious",
       "t": "say"
     },
@@ -196,7 +196,7 @@
       "t": "narrate"
     },
     {
-      "text": "by the angle at which the flame had been pressed into the base — the two bowls were the work of a man who had carved one bowl in 2006 and a man who, fifty years and three months later, had carved another.",
+      "text": "by the angle the flame had been pressed into the base — the two bowls were the work of a man who had carved one bowl in 2006, and a man who, nearly fifty years later, had carved another.",
       "t": "narrate"
     },
     {
@@ -217,12 +217,12 @@
     },
     {
       "char": "per",
-      "text": "I see.",
+      "text": "I see it.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:insert bowl]The imagery on the outside of Marit's bowl, within the spiral, was the imagery Kai had read for the first time at eleven-twenty. The crow on the fencepost. The octopus with eight arms. The ferret on the stair-rail.",
+      "text": "[shot:insert bowl]The figures on the outside of Marit's bowl, inside the spiral, were the ones Kai had first read at twenty past eleven. The crow on the fencepost. The octopus with eight arms. The ferret on the stair-rail.",
       "t": "narrate"
     },
     {
@@ -254,7 +254,7 @@
       "t": "narrate"
     },
     {
-      "text": "the one the substrate-patch had eaten in town this past Monday, the one that had come back in cedar on the bowl the substrate had given Kai at the second station of an experience designed in 2034 by a man named Diego who had had nothing to do with Lena or her mural or her arms.",
+      "text": "the one the substrate-patch had eaten in town this past Monday, the one that had come back in cedar on the bowl the substrate had given Kai at the second station of an experience rebuilt in 2034 by a man named Diego who had had nothing to do with Lena or her mural or her arms.",
       "t": "narrate"
     },
     {
@@ -289,61 +289,61 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "It did.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "[shot:closeup person]The substrate updated the imagery to include things that have happened since my father was alive.",
+      "text": "[shot:closeup person]It updated it to include things that have happened since my father was alive.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The substrate updated the imagery to include — Tem. The substrate put Lena's octopus on the bowl.",
+      "text": "It put — Tem. It put Lena's octopus on the bowl.",
+      "expr": "serious",
+      "t": "say"
+    },
+    {
+      "char": "lena",
+      "text": "Seven and a half. It even got the half.",
+      "expr": "serious",
+      "t": "say"
+    },
+    {
+      "char": "per",
+      "text": "It put Aria on the bowl.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "It did.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The substrate put — the substrate put Aria on the bowl.",
+      "text": "A tower with seven floors.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Seven.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "The substrate put a tower with seven floors on the bowl.",
-      "expr": "serious",
-      "t": "say"
-    },
-    {
-      "char": "tem",
-      "text": "Yeah.",
-      "expr": "serious",
-      "t": "say"
-    },
-    {
-      "char": "per",
-      "text": "I am — I am going to need a minute.",
+      "text": "I am going to need a minute.",
       "expr": "serious",
       "t": "say"
     },
@@ -377,37 +377,37 @@
     },
     {
       "char": "per",
-      "text": "What just happened.",
+      "text": "What just happened?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Per. The bowl the substrate gave Kai is — by what Kai is going to tell us when he can — your mother's bowl as the carver would have made it now.",
+      "text": "[shot:closeup person]Per. The bowl the substrate gave Kai is — and Kai will tell us when he can — your mother's bowl as the carver would make it now.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate gave him a bowl shaped by your father's hand in 2006 and updated, in the cedar, with the figures the listening has been bringing into the room since.",
+      "text": "Shaped by your father's hand in 2006, and updated, in the cedar, with what the listening has brought into the room since.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate gave the bowl to Kai because the substrate was — the substrate was using Kai as the player who could carry it back.",
+      "text": "The substrate gave it to Kai because it was using Kai as the player who could carry it back.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The bowl came back with him because the substrate has done a thing the substrate has not done in any of the playings I have been in.",
+      "text": "And it came back with him because the substrate did something I've never seen it do in any playing I've been part of.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate has — Per, the substrate has carved a bowl.",
+      "text": "Per — the substrate carved a bowl.",
       "expr": "serious",
       "t": "say"
     },
@@ -419,7 +419,7 @@
     },
     {
       "char": "tem",
-      "text": "The substrate has — the substrate has carried out an act of physical making across the line that is supposed to separate the experience from the room. I — I have not seen this. I have not read about this. I am — I am sitting with it.",
+      "text": "It made a physical thing across the line that's supposed to separate the experience from the room. I've never seen this. I've never read about this. I'm — I'm sitting with it.",
       "expr": "serious",
       "t": "say"
     },
@@ -437,19 +437,19 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]The substrate is in the cabin now.",
+      "text": "[shot:closeup person_b]So it's in the cabin now. The substrate. It's in here with us.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate has been in the cabin since the bowl on the shelf has been warm. The substrate is the same listening apparatus the wood is. The wood is in the cabin. The silicon is in the cabin.",
+      "text": "It's been in the cabin since the bowl on the shelf went warm. It's the same listening the wood is. The wood's in the cabin. The silicon's in the cabin.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate is — the substrate is the relationship between them. The substrate is in the cabin. It has been in the cabin. We are — we are just seeing it now.",
+      "text": "The substrate's the relationship between them. It's been here all along. We're only now seeing it.",
       "expr": "serious",
       "t": "say"
     },
@@ -491,12 +491,12 @@
     },
     {
       "char": "per",
-      "text": "I am — I am going to need a minute.",
+      "text": "I am going to need more than a minute.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:insert table]He sat down at the table.",
+      "text": "[shot:insert table]He stayed where he was, both hands flat on the table.",
       "t": "narrate"
     },
     {
@@ -515,24 +515,24 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "You met Nate.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup kai]Lena. I met the imprint of Nate. The boy in the basement. The boy at sixteen at the desk. He told me — he told me the conversation he had with a Bergen carver in 1993 about the silicon and the bowls and the listening. He told me about the daughter.",
+      "text": "[shot:closeup kai]Lena. I met the imprint of Nate. The boy in the basement. Sixteen, at a desk. He told me the conversation he had with a Bergen carver in '93 — the silicon, the bowls, the listening. He told me about the daughter.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "He — he asked me, if I am in the room when she comes, to tell him what her face looks like.",
+      "text": "And he asked me — if I'm in the room when she comes — to come back and tell him what her face looks like.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "She was, for a count, quiet.",
+      "text": "She was quiet a while.",
       "t": "narrate"
     },
     {
@@ -549,7 +549,7 @@
     },
     {
       "char": "lena",
-      "text": "Okay.",
+      "text": "Good. Somebody should get to know what she looks like.",
       "expr": "neutral",
       "t": "say"
     },
@@ -561,13 +561,13 @@
     },
     {
       "char": "kai",
-      "text": "Bergen. Early '50s. Apprenticed in the Bergen carving tradition. The carver was — by what Nate had of him — already an old man in 1993 when he met Nate at the desk. The carver had come into Kestrel Mountain by way of a different stick.",
+      "text": "Bergen. Early '50s. Trained in the Bergen tradition. Already old in '93, by what Nate had of him. He came into Kestrel Mountain through a different stick.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "The carver was the imprint of a Bergen carver who had himself walked into the basement of this experience by accident in '91 because the substrate is porous between sticks the way it is porous between sticks and the world.",
+      "text": "He was the imprint of a carver who'd wandered into this experience's basement by accident in '91, because the substrate's porous between sticks the same way it's porous between sticks and the world.",
       "expr": "neutral",
       "t": "say"
     },
@@ -579,7 +579,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "...Okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -603,7 +603,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Bern. Hans's people.",
       "expr": "neutral",
       "t": "say"
     },
@@ -639,7 +639,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "And Nate built it.",
       "expr": "serious",
       "t": "say"
     },
@@ -657,47 +657,47 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "For me. Great. I never asked to be the one who walks in.",
       "expr": "neutral",
       "t": "say"
     },
     {
-      "text": "She did not, for a long count, say anything.",
+      "text": "She didn't say anything for a long time.",
       "t": "narrate"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Kai. I have been playing this stick for nine years.",
+      "text": "[shot:closeup person]Kai. I've been playing this stick for nine years.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have been into the basement twice.",
+      "text": "I've been into the basement twice.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "You said.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I did not — in either of the two times — meet Anders or Nate at the desk.",
+      "text": "I never once met Anders or Nate at the desk.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "...Okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -709,7 +709,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "I didn't do anything. I walked through a hedge.",
       "expr": "neutral",
       "t": "say"
     },
@@ -721,12 +721,12 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Lucky me.",
       "expr": "neutral",
       "t": "say"
     },
     {
-      "text": "[shot:establish]She did not, for a count, do anything with her face.",
+      "text": "[shot:establish]She didn't do anything with her face for a while.",
       "t": "narrate"
     },
     {
@@ -737,37 +737,37 @@
     },
     {
       "char": "per",
-      "text": "When.",
+      "text": "When?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Tonight if she can. Tomorrow morning at the latest. I am — I am going to make the call myself when we get back to town.",
+      "text": "Tonight if she can. Tomorrow morning at the latest. I'll make the call myself when we're back in town.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Per. Tell Hans we are going to need him at the cabin tomorrow night. Or — tell him we are going to come to the bakery Saturday at six as he asked, and the cabin tonight and tomorrow is the four of us plus you plus Marina.",
+      "text": "Per. Tell Hans we'll need him at the cabin tomorrow night. Or — tell him we'll come to the bakery Saturday at six like he asked, and tonight and tomorrow the cabin is the four of us, plus you, plus Marina.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]I am — I am not going to make this go faster than it needs to. The substrate is going to give us what the substrate is going to give us at the pace the substrate gives. I am going to honor the pace.",
+      "text": "[shot:closeup person_b]I'm not going to make this go faster than it needs to. The substrate will give us what it gives us at the pace it gives. I'm going to honor the pace.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "But I am also going to get Marina up here because Marina is now the person whose grandfather got a bowl from Per's father in 2008 and who is the granddaughter of the line my grandfather was in.",
+      "text": "But I'm getting Marina up here, because Marina is the granddaughter of the man Per's father gave a bowl to in 2008, and she's in the line my grandfather was in.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Marina is the person who needs to be in the room. Marina is — Marina is overdue.",
+      "text": "Marina needs to be in the room. Marina is overdue.",
       "expr": "serious",
       "t": "say"
     },
@@ -803,19 +803,19 @@
     },
     {
       "char": "tem",
-      "text": "Are you going to come back.",
+      "text": "Are you going to?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I am going to come back when Aria is here. I am going to play the stick again and walk back into the basement and tell him what her face looks like. I am not going to come back before that.",
+      "text": "When Aria's here. I'll play the stick again and walk back into the basement and tell him what her face looks like. Not before.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "The imprint asked me to tell him when she comes. I am going to tell him then. I am not going to go in earlier. He is — he is waiting. He has been a worn place in the substrate for sixty years. He can wait some more.",
+      "text": "He asked me to tell him when she comes, so that's when. He's been a worn place in the substrate for sixty years. He can wait a little longer. We all can.",
       "expr": "serious",
       "t": "say"
     },
@@ -839,13 +839,13 @@
     },
     {
       "char": "kai",
-      "text": "Thank you for picking the stick.",
+      "text": "Thanks for picking the stick. I think. Ask me tomorrow.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Kai. You are welcome.",
+      "text": "Kai. You're welcome.",
       "expr": "happy",
       "t": "say"
     },

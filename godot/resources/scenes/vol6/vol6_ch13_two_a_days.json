@@ -24,12 +24,12 @@
   {
    "t": "interlude",
    "text": "Two-a-Days",
-   "sub": "Mid-August — 05:53 — New Auburn High School",
+   "sub": "Thursday — New Auburn High School",
    "duration": 2000
   },
   {
    "t": "narrate",
-   "text": "[shot:insert truck][trip:1.2][mood:dawn_warm][sfx:vn_pull_in 0.4 @47%]The truck is in the lot when Ben pulls in at five fifty-three.",
+   "text": "[shot:insert truck][trip:1.2][mood:dawn_warm][sfx:vn_pull_in 0.4 @47%]The truck is already in the lot when Ben pulls in, before six.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/005.mp3"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets out of the Civic.",
+   "text": "He gets out of the truck.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/017.mp3"
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert truck]This is a Coach K thing. Coach K does not, in the morning, perform greetings. He is at five fifty-three doing the work of getting the cart stocked,",
+   "text": "[shot:insert truck]This is a Coach K thing. Coach K does not do mornings out loud. He is getting the cart stocked,",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/020.ogg"
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The other kids start arriving at five fifty-six.",
+   "text": "[shot:establish]The other kids start rolling in.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/026.mp3"
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
+   "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Novak's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg"
   },
   {
@@ -168,7 +168,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_pull_in 0.3]Tucker Mitchell pulls in third at five fifty-seven in the Tacoma his father gave him in May. Tucker is six-foot-five and weighs two-sixty and has, over the past year, been the team's left tackle.",
+   "text": "[sfx:vn_pull_in 0.3]Tucker Mitchell pulls in third, in the Tacoma his father gave him in May. Tucker is six-foot-five and weighs two-sixty and has, over the past year, been the team's left tackle.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/032.ogg"
   },
   {
@@ -178,12 +178,12 @@
   },
   {
    "t": "narrate",
-   "text": "Marcus, Leo, Diaz, Pete, Jonah — the rest of the team filters in by six oh-two. Pete, the freshman, is the last to arrive. Pete had hesitated, last week, about coming to two-a-days. Pete's father had told him to come anyway. Pete is here.",
+   "text": "Marcus, Leo, Diaz, Pete, Jonah — the rest of the team filters in after. Pete, the freshman, is last. Pete hesitated, last week, about coming to two-a-days. Pete's father told him to come anyway. Pete is here.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/034.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert truck]Coach K does the equipment cart for two more minutes. At six oh-five he closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
+   "text": "[shot:insert truck]Coach K finishes the cart, closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/035.mp3"
   },
   {
@@ -319,7 +319,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:fluorescent_corridor][shot:closeup coach_k]Ben is on the squat rack at six fifty-eight when Coach K comes by.",
+   "text": "[mood:fluorescent_corridor][shot:closeup coach_k]Ben's on the squat rack when Coach K comes by.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/062.mp3"
   },
   {
@@ -332,7 +332,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Coach.",
+   "text": "Coach, I can —",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/064.mp3"
   },
@@ -492,7 +492,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "...Yeah. All the time.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/092.mp3"
   },
@@ -544,7 +544,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert gate]By seven-thirty the team is at the field gate, in pads.",
+   "text": "[shot:insert gate]Then the team is at the field gate, in pads.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/102.mp3"
   },
   {
@@ -578,7 +578,7 @@
   {
    "t": "say",
    "char": "Tucker",
-   "text": "Yeah.",
+   "text": "Don't mention it. Seriously. Don't.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/108.mp3"
   },
@@ -802,7 +802,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Hey.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/150.mp3"
   },
@@ -816,7 +816,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Noticed that.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/152.mp3"
   },
@@ -835,7 +835,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]I see it.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/155.mp3"
   },
@@ -849,7 +849,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Friday.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/157.mp3"
   },
@@ -877,7 +877,7 @@
   },
   {
    "t": "narrate",
-   "text": "The morning ends at eleven oh-three.",
+   "text": "The session runs till eleven.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/162.mp3"
   },
   {
@@ -904,12 +904,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he had brought. He walks out to the Civic at eleven thirty-six.",
+   "text": "[shot:insert gate]Ben goes to the field gate, picks up his bag, walks to the locker room. He showers. He changes into the jeans and the t-shirt he brought. He walks out to the truck.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/167.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert truck]The Civic is parked four spaces down from Coach K's truck. The truck is still there.",
+   "text": "[shot:insert truck]His truck is parked four spaces down from Coach K's. Coach K's is still there.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/168.ogg"
   },
   {
@@ -919,7 +919,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben, on his way to the Civic, does not interrupt them.",
+   "text": "Ben, on his way to the truck, does not interrupt them.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/170.mp3"
   },
   {

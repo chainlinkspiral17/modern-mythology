@@ -158,6 +158,12 @@ var _still_on: bool = false
 var _still_restore: Dictionary = {}
 var _still_caption: Label = null
 var _still_hint: Label = null
+# (2026-12-21, the user: "images cut off on their model not showing the full
+# of it" / "have an option to view the whole image") a picture on a surface
+# of another shape shows its middle (HeroArt never stretches); in the look,
+# E (pad X) shows the WHOLE picture over the frame
+var _still_tex: Texture2D = null
+var _still_whole: Control = null
 var _look_chip: Label = null
 var _photo_bars: Array = []          # two ColorRects, built lazily
 var _photo_restore: Dictionary = {}  # node path -> was-visible
@@ -3357,8 +3363,15 @@ func _input(event: InputEvent) -> void:
 				_exit_stillness()
 				get_viewport().set_input_as_handled()
 				return
+			if not event.echo and kc == KEY_E and _still_tex != null:
+				_toggle_still_whole()
+				get_viewport().set_input_as_handled()
+				return
 		if event.is_action_pressed("advance") or event.is_action_pressed("menu_back"):
-			_exit_stillness()
+			if _still_whole != null and is_instance_valid(_still_whole) and _still_whole.visible:
+				_still_whole.visible = false          # back to the look first
+			else:
+				_exit_stillness()
 			get_viewport().set_input_as_handled()
 			return
 		if event is InputEventKey or event is InputEventMouseButton:
@@ -3572,6 +3585,8 @@ func _enter_stillness() -> void:
 
 
 func _still_step(dir: int) -> void:
+	if _still_whole != null and is_instance_valid(_still_whole):
+		_still_whole.visible = false
 	var piece: Dictionary = _director.call("step_stillness", dir)
 	if not piece.is_empty():
 		_show_still_piece(piece)
@@ -3586,9 +3601,10 @@ func _exit_stillness() -> void:
 	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip, _chars, _phone]:
 		if n != null and is_instance_valid(n) and _still_restore.has(n.get_instance_id()):
 			n.visible = bool(_still_restore[n.get_instance_id()])
-	for l in [_still_caption, _still_hint]:
+	for l in [_still_caption, _still_hint, _still_whole]:
 		if l != null and is_instance_valid(l):
 			l.visible = false
+	_still_tex = null
 
 
 func _show_still_piece(piece: Dictionary) -> void:
@@ -3596,10 +3612,49 @@ func _show_still_piece(piece: Dictionary) -> void:
 	_still_caption.text = name
 	_still_caption.visible = FirstPersonController.hud_visible
 	var count: int = int(_director.call("stillness_count"))
-	_still_hint.text = ("◂  %d / %d  ▸     J  return" % [int(_director.call("stillness_index")) + 1, count]) \
-		if count > 1 else "J  return"
+	var pad: bool = not Input.get_connected_joypads().is_empty()
+	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_director.call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
+		if count > 1 else ("%s  return" % ("Y" if pad else "J"))
+	_still_tex = HeroArtScript._texture(String(piece.get("slug", ""))) if String(piece.get("slug", "")) != "" else null
+	if _still_tex != null:
+		_still_hint.text += "     %s  whole picture" % ("X" if pad else "E")
 	_still_hint.visible = FirstPersonController.hud_visible
 	SaveSystem.mark_cg_seen("art:" + String(piece.get("slug", "")))
+
+
+## The look's picture whole, fit to the screen over the frame (E / pad X
+## toggles it; advance or back returns to the look).
+func _toggle_still_whole() -> void:
+	if _still_whole == null or not is_instance_valid(_still_whole):
+		_still_whole = Control.new()
+		_still_whole.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		_still_whole.z_index = UI_Z + 65         # under the caption and the hint (UI_Z + 70)
+		_still_whole.mouse_filter = Control.MOUSE_FILTER_STOP
+		_still_whole.add_to_group("ui")
+		var shade := ColorRect.new()
+		shade.color = Color(0, 0, 0, 0.9)
+		shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_still_whole.add_child(shade)
+		var pic := TextureRect.new()
+		pic.name = "Pic"
+		pic.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		pic.offset_left = 40
+		pic.offset_top = 30
+		pic.offset_right = -40
+		pic.offset_bottom = -90
+		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_still_whole.add_child(pic)
+		_still_whole.gui_input.connect(func(ev: InputEvent) -> void:
+			if ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed:
+				_still_whole.visible = false
+				_still_whole.accept_event())
+		_still_whole.visible = false
+		add_child(_still_whole)
+	(_still_whole.get_node("Pic") as TextureRect).texture = _still_tex
+	_still_whole.visible = not _still_whole.visible
 
 
 func _ensure_still_labels() -> void:

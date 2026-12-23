@@ -3835,6 +3835,461 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 837: merge_user_work.py — the pull over the user's Voice Studio work.**
+The user's pull stopped: their Steam Machine had kept Voice Studio takes into 11
+vol 6 scene files and voice IDs into the voice map, which the branch had since
+rewritten (drafts 6-24). A plain merge would leave conflict markers in scene JSON.
+`godot/tools/merge_user_work.py` merges key by key — the branch's file as the
+base, the user's "voice" keys (import_voice_dropins.patch_text) and voice IDs on
+top, backup + voice_map.js rebuilt, voice_rewrites merged — and marks every take
+whose words the branch changed since as REWRITTEN for the Voice Studio's 1c.
+Tested on a copy of the user's state (a08b7aee + 186 kept Sam takes + two voice-ID
+edits): 504 takes kept, every word the branch's, 95 lines flagged, vol 7
+untouched. CLAUDE.md points at it.
+
+**2026-12-23 · pass 836: names made unique, dates settled (vol 6 drafts 23-24, vol 7 draft 10).**
+Andy: "There are three Eileens and the story notes that. Change a Don. Fix the
+extra Kowalski and Henderson to unused names. Settle the other dates and names so
+it's logical." The Eileens stay. Renamed: the NexCorp coordinator F. Thomas Ackerly
+(voice key `ackerly`, the same voice ID — his takes stand, so they are not queued
+for re-takes), Brent Novak, Centro's Merle (was Don) and Vernon (was Carl, Jesse's
+drummer's name), Sam's fake contact Dr. Nakamura (Dr. Patel is the real doctor).
+Settled (drafted in parallel, each decision recorded in the knots files): vol 6 —
+two-a-days Thursday and Ch 17-20 Friday Aug 21 2026 on the real calendar, the
+Foxhole hours, Bianca's father's radio, Frasier's thirty years, the June routing
+line, Marcus Diaz, Rick bought the shop in 1990, Sam's car 2025 …; vol 7 — Finn's
+apartment, the crow's two years, Brandon's October 8 2050, Eddvard Halvorsen
+1959-2042, Olaf's cabin begun 2010, Marit 80, Roy 47, Hans since 2019, Aud's diner
+since 2031 (the history doc follows), Kestrel Mountain's 1990s original and 2034
+rebuild, Marina meeting Tem this week, Kai and Nate's signature. Both knots files
+now have nothing open; kept on purpose: the Eileens, the two Estuary 7 copies, the
+book's weekdays in 2052.
+
+**2026-12-23 · pass 835: the knots, resolved (vol 6 draft 22, vol 7 draft 9).**
+Andy: "Go ahead with your fixes." Every proposal in `lore/_VOL6_KNOTS.md` and the
+proposed vol 7 knots, applied: Jesse seventeen; Diego sixteen (junior year); the
+Millers on Meadowlark (not "the Marin house on Elm"); the Hendersons two doors
+down; Diego Ramos (not Diaz/Garcia); Ben's pickup, not the Civic (Jesse's) — Ch 13's
+shot and Ch 19's opening set move to `vehicle_cab` (the applier learned BG edits);
+Daisy a golden mutt; Linda seventy-one; twelve weeks; Diego's father in San Luis
+Potosí; Lubbock; vol 7: Lena's first cabin summer, her apartment on Hemlock (she
+walks), three Grind years, four Board Lords years. 46 lines. Still open: vol 6's
+names-used-twice and the NexCorp Henderson; vol 7's unproposed knots (dates and
+names: Brandon's death, Tem's grandmother, Eddvard's surname, Olaf's cabin …).
+Note: `build_vehicle_cab.py`'s comment still says ch19 is in the Civic.
+
+**2026-12-23 · pass 834: Voice Studio 1c — every line that needs a voice.**
+Andy: "In the voice tool make a section like the character redub, but for all the
+changed or lines needing voice." A new panel under 1b: every line whose words were
+REWRITTEN after its take (voice_rewrites.json) and every line NEVER VOICED, by
+volume (each listed with its counts) and voice (likewise), in 1b's table — each new
+take saved at once, KEEP / Discard / Restore, Keep all. Generate reads each line in
+its own voice (renderEleven's resolution); the confirm names how many lines per
+voice and the characters it will cost, and skips lines whose voice has no ID.
+`voice_recast.needs()`, Hero Studio `GET /api/voice/needs` (restart Hero Studio
+after the pull). Also fixed, for 1b too: a row's take / WORDS REWRITTEN / new-take
+players were built before the row was in the page and only showed after a click.
+Browser-tested against a running Hero Studio (vol 6: 2,782 rewritten lines in 3 s).
+
+**2026-12-22 · pass 833: vol 7, Land of Milk and Honey — the history and the whole dialogue pass.**
+Andy: "then Land of Milk and Honey once it's all done", after his vol 7 notes
+(`lore/_VOL7_VOICES.md`). First the history he asked for — `lore/_VOL7_HISTORY.md`,
+the triumvirate from twelve to twenty-four and the town that watched them, built on
+a full read of the scene text (a proposal until Andy approves). Then every scene:
+2,353 edits in `godot/tools/vol7_voice/` drafts 1-8 (drafted in parallel by chapter,
+checked line by line — node type, leading cues, over-cut lines restored, two
+morning/noon anchors the mood/clock gate needed put back). The history's three
+needed changes applied (Lena came up at twelve and came back at twenty; Kai has
+known Finn fifteen years). The volume's other contradictions — two apartments for
+Lena and for Finn, Brandon's four death dates, Tem 26 with a grandmother gone since
+2019, Eddvard Lindgren/Halvorsen, Olaf drowned before he built the cabin … — are in
+`lore/_VOL7_KNOTS.md` for Andy.
+Draft N+1 targets: Andy's read of the history; the townspeople's second draft; a
+read-through of vol 7 in order; then a second read of vol 6 with the knots resolved.
+
+**2026-12-22 · pass 832: vol 6 voice pass, first draft of the whole book (drafts 11-20).**
+Andy: "Fix the names. Keep going with all of Planned Community." Names: the chief
+is Mike Miller (the prelude had Dale), Sam's mother Bianca (the courthouse had
+Mary). Then every remaining scene, Ch 1-23 (drafts 12-14 by hand; 15-20 drafted in
+parallel and checked line by line — node type, leading cues, quote style — before
+applying): banter for reports, the bare "Yeah."/"Okay." runs turned into real
+answers, the clock-time logging cut (times kept where they matter), Ben's "three
+things" as a tic Jesse calls out, Jesse saying it wrong and right when rehearsed,
+Maya unsure and funny; the second half keeps its own register (Bianca's, Eileen's,
+Anita's chapters). 2,782 lines logged for new takes (every vol 6 scene but the Ch 3
+coda). Slips fixed on the way, and the knots the pass found (Jesse twenty in the
+second half, Diego sixteen, "the Marin house on Elm", the Hendersons on Magnolia,
+Diego "Diaz"/"Garcia", Ben's Civic, Daisy, Linda's age …) listed with a proposed
+resolution each in `lore/_VOL6_KNOTS.md` for Andy.
+Draft N+1 targets: Andy's calls on the knots; a read-through of the whole book in
+order (one voice per character across chapters; the web tightening on screen — the
+chief's officers); the interlude cards' remaining clock times; then vol 7: the
+triumvirate's history (twelve to mid-twenties) first, then its dialogue pass.
+
+**2026-12-22 · pass 831: vol 6 voice drafts 9-10 (Ch 7-8 without Sam; the early scenes).**
+Draft 9: Ben and Eileen in the Pit Stop booth — the book's other recitation
+("Three things. The first is the easiest. Your husband came in here on Wednesday at
+eleven-fifteen ...") is now a seventeen-year-old who practised in the walk-in;
+Eileen's fourteen-item list and Mr. Henderson's broken confession kept as written;
+the porch (Jesse: "I'll write it out first, so it comes out right"), the hospital
+(Maya: "Everything is a form"), Anita's kitchen. Continuity: the darkroom is no
+longer a "broom closet" anywhere; Saturday's "tomorrow's the courthouse" (it is
+Monday) fixed. Draft 10: Ch 2's roll call of shifts (pure coordinates) now says how
+each kid is; the Gas & Go handoff loses its stopwatch; Ben's legal pad in his own
+block-letter voice. 1,109 lines logged for new takes.
+Draft N+1 targets: the read-through of Ch 0-9 in order (one voice per character
+across scenes; the chief's arc; where the web visibly tightens — his officers on
+screen); Ch 1-4's remaining narration-heavy scenes (the speak-and-spell, Cosmic
+Comics); the interlude cards' clock times; then the vol 7 history draft.
+
+**2026-12-22 · pass 830: vol 6 voice drafts 7-8 (Sam's Ch 6-9; the friends alone).**
+Draft 7: Friday at the Kwik Stop (Jen: "You look like death"; Ben's slushie, the
+news told the way Ben would — "First word."), Saturday's call with Graciela (her
+"your father turned himself in yesterday" goes with the delayed turn: now Diego
+asked whether Sam's father knew where he was, and she didn't answer), Tuesday at
+the safehouse (Sam explains the imps: "this is going to sound insane"); the
+courthouse's chief now sleeps at the station after the Sunday-night chicken.
+Draft 8: Ben and Maya in the truck (Daisy: "She'll hide under the porch. That means
+she likes you"), Jesse alone with the news, Maya and F.T. ("I'm bad at faces.
+But okay."). 1,023 lines logged for new takes; liner notes regenerated.
+Draft N+1 targets: Ch 7 without Sam (the Pit Stop breakfast, the Henderson
+kitchen and driveway, the hospital), Ch 8's Kowalski kitchen; Ch 1-2's scenes
+without Sam (the Gas & Go, the oracles, the Pit Stop office); then the read-through
+of Ch 0-9 in order.
+
+**2026-12-22 · pass 829: the chief's turn, delayed (vol 6 voice draft 6).**
+Andy: "Delay his turn", then "Move plea, chief lies". 295 lines across Ch 5, 6, 8
+and 11 (`godot/tools/vol6_voice/draft6_chief.py`; plan as written in
+`lore/_VOL6_VOICES.md`): he stays in through week one, tries to call the rescue off
+at dawn Friday and fails, warns Sam at the lake instead of confessing, and on
+Monday lies under oath at a Texas court of inquiry until Dean's federal hold
+suspends it and walks him out in "protective custody". His plea falls between the
+halves (Ch 11: the June night he called Hernando). No node moved; 957 lines are
+now logged for new takes. Also fixed: Ch 5 parked Ben's truck in the Henderson
+driveway though the garage scene has him at the curb on purpose.
+KNOTS: the chief's and Sam's mother's names RESOLVED by Andy ("Fix the names",
+draft 11): Mike Miller (the prelude had Dale) and Bianca (the courthouse had Mary).
+Still open: the van's NexCorp man is "F. Thomas Henderson", Jesse's family's surname.
+Draft N+1 targets: the rest of the first half's voices (Ch 6's Kwik Stop scenes
+and safehouse, Ch 7, Ch 9) in the new register; Maya, Jesse and Ben scenes that
+don't include Sam; a read-through of Ch 4-8 in order for the chief's arc; the
+interlude cards' clock times.
+
+**2026-12-22 · pass 828: the voice pass through Ch 5 (drafts 2–4).**
+Andy, on draft 1: "Voice is right." Drafts 2–4 (`godot/tools/vol6_voice/`)
+carry it through Ch 3–5 — the chief's list at breakfast ("And I'll know where you
+are"), Maya's speech on an index card in the back room, the sedan following Sam
+home and the chief's "Saw that.", Jesse's texts (a mess), Sam's Wednesday list, Detective
+Ramirez, the box told by a frightened, frightening chief ("there are people above
+me ... Pray you never do"), the night without its clock, the garage (Blowback; Ben:
+"I've been waiting a long time to have people to do this for"), and the eight
+minutes in Ben's truck — the book's clearest "everyone recite what you know",
+now crosstalk that keeps every fact. 637 lines logged for new takes.
+More of Andy's notes, verbatim in `lore/_VOL6_VOICES.md` and, for vol 7,
+`lore/_VOL7_VOICES.md` (the triumvirate as weary young adults meeting Aria three
+ways; a shared history from twelve to their mid-twenties to draft first; "different
+ages ... different ways of speaking, but ... a journey").
+TWO KNOTS for Andy (not fixed: the text decides):
+- THE CHIEF TURNS IN WEEK ONE. In the text he decides to come clean by Ch 4–5
+  (the box; Ch 5's Meadowlark: a full statement to Ramirez Friday, arrest Monday,
+  the arraignment). That is the first half's biggest convenience against "a
+  threatening authority figure ... more conflict, more stakes". Ch 5's Meadowlark
+  scene and the chief's later scenes wait on Andy's call: keep the plot and change
+  only the telling, or move/complicate the turn.
+- BEN'S AGE. The prelude made Ben Kowalski fifty-four, the Pit Stop's owner;
+  every later scene makes him a six-foot-four seventeen-year-old on the football
+  team (two-a-days, his father Bill). RESOLVED by Andy ("ben should be a teen with
+  the rest of the kids"): draft 5 fixes the prelude (below).
+- DRAFT 5, THE PRELUDE (Andy: "fix the prologue, I think it's wrong about the kid
+  in the darkroom, that should be jesse's dad"): the darkroom is Mr. Henderson's,
+  in the half-bath off the Henderson garage (the set's avocado tile kept; Ch 4's
+  "broom closet" made the half-bath too; the builder's docstring corrected), and its
+  "Huh." is his; Ben is seventeen; Maya no longer gets a midnight text from a Sam
+  who, in Ch 2, hasn't texted her since bio lab — somebody called her
+  grandmother's house; the title cards lose their clock times and house numbers.
+  Still open: the NexCorp coordinator in the van is "F. Thomas Henderson" — the
+  same surname as Jesse's family, a different voice in the voice map.
+Draft N+1 targets: Andy's call on the chief; then Ch 6–9 (Kwik Stop open / text /
+slushie, the Miller kitchen, Sam's bedroom, the safehouse, the Miller truck, Lake
+Palestine, the courthouse), Ch 11's kitchen and Ch 15's Kwik Stop; the interlude
+cards' clock times.
+
+**2026-12-22 · pass 827: Planned Community finds its voice — draft 1 (Sam's first scenes).**
+Andy, playing vol 6: "the dialogue is all around terrible. stilted, robotic,
+monotone ... these young people don't feel like teenagers, there's no anxiety,
+no high energy, no fear, no crushing weight of emotion and decision. Sam is one
+of the worst offenders ... All Yeahs and Okays." Then, over the session: they
+need personalities, quirks, humor, playfulness; banter, not recaps of what
+happened and what should; "a journey with them, not being told of their
+coordinates at all times"; the chief a threatening authority (a network of
+officers, himself part of a system of control; resenting the boy taking his
+daughter away); more conflict and stakes in the first half, the web tightening
+around the kids as they try to free Diego; Maya less sure of herself, an
+outsider, sarcastic and nerdy; Jesse a mess who can only say it right when he's
+rehearsed it, afraid of his father in his darkroom; Ben's moments to shine.
+- `lore/_VOL6_VOICES.md`: every one of those directions, verbatim, and what they
+  mean for each voice — the rules every rewrite follows (talk, don't report; no
+  coordinates; teenagers sound seventeen; banter; stakes and friction in the first
+  half; keep the introspection) and the voiced-chapter mechanics.
+- `godot/tools/vol6_voice_pass.py` applies a draft (`godot/tools/vol6_voice/*.py`:
+  new words, a line moved to another speaker, a choice's options, a coordinate-only
+  narration retired in place) without moving a node, keeping each file's layout,
+  and records every rewritten line in `godot/tools/voice_rewrites.json`.
+- Draft 1 rewrites 8 scenes (158 lines): the prelude's Sam and the chief's
+  kitchen thoughts; Ch 1 — the stranger (Gary the one-eyed decal hamburger),
+  the shift change (Jen, and Buzz the stockroom light), Graciela (a conversation
+  now, not a monologue — three of her lines become Sam's), the garage (the chief:
+  "Your shift ended at four." "Don't get smart."), the bedroom; Ch 2 — the Kwik
+  Stop (Sunburn Man; Graciela's text now says delete this), the Gas & Go lot (Maya
+  nervous in periods, Sam misreading them) and dinner (the chief: "Stay behind the
+  counter, Sam. Let the cameras do the watching."). No fact of the text changed.
+- THE TAKES: those lines' voice takes say the old words. The Voice Studio now marks
+  them (WORDS REWRITTEN, a count per voice in the cast list, and "only lines whose
+  words were REWRITTEN" for Generate new takes); keeping a new take clears the mark.
+Draft N+1 targets: Andy's read of draft 1; then Sam's other 25 scenes (Ch 3 the
+Circle K, the back room, Jesse's bedroom … Ch 15 the Kwik Stop), Maya's, Jesse's,
+Diego's and Ben's lines, and the chief through the first half; the interlude cards'
+clock times (Monday · 13:47) are coordinates too.
+
+**2026-12-22 · pass 826: the Voice Studio recasts a whole performance.**
+The user: "I'd like to be able to replace a voice actor's lines for their whole
+performance, if I'm unhappy, so an easy way to find all the lines for a
+character's performance and regenerate them" — "or replace them".
+- `godot/tools/voice_recast.py` (through Hero Studio): the CAST — every voice in
+  the book with its lines, scenes and takes (210 voices; `_narrator_vol6` reads
+  4,911 lines) — and a voice's PERFORMANCE: every line it speaks in every scene,
+  resolved as the game resolves it (voice_common: aliases, scene aliases, the
+  per-volume narrator), its own lines, the ones it reads as a stand-in, and the
+  chorus lines it is in, each with its take in the game and any new one waiting.
+- The Voice Studio's panel "1b · A voice's whole performance": pick a voice, FIND
+  ALL LINES, then per line generate / record / upload as before, or GENERATE NEW
+  TAKES for all of them (it names the count and the characters and asks first —
+  ElevenLabs charges per character). Every new take is written to disk the moment
+  it exists (godot/tools/voice_takes/), not held in the browser; KEEP (per line or
+  KEEP ALL) puts it in the game: the old take moves to godot/tools/voice_replaced/
+  (kept, stamped; RESTORE brings it back), the scene's "voice" key is set (that
+  key only, the file otherwise byte for byte), the line's level in
+  voice_levels.json is dropped (it measured the old take), and play.sh re-imports.
+  A take for a line whose words changed since the page loaded is refused.
+  webm / wav become Ogg; mp3 and ogg go in as they are. Both folders ride the
+  Drive with the voice lines (DRIVE_DIRS) and carry a .gdignore.
+- Tested here: in a browser, a voice's lines found, a take uploaded (saved as
+  waiting), KEPT (in the game); in Python, a webm take converted, a changed line
+  refused, KEEP archiving the old take and RESTORE bringing it back.
+- KEEP ALL, AT THE TOP. The user: "really needs a keep all button" (it was only
+  in the side panel, out of sight while working down the lines). The bar over the
+  lines now carries KEEP ALL NEW TAKES (n) and DISCARD ALL NEW TAKES, and stays in
+  view while the lines scroll. A SCENE dropped on the page works the same way when
+  Hero Studio runs (/api/voice/scene): each new take saved at once, KEEP ALL puts
+  the scene's takes straight in the game — no zip, no import (the zip way stays
+  for when Hero Studio is not running). Tested in a browser, opened as a file.
+Draft N+1 targets: after a recast, run sound_survey.py for the voice's scenes
+from the panel (the new takes play unlevelled until it runs); a search box over
+the cast; play a scene's lines in order with the new takes (A/B the old ones).
+
+**2026-12-22 · pass 825: the white cast — a colour profile Godot cannot read.**
+The user, after pass 823: "Still white". The cause, found and measured: every
+JPEG the Steam Machine's Blender writes carries an ICC colour profile (an APP2
+"ICC_PROFILE" segment, 480 bytes, lcms), and Godot 4.6 will not decode such a
+JPEG (`load_jpg_from_buffer` → ERR_PARSE_ERROR; the glTF import: "Couldn't load
+image index '0'"). The Machine re-cut the cast on 2026-12-21 (pass 816's fix), so
+every re-cut model's colour map is one Godot cannot read: the model imports with
+NO colour map and plays WHITE — Graciela and Sam, and by the same files alberto,
+antonio, dante, elicia, frasier, john_frank and nicola (the Machine's own commits:
+two of four maps each refused). Measured end to end in Godot: the Machine's
+alberto.glb as it is imports white; with the profile dropped (the scan data is
+byte-for-byte the same, so nothing in the picture changes) it imports with its
+map. The 69 music sleeves the Machine made were refused too (`valid=false` in
+their committed .import) — the music player's covers never loaded on any machine.
+- `godot/tools/jpeg_clean.py`: drops the profile from a JPEG file or from every
+  JPEG inside a GLB (the binary chunk repacked, the mesh untouched).
+- slim_model.py cleans every GLB it writes; the picture installer's Blender path
+  cleans its JPEG; `meshy_pipeline.py maps` (run by play.sh before each game)
+  cleans every installed model and every JPEG under godot/assets, then makes the
+  extracted maps the model's own (pass 823).
+- Cleaned in the repo: the seven tracked hero GLBs, the 69 sleeves, the Vol 6 map
+  panel. graciela_ramos / sam_miller (not in git) are cleaned on the Machine by
+  play.sh.
+- `tools/model_probe.sh <slugs>` prints what the FILE carries, what the IMPORT
+  gives the game and what the PORTRAIT draws with; model_doctor flags a picture
+  with a profile. Hero Studio names a half-merged roster instead of a traceback
+  (the user: "hero studio didn't start up").
+- HERO STUDIO IN THE BACKGROUND. The user: "I have to manually start up hero
+  studio, then it says ... Hero Studio is NOT running". The Studio ran in the
+  terminal that started it, so closing that terminal or using it for the next
+  command (the pull, play.sh) ended it. `hero_studio.sh` now starts it detached
+  (setsid + nohup, log in ~/.cache/hero_studio.log), checks it came up, and
+  returns the prompt; `--foreground` keeps the old way. Stop: the page's QUIT or
+  `meshy_pipeline.py stop`; restart after a pull: the same command.
+- SAVE IN THE BACKGROUND. The user: "it stops when I save" — the page said
+  "Hero Studio is not running" in the middle of a SAVE. SAVE ran inside one
+  request; a long Drive upload (the cleaned models and maps are many MB) outlived
+  the browser's patience for one answer (Firefox: 300 s), the request failed, and
+  the page took any failed request for a stopped Studio. Now POST /api/git/push
+  starts SAVE in a thread and returns at once; the page asks GET /api/git/save
+  every 2 s (the button counts SAVING… m:ss) and shows the steps at the end; a
+  SAVE that dies reports its error and the Studio stays up; a failed request
+  first asks the Studio whether it is there before saying it is not. Tested in
+  a browser here: SAVE runs, polls and reports.
+Draft N+1 targets: the user's play after the pull; a gate that no JPEG under
+godot/assets carries an ICC profile; a login autostart for the Studio if the
+user wants one (outside the repo: their go-ahead first); live SAVE steps while
+it runs (now they come at the end).
+
+**2026-12-22 · pass 824: Faust's two windows trimmed.**
+make_frame_ring trim on Faust's east window over the radiator (the loose
+sill board is the stool now, as deep as it was and 8 cm higher on the ring's
+bottom bar; the sill plant moved up with it) and the north window over the
+desk. The ring frames sit in the wall's centre, so `face_off` is -0.10.
+Support, overlap, furniture and aim gates clean; the east window rendered.
+Left as they are, with reasons: Simon's front window runs wall to wall (no
+wall for a casing); the New Orleans French windows' shutters fold back
+exactly where a casing would lie. Remaining ring "windows" are doors, a
+drive-thru, office glass and neon/brass frames.
+**2026-12-22 · pass 823: every model wears its own pictures.**
+The user, of Graciela and Sam playing white on the Machine: "Maybe the models
+are getting stripped of texture?" Not in the files — the seven re-cut heroes the
+Machine committed (alberto … nicola) each carry four maps and a material that
+names them. They are stripped at the IMPORT: Godot paints a model with the maps
+it extracts beside the GLB (<stem>_Image_0.jpg …) and replaces an extracted map
+only when its .import holds an md5 of its own. The .import files this pipeline
+writes (model_texture_settings) never held one, and neither do the ones Godot
+writes for maps that arrive by drive-pull. So every model kept the FIRST maps it
+was given, through every re-cut and re-make: measured in Godot 4.6, a re-cut GLB
+with a red-tinted colour map re-imported and the game still showed the old map;
+in this checkout all of alberto's and antonio's maps differ from their GLBs. A
+model re-made from a new original (Sam's, 2026-12-15) wears the old model's
+pictures on its new texture layout — white, grey or scrambled.
+- `meshy_pipeline.py maps` rewrites any extracted map that is not the GLB's own
+  bytes (what Godot writes when it extracts); model_texture_settings runs it, so
+  every install and re-cut does too, and `tools/play.sh` runs it before each game
+  (cheap: it writes only what differs). Measured: the red map reached the game.
+- The pipeline's .import keeps the texture's uid and carries an md5 entry
+  ("stale" until Godot records the real one), so Godot's own import replaces a
+  map when the model changes.
+- play.sh and reimport_models.sh import twice when models changed: one pass that
+  re-imported a model's maps left the model itself for the next pass.
+- model_doctor reports "MAPS ARE NOT THIS MODEL'S OWN PICTURES".
+Draft N+1 targets: the user's play after the pull says whether Graciela's and
+Sam's white was this (it is for any model whose maps differ; a map that was
+right but a model still white would point at the import of the GLB itself);
+SAVE uploads the corrected maps to the Drive, so a drive-pull no longer carries
+stale ones — or stop putting extracted maps on the Drive at all (the GLB holds
+them).
+
+**2026-12-22 · pass 822: the hospice and garage windows trimmed.**
+make_frame_ring trim on the hospice room's north window (its loose sill board
+is the stool now, 14 cm proud; the rose's votive moved up onto it, z 1.00;
+the sheer curtains clear of the casing and ending at the stool) and Nate's
+garage east window (the window AC sits on the stool). Support + overlap
+clean; both rendered.
+Draft 2 targets: Faust's two windows (frames in the wall's centre, sills
+already — trade for trim), Simon's front window and the New Orleans French
+windows (casing only).
+
+**2026-12-21 · pass 821: stool, casing and apron on three more ring windows.**
+make_frame_ring's trim (pass 816) on the Roberts kitchen's back-yard window
+(painted trim; the sage curtains end on the stool now instead of through it),
+the Kowalski kitchen's east window (painted trim) and Café Olímpico's back
+corner window (wood). Casings checked against the wall piers; support +
+overlap clean.
+Draft 2 targets: the hospice window (its sill carries the votive — re-seat it
+on the stool, z +0.12), Faust's two windows (frames sit in the wall's centre;
+they have sills already — trade them for trim), Nate's garage east window
+(the AC unit sits in it: a stool under the unit), Simon's wall-to-wall front
+window and New Orleans' French windows (tall: casing only, no stool).
+Doors, the drive-thru, the brass / neon / steel office frames stay as they are.
+**2026-12-21 · pass 820: playing on the Machine — whole pictures, a random visualizer, the elements, curtains off the stools.**
+The user, playing on the Steam Machine with screenshots: "images cut off on
+their model not showing the full of it. objects going through other objects.
+character models without texture." / "images also cut off in the music player
+for the album art." / "have an option to view the whole image." / "music
+player is nice. needs a random that changes every song." / "table of elements
+needs the elements, not just the table."
+- THE WHOLE PICTURE. HeroArt never stretches a picture: on a surface of
+  another shape it shows the middle (the laptop's class schedule, the periodic
+  table). In the look (J / pad Y) a picture now offers "E (pad X) whole
+  picture": the picture fit whole to the screen over the frame; E, advance or
+  back returns to the look; stepping or leaving the look closes it.
+- THE MUSIC PLAYER. The sleeve shows the whole album art (was cropped to
+  fill), and a click (or Enter on the focused sleeve) opens it full-size over
+  the card (Esc / click closes). The visualizer menu has "Random (a new one
+  every song)": Settings.music_viz = "random" mounts a different unlocked
+  visualizer on every track change.
+- THE ELEMENTS. The generator drew Diego's periodic table as coloured blocks
+  with no letters. A chart whose point is its text is now DRAWN from data:
+  `godot/tools/art_drawn.py` writes `godot/assets/art/drawn/periodic_table_diego.jpg`
+  (all 118 elements: number, symbol, name; groups 1-18, periods 1-7, the f-block,
+  a colour key, sun-faded, the crease the roster asks for), tracked in git, and
+  HeroArt reads `assets/art/drawn/` before `assets/art/hero/` (the drawn one
+  wins). hero_art_priority counts a drawn picture as made.
+- SAM'S DRAPE. The drapes hung 10 cm off the wall and the window stool runs
+  15 cm into the room: the stool went through both drapes. The rod stands
+  20 cm off the wall now on deeper brackets; the drapes fall in front of the
+  stool (rebuild sam_bedroom). The audit never saw it: hung fabric passed as
+  "draped fabric conforms" (15 cm) and "Window_Stool" passed as a wall part.
+  prop_overlap_audit now judges a hung curtain FIRST: against anything that is
+  not its wall, rod, hardware, glass or trim it may only kiss (2 cm). Repo-wide
+  it found 95 more clips in nine rooms, all real, all fixed here (rebuild each):
+  diego_bedroom (the drawn blackout pair hung at the old 7.5-10 cm depth after
+  make_curtains moved its rod to 22 cm: through the stool), caldwell_kitchen_night
+  (the valance 8 cm back inside the window's head frame — now on a board in
+  front, casing-wide, with returns; the cafe curtains' hem on a canister lid),
+  caldwell_radio_room_night, faust_apartment (and the sill plant inside the N
+  drape), safehouse_bedroom and wagner_home (hand-hung panels through the stool;
+  Wagner's old second sill inside the frame is gone), hospital_room (the straw
+  cup in the privacy curtain's hem), sleep_lab (the hard chair half through the
+  black curtain: the station desk was 1.00 wide, 6 cm into the E wall, its W end
+  a solid panel with no knee room — now 0.84, flush, the W end on posts, the
+  chair pulled in; the CRT's picture moved with it in the roster), tulsa_house
+  (the back bar's shelves ran across both W windows and through both drapes,
+  a bottle in each window: they fit the wall between the drapes now).
+- The other line's pass 819 fixed the five rooms its fit passes had left
+  (Cedar Tower rail, bungalow toilet, Miller bikes, Pit Stop booths, Salty Tome
+  blanket) at the same hour; its versions stand. Rebuild: sam_bedroom and the
+  nine rooms above (and that pass's five).
+- WHITE CHARACTERS (Graciela, Sam): their GLBs were re-cut on the Machine at
+  01:46 (the slim fix, pass 816); the cut keeps the colour map in a test here
+  (a slimmed hero re-cut and imported in Godot: albedo and normal maps both
+  present), so the white is on the Machine's side of the import. New
+  `godot/tools/model_doctor.py` reads each character's GLB (does it carry a
+  colour map?), its extracted maps (there? whole JPEGs? imported?) and its
+  import (newer than the GLB?) and names the first step that fails; the
+  user's run of it decides the fix.
+- The audit stubs caught up with the other line's builders: the dry-run bpy
+  stand-in does arithmetic (build_vehicle_cab's `o.location.z += rise`), and
+  the geometry stub is a path (kitchen_kit's `os.path.join(_PK.PACK_ROOT, …)`)
+  — both had failed every full suite since the fit passes.
+Draft N+1 targets: the model_doctor result; the sprinkler spray (the user's
+eighth screenshot — a glassy figure on the Meadowlark lawn) once the user
+says what went through what; more drawn charts where a generated picture
+lost its text (class schedules, menus, maps); the sleep lab's station wants
+its CRT turned to face the chair's long side (a sitter at the W end looks at
+the screen side-on from 17 cm south); hung fabric over a radiator (Faust) or
+a bed head is the next class the curtain rule should learn to read.
+
+**2026-12-21 · pass 819: the geometry audits see the pack-props builders again.**
+The pack-props merge (PR #14) left Cedar Tower and the vehicle cab (and any
+builder importing kitchen_kit / views / trees) unmeasured: a path test at
+import raised under the stubs, and vehicle_cab's roof raise ran on stub bpy.
+The audit stub gives pack_props an absent PACK_ROOT; the roof raise runs in
+real Blender only. The first measurement found Cedar Tower's bunk guard rails
+floating (8 cm short of the head post, nothing under the open end): they run
+into the post and stand on a stile now. The full suite then found four more
+the blindness had let through from the 2026-12-20/21 fit passes, each fixed:
+the bungalow toilet's bowl 12 cm over the tile (a pedestal); the Miller
+garage bike 2 cm off the floor after its wheels turned axis; Pit Stop's
+Booth N 24 cm into the kitchen partition after the booths re-spaced (each
+booth 1.43 deep now, was 1.54: S 2.28, Mid 3.71, N 5.14); Salty Tome's blanket
+drop hanging in air once the blanket left the arm (it falls against the
+cushions); and the canvas-bag picture's roster centre, still where the bag
+stood before it moved (-2.15 -> -2.46).
+Draft 2 targets: the audits record the JD cab BEFORE its roof is raised —
+record the raise (a recorder for the post-build move) so the gates see the
+cab as built; midground.py / vehicles.py test PACK_ROOT inside functions
+(fine under the new stub, but a `have_pack(sub)` helper in pack_props would
+make one place own the test).
+
 **2026-12-21 · pass 818: the rest of the hung coats.**
 make_hanging_coat now also hangs: the Roberts foyer's three on the rail
 (sleeves tucked — the hooks are 30 cm apart, the overlap gate caught the

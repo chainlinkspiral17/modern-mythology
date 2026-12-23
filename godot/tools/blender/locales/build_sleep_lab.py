@@ -223,15 +223,22 @@ def build_curtain_station():
         k += 1
     # inside: the researcher's desk against the N wall, the Sun box and its
     # CRT, the rack of the machinery, the chair
-    dx, dy = (CUR_X + X1) / 2.0 + 0.10, D - 0.10 - 0.36
-    make_box("Station_Desk_Top", (dx, dy, 0.73), (1.00, 0.70, 0.03), LAB_GREY)
+    # (2026-12-21) the desk was 1.00 wide from x 1.95 and ran 6 cm into the E
+    # wall (face 2.89); its W end was a solid panel, so the hard chair had no
+    # knee room and stood half through the curtain. Now 0.84 wide, flush to the
+    # E wall, the W end on two posts with the chair pulled in under the top
+    # and clear of the curtain's folds (x <= 1.78).
+    DW = 0.84
+    dx, dy = 2.89 - DW / 2.0, D - 0.10 - 0.36
+    make_box("Station_Desk_Top", (dx, dy, 0.73), (DW, 0.70, 0.03), LAB_GREY)
+    make_box("Station_Desk_Leg_+1", (dx + DW / 2.0 - 0.02, dy, 0.36), (0.04, 0.66, 0.72), LAB_GREY)
     for s in (-1, 1):
-        make_box(f"Station_Desk_Leg_{s:+d}", (dx + s * 0.47, dy, 0.36), (0.04, 0.66, 0.72), LAB_GREY)
-    make_box("Sun_Box", (dx - 0.14, dy + 0.10, 0.775), (0.42, 0.40, 0.06), (0.28, 0.28, 0.30, 1.0))
-    crt("Sun_CRT", dx - 0.14, dy + 0.10, 0.805, face="-X", body=(0.30, 0.30, 0.32, 1.0), glow=(0.50, 0.62, 0.78, 1.0))
+        make_box(f"Station_Desk_Leg_-1_Post_{s:+d}", (dx - DW / 2.0 + 0.04, dy + s * 0.31, 0.36), (0.04, 0.04, 0.72), LAB_GREY)
+    make_box("Sun_Box", (dx - 0.05, dy + 0.10, 0.775), (0.42, 0.40, 0.06), (0.28, 0.28, 0.30, 1.0))
+    crt("Sun_CRT", dx - 0.05, dy + 0.10, 0.805, face="-X", body=(0.30, 0.30, 0.32, 1.0), glow=(0.50, 0.62, 0.78, 1.0))
     # (2026-12-20, fit: was at (dx-0.06, dy-0.24), 0.16 deep, and ran 11 cm off the desk's S edge; now in front of the
     # CRT's screen, between the desk's W edge and the Sun box, 0.14 deep so it fits that strip)
-    make_box("Sun_Keyboard", (dx - 0.43, dy + 0.10, 0.755), (0.14, 0.44, 0.02), (0.24, 0.24, 0.26, 1.0))
+    make_box("Sun_Keyboard", (dx - DW / 2.0 + 0.08, dy + 0.10, 0.755), (0.14, 0.44, 0.02), (0.24, 0.24, 0.26, 1.0))
     make_box("Machine_Rack", (X1 - 0.10 - 0.30, CUR_Y + 0.55, 0.60), (0.56, 0.60, 1.20), (0.18, 0.18, 0.20, 1.0))
     for k in range(6):
         make_box(f"Machine_Rack_LED_{k}", (X1 - 0.10 - 0.585, CUR_Y + 0.35 + k * 0.08, 1.02), (0.004, 0.02, 0.012),
@@ -240,7 +247,7 @@ def build_curtain_station():
         make_box(f"Machine_Rack_Vent_{k}", (X1 - 0.10 - 0.585, CUR_Y + 0.55, 0.30 + k * 0.10), (0.004, 0.44, 0.03),
                  (0.10, 0.10, 0.11, 1.0))
     # "intentionally uncomfortable": a hard steel-and-plywood stool-chair
-    make_chair("Chair_Hard", dx - 0.62, dy - 0.10, yaw=-math.pi / 2.0, wood=(0.46, 0.44, 0.40, 1.0),
+    make_chair("Chair_Hard", dx - DW / 2.0 - 0.07, dy - 0.07, yaw=-math.pi / 2.0, wood=(0.46, 0.44, 0.40, 1.0),
                seat_col=(0.54, 0.46, 0.34, 1.0), seat_h=0.46, w=0.38)
 
 

@@ -34,7 +34,7 @@
       "t": "show"
     },
     {
-      "text": "[view:cabin_porch_day][trip:1.2][mood:rain_interior][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
+      "text": "[view:cabin_porch_day][trip:1.2][mood:rain_interior][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing mid-afternoon. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/006.mp3"
     },
@@ -86,15 +86,15 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/014.mp3"
     },
     {
-      "char": "finn",
-      "text": "How's the route.",
+      "char": "tem",
+      "text": "How was the route.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/015.mp3"
     },
     {
       "char": "finn",
-      "text": "Wet. There's a slide on the Tideway at the third bend. I had to walk the bike around it. The Hatfields sent down a bag of apples. They're in the truck.",
+      "text": "Wet. There's a slide on the Tideway at the third bend. I walked the bike around it. The Hatfields sent down a bag of apples. They're in the truck. Bruised in the same spot as always.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/016.mp3"
@@ -127,7 +127,7 @@
     },
     {
       "char": "finn",
-      "text": "All right.",
+      "text": "Okay. Talk.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/021.mp3"
@@ -165,14 +165,14 @@
     },
     {
       "char": "finn",
-      "text": "You knew it when Finn said it.",
+      "text": "You knew it. When I said it at the table yesterday — you knew it.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/027.mp3"
     },
     {
       "char": "tem",
-      "text": "You're Finn.",
+      "text": "Of course you saw that. You're Finn.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/028.mp3"
@@ -232,7 +232,7 @@
     },
     {
       "char": "tem",
-      "text": "I didn't know what it had done at the time. I knew I'd been registering something. The bench had felt warm. Wood doesn't feel warm.",
+      "text": "I didn't know what it had done at the time. I knew something was happening. The bench felt warm. Wood doesn't feel warm.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/038.mp3"
@@ -417,7 +417,7 @@
     },
     {
       "char": "finn",
-      "text": "Tem.",
+      "text": "Tem. You can't do that to her.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/067.mp3"
@@ -464,21 +464,21 @@
     },
     {
       "char": "finn",
-      "text": "It's gone fine.",
+      "text": "It's gone fine. It's gone how it's gone.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/074.mp3"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]It's gone how it's gone. I want this one to go better.",
+      "text": "[shot:closeup person]Then I want this one to go better.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/075.mp3"
     },
     {
       "char": "finn",
-      "text": "All right.",
+      "text": "Then it will.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/076.mp3"
@@ -543,7 +543,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/087.mp3"
     },
     {
-      "text": "[shot:insert table]Finn listened. When she was done he sat for a while looking at the table between them, not at her.",
+      "text": "[shot:insert table]Finn listened. When she was done he sat for a while looking at the table between them, not at her. The tower road. The second gate. The drone that had turned the three of them around when they were sixteen. He didn't mention it.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/088.mp3"
     },
@@ -556,7 +556,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/090.mp3"
@@ -694,7 +694,7 @@
     },
     {
       "char": "finn",
-      "text": "All right.",
+      "text": "Then I'll be there.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/112.mp3"
@@ -748,7 +748,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/120.mp3"
     },
     {
-      "text": "[shot:insert table]Around four-thirty he heated up the soup she had taken out of the cooler and cut two pieces of the bread that had come up with her on Wednesday, and they ate at the table without talking much.",
+      "text": "[shot:insert table]Later he heated up the soup she'd taken out of the cooler and cut two pieces of the bread that had come up with her on Wednesday, and they ate at the table without talking much.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/121.mp3"
     },
@@ -758,7 +758,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/122.mp3"
     },
     {
-      "text": "[shot:establish]He left at five-twelve.",
+      "text": "[shot:establish]He left a little after five.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/123.mp3"
     },

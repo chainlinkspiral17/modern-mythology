@@ -33,15 +33,15 @@
    "t": "show"
   },
   {
-   "text": "[shot:insert bell][mood:morning_bright][sfx:vn_shop_bell @82%]Kai opened Board Lords at nine twenty-eight. The shop had been sitting since Wednesday morning at seven twenty, holding the dust, waiting for the bell to ring. The bell rang when he unlocked it.",
+   "text": "[shot:insert bell][mood:morning_bright][sfx:vn_shop_bell @82%]Kai opened Board Lords a little before half past nine. The shop had been shut since Wednesday morning, holding its dust, waiting for the bell. The bell rang when he unlocked it. It sounded surprised.",
    "t": "narrate"
   },
   {
-   "text": "[sfx:vn_light_switch 0.5 @22%]He flipped the CLOSED to OPEN. He turned on the back light over the repair bench. He pulled the kettle out from under the counter and put it on the burner.",
+   "text": "[sfx:vn_light_switch 0.5 @22%]He flipped CLOSED to OPEN. Turned on the light over the repair bench. Pulled the kettle out from under the counter and put it on.",
    "t": "narrate"
   },
   {
-   "text": "[shot:insert note]The Tuesday note he had taped above the OPEN sign was still on the door. Family thing. Back Friday. — Kai. He pulled it off. He read it once. He folded it.",
+   "text": "[shot:insert note]The Tuesday note was still taped above the OPEN sign. Family thing. Back Friday. — Kai. He pulled it off, read it once, and folded it. Family thing. It hadn't even been a lie.",
    "t": "narrate"
   },
   {
@@ -58,15 +58,15 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert sanderling]The sanderling mural across Main had stopped growing on Friday, at maybe sometime in the afternoon. The patch on the sanderling had stopped at about the time Lena had finished painting the face on the alley wall four blocks south.",
+   "text": "[shot:insert sanderling]The sanderling mural across Main had stopped growing on Friday, sometime in the afternoon — about when Lena had finished the face on the alley wall four blocks south.",
    "t": "narrate"
   },
   {
-   "text": "Kai had not, in his head, made the connection until now. He registered the stopping at the same moment he registered the parallel. The substrate's eating was the substrate's eating. The substrate had stopped two patches when one had been finished.",
+   "text": "He hadn't put the two together until now. He put them together standing there and didn't like how neatly they fit. One patch finished; two patches stopped. The substrate kept books.",
    "t": "narrate"
   },
   {
-   "text": "[shot:insert sanderling]He registered also that the substrate had not painted into the cleared section of the sanderling. The sanderling's bird-shape was gone. The brick under the patch was bare. The wall was waiting for somebody.",
+   "text": "[shot:insert sanderling]And it hadn't painted into the cleared part of the sanderling. The bird-shape was gone. Bare brick under the patch. The wall was waiting for somebody.",
    "t": "narrate"
   },
   {
@@ -74,15 +74,15 @@
    "t": "narrate"
   },
   {
-   "text": "He drank from the coffee.",
+   "text": "He drank the coffee. It was too hot. He drank it anyway.",
    "t": "narrate"
   },
   {
-   "text": "The first customer came in at ten-oh-three. It was Jameson.",
+   "text": "The first customer came in just after ten. Jameson.",
    "t": "narrate"
   },
   {
-   "text": "Jameson was sixteen — the kid who had come in Tuesday with his cousin Mateo and Hannes and the cracked Tess Mariana.",
+   "text": "Jameson was sixteen — the kid who'd come in Tuesday with his cousin Mateo and Hannes and the cracked Tess Mariana. Kai had been teaching him since he was eleven. Kai tried not to do the math on how old he'd been himself when this town started handing him things.",
    "t": "narrate"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "char": "jameson",
-   "text": "[shot:closeup person]Kai.",
+   "text": "[shot:closeup person]Kai. Hey. You're open.",
    "t": "say"
   },
   {
@@ -102,52 +102,52 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Jameson.",
+   "text": "[shot:closeup person]Last I checked.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "I came by Wednesday. Your door was locked. The note said Friday.",
+   "text": "I came by Wednesday. The door was locked. The note said Friday. It's Saturday.",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "I had family business. The shop's open again.",
+   "text": "Family business ran long. The shop's open. Look at it. Open.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "Yeah. I have — Mateo asked me to come check on the board.",
+   "text": "Cool. So — Mateo asked me to come check on you. On the board. The board.",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "I told Mateo to skate it.",
+   "text": "I told Mateo to skate it and stop worrying about it.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "[shot:closeup person_b]He skated it Tuesday afternoon. He skated it Wednesday. He skated it Thursday morning before he went home to Newport. The board held. The repair held.",
+   "text": "[shot:closeup person_b]He skated it Tuesday afternoon. And Wednesday. And Thursday morning before he went home to Newport. It held. The repair held. He wanted that on the record.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "He brought you a sandwich from Hans's on Wednesday morning. He left it at the door when you weren't here. He took it back. He told me to tell you the sandwich was for you and that he ate it on the bus home because he had to.",
+   "text": "He brought you a sandwich from Hans's on Wednesday morning. Left it at the door when you weren't here. Then he took it back. He said to tell you the sandwich was for you and he ate it on the bus home because he had to. Those were his words. Because he had to.",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "Tell him that's the correct use of a sandwich.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "Mateo wanted me to tell you the board held.",
+   "text": "And the board held. He really wanted me to say that twice.",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Tell him I'm glad.",
+   "text": "Tell him I'm glad. Tell him I said obviously.",
    "t": "say"
   },
   {
@@ -156,7 +156,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:establish]Jameson did not, for a count, leave. He stood at the counter with his hands in his coat pockets and looked at Kai.",
+   "text": "[shot:establish]Jameson didn't leave. He stood at the counter with his hands in his coat pockets and looked at Kai like a kid working up to something.",
    "t": "narrate"
   },
   {
@@ -166,7 +166,7 @@
   },
   {
    "char": "kai",
-   "text": "Yeah, Jameson.",
+   "text": "Go on.",
    "t": "say"
   },
   {
@@ -186,17 +186,17 @@
   },
   {
    "char": "jameson",
-   "text": "I was at the Daily Grind at six-thirty for Mom's coffee on the way to the co-op for my Saturday shift. I came back through the alley because it's faster from the Grind to Hemlock. I saw the face.",
+   "text": "I was at the Grind early for Mom's coffee, before my co-op shift. I came back through the alley — it's faster to Hemlock. And there it was.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "I stood at the wall for ten minutes. I was late to my shift. Margaret didn't say anything about my being late. She had her hand on the wall when she came through this morning at seven.",
+   "text": "I stood there ten minutes. I was late to my shift. Margaret didn't say anything about it. She'd had her hand on the wall when she came through this morning.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "She had been at the wall, by what she told me when I got in at twenty past, for fifteen minutes.",
+   "text": "She told me she'd been standing there fifteen minutes. Margaret. Fifteen minutes. Margaret doesn't stand anywhere for fifteen minutes.",
    "t": "say"
   },
   {
@@ -206,27 +206,27 @@
   },
   {
    "char": "jameson",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "The wall is — the wall is something we are figuring out.",
+   "text": "The wall is — it's something we're figuring out.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "Yeah. I figured.",
+   "text": "Yeah. I figured. You've got your figuring-out face.",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "Lena painted what she had to paint. I am — I am not going to be the person to explain it. Lena is. If you want to know what the face is, ask Lena.",
+   "text": "Lena painted what she had to paint. I'm not going to be the one to explain it. That's hers. You want to know what the face is, ask Lena.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "[shot:closeup person_b]I asked Lena at the Grind this morning at seven when I came back through the second time. She was at the counter. She made my mom's coffee. I asked her: Lena. The face.",
+   "text": "[shot:closeup person_b]I did. At the Grind, when I came back through the second time. She was making my mom's coffee. I said: Lena. The face.",
    "t": "say"
   },
   {
@@ -236,22 +236,22 @@
   },
   {
    "char": "kai",
-   "text": "She's expecting you at eight tonight.",
+   "text": "So she's expecting you at eight.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "Yeah.",
+   "text": "Yeah. Is it — is it okay if I'm kind of scared?",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "I'll be there at eight too.",
+   "text": "Everybody's kind of scared. I'll be there at eight too.",
    "t": "say"
   },
   {
    "char": "jameson",
-   "text": "Yeah, I figured. Margaret said Cale was at the alley yesterday morning with Lena. Margaret said this is town business.",
+   "text": "Margaret said Cale was at the alley yesterday morning with Lena. Margaret said this is town business. She said it like it was church.",
    "t": "say"
   },
   {
@@ -271,12 +271,12 @@
   },
   {
    "char": "jameson",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "You are in it. You will be at the alley at eight. We will tell you what you need to know.",
+   "text": "You're in it. You'll be at the alley at eight. We'll tell you what you need to know. That's more than anybody told us at your age.",
    "t": "say"
   },
   {
@@ -296,7 +296,7 @@
   },
   {
    "char": "jameson",
-   "text": "He said one thing when we walked back out — he said Kai's going to know what this is. I said I would ask you. I am asking you. I will bring him at eight.",
+   "text": "He said one thing on the way out — he said Kai's going to know what this is. I said I'd ask you. I'm asking. I'll bring him at eight.",
    "t": "say"
   },
   {
@@ -311,7 +311,7 @@
   },
   {
    "char": "kai",
-   "text": "Yeah.",
+   "text": "What else.",
    "t": "say"
   },
   {
@@ -326,7 +326,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Yeah. He can come up. Tell him Christmas. The road is hard in the winter. We will pick a day.",
+   "text": "[shot:closeup person]Yeah. He can come up. Tell him Christmas — the road's bad in winter, we'll pick a day. And tell him the cabin is mostly rain. He should know what he's signing up for.",
    "t": "say"
   },
   {
@@ -339,7 +339,7 @@
    "t": "narrate"
   },
   {
-   "text": "The shop ran the morning rush from ten thirty-five to noon.",
+   "text": "The morning rush ran from half past ten to noon, as Saturday rushes went.",
    "t": "narrate"
   },
   {
@@ -355,11 +355,11 @@
    "t": "narrate"
   },
   {
-   "text": "At eleven-forty he registered that he had not eaten since the bakery at six. He had been working for three hours without sitting down.",
+   "text": "Sometime before noon he noticed he hadn't eaten since the bakery at six. Three hours on his feet without sitting down.",
    "t": "narrate"
   },
   {
-   "text": "[shot:insert bench]He registered also that he was — by his own reading of his body at the bench — running on the kind of attention that came from being awake at four-twenty and not being able to go back to sleep, and that the running was not, in the way running-on-not-enough-sleep usually was, draining him.",
+   "text": "[shot:insert bench]And — reading his own body at the bench — he was running on the kind of attention you get from waking at four-twenty and never getting back to sleep. Except it wasn't draining him, the way that kind of morning always did.",
    "t": "narrate"
   },
   {
@@ -367,7 +367,7 @@
    "t": "narrate"
   },
   {
-   "text": "He had not, in the months he had been carrying the basement-of-servers dream, felt this clear in the morning.",
+   "text": "He hadn't felt this clear in the morning in all the months he'd been carrying the server-basement dream.",
    "t": "narrate"
   },
   {
@@ -383,7 +383,7 @@
    "t": "narrate"
   },
   {
-   "text": "The dream had been the dream that had been telling him to meet the imprint. The meeting was done. The dream was done.",
+   "text": "The dream had been telling him to go meet the imprint. He'd met it. So the dream was done. Like an errand somebody crossed off.",
    "t": "narrate"
   },
   {

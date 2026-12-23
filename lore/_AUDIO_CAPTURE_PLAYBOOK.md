@@ -186,6 +186,21 @@ context keeps running into a fake sink, and the meters still move.
 
 ## Recent lessons
 
+### 2026-12-22 · a recast is a whole performance, and every take is a file (pass 826)
+
+- "Replace a voice actor" is a search across the book, not a scene: the
+  Voice Studio's performance panel asks Hero Studio (voice_recast.py) for every
+  line a voice speaks, resolved by voice_common — the same rules the game and
+  elevenlabs_render.py use — so a stand-in (a character with no voice of its
+  own, read by the narrator) and a chorus line are found too, and flagged.
+- A generated take costs money: it is written to godot/tools/voice_takes/ the
+  moment it arrives, before anyone listens. KEEP is the separate decision that
+  puts it in the game; the take it replaces is moved, never deleted
+  (voice_replaced/, RESTORE). The Drive copies both.
+- A new take invalidates the levels table's entry for that line: drop it at
+  KEEP (the line plays as recorded) rather than leave the old take's gain on
+  the new one; sound_survey.py measures it again where the files are.
+
 ### 2026-12-18 · the Drive's public-domain / Creative Commons music, placed by file id
 
 - The user: "more music in the public domain and creative commons folder on

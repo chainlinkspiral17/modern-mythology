@@ -31,93 +31,93 @@
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "[mood:lunch]\"How's it been, Sammy?\"",
+      "text": "[mood:lunch]\"Talk to me, Sammy. How bad.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/004.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"Quiet. One beer sale. The stockroom light is buzzing again.\"",
+      "text": "\"One beer. One guy who stared at himself in the cooler for ten minutes. And Buzz is back.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/005.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "\"Yeah, it's been buzzing since March. Corporate sent a guy last week. The guy said the light is fine.\"",
+      "text": "\"Buzz never left. Corporate sent a guy last week. Guy looked right at Buzz, said 'that light's fine,' and billed us ninety dollars.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/006.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"The light is not fine.\"",
+      "text": "\"Buzz is NOT fine. Buzz is trying to tell us something.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/007.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "\"I know.\"",
+      "text": "\"Then Buzz can file a ticket like everybody else.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert register]They have, over the past year, developed a quiet rhythm with the handoff — done in under two minutes, with the clean professionalism of two women who understand that the particular small dignity of retail work is never, under any circumstances, letting the count get sloppy.",
+      "text": "[shot:insert register]They count the drawer the way they always do — fast, a little competitive, Jen licking her thumb, Sam two bills ahead and not saying so. Nobody lets the count get sloppy. It's the one sacred thing.",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/009.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "[mood:macro_haze][shot:closeup customer]\"Sammy. Diego come by today?\"",
+      "text": "[mood:macro_haze][shot:closeup customer]\"Hey. Did Diego come by today?\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam pauses. Jen is asking with a small careful flatness that Sam has never, in two years of working with Jen, quite heard before.",
+      "text": "Sam looks up. Jen asked it too lightly — so lightly it lands like something dropped.",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/011.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"No. He didn't.\"",
+      "text": "\"No? Why — did he say he was coming? He's not answering me, he's in a whole mood, or his phone's dead, or—\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/012.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "\"His grandma came by. Around two. Before you got here. She was — Sammy, she was in her church clothes. On a Sunday afternoon. She was looking for him. She didn't come in. I saw her through the window.",
+      "text": "\"His grandma was here. Around two, before you clocked in. Sammy, she was in her church clothes. Didn't come inside. Just stood out there looking in the window like she was checking the aisles for him.",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/013.ogg"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "She walked around the store once. She looked at the Gas & Go across the intersection for maybe two minutes. Then she got in her car and she left. She was alone.\"",
+      "text": "Then she walked the whole building. Stood on the curb and stared at the Gas & Go for, like, two minutes. Then she got in her car and left. By herself.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/014.ogg"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "[shot:closeup customer]\"Sammy. Call his grandma. Tonight. Before you talk to anyone else. Including your dad.\"",
+      "text": "[shot:closeup customer]\"Call her. Tonight. Before you talk to anybody. Before your dad.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/015.mp3"
     },
     {
       "t": "choice",
       "opts": [
         {
-          "text": "\"Why.\"", "skill": "logic",
+          "text": "\"Jen. Why. You're scaring me.\"", "skill": "logic",
           "goto": 17,
           "flag": "shift_change_answer",
           "val": "asked_why"
         },
         {
-          "text": "[Listen. Wait for the rest of it.]", "skill": "empathy",
+          "text": "[Don't say anything. Let her finish.]", "skill": "empathy",
           "goto": 17,
           "flag": "shift_change_answer",
           "val": "waited"
@@ -128,14 +128,14 @@
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "\"Because she was alone when she came by, Sammy, and she'd been crying, and she hadn't called the police.\"",
+      "text": "\"Because she'd been crying, baby. And she came here. Not the police. Here.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/017.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "[shot:establish]\"Clock out. Go home. Eat something. Call her.\"",
+      "text": "[shot:establish]\"Clock out. I've got the floor. Eat something that didn't come off the roller. Call her.\"",
       "voice": "assets/audio/voice/vol6_ch1_shift_change/018.mp3"
     },
     {

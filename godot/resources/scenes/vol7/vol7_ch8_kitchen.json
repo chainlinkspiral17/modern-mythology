@@ -19,21 +19,21 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[mood:kitchen_practical][shot:establish][air:rain]\"Bread. Cheese. The soup from Wednesday. I haven't eaten since this morning.\""
+   "text": "[mood:kitchen_practical][shot:establish][air:rain]\"Bread. Cheese. The soup from Wednesday. I haven't eaten since this morning, so nobody judge the soup.\""
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "\"I'll do it.\""
+   "text": "\"I'll do it. Sit down. It's your house.\""
   },
   {
    "t": "narrate",
-   "text": "He got up and went into the kitchen, and as he passed her he put his hand briefly on her shoulder, which was not a thing Kai did,"
+   "text": "He got up and went into the kitchen, and on the way past he put his hand on her shoulder for a second, which was not a thing Kai did,"
   },
   {
    "t": "narrate",
-   "text": "and she registered it as Kai registering that the apartment was hers and that the four of them had walked into it without asking and that he was telling her, with the hand, that he knew."
+   "text": "and she understood it as Kai knowing the apartment was hers, that the four of them had walked into it without asking, and that he was sorry about that and not sorry at all."
   },
   {
    "t": "narrate",
@@ -41,19 +41,19 @@
   },
   {
    "t": "narrate",
-   "text": "He was in a long-sleeve under it that had the thrift-store wear at the elbows that Lena recognized as the wear-pattern Margit's stuff had after it had been through a dryer too many times. He found the soup pot."
+   "text": "Under it, a long-sleeve worn thin at the elbows the way Margit's things wore after one dryer too many. He found the soup pot."
   },
   {
    "t": "narrate",
-   "text": "[shot:insert stove]He set it on the stove. He found the bread. He found the cheese. He started cutting."
+   "text": "[shot:insert stove]Stove. Bread. Cheese. He started cutting."
   },
   {
    "t": "narrate",
-   "text": "For maybe two minutes nobody spoke."
+   "text": "For a couple of minutes nobody said anything."
   },
   {
    "t": "narrate",
-   "text": "The sound in the apartment was Kai cutting bread on the small wooden board."
+   "text": "The only sound in the apartment was Kai's knife on the little wooden board, and the rain."
   },
   {
    "t": "say",
@@ -65,7 +65,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"I did.\""
+   "text": "\"I did. You can stop looking at me like that.\""
   },
   {
    "t": "say",
@@ -77,7 +77,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"Yes.\""
+   "text": "\"Cale told me.\""
   },
   {
    "t": "narrate",
@@ -93,47 +93,47 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]\"I don't know what all of it is. He told me about Nate at sixteen. The basement. Pattern persistence. The conversation in March '94 about a daughter. He told me Brandon came to him in 2049. He told me you came to him in July.\""
+   "text": "[shot:closeup person_b]\"I don't know what all of it is. He told me about Nate at sixteen. The basement. Pattern persistence. A conversation in March of '94 about a daughter. He told me Brandon came to him in 2049. He told me you came to him in July.\""
+  },
+  {
+   "t": "say",
+   "char": "Tem",
+   "expr": "neutral",
+   "text": "\"And the airport. He told you about the airport.\""
   },
   {
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"He told you about the airport.\""
-  },
-  {
-   "t": "say",
-   "char": "Lena",
-   "expr": "neutral",
-   "text": "\"He told me about the airport. The napkin. He told me to be careful with the gallery on the sixth floor.\""
+   "text": "\"He told me about the airport. The napkin. He told me to be careful with the gallery on the sixth floor. He said it like a weather report.\""
   },
   {
    "t": "narrate",
-   "text": "Tem put her face in her hands for a count and took her hands away. She was not, by her face, surprised. She was something else — a kind of release Lena had not seen on her before."
+   "text": "Tem put her face in her hands for a count and took them away. She wasn't surprised — Lena could see that much. It was something else. Something like being let off a hook she'd hung herself on."
   },
   {
    "t": "say",
    "char": "Tem",
    "expr": "softening",
-   "text": "\"He's been waiting since July,\" Tem said. \"I knew on the day I went in that he had something to say. I did not ask him to say it."
+   "text": "\"He's been waiting since July,\" Tem said. \"I knew the day I walked in that he had something to say. I didn't ask him to say it."
   },
   {
    "t": "say",
    "char": "Tem",
    "expr": "softening",
-   "text": "I was not ready, and I was not sure I was ever going to be ready, and I had decided to make him hold it until I figured out whether I was. He has been holding it for two months. I'm sorry, Cale.\""
+   "text": "I wasn't ready, and I wasn't sure I'd ever be ready, so I made him hold it until I found out. He's been holding it for two months. I'm sorry, Cale.\""
   },
   {
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"He's not here.\""
+   "text": "\"He's not here, Tem.\""
   },
   {
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "\"I'll tell him I'm sorry tomorrow. He said he'd come up?\""
+   "text": "\"I'll tell him tomorrow. He said he'd come up?\""
   },
   {
    "t": "say",
@@ -151,7 +151,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "[beat:lift][shot:closeup kai]\"What did Cale tell you about the daughter.\""
+   "text": "[beat:lift][shot:closeup kai]\"So. What did Cale tell you about the daughter.\""
   },
   {
    "t": "jump",

@@ -35,12 +35,12 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:night]He takes the back road. He takes the back road that goes past the strip mall on Live Oak Street, the way he has been taking the back road past the strip mall on Live Oak Street, every Wednesday and every Friday and most Mondays, since late June.",
+      "text": "[trip:1.2][mood:night]He takes the back road \u2014 the one past the strip mall on Live Oak Street, the way he has every Wednesday and every Friday and most Mondays since late June.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_in 0.4]He pulls into the parking lot at ten oh-eight. The lot is \u2014 at this hour, on a Wednesday \u2014 mostly empty. The Coin Wash next door is dark. The Bindery is dark. The other small storefronts are dark.",
+      "text": "[sfx:vn_pull_in 0.4]He pulls into the lot a little after ten. On a Wednesday at this hour it's mostly empty. The Coin Wash next door is dark. The Bindery is dark. All the little storefronts are dark.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/007.ogg"
     },
     {
@@ -55,12 +55,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert marquee]Jesse looks at it. He looks at it for longer than is, technically, necessary. His own band's name, in chalk, on the front of a venue, in his town, on a Saturday in mid-August.",
+      "text": "[shot:insert marquee]Jesse looks at it. Longer than he needs to. His band's name, in chalk, on the front of a real venue, in his town, on a Saturday in August.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "He thinks, briefly: I am, at twenty, going to play a venue.",
+      "text": "He thinks, briefly: I am, at seventeen, going to play a venue. A real one. With a bar I can't drink at.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/011.mp3"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "The unit is \u2014 Jesse pulls the Civic past slowly, with the lights off, in the way he has done seven times in the past month \u2014 dark. The white panel van is not, this evening, in the loading area.",
+      "text": "The unit is \u2014 Jesse rolls the Civic past slow with the lights off, the way he's done seven times this month \u2014 dark. No white panel van tonight.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/019.mp3"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_engine_off 0.35]He kills the engine. He sits. He watches the door for nine minutes.",
+      "text": "[sfx:vn_engine_off 0.35]He kills the engine. He sits. He watches the door for nine minutes. His heart does something stupid the whole time.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/025.mp3"
     },
     {
@@ -140,27 +140,27 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]At ten twenty-three, Jesse takes out his phone.",
+      "text": "[shot:insert phone]Then he takes out his phone.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/027.mp3"
     },
     {
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "hey. quick thing. you up?",
+      "text": "hey. sorry. quick thing. are you up",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/028.mp3"
     },
     {
       "t": "narrate",
-      "text": "Maya replies in two minutes.",
+      "text": "Maya answers in two minutes.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/029.mp3"
     },
     {
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "yeah. on the porch with grandma. what.",
+      "text": "yes. porch. grandma. what's wrong. something's wrong",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/030.mp3"
     },
@@ -168,7 +168,7 @@
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "the back door of the unit i've been tracking is open tonight. like a couple of inches. faint light inside.",
+      "text": "nothing's wrong. maybe. the back door of the unit is open. like two inches. there's a light on inside. a faint one. like a. light",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/031.mp3"
     },
@@ -181,7 +181,7 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "[shot:closeup person]are you near it.",
+      "text": "[shot:closeup person]jesse are you NEAR it",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/033.mp3"
     },
@@ -189,7 +189,7 @@
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "in my car at the corner of the lot.",
+      "text": "in my car. corner of the lot. not near near",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/034.mp3"
     },
@@ -205,7 +205,7 @@
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "i'm not getting out.",
+      "text": "i'm not getting out. i swear",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/036.mp3"
     },
@@ -213,21 +213,21 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "are you sure.",
+      "text": "are you sure. say it in a full sentence",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/037.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person_b]yeah. i'm sure. i'm \u2014 i'm just looking.",
+      "text": "[shot:closeup person_b]i am sure. i am not getting out of the car. i am just looking. that was a full sentence",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/038.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "ok. stay in the car. drive home in five minutes. text me when you're home.",
+      "text": "ok. stay in the car. five minutes, then drive home. text me when you're home. i'm setting a timer. i'm actually setting a timer",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/039.mp3"
     },
@@ -241,7 +241,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "yeah.",
+      "text": "what",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/041.mp3"
     },
@@ -255,7 +255,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]i know you're not. i'm telling you anyway. drive home in five minutes.",
+      "text": "[shot:closeup person]i know you're not. i'm saying it anyway. it's a me thing. five minutes",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/043.mp3"
     },
@@ -273,12 +273,12 @@
     },
     {
       "t": "narrate",
-      "text": "[beat:hit][shot:closeup man~]Then, at ten twenty-seven, in the periphery of the lot's far corner, a man comes out the back door of the unit.",
+      "text": "[beat:hit][shot:closeup man~]Then \u2014 at the far corner of the lot, at the edge of his vision \u2014 a man comes out the back door of the unit.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "The man is \u2014 Jesse, at the Civic, ducks low \u2014 backlit by the faint interior light. Jesse cannot see his face. The man is medium build. The man is wearing what looks, in the sodium light, like a polo shirt and slacks.",
+      "text": "Jesse slides down in his seat. The man's backlit by the faint light inside; Jesse can't see his face. Medium build. What looks, in the sodium light, like a polo shirt and slacks.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/047.ogg"
     },
     {
@@ -302,7 +302,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_away 0.4]The man pulls out of the lot \u2014 in the direction away from where Jesse is parked, which Jesse registers with the small relief of a kid whose pulse has, in the past forty seconds, gotten higher than he was prepared for.",
+      "text": "[sfx:vn_pull_away 0.4]The man pulls out of the lot \u2014 away from where Jesse's parked, which Jesse notices with the relief of a kid whose pulse just went way higher than he was ready for.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/052.mp3"
     },
     {
@@ -312,19 +312,19 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:establish]Jesse breathes. He waits another two minutes. He starts the Civic. He drives out of the lot, in the opposite direction the sedan went, and takes the long way home.",
+      "text": "[mood:night][shot:establish]Jesse breathes. Waits two more minutes. Starts the Civic, drives out the other way, and takes the long way home.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "He texts Maya at ten thirty-six from a stoplight.",
+      "text": "He texts Maya from a red light.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/055.mp3"
     },
     {
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "home in 10. somebody came out and locked up.",
+      "text": "home in 10. a guy came out. locked up. drove off. i'm fine. i'm shaking a little but fine",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/056.mp3"
     },
@@ -332,7 +332,7 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "did he see you.",
+      "text": "did he see you",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/057.mp3"
     },
@@ -340,7 +340,7 @@
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "no. i'm sure.",
+      "text": "no. i ducked. like in a movie. it was humiliating",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/058.mp3"
     },
@@ -356,7 +356,7 @@
       "t": "say",
       "via": "text",
       "char": "Jesse",
-      "text": "yeah.",
+      "text": "ok",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/060.mp3"
     },
@@ -366,7 +366,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:wide driveway][sfx:vn_pull_in 0.4]He pulls into his driveway at ten forty-eight. His parents' house is mostly dark. The kitchen light is on \u2014 his mother has, all summer, been leaving the kitchen light on for him on practice nights.",
+      "text": "[shot:wide driveway][sfx:vn_pull_in 0.4]He pulls into the driveway. The house is mostly dark. The kitchen light's on \u2014 his mom has left it on for him every practice night all summer.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/062.ogg"
     },
     {
@@ -411,7 +411,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "yeah.",
+      "text": "yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/069.mp3"
     },
@@ -419,7 +419,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup jesse]i want to tell you something. i'm not telling you to lecture you. i'm telling you because you should know.",
+      "text": "[shot:closeup jesse]ok i want to tell you something. this isn't a lecture. it's a little bit a lecture. but mostly you should know",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/070.mp3"
     },
@@ -435,7 +435,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "f.t. sent me one message in june and one in july and that's it for the summer. the imps are quiet. frasier's quiet. the substation has been an empty building since june. the apparatus has been doing \u2014",
+      "text": "f.t. has sent me exactly two messages all summer. one in june, one in july. the imps are quiet. frasier's quiet. the substation's been an empty building since june. and the apparatus has been doing \u2014",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/072.ogg"
     },
@@ -443,7 +443,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "almost nothing \u2014 since the summer started. the almost nothing is the worrying thing, not the loud thing. if you have, by your own observation,",
+      "text": "basically nothing. since the summer started. and the nothing is the scary part, not the loud part. it's like when the villain stops monologuing. so if you, personally,",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/073.ogg"
     },
@@ -451,7 +451,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "found a unit at the back of a strip mall that has lights on at one in the morning and a white panel van that visits and a man in a polo shirt who locks the door behind him at ten thirty PM on a wednesday \u2014",
+      "text": "found a unit at the back of a strip mall with lights on at one in the morning and a white van that visits and a guy in a polo who locks up behind himself at ten-thirty on a wednesday \u2014",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/074.ogg"
     },
@@ -459,7 +459,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "that is, by my read, exactly the kind of thing the apparatus would be doing if the apparatus were, this summer, doing a small careful thing it did not want anyone to be watching.",
+      "text": "that's exactly what i'd expect the apparatus to be doing if it was doing one small careful thing this summer that it didn't want anybody watching.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/075.ogg"
     },
@@ -467,7 +467,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "i am not saying you found something. i am saying you might have found something. i want you to be careful with it.",
+      "text": "i'm not saying you found something. i'm saying you might have. please be careful with it. please",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/076.mp3"
     },
@@ -496,7 +496,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "not yet. i want to watch it for one more week. just watching. no getting closer. the foxhole is across the parking lot and we have a gig there saturday. i'm going to be in the parking lot anyway.",
+      "text": "not yet. one more week. just watching. not closer. i promise. the foxhole's across the parking lot and we have a gig there saturday so i'm going to be in that lot anyway. which is. a coincidence. probably",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/080.mp3"
     },
@@ -504,7 +504,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "okay. one week. but jesse \u2014 if anything escalates \u2014 if the door is open during your gig, if the man in the polo shows up at the gig, if the sedan parks in the foxhole's lot \u2014",
+      "text": "okay. one week. but jesse \u2014 if anything changes \u2014 if the door's open during your gig, if polo guy shows up at the gig, if the sedan parks in the foxhole lot \u2014",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/081.ogg"
     },
@@ -512,7 +512,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "you tell me immediately. and you do not, under any circumstance, walk over to the unit. you stay in the foxhole. you finish your set. you come find me afterward. okay?",
+      "text": "you tell me right away. and you do NOT, under any circumstances, walk over there. you stay in the foxhole. you finish your set. you come find me after. okay?",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/082.ogg"
     },
@@ -520,7 +520,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "okay.",
+      "text": "okay. okay. yes",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/083.mp3"
     },
@@ -544,7 +544,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "yeah.",
+      "text": "yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/086.mp3"
     },
@@ -552,7 +552,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "how was practice.",
+      "text": "how was practice. tell me something normal. i need something normal",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/087.mp3"
     },
@@ -565,7 +565,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "practice was good. em is running the band. i didn't realize until tonight. she's been running it for months. i've been the lead singer,",
+      "text": "practice was good. really good. em's running the band. i didn't even know until tonight. she's been running it for months. i've been the lead singer and",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/089.ogg"
     },
@@ -573,7 +573,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "she's been the band. the song is the song. she made me put it in the set saturday. second song. she said write the bridge about the people, not the substation. i'm \u2014 i'm going to.",
+      "text": "she's been the band. the song is the song. she's making me put it second in the set saturday. and she said write the bridge about the people, not the substation. so i'm going to. i'm going to try",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/090.ogg"
     },
@@ -597,7 +597,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "i love this for you. for em. for the band.",
+      "text": "i love this for you. and for em. and the band. this is the most normal thing that's happened to anyone i know in months",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/093.mp3"
     },
@@ -605,7 +605,7 @@
       "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "yeah. me too.",
+      "text": "me too. it's so normal. it's great",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/094.mp3"
     },
@@ -722,7 +722,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert desk]He puts the notebook back in the desk drawer. He gets undressed. He gets in bed. He sets the alarm for nine, because tomorrow morning is the diner \u2014 he has his Pit Stop shift, eleven to seven \u2014 and he wants the morning to write.",
+      "text": "[shot:insert desk]He puts the notebook back in the desk drawer. Gets undressed. Gets in bed. Sets the alarm for nine, because tomorrow is his Pit Stop shift, eleven to seven, and he wants the morning to write.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/114.mp3"
     },
     {
@@ -816,7 +816,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "Jesse Henderson has been mapping nexcorp activity in town since june. tonight he found an active site at the back of the strip mall on live oak street in new auburn. small commercial unit. lights at night, white panel van,",
+      "text": "Jesse Henderson has been mapping NexCorp stuff around town since June. Tonight he found what looks like an active site at the back of the strip mall on Live Oak in New Auburn. Small commercial unit. Lights at night. White panel van.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/132.ogg"
     },
@@ -824,7 +824,7 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "[shot:closeup person]a man in a polo shirt who locked up at 10:30 tonight. i told jesse to watch it for a week with no escalation. no getting closer. but i am telling you because it is \u2014 it is the kind of thing you would want to know. \u2014 m.",
+      "text": "[shot:closeup person]A man in a polo shirt who locked up at 10:30 tonight. I told Jesse to watch it for a week, no getting closer. But I'm telling you because it seems like exactly the kind of thing you'd want to know. Sorry if it's nothing. \u2014 M.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/133.ogg"
     },

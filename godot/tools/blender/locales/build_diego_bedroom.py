@@ -138,7 +138,10 @@ def build_window():
     for k in range(nf):
         off = -span / 2.0 + fw * (k + 0.5)
         col = (0.16, 0.18, 0.24, 1.0) if k % 2 == 0 else (0.128, 0.144, 0.192, 1.0)
-        make_soft_box(f"Curtain_BlackDrawn_Fold_{k}" + tag, (wx + off, YN - (0.10 if k % 2 == 0 else 0.075), (top + bot) / 2.0),
+        # (2026-12-21) hung from the blackout rod, which make_curtains stands
+        # 22 cm out on its brackets since 2026-12-20: the drawn folds were left
+        # at 7.5-10 cm and ran 8-10 cm through the window stool (15 cm deep)
+        make_soft_box(f"Curtain_BlackDrawn_Fold_{k}" + tag, (wx + off, YN - (0.22 if k % 2 == 0 else 0.19), (top + bot) / 2.0),
                       (fw * 1.15, 0.05, top - bot), col, round=0.5)
     V.check()
     make_view("View_N", "N", ROOM_D, 0.0, kind="back", ground_z=0.0, seed=11)

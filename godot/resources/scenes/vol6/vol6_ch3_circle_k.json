@@ -39,27 +39,27 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:morning_bright][shot:closeup sam]Sam is down before her father for the first time in six months.",
+   "text": "[mood:morning_bright][shot:closeup sam]For the first time in months, Sam beats her father downstairs.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/006.mp3"
   },
   {
    "t": "narrate",
-   "text": "She has been awake since five-thirty.",
+   "text": "Sleep was not happening. She gave up on it somewhere in the fours.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/007.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paper]She has been at the kitchen table since six-fifty, with a bowl of cereal and the sports page of the New Auburn Sentinel her father reads every morning, which she has no interest in but which is the kind of thing people read who have been awake for exactly the right amount of time.",
+   "text": "[shot:insert paper]She's at the kitchen table with a bowl of cereal going soggy and the sports page of the New Auburn Sentinel — which her father reads every morning and which she has never once in her life cared about — because it's the kind of thing a person reads who definitely slept fine.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/008.ogg"
   },
   {
    "t": "narrate",
-   "text": "She has cycled through the section twice. She has, in fact, read a recap of a Little League game in a town she has never heard of, in case her father asks.",
+   "text": "She has read it twice. She now knows more about a Little League game in a town she's never heard of than any human should, in case he asks.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/009.ogg"
   },
   {
    "t": "narrate",
-   "text": "Her father does not ask.",
+   "text": "He does not ask.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/010.mp3"
   },
   {
@@ -70,104 +70,104 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup miller]He comes downstairs at 07:14. He is already in uniform. He pauses at the doorway.",
+   "text": "[shot:closeup miller]He comes down already in uniform and stops in the doorway.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/012.ogg"
   },
   {
    "t": "narrate",
-   "text": "His expression does the small adjustment faces make when a parent registers, in their peripheral vision, that their child has rearranged the default order of the household without announcement.",
+   "text": "His face does a tiny recalculation — a man who walks into his own kitchen and finds the furniture moved.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/013.ogg"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"Morning, Sammy.\"",
+   "text": "\"Well. Look who's up.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/014.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"Morning, Dad.\"",
+   "text": "\"Morning! I didn't make coffee. Morning.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/015.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"You're up early.\"",
+   "text": "\"You're never up before me.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/016.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"Couldn't sleep.\"",
+   "text": "\"Couldn't sleep. Big day. Huge day. Lots of… cereal.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/017.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paper][sfx:vn_pour 0.35 @44%]He crosses to the coffee pot. He pours a mug. He looks at the paper.",
+   "text": "[shot:insert paper][sfx:vn_pour 0.35 @44%]He pours himself a mug and glances at the paper in front of her.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/018.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "[shot:closeup person]\"Anything good?\"",
+   "text": "[shot:closeup person]\"Since when do you read the sports page?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/019.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"Brewers won.\"",
+   "text": "\"Since today. Brewers won. Go… Brewers.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/020.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"Huh.\"",
+   "text": "\"We don't root for the Brewers.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/021.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup miller]He sits across from her. He picks up the paper. He reads. Sam watches him, carefully, without watching him.",
+   "text": "[shot:closeup miller]He sits across from her and takes the paper back without asking. Reads. Sam watches him without watching him, which turns out to be really, really hard.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/022.mp3"
   },
   {
    "t": "narrate",
-   "text": "She has decided, at about three AM, that her first task is to learn her father's morning. She has been in this kitchen, at breakfast, with this man, almost every morning of her seventeen years.",
+   "text": "Somewhere around three a.m. she decided step one is learning her father's mornings. She's sat across from this man at breakfast her whole life.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/023.ogg"
   },
   {
    "t": "narrate",
-   "text": "She has not, until today, paid attention. She catalogues, now, what she has never catalogued.",
+   "text": "She has never once paid attention. She pays attention now.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/024.ogg"
   },
   {
    "t": "think",
    "char": "Sam",
-   "text": "07:15 — his first sip of coffee. He makes a small grunt. Every morning. I have heard the grunt every morning and have never, until today, registered it as information.",
+   "text": "First sip of coffee: the grunt. He does the grunt every single morning. I've heard that grunt ten thousand times and I never knew it was data.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/025.mp3"
   },
   {
    "t": "think",
    "char": "Sam",
-   "text": "[shot:insert phone]07:17 — his phone buzzes. He does not look at it. He lets it buzz itself out.",
+   "text": "[shot:insert phone]Phone buzzes. He doesn't even look. Lets it buzz itself out. Who doesn't look at their phone?",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/026.mp3"
   },
   {
    "t": "think",
    "char": "Sam",
-   "text": "07:22 — his phone buzzes again. This time he looks. He frowns, briefly. He types a short response with his thumb and sets the phone face-down again.",
+   "text": "Buzzes again. This time he looks — tiny frown, there and gone — thumbs something short, turns it face-down. Face-down. Again. Who are you texting, Dad.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/027.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert sink_light]07:24 — he stands up. He rinses his mug. He puts it in the drying rack. He says, without turning:",
+   "text": "[shot:insert sink_light]Then he's up, rinsing his mug at the sink with his back to her, and he says, without turning around:",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/028.mp3"
   },
   {
@@ -181,12 +181,12 @@
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "(evenly) \"I'm gonna meet up with Maya Daigle at Cosmic Comics this morning. She's at the shop till five. I'll probably stay a while and help her sort back issues.\"",
+   "text": "(way too casually) \"Gonna hang out with Maya Daigle at Cosmic Comics. She works till five. I'll probably help her sort back issues. Super nerdy. You'd hate it.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/030.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup miller~]He pauses at the sink. Not long. Maybe a second and a half. Just long enough that she registers the pause without, quite, being able to claim she did.",
+   "text": "[shot:closeup miller~]He stops at the sink. Not long. A second and a half. Just long enough that she notices, and not quite long enough that she could prove it.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/031.mp3"
   },
   {
@@ -200,7 +200,7 @@
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "[shot:closeup sam]\"Yeah. Jimmy Daigle's daughter. She moved in with her grandma in April.\"",
+   "text": "[shot:closeup sam]\"Jimmy Daigle's kid? She moved in with her grandma in April—\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/033.mp3"
   },
   {
@@ -212,21 +212,21 @@
   },
   {
    "t": "narrate",
-   "text": "She does not say anything.",
+   "text": "Sam shuts up.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/035.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "[shot:closeup miller](in a small careful voice that is not quite the voice he uses with her ordinarily) \"She doing alright over there?\"",
+   "text": "[shot:closeup miller](quieter — almost careful) \"She doing alright over there?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/036.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"I think so. I don't know her that well yet.\"",
+   "text": "\"I mean — I think so? I barely know her. She uses a lot of periods.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/037.mp3"
   },
   {
@@ -238,35 +238,35 @@
   },
   {
    "t": "narrate",
-   "text": "He dries his hands. He turns.",
+   "text": "He dries his hands. Turns around.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/039.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"You got your phone on you today?\"",
+   "text": "\"You have your phone?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/040.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "[shot:closeup sam]\"Yeah.\"",
+   "text": "[shot:closeup sam]\"It's literally always on me. It's basically an organ.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/041.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"Good. Text me if you head anywhere that's not on the list.\"",
+   "text": "\"Good. You text me if you go anywhere that's not on the list.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/042.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "(blinking) \"The list.\"",
+   "text": "(blinking) \"...The list?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/043.mp3"
   },
   {
@@ -280,33 +280,33 @@
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"Dad. I've never had a list.\"",
+   "text": "\"Dad. I'm seventeen. I've never had a list. Since when is there a list?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/045.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "[beat:chill]\"Today you do.\"",
+   "text": "[beat:chill]\"Since today.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/046.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup sam]She looks at him. He smiles — the automatic smile, the Dad smile, the one he has been smiling at her since she was born.",
+   "text": "[shot:closeup sam]She stares at him. And he smiles — the Dad smile, the automatic one — and somehow that's the scariest part.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/047.mp3"
   },
   {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"Just indulge me, Sammy. Couple of weird things coming across my desk this week. Probably nothing. But it makes me feel better if I know where you are.\"",
+   "text": "\"Humor me, Sammy. Some weird things crossing my desk this week. Probably nothing. I just sleep better knowing where you are.\" A beat. \"And I'll know where you are.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/048.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "\"Okay.\"",
+   "text": "\"...Copy that.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/049.mp3"
   },
   {
@@ -325,7 +325,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]He leaves through the garage. Sam listens to his truck start, reverse out, and leave. She sits at the table. She finishes her cereal.",
+   "text": "[shot:insert table]He goes out through the garage. She listens to the truck start, back out, and go — and then she just sits there with her soggy cereal and love you too still in her mouth, tasting strange.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/052.mp3"
   },
   {
@@ -334,7 +334,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:macro_haze][shot:insert phone][sfx:vn_phone_buzz]At 07:33, her phone buzzes. A text from an unknown number, no area code visible.",
+   "text": "[mood:macro_haze][shot:insert phone][sfx:vn_phone_buzz]Her phone buzzes. Unknown number. No area code.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/054.mp3"
   },
   {
@@ -343,17 +343,17 @@
    "char": "M.",
    "role": "— text · 07:33 · unknown —",
    "expr": "neutral",
-   "text": "Graciela says trust Maya. Go see her. Do not tell anyone you have this number. — M.",
+   "text": "Graciela says trust Maya. Go see her. Don't tell anyone you have this number. Not your father. — M.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/055.mp3"
   },
   {
    "t": "narrate",
-   "text": "Sam reads it three times. She does not reply. She deletes the thread.",
+   "text": "Sam reads it three times. Her heart is doing something stupid. She doesn't reply. She deletes the thread, then checks it's really deleted, then checks again.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/056.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]She clears her bowl. She puts it in the drying rack next to her father's mug. She goes upstairs to get dressed.",
+   "text": "[shot:establish]She sets her bowl in the rack next to his mug, very neatly, like neatness will help, and goes upstairs to get dressed.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/057.mp3"
   },
   {

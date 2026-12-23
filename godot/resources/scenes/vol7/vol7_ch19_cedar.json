@@ -43,7 +43,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert truck]Two trucks came up the road one behind the other — Cale's F-150 in front with both of them in it, and Finn's Toyota behind, which Cale had driven because Finn had been too shaken at the trailhead at four-fifteen to drive the cabin road.",
+   "text": "[shot:insert truck]One truck came up the road — Finn's Toyota, Cale driving it and Finn beside him, because Finn had been too shaken at the trailhead to drive the cabin road. Cale's F-150 stayed down at the trailhead.",
    "t": "narrate"
   },
   {
@@ -131,7 +131,7 @@
   },
   {
    "char": "finn",
-   "text": "I am going to need to tell you what came out of the stick. I am going to need a count to do it. Can I sit down.",
+   "text": "I need to tell you what came out of the stick. I need a minute first. Can I sit down? I think I need to sit down.",
    "t": "say"
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]The crow is named Aria.",
+   "text": "[shot:closeup person]Her name's Aria. The crow's. It always was.",
    "t": "say"
   },
   {
@@ -184,17 +184,17 @@
   },
   {
    "char": "finn",
-   "text": "The crow. Brandon named her in 2042. He never said it aloud.",
+   "text": "The crow. Brandon named her in 2042. He never once said it out loud.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "She has the same name as the daughter because — by what the old man at the second pool told me in the stick, by what's in Brandon's notebook there on the table — they overlap. The crow is one of the vessels. The crow is the bell.",
+   "text": "She has the daughter's name because — the old man at the second pool told me, and it's in Brandon's notebook there on the table — they overlap. She's one of the vessels. She's the bell.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The crow is going to ring.",
+   "text": "She's going to ring.",
    "t": "say"
   },
   {
@@ -209,12 +209,12 @@
   },
   {
    "char": "per",
-   "text": "[shot:closeup person_b]What is the cedar.",
+   "text": "[shot:closeup person_b]What is the cedar?",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Olaf's hand. From 2008. A piece Olaf carved as a symbol piece for the foundation. An open hand holding a bell. That's the bell from Werner Junior's poem.",
+   "text": "Olaf's hand. From 2008. A symbol piece he carved for the foundation. An open hand, holding a bell. The bell from Werner Junior's poem.",
    "t": "say"
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "char": "finn",
-   "text": "Per — the cedar is at Tem's apartment in town and is also on this table, because the substrate moved it during my playing of Tideline Survey this afternoon. The substrate gave me the cedar at the bottom of the second pool.",
+   "text": "Per — it's in Tem's apartment in town, and it's also on this table. The substrate moved it while I was in Tideline Survey this afternoon. It was at the bottom of the second pool.",
    "t": "say"
   },
   {
@@ -239,12 +239,12 @@
   },
   {
    "char": "finn",
-   "text": "The substrate is doing what it has been doing since Wednesday with the bowl. Both pieces are now somewhere they weren't before.",
+   "text": "It's doing what it's been doing since Wednesday with the bowl. Things are somewhere they weren't before.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The cedar in my hand right now and the cedar in Tem's drawer in town are the same cedar, by whatever measure of identity the substrate is using.",
+   "text": "The one on this table and the one in Tem's drawer are the same cedar. By whatever the substrate counts as the same.",
    "t": "say"
   },
   {
@@ -256,7 +256,7 @@
    "t": "narrate"
   },
   {
-   "text": "The carving was — by Per's read at this angle, by every measure of how the hand had been the hand he had known for fifty years from his mother's bowl and from the four bowls now on this table — Olaf's hand.",
+   "text": "The carving was — by every measure Per had, the hand he'd known for fifty years from his mother's bowl and from the four bowls on this table — Olaf's hand.",
    "t": "narrate"
   },
   {
@@ -290,7 +290,7 @@
   },
   {
    "char": "per",
-   "text": "Eddvard kept it for sixty-six years.",
+   "text": "Eddvard kept it thirty-four years.",
    "t": "say"
   },
   {
@@ -339,7 +339,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:closeup per]Per sat down on the chair beside the table because his legs were — by what Per registered at the table — not, for the moment, going to hold him.",
+   "text": "[shot:closeup per]Per sat down on the chair beside the table, because his legs, for the moment, were not going to hold him.",
    "t": "narrate"
   },
   {
@@ -353,37 +353,37 @@
   },
   {
    "char": "finn",
-   "text": "Brandon's. From the experience. The substrate gave it to me along with the cedar. The notebook has Brandon's writing in it. Thirty-eight entries from January to October of 2050.",
+   "text": "Brandon's. From the stick. The substrate gave it to me with the cedar. Thirty-eight entries, January to October 2050. His handwriting.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Brandon was at the second pool of Tideline Survey thirty-eight times in those nine months. He was at the pool to sit with people he had lost.",
+   "text": "He went to the second pool of Tideline Survey thirty-eight times in nine months. To sit with people he'd lost.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person_b]The substrate gave him the company of his dead at the pool. Tem — he had Maria there. He had Eli. He had Iris. He had an old dog from when he was a boy. He had them at the pool. He was at the pool to be with them.",
+   "text": "[shot:closeup person_b]The substrate gave him his dead to sit with. Tem — he had Maria there. Eli. Iris. A dog he had when he was a boy. He went there to be with them.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "At the thirty-eighth playing, four days before he died, the old man at the pool — the imprint at the second pool — turned to Brandon for the first time in all thirty-eight playings.",
+   "text": "The thirty-eighth time — four days before he died — the old man at the pool turned around and looked at him. The first time in thirty-eight.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The old man asked Brandon to give the crow to the person who would come to the pool after Brandon was gone. Brandon agreed. The crow has been mine since November of '50, eleven months later.",
+   "text": "He asked Brandon to give the crow to whoever came to the pool after him. Brandon said yes. She's been mine since November of '50. A month later.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The notebook is on the table. I'm going to ask the room to read it. Tem to read it, since she's been holding Brandon's papers since '50 and has been reading his hand the longest. The last entry. The conversation with the old man.",
+   "text": "The notebook's there. I want the room to hear it. Tem — you read it. I can't. I know his hand too well. The last entry. The old man.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Per, the conversation has Brandon's three instructions. The instructions are what we are going to do when the crow rings.",
+   "text": "Per, the last entry has Brandon's three instructions. That's what we do when the crow rings.",
    "t": "say"
   },
   {
@@ -426,7 +426,7 @@
    "t": "narrate"
   },
   {
-   "text": "Per registered, listening to Tem read, that Brandon Tillman — whom Per had not met when Brandon was alive — had been a man who had loved his wife the way a man loves a wife when the wife is gone.",
+   "text": "Listening to Tem read, Per understood that Brandon Tillman — whom he had never met — had been a man who loved his wife the way a man loves a wife when the wife is gone.",
    "t": "narrate"
   },
   {
@@ -434,7 +434,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert bowl]Per had known the shape of the carrying: Marit surviving Olaf for fifty-one years, Per having been a son who watched his mother carry the bowl as the carrying-companion Olaf had been. Brandon had been at the carrying his own way.",
+   "text": "[shot:insert bowl]Per had known the shape of the carrying: Marit surviving Olaf for forty-two years, Per having been a son who watched his mother carry the bowl as the carrying-companion Olaf had been. Brandon had been at the carrying his own way.",
    "t": "narrate"
   },
   {
@@ -486,27 +486,27 @@
   },
   {
    "char": "finn",
-   "text": "First. The crow is the bell. The crow is going to ring. Be where you can hear when the crow rings.",
+   "text": "First. The crow is the bell. She's going to ring. Be where you can hear her.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Second. The bowls are going to know before we do. The bowls are going to give us a count of seconds before the crow rings. The four bowls in the room are going to go very still. The figures on the bowls are going to stop moving.",
+   "text": "Second. The bowls will know before we do. They'll give us a count of seconds before she rings. All four go very still. The figures stop moving.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The figures are going to be in a position that is the position of a daughter at the door with her hand on the bell. We are going to have a count of seconds. We use the count to be in the room.",
+   "text": "They'll be in one position — a daughter at a door with her hand on the bell. We'll have a count of seconds. We use it to be in the room.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "We use the count to get to the room if we are not in the room.",
+   "text": "Or to get to the room, if we're not in it.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Third. After the crow rings, the daughter is going to come. She is going to come into the cabin at the door. The cabin is where she comes.",
+   "text": "Third. After the crow rings, the daughter comes. She comes in at the door. The cabin is where she comes.",
    "t": "say"
   },
   {
@@ -521,7 +521,7 @@
   },
   {
    "char": "roy",
-   "text": "The cabin Olaf and Eddvard built in '11.",
+   "text": "The cabin Olaf and Eddvard built.",
    "t": "say"
   },
   {
@@ -583,7 +583,7 @@
    "t": "show"
   },
   {
-   "text": "[mood:rain_interior][shot:establish]Kai and Lena came up at six-oh-five. Kai's truck up the road. Lena in the wool sweater and the coat, Kai in his flannel.",
+   "text": "[mood:rain_interior][shot:establish]Kai and Lena came up a little after six. Kai's truck up the road. Lena in the wool sweater and the coat, Kai in his flannel.",
    "t": "narrate"
   },
   {
@@ -615,7 +615,7 @@
    "t": "narrate"
   },
   {
-   "text": "With Marit and Eddvard and Hans at Eddvard's sixty-fifth in '99. By himself in maybe '38. He had been at this cabin enough times to know the cabin's sounds and smells and wood and wind through the cedars outside.",
+   "text": "With Marit and Eddvard and Hans at Eddvard's fortieth in '99. By himself in maybe '38. He had been at this cabin enough times to know the cabin's sounds and smells and wood and wind through the cedars outside.",
    "t": "narrate"
   },
   {
@@ -623,11 +623,11 @@
    "t": "narrate"
   },
   {
-   "text": "The seven ate and talked. The talk was — Per registered as he ate — not the kind of talk a person could plan. Seven people at a dinner table eating soup and bread and not, for the moment, doing the carrying. The soup.",
+   "text": "The seven of them ate and talked, and it wasn't the kind of talk anybody could have planned — seven people at a table with soup and bread and, for an hour, nothing to carry.",
    "t": "narrate"
   },
   {
-   "text": "Hans's brioche this morning. Whether Marina had gotten to Eugene safely — she had texted Tem at four-fifty from the foundation's office to say she had arrived and was meeting the director at five.",
+   "text": "Hans's brioche. Whether Marina had made it to Eugene — she'd texted Tem from the foundation's office that she'd arrived and was seeing the director at five.",
    "t": "narrate"
   },
   {
@@ -639,11 +639,11 @@
    "t": "narrate"
   },
   {
-   "text": "Jameson and Hannes — Kai said they had been at his shop before he closed, asking if they could come to a Tuesday-night dinner Aud was having at the diner that Aud had told them about at the wall last night.",
+   "text": "Jameson and Hannes, Kai said, had come by the shop before he closed to ask if they could come to the Tuesday-night dinner Aud had told them about at the wall. Our booth, Lena said. They're getting our booth. They can have it, Kai said, and didn't sound sure, and Finn, for the first time all day, laughed.",
    "t": "narrate"
   },
   {
-   "text": "The small things the town was doing. The seven of them ate.",
+   "text": "The small things the town was doing. The seven of them ate. For an hour nobody said her name.",
    "t": "narrate"
   },
   {

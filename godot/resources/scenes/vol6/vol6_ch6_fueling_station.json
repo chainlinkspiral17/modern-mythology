@@ -44,12 +44,12 @@
     },
     {
       "t": "narrate",
-      "text": "Boyd — late thirties, smaller than Vince, with the specific tense look of a man who has been holding in a small pressure of distress for the past two minutes and who is, very shortly, going to need a bathroom — has just gone inside the station.",
+      "text": "Boyd — late thirties, smaller than Vince, with the tight look of a man who's been holding in a small private emergency for two minutes and is about to lose — has just gone inside the station.",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_in 0.3]Claire pulls up at the far pump. She and Doyle get out. Doyle walks toward the van. Claire walks toward the building. Tomé's car has not yet arrived.",
+      "text": "[sfx:vn_pull_in 0.3]Claire pulls up at the far pump. She and Doyle get out. Doyle heads for the van. Claire heads for the building. Tomé's car isn't here yet.",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/009.mp3"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "t": "narrate",
-      "text": "Doyle holds up the NAPD courtesy badge — a small leather wallet with a New Auburn shield embossed on the inside, which Ramirez had pressed into Doyle's palm at four AM with the words don't lose this, I have to give it back by noon.",
+      "text": "Doyle holds up the NAPD courtesy badge — a little leather wallet with a New Auburn shield embossed inside, which Ramirez pressed into his palm before dawn with the words: don't lose this, I have to give it back by noon.",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/016.mp3"
     },
     {
@@ -115,14 +115,14 @@
     {
       "t": "say",
       "char": "Doyle",
-      "text": "Vince. I don't have time to negotiate. Your partner Boyd has nine minutes in that bathroom because somebody made sure of it. Your relief Tomé arrives in two. The van's keys are in the ignition. I'm getting in. I'm driving.",
+      "text": "Vince. I don't have time to negotiate. Your buddy Boyd's got nine minutes in that bathroom because somebody made sure of it. Your relief's two minutes out. Keys are in the ignition. I'm getting in. I'm driving.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/020.ogg"
     },
     {
       "t": "say",
       "char": "Doyle",
-      "text": "The kid in the back stays alive. You stay alive too if you walk now. Sixty seconds.",
+      "text": "The kid in the back stays alive. So do you, if you walk now. Sixty seconds. Fifty-nine.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/021.ogg"
     },
@@ -162,7 +162,7 @@
     },
     {
       "t": "narrate",
-      "text": "Doyle picks up the keys. Gets in the van. Starts the engine.",
+      "text": "Doyle picks up the keys. Gets in the van. Starts it. His hands are shaking. He lets them.",
       "voice": "assets/audio/voice/vol6_ch6_fueling_station/028.mp3"
     },
     {

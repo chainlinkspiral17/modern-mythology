@@ -23,42 +23,42 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:rain_interior][air:rain]The rain has not stopped. It has settled into the steady insistent pattern that Texas rain settles into about once a season — heavy enough to turn the parking lot into a shallow lake at the low corner by the dumpster,",
+   "text": "[mood:rain_interior][air:rain]The rain hasn't stopped. It's settled into that steady, stubborn Texas rain that shows up about once a season — enough to turn the low corner of the lot by the dumpster into a lake,",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/004.ogg"
   },
   {
    "t": "narrate",
-   "text": "light enough not to trigger the flash-flood warning, sustained enough that the local TV weather is giving it the name spring-into-summer transition event.",
+   "text": "not enough for a flash-flood warning, and long enough that the TV weather guy has started calling it a \"spring-into-summer transition event\" like it's a sale.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/005.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert roller]The Kwik Stop is empty. Sam has been on shift for two hours. The ice cream novelty cooler has been acting up. The hot dog roller has been ignored because nobody is coming in.",
+   "text": "[shot:insert roller]The Kwik Stop is dead. The novelty ice cream cooler is making a noise like it's dying, too. Nobody's touched the hot dog roller. The hot dogs know.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/006.mp3"
   },
   {
    "t": "narrate",
-   "text": "She has, between eight and ten, rung up exactly four customers: a retiree buying scratch-off tickets, a construction guy buying a breakfast burrito from the warmer that Jen had set out before leaving,",
+   "text": "All morning, exactly four customers: a retiree with scratch-offs, a construction guy who bought the breakfast burrito Jen left in the warmer,",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/007.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]a woman Sam has never seen before buying a single cigarette loose and not giving Sam an explanation for why (the Kwik Stop does not legally sell single cigarettes;",
+   "text": "[shot:establish]a woman Sam had never seen who wanted one single cigarette and did not explain why (the Kwik Stop does not legally sell single cigarettes;",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/008.ogg"
   },
   {
    "t": "narrate",
-   "text": "Sam sold her one anyway, from her own pack, for fifty cents, because the woman had looked like a person who needed one and because Sam has never, in two years, refused that specific request), and — at ten-oh-four — a man she did recognize.",
+   "text": "Sam sold her one out of her own pack for fifty cents, because the woman looked like she needed it, and Sam has never once said no to that particular face) — and then a man she did recognize.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/009.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup customer]The man was the New Auburn Police Department's Detective Ramirez. He had come in in his civilian clothes — jeans, a dark polo, a rain jacket he had shrugged off his shoulders and held over his arm as he came in.",
+   "text": "[shot:closeup customer]Detective Ramirez. New Auburn PD. Out of uniform — jeans, a dark polo, a rain jacket slung over his arm, dripping on the floor she just mopped.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/010.ogg"
   },
   {
    "t": "narrate",
-   "text": "He had walked directly to the counter. He had not pretended to shop.",
+   "text": "He came straight to the counter. He didn't even pretend to shop.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/011.ogg"
   },
   {
@@ -82,18 +82,18 @@
   {
    "t": "say",
    "char": "Sam",
-   "text": "Yes.",
+   "text": "...Depends who's asking. Sorry. Yes. Yes, I'm Sam.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/015.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "I'm Detective Hernando Ramirez, NAPD. I'm here off the books. Your dad doesn't know I'm talking to you. I'd appreciate it if you didn't tell him.",
+   "text": "Detective Hernando Ramirez, NAPD. This is off the books. Your dad doesn't know I'm here, and I'd like to keep it that way.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/016.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup sam]Sam had, without moving her face, gripped the edge of the counter.",
+   "text": "[shot:closeup sam]Sam grips the edge of the counter, hard, without letting it reach her face.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/017.mp3"
   },
   {
@@ -105,43 +105,43 @@
   {
    "t": "say",
    "char": "Sam",
-   "text": "Okay.",
+   "text": "Okay. Cool. Super normal Wednesday.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/019.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "You filed a missing-persons report on a Diego Ramos this morning. At zero-nine-fourteen, to the PSA's online portal.",
+   "text": "You filed a missing-persons report on Diego Ramos this morning. Through the online portal.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/020.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Yes sir.",
+   "text": "...Yes sir. Is that — was I not supposed to—",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/021.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "You filed it from your phone while sitting in the employee break nook of this convenience store.",
+   "text": "From your phone. Sitting in the break nook of this store.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/022.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Yes sir.",
+   "text": "How do you know where I was sitting?",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/023.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "[mood:macro_haze][shot:closeup customer~]The report was logged. Forty minutes later it was deleted from the system. The server shows no record of it ever having been filed.",
+   "text": "[mood:macro_haze][shot:closeup customer~]It got logged. Forty minutes later, somebody deleted it. As far as the server's concerned, it never existed.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/024.ogg"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "I know it was filed because I have the automated notification that pipes certain keywords to a watchlist I keep on my own time. Your report tripped the watchlist. By the time I went to look at it, it was gone.",
+   "text": "I know it existed because I've got a keyword alert I run on my own time. Your report tripped it. By the time I went to look, it was gone.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/025.ogg"
   },
   {
@@ -153,106 +153,106 @@
   {
    "t": "say",
    "char": "Sam",
-   "text": "[beat:chill]Someone deleted it.",
+   "text": "[beat:chill]Somebody deleted it. Somebody deleted Diego.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/027.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "Yes.",
+   "text": "Somebody deleted the report.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/028.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Who can delete a PSA report?",
+   "text": "Who even can? Who's allowed to do that?",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/029.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "Three people. Your father, the deputy chief, and the NexCorp system admin.",
+   "text": "Three people. Your father. The deputy chief. And the NexCorp system admin.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/030.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "[shot:closeup sam]Okay.",
+   "text": "[shot:closeup sam]Oh.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/031.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "I'm not here to accuse your father of anything, Sam. I'm here to tell you that you are not imagining things, that the report did exist, and that I have a photograph of the report on my personal phone.",
+   "text": "I'm not here to accuse your father of anything. I'm here to tell you you're not crazy. The report existed. I have a picture of it on my own phone.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/032.ogg"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "You are not going to be able to use the PSA for this case. You need to know that going forward.",
+   "text": "And you can't use the system for this. Not now. Get that through your head before you try it again.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/033.ogg"
   },
   {
    "t": "narrate",
-   "text": "Sam had nodded.",
+   "text": "Sam nods, because she can't find her voice.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/034.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "I'm going to give you my number. I want you to save it under a woman's name. Your pediatrician. Whatever. Do not text me unless it's something I can do something about. If you do text me, assume it is not a secure thread. Speak in code.",
+   "text": "I'm giving you a number. Save it under a woman's name — a doctor, a dentist, whatever. Don't text it unless it's something I can actually do something about. And assume anything you send gets read. Talk in code.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/035.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Okay.",
+   "text": "Code. Sure. I'm great at code. I'm — okay.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/036.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert card]He had handed her a card. The card said MARTINEZ RE-ROOFING & SIDING with a phone number. Sam had taken it. She had tucked it into her Kwik Stop apron pocket.",
+   "text": "[shot:insert card]He slides her a card: MARTINEZ RE-ROOFING & SIDING, and a phone number. She tucks it into her apron pocket like it might go off.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/037.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "One more thing. Your dad is good at his job in a specific narrow way. The specific narrow way is: he does what he is told, and he is good at keeping the town quiet while he does it.",
+   "text": "One more thing. Your dad's good at his job in one narrow way. He does what he's told, and he keeps the town quiet while he does it.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/038.ogg"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "He is not, as far as I can tell, the bad guy in this. He is a man who has been working for the bad guy for some years and who is, right now, realizing that he may have to decide which side of the road he is standing on.",
+   "text": "He's not the top of this. He's the middle. And the middle's the worst place to stand when things start moving — he's just now figuring out which side of the road he's on.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/039.ogg"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "He loves you. I've known him a long time. He loves you. I am telling you this because the next two weeks are going to be hard, and you are going to be asked, at some point, to decide how much of him is the bad guy.",
+   "text": "He loves you. I've known him a long time. He does. I'm telling you because the next couple of weeks are going to get ugly, and somewhere in there you're going to have to decide how much of him is the bad guy.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/040.ogg"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "My advice: not all of him. Not yet. Leave him room.",
+   "text": "My advice? Not all of him. Not yet. Leave him some room. Room's the only thing that'll save him.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/041.ogg"
   },
   {
    "t": "say",
    "char": "Sam",
-   "text": "Okay.",
+   "text": "...That's a lot to put on a cashier, Detective.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/042.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
-   "text": "Take care of yourself, Sam. Call the rerouting number if you need the rerouting number. Don't, otherwise.",
+   "text": "Yeah. Sorry, kid. Take care of yourself. Call the roofer if you need a roofer. Otherwise, don't.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/043.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]He had put on his rain jacket. He had left. The bell had chimed.",
+   "text": "[shot:insert door]He shrugs the jacket back on and goes out into the rain. The bell chimes like it didn't hear any of that.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/044.mp3"
   },
   {
@@ -261,7 +261,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup sam]It was now ten-eighteen. Sam was standing at the counter, empty-handed, the rain still coming down, and her hands — for the first time in three days — were shaking.",
+   "text": "[shot:closeup sam]Sam stands at the counter with her hands empty, and the rain coming down, and for the first time since Sunday her hands are shaking — really shaking — and she can't make them stop.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/046.mp3"
   },
   {
@@ -272,17 +272,17 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]She took the card out of her apron. She saved the number under Dr. Patel. Dr. Patel was not her pediatrician. Dr. Patel was, in fact, a character in a book she had been assigned in ninth grade.",
+   "text": "[shot:insert phone]She takes the card out and saves the number under Dr. Nakamura. Dr. Nakamura isn't her pediatrician. Dr. Nakamura is a character from a book she read in ninth grade.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/048.ogg"
   },
   {
    "t": "narrate",
-   "text": "She had chosen the name because the character had, in the book, been trustworthy in the specific way you needed a doctor in a book to be trustworthy: she had noticed a thing and said the thing and not, in saying it, needed to be thanked.",
+   "text": "She picks the name because the doctor in that book was trustworthy in exactly the way you need a book doctor to be: she noticed the thing, she said the thing, and she didn't need a thank-you for it.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/049.ogg"
   },
   {
    "t": "narrate",
-   "text": "[mood:rain_interior][shot:establish]She put the card back in her apron. She took a breath. She made herself a coffee. The microwave clock, running nine minutes fast on purpose, read ten-twenty-seven.",
+   "text": "[mood:rain_interior][shot:establish]She puts the card back. She makes herself a coffee she doesn't want. The microwave clock, nine minutes fast, lies to her about the time, and for once she lets it.",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/050.mp3"
   },
   {

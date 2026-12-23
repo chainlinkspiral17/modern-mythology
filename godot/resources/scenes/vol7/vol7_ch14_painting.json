@@ -135,7 +135,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]What time.",
+      "text": "[shot:closeup tem]What time is it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -147,7 +147,7 @@
     },
     {
       "char": "tem",
-      "text": "The count.",
+      "text": "And the count?",
       "expr": "neutral",
       "t": "say"
     },
@@ -159,7 +159,7 @@
     },
     {
       "char": "tem",
-      "text": "Cale is going to drive you down.",
+      "text": "Cale's driving you down.",
       "expr": "neutral",
       "t": "say"
     },
@@ -171,7 +171,7 @@
     },
     {
       "char": "tem",
-      "text": "Cale woke twenty minutes ago and pretended he had not so the rest of us could get the last sleep. Cale is in the chair with his eyes closed because he is — he is being careful with the morning. Go put your hand on his shoulder. He will get up.",
+      "text": "Cale woke up twenty minutes ago and is pretending he didn't so the rest of us get the last of the sleep. He's in the chair with his eyes shut because he's being careful with the morning. Go put your hand on his shoulder. He'll get up.",
       "expr": "neutral",
       "t": "say"
     },
@@ -183,7 +183,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "serious",
       "t": "say"
     },
@@ -201,25 +201,25 @@
     },
     {
       "char": "lena",
-      "text": "I do not know how to paint a face I have not yet seen the eyes of.",
+      "text": "I don't know how to paint a face when I haven't seen her eyes. I don't even know if it's going to be me painting it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You are not going to. The cedar has the closed eyes. You are going to paint the closed eyes.",
+      "text": "You're not going to. The cedar has her eyes closed. You'll paint them closed.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The painting is — the painting is not finished by you. You are putting the face on the wall. Someone else — by what the substrate is doing — is going to open the eyes. You are not.",
+      "text": "And it isn't finished by you. You put the face on the wall. Someone else — the way the substrate's going — opens the eyes. Not you.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]You are doing the strokes the count tells you to do. The eyes stay closed.",
+      "text": "[shot:closeup tem]You make the strokes the count tells you to make. The eyes stay closed. That's the job.",
       "expr": "serious",
       "t": "say"
     },
@@ -241,13 +241,13 @@
     },
     {
       "char": "tem",
-      "text": "Come back here when you are done. I will be here. The room will be here.",
+      "text": "Come back here when you're done. I'll be here. The room'll be here.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You are not — you are not going alone. You have Cale. You have Kai. You have us in the room. Come back when you are done.",
+      "text": "You're not going alone. You have Cale. You have Kai. You have all of us in the room. Come back when you're done.",
       "expr": "serious",
       "t": "say"
     },
@@ -262,7 +262,7 @@
       "t": "hide"
     },
     {
-      "text": "[view:cabin_interior_three][shot:insert coat]She had put her hand on Cale's shoulder. He had opened his eyes. He had not pretended otherwise. He had said, \"All right.\" He had stood. He had put on his coat. He had gone outside to start his truck.",
+      "text": "[view:cabin_interior_three][shot:insert coat]She'd put her hand on Cale's shoulder. He'd opened his eyes and hadn't pretended otherwise. He'd said, \"All right.\" He'd stood, put on his coat, and gone out to start his truck.",
       "t": "narrate"
     },
     {
@@ -270,11 +270,11 @@
       "t": "narrate"
     },
     {
-      "text": "Kai had texted Lena at four to say he would drive his own truck down, that he wanted to be at the shop early, that he would stop by the alley by seven-thirty.",
+      "text": "Kai had texted her at four: he'd take his own truck down, he wanted to be at the shop early, he'd come by the alley around seven-thirty.",
       "t": "narrate"
     },
     {
-      "text": "He had pulled out of the clearing before Cale had finished scraping the windshield. She had gotten in Cale's truck. Cale had not, on the road, said anything. She had counted, in her head, by ones, all the way to the town.",
+      "text": "He'd pulled out of the clearing before Cale finished scraping the windshield. She'd gotten in Cale's truck. Cale didn't say anything on the road. She counted in her head, by ones, the whole way into town.",
       "t": "narrate"
     },
     {
@@ -292,19 +292,19 @@
       "t": "show"
     },
     {
-      "text": "Cale parked behind the Salty Tome. The alley at five forty-five was the gray-blue of late August on the Oregon coast at the hour before the sun would be making itself known through the cloud cover.",
+      "text": "Cale parked behind the Salty Tome. The alley was the gray-blue of late August on the Oregon coast, an hour before the sun would start to make itself known through the clouds.",
       "t": "narrate"
     },
     {
-      "text": "[shot:wide alley]The rain had been steady all night. The puddles in the alley were the puddles. The dumpster behind Petra's was the dumpster.",
+      "text": "[shot:wide alley]It had rained steadily all night. The puddles were the puddles. The dumpster behind Petra's was the dumpster.",
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]She stood at the alley entrance and looked at the wall. The Starfish Nebula mural in the gray-blue light was the mural.",
+      "text": "[shot:establish]She stood at the alley entrance and looked at the wall. In that light the Starfish Nebula was just the mural she'd painted two springs ago.",
       "t": "narrate"
     },
     {
-      "text": "The patch had grown overnight — by what she could see at this distance, the patch had taken the right side of the sandstone arches sometime between when she had left the apartment yesterday morning and now.",
+      "text": "The patch had grown overnight. From here it had taken the right side of the sandstone arches since she'd left yesterday morning.",
       "t": "narrate"
     },
     {
@@ -316,11 +316,11 @@
       "t": "narrate"
     },
     {
-      "text": "She turned. Cale was at the alley entrance. He had two coffees — he had been to the Daily Grind through the alley shortcut at the back, in for two minutes, back with two takeaway cups.",
+      "text": "She turned. Cale was at the alley entrance with two coffees — he'd been through the back shortcut into the Daily Grind and out again in two minutes.",
       "t": "narrate"
     },
     {
-      "text": "He stood at the entrance of the alley with the two cups in his hands. He did not, for a count, come any further in.",
+      "text": "He stood at the mouth of the alley with a cup in each hand and didn't come any further.",
       "t": "narrate"
     },
     {
@@ -331,7 +331,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Morning.",
       "expr": "neutral",
       "t": "say"
     },
@@ -353,43 +353,43 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Two sugars. I asked the kid at the counter.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I'm going to set up at the wall. You stand where you stand. I'll tell you when I need you closer. I don't think I will.",
+      "text": "I'm going to set up at the wall. You stand where you're standing. I'll tell you if I need you closer. I don't think I will.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Okay.",
+      "text": "Understood.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "If — if anything happens to the wall while I'm painting that I am not registering, you tell me.",
+      "text": "If anything happens to the wall while I'm painting that I'm not noticing — you tell me.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "[shot:closeup person_b]What kind of anything.",
+      "text": "[shot:closeup person_b]What kind of anything?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I do not know. The eyes opening. The face moving. The substrate doing the thing the substrate has been doing on the bowls.",
+      "text": "I don't know. The eyes opening. The face moving. It doing the thing it's been doing on the bowls.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I am — I am going to be at the wall with the brush. I am not going to be reading the wall. You are going to be reading the wall. You will tell me what happens.",
+      "text": "I'm going to be at the wall with the brush. I'm not going to be reading the wall. You read it. You tell me what happens.",
       "expr": "serious",
       "t": "say"
     },
@@ -407,13 +407,13 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]If somebody comes in the alley I do not know — somebody who is not Kai at seven-thirty, somebody who is not Petra coming down to the bookstore — you tell me. Don't engage them. Just tell me.",
+      "text": "[shot:closeup person]If somebody comes in the alley I don't know — somebody who isn't Kai at seven-thirty, who isn't Petra coming down to the bookstore — tell me. Don't engage. Just tell me.",
       "expr": "serious",
       "t": "say"
     },
@@ -425,37 +425,37 @@
     },
     {
       "char": "lena",
-      "text": "If Roy comes in the alley.",
+      "text": "Especially if Roy comes in the alley.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Yes.",
+      "text": "Especially Roy.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "He won't. The alley is closed at the far end. The far end is the brick of the laundromat. The alley has only the one entrance. He could come in. I do not think he will.",
+      "text": "He won't. The far end's closed — the laundromat brick. One way in. He could. I don't think he will.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "He has not, in any of his three visits to me, come down the alley. He comes in the front of the bookstore. He will go to the bookstore at eleven. We will be done by then.",
+      "text": "He's never come down the alley, not once in his three visits. He comes in the front of the bookstore. He'll be at the bookstore at eleven. We'll be done by then. God, I hope we're done by then.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "[shot:closeup person_b]Yes.",
+      "text": "[shot:closeup person_b]We'll be done.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Okay.",
+      "text": "Okay. Okay. Brush.",
       "expr": "neutral",
       "t": "say"
     },
@@ -567,7 +567,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "...What.",
       "expr": "serious",
       "t": "say"
     },
@@ -585,13 +585,13 @@
     },
     {
       "char": "cale",
-      "text": "The patch has stopped eating.",
+      "text": "It's stopped eating.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Stopped where.",
+      "text": "Stopped where?",
       "expr": "serious",
       "t": "say"
     },

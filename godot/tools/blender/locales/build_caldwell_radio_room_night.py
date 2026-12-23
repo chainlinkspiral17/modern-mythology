@@ -245,11 +245,14 @@ def build_lived_in_2026_10():
                          ((0.48, 0.22, 0.20, 1.0), (0.22, 0.32, 0.46, 1.0), (0.72, 0.64, 0.46, 1.0), (0.30, 0.42, 0.30, 1.0))[(bi + si) % 4])
                 y += t + 0.003
     # ── curtains at the radio's window, a picture rail round the room ──
-    make_cyl("Window_Curtain_Rod", (1.55, 0.23, 2.16), 0.01, 1.40, (0.70, 0.58, 0.30, 1.0), axis='X', segments=6)
+    # (2026-12-21) the panels hung 10 to 15.5 cm off the wall and ran 7 cm past
+    # the sill, through the stool (to y 0.25); the rod stands out on longer
+    # brackets now and the panels hang 1.5 cm clear of the stool's front edge
+    make_cyl("Window_Curtain_Rod", (1.55, 0.29, 2.16), 0.01, 1.40, (0.70, 0.58, 0.30, 1.0), axis='X', segments=6)
     for e, cx in ((-1, 0.88), (1, 2.14 - 0.09)):
-        make_box(f"Window_Curtain_{e:+d}", (cx, 0.23, 1.55), (0.16, 0.05, 1.20), (0.82, 0.70, 0.58, 1.0))
+        make_box(f"Window_Curtain_{e:+d}", (cx, 0.29, 1.55), (0.16, 0.05, 1.20), (0.82, 0.70, 0.58, 1.0))
     for e in (-1, 1):
-        make_box(f"Window_Curtain_Bracket_{e:+d}", (1.55 + e * 0.59, 0.16, 2.16), (0.02, 0.14, 0.02), (0.70, 0.58, 0.30, 1.0))
+        make_box(f"Window_Curtain_Bracket_{e:+d}", (1.55 + e * 0.59, 0.195, 2.16), (0.02, 0.19, 0.02), (0.70, 0.58, 0.30, 1.0))
     for nm, c, sz in (("W", (WF + 0.012, ROOM_D / 2.0, 2.25), (0.024, ROOM_D - 0.2, 0.04)),
                       ("N", (0.0, NF - 0.012, 2.25), (ROOM_W - 0.2, 0.024, 0.04))):
         make_box(f"Picture_Rail_{nm}", c, sz, walnut)

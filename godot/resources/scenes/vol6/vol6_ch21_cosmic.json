@@ -34,7 +34,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya registers this at nine forty-six at the front door of Cosmic Comics, with the ring in her hand, and registers that it is the first Saturday in five weeks the keys have not been heavy. The keys are the same keys.",
+      "text": "Maya notices it at the front door of Cosmic Comics, with the ring in her hand: it's the first Saturday in five weeks the keys haven't been heavy. They're the same keys.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/006.mp3"
     },
     {
@@ -53,12 +53,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had heard something in — chimes its small dry chime.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one Rick bought at a 1994 estate sale because he heard something in it — chimes its small dry chime.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "The light in the shop at nine forty-seven on a Saturday in mid-August is the slanting morning light coming through the painted Galactus on the front window",
+      "text": "The morning light comes in slanting through the painted Galactus on the front window",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/011.mp3"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "t": "narrate",
-      "text": "She is ready.",
+      "text": "She's ready. Probably. Yes. Ready.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/021.mp3"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert arrivals]The customers in the first hour are mostly the regulars. Phil — who had asked about the Saga hardcover on Tuesday and who has, since, come back twice — comes in at ten forty-three to look at the new arrivals.",
+      "text": "[shot:insert arrivals]The early customers are mostly regulars. Phil — who asked about the Saga hardcover on Tuesday and has been back twice since — comes in before eleven to look at the new arrivals.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/024.mp3"
     },
     {
@@ -164,7 +164,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'll find the panel.",
+      "text": "I'll find it. Is it the one with the audio? I'll find it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/031.mp3"
     },
@@ -178,7 +178,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person_b]I will.",
+      "text": "[shot:closeup person_b]I will. Promise.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/033.mp3"
     },
@@ -193,7 +193,7 @@
     },
     {
       "t": "narrate",
-      "text": "Hal calls at eleven fifteen.",
+      "text": "Hal calls a little after eleven.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/036.mp3"
     },
     {
@@ -217,49 +217,49 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Better than expected. Twelve in already. The Comicpalooza halo is real.",
+      "text": "Better than I expected. Twelve in already. The Comicpalooza halo is real, Hal. It's, like, scientifically real.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/040.mp3"
     },
     {
       "t": "say",
       "char": "Hal",
-      "text": "Saturday.",
+      "text": "Say again? You're breaking up, kid.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/041.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "TWELVE. Customers. Already.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/042.mp3"
     },
     {
       "t": "say",
       "char": "Hal",
-      "text": "Comicpalooza halo?",
+      "text": "Comicpalooza what?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/043.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Halo. It's — never mind. It's busy.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/044.mp3"
     },
     {
       "t": "say",
       "char": "Hal",
-      "text": "How many through the door so far?",
+      "text": "How many through the door now?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/045.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "Fifteen. Now sixteen. Sorry, customer.",
+      "text": "Fifteen. Sixteen. Sorry — customer.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/046.mp3"
     },
@@ -288,7 +288,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]By twelve forty-five the shop has had twenty-two customers and the floor is at fifteen people simultaneously — three at the new arrivals shelf, four at the back issues, two at the manga wall, two at the Pokémon section, two at the YA section,",
+      "text": "[shot:establish]By a quarter to one the shop's had twenty-two customers, and the floor's at fifteen people at once — three at the new arrivals shelf, four at the back issues, two at the manga wall, two at the Pokémon section, two at YA,",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/051.mp3"
     },
     {
@@ -406,7 +406,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Sir. I'm gonna take that. It's an old display piece. I keep it in the back.",
+      "text": "Sir? I'm going to take that, okay? It's just an old display piece. I keep it in the back.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/074.mp3"
     },
@@ -440,7 +440,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Just an old display piece I keep in the back. You okay? You looked a little zoned out for a sec.",
+      "text": "Just an old display thing I keep in the back. You okay? You kind of zoned out there for a second.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/080.mp3"
     },
@@ -454,7 +454,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah. The AC's working overtime today. It's a lot to come in from out there and be in here. Take your time. There's water at the front near the register if you want.",
+      "text": "Yeah, the AC's fighting for its life today. Take your time. There's water up front by the register if you want it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/082.mp3"
     },
@@ -510,7 +510,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The wanderer comes back at one fifteen. He is — Maya registers him at the door, on the way in — fully himself again. The not-quite-present look is gone. He is, on entering, doing the thing returning customers do.",
+      "text": "[shot:insert door]The wanderer comes back a little after one. He's — Maya clocks him at the door — completely himself again. The not-quite-present look is gone. He comes in like any returning customer.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/092.mp3"
     },
     {
@@ -551,7 +551,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person_b]Go ahead.",
+      "text": "[shot:closeup person_b]Go for it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/098.mp3"
     },
@@ -593,7 +593,7 @@
     },
     {
       "t": "narrate",
-      "text": "A woman in her thirties comes in at three oh-four asking about a graphic novel her therapist had recommended for her seventeen-year-old daughter who is going through some specific small thing this summer.",
+      "text": "Around three, a woman in her thirties comes in asking about a graphic novel her therapist recommended for her seventeen-year-old daughter, who's going through some specific small thing this summer.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/106.mp3"
     },
     {
@@ -613,7 +613,7 @@
     },
     {
       "t": "narrate",
-      "text": "Hal calls at three oh-six.",
+      "text": "Hal calls again right after.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/110.mp3"
     },
     {
@@ -637,7 +637,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Thirty-eight customers in. The floor is at like twenty. We're at the busiest the store has been on a Saturday this summer.",
+      "text": "Thirty-eight in. The floor's at, like, twenty. This is the busiest Saturday all summer. It's a lot. It's good. It's a lot.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/114.mp3"
     },
@@ -665,7 +665,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup maya]Quick weird thing. The Speak & Spell did the thing. A customer picked it up and walked it through the store. I intercepted. He was confused, recovered fast, no harm. The Speak & Spell went dim when I took it from him. I'm holding it under the register now.",
+      "text": "[shot:closeup maya]Okay. Quick weird thing. The Speak & Spell did the thing. A customer picked it up and just — walked it around the store, like a metal detector. I got it back. He was confused, snapped out of it fast, no harm. It went dim the second I took it. It's under the register now. I'm fine. My hands are shaking a little, but I'm fine.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/118.mp3"
     },
@@ -684,7 +684,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah. He came back. Bought three issues. Told me his name. He was a little embarrassed but he didn't seem — he didn't seem touched.",
+      "text": "Yeah. He came back. Bought three issues. Told me his name. He was embarrassed, but he didn't seem — he didn't seem touched. You know?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/121.mp3"
     },
@@ -719,7 +719,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "No.",
+      "text": "No. That's — no. That was the whole weird thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/126.mp3"
     },
@@ -748,7 +748,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in the rest of the afternoon, text Rick. She decides at about three thirty that she will text him at close. She files. She handles. She moves on.",
+      "text": "She doesn't text Rick all afternoon. Around three-thirty she decides she'll do it at close. Fine. A plan. She files it, handles the floor, moves on.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/131.mp3"
     },
     {
@@ -768,7 +768,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_shop_bell @64%]The regular buys five. The regular leaves at seven fifty-two. The bell chimes. The shop is empty.",
+      "text": "[sfx:vn_shop_bell @64%]The regular buys five and leaves. The bell chimes. The shop is empty.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/135.mp3"
     },
     {
@@ -788,7 +788,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in her face, do anything with this.",
+      "text": "Her face does absolutely nothing about this. Inside, she is running a very small, very private victory lap.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/139.mp3"
     },
     {
@@ -803,7 +803,7 @@
     },
     {
       "t": "narrate",
-      "text": "By eight twenty-six the close is done.",
+      "text": "Then the close is done.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/142.mp3"
     },
     {
@@ -834,7 +834,7 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "hey rick. quick one. the s&s went red today for a customer. one named tom bell, comes in monthly. he picked it up and walked it. i intercepted. he recovered fast. came back after,",
+      "text": "Hey Rick. Quick one. The S&S went red today for a customer. Tom Bell, comes in monthly. He picked it up and walked it around. I intercepted. He snapped out of it fast. Came back after,",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/148.mp3"
     },
@@ -842,7 +842,7 @@
       "t": "say",
       "via": "text",
       "char": "Maya",
-      "text": "[shot:closeup person]fine. bought three issues. no harm. it stayed dim under the register the rest of the day. note on your desk. see you tomorrow.",
+      "text": "[shot:closeup person]fine. Bought three issues. No harm. It stayed dim under the register the rest of the day. Note on your desk. Sorry this is long. See you tomorrow.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/149.mp3"
     },
@@ -879,7 +879,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Maya reads the reply twice. She puts the phone in her bag. She goes out the back door. She locks it. She tests the deadbolt. She tests it again. She walks to her bike at the rack.",
+      "text": "[shot:insert phone]Maya reads the reply twice. She puts the phone in her bag, goes out the back, locks it, tests the deadbolt, tests it again, and walks to her bike at the rack.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/154.mp3"
     },
     {
@@ -893,7 +893,7 @@
     },
     {
       "t": "narrate",
-      "text": "The light at eight forty-six PM in mid-August is the lavender Texas does in the long Saturday-night dusk window. The cicadas on the cedar route are at their full volume. The air is finally beginning to drop into a livable register.",
+      "text": "The light is the lavender Texas does in the long Saturday dusk. The cicadas on the cedar route are going full volume. The air is finally starting to drop into something a person can breathe.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/157.mp3"
     },
     {
@@ -913,7 +913,7 @@
     },
     {
       "t": "narrate",
-      "text": "I am sixteen.",
+      "text": "I'm sixteen.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/161.mp3"
     },
     {
@@ -923,17 +923,17 @@
     },
     {
       "t": "narrate",
-      "text": "I have been, in the past four months, being trained for a thing I do not have a name for. I do not know whether the thing is going to be a job. I do not know whether it is going to be a part-time thing through senior year.",
+      "text": "For four months I've been getting trained for something I don't have a name for. I don't know if it's going to be a job. I don't know if it's a part-time thing through senior year.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/163.mp3"
     },
     {
       "t": "narrate",
-      "text": "I do not know whether the paid part comes later or never.",
+      "text": "I don't know if the paid part comes later or never.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/164.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]I just know I have, in this past four months, been doing a thing that has been turning me into a person who can be alone in a shop on a busy Saturday and not, by the alone-ness, lose the competence.",
+      "text": "[shot:establish]I just know these four months have been turning me into somebody who can be alone in a shop on a busy Saturday and not fall apart because she's alone.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/165.mp3"
     },
     {
@@ -953,7 +953,7 @@
     },
     {
       "t": "narrate",
-      "text": "I am going to ask Rick next week if I can keep working through senior year. Two days a week. Saturdays, maybe Wednesdays. I don't know if he'll say yes. He probably will. I want to ask.",
+      "text": "I'm going to ask Rick next week if I can keep working through senior year. Two days a week. Saturdays, maybe Wednesdays. He'll probably say yes. I'm going to ask anyway. I might make a card.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/169.mp3"
     },
     {

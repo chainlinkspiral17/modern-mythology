@@ -119,12 +119,18 @@ def build_window():
     make_box("Window_Glass", (wx, ROOM_D, wz), (ww - 0.14, 0.01, wh - 0.14), (0.62, 0.70, 0.78, 0.45))
     make_box("Window_Stool", (wx, YN - 0.07, wz - wh / 2.0 - 0.015), (ww + 0.16, 0.16, 0.03), COL_WHITE)
     rz = wz + wh / 2.0 + 0.16
-    make_cyl("Curtain_Rod", (wx, YN - 0.10, rz), 0.012, ww + 0.80, (0.76, 0.72, 0.62, 1.0), segments=6, axis='X')
+    # (2026-12-21, the user, of "the east drape at Sam's window": "objects
+    # going through other objects") the drapes hung 10 cm off the wall and
+    # the window stool runs 15 cm into the room: the stool went through both
+    # drapes. The rod stands 20 cm off the wall now, on deeper brackets, and
+    # the drapes fall clear in front of the stool.
+    ry = YN - 0.20
+    make_cyl("Curtain_Rod", (wx, ry, rz), 0.012, ww + 0.80, (0.76, 0.72, 0.62, 1.0), segments=6, axis='X')
     for k, x in enumerate((wx - ww / 2.0 - 0.32, wx + ww / 2.0 + 0.32)):
-        make_box(f"Curtain_Rod_Bracket_{k}", (x, YN - 0.05, rz), (0.02, 0.10, 0.02), (0.76, 0.72, 0.62, 1.0))
+        make_box(f"Curtain_Rod_Bracket_{k}", (x, (YN + ry) / 2.0, rz), (0.02, YN - ry, 0.02), (0.76, 0.72, 0.62, 1.0))
     for nm, x in (("W", wx - ww / 2.0 - 0.14), ("E", wx + ww / 2.0 + 0.14)):
-        make_box(f"Curtain_Drape_{nm}", (x, YN - 0.10, (rz - 0.012 + 0.30) / 2.0), (0.34, 0.06, rz - 0.012 - 0.30), (0.88, 0.86, 0.80, 1.0))
-    make_box("Curtain_Sheer", (wx + ww / 2.0 - 0.10, YN - 0.13, (rz - 0.012 + 0.90) / 2.0), (0.26, 0.012, rz - 0.012 - 0.90), (0.96, 0.96, 0.94, 0.6))   # drawn aside: it renders opaque
+        make_box(f"Curtain_Drape_{nm}", (x, ry, (rz - 0.012 + 0.30) / 2.0), (0.34, 0.06, rz - 0.012 - 0.30), (0.88, 0.86, 0.80, 1.0))
+    make_box("Curtain_Sheer", (wx + ww / 2.0 - 0.10, ry - 0.035, (rz - 0.012 + 0.90) / 2.0), (0.26, 0.012, rz - 0.012 - 0.90), (0.96, 0.96, 0.94, 0.6))   # drawn aside: it renders opaque
     # the front of the house two floors down: lawn, walk, street, the
     # houses across and their NexCorp-logo mailboxes
     make_view("View_Front", "N", ROOM_D, 0.0, kind="front", ground_z=-3.0, seed=4, logo_mailbox=True)

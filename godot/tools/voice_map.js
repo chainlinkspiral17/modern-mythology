@@ -746,6 +746,9 @@ window.MM_VOICE_MAP = {
   },
   "dj": {
    "voice_id": "XFQFwy8OEb9lvFQIMZ5a"
+  },
+  "ackerly": {
+   "voice_id": "u0N5vipO1xdFCMMAXH08"
   }
  },
  "aliases": {

@@ -29,12 +29,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright][shot:insert sedan~]The white sedan is parked in the lot when Sam comes out.",
+      "text": "[mood:day_bright][shot:insert sedan~]The white sedan is in the lot when Sam comes out.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/005.mp3"
     },
     {
       "t": "narrate",
-      "text": "The driver — the woman with the HOUSTON CHRONICLE lanyard — is alone. She does not make eye contact as Sam crosses the lot. She is reading something on a tablet.",
+      "text": "The woman with the Houston Chronicle lanyard is alone in it, reading something on a tablet, and very carefully not looking at Sam.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/006.mp3"
     },
     {
@@ -45,22 +45,22 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish][sfx:vn_pull_away 0.35 @15%]Sam gets into the Corolla. She pulls out. She does not look at the sedan as she passes. In the rearview, just before she turns onto Linden, she sees the sedan pull out behind her.",
+      "text": "[shot:establish][sfx:vn_pull_away 0.35 @15%]Sam gets in the Corolla and pulls out without looking at the sedan, which is the hardest not-looking she has ever done. In the rearview, just before she turns onto Linden, the sedan pulls out behind her.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sedan]The sedan takes the left turn Sam takes. The sedan stays three cars back for the entire five-minute drive to the Kwik Stop — where Sam is not scheduled but where she is going anyway,",
+      "text": "[shot:insert sedan]It takes the same left she takes. It stays three cars back the whole way to the Kwik Stop — where Sam isn't on the schedule, but where she's going anyway,",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/009.ogg"
     },
     {
       "t": "narrate",
-      "text": "because she has decided she wants Jen to see her with her hair up and her eyes clear and her back straight, so that Jen knows, without being told, that Sam has heard her.",
+      "text": "because she wants Jen to see her with her hair up and her eyes clear and her back straight, so Jen knows without being told: I heard you. I called her.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "When Sam parks at the Kwik Stop, the sedan does not park. It drives past, turns at the next intersection, and is gone.",
+      "text": "When she parks, the sedan doesn't. It drives on past, turns at the next light, and is gone, like it was never following anybody.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/011.mp3"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup jen]Sam goes inside. Jen is at the register. Jen sees her.",
+      "text": "[shot:closeup jen]Sam goes in. Jen's at the register. Jen's eyebrows go up.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/014.mp3"
     },
     {
@@ -89,7 +89,7 @@
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"I know.\"",
+      "text": "\"I know. I'm a customer. Treat me with respect.\"",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/016.mp3"
     },
     {
@@ -103,34 +103,34 @@
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"No. I want a slushie. Blue.\"",
+      "text": "\"I want a slushie. Blue. The bluest one.\"",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jen looks at her for a long moment.",
+      "text": "Jen looks at her for a long moment, and whatever she's checking for, she finds it.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/019.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
-      "text": "\"On the house.\"",
+      "text": "\"On the house, baby.\"",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert slushie]Sam makes the slushie. She pays anyway — a dollar seventy-nine in cash. Jen takes it without comment. Jen puts the cash in her tip cup instead of the register.",
+      "text": "[shot:insert slushie]Sam pours it and pays anyway, a dollar seventy-nine in sweaty change. Jen takes it without a word and drops it in her tip cup instead of the register.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/021.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert slushie]Sam drinks the slushie at one of the three tables by the window. She reads the day-old paper Jen has folded there. The paper is running a feature on local high school sports banquets.",
+      "text": "[shot:insert slushie]Sam drinks it at one of the three little tables by the window, pretending to read yesterday's paper. A feature on high school sports banquets. Riveting stuff.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][sfx:vn_phone_buzz]At 12:31, her phone buzzes.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Her phone buzzes.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/023.mp3"
     },
     {
@@ -148,7 +148,7 @@
       "char": "Sam",
       "role": "— text —",
       "expr": "neutral",
-      "text": "Kwik Stop. Got a slushie.",
+      "text": "kwik stop!! slushie. it's on the list 🙂",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/025.mp3"
     },
     {
@@ -157,7 +157,7 @@
       "char": "Chief Miller",
       "role": "— text —",
       "expr": "neutral",
-      "text": "Okay. Be careful driving home. Lot of construction on Linden.",
+      "text": "Saw that. Be careful driving home. Lot of construction on Linden.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/026.mp3"
     },
     {
@@ -166,12 +166,12 @@
       "char": "Sam",
       "role": "— text —",
       "expr": "neutral",
-      "text": "Will do.",
+      "text": "will do",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert slushie]She finishes the slushie. She drops the cup in the trash. She waves at Jen. She leaves.",
+      "text": "[shot:insert slushie]Saw that. She reads it twice. She finishes the slushie too fast and gets a headache and drops the cup in the trash and waves at Jen like everything's normal.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/028.mp3"
     },
     {
@@ -180,23 +180,23 @@
     },
     {
       "t": "narrate",
-      "text": "[view:kwik_stop_interior_van][mood:macro_haze][shot:insert van]There is no construction on Linden. She drives it anyway. She notices, at the intersection with Fifth, a NexCorp van parked at the corner lot of a dental office that is closed on Tuesdays. The van's engine is running. The van is facing her direction.",
+      "text": "[view:kwik_stop_interior_van][mood:macro_haze][shot:insert van]There's no construction on Linden. She takes it anyway — because he told her not to. At the corner of Linden and Fifth, in the lot of a dentist's office that's closed on Tuesdays, there's a NexCorp van with its engine running, nose pointed her way.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "[view:vehicle_cab_corolla][mood:day_bright]She does not slow down. She does not speed up. She drives the posted limit.",
+      "text": "[view:vehicle_cab_corolla][mood:day_bright]She doesn't slow down. She doesn't speed up. She drives exactly the speed limit, like her dad taught her, while her dad's van — no. Not his van. A van. — watches her go by.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/031.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Maya is right. I am going to be fast when I decide. I am not deciding today.",
+      "text": "Maya's right. I'm going to be fast when I decide. Just not today. Today I'm going the speed limit.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "She drives home.",
+      "text": "She drives home with both hands on the wheel.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/033.mp3"
     },
     {

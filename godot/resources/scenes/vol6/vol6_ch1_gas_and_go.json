@@ -52,7 +52,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pickup][sfx:vn_pull_in 0.25]At 15:04, a black pickup truck with Louisiana plates pulls into the lot. The truck does not pull up to a pump.",
+      "text": "[shot:insert pickup][sfx:vn_pull_in 0.25]Midafternoon, a black pickup with Louisiana plates pulls into the lot. It doesn't pull up to a pump.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/009.ogg"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert van]At 15:11, a white NexCorp Residential Solutions van enters the lot and parks next to the Louisiana pickup. Two men get out. They are wearing navy polo shirts with the NexCorp logo on the chest, khaki pants, work boots.",
+      "text": "[shot:insert van]A few minutes later a white NexCorp Residential Solutions van comes in and parks beside the pickup. Two men get out — navy polos with the NexCorp logo on the chest, khakis, work boots.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/012.ogg"
     },
     {
@@ -86,12 +86,12 @@
     },
     {
       "t": "narrate",
-      "text": "There is an exchange of words Skip cannot hear. The exchange lasts approximately two minutes. Skip looks up from his phone once during this period, sees nothing through the window that requires his attention, and looks back down.",
+      "text": "Words get exchanged that Skip can't hear. It takes a couple of minutes. Skip looks up from his phone once, sees nothing through the window that needs him, and looks back down.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "[mood:fluorescent_corridor][shot:insert envelope~]At 15:14, the driver of the Louisiana pickup hands one of the NexCorp men a small manila envelope. The envelope is not sealed. The NexCorp man opens it, looks inside, folds it once, and puts it in his back pocket. He nods.",
+      "text": "[mood:fluorescent_corridor][shot:insert envelope~]The pickup's driver hands one of the NexCorp men a small manila envelope. Not sealed. The man opens it, looks inside, folds it once, and puts it in his back pocket. He nods.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/016.ogg"
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pickup]At 15:16, Skip Donnelly looks up from his phone. He can see the back corner of the pickup from his position — just the tailgate, the Louisiana plate — parked behind the car wash, engine off, driver presumably still inside.",
+      "text": "[shot:insert pickup]When Skip finally looks up again, he can just see the back corner of the pickup — the tailgate, the Louisiana plate — parked behind the car wash, engine off, the driver presumably still in it.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/019.ogg"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pickup]At 15:17, the driver of the Louisiana pickup reaches into the glovebox and takes out a small stack of index cards. The cards are held together with a rubber band. Each card has a handwritten address on it.",
+      "text": "[shot:insert pickup]The driver reaches into the glovebox and takes out a little stack of index cards held together with a rubber band. Every card has a handwritten address on it.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/023.ogg"
     },
     {
@@ -140,19 +140,19 @@
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "The address on the card, if anyone had seen it, is 892 Ashberry Drive. Diego Ramos does not live there anymore.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/025.ogg"
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "Diego Ramos has not lived there since — technically — eleven-fifty-two last night, when he started the truck and pulled out without telling his grandmother.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/026.ogg"
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "The driver has been handed a card by a man who should have updated him, and who has not. Errors compound.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/027.ogg"
     },

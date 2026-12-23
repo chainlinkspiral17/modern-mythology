@@ -876,10 +876,10 @@
      "title": "Ch 6 — The Call"
     }
    ],
-   "plays_in_more": 10,
+   "plays_in_more": 9,
    "heard_in": "",
    "quote": {
-    "text": "Until then, do not play it. Do not put a stick in it. Do not stand near it. If somebody else is playing it, watch from far enough away that you cannot read the screen. Do you understand me.",
+    "text": "Until then: don't play it. Don't put a stick in it. Don't stand near it. If somebody else is playing it, stay far enough back that you can't read the screen. Do you understand me?",
     "who": "lena",
     "scene": "vol7_ch2_morning",
     "scene_title": "Smolvud, Friday"
@@ -3177,7 +3177,7 @@
    "plays_in_more": 11,
    "heard_in": "",
    "quote": {
-    "text": "I am going to learn how to be my dad's daughter in a house where my dad is doing something he has not told me about.",
+    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
     "who": "Sam",
     "scene": "vol6_ch1_bedroom",
     "scene_title": "Ch 1 — I Am Going to Find Diego"
@@ -3341,7 +3341,7 @@
    "plays_in_more": 6,
    "heard_in": "",
    "quote": {
-    "text": "\"Grandma. Why is there a radio in your room on 1776 kHz.\"",
+    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
     "who": "Maya",
     "scene": "vol6_ch2_maya_bedroom",
     "scene_title": "Ch 2 — Maya's Bedroom"
@@ -3696,10 +3696,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "a man named Gerald Pruitt, described at the time as the color of a bruise that doesn't know it's a bruise yet.",
+    "text": "She tosses the phone on the seat, starts the Corolla, and drives home with the radio up too loud so she doesn't have to think.",
     "who": "",
-    "scene": "vol6_ch1_gas_and_go",
-    "scene_title": "Ch 1 — NexCorp Gas & Go"
+    "scene": "vol6_ch2_gas_go_lot",
+    "scene_title": "Ch 2 — The Gas & Go Lot"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_gas_and_go_interior.jpg",
@@ -3785,10 +3785,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "she's been the band. the song is the song. she made me put it in the set saturday. second song. she said write the bridge about the people, not the substation. i'm — i'm going to.",
-    "who": "Jesse",
-    "scene": "vol6_ch14_live_oak",
-    "scene_title": "Ch 14 — Live Oak"
+    "text": "Coach Guidry's kid kicker misses the PAT. 0-7. The home crowd is quiet. The visiting bench is loud.",
+    "who": "",
+    "scene": "vol6_ch22_vinton",
+    "scene_title": "Ch 22 — Vinton"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_live_oak_field.jpg",
@@ -3838,7 +3838,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since 2023 and who is,",
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
     "who": "",
     "scene": "vol6_ch20_bridge",
     "scene_title": "Ch 20 — Substation Nine"
@@ -3940,10 +3940,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I waited. I worked. I — I kept the apartment. I learned the radio. The radio was your grandfather's. He had built it himself.",
-    "who": "Linda Caldwell",
-    "scene": "vol6_ch8_hospital_318",
-    "scene_title": "Ch 8 — Room 318"
+    "text": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody.",
+    "who": "",
+    "scene": "vol6_ch5_miller_drive",
+    "scene_title": "Ch 5 — Two Houses Down"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_ambient.jpg",
@@ -4106,10 +4106,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "The hum came through the canvas and then a voice came through. The voice said one thing and then the radio cut out.",
-    "who": "finn",
-    "scene": "vol7_ch2_afternoon",
-    "scene_title": "Smolvud, Friday Afternoon"
+    "text": "He hadn't set an alarm. The apartment over the closed kayak shop was quiet, and Thursday was a quiet morning on the stretch.",
+    "who": "",
+    "scene": "vol7_ch12_morning",
+    "scene_title": "Thursday"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_ambient.jpg",
@@ -4191,7 +4191,7 @@
    "plays_in_more": 12,
    "heard_in": "",
    "quote": {
-    "text": "Today. After we — after the cabin tonight. I'll paint at night when the alley is quiet.",
+    "text": "I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
     "who": "lena",
     "scene": "vol7_ch12_lena",
     "scene_title": ""
@@ -4540,6 +4540,11 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch8_kitchen",
+     "title": "Ch 7 — The Kitchen"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch8_the_apology",
      "title": "Ch 7 — The Apology"
     },
@@ -4547,17 +4552,12 @@
      "vol": 7,
      "scene": "vol7_ch8_the_table",
      "title": "Ch 7 — The Table"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_the_vessel",
-     "title": "Ch 7 — The Vessel"
     }
    ],
-   "plays_in_more": 19,
+   "plays_in_more": 20,
    "heard_in": "",
    "quote": {
-    "text": "or that the substrate I have been pushing into the AI by playing has been pushing back into me in ways I have not been registering.",
+    "text": "or that the substrate I've been pushing into it by playing has been pushing back into me, in ways I haven't noticed.",
     "who": "tem",
     "scene": "vol7_ch1_morning",
     "scene_title": "The Cabin, Morning"
@@ -4597,7 +4597,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She has been here for some years. And what's on the wall is — by your work, Lena — what she's now been given.",
+    "text": "I'd been driving back from a property thing in old-Waldport. I pulled over at the creamery to take a call.",
     "who": "petra",
     "scene": "vol7_ch14_petra",
     "scene_title": ""
@@ -4823,7 +4823,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I'm calling because the piece in my hand has the bell. That is the bell from Werner's poem. The crow is going to ring it.",
+    "text": "I'm calling because the one in my hand has the bell on it. Werner's bell. And the crow's going to ring it.",
     "who": "finn",
     "scene": "vol7_ch18_home",
     "scene_title": ""
@@ -4930,9 +4930,9 @@
    "plays_in_more": 19,
    "heard_in": "",
    "quote": {
-    "text": "He held it up to the bedroom's ceiling light. The carved bell — by what Finn could read at this angle — the same bell as the bell at the bottom of the substrate's second pool.",
+    "text": "Outside, the rain on the cedar roof had thinned to a sound that was almost not a sound.",
     "who": "",
-    "scene": "vol7_ch18_home",
+    "scene": "vol7_ch11_bowl",
     "scene_title": ""
    },
    "art": [
@@ -5011,7 +5011,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Brandon thought — Brandon thought she had been arriving since 1870, by being woken into by the network's listening across the decades.",
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
     "who": "cale",
     "scene": "vol7_ch13_marina",
     "scene_title": ""
@@ -5074,10 +5074,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She had made coffee in the cabin's cone and had taken a cup to the table where the three bowls were and had sat with them. The cabin had been quiet.",
-    "who": "",
-    "scene": "vol7_ch14_painting",
-    "scene_title": "Friday"
+    "text": "If something happens in the hour — you see something, you feel something, the face does something — tell us after. Not during. We're quiet.",
+    "who": "lena",
+    "scene": "vol7_ch16_eight",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_painting_room.jpg",
@@ -5177,10 +5177,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "He went. The bell rang. Hans walked back in the rain without a coat.",
-    "who": "",
-    "scene": "vol7_ch10_per",
-    "scene_title": "Wednesday — The Shop"
+    "text": "I'm going to feel it missing for a while. It's been with me since Wednesday. It's been the leak, Cale — the leak listening to me. The listening's over. The face is on the wall.",
+    "who": "lena",
+    "scene": "vol7_ch14_petra",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_shop_signal_bell.jpg",
@@ -7028,7 +7028,7 @@
    "plays_in_more": 30,
    "heard_in": "",
    "quote": {
-    "text": "The tape is — the tape is a thing I have stopped trying to argue with. It plays. I let it. It is not, today, the project. The project is the four-thirty hour.",
+    "text": "The tape — I've stopped arguing with the tape. It plays. I let it. It's not the project. The four-thirty hour is the project. That sounds insane out loud.",
     "who": "Bianca",
     "scene": "vol6_ch11_eileen",
     "scene_title": "Ch 11 — Tomorrow, Five AM"
@@ -7091,10 +7091,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "This silence is the silence of two people who have been doing the same drive together since one of them was five — to the same lake, in the same truck,",
-    "who": "Sam",
-    "scene": "vol6_ch8_miller_truck",
-    "scene_title": "Ch 8 — Two Vehicles"
+    "text": "The HOA has, in a memo circulated in 2014, described this arrangement as the grid's quiet efficiency.",
+    "who": "",
+    "scene": "vol6_ch4_storm",
+    "scene_title": "Ch 4 — Static on the Line"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_two_lane.jpg",

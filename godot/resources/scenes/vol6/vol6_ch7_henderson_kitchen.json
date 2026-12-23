@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert basement]The smell of it has, for the past four hours, been rising through the house — past the laundry room, past the half-bath, down the basement stairs, and into the small converted broom closet off the garage where Mr.",
+      "text": "[shot:insert basement]For four hours the smell has been rising through the house — past the laundry room, down the basement stairs, into the darkroom, where Mr.",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/008.ogg"
     },
     {
@@ -133,14 +133,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "It is a lot, isn't it.",
+      "text": "It's a lot, isn't it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/025.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Yeah, Mom. It is.",
+      "text": "[shot:closeup person]Yeah, Mom. It's — yeah. It's so much.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/026.mp3"
     },
@@ -553,14 +553,14 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Mr. Henderson. There is a man in Graustark named Frasier Temple. He runs — he runs the kind of system that probably knows what was put in your camera.",
+      "text": "Mr. Henderson. There's a man in Graustark named Frasier Temple. He runs the kind of system that probably knows what got put in your camera.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/096.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "Maya — Maya Daigle, who is one of our — one of our friends — has a way to ask him. We can ask. We can find out what it is. We can find out if it can be — if it can be removed.",
+      "text": "Maya — Maya Daigle, she's one of our friends — has a way to ask him. We can find out what it is. And whether it can come out.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/097.ogg"
     },

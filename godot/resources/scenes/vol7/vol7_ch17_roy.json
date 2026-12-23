@@ -57,7 +57,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]The ten of them at the table looked at her. She walked to the front of the room. Greta came out from behind the front counter and held up one hand to Tem — I have this — and Tem stopped halfway. Greta went to the door. She opened it.",
+      "text": "[shot:insert table]The ten of them looked at her. She started toward the front. Greta came out from behind the counter with one hand up — I have this — and Tem stopped halfway. Greta opened the door.",
       "t": "narrate"
     },
     {
@@ -65,11 +65,11 @@
       "t": "narrate"
     },
     {
-      "text": "Roy was in the Hawaiian shirt under the wax canvas coat. Roy was in the boots. Roy had his hat in his hand — a man at a door who had taken his hat off because the door was the door of a place he had decided to enter with respect.",
+      "text": "Roy was in the Hawaiian shirt under the wax canvas coat, and the boots, and he had his hat in his hand — a man who'd taken his hat off because this was a door he had decided to go through with respect.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup roy]Roy had, in his left hand against his hip, a small wooden box. The box was the size of Per's box. The box was old. The box had a spiral carved into the lid.",
+      "text": "[shot:closeup roy]In his left hand, against his hip, a small wooden box. The size of Per's box. Old. A spiral carved into the lid.",
       "t": "narrate"
     },
     {
@@ -96,7 +96,7 @@
       "t": "narrate"
     },
     {
-      "text": "Tem registered, watching him: Roy at the door at six twelve was a man whose face had stopped doing the smile he wore that Hans had been describing him with for years, and was doing instead the face of a man who was meeting a moment he had been preparing for for twenty-one years.",
+      "text": "Watching him, Tem saw that the smile was gone — the one Hans had been describing him by for years. What was left was the face of a man meeting a moment he had been getting ready for for twenty-one years.",
       "t": "narrate"
     },
     {
@@ -141,7 +141,7 @@
       "t": "narrate"
     },
     {
-      "text": "The chair at the head opposite Hans was the chair Hans had set there for him — the chair Hans had set as if welcoming the man Roy was about to reveal himself to be.",
+      "text": "It was the chair Hans had set for him — set the way you'd set it for the man Roy was about to turn out to be.",
       "t": "narrate"
     },
     {
@@ -176,12 +176,12 @@
     },
     {
       "char": "roy",
-      "text": "I have not been able to figure out the shape of you in two years of trying. I am sorry. I have been at the wrong resolution. I am going to be at a different one starting today.",
+      "text": "I have not been able to work out the shape of you in two years of trying. I am sorry. I have been looking at the wrong resolution. Starting today I will try a different one.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Roy. Yeah.",
+      "text": "Roy. Okay. Starting today.",
       "t": "say"
     },
     {
@@ -215,11 +215,11 @@
     },
     {
       "char": "roy",
-      "text": "Kai. Lena. Finn. I will not address you yet. I am going to address you when I have given the older people what I owe them. You will hear the address. It will take some time.",
+      "text": "Kai. Lena. Finn. Sweet kid, the Hermit kid, and the one whose mother warned him about me. I will get to you. I owe you the most, and the most takes the longest.",
       "t": "say"
     },
     {
-      "text": "The three of them did not, for the count, do anything.",
+      "text": "The three of them didn't move. Kai's jaw did something. Lena put her hand flat on the table. Finn just looked at him, the way Finn looks at weather.",
       "t": "narrate"
     },
     {
@@ -318,7 +318,7 @@
     },
     {
       "char": "roy",
-      "text": "[shot:closeup person_b]Aud. I have been at your diner three times. The first was in '32 when I was new to town and had not registered who you were and you served me coffee at the counter and said three things to me and one of the three was: Roy. You are carrying.",
+      "text": "[shot:closeup person_b]Aud. I have been in your diner three times. The first was in '32 — new in town, not knowing who you were — and you poured my coffee at the counter and said three things to me, and one of the three was: Roy. You are carrying.",
       "t": "say"
     },
     {
@@ -408,12 +408,12 @@
     },
     {
       "char": "roy",
-      "text": "[shot:closeup roy~]I came to Smolvud in October of 2031. I had been in Bandon for the previous six years working on a fishing boat out of the small commercial harbor. I had been at the boat since 2005 when I had come over from Norway.",
+      "text": "[shot:closeup roy~]I came to Smolvud in October of 2031. I had been working a fishing boat out of Bandon's small commercial harbor for the previous six years. I had been in Bandon since my father brought me over from Norway as a boy.",
       "t": "say"
     },
     {
       "char": "roy",
-      "text": "I was twenty-six in '31. I was forty when the bowl came to me.",
+      "text": "I was twenty-six in '31, the spring the bowl came to me.",
       "t": "say"
     },
     {
@@ -428,7 +428,7 @@
     },
     {
       "char": "roy",
-      "text": "[shot:closeup roy]She said: Roy Hummel. The bowl is yours. The bowl was Olaus's. Olaus has been dead fifty-three years. The bowl has been in the family until now.",
+      "text": "[shot:closeup roy]She said: Roy Hummel. The bowl is yours. The bowl was Olaus's. Olaus has been dead twenty-one years. The bowl has been in the family until now.",
       "t": "say"
     },
     {
@@ -571,7 +571,7 @@
     },
     {
       "char": "roy",
-      "text": "The four bowls are going to be in one room for the first time in fifty-one years.",
+      "text": "The four bowls are going to be in one room for the first time since Olaf carved them.",
       "t": "say"
     },
     {

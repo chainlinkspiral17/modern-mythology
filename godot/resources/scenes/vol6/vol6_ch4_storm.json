@@ -44,7 +44,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish][sfx:vn_thunder 0.5]At six-oh-four the first thunder rolls across the subdivision, deep and sustained in the way thunder rolls when it has been gathering off the Gulf since midnight,",
+      "text": "[shot:establish][sfx:vn_thunder 0.5]Just after dawn the first thunder rolls across the subdivision, deep and sustained, the way thunder rolls when it's been gathering off the Gulf since midnight,",
       "voice": "assets/audio/voice/vol6_ch4_storm/008.ogg"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "t": "narrate",
-      "text": "At six-oh-five, the first transformer on Gallatin trips. The power flickers across four blocks. At six-oh-six, the transformer resets itself. The power comes back.",
+      "text": "Then the first transformer on Gallatin trips. The power flickers across four blocks. A minute later it resets itself, and the power comes back.",
       "voice": "assets/audio/voice/vol6_ch4_storm/012.ogg"
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze][shot:insert sedan]At six-oh-seven, in a white sedan parked at the gravel turnout past the last named road on the east side of the subdivision,",
+      "text": "[mood:macro_haze][shot:insert sedan]In a white sedan parked at the gravel turnout past the last named road on the east side of the subdivision,",
       "voice": "assets/audio/voice/vol6_ch4_storm/015.ogg"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "t": "say",
-      "char": "Claire's Partner",
+      "char": "Claire",
       "text": "The girl?",
       "voice": "assets/audio/voice/vol6_ch4_storm/031.mp3"
     },

@@ -65,11 +65,11 @@
       "t": "narrate"
     },
     {
-      "text": "The bread went around. For maybe four minutes nobody spoke. The eating was the eating of ten people who had been hungry, by some logic of how the morning had been arranged, and who had been waiting for the bread. Marina ate.",
+      "text": "The bread went around. For four minutes nobody said a word — ten people who'd been hungry without knowing it, waiting for bread. Marina ate.",
       "t": "narrate"
     },
     {
-      "text": "The seeded rye was the best bread she had eaten in some years. She registered this without saying it.",
+      "text": "The seeded rye was the best bread she'd had in years. She didn't say so.",
       "t": "narrate"
     },
     {
@@ -108,19 +108,19 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Take the time.",
+      "text": "[shot:closeup person]Take your time.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja. I will take it.",
       "expr": "neutral",
       "t": "say"
     },
@@ -196,7 +196,7 @@
     },
     {
       "char": "hans",
-      "text": "I read it twenty-three times that November. In the mornings before I opened the bakery, in the evenings after I closed. I did not know what to do with the poem. I was thirty-seven. I was a baker in Smolvud, Oregon. I did not have a place to put it.",
+      "text": "I read it twenty-three times that November. In the mornings before I opened the bakery, in the evenings after I closed. I did not know what to do with the poem. I was thirty-five. I was a baker in Smolvud, Oregon. I did not have a place to put it.",
       "expr": "serious",
       "t": "say"
     },
@@ -292,7 +292,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja?",
       "expr": "serious",
       "t": "say"
     },
@@ -320,7 +320,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja.",
       "expr": "serious",
       "t": "say"
     },
@@ -446,7 +446,7 @@
     },
     {
       "char": "marina",
-      "text": "Then the bowl on the cabin table that the substrate carved into a version with Aria's face inside it — the face on the cedar Finn pulled out of his duffel, which is Olaf's hand — the face Lena painted on the alley wall yesterday morning —",
+      "text": "Then the bowl on the cabin table — the one the substrate carved into a version with her face inside it — and the face on the cedar Finn took out of his duffel, Olaf's hand — and the face Lena painted on the alley wall yesterday morning —",
       "expr": "serious",
       "t": "say"
     },
@@ -458,7 +458,7 @@
     },
     {
       "char": "marina",
-      "text": "Olaf has been carving her face since 2008.",
+      "text": "Olaf's been carving her face since 2008.",
       "expr": "serious",
       "t": "say"
     },
@@ -476,13 +476,13 @@
     },
     {
       "char": "marit",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Yes.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I am going to need a minute.",
+      "text": "I'm going to need a minute.",
       "expr": "serious",
       "t": "say"
     },
@@ -495,11 +495,11 @@
       "t": "narrate"
     },
     {
-      "text": "She had not, in six years at the foundation, been in a room where the work she had been doing at a desk in Eugene was being unfolded by the people who had been carrying it at the closest distance. She had been at a desk.",
+      "text": "She'd been at the foundation six years, at a desk in Eugene, and never once been in a room where the work she'd been doing at that desk was being unfolded by the people who'd carried it closest. She'd been at a desk.",
       "t": "narrate"
     },
     {
-      "text": "They had been carrying. The unfolding was — she registered at the window — the unfolding was the room.",
+      "text": "They'd been carrying it. And the unfolding — she understood it at the window — the unfolding was the room.",
       "t": "narrate"
     },
     {
@@ -570,7 +570,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja.",
       "expr": "neutral",
       "t": "say"
     },
@@ -582,7 +582,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "It was time it got read.",
       "expr": "neutral",
       "t": "say"
     },
@@ -598,7 +598,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah, Cale.",
+      "text": "Ja, Cale.",
       "expr": "serious",
       "t": "say"
     },
@@ -640,7 +640,7 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Ja.",
       "expr": "serious",
       "t": "say"
     },
@@ -662,25 +662,25 @@
     },
     {
       "char": "tem",
-      "text": "Hans. We have been — I have been talking with Cale about Roy on the porch of the cabin Thursday night. We think Roy has the fourth bowl. The bowl Olaf gave Olaus in '08 or '09. The bowl that went missing in '31.",
+      "text": "Hans. Cale and I talked about Roy on the cabin porch Thursday night. We think Roy has the fourth bowl. The one Olaf gave Olaus in '08 or '09 — the one that went missing in '31.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "We think Roy came to this town in '31 with that bowl.",
+      "text": "We think he came to this town in '31 with it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "We think Roy has been at this town for twenty-one years with the bowl in his apartment or wherever he keeps things. We think Roy is — Roy is the third carrier in this town.",
+      "text": "We think he's been here twenty-one years with that bowl in his apartment, or wherever he keeps things. We think he's the third carrier in this town.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Roy has been at the edge of the network the way you have been at the edge. Roy is — Roy is not, by what we are figuring out, what we have been reading him as.",
+      "text": "[shot:closeup person]He's been at the edge of the network the way you've been at the edge. He isn't what we've been reading him as.",
       "expr": "serious",
       "t": "say"
     },
@@ -692,7 +692,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Yes?",
       "expr": "serious",
       "t": "say"
     },
@@ -824,7 +824,7 @@
     },
     {
       "char": "hans",
-      "text": "I am going to ask Roy. I have not, in fifty-three years, invited Roy to anything. I have been making the bakery not-his-place since 2031. The not-his-place was the right call for those decades. The decades are over.",
+      "text": "I am going to ask Roy. I have not, in twenty-one years, invited Roy to anything. I have been making the bakery not-his-place since 2031. The not-his-place was the right call for those decades. The decades are over.",
       "expr": "serious",
       "t": "say"
     },
@@ -860,7 +860,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "He'll bring it.",
       "expr": "serious",
       "t": "say"
     },
@@ -872,19 +872,19 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "I'm here.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "I am going to need you here. I am going to need all of you here. Tomorrow at six. For the first time in fifty-one years all four bowls will be in one place.",
+      "text": "I am going to need you here. I am going to need all of you here. Tomorrow at six. For the first time since Olaf carved them, all four bowls will be in one place.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "We will be here.",
+      "text": "We'll be here. All of us.",
       "expr": "serious",
       "t": "say"
     },

@@ -27,19 +27,19 @@
    "t": "interlude"
   },
   {
-   "text": "[trip:1.2][mood:night]Cale went out to the porch at ten-fifty. He had not asked himself before he went out. He had registered, sitting at the table after Marina had agreed to stay, that he had not had a cigarette since he had left ChillWave at three.",
+   "text": "[trip:1.2][mood:night]Cale went out to the porch around eleven without asking himself first. Sitting at the table after Marina agreed to stay, he'd noticed he hadn't had a cigarette since he left ChillWave at three.",
    "t": "narrate"
   },
   {
-   "text": "He had been smoking three a day for the past twenty years. He had had his afternoon cigarette at two-forty-five on the back porch at ChillWave. He had not had his evening cigarette.",
+   "text": "Three a day for twenty years. The afternoon one at a quarter to three on ChillWave's back porch. He'd missed the evening one.",
    "t": "narrate"
   },
   {
-   "text": "The evening cigarette was usually at eight at the apartment above the laundromat. He had been at the cabin's table during the evening cigarette hour and had not, at the time, registered that he was missing it.",
+   "text": "The evening one was usually eight, above the laundromat. He'd been at the cabin table at eight and hadn't noticed missing it. That was new.",
    "t": "narrate"
   },
   {
-   "text": "[shot:establish]He registered it now at ten-fifty.",
+   "text": "[shot:establish]He noticed now.",
    "t": "narrate"
   },
   {
@@ -51,7 +51,7 @@
    "t": "narrate"
   },
   {
-   "text": "Eddvard's hand on a piece of cedar that had been put on the porch rail by the substrate sometime between Wednesday night and Thursday morning. The cedar was the size of his thumb.",
+   "text": "Eddvard's hand, on a piece of cedar the substrate had set on the porch rail sometime between Wednesday night and Thursday morning. The size of his thumb.",
    "t": "narrate"
   },
   {
@@ -59,7 +59,7 @@
    "t": "narrate"
   },
   {
-   "text": "He did not, for a count, do anything. The crow on Finn's dashboard was looking at him through the windshield. He saw the crow's eye in the dark and the eye was looking at him. He raised the cigarette in a small acknowledgment. The crow did not move. He smoked.",
+   "text": "He didn't do anything for a while. Through the windshield of Finn's truck the crow was looking at him; he could see its eye in the dark. He raised the cigarette, a small hello. The crow didn't move. He smoked.",
    "t": "narrate"
   },
   {
@@ -74,61 +74,61 @@
   },
   {
    "char": "tem",
-   "text": "How are you.",
+   "text": "How're you doing?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "I am — Tem, I am in the room.",
+   "text": "I'm — Tem, I'm in the room.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "You are.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "[shot:closeup person]I have been waiting to be inside for some number of years. I have been at the edge. I have been at the door. I have been on the porch. I have not been inside.",
+   "text": "[shot:closeup person]I've been waiting to be inside for I don't know how many years. At the edge. At the door. Out here on the porch. Never inside.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "I have been inside for an hour tonight. I have been at the edge of it for thirty years and now I am in it.",
+   "text": "Tonight I've been inside for an hour. Thirty years at the edge of it and now I'm in.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "How is it?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "Brandon would be glad.",
+   "text": "Brandon would be glad. He'd be insufferable about it, but glad.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah, Cale. He would.",
+   "text": "He would, Cale. Both.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "I am glad too.",
+   "text": "I'm glad too.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person_b]I know.",
+   "text": "[shot:closeup person_b]I know. You keep picking your thumb. That's your glad.",
    "expr": "happy",
    "t": "say"
   },
@@ -144,12 +144,12 @@
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "Mm.",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Marina's bowl makes three. The fourth is somewhere.",
+   "text": "Marina's bowl makes three. The fourth is out there somewhere.",
    "expr": "serious",
    "t": "say"
   },
@@ -161,7 +161,7 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person_b]The fourth is — by what I have been able to figure out — the fourth went to a man in Bandon in 2008 or 2009. I do not know which. The man was — by what is in Brandon's papers — the man was a fisherman named Olaus.",
+   "text": "[shot:closeup person_b]As far as I can figure, the fourth went to a man in Bandon in 2008 or 2009 — I don't know which. From Brandon's papers, a fisherman named Olaus.",
    "expr": "serious",
    "t": "say"
   },
@@ -173,13 +173,13 @@
   },
   {
    "char": "tem",
-   "text": "Olaus's family kept the bowl. The bowl was — the bowl was in the family's house in Bandon until 2031. In 2031 the bowl went missing. The family reported it to the local police.",
+   "text": "His family kept the bowl. It was in their house in Bandon until 2031. In 2031 it went missing, and they reported it to the local police.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "The bowl has been listed in the foundation's missing-bowl database since '31. Brandon was — Brandon had been trying to find it. Brandon thought the bowl was in Smolvud.",
+   "text": "It's been on the foundation's missing-bowl list since '31. Brandon had been trying to find it. Brandon thought it was in Smolvud.",
    "expr": "serious",
    "t": "say"
   },
@@ -191,7 +191,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "I know what you're going to ask.",
    "expr": "neutral",
    "t": "say"
   },
@@ -203,7 +203,7 @@
   },
   {
    "char": "tem",
-   "text": "By Brandon's reading — by the reading Brandon was putting together in the months before he died — the bowl is at Roy's place.",
+   "text": "By Brandon's reading — what he was putting together the months before he died — it's at Roy's.",
    "expr": "serious",
    "t": "say"
   },
@@ -215,13 +215,13 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "Roy has been at this town since '31.",
+   "text": "Roy's been in this town since '31.",
    "expr": "serious",
    "t": "say"
   },
@@ -233,7 +233,7 @@
   },
   {
    "char": "cale",
-   "text": "Roy showed up at Hans's bakery in '31 asking about the poem cycle. The same year.",
+   "text": "Roy turned up at Hans's bakery in '31 asking about the poem cycle. Same year.",
    "expr": "serious",
    "t": "say"
   },
@@ -261,25 +261,25 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup tem]Cale. Roy is at the edge. By what I think, Roy has the fourth bowl. Roy is not who I had thought. Roy is the third person in this town in 2052 who has been carrying a piece of the listening for some decades and has not said it.",
+   "text": "[shot:closeup tem]Cale. Roy's at the edge. I think Roy has the fourth bowl. I think Roy isn't who I thought he was. I think he's the third person in this town who's been carrying a piece of the listening for decades and never said it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Roy is the visible end of a very long and not visible thing.",
+   "text": "Roy's the visible end of a long, invisible thing.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "He is also a man in his sixties who has been at the bakery three hundred times and has had a bowl in his apartment since '31 and has been — by what I can read of him at this remove — holding the bowl.",
+   "text": "He's also a man in his sixties who's been in that bakery three hundred times, with a bowl in his apartment since '31, and — as much as I can read him from here — he's been holding it. Just holding it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "I am going to ask Hans about Roy on Saturday morning when we get to the bakery. I am not, tonight, going to figure Roy out. Roy is a thing to figure out on Saturday.",
+   "text": "I'll ask Hans about Roy Saturday morning, at the bakery. I'm not going to figure Roy out tonight. Roy is a Saturday problem.",
    "expr": "serious",
    "t": "say"
   },
@@ -289,13 +289,13 @@
   },
   {
    "char": "cale",
-   "text": "There's going to be a Roy-shape in this before we are done.",
+   "text": "There's going to be a Roy-shaped thing in this before we're done.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "There always is.",
    "expr": "neutral",
    "t": "say"
   },
@@ -311,31 +311,31 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "Mm?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "[shot:closeup cale]Marina is in.",
+   "text": "[shot:closeup cale]Marina's in.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "She is.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "More so than at five.",
+   "text": "More than we were at five.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "[shot:closeup tem]Yeah, Cale.",
+   "text": "[shot:closeup tem]Yeah, Cale. More than we were at five.",
    "expr": "neutral",
    "t": "say"
   },
@@ -347,7 +347,7 @@
   },
   {
    "char": "tem",
-   "text": "All right.",
+   "text": "All right. Come in before the crow starts judging you.",
    "expr": "neutral",
    "t": "say"
   },
@@ -360,7 +360,7 @@
    "t": "narrate"
   },
   {
-   "text": "[view:cabin_interior_hexagon][mood:candlelight_low][shot:establish~]The cabin held the six of them. The three bowls were on the table. The hexagon was on the cloth. The kerosene lamp burned. The rain on the cedar roof was steady. The cabin was at sixty-three.",
+   "text": "[view:cabin_interior_hexagon][mood:candlelight_low][shot:establish~]The cabin held the six of them. Three bowls on the table. The hexagon on the cloth. The kerosene lamp burning. Rain steady on the cedar roof.",
    "t": "narrate"
   },
   {

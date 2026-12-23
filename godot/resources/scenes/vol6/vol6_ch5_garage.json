@@ -39,12 +39,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert workbench]He swept the garage at five PM because his mother asked him to. He swept it again, without being asked, at six, because the first sweep had missed a small drift of paint chips in the corner by the workbench,",
+      "text": "[shot:insert workbench]He swept it once because his mom asked. He swept it again, without being asked, because the first time he missed a little drift of paint chips by the workbench,",
       "voice": "assets/audio/voice/vol6_ch5_garage/007.ogg"
     },
     {
       "t": "narrate",
-      "text": "and because Jesse has decided — without being able to articulate exactly why — that tonight's practice should take place in a garage that has been swept twice.",
+      "text": "and because he's decided — he couldn't tell you why — that tonight has to happen in a garage that's been swept twice.",
       "voice": "assets/audio/voice/vol6_ch5_garage/008.ogg"
     },
     {
@@ -65,27 +65,27 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup jesse]Jesse sits on the workbench. He is drinking a warm can of Mountain Dew. He is waiting for Nate and Carl and Em. He is, at seven-fourteen, thinking about the ten-dollar bill.",
+      "text": "[shot:closeup jesse]Jesse sits on the workbench with a warm can of Mountain Dew, waiting for Nate and Carl and Em, thinking about a ten-dollar bill.",
       "voice": "assets/audio/voice/vol6_ch5_garage/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "The bill is at the Pit Stop, folded, in Ben's apron pocket. Ben had texted Jesse at eight-oh-seven PM on Wednesday: bill is safe. Jesse had replied: thanks. He had not asked for more. Ben had not offered more.",
+      "text": "The bill is at the Pit Stop, folded in Ben's apron pocket. Ben texted last night: bill is safe. Jesse texted back: thanks. He didn't ask for more. Ben didn't offer more.",
       "voice": "assets/audio/voice/vol6_ch5_garage/013.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben had offered, instead, at seven-fifty PM: do you want me at practice thursday. Jesse had replied, yes. Ben is coming tonight.",
+      "text": "What Ben offered instead: do you want me at practice thursday. Jesse said yes. Then sorry. Then yes again. Ben's coming.",
       "voice": "assets/audio/voice/vol6_ch5_garage/014.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben is also bringing Sam and Maya, because Jesse had, at eleven PM last night, texted all three at once: practice thursday at 7. suburban blight. come if you can. Sam had replied in four minutes: i'll be there.",
+      "text": "Ben's bringing Sam and Maya too, because last night Jesse sent all three of them the same text, rewritten eleven times: practice thurs 7. suburban blight. come if u want. or not. no pressure. Sam answered in four minutes: i'm there.",
       "voice": "assets/audio/voice/vol6_ch5_garage/015.ogg"
     },
     {
       "t": "narrate",
-      "text": "Maya had replied in seven minutes: i don't know music. is that ok. Jesse had replied: maya it's a garage band. nobody knows music. Maya had replied: ok.",
+      "text": "Maya answered in seven: I don't know anything about music. Is that okay. Jesse wrote back: maya it's a garage band. nobody knows anything about music. Maya wrote: Okay. Then: Should I bring anything. Then: Sorry.",
       "voice": "assets/audio/voice/vol6_ch5_garage/016.ogg"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert workbench]Jesse sits on the workbench and drinks his Mountain Dew and listens to the rain on the garage roof, which is tapering, and tries — for the first time all day — not to think about his father. He does not, in the end, succeed.",
+      "text": "[shot:insert workbench]Jesse sits on the workbench and drinks his Mountain Dew and listens to the rain thin out on the roof, and tries, for the first time all day, not to think about his father. It doesn't work. It never works.",
       "voice": "assets/audio/voice/vol6_ch5_garage/019.ogg"
     },
     {
@@ -119,38 +119,38 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][shot:insert truck]Ben arrives first. He is in his truck. He parks at the curb.",
+      "text": "[trip:1.2][shot:insert truck]Ben gets there first, in his truck, and parks at the curb.",
       "voice": "assets/audio/voice/vol6_ch5_garage/023.ogg"
     },
     {
       "t": "narrate",
-      "text": "He does not pull into the driveway, because the driveway is where Jesse's father parks, and Ben — who has never been inside this house but who has, over the past forty-one hours, begun to build a small careful map of it in his head —",
+      "text": "Not the driveway. The driveway is where Jesse's dad parks — and Ben, who has never been inside this house but has spent two days building a careful map of it in his head,",
       "voice": "assets/audio/voice/vol6_ch5_garage/024.ogg"
     },
     {
       "t": "narrate",
-      "text": "does not want to be where Jesse's father would park, on the theory that Jesse's father may come home during practice and that Ben does not want to be the thing Jesse's father sees first.",
+      "text": "does not want to be the first thing Mr. Henderson sees if Mr. Henderson comes home early.",
       "voice": "assets/audio/voice/vol6_ch5_garage/025.ogg"
     },
     {
       "t": "narrate",
-      "text": "[view:meadowlark_circle_henderson][shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
+      "text": "[view:meadowlark_circle_henderson][shot:insert bike]Sam pulls the Corolla in behind him. Maya comes last, on her bike, in the rain, backpack on, hair plastered flat, and locks the bike to the light post at the end of the driveway like this is a normal amount of rain to bike in.",
       "voice": "assets/audio/voice/vol6_ch5_garage/026.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben, watching her through his windshield, winces slightly — Ben has registered that Maya has been on her bike in every weather since April,",
+      "text": "Ben, watching through the windshield, winces. Maya's been on that bike in every kind of weather since April,",
       "voice": "assets/audio/voice/vol6_ch5_garage/027.ogg"
     },
     {
       "t": "narrate",
-      "text": "that Maya is the only one of the four of them without a car, that this is a condition that has not, until this moment, been something the other three have explicitly thought about.",
+      "text": "and she's the only one of them without a car, and somehow none of the rest of them has thought about that once until right now.",
       "voice": "assets/audio/voice/vol6_ch5_garage/028.ogg"
     },
     {
       "t": "think",
       "char": "Ben",
-      "text": "[mood:dusk][shot:closeup ben]We need to get her a ride home tonight.",
+      "text": "[mood:dusk][shot:closeup ben]She's getting a ride home tonight. And every night.",
       "voice": "assets/audio/voice/vol6_ch5_garage/029.mp3"
     },
     {
@@ -173,60 +173,60 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The three of them converge at the foot of the driveway. They do not, immediately, go up.",
+      "text": "[shot:establish]The three of them meet at the bottom of the driveway. Nobody goes up yet.",
       "voice": "assets/audio/voice/vol6_ch5_garage/033.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "How is everybody.",
+      "text": "Hey. How's everybody doing. Really.",
       "voice": "assets/audio/voice/vol6_ch5_garage/034.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I don't know.",
+      "text": "Bad! Great. Bad. I don't know. You?",
       "voice": "assets/audio/voice/vol6_ch5_garage/035.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "Tired.",
+      "text": "Wet. I'm mostly wet. Emotionally, also wet.",
       "voice": "assets/audio/voice/vol6_ch5_garage/036.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "Yeah.",
+      "text": "Same. Minus the wet.",
       "voice": "assets/audio/voice/vol6_ch5_garage/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "They stand for a moment.",
+      "text": "Nobody moves toward the house.",
       "voice": "assets/audio/voice/vol6_ch5_garage/038.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "Okay. We go in. We do not talk about any of it in there. Jesse has his band practicing in twenty minutes. The band doesn't know. We do not tell the band.",
+      "text": "Rules. We go in. We don't talk about any of it in there. The band doesn't know. The band doesn't find out.",
       "voice": "assets/audio/voice/vol6_ch5_garage/039.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "We sit, we watch, we eat whatever pizza Jesse's mom sends down, we leave at nine-thirty. After practice, the four of us talk in my truck for ten minutes. Then we all go home and do not do anything else tonight. Okay?",
+      "text": "We sit. We watch. We eat whatever pizza Jesse's mom sends down. Nine-thirty, we go. After, ten minutes in my truck. Then home. Nobody does anything else tonight.",
       "voice": "assets/audio/voice/vol6_ch5_garage/040.ogg"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Wow. Okay, Coach.",
       "voice": "assets/audio/voice/vol6_ch5_garage/041.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "Okay.",
+      "text": "I like rules. Rules are good. Can I get them in writing?",
       "voice": "assets/audio/voice/vol6_ch5_garage/042.mp3"
     },
     {
@@ -238,35 +238,35 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Yeah.",
+      "text": "What.",
       "voice": "assets/audio/voice/vol6_ch5_garage/044.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Thank you for being like this.",
+      "text": "Thanks. For being like this. The — the rules guy. The truck guy.",
       "voice": "assets/audio/voice/vol6_ch5_garage/045.mp3"
     },
     {
       "t": "narrate",
-      "text": "Ben pauses.",
+      "text": "Ben doesn't answer right away. Ben never answers right away.",
       "voice": "assets/audio/voice/vol6_ch5_garage/046.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "[shot:closeup ben]Sam. I've been waiting to get to have friends. I had not, until Monday, understood that waiting was over. I am — I am very glad you are my friends. I am doing what I know how to do.",
+      "text": "[shot:closeup ben]I've been waiting a long time to have people to do this for. Didn't know it'd be this. I'll take it.",
       "voice": "assets/audio/voice/vol6_ch5_garage/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam looks at him for a long moment.",
+      "text": "Sam looks at him — all six-foot-four of him, rained on, completely serious — and has to look somewhere else before her face does something.",
       "voice": "assets/audio/voice/vol6_ch5_garage/048.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:establish]Okay. Let's go in.",
+      "text": "[shot:establish]Okay. Let's go in before I hug you.",
       "voice": "assets/audio/voice/vol6_ch5_garage/049.mp3"
     },
     {
@@ -299,33 +299,33 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert workbench][trip:1.2][air:clear]Jesse, when he sees the three of them coming up the driveway together, makes the small unguarded sound a person makes when a thing he had not, consciously, expected to be given is, in fact, given. He hops off the workbench. He meets them at the door.",
+      "text": "[shot:insert workbench][trip:1.2][air:clear]When Jesse sees the three of them coming up the driveway together, he makes a small, unguarded sound — the sound of being handed something he didn't know he'd asked for. He hops off the workbench and meets them at the door.",
       "voice": "assets/audio/voice/vol6_ch5_garage/056.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Guys.",
+      "text": "Guys. Oh — guys. You came. All of you. Hi. You — hi.",
       "voice": "assets/audio/voice/vol6_ch5_garage/057.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam hugs him. Sam does not, generally, hug Jesse.",
+      "text": "Sam hugs him. Sam doesn't, as a rule, hug Jesse.",
       "voice": "assets/audio/voice/vol6_ch5_garage/058.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam and Jesse have been in the same friend orbit since ninth grade, have sat at the same lunch table for two years, have, on some occasions, watched movies on the same couch, but have not, in Sam's memory, been huggers of each other.",
+      "text": "They've been in the same orbit since ninth grade — same lunch table for two years, same couch for a few bad movies — but they have never been huggers. Not with each other.",
       "voice": "assets/audio/voice/vol6_ch5_garage/059.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam hugs him anyway. Jesse hugs back. Briefly, firmly, with the small surprised gratitude of someone who has just discovered a category his friend group has been refusing to occupy and has, tonight, entered.",
+      "text": "She hugs him anyway. Jesse hugs back, quick and hard, surprised and grateful, like the whole friend group just unlocked a feature it's been refusing to use.",
       "voice": "assets/audio/voice/vol6_ch5_garage/060.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben shakes Jesse's hand. Maya — to Ben and Sam's collective small surprise — hugs Jesse too. Maya is not, any of them will later realize, a hugger in her usual register. Maya is here to announce a membership.",
+      "text": "Ben shakes Jesse's hand, very formally, like they're closing on a house. And Maya — to everyone's surprise, including possibly Maya's — hugs Jesse too. Maya is not a hugger. Maya is here to announce that she's a member.",
       "voice": "assets/audio/voice/vol6_ch5_garage/061.ogg"
     },
     {
@@ -343,36 +343,36 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Come in. Pizza's on the way. Nate and Carl and Em will be here any minute. You guys know them?",
+      "text": "[shot:closeup person]Come in, come — pizza's coming. Nate and Carl and Em'll be here any — do you guys know them? You probably know them.",
       "voice": "assets/audio/voice/vol6_ch5_garage/064.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I know Nate from Algebra.",
+      "text": "Nate's in my Algebra. He sleeps through it. Professionally.",
       "voice": "assets/audio/voice/vol6_ch5_garage/065.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "I don't know any of them.",
+      "text": "I don't know anybody. I've lived here two months. I know the comic shop, the library, and one squirrel.",
       "voice": "assets/audio/voice/vol6_ch5_garage/066.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "I know Carl. He comes into the Pit Stop on weekends.",
+      "text": "Carl comes in Saturdays. Two pancakes. Says thank you to the plate.",
       "voice": "assets/audio/voice/vol6_ch5_garage/067.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Cool. Okay. Uh. This is them.",
+      "text": "Cool. Cool cool. Okay. Uh. This is them. They're — they're here.",
       "voice": "assets/audio/voice/vol6_ch5_garage/068.mp3"
     },
     {
       "t": "narrate",
-      "text": "The band arrives in a staggered burst over the next four minutes. Nate — the bassist, seventeen, a skateboarder whose hair has, this month, been dyed the specific green of a traffic-light go.",
+      "text": "The band shows up in a staggered burst. Nate — bass, seventeen, skateboarder, hair dyed this month the exact green of a traffic light that says go.",
       "voice": "assets/audio/voice/vol6_ch5_garage/069.ogg"
     },
     {
@@ -387,7 +387,7 @@
     },
     {
       "t": "narrate",
-      "text": "They converge. They set up. They tune.",
+      "text": "They set up. They tune. They bicker.",
       "voice": "assets/audio/voice/vol6_ch5_garage/072.ogg"
     },
     {
@@ -397,12 +397,12 @@
     },
     {
       "t": "narrate",
-      "text": "Sam and Maya and Ben sit on the workbench, then on the camping chairs Jesse pulls out from under the workbench, and drink warm Mountain Dew from the cooler Nate has brought, and watch.",
+      "text": "Sam and Maya and Ben sit on the workbench, then on the camping chairs Jesse drags out from under it, and drink warm Mountain Dew out of the cooler Nate brought, and watch.",
       "voice": "assets/audio/voice/vol6_ch5_garage/074.ogg"
     },
     {
       "t": "narrate",
-      "text": "Jesse, at the mic, is doing the small pre-practice check he always does — one two one two, Carl you ready, Em ready, okay count it. Carl counts it: one, two, three, four —",
+      "text": "Jesse, at the mic, does his little pre-practice ritual — one two, one two, Carl you ready, Em ready, okay count it. Carl counts it: one, two, three, four —",
       "voice": "assets/audio/voice/vol6_ch5_garage/075.mp3"
     },
     {
@@ -427,12 +427,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert workbench]The song is loud. The song is, in Jesse's garage, on a Thursday evening in late May after a thunderstorm, exactly what the three on the workbench need. Sam feels her shoulders drop two inches. Maya closes her eyes.",
+      "text": "[shot:insert workbench]It's loud. It's exactly, completely what the three on the workbench need. Sam feels her shoulders come down two inches. Maya closes her eyes.",
       "voice": "assets/audio/voice/vol6_ch5_garage/080.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben leans back against the garage wall and, for the first time in forty-one hours, does not think about cars.",
+      "text": "And Ben leans back against the garage wall and, for the first time in two days, doesn't think about cars.",
       "voice": "assets/audio/voice/vol6_ch5_garage/081.ogg"
     },
     {
@@ -454,44 +454,44 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]I have been in this garage maybe ten times in my life. This is the first time it has felt like a garage and not, you know. A chief's house's garage.",
+      "text": "[shot:closeup person]I've been in this garage like ten times. This is the first time it's felt like a garage and not, you know. Evidence.",
       "voice": "assets/audio/voice/vol6_ch5_garage/085.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person_b]That's a sentence, Sam.",
+      "text": "[shot:closeup person_b]That's an extremely cop-kid sentence, Sam.",
       "voice": "assets/audio/voice/vol6_ch5_garage/086.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam laughs. It is the first time Sam has laughed in five days. Ben, across the two chairs, hears the laugh. Ben does not react externally.",
+      "text": "Sam laughs — really laughs — for the first time since Sunday. Across the chairs, Ben hears it. Ben's face doesn't move.",
       "voice": "assets/audio/voice/vol6_ch5_garage/087.mp3"
     },
     {
       "t": "think",
       "char": "Ben",
-      "text": "Sam Miller laughed. First time since Sunday. The laugh was in response to Maya, in a garage, during practice. Note: this, also, is data.",
+      "text": "Sam laughed. First time since Sunday. Because of Maya, in a garage, in the middle of a song about the power grid. Write that down. No. Don't write that down. Just know it.",
       "voice": "assets/audio/voice/vol6_ch5_garage/088.mp3"
     },
     {
       "t": "narrate",
-      "text": "Ben has been keeping a mental ledger of the emotional weather of the group. He has not, yet, written any of it in the legal pad. He is not sure whether the ledger belongs in the legal pad.",
+      "text": "Ben's been keeping a ledger in his head of how everybody's doing. He hasn't put any of it on the legal pad. He's not sure it belongs there.",
       "voice": "assets/audio/voice/vol6_ch5_garage/089.ogg"
     },
     {
       "t": "narrate",
-      "text": "He is beginning to suspect that it does not — that the ledger is for him, privately, as the thing he does with the attention he has been cultivating for the past three months, now that the attention has, at last, become about people rather than cars.",
+      "text": "He's starting to think it doesn't — that it's just his. That this is what he does with all that attention he's been building up for three months, now that it's finally about people instead of cars.",
       "voice": "assets/audio/voice/vol6_ch5_garage/090.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]At eight-seventeen the garage door rumbles. All three of them — Sam, Maya, Ben — tense. The band continues playing. They have not, with the volume of Grid Failure at this point, heard the door.",
+      "text": "[shot:insert door]Then the garage door rumbles. Sam, Maya and Ben all go rigid at once. The band doesn't even hear it over Grid Failure.",
       "voice": "assets/audio/voice/vol6_ch5_garage/091.ogg"
     },
     {
       "t": "narrate",
-      "text": "The door opens two feet, then pauses. It is not Chief Miller. It is not Mr. Henderson.",
+      "text": "It lifts two feet and stops. It's not Chief Miller. It's not Mr. Henderson.",
       "voice": "assets/audio/voice/vol6_ch5_garage/092.ogg"
     },
     {
@@ -519,7 +519,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Mom, you're a hero.",
+      "text": "Mom. You're a — you're a hero. A pizza hero.",
       "voice": "assets/audio/voice/vol6_ch5_garage/097.mp3"
     },
     {
@@ -548,7 +548,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person_b]Hi, ma'am. I'm Maya.",
+      "text": "[shot:closeup person_b]Hi, ma'am. I'm Maya. I brought — nothing. Sorry. I didn't bring anything.",
       "voice": "assets/audio/voice/vol6_ch5_garage/102.mp3"
     },
     {
@@ -560,7 +560,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Thanks, Mom.",
+      "text": "Thanks, Mom. Love — thanks.",
       "voice": "assets/audio/voice/vol6_ch5_garage/104.mp3"
     },
     {
@@ -574,7 +574,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bass]The band eats. The four teenagers and the three band members eat. The Telecaster is set aside. Nate has taken his bass off. Carl has come out from behind the kit and is sitting on the floor with his back against the amp.",
+      "text": "[shot:insert bass]The band eats. Seven kids and a pizza. The Telecaster goes on its stand. Nate takes his bass off. Carl comes out from behind the kit and sits on the floor with his back against the amp.",
       "voice": "assets/audio/voice/vol6_ch5_garage/107.ogg"
     },
     {
@@ -585,35 +585,35 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]So. Sam, Maya, Ben. You have a request? You guys came to hear something.",
+      "text": "[shot:closeup person]So. Sam, Maya, Ben. Requests? You came to hear something. Probably. Or not, you can just—",
       "voice": "assets/audio/voice/vol6_ch5_garage/109.mp3"
     },
     {
       "t": "narrate",
-      "text": "[mood:candlelight_low][shot:closeup sam]Sam, without thinking about it, says: \"Blowback.\" Blowback is Jesse's band's second-oldest original. Jesse has not played it in four months because he has decided, quietly, that the song is not good. Sam has not, in her life, requested Blowback.",
+      "text": "[mood:candlelight_low][shot:closeup sam]Sam says, before she can think about it: \"Blowback.\" The band's second-oldest song. Jesse hasn't played it in four months, because he decided, privately, that it's bad. Sam has never once requested Blowback.",
       "voice": "assets/audio/voice/vol6_ch5_garage/110.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jesse looks at her.",
+      "text": "Jesse stares at her.",
       "voice": "assets/audio/voice/vol6_ch5_garage/111.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Blowback.",
+      "text": "Blowback. Really?",
       "voice": "assets/audio/voice/vol6_ch5_garage/112.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Really.",
       "voice": "assets/audio/voice/vol6_ch5_garage/113.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Why.",
+      "text": "But — why? It's bad. It's a bad song. I decided.",
       "voice": "assets/audio/voice/vol6_ch5_garage/114.mp3"
     },
     {
@@ -624,24 +624,24 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "The chorus. I've always liked the chorus.",
+      "text": "The chorus. I've always liked the chorus. Shut up, I have taste.",
       "voice": "assets/audio/voice/vol6_ch5_garage/116.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jesse is quiet for a moment.",
+      "text": "Jesse's quiet for a second. Then he turns around.",
       "voice": "assets/audio/voice/vol6_ch5_garage/117.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "You remember Blowback.",
+      "text": "You guys remember Blowback?",
       "voice": "assets/audio/voice/vol6_ch5_garage/118.mp3"
     },
     {
       "t": "say",
       "char": "Nate",
-      "text": "[shot:closeup person_b]Of course.",
+      "text": "[shot:closeup person_b]Dude. Obviously.",
       "voice": "assets/audio/voice/vol6_ch5_garage/119.mp3"
     },
     {
@@ -653,7 +653,7 @@
     {
       "t": "say",
       "char": "Carl",
-      "text": "Yep.",
+      "text": "Obviously, man.",
       "voice": "assets/audio/voice/vol6_ch5_garage/121.mp3"
     },
     {
@@ -665,13 +665,13 @@
     {
       "t": "say",
       "char": "Em",
-      "text": "I'll pick it up.",
+      "text": "I'll fake it. I'm great at faking it.",
       "voice": "assets/audio/voice/vol6_ch5_garage/123.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Okay. Sam. For you.",
+      "text": "[shot:closeup person]Okay. This one's — Sam. For Sam.",
       "voice": "assets/audio/voice/vol6_ch5_garage/124.mp3"
     },
     {
@@ -687,17 +687,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam~]Sam, on the camping chair, does not cry. She does not, she realizes, need to cry.",
+      "text": "[shot:closeup sam~]Sam, in the camping chair, doesn't cry. She doesn't need to, it turns out.",
       "voice": "assets/audio/voice/vol6_ch5_garage/127.ogg"
     },
     {
       "t": "narrate",
-      "text": "The four lines fall into her chest in the specific way good lyrics fall into a person's chest when the person hears them at the only moment in their life that they will ever, exactly, mean.",
+      "text": "The four lines just drop into her chest, the way the right song does when you hear it at the one moment in your life it was written for.",
       "voice": "assets/audio/voice/vol6_ch5_garage/128.ogg"
     },
     {
       "t": "narrate",
-      "text": "She mouths the last line under her breath. Ben, watching her, notes it. Maya, on her chair, has her head tipped back against the workbench, her eyes closed.",
+      "text": "She mouths the last line under her breath. Ben sees her do it. Maya has her head tipped back against the workbench, eyes shut.",
       "voice": "assets/audio/voice/vol6_ch5_garage/129.ogg"
     },
     {
@@ -708,23 +708,23 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Thanks, Sam. For asking.",
+      "text": "Thanks for — for asking for that one. Nobody asks for that one.",
       "voice": "assets/audio/voice/vol6_ch5_garage/131.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Thanks, Jesse. For — yeah. Thanks.",
+      "text": "Thanks for playing it. It's a good song, Jesse. Stop saying it's bad.",
       "voice": "assets/audio/voice/vol6_ch5_garage/132.mp3"
     },
     {
       "t": "narrate",
-      "text": "The band takes a break. At nine-oh-six the band resumes.",
+      "text": "The band takes a break, and then they come back.",
       "voice": "assets/audio/voice/vol6_ch5_garage/133.ogg"
     },
     {
       "t": "narrate",
-      "text": "They play one more song — a cover, Pixies' Here Comes Your Man, which Jesse's version is not quite right but which is, in Jesse's version, exactly right for a garage on a Thursday in late May. At nine-thirty, the band packs up.",
+      "text": "One more — a Pixies cover, Here Comes Your Man, which Jesse's version gets a little wrong and which is, in this garage on this Thursday, exactly right. Then the band packs up.",
       "voice": "assets/audio/voice/vol6_ch5_garage/134.ogg"
     },
     {
@@ -746,12 +746,12 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Okay. Truck, ten minutes, as agreed.",
+      "text": "Okay. Truck. Ten minutes. Like we said.",
       "voice": "assets/audio/voice/vol6_ch5_garage/138.mp3"
     },
     {
       "t": "narrate",
-      "text": "[view:meadowlark_circle_henderson][mood:dusk][shot:insert truck]They walk to the curb. Ben's truck. Bench seat. Four people. It is tight. It smells of grease and Mountain Dew and old Pit Stop french fries.",
+      "text": "[view:meadowlark_circle_henderson][mood:dusk][shot:insert truck]They walk down to the curb. Ben's truck. One bench seat, four people. It's a lot of elbows. It smells like fryer grease and Mountain Dew and old Pit Stop fries.",
       "voice": "assets/audio/voice/vol6_ch5_garage/139.mp3"
     },
     {

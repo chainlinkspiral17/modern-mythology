@@ -27,11 +27,11 @@
       "t": "interlude"
     },
     {
-      "text": "[mood:lunch]Eight twelve at the back door of the bakery. The cast had been dispersing for fifteen minutes. Cale's truck was already gone. Per had walked across town to Hans's house to be with Marit until the afternoon.",
+      "text": "[mood:lunch]The back door of the bakery, a little after eight. Everyone had been drifting off for fifteen minutes. Cale's truck was already gone. Per had walked across town to Hans's house to sit with Marit until the afternoon.",
       "t": "narrate"
     },
     {
-      "text": "Marina had pulled her wagon out at five to eight and was, by now, halfway down the coast highway toward Eugene.",
+      "text": "Marina had pulled her wagon out just before eight and was halfway down the coast highway toward Eugene by now.",
       "t": "narrate"
     },
     {
@@ -71,12 +71,12 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Okay.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have been holding it two years. I am — I have been holding it because I did not, in the two years, know who it was for. I have known since Thursday morning when Cale told us the dream Nate had had in '94.",
+      "text": "I've been holding it two years. I didn't know who it was for. I've known since Thursday morning — since Cale told us the dream Nate had in '94.",
       "t": "say"
     },
     {
@@ -94,12 +94,12 @@
     },
     {
       "char": "tem",
-      "text": "It is a stick. It was Brandon's. He had it in his apartment when he died. Petra and I cleaned out the apartment in November of '50, in the second week after he died. We had been at the apartment six times. The stick was on his desk in the back office.",
+      "text": "It's a stick. It was Brandon's. It was on the desk in his back office when he died. Petra and I cleaned out his apartment in November of '50 — six trips.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I took it the first time I went, on the third day after he died, because I did not want Petra to find it and ask me what it was. I have had it at my apartment in town since November of '50. I have not played it.",
+      "text": "I took it the first time, the third day after he died, because I didn't want Petra to find it and ask me what it was. It's been at my apartment in town since. I haven't played it.",
       "t": "say"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm.",
       "t": "say"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "char": "tem",
-      "text": "I do not know. I have not, in the two years, looked. The bag has been closed since November of '50. I have not opened it.",
+      "text": "I don't know. I never looked. The bag's been closed since November of '50.",
       "t": "say"
     },
     {
@@ -164,12 +164,12 @@
     },
     {
       "char": "finn",
-      "text": "Thank you.",
+      "text": "Thank you. He'd — he'd want it to be me, I think. He'd pretend he didn't.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]I know.",
       "t": "say"
     },
     {
@@ -177,15 +177,15 @@
       "t": "hide"
     },
     {
-      "text": "She went to the wagon. The wagon had been waiting on Hemlock at the curb. Per was not at the wagon — he was at Hans's house. Cale was already at his truck heading up. Tem was driving up alone with the box of four bowls in the back seat.",
+      "text": "She went to the wagon at the curb on Hemlock. Per was at Hans's. Cale was already headed up. She'd drive up alone with the box of four bowls on the back seat.",
       "t": "narrate"
     },
     {
-      "text": "She said over her shoulder before getting in: Finn. We're all up at the cabin tonight. Roy is coming up at four. Come up when you can. I will be there.",
+      "text": "Over her shoulder, before she got in: Finn. We're all up at the cabin tonight. Roy's coming up at four. Come when you can. I'll be there.",
       "t": "narrate"
     },
     {
-      "text": "She had driven up.",
+      "text": "And she drove up.",
       "t": "narrate"
     },
     {
@@ -195,7 +195,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup finn]Finn stood at the truck with the brown paper bag. The crow on his dashboard had — by what he could see through the window — turned its head to look at the bag.",
+      "text": "[shot:closeup finn]Finn stood at the truck with the brown paper bag. Through the window he could see the crow on the dashboard turn her head to look at it.",
       "t": "narrate"
     },
     {
@@ -203,15 +203,15 @@
       "t": "bg"
     },
     {
-      "text": "He drove home. The town at eight-thirty on a Sunday morning in late August was a town getting ready for the church people. Aud was at the Missing Link with the lights on. Soren's Daily Grind had its OPEN sign out.",
+      "text": "He drove home. Half past eight on a Sunday and the town was getting ready for the church people. Aud's lights were on at the Missing Link. The Daily Grind had its OPEN sign out.",
       "t": "narrate"
     },
     {
-      "text": "The bookstore would not open until after church. The bakery — Greta was at the front, the cases filling — would have its line of post-service customers at eight forty-five.",
+      "text": "The bookstore wouldn't open till after church. The bakery's cases were filling — Greta at the front — for the line that would come when the service let out.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert face]He passed the alley behind The Salty Tome on his way home. He slowed at the entrance. The face on the alley wall in the morning light — by what he could see at the alley's length — was at rest. The closed eyelids were closed.",
+      "text": "[shot:insert face]He passed the alley behind The Salty Tome and slowed at the entrance. The face on the wall, in the morning light, was at rest. The eyes closed.",
       "t": "narrate"
     },
     {
@@ -219,7 +219,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face was — Finn registered as he slowed — a thing the town now had on a wall. The face was a piece of town infrastructure. The face had taken its place there in the way a thing takes its place when a thing has been waiting for the wall.",
+      "text": "The face was — he understood it as he slowed — a thing the town had on a wall now. Like the water tower. Like a church bell. It had taken its place the way a thing does when the wall has been waiting for it.",
       "t": "narrate"
     },
     {
@@ -227,7 +227,7 @@
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pull_in 0.35]He pulled into the small lot behind his apartment at eight thirty-six. He took the bag. The crow came off the dashboard and onto his shoulder when he opened the truck door. He carried the crow up the back stairs to his apartment.",
+      "text": "[sfx:vn_pull_in 0.35]He pulled into the little lot behind his apartment. He took the bag. The crow came off the dashboard onto his shoulder when he opened the door, and he carried her up the back stairs.",
       "t": "narrate"
     },
     {
@@ -265,19 +265,19 @@
       "t": "narrate"
     },
     {
-      "text": "The handwriting was — by Finn's read of the careful spacing and the round loops — Brandon's hand. The label read: Tideline Survey 2018 — Hjarvard Ulrich — B. Tillman, January 2050.",
+      "text": "The handwriting was — the careful spacing, the round loops — Brandon's. The label read: Tideline Survey 2018 — Hjarvard Ulrich — B. Tillman, January 2050.",
       "t": "narrate"
     },
     {
-      "text": "Finn looked at the label. He had not, until this moment, seen Brandon's handwriting other than once on a check Brandon had given to the co-op for a delivery in '49 that Margaret had let Finn see.",
+      "text": "He knew the hand. He'd been reading it since he was fourteen — notes slid across the back booth at the Missing Link, always the same rule at the bottom: write it down, and tell me first.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert sleeve]The handwriting on the sleeve was the same. Brandon had labeled the sleeve in January of '50, ten months before he died.",
+      "text": "[shot:insert sleeve]The hand on the sleeve was that hand. Brandon had labeled it in January of '50, ten months before he died.",
       "t": "narrate"
     },
     {
-      "text": "Finn registered, at the table, that Brandon had played the stick before he died. Or Brandon had bought the stick and labeled it and had not, in the ten months between January and October, played it. Or Brandon had played it once.",
+      "text": "Sitting at the table, Finn worked it through. Brandon had played the stick before he died. Or he'd bought it and labeled it and never played it, in the ten months between January and October. Or he'd played it once.",
       "t": "narrate"
     },
     {
@@ -316,7 +316,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]He made coffee at nine. Ate two slices of Hans's bread he had taken home last night. Drank the coffee. Sat at the table with the stick and the sleeve and the crow and looked at all three.",
+      "text": "[shot:insert table]He made coffee. Ate two slices of the Hans's bread he'd taken home last night. Drank the coffee. Sat at the table with the stick and the sleeve and the crow and looked at all three.",
       "t": "narrate"
     },
     {
@@ -324,7 +324,7 @@
       "t": "narrate"
     },
     {
-      "text": "He had not been alone in a room since Thursday night at the cabin. The being-alone today was — by Finn's read of his body at the table — what the playing would need.",
+      "text": "He hadn't been alone in a room since Thursday night at the cabin. Today — he could feel it in his body — the playing was going to need him alone.",
       "t": "narrate"
     },
     {
@@ -340,7 +340,7 @@
       "t": "narrate"
     },
     {
-      "text": "The cap was warm in the way it had been warm at the cabin two days ago when Tem had put hers on Kai. He had not registered, in the year and a half he had owned the cap without using it, that the cap held its warmth that way.",
+      "text": "The cap was warm the way it had been warm at the cabin two days ago, when Tem put hers on Kai. He'd owned the cap a year and a half without noticing it held its warmth like that.",
       "t": "narrate"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "char": "finn",
-      "text": "I'll be back in ninety minutes.",
+      "text": "Ninety minutes. Don't eat anything of mine.",
       "t": "say"
     },
     {

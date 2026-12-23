@@ -47,7 +47,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"What was the not-surface.\""
+   "text": "\"And what was under the surface?\""
   },
   {
    "t": "narrate",
@@ -118,7 +118,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "surprised",
-   "text": "\"At sixteen.\""
+   "text": "\"A daughter. At SIXTEEN?\""
   },
   {
    "t": "say",

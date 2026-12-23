@@ -125,7 +125,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah. Eggs would be amazing. Thank you.",
+      "text": "Yes. Eggs. Please. Thank you. Sorry — yes.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/022.mp3"
     },

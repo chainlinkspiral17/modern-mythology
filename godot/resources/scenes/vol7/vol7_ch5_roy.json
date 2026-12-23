@@ -34,11 +34,11 @@
       "t": "show"
     },
     {
-      "text": "[mood:day_bright]Kai opened the shop at ten on Sunday like he opened it on every Sunday since 2048.",
+      "text": "[mood:day_bright]Kai opened the shop at ten on Sunday the way he'd opened it every Sunday since 2048. Four years of Sundays. Somewhere around the second year he'd stopped thinking of it as a choice.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert window]He had not slept well. Three hours, then up, then another two, then up again at six. The first thing he did at six was check the wall across Main from his apartment window.",
+      "text": "[shot:insert window]He hadn't slept well. Three hours, up, two more, up again at six. The first thing he did at six was check the wall across Main from his apartment window.",
       "t": "narrate"
     },
     {
@@ -74,11 +74,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell][sfx:vn_shop_bell @38%]At eleven-oh-six the bell over the door rang.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell @38%]At eleven-oh-six — Kai would remember the minute — the bell over the door rang.",
       "t": "narrate"
     },
     {
-      "text": "[mood:kitchen_practical][shot:closeup roy~]The man was mid-sixties, maybe older. Heavy. Orange Hawaiian shirt under a wax canvas coat he had not, on entering, taken off. Khakis. Brown leather boat shoes that nobody on the Smolvud coast wore in August in the rain.",
+      "text": "[mood:kitchen_practical][shot:closeup roy~]The man was late forties, maybe fifty, and heavy enough to look older. Orange Hawaiian shirt under a wax canvas coat he had not, on entering, taken off. Khakis. Brown leather boat shoes that nobody on the Smolvud coast wore in August in the rain.",
       "t": "narrate"
     },
     {
@@ -86,7 +86,7 @@
       "t": "narrate"
     },
     {
-      "text": "Kai recognized him after about two seconds. Roy. He didn't know the last name. The Hawaiian shirt guy from the south end. He had been at the Daily Grind a hundred times. At the Charging Station.",
+      "text": "Kai placed him in about two seconds. Roy. He didn't know the last name. The Hawaiian-shirt guy from the south end, the porch on Cedar Place the three of them used to ride past fast when they were twelve because Lena swore he counted them. He'd been at the Daily Grind a hundred times. At the Charging Station.",
       "t": "narrate"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]That's me.",
       "expr": "neutral",
       "t": "say"
     },
@@ -159,7 +159,7 @@
     },
     {
       "char": "kai",
-      "text": "Who.",
+      "text": "Who's someone.",
       "expr": "neutral",
       "t": "say"
     },
@@ -269,7 +269,7 @@
     },
     {
       "char": "roy",
-      "text": "Yeah.",
+      "text": "Yes, son.",
       "expr": "happy",
       "t": "say"
     },
@@ -380,7 +380,7 @@
       "t": "narrate"
     },
     {
-      "text": "[mood:day_bright][shot:establish][sfx:vn_lock 0.45 @67%]Three minutes. Five. He stood at the front of the shop with the phone in his hand. At eleven-eighteen he flipped the OPEN to CLOSED, locked the front door, pulled the wax canvas back on, and walked.",
+      "text": "[mood:day_bright][shot:establish][sfx:vn_lock 0.45 @67%]Three minutes. Five. Then he flipped the OPEN to CLOSED on a Sunday for the first time in four years, locked the front door, pulled the wax canvas back on, and walked.",
       "t": "narrate"
     },
     {

@@ -19,19 +19,19 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]Lena had been at her apartment since one. She had made coffee. She had eaten a piece of bread with cheese."
+      "text": "[shot:insert coffee]Lena had been at the apartment since one. She'd made coffee and eaten a piece of bread with cheese standing up, which counted."
     },
     {
       "t": "narrate",
-      "text": "She had stripped the bed and put new sheets on it because she had decided, for reasons she did not interrogate, that she wanted the apartment to feel like an apartment that had been kept rather than an apartment that had been slept in."
+      "text": "She'd stripped the bed and put on clean sheets, because she had decided — and did not ask herself why — that she wanted the place to feel kept, not slept in."
     },
     {
       "t": "narrate",
-      "text": "She had run the small portable space heater because the apartment did not warm up otherwise."
+      "text": "She ran the little space heater, because otherwise the apartment never warmed up. It never warmed up anyway."
     },
     {
       "t": "narrate",
-      "text": "[shot:insert side_table]She had pulled the Estuary 7 stick out of her inside coat pocket and set it on the small wooden side table by the chair and looked at it for a long minute and put it back in her coat pocket."
+      "text": "[shot:insert side_table]She took the Estuary 7 stick out of her inside coat pocket, set it on the side table by the chair, looked at it for a long minute, and put it back in her coat."
     },
     {
       "t": "narrate",
@@ -39,23 +39,23 @@
     },
     {
       "t": "narrate",
-      "text": "She had not, in two years at the Daily Grind and three at the apartment, played a slow stick. She did not have a reader. She had asked Cale once whether she should buy one. He had told her to wait until she had a reason."
+      "text": "She hadn't played a slow stick in three years at the Daily Grind and three in this apartment. She didn't own a reader. She'd asked Cale once whether she should buy one. He'd told her to wait until she had a reason."
     },
     {
       "t": "narrate",
-      "text": "She had waited. She had a reason now and still no reader, and the stick was a wax-paper sleeve with a name on it sitting in her coat pocket against her hip."
+      "text": "So she'd waited. Now she had a reason and still no reader, and the stick was a wax-paper sleeve with a name on it, riding against her hip."
     },
     {
       "t": "narrate",
-      "text": "At five-forty-eight she heard Finn's truck on Hemlock."
+      "text": "Then Finn's truck, on Hemlock. She'd have known that engine from the bottom of the ocean."
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck]She went to the front window and looked down. Three of them got out. Tem in the wool sweater under wax canvas. Kai in his grandmother's wool. Finn in his sister's coat. They came up the stairwell two at a time."
+      "text": "[shot:insert truck]She went to the front window and looked down. Three of them got out. Tem in the wool sweater under the wax canvas. Kai in his grandmother's wool. Finn in his sister's coat. They took the stairwell two at a time, like they were twelve and late for something."
     },
     {
       "t": "narrate",
-      "text": "The crow was, this time, not on Finn's shoulder. The crow had stayed at the truck."
+      "text": "No crow on Finn's shoulder, this time. The crow had stayed with the truck."
     },
     {
       "t": "narrate",
@@ -77,7 +77,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"Hi.\""
+      "text": "[shot:closeup person]\"Hi. You're all soaked. Get in here before the stairwell floods.\""
     },
     {
       "t": "say",
@@ -87,25 +87,25 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]They came in and took off the coats and hung them on the row of hooks by the door which had, in three years, never had more than one coat on it at a time. Four hooks, four coats."
+      "text": "[shot:establish]They came in and peeled off the coats and hung them on the hooks by the door, which in three years had never held more than one coat at a time. Four hooks. Four coats. She looked at that longer than she meant to."
     },
     {
       "t": "narrate",
-      "text": "The apartment was, with all of them in it, smaller than it was. She had known the apartment was small in the abstract."
+      "text": "With all of them in it, the apartment was smaller than it was. She'd known it was small, in the abstract."
     },
     {
       "t": "narrate",
-      "text": "She had not, until now, registered the specific dimensions as four-people-cannot-comfortably-stand-in-this-kitchen small."
+      "text": "She had not, until right now, known it was four-people-cannot-stand-in-this-kitchen small."
     },
     {
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"Sit,\" she said."
+      "text": "\"Sit,\" she said. \"Anywhere. Not the radiator. It bites.\""
     },
     {
       "t": "narrate",
-      "text": "[shot:insert couch]Tem and Finn took the couch. Kai took the chair by the window. Lena was about to take the kitchen chair when Kai said, \"Is there anything to eat.\""
+      "text": "[shot:insert couch]Tem and Finn took the couch. Kai took the chair by the window. Lena was reaching for the kitchen chair when Kai said, \"Is there anything to eat,\" in exactly the voice he'd used at thirteen."
     },
     {
       "t": "jump",

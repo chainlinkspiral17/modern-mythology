@@ -320,8 +320,10 @@ def build_room_318_lived_in_2026_10():
         make_blob(f"Flowers_Bloom_{fi}", (1.75 + dx, NF - 0.08, dz), 0.045, col, noise=0.2, seed=30 + fi, squash=0.8)
     # the tray: pitcher, the cup with a straw, tissues
     make_lathe("Tray_Pitcher", (0.52, 2.10, 0.90), [(0.05, 0.0), (0.06, 0.16), (0.05, 0.20), (0.0, 0.20)], (0.86, 0.80, 0.70, 1.0), segments=10)
-    make_cyl("Tray_Straw_Cup", (0.82, 1.90, 0.95), 0.035, 0.10, white, segments=10)
-    make_cyl("Tray_Straw_Cup_Straw", (0.84, 1.90, 1.04), 0.004, 0.12, (0.86, 0.30, 0.40, 1.0), segments=4)
+    # (2026-12-21) to the tray's middle, y 1.90 -> 2.00: the privacy curtain's line
+    # crosses the tray at 1.90 and its hem (0.95) ran through the cup and the straw
+    make_cyl("Tray_Straw_Cup", (0.82, 2.00, 0.95), 0.035, 0.10, white, segments=10)
+    make_cyl("Tray_Straw_Cup_Straw", (0.84, 2.00, 1.04), 0.004, 0.12, (0.86, 0.30, 0.40, 1.0), segments=4)
     make_box("Tray_Tissues", (0.92, 2.10, 0.94), (0.18, 0.12, 0.08), (0.60, 0.74, 0.84, 1.0))
     # the call button clipped to the bed's rail; a pillow on the visitor's chair
     make_box("Call_Button", (0.32, 3.30, 0.62), (0.03, 0.08, 0.04), grey)

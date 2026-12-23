@@ -61,7 +61,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Ben. I've been here two hours. Your house is — your house is just a house.",
+   "text": "Ben. I've been here two hours. Your house is — it's just a house. It's so normal. I'm kind of freaking out about how normal it is.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/011.mp3"
   },
@@ -79,14 +79,14 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup person]What did you expect.",
+   "text": "[shot:closeup person]What'd you expect?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/014.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "I don't know. I — when you said come over, I thought — I have been in adults' houses for so much of this week I forgot houses can just be houses.",
+   "text": "I don't know! I've been in grown-ups' houses all week where everything means something. I forgot houses could just be houses. Nothing in your house is a clue. It's incredibly relaxing.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/015.mp3"
   },
@@ -100,7 +100,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "My grandmother's house is — Ben, my grandmother's house has Morse code in the living room.",
+   "text": "My grandmother's house has Morse code in the living room, Ben.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/017.mp3"
   },
@@ -124,7 +124,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]Gracie's good.",
+   "text": "[shot:closeup person_b]Gracie's great.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/021.mp3"
   },
@@ -138,14 +138,14 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "She likes you.",
+   "text": "She likes you. Like, a lot. She keeps pretending she isn't watching you.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/023.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "She likes everybody. It is, statistically, the leading personality trait of eleven-year-olds.",
+   "text": "She likes everybody. Statistically, it's the leading personality trait of eleven-year-olds.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/024.mp3"
   },
@@ -176,28 +176,28 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "How is Eileen.",
+   "text": "How's Eileen?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/029.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "Eileen is — Eileen is a person who has been alone with a thing for fourteen months and is, this morning, no longer alone with it. She is steady. She is going to be okay. She is going to be more than okay. She has a list.",
+   "text": "Eileen's — she's been alone with something for fourteen months, and as of this morning she isn't. She's steady. She's going to be okay. Better than okay. She has a list.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/030.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "A list.",
+   "text": "She has a LIST?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/031.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "A list. Yeah.",
+   "text": "A list. Yeah. Steno pad. Behind the buttons.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/032.mp3"
   },
@@ -209,7 +209,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya]Ben. I want to tell you something. I told Sam yesterday in a text. I want to tell you in person.",
+   "text": "[shot:closeup maya]Ben. I want to tell you something. I texted Sam last night, but I wanted to say it to you in person. Out loud. With my face.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/034.mp3"
   },
@@ -223,7 +223,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "F.T. — Frasier Temple — wrote me yesterday afternoon. He said one of the adults in our group is going to have an issue this weekend. He said the Demons flagged an anomaly. He didn't know which adult. He told me to look at faces.",
+   "text": "F.T. — Frasier — wrote me yesterday. He said one of the grown-ups around us is going to 'have an issue' this weekend. The Demons flagged an anomaly. He didn't know which grown-up. He told me to watch faces. I'm bad at faces.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/036.mp3"
   },
@@ -242,21 +242,21 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "That was my first guess. But I think — Ben, I think Mr. Henderson is the issue that's been resolving. The note on the bill. The way you described Eileen this morning. That feels like a thing that's getting better, not worse.",
+   "text": "That was my first guess. But I think — Ben, I think Mr. Henderson is the thing that's getting better. The note on the bill. How you said Eileen was this morning. That feels like something un-breaking. Not breaking.",
    "expr": "thinking",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/039.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "You think it's a different adult.",
+   "text": "So, somebody else.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/040.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "I do.",
+   "text": "Yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/041.mp3"
   },
@@ -270,21 +270,21 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya~]Ben. I was at my grandmother's last night. We sat at the radio for an hour. She broadcast Morse to my grandfather. She has been doing that since Thursday, since the night you and I were in the truck.",
+   "text": "[shot:closeup maya~]I sat with my grandmother at the radio last night for an hour. She sent Morse to my grandfather. She's done it every night since Thursday — since you and me in the truck.",
    "expr": "thinking",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/043.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "She is — she is happier than I have ever seen her. She is also tired in a way I have never seen her tired. I think — I think the issue might be her, Ben.",
+   "text": "She's happier than I've ever seen her. She's also tired in a way I've never seen. I think — I think it might be her, Ben.",
    "expr": "thinking",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/044.ogg"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "I think holding the vigil has been costing her, and now that I am here she is letting herself feel the cost.",
+   "text": "I think the waiting's been costing her for years, and now that I'm here she's finally letting herself feel the bill.",
    "expr": "thinking",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/045.ogg"
   },
@@ -298,35 +298,35 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/047.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "What do you think happens next.",
+   "text": "What do you think happens next?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/048.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya]I don't know. I'm watching her. I don't think it's something I can intervene on. I think — I think she is going to tell me when she needs to. I'm trying to be ready.",
+   "text": "[shot:closeup maya]I don't know. I'm watching her. I don't think it's something I can fix. I think she'll tell me when she needs to. I'm trying to be ready. I'm not ready.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/049.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]Should I — should one of us be at your house.",
+   "text": "[shot:closeup ben]Should somebody — should one of us be at your house?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/050.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya]No. Not yet. If I need it I'll text. But I think she needs to get to the next thing on her own.",
+   "text": "[shot:closeup maya]No. Not yet. If I need it, I'll text. I think she has to get to the next thing herself.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/051.mp3"
   },
@@ -338,7 +338,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "[shot:closeup ben]Okay. I'm — Maya, I'm going to be at the Hendersons' tonight. We're sitting with Mr. Henderson when he comes out of the darkroom. If you need me, text. I will leave.",
+   "text": "[shot:closeup ben]Okay. I'm at the Hendersons' tonight. We're sitting with Mr. Henderson when he comes up out of the darkroom. If you need me, text. I'll leave. I'll just leave.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/053.mp3"
   },
@@ -359,7 +359,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya]If I do, Ben, I will.",
+   "text": "[shot:closeup maya]...If I do, Ben, I will. Promise.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/056.mp3"
   },

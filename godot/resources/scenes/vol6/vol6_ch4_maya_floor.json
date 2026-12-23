@@ -57,7 +57,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I know.",
+      "text": "I know. I want to. I think. I want to.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/010.mp3"
     },
     {
@@ -129,7 +129,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Grandma.",
+      "text": "Grandma? Are you — Grandma.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/023.mp3"
     },
     {
@@ -189,7 +189,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Do you know his name.",
+      "text": "[shot:closeup person]Do you know his name?",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/034.mp3"
     },
     {
@@ -213,7 +213,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yes.",
+      "text": "Yeah. Same handle. Forty-eight years later.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/038.mp3"
     },
     {
@@ -247,7 +247,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup maya]Grandma. Mr. Dean has been — he was at a funeral in Graustark last week. I know this because he talked to a woman named Joanna LeMoine whose name I have also heard. He has been around this whole time.",
+      "text": "[shot:closeup maya]Grandma. Mr. Dean was — he was at a funeral in Graustark last week. He talked to a woman named Joanna LeMoine, whose name I've ALSO heard, which, how. He's been around this whole time.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/044.mp3"
     },
     {
@@ -259,7 +259,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup maya]What do I — what do I do with this.",
+      "text": "[shot:closeup maya]So what do I — what am I supposed to do with this?",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/046.mp3"
     },
     {
@@ -283,7 +283,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup maya]Should I — should I tell F.T. I've seen it.",
+      "text": "[shot:closeup maya]Should I tell F.T. I've seen it?",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/050.mp3"
     },
     {
@@ -306,7 +306,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Okay.",
+      "text": "Okay. One week. Okay.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/054.mp3"
     },
     {
@@ -399,7 +399,7 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "I am going to use it.",
+      "text": "I'm going to use every day of it.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/070.mp3"
     },
     {

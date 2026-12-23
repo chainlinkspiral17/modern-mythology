@@ -27,7 +27,7 @@
     {
       "t": "interlude",
       "text": "Harmony Creek Estates",
-      "sub": "Sunday · 06:12",
+      "sub": "Sunday · early June · before anyone's up",
       "duration": 1800
     },
     {
@@ -62,7 +62,7 @@
     {
       "t": "interlude",
       "text": "Sam Miller's Bedroom",
-      "sub": "1428 Meadowlark Circle · 06:13",
+      "sub": "Meadowlark Circle",
       "duration": 1800
     },
     {
@@ -82,18 +82,18 @@
     },
     {
       "t": "narrate",
-      "text": "She has been not asleep since approximately 4:40, when she woke from a dream she cannot fully recall — something with water, something with [wave amp=6 freq=2]a door that wouldn't close[/wave] — and lay in the dark with the specific awareness that something is wrong.",
+      "text": "She woke in the dark out of a dream that is already leaving — water, and [wave amp=6 freq=2]a door that wouldn't close[/wave] — and the dream went, and the feeling it left behind did not: something is wrong.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/015.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Something is wrong.",
+      "text": "Something's wrong. Something is wrong and I can't find it, which is so much worse.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "She has not been able to locate the wrongness. This is the most unsettling part. Sam Miller is a person who locates things. It is, according to her father, her defining characteristic, delivered as a compliment that functions as a warning.",
+      "text": "This is not how she works. Sam Miller finds things — lost keys, lost cats, the one bad egg in the carton before anybody cracks it. Her dad calls it her superpower. He says it like a compliment. It has never totally sounded like one.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/017.mp3"
     },
     {
@@ -102,40 +102,40 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]The light through her curtains shifts from black to grey to the particular color of early June at 6:13 in a Texas suburb, which is the color of a sheet of paper that has been left on a desk near a window for a few months too long.",
+      "text": "[shot:insert window]The window goes black to grey to the washed-out paper color of a Texas June that hasn't decided yet how hot it's going to be.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/019.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Diego hasn't texted back.",
+      "text": "Diego. Still nothing. Diego, I swear to God.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]She had texted him at 11:30 the previous night. She had texted him again at 12:04. The messages show as delivered. They do not show as read. This is not, by itself, unusual. Diego Ramos is not a person who reads texts promptly.",
+      "text": "[shot:insert phone]She checks anyway. Two texts, both delivered, neither read: you alive? and then, later, because she has no pride, DIEGO. Which is not weird. Not by itself.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/021.ogg"
     },
     {
       "t": "narrate",
-      "text": "Diego Ramos is a person who will sometimes not read a text for sixteen hours and then respond with a single letter, the letter being, usually, k.",
+      "text": "Diego Ramos once took sixteen hours to answer a text and then answered it with k. She has it screenshotted. It's evidence.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/022.ogg"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "But something is wrong.",
+      "text": "But something's wrong. I know it. I know it the way you know there's a step missing in the dark.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]She sits up. Outside, the cracked sprinkler head throws its angled jet across the sidewalk. She can hear it. She watches the stripe of light on her wall until it shifts enough to mean it is fully morning, and then she gets up.",
+      "text": "[shot:insert window]She sits up. Outside, the busted sprinkler head flicks its crooked little jet across the sidewalk the way it does every Sunday, like nothing's different. She waits for the light on the wall to turn into actual morning. Then she gets up.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/024.mp3"
     },
     {
       "t": "interlude",
       "text": "Diego Ramos's Bedroom",
-      "sub": "892 Ashberry Drive · 06:14",
+      "sub": "Ashberry Drive",
       "duration": 1800
     },
     {
@@ -180,7 +180,7 @@
     {
       "t": "interlude",
       "text": "Graciela's Bedroom",
-      "sub": "892 Ashberry Drive · 06:14",
+      "sub": "down the hall",
       "duration": 1800
     },
     {
@@ -236,7 +236,7 @@
     {
       "t": "interlude",
       "text": "The Darkroom",
-      "sub": "3017 Verbena Way · 06:15",
+      "sub": "the Henderson house · Meadowlark Circle",
       "duration": 1800
     },
     {
@@ -245,54 +245,54 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]At 3017 Verbena Way, in a converted half-bath off the garage that still has the original avocado tile from 1974, Rick Salazar is developing photographs.",
+      "text": "[trip:1.2]At the Henderson house on Meadowlark Circle, in the old half-bath off the garage — the 1974 avocado tile still on the walls — Jesse's father is developing photographs.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "Rick Salazar is seventeen. Rick Salazar is the editor of the Harmony Creek High School newspaper, The Meadowlark, a position he takes more seriously than anyone has taken it in the paper's thirty-year history,",
+      "text": "Mr. Henderson spends more and more of his time in here lately. His wife has stopped asking about it. His son has started listening for the door.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/048.ogg"
     },
     {
       "t": "narrate",
-      "text": "and which has not yet caused him to make a single friend he did not already have, and which he would not trade for anything.",
+      "text": "He'd tell you it's a hobby. He'd tell you it relaxes him. These days he doesn't tell anybody much of anything.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/049.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert photograph]The photographs he is developing are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He does not know yet what is on them. That is the thing about film. You have to wait.",
+      "text": "[shot:insert photograph]The photographs are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He doesn't know yet what's on them. That's the thing about film. You have to wait.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/050.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert tray]He slides the paper into the developer tray. He uses the tongs. He watches.",
+      "text": "[shot:insert tray]He slides the paper into the developer tray. Tongs. He watches.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/051.mp3"
     },
     {
       "t": "narrate",
-      "text": "[beat:chill][panel:vol6_first_print][mood:macro_haze][shot:insert photograph~]The image comes up slowly, the way they always do — a grey wash that becomes shapes that becomes a photograph. The NexCorp van is in the frame. Two men in navy polo shirts.",
+      "text": "[beat:chill][panel:vol6_first_print][mood:macro_haze][shot:insert photograph~]The image comes up slow, the way they always do — a grey wash that turns into shapes that turns into a picture. The NexCorp van. Two men in navy polo shirts.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/052.ogg"
     },
     {
       "t": "narrate",
-      "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates.",
+      "text": "And at the very edge of the frame, half cut off by the border, a black pickup with Louisiana plates.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/053.ogg"
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Mr. Henderson",
       "text": "Huh.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "[panel:off]He pins it on the line. He makes a note in his notebook. He will look at it again when the light is better.",
+      "text": "[panel:off]He pins it on the line and writes something in his notebook. Then he stands there in the red light for a long time, looking at the edge of the frame, and doesn't hear his son go down the hall past the door.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/055.mp3"
     },
     {
       "t": "interlude",
       "text": "Maya Daigle's Bedroom",
-      "sub": "1196 Prairie View · 06:16",
+      "sub": "her grandmother's house · Prairie View",
       "duration": 1800
     },
     {
@@ -307,47 +307,47 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]Maya Daigle is awake because Maya Daigle is always awake at 6:16. Maya Daigle has been waking at 6:16 since she was nine years old and her mother told her that the first hour of the day belongs to you and no one can take it.",
+      "text": "[trip:1.2]Maya Daigle is awake because Maya Daigle is always awake at 6:16. She has been since she was nine, when her mother told her the first hour of the day belongs to you and nobody can take it.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/059.ogg"
     },
     {
       "t": "narrate",
-      "text": "Her mother was right about very little, but she was right about this.",
+      "text": "Her mother was wrong about almost everything. She was right about this.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/060.ogg"
     },
     {
       "t": "narrate",
-      "text": "[mood:dawn_warm][shot:insert notebook]Maya is sitting cross-legged on her bed with a spiral notebook open in her lap. She is writing in her rapid, cramped hand that no one else can fully read, which is by design.",
+      "text": "[mood:dawn_warm][shot:insert notebook]Maya is cross-legged on her bed with a spiral notebook in her lap, writing in the fast, cramped hand nobody else can read. On purpose. Mostly on purpose.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/061.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Sam said Diego hadn't come home. Sam said she wasn't worried but she texted me at midnight which is how I know she is worried.",
+      "text": "Somebody called the house at midnight. Grandma took it in the kitchen with the door shut, which she never does. This morning she said one thing: the Ramos boy didn't come home.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/062.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Sam worries in straight lines — she goes from one point to another without acknowledging the distance between them. The distance is always where the thing is.",
+      "text": "So Sam Miller finds out today. I sat next to Sam Miller in bio for a whole semester and she noticed every single thing in that room except me. Which is fine. Which is totally fine.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/063.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Things I know: Diego was working on something. Diego stopped talking about what he was working on, which means it got to the part where it got serious.",
+      "text": "Things I know (a list, because lists are the only way I can think; sorry, notebook): Diego was working on something. Diego stopped talking about it. In every story ever, that's the part where it got serious.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/064.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Diego did not tell Sam it got serious, which means he was protecting her, which means he thought she would try to stop him. Sam would try to stop him if she thought it was dangerous. Diego thought it was dangerous.",
+      "text": "He didn't tell Sam it got serious, which means he was protecting her, which means he figured she'd try to stop him. Which she would. Which means he knew it was dangerous.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/065.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Diego left anyway.",
+      "text": "And he went anyway. Classic idiot-hero move. I already hate it.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/066.ogg"
     },
     {
@@ -372,7 +372,7 @@
     {
       "t": "interlude",
       "text": "Pit Stop Diner",
-      "sub": "Back Office · 06:17",
+      "sub": "the back office, before opening",
       "duration": 1800
     },
     {
@@ -387,22 +387,22 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]Ben Kowalski is in the back office of the Pit Stop Diner at 06:17 on a Sunday morning because the Pit Stop Diner opens at seven and Ben Kowalski is the kind of person who arrives an hour early,",
+      "text": "[trip:1.2]Ben Kowalski is in the back office of the Pit Stop before anybody else, because the diner opens at seven and Ben, who works the grill on weekends, likes to get there an hour early —",
       "voice": "assets/audio/voice/vol6_ch0_prelude/074.ogg"
     },
     {
       "t": "narrate",
-      "text": "not because he has to, but because the hour before the diner opens is the only hour in the day that belongs entirely to the diner and not to the people in it.",
+      "text": "not because anyone asked him to, but because the hour before the doors open is the only quiet hour he gets. No customers. No coaches. No dad.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/075.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert desk]He is sitting at the desk that used to be Rick's father's desk, in the chair that has been reupholstered twice, looking at a legal pad.",
+      "text": "[shot:insert desk]He's at the old desk in the back — the one that used to be Rick's father's — in the chair that's been reupholstered twice, his knees too big for the kneehole, a legal pad in front of him.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/076.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert legal_pad]On the legal pad, he has written, in his careful block letters:",
+      "text": "[shot:insert legal_pad]On the legal pad, in careful block letters:",
       "voice": "assets/audio/voice/vol6_ch0_prelude/077.mp3"
     },
     {
@@ -424,11 +424,11 @@
     },
     {
       "t": "narrate",
-      "text": "He puts the pen down. He picks it up again."
+      "text": "He puts the pen down. He picks it back up."
     },
     {
       "t": "narrate",
-      "text": "He is fifty-four years old and has owned this diner for eleven years and before that worked in it for six, and in those seventeen years he has developed a very precise sense of when a situation is about to become a situation.",
+      "text": "He's seventeen and six-foot-four, and most of this town decided a long time ago that he isn't much of a talker — which is fine, because it means they talk in front of him. He's been listening since March. He knows what it feels like when a situation is about to become a situation.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/082.mp3"
     },
     {
@@ -443,7 +443,7 @@
     {
       "t": "interlude",
       "text": "The Water Tower",
-      "sub": "Gallatin Avenue · 06:19",
+      "sub": "Gallatin Avenue",
       "duration": 1800
     },
     {
@@ -462,23 +462,23 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze][shot:insert van]At 6:19, a white NexCorp Residential Solutions van is parked beside the fence. The engine is off. No one gets out. The van has been there since 6:04.",
+      "text": "[mood:macro_haze][shot:insert van]A white NexCorp Residential Solutions van is parked beside the fence, engine off. Nobody gets out. It's been there since before it got light.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/089.mp3"
     },
     {
       "t": "narrate",
-      "text": "[panel:off]A man named Henderson — F. Thomas Henderson, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
+      "text": "[panel:off]A man named Ackerly — F. Thomas Ackerly, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/090.mp3"
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "The Ramos kid is gone. Good. That's one thing. The Miller girl is a different problem. Chief Miller's daughter, that's — that's a different problem. Need to know if she's talked to anyone. Need to know what the kid told her before he left.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/091.mp3"
     },
     {
       "t": "narrate",
-      "text": "He sends a text. He waits. The reply comes in forty seconds.",
+      "text": "He sends a text. The answer comes back fast.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/092.mp3"
     },
     {
@@ -488,7 +488,7 @@
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "It'll be fine. It's always fine. These towns always end up fine.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/094.mp3"
     },
@@ -500,7 +500,7 @@
     {
       "t": "interlude",
       "text": "Chief Miller's Kitchen",
-      "sub": "06:24",
+      "sub": "Meadowlark Circle",
       "duration": 1800
     },
     {
@@ -515,12 +515,12 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]Chief Dale Miller — Police Chief of Harmony Creek, thirteen years in the role, former marine, father of one, a man whose defining characteristic is, according to his daughter,",
+      "text": "[trip:1.2]Chief Mike Miller — thirteen years running the Harmony Creek police, ex-Marine, father of one, a man who, according to his daughter, is always the last person in any room to say what he actually thinks —",
       "voice": "assets/audio/voice/vol6_ch0_prelude/099.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]that he is always the last person in any room to say what he actually thinks — is standing at his kitchen counter at 6:24, waiting for his coffee to finish, reading a text message.",
+      "text": "[shot:insert coffee]is at his kitchen counter waiting on the coffee, reading a text.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/100.ogg"
     },
     {
@@ -548,30 +548,30 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][sfx:vn_pour 0.35 @73%]He reads it twice. He puts the phone on the counter. He pours his coffee.",
+      "text": "He reads it twice. Puts the phone down. Pours his coffee.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/105.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_text_send 0.3 @46%]He picks the phone back up. He does not call the number. He types, instead: Understood. Give me the week. He sends it. He does not know if she will give him the week. He is buying time, which is the thing he does when he does not yet know what he thinks.",
+      "text": "Picks the phone back up. Doesn't call. Types instead: Understood. Give me the week. Sends it. He has no idea if she'll give him the week. He's buying time, which is what he does when he doesn't know yet what he thinks.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/106.mp3"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "Sammy won't let it go. She's been asking about NexCorp since March. I told her it was nothing. I told her I'd look into it.",
+      "text": "Sammy's been chewing on NexCorp since March. I told her it was nothing. She looked at me like she was taking notes. She was always going to be a better cop than me. That's the problem.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/107.ogg"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "I looked into it and I found what I expected to find, which is that there is nothing on paper that shouldn't be there, and I know enough about how these things work to know that means either there really is nothing, or the paper is very clean.",
+      "text": "I looked. I found exactly what I expected: nothing on paper that shouldn't be there. Which means there's nothing. Or the paper is very, very clean.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/108.ogg"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "And Diego Ramos is missing. And Graciela Ramos has not called me yet, which means she either doesn't know or doesn't want to make it official. And I have a reporter from the Statesman texting me at six in the morning.",
+      "text": "And the Ramos boy is gone, and his grandmother hasn't called it in, and there's a reporter texting me before sunrise. And some part of me — the part I don't take to church — is relieved. That boy was going to take her out of this town. She'd already half gone with him.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/109.mp3"
     },
     {
@@ -585,8 +585,8 @@
     },
     {
       "t": "interlude",
-      "text": "06:28",
-      "sub": "The Town Wakes",
+      "text": "The Town Wakes",
+      "sub": "Sunday morning",
       "duration": 1800
     },
     {
@@ -595,7 +595,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sprinklers][trip:1.2][fx:sprinklers off]At 6:28, the sprinklers on Meadowlark Circle finish their cycle. The cracked head on the Miller lawn sputters once and goes still, leaving a last thin arc of water that catches the early light for a moment and then falls.",
+      "text": "When the sprinklers on Meadowlark Circle finish their cycle, the cracked head on the Miller lawn sputters once and goes still, leaving one last thin arc of water that catches the early light and falls.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/114.mp3"
     },
     {
@@ -629,19 +629,19 @@
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Sam. You up?",
+      "text": "Samantha. You up?",
       "voice": "assets/audio/voice/vol6_ch0_prelude/121.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "...Define up.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/122.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Come down when you're ready. I want to talk to you about something.",
+      "text": "Kitchen. Five minutes. We need to talk.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/123.mp3"
     },
     {
@@ -652,17 +652,17 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Is it a good talk or a bad talk?",
       "voice": "assets/audio/voice/vol6_ch0_prelude/125.mp3"
     },
     {
       "t": "narrate",
-      "text": "The word okay, in Sam Miller's voice, at 6:28 on this particular Sunday morning, carries in it — if you know her, and her father knows her —",
+      "text": "He doesn't answer. Which is an answer.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/126.ogg"
     },
     {
       "t": "narrate",
-      "text": "the full weight of a person who has been awake since 4:40, who has already decided something is wrong, and who has been waiting since then for someone else to say it out loud.",
+      "text": "She stands at the top of the stairs a second longer than she has to, with the bad feeling sitting on her chest like a cat, waiting — the way she has been waiting since the dark — for somebody to finally say it out loud.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/127.ogg"
     },
     {

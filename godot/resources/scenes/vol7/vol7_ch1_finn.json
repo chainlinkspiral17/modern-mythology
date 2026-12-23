@@ -34,7 +34,7 @@
     },
     {
       "t": "narrate",
-      "text": "The three of them did the things people do at a cabin in the rain in the middle of a Thursday morning.",
+      "text": "The three of them did the things people do at a cabin in the rain on a Thursday.",
       "voice": "assets/audio/voice/vol7_ch1_finn/006.mp3"
     },
     {
@@ -49,29 +49,29 @@
     },
     {
       "t": "narrate",
-      "text": "At eleven-forty Tem made a second breakfast — toast, jam, the last of the coffee, slices of the apple Lena had brought up Wednesday. They ate at the table without conversation. The conversation that had needed to happen had happened.",
+      "text": "Before noon Tem made a second breakfast — toast, jam, the last of the coffee, slices of the apple Lena had brought up Wednesday. They ate without talking. The talking that had needed to happen had happened.",
       "voice": "assets/audio/voice/vol7_ch1_finn/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "[air:rain_light]At twelve-twenty the rain briefly thinned.",
+      "text": "[air:rain_light]Around noon the rain thinned for a minute.",
       "voice": "assets/audio/voice/vol7_ch1_finn/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "At twelve-twenty-five it thickened again.",
+      "text": "Then it thought better of it and came back harder.",
       "voice": "assets/audio/voice/vol7_ch1_finn/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_phone_buzz @11%]At one-oh-eight Tem's phone buzzed. She looked at it. She said: \"Finn passed the second creek crossing. He's an hour out. The road is holding.\"",
+      "text": "[sfx:vn_phone_buzz @11%]A little after one, Tem's phone buzzed. She looked at it. She said: \"Finn's past the second creek crossing. He's an hour out. The road's holding.\"",
       "voice": "assets/audio/voice/vol7_ch1_finn/012.mp3"
     },
     {
       "t": "say",
       "char": "lena",
       "name": "Lena",
-      "text": "The crow.",
+      "text": "And the crow?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/013.mp3"
     },
@@ -79,7 +79,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "He says the crow has been on the dashboard since he left the headland. The crow has not moved.",
+      "text": "He says the crow's been on the dashboard since he left the headland. Hasn't moved.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/014.mp3"
     },
@@ -87,7 +87,7 @@
       "t": "say",
       "char": "lena",
       "name": "Lena",
-      "text": "Did he say the crow has done anything specific.",
+      "text": "Has it done anything? Anything specific?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/015.mp3"
     },
@@ -100,7 +100,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "[shot:closeup person]He says — and I am reading this exactly — the crow has been looking at me like it is waiting for me to remember something.",
+      "text": "[shot:closeup person]He says — and I'm reading this exactly — the crow has been looking at me like it is waiting for me to remember something.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/017.mp3"
     },
@@ -108,7 +108,7 @@
       "t": "say",
       "char": "kai",
       "name": "Kai",
-      "text": "Yeah.",
+      "text": "That's not ominous at all.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/018.mp3"
     },
@@ -116,13 +116,13 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "Yeah.",
+      "text": "No. Not at all.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "Finn arrived at two-fourteen.",
+      "text": "Finn got there a little after two.",
       "voice": "assets/audio/voice/vol7_ch1_finn/020.mp3"
     },
     {
@@ -190,7 +190,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup finn]He did not, immediately, speak. He looked at Tem. He looked at Lena. He looked past them into the cabin at Kai. He registered the three of them.",
+      "text": "[shot:closeup finn]He didn't say anything right away. He looked at Tem. At Lena. Past them, into the cabin, at Kai on the daybed. Like he was counting them.",
       "voice": "assets/audio/voice/vol7_ch1_finn/034.mp3"
     },
     {
@@ -213,7 +213,7 @@
       "t": "say",
       "char": "finn",
       "name": "Finn",
-      "text": "There's — I have to tell you. The crow on the way up — the crow gave me something.",
+      "text": "There's — I have to tell you something. On the way up. The crow. The crow gave me something.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/037.mp3"
     },
@@ -229,7 +229,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lena, looking at it, registered the yellow as wrong before she registered anything else.",
+      "text": "Lena, looking at it, knew the yellow was wrong before she knew anything else.",
       "voice": "assets/audio/voice/vol7_ch1_finn/040.mp3"
     },
     {
@@ -244,7 +244,7 @@
       "t": "say",
       "char": "finn",
       "name": "Finn",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_finn/042.mp3"
     },

@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[mood:dusk][shot:establish][air:rain_light]\"I can't get up there. The bus doesn't run.\""
+   "text": "[mood:dusk][shot:establish][air:rain_light]\"I can't get up there. The bus doesn't run Sundays. I checked twice. I checked like a crazy person.\""
   },
   {
    "via": "call",
@@ -26,7 +26,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[panel:vol7_bus_schedule]\"Should I call Cale. He has a truck.\""
+   "text": "[panel:vol7_bus_schedule]\"Should I call Cale? He has a truck.\""
   },
   {
    "via": "call",
@@ -54,13 +54,13 @@
   },
   {
    "t": "narrate",
-   "text": "She had been pulling Roy's hot chocolates twice a week for two and a half years and had managed, in all that time, never to be alone in the shop with him."
+   "text": "She had been pulling Roy's hot chocolates twice a week for three years and had managed, in all that time, never to be alone in the shop with him."
   },
   {
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"All right,\" she said. \"I'll be at the apartment at six. Anything you need from me until then?\""
+   "text": "\"All right,\" she said. \"Six. My place. Anything you need from me until then?\""
   },
   {
    "via": "call",

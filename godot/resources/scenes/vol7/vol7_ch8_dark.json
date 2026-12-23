@@ -31,7 +31,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"I'm going to brush my teeth,\" Lena said. \"There's a spare toothbrush in the bathroom in the small drawer. Help yourself.\""
+      "text": "\"I'm going to brush my teeth,\" Lena said. \"Spare toothbrush in the little drawer in the bathroom. It's new. I'm not a monster.\""
     },
     {
       "t": "say",
@@ -43,7 +43,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"I changed the sheets this afternoon. The bed is — there's room. If you want.\""
+      "text": "\"I changed the sheets this afternoon. The bed's — there's room. If you want. No pressure. There's also the couch. The couch is terrible.\""
     },
     {
       "t": "narrate",
@@ -53,13 +53,13 @@
       "t": "say",
       "char": "Tem",
       "expr": "softening",
-      "text": "\"Yeah.\""
+      "text": "\"The couch did look terrible.\""
     },
     {
       "t": "say",
       "char": "Lena",
       "expr": "warm",
-      "text": "[shot:closeup person]\"Yeah.\""
+      "text": "[shot:closeup person]\"It really is.\""
     },
     {
       "t": "hide",

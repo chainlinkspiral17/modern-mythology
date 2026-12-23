@@ -129,7 +129,9 @@ def build_windows():
 def _booth(tag, by, corner=False):
     """One W-wall booth: two facing vinyl benches + formica table."""
     bx = -ROOM_W/2.0 + 0.68   # flush with the window frames (2026-09-23: the backs sat 10 cm in the wall, 13 in the frames)
-    for si, (yo, back_yo) in enumerate([(-0.52, -0.72), (0.52, 0.72)]):
+    # (2026-12-21) 1.43 back to back (was 1.54): three booths and the corner one
+    # fit the W wall between the S wall and the partition (Part_W, y 5.90)
+    for si, (yo, back_yo) in enumerate([(-0.48, -0.665), (0.48, 0.665)]):
         make_box(f"Booth_{tag}_Seat_{si}", (bx, by+yo, 0.44), (1.10, 0.42, 0.10), COL_BOOTH)
         make_box(f"Booth_{tag}_Back_{si}", (bx, by+back_yo, 0.80), (1.10, 0.10, 0.85), COL_BOOTH)
         make_box(f"Booth_{tag}_Base_{si}", (bx, by+yo, 0.20), (1.05, 0.40, 0.38), (0.30, 0.16, 0.14, 1.0))
@@ -169,9 +171,13 @@ def build_booths():
     # booth's N bench 10 cm into Booth S). The corner booth stays against the
     # S wall; the row now steps 1.52 north of it: S 2.20->2.37, Mid 3.55->3.89,
     # N 4.90->5.41, the N back still short of the walk-in at y 6.20)
-    _booth("N", 5.41)
-    _booth("Mid", 3.89)
-    _booth("S", 2.37)
+    # (2026-12-21) …but at 5.41 Booth N's back stood 24 cm into the partition
+    # (Part_W, y 5.90-6.10; prop_overlap_audit, once the pack-props stubs let it
+    # measure this room again). Each booth is 1.43 deep now and the row steps
+    # 1.43 from the corner booth: S 2.28, Mid 3.71, N 5.14 (its back at 5.855).
+    _booth("N", 5.14)
+    _booth("Mid", 3.71)
+    _booth("S", 2.28)
     _booth("Back_Corner", 0.85, corner=True)
 
 

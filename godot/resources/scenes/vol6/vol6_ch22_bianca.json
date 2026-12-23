@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "Saturday",
-   "sub": "Saturday — 04:11 — Bianca's Kitchen",
+   "sub": "Saturday — Bianca's Kitchen",
    "duration": 2000
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert clock][sfx:vn_fridge_cycle 0.4 @37%]The kitchen clock, on the wall above the toaster, ticks. The refrigerator hum cycles up at four thirty-six and back down at four forty-two. The cul-de-sac stays dark.",
+   "text": "[shot:insert clock][sfx:vn_fridge_cycle 0.4 @37%]The kitchen clock, on the wall above the toaster, ticks. The refrigerator hums itself up, and after a while hums itself back down. The cul-de-sac stays dark.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/026.mp3"
   },
   {
@@ -244,7 +244,7 @@
   {
    "t": "say",
    "char": "Bianca",
-   "text": "Okay.",
+   "text": "Carlos. You actually did it.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/045.mp3"
   },
@@ -290,7 +290,7 @@
    "via": "call",
    "t": "say",
    "char": "Carlos",
-   "text": "Yeah, Bianca. Of course.",
+   "text": "Course. Don't make it a whole thing.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/051.mp3"
   },
@@ -303,7 +303,7 @@
    "via": "call",
    "t": "say",
    "char": "Carlos",
-   "text": "How are you.",
+   "text": "So. How are you. Really. Not the fine one.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/053.mp3"
   },
@@ -333,7 +333,7 @@
    "via": "call",
    "t": "say",
    "char": "Carlos",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/058.mp3"
   },
@@ -406,7 +406,7 @@
   {
    "t": "say",
    "char": "Bianca",
-   "text": "Sammy is going to be all right. She has been working at the Kwik Stop.",
+   "text": "Sammy's going to be all right. She's been working at the Kwik Stop. She's been — Carlos, she's been so brave this summer it scares me.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/068.mp3"
   },
@@ -420,7 +420,7 @@
   {
    "t": "say",
    "char": "Bianca",
-   "text": "She is going to apply early to UT-Austin. She told me Wednesday.",
+   "text": "She's going to apply early to UT-Austin. She hasn't told me yet. She will. I can see it on her every time she walks past the computer.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/070.mp3"
   },
@@ -1077,14 +1077,14 @@
   {
    "t": "say",
    "char": "Eileen",
-   "text": "I am sorry to come by without calling. I was at the bakery. I bought too much. I have been carrying it around the cul-de-sac trying to give it away. Anita wasn't home.",
+   "text": "I'm sorry, I should've called. I was at the bakery and I bought too much — I always buy too much — and I've been walking it around the cul-de-sac like a stray. Anita wasn't home.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/174.mp3"
   },
   {
    "t": "say",
    "char": "Eileen",
-   "text": "Maya's grandmother is asleep on the porch which I am not, this morning, going to wake. You are home. Will you take a kouglof.",
+   "text": "Maya's grandmother is asleep on her porch, and I am not waking that woman up. You're home. Please. Take a kouglof.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_bianca/175.mp3"
   },

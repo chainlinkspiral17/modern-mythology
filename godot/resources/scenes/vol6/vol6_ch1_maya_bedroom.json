@@ -92,24 +92,24 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dream_blur][shot:closeup maya~]Maya reads the message. She reads it a second time. She reads it a third time.",
+      "text": "[mood:dream_blur][shot:closeup maya~]Maya reads it. Reads it again. Reads it a third time, slower, like the words might rearrange themselves if she gives them a chance.",
       "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/012.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup maya]Then she closes the laptop lid, very slowly, and sits on the bed with her hands flat on the closed lid, and she does not cry, because Maya does not, generally, cry; but her breath does the specific small hitching thing it did on Tuesday six weeks ago when her father called her and said please.",
+      "text": "[shot:closeup maya]Then she closes the lid very slowly and sits with both hands flat on it, like it might open by itself. She doesn't cry. Maya doesn't, generally, cry. But her breath does the small hitching thing it did six weeks ago, the Tuesday her father called and said please.",
       "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/013.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "F.T. said three things. All three probably true. Diego alive. The tower is the repeater. The radio is the carrier. My dad knows F.T. I think my dad has always known F.T.",
+      "text": "Three things. All three probably true. Diego's alive. The water tower's a repeater. Grandma's radio is the carrier. And my dad knows F.T. I think my dad has always known F.T. Which means my dad has always known — what. Something. Everything?",
       "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/014.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "I am going to try to sleep. I am going to keep noticing.",
+      "text": "Okay. Okay. Two jobs now: sleep, and keep noticing. I'm really bad at the first one.",
       "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/015.mp3"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "t": "narrate",
-      "text": "She identifies it now. She lets the sound go through her anyway. She sleeps.",
+      "text": "She hears it now. She lets it go through her anyway. And somehow, she sleeps.",
       "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/018.ogg"
     },
     {

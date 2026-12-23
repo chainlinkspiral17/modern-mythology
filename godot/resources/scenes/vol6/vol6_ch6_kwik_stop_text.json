@@ -42,20 +42,20 @@
       "via": "text",
       "t": "say",
       "char": "Mom",
-      "text": "He went in. They're in the room together. Lawyer's there. I'm going to be okay. Eat lunch. Dad sends his love.",
+      "text": "He left the house at five. He wouldn't say where. His phone is off. Stay at work. Do NOT leave the store. Eat lunch.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam reads it twice. She types back.",
+      "text": "Sam reads it three times. She types back with her thumbs shaking.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/008.mp3"
     },
     {
       "via": "text",
       "t": "say",
       "char": "Sam",
-      "text": "I love him too. Tell him.",
+      "text": "mom where did he go",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/009.mp3"
     },
@@ -63,7 +63,7 @@
       "via": "text",
       "t": "say",
       "char": "Mom",
-      "text": "I will, baby. Ramirez says he'll have him home by 5. We're having dinner together tonight. All three of us. He wants to.",
+      "text": "I don't know, baby. He just texted me. He says he'll be home by 5. Dinner, all three of us. He wants to. Please just be home by 5.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/010.mp3"
     },
@@ -71,7 +71,7 @@
       "t": "say",
       "via": "text",
       "char": "Sam",
-      "text": "ok mom. love you.",
+      "text": "ok. ok mom. love you",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/011.mp3"
     },
@@ -85,30 +85,30 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Sam puts the phone face-down on the counter. She picks up the rag. She wipes the counter. A customer comes in — an older man, regular, wants two scratch-offs and a coffee. She rings him up. She hands him his coffee. He says, \"Thanks, miss.\" He leaves.",
+      "text": "[shot:insert phone]Sam puts the phone face-down on the counter. Picks up the rag. Wipes the counter, which is already clean. A regular comes in — an older man, two scratch-offs and a coffee. She rings him up. He says, \"Thanks, miss.\" He leaves. She has no memory of any of it.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]She puts the rag down. She looks out the window at the parking lot. The white sedan is not there. The white sedan is, she now knows, ninety-eight miles west, at a NexCorp fueling station, doing whatever Claire is doing.",
+      "text": "[shot:insert window]She puts the rag down and looks out at the lot. No white sedan. The white sedan is, she knows now, ninety-eight miles west, at a NexCorp fueling station, doing whatever Claire does.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/014.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "[shot:closeup sam~]I do not know how this morning will end. I know my father is, right now, choosing the worse and harder thing. I know Diego is somewhere west of me being driven, at this moment, by a man whose name I do not know.",
+      "text": "[shot:closeup sam~]I don't know how this morning ends. I don't know where my father is. I know Diego's somewhere west of me in the back of somebody's van. And I know my dad left the house at five in the morning without his coffee. He has never once in my life left without his coffee.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/015.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "I know the four of my friends are at their stations doing the small ordinary work of being teenagers in a Texas town on a Friday in late May.",
+      "text": "And my friends are all at their posts, doing the small ordinary work of being teenagers in a Texas town on a Friday in late May. Like it's a heist movie. Except in a heist movie you get to know the plan.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/016.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "The older system has, this morning, sent me to the Kwik Stop to be the visible safe daughter. The older system has a sense of irony.",
+      "text": "The older system sent me to the Kwik Stop this morning to be the visible, safe daughter. The older system has a really sick sense of humor.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/017.mp3"
     },
     {

@@ -34,12 +34,12 @@
     },
     {
       "t": "narrate",
-      "text": "He is, at this moment, returning from a meeting at the NAPD substation in New Auburn, the meeting he asked for three hours ago,",
+      "text": "He's coming back from a meeting at the usual place — the substation lot on Gallatin, after dark — the meeting he asked for,",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/006.ogg"
     },
     {
       "t": "narrate",
-      "text": "the meeting he has been preparing for since Wednesday night in the kitchen with his wife and the blue tin, the meeting whose content he will not, for some days, be able to summarize to his daughter.",
+      "text": "the one he spent Wednesday night at the kitchen table with his wife and the blue tin deciding how to walk into. He walked in. He walked back out still the chief. He isn't going to tell his daughter what was said. He isn't going to tell anybody.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/007.ogg"
     },
     {
@@ -50,45 +50,45 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert vent]He is driving home slowly. He passes Jesse Henderson's house. From inside the house — from the garage, with its single open vent at the top of the door — he can hear, faintly, the distorted Telecaster doing its three-chord figure.",
+      "text": "[shot:insert vent]He drives home slow. Past the Henderson house. From the garage — through the one open vent at the top of the door — comes the faint grind of a distorted Telecaster doing a three-chord figure.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/009.ogg"
     },
     {
       "t": "narrate",
-      "text": "He slows further. He can see, through the strobing Christmas lights visible at the garage vent, the bodies of teenagers. He can see, in the driveway, Ben Kowalski's truck. He can see, at the curb, his own daughter's Corolla.",
+      "text": "He slows down more. Through the vent, in the strobing Christmas lights, the shapes of teenagers. At the curb, Ben Kowalski's truck, and behind it his own daughter's Corolla. Chained to the light post, a girl's bike.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert patrol]He stops. He puts the patrol vehicle in park. He does not get out. He watches the garage for perhaps forty seconds. His phone, in the cupholder, is face-down.",
+      "text": "[shot:insert patrol]He stops. Puts it in park. Doesn't get out. Watches the garage for maybe forty seconds. His phone is face-down in the cupholder.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/011.ogg"
     },
     {
       "t": "narrate",
-      "text": "His phone has been face-down since six-fifteen, when he came out of the New Auburn meeting and made the decision to turn it over and leave it over until morning. The phone has not buzzed in the two hours since.",
+      "text": "It's been face-down since he pulled out of the lot on Gallatin. It hasn't buzzed once. That's worse. When they're happy with you, they text.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/012.ogg"
     },
     {
       "t": "narrate",
-      "text": "The phone has also not buzzed because Chief Miller has, for the first time in nine years, switched off the notification routing for his encrypted line — a piece of hardware discipline that will, by Friday morning, become evidence at a meeting he does not yet know he will be attending.",
+      "text": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/013.ogg"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "[shot:closeup chief_miller]Sammy is in there.",
+      "text": "[shot:closeup chief_miller]Sammy's in there.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/014.mp3"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "Sammy is in there with her friends.",
+      "text": "With the Kowalski boy. The Daigle girl. Henderson's kid. I could write down every one of those plates from memory. So could the men I just left.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/015.mp3"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "I have, somewhere in the past week, stopped being the kind of man my daughter can have a safe house around. I have been telling myself for nine years that I was.",
+      "text": "Somewhere this week I stopped being a man my daughter is safe around. Nine years I told myself I was the safe thing.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/016.mp3"
     },
     {
@@ -100,17 +100,17 @@
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "This is okay. This is how it works.",
+      "text": "Fine. Then I keep her out of the garage.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He shifts the vehicle back into drive. He continues down Meadowlark. He turns into his own driveway two houses down. He parks. He does not, immediately, go inside. He sits for another six minutes.",
+      "text": "[shot:establish]He puts it back in drive. Rolls on down Meadowlark and turns into his own driveway two houses down. Parks. Doesn't go in. Sits there another six minutes.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/019.ogg"
     },
     {
       "t": "narrate",
-      "text": "His wife, at the kitchen window, is watching him through the sheer curtain. He knows she is watching him. He does not, yet, get out.",
+      "text": "His wife is at the kitchen window, watching him through the sheer curtain. He knows she's watching. He doesn't get out yet.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/020.ogg"
     },
     {
@@ -119,17 +119,17 @@
     },
     {
       "t": "narrate",
-      "text": "He gets out, eventually, at seven-fifty-two. He goes inside.",
+      "text": "Eventually he gets out. He goes inside.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/022.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert photographs]His wife has, on the counter, a fresh plate of cacciatore leftovers warmed in the microwave, a glass of red wine, and a small stack of photographs she has pulled, over the course of the afternoon, from the album in the hall closet.",
+      "text": "[shot:insert photographs]On the counter: last night's cacciatore warmed up, a glass of red, and a little stack of photographs she spent the afternoon pulling out of the album in the hall closet.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/023.ogg"
     },
     {
       "t": "narrate",
-      "text": "The photographs are of Sam, at various ages, from one through fourteen.",
+      "text": "Sam. One through fourteen.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/024.ogg"
     },
     {
@@ -140,49 +140,49 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert photographs]He sits at the counter. He eats. He looks at the photographs.",
+      "text": "[shot:insert photographs]He sits at the counter. He eats. He looks at the pictures and doesn't touch them.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/026.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "[mood:kitchen_practical][shot:closeup chief_miller]Hon. I'm going to be gone for a while, when this is over. I just want to be ready for that.",
+      "text": "[mood:kitchen_practical][shot:closeup chief_miller]It's done, hon. I told them we're fine. We're fine.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/027.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I know, love.",
+      "text": "Are we.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/028.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "You okay with that.",
+      "text": "We are if she stops.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/029.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "No.",
+      "text": "And if she doesn't?",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/030.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Okay.",
+      "text": "She will.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/031.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]But I'm okay with you doing what you need to do. That's different.",
+      "text": "[shot:closeup person]You don't know your daughter, Mike.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/032.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Yeah.",
+      "text": "I know her fine. She's mine.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/033.mp3"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He eats his pasta. From two houses down, over the faint thump of Jesse Henderson's garage band, the storm-damp evening in Harmony Creek Estates does its small settling.",
+      "text": "[shot:establish]He eats his pasta. Two houses down, under the thump of Jesse Henderson's garage band, the storm-damp evening in Harmony Creek Estates settles, the way it always does, like nothing's wrong.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/035.mp3"
     },
     {

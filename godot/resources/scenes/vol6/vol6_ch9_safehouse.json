@@ -99,7 +99,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Hi, Diego.",
+      "text": "Hi. Hi, Diego. Hi.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/018.mp3"
     },
@@ -135,7 +135,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]It's okay. I dreamed your hair was different too. You had longer hair in the dream. You looked like you were in a band.",
+      "text": "[shot:closeup person]It's okay. I dreamed about your hair too. It was long. You looked like you were in a band. Like, Jesse's band. No offense to Jesse.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/024.mp3"
     },
@@ -154,7 +154,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/027.mp3"
     },
@@ -187,7 +187,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "I know.",
+      "text": "I know. It felt like a year out here, too.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/032.mp3"
     },
@@ -206,14 +206,14 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Diego. That was Friday morning. About an hour before they got you out. I was at the Kwik Stop. I was at the counter. I — I did press my hand to my own forehead, in the bathroom on my break, because I had a headache.",
+      "text": "Diego. That was Friday morning. About an hour before they got you out. I was at the Kwik Stop, on my break, in the bathroom, with my hand on my own forehead because I had the worst headache of my life.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/035.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "And while I was pressing, I — I thought about you. I thought, I hope he can feel this. I didn't know — I don't know how to talk about this stuff yet. But I felt it go somewhere.",
+      "text": "And I was thinking about you. I was thinking, I hope he can feel this. Which is a crazy thing to think. I don't know how to talk about this stuff yet. But I felt it go somewhere.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/036.mp3"
     },
@@ -246,7 +246,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "There is a person — there is a man named Frasier Temple. He has imps. He sent the imp to you. Sam — I mean Maya — Maya is going to tell you all of this. There is a network. We are inside it. We are okay. You are okay. You are going to be okay.",
+      "text": "Okay. This is going to sound insane. There's a man named Frasier Temple. He has these things called imps, and he sent one to you. Maya's going to explain it — she's way better at it, she'll probably bring diagrams. There's a network. We're inside it. We're okay. You're okay. You're going to be okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/041.mp3"
     },
@@ -260,7 +260,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "You will. Soon. Not today. Today is just me.",
+      "text": "You will. Soon. Not today. Today's just me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/043.mp3"
     },
@@ -288,7 +288,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yes.",
+      "text": "Yes. Obviously. Yes.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/047.mp3"
     },
@@ -368,7 +368,7 @@
     },
     {
       "t": "narrate",
-      "text": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned them indefinitely — tells him about the imps.",
+      "text": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned her grandmother indefinitely — tells him about the imps.",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/062.mp3"
     },
     {

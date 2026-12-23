@@ -161,13 +161,14 @@ def build_shell():
     # on the wall's room face, glass in front of the frame (2026-09-24: frame and glass
     # were offset from the wall's CENTRE line — inside the wall, never visible)
     make_frame_ring("Window_E_Frame", (ROOM_W / 2.0 - 0.12, 3.5, 1.55),
-             (0.04, 1.80, 1.20), P.METAL_STEEL)
+             (0.04, 1.80, 1.20), P.METAL_STEEL,
+             trim={"room_dir": -1, "face_off": 0.02, "color": (0.88, 0.86, 0.80, 1.0)})   # (pass 820) a painted stool, casing, apron
     make_box("Window_E_Glass", (ROOM_W / 2.0 - 0.1425, 3.5, 1.55),
              (0.005, 1.70, 1.10), P.GLASS)
     # (2026-11-09) tied back at the sides: one 1.8 x 1.2 m panel hung
     # closed over the whole window, the garden view behind it never seen
     for cy_, nm in ((3.5 - 0.72, "Window_E_Curtain"), (3.5 + 0.72, "Window_E_Curtain_N")):
-        make_box(nm, (ROOM_W / 2.0 - 0.16, cy_, 1.55), (0.02, 0.36, 1.20), COL_CURTAIN_SAGE)
+        make_box(nm, (ROOM_W / 2.0 - 0.16, cy_, 1.58), (0.02, 0.36, 1.14), COL_CURTAIN_SAGE)   # (pass 820) to the stool, not through it
 
 
 def build_kitchen_island():

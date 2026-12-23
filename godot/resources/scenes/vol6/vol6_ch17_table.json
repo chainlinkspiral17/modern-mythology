@@ -35,37 +35,37 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:dawn_warm][shot:insert porch_light]Bianca is at the kitchen window at four forty-three when Don Geller's porch light comes on across the cul-de-sac.",
+      "text": "[trip:1.2][mood:dawn_warm][shot:insert porch_light]Bianca is at the kitchen window when Don Geller's porch light comes on across the cul-de-sac.",
       "voice": "assets/audio/voice/vol6_ch17_table/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "Don, this morning, is — by his light — on schedule. Five oh-two would be the on-time light. Four forty-three is eight minutes early. Bianca registers the eight minutes. She does not know what the eight minutes mean.",
+      "text": "Don's light usually comes on at five oh-two. This morning it's early. Bianca notices. She has no idea what it means.",
       "voice": "assets/audio/voice/vol6_ch17_table/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "She imagines, in the way she has been imagining small things about Don all summer from the kitchen window, that Don has, this morning, woken up eight minutes early for a reason she is not going to know. A dream. A dog.",
+      "text": "She imagines — the way she's been imagining small things about Don all summer from this window — that he woke early for a reason she'll never know. A dream. A dog.",
       "voice": "assets/audio/voice/vol6_ch17_table/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "A leg cramp. The fact of a sixty-some-year-old man's body waking him at the hour his body is going to wake him, which is, on some mornings, not the hour the alarm has been set for.",
+      "text": "A leg cramp. A sixty-something man's body waking him when it wants to, which some mornings isn't when the alarm says.",
       "voice": "assets/audio/voice/vol6_ch17_table/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "She thinks: I am going to remember this in a year.",
+      "text": "She thinks: I'm going to remember this in a year.",
       "voice": "assets/audio/voice/vol6_ch17_table/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "She thinks: I am going to remember the four forty-three Don-light, and the fact that it was, this morning, the first thing I wrote down in my head as I was waiting for Eileen to arrive.",
+      "text": "The early Don-light. The first thing I wrote down in my head this morning, waiting for Eileen.",
       "voice": "assets/audio/voice/vol6_ch17_table/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not, today, know why she is going to remember it.",
+      "text": "She doesn't know why she'll remember it.",
       "voice": "assets/audio/voice/vol6_ch17_table/012.mp3"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "t": "narrate",
-      "text": "She goes to the front door and opens it partway, because Eileen is going to arrive in seventeen minutes and Bianca has, as of Monday, decided that the door being open partway at five AM is the small welcome she is willing to extend without having to stand at the door itself to do the extending.",
+      "text": "She goes to the front door and leaves it open a crack, because Eileen's coming any minute, and on Monday Bianca decided that a door left open a crack at five in the morning is all the welcome she can manage without standing in it.",
       "voice": "assets/audio/voice/vol6_ch17_table/015.mp3"
     },
     {
@@ -96,17 +96,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup eileen]Eileen arrives at five oh-two.",
+      "text": "[shot:closeup eileen]Eileen arrives right on time.",
       "voice": "assets/audio/voice/vol6_ch17_table/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "She comes in without knocking. She is carrying the small French-press insulated coffee pot she had been threatening to bring on Monday and had, on Monday, forgotten.",
+      "text": "She comes in without knocking, carrying the insulated French press she's been threatening to bring since Monday and forgot on Monday.",
       "voice": "assets/audio/voice/vol6_ch17_table/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is also carrying a small tote bag with, visible at the top, what looks like two small jars of preserves and a loaf of something wrapped in foil.",
+      "text": "She's also got a tote bag with what look like two jars of preserves and a foil-wrapped loaf of something sticking out the top.",
       "voice": "assets/audio/voice/vol6_ch17_table/020.mp3"
     },
     {
@@ -119,14 +119,14 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I see.",
+      "text": "I can see that.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/022.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "The peach is from my neighbor — not Jim's side, the other side, Peggy, the one whose husband is dying. She has been canning since June. She's been bringing me jars. I can't eat them all. I'm going to start distributing. You get two. The other one is for Anita.",
+      "text": "The peach is from my neighbor — not Jim's side, the other side. Peggy. The one whose husband is dying. She's been canning since June and bringing me jars, and I can't eat them all, so I'm distributing. You get two. The other one's Anita's.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/023.mp3"
     },
@@ -140,33 +140,33 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah. Pancreatic. Six weeks, maybe two months. He's home. She's canning.",
+      "text": "Yeah. Pancreatic. Six weeks. Maybe two months. He's home. She's canning.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]Bianca does not, immediately, know what to say to this.",
+      "text": "[shot:establish_b]Bianca has no idea what to say to that.",
       "voice": "assets/audio/voice/vol6_ch17_table/026.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I know. I know. I'm telling you so you know.",
+      "text": "I know. I know. I'm just telling you so you know.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/027.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Peggy has been — Peggy is doing her version of what I was doing in February through June, which is keeping her hands moving because her hands are the only part of her that will still function. Mine was the sewing table list.",
+      "text": "Peggy's doing her version of what I did February through June — keeping her hands moving, because her hands are the only part of her that still works. Mine was the list in the sewing table.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/028.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Hers is the peach preserves. She is going to run out of peaches in about ten days and then she is going to be in a bad way. I am going to figure out what to do about that when I get there.",
+      "text": "Hers is peaches. She's going to run out of peaches in about ten days, and then she's going to be in a bad way, and I'll figure out what to do about that when I get there.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/029.mp3"
     },
@@ -180,21 +180,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/031.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You are — ",
+      "text": "You're —",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/032.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]I'm fine. Peggy's not my crisis. Peggy is the person across the fence. I am doing my version of what I can do. I bring you the jar.",
+      "text": "[shot:closeup person_b]I'm fine. Peggy's not my crisis. Peggy's the lady across the fence. I do what I can do. I bring you the jar.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/033.mp3"
     },
@@ -218,7 +218,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Anita's at six twenty?",
+      "text": "Anita's coming after her shift?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/037.mp3"
     },
@@ -243,17 +243,17 @@
     },
     {
       "t": "narrate",
-      "text": "The first hour is the first hour of the table as it has been for two sessions now.",
+      "text": "The first hour goes the way the first hour has gone for two sessions now.",
       "voice": "assets/audio/voice/vol6_ch17_table/041.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert french_press]Eileen has brought, in her French press, the coffee from the place on Magnolia that is, by Eileen's taste, better than what Bianca's Cuisinart produces.",
+      "text": "[shot:insert french_press]Eileen's French press holds coffee from the place on Magnolia, which is, by Eileen's taste, better than anything Bianca's Cuisinart can do.",
       "voice": "assets/audio/voice/vol6_ch17_table/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]The Cuisinart is still on, running its own pot on the counter in the small ambient hum of a household appliance that has been running on every morning of the past sixteen weeks. The two coffees coexist.",
+      "text": "[shot:insert coffee_maker]The Cuisinart's going anyway, running its own pot the way it has every morning for twelve weeks. The two coffees coexist. Nobody mentions it.",
       "voice": "assets/audio/voice/vol6_ch17_table/043.mp3"
     },
     {
@@ -263,17 +263,17 @@
     },
     {
       "t": "narrate",
-      "text": "Not the canning. Peggy herself. Peggy is, by Eileen's telling, sixty-eight. Peggy had been a teacher — elementary school, second grade, for thirty-one years at the same school in New Auburn. Peggy had retired three years ago.",
+      "text": "Not the canning — Peggy. Sixty-eight, by Eileen's telling. Second grade, thirty-one years, the same school in New Auburn. Retired three years ago.",
       "voice": "assets/audio/voice/vol6_ch17_table/045.mp3"
     },
     {
       "t": "narrate",
-      "text": "Peggy's husband is seventy-three and had been, until April, still working part-time at a hardware store in New Auburn.",
+      "text": "Her husband's seventy-three and was still working part-time at a hardware store in New Auburn until April.",
       "voice": "assets/audio/voice/vol6_ch17_table/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "Peggy and her husband had been, by Eileen's telling, the kind of couple who had been making the small plans retired couples make — a trip to the Pacific Northwest that had been on a calendar for eighteen months.",
+      "text": "They'd been making the plans retired couples make — a trip to the Pacific Northwest that had been on the calendar for eighteen months.",
       "voice": "assets/audio/voice/vol6_ch17_table/047.mp3"
     },
     {
@@ -289,7 +289,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]Did they go.",
+      "text": "[shot:closeup person]Did they go?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/050.mp3"
     },
@@ -303,7 +303,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Okay.",
+      "text": "Oh.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/052.mp3"
     },
@@ -315,14 +315,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I tell you because — ",
+      "text": "I'm telling you because —",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/054.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person_b]Eileen. I know why you're telling me. It's fine. Tell me.",
+      "text": "[shot:closeup person_b]Eileen. I know why. It's fine. Tell me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/055.mp3"
     },
@@ -334,14 +334,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]I tell you because you are — you are one of the two people in this town I can, right now, tell that kind of thing to without having to frame it. You are the first. Anita is the second.",
+      "text": "[shot:closeup person_b]I'm telling you because you're one of two people in this town I can tell that kind of thing to without dressing it up. You're the first. Anita's the second.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/057.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have not — I have not, in the years before this year, been a person who had a Peggy. And now I have a Peggy, and I can tell you, and you can hear it, and I can go on to the next thing. That is — that is what the table is for.",
+      "text": "Before this year I never had a Peggy. Now I have a Peggy, and I can tell you, and you can hear it, and I can go on to the next thing. That's — that's what the table is for.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/058.mp3"
     },
@@ -360,7 +360,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/061.mp3"
     },
@@ -391,35 +391,35 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Oh.",
+      "text": "Oh. And?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/066.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "He's going to ship it. Next week, he said. It's in his garage. He hasn't touched it since 2005. He said — he said he was glad I was asking, which was — that was a thing to hear from my brother.",
+      "text": "He's going to ship it. Next week, he says. It's been in his garage since 2005. He said he was glad I asked — which was a thing to hear from my brother.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/067.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Okay.",
+      "text": "Huh.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/068.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "So the radio is — the radio is coming. I don't know what I'm going to do with it yet.",
+      "text": "So the radio's coming. And I don't know what I'm going to do with it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/069.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]What are your options.",
+      "text": "[shot:closeup person_b]What are your options?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/070.mp3"
     },
@@ -438,56 +438,56 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "You like any of those.",
+      "text": "You like any of those?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/073.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I like the first one. I like the second one some days. I do not like the third one, not because giving it away would be wrong — because I am not, this year, in the mood to give anything away.",
+      "text": "I like the first one. I like the second one some days. I don't like the third — not because giving it away would be wrong. I'm just not, this year, in the mood to give anything away.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/074.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Fair.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/075.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]The fourth one is — it's the default. It's what most things do. They sit on shelves until somebody else, eventually, decides what to do with them.",
+      "text": "[shot:closeup person]The fourth one's the default. It's what most things do. They sit on a shelf until somebody else decides for them.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/076.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/077.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I'm not, I think, going to do the fourth one.",
+      "text": "I don't think I'm doing the fourth one.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/078.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Okay.",
+      "text": "Good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/079.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I'm going to do the first one for a year. And then, if I am, in a year, still thinking about the second one, I'll do it.",
+      "text": "I'm doing the first one for a year. And if in a year I'm still thinking about the second one, I'll do the second one.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/080.mp3"
     },
@@ -501,7 +501,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Thank you.",
+      "text": "Thank you. I've been practicing it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/082.mp3"
     },
@@ -518,7 +518,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup anita]Anita arrives at six twenty-one.",
+      "text": "[shot:closeup anita]Anita gets there a little after six.",
       "voice": "assets/audio/voice/vol6_ch17_table/085.mp3"
     },
     {
@@ -527,38 +527,38 @@
     },
     {
       "t": "narrate",
-      "text": "She comes in through the back door because she has walked over from her own house rather than driving, because Bianca's house is four streets from the Kowalskis' and Anita — who has, between the ER parking lot and Bianca's kitchen,",
+      "text": "She comes in the back, because she walked over instead of driving — Bianca's house is four streets from the Kowalskis', and Anita, who has already been in two enclosed spaces this morning between the ER parking lot and here,",
       "voice": "assets/audio/voice/vol6_ch17_table/086.mp3"
     },
     {
       "t": "narrate",
-      "text": "already been in two enclosed spaces this morning — had decided she wanted the small twenty-minute walk through the pre-dawn to get her body back under her own authority before she sat with other people again.",
+      "text": "wanted twenty minutes of walking in the dark to get her body back under her own management before she sat with anybody again.",
       "voice": "assets/audio/voice/vol6_ch17_table/087.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is in scrubs.",
+      "text": "She's in scrubs.",
       "voice": "assets/audio/voice/vol6_ch17_table/088.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is in the specific clean scrubs she had changed into at the hospital before coming off shift, which is what Anita does on nights she is coming directly somewhere rather than going home. Her ponytail is low and loose.",
+      "text": "The clean ones she changes into before she comes off shift, when she's going straight somewhere instead of home. Low, loose ponytail.",
       "voice": "assets/audio/voice/vol6_ch17_table/089.mp3"
     },
     {
       "t": "narrate",
-      "text": "She has, in her hand, a small white bakery bag.",
+      "text": "In her hand, a little white bakery bag.",
       "voice": "assets/audio/voice/vol6_ch17_table/090.mp3"
     },
     {
       "t": "narrate",
-      "text": "Bianca stands to greet her.",
+      "text": "Bianca gets up to greet her.",
       "voice": "assets/audio/voice/vol6_ch17_table/091.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Sit. I'll hug you after my coffee.",
+      "text": "Sit. I'll hug you after my coffee. I'm not a person yet.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/092.mp3"
     },
@@ -569,12 +569,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert french_press][sfx:vn_pour 0.35 @29%]Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
+      "text": "[shot:insert french_press][sfx:vn_pour 0.35 @29%]Anita goes straight to the coffee — Eileen's French press — and pours a cup. Two sugars and a splash of the half-and-half Bianca has kept in the fridge since Eileen's first visit.",
       "voice": "assets/audio/voice/vol6_ch17_table/094.mp3"
     },
     {
       "t": "narrate",
-      "text": "She drinks the first half of the cup standing at the counter, in the specific way an ER nurse drinks the first half of a coffee, which is fast and without registering the taste.",
+      "text": "She drinks the first half standing at the counter, the way an ER nurse drinks the first half of a coffee: fast, tasting nothing.",
       "voice": "assets/audio/voice/vol6_ch17_table/095.mp3"
     },
     {
@@ -585,13 +585,13 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Okay.",
+      "text": "Okay. Now I'm a person.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/097.mp3"
     },
     {
       "t": "narrate",
-      "text": "She hugs Bianca, briefly, and Eileen, longer.",
+      "text": "She hugs Bianca, quick, and Eileen, longer.",
       "voice": "assets/audio/voice/vol6_ch17_table/098.mp3"
     },
     {
@@ -609,28 +609,28 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]How was it.",
+      "text": "[shot:closeup person_b]How was it?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/101.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Two MVAs, a baby with a fever that turned out to be nothing, an old man who wanted his wife to come with him and she wouldn't — she's his second wife, she's thirty years younger, she was tired — and a kid who had gotten into his mother's oxy.",
+      "text": "Two MVAs, a baby with a fever that turned out to be nothing, an old man who wanted his wife to come back with him and she wouldn't — second wife, thirty years younger, tired — and a kid who got into his mother's oxy.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/102.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "The kid is going to be fine. His mother isn't.",
+      "text": "The kid's going to be fine. His mother isn't.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/103.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "How old.",
+      "text": "How old?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/104.mp3"
     },
@@ -651,7 +651,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Yep.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/107.mp3"
     },
@@ -663,21 +663,21 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Okay. Subject change. What are we doing this morning.",
+      "text": "Okay. Subject change. What are we doing this morning?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/109.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "We are sitting at a table. We are not fixing anything. We are not performing okay for each other. That is the table's rule.",
+      "text": "We're sitting at a table. We're not fixing anything. We're not performing okay for each other. Table rule.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/110.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Works for me. Bianca, did I see a peach jar on the counter?",
+      "text": "Works for me. Bianca, is that a peach jar on the counter?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/111.mp3"
     },
@@ -691,14 +691,14 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Peggy is the one whose husband is dying.",
+      "text": "Peggy's the one whose husband is dying.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/113.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]That's Peggy.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/114.mp3"
     },
@@ -711,13 +711,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert kolaches]She opens the bakery bag. Inside are three kolaches from the place on Alamosa that the ER staff has, for twenty years, agreed is the best kolache place in New Auburn. They are — she reports — one apricot, one cream cheese, one sausage.",
+      "text": "[shot:insert kolaches]She opens the bakery bag. Three kolaches from the place on Alamosa that the ER staff has agreed for twenty years is the best kolache place in New Auburn. One apricot, one cream cheese, one sausage, she reports.",
       "voice": "assets/audio/voice/vol6_ch17_table/116.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I got one of each. Y'all fight over them. I'm going to take the sausage because I don't care if I carry sausage smell into Ben's bedroom when I get home.",
+      "text": "I got one of each. Y'all fight over them. I'm taking the sausage, because I don't care if I carry sausage smell into Ben's bedroom when I get home.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/117.mp3"
     },
@@ -749,17 +749,17 @@
     },
     {
       "t": "narrate",
-      "text": "For about twenty minutes, the three of them do the thing that happens when the table becomes a three-person table for the first time, which is a certain amount of logistical small talk to calibrate the shape.",
+      "text": "For about twenty minutes the three of them do what a table does the first time it's three instead of two: small talk, calibrating the shape.",
       "voice": "assets/audio/voice/vol6_ch17_table/122.mp3"
     },
     {
       "t": "narrate",
-      "text": "Anita is the one who does most of the talking in this phase, because Anita is the newcomer to the room's established weather and is,",
+      "text": "Anita does most of it, because she's the new one in the room's weather and,",
       "voice": "assets/audio/voice/vol6_ch17_table/123.mp3"
     },
     {
       "t": "narrate",
-      "text": "in the way middle children do when they enter an unfamiliar room, calibrating by being the one who speaks first on most topics so that she can, by the speaking, test the room's rhythm.",
+      "text": "the way middle children do in an unfamiliar room, she tests the rhythm by being first to speak on nearly everything.",
       "voice": "assets/audio/voice/vol6_ch17_table/124.mp3"
     },
     {
@@ -769,27 +769,27 @@
     },
     {
       "t": "narrate",
-      "text": "She talks about Gracie, who is — she reports — one page away from finishing the sticker activity book and has announced to Bill that the finishing is going to be on Sunday and that there is going to be a small ceremony for which Bill is expected to supply cake.",
+      "text": "She talks about Gracie, who is — she reports — one page from finishing the sticker activity book, and has informed Bill the finishing will happen Sunday, at a small ceremony, for which Bill is expected to supply cake.",
       "voice": "assets/audio/voice/vol6_ch17_table/126.mp3"
     },
     {
       "t": "narrate",
-      "text": "She talks about Ben, briefly — Ben has been getting better at something he will not explain to me, which I gather has to do with his right foot. Coach K has, apparently, been the person making him get better at it.",
+      "text": "She talks about Ben, briefly: Ben's been getting better at something he won't explain to me, which I gather has to do with his right foot. Coach K has, apparently, been the one making him get better at it.",
       "voice": "assets/audio/voice/vol6_ch17_table/127.mp3"
     },
     {
       "t": "narrate",
-      "text": "I do not understand football. I have, for three weeks now, been listening to my son describe his coach with a small reverence I have not heard him use before for anyone. I am not going to interrogate it.",
+      "text": "I don't understand football. For three weeks I've been listening to my son talk about his coach with a reverence I have never heard him use for anybody. I am not going to interrogate it.",
       "voice": "assets/audio/voice/vol6_ch17_table/128.mp3"
     },
     {
       "t": "narrate",
-      "text": "I am going to let it happen.",
+      "text": "I'm going to let it happen.",
       "voice": "assets/audio/voice/vol6_ch17_table/129.mp3"
     },
     {
       "t": "narrate",
-      "text": "Bianca laughs at this. The laugh is the first laugh of the morning and the laugh is, by Anita's steer, exactly the laugh Anita had been going for.",
+      "text": "Bianca laughs. It's the first laugh of the morning, and it's exactly the laugh Anita was steering for.",
       "voice": "assets/audio/voice/vol6_ch17_table/130.mp3"
     },
     {
@@ -802,28 +802,28 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]Does Jim know football.",
+      "text": "[shot:closeup person]Does Jim even know football?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/132.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Jim played tight end in high school in Beaumont. Jim has not, in forty-two years, mentioned it. I found out in July when he said I want to take that kid to a game. I asked him how he knew which kid.",
+      "text": "Jim played tight end in high school in Beaumont. He has not mentioned it once in forty-two years. I found out in July when he said I want to take that kid to a game. I asked him which kid.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/133.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "He said your friend Anita's boy. I said you haven't met Ben. He said Maya told me about him.",
+      "text": "He said: your friend Anita's boy. I said: you haven't met Ben. He said: Maya told me about him.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/134.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "It turns out Jim and Maya have been, since June, having a specific small conversation in the basement when Maya comes by that neither of them has told anybody else about.",
+      "text": "Turns out Jim and Maya have been having a little conversation in the basement since June that neither of them has told anybody about.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/135.mp3"
     },
@@ -837,48 +837,48 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Maya comes by when she is passing between her grandmother's and your house. About once a week. She comes in the front.",
+      "text": "When she's passing between her grandmother's and your house. About once a week. Front door.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/137.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Jim, who as you know was in the basement mostly for the first few weeks of the summer, had been doing his small basement work and had one Tuesday in June heard Maya at the kitchen table with me and had come up and had — for the first time since April — said hello.",
+      "text": "Jim — who, you know, was mostly down in the basement the first weeks of the summer — heard Maya at the kitchen table with me one Tuesday in June, and came up, and for the first time since April said hello.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/138.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Maya had, that day, a very question about radios that her grandmother had mentioned that her grandfather had known how to do. Maya had asked me. I did not know. I had called Jim up.",
+      "text": "Maya had a very specific question that day about radios — something her grandmother said her grandfather used to know how to do. She asked me. I didn't know. I called Jim up.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/139.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Jim, who as you both know was a photographer and not a radio guy, had nonetheless known enough about the period to answer the small question. The conversation had gone on for about twelve minutes.",
+      "text": "Jim's a photographer, not a radio guy, but he knew enough about the period to answer it. They talked for about twelve minutes.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/140.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Maya had, the following Tuesday, come back with a second question. And a third. It has become a thing. Every Tuesday. Small things.",
+      "text": "The next Tuesday she came back with a second question. Then a third. Now it's a thing. Every Tuesday.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/141.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "A fifteen-minute basement conversation on some small technical question that is, every week, her grandfather-adjacent.",
+      "text": "Fifteen minutes in the basement on some little technical question that's always, somehow, grandfather-adjacent.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/142.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Bianca, at the table, registers — with a small private surprise — that she has not, until this minute, known about this.",
+      "text": "[shot:insert table]Bianca, at the table, realizes with a small private surprise that she hadn't known about any of this.",
       "voice": "assets/audio/voice/vol6_ch17_table/143.mp3"
     },
     {
@@ -891,7 +891,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/145.mp3"
     },
@@ -905,7 +905,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I know. I didn't want to — I didn't want to make it a thing. It's Jim and Maya's thing. I wasn't — I wasn't sure whether to tell you even now. But the kolaches made me feel generous.",
+      "text": "I know. I didn't want to make it a thing — it's Jim and Maya's thing. I wasn't even sure I should tell you now. But the kolaches made me feel generous.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/147.mp3"
     },
@@ -923,7 +923,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup anita]At seven oh-six Anita says: \"My mother.\"",
+      "text": "[shot:closeup anita]Then, out of nowhere, Anita says: \"My mother.\"",
       "voice": "assets/audio/voice/vol6_ch17_table/150.mp3"
     },
     {
@@ -934,28 +934,28 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "My mother is eighty-one. She is in Pharr. I have not been down to see her since March. I have been thinking — I have been thinking, the past two weeks, that I should drive down in September. For a weekend. Not to do anything.",
+      "text": "My mother's eighty-one. She's in Pharr. I haven't been down to see her since March. I've been thinking, the past two weeks, that I should drive down in September. For a weekend. Not to do anything.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/152.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Just to sit with her. She is not — she is not sick. She is fine. She is eighty-one.",
+      "text": "Just to sit with her. She's not sick. She's fine. She's eighty-one.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/153.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "She has been eighty-one in the specific way eighty-one is for a woman who has been running a house with six kids' worth of ongoing gravity for fifty years, and she is now, at eighty-one, finally, by her own report, tired.",
+      "text": "She's eighty-one the way a woman is who ran a house with six kids' worth of gravity for fifty years — and now, by her own report, she's finally tired.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/154.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "How many of you are there.",
+      "text": "How many of you are there?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/155.mp3"
     },
@@ -969,56 +969,56 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Six, Jesus.",
+      "text": "Six. Jesus.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/157.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Four girls, two boys. I am the third girl. Middle of the middle, my mother used to call me, because I am also the third of six total.",
+      "text": "Four girls, two boys. I'm the third girl. Middle of the middle, my mother used to call me, because I'm also the third of six.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/158.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "The math is — the math is that I was the one whose name got said when my mother had run out of names, which was every time my mother had run out of names, which was most days.",
+      "text": "Which means I was the name that got said when my mother ran out of names. Which was most days.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/159.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "There is a specific small thing that happens to the third of six that does not, generally, happen to the first or the second or the last. The specific small thing is you learn to move without waiting to be called.",
+      "text": "There's a thing that happens to the third of six that doesn't happen to the first or the second or the last. You learn to move without waiting to be called.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/160.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/161.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Yeah. Which. Is useful in the ER. Is also why Bill, about ten years ago, stopped trying to keep me from jumping out of the car at accidents on the highway.",
+      "text": "Yeah. Which is useful in the ER. It's also why Bill, about ten years ago, quit trying to keep me from jumping out of the car at wrecks on the highway.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/162.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You jump out of the car at accidents.",
+      "text": "You jump out of the car at wrecks.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/163.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Yeah.",
+      "text": "I do.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/164.mp3"
     },
@@ -1032,7 +1032,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Mm-hm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/166.mp3"
     },
@@ -1046,28 +1046,28 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Not much to tell. I have been an ER nurse since 1997. I have, in my trunk, a small go-bag — gloves, a compact trauma kit, a reflective vest, a headlamp, a pair of trauma shears. The bag has been in my trunk since 2011.",
+      "text": "Not much to tell. I've been an ER nurse since 1997. In my trunk there's a little go-bag — gloves, a compact trauma kit, a reflective vest, a headlamp, trauma shears. It's been in my trunk since 2011.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/168.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "When I see a wreck on the side of the road that has happened within the last few minutes and where no first responders are yet on scene, I stop. I get out. I do what I can do for the first ten minutes.",
+      "text": "When I see a wreck that just happened, and nobody's on scene yet, I stop. I get out. I do what I can for the first ten minutes.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/169.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Then an ambulance arrives and I hand off and I go back to my car. I have, by rough count, done this fourteen times in fifteen years. Of the fourteen, eleven of the people I stopped for lived.",
+      "text": "Then the ambulance comes and I hand off and I go back to my car. By rough count I've done it fourteen times in fifteen years. Of the fourteen, eleven of them lived.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/170.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Of the three who didn't, two would not have lived regardless and one — one, I think, would have had a better chance if I had been two minutes earlier, but I was not, and the two minutes were not mine to have, and I have — I have made my peace with that one.",
+      "text": "Of the three who didn't, two wouldn't have lived regardless. And one — one, I think, would've had a better chance if I'd been two minutes earlier. I wasn't. The two minutes weren't mine to have. I've made my peace with that one.",
       "expr": "serious",
       "voice": "assets/audio/voice/vol6_ch17_table/171.mp3"
     },
@@ -1086,42 +1086,42 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/174.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Does Ben know about the go-bag.",
+      "text": "Does Ben know about the go-bag?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/175.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Ben has known about the go-bag since he was nine. Ben found it in the trunk when we were loading up for a family trip. He asked what it was. I told him. He has not, since, mentioned it to me.",
+      "text": "Ben's known since he was nine. He found it in the trunk when we were loading up for a trip. He asked what it was. I told him. He's never mentioned it since.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/176.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Bill knows.",
+      "text": "And Bill knows.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/177.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Bill knows. Bill has, twice, asked me to leave it at home. I said I would. I lied both times. By the third conversation Bill had stopped asking.",
+      "text": "Bill knows. Twice he asked me to leave it at home. I said I would. I lied both times. By the third time he quit asking.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/178.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Bill and I have, since, been in the agreement we are in, which is that he does not ask me to stop, and I do not make the stopping a thing.",
+      "text": "Since then we've had our arrangement: he doesn't ask me to stop, and I don't make the stopping a thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/179.mp3"
     },
@@ -1135,42 +1135,42 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "I am telling you because we are at the four-thirty table and the four-thirty table does not perform okay for each other.",
+      "text": "I'm telling you because this is the four-thirty table, and the four-thirty table doesn't perform okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/181.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I am also telling you because it is relevant to the small thing I have been thinking about, which is driving down to Pharr in September. My mother, when I tell her about the bag — which I have, twice — laughs.",
+      "text": "I'm also telling you because it's tangled up in the thing I've been chewing on — driving down to Pharr in September. My mother, when I tell her about the bag — and I have, twice — laughs.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/182.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "She laughs in the specific way a woman who raised six kids on a farm in the Valley laughs at a daughter who has become an ER nurse and has a go-bag in her trunk. The laugh is not dismissive.",
+      "text": "She laughs the way a woman who raised six kids on a farm in the Valley laughs at a daughter who grew up to be an ER nurse with a go-bag in her trunk. It's not dismissive.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/183.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "The laugh is — the laugh is recognition. My mother recognizes me. Her middle-of-the-middle. She has always recognized me.",
+      "text": "It's recognition. My mother recognizes me. Her middle of the middle. She always has.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/184.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "The recognition is the thing I have, since I left the Valley in 1993, been getting from my mother, and I have been, this summer, thinking that I have not been down to see her enough in the past year, and that I should go in September,",
+      "text": "That recognition is the thing I've been getting from her since I left the Valley in 1993, and this summer I keep thinking I haven't been down enough this year, and that I should go in September,",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/185.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "because she is eighty-one and the next year and the year after that are going to be the specific years where the math of how many visits I have left starts to become the kind of math I do not want to do.",
+      "text": "because she's eighty-one, and the next year and the year after are the years where the math of how many visits I have left turns into math I don't want to do.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/186.mp3"
     },
@@ -1184,7 +1184,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Yeah.",
+      "text": "Yeah. I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/188.mp3"
     },
@@ -1198,7 +1198,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "[shot:closeup person]I'm taking Gracie. Not Ben. Ben is in football. Ben cannot be spared. Gracie has been asking. Gracie has not seen my mother since Christmas.",
+      "text": "[shot:closeup person]I'm taking Gracie. Not Ben — Ben's got football, Ben cannot be spared. Gracie's been asking. Gracie hasn't seen my mother since Christmas.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/190.mp3"
     },
@@ -1212,7 +1212,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Yeah.",
+      "text": "It is.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/192.mp3"
     },
@@ -1224,7 +1224,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "What is the thing each of you has been thinking about. I have given mine.",
+      "text": "Okay. What's the thing each of you has been chewing on? I gave you mine.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/194.mp3"
     },
@@ -1236,14 +1236,14 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]Am I going first or is Bianca.",
+      "text": "[shot:closeup person_b]Am I going first, or Bianca?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/196.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "You go. I did mine for Eileen earlier. I'll do it again for you after.",
+      "text": "You go. I already did mine for Eileen. I'll do it again for you after.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/197.mp3"
     },
@@ -1255,21 +1255,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Mine is — mine is smaller than Anita's.",
+      "text": "Mine's smaller than Anita's.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/199.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Everything is smaller than Anita's. I am the middle of six.",
+      "text": "Everything's smaller than Anita's. I'm the middle of six.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/200.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I am, generally, in any room, the one whose thing is either the biggest or the smallest, because the middle in a farm family does not do the medium thing, the medium thing is handled by the older ones, I was raised to go to the edges.",
+      "text": "In any room I'm the one whose thing is either the biggest or the smallest, because in a farm family the middle doesn't do the medium thing — the older ones handle the medium thing. I was raised to go to the edges.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/201.mp3"
     },
@@ -1288,84 +1288,84 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Okay. Mine is — I have been, for twenty-six years, the person in my household who makes things function. I have not, in those twenty-six years, had a specific small thing that was mine.",
+      "text": "Okay. Mine is — for twenty-six years I've been the person in my house who makes things work. And in twenty-six years I haven't had one small thing that was just mine.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/204.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I did — I had a garden, for a while, in the early 2000s, but the garden was also, in the way of gardens, for the house.",
+      "text": "I had a garden, for a while, early two-thousands, but a garden's also, the way gardens are, for the house.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/205.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I had a book club that met once a month from 2007 to 2014 that was closer to mine, but then Jim's father got sick and I dropped out and I didn't pick it back up.",
+      "text": "I had a book club once a month from 2007 to 2014 that was closer to mine. Then Jim's father got sick and I dropped out and never picked it back up.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/206.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have — I have been thinking, since June, that Jim is doing a thing that is, right now, only his — the photography class, the camera is his again. He has a thing.",
+      "text": "And since June I've been thinking that Jim has a thing right now that's only his — the photography class. The camera's his again. He has a thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/207.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "And I have been thinking — I have been thinking that I would like to also have a thing. I do not, yet, know what the thing is.",
+      "text": "And I'd like to have a thing too. I don't know what it is yet.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/208.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have been considering — and I want you both to understand that I have been holding this question for two months and I have not yet told Jim — I have been considering taking up the piano again.",
+      "text": "I've been considering — and understand I've been holding this for two months and haven't told Jim — taking up the piano again.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/209.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person]You play piano.",
+      "text": "[shot:closeup person]You play piano?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/210.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I played piano. I played through high school. I had a teacher. I had a — I had a small talent, not enough to go to conservatory, but enough that I played other people's weddings for a hundred dollars apiece through college.",
+      "text": "Played. Through high school. I had a teacher. I had a small talent — not conservatory, but enough to play other people's weddings for a hundred dollars apiece all through college.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/211.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I stopped when I had Jesse. I have not touched one in twenty years.",
+      "text": "I stopped when I had Jesse. I haven't touched one in seventeen years.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/212.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "You have one in the house.",
+      "text": "You've got one in the house.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/213.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have the piano from my mother that has been in the den under a cover since 2006. It is out of tune. The tuning is maybe two hundred dollars. The lessons are — the lessons I would want are harder to find in New Auburn.",
+      "text": "I've got my mother's piano, under a cover in the den since 2006. It's out of tune. The tuning's maybe two hundred dollars. The lessons I'd want are harder to find in New Auburn.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/214.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "I have been thinking I would take a drive into Austin once a week for a proper teacher.",
+      "text": "I've been thinking I'd drive into Austin once a week for a real teacher.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/215.mp3"
     },
@@ -1379,21 +1379,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup person_b]Yeah. I'm going to. I think. I am going to tell Jim in the next two weeks. I wanted — I wanted to tell you both first. Because — because I needed to hear myself say it out loud to two other people before I said it to my husband.",
+      "text": "[shot:closeup person_b]Yeah. I'm going to. I think. I'm telling Jim in the next two weeks. I wanted to tell you both first — I needed to hear myself say it out loud to two people before I said it to my husband.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/217.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "That is the thing the table is for.",
+      "text": "That's what the table's for.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/218.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Eileen. The piano is — the piano is a wonderful thing.",
+      "text": "Eileen. The piano is a wonderful thing.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch17_table/219.mp3"
     },
@@ -1407,7 +1407,7 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "Two hundred bucks for the tune-up is a bargain. I know a guy. I'll text you.",
+      "text": "Two hundred for a tune-up is a steal. I know a guy. I'll text you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/221.mp3"
     },
@@ -1433,7 +1433,7 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Mine is the radio.",
+      "text": "Mine's the radio.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/225.mp3"
     },
@@ -1454,49 +1454,49 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "He died in 2003 at the workbench with an unfinished project in front of him that had been for my brother's son. My brother finished the project. My nephew is — my nephew is in his thirties now, in Houston.",
+      "text": "He died in 2003 at the workbench with an unfinished project in front of him — for my brother's son. My brother finished it. My nephew's in his thirties now, in Houston.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/228.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "The radio my father was working on ended up in my brother's garage and has been there since 2005. I called Monday. I asked Carlos if I could have it. He said yes. It's coming next week.",
+      "text": "The radio my father was working on ended up in my brother's garage, and it's been there since 2005. I called Monday and asked Carlos if I could have it. He said yes. It's coming next week.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/229.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "[shot:closeup person]You going to fix it.",
+      "text": "[shot:closeup person]You going to fix it?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/230.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Maybe. Not soon. I am going to put it on a shelf and look at it for a year and decide.",
+      "text": "Maybe. Not soon. I'm going to put it on a shelf and look at it for a year and decide.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/231.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Do you know how to fix a radio.",
+      "text": "Do you know how to fix a radio?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/232.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "No. I knew, at six, the names of the parts. I have not — I have not done anything with that in forty-two years.",
+      "text": "No. At six I knew the names of the parts. I haven't done anything with that in fifty-four years.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/233.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Why is the radio the thing.",
+      "text": "Why's the radio the thing?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/234.mp3"
     },
@@ -1508,14 +1508,14 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Because my father — my father did a thing, every Saturday morning of my childhood, which was to go to the workbench and lay out the parts on a white cloth and sit in front of them and take, on most Saturdays, four hours to fix one radio.",
+      "text": "Because my father did a thing every Saturday morning of my childhood: he'd go to the workbench and lay the parts out on a white cloth and sit in front of them and take, most Saturdays, four hours to fix one radio.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/236.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "He was not, in his life, a man who did a lot that was only his. He had a job he was fine at. He had a wife who was, by all accounts, the love of his life. He had six kids —",
+      "text": "He wasn't a man who had a lot that was only his. He had a job he was fine at. He had a wife who was, by every account, the love of his life. He had six kids —",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/237.mp3"
     },
@@ -1564,14 +1564,14 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "I did not know that.",
+      "text": "I didn't know that.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/244.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "[shot:closeup person_b]It has not — it has not come up. Three of my four older siblings are in Lubbock. Carlos is in Arizona. I am here. We are not — we are not close. We are fine. We talk at holidays. But we are not close.",
+      "text": "[shot:closeup person_b]It hasn't come up. Three of my four older ones are in Lubbock. Carlos is in Arizona. I'm here. We're not close. We're fine — we talk at holidays. But we're not close.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/245.mp3"
     },
@@ -1585,21 +1585,21 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Anyway. My father had his four hours on Saturdays. He had, by the end of those four hours, a working radio. I have been thinking, since Monday, that I have not, in my adult life, had a four-hour-on-a-Saturday thing.",
+      "text": "Anyway. My father had his four hours on Saturdays. And at the end of the four hours he had a working radio. And since Monday I've been thinking that in my whole adult life I've never had a four-hours-on-a-Saturday thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/247.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I don't, honestly, know that I want the radio to be that. I want the radio to be on the shelf so that, every time I see it, I remember that my father had a four-hour-on-a-Saturday thing, and that I — might. If I decide to.",
+      "text": "I don't honestly know that I want the radio to be that. I want it on the shelf so every time I see it I remember my father had a four-hours-on-a-Saturday thing — and that I might. If I decide to.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/248.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "And that the not-deciding is its own decision, and that if I sit with the radio for a year without touching it, I will learn something about what I actually want the four hours to be for.",
+      "text": "And that not deciding is its own decision, and if I sit with the radio a year without touching it, I'll learn something about what I actually want the four hours to be for.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/249.mp3"
     },
@@ -1613,7 +1613,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Bianca. You are the fifth of six and you did not mention it.",
+      "text": "Bianca. You're the fifth of six and you never mentioned it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/251.mp3"
     },
@@ -1627,21 +1627,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "You told me you were from Lubbock. You did not tell me there were five other of you.",
+      "text": "You told me you were from Lubbock. You didn't tell me there were five more of you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/253.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah. I don't — I don't lead with it. I left in 1985. The Lubbock part of me is — the Lubbock part of me is at the back of the house. The radio is the front of the house, Texas-wise.",
+      "text": "I don't lead with it. I left in 1985. The Lubbock part of me is at the back of the house. The radio is — the radio's the front of the house, Texas-wise.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/254.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "The middle-of-the-middle daughter from a six-kid farm family in the Valley and the fifth-of-six daughter from Lubbock are at the same four-thirty table in mid-August drinking coffee from the place on Magnolia.",
+      "text": "So the middle of the middle from a six-kid farm family in the Valley and the fifth of six from Lubbock are at the same four-thirty table in the middle of August, drinking coffee from the place on Magnolia.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/255.mp3"
     },
@@ -1662,7 +1662,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The laughter, in the kitchen, is the loudest sound the room has produced this morning.",
+      "text": "[shot:establish]The laughing is the loudest the kitchen has been all morning.",
       "voice": "assets/audio/voice/vol6_ch17_table/259.mp3"
     },
     {
@@ -1673,12 +1673,12 @@
     },
     {
       "t": "narrate",
-      "text": "Sam comes downstairs at seven thirty-four.",
+      "text": "Sam comes downstairs a little after seven-thirty.",
       "voice": "assets/audio/voice/vol6_ch17_table/261.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is in her Kwik Stop polo. She is carrying her backpack. She has, Bianca registers, the specific clean morning face of a seventeen-year-old who has, this Friday, slept better than she has been sleeping.",
+      "text": "In her Kwik Stop polo, backpack on, and — Bianca notices — with the clean morning face of a seventeen-year-old who, for once, actually slept.",
       "voice": "assets/audio/voice/vol6_ch17_table/262.mp3"
     },
     {
@@ -1694,35 +1694,35 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Hi.",
+      "text": "Oh. Hi. There are — a lot of people.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/266.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Hi, Sammy. Eileen and Anita are here.",
+      "text": "Hi, Sammy. You know Eileen. And this is Anita.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/266.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I see. Hi, Eileen. Hi, Anita.",
+      "text": "Hi, Eileen. Hi, Anita. Is this — is this a coven? It's okay if it's a coven.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/268.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Morning, sweetheart.",
+      "text": "Morning, sweetheart. It's a table.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/268.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Sam. Ben said you helped a couple with a broken-down Peugeot at the Kwik Stop yesterday.",
+      "text": "Sam. Ben says you helped a couple with a broken-down Peugeot at the Kwik Stop yesterday.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/269.mp3"
     },
@@ -1734,59 +1734,59 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Ben knows about that?",
+      "text": "Ben knows about that? How does Ben know about that?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/272.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Maya told him. I don't know who told her. Small town, kid.",
+      "text": "Maya told him. Don't know who told her. Small town, kid.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/272.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah. I helped them a little. Gave them — gave them a twenty.",
+      "text": "I helped them a little. Gave them a — gave them a twenty.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/274.mp3"
     },
     {
       "t": "narrate",
-      "text": "Anita, in the specific way Anita has of knowing when a kid is rounding a number down, says: \"A twenty. Uh-huh.\"",
+      "text": "Anita, who always knows when a kid is rounding a number down, says: \"A twenty. Uh-huh.\"",
       "voice": "assets/audio/voice/vol6_ch17_table/274.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay, maybe more than a twenty.",
+      "text": "Okay, maybe more than a twenty. Maybe significantly more than a twenty.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/276.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Sam. For what it's worth. Coming from the ER, where I have seen many versions of many people on the worst day of their lives: it is usually the right thing to give the money. Not always. Usually. You have a good read. Trust the read.",
+      "text": "Sam. For what it's worth, from the ER, where I've seen a lot of people on the worst day of their lives: it's usually the right call to give the money. Not always. Usually. You've got a good read. Trust the read.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/276.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert doorway]Sam, at the doorway, does not, immediately, respond.",
+      "text": "[shot:insert doorway]Sam, in the doorway, doesn't say anything right away.",
       "voice": "assets/audio/voice/vol6_ch17_table/277.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Thanks, Anita.",
+      "text": "...Thanks, Anita.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/279.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "Get to work. Have a good Friday. The table is ongoing. Next time you are down at the right hour on a right morning, you are welcome.",
+      "text": "Go on. Have a good Friday. The table's ongoing. If you're ever down at the right hour on the right morning, you're welcome.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/279.mp3"
     },
@@ -1803,13 +1803,13 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "Okay. Bye. Love you. Bye.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/283.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pour 0.35]Sam pours herself coffee. She puts the coffee in a travel mug. She kisses her mother on the temple. She says goodbye to Eileen and Anita. She leaves out the front door.",
+      "text": "[sfx:vn_pour 0.35]Sam pours coffee into a travel mug, kisses her mother on the temple, says goodbye to Eileen and Anita, and goes out the front.",
       "voice": "assets/audio/voice/vol6_ch17_table/283.mp3"
     },
     {
@@ -1829,21 +1829,21 @@
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I did not know Anita was going to know about the Peugeot.",
+      "text": "I didn't know Anita was going to know about the Peugeot.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/287.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I didn't know I was going to know either. Ben mentioned it at dinner last night. He had heard it from Maya. I filed it. I figured I would not bring it up with you unless I could bring it up to Sam first. Your kid handled it well.",
+      "text": "Neither did I. Ben mentioned it at dinner last night — he heard it from Maya. I filed it. I figured I wouldn't bring it up with you unless I'd brought it up to Sam first. Your kid handled it well.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/288.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "She did.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/289.mp3"
     },
@@ -1862,20 +1862,20 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "I'm telling you because Bill and I have been watching her at our house for the past two months when she comes by.",
+      "text": "I'm telling you because Bill and I have been watching her at our house for two months, when she comes by.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/292.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "She has the specific small thing on her face that kids have the summer before their senior year when they have already, in their heads, left. She has not told you. You already know. I am only confirming what you already know.",
+      "text": "She's got the thing on her face kids get the summer before senior year, when in their heads they've already left. She hasn't told you. You already know. I'm only confirming it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/293.mp3"
     },
     {
       "t": "narrate",
-      "text": "Bianca does not, immediately, respond.",
+      "text": "Bianca doesn't answer right away.",
       "voice": "assets/audio/voice/vol6_ch17_table/294.mp3"
     },
     {
@@ -1888,21 +1888,21 @@
     {
       "t": "say",
       "char": "Anita",
-      "text": "She is going to be fine. You are going to be fine. The transition is the transition. It is not the thing. It is the transition that happens before the thing.",
+      "text": "She's going to be fine. You're going to be fine. The transition's the transition. It isn't the thing. It's what happens before the thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/296.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/297.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Ladies. Are we having a moment.",
+      "text": "Ladies. Are we having a moment?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/298.mp3"
     },
@@ -1916,7 +1916,7 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Good. We are having them about once an hour now. I want to track. We are up to the rate a table like this should be having them at. I want that documented.",
+      "text": "Good. That's about one an hour now. I want it documented. We're up to the rate a table like this is supposed to have them.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/300.mp3"
     },
@@ -1946,20 +1946,20 @@
     },
     {
       "t": "narrate",
-      "text": "At seven fifty-two Anita stands.",
+      "text": "A little before eight, Anita stands up.",
       "voice": "assets/audio/voice/vol6_ch17_table/306.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I have to go home. Bill is going to be up and Gracie is going to be up and Daisy is going to need to be let out and my body is going to shut down in about ninety minutes. I am going to take my peach jar. I am going to go home.",
+      "text": "I have to go home. Bill's going to be up and Gracie's going to be up and Daisy's going to need to be let out and my body's going to shut down in about ninety minutes. I'm taking my peach jar. I'm going home.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/307.mp3"
     },
     {
       "t": "say",
       "char": "Anita",
-      "text": "I am going to sleep until two. Bianca. Thank you for the morning.",
+      "text": "I'm sleeping until two. Bianca. Thank you for the morning.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/308.mp3"
     },
@@ -1970,7 +1970,7 @@
     },
     {
       "t": "narrate",
-      "text": "She hugs Anita. The hug is the kind of hug two women have when they have, in the past three hours, moved a thing between them from one register to another.",
+      "text": "She hugs Anita — the kind of hug two women have when something between them has moved, in the last three hours, from one register to another.",
       "voice": "assets/audio/voice/vol6_ch17_table/310.mp3"
     },
     {
@@ -1980,12 +1980,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert jar]Anita takes her peach jar and her scrubs and her empty kolache bag and her tote and she leaves out the back door, because that is the way she came in, and because she has, at seven fifty-two in mid-August,",
+      "text": "[shot:insert jar]Anita takes her peach jar and her empty kolache bag and her tote and goes out the back, because that's how she came in, and because it's a good morning for it —",
       "voice": "assets/audio/voice/vol6_ch17_table/312.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]the small walk home through the four streets of the subdivision at the hour when the sprinklers are just starting their Friday cycle and the morning light is just beginning to be the morning light.",
+      "text": "[shot:insert window]the walk home through four streets of the subdivision right when the sprinklers start their Friday cycle and the light is just starting to be morning light.",
       "voice": "assets/audio/voice/vol6_ch17_table/313.mp3"
     },
     {
@@ -2015,21 +2015,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup eileen]She is. She is the right amount. I have been — I have been sitting with her for eight months at various tables and I had not known, until this morning, about the go-bag.",
+      "text": "[shot:closeup eileen]She is. She's the right amount. I've been sitting with her for eight months at various tables and I didn't know, until this morning, about the go-bag.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/318.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I had not known about any of it.",
+      "text": "I didn't know about any of it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/319.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "No.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/320.mp3"
     },
@@ -2043,21 +2043,21 @@
     {
       "t": "say",
       "char": "Eileen",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/322.mp3"
     },
     {
       "t": "say",
       "char": "Bianca",
-      "text": "I am, I think, going to have Eileen and Anita at this table once a week for the rest of the summer.",
+      "text": "I think I'm going to have you and Anita at this table once a week for the rest of the summer.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/323.mp3"
     },
     {
       "t": "say",
       "char": "Eileen",
-      "text": "[shot:closeup eileen]Yeah. I was — I was going to propose that.",
+      "text": "[shot:closeup eileen]Yeah. I was going to propose that.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch17_table/324.mp3"
     },
@@ -2099,12 +2099,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]At eight eleven Eileen leaves.",
+      "text": "[shot:establish_b]Eileen leaves a little after eight.",
       "voice": "assets/audio/voice/vol6_ch17_table/331.mp3"
     },
     {
       "t": "narrate",
-      "text": "The kitchen, at eight eleven, smells of three kinds of coffee and three kinds of kolache and the small residual warmth of three women who have, for a little under four hours, been at a table.",
+      "text": "The kitchen smells like three kinds of coffee and three kinds of kolache and the leftover warmth of three women who sat at one table for almost four hours.",
       "voice": "assets/audio/voice/vol6_ch17_table/332.mp3"
     },
     {
@@ -2114,12 +2114,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]She rinses them. She puts them in the dishwasher. She wipes the table.",
+      "text": "[shot:insert table]She rinses them, loads the dishwasher, wipes the table.",
       "voice": "assets/audio/voice/vol6_ch17_table/334.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert loaf]She puts the peach jar on the counter beside the loaf of whatever Eileen had brought wrapped in foil, which Bianca had, during the morning, forgotten to ask about and which she now, opening the foil, discovers is a small cinnamon coffee cake from the bakery Eileen had mentioned.",
+      "text": "[shot:insert loaf]She sets the peach jar on the counter next to the foil-wrapped loaf Eileen brought, which Bianca forgot to ask about all morning and which turns out, when she opens the foil, to be a little cinnamon coffee cake from the bakery Eileen mentioned.",
       "voice": "assets/audio/voice/vol6_ch17_table/335.mp3"
     },
     {

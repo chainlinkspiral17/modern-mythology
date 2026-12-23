@@ -20,6 +20,10 @@ extends RefCounted
 
 const ROSTER := "res://tools/meshy_roster.json"
 const ART_ROOT := "res://assets/art/hero/"
+# (2026-12-21, the user: "table of elements needs the elements, not just the
+# table.") a chart whose point is its text is DRAWN from data
+# (tools/art_drawn.py, tracked in git) and wins over a generated picture
+const DRAWN_ROOT := "res://assets/art/drawn/"
 const EXTS: Array[String] = [".png", ".jpg", ".jpeg", ".webp"]
 const LIFT := 0.002          # off the surface, so the quad never fights it
 ## (2026-11-09) ART CLARITY. The render layer of each picture's white twin,
@@ -318,8 +322,16 @@ static func _why_missing(stem: String) -> String:
 
 
 static func _texture(stem: String) -> Texture2D:
+	for root: String in [DRAWN_ROOT, ART_ROOT]:
+		var t: Texture2D = _texture_in(root, stem)
+		if t != null:
+			return t
+	return null
+
+
+static func _texture_in(root: String, stem: String) -> Texture2D:
 	for ext: String in EXTS:
-		var path: String = ART_ROOT + stem + ext
+		var path: String = root + stem + ext
 		if ResourceLoader.exists(path):
 			var res: Resource = load(path)
 			var t: Texture2D = res as Texture2D

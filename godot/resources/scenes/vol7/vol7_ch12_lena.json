@@ -39,40 +39,40 @@
    "t": "show"
   },
   {
-   "text": "[mood:day_bright]He pulled into Smolvud at nine forty.",
+   "text": "[mood:day_bright]He got back into Smolvud a little before ten.",
    "t": "narrate"
   },
   {
-   "text": "He drove to Lena's apartment first. The hexagon was complete. The crow was speaking. The figure had been on the stack. The leak was — by his read of it on the drive back — no longer leaking only into bodies and counts and dreams.",
+   "text": "He drove to Lena's first. The hexagon was complete. The crow was talking. The figure had been on the stack. And the leak — he'd worked it out on the drive back — wasn't leaking only into bodies and counts and dreams anymore.",
    "t": "narrate"
   },
   {
-   "text": "The leak was making things now. The substrate had carved a bowl yesterday in the basement of Kestrel Mountain. The leak was finished with the interior. The leak was working at the scale of objects.",
+   "text": "It was making things now. Yesterday the substrate had carved a bowl in the basement of Kestrel Mountain. It was done with the inside of people. It was working at the scale of objects.",
    "t": "narrate"
   },
   {
-   "text": "[sfx:vn_stairs 0.4 @81%]He parked in front of The Salty Tome. He took the canvas bag with him. He left the crow on the dashboard with the window cracked. He went up the stairs. He knocked.",
+   "text": "[sfx:vn_stairs 0.4 @81%]He parked in front of The Salty Tome, took the canvas bag, left the crow on the dashboard with the window cracked, went up the stairs, and knocked.",
    "t": "narrate"
   },
   {
-   "text": "[view:lena_apartment][shot:closeup lena]Lena opened. She was in the work clothes from the Daily Grind morning shift. The boots were by the door, the apron was over the back of the kitchen chair, the kettle was on the stove. She was, by what he could read of her face, glad to see him.",
+   "text": "[view:lena_apartment][shot:closeup lena]Lena opened the door still in her clothes from the morning shift — boots by the door, apron over the back of the kitchen chair, kettle on. She looked glad it was him. Then she saw his face and stopped looking glad.",
    "t": "narrate"
   },
   {
    "char": "lena",
-   "text": "Finn.",
+   "text": "Finn. Oh no. That's your news face.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Lena.",
+   "text": "I don't have a news face.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "You went to the headland.",
+   "text": "You've had a news face since seventh grade. You went to the headland.",
    "expr": "neutral",
    "t": "say"
   },
@@ -84,7 +84,7 @@
   },
   {
    "char": "lena",
-   "text": "What.",
+   "text": "And?",
    "expr": "neutral",
    "t": "say"
   },
@@ -94,7 +94,7 @@
   },
   {
    "char": "lena",
-   "text": "Come in.",
+   "text": "Get in here.",
    "expr": "neutral",
    "t": "say"
   },
@@ -114,7 +114,7 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "neutral",
    "t": "say"
   },
@@ -126,19 +126,19 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Yeah. It is.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "How did Olaf — how did Olaf carve a piece of cedar with Aria's face on it. Olaf died in '10.",
+   "text": "How did Olaf — how does Olaf carve a piece of cedar with Aria's face on it? Olaf died in '10. Finn. In '10.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Lena. I don't know. The eighth piece showed up overnight in the duffel. The face was already on it. I — I drove up to Cape Perpetua. I — I saw her.",
+   "text": "I don't know. The eighth piece was in the duffel this morning. The face was already on it. And I drove up to the cape, and I — Lena, I saw her.",
    "expr": "serious",
    "t": "say"
   },
@@ -154,19 +154,19 @@
   },
   {
    "char": "finn",
-   "text": "On a sea-stack. In a yellow slicker. The fog lifted briefly and she was on the second stack from the headland.",
+   "text": "On a sea-stack. Yellow slicker. The fog lifted for maybe a minute and she was on the second stack from the headland.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I — Lena. I am not — I am not certain. The substrate could have rendered her at the stack for me the way the substrate rendered the bowl at the second station of Kestrel Mountain for Kai. I am — I am holding the possibility of it being a render.",
+   "text": "I'm not — I'm not sure, Lena. The substrate could have drawn her there for me, the way it drew the bowl at the second station of Kestrel Mountain for Kai. I'm holding that. That it was a picture.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I am also holding the possibility of it having been her. The crow said her name. The crow said Brandon and then said Aria. The crow said them in that order.",
+   "text": "And I'm holding that it was her. The crow said her name. It said Brandon, and then it said Aria. In that order.",
    "expr": "serious",
    "t": "say"
   },
@@ -182,25 +182,25 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Two words of it.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Two words.",
+   "text": "Two words. Your crow.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "My crow.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "For the first time.",
+   "text": "For the first time ever. In almost two years.",
    "expr": "serious",
    "t": "say"
   },
@@ -212,13 +212,13 @@
   },
   {
    "char": "lena",
-   "text": "And the hexagon completed.",
+   "text": "And the hexagon's done. Everything's finishing at once. I hate that. That's how it goes right before the bad part. That's how it's always gone.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know. I was there for all of them.",
    "expr": "neutral",
    "t": "say"
   },
@@ -228,37 +228,37 @@
   },
   {
    "char": "lena",
-   "text": "Tem and Per.",
+   "text": "Tem and Per?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "At the cabin still.",
+   "text": "Still up at the cabin.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "She called me at six this morning. She said Marina was driving up tonight from Eugene. Marina is going to be at the cabin by ten tonight.",
+   "text": "She called at six. Marina's driving up from Eugene tonight — she'll be at the cabin by ten.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "The four of us — and Per — are supposed to be at the cabin at five for what Tem called the conversation we should have been having since June.",
+   "text": "The four of us, and Per, are supposed to be up there at five for what Tem called 'the conversation we should have been having since June.' Her words. She said it like she'd practiced it.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Tem said the conversation needed to happen before Marina got there, and that Marina coming in at ten was when the next thing would start.",
+   "text": "She said it has to happen before Marina gets there. And that when Marina gets there at ten, that's when the next thing starts. Whatever the next thing is.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup person_b]I told her I would be there. I told her I would tell Kai. Kai is at the shop. He said he would come up after he closed at four-thirty.",
+   "text": "[shot:closeup person_b]I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
    "expr": "neutral",
    "t": "say"
   },
@@ -270,7 +270,7 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "I know you will. You always are. It's annoying.",
    "expr": "neutral",
    "t": "say"
   },
@@ -282,7 +282,7 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "neutral",
    "t": "say"
   },
@@ -294,19 +294,19 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "The one from the basement. I know.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "He told me — he told me on the phone last night that there were two bowls on the table. The same hand. Different imagery. Aria walking past a doorway on one. Lena's octopus on one with seven and a half arms. A tower with seven floors instead of six on one.",
+   "text": "He told me on the phone last night there are two bowls on the table now. Same hand. Different pictures. Aria walking past a doorway on one. Your octopus — seven and a half arms. A tower with seven floors instead of six.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The substrate had — Kai said the substrate had updated the imagery to include the things that have been happening since Olaf died.",
+   "text": "He said the substrate had updated the pictures. To include what's happened since Olaf died.",
    "expr": "serious",
    "t": "say"
   },
@@ -318,13 +318,13 @@
   },
   {
    "char": "finn",
-   "text": "The cedar face on the eighth piece is — Lena. The cedar face is the face inside Marit's bowl. By his description on the phone. The face Per held up at the cabin yesterday and showed the table.",
+   "text": "The face on the eighth piece is — Lena. It's the face inside Marit's bowl. From how Kai described it. The face Per held up at the cabin yesterday.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The substrate is — the substrate has been giving the same face to two people across two nights. Olaf's hand carved it. The substrate has been — the substrate has been writing the face into things.",
+   "text": "It's been giving the same face to two people on two nights. Olaf's hand carved it. And the substrate's been — writing her into things.",
    "expr": "serious",
    "t": "say"
   },
@@ -340,19 +340,19 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I have been imagining her face for two days. This is her face. This is exactly her face. The set of the mouth, the curl at the temple — this is what I have been imagining.",
+   "text": "I've been imagining her face for two days. This is her face. Exactly. The set of the mouth, the curl at the temple — this is what's been in my head. I didn't make it up. I didn't make it. Somebody put it there.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I know.",
+   "text": "I know. Maybe that's allowed.",
    "expr": "serious",
    "t": "say"
   },
@@ -382,13 +382,13 @@
   },
   {
    "char": "lena",
-   "text": "The face is closed-eyed. I know. But — by the angle of the face. By the orientation of the hair. The face is — Finn, the face is turned toward the mural.",
+   "text": "Its eyes are closed, I know. But the angle of the face. The way the hair falls. Finn, it's turned toward the mural.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup person_b]The substrate carved the face into a piece of yellow-grained wood somewhere in the Pacific Northwest and brought the piece to my friend's apartment through a crow, and the face on the wood is — the face on the wood is looking at my mural.",
+   "text": "[shot:closeup person_b]Something carved her face into a piece of wood somewhere on this coast and sent it to my friend's apartment by crow, and the face is — it's looking at my wall. At my wall, Finn.",
    "expr": "serious",
    "t": "say"
   },
@@ -400,7 +400,7 @@
   },
   {
    "char": "lena",
-   "text": "I am — I am sitting with this.",
+   "text": "I'm — I'm sitting with it. Give me a second. I'm sitting with it.",
    "expr": "serious",
    "t": "say"
   },
@@ -416,37 +416,37 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I figured.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I have been — I have been trying not to. Tem told me on Friday that the substrate was eating the painting and that painting back would only — would only give the substrate more to eat. Tem said let it eat.",
+   "text": "I've been trying not to. Tem told me Friday it was eating the painting, and painting back would only give it more to eat. 'Let it eat,' she said.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "The eating is the substrate communicating. Watch what it eats.",
+   "text": "'The eating is the substrate talking. Watch what it eats.'",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I have been watching. The substrate has been eating my octopus. The substrate has been eating my kite. The substrate has now started on my arches.",
+   "text": "So I watched. It ate my octopus. It ate my kite. Now it's started on my arches.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "The substrate has been telling me, by what it has been eating, that the bottom-left quadrant of the painting is — the bottom-left is the section the substrate has been working on.",
+   "text": "It's been telling me, by what it eats, that the bottom-left of the painting — that's where it's working.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup person_b]I have been watching the eating. I have been registering the message. The message is — the message is that something is supposed to be where the eating is. The substrate has been clearing the wall. The substrate has been clearing the wall for something.",
+   "text": "[shot:closeup person_b]I watched. I got the message. The message is that something's supposed to go where the eating is. It's been clearing the wall, Finn. It's been clearing my wall for something.",
    "expr": "serious",
    "t": "say"
   },
@@ -458,43 +458,43 @@
   },
   {
    "char": "lena",
-   "text": "I am going to paint into the cleared space. I am going to paint the thing the substrate is clearing the wall for. I am going to paint her face.",
+   "text": "So I'm going to paint into the space it cleared. I'm going to paint what it's clearing the wall for. I'm going to paint her face. And I'm going to find out if it's me painting it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "When.",
+   "text": "When?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Today. After we — after the cabin tonight. I'll paint at night when the alley is quiet.",
+   "text": "Today. After — after the cabin tonight. At night, when the alley's quiet.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I'll need the eighth piece. I'll need to look at it while I paint.",
+   "text": "I'll need the eighth piece. I need to look at it while I paint.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I'll need — Finn, I'll need to look at her closed eyes and paint them with the brush you used to do that one quick portrait of me you did in October that I told you I hated. I'll need that brush.",
+   "text": "And I'll need — Finn. I need to paint her closed eyes with the brush you used on that quick portrait of me in October. The one I told you I hated. I need that brush.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]It's at my place.",
+   "text": "[shot:closeup person]It's at my place. You didn't hate it.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Bring it tonight.",
+   "text": "Bring it tonight. I hated it a normal amount.",
    "expr": "neutral",
    "t": "say"
   },
@@ -512,47 +512,47 @@
   },
   {
    "char": "finn",
-   "text": "Yeah, Lena.",
+   "text": "Mm?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup person_b]Thank you for driving down here first.",
+   "text": "[shot:closeup person_b]Thanks. For coming here first.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I drove down here first because you are the painter.",
+   "text": "I came here first because you're the painter.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "Don't.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "You needed to see the face before anybody else did. The other three of us have other relationships with her. You have — you have the mural. The mural is the thing the substrate has been eating.",
+   "text": "You needed to see her face before anybody else. The rest of us have — other things with her. You've got the mural. The mural's what it's been eating.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The face is — the face is what you are going to put where the eating was.",
+   "text": "Her face is what you're going to put where the eating was.",
    "expr": "serious",
    "t": "say"
   },
   {
-   "text": "She did not, for a count, do anything with her face.",
+   "text": "She didn't, for a long moment, do anything with her face. She'd known him since she was twelve. He had never once been wrong about her when it mattered, and she had never once forgiven him for it.",
    "t": "narrate"
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "...Yeah. Okay. Yeah.",
    "expr": "serious",
    "t": "say"
   },

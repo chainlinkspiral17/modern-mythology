@@ -399,6 +399,40 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-22 · Godot 4.6 cannot read a JPEG with Blender's ICC profile (pass 825)
+
+- The Steam Machine's Blender writes an APP2 "ICC_PROFILE" segment into every
+  JPEG (glTF export, save_render). Godot 4.6 refuses those files outright: a
+  GLB's colour map it cannot decode is NO colour map, and the model plays white;
+  a picture file it cannot decode never imports (`valid=false`). The Hero Studio
+  GLB viewer (a browser) reads them fine, so the model looks right everywhere
+  but in the game. A PIL JPEG with an sRGB profile decodes — test the files
+  Godot actually gets, in Godot, not a stand-in.
+- The cloud's Blender (the bpy module) does not write the profile, so every
+  test of the slim step here passed. When the user's machine and the test bench
+  disagree, compare the bytes the user's machine produced (its commits).
+- Dropping the segment is lossless (the scan is untouched): jpeg_clean.py, run
+  by slim_model.py, the picture installer and play.sh's `maps`.
+
+### 2026-12-22 · Godot extracts a model's maps ONCE — the pipeline keeps them the model's own (pass 823)
+
+- With `gltf/embedded_image_handling=1` (extract), Godot writes each picture a
+  GLB carries beside it as `<stem>_<image name>.jpg` and paints the model with
+  THAT file. On a later import it overwrites the file only when the file's
+  .import has `generator_parameters={"md5": …}` and the md5 differs. A .import
+  with no md5 — every one this pipeline wrote, every one Godot writes for a
+  picture that came by drive-pull — means "not from a glTF, do not touch": the
+  map is never replaced. Re-cuts, re-makes and pulls all kept their first maps.
+- So the model on disk can be right (Hero Studio's GLB viewer shows it right:
+  it reads the GLB) while the game is wrong. Check the extracted file's bytes
+  against the GLB's embedded bytes (`model_doctor.py`), not the GLB alone.
+- The fix lives in the pipeline, not in Godot's md5 logic: `sync_model_maps`
+  writes the GLB's own bytes to each map file whenever they differ; the
+  pipeline's .import keeps the uid and carries an md5 entry so Godot's own path
+  works too. play.sh runs the sync before every game.
+- `--import` once is not always enough: a pass that re-imported four maps left
+  the GLB for the next pass. Import twice when models changed.
+
 ### 2026-12-20 · a budget cut must be bounded by shape, not by triangles (pass 816)
 
 - A decimate asked for a triangle count takes them from wherever it can. With

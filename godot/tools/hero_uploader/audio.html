@@ -180,7 +180,14 @@ $("btn-save").onclick = async () => {
   $("btn-save").disabled = true;
   msg("saving: audio to the project's Drive folder, then commit + push …");
   const r = await fetch("/api/git/push", { method: "POST", body: JSON.stringify({ message: "Audio: sent from the Drive inventory" }) });
-  const j = await r.json();
+  let j = await r.json();
+  // (2026-12-22) SAVE runs in the Studio's background: ask until it is done
+  while (j && j.running) {
+    await new Promise(res => setTimeout(res, 2000));
+    try { j = await (await fetch("/api/git/save", { cache: "no-store" })).json(); } catch (e) { /* ask again */ }
+    if (j && j.running) msg(`saving … ${j.seconds || 0} s`);
+  }
+  if (j && j.result) j = j.result;
   $("btn-save").disabled = false;
   msg((j.steps || [j.error || "?"]).join("\n"), j.ok ? "ok" : "err");
 };

@@ -693,6 +693,11 @@ def _raise_jd_roof(rise):
     up = ("JD_Cab_Roof", "JD_Cab_Headliner", "JD_Cab_Windshield_Header", "JD_Dome_Light",
           "JD_Rearview_Stalk", "JD_Rearview_Mirror", "JD_Sun_Visor_", "JD_Rearview_Shirt")
     stretch = ("JD_Cab_Pillar_", "JD_Cab_Glass_", "JD_Cab_Windshield", "JD_Cab_Rear_Glass")
+    # (2026-12-21) real Blender only: under the geometry audits' stubs bpy is a
+    # stand-in and `o.location.z += rise` raised, stopping the whole builder
+    # (the audits record the cab before the raise)
+    if not isinstance(getattr(getattr(bpy, "app", None), "version", None), tuple):
+        return
     for o in bpy.data.objects:
         n = o.name
         if n.startswith("JD_Cab_Windshield_Header"):

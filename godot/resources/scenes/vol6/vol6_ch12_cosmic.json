@@ -24,12 +24,12 @@
     {
       "t": "interlude",
       "text": "Cosmic, Without Rick",
-      "sub": "Mid-August — 09:48 — Cosmic Comics",
+      "sub": "Mid-August — Cosmic Comics",
       "duration": 2000
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright][shot:insert keys]The keys are heavy in a way Maya had not, at sixteen, expected keys to be heavy.",
+      "text": "[mood:day_bright][shot:insert keys]The keys are heavier than Maya expected keys to be. Nobody warns you about that at sixteen.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/005.mp3"
     },
     {
@@ -49,17 +49,17 @@
     },
     {
       "t": "narrate",
-      "text": "She has been at the door for forty seconds.",
+      "text": "She's been standing at the door for forty seconds. Not that she's counting. She's counting.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is doing the thing she has been doing every time she has been entrusted with something this summer — hesitating at the threshold of the entrustment for slightly longer than is necessary,",
+      "text": "She's doing the thing she does every time somebody trusts her with something this summer — hesitating at the edge of it a little too long,",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "because she is, every time, having to actually decide that the entrustment is real and not a misunderstanding she is being permitted to continue.",
+      "text": "because every single time she has to actually decide the trust is real, and not a clerical error she's being allowed to get away with.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/011.ogg"
     },
     {
@@ -89,12 +89,12 @@
     },
     {
       "t": "narrate",
-      "text": "The shop at nine forty-eight on a Tuesday morning in mid-August is doing the quiet a comic shop does in the hour before opening.",
+      "text": "The shop is doing the quiet a comic shop does in the hour before it opens on a Tuesday in August.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/017.ogg"
     },
     {
       "t": "narrate",
-      "text": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had, Rick says, heard something in — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
+      "text": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one Rick bought at a 1994 estate sale because, he says, he heard something in it — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/018.ogg"
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup maya]She does not, immediately, return to the back. She stands at the counter for a moment.",
+      "text": "[shot:closeup maya]She doesn't go back right away. She stands at the counter for a second, being the person behind the counter.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/043.mp3"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup curtis]Curtis comes in at ten fifteen.",
+      "text": "[shot:closeup curtis]Curtis comes in.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/051.mp3"
     },
     {
@@ -289,7 +289,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Morning, Curtis.",
+      "text": "[shot:closeup person]Morning, Curtis! Hi. Morning.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/057.mp3"
     },
@@ -313,7 +313,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I have one in the back.",
+      "text": "I have one. In the back. Thank you, though. Very thoughtful.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/061.mp3"
     },
@@ -326,17 +326,17 @@
     },
     {
       "t": "narrate",
-      "text": "Curtis goes about his morning. He puts up the new shelf-talkers for the Tuesday rotation. He moves three books from the back-issue boxes that he had marked yesterday. He does not speak to Maya for the next forty minutes.",
+      "text": "Curtis goes about his morning. He puts up the new shelf-talkers for the Tuesday rotation. He moves three books from the back-issue boxes that he marked yesterday. He doesn't say another word to her for forty minutes.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/063.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not, in the forty minutes, leave the back office. She has been told by Rick to give Curtis the morning to himself. She gives him the morning.",
+      "text": "She doesn't leave the back office. Rick said to give Curtis his morning. She gives him his morning, and hides.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/064.mp3"
     },
     {
       "t": "narrate",
-      "text": "By eleven the shop has had six customers. By eleven forty-five, nine. By noon, twelve.",
+      "text": "By noon the shop has had twelve customers. Maya knows because she counted every one.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/065.mp3"
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "t": "narrate",
-      "text": "She eats her sandwich at the desk at twelve fourteen.",
+      "text": "She eats her sandwich at the desk.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/070.mp3"
     },
     {
@@ -384,7 +384,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah. Thanks for letting me know.",
+      "text": "Oh — okay. Yes. Thank you for letting me know. Ma'am.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/074.mp3"
     },
@@ -399,7 +399,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]I'm Maya. I'm Rick's — I'm covering for Rick this week.",
+      "text": "[shot:closeup person]I'm Maya. I'm Rick's — I'm, um, covering for Rick. This week. Temporarily. Hi.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/076.mp3"
     },
@@ -414,7 +414,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Yep. The con.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/078.mp3"
     },
@@ -429,7 +429,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'll tell him.",
+      "text": "I'll tell him. Heavier. The strong one. Got it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/080.mp3"
     },
@@ -445,7 +445,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, immediately, tell Curtis the truck is going to be late. She does not need to. Curtis will, by his own clock, have already factored in that the truck is sometimes Wednesday, and Curtis does not like being told things he has already factored.",
+      "text": "She doesn't tell Curtis the truck's late. She doesn't need to. Curtis has already factored in that the truck is sometimes Wednesday, and Curtis does not like being told things he's already factored.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/083.mp3"
     },
     {
@@ -455,12 +455,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]She has, in the past two hours, fielded a delivery call from a thirty-year veteran of comics distribution who treated her like an adult.",
+      "text": "[shot:insert phone]In the last two hours she has fielded a delivery call from a thirty-year veteran of comics distribution who treated her like an adult.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/085.ogg"
     },
     {
       "t": "narrate",
-      "text": "She has been part of the invisible network of comic-shop logistics that runs underneath every shop in the country. She is inside it now. Not because of Frasier. Not because of any of that.",
+      "text": "She's inside the invisible network of comic-shop logistics that runs underneath every shop in the country. Not because of Frasier. Not because of any of that.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/086.ogg"
     },
     {
@@ -470,17 +470,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup maya]She is, she registers, slightly proud of herself.",
+      "text": "[shot:closeup maya]She is — okay — a little proud of herself.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/088.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not have anybody to be proud to. The pride is an interior thing she is holding by herself at twelve twenty-two.",
+      "text": "There's nobody to be proud at. So she just holds it, by herself, at the desk, next to the sandwich wrapper.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/089.mp3"
     },
     {
       "t": "narrate",
-      "text": "The interior thing is fine. The not-having-anybody is — for today, for the next two hours — fine.",
+      "text": "Holding it alone is — for today, for the next two hours — fine.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/090.mp3"
     },
     {
@@ -494,7 +494,7 @@
     },
     {
       "t": "narrate",
-      "text": "Wren arrives at one PM.",
+      "text": "Wren shows up after lunch.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/093.mp3"
     },
     {
@@ -505,7 +505,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup wren]Wren is twenty-eight. Wren has, this morning, dyed the front section of her hair a pale lavender Maya had not seen yesterday afternoon when she had left her shift.",
+      "text": "[shot:closeup wren]Wren is twenty-eight, and overnight the front of her hair has gone pale lavender.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/095.ogg"
     },
     {
@@ -528,7 +528,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Hair's great.",
+      "text": "Hair's — wow. Hair's great.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/099.mp3"
     },
@@ -542,7 +542,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Like a nebula. A good nebula.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/101.mp3"
     },
@@ -556,7 +556,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]I get that. I reorganize my bookshelf by color. Then by publisher. Then back.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/103.mp3"
     },
@@ -575,7 +575,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Yes. Hi. What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/106.mp3"
     },
@@ -588,7 +588,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya, who had been told by Rick to say yes, says: \"Yes.\"",
+      "text": "Maya has been told by Rick to say yes, and she says it so fast it's almost rude.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/108.mp3"
     },
     {
@@ -613,7 +613,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'm okay this week. Rick said you'd ask. He told me to say yes. He said he forgot to tell you.",
+      "text": "I'm fine this week. Rick said you'd ask. He told me to say yes. He said he forgot to tell you, which —",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/112.mp3"
     },
@@ -632,7 +632,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Very Rick.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/115.mp3"
     },
@@ -651,7 +651,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'm good.",
+      "text": "I'm good! I think. Ask me at closing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/118.mp3"
     },
@@ -679,7 +679,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Thursday. Okay. I can make it to Thursday.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/122.mp3"
     },
@@ -712,7 +712,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Okay. Ominous. Okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/127.mp3"
     },
@@ -723,7 +723,7 @@
     },
     {
       "t": "narrate",
-      "text": "Curtis takes his lunch at one fifteen. He goes to the small Salvadoran place across the strip mall. He is back at one forty-eight.",
+      "text": "Curtis takes his lunch at the little Salvadoran place across the strip mall.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/129.mp3"
     },
     {
@@ -738,7 +738,7 @@
     },
     {
       "t": "narrate",
-      "text": "At one forty-eight Curtis comes back. He goes behind the counter. He takes over. Wren takes Maya to the back office.",
+      "text": "When Curtis gets back, he takes the counter, and Wren takes Maya to the back office.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/132.mp3"
     },
     {
@@ -770,21 +770,21 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Uh oh. Yes?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/138.mp3"
     },
     {
       "t": "say",
       "char": "Wren",
-      "text": "I am about to tell you something I have not told anybody else who works here. I am telling you because I think you need to know it for the week.",
+      "text": "I'm about to tell you something I haven't told anybody else who works here. I'm telling you because I think you need to know it this week.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/139.ogg"
     },
     {
       "t": "say",
       "char": "Wren",
-      "text": "I am also telling you because you have been, since June, the kind of kid who I have decided I would tell things to. I want you to know that you can not, after I tell you, do anything with it.",
+      "text": "Also because since June you've turned into the kind of kid I tell things to. But after I tell you, you can't do anything with it. Okay?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/140.ogg"
     },
@@ -803,7 +803,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Okay. I can — okay. I'm good at not doing things.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/143.mp3"
     },
@@ -841,21 +841,21 @@
     {
       "t": "say",
       "char": "Wren",
-      "text": "[shot:closeup person_b]I'm okay. Liz is okay. The thing is — the thing is in motion. The thing will be in motion for a while. By the time Rick is back I will have a better answer than I do today.",
+      "text": "[shot:closeup person_b]I'm okay. Liz is okay. The thing is — it's in motion. It's going to be in motion for a while. By the time Rick's back I'll know more than I do today.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/149.ogg"
     },
     {
       "t": "say",
       "char": "Wren",
-      "text": "I am telling you today because today is the day I needed to tell somebody and you are the person who is here.",
+      "text": "I'm telling you because today's the day I needed to tell somebody, and you're the one who's here. Sorry. That's not a great reason.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/150.ogg"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "Okay.",
+      "text": "It's a fine reason. It's a great reason.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/151.mp3"
     },
@@ -883,7 +883,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]A thing on the phone. Got it. I'm a vault.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/155.mp3"
     },
@@ -925,7 +925,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya stays in the back office for a minute. She sits at the desk. She does not, in the minute, do anything with what Wren has told her. She files it.",
+      "text": "Maya stays in the back office a minute. She doesn't do anything with what Wren told her. She files it.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/162.ogg"
     },
     {
@@ -935,7 +935,7 @@
     },
     {
       "t": "narrate",
-      "text": "The first filing is the one in the back office at one fifty-three PM with the door open and Curtis at the register thirty feet away.",
+      "text": "The first filing happens right here, in the back office, door open, Curtis at the register thirty feet away.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/164.ogg"
     },
     {
@@ -959,7 +959,7 @@
     },
     {
       "t": "narrate",
-      "text": "By three the shop has had nine customers. By four-thirty, fourteen. By six, twenty-one.",
+      "text": "By six, twenty-one customers. Maya stops counting. Then counts again.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/169.ogg"
     },
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not know whether this means anything.",
+      "text": "She doesn't know if that means anything. She suspects everything means something now. That's the problem.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/181.mp3"
     },
     {
@@ -1029,7 +1029,7 @@
     },
     {
       "t": "narrate",
-      "text": "Curtis takes his second break at six twenty-two.",
+      "text": "Curtis takes his second break.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/183.mp3"
     },
     {
@@ -1052,7 +1052,7 @@
     },
     {
       "t": "narrate",
-      "text": "At six forty-one Curtis comes back out.",
+      "text": "When Curtis comes back out, he stops at the counter.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/188.mp3"
     },
     {
@@ -1077,7 +1077,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "He said you would handle it.",
+      "text": "He said — he said you'd handle it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/192.mp3"
     },
@@ -1101,7 +1101,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "He didn't write it down. He said it Sunday at noon. He said Curtis will run the Friday invoice through, he knows the schedule.",
+      "text": "No. He didn't write it down. He said it Sunday. Out loud. He said, 'Curtis'll run the Friday invoice, he knows the schedule.' That's a direct quote. I have a good memory. Sorry.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/196.mp3"
     },
@@ -1139,7 +1139,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not, in the moment, do anything with the relief.",
+      "text": "She doesn't do anything with the relief. She just lets it be there.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/203.mp3"
     },
     {
@@ -1149,7 +1149,7 @@
     },
     {
       "t": "narrate",
-      "text": "At seven fifty-eight Wren comes out from the back.",
+      "text": "Just before eight, Wren comes out from the back.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/205.mp3"
     },
     {
@@ -1162,7 +1162,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup maya]Yeah.",
+      "text": "[shot:closeup maya]Yep. Me. Closing. It's fine.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/207.mp3"
     },
@@ -1176,7 +1176,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'm good.",
+      "text": "So good. Go.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/209.mp3"
     },
@@ -1224,7 +1224,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert arrivals]The shop, at eight oh-one, has three customers left — two in the back issues, one at the new-arrivals shelf.",
+      "text": "[shot:insert arrivals]Three customers left — two in the back issues, one at the new-arrivals shelf.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/217.mp3"
     },
     {
@@ -1241,7 +1241,7 @@
     },
     {
       "t": "narrate",
-      "text": "By eight oh-eight the shop is empty.",
+      "text": "Then the shop is empty.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/220.mp3"
     },
     {
@@ -1271,7 +1271,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter]She comes back to the counter at eight twenty-seven.",
+      "text": "[shot:insert counter]She comes back to the counter.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/226.mp3"
     },
     {
@@ -1286,7 +1286,7 @@
     },
     {
       "t": "narrate",
-      "text": "Curtis finishes at eight forty-one.",
+      "text": "Curtis finishes.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/229.mp3"
     },
     {
@@ -1328,7 +1328,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Yeah.",
+      "text": "Yeah? Hi.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/236.mp3"
     },
@@ -1357,7 +1357,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Curtis. Thank you.",
+      "text": "Curtis. That's — thank you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/241.mp3"
     },

@@ -72,42 +72,42 @@
     {
       "t": "think",
       "char": "Sam",
-      "text": "[shot:closeup sam~]This is not, Sam realizes, the silence she had expected.",
+      "text": "[shot:closeup sam~]This isn't the silence Sam was braced for.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/013.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "She had expected, this morning, a careful adult silence — the kind silence is when two people know there is a conversation to have and have chosen, for the moment, not to start it. This silence is different.",
+      "text": "She'd expected the careful grown-up kind — two people who both know there's a conversation coming and have both decided not to start it. It's not that.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/014.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "This silence is the silence of two people who have been doing the same drive together since one of them was five — to the same lake, in the same truck,",
+      "text": "It's the silence of two people who've done this same drive together since one of them was five — same lake, same truck,",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/015.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "on countless Sunday mornings before whichever Little League season or fishing trip had been the day's official excuse — and who do not, at this hour and on this drive, need to fill it.",
+      "text": "a hundred Sunday mornings with a Little League season or a fishing trip for an excuse — and who don't, on this road at this hour, have to fill it.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/016.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "She is, she realizes, comforted by it.",
+      "text": "She hates that it comforts her.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/017.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "She had not expected, this morning, to be comforted by anything.",
+      "text": "It does anyway.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]At 06:14 her father reaches across the console without taking his eyes off the road and adjusts the AC down two clicks.",
+      "text": "[shot:insert console]He reaches across the console without taking his eyes off the road and turns the AC down two clicks.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/019.mp3"
     },
     {
@@ -214,7 +214,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah, Dad.",
+      "text": "You kind of didn't give me a choice, Dad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/035.mp3"
     },

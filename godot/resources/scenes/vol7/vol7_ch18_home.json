@@ -33,11 +33,11 @@
    "t": "show"
   },
   {
-   "text": "[trip:1.2][mood:night]The timer pulled him out at maybe what felt like five hours of substrate-time after he had set it. He opened his eyes.",
+   "text": "[trip:1.2][mood:night]The timer pulled him out after what felt like five hours of substrate-time. He opened his eyes.",
    "t": "narrate"
   },
   {
-   "text": "[shot:insert crow]The bedroom at sixty-something. The wool blanket over him. The cap on his forehead. The crow on the back of the chair — where he had left it. The reader on the side table beeping the end-of-stick beep.",
+   "text": "[shot:insert crow]The bedroom, sixty-something degrees. The wool blanket over him. The cap on his forehead. The crow on the back of the chair, where he'd left her. The reader on the side table beeping its end-of-stick beep.",
    "t": "narrate"
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Yeah. Hi. I know now.",
    "t": "say"
   },
   {
@@ -72,7 +72,7 @@
    "t": "narrate"
   },
   {
-   "text": "He reached into the shirt pocket of his shirt — which he had not, in the experience, been wearing; he had been wearing the wax canvas coat — and he registered before he reached that the cedar was going to be in his shirt pocket.",
+   "text": "He reached into his shirt pocket — he hadn't been wearing the shirt in there; he'd been wearing the wax canvas coat — and knew, before his fingers got there, that the cedar would be in it.",
    "t": "narrate"
   },
   {
@@ -84,7 +84,7 @@
    "t": "narrate"
   },
   {
-   "text": "He held it up to the bedroom's ceiling light. The carved bell — by what Finn could read at this angle — the same bell as the bell at the bottom of the substrate's second pool.",
+   "text": "He held it up to the ceiling light. The carved bell was, as far as he could tell, the same bell as the one at the bottom of the second pool.",
    "t": "narrate"
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person_b]I am going to need to call Tem.",
+   "text": "[shot:closeup person_b]I need to call Tem.",
    "t": "say"
   },
   {
@@ -114,7 +114,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert phone]He called the cabin's landline at three twenty-two. Tem picked up at the second ring.",
+   "text": "[shot:insert phone]He called the cabin's landline. Tem picked up on the second ring.",
    "t": "narrate"
   },
   {
@@ -139,12 +139,12 @@
   },
   {
    "char": "tem",
-   "text": "[shot:insert phone]What.",
+   "text": "[shot:insert phone]And?",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Tem. The stick was Tideline Survey, Hj. Ulrich design from '18. Brandon had been playing it. Brandon left me a notebook in the experience. He had been keeping it in the pocket of the wax canvas coat the substrate gave me as the body for the experience.",
+   "text": "Tem. It's Tideline Survey — Hj. Ulrich, '18. Brandon had been playing it. He left me a notebook in there, in the pocket of the coat the substrate gave me to wear.",
    "t": "say"
   },
   {
@@ -154,12 +154,12 @@
   },
   {
    "char": "finn",
-   "text": "The old man told Brandon, on the fourth of October in '50, that there would be a person who would come to the stick after Brandon was gone, carrying Brandon's crow. The old man asked Brandon to give the crow to that person.",
+   "text": "And the old man told Brandon, on the fourth of October, that somebody would come to the stick after Brandon was gone, carrying Brandon's crow. He asked Brandon to give her to that person.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "Brandon did. The crow has been mine since November.",
+   "text": "Brandon did. She's been mine since November.",
    "t": "say"
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]I'm here.",
    "t": "say"
   },
   {
@@ -193,12 +193,12 @@
   },
   {
    "char": "finn",
-   "text": "The old man at the pool told me. The crow has been named Aria since Brandon got her in '42. He never said the name aloud. He called her the bird for eight years. She has the same name as the daughter because — the old man said — they overlap.",
+   "text": "The old man at the pool told me. Brandon named her in '42. He never said it out loud — eight years of calling her the bird. She has the daughter's name because — the old man said — they overlap.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "The crow is one of the vessels. The crow is the bell. The crow is going to ring. The crow rings; the daughter comes. She has been preparing the sound for two years. It will come out when the right people are gathered. Quiet.",
+   "text": "She's one of the vessels. She's the bell. She's going to ring. The crow rings, the daughter comes. She's been getting the sound ready for two years. It comes out when the right people are together. Quiet.",
    "t": "say"
   },
   {
@@ -252,7 +252,7 @@
   },
   {
    "char": "tem",
-   "text": "The piece is at my apartment in the drawer of my writing desk in the bedroom. I have not looked at it in some months. I have not, in the three years, known what to do with it.",
+   "text": "It's at my apartment. In the drawer of the writing desk in the bedroom. I haven't looked at it in months. Three years I've had it and I've never known what to do with it.",
    "t": "say"
   },
   {
@@ -262,12 +262,12 @@
   },
   {
    "char": "finn",
-   "text": "Tem. The piece is also at the bottom of the second pool of Tideline Survey. The substrate moved it. The piece on the cedar in my apartment is that piece. The piece in the drawer of your desk in town is that piece.",
+   "text": "Tem, it's also at the bottom of the second pool. The substrate moved it. The piece in my hand is that piece. And the piece in your desk is that piece.",
    "t": "say"
   },
   {
    "char": "finn",
-   "text": "I do not know — by what we have been figuring out about the substrate's not-distinguishing-well between objects in different places — I do not know if there is one piece in two places, or two pieces, or three.",
+   "text": "I don't know — with how bad the substrate is at telling places apart — whether that's one piece in two places, or two pieces, or three.",
    "t": "say"
   },
   {
@@ -277,7 +277,7 @@
   },
   {
    "char": "finn",
-   "text": "I'm calling because the piece in my hand has the bell. That is the bell from Werner's poem. The crow is going to ring it.",
+   "text": "I'm calling because the one in my hand has the bell on it. Werner's bell. And the crow's going to ring it.",
    "t": "say"
   },
   {
@@ -287,7 +287,7 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Yes?",
    "t": "say"
   },
   {
@@ -297,7 +297,7 @@
   },
   {
    "char": "finn",
-   "text": "Tem. I didn't check for the notebook.",
+   "text": "I — didn't check.",
    "t": "say"
   },
   {
@@ -332,7 +332,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]Tem. The notebook is here. The substrate gave me the notebook too. Brandon's writing. The thirty-eight entries from January to October of 2050. In my hand.",
+   "text": "[shot:closeup finn]Tem. It's here. The notebook came out with me. Brandon's handwriting. All thirty-eight. In my hand.",
    "t": "say"
   },
   {
@@ -342,7 +342,7 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "t": "say"
   },
   {
@@ -352,7 +352,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:establish_b]I will.",
+   "text": "[shot:establish_b]Coming.",
    "t": "say"
   },
   {
@@ -362,7 +362,7 @@
   },
   {
    "char": "finn",
-   "text": "Yeah.",
+   "text": "I know. The crow.",
    "t": "say"
   },
   {
@@ -372,12 +372,12 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup finn]I am bringing the crow.",
+   "text": "[shot:closeup finn]I'm bringing the crow, Tem. I'd never leave her.",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "I'll have Cale meet you at the trailhead with a hot drink. Cale is at the cabin. He'll drive down. You will not be alone on the cabin road. I don't want you alone on it right now. Cale will be at the trailhead at four-fifteen.",
+   "text": "Cale'll meet you at the trailhead with something hot. He'll drive down now. I don't want you alone on the cabin road. Not today.",
    "t": "say"
   },
   {
@@ -387,7 +387,7 @@
   },
   {
    "char": "tem",
-   "text": "I'll see you.",
+   "text": "Drive slow.",
    "t": "say"
   },
   {
@@ -395,7 +395,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:establish]He went to the bedroom. He put the cedar piece in a folded handkerchief from the dresser. He put the handkerchief in the right outside pocket of his actual wax canvas coat alongside the notebook. He put on the coat. He put on the boots.",
+   "text": "[shot:establish]He went to the bedroom. He folded the cedar into a handkerchief from the dresser and put it in the right outside pocket of his own coat, next to the notebook. Coat on. Boots on.",
    "t": "narrate"
   },
   {
