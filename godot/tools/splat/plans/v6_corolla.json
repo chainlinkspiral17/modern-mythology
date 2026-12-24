@@ -1,0 +1,11 @@
+{"title": "In Sam's Corolla, watching the Gas & Go", "order": 75, "preset": "vehicle_cab_corolla_night", "far": 48, "art": "assets/cg/sleeve_vol6_tanya_theme.jpg", "test": 4, "more": "The inside of a teenager's old Corolla parked at night in the Kwik Stop lot: worn cloth seats, a steering wheel, a dim dashboard, a rearview mirror, an apron on the passenger seat, and through the windshield a night street with dark trees and, small and far off, the glow of a lit gas station canopy. The painting is of another car: take its dark, its small warm lights and its hand.",
+ "angles": [
+  {"name": "between the seats, out the windshield", "at": [-14.0, 1.2, -0.42, -0.144, -0.0, 70]},
+  {"name": "the wheel, from the passenger side", "at": [-13.42, 1.22, -0.5, -0.208, 0.893, 70]},
+  {"name": "the passenger seat, from the wheel", "at": [-14.5, 1.22, -0.62, -0.33, -1.213, 70]},
+  {"name": "what she watches", "at": [-14.42, 1.25, -0.62, -0.024, -0.059, 62]},
+  {"name": "the driver's seat", "at": [-13.45, 1.22, -1.05, -0.278, 2.052, 70]},
+  {"name": "back over the seats", "at": [-14.0, 1.28, -1.15, -0.186, -3.142, 70]},
+  {"name": "from the back seat", "at": [-14.0, 1.22, 0.5, -0.087, 0.009, 68]},
+  {"name": "the mirror and the roof", "at": [-14.0, 1.0, -0.35, 0.255, -0.0, 70]}],
+ "look": [[-14.0, 1.2, -0.42, -0.144, -0.0, 62], [-14.2, 1.22, -0.55, -0.157, -0.159, 62], [-14.4, 1.24, -0.62, -0.058, -0.125, 62], [-13.8, 1.2, -0.6, -0.165, 0.295, 62]]}

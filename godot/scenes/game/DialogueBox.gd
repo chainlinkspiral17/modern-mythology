@@ -72,6 +72,15 @@ var _extra_occupied: String = ""
 func set_extra_occupied(side: String) -> void:
 	_extra_occupied = side
 
+
+## (2026-12-24) in a staged scene the people stand in the picture, not on
+## CharLayer: the stage says which sides they take. null: ask CharLayer.
+var _scene_slots: Variant = null
+
+
+func set_scene_slots(slots: Variant) -> void:
+	_scene_slots = slots
+
 # Body font, cached so _fit_body_size can re-apply a smaller size for
 # long passages (auto-fit) without re-reading the skin each time.
 var _body_font_path: String = ""
@@ -298,6 +307,8 @@ func _anchor_to(slot: String) -> void:
 	var char_layer: Node = _get_char_layer()
 	if char_layer != null and char_layer.has_method("occupied_slots"):
 		occ = char_layer.call("occupied_slots")
+	if _scene_slots != null:
+		occ = _scene_slots
 	if _extra_occupied != "" and not occ.has(_extra_occupied):
 		occ = occ.duplicate()
 		occ.append(_extra_occupied)

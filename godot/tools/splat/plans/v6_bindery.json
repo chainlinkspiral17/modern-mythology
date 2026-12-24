@@ -1,0 +1,11 @@
+{"title": "The Bindery, New Auburn", "order": 73, "preset": "bindery", "far": 30, "art": "assets/vn/plates/chapter_v6_ch12.jpg", "test": 4, "more": "A narrow used bookshop on a June afternoon: tall walnut bookcases down both walls, full of old books from the floor to the ceiling, a rolling ladder, two tables of books making one aisle under green-shaded lamps, a wooden counter with a register, a front window of books in lazy attractive chaos, a bell over the door, a ceiling fan turning on a single wooden beam, warm dust in the light. The painting is of another shop: take its light through the front glass and its hand, but keep this shop in browns, greens and old paper.",
+ "angles": [
+  {"name": "from the door down the aisle", "at": [0.85, 1.6, -1.0, -0.068, 0.236, 64]},
+  {"name": "the counter", "at": [-1.25, 1.6, -3.3, -0.183, -2.124, 64]},
+  {"name": "from the tables back to the window", "at": [-0.55, 1.6, -5.6, -0.103, -3.02, 64]},
+  {"name": "the long shelves", "at": [0.0, 1.6, -2.4, -0.072, 0.58, 64]},
+  {"name": "the back shelves", "at": [1.45, 1.6, -7.3, -0.118, 1.115, 64]},
+  {"name": "low, along the tables", "at": [-1.1, 0.8, -2.3, 0.026, -0.567, 62]},
+  {"name": "from the back corner", "at": [-1.45, 1.65, -8.1, -0.12, -2.579, 64]},
+  {"name": "high, down on the tables", "at": [1.35, 2.65, -7.7, -0.442, 2.698, 66]}],
+ "look": [[0.85, 1.6, -1.0, -0.068, 0.236, 56], [0.64, 1.62, -1.77, -0.086, 0.231, 56], [0.08, 1.6, -1.21, -0.073, 0.089, 56], [1.54, 1.6, -1.4, -0.07, 0.39, 56]]}

@@ -1,0 +1,155 @@
+{
+ "title": "The all-night store, inside",
+ "order": 108,
+ "glb": "milk_honey_convenience_store",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_ep14_milk_and_honey.jpg",
+ "test": 4,
+ "more": "Inside the same all-night convenience store, fluorescent lit from all angles: rows of white tubes, five runs of packed shelves, a wall of cold glass doors with bottles, a counter with a register, a small radio, lighters and a lottery case, cigarettes behind it, coffee and a fountain along the other wall, a magazine rack, a mop in a yellow bucket, scuffed cream tile, the black night and the pumps in the windows. Worn, greasy, a little green in the light. No people, no lettering. The painting shows the store from outside in the same night: take its hard white light, its wear and its hand.",
+ "angles": [
+  {
+   "name": "in at the doors",
+   "at": [
+    0.05,
+    1.65,
+    -0.75,
+    -0.062,
+    -0.175,
+    72
+   ]
+  },
+  {
+   "name": "high in the corner",
+   "at": [
+    -8.3,
+    2.75,
+    -9.0,
+    -0.137,
+    -2.088,
+    74
+   ]
+  },
+  {
+   "name": "across the front to the counter",
+   "at": [
+    7.2,
+    1.65,
+    -1.6,
+    -0.036,
+    1.512,
+    68
+   ]
+  },
+  {
+   "name": "the counter",
+   "at": [
+    -2.2,
+    1.6,
+    -1.6,
+    -0.072,
+    1.204,
+    68
+   ]
+  },
+  {
+   "name": "behind the counter",
+   "at": [
+    -7.7,
+    1.65,
+    -5.0,
+    -0.085,
+    -2.368,
+    72
+   ]
+  },
+  {
+   "name": "down the first aisle",
+   "at": [
+    -4.3,
+    1.65,
+    -9.3,
+    -0.062,
+    -3.074,
+    70
+   ]
+  },
+  {
+   "name": "the middle aisle",
+   "at": [
+    0.05,
+    1.65,
+    -9.4,
+    -0.048,
+    -3.142,
+    70
+   ]
+  },
+  {
+   "name": "down the last aisle",
+   "at": [
+    6.8,
+    1.65,
+    -8.7,
+    -0.078,
+    3.118,
+    70
+   ]
+  },
+  {
+   "name": "the coffee and the fountain",
+   "at": [
+    6.9,
+    1.6,
+    -2.0,
+    -0.089,
+    -0.271,
+    72
+   ]
+  },
+  {
+   "name": "along the cold doors",
+   "at": [
+    6.4,
+    1.65,
+    -9.0,
+    -0.032,
+    1.506,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.05,
+   1.65,
+   -0.75,
+   -0.062,
+   -0.175,
+   56
+  ],
+  [
+   0.537,
+   1.65,
+   -0.918,
+   -0.064,
+   -0.123,
+   56
+  ],
+  [
+   0.27,
+   1.57,
+   -1.219,
+   -0.056,
+   -0.159,
+   56
+  ],
+  [
+   -0.358,
+   1.7,
+   -1.025,
+   -0.069,
+   -0.227,
+   56
+  ]
+ ]
+}

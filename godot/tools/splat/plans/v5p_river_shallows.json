@@ -1,0 +1,155 @@
+{
+ "title": "The river shallows at golden hour",
+ "order": 102,
+ "glb": "river_shallows",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_river_shallows.jpg",
+ "test": 4,
+ "more": "The shallows of a wide slow river at the very end of the day: a mudflat of ripples, pools and stones running out under small broken waves, a grassy bank with reeds and trees coming round on the left, an old broken jetty on black piles, a driftwood log at the edge, the far shore low and dark. The sun sits on the horizon over the water and everything wet burns gold; the shadows are warm brown. No birds, no boats. The painting shows the same bank: take its gold light, its clouds and its hand.",
+ "angles": [
+  {
+   "name": "from the bank out to the sun",
+   "at": [
+    0.5,
+    2.05,
+    5.6,
+    -0.099,
+    0.017,
+    66
+   ]
+  },
+  {
+   "name": "the jetty from the flat",
+   "at": [
+    -3.0,
+    1.55,
+    -1.0,
+    -0.034,
+    0.215,
+    62
+   ]
+  },
+  {
+   "name": "along the waves to the reeds",
+   "at": [
+    7.0,
+    1.7,
+    1.6,
+    -0.063,
+    1.168,
+    64
+   ]
+  },
+  {
+   "name": "the driftwood log",
+   "at": [
+    -0.8,
+    1.5,
+    0.6,
+    -0.186,
+    2.287,
+    62
+   ]
+  },
+  {
+   "name": "from the water back to the bank",
+   "at": [
+    1.0,
+    1.5,
+    -6.8,
+    -0.045,
+    2.897,
+    66
+   ]
+  },
+  {
+   "name": "low at the river's edge",
+   "at": [
+    -2.4,
+    0.95,
+    1.9,
+    -0.082,
+    -0.352,
+    64
+   ]
+  },
+  {
+   "name": "the other way along the edge",
+   "at": [
+    -8.6,
+    1.75,
+    1.4,
+    -0.089,
+    -1.273,
+    64
+   ]
+  },
+  {
+   "name": "the snag and the open river",
+   "at": [
+    3.0,
+    1.6,
+    3.0,
+    -0.109,
+    -0.453,
+    62
+   ]
+  },
+  {
+   "name": "from the left bank over it all",
+   "at": [
+    -14.8,
+    3.4,
+    4.6,
+    -0.186,
+    -1.016,
+    66
+   ]
+  },
+  {
+   "name": "high over the flat",
+   "at": [
+    5.5,
+    5.0,
+    7.8,
+    -0.306,
+    0.578,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.5,
+   2.05,
+   5.6,
+   -0.099,
+   0.017,
+   56
+  ],
+  [
+   0.946,
+   2.05,
+   5.342,
+   -0.1,
+   0.043,
+   56
+  ],
+  [
+   0.626,
+   1.97,
+   5.098,
+   -0.097,
+   0.025,
+   56
+  ],
+  [
+   0.047,
+   2.1,
+   5.408,
+   -0.103,
+   -0.009,
+   56
+  ]
+ ]
+}

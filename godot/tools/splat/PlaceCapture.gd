@@ -223,6 +223,18 @@ func _stage(args: Dictionary) -> void:
 
 
 func _shapes(path: String, into: Node) -> void:
+	if path.ends_with(".glb"):                  # a built set that no room of the game uses yet
+		var doc := GLTFDocument.new()
+		var state := GLTFState.new()
+		if doc.append_from_file(path, state) != OK:
+			push_error("PlaceCapture: no model " + path)
+			get_tree().quit(1)
+			return
+		var root := doc.generate_scene(state)
+		into.add_child(root)
+		(load("res://scripts/VertexColorGuard.gd") as GDScript).call("apply", root)
+		(load("res://scripts/LocaleGlass.gd") as GDScript).call("apply", root)
+		return
 	for it: Array in JSON.parse_string(FileAccess.get_file_as_string(path)):
 		var mi := MeshInstance3D.new()
 		var mat := StandardMaterial3D.new()

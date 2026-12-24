@@ -1,0 +1,13 @@
+{"title": "The Gas & Go, Skip's counter", "order": 71, "preset": "nexcorp_gas_go", "far": 40, "art": "assets/vn/plates/chapter_v6_ch02.jpg", "test": 4, "more": "A chain gas station store repainted in navy blue, a bright June afternoon outside: a counter with a register, a pump controller and a stool behind it, a wall of cigarettes, one long shelf of snacks, a coffee counter, a beer cooler, staff lockers, and through the front glass the pumps under their wide canopy. The painting is of an evening in another store: take its hand, its deep colour and its neon reflections, but keep this place in daylight.",
+ "angles": [
+  {"name": "from behind the counter to the pumps", "at": [3.4, 1.65, -3.4, -0.11, 2.897, 64]},
+  {"name": "where Skip sits, close", "at": [5.3, 1.55, -3.3, -0.148, 2.208, 62]},
+  {"name": "across the store", "at": [-3.9, 1.65, -1.1, -0.09, -1.282, 64]},
+  {"name": "the counter from the door", "at": [-0.7, 1.65, -0.9, -0.119, -1.161, 62]},
+  {"name": "out through the door", "at": [-1.7, 1.6, -3.0, -0.057, -2.627, 62]},
+  {"name": "the coffee counter", "at": [-2.3, 1.6, -1.7, -0.177, 0.922, 62]},
+  {"name": "low, along the shelf", "at": [-3.9, 0.85, -2.6, 0.015, -1.663, 62]},
+  {"name": "high, over the counter", "at": [5.5, 2.6, -5.6, -0.28, 2.183, 66]},
+  {"name": "the cigarettes and the cooler", "at": [2.1, 1.6, -5.2, -0.073, 0.969, 64]},
+  {"name": "the lockers", "at": [-2.6, 1.6, -5.4, -0.165, 0.983, 64]}],
+ "look": [[3.4, 1.65, -3.4, -0.11, 2.897, 56], [3.9, 1.62, -2.95, -0.112, 2.801, 56], [4.45, 1.6, -3.3, -0.118, 2.689, 56], [2.9, 1.65, -3.6, -0.108, 3.055, 56]]}

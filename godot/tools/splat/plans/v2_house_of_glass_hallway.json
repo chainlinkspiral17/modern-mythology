@@ -1,0 +1,156 @@
+{
+ "title": "The hallway of doors, and Penny's room",
+ "order": 158,
+ "glb": "house_of_glass",
+ "far": 40,
+ "art": "assets/backgrounds/vol2_glass_apartment_monitors.jpg",
+ "test": 4,
+ "more": "A long empty hallway of an apartment building at night, seen the way a security camera would push through it: dark doors down each side, staggered, never facing each other, grey walls, dark grey carpet, small wall lamps, a row of dim ceiling lights, a window at the far end with the lights of a town across water. One door stands open on a small new tenant's room full of cardboard boxes, opened and unopened, a mattress on the floor, a television on a crate with a pale lit screen, a remote control on the boards. In every space ten small black camera domes, high and low. Nearly no colour, grey and blue-black with weak warm lamps. No people, no lettering, no inset monitor pictures. The painting shows the same hallway between monitor pictures: take only the hallway's light and its hand.",
+ "note": "Draft 1. The painting is a split screen; only its middle is the place. Penny's room is node 39-40, which has no painting.",
+ "angles": [
+  {
+   "name": "we push through a hallway",
+   "at": [
+    201.1,
+    1.6,
+    -0.9,
+    -0.009,
+    -0.0,
+    72
+   ]
+  },
+  {
+   "name": "the one open door",
+   "at": [
+    200.4,
+    1.6,
+    -4.45,
+    -0.157,
+    -1.184,
+    76
+   ]
+  },
+  {
+   "name": "doors, staggered",
+   "at": [
+    201.6,
+    1.6,
+    -3.2,
+    -0.028,
+    0.111,
+    72
+   ]
+  },
+  {
+   "name": "the far end and the window",
+   "at": [
+    200.85,
+    1.6,
+    -4.6,
+    -0.008,
+    -0.016,
+    62
+   ]
+  },
+  {
+   "name": "back the way we came",
+   "at": [
+    201.3,
+    1.6,
+    -8.6,
+    -0.035,
+    3.095,
+    74
+   ]
+  },
+  {
+   "name": "Penny's room from the door",
+   "at": [
+    202.3,
+    1.6,
+    -5.0,
+    -0.142,
+    -1.117,
+    68
+   ]
+  },
+  {
+   "name": "the boxes",
+   "at": [
+    206.4,
+    1.55,
+    -7.4,
+    -0.23,
+    0.996,
+    76
+   ]
+  },
+  {
+   "name": "from the window, back to the hall",
+   "at": [
+    207.3,
+    1.65,
+    -7.6,
+    -0.094,
+    2.073,
+    78
+   ]
+  },
+  {
+   "name": "the television",
+   "at": [
+    204.7,
+    1.35,
+    -8.5,
+    -0.158,
+    -2.642,
+    72
+   ]
+  },
+  {
+   "name": "as a camera sees it, high",
+   "at": [
+    202.75,
+    2.6,
+    -9.85,
+    -0.378,
+    -2.45,
+    84
+   ]
+  }
+ ],
+ "look": [
+  [
+   201.1,
+   1.6,
+   -0.9,
+   -0.009,
+   -0.0,
+   56
+  ],
+  [
+   201.55,
+   1.6,
+   -1.15,
+   -0.009,
+   0.016,
+   56
+  ],
+  [
+   201.235,
+   1.52,
+   -1.4,
+   -0.006,
+   0.005,
+   56
+  ],
+  [
+   200.65,
+   1.65,
+   -1.1,
+   -0.01,
+   -0.016,
+   56
+  ]
+ ]
+}

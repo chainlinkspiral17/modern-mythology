@@ -27087,6 +27087,31 @@ Tried here with a stand-in painter only. Next targets: the first real painting;
 gaps behind things (more angles where the splat is open); live 3D John and
 Frasier inside; the Deck's ms a frame at 2 to 3 million splats.
 
+### STAGED SCENES, draft 2 (2026-12-24): chapters 0 and 1 played inside the splats
+
+Andy: "get ch 0,1 fully staged and directed within the splats"; "John's model is
+looking deformed. His jaw looks broken, too"; "nothing feels very natural";
+"Characters should also have the graphic novel filter as they do in the visual
+novel"; of the effects, "They shouldn't be full strength, but variable".
+- `scripts/vn/StageView.gd` + `SplatStage.gd`: a scene with a file in
+  `resources/stages/` plays in its painted splat, live figures at their real
+  depth, the camera directed line by line. 204 shots. `MM_NO_STAGE=1` turns it off.
+- Whose eyes we see with: Frasier's substrate in moving patches round him, John's
+  focus coming and going, the stranger's red, violet and black.
+- `scripts/vn/BodyPlay.gd` draft 2: the bodies move on recordings of people
+  (`assets/3d/motion/`, credits beside it; `tools/figure/takes.py` makes them),
+  hands and feet placed on top. Eyes rest on what a person looks at.
+- `tools/figure/fix_neck.py`: chins were tied to the neck bone on all three.
+- The portraits' drawn look lies over the people only (`stage_mark`, `stage_people`).
+- Text boxes take the side nobody stands on (`SplatStage.slots`).
+- `tools/StageFilm.tscn`: a scene as a film or as stills, without the game round it.
+- 54 more places have sets and camera plans for ANGLES (volumes 1 to 6).
+
+Next targets: the warehouse from outside (nodes 0 to 5) and closer paintings of
+the bench and booth six; the diner's back wall, black where nothing is painted;
+hands that hold things finger by finger; the Deck's ms a frame with the look pass
+on; volumes 8, 9 and 10's places; then the next chapters, most worked on first.
+
 ## THE DRAFTING PROGRAM (standing · 2026-08-03 · read first)
 
 The user's verdict on the whole 2026-08 wave: **"first pass of all

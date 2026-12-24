@@ -1,0 +1,12 @@
+{"title": "Behind the Pit Stop", "order": 74, "preset": "pit_stop_back_lot", "far": 40, "art": "assets/vn/plates/chapter_v6_ch14.jpg", "test": 4, "more": "The back lot of the Pit Stop diner on a hot June afternoon: a green dumpster in its open enclosure, recycling bins and pallets, a kitchen window and a screen door in the long back wall, a pickup truck, a parked car, stained asphalt, a slat fence and scrub behind it. The painting is of another back lot at night: take its hand, its grime and its asphalt, but keep this one in flat bright daylight.",
+ "angles": [
+  {"name": "the dumpster and the back wall", "at": [-3.7, 1.6, -11.95, -0.103, -1.234, 64]},
+  {"name": "the dumpster, where they lean", "at": [-0.4, 1.55, -11.65, -0.275, 0.286, 64]},
+  {"name": "back along the wall to the window", "at": [1.35, 1.6, -12.5, -0.084, 1.496, 62]},
+  {"name": "the back door", "at": [0.5, 1.6, -12.9, -0.098, -1.768, 62]},
+  {"name": "low, at the foot of the dumpster", "at": [1.4, 0.6, -11.75, 0.063, 0.972, 62]},
+  {"name": "the bins and the pickup", "at": [5.9, 1.6, -13.0, -0.107, 0.773, 62]},
+  {"name": "high, over the lot", "at": [-5.0, 4.8, -20.0, -0.415, -2.4, 64]},
+  {"name": "from the fence to the building", "at": [-1.0, 1.65, -20.8, -0.015, -2.901, 64]},
+  {"name": "the fence and the parked car", "at": [1.4, 1.65, -17.6, -0.056, 1.471, 64]}],
+ "look": [[-3.7, 1.6, -11.95, -0.103, -1.234, 56], [-3.0, 1.58, -11.85, -0.114, -1.184, 56], [-2.2, 1.55, -11.8, -0.139, -1.153, 56], [-1.4, 1.55, -11.9, -0.158, -1.185, 56]]}

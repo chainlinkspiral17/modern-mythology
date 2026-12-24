@@ -1,0 +1,155 @@
+{
+ "title": "The studio the child never leaves",
+ "order": 114,
+ "glb": "studio_of_the_child",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep10_sound_of_silence.jpg",
+ "test": 4,
+ "more": "One small room where three people live and never go out, a rainy afternoon: a big unmade bed under a knitted cover, a wide window at the end with its blinds pulled up on a wet grey city, a table with a coat on its chair, a television glowing on a shelf, a small dark fridge and a counter, a split bag of round cereal and pieces kicked all across the brown carpet, crayons, a child's drawings, a tiny round mirror fallen from a purse, wooden blocks. Grey window light and one bluish screen, everything else dim. No people. The painting shows the same room: take its rain light, its quiet and its hand.",
+ "angles": [
+  {
+   "name": "from the door to the window",
+   "at": [
+    0.75,
+    1.5,
+    -0.9,
+    -0.063,
+    0.095,
+    72
+   ]
+  },
+  {
+   "name": "the cereal on the carpet",
+   "at": [
+    0.1,
+    1.35,
+    -2.0,
+    -0.324,
+    -0.546,
+    68
+   ]
+  },
+  {
+   "name": "the bed",
+   "at": [
+    1.6,
+    1.5,
+    -3.0,
+    -0.184,
+    1.086,
+    70
+   ]
+  },
+  {
+   "name": "the counter and the screen",
+   "at": [
+    -0.2,
+    1.55,
+    -3.0,
+    -0.193,
+    -1.201,
+    72
+   ]
+  },
+  {
+   "name": "the pane",
+   "at": [
+    0.25,
+    1.5,
+    -4.7,
+    -0.02,
+    0.1,
+    72
+   ]
+  },
+  {
+   "name": "from the window, back",
+   "at": [
+    0.55,
+    1.6,
+    -6.55,
+    -0.141,
+    3.016,
+    74
+   ]
+  },
+  {
+   "name": "the mother's chair",
+   "at": [
+    0.75,
+    1.5,
+    -3.1,
+    -0.267,
+    2.302,
+    70
+   ]
+  },
+  {
+   "name": "as high as a child",
+   "at": [
+    -0.1,
+    0.9,
+    -1.7,
+    -0.067,
+    -0.25,
+    72
+   ]
+  },
+  {
+   "name": "the two doors",
+   "at": [
+    -1.9,
+    1.55,
+    -3.0,
+    -0.131,
+    -2.263,
+    72
+   ]
+  },
+  {
+   "name": "high over it all",
+   "at": [
+    2.55,
+    2.4,
+    -0.6,
+    -0.359,
+    0.665,
+    76
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.75,
+   1.5,
+   -0.9,
+   -0.063,
+   0.095,
+   56
+  ],
+  [
+   1.174,
+   1.5,
+   -1.192,
+   -0.066,
+   0.169,
+   56
+  ],
+  [
+   0.837,
+   1.42,
+   -1.411,
+   -0.055,
+   0.118,
+   56
+  ],
+  [
+   0.283,
+   1.55,
+   -1.056,
+   -0.073,
+   0.022,
+   56
+  ]
+ ]
+}

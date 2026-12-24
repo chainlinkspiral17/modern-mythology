@@ -1,0 +1,155 @@
+{
+ "title": "The ward of sleepers",
+ "order": 140,
+ "glb": "pulp_ward",
+ "far": 48,
+ "art": "assets/backgrounds/vol3_pulp_ward_rows.jpg",
+ "test": 4,
+ "more": "A hospital ward seen by someone who has never seen one, cleaner than any laboratory: long white tubes laid end to end down a ceiling that runs on farther than any ceiling has a right to run, a long row of narrow cots railed in steel with their heads to the wall, made up in white and empty, each tethered to the wall by bundles of black cable and thin rubber hose, red and yellow and clear, that run to black glass boxes where one green line jumps and falls. Down the other side steel doors, every one shut, each with a small window of wired glass and white light behind it. Polished grey-green floor with the tubes mirrored in it, vents, steel pipes, cold light with no shadow and no colour but the hoses and the green lines. No people, no readable lettering. The painting shows the same ward: take its cold light, its steel and its hand.",
+ "angles": [
+  {
+   "name": "down the row",
+   "at": [
+    0.55,
+    1.6,
+    -0.7,
+    -0.039,
+    0.14,
+    70
+   ]
+  },
+  {
+   "name": "lying on the cot, the ceiling",
+   "at": [
+    -1.95,
+    1.18,
+    -1.55,
+    0.22,
+    -0.136,
+    76
+   ]
+  },
+  {
+   "name": "the first cots",
+   "at": [
+    0.9,
+    1.5,
+    -2.2,
+    -0.09,
+    1.116,
+    70
+   ]
+  },
+  {
+   "name": "the black glass boxes",
+   "at": [
+    -1.0,
+    1.45,
+    -4.75,
+    0.015,
+    1.003,
+    68
+   ]
+  },
+  {
+   "name": "between two cots",
+   "at": [
+    -3.3,
+    1.55,
+    -8.95,
+    -0.062,
+    -2.115,
+    72
+   ]
+  },
+  {
+   "name": "the doors",
+   "at": [
+    -0.9,
+    1.6,
+    -6.6,
+    -0.056,
+    -0.65,
+    70
+   ]
+  },
+  {
+   "name": "a little window of wired glass",
+   "at": [
+    1.75,
+    1.6,
+    -10.4,
+    -0.067,
+    -0.833,
+    62
+   ]
+  },
+  {
+   "name": "back to where he woke",
+   "at": [
+    0.6,
+    1.6,
+    -14.5,
+    -0.053,
+    2.929,
+    70
+   ]
+  },
+  {
+   "name": "low, under the rails",
+   "at": [
+    0.9,
+    0.75,
+    -9.8,
+    0.044,
+    0.847,
+    70
+   ]
+  },
+  {
+   "name": "the far doors",
+   "at": [
+    -0.4,
+    1.6,
+    -11.6,
+    -0.008,
+    -0.021,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.55,
+   1.6,
+   -0.7,
+   -0.039,
+   0.14,
+   56
+  ],
+  [
+   0.961,
+   1.6,
+   -1.01,
+   -0.039,
+   0.169,
+   56
+  ],
+  [
+   0.614,
+   1.52,
+   -1.214,
+   -0.035,
+   0.149,
+   56
+  ],
+  [
+   0.077,
+   1.65,
+   -0.835,
+   -0.043,
+   0.11,
+   56
+  ]
+ ]
+}

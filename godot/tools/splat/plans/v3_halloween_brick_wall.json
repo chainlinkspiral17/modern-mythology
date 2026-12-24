@@ -1,0 +1,145 @@
+{
+ "title": "Halloween, the red brick wall",
+ "order": 145,
+ "glb": "halloween_brick_wall",
+ "far": 48,
+ "art": "assets/backgrounds/vol3_brick_wall_halloween_night.jpg",
+ "test": 4,
+ "more": "A wide pavement beside a well-lit highway on Halloween night: on one side a long wall of red brick, taller than a man, with square piers and a stone cap, low dark bushes at its foot, big rich houses with lit windows and black trees behind it, going on and on; on the other a strip of worn grass, a kerb and four lanes of dark tarmac. A brown bottle lies smashed on the pavement. A pale sedan has stopped against the kerb some fifteen yards ahead with its doors standing open. Tall lamps throw round pools of orange light, everything between them is brown and black, a string of far headlights down the road. No people, no readable lettering. The painting shows the same wall: take its orange lamps, its darkness and its hand.",
+ "note": "Draft 1. The passing cars stand still in the set; the game can move them.",
+ "angles": [
+  {
+   "name": "along the wall, the car ahead",
+   "at": [
+    0.3,
+    1.6,
+    5.2,
+    -0.026,
+    0.005,
+    66
+   ]
+  },
+  {
+   "name": "close to the brick",
+   "at": [
+    1.35,
+    1.5,
+    3.0,
+    -0.094,
+    -0.285,
+    66
+   ]
+  },
+  {
+   "name": "the bottle",
+   "at": [
+    -1.3,
+    1.5,
+    2.4,
+    -0.389,
+    -0.555,
+    66
+   ]
+  },
+  {
+   "name": "the red brick wall",
+   "at": [
+    -1.7,
+    1.55,
+    -2.3,
+    -0.088,
+    -2.105,
+    68
+   ]
+  },
+  {
+   "name": "low on the pavement",
+   "at": [
+    -0.2,
+    0.6,
+    -4.0,
+    0.068,
+    -2.899,
+    70
+   ]
+  },
+  {
+   "name": "from the road, all of it",
+   "at": [
+    -6.0,
+    1.6,
+    4.4,
+    0.019,
+    -0.62,
+    70
+   ]
+  },
+  {
+   "name": "from the car, back to them",
+   "at": [
+    -1.2,
+    1.6,
+    -9.4,
+    -0.094,
+    -2.917,
+    72
+   ]
+  },
+  {
+   "name": "across the lanes",
+   "at": [
+    1.7,
+    1.65,
+    -4.6,
+    -0.049,
+    0.818,
+    72
+   ]
+  },
+  {
+   "name": "the open doors",
+   "at": [
+    0.7,
+    1.6,
+    -8.4,
+    -0.111,
+    0.464,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.3,
+   1.6,
+   5.2,
+   -0.026,
+   0.005,
+   56
+  ],
+  [
+   0.749,
+   1.6,
+   4.948,
+   -0.026,
+   0.029,
+   56
+  ],
+  [
+   0.432,
+   1.52,
+   4.699,
+   -0.022,
+   0.012,
+   56
+  ],
+  [
+   -0.151,
+   1.65,
+   5.002,
+   -0.029,
+   -0.018,
+   56
+  ]
+ ]
+}

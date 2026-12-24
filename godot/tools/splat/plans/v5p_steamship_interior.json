@@ -1,0 +1,155 @@
+{
+ "title": "Inside the Minstral's Green, the drowned saloon",
+ "order": 100,
+ "glb": "steamship_interior",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_steamship_interior.jpg",
+ "test": 4,
+ "more": "The saloon inside the wreck of the Minstral's Green, a once proud river steamship long sunk at the water's edge: a skin of black water over rotten boards, a carved bar bowed at its near end with old bottles behind it, torn dark red velvet at tall broken windows, banquettes and small round tables, cast-iron columns, a wide stair up to an iron-railed upper deck, a dead chandelier. Cold blue daylight comes in shafts through the windows, everything else is deep brown shadow. The painting shows the same room: take its cold blue light, its wear and its hand.",
+ "angles": [
+  {
+   "name": "down the room to the stair",
+   "at": [
+    -1.6,
+    1.75,
+    -1.2,
+    0.021,
+    -0.217,
+    66
+   ]
+  },
+  {
+   "name": "the banquettes and the windows",
+   "at": [
+    1.6,
+    1.65,
+    -5.2,
+    -0.016,
+    1.092,
+    64
+   ]
+  },
+  {
+   "name": "the bar, along its front",
+   "at": [
+    2.6,
+    1.7,
+    -2.2,
+    -0.051,
+    -0.39,
+    64
+   ]
+  },
+  {
+   "name": "back from the foot of the stair",
+   "at": [
+    -0.4,
+    1.7,
+    -11.0,
+    -0.02,
+    -2.983,
+    68
+   ]
+  },
+  {
+   "name": "across to the bar",
+   "at": [
+    -3.2,
+    1.65,
+    -8.2,
+    -0.016,
+    -1.846,
+    62
+   ]
+  },
+  {
+   "name": "the stair and the landing",
+   "at": [
+    -2.8,
+    1.6,
+    -8.6,
+    0.144,
+    -0.464,
+    66
+   ]
+  },
+  {
+   "name": "from the upper deck, down",
+   "at": [
+    -4.35,
+    5.2,
+    -14.6,
+    -0.417,
+    -2.384,
+    68
+   ]
+  },
+  {
+   "name": "from the landing, down the room",
+   "at": [
+    0.2,
+    5.3,
+    -18.3,
+    -0.247,
+    -3.142,
+    70
+   ]
+  },
+  {
+   "name": "the passage under the landing",
+   "at": [
+    -1.9,
+    1.65,
+    -12.6,
+    -0.032,
+    0.486,
+    62
+   ]
+  },
+  {
+   "name": "over the bar from the upper deck",
+   "at": [
+    4.0,
+    5.15,
+    -2.4,
+    -0.331,
+    0.699,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   -1.6,
+   1.75,
+   -1.2,
+   0.021,
+   -0.217,
+   56
+  ],
+  [
+   -1.107,
+   1.75,
+   -1.347,
+   0.021,
+   -0.179,
+   56
+  ],
+  [
+   -1.361,
+   1.67,
+   -1.659,
+   0.028,
+   -0.205,
+   56
+  ],
+  [
+   -1.996,
+   1.8,
+   -1.492,
+   0.017,
+   -0.255,
+   56
+  ]
+ ]
+}

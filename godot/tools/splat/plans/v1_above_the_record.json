@@ -1,0 +1,156 @@
+{
+ "title": "Above the record: history like a board game",
+ "order": 132,
+ "glb": "above_the_record",
+ "far": 48,
+ "art": "assets/backgrounds/vol1_above_the_record.jpg",
+ "test": 4,
+ "more": "History seen from a small aeroplane, laid out below like a board game, a map with its paint still wet: dark fields in patches, woods, black winding rivers with islands, a dotted line of flat round spaces going from place to place, and everywhere little lit-up places where something happened, a village, a castle, a camp of tents, a works with chimneys, each a tiny diorama glowing gold. On the near bank of the great river stands an old walled city of steep roofs, a church with two spires, a bridge, and in its middle a bright round square with a wooden stake on a pile of logs. The end of dusk, a thin orange line on a clean level horizon, everything else blue-black. No people, no lettering, no smoke column (the game adds it). The painting shows the same country: take its darkness, its gold lights and its hand.",
+ "note": "Draft 1. Built as a model at 1 to 50 so that the country fits inside the splat's 50 m: the camera heights are an aeroplane's, not a person's. The square at life size (the girl, the crowd) would be a set of its own.",
+ "angles": [
+  {
+   "name": "history from the air",
+   "at": [
+    -3.5,
+    7.6,
+    9.5,
+    -0.288,
+    -0.281,
+    68
+   ]
+  },
+  {
+   "name": "along the river, east",
+   "at": [
+    -2.5,
+    4.8,
+    -8.5,
+    -0.24,
+    -1.249,
+    70
+   ]
+  },
+  {
+   "name": "the river and the bridge",
+   "at": [
+    5.5,
+    4.0,
+    -2.2,
+    -0.298,
+    0.193,
+    68
+   ]
+  },
+  {
+   "name": "banking away, a look back",
+   "at": [
+    12.5,
+    6.2,
+    -5.0,
+    -0.433,
+    0.81,
+    68
+   ]
+  },
+  {
+   "name": "dropping toward the square",
+   "at": [
+    0.6,
+    3.3,
+    -8.4,
+    -0.426,
+    -0.55,
+    64
+   ]
+  },
+  {
+   "name": "the other places, north",
+   "at": [
+    4.0,
+    5.2,
+    -17.5,
+    -0.23,
+    0.388,
+    70
+   ]
+  },
+  {
+   "name": "circling, the church behind",
+   "at": [
+    1.6,
+    1.9,
+    -14.9,
+    -0.452,
+    -1.816,
+    68
+   ]
+  },
+  {
+   "name": "the square comes up close",
+   "at": [
+    3.0,
+    1.05,
+    -12.35,
+    -0.351,
+    -0.561,
+    66
+   ]
+  },
+  {
+   "name": "round the far side",
+   "at": [
+    6.9,
+    2.5,
+    -17.6,
+    -0.359,
+    2.516,
+    68
+   ]
+  },
+  {
+   "name": "over the castle to the west",
+   "at": [
+    -7.0,
+    4.6,
+    -9.5,
+    -0.286,
+    0.765,
+    70
+   ]
+  }
+ ],
+ "look": [
+  [
+   -3.5,
+   7.6,
+   9.5,
+   -0.288,
+   -0.281,
+   56
+  ],
+  [
+   -2.998,
+   7.6,
+   9.384,
+   -0.29,
+   -0.266,
+   56
+  ],
+  [
+   -3.232,
+   7.52,
+   9.057,
+   -0.29,
+   -0.276,
+   56
+  ],
+  [
+   -3.877,
+   7.65,
+   9.183,
+   -0.291,
+   -0.295,
+   56
+  ]
+ ]
+}

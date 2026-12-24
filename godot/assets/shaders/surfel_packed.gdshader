@@ -18,6 +18,9 @@ uniform float clock = 0.0;
 uniform vec3 eye = vec3(0.0);
 uniform float form = 1.0;
 uniform float form_from = 20.0;
+uniform int clears = 0;                  // boxes nothing is painted in: a loose bit where somebody stands
+uniform vec3 clear_low[6];
+uniform vec3 clear_high[6];
 varying vec2 q;
 varying flat vec3 paint;
 
@@ -39,6 +42,10 @@ void vertex() {
 	}
 	n = normalize(n);
 	vec3 t = normalize(cross(n, abs(n.y) > 0.9 ? vec3(1.0, 0.0, 0.0) : vec3(0.0, 1.0, 0.0)));
+	bool gone = false;
+	for (int k = 0; k < clears; k++) {
+		gone = gone || (all(greaterThan(w, clear_low[k])) && all(lessThan(w, clear_high[k])));
+	}
 	float size = finest * exp2(floor(c.a * 255.0 + 0.5) * 0.25);
 	paint = c.rgb;
 	q = VERTEX.xy;
@@ -48,6 +55,7 @@ void vertex() {
 	vec3 h = vec3(hash(id + 3.0), hash(id + 17.0), hash(id + 41.0)) - 0.5;
 	w += (h * 1.4 + vec3(sin(clock * 0.4 + h.y * 12.0), sin(clock * 0.31 + h.x * 12.0) + 0.6, 0.0) * 0.25) * out_;
 	size *= swell * mix(1.0, 0.35, clamp(out_, 0.0, 1.0));
+	size = gone ? 0.0 : size;
 	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w + (t * VERTEX.x + cross(n, t) * VERTEX.y) * size, 1.0);
 }
 

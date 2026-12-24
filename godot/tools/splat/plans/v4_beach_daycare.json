@@ -1,0 +1,156 @@
+{
+ "title": "The beach house, the big room",
+ "order": 160,
+ "glb": "beach_daycare",
+ "far": 48,
+ "art": "assets/backgrounds/vol4_beach_daycare.jpg",
+ "test": 4,
+ "more": "Grandma Tulsa's crumbling Victorian beach house in southern California, used as a children's daycare: a big bare room with a bay of tall picture windows on the sand and the ocean, thin tied-back curtains, peeling blue-green wallpaper with torn patches, dark waxed floorboards with cracks between them, rush matting, a scatter of small sleeping mats with pillows and blankets, low shelves of old toys and large books, a rocking chair with cross stitch on its seat and a basket of yarn beside it, a slow fan with a lamp overhead, drawings and papers tacked all over the walls, a gold-framed painting of a fisherman and his boy on a dock with fish on a line of string, an outer door bolted against the sand. Late sun off the sea, warm and dusty, dim corners. No people, no readable lettering. The painting shows the same room: take its light and its hand.",
+ "note": "Draft 1. Two more paintings show this same room: the red storm (vol4_beach_daycare_red.jpg, node 26) and the windows painted over yellow (vol4_beach_daycare_yellow.jpg, node 48). They are the same cameras with another light, not another set.",
+ "angles": [
+  {
+   "name": "the room and the bay",
+   "at": [
+    1.6,
+    2.4,
+    -0.8,
+    -0.045,
+    -0.393,
+    74
+   ]
+  },
+  {
+   "name": "the sleeping mats",
+   "at": [
+    5.2,
+    2.45,
+    -1.0,
+    -0.14,
+    0.134,
+    74
+   ]
+  },
+  {
+   "name": "a child's height",
+   "at": [
+    6.6,
+    1.75,
+    -2.3,
+    -0.007,
+    0.814,
+    76
+   ]
+  },
+  {
+   "name": "the bay, near",
+   "at": [
+    3.2,
+    2.4,
+    -5.0,
+    -0.039,
+    -0.62,
+    74
+   ]
+  },
+  {
+   "name": "the door the sand comes under",
+   "at": [
+    4.4,
+    2.4,
+    -2.4,
+    -0.122,
+    -0.934,
+    72
+   ]
+  },
+  {
+   "name": "from the bay into the room",
+   "at": [
+    4.9,
+    2.45,
+    -8.3,
+    -0.077,
+    2.986,
+    78
+   ]
+  },
+  {
+   "name": "from the sand door, back",
+   "at": [
+    8.1,
+    2.45,
+    -6.2,
+    -0.106,
+    2.187,
+    76
+   ]
+  },
+  {
+   "name": "out to the hall",
+   "at": [
+    6.6,
+    2.45,
+    -4.3,
+    -0.067,
+    1.768,
+    72
+   ]
+  },
+  {
+   "name": "the rocker and its basket",
+   "at": [
+    4.0,
+    2.35,
+    -3.6,
+    -0.193,
+    2.242,
+    72
+   ]
+  },
+  {
+   "name": "the fisherman and his boy",
+   "at": [
+    2.6,
+    2.4,
+    -4.6,
+    -0.021,
+    -2.807,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.6,
+   2.4,
+   -0.8,
+   -0.045,
+   -0.393,
+   56
+  ],
+  [
+   2.111,
+   2.4,
+   -0.859,
+   -0.046,
+   -0.341,
+   56
+  ],
+  [
+   1.916,
+   2.32,
+   -1.21,
+   -0.038,
+   -0.377,
+   56
+  ],
+  [
+   1.261,
+   2.45,
+   -1.157,
+   -0.052,
+   -0.445,
+   56
+  ]
+ ]
+}

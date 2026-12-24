@@ -1,0 +1,12 @@
+{"title": "The Hendersons' kitchen, night", "order": 80, "preset": "henderson_kitchen_night", "far": 26, "art": "assets/vn/plates/chapter_v6_ch20.jpg", "test": 4, "more": "The Henderson family's kitchen after ten at night: a wooden table and chairs under one hanging lamp, a sink under a dark window, a stove, a refrigerator with photographs, a door to the basement, a sideboard, a doorway to the front hall with its stair, the dishwasher running, warm lamp light over the table and blue night in the windows.",
+ "angles": [
+  {"name": "over the table to the sink", "at": [1.0, 1.6, -0.95, -0.156, 0.437, 64]},
+  {"name": "the sink, where she stands", "at": [0.45, 1.5, -3.95, -0.189, 1.116, 62]},
+  {"name": "the refrigerator and the basement door", "at": [-1.7, 1.55, -1.6, -0.124, -1.361, 64]},
+  {"name": "to the hall doorway", "at": [1.6, 1.6, -3.9, -0.097, 1.971, 64]},
+  {"name": "the table, close", "at": [-1.45, 1.45, -3.7, -0.313, -2.159, 62]},
+  {"name": "low, across the floor", "at": [-2.4, 0.8, -1.3, -0.012, -0.942, 62]},
+  {"name": "the stove end", "at": [-1.5, 1.6, -4.1, -0.144, -1.425, 62]},
+  {"name": "back to the front window", "at": [0.9, 1.6, -4.2, -0.171, 2.867, 64]},
+  {"name": "high, down on the table", "at": [2.75, 2.3, -0.5, -0.41, 0.875, 66]}],
+ "look": [[1.0, 1.6, -0.95, -0.156, 0.437, 56], [0.6, 1.6, -1.64, -0.192, 0.416, 56], [1.4, 1.62, -1.64, -0.178, 0.613, 56], [0.2, 1.58, -0.95, -0.16, 0.248, 56]]}

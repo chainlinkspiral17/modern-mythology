@@ -1,0 +1,134 @@
+{
+ "title": "A generic white room",
+ "order": 157,
+ "glb": "house_of_glass",
+ "far": 30,
+ "art": "assets/backgrounds/vol2_white_room.jpg",
+ "test": 4,
+ "more": "A generic white room: a wide empty box of smooth white walls, a pale polished floor that mirrors them, a white ceiling with two long skylights, thin lines of light along the top of the walls, one flush white door. Nothing in it but ten small cameras, black glass domes on white mounts, four in the corners, two on the ceiling, four low on the walls. Even shadowless white light, the faintest grey where planes meet. No people, no furniture, no lettering. The painting shows the same room: take its emptiness, its light and its hand.",
+ "note": "Draft 1. Eight cameras are enough: there is nothing to go round.",
+ "angles": [
+  {
+   "name": "the white room",
+   "at": [
+    106,
+    1.65,
+    -0.9,
+    0.008,
+    0.0,
+    78
+   ]
+  },
+  {
+   "name": "up at the skylight",
+   "at": [
+    106.4,
+    1.5,
+    -2.4,
+    0.432,
+    0.137,
+    78
+   ]
+  },
+  {
+   "name": "the west corner",
+   "at": [
+    108.6,
+    1.6,
+    -3.6,
+    0.032,
+    0.768,
+    74
+   ]
+  },
+  {
+   "name": "the east corner",
+   "at": [
+    103.4,
+    1.6,
+    -3.6,
+    0.032,
+    -0.768,
+    74
+   ]
+  },
+  {
+   "name": "back to the door",
+   "at": [
+    105.2,
+    1.65,
+    -12.8,
+    -0.004,
+    -3.048,
+    78
+   ]
+  },
+  {
+   "name": "a camera, low on the wall",
+   "at": [
+    102.4,
+    0.95,
+    -5.2,
+    -0.099,
+    2.396,
+    66
+   ]
+  },
+  {
+   "name": "from another, low",
+   "at": [
+    111.2,
+    0.55,
+    -11.0,
+    0.109,
+    2.172,
+    78
+   ]
+  },
+  {
+   "name": "from a camera's place, high",
+   "at": [
+    100.7,
+    3.9,
+    -0.7,
+    -0.247,
+    -0.734,
+    80
+   ]
+  }
+ ],
+ "look": [
+  [
+   106.0,
+   1.65,
+   -0.9,
+   0.008,
+   -0.0,
+   56
+  ],
+  [
+   106.45,
+   1.65,
+   -1.15,
+   0.008,
+   0.035,
+   56
+  ],
+  [
+   106.135,
+   1.57,
+   -1.4,
+   0.014,
+   0.011,
+   56
+  ],
+  [
+   105.55,
+   1.7,
+   -1.1,
+   0.004,
+   -0.035,
+   56
+  ]
+ ]
+}

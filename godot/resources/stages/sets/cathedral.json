@@ -1,0 +1,167 @@
+{
+ "_note": "Frasier's warehouse cathedral at night, from Andy's ten paintings. Metres are the set's: the city's table x -2.1..2.1, z -1.95..0.65, top .72; the bench x -1.5..1.5, z 2.5..3.5, top .92; yaw 0 faces +z (the bench).",
+ "splat": "res://assets/3d/splats/magician_cathedral.walk.bin",
+ "light": {
+  "ambient": [
+   0.3,
+   0.2,
+   0.12
+  ],
+  "ambient_energy": 0.4,
+  "lamps": [
+   {
+    "at": [
+     0.3,
+     2.5,
+     2.9
+    ],
+    "energy": 2.0,
+    "range": 4.0,
+    "color": [
+     1,
+     0.68,
+     0.36
+    ]
+   },
+   {
+    "at": [
+     -0.9,
+     1.5,
+     3.1
+    ],
+    "energy": 0.7,
+    "range": 2.0,
+    "color": [
+     1,
+     0.62,
+     0.3
+    ]
+   },
+   {
+    "at": [
+     0,
+     1.15,
+     -0.5
+    ],
+    "energy": 1.5,
+    "range": 3.4,
+    "color": [
+     1,
+     0.6,
+     0.24
+    ]
+   },
+   {
+    "at": [
+     1.7,
+     0.95,
+     -0.2
+    ],
+    "energy": 0.9,
+    "range": 2.0,
+    "color": [
+     1,
+     0.58,
+     0.22
+    ]
+   },
+   {
+    "at": [
+     -1.6,
+     0.95,
+     -0.2
+    ],
+    "energy": 0.9,
+    "range": 2.0,
+    "color": [
+     1,
+     0.58,
+     0.22
+    ]
+   },
+   {
+    "at": [
+     4.2,
+     2.8,
+     -0.9
+    ],
+    "energy": 1.6,
+    "range": 4.2,
+    "color": [
+     1,
+     0.66,
+     0.34
+    ]
+   },
+   {
+    "at": [
+     -3.2,
+     2.6,
+     -1.0
+    ],
+    "energy": 1.2,
+    "range": 4.0,
+    "color": [
+     1,
+     0.66,
+     0.36
+    ]
+   },
+   {
+    "at": [
+     -1.6,
+     2.3,
+     0.9
+    ],
+    "energy": 0.45,
+    "range": 3.0,
+    "color": [
+     0.55,
+     0.7,
+     1
+    ]
+   }
+  ]
+ },
+ "clear": [
+  [
+   0.54,
+   0.8,
+   2.4,
+   1.6,
+   1.02,
+   3.08
+  ]
+ ],
+ "dress": [
+  {
+   "prop": "plan",
+   "at": [
+    1.0,
+    0.932,
+    2.76
+   ],
+   "yaw": -4
+  }
+ ],
+ "cast": {
+  "frasier": {
+   "model": "frasier_temple_live",
+   "lift": 0.38,
+   "at": [
+    0.35,
+    0,
+    2.12
+   ],
+   "yaw": 0,
+   "mood": "neutral",
+   "here": false,
+   "key": [
+    1.25,
+    1,
+    0.8,
+    0.6
+   ]
+  }
+ }
+}

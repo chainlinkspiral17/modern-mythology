@@ -1,0 +1,155 @@
+{
+ "title": "A field guide left on a park bench",
+ "order": 119,
+ "glb": "rainy_park_bench",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep21_field_guide.jpg",
+ "test": 4,
+ "more": "A park at dusk in steady rain: an old bench of black iron and dark wet boards beside a walk of flat stones, a book lying open on it whose clear plastic pages glow blue-green and violet like a screen, one iron lamp post burning gold behind it, bronze autumn leaves stuck to everything, heavy trees, a low iron rail and a dark lake with the lights of a city beyond. Every surface is slick and throws back the lamp; the only colours are the gold of the lamp and the cold glow of the book. No people, no readable lettering. The painting shows the same bench: take its rain, its two lights and its hand.",
+ "angles": [
+  {
+   "name": "the bench and the lamp",
+   "at": [
+    -1.7,
+    1.45,
+    1.9,
+    -0.172,
+    -0.768,
+    66
+   ]
+  },
+  {
+   "name": "the open book",
+   "at": [
+    -0.95,
+    1.25,
+    1.05,
+    -0.492,
+    -0.69,
+    64
+   ]
+  },
+  {
+   "name": "straight at the bench",
+   "at": [
+    0.35,
+    1.55,
+    3.5,
+    -0.168,
+    0.085,
+    66
+   ]
+  },
+  {
+   "name": "to the lake and the towers",
+   "at": [
+    1.0,
+    1.55,
+    2.9,
+    -0.024,
+    -1.107,
+    66
+   ]
+  },
+  {
+   "name": "from the lamp, along the boards",
+   "at": [
+    2.2,
+    1.5,
+    1.1,
+    -0.202,
+    1.242,
+    68
+   ]
+  },
+  {
+   "name": "down the walk to the west",
+   "at": [
+    4.4,
+    1.65,
+    2.2,
+    -0.041,
+    1.481,
+    66
+   ]
+  },
+  {
+   "name": "over the back of the bench",
+   "at": [
+    1.55,
+    1.6,
+    -1.35,
+    -0.315,
+    2.449,
+    70
+   ]
+  },
+  {
+   "name": "the rail and the water",
+   "at": [
+    6.2,
+    1.6,
+    3.6,
+    -0.082,
+    -0.276,
+    68
+   ]
+  },
+  {
+   "name": "from the west, back to the lamp",
+   "at": [
+    -6.0,
+    1.6,
+    2.8,
+    -0.055,
+    -1.225,
+    64
+   ]
+  },
+  {
+   "name": "across the walk, the other side",
+   "at": [
+    -0.6,
+    1.65,
+    -0.75,
+    -0.072,
+    2.917,
+    70
+   ]
+  }
+ ],
+ "look": [
+  [
+   -1.7,
+   1.45,
+   1.9,
+   -0.172,
+   -0.768,
+   56
+  ],
+  [
+   -1.203,
+   1.45,
+   2.033,
+   -0.182,
+   -0.649,
+   56
+  ],
+  [
+   -1.256,
+   1.37,
+   1.634,
+   -0.174,
+   -0.73,
+   56
+  ],
+  [
+   -1.885,
+   1.5,
+   1.444,
+   -0.192,
+   -0.885,
+   56
+  ]
+ ]
+}

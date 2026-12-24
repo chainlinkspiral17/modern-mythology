@@ -773,6 +773,8 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	# node before the target — bg / bgm / stage / flags — and re-assert
 	# the last mood/shot direction, so the resumed line lands in the
 	# world the reader left.
+	_stage_plan = StageView.plan(scene_id) if OS.get_environment("MM_NO_STAGE") != "1" and not _no_renderer() else {}
+	_stage_tick(start_at, true)
 	if start_at > 0:
 		_fast_forward_to(start_at)
 		if _music != null:
@@ -1107,7 +1109,54 @@ func _run_next() -> void:
 	_dispatch(node)
 
 
+# THE STAGED SCENES (2026-12-24): a scene with a file in resources/stages/ and
+# a painted splat to play in is shown there, its people standing in the room
+# and its camera directed line by line (scripts/vn/StageView.gd). The 3D view
+# and the portraits step aside for as long as it is up; with no file, or no
+# splat on the disk, nothing changes.
+const StageView := preload("res://scripts/vn/StageView.gd")
+var _stage_plan: Dictionary = {}
+var _stage_view: SubViewportContainer = null
+
+
+func _stage_on() -> bool:
+	return _stage_view != null and is_instance_valid(_stage_view) and _stage_view.visible
+
+
+## `opening`: the scene is only being laid out, its line is not running yet
+func _stage_tick(idx: int, opening: bool = false) -> void:
+	var on: bool = not _stage_plan.is_empty() and idx >= int(_stage_plan.get("from", 0))
+	if not on:
+		if _stage_on():
+			_stage_view.visible = false
+			_chars.modulate.a = 1.0
+			_dlg.call("set_scene_slots", null)
+		return
+	if _stage_view == null or not is_instance_valid(_stage_view):
+		_stage_view = StageView.new()
+		_bg.add_sibling(_stage_view)
+	if not _stage_on() or bool(_stage_plan.get("fresh", true)):
+		_stage_plan["fresh"] = false
+		if not bool(_stage_view.call("show_plan", _stage_plan)):
+			_stage_plan = {}
+			_stage_view.visible = false
+			return
+		_stage_view.call("settle", idx)
+		_stage_view.visible = true
+		_stage_view.get_parent().move_child(_stage_view, -1)
+		if _bg_3d_node != null and is_instance_valid(_bg_3d_node):
+			_bg_3d_node.visible = false
+		_bg.texture = null
+		_bg_composition.visible = false
+		_substrate.visible = false
+		_chars.modulate.a = 0.0                # the people are in the picture
+	if not opening:
+		_stage_view.call("on_node", idx)
+	_dlg.call("set_scene_slots", _stage_view.call("slots"))
+
+
 func _dispatch(n: Dictionary) -> void:
+	_stage_tick(_node_idx - 1)
 	if test_talk_only and String(n.get("t", "")) in ["narrate", "think"]:
 		_run_next()
 		return
@@ -2387,7 +2436,7 @@ func _xf_register() -> String:
 func _xf_wait_ready() -> void:
 	for i in XF_READY_MAX:
 		await get_tree().process_frame
-		var loaded: bool = _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
+		var loaded: bool = _stage_on() or _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
 			or not _bg_3d_node.has_method("has_locale_loaded") \
 			or bool(_bg_3d_node.call("has_locale_loaded"))
 		if loaded and i >= 2:
@@ -2575,6 +2624,10 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	# whether or not the GLB is built, so tint before the GLB check.
 	if _chars != null:
 		_chars.call("set_locale_tint", preset_id)
+	if _stage_on():                          # the staged view stands in for this room
+		_bg.texture = null
+		_bg_3d_node.visible = false
+		return true
 	# Pre-check the locale GLB existence BEFORE clearing the PNG bg.
 	# Locale .glb files are build artifacts (not committed) so a
 	# fresh checkout that hasn't run the Blender builders yet would
@@ -3938,6 +3991,8 @@ func _start_line_voice(n: Dictionary) -> void:
 		_vspan_first = _node_idx - 1
 		_vspan_last = _vspan_first
 		_vspan_cum = PackedFloat32Array([1.0])
+	if _stage_on() and src != "":
+		_stage_view.call("hear", _mouth_track, _s(n, "char") if _s(n, "t") == "say" else "", Callable(AudioMgr, "voice_position"))
 	_sfx_schedule_pending(n, _line_has_voice)
 	if src == "":
 		_pace_page_to_voice()   # a later page of a reading types at the voice's pace

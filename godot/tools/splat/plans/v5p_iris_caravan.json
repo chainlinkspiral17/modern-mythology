@@ -1,0 +1,155 @@
+{
+ "title": "The caravan in the desert, the last evening",
+ "order": 105,
+ "glb": "iris_trailer",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep06_old_woman.jpg",
+ "test": 4,
+ "more": "A handful of old trailers in the Arizona desert, 1964, at the close of day: a silver trailer with a plank step, an awning and wind chimes, a pale trail between sage and Joshua trees, a neighbour's trailer half shut in with planks and adobe blocks, another with an easel and a chair on its roof, poles and wires, and at the end of the trail the low adobe museum with its cupola. A burning orange and violet sky with one long pale missile trail curving up it, low mountains, wind. No people. The painting shows the same place: take its sky, its dusk and its hand.",
+ "angles": [
+  {
+   "name": "from her door up the trail",
+   "at": [
+    4.6,
+    1.15,
+    3.4,
+    -0.002,
+    -0.043,
+    66
+   ]
+  },
+  {
+   "name": "her trailer",
+   "at": [
+    6.6,
+    1.05,
+    -3.2,
+    -0.065,
+    1.534,
+    70
+   ]
+  },
+  {
+   "name": "the step, the awning, the chimes",
+   "at": [
+    5.2,
+    1.0,
+    -6.2,
+    -0.038,
+    2.57,
+    66
+   ]
+  },
+  {
+   "name": "Devin's trailer",
+   "at": [
+    1.6,
+    1.1,
+    -13.6,
+    -0.039,
+    1.186,
+    66
+   ]
+  },
+  {
+   "name": "Rafael's roof",
+   "at": [
+    8.6,
+    1.05,
+    -9.4,
+    0.069,
+    -1.012,
+    66
+   ]
+  },
+  {
+   "name": "up the trail to the museum",
+   "at": [
+    5.6,
+    1.15,
+    -18.5,
+    0.02,
+    -0.192,
+    64
+   ]
+  },
+  {
+   "name": "back down the trail",
+   "at": [
+    8.4,
+    1.2,
+    -27.5,
+    -0.036,
+    2.913,
+    66
+   ]
+  },
+  {
+   "name": "the museum's front",
+   "at": [
+    5.4,
+    1.2,
+    -29.0,
+    0.051,
+    -0.595,
+    68
+   ]
+  },
+  {
+   "name": "past the blocks to the others",
+   "at": [
+    10.6,
+    1.05,
+    -3.2,
+    -0.013,
+    0.106,
+    66
+   ]
+  },
+  {
+   "name": "high over the caravan",
+   "at": [
+    9.5,
+    5.4,
+    5.0,
+    -0.246,
+    0.231,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   4.6,
+   1.15,
+   3.4,
+   -0.002,
+   -0.043,
+   56
+  ],
+  [
+   5.06,
+   1.15,
+   3.169,
+   -0.002,
+   -0.023,
+   56
+  ],
+  [
+   4.756,
+   1.07,
+   2.906,
+   0.001,
+   -0.037,
+   56
+  ],
+  [
+   4.159,
+   1.2,
+   3.181,
+   -0.004,
+   -0.062,
+   56
+  ]
+ ]
+}

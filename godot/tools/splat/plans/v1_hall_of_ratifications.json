@@ -1,0 +1,156 @@
+{
+ "title": "The Hall of Ratifications",
+ "order": 131,
+ "glb": "hall_of_ratifications",
+ "far": 48,
+ "art": "assets/backgrounds/vol1_hall_of_ratifications.jpg",
+ "test": 4,
+ "more": "An aircraft hangar the size of a sky: an arched roof of steel lattice forty metres up with long strips of glass in it, a whole wall of small panes at the far end full of low gold sun. Hanging from the rafters on thin wires, like a museum, are aircraft from every year: wood and canvas biplanes, a silver four-engined flying boat, dull olive bombers, a yellow crop duster, a white passenger jet frozen mid-bank, and one small unpainted plane with a single propeller hung low beside a yellow rolling stair. Under them, row after row of long dark wooden tables piled with old bound ledgers, a brass lamp and an empty chair at every place, going off further than anyone can see. Dust in the light, cool grey steel above and small warm lamps below. No people, no readable lettering. The painting shows the same hall: take its low sun, its haze and its hand.",
+ "note": "Draft 1. The clerks are cast, not set; their chairs are empty. Names on the bombers' noses are lettering, so the game adds them.",
+ "angles": [
+  {
+   "name": "down the aisle of tables",
+   "at": [
+    0.0,
+    1.75,
+    9,
+    0.134,
+    -0.026,
+    74
+   ]
+  },
+  {
+   "name": "the small plane and its stair",
+   "at": [
+    5.4,
+    1.7,
+    10.5,
+    0.193,
+    -0.431,
+    74
+   ]
+  },
+  {
+   "name": "the Clipper overhead",
+   "at": [
+    -1.5,
+    1.7,
+    2.6,
+    0.449,
+    0.275,
+    76
+   ]
+  },
+  {
+   "name": "on the stair",
+   "at": [
+    10.4,
+    5.9,
+    1.4,
+    0.198,
+    0.481,
+    76
+   ]
+  },
+  {
+   "name": "the jet, mid-bank",
+   "at": [
+    1.2,
+    1.75,
+    -15.0,
+    0.399,
+    -0.325,
+    74
+   ]
+  },
+  {
+   "name": "the visitors' log",
+   "at": [
+    -4.4,
+    1.65,
+    2.6,
+    -0.029,
+    -0.285,
+    70
+   ]
+  },
+  {
+   "name": "along the ledgers",
+   "at": [
+    -0.6,
+    1.65,
+    -7.0,
+    0.072,
+    0.714,
+    72
+   ]
+  },
+  {
+   "name": "from the rafters",
+   "at": [
+    28,
+    18.5,
+    12,
+    -0.212,
+    0.65,
+    74
+   ]
+  },
+  {
+   "name": "back to the hangar doors",
+   "at": [
+    -1.0,
+    1.7,
+    -31,
+    0.096,
+    -2.989,
+    74
+   ]
+  },
+  {
+   "name": "across from the west",
+   "at": [
+    -21,
+    2.0,
+    5,
+    0.143,
+    -0.847,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.0,
+   1.75,
+   9.0,
+   0.134,
+   -0.026,
+   56
+  ],
+  [
+   0.456,
+   1.75,
+   8.762,
+   0.135,
+   -0.014,
+   56
+  ],
+  [
+   0.148,
+   1.67,
+   8.504,
+   0.138,
+   -0.022,
+   56
+  ],
+  [
+   -0.445,
+   1.8,
+   8.789,
+   0.133,
+   -0.037,
+   56
+  ]
+ ]
+}

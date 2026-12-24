@@ -1,0 +1,155 @@
+{
+ "title": "The brothers' house, a very late round",
+ "order": 117,
+ "glb": "umbra_house",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_ep01_umbra.jpg",
+ "test": 4,
+ "more": "The front room of a shared house, very late at night, after a long evening: five seats drawn round one low table with a scotch bottle, five glasses, a full ashtray and spilled cards — a cracked red leather armchair, an olive sofa with a brother's blankets and pillow on it, a low wooden chair with a plaid throw, a kitchen chair, a floor cushion — a worn patterned rug, walls of books and stacked game boxes, one amber lamp, black windows with lit blocks outside. Smoke hangs in the lamplight, everything else is deep brown shadow. No people. The painting shows the same room: take its one warm lamp, its smoke and its hand.",
+ "angles": [
+  {
+   "name": "in at the table",
+   "at": [
+    0.6,
+    1.5,
+    -0.95,
+    -0.16,
+    0.064,
+    70
+   ]
+  },
+  {
+   "name": "the bottle and the glasses",
+   "at": [
+    -0.65,
+    1.35,
+    -2.35,
+    -0.383,
+    -0.594,
+    64
+   ]
+  },
+  {
+   "name": "the leather chair and the lamp",
+   "at": [
+    0.75,
+    1.45,
+    -2.7,
+    -0.155,
+    0.628,
+    68
+   ]
+  },
+  {
+   "name": "the sofa under the windows",
+   "at": [
+    -0.7,
+    1.5,
+    -3.0,
+    -0.142,
+    -0.667,
+    70
+   ]
+  },
+  {
+   "name": "the shelves",
+   "at": [
+    1.6,
+    1.5,
+    -3.6,
+    -0.071,
+    1.429,
+    70
+   ]
+  },
+  {
+   "name": "from the windows, back",
+   "at": [
+    0.0,
+    1.6,
+    -5.35,
+    -0.143,
+    -2.987,
+    74
+   ]
+  },
+  {
+   "name": "the kitchen opening",
+   "at": [
+    -1.9,
+    1.55,
+    -3.9,
+    -0.078,
+    -1.964,
+    70
+   ]
+  },
+  {
+   "name": "from the kitchen",
+   "at": [
+    3.75,
+    1.6,
+    -1.35,
+    -0.132,
+    0.985,
+    72
+   ]
+  },
+  {
+   "name": "low, from the cushion",
+   "at": [
+    2.6,
+    1.0,
+    -3.4,
+    -0.078,
+    1.299,
+    72
+   ]
+  },
+  {
+   "name": "high in the corner",
+   "at": [
+    -3.4,
+    2.5,
+    -0.55,
+    -0.331,
+    -0.803,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.6,
+   1.5,
+   -0.95,
+   -0.16,
+   0.064,
+   56
+  ],
+  [
+   1.033,
+   1.5,
+   -1.228,
+   -0.168,
+   0.166,
+   56
+  ],
+  [
+   0.703,
+   1.42,
+   -1.458,
+   -0.16,
+   0.097,
+   56
+  ],
+  [
+   0.138,
+   1.55,
+   -1.121,
+   -0.177,
+   -0.036,
+   56
+  ]
+ ]
+}

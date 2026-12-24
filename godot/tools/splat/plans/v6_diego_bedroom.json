@@ -1,0 +1,11 @@
+{"title": "Diego's empty bedroom", "order": 62, "preset": "diego_bedroom", "far": 22, "art": "assets/cg/panel_vol6_diego_letter.jpg", "test": 4, "more": "Diego Ramos's plain bedroom at his grandmother's house, empty in the first grey light: a twin bed with the sheets pushed to one side, a green duffel bag half-packed on the floor by the desk with shirts and a pair of boots, a small desk with a textbook and a water glass, a periodic table and a calendar on the wall, a photograph tucked into the corner of the dresser mirror, two curtains at the window. The painting is of the same desk at night: keep its wood, its warmth and its hand, but the hour here is early morning and the lamp is off.",
+ "angles": [
+  {"name": "from the door to the bed", "at": [1.25, 1.58, -0.65, -0.212, 0.638, 62]},
+  {"name": "the desk and the duffel bag", "at": [-0.5, 1.55, -1.15, -0.326, -0.899, 62]},
+  {"name": "low, over the duffel bag", "at": [0.45, 0.75, -0.75, -0.087, -0.473, 62]},
+  {"name": "from the window back to the door", "at": [0.35, 1.6, -4.0, -0.182, -3.142, 66]},
+  {"name": "the bed, from the window side", "at": [0.0, 1.5, -4.1, -0.352, 2.397, 62]},
+  {"name": "the desk, close", "at": [0.75, 1.45, -3.75, -0.319, -2.292, 60]},
+  {"name": "the mirror and the photograph", "at": [-0.2, 1.5, -1.55, -0.192, 2.634, 60]},
+  {"name": "high, down on the room", "at": [1.2, 2.25, -4.1, -0.561, 2.443, 66]}],
+ "look": [[1.25, 1.58, -0.65, -0.212, 0.638, 54], [0.68, 1.56, -1.22, -0.257, 0.6, 54], [1.46, 1.58, -1.42, -0.238, 0.823, 54], [0.45, 1.56, -0.65, -0.23, 0.451, 54]]}

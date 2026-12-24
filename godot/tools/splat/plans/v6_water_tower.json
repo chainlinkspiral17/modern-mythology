@@ -1,0 +1,13 @@
+{"title": "The water tower on Gallatin", "order": 67, "preset": "gallatin_water_tower", "far": 48, "art": "assets/cg/panel_vol6_water_tower.jpg", "test": 4, "more": "The south end of Gallatin Avenue in Harmony Creek, Texas, at sunrise: a worn residential road ending at a chain-link fence with green privacy screen, a plain white van parked beside the fence, yellow machines and site lights behind it, sidewalks and low houses, and the sixty-two foot water tower on steel legs with HARMONY CREEK in blue block letters and a small painted creek, against an orange sky.",
+ "angles": [
+  {"name": "down Gallatin to the tower", "at": [3.5, 1.65, 29.5, 0.145, 2.913, 64]},
+  {"name": "the van at the fence", "at": [-2.5, 1.6, 35.4, -0.012, 1.973, 62]},
+  {"name": "low, up at the tower", "at": [-1.5, 0.8, 32.0, 0.222, -2.985, 62]},
+  {"name": "along the fence from the east", "at": [9.5, 1.65, 35.0, 0.014, 1.875, 62]},
+  {"name": "high, over the fence", "at": [-3.0, 6.2, 32.5, -0.118, -2.82, 64]},
+  {"name": "the machines behind the screen", "at": [-5.0, 2.1, 42.5, 0.059, -2.241, 62]},
+  {"name": "along the fence from the west", "at": [-14.5, 1.7, 33.0, 0.102, -2.342, 62]},
+  {"name": "the west side of the road", "at": [3.2, 1.65, 32.0, 0.007, 0.895, 62]},
+  {"name": "back up Gallatin", "at": [1.5, 1.65, 36.8, 0.002, 0.093, 62]},
+  {"name": "the east side of the road", "at": [-3.3, 1.65, 30.0, 0.028, -0.942, 62]}],
+ "look": [[3.5, 1.65, 29.5, 0.145, 2.913, 56], [2.98, 1.65, 31.43, 0.151, 2.914, 56], [4.91, 1.59, 30.91, 0.149, 2.873, 56], [1.57, 1.71, 30.02, 0.146, 2.954, 56]]}

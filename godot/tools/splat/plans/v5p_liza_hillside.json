@@ -1,0 +1,155 @@
+{
+ "title": "Liza's hillside, the autumn lawn",
+ "order": 116,
+ "glb": "bernie_unit_and_hillside",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
+ "test": 4,
+ "more": "A wide steep lawn on a hillside below an old white-trimmed house on a clear fall afternoon, half of it mown in neat pale stripes, a red electric riding mower stopped across the slope, heaps of raked orange leaves, a wheelbarrow, a small red shed, a split-rail fence at the foot, big orange and gold trees, and the roofs of a small town in the valley. Low golden light, long blue shadows. No people. The painting shows a room of the same story and the same autumn afternoon, not this hill: take only its palette, its light and its hand.",
+ "angles": [
+  {
+   "name": "across the slope to the house",
+   "at": [
+    191.5,
+    4.9,
+    12.5,
+    0.125,
+    -0.609,
+    66
+   ]
+  },
+  {
+   "name": "high over the lawn",
+   "at": [
+    188.0,
+    10.5,
+    15.5,
+    -0.205,
+    -0.756,
+    68
+   ]
+  },
+  {
+   "name": "the mower",
+   "at": [
+    195.0,
+    4.6,
+    11.2,
+    0.127,
+    -0.588,
+    62
+   ]
+  },
+  {
+   "name": "from the fence, up",
+   "at": [
+    203.0,
+    2.1,
+    19.0,
+    0.227,
+    -0.052,
+    68
+   ]
+  },
+  {
+   "name": "up to the porch",
+   "at": [
+    203.5,
+    8.6,
+    -1.5,
+    0.099,
+    -0.4,
+    66
+   ]
+  },
+  {
+   "name": "the leaves and the barrow",
+   "at": [
+    200.6,
+    6.0,
+    6.6,
+    -0.132,
+    -1.274,
+    66
+   ]
+  },
+  {
+   "name": "the shed",
+   "at": [
+    192.6,
+    8.0,
+    0.6,
+    0.1,
+    0.706,
+    64
+   ]
+  },
+  {
+   "name": "along the hill to the west",
+   "at": [
+    213.5,
+    7.7,
+    2.0,
+    -0.105,
+    1.698,
+    66
+   ]
+  },
+  {
+   "name": "the valley",
+   "at": [
+    199.0,
+    8.9,
+    -2.5,
+    -0.189,
+    -3.025,
+    66
+   ]
+  },
+  {
+   "name": "from the porch, down the hill",
+   "at": [
+    208.9,
+    10.5,
+    -12.2,
+    -0.252,
+    2.713,
+    70
+   ]
+  }
+ ],
+ "look": [
+  [
+   191.5,
+   4.9,
+   12.5,
+   0.125,
+   -0.609,
+   56
+  ],
+  [
+   192.012,
+   4.9,
+   12.552,
+   0.126,
+   -0.592,
+   56
+  ],
+  [
+   191.897,
+   4.82,
+   12.167,
+   0.131,
+   -0.604,
+   56
+  ],
+  [
+   191.245,
+   4.95,
+   12.078,
+   0.124,
+   -0.626,
+   56
+  ]
+ ]
+}

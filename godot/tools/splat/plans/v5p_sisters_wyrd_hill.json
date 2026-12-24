@@ -1,0 +1,155 @@
+{
+ "title": "The east hill, on the way to Tulsa",
+ "order": 118,
+ "glb": "sisters_wyrd_hill",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg",
+ "test": 4,
+ "more": "A steep bare hill in a howling wind, on a narrow stony trail cut across its face: broken grey rock and a jagged crest going up on one side, a long drop to an empty plain on the other, pale dead grass all blown flat one way, small cairns, bent leafless trees, and a string of four loaded mules standing head to tail on the trail with canvas packs and rolled blankets. Low torn grey cloud with one break of cold light far out over the plain, dust in the air. No people. The painting shows the same hill: take its storm light, its greys and straw and its hand.",
+ "angles": [
+  {
+   "name": "up the trail to the mules",
+   "at": [
+    -1.1,
+    1.42,
+    8.6,
+    0.02,
+    -0.168,
+    62
+   ]
+  },
+  {
+   "name": "low on the stones",
+   "at": [
+    -0.9,
+    0.75,
+    13.2,
+    0.046,
+    -0.092,
+    62
+   ]
+  },
+  {
+   "name": "from the edge, the first mule",
+   "at": [
+    3.0,
+    0.95,
+    2.6,
+    0.143,
+    0.469,
+    68
+   ]
+  },
+  {
+   "name": "from below the edge",
+   "at": [
+    5.2,
+    0.15,
+    3.4,
+    0.261,
+    0.637,
+    68
+   ]
+  },
+  {
+   "name": "from the bank above",
+   "at": [
+    -6.39,
+    4.06,
+    3,
+    -0.235,
+    -0.735,
+    68
+   ]
+  },
+  {
+   "name": "the crest",
+   "at": [
+    -1.41,
+    1.78,
+    4,
+    0.346,
+    0.636,
+    70
+   ]
+  },
+  {
+   "name": "across the packs to the plain",
+   "at": [
+    -2.6,
+    4.1,
+    -5.6,
+    -0.378,
+    -1.76,
+    70
+   ]
+  },
+  {
+   "name": "from the shoulder, all of it",
+   "at": [
+    -1.6,
+    4.7,
+    -21.6,
+    -0.173,
+    -2.982,
+    66
+   ]
+  },
+  {
+   "name": "back down the string",
+   "at": [
+    0.75,
+    3.6,
+    -17.6,
+    -0.15,
+    -3.124,
+    64
+   ]
+  },
+  {
+   "name": "over the drop",
+   "at": [
+    1.28,
+    3.53,
+    -24,
+    -0.383,
+    -2.365,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   -1.1,
+   1.42,
+   8.6,
+   0.02,
+   -0.168,
+   56
+  ],
+  [
+   -0.615,
+   1.42,
+   8.429,
+   0.021,
+   -0.134,
+   56
+  ],
+  [
+   -0.884,
+   1.34,
+   8.13,
+   0.027,
+   -0.157,
+   56
+  ],
+  [
+   -1.51,
+   1.47,
+   8.328,
+   0.017,
+   -0.201,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{"title": "Sam's bedroom, before sunrise", "order": 61, "preset": "sam_bedroom", "far": 22, "art": "assets/vn/plates/chapter_v6_ch03.jpg", "test": 4, "more": "Sam Miller's bedroom upstairs on Meadowlark Circle, the window going from black to grey to the washed-out paper colour of a Texas June: cornflower-blue walls, an unmade bed with a heaped blanket, a nightstand, a desk with a corkboard, a bookshelf with a trailing plant, a dresser with a mirror, a work polo on the closet door, a turning ceiling fan, a window on the cul-de-sac. The painting is of the kitchen downstairs in the same house: take its light, its colours and its hand.",
+ "angles": [
+  {"name": "from the door to the bed", "at": [1.55, 1.58, -0.75, -0.174, 0.703, 64]},
+  {"name": "across to the desk", "at": [-0.55, 1.6, -1.15, -0.199, -0.796, 62]},
+  {"name": "low, along the bed to the window", "at": [0.55, 0.7, -1.5, 0.074, 0.263, 64]},
+  {"name": "from the window back to the door", "at": [0.25, 1.6, -5.0, -0.137, -3.088, 66]},
+  {"name": "the bed, from the window side", "at": [-0.05, 1.5, -4.95, -0.303, 2.467, 62]},
+  {"name": "the desk and the corkboard", "at": [0.75, 1.45, -3.85, -0.203, -2.302, 62]},
+  {"name": "high, down on the room", "at": [1.0, 2.25, -4.3, -0.52, 2.439, 66]},
+  {"name": "the fan and the ceiling", "at": [1.35, 1.2, -1.0, 0.334, 0.668, 66]}],
+ "look": [[1.55, 1.58, -0.75, -0.174, 0.703, 56], [0.98, 1.56, -1.32, -0.203, 0.686, 56], [1.76, 1.58, -1.52, -0.19, 0.856, 56], [0.78, 1.6, -0.54, -0.19, 0.539, 56]]}

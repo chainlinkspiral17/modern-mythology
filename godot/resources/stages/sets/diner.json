@@ -1,0 +1,255 @@
+{
+ "_note": "D'Ambrosio's at 3:47 AM, from Andy's twelve paintings: the splat, the lamps that light the people as the painting does, and who can be there. Metres are the 3D set's; yaw 0 faces +z (the counter).",
+ "splat": "res://assets/3d/splats/diner_counter.walk.bin",
+ "light": {
+  "ambient": [
+   0.34,
+   0.2,
+   0.1
+  ],
+  "ambient_energy": 0.42,
+  "lamps": [
+   {
+    "at": [
+     -2.6,
+     2.25,
+     3.0
+    ],
+    "energy": 1.9,
+    "range": 4.2
+   },
+   {
+    "at": [
+     0.6,
+     2.25,
+     3.0
+    ],
+    "energy": 1.9,
+    "range": 4.2
+   },
+   {
+    "at": [
+     -1.55,
+     1.95,
+     3.55
+    ],
+    "energy": 1.0,
+    "range": 1.9,
+    "color": [
+     1.0,
+     0.72,
+     0.44
+    ]
+   },
+   {
+    "at": [
+     -3.0,
+     1.7,
+     1.6
+    ],
+    "energy": 0.32,
+    "range": 2.2,
+    "color": [
+     0.62,
+     0.74,
+     1.0
+    ]
+   },
+   {
+    "at": [
+     -0.6,
+     2.05,
+     5.2
+    ],
+    "energy": 0.85,
+    "range": 3.0,
+    "color": [
+     1.0,
+     0.74,
+     0.46
+    ]
+   },
+   {
+    "at": [
+     -3.6,
+     2.05,
+     5.2
+    ],
+    "energy": 1.0,
+    "range": 3.0,
+    "color": [
+     1.0,
+     0.74,
+     0.46
+    ]
+   },
+   {
+    "at": [
+     0.2,
+     2.6,
+     -1.6
+    ],
+    "energy": 1.1,
+    "range": 5.0
+   },
+   {
+    "at": [
+     3.6,
+     2.2,
+     -1.8
+    ],
+    "energy": 0.9,
+    "range": 4.5
+   },
+   {
+    "at": [
+     4.4,
+     1.9,
+     1.0
+    ],
+    "energy": 1.2,
+    "range": 3.6
+   },
+   {
+    "at": [
+     -7.95,
+     1.45,
+     -3.75
+    ],
+    "energy": 1.4,
+    "range": 2.6
+   },
+   {
+    "at": [
+     -6.7,
+     1.75,
+     -1.9
+    ],
+    "energy": 0.9,
+    "range": 3.4,
+    "color": [
+     1,
+     0.66,
+     0.36
+    ]
+   },
+   {
+    "at": [
+     -3.6,
+     2.2,
+     -0.9
+    ],
+    "energy": 0.8,
+    "range": 3.4,
+    "color": [
+     1,
+     0.62,
+     0.34
+    ]
+   },
+   {
+    "at": [
+     -7.2,
+     1.1,
+     -4.9
+    ],
+    "energy": 0.7,
+    "range": 1.9,
+    "color": [
+     1,
+     0.55,
+     0.22
+    ]
+   },
+   {
+    "at": [
+     1.9,
+     1.75,
+     1.5
+    ],
+    "energy": 0.8,
+    "range": 2.8,
+    "color": [
+     1,
+     0.7,
+     0.42
+    ]
+   },
+   {
+    "at": [
+     3.7,
+     1.95,
+     3.3
+    ],
+    "energy": 1.5,
+    "range": 2.0,
+    "color": [
+     1,
+     0.7,
+     0.4
+    ]
+   }
+  ]
+ },
+ "clear": [
+  [
+   -1.24,
+   1.225,
+   3.58,
+   -1.04,
+   1.52,
+   3.8
+  ]
+ ],
+ "cast": {
+  "john": {
+   "model": "john_frank_live",
+   "lift": 0.42,
+   "at": [
+    -0.85,
+    0,
+    4.12
+   ],
+   "yaw": 3.1416,
+   "mood": "tired",
+   "bounce": [
+    0.55,
+    1,
+    0.86,
+    0.68,
+    1.32,
+    0.97
+   ]
+  },
+  "frasier": {
+   "model": "frasier_temple_live",
+   "lift": 0.38,
+   "at": [
+    -1.97,
+    0,
+    2.62
+   ],
+   "yaw": 0.55,
+   "mood": "happy",
+   "here": false,
+   "key": [
+    0.7,
+    1,
+    0.74,
+    0.48
+   ],
+   "rim": false
+  },
+  "stranger": {
+   "model": "the_stranger_live",
+   "face": false,
+   "at": [
+    7.2,
+    0,
+    0.6
+   ],
+   "yaw": 1.5708,
+   "here": false
+  }
+ }
+}

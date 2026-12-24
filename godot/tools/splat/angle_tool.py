@@ -81,12 +81,20 @@ def godot(a, scene, args, size):
     if r.returncode: sys.exit('Godot stopped: ' + '\n'.join([l for l in r.stdout.splitlines() if 'rror' in l][-6:] or r.stdout.splitlines()[-6:]))
 
 
+def model_of(plan):
+    """a set that is only for painting on: a model from tools/blender/locales, with no place in the game's list of rooms"""
+    p = os.path.join(GODOT, 'assets/3d/locales', plan['glb'] + '.glb')
+    if not os.path.exists(p): sys.exit('The set is not built on this machine yet. Build it with: cd godot && PYTHONPATH=tools/blender/locales blender -b --python tools/blender/locales/build_%s.py' % plan['glb'])
+    return p
+
+
 def set_id(plan):
     """changes whenever the cameras or the stand-in set change, or how they are photographed"""
     import hashlib
     h = hashlib.sha1(('2' + json.dumps([plan['angles'], plan.get('preset')], sort_keys=True)).encode())
     for k in ('stage', 'add'):
         if k in plan: h.update(open(os.path.join(HERE, 'stages', plan[k] + '.json'), 'rb').read())
+    if 'glb' in plan: h.update(open(os.path.join(GODOT, 'tools/blender/locales', 'build_%s.py' % plan['glb']), 'rb').read())      # the builder, not the model: two machines build it alike but not byte for byte
     return h.hexdigest()[:12]
 
 
@@ -197,7 +205,7 @@ def main():
     a = ap.parse_args(); a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True)
     if a.do == 'shoot':
         plan = json.load(open(a.plan)); was = {k: metres('%s/d%03d.png' % (a.out, k)) for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))}; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
-        godot(a, 'res://tools/splat/PlaceCapture.tscn', (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--preset', a.preset or plan['preset']] + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at], a.size); json.dump({'set': set_id(plan)}, open(a.out + '/set.json', 'w'))
+        godot(a, 'res://tools/splat/PlaceCapture.tscn', (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--stage', model_of(plan)] if 'glb' in plan else ['--preset', a.preset or plan['preset']] + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at], a.size); json.dump({'set': set_id(plan)}, open(a.out + '/set.json', 'w'))
         for k, z in was.items():                               # a painting of a set that has moved since would put its paint in the wrong place
             n = metres('%s/d%03d.png' % (a.out, k)) if k < len(plan['angles']) else z * 0; n = cv2.resize(n, z.shape[::-1], interpolation=cv2.INTER_NEAREST); moved = float(((np.abs(n - z) > .05 + .03 * z) & (np.minimum(n, z) < 45)).mean())
             if moved > .06: aside(a.out, k, 'older_set'); print('angle %d was painted on an older set, %.0f%% of it has moved: kept in painted/older_set, paint it again' % (k + 1, 100 * moved))

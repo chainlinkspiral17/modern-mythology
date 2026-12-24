@@ -1,0 +1,11 @@
+{"title": "The back office of Cosmic Comics", "order": 78, "preset": "cosmic_comics_back_office", "far": 22, "art": "assets/cg/panel_vol6_rick_notebook.jpg", "test": 4, "more": "The back office of a comic book shop: a cluttered desk with a lamp, papers, comics and mugs, a corkboard, a small fireproof box under the desk, an overturned milk crate for a seat, long boxes of comics, a light table, filing cabinets, a mini-fridge, a calendar of cats from 2022, a one-way mirror onto the shop and a bolted door, lamp light on dark wood and deep shadow behind.",
+ "angles": [
+  {"name": "the desk and the lamp", "at": [4.4, 1.55, -18.4, -0.252, 0.562, 62]},
+  {"name": "from the door", "at": [4.45, 1.6, -17.3, -0.224, 0.753, 64]},
+  {"name": "the milk crate, close", "at": [2.65, 1.4, -18.4, -0.36, -0.483, 62]},
+  {"name": "the long boxes and the service door", "at": [2.75, 1.55, -19.0, -0.23, -1.265, 64]},
+  {"name": "the light table and the files", "at": [4.3, 1.55, -19.3, -0.171, 2.133, 64]},
+  {"name": "low, across the floor", "at": [4.45, 0.7, -17.6, -0.016, 0.575, 62]},
+  {"name": "back to the shop door", "at": [4.35, 1.6, -20.1, -0.139, 2.521, 58]},
+  {"name": "high, down on the room", "at": [5.45, 2.4, -17.7, -0.524, 0.919, 66]}],
+ "look": [[4.4, 1.55, -18.4, -0.252, 0.562, 54], [4.0, 1.55, -19.09, -0.35, 0.579, 54], [4.8, 1.57, -19.09, -0.287, 0.856, 54], [3.71, 1.55, -18.0, -0.245, 0.273, 54]]}

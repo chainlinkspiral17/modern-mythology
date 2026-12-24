@@ -905,6 +905,8 @@ var _face_now: Dictionary = {}     # morph name -> weight on screen
 var _play: FacePlay = null         # what the face does by itself (draft 2)
 var _bones: Skeleton3D = null
 var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
+var aim := Vector2.ZERO            ## where the head is turned on top of its own play: pitch down, yaw left (SplatStage.gd)
+var eye_aim: Variant = null            ## a stage says where the eyes rest, seen from the head (pitch, yaw); null: they do as they like
 var body: BodyPlay = null          ## arms, hands, weight (BodyPlay.gd); null for a figure without tools/figure/rig_body.py's bones
 
 
@@ -930,7 +932,7 @@ func _find_face(root: Node3D) -> void:
 				for b: String in ["neck", "head", "eye_l", "eye_r"]:
 					_bone[b] = _bones.find_bone(b)
 				body = BodyPlay.new()
-				if not body.wear(_bones, float(hash(_loaded_glb_path) % 97)):
+				if not body.wear(_bones, float(hash(_loaded_glb_path) % 97), _loaded_glb_path.get_file().get_basename().trim_suffix("_live")):
 					body = null
 				else:
 					body.hold = String(BodyPlay.HOLDS.get(_loaded_glb_path.get_file().get_basename().trim_suffix("_live"), ""))
@@ -972,6 +974,8 @@ func _move_face(delta: float) -> void:
 			v = lerpf(float(_face_now[m]), float(_mouth.get(m, 0.0)), 1.0 - exp(-55.0 * delta))
 		elif m in ["blink", "wide", "brow_l", "brow_r"]:
 			v = float(want.get(m, 0.0))
+			if m == "blink" and eye_aim != null:   # the lid follows the eye down
+				v = maxf(v, clampf((eye_aim as Vector2).x, 0.0, 0.26) * 1.5)
 		else:
 			v = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
 		if absf(v - float(_face_now[m])) > 0.0005 or v == 0.0:
@@ -990,11 +994,11 @@ func _move_face(delta: float) -> void:
 		level = body.level().get_rotation_quaternion()
 	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]]:
 		if int(_bone.get(part[0], -1)) >= 0:
-			var own := Quaternion.from_euler(h * float(part[1]))
+			var own := Quaternion.from_euler(h * float(part[1]) + Vector3(aim.x, aim.y, 0.0) * (0.42 if part[0] == "neck" else 0.58))
 			_bones.set_bone_pose_rotation(int(_bone[part[0]]), level * own if part[0] == "neck" else own)
 	for b: String in ["eye_l", "eye_r"]:
 		if int(_bone.get(b, -1)) >= 0:
-			_bones.set_bone_pose_rotation(int(_bone[b]), Quaternion.from_euler(Vector3(_play.eyes.x, _play.eyes.y, 0.0)))
+			_bones.set_bone_pose_rotation(int(_bone[b]), Quaternion.from_euler(Vector3(_play.eyes.x, _play.eyes.y, 0.0) if eye_aim == null else Vector3(clampf((eye_aim as Vector2).x + _play.eyes.x * 0.3, -0.25, 0.26), clampf((eye_aim as Vector2).y + _play.eyes.y * 0.3, -0.55, 0.55), 0.0)))
 
 
 ## The look the current mood + room ask for (eased toward in _process).
