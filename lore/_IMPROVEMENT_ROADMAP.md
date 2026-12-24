@@ -17,6 +17,14 @@ places in the list, but the land shows in most of them, so paintings
 made before this are put aside as moved. Next: volumes 8 and 9, the rest
 of volume 5, then volumes 1 to 4.
 
+Batch 2, the same evening: the painting sets of volumes 8 and 9 (26
+places, draft 1; the seven outdoor ones of volume 9 and the end of the pier
+at full scale), and Volume 5's St. Jude, Armory Park, ruins, cottage, chalk wall and
+jetty. A set that comes
+from Blender is now built by the tool itself, the first time and whenever
+its builder has changed. Where a finished background isn't cut yet, its
+concept picture sets the look.
+
 ## Exteriors at full scale, draft 1 (2026-12-24)
 
 "think the backgrounds don't have enough reference, it's all just the building and immediate

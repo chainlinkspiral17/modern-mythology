@@ -45,6 +45,12 @@ def _url(p):
     return "%s?%d" % (at, p.stat().st_mtime)
 
 
+def _art(plan):
+    """the finished background, or its concept picture while the background isn't cut yet (angle_tool.py art_of picks the same one)"""
+    a = GODOT / plan.get("art", "")
+    return _url(a if a.is_file() else GODOT / "assets/concept/meshy" / a.stem / "front.png") if plan.get("art") else None
+
+
 def places(cost_each):
     out = []
     for f in sorted(PLANS.glob("*.json")):
@@ -52,7 +58,7 @@ def places(cost_each):
         for k, v in enumerate(plan["angles"]):
             note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None})
         splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
-        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _url(GODOT / plan["art"]) if plan.get("art") else None, "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
+        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
     out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "job": job()}
 
 

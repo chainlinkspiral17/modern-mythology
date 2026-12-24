@@ -1,0 +1,166 @@
+{
+ "title": "The hall of the house of books",
+ "order": 193,
+ "glb": "bookbinders_house",
+ "far": 30,
+ "art": "assets/backgrounds/vol9_house_hall.jpg",
+ "test": 4,
+ "more": "The hall of an old house in the bookbinders' quarter, two storeys high and narrow, and it is all books: shelves of old bindings up both walls into the dark. The staircase is made of books, layer on layer of spines at every riser, with worn planks laid over them and an iron baluster. Beside the yellow street door a long low case, its bottom shelves one row of identical black account books with red spines, with one gap where a fat book has gone; opposite, a mirror and a small table with one letter. Under the stairs a cupboard door stands open on red light. Straight on, two steps down, the kitchen. Chequered tile floor, damp green plaster. Dim, a high window, one hanging lamp, deep shadow above. No people, no lettering on spines or papers. The painting shows the same hall: take its light and its hand.",
+ "angles": [
+  {
+   "name": "in from the street door",
+   "at": [
+    0.45,
+    1.65,
+    -2.05,
+    0.008,
+    -1.62,
+    78
+   ]
+  },
+  {
+   "name": "the stairs of books",
+   "at": [
+    2.0,
+    1.6,
+    -2.55,
+    0.109,
+    -2.071,
+    74
+   ]
+  },
+  {
+   "name": "the long case and the ledgers",
+   "at": [
+    2.6,
+    1.35,
+    -1.55,
+    -0.199,
+    0.599,
+    76
+   ]
+  },
+  {
+   "name": "the mirror and the letters",
+   "at": [
+    2.5,
+    1.55,
+    -2.9,
+    -0.107,
+    2.554,
+    74
+   ]
+  },
+  {
+   "name": "back to the yellow door",
+   "at": [
+    6.2,
+    1.6,
+    -2.75,
+    0.05,
+    1.662,
+    74
+   ]
+  },
+  {
+   "name": "the cupboard under the stairs",
+   "at": [
+    5.6,
+    1.55,
+    -2.95,
+    -0.236,
+    -2.554,
+    76
+   ]
+  },
+  {
+   "name": "down to the kitchen",
+   "at": [
+    6.1,
+    1.6,
+    -2.6,
+    -0.223,
+    -1.685,
+    72
+   ]
+  },
+  {
+   "name": "from the landing, down",
+   "at": [
+    7.95,
+    5.0,
+    -2.4,
+    -0.599,
+    1.643,
+    78
+   ]
+  },
+  {
+   "name": "up into the dark",
+   "at": [
+    4.4,
+    1.2,
+    -2.8,
+    1.014,
+    -2.383,
+    78
+   ]
+  },
+  {
+   "name": "the music room door",
+   "at": [
+    5.6,
+    1.6,
+    -1.75,
+    -0.032,
+    0.888,
+    74
+   ]
+  },
+  {
+   "name": "from the seventh stair",
+   "at": [
+    5.0,
+    3.2,
+    -0.85,
+    -0.375,
+    1.076,
+    78
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.45,
+   1.65,
+   -2.05,
+   0.008,
+   -1.62,
+   56
+  ],
+  [
+   0.578,
+   1.65,
+   -1.593,
+   0.008,
+   -1.545,
+   56
+  ],
+  [
+   0.807,
+   1.57,
+   -1.988,
+   0.022,
+   -1.612,
+   56
+  ],
+  [
+   0.572,
+   1.7,
+   -2.495,
+   0.0,
+   -1.694,
+   56
+  ]
+ ]
+}

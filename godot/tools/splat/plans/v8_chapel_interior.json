@@ -1,0 +1,155 @@
+{
+ "title": "The chapel in Small Wood",
+ "order": 183,
+ "glb": "small_wood_chapel",
+ "far": 45,
+ "art": "assets/backgrounds/vol8_chapel_interior.jpg",
+ "test": 4,
+ "more": "A small wooden chapel on a sea bluff on a wet gray day: dark open roof on curved brackets, oak pews either side of an aisle of old bare boards, pale plaster over a board dado, narrow arched side windows of plain coloured glass. Over a plain altar the great round window of two hundred and fifty-six colours: a girl in a yellow coat with long blue hair in a field of flowers or stars, turned away so that her face cannot be seen, a sea and a beach under her and at the very bottom edge a tiny figure of a man at the water. On its sill a row of lit candles, small folded notes tucked between them, a tin cup. The window throws a long slant of colours down the aisle. At the back an organ with its pipes in a wooden loft, a narrow stair up to it, both doors open on fog, firs and the gray bay. No people but the ones in the glass, no lettering, no crosses, no banners. The painting shows the same chapel: take its light, its colours and its hand, but keep the girl's face turned away and the boards on the floor.",
+ "angles": [
+  {
+   "name": "up the aisle to the round window",
+   "at": [
+    0.05,
+    1.62,
+    -5.35,
+    0.082,
+    0.005,
+    62
+   ]
+  },
+  {
+   "name": "the window, the altar and the candles",
+   "at": [
+    -0.35,
+    1.55,
+    -9.9,
+    0.211,
+    -0.071,
+    62
+   ]
+  },
+  {
+   "name": "the sill, the notes, the tin cup",
+   "at": [
+    0.55,
+    1.95,
+    -13.6,
+    -0.101,
+    0.418,
+    62
+   ]
+  },
+  {
+   "name": "from the back pew",
+   "at": [
+    -2.35,
+    1.2,
+    -3.55,
+    0.093,
+    -0.244,
+    62
+   ]
+  },
+  {
+   "name": "from the altar to the doors and the loft",
+   "at": [
+    0.45,
+    1.75,
+    -12.9,
+    0.056,
+    3.101,
+    66
+   ]
+  },
+  {
+   "name": "from the loft",
+   "at": [
+    -0.55,
+    4.75,
+    -2.35,
+    -0.222,
+    -0.049,
+    64
+   ]
+  },
+  {
+   "name": "the organ, up in the loft",
+   "at": [
+    -2.75,
+    4.72,
+    -2.45,
+    -0.027,
+    -2.155,
+    70
+   ]
+  },
+  {
+   "name": "the narrow stair",
+   "at": [
+    0.35,
+    1.6,
+    -6.9,
+    0.029,
+    -2.322,
+    64
+   ]
+  },
+  {
+   "name": "along the pews to the coloured windows",
+   "at": [
+    -3.75,
+    1.55,
+    -12.2,
+    0.005,
+    -2.302,
+    66
+   ]
+  },
+  {
+   "name": "both doors open on the bay",
+   "at": [
+    -0.25,
+    1.6,
+    -6.2,
+    -0.02,
+    -3.117,
+    60
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.05,
+   1.62,
+   -5.35,
+   0.082,
+   0.005,
+   56
+  ],
+  [
+   0.499,
+   1.62,
+   -5.552,
+   0.084,
+   0.051,
+   56
+  ],
+  [
+   0.148,
+   1.54,
+   -5.8,
+   0.095,
+   0.015,
+   56
+  ],
+  [
+   -0.37,
+   1.67,
+   -5.448,
+   0.078,
+   -0.037,
+   56
+  ]
+ ]
+}

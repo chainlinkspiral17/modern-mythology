@@ -1,0 +1,16 @@
+{"title": "Larkspur Drive, the front yard and the one tree", "order": 181, "glb": "larkspur_front_yard", "far": 400, "art": "assets/backgrounds/vol8_larkspur_front_yard.jpg", "test": 1, "more": "A flat street of identical one-storey houses in Houston in high summer: brick on the front, siding on the sides, a carport and a chain-link fence each, and only one tree on the whole street, a huge old live oak standing in the dust of this front yard with long low limbs. Round its trunk a bicycle has worn a perfect brown circle in the bare dirt, three inches deep, like a record; an old maroon ten-speed leans on the trunk with its wheel in the ring. A concrete front step under a narrow porch roof, two windows with blinds, a white work van with blue lettering in the carport, a mailbox, a sidewalk pushed up in a long slow wave by the roots, tar gone soft in the street's cracks. At the end of the street the feeder road and a long freeway on concrete columns. White heat, hard light, leaf shade on the dust. No people, no lettering that can be read. The painting shows the same yard: take its light and its hand, but the ring is bare worn dust, no brick edging and no bark, and no broken limbs. Paint the whole neighbourhood as far as the first image shows it: up and down the street the same house and the same house and the same house, bare lots and chain-link between them, more streets of them behind; to the east the feeder road and the long freeway on its columns with trucks on it, closing the street; wires on wooden poles; and only far off, past the last roofs, a low pale line of trees and a water tower under a huge white sky. The farther off, the paler, softer and simpler.", "reach": 420, "add": "land_larkspur", "stand": [[0.9, 1.62, 20], [1.35, 1.55, 13.4], [-6.5, 1.62, 19.6], [3.9, 1.62, 11.6], [-9, 1.6, 12], [1.4, 1.2, 6.2]], "named": 8,
+ "angles": [
+  {"name": "the street, the one tree and the freeway", "at": [-12, 5.6, 27.5, -0.09, -0.78, 66]},
+  {"name": "from the street, the tree and the house", "at": [0.9, 1.62, 23.0, 0.054, 0.105, 68]},
+  {"name": "the ring worn in the dust", "at": [1.35, 1.55, 13.4, -0.249, 1.147, 66]},
+  {"name": "from the front step", "at": [1.4, 1.18, 6.05, 0.021, 2.509, 70]},
+  {"name": "the front step and the door", "at": [-0.35, 1.55, 9.4, -0.039, -0.386, 60]},
+  {"name": "the carport and the van", "at": [3.9, 1.62, 11.6, -0.035, -0.131, 62]},
+  {"name": "down the street to the freeway", "at": [-6.5, 1.62, 19.6, 0.03, -1.618, 58]},
+  {"name": "from the carport back to the tree and the street", "at": [4.6, 1.6, 6.4, -0.005, 2.24, 66]},
+  {"name": "up into the tree from the walk", "at": [-9.0, 1.6, 12.0, 0.5, -1.178, 68.0]},
+  {"name": "up into the tree from the street", "at": [3.9, 1.62, 11.6, 0.5, 1.178, 68.0]},
+  {"name": "the mailbox and the houses across", "at": [-9.0, 1.6, 12.0, -0.05, -3.142, 68.0]},
+  {"name": "the driveway and the freeway", "at": [1.35, 1.55, 13.4, -0.05, -1.571, 68.0]},
+  {"name": "the bedroom windows and the fence", "at": [-9.0, 1.6, 12.0, -0.05, 0.0, 68.0]}],
+ "look": [[0.9, 1.62, 23.0, 0.054, 0.105, 56], [1.326, 1.62, 22.754, 0.055, 0.132, 56], [0.952, 1.54, 22.542, 0.061, 0.111, 56], [0.472, 1.67, 22.945, 0.052, 0.081, 56]]}

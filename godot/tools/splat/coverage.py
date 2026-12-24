@@ -14,7 +14,7 @@ import angle_tool as t
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--plan', required=True); ap.add_argument('--out', required=True); ap.add_argument('--godot', default='godot'); ap.add_argument('--pool', action='store_true'); ap.add_argument('--near', type=float, default=.97); ap.add_argument('--most', type=int, default=17); ap.add_argument('--preset'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--plan', required=True); ap.add_argument('--out', required=True); ap.add_argument('--godot', default='godot'); ap.add_argument('--pool', action='store_true'); ap.add_argument('--near', type=float, default=.97); ap.add_argument('--most', type=int, default=17); ap.add_argument('--preset'); ap.add_argument('--parts', type=int, default=4, help='how many Godots at once'); a = ap.parse_args()
     plan = json.load(open(a.plan)); size = '512x288'; a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True); st = plan['stand']; reach = float(plan.get('reach', 50))
     pool = [v['at'] for v in plan['angles'][:plan.get('named', len(plan['angles']))]]; named = len(pool)
     for s in st:

@@ -1,0 +1,155 @@
+{
+ "title": "The kitchen of the house of books",
+ "order": 194,
+ "glb": "bookbinders_house",
+ "far": 45,
+ "art": "assets/backgrounds/vol9_house_kitchen.jpg",
+ "test": 4,
+ "more": "The kitchen at the back of an old bookbinder's house, two steps down from the hall: a deal table under an oilcloth printed with lemons, plain chairs and at its end one with a worn rush seat that nobody uses, an old white gas stove with a dented coffee pot, a round-cornered fridge, a run of green cupboards with a stone-grey sink and draining board, a dresser with plates and more books, one bare bulb. The window looks on a small courtyard where a lemon tree is dying in a tin bath; over its low wall a back street with the shutters of old binderies down, and a green hill of stacked painted houses with a grove along the top and a raw gap in it. Peeling green plaster, red tiles, grey daylight at the window. No people, no lettering. The painting shows the same kitchen: take its light and its hand.",
+ "angles": [
+  {
+   "name": "from the steps",
+   "at": [
+    9.25,
+    1.22,
+    -2.75,
+    -0.161,
+    -2.007,
+    78
+   ]
+  },
+  {
+   "name": "to the window and the stove",
+   "at": [
+    10.0,
+    1.15,
+    -2.75,
+    -0.142,
+    -2.058,
+    72
+   ]
+  },
+  {
+   "name": "out of the window",
+   "at": [
+    12.5,
+    1.15,
+    -2.05,
+    -0.195,
+    -1.732,
+    72
+   ]
+  },
+  {
+   "name": "the stove and the coffee pot",
+   "at": [
+    11.75,
+    1.15,
+    -1.0,
+    -0.327,
+    -2.072,
+    76
+   ]
+  },
+  {
+   "name": "the table and the empty chair",
+   "at": [
+    9.45,
+    1.15,
+    -0.55,
+    -0.255,
+    -0.959,
+    76
+   ]
+  },
+  {
+   "name": "the dresser and the fridge",
+   "at": [
+    11.0,
+    1.15,
+    -0.55,
+    -0.17,
+    -0.188,
+    80
+   ]
+  },
+  {
+   "name": "back to the hall",
+   "at": [
+    12.75,
+    1.2,
+    -1.0,
+    -0.129,
+    1.208,
+    76
+   ]
+  },
+  {
+   "name": "the sink and the draining board",
+   "at": [
+    10.6,
+    1.15,
+    -1.05,
+    -0.354,
+    -2.538,
+    78
+   ]
+  },
+  {
+   "name": "sitting at the table",
+   "at": [
+    9.95,
+    0.85,
+    -2.0,
+    -0.066,
+    -1.658,
+    74
+   ]
+  },
+  {
+   "name": "from the window corner, the whole room",
+   "at": [
+    12.95,
+    1.35,
+    -2.55,
+    -0.277,
+    2.098,
+    80
+   ]
+  }
+ ],
+ "look": [
+  [
+   9.25,
+   1.22,
+   -2.75,
+   -0.161,
+   -2.007,
+   56
+  ],
+  [
+   9.196,
+   1.22,
+   -2.279,
+   -0.165,
+   -1.895,
+   56
+  ],
+  [
+   9.557,
+   1.14,
+   -2.557,
+   -0.155,
+   -1.996,
+   56
+  ],
+  [
+   9.531,
+   1.27,
+   -3.115,
+   -0.175,
+   -2.118,
+   56
+  ]
+ ]
+}

@@ -87,10 +87,20 @@ def godot(a, scene, args, size):
 
 
 def model_of(plan):
-    """a set that is only for painting on: a model from tools/blender/locales, with no place in the game's list of rooms"""
-    p = os.path.join(GODOT, 'assets/3d/locales', plan['glb'] + '.glb')
-    if not os.path.exists(p): sys.exit('The set is not built on this machine yet. Build it with: cd godot && PYTHONPATH=tools/blender/locales blender -b --python tools/blender/locales/build_%s.py' % plan['glb'])
+    """a set that is only for painting on: a model from tools/blender/locales, with no place in the game's list of rooms.
+    It is built here the first time, and again when its builder is newer than it: nobody has to remember to."""
+    kit = os.path.join(GODOT, 'tools/blender'); by = os.path.join(kit, 'locales/build_%s.py' % plan['glb']); p = os.path.join(GODOT, 'assets/3d/locales', plan['glb'] + '.glb')
+    if not os.path.exists(p) or (os.path.exists(by) and os.path.getmtime(by) > os.path.getmtime(p) + 1):
+        print('building the 3D set with Blender first (a minute or two)', flush=True)
+        r = subprocess.run(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace')
+        if r.returncode or not os.path.exists(p) or os.path.getmtime(by) > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in r.stdout.splitlines() if 'Error' in l or l.startswith('✗')] or r.stdout.splitlines() or [''])[-1:])[:200])
     return p
+
+
+def art_of(plan):
+    """the drawing that sets the look: the finished background, or its concept picture while the background isn't cut yet"""
+    a = os.path.join(GODOT, plan.get('art', '')); c = os.path.join(GODOT, 'assets/concept/meshy', os.path.splitext(os.path.basename(a))[0], 'front.png')
+    return a if os.path.isfile(a) else c if os.path.isfile(c) else None
 
 
 def where(plan, a):
@@ -235,7 +245,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(HERE, 'paint_set.py'), '--set', shape, '--views', a.out, '--painted', a.out + '/painted', '--out', os.path.join(GODOT, 'assets/3d/splats', a.name + '.set.bin'), '--fixes', os.path.join(HERE, 'fixes', a.name + '.json'), '--marks', a.out + '/marks.json'], check=True); return
     if a.do == 'look':
         godot(a, 'res://tools/splat/AngleLook.tscn', ['--splat', os.path.join(GODOT, 'assets/3d/splats', a.name + '.walk.bin'), '--plan', os.path.abspath(a.plan), '--out', a.out, '--frames', a.frames], '1280x720'); print(a.frames, 'looks taken'); return
-    views = json.load(open(a.out + '/views.json')); plan = json.load(open(a.plan)) if a.plan else {}; art = a.art or (os.path.join(GODOT, plan['art']) if 'art' in plan else None)
+    views = json.load(open(a.out + '/views.json')); plan = json.load(open(a.plan)) if a.plan else {}; art = a.art or art_of(plan)
     words = lambda have: WORDS.format(more=a.more or plan.get('more', ''), carried=CARRIED if have else '', between=BETWEEN if a.to else '')
     if a.do == 'carry': carry(a.out, a.to, views)
     elif a.do == 'words': print(words(carry(a.out, a.to, views)[0].any()))
@@ -244,7 +254,7 @@ def main():
         have, _ = carry(a.out, a.to, views)
         if not a.yes: print('This buys one picture from OpenAI (%s, %s). Say --yes to go ahead.' % (a.model, a.quality)); return
         sys.path.insert(0, os.path.dirname(HERE)); import meshy_pipeline as mp; first = '%s/painted/v%03d.png' % (a.out, 0)
-        got = mp.openai_generate(words(have.any()), '16:9', a.model, mp.get_api_key('openai'), refs=['%s/ask/v%03d.png' % (a.out, a.to)] + ([first] if os.path.exists(first) and a.to else []) + [art], quality=a.quality, size=a.size); tmp = '%s/ask/v%03d.back.png' % (a.out, a.to)
+        got = mp.openai_generate(words(have.any()), '16:9', a.model, mp.get_api_key('openai'), refs=['%s/ask/v%03d.png' % (a.out, a.to)] + ([first] if os.path.exists(first) and a.to else []) + ([art] if art else []), quality=a.quality, size=a.size); tmp = '%s/ask/v%03d.back.png' % (a.out, a.to)
         open(tmp, 'wb').write(got[0][0]); take(a.out, a.to, tmp, views)
     elif a.do == 'build':
         have = [v for v in views if os.path.exists('%s/painted/v%03d.png' % (a.out, v['k']))]; tmp = a.out + '/fuse'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)

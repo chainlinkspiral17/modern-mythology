@@ -1,0 +1,155 @@
+{
+ "title": "The kitchen on Larkspur Drive",
+ "order": 170,
+ "glb": "moreau_kitchen",
+ "far": 40,
+ "art": "assets/backgrounds/vol8_moreau_kitchen.jpg",
+ "test": 4,
+ "more": "A working family's kitchen in a small brick house in Houston, by day: a chrome-legged dinette table under a fluorescent ring, a pale tablecloth, six places set (six plates, six forks squared to the edge, six glasses), olive vinyl chairs, dark wood cupboards, a yellowed linoleum floor worn at the sink, a double sink under a window with a flowered valance, a drainer with clean plates, one white candle on the windowsill. Through the window the carport, its post, and an old maroon bicycle rusted solid leaning on it. White stove and cream refrigerator on the right, on the left a tire shop's calendar beside a yellow wall telephone and the open door to a dim hall. Hot flat daylight through the window, cool green-white light from the ring. No people, no lettering beyond the calendar. The painting shows the same room with a bare table: take its light and its hand, keep the cloth and the six places.",
+ "angles": [
+  {
+   "name": "the whole kitchen, from the front room",
+   "at": [
+    0.1,
+    1.55,
+    0.45,
+    -0.123,
+    0.02,
+    62
+   ]
+  },
+  {
+   "name": "the six places",
+   "at": [
+    -1.35,
+    1.62,
+    -0.55,
+    -0.349,
+    -0.757,
+    62
+   ]
+  },
+  {
+   "name": "the window over the sink, the carport and the bicycle",
+   "at": [
+    0.62,
+    1.74,
+    -3.22,
+    -0.263,
+    -0.038,
+    56
+   ]
+  },
+  {
+   "name": "at the sink, back to the table",
+   "at": [
+    0.75,
+    1.62,
+    -3.42,
+    -0.265,
+    2.77,
+    70
+   ]
+  },
+  {
+   "name": "the sixth place at the end",
+   "at": [
+    1.62,
+    1.5,
+    -1.05,
+    -0.194,
+    1.208,
+    62
+   ]
+  },
+  {
+   "name": "the telephone, the calendar, the hall",
+   "at": [
+    -0.95,
+    1.55,
+    -0.75,
+    -0.1,
+    0.486,
+    60
+   ]
+  },
+  {
+   "name": "the stove and the refrigerator",
+   "at": [
+    -1.5,
+    1.55,
+    -2.95,
+    -0.156,
+    -1.676,
+    64
+   ]
+  },
+  {
+   "name": "in from the kitchen door",
+   "at": [
+    2.32,
+    1.6,
+    -0.72,
+    -0.159,
+    1.169,
+    68
+   ]
+  },
+  {
+   "name": "the kitchen door and the front room",
+   "at": [
+    -1.45,
+    1.6,
+    -2.75,
+    -0.132,
+    -2.403,
+    66
+   ]
+  },
+  {
+   "name": "from beside the hall door",
+   "at": [
+    -2.95,
+    1.6,
+    -2.05,
+    -0.172,
+    -1.734,
+    70
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.1,
+   1.55,
+   0.45,
+   -0.123,
+   0.02,
+   56
+  ],
+  [
+   0.546,
+   1.55,
+   0.241,
+   -0.128,
+   0.136,
+   56
+  ],
+  [
+   0.191,
+   1.47,
+   -0.002,
+   -0.116,
+   0.048,
+   56
+  ],
+  [
+   -0.322,
+   1.6,
+   0.358,
+   -0.138,
+   -0.086,
+   56
+  ]
+ ]
+}

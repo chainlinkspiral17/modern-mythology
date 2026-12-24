@@ -1,0 +1,155 @@
+{
+ "title": "The farthest hall",
+ "order": 171,
+ "glb": "farthest_hall",
+ "far": 40,
+ "art": "assets/backgrounds/vol8_farthest_hall.jpg",
+ "test": 4,
+ "more": "The last and oldest hall of a library of games, deep night, no windows: two long rows of upright arcade cabinets of real wood, veneer peeling at the corners, cigarette burns on the panels, all their screens dark. At the very end one cabinet is lit, fake woodgrain with a pale black-and-blue side panel and a cartoon crab with raised claws on its marquee; its screen is one soft green on black, a crab in a tide pool and a falling star, one joystick worn to bare metal, one red button. One plain stool stands before it. Checked tile floor nobody has worn, green plaster over dark wainscot, dim enamel shades going off into the dark. The green screen is the only real light and it slides over the floor and the nearest cabinets. No people, no lettering beyond the marquee. The painting shows the same hall: take its darkness, its green and its hand, but the hall has walls on both sides and only this one screen is lit.",
+ "angles": [
+  {
+   "name": "the cabinet and the hall behind it",
+   "at": [
+    0.42,
+    1.45,
+    -0.72,
+    -0.135,
+    0.329,
+    64
+   ]
+  },
+  {
+   "name": "the stool before the screen",
+   "at": [
+    0.1,
+    1.42,
+    -1.35,
+    -0.202,
+    0.951,
+    58
+   ]
+  },
+  {
+   "name": "down the aisle to the end",
+   "at": [
+    0.35,
+    1.6,
+    -9.6,
+    -0.082,
+    3.001,
+    56
+   ]
+  },
+  {
+   "name": "the Dreamer's place on the floor",
+   "at": [
+    -0.1,
+    0.92,
+    -2.9,
+    -0.156,
+    1.332,
+    68
+   ]
+  },
+  {
+   "name": "from beside the stool, up the long hall",
+   "at": [
+    -0.62,
+    1.45,
+    -1.15,
+    -0.053,
+    -0.139,
+    64
+   ]
+  },
+  {
+   "name": "the dark row across the aisle",
+   "at": [
+    -1.2,
+    1.5,
+    -0.8,
+    -0.122,
+    -0.809,
+    64
+   ]
+  },
+  {
+   "name": "the pale side panel",
+   "at": [
+    -1.15,
+    1.35,
+    -0.62,
+    -0.165,
+    0.34,
+    60
+   ]
+  },
+  {
+   "name": "halfway down the last hall",
+   "at": [
+    -0.35,
+    1.62,
+    -15.0,
+    -0.052,
+    -3.069,
+    58
+   ]
+  },
+  {
+   "name": "from the readers' end, looking back",
+   "at": [
+    0.5,
+    1.6,
+    -17.5,
+    -0.05,
+    0.067,
+    62
+   ]
+  },
+  {
+   "name": "the very end",
+   "at": [
+    0.9,
+    1.62,
+    -6.0,
+    -0.044,
+    2.912,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.42,
+   1.45,
+   -0.72,
+   -0.135,
+   0.329,
+   56
+  ],
+  [
+   0.781,
+   1.45,
+   -1.055,
+   -0.142,
+   0.466,
+   56
+  ],
+  [
+   0.369,
+   1.37,
+   -1.178,
+   -0.129,
+   0.362,
+   56
+  ],
+  [
+   -0.01,
+   1.5,
+   -0.679,
+   -0.152,
+   0.205,
+   56
+  ]
+ ]
+}

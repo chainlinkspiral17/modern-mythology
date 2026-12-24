@@ -1,0 +1,155 @@
+{
+ "title": "Her mother’s darkroom, under the stairs",
+ "order": 192,
+ "glb": "bookbinders_house",
+ "far": 20,
+ "art": "assets/backgrounds/vol9_darkroom.jpg",
+ "test": 4,
+ "more": "A photographer's darkroom in what was a coal hole under a staircase, three metres by two, two steps down, its ceiling sloping with the stairs. One red bulb is on and everything is red and black: brown bottles with blank labels on a shelf, a clockwork timer, a jar of brushes, three trays of liquid on a wooden bench, a stone sink with a brass tap and an upturned crate under it, an enlarger on the short wall with a paper calendar on a nail above it, a grey archive box, negatives hanging like long dark ribbons on a line with two wet prints pinned beside them, a stool, a canvas camera bag. An old apron hangs inside the open door. Outside the door the hall's green plaster and tiles in dim cold light. No people, no lettering. The painting shows the same room: take its red light and its hand.",
+ "angles": [
+  {
+   "name": "in from the hall, through the door",
+   "at": [
+    6.55,
+    1.45,
+    -2.75,
+    -0.217,
+    -3.031,
+    66
+   ]
+  },
+  {
+   "name": "on the step, the bench and the trays",
+   "at": [
+    7.0,
+    1.15,
+    -0.98,
+    -0.28,
+    2.695,
+    80
+   ]
+  },
+  {
+   "name": "the sink and the bottles",
+   "at": [
+    6.0,
+    0.98,
+    -0.62,
+    -0.159,
+    -2.632,
+    80
+   ]
+  },
+  {
+   "name": "the enlarger and the calendar",
+   "at": [
+    6.55,
+    1.1,
+    -0.3,
+    -0.224,
+    -1.67,
+    78
+   ]
+  },
+  {
+   "name": "the hanging negatives",
+   "at": [
+    7.55,
+    1.05,
+    -0.62,
+    -0.107,
+    1.84,
+    80
+   ]
+  },
+  {
+   "name": "from the low end",
+   "at": [
+    5.42,
+    0.92,
+    -0.35,
+    -0.123,
+    -1.758,
+    82
+   ]
+  },
+  {
+   "name": "back to the door and the steps",
+   "at": [
+    6.3,
+    1.0,
+    0.22,
+    -0.157,
+    -0.435,
+    82
+   ]
+  },
+  {
+   "name": "the low shelves and the camera bag",
+   "at": [
+    7.2,
+    0.95,
+    0.25,
+    -0.224,
+    0.964,
+    80
+   ]
+  },
+  {
+   "name": "from the bench, the red bulb",
+   "at": [
+    5.55,
+    1.0,
+    0.12,
+    -0.138,
+    -1.255,
+    82
+   ]
+  },
+  {
+   "name": "sitting on the floor under the prints",
+   "at": [
+    6.62,
+    0.38,
+    -0.45,
+    0.405,
+    -2.929,
+    82
+   ]
+  }
+ ],
+ "look": [
+  [
+   6.55,
+   1.45,
+   -2.75,
+   -0.217,
+   -3.031,
+   56
+  ],
+  [
+   6.119,
+   1.45,
+   -2.551,
+   -0.225,
+   -2.883,
+   56
+  ],
+  [
+   6.545,
+   1.37,
+   -2.387,
+   -0.217,
+   -3.015,
+   56
+  ],
+  [
+   7.008,
+   1.5,
+   -2.7,
+   -0.237,
+   3.107,
+   56
+  ]
+ ]
+}

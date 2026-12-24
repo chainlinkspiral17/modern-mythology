@@ -1,0 +1,155 @@
+{
+ "title": "The Analyst's room",
+ "order": 173,
+ "glb": "analysts_room",
+ "far": 40,
+ "art": "assets/backgrounds/vol8_analysts_room.jpg",
+ "test": 4,
+ "more": "A small bare room behind a gray door, night: the walls lined floor to ceiling with long shallow map drawers of brown wood, hundreds of them, all closed, each with two brass pulls and a paper label, a plain desk with one long drawer, a slatted wooden chair, one bent-necked desk lamp, a sheet of paper, a pen, three books. The plain gray door stands folded back into the room, the sign of a hooded coat drawn on it in white chalk. A tall window over the desk with deep blue night and a few far lit windows. One warm pool from the lamp on the desk and the floor before it, everything else blue-gray dark. No people, no readable lettering on the labels. The painting shows the same room: take its light and its hand.",
+ "angles": [
+  {
+   "name": "the room from the wall opposite the desk",
+   "at": [
+    0.12,
+    1.52,
+    -0.42,
+    -0.09,
+    0.005,
+    70
+   ]
+  },
+  {
+   "name": "the gray door and its chalk coat",
+   "at": [
+    1.05,
+    1.5,
+    -2.35,
+    -0.115,
+    1.849,
+    62
+   ]
+  },
+  {
+   "name": "the desk and the lamp",
+   "at": [
+    -0.95,
+    1.5,
+    -2.05,
+    -0.277,
+    -0.708,
+    58
+   ]
+  },
+  {
+   "name": "her back against the drawers, from the floor",
+   "at": [
+    -1.55,
+    0.88,
+    -3.75,
+    -0.009,
+    -2.041,
+    70
+   ]
+  },
+  {
+   "name": "in from the doorway",
+   "at": [
+    -1.95,
+    1.55,
+    -0.72,
+    -0.135,
+    -0.848,
+    70
+   ]
+  },
+  {
+   "name": "from the desk back into the room",
+   "at": [
+    1.25,
+    1.5,
+    -2.95,
+    -0.12,
+    2.495,
+    72
+   ]
+  },
+  {
+   "name": "the wall of drawers on the right",
+   "at": [
+    -1.35,
+    1.55,
+    -2.4,
+    -0.058,
+    -1.805,
+    68
+   ]
+  },
+  {
+   "name": "out through the doorway",
+   "at": [
+    1.5,
+    1.55,
+    -1.35,
+    -0.056,
+    1.739,
+    62
+   ]
+  },
+  {
+   "name": "up to the ceiling",
+   "at": [
+    1.55,
+    1.35,
+    -0.55,
+    0.246,
+    0.696,
+    74
+   ]
+  },
+  {
+   "name": "the window over the desk",
+   "at": [
+    -0.35,
+    1.62,
+    -2.5,
+    0.042,
+    -0.483,
+    58
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.12,
+   1.52,
+   -0.42,
+   -0.09,
+   0.005,
+   56
+  ],
+  [
+   0.569,
+   1.52,
+   -0.622,
+   -0.094,
+   0.13,
+   56
+  ],
+  [
+   0.218,
+   1.44,
+   -0.871,
+   -0.078,
+   0.035,
+   56
+  ],
+  [
+   -0.301,
+   1.57,
+   -0.518,
+   -0.105,
+   -0.108,
+   56
+  ]
+ ]
+}

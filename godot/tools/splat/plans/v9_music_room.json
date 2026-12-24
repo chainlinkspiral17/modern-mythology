@@ -1,0 +1,155 @@
+{
+ "title": "The music room",
+ "order": 195,
+ "glb": "music_room",
+ "far": 30,
+ "art": "assets/backgrounds/vol9_music_room.jpg",
+ "test": 4,
+ "more": "The music room of an old house in the bookbinders' quarter at night. A black grand piano, its lid shut under thick grey dust that holds the shape of one hand, a candle dripping wax over loose photographs on it, a low bench at the keys with nobody on it. One window to the street, a batik cloth hung over the glass, its pattern of birds dark on dull gold with the street lamp and the lights of a street party behind it. Tiled floor, a worn red rug, one plain armchair, shelves of old books, piles of books on the floor. Peeling green plaster. Candlelight and the coloured glow from the street, everything else in deep shadow. No people, no figure on the bench, no lettering. The painting shows the same room: take its light and its hand.",
+ "angles": [
+  {
+   "name": "to the piano and the window",
+   "at": [
+    4.5,
+    1.6,
+    -3.3,
+    -0.159,
+    1.926,
+    74
+   ]
+  },
+  {
+   "name": "the hand in the dust",
+   "at": [
+    2.75,
+    1.65,
+    -2.95,
+    -0.386,
+    2.521,
+    72
+   ]
+  },
+  {
+   "name": "from the door",
+   "at": [
+    4.2,
+    1.6,
+    -0.65,
+    -0.151,
+    0.866,
+    76
+   ]
+  },
+  {
+   "name": "the batik",
+   "at": [
+    2.55,
+    1.5,
+    -3.95,
+    0.019,
+    1.839,
+    74
+   ]
+  },
+  {
+   "name": "along the keys",
+   "at": [
+    3.55,
+    1.35,
+    -2.75,
+    -0.259,
+    1.719,
+    72
+   ]
+  },
+  {
+   "name": "the bench",
+   "at": [
+    1.0,
+    1.35,
+    -4.35,
+    -0.294,
+    -2.709,
+    74
+   ]
+  },
+  {
+   "name": "from the window, back into the room",
+   "at": [
+    0.75,
+    1.6,
+    -4.4,
+    -0.119,
+    -2.225,
+    78
+   ]
+  },
+  {
+   "name": "the shelves and the chair",
+   "at": [
+    1.0,
+    1.55,
+    -3.0,
+    -0.151,
+    -1.082,
+    76
+   ]
+  },
+  {
+   "name": "under the piano",
+   "at": [
+    3.6,
+    0.55,
+    -1.35,
+    -0.045,
+    1.458,
+    76
+   ]
+  },
+  {
+   "name": "back to the door",
+   "at": [
+    1.2,
+    1.6,
+    -3.75,
+    -0.104,
+    -2.408,
+    76
+   ]
+  }
+ ],
+ "look": [
+  [
+   4.5,
+   1.6,
+   -3.3,
+   -0.159,
+   1.926,
+   56
+  ],
+  [
+   4.203,
+   1.6,
+   -3.67,
+   -0.165,
+   2.051,
+   56
+  ],
+  [
+   4.147,
+   1.52,
+   -3.217,
+   -0.153,
+   1.94,
+   56
+  ],
+  [
+   4.563,
+   1.65,
+   -2.843,
+   -0.176,
+   1.803,
+   56
+  ]
+ ]
+}
