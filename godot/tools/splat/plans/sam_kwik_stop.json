@@ -1,0 +1,13 @@
+{"title": "The Kwik Stop, where Sam works", "order": 3, "preset": "kwik_stop_interior", "far": 30, "art": "assets/vn/plates/chapter_v6_ch01.jpg", "test": 4, "more": "The Kwik Stop where Sam works, early morning in Texas: pale counter with the register, shelves of snacks, a wall of glass-door coolers glowing white and blue with bottles, slushie machines, big windows with washed-out sky and palm trees, worn linoleum, tired fluorescent light.",
+ "angles": [
+  {"name": "from behind the counter", "at": [5.28, 1.75, -3.0, -0.04, 1.178, 62]},
+  {"name": "the counter from the shop", "at": [2.6, 1.6, -2.6, -0.06, -1.15, 60]},
+  {"name": "the coolers", "at": [3.4, 1.6, -5.9, -0.02, 0.75, 68]},
+  {"name": "the door and the windows", "at": [1.0, 1.65, -1.9, -0.02, 2.6, 70]},
+  {"name": "down the aisle", "at": [-4.3, 1.6, -6.6, -0.04, -2.05, 64]},
+  {"name": "the slushies and the coffee", "at": [-2.2, 1.6, -1.3, -0.05, 1.35, 62]},
+  {"name": "across the counter to the coolers", "at": [4.9, 1.7, -2.2, -0.06, 0.72, 62]},
+  {"name": "from the door", "at": [0.2, 1.7, -0.6, -0.05, 0.25, 68]},
+  {"name": "high in the corner", "at": [5.2, 2.9, -0.6, -0.38, 0.95, 68]},
+  {"name": "low, along the shelves", "at": [1.8, 0.8, -1.4, 0.02, 1.1, 62]}],
+ "look": [[4.9, 1.75, -3.0, -0.04, 1.178, 56], [4.4, 1.7, -2.6, -0.04, 0.9, 56], [3.4, 1.65, -3.2, -0.03, 1.1, 56], [4.7, 1.8, -3.6, -0.04, 1.35, 56]]}

@@ -1,0 +1,13 @@
+{"title": "The Magician's warehouse cathedral", "order": 2, "preset": "cathedral_interior", "far": 48, "art": "assets/vn/plates/chapter_v5_ch01.jpg", "test": 4, "more": "Frasier Temple's workshop inside an old warehouse cathedral at night: high iron trusses and tall dirty windows, a heavy workbench under one warm lamp, soldering iron, drawers and coils of wire, and across the floor his glowing model city of brass and circuit boards with a white riverboat.", "add": "model_city",
+ "angles": [
+  {"name": "behind the bench, to the nave", "at": [0, 2.0, 5.6, -0.08, 0, 60]},
+  {"name": "over the model city", "at": [1.3, 1.85, 2.0, -0.42, 0.32, 62]},
+  {"name": "from the city, back to the bench", "at": [-1.6, 1.7, -3.2, -0.16, 3.5, 62]},
+  {"name": "down the nave", "at": [-3.6, 1.75, 3.2, 0.04, -0.55, 66]},
+  {"name": "the bench, close", "at": [-1.5, 1.75, 3.6, -0.32, -0.75, 58]},
+  {"name": "low, across the city", "at": [-2.6, 1.15, 0.6, -0.04, -1.15, 62]},
+  {"name": "up into the trusses", "at": [-1, 1.6, 2.0, 0.55, 0.25, 70]},
+  {"name": "the far side of the nave", "at": [4.5, 1.8, -7.5, 0.06, 0.85, 64]},
+  {"name": "from high up", "at": [-4.5, 4.8, 5.5, -0.42, -0.75, 64]},
+  {"name": "the wall by the bench", "at": [1.5, 1.7, 1.0, 0.04, 1.9, 66]}],
+ "look": [[0, 1.95, 5.2, -0.08, 0, 54], [1.0, 1.8, 4.2, -0.14, -0.35, 54], [-0.8, 1.75, 4.4, -0.1, 0.15, 54], [0.5, 2.1, 5.0, -0.1, -0.15, 54]]}

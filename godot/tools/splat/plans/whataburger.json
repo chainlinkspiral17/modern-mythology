@@ -1,0 +1,13 @@
+{"title": "The Whataburger on the feeder road", "order": 7, "stage": "whataburger", "far": 48, "art": "assets/backgrounds/vol5_prelude_ep14_milk_and_honey.jpg", "test": 4, "more": "Houston, the small hours of a hot wet night: an orange and white striped A-frame burger place on the feeder road, the only lit thing for a mile except the freeway, like a boat. Warm light through its glass front, orange vinyl booths, wet black asphalt, cars and an old white van, dumpsters in the dark, the raised freeway with its sodium lamps. Plain orange signs without lettering or logos.",
+ "angles": [
+  {"name": "across the lot", "at": [-6.5, 1.65, 12.5, 0.1, -0.38, 60]},
+  {"name": "from the other side", "at": [8.2, 1.7, 11.5, 0.1, 0.52, 60]},
+  {"name": "at the glass doors", "at": [0.4, 1.65, 2.6, 0.12, 0.05, 66]},
+  {"name": "inside, booth six", "at": [-1.4, 1.55, -7.6, -0.08, 2.55, 66]},
+  {"name": "inside, the counter", "at": [0.3, 1.65, -5.2, 0.02, 0.05, 68]},
+  {"name": "from booth six, looking out", "at": [-3.3, 1.5, -5.9, -0.03, 3.35, 68]},
+  {"name": "the lot and the freeway", "at": [2.0, 1.7, -2.2, 0.06, 3.0, 66]},
+  {"name": "the sign and the feeder road", "at": [-4.5, 1.7, 3.0, 0.12, 1.75, 66]},
+  {"name": "the dumpsters", "at": [11.8, 1.7, -3.5, 0.02, 0.22, 60]},
+  {"name": "Ray's van", "at": [5.8, 1.6, 9.6, 0.02, -0.85, 60]}],
+ "look": [[-6.0, 1.7, 11.0, 0.1, -0.38, 54], [-2.0, 1.65, 7.0, 0.1, -0.12, 56], [2.5, 1.7, 8.5, 0.1, 0.2, 56], [-2.0, 1.9, 12.0, 0.08, -0.1, 54]]}

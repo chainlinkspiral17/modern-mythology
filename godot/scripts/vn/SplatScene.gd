@@ -31,6 +31,7 @@ var eye_height := 1.6          # metres from the picture's viewpoint down to its
 var _splats: MultiMeshInstance3D
 var _voxels: MultiMeshInstance3D
 var _fov := 40.0
+var _reach := 99.0
 var _aim := Vector3(0.0, 0.0, -14.0)
 
 
@@ -65,6 +66,7 @@ func load_splat(path: String) -> bool:
 	set_look("splat")
 	var half := tan(deg_to_rad(fov_y) * 0.5)
 	fx("lens", Vector2(half * aspect, half))
+	_reach = tan(deg_to_rad(_fov) * 0.5) * aspect
 	return true
 
 
@@ -132,12 +134,16 @@ func point_at(pic: Vector2, near := 0.012) -> Vector3:
 
 ## a place gathered from many pictures (tools/splat/views_to_splat.py): solid
 ## splats in the game's own metres; the camera may go anywhere
+const PACKED_SHADER := preload("res://assets/shaders/surfel_packed.gdshader")
 const WALK_SHADER := preload("res://assets/shaders/surfel_splat.gdshader")
 
 
 func load_walk(path: String) -> bool:
 	var f := FileAccess.open(path, FileAccess.READ)
-	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMSW":
+	var kind := "" if f == null else f.get_buffer(4).get_string_from_ascii()
+	if kind == "MMS2":
+		return _load_packed(f, path)
+	if kind != "MMSW":
 		push_warning("SplatScene: cannot read %s" % path)
 		return false
 	splat_count = f.get_32()
@@ -148,11 +154,53 @@ func load_walk(path: String) -> bool:
 	var quad := QuadMesh.new()
 	quad.size = Vector2(2.0, 2.0)
 	_splats = _batch(raw, splat_count, quad, WALK_SHADER)
+	_walk_camera()
+	return true
+
+
+func _walk_camera() -> void:
 	if camera == null:
 		camera = Camera3D.new()
 		camera.near = 0.08
 		camera.far = 80.0
 		add_child(camera)
+
+
+## the same splats at 12 bytes each, kept on the card as three small pictures
+func _load_packed(f: FileAccess, path: String) -> bool:
+	splat_count = f.get_32()
+	var side := f.get_32()
+	var rows := f.get_32()
+	var low := Vector3(f.get_float(), f.get_float(), f.get_float())
+	var span := Vector3(f.get_float(), f.get_float(), f.get_float())
+	var finest := f.get_float()
+	var one := side * rows * 4
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(one * 3, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != one * 3:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	var mat := ShaderMaterial.new()
+	mat.shader = PACKED_SHADER
+	var names := ["where_xy", "where_z_facing", "paint_size"]
+	for i in 3:
+		mat.set_shader_parameter(names[i], ImageTexture.create_from_image(
+			Image.create_from_data(side, rows, false, Image.FORMAT_RGBA8, raw.slice(i * one, (i + 1) * one))))
+	mat.set_shader_parameter("row", side)
+	mat.set_shader_parameter("low", low)
+	mat.set_shader_parameter("span", span)
+	mat.set_shader_parameter("finest", finest)
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_2D
+	mm.mesh = quad
+	mm.instance_count = splat_count
+	_splats = MultiMeshInstance3D.new()
+	_splats.multimesh = mm
+	_splats.material_override = mat
+	_splats.custom_aabb = AABB(low, span).grow(1.0)
+	add_child(_splats)
+	_walk_camera()
 	return true
 
 
@@ -193,3 +241,8 @@ func _batch(data: PackedByteArray, count: int, mesh: Mesh, shader: Shader) -> Mu
 	mi.custom_aabb = AABB(Vector3(-300, -300, -300), Vector3(600, 600, 600))
 	add_child(mi)
 	return mi
+
+
+## how far to the side the picture goes, as the tangent of the half angle
+func reach() -> float:
+	return _reach

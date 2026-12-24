@@ -1,0 +1,13 @@
+{"title": "The cabin, Land of Milk & Honey", "order": 4, "preset": "cabin_interior", "far": 24, "art": "assets/vn/plates/chapter_v7_ch01.jpg", "test": 4, "more": "The cabin on the Oregon coast, a grey wet morning: a scarred plank table with a lit oil lantern, enamel coffee pot and mugs, a folded cloth with a piece of charred cedar, log and board walls, shelves of books, a wood stove, rocking chairs, one big window with rain and firs outside. Lantern gold inside, cold grey-green light from the window.",
+ "angles": [
+  {"name": "from the door", "at": [0.3, 1.62, -0.9, -0.04, 0.35, 60]},
+  {"name": "across the table", "at": [0.75, 1.5, -1.75, -0.16, 0.36, 58]},
+  {"name": "from the kitchen end", "at": [-2.0, 1.62, -6.6, -0.06, 3.55, 62]},
+  {"name": "the table from the stove side", "at": [-3.3, 1.4, -3.0, -0.1, -1.45, 60]},
+  {"name": "over the table", "at": [-0.1, 2.1, -2.3, -0.7, 0, 58]},
+  {"name": "the window", "at": [-0.6, 1.5, -4.6, 0.0, -0.9, 62]},
+  {"name": "the stove and the rockers", "at": [0.6, 1.5, -3.8, -0.1, 1.35, 62]},
+  {"name": "along the back wall", "at": [0.4, 1.6, -6.8, -0.04, 2.2, 64]},
+  {"name": "low, by the hearth", "at": [-2.6, 0.85, -4.6, 0.02, -1.9, 62]},
+  {"name": "the roof beams", "at": [-0.8, 1.4, -1.6, 0.5, 0.1, 68]}],
+ "look": [[0.3, 1.6, -1.0, -0.05, 0.35, 54], [0.9, 1.5, -1.6, -0.1, 0.42, 54], [-0.2, 1.5, -1.5, -0.08, 0.15, 54], [0.5, 1.7, -1.3, -0.08, 0.3, 54]]}

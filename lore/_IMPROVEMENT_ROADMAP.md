@@ -27038,6 +27038,27 @@ tongue; small lines at Sam's nose wings; lines 121 and 122 of vol6_ch0 and the
 imp's 032 and 070 align weakly. Sam's face sits on the apron model: rebuild on
 `sam_miller.glb`. If the live faces are wanted in the chapters, a setting for them.
 
+### ANGLES, draft 1 (2026-12-23): a place painted from many angles, one true splat
+
+Andy, on the painted cut-out clips: "it still looks like 2D planes cut out and not a 3D
+gaussian splat", "We should be building the tool for this process", "Make it a
+section of the Hero Tool", "We will need consistency and little variation between
+generations", "3D models should just be used for basic staging information".
+- Hero Studio -> ANGLES (`hero_uploader/angles.html`, `splat/angle_studio.py`):
+  show the angles, paint the ticked ones with the OpenAI key, build the splat,
+  drag through it. Asks before it buys; stops when a picture strays.
+- `splat/angle_tool.py`: the painter gets a pale clay blocking with everything
+  already painted carried in from the other angles; what comes back is put back
+  over the stage to the pixel and checked (`painted/v###.json`). Only painted
+  pictures go into the splat.
+- `splat/plans/*.json`: eight places, 80 angles. `splat/stages.py`: blockings for
+  places without a 3D set (the van and Avenida Sin Nombre share one, so the van
+  stands in its street), and the model city the cathedral set lacked.
+- Splat files hold 12 bytes a splat (`surfel_packed.gdshader`).
+Tried here with a stand-in painter only. Next targets: the first real painting;
+gaps behind things (more angles where the splat is open); live 3D John and
+Frasier inside; the Deck's ms a frame at 2 to 3 million splats.
+
 ## THE DRAFTING PROGRAM (standing · 2026-08-03 · read first)
 
 The user's verdict on the whole 2026-08 wave: **"first pass of all
