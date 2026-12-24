@@ -22,6 +22,114 @@
    "old": "a free one from the bakery on the corner, a picture of a mountain, stopped in March",
    "new": "a free one from the bakery on the corner, a picture of a waterfall, stopped in March",
    "why": "Same calendar, ch 19’s side: ‘a picture of a mountain’ stands alone against ch 11’s waterfall, named three times (‘A waterfall somewhere in the south, too blue’, ‘the waterfall went black’, ‘the waterfall gone black in the red light’), so the picture is a waterfall."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 31,
+   "old": "The long one in the hall. The round one over the kitchen sink, with a crack across it like a hair. Three in the bathroom, because whoever built the bathroom loved himself.",
+   "new": "The long one in the hall, and by the front door a small one for checking a hat, and a hand mirror in the drawer of the hall table. The round one over the kitchen sink, with a crack across it like a hair. One in the bathroom, over the basin.",
+   "why": "Miriam’s eleven mirrors are listed twice and the lists differ (ch 31: three in the bathroom, two on the stairs, two in her own room; ch 66: one in the bathroom, one at the top of the stairs, the spare room, plus a linen-cupboard mirror, a hat mirror by the front door, a dressing table and a hand mirror in the hall table); the book takes ch 66’s, the later and weightier telling (each mirror uncovered by name with what it had been keeping) and the one the other chapters agree with — the bathroom has a single mirror, over the basin, under a towel (chs 25, 46, 54, 66) — so ch 31’s inventory is brought into line, the count of eleven and the tray unchanged; this edit: the hat mirror and the hall-table hand mirror join the hall; the bathroom’s three become ch 25’s one ‘over the basin’."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 31,
+   "old": "One in Miriam’s room inside the wardrobe door, which she has not opened in nineteen years. Two on the stairs, small, in gilt frames, that I think were her mother’s.",
+   "new": "Two in Miriam’s room, on her dressing table and inside the wardrobe door, which she has not opened in nineteen years. One at the top of the stairs, small, in a gilt frame, that I think was her mother’s, and a long one on the back of the linen cupboard on the landing.",
+   "why": "Same inventory (see the edit above): Miriam’s room gains ch 66’s dressing table, the two stair mirrors become ch 66’s one ‘at the top of the stairs’ (its gilt frame and her mother’s ownership kept), and ch 66’s long mirror on the back of the linen cupboard on the landing, the first one she uncovers, is named."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 31,
+   "old": "Two in my own room, which I do not count as mine.",
+   "new": "One in my own room, the spare room, which I do not count as mine.",
+   "why": "Same inventory: ch 66 names no mirror in her own room but one in ‘the spare room’; her room is the spare room (‘which I do not count as mine’), and it has one mirror, which brings ch 31 back to eleven."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 66,
+   "old": "The kitchen, over the sink: the window, and the street, and the back of the laundromat sign two doors down",
+   "new": "The kitchen, over the sink: the window, and the yard, and the back of the laundromat sign two doors down",
+   "why": "Miriam’s kitchen is at the back of the house (ch 29) and its window over the sink looks onto the yard (ch 17: ‘when the light is on inside and the yard is dark’); ch 66 alone puts the street in it, so the street becomes the yard; seeing the BACK of the laundromat sign, letters reversed, is the view from behind, so the rest of the line stands.",
+   "touches_opening": true
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 28,
+   "old": "She got up and went to the window and looked out at the street, at the shutters painted with dead bookbinders’ names, at nothing.",
+   "new": "She got up and went to the window and looked out at the courtyard, at the lemon tree dying in its tin bath, at nothing.",
+   "why": "Not Miriam’s house: chs 28 and 43 are the professor’s house behind the yellow door in Poblano, whose kitchen is ‘at the back of the house, down two steps, with a window onto a courtyard where a lemon tree was dying with great dignity in a tin bath’ (ch 43; ch 44 reaches it ‘down a hall of books’; ch 36 looks from it up to the grove); ch 28 alone has Maribel see the street’s bookbinders’ shutters from that kitchen window (that view belongs to the front windows, as in ch 3), so she sees the courtyard and its lemon tree."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 17,
+   "old": "The kettle has one, in its chrome belly, swollen and kind, and so I keep a dishcloth tied round its middle like an apron.",
+   "new": "The kettle has one, in its brick-red belly, swollen and kind, and so I keep a dishcloth tied round its middle like an apron.",
+   "why": "Ch 8 says she bought a kettle ‘the color of a brick’ against the face in its belly; ch 17 gives it a ‘chrome belly’ in a dishcloth apron; the two are one against one and do not exclude each other except in the metal, so the smallest fix keeps both (the brick-coloured kettle she bought, whose glaze still holds a face, so it wears the dishcloth) and changes the one word ‘chrome’."
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 6,
+   "old": "Across the aisle, under the tin roof with the pineapple in sunglasses painted on it, TropiArepa was already open",
+   "new": "Across the aisle, under the water tank with the pineapple in sunglasses painted on it, TropiArepa was already open",
+   "why": "TropiArepa’s roof is flat and tarred, with a parapet and the water tank that carries Timtam’s first pineapple, faded by ten years of sun (chs 57, 59, 61, 67, 69); chs 6 and 29 alone call it a ‘tin roof’ painted with the pineapple, so here the pineapple is on the water tank and the tin roof goes, the one-roof reading that also fits ch 7’s ‘the one on the TropiArepa roof’ and ch 49’s ‘pineapple roof’.",
+   "touches_opening": true
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 29,
+   "old": "where TropiArepa had its stand under a tin roof painted with a pineapple in sunglasses.",
+   "new": "where TropiArepa had its stand under a water tank painted with a pineapple in sunglasses.",
+   "why": "Same roof as the ch 6 edit: the ‘tin roof painted with a pineapple’ is the flat roof’s water tank with the pineapple on it (ch 57), as the roof is flat and tarred in chs 57, 59, 61, 67 and 69."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 50,
+   "old": "once on the TropiArepa shutter when he was nineteen and once on the butchers’ wall, and the city had painted out both. He did it again on the shutter, exactly where it had been,",
+   "new": "once on the TropiArepa roof when he was nineteen and once on the butchers’ wall, and the city had painted out the second. He did it again on the shutter, under the first one,",
+   "why": "His first pineapple, paid for in arepas, is on the TropiArepa roof (chs 6, 7, 29, 49) and is still there on the water tank, faded by ten years of sun, on parade night (ch 57: ‘MY FIRST PINEAPPLE… WAVING’), so the city never painted it out; ch 50 alone puts it on the shutter and says both were painted out; the city painted out the wall (chs 15, 44, 50), and tonight’s pineapple is new on the shutter under the old one (still ‘back’ in the zine, since the wall’s pineapple is back, and Nena’s to frame in ch 56)."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 46,
+   "old": "past the laundromat, where a green chair stood out on the pavement with nobody on it and a saucer over a glass, past the shuttered TropiArepa, to Miriam’s narrow house.",
+   "new": "past the laundromat, where a green chair stood out on the pavement with nobody on it and a saucer over a glass, to Miriam’s narrow house.",
+   "why": "TropiArepa is in El Mercado de Abajo, across the aisle from the bratwurst stall at the market’s edge (chs 6, 7, 12, 15, 29, 49), below Calle Vidrio (ch 24: from the market ‘up Calle Vidrio’); ch 46 alone passes it on Calle Vidrio between the laundromat and Miriam’s house, which is ‘two doors up from the laundromat’ (chs 65, 66), i.e. next door to her; the smallest fix drops the four words, and the street keeps its laundromat and green chair."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 66,
+   "old": "Then the long downhill, and the smell of the bakery shut for carnival",
+   "new": "Then the long climb, and the smell of the bakery shut for carnival",
+   "why": "Ch 45 says ‘Poblano to Calle Vidrio is a descent, like going down into a book from its title’, and Poblano is the upper town everywhere else (ch 18: from the professor’s top window ‘the whole of Poblano going down to the market’; ch 3: Maribel comes ‘up’ to it; ch 59: ‘down through Poblano’ to the avenue); ch 66 alone has Miriam reach Poblano from Calle Vidrio by ‘the long downhill’, so it is the long climb (the routes through the market in chs 17 and 44 are a van’s round and Stuttgart’s detour past his walls, not the way between)."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 40,
+   "old": "The trunk came down from the raw stump on the hill at a long slant, thick as a van",
+   "new": "The trunk rose from the raw stump on the hill at a long slant, thick as a van",
+   "why": "The fallen trunk leans UP from its stump to the high broken end of the deck: Torso starts ‘at the bottom, where the trunk came up out of the raw stump’ two paragraphs later and climbs ‘the whole way up’ with the watchman ‘far below’ (ch 40), the Ice Boy and the crew climb up it from the swept ground (chs 42, 47, 54: it ‘leans against the deck like a ladder’), Torso comes down it (ch 50), the stump stands at the foot of the on-ramp (chs 57, 58, 62) under the grove ‘still standing at the top’ of the hill (ch 68); this one sentence has it come down from the stump, so it rises.",
+   "touches_opening": true
+  },
+  {
+   "file": "part1_prologue_to_stopover3.md",
+   "chapter": 14,
+   "old": "at the broken end of the highway below, where the concrete stopped in the air.",
+   "new": "at the broken end of the highway, where the concrete stopped in the air.",
+   "why": "Same geometry as the ch 40 edit: the broken end of the deck stands higher than the Tree’s stump (the trunk is climbed up to it in chs 40, 42, 47, 54), so it cannot lie ‘below’ the grove’s edge; dropping the one word keeps the flags going down the hill and pointing at the deck ‘where the concrete stopped in the air’; the Tree ‘at the center of the grove’ (ch 33) and the city ‘below’ the grove (chs 4, 26) stand, since the grove runs on up the hill above the stump (ch 68)."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 55,
+   "old": "and the slope ran gently down from the top of La Costilla toward the mountain, a single long curve, and he did not have to paddle.",
+   "new": "and the slope ran gently back down toward La Costilla, a single long curve, and he did not have to paddle.",
+   "why": "The new road rises from La Costilla toward the mountain (ch 40 ‘curving gently, rising, toward the mountain’; ch 57 ‘rising over them’; ch 59 and ch 61 ‘rose out of La Costilla’, ‘rose toward the mountain and the sky’; chs 68, 69 ‘The road climbed’); ch 55 alone has it fall toward the mountain; the crew go up first with Chispa pushing and then coast, so the coast runs back down toward La Costilla, with Teo calling the floats from the top of the slope as written."
+  },
+  {
+   "file": "part2_stopover4_to_terminus.md",
+   "chapter": 60,
+   "old": "Through tall windows, the city spread out below like a dropped necklace, and beyond it the sea.",
+   "new": "Through tall windows, the city spread out below like a dropped necklace, and through the windows on the far side, the sea.",
+   "why": "The sea lies on the far side of the mountain, beyond the tunnel (ch 9: the airport ‘on the far side of the mountain, on a shelf of flat land by the sea’; ch 66: ‘on the other side of the mountain is the sea’; chs 68, 69), and the hotel stands on the mountain’s summit over the jungle; ‘beyond it [the city] the sea’ puts the sea on the city’s far side, so the summit lobby sees the city through one set of windows and the sea through the other (the revolving restaurant’s ‘window with the sea in it’ stands)."
   }
  ],
  "left": [
@@ -30,8 +138,28 @@
    "why": "No real slips: ‘the avenue with no name’ is Avenida Sin Nombre in English and ch 45 says so (‘Everyone in this city calls it the avenue with no name’); ‘the stand’ is always the vans’ curb on that avenue, except where Stuttgart’s father’s sausage stand at the end of the butchers’ row is plainly meant (chs 49, 56, 69, matching ch 6’s stall and its misspelt FUSSION sign); El Mercado de Abajo, ‘the market’, the stop ‘Mercado’, ‘the market quarter’ and ‘the corner of the market’ (the money-changers, the kiosk) are one market and its parts; and the masks hang twenty-two on their hooks in the cellar under the cathedral every time, the empty twenty-third hook and the faceless oldest mask being deliberate (‘There are twenty-two. There have always been twenty-two. There used to be twenty-three.’)."
   },
   {
-   "left": "Item 7 aside, outside my list (flagged, not fixed): TropiArepa’s pineapple and roof.",
-   "why": "A real knot, but in the stall’s geography, not its name, and too big for a one-word fix: the pineapple is painted on TropiArepa’s roof in chs 6, 7, 29 and 49 and is still there faded on the roof’s water tank in ch 57 (‘MY FIRST PINEAPPLE’), but ch 50 says it was on ‘the TropiArepa shutter’, that the city painted it out, and has Timtam repaint it ‘on the shutter’; and the stall’s ‘tin roof’ in the market aisle (chs 6, 29) is a ‘flat and tarred’ roof with a parapet over the whole avenue in chs 57, 59, 61 and 67, while ch 46 passes ‘the shuttered TropiArepa’ on Calle Vidrio — for Andy, or a pass that owns TropiArepa."
+   "left": "Item 4: Doña Ofelia’s stand (three crates, a plank and an umbrella, ch 5) and her fruit cart with the squeaking wheel (chs 30, 39, 40, 47).",
+   "why": "One stall seen two ways, not a change and not a slip: the cart is how the stall travels, already on Day 5 (ch 30: ‘The squeak of Doña Ofelia’s cart going home along the avenue’) and pushed up the avenue in the morning (ch 39), while the crates and plank are what she sets up and sells from on her corner (chs 5, 12, 20, 55, 64: ‘small enough to fit under her stall’); ch 40’s scenes at the cart (the map drawn on it, the aloe pot kept under it) are at the cart parked by the stall; nothing in the text marks her moving up, so nothing to fix."
+  },
+  {
+   "left": "Item 2 aside: the round mirror ‘over the kitchen sink’ (chs 31, 66) and ‘the window over the sink’ (chs 8, 17) in Miriam’s kitchen.",
+   "why": "Both can hang over one sink (the mirror beside the window), and ch 66’s mirror showing ‘the window, and the yard’ is that window seen at an angle; left."
+  },
+  {
+   "left": "Item 6 aside: the van’s round through the market between Calle Vidrio and Poblano (ch 17) and Stuttgart’s walk ‘through the market quarter’ (ch 44).",
+   "why": "Not the way between the two: a van runs its route and Stuttgart ‘took the way that went past his walls, because he always did’; they don’t set the slope, and ch 45’s direct descent stands."
+  },
+  {
+   "left": "Item 7 aside: ch 36 ‘the grove above the highway’, ch 26 ‘the fence ran across the top of the hill and the city lay below’, ch 33 ‘the Mother’s Tree stood at the center of the grove’.",
+   "why": "They agree with the reading the late chapters take once ch 14’s ‘below’ goes: the grove runs up the hill above the stump and the on-ramp (ch 68: ‘the hill beyond it with the grove still standing at the top’), so it is above the highway’s foot and the city lies below its upper edge; and ch 69’s ride over the stump is left as the coordinator directed (seen from the high road)."
+  },
+  {
+   "left": "Item 5 note: the errata file’s existing ‘left’ entry flagging TropiArepa’s pineapple and roof (‘for Andy, or a pass that owns TropiArepa’).",
+   "why": "This pass owns it: the ch 6, 29, 46 and 50 edits above settle the pineapple (on the roof’s water tank since he was nineteen, new on the shutter in ch 50), the roof (flat and tarred, one roof) and the street (the market, not Calle Vidrio); that ‘left’ entry can be retired when these are merged."
+  },
+  {
+   "left": "Outside my list (noticed, not fixed): Miriam’s walk in ch 66 goes ‘Out of the door and left. Forty-one steps to the corner… The laundromat’, but the laundromat is ‘two doors down’ (ch 66, twice; ch 65 ‘two doors up from the laundromat’), so she would pass it before a corner forty-one steps away.",
+   "why": "A small ordering knot in the same walk as item 6; the fix would reorder Miriam’s litany of landmarks, which is more than a word, so it is for Andy or a pass that owns Calle Vidrio’s street plan."
   }
  ]
 }

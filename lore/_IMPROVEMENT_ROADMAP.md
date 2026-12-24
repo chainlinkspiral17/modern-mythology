@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-24 · pass 851: Por Puesto errata, round 2.** The direction and map
+readers found more slips; 15 more edits (`lore/manuscripts/vol9_por_puesto/errata.json`,
+18 in all): Miriam's mirrors and kitchen window, the professor's kitchen, the kettle,
+TropiArepa's one roof and its pineapples, Poblano above Calle Vidrio, the fallen
+trunk rising to the deck, the new road's slope, the hotel's sea view. 13 scenes
+rewritten; the place quotes that carried the old words updated. Flagged for Andy:
+ch 66's forty-one steps before the laundromat "two doors down".
+
 **2026-12-24 · pass 850: Por Puesto's personality pass and map.** Every Por
 Puesto place has its own written direction (four readers, the fever deepening in
 four bands) and the city one map of landmarks (the mountain east, the sea beyond,

@@ -133,8 +133,15 @@ Pictures by step: 57 / 41 / 33 / 30.
 
 **Errata (2026-12-23, "fix contradictions"):** `lore/manuscripts/vol9_por_puesto/errata.json`
 — her mother's darkroom has one calendar, the bakery's waterfall, above the enlarger (ch 11,
-19). Left with reasons: the avenue's two names (ch 45 says they are one), and TropiArepa,
-whose pineapple and roof disagree across ch 6–67 (flagged for Andy, not fixed).
+19). Round 2 (2026-12-24), 15 more: Miriam's mirrors as ch 66 names them (ch 31), her
+kitchen window on the yard (ch 66) and the professor's on the courtyard (ch 28), the kettle
+brick-red (ch 17), TropiArepa one flat roof with the pineapple on its water tank and the
+shutter's pineapple new (ch 6, 29, 46, 50), the long climb up to Poblano (ch 66), the trunk
+rising from the low stump to the deck (ch 14, 40), the new road rising toward the mountain
+(ch 55), the Ojo hotel's sea through its far windows (ch 60). Left: the avenue's two
+names, Ofelia's stall and cart (one business), the ch 69 ride (seen from the high road);
+flagged for Andy: in ch 66 Miriam walks forty-one steps to the corner before the
+laundromat "two doors down".
 
 ## Draft 4 — the personality pass and the map (2026-12-24)
 
