@@ -136,6 +136,29 @@ Pictures by step: 57 / 41 / 33 / 30.
 19). Left with reasons: the avenue's two names (ch 45 says they are one), and TropiArepa,
 whose pineapple and roof disagree across ch 6–67 (flagged for Andy, not fixed).
 
+## Draft 4 — the personality pass and the map (2026-12-24)
+
+As SCUMM's (`lore/_VOL8_SCUMM.md`, drafts 4–5), in Andy's register for this book.
+Four readers (on `lore/manuscripts/PERSONALITY_BRIEF_PP.md`) wrote each of the 132
+non-vehicle places its own direction from the chapters it appears in: the
+history you can see (colonial stone, 1960s concrete, the broken highway, the new
+road cutting through), life in motion and interrupted, the text's own magic
+painted plainly plus one wrongness of their own each, never repeated, the fever
+deepening in four bands (ch 1–20 teeming and strange at the edges; 21–39 the
+road works and the beauty curdling; 40–55 the road eating the city; 56–70 the
+carnival, the stump, the mountain and the sea). They add no Virgins (the
+progression handles those). A fifth reader fixed the city's landmarks in one
+map: the jungle mountain east with the sea beyond it, Poblano on the western
+slope looking east, the cathedral at the head of Avenida Sin Nombre, the market
+on the valley floor with La Hondonada sunk below it, La Costilla's broken end
+over the avenue beside the grove's hill; the streets stay a maze. All in
+`lore/manuscripts/vol9_por_puesto/pictures.json`; all 161 prompts refreshed.
+The readers' open questions: a place that changes later (La Costilla swept and
+fenced in ch 39, the pineapple mural painted out, Miriam's mirrors uncovered in
+ch 66) is painted as first met; flashback places (the old parade's hat-shop
+corner, Playa de las Reinas) fight the style's "today's city" line; story people
+named in a place's quotes (the Ice Boy, the twins) still lead its prompt.
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-24 · pass 850: Por Puesto's personality pass and map.** Every Por
+Puesto place has its own written direction (four readers, the fever deepening in
+four bands) and the city one map of landmarks (the mountain east, the sea beyond,
+Poblano west, the cathedral, the market, La Costilla by the grove's hill), in
+`lore/manuscripts/vol9_por_puesto/pictures.json`; all 161 prompts refreshed. With
+the Spanish writing, the Virgins' turn toward Aria and the van layouts, one Por
+Puesto re-run picks up everything. Draft 5 targets: Andy's re-run read against
+the directions; a per-place "then" for flashback places so the style's "today's
+city" doesn't fight them; quotes that name story people kept out of
+people-free prompts.
+
 **2026-12-23 · pass 849: the manuscripts' contradictions fixed (errata).** Andy:
 "fix contradictions." 22 edits in SCUMM and 3 in Por Puesto
 (`lore/manuscripts/<vol>/errata.json`, on `lore/manuscripts/ERRATA_BRIEF.md`),

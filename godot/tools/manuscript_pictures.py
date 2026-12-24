@@ -168,7 +168,7 @@ def pictures(folder):
                 # painted on a sign ("ARCADEUM — A LIBRARY OF GAMES")
                 "prompt": (HOUR[hour].capitalize() + ". " if hour else "")
                           + ((directions[slug].strip() + " ") if directions.get(slug) else "")
-                          + (("Where it sits (the town's one map; where anything above disagrees, this wins): "
+                          + (("Where it sits (its world's one map; where anything above disagrees, this wins): "
                               + unmarked(topology[slug]["where"]) + " What is seen from it: "
                               + unmarked(topology[slug]["sees"]) + " ")
                              if topology.get(slug) else "")
