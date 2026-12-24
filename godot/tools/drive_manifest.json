@@ -3666,9 +3666,9 @@
    "size": 3095244
   },
   "godot/assets/3d/characters/heroes/frasier_temple_live.glb": {
-   "at": "2026-12-24T04:21:54+00:00",
-   "md5": "39fbcb200910ac26d9b1bca7c2d5cd5f",
-   "size": 12421632
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "61635d276f671f824a343a62f7a26e45",
+   "size": 14784872
   },
   "godot/assets/3d/characters/heroes/frasier_temple_live_brow.jpg": {
    "at": "2026-12-24T04:21:54+00:00",
@@ -4801,9 +4801,9 @@
    "size": 2852012
   },
   "godot/assets/3d/characters/heroes/john_frank_live.glb": {
-   "at": "2026-12-24T04:21:54+00:00",
-   "md5": "d90b30f679faaba93e7e495f3e4e4c2b",
-   "size": 11552480
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "d3781b506573ad17714f25b6c81a8e65",
+   "size": 13691624
   },
   "godot/assets/3d/characters/heroes/john_frank_live_brow.jpg": {
    "at": "2026-12-24T04:21:54+00:00",
@@ -4811,9 +4811,9 @@
    "size": 633
   },
   "godot/assets/3d/characters/heroes/john_frank_live_eyes.jpg": {
-   "at": "2026-12-24T04:21:54+00:00",
-   "md5": "c2b8651714241703730854771f2c048d",
-   "size": 44644
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "f091ff890ea9f15dd7546559313b1c32",
+   "size": 51100
   },
   "godot/assets/3d/characters/heroes/john_frank_live_face.jpg": {
    "at": "2026-12-24T04:21:54+00:00",
@@ -7165,6 +7165,31 @@
    "md5": "53f78009e4f92b139fe03b955897bc7d",
    "size": 17080
   },
+  "godot/assets/3d/characters/heroes/the_stranger_live.glb": {
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "5926c41f2ccbd31f581c7b5686d145ac",
+   "size": 9348628
+  },
+  "godot/assets/3d/characters/heroes/the_stranger_live_Image_0.jpg": {
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "731a31ece3b0f407403918356c9e3388",
+   "size": 369414
+  },
+  "godot/assets/3d/characters/heroes/the_stranger_live_Image_1.jpg": {
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "396bfb5d18afa132d1d35ecfe5829ba0",
+   "size": 59458
+  },
+  "godot/assets/3d/characters/heroes/the_stranger_live_Image_2.jpg": {
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "9ffe4e1e5f1eb72dbc6569e46c64c875",
+   "size": 111466
+  },
+  "godot/assets/3d/characters/heroes/the_stranger_live_Image_3.jpg": {
+   "at": "2026-12-24T22:48:23+00:00",
+   "md5": "53f78009e4f92b139fe03b955897bc7d",
+   "size": 17080
+  },
   "godot/assets/3d/characters/heroes/the_superfan.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "caf2711ca02c10afe5868588ceb9b6a8",
@@ -7739,6 +7764,11 @@
    "at": "2026-12-22T17:51:04+00:00",
    "md5": "d140742f068db384058a8ed271c28214",
    "size": 200042
+  },
+  "godot/assets/3d/props/bench_plan.jpg": {
+   "at": "2026-12-24T22:48:27+00:00",
+   "md5": "6d9b2107a9d24608da6a4562bddf0411",
+   "size": 285458
   },
   "godot/assets/3d/props/bobbys_tow_truck.glb": {
    "at": "2026-12-22T17:51:04+00:00",
@@ -119969,6 +119999,1631 @@
    "at": "2026-12-24T04:30:58+00:00",
    "md5": "3d5d0a6aa7f091b06416e182b0e2b3da",
    "size": 2828239
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v000.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ed8f58daf17ee2fe9914aa18dedfc52a",
+   "size": 4001940
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v000.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a13ee12165b296f965a986f472e1666f",
+   "size": 1065951
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v001.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "389fbd1a8285f712434c7c3d7f562394",
+   "size": 4057053
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v001.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "50cce6225eea986bc9791f4e1511b311",
+   "size": 27656
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4add5e9427794fb47495bf3dc1fb206d",
+   "size": 2595836
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v002.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cc76d5edd49da12aa6359269b3d142ea",
+   "size": 4153987
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v002.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "baa3f25710f84afbdfba48b2f5e1922e",
+   "size": 29982
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cca121836fdf8f77ca551dcc938bce15",
+   "size": 2134317
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v003.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "18c3ddf9c0e0b17db879b73288756baa",
+   "size": 4168548
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v003.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e375773a6f99f05134caca46293781d5",
+   "size": 22156
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b4cc9c336df97245a30cee7577ed7439",
+   "size": 1888298
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v004.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7958ff1c644db513c5ab252b02653c95",
+   "size": 4011033
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v004.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2ed4b0dbbfcebb4c0fd0728e12e56e99",
+   "size": 7472
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1fde683402363e449ee8d0febb9e33e2",
+   "size": 826352
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v005.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c2fd0cebc5079db35809dff134d7c846",
+   "size": 3950285
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v005.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "24a2f3895868369fbc792bb69a4a081f",
+   "size": 17091
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "04a5526f585f32fec78cc385c9357f73",
+   "size": 1451329
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v006.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0797f4e02ab5bb077f97a5b79c4461b2",
+   "size": 4077617
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v006.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1f8e860fc8dabb87e00f60e2586000d4",
+   "size": 23629
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "03d2601973c608f857a166f03cb3e9bf",
+   "size": 2154153
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v007.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "07a3b3c5fbe6c6a225a81b05e0103271",
+   "size": 4207714
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v007.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cef2650ab3129c9fbedd2f40bded2bb8",
+   "size": 22475
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a9577529d2430af66f2fe809be1f9dfb",
+   "size": 1938393
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v008.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5baccc1b49d610c23e1e012eafe9b946",
+   "size": 4367678
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v008.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "76997259346a468bc01fa559a0cde309",
+   "size": 22202
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "bdaa3c536387097ff3571342341755f8",
+   "size": 2251426
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v009.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "73360439b3276b8fd6e4c2766b8d4dc2",
+   "size": 4278410
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v009.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "3d64301b72469b3fa983331baf137404",
+   "size": 32009
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d87244b9085f5d9ea35183da6757921f",
+   "size": 2608988
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v010.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "281b3831f3768af40a72a42aefeab09b",
+   "size": 3964696
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v010.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fb5ef50e16b22a92e2d25a12b8d83e18",
+   "size": 30096
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "38542ccf40a56e738051692f9e64eeda",
+   "size": 2681362
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v011.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "789fb1899eb0c6746198f05a0e2df488",
+   "size": 4139988
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v011.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "bd5087a7020a33a44ae2603fdbbf8902",
+   "size": 26412
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7151c9ac1249fbe0a2e9ca73615eba59",
+   "size": 2398566
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v012.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "56396f6711e862b29008ececa12cd11a",
+   "size": 4078819
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v012.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ad9b45029bd623b959ec63865dc12902",
+   "size": 28322
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "584c59d2357ab56c707e2662404d61db",
+   "size": 2047087
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v013.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cf13ca2ad7821970ac5e614b5371ac2a",
+   "size": 4295434
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v013.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f995e067275f116747ed7ff1041daa44",
+   "size": 22432
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6917e224db100f96565f84811ec1be36",
+   "size": 2902004
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v014.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9290de8e927e563d0276e115e66933e4",
+   "size": 3961422
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v014.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6ba3e9f18780d0c9b251675097427238",
+   "size": 30515
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a3d0974916a674722f3ce3190c9edea9",
+   "size": 3324443
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v015.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d59090faaad6d97d533b862768732bdc",
+   "size": 4089137
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v015.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4b39e4603dd104148f8f2cba7918b043",
+   "size": 21763
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/ask/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "302a46047de7d0591ad49947bee84e44",
+   "size": 2972031
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6173f4a54830bf0ea8a520711a3aab28",
+   "size": 755563
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "daa0d90ece2c0d464a4957193be0f945",
+   "size": 452845
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4741549abf437b831d9d7ecc7f472f3b",
+   "size": 526152
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0a892a072a7d9d67100c3a10762e39e6",
+   "size": 526472
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "72adb0b08d353e9469cd3052e430a7e6",
+   "size": 301648
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c262df037e122e1cdeee71010138a351",
+   "size": 415728
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "166d19d9ddaba102e6ec7dd43c14e142",
+   "size": 426110
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d20e0c1b8f50e74aaa008268abd67e07",
+   "size": 568154
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "10a745b8d685d3b4d8216eaa19993d4d",
+   "size": 562289
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c0e5fa5bc38006e6ec4cc8685eeab03b",
+   "size": 265520
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f31f9375cec099817f01e209e9ac9dbe",
+   "size": 531363
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "18257f44b667885191d1e3602448bb1d",
+   "size": 214349
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e37a8fc3e0362fdca275f6731ee1d496",
+   "size": 561133
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "39a9574c9954eaa60143012c09bc581a",
+   "size": 504018
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "679681e6d069cb642d0ad79ac62a9a5c",
+   "size": 483927
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/d015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "976e04db510ba4137d5f4d70ac518502",
+   "size": 280775
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6173f4a54830bf0ea8a520711a3aab28",
+   "size": 755563
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "daa0d90ece2c0d464a4957193be0f945",
+   "size": 452845
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4741549abf437b831d9d7ecc7f472f3b",
+   "size": 526152
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0a892a072a7d9d67100c3a10762e39e6",
+   "size": 526472
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "72adb0b08d353e9469cd3052e430a7e6",
+   "size": 301648
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c262df037e122e1cdeee71010138a351",
+   "size": 415728
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "166d19d9ddaba102e6ec7dd43c14e142",
+   "size": 426110
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d20e0c1b8f50e74aaa008268abd67e07",
+   "size": 568154
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "10a745b8d685d3b4d8216eaa19993d4d",
+   "size": 562289
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c0e5fa5bc38006e6ec4cc8685eeab03b",
+   "size": 265520
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f31f9375cec099817f01e209e9ac9dbe",
+   "size": 531363
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "18257f44b667885191d1e3602448bb1d",
+   "size": 214349
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e37a8fc3e0362fdca275f6731ee1d496",
+   "size": 561133
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "39a9574c9954eaa60143012c09bc581a",
+   "size": 504018
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "679681e6d069cb642d0ad79ac62a9a5c",
+   "size": 483927
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/d015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "976e04db510ba4137d5f4d70ac518502",
+   "size": 280775
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1b0245717f8baa8670b0b6b8359b47b1",
+   "size": 3940825
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9cb36071d55dd6916f240408f7d300c1",
+   "size": 3833223
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "040b7b4030d454c482c8371db36dbd41",
+   "size": 3957172
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1b67fcc20c9b98b72396a7a153e1b7fe",
+   "size": 3930064
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fe23183883c2810d74246e2e8704b31e",
+   "size": 3956031
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1cbf87ffdea2d8debc2eef3118e585b8",
+   "size": 3718409
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "3686ebe6bc35e88e2d79305b64526a0b",
+   "size": 4053884
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e37e22dcf8d251c3b6f2fb0b8200e4b0",
+   "size": 4158941
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ed54e037beb18e021aa8e40561660603",
+   "size": 4352601
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e95aba1a71e7a8de37c68d6d8c80c227",
+   "size": 4166805
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "01b2ac85ada6d20bfd778e7bd4577b0a",
+   "size": 3891910
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d1d72a8da77af8f4e9d4947e6ce53137",
+   "size": 3976730
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1ca471fc92bf838a7dcea05e35426b3c",
+   "size": 3984110
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d34a1956ce30fb7e013e7d0ad23cccf9",
+   "size": 4114031
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a02c5b0ce5533c7c5bed5506554a683e",
+   "size": 3932477
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/fuse/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8f603736acd1fbdc64e4ac529697efac",
+   "size": 4033071
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1efaf4b5075400a9cb0c69f501328684",
+   "size": 757953
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d2ada4bfb6cf1adcf5de221f7c1de6ef",
+   "size": 452990
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4741549abf437b831d9d7ecc7f472f3b",
+   "size": 526152
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "174f1f8d091dd17718635c9c047b57c7",
+   "size": 494593
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "72adb0b08d353e9469cd3052e430a7e6",
+   "size": 301648
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c262df037e122e1cdeee71010138a351",
+   "size": 415728
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "aebc31c639fbd1e3f6701e5b2f8a06fe",
+   "size": 389671
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d20e0c1b8f50e74aaa008268abd67e07",
+   "size": 568154
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2a33b469a3fbe9e0cd2bf3b27effde1f",
+   "size": 548604
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c0e5fa5bc38006e6ec4cc8685eeab03b",
+   "size": 265520
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fec31ede122c11b86bd457b5006aefab",
+   "size": 517393
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "18257f44b667885191d1e3602448bb1d",
+   "size": 214349
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e37a8fc3e0362fdca275f6731ee1d496",
+   "size": 561133
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "10cf118be3198834ba6bdc6a48c9acf5",
+   "size": 470211
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2d94f1297badd5ec08f0da0c12edda93",
+   "size": 473411
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/g015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7747a6ab21d889d044623b82f9040279",
+   "size": 219486
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look000.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "533b1ffbfef603b139e524b01c429589",
+   "size": 852663
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look001.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "569fc37c5c4eb4443e97416d4c5da0cc",
+   "size": 854136
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look002.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1361656f8c6b9dfb914c980a2fcde4e1",
+   "size": 859406
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look003.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5fad68e508120b91583ff68b3cdf698d",
+   "size": 866611
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look004.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "eebd3ceff511892bf705831a8475e96b",
+   "size": 876495
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look005.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f1166c1ba67dba33ab9163df462973c3",
+   "size": 888643
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look006.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b609d007f851f4c949e6b8260acc36e0",
+   "size": 893038
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look007.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8417fce60163e33ec9a693841a811292",
+   "size": 891534
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look008.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7b7116dc40a3ba74eb5c3a33a1e5e3ff",
+   "size": 884592
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look009.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5145ba32c1db3dc746ddc7806bae2fa7",
+   "size": 877115
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look010.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5ed8fccff893634ba55ecece23185328",
+   "size": 867751
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look011.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d5468fdd4cc78a86e18ce91cc9390d61",
+   "size": 865439
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look012.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "46a801b4b9115074f510d9202a0afcb7",
+   "size": 864957
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look013.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ac736fe96273c6f16855c26b2e8d1764",
+   "size": 861864
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look014.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c251063817431a08ea1e0181e44d0d84",
+   "size": 854633
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look015.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7f8dd911d67b213234a31454147092a2",
+   "size": 847863
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look016.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5958a0f5d133d53bccd1c2bb17f2a600",
+   "size": 841373
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look017.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cb46e209ff994b9fe6825e10285e1e5f",
+   "size": 834016
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look018.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8dc3fa94641cced8f063d551533a9c16",
+   "size": 836643
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look019.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5dbde5ca538b921ddcfd06b701214905",
+   "size": 834545
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look020.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f1e045ab770a4a60d38a4df7de543609",
+   "size": 837094
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look021.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "471a7cfdc185b2459b48b24cfe22f853",
+   "size": 838130
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look022.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "27ec7dc51df4514269e1de8379a1bba9",
+   "size": 845270
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/look023.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "48bab1298e537d2f1214ff1488cb78ac",
+   "size": 847547
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/before/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2abba45829c900e32ab55eccf8fd91f6",
+   "size": 3813672
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/before/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f7b4f9b83a327e53df2e65adc4e3d4bd",
+   "size": 1808737
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/older_set/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f07293284e0c042361dca84b129f30d0",
+   "size": 3990294
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1b0245717f8baa8670b0b6b8359b47b1",
+   "size": 3940825
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9cb36071d55dd6916f240408f7d300c1",
+   "size": 3833223
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "040b7b4030d454c482c8371db36dbd41",
+   "size": 3957172
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1b67fcc20c9b98b72396a7a153e1b7fe",
+   "size": 3930064
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fe23183883c2810d74246e2e8704b31e",
+   "size": 3956031
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1cbf87ffdea2d8debc2eef3118e585b8",
+   "size": 3718409
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "3686ebe6bc35e88e2d79305b64526a0b",
+   "size": 4053884
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e37e22dcf8d251c3b6f2fb0b8200e4b0",
+   "size": 4158941
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ed54e037beb18e021aa8e40561660603",
+   "size": 4352601
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e95aba1a71e7a8de37c68d6d8c80c227",
+   "size": 4166805
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "01b2ac85ada6d20bfd778e7bd4577b0a",
+   "size": 3891910
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d1d72a8da77af8f4e9d4947e6ce53137",
+   "size": 3976730
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1ca471fc92bf838a7dcea05e35426b3c",
+   "size": 3984110
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d34a1956ce30fb7e013e7d0ad23cccf9",
+   "size": 4114031
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a02c5b0ce5533c7c5bed5506554a683e",
+   "size": 3932477
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/painted/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8f603736acd1fbdc64e4ac529697efac",
+   "size": 4033071
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d4dcfee0d70516e36c1ddbae31f680cf",
+   "size": 1186426
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d94399286bcb8229632bd36e3d7f5ba6",
+   "size": 1251693
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "599893b8f3969f6ad9257ebeab19c675",
+   "size": 1478715
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "201fb857b19df9390385ac87c650ac09",
+   "size": 1686310
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2e1445dc4a839a01d409ff1cff093bad",
+   "size": 1100615
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9f1b5f17d994d204271cc392dc5e070e",
+   "size": 1215840
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b0c25dc28541ef61a496810954f68dd7",
+   "size": 1549145
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fdb486b63151284af92cc77372b2cc2e",
+   "size": 1525052
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "64ba4267c51a4566f1b06b8cf8d9940c",
+   "size": 1725833
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cfec16e9da90751542270347975ad86d",
+   "size": 1546343
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0ceb94eeb06c259c17f50317a7f78a88",
+   "size": 1386548
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0df0f8a32bd214b150bbe9a6537c6daf",
+   "size": 1505417
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "da8d4002758e72ccd842e1f41dd9f62a",
+   "size": 864390
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b883a2aed323aa64c934a050563313d9",
+   "size": 1671193
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a059d722fa92f99636730b7a490e87ca",
+   "size": 1300895
+  },
+  "godot/assets/concept/scenes/angles/v5_cathedral_exterior/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "28706479fa1a9b9b922617c22b896911",
+   "size": 1366583
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v000.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d060bdf570fa07124bf53b378ca4c7d4",
+   "size": 3688120
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v000.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9ea62ffb81ba55303d72e25c01fab62a",
+   "size": 1468293
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v001.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e43d68bac2de78a1a1116108f1f9ca6f",
+   "size": 3744417
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v001.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9076b732309717a2390419de4eb87a47",
+   "size": 50846
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "974a4004641347972e1b613e03893f75",
+   "size": 2930482
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v002.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0c3468590665f0d0d07470609fdfcf97",
+   "size": 3950989
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v002.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7e9056c6d7828162e2c9f6ac0d967196",
+   "size": 66722
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "91e1e1f1c17b1d167300e5d3203888af",
+   "size": 2922327
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v003.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5e9bbccdd3dfdc91feba98199df2b298",
+   "size": 3907343
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v003.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ad57ff2f1a5210627612c04d07c0fdd1",
+   "size": 70023
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "18e5dd84c74ebe8c3ee2c81aa969ea90",
+   "size": 3206083
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v004.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e1dd45f61cb2d56302e26474e5cf9384",
+   "size": 3640892
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v004.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cec3febaf05005b56d20bf1988e50526",
+   "size": 10724
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ad802fcb19c2041ba3d757e0f29f8a8b",
+   "size": 1523798
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v005.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5344ef178673b0cf7841c61d205b34bb",
+   "size": 3941840
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v005.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c9d2aaa94e1dabff5cfd4254b1c28f52",
+   "size": 59650
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8a60c52a0602c55cc0b101bca429fb1a",
+   "size": 3038746
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v006.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fc58d8969190bcc8d528f03436fe966c",
+   "size": 3915519
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v006.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9c7e1efedd3ab98994bea37b6f6256e5",
+   "size": 66315
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2378f8ffbe44914b71ad4104d520a66d",
+   "size": 3433427
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v007.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "137dd78248b75abdb6845f613bc21245",
+   "size": 3934078
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v007.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "75351f7ce65d7fd62a46520a7c66397b",
+   "size": 44031
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2183bb46da5bc70227b0cc2a858a3980",
+   "size": 2717164
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v008.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e7a3d7267d6e99809220771b679afc80",
+   "size": 3914264
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v008.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "85379b8fce91ff93b2abfb092949ccd3",
+   "size": 43365
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a782d644da4297fb24bd7d57e28b2b75",
+   "size": 3118889
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v009.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "31ceaabe815f04c0e749c199fa9f589e",
+   "size": 4021036
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v009.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2c34921b9d66706d125b136c10413050",
+   "size": 41431
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a8804b6758efaf5ac768b6e484aa6281",
+   "size": 3291575
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v010.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "13306a379998a9e81088ec395f68a983",
+   "size": 3942644
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v010.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "54e3c87d9aa37b46ac7ea7c227f12fcd",
+   "size": 44894
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2ceff6cb839c30f589368b6e693578ca",
+   "size": 3027807
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v011.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "114c6d7d70d25eabebcf5d4c2a909e24",
+   "size": 4104724
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v011.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5b08288c6daddacf8775f16a72474254",
+   "size": 39882
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "3bfb5a1b3f55e50669ecdeb5ff87aa9c",
+   "size": 2622619
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v012.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "3d1ff0eb35d3d3b0a78e59201ba55abf",
+   "size": 3617264
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v012.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4033a618958b8bc24f0a5656dc6851fc",
+   "size": 42827
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "46306c8f71edc7a0c1c3d676201fb839",
+   "size": 2493556
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v013.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "53b34d4bf264eeaa51267bb0532e5685",
+   "size": 3857761
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v013.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "74c7e3a0bc497c2c2e35c9e9ca37286e",
+   "size": 51034
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b1b7d7deb01dd17b4259deeb9adedaa7",
+   "size": 3622980
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v014.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f2dab557638175588db60b980d3fbf1a",
+   "size": 4435033
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v014.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5a3973779a7ad90c3d14c6de9718a186",
+   "size": 43163
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "fd5a959734e358fd804ff4b67ff3df38",
+   "size": 3020438
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v015.back.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ec6b7804d41101af6d7603ea0ce65f8f",
+   "size": 4184999
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v015.open.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7fd12afea10165b9f3fe45e5fac70b2f",
+   "size": 43735
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4a785d896f1f081a300ff9555a14f0b1",
+   "size": 2725201
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "94f5ff98f142081e0e22b861adcdf73e",
+   "size": 567078
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "978fc45cd4baa9b659860ff16aa4ae0d",
+   "size": 797139
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4bc5ceaec3c233318e8f6b1361624f26",
+   "size": 637243
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ddde14a8fefd0d5598f6f09530a61ecd",
+   "size": 730515
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cd664a8135c3a7823c04b76f30927213",
+   "size": 185155
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d01465ca614518782ef345797d666544",
+   "size": 623594
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "44a96d26e37a78d5a601ada8d18ddcda",
+   "size": 696624
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0be4dff1cbcf43e8e2a7e5f30b1132ab",
+   "size": 667078
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2789cbb232b290267ea78467e2e4b071",
+   "size": 631134
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "790dc000c9bfdaab55725d4bcd4b2c03",
+   "size": 325843
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6efa1294a2247a9229578b58bd28a0d0",
+   "size": 349231
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f28c6b928e1b8d5c631bd9461f3ce4d9",
+   "size": 482511
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7976623c8915eb86420896d3e32e8ee5",
+   "size": 345670
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "470a7ecb36110037a7914372a8fcba11",
+   "size": 401081
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "65e0aa88cb75b3159549f2942efe8bd2",
+   "size": 342619
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/d015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "763c44c8075197c6b2ef1d551f018209",
+   "size": 552559
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "94f5ff98f142081e0e22b861adcdf73e",
+   "size": 567078
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "978fc45cd4baa9b659860ff16aa4ae0d",
+   "size": 797139
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "4bc5ceaec3c233318e8f6b1361624f26",
+   "size": 637243
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "ddde14a8fefd0d5598f6f09530a61ecd",
+   "size": 730515
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cd664a8135c3a7823c04b76f30927213",
+   "size": 185155
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d01465ca614518782ef345797d666544",
+   "size": 623594
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "44a96d26e37a78d5a601ada8d18ddcda",
+   "size": 696624
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0be4dff1cbcf43e8e2a7e5f30b1132ab",
+   "size": 667078
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "2789cbb232b290267ea78467e2e4b071",
+   "size": 631134
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "790dc000c9bfdaab55725d4bcd4b2c03",
+   "size": 325843
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6efa1294a2247a9229578b58bd28a0d0",
+   "size": 349231
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f28c6b928e1b8d5c631bd9461f3ce4d9",
+   "size": 482511
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7976623c8915eb86420896d3e32e8ee5",
+   "size": 345670
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "470a7ecb36110037a7914372a8fcba11",
+   "size": 401081
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "65e0aa88cb75b3159549f2942efe8bd2",
+   "size": 342619
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/d015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "763c44c8075197c6b2ef1d551f018209",
+   "size": 552559
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7b7eaa70deacb29b6e066f515ca60436",
+   "size": 3748530
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b4de9e82013edfa668ee7973d868b156",
+   "size": 3888173
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "772e1bc6200479174dab3ea65cfa9668",
+   "size": 4118207
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a940eb86c218a2665b703c5e0c581d32",
+   "size": 3972308
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "08e89323832f01b6d7eb70c848657a04",
+   "size": 3574383
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c2df836f7189cfb9e636532686c3d820",
+   "size": 4057799
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9bbee79392850078993eec1b916c58f6",
+   "size": 4132178
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d1e6c31bf48a1fcdb0e91454f7ab01b0",
+   "size": 3853431
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "407133d25a68a01547c4ed2fe367029f",
+   "size": 3870454
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0c7540445a45eb991427ab823934ca06",
+   "size": 4034117
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8636eae94ea52a561dc7a2903ee1fdfc",
+   "size": 4039376
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "02c95eab00c1407ef4f2765c5773dfe7",
+   "size": 3929091
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c2922b59157c8fa87452a562d5ec730b",
+   "size": 3564713
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "474d2034ca8014f9b6641a4708792563",
+   "size": 3965000
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a06a2d8f5c662814be88d02b1fc6ceff",
+   "size": 4316332
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "423ca84d2ce13197da124b1dd6356e33",
+   "size": 4065369
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look000.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "cde593295945ba505cfa4d03b9719063",
+   "size": 1206721
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look001.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "da52bda8586c84fa26e8b8b871c501de",
+   "size": 1207167
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look002.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "49c2fcb4c326147d046fc92bf5cd0823",
+   "size": 1206512
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look003.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c5ec4130cdca6b78394e8ab0abf8497b",
+   "size": 1210782
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look004.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a34bca65478f41e273aefcb1d55eb0ce",
+   "size": 1219418
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look005.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "68e0dbd4f89ec4a2fc6a9cbe84669a20",
+   "size": 1230222
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look006.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1bd08d7869cff33617d1b4ae60fff9d2",
+   "size": 1233751
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look007.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "64eaa3dc3f39732e07af8a8a4af77560",
+   "size": 1233322
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look008.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "dbfdb524dd441958ad1e3c176bb36753",
+   "size": 1225942
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look009.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "84b89da9d50410bc47fe772b411eed78",
+   "size": 1225850
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look010.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e77722ec1fd82e81c5c49646276de5b9",
+   "size": 1225001
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look011.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "339e3aa63fec72de6cb7a6364b784e5d",
+   "size": 1227826
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look012.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a55665f70cf3f76431e82909777b477e",
+   "size": 1229324
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look013.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "69aed0929b067fe7e646f4c506e3fa01",
+   "size": 1227279
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look014.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "abddf9237d9d986dbc65ca972e184d3e",
+   "size": 1226753
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look015.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8d0bdad18dab22af09e3a005af0f1088",
+   "size": 1229665
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look016.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e3e9b5a85184dc5a878c848e3c2da19d",
+   "size": 1226837
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look017.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7dbc8086f905c205771800716a824703",
+   "size": 1225081
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look018.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "10f46147413e8314be373dc9a036c34f",
+   "size": 1228295
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look019.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "06fad43dcb29c874694a92cb70794a4a",
+   "size": 1226659
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look020.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "30717de374546bc41c7b1b980bdb918c",
+   "size": 1222644
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look021.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1854280477f308aa030e1b4c5bd3572c",
+   "size": 1219921
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look022.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8fc778df4ced56507fd295186a1cacc2",
+   "size": 1214420
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/look023.jpg": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6de3170329f0daa2b13075ab8cc686b5",
+   "size": 1207367
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/before/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c662c2c274ff6f76348a2648c91ca2c0",
+   "size": 3806333
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/older_set/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "e75e6ff0943ded757645615770c313f4",
+   "size": 3856560
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7b7eaa70deacb29b6e066f515ca60436",
+   "size": 3748530
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "b4de9e82013edfa668ee7973d868b156",
+   "size": 3888173
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "772e1bc6200479174dab3ea65cfa9668",
+   "size": 4118207
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a940eb86c218a2665b703c5e0c581d32",
+   "size": 3972308
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "08e89323832f01b6d7eb70c848657a04",
+   "size": 3574383
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c2df836f7189cfb9e636532686c3d820",
+   "size": 4057799
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9bbee79392850078993eec1b916c58f6",
+   "size": 4132178
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "d1e6c31bf48a1fcdb0e91454f7ab01b0",
+   "size": 3853431
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "407133d25a68a01547c4ed2fe367029f",
+   "size": 3870454
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0c7540445a45eb991427ab823934ca06",
+   "size": 4034117
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8636eae94ea52a561dc7a2903ee1fdfc",
+   "size": 4039376
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "02c95eab00c1407ef4f2765c5773dfe7",
+   "size": 3929091
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "c2922b59157c8fa87452a562d5ec730b",
+   "size": 3564713
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "474d2034ca8014f9b6641a4708792563",
+   "size": 3965000
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "a06a2d8f5c662814be88d02b1fc6ceff",
+   "size": 4316332
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "423ca84d2ce13197da124b1dd6356e33",
+   "size": 4065369
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v000.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9e6a78e09e69e928930aa03985f21d8f",
+   "size": 1389717
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v001.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "75460a45e5f361c79f0caf9236d76569",
+   "size": 1764771
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v002.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "f8a10fab8835149d7d834aa67f0335b8",
+   "size": 1826067
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v003.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "951d0ed8b8a1a9678c7846af3b590079",
+   "size": 1707359
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v004.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "7c5bc8585c573bdd9294bcee26d91b64",
+   "size": 1177341
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v005.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "75fa73cbf7b1009302c71a693bb3a55a",
+   "size": 1786030
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v006.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8273d677e97b0222546e8d609ba7e779",
+   "size": 1763276
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v007.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5fee953bbc564fea8dfb18d0e2115790",
+   "size": 1353217
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v008.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "5c5ee6ea4d2325f52b1e5a06097b7430",
+   "size": 1358088
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v009.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1c05be61f9e41282d6409e883112596f",
+   "size": 1646392
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v010.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "eb182a67f4c57a980fd5a00ac5107834",
+   "size": 1727453
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v011.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "0fdff7e0ef43bf83980128261fe92aed",
+   "size": 873788
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v012.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "9a37a121b9c29a277aa9a52886c2aeda",
+   "size": 1143953
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v013.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "1b3ed1303ce2f9e36bc617d31f70d8c7",
+   "size": 1395242
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v014.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "6371f9b7bc55b9148c155946ce9d156d",
+   "size": 1911030
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/v015.png": {
+   "at": "2026-12-24T22:50:39+00:00",
+   "md5": "8a74ed890571af4677949768d2bb58a3",
+   "size": 1099159
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v000.back.png": {
    "at": "2026-12-24T04:55:35+00:00",
