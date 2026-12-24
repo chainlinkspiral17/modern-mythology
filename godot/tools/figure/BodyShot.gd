@@ -49,6 +49,7 @@ func _ready() -> void:
 			var b := BodyPlay.new()
 			if not b.wear(sk):
 				print("no body bones")
+			b.hold = String(args.get("hold", ""))
 			b.hand("l", poses[i][0])
 			b.hand("r", poses[i][1])
 			b.lean = poses[i][2]

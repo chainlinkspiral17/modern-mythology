@@ -14,11 +14,14 @@ extends RefCounted
 
 const EASE := 5.0
 const SIDES := ["l", "r"]
+## a hand that has something in it and stays where the model was made holding it
+const HOLDS := {"frasier_temple": "l"}
 
 var talking := 0.0               ## 0..1: how loud the voice is right now; the free hand and the chest follow it
 var lean := Vector2.ZERO         ## x to the left, y forward, in metres at the shoulders
 var turn := 0.0                  ## how far the chest turns to the left, radians
 var clock := 0.0
+var hold := ""                   ## "l" or "r": that hand keeps its place at the hip
 var nod := 0.0                   ## the head bent to the work, radians
 
 var _sk: Skeleton3D
@@ -143,6 +146,10 @@ func _arm(s: String, delta: float, breath: float, t: float) -> void:
 	var chest: Basis = _rot["chest"]
 	var order: Dictionary = _want[s]
 	var goal := _hanging(s)
+	if s == hold:                             # what it holds hangs from the hips, so the hand goes with them
+		var wr: Vector3 = _rest["hand_" + s]
+		var hp: Basis = _rot["hips"]
+		order = {"at": (_pos["hips"] as Vector3) + hp * (wr - (_rest["hips"] as Vector3)), "fingers": hp * ((_rest["fing2_" + s] as Vector3) - wr), "palm": hp * Vector3(-x, 0, -0.1), "curl": 0.0, "ease": 60.0}
 	goal.merge(order, true)
 	if order.has("at") and not order.has("elbow"):          # elbows go back and out, and down for a hand held high
 		goal["elbow"] = Vector3(0.45 * x, -0.25 - maxf(0.0, (order["at"] as Vector3).y - 1.1) * 3.0, -0.8)

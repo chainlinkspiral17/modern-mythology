@@ -31,7 +31,7 @@ def read(p):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--spec', required=True); ap.add_argument('--out'); a = ap.parse_args()
-    J, B = read(a.glb); S = {k: np.array(v, float) for k, v in json.load(open(a.spec)).items() if not k.startswith('_')}; names = [n.get('name') for n in J['nodes']]
+    J, B = read(a.glb); spec = json.load(open(a.spec)); other = {k: np.array(v, float) for k, v in spec.pop('right', {}).items()}; S = {k: np.array(v, float) for k, v in spec.items() if not k.startswith('_')}; names = [n.get('name') for n in J['nodes']]
     if 'arm_l' in names: raise SystemExit('this one has its bones already')
     TY = {5126: 'f', 5125: 'I', 5123: 'H', 5121: 'B'}; NC = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4, 'MAT4': 16}
     def get(i): c = J['accessors'][i]; v = J['bufferViews'][c['bufferView']]; k = NC[c['type']]; return np.frombuffer(bytes(B), TY[c['componentType']], c['count'] * k, v.get('byteOffset', 0) + c.get('byteOffset', 0)).reshape(-1, k).copy()
@@ -43,9 +43,10 @@ def main():
     wh = {}
     def world(i, at): t = at + np.array(J['nodes'][i].get('translation', [0, 0, 0])); wh[names[i]] = t; [world(c, t) for c in J['nodes'][i].get('children', [])]
     world(names.index('root'), np.zeros(3)); bones = {'hips': ('root', S['pelvis'], S['waist']), 'spine': ('hips', S['waist'], S['ribs']), 'chest': ('spine', S['ribs'], wh['neck'])}; flip = np.array([-1, 1, 1])
-    S['mid'] = (S['elbow'] + S['wrist']) / 2
-    for s, m in (('_l', 1), ('_r', flip)):
-        for n, p, h, t in SIDE: bones[n + s] = (p if p in ('chest', 'hips') else p + s, S[h] * m, S[t] * m)
+    R = {**S, **other}                                                 # the right side, where it is not the left's mirror
+    for q in (S, R): q['mid'] = (q['elbow'] + q['wrist']) / 2
+    for s, m, q in (('_l', 1, S), ('_r', flip, R)):
+        for n, p, h, t in SIDE: bones[n + s] = (p if p in ('chest', 'hips') else p + s, q[h] * m, q[t] * m)
     prims = J['meshes'][[m.get('name') for m in J['meshes']].index('Body')]['primitives']; pos = [get(p['attributes']['POSITION']) for p in prims]; V = np.concatenate(pos); F = np.concatenate([get(p['indices']).reshape(-1, 3) + o for p, o in zip(prims, np.cumsum([0] + [len(x) for x in pos]))])
     # the body as solid 1 cm cubes
     u = .01; lo = V.min(0) - 3 * u; shape = np.ceil((V.max(0) - lo) / u).astype(int) + 4; rng = np.random.default_rng(1); tri = V[F]; area = np.linalg.norm(np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]), axis=1); f = rng.choice(len(F), 1200000, p=area / area.sum()); r = np.sort(rng.random((len(f), 2)), 1); P = (tri[f] * np.stack([r[:, 0], r[:, 1] - r[:, 0], 1 - r[:, 1]], 1)[..., None]).sum(1)

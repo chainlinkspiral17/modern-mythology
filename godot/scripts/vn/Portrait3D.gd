@@ -932,6 +932,8 @@ func _find_face(root: Node3D) -> void:
 				body = BodyPlay.new()
 				if not body.wear(_bones, float(hash(_loaded_glb_path) % 97)):
 					body = null
+				else:
+					body.hold = String(BodyPlay.HOLDS.get(_loaded_glb_path.get_file().get_basename().trim_suffix("_live"), ""))
 			return
 
 
