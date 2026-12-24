@@ -266,13 +266,20 @@ def main():
     ap.add_argument('--col-tol', type=float, default=0.085)
     ap.add_argument('--dep-tol', type=float, default=0.05)
     ap.add_argument('--voxel-px', type=float, default=9.0)
+    ap.add_argument('--width', type=int, default=0, help='work at this picture width (horizon and floor stay in picture pixels)')
+    ap.add_argument('--no-voxels', action='store_true')
     ap.add_argument('--ply', action='store_true')
     a = ap.parse_args()
 
     rgb = cv2.cvtColor(cv2.imread(a.image), cv2.COLOR_BGR2RGB).astype(np.float32) / 255
     h, w = rgb.shape[:2]
-    cam = Cam(w, h, a.fov)
     d = np.load(a.depth) if a.depth else depth_map(rgb, a.model)
+    if a.width:
+        k = a.width / w; w, h = a.width, int(round(h * k))
+        rgb, d = (cv2.resize(q, (w, h), interpolation=cv2.INTER_AREA) for q in (rgb, d))
+        a.horizon, a.floor, a.floor_top = a.horizon * k, [int(q * k) for q in a.floor], int(a.floor_top * k)
+        a.pad, a.behind = int(a.pad * k), int(a.behind * k)
+    cam = Cam(w, h, a.fov)
 
     # metres: on the floor 1/z = (row - horizon) / (f * eye)
     top = a.floor_top or int(a.horizon + (h - a.horizon) * 0.35)
@@ -303,7 +310,7 @@ def main():
     S = {q: np.concatenate([rear[q], front[q]]) for q in front}
     o = np.argsort(-S['z'], kind='stable')
     S = {q: x[o] for q, x in S.items()}
-    vp, vs, vc = voxels_from(cam, [(rgb, inv, np.ones((h, w), bool)), (b_rgb, b_inv, hid)], a.voxel_px)
+    vp, vs, vc = (np.zeros((0, 3), np.float32), np.zeros(0, np.float32), np.zeros((0, 3), np.float32)) if a.no_voxels else voxels_from(cam, [(rgb, inv, np.ones((h, w), bool)), (b_rgb, b_inv, hid)], a.voxel_px)
 
     sb = buf(S['p'], S['u'], S['v'], S['n'], S['c'])
     e = np.zeros((len(vp), 3), np.float32)

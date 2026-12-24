@@ -655,6 +655,9 @@ func _exit_to_main_menu() -> void:
 	# Leaving for the main menu never silently drops progress: write an
 	# autosave first — into the active slot when one exists, else the
 	# most recently written occupied slot, else slot 1.
+	if test_run:
+		game_ended.emit()
+		return
 	var slot: int = _active_slot
 	if slot < 1:
 		var best_ts: float = -1.0
@@ -971,7 +974,7 @@ func _fast_forward_to(target: int) -> void:
 
 # Tell AudioMgr which catalog tracks belong to the current chapter.
 func _on_track_unlocked(_src: String, title: String) -> void:
-	if _toast != null:
+	if _toast != null and not test_run:
 		_toast.call("show_toast", {
 			"title":    "Music unlocked",
 			"subtitle": title,
@@ -1083,6 +1086,19 @@ func _clear_bg_composition() -> void:
 
 func _run_next() -> void:
 	var nodes: Array = _scene_data.get("nodes", [])
+	if not test_cut.is_empty():            # a test plays a cut of the scene, with stagings of its own between
+		if _cut_at >= test_cut.size():
+			AudioMgr.stop_voice()
+			game_ended.emit()
+			return
+		var c: Variant = test_cut[_cut_at]
+		_cut_at += 1
+		if c is Dictionary:
+			_dispatch(c)
+		else:
+			_node_idx = int(c) + 1
+			_dispatch(nodes[int(c)])
+		return
 	if _node_idx >= nodes.size():
 		_end_scene()
 		return
@@ -1092,6 +1108,12 @@ func _run_next() -> void:
 
 
 func _dispatch(n: Dictionary) -> void:
+	if test_talk_only and String(n.get("t", "")) in ["narrate", "think"]:
+		_run_next()
+		return
+	if (test_talk_only or not test_cut.is_empty()) and String(n.get("t", "")) in ["say", "think"] and not String(n.get("text", "")).contains("[shot:"):
+		n = n.duplicate()              # the faces are the test: come in close on whoever speaks
+		n["text"] = "[shot:closeup %s]%s" % [String(n.get("char", "")).to_lower(), String(n.get("text", ""))]
 	if _held_shows.has(_node_idx - 1):
 		var held: Dictionary = _held_shows[_node_idx - 1]
 		_held_shows.erase(_node_idx - 1)
@@ -2715,6 +2737,10 @@ func _do_jump(n: Dictionary) -> void:
 		_run_next()
 		return
 	var target: String = _s(n, "scene")
+	if test_run:
+		AudioMgr.stop_voice()
+		game_ended.emit()
+		return
 	if target != "":
 		# (2026-10-17) A jump to another scene is a scene change like an
 		# `end`: the same fade, and the chapter card when it crosses a
@@ -2804,6 +2830,36 @@ func _process(delta: float) -> void:
 				_advance()
 	_apply_bg_motion(delta)
 	_update_look_chip()
+	if CharLayer.live_faces:
+		_tick_mouths()
+
+
+## The speaker's mouth follows the recording (LipSync.gd); everyone else's
+## is shut. A portrait with no mouth shapes ignores it.
+func _tick_mouths() -> void:
+	var on: bool = _line_has_voice and AudioMgr.is_voice_playing() and not _mouth_track.is_empty()
+	var at: float = AudioMgr.voice_position() if on else 0.0
+	var who: String = String(_chars.call("char_key", String(_mouth_track.get("who", "")))) if on else ""
+	var cast: Array = _chars.call("get_active_portrait3d_list")
+	var heard := false                       # is the one who says it on stage?
+	for rec: Dictionary in cast:
+		heard = heard or (who != "" and String(rec.get("key", rec.get("name", ""))) == who)
+	for rec: Dictionary in cast:
+		var p: Node = rec.get("portrait3d", rec.get("node"))
+		if p == null or not p.has_method("set_mouth"):
+			continue
+		var mine: bool = on and String(rec.get("key", rec.get("name", ""))) == who
+		var thought: bool = bool(_mouth_track.get("thought", false))
+		p.call("set_mouth", LipSync.sample(_mouth_track, at) if mine and not thought else {})
+		var side: float = 0.0
+		if cast.size() > 1:                  # where the other one stands
+			side = float({"left": 1.0, "right": -1.0}.get(String(rec.get("pos", "")), 0.0))
+		var role: int = FacePlay.IDLE
+		if mine:
+			role = FacePlay.THINK if thought else FacePlay.SPEAK
+		elif on and heard and not thought:
+			role = FacePlay.LISTEN
+		p.call("set_talk", role, _mouth_track if on else {}, at, side)
 
 
 func _can_timed_advance() -> bool:
@@ -3854,6 +3910,18 @@ func _play_line_voice(n: Dictionary) -> void:
 	_start_line_voice(n)
 
 
+const LipSync := preload("res://scripts/vn/LipSync.gd")
+const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const CharLayer := preload("res://scenes/game/CharLayer.gd")
+var _mouth_track: Dictionary = {}
+## A run from the gallery's Test Scenes: nothing is saved, and the scene's
+## own end is the end of the run.
+var test_run := false
+var test_cut: Array = []             # node numbers to play, in order; a Dictionary is a node of the test's own
+var _cut_at := 0
+var test_talk_only := false          # only the spoken lines (and what stages them)
+
+
 func _start_line_voice(n: Dictionary) -> void:
 	var src: String = _s(n, "voice")
 	# the far end of a call is heard through the phone (the speaker has no
@@ -3862,6 +3930,7 @@ func _start_line_voice(n: Dictionary) -> void:
 			and not bool(_chars.call("has_character", _s(n, "char")))
 	AudioMgr.play_voice(src, far_end)
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
+	_mouth_track = LipSync.track(src) if src != "" else {}
 	if src != "":
 		_sfx_tail_at = 0.0      # a new take: no sound is owed a beat yet
 		# this take is the one a late spot effect belongs to (set before

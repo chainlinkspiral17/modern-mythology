@@ -795,8 +795,7 @@ func _apply_character_lighting(glb_path: String) -> void:
 	var base: String = glb_path.get_file().get_basename().to_lower()
 	# GNM-generated portrait variants ("<name>_gnm.glb", from
 	# tools/portraits/gnm_portrait.py) inherit their character's rig.
-	if base.ends_with("_gnm"):
-		base = base.substr(0, base.length() - 4)
+	base = base.trim_suffix("_gnm").trim_suffix("_live")
 	if not CHARACTER_LIGHTING.has(base):
 		return
 	var lp: Dictionary = CHARACTER_LIGHTING[base]
@@ -895,48 +894,90 @@ func set_expression(expression: String) -> void:
 # A model with morphs named as below (tools/figure/make_figure.py writes
 # them) acts its mood and blinks. The Meshy heroes have none: for them
 # this section finds nothing and does nothing.
-const FACE_MOODS := {
-	"happy":     {"smile": 0.85},
-	"sad":       {"sad": 0.9},
-	"tired":     {"sad": 0.35, "blink": 0.35},
-	"angry":     {"angry": 0.9},
-	"surprised": {"surprised": 0.8},
-	"nervous":   {"sad": 0.45, "surprised": 0.25},
-}
-const FACE_EASE := 7.0             # 1/s: a face changes in about a third of a second
-const BLINK_S := 0.16
+const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const FACE_EASE := 9.0             # 1/s: a mood crosses a face in about a quarter of a second
+const NECK_SHARE := 0.38           # of a turn of the head, the neck does this much
+var _mouth: Dictionary = {}
 var _face: MeshInstance3D = null
+var _face_ids: Dictionary = {}     # morph name -> index
 var _face_now: Dictionary = {}     # morph name -> weight on screen
-var _blink_t: float = 2.0          # seconds until the next blink; below 0, inside one
+var _play: FacePlay = null         # what the face does by itself (draft 2)
+var _bones: Skeleton3D = null
+var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
 
 
 func _find_face(root: Node3D) -> void:
 	_face = null
+	_play = null
+	_bones = null
+	_bone.clear()
+	_face_ids.clear()
 	_face_now.clear()
 	for n: Node in _collect_mesh_instances(root):
 		var mi: MeshInstance3D = n as MeshInstance3D
 		if mi != null and mi.find_blend_shape_by_name(&"blink") >= 0:
 			_face = mi
 			for i in mi.get_blend_shape_count():
-				_face_now[String((mi.mesh as ArrayMesh).get_blend_shape_name(i))] = 0.0
+				var m := String((mi.mesh as ArrayMesh).get_blend_shape_name(i))
+				_face_ids[m] = i
+				_face_now[m] = 0.0
+			_play = FacePlay.new(hash(root.name) ^ hash(_loaded_glb_path))
+			_bones = mi.get_node_or_null(mi.skeleton) as Skeleton3D
+			if _bones != null:
+				for b: String in ["neck", "head", "eye_l", "eye_r"]:
+					_bone[b] = _bones.find_bone(b)
 			return
 
 
+## Speech: how far each mouth shape is open right now, e.g. {"v_aa": 0.7}.
+## The shapes a wrapped hero carries are v_aa v_eh v_ee v_oh v_oo v_mm v_ff
+## v_ll v_ss (tools/figure/wrap_hero.py); {} closes the mouth. Heroes with no
+## such shapes ignore it.
+func set_mouth(shapes: Dictionary) -> void:
+	_mouth = shapes
+
+
+## What this figure is doing in the talk: FacePlay.SPEAK, LISTEN, THINK or
+## IDLE; the LipSync track being heard, whoever says it; how far into it; and
+## on which side the other one stands (-1 left, +1 right, 0 nobody).
+func set_talk(role: int, track: Dictionary = {}, at: float = 0.0, side: float = 0.0) -> void:
+	if _play != null:
+		_play.role = role
+		_play.track = track
+		_play.at = at
+		_play.side = side
+
+
+func can_speak() -> bool:
+	return _face_now.has("v_aa")
+
+
 func _move_face(delta: float) -> void:
-	if _face == null or not is_instance_valid(_face):
+	if _face == null or not is_instance_valid(_face) or _play == null:
 		return
-	var want: Dictionary = FACE_MOODS.get(_mood_id, {})
+	_play.mood = _mood_id
+	var want: Dictionary = _play.step(delta)
 	var k: float = 1.0 - exp(-FACE_EASE * delta)
-	_blink_t -= delta
-	var lid: float = 0.0
-	if _blink_t < 0.0:
-		lid = sin(clampf(-_blink_t / BLINK_S, 0.0, 1.0) * PI)
-		if _blink_t < -BLINK_S:
-			_blink_t = randf_range(2.4, 5.5)
 	for m: String in _face_now:
-		_face_now[m] = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
-		var w: float = maxf(float(_face_now[m]), lid) if m == "blink" else float(_face_now[m])
-		_face.set_blend_shape_value(_face.find_blend_shape_by_name(StringName(m)), w)
+		var v: float
+		if m.begins_with("v_"):              # the curves are smooth already; only the end of a line needs easing
+			v = lerpf(float(_face_now[m]), float(_mouth.get(m, 0.0)), 1.0 - exp(-55.0 * delta))
+		elif m in ["blink", "wide", "brow_l", "brow_r"]:
+			v = float(want.get(m, 0.0))
+		else:
+			v = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
+		if absf(v - float(_face_now[m])) > 0.0005 or v == 0.0:
+			_face_now[m] = v
+			_face.set_blend_shape_value(int(_face_ids[m]), v)
+	if _bones == null or not is_instance_valid(_bones):
+		return
+	var h: Vector3 = _play.head
+	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]]:
+		if int(_bone.get(part[0], -1)) >= 0:
+			_bones.set_bone_pose_rotation(int(_bone[part[0]]), Quaternion.from_euler(h * float(part[1])))
+	for b: String in ["eye_l", "eye_r"]:
+		if int(_bone.get(b, -1)) >= 0:
+			_bones.set_bone_pose_rotation(int(_bone[b]), Quaternion.from_euler(Vector3(_play.eyes.x, _play.eyes.y, 0.0)))
 
 
 ## The look the current mood + room ask for (eased toward in _process).
@@ -1336,8 +1377,7 @@ func _eyes_y() -> float:
 	if _eyes_cache > 0.0:
 		return _eyes_cache
 	var key: String = _loaded_glb_path.get_file().get_basename()
-	if key.ends_with("_gnm"):
-		key = key.substr(0, key.length() - 4)
+	key = key.trim_suffix("_gnm").trim_suffix("_live")        # _live: wrap_hero.py's speaking face
 	var table: float = -1.0
 	if SHEET43_ECU_EYE.has(key):
 		var centre: float = minf(_neck_y + 0.095, TARGET_HEIGHT_M - 0.105) + 0.0029
@@ -1670,8 +1710,7 @@ func _measure_head(root: Node3D, neck: float) -> Vector2:
 ## roughness, no metal, a whisper of specular. Colour and texture keep.
 func _resolve_shading(glb_path: String) -> Dictionary:
 	var base: String = glb_path.get_file().get_basename().to_lower()
-	if base.ends_with("_gnm"):
-		base = base.substr(0, base.length() - 4)
+	base = base.trim_suffix("_gnm").trim_suffix("_live")
 	var sh: Dictionary = SHADING_DEFAULT.duplicate(true)
 	if CHARACTER_SHADING.has(base):
 		var over: Dictionary = CHARACTER_SHADING[base]

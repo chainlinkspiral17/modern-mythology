@@ -173,3 +173,4 @@ godot/tools/audio/.rendered_tones.json
 godot/tools/blender/packs/
 # textures Godot extracts from the made figure on import
 godot/assets/3d/characters/heroes/stand_in_figure_*.jpg
+godot/assets/3d/characters/heroes/*_live_*.jpg

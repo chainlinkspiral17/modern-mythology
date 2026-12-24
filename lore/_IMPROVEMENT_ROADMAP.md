@@ -27017,6 +27017,27 @@ Background3D preset kind for splats; whole objects behind the near ones; the
 open mouth's teeth, brows, looser clothes; a figure spec per character;
 `*.splat.bin` in export_presets' include_filter before any build.
 
+### draft 2 (2026-12-24): live faces, the TEST SCENES page, splats that move
+
+- `scenes/menu/TestScenes.gd` + `TestSceneView.gd`: a page of its own, first
+  section in the gallery. 17 rows in one table (`SCENES`): book scenes played by
+  GameEngine in `test_run` (no saves touched), splat places, one walk, splat video.
+  The viewer's bar prints ms a frame.
+- Live faces for Frasier, John and Sam (`tools/figure/wrap_hero.py` + a spec each):
+  a MakeHuman CC0 head wrapped onto the hero model, moods, nine mouth shapes, brow
+  and lid units, eye bones. `FacePlay.gd` acts them; `tools/voice/lipsync.py` reads
+  mouth shapes, beats and pauses off the recordings into `resources/lipsync/`.
+  They show in the test scenes only (`CharLayer.live_faces`); chapters are unchanged.
+- LOOK in splats: `SplatScene.look_at_thing` + a lens (focus, aperture).
+- A room to walk through: `PlaceCapture` photographs a locale GLB, `views_to_splat.py`
+  makes one cloud of it (`diner.walk.bin`, 538k), drawn by `surfel_splat.gdshader`.
+- Splat video: `mesh_to_splat_video.py` (Frasier) and `still_to_film.py` (the sea).
+
+NEXT (draft 3): Deck frame time, scene by scene, off the viewer's bar. Teeth and
+tongue; small lines at Sam's nose wings; lines 121 and 122 of vol6_ch0 and the
+imp's 032 and 070 align weakly. Sam's face sits on the apron model: rebuild on
+`sam_miller.glb`. If the live faces are wanted in the chapters, a setting for them.
+
 ## THE DRAFTING PROGRAM (standing · 2026-08-03 · read first)
 
 The user's verdict on the whole 2026-08 wave: **"first pass of all

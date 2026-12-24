@@ -21,6 +21,7 @@ var _rect: ColorRect
 var _frames := 0
 var _clock := 0.0
 var _cast: Array[SubViewportContainer] = []
+var _mouths: PackedStringArray = []          # --mouths v_aa,v_oo: one mouth shape after another over the clip
 
 
 func _ready() -> void:
@@ -49,6 +50,7 @@ func _ready() -> void:
 	_s.set_look(_look)
 	_add_paint(float(String(args.get("paint", "0"))))
 	_add_cast(String(args.get("cast", "")))
+	_mouths = String(args.get("mouths", "")).split(",", false)
 	print("splats %d  voxels %d" % [_s.splat_count, _s.voxel_count])
 	if not args.has("out"):
 		_live = true
@@ -132,6 +134,8 @@ func _clip(count: int, moods: PackedStringArray, out: String) -> void:
 		_s.drift(_s.period * i / count)
 		if not _cast.is_empty():
 			_cast[-1].call("set_expression", moods[mini(i * moods.size() / count, moods.size() - 1)])
+			if not _mouths.is_empty():
+				_cast[-1].call("set_mouth", {_mouths[mini(i * _mouths.size() / count, _mouths.size() - 1)]: 1.0})
 		await get_tree().process_frame
 		await RenderingServer.frame_post_draw
 		get_viewport().get_texture().get_image().save_png("%s_%03d.png" % [out, i])

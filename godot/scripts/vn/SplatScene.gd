@@ -27,8 +27,10 @@ const HEADER := 28
 var camera: Camera3D
 var splat_count := 0
 var voxel_count := 0
+var eye_height := 1.6          # metres from the picture's viewpoint down to its floor
 var _splats: MultiMeshInstance3D
 var _voxels: MultiMeshInstance3D
+var _fov := 40.0
 var _aim := Vector3(0.0, 0.0, -14.0)
 
 
@@ -40,6 +42,8 @@ func load_splat(path: String) -> bool:
 	splat_count = f.get_32()
 	voxel_count = f.get_32()
 	var fov_y := f.get_float()
+	var aspect := f.get_float()
+	eye_height = f.get_float()
 	f.seek(HEADER)
 	var stride := FLOATS * 4
 	var raw := f.get_buffer(f.get_length() - HEADER).decompress((splat_count + voxel_count) * stride, FileAccess.COMPRESSION_GZIP)
@@ -49,20 +53,123 @@ func load_splat(path: String) -> bool:
 	var quad := QuadMesh.new()
 	quad.size = Vector2(2.0, 2.0)
 	_splats = _batch(raw.slice(0, splat_count * stride), splat_count, quad, SPLAT_SHADER)
-	_voxels = _batch(raw.slice(splat_count * stride), voxel_count, BoxMesh.new(), VOXEL_SHADER)
+	if voxel_count > 0:
+		_voxels = _batch(raw.slice(splat_count * stride), voxel_count, BoxMesh.new(), VOXEL_SHADER)
 	if camera == null:
 		camera = Camera3D.new()
 		camera.near = 0.1
 		camera.far = 400.0
 		add_child(camera)
-	camera.fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(fov_y) * 0.5) * tighten))
+	_fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(fov_y) * 0.5) * tighten))
+	camera.fov = _fov
 	set_look("splat")
+	var half := tan(deg_to_rad(fov_y) * 0.5)
+	fx("lens", Vector2(half * aspect, half))
+	return true
+
+
+## a uniform of the splat shader (gauss_splat.gdshader lists them)
+func fx(key: String, value: Variant) -> void:
+	(_splats.material_override as ShaderMaterial).set_shader_parameter(key, value)
+
+
+func voxel_fx(key: String, value: Variant) -> void:
+	if _voxels != null:
+		(_voxels.material_override as ShaderMaterial).set_shader_parameter(key, value)
+
+
+## a figure recorded as splats (tools/splat/mesh_to_splat_video.py): the same
+## cloud, plus where each splat has moved to in every frame
+var clip_frames := 0
+var clip_fps := 0.0
+
+
+func load_clip(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMSV":
+		push_warning("SplatScene: cannot read %s" % path)
+		return false
+	splat_count = f.get_32()
+	clip_frames = f.get_32()
+	clip_fps = f.get_float()
+	var wide := f.get_32()
+	var rows := ceili(float(splat_count) / wide)
+	var head := splat_count * FLOATS * 4
+	var body := wide * rows * clip_frames * 6
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(head + body, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != head + body:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	_splats = _batch(raw.slice(0, head), splat_count, quad, SPLAT_SHADER)
+	var img := Image.create_from_data(wide, rows * clip_frames, false, Image.FORMAT_RGBH, raw.slice(head))
+	fx("motion", ImageTexture.create_from_image(img))
+	fx("motion_size", Vector3i(wide, rows, clip_frames))
+	if camera == null:
+		camera = Camera3D.new()
+		camera.near = 0.05
+		add_child(camera)
+	return true
+
+
+## where a place in the picture (fractions of its frame) is in the room
+func point_at(pic: Vector2, near := 0.012) -> Vector3:
+	var lens: Vector2 = (_splats.material_override as ShaderMaterial).get_shader_parameter("lens")
+	var buf := _splats.multimesh.buffer
+	var ds: Array[float] = []
+	var dir := Vector3((pic.x * 2.0 - 1.0) * lens.x, (1.0 - pic.y * 2.0) * lens.y, -1.0)
+	for i in range(0, splat_count, 3):
+		var o := i * FLOATS
+		var z := -buf[o + 11]
+		if z > 0.1 and absf(buf[o + 3] / z - dir.x) < near and absf(buf[o + 7] / z - dir.y) < near:
+			ds.append(z)
+	if ds.is_empty():
+		return dir * 6.0
+	ds.sort()
+	return dir * ds[ds.size() / 4]            # the near side of what is there
+
+
+## a place gathered from many pictures (tools/splat/views_to_splat.py): solid
+## splats in the game's own metres; the camera may go anywhere
+const WALK_SHADER := preload("res://assets/shaders/surfel_splat.gdshader")
+
+
+func load_walk(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMSW":
+		push_warning("SplatScene: cannot read %s" % path)
+		return false
+	splat_count = f.get_32()
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(splat_count * FLOATS * 4, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != splat_count * FLOATS * 4:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	_splats = _batch(raw, splat_count, quad, WALK_SHADER)
+	if camera == null:
+		camera = Camera3D.new()
+		camera.near = 0.08
+		camera.far = 80.0
+		add_child(camera)
 	return true
 
 
 func set_look(look: String) -> void:
-	_splats.visible = look != "voxel"
-	_voxels.visible = look == "voxel"
+	_splats.visible = look != "voxel" or _voxels == null
+	if _voxels != null:
+		_voxels.visible = look == "voxel"
+
+
+## a camera that goes somewhere: `where` along the way to `target` (0 stays,
+## 1 arrives), looking at it by `turn`, through a lens `zoom` times longer
+func look_at_thing(target: Vector3, where: float, turn: float, zoom: float, wander: Vector3) -> void:
+	camera.position = target * where + wander
+	var ahead := Vector3(0, 0, -target.length()).lerp(target, turn)
+	ahead.y -= ahead.distance_to(camera.position) * 0.055 * turn / zoom      # the thing sits a little high: the words stand under it
+	camera.look_at(ahead + wander * 0.4)
+	camera.fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(_fov) * 0.5) / zoom))
 
 
 func drift(t: float) -> void:
@@ -74,7 +181,6 @@ func drift(t: float) -> void:
 func _batch(data: PackedByteArray, count: int, mesh: Mesh, shader: Shader) -> MultiMeshInstance3D:
 	var mat := ShaderMaterial.new()
 	mat.shader = shader
-	mesh.surface_set_material(0, mat)
 	var mm := MultiMesh.new()
 	mm.transform_format = MultiMesh.TRANSFORM_3D
 	mm.use_colors = true
@@ -83,6 +189,7 @@ func _batch(data: PackedByteArray, count: int, mesh: Mesh, shader: Shader) -> Mu
 	mm.buffer = data.to_float32_array()
 	var mi := MultiMeshInstance3D.new()
 	mi.multimesh = mm
+	mi.material_override = mat
 	mi.custom_aabb = AABB(Vector3(-300, -300, -300), Vector3(600, 600, 600))
 	add_child(mi)
 	return mi

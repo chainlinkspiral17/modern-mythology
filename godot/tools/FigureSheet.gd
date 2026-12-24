@@ -49,15 +49,29 @@ func _ready() -> void:
 		vp.add_child(d)
 	var cam := Camera3D.new()
 	vp.add_child(cam)
+	if mi == null:                 # a hero with no morphs: stand it on the floor at 1.8 m
+		var low := INF
+		for n: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
+			low = minf(low, n.get_aabb().position.y)
+			mi = n
+		var k := 1.8 / (top - low)
+		(fig as Node3D).scale = Vector3.ONE * k
+		(fig as Node3D).position.y = -low * k
+		top = 1.8
 	var shots: Array = [["full", 0.0, top * 0.5, 4.2, 27.0, ""], ["full", 35.0, top * 0.5, 4.2, 27.0, ""],
 		["face", 0.0, top - 0.16, 1.3, 18.0, ""], ["face", 38.0, top - 0.16, 1.3, 18.0, ""], ["face", 90.0, top - 0.16, 1.3, 18.0, ""]]
 	for m: String in ["blink", "smile", "sad", "angry", "surprised"]:
 		shots.append(["face", 14.0, top - 0.16, 1.3, 18.0, m])
-	var sheet := Image.create(TILE.x * 5, TILE.y * 2, false, Image.FORMAT_RGB8)
+	if args.has("shapes"):        # one close-up per morph, "none" for the face at rest; --turn DEG, --zoom FOV
+		shots.clear()
+		for m: String in String(args["shapes"]).split(","):
+			shots.append(["face", float(args.get("turn", "0")), top - float(args.get("down", "0.22")), 1.3, float(args.get("zoom", "9")), m])
+	var sheet := Image.create(TILE.x * 5, TILE.y * ceili(shots.size() / 5.0), false, Image.FORMAT_RGB8)
 	for i in shots.size():
 		var s: Array = shots[i]
 		for k in mi.get_blend_shape_count():
-			mi.set_blend_shape_value(k, 1.0 if mi.mesh.get_blend_shape_name(k) == StringName(String(s[5])) else 0.0)
+			var want := String(s[5]).split(":")        # "blink:0.5" is half a blink
+			mi.set_blend_shape_value(k, (float(want[1]) if want.size() > 1 else 1.0) if mi.mesh.get_blend_shape_name(k) == StringName(want[0]) else 0.0)
 		var a := deg_to_rad(float(s[1]))
 		cam.fov = s[4]
 		cam.position = Vector3(sin(a) * float(s[3]), float(s[2]) + 0.02, cos(a) * float(s[3]))
