@@ -39,7 +39,8 @@ class View:
     def __init__(self, out, v, size=None):
         self.k = v['k']; self.pos = np.array(v['pos'], float); a, b = v['rot']; c, s, cp, sp = np.cos(b), np.sin(b), np.cos(a), np.sin(a)
         self.R = np.array([[c, 0, s], [0, 1, 0], [-s, 0, c]]) @ np.array([[1, 0, 0], [0, cp, -sp], [0, sp, cp]])
-        self.z = metres('%s/d%03d.png' % (out, self.k)); h, w = self.z.shape
+        self.z = metres('%s/d%03d.png' % (out, self.k)); h, w = self.z.shape; g = '%s/g%03d.png' % (out, self.k)
+        self.glass = metres(g) < self.z - .02 - .01 * self.z if os.path.exists(g) else np.zeros((h, w), bool)      # seen through a pane
         if size: self.z = cv2.resize(self.z, size, interpolation=cv2.INTER_NEAREST); w, h = size
         self.h, self.w = h, w; t = np.tan(np.radians(v['fov']) / 2); self.ty, self.tx = (t, t * w / h) if v['keep'] == 1 else (t * h / w, t)
 
@@ -50,6 +51,10 @@ class View:
     def look(self, P):
         q = (P - self.pos) @ self.R; z = -q[..., 2]; s = np.maximum(z, 1e-4)
         return (q[..., 0] / s / self.tx + 1) * self.w / 2 - .5, (1 - q[..., 1] / s / self.ty) * self.h / 2 - .5, z
+
+    def toward(self, P, eye):
+        """where something endlessly far away stands in this picture, seen from `eye` in the direction of P: the sky"""
+        return self.look(self.pos + (P - eye) * 1e4)
 
     def normals(self, P):
         gx, gy = np.zeros_like(P), np.zeros_like(P); gx[:, 1:-1] = P[:, 2:] - P[:, :-2]; gy[1:-1] = P[:-2] - P[2:]
@@ -76,6 +81,23 @@ def godot(a, scene, args, size):
     if r.returncode: sys.exit('Godot stopped: ' + '\n'.join([l for l in r.stdout.splitlines() if 'rror' in l][-6:] or r.stdout.splitlines()[-6:]))
 
 
+def set_id(plan):
+    """changes whenever the cameras or the stand-in set change, or how they are photographed"""
+    import hashlib
+    h = hashlib.sha1(('2' + json.dumps([plan['angles'], plan.get('preset')], sort_keys=True)).encode())
+    for k in ('stage', 'add'):
+        if k in plan: h.update(open(os.path.join(HERE, 'stages', plan[k] + '.json'), 'rb').read())
+    return h.hexdigest()[:12]
+
+
+def aside(out, k, where):
+    """a painting that no longer counts is kept, one folder down"""
+    os.makedirs('%s/painted/%s' % (out, where), exist_ok=True)
+    for e in ('png', 'json'):
+        f = '%s/painted/v%03d.%s' % (out, k, e)
+        if os.path.exists(f): os.replace(f, '%s/painted/%s/v%03d.%s' % (out, where, k, e))
+
+
 def edges(z):
     """where one thing ends before another: paint there belongs to neither"""
     k = np.ones((3, 3), np.uint8); return cv2.dilate(((cv2.dilate(z, k) - cv2.erode(z, k)) > .03 + .06 * z).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
@@ -84,14 +106,18 @@ def edges(z):
 def carry(out, to, views):
     done = [v for v in views if v['k'] != to and os.path.exists('%s/painted/v%03d.png' % (out, v['k']))]
     stage = cv2.imread('%s/v%03d.png' % (out, to)); T = View(out, next(v for v in views if v['k'] == to)); P = T.points(); N = T.normals(P)
-    best = np.zeros((T.h, T.w), np.float32); col = np.zeros((T.h, T.w, 3), np.float32)
+    best = np.zeros((T.h, T.w), np.float32); col = np.zeros((T.h, T.w, 3), np.float32); sky = T.z > 49
     for v in done:
         S = View(out, v); pic = cv2.imread('%s/painted/v%03d.png' % (out, v['k'])).astype(np.float32); pic = cv2.resize(pic, (S.w, S.h), interpolation=cv2.INTER_AREA) if pic.shape[:2] != (S.h, S.w) else pic
-        x, y, z = (a.astype(np.float32) for a in S.look(P)); seen = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0); bad = cv2.remap(edges(S.z).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1)
+        x, y, z = (a.astype(np.float32) for a in S.look(P)); seen = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0); rim = edges(S.z) | (cv2.dilate(S.glass.astype(np.uint8), np.ones((9, 9), np.uint8)) != cv2.erode(S.glass.astype(np.uint8), np.ones((9, 9), np.uint8))); lost = kept_here(pic, cv2.imread('%s/v%03d.png' % (out, v['k'])), S.z) < .6
+        bad = cv2.remap((rim | lost).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1); pane = cv2.remap(S.glass.astype(np.uint8), x, y, cv2.INTER_NEAREST, borderValue=0) > 0
         ray = S.pos - P; ray /= np.maximum(np.linalg.norm(ray, axis=-1, keepdims=True), 1e-6); face = (N * ray).sum(-1)
-        ok = (z > .1) & (np.abs(seen - z) < .02 + .015 * z) & (bad < .05) & (face > .16)
+        ok = (z > .1) & (np.abs(seen - z) < .02 + .015 * z) & (bad < .05) & (face > .16) & (pane == T.glass) & ~sky      # paint seen through a window stays behind windows
         w = np.where(ok, face * np.clip(T.z / np.maximum(z, .1), 0, 2), 0).astype(np.float32)      # straight on, and from no farther than we look
         c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; best = np.maximum(best, w)
+        if sky.any():                                       # the sky has no place, only a direction
+            x, y, z = (a.astype(np.float32) for a in S.toward(P, T.pos)); far = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0) > 49; bad = cv2.remap((rim | lost).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1); pane = cv2.remap(S.glass.astype(np.uint8), x, y, cv2.INTER_NEAREST, borderValue=0) > 0
+            w = np.where(sky & (z > 0) & far & (bad < .05) & (pane == T.glass), .5, 0).astype(np.float32); c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; best = np.maximum(best, w)
     have = cv2.morphologyEx((best > .12).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) > 0
     os.makedirs(out + '/ask', exist_ok=True); ask = np.where(have[..., None], col, blocking(stage, T))
     cv2.imwrite('%s/ask/v%03d.png' % (out, to), np.clip(ask, 0, 255).astype(np.uint8)); cv2.imwrite('%s/ask/v%03d.open.png' % (out, to), np.where(have, 0, 255).astype(np.uint8))
@@ -128,6 +154,11 @@ def agrees(img, stage, z):
     a = lines(stage); hard = edges(z) & (a > 1.2); b = cv2.dilate(lines(img), np.ones((5, 5), np.uint8)); return float((b[hard] > 1.2).mean()) if hard.sum() > 500 else 1.
 
 
+def kept_here(img, stage, z):
+    """the same, place by place: 1 where nothing says otherwise. Paint from a corner the painter drew elsewhere is carried nowhere."""
+    a = lines(stage); hard = edges(z) & (a > 1.2); b = cv2.dilate(lines(img), np.ones((5, 5), np.uint8)); n = soft(hard.astype(np.float32), 50); m = soft((hard & (b > 1.2)).astype(np.float32), 50); return np.where(n > .004, m / (n + 1e-6), 1.)
+
+
 def take(out, to, picture, views, keep=True):
     """a finished picture comes in; what was carried stays as it was, so the angles agree"""
     stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; new = cv2.imread(picture); H = int(round(new.shape[1] * h / w)); new = cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[(new.shape[0] - H) // 2:][:H], (w, h), interpolation=cv2.INTER_AREA)
@@ -136,9 +167,9 @@ def take(out, to, picture, views, keep=True):
         m = np.clip(cv2.distanceTransform(have.astype(np.uint8), cv2.DIST_L2, 5) / 24, 0, 1)[..., None]; mm = soft(have.astype(np.float32), 40)[..., None] + 1e-3; light = soft((col - new) * have[..., None], 40)
         light = (light if light.ndim == 3 else light[..., None]) / mm; new = np.clip(new + light * np.clip(mm, 0, 1), 0, 255)      # first the same light, then the same paint
         apart = float(np.abs(soft(new, 3) - soft(col.astype(np.float32), 3))[have].mean()); new = new * (1 - m) + col * m
-    same = agrees(new, stage, z); good = same > .45 and off < 7 and apart < 26; os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(new, 0, 255).astype(np.uint8))
-    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'good': good}, open('%s/painted/v%03d.json' % (out, to), 'w'))
-    print('view %d: outlines kept %.0f%%, shifted %.1f px (put back), paint %.0f/255 from its neighbours: %s' % (to, 100 * same, off, apart, 'good' if good else 'STRAYS, paint it again'))
+    same = agrees(new, stage, z); lost = float((kept_here(new, stage, z) < .6).mean()); good = same > .75 and lost < .15 and off < 7 and apart < 26; os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(new, 0, 255).astype(np.uint8))
+    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'good': good}, open('%s/painted/v%03d.json' % (out, to), 'w'))
+    print('view %d: outlines kept %.0f%%, shifted %.1f px (put back), paint %.0f/255 from its neighbours, %.0f%% drawn somewhere else: %s' % (to, 100 * same, off, apart, 100 * lost, 'good' if good else 'STRAYS, paint it again'))
 
 
 WORDS = """The FIRST image is only a rough blocking of a real place: plain stand-in shapes that say where each thing is, how big it is and where the camera stands. Paint the finished place over it.
@@ -165,8 +196,12 @@ def main():
     ap.add_argument('--picture'); ap.add_argument('--name'); ap.add_argument('--cell', type=float, default=.0022); ap.add_argument('--min', type=float, default=.003)
     a = ap.parse_args(); a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True)
     if a.do == 'shoot':
-        plan = json.load(open(a.plan)); at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
-        godot(a, 'res://tools/splat/PlaceCapture.tscn', (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--preset', a.preset or plan['preset']] + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at], a.size); print(len(json.load(open(a.out + '/views.json'))), 'angles shot'); return
+        plan = json.load(open(a.plan)); was = {k: metres('%s/d%03d.png' % (a.out, k)) for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))}; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
+        godot(a, 'res://tools/splat/PlaceCapture.tscn', (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--preset', a.preset or plan['preset']] + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at], a.size); json.dump({'set': set_id(plan)}, open(a.out + '/set.json', 'w'))
+        for k, z in was.items():                               # a painting of a set that has moved since would put its paint in the wrong place
+            n = metres('%s/d%03d.png' % (a.out, k)) if k < len(plan['angles']) else z * 0; n = cv2.resize(n, z.shape[::-1], interpolation=cv2.INTER_NEAREST); moved = float(((np.abs(n - z) > .05 + .03 * z) & (np.minimum(n, z) < 45)).mean())
+            if moved > .06: aside(a.out, k, 'older_set'); print('angle %d was painted on an older set, %.0f%% of it has moved: kept in painted/older_set, paint it again' % (k + 1, 100 * moved))
+        print(len(json.load(open(a.out + '/views.json'))), 'angles shot'); return
     if a.do == 'look':
         godot(a, 'res://tools/splat/AngleLook.tscn', ['--splat', os.path.join(GODOT, 'assets/3d/splats', a.name + '.walk.bin'), '--plan', os.path.abspath(a.plan), '--out', a.out, '--frames', a.frames], '1280x720'); print(a.frames, 'looks taken'); return
     views = json.load(open(a.out + '/views.json')); plan = json.load(open(a.plan)) if a.plan else {}; art = a.art or (os.path.join(GODOT, plan['art']) if 'art' in plan else None)

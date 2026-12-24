@@ -40,6 +40,9 @@ func _ready() -> void:
 	bg.call("set_paint", float(args.get("paint", "1")))
 	for who: Node in bg.find_children("Hero*", "Node3D", true, false):     # places only; the people stand in it live
 		(who as Node3D).visible = false
+	for pat: String in ["*_NPC_*", "StJude_Daddy*", "StJude_Mother*", "StJude_Boy*", "StJude_Man_*", "StJude_Lady_*", "StJude_Couple_*", "*CrowBird*", "*_Cat_*", "*_Dog_*"]:
+		for who: Node in bg.find_children(pat, "Node3D", true, false):
+			(who as Node3D).visible = false
 	for i in 20:
 		await get_tree().process_frame
 	var vp: SubViewport = bg.get_node("SubViewport")
@@ -125,6 +128,14 @@ func _angles(list: String, out: String, aim: Callable, vp: SubViewport, cam: Cam
 			await get_tree().process_frame
 		await RenderingServer.frame_post_draw
 		vp.get_texture().get_image().save_png("%s/d%03d.png" % [out, k])
+		var glass := _solid_glass(vp)            # once more with the glass solid: what is seen through a pane is marked so
+		if not glass.is_empty():
+			for f in 2:
+				await get_tree().process_frame
+			await RenderingServer.frame_post_draw
+			vp.get_texture().get_image().save_png("%s/g%03d.png" % [out, k])
+			for back: Callable in glass:
+				back.call()
 		quad.visible = false
 		cam.environment = was
 		for l: CanvasLayer in shown:
@@ -133,6 +144,29 @@ func _angles(list: String, out: String, aim: Callable, vp: SubViewport, cam: Cam
 	var file := FileAccess.open(out + "/views.json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(views))
 	file.close()
+
+
+## makes every pane solid for one picture; returns what puts them back
+func _solid_glass(vp: Node) -> Array:
+	var back: Array = []
+	for mi: MeshInstance3D in vp.find_children("*", "MeshInstance3D", true, false):
+		if mi.mesh == null or not mi.is_visible_in_tree():
+			continue
+		for i in mi.mesh.get_surface_count():
+			var m := mi.get_active_material(i) as BaseMaterial3D
+			if m == null or m.transparency != BaseMaterial3D.TRANSPARENCY_ALPHA or m.blend_mode != BaseMaterial3D.BLEND_MODE_MIX:
+				continue
+			var solid := StandardMaterial3D.new()
+			solid.cull_mode = m.cull_mode
+			if mi.material_override != null:
+				var was_all := mi.material_override
+				mi.material_override = solid
+				back.append(func() -> void: mi.material_override = was_all)
+				break
+			var was := mi.get_surface_override_material(i)
+			mi.set_surface_override_material(i, solid)
+			back.append(func() -> void: mi.set_surface_override_material(i, was))
+	return back
 
 
 func _deep_quad(cam: Camera3D) -> MeshInstance3D:
@@ -162,7 +196,7 @@ func _stage(args: Dictionary) -> void:
 	add_child(vp)
 	var cam := Camera3D.new()
 	cam.near = 0.05
-	cam.far = 120.0
+	cam.far = 400.0
 	vp.add_child(cam)
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()

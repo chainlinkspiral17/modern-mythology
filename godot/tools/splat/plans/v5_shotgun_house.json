@@ -1,0 +1,11 @@
+{"title": "Joanna's patched shotgun house", "order": 32, "preset": "graustark_shotgun_interior", "far": 40, "art": "assets/vn/plates/chapter_v5_ch09.jpg", "test": 4, "more": "Inside Joanna's patched shotgun house at the edge of the ruins, night: one narrow room of salvaged boards and stained plaster, a small desk that is a door laid across two stacks of bricks, a single candle, an open notebook, papers pinned to the wall, shelves of jars, a low bed with a quilt, a bed for the dog, a worn red rug, and purple dusk in the small windows. The painting shows the ruin next door: take its candle-gold against purple, its wear and its hand.",
+ "angles": [
+  {"name": "the desk and the candle", "at": [51.75, 2.15, 382.4, -0.234, -0.725, 64]},
+  {"name": "low across the rug", "at": [51.7, 1.3, 382.0, -0.029, -0.54, 62]},
+  {"name": "to the bed at the back", "at": [53.3, 2.25, 382.3, -0.2, 0.393, 64]},
+  {"name": "high in the corner", "at": [53.95, 2.85, 383.0, -0.387, 0.493, 66]},
+  {"name": "the desk, close", "at": [52.3, 2.0, 379.6, -0.298, -2.232, 62]},
+  {"name": "the desk from the bed", "at": [52.4, 2.25, 378.1, -0.264, -2.811, 64]},
+  {"name": "the shelves and the west window", "at": [53.0, 2.2, 379.4, -0.213, 2.229, 64]},
+  {"name": "back to the door", "at": [53.5, 2.25, 378.0, -0.12, 2.761, 66]}],
+ "look": [[51.75, 2.15, 382.4, -0.234, -0.725, 56], [52.18, 2.14, 382.54, -0.241, -0.584, 56], [52.09, 2.05, 382.11, -0.234, -0.702, 56], [51.55, 2.15, 382.01, -0.245, -0.865, 56]]}

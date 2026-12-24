@@ -75,6 +75,14 @@ def _run(cmd):
     if code: raise RuntimeError(last[-1][:400] if last else "stopped with code %d" % code)
 
 
+def _stale(plan, w):
+    """the cameras or the stand-in set have changed since these angles were photographed"""
+    if not (w / "views.json").exists(): return True
+    code = "import sys, json; sys.path.insert(0, sys.argv[1]); import angle_tool as t; print(t.set_id(json.load(open(sys.argv[2]))))"
+    now = subprocess.run([python(), "-c", code, str(HERE), str(plan)], stdout=subprocess.PIPE, text=True).stdout.strip(); f = w / "set.json"
+    return bool(now) and (not f.exists() or json.loads(f.read_text()).get("set") != now)
+
+
 def _work(what, place, req):
     try:
         if what == "setup":
@@ -85,15 +93,22 @@ def _work(what, place, req):
             if not py: raise RuntimeError("press SET UP first")
             plan = PLANS / (place + ".json"); w = WORK / place; w.mkdir(parents=True, exist_ok=True); g = godot()
             tool = lambda do, *more: _run([py, str(HERE / "angle_tool.py"), do, "--out", str(w), "--plan", str(plan), "--name", place, *(["--godot", g] if g else []), *more])
-            if what in ("shoot", "paint") and (what == "shoot" or not (w / "views.json").exists()):
+            if what in ("shoot", "paint", "build") and (what == "shoot" or _stale(plan, w)):
                 if not g: raise RuntimeError("Godot was not found; set GODOT_BIN to its path and start the Studio again")
                 _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot")
             if what == "paint":
+                if 0 not in req["angles"] and not (w / "painted" / "v000.png").exists(): raise RuntimeError("the set of this place has changed since angle 1 was painted: paint angle 1 again first")
+                for k in req["angles"]:                                  # a painting that is being done again must not lend its paint to the others meanwhile
+                    for e in ("png", "json"):
+                        f = w / "painted" / ("v%03d.%s" % (k, e))
+                        if f.exists(): (w / "painted" / "before").mkdir(exist_ok=True); os.replace(f, w / "painted" / "before" / f.name)
                 for i, k in enumerate(req["angles"]):
                     if _stop[0]: raise RuntimeError("stopped")
                     _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
                     note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
-                    if not note["good"]: raise RuntimeError("angle %d strays from the rest, so I stopped before buying more. Look at it, then paint it again." % (k + 1))
+                    if not note["good"]:
+                        if note.get("elsewhere", 0) >= .15 or note["outlines"] <= .75: _say("The painter drew parts of angle %d in other places than the set has them. Paint from there would land on the wrong things." % (k + 1))
+                        raise RuntimeError("angle %d strays from the rest, so I stopped before buying more. Look at it, then paint it again." % (k + 1))
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
         _say("Done.")

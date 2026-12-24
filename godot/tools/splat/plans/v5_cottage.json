@@ -1,0 +1,13 @@
+{"title": "Joanna's cottage and its garden", "order": 45, "preset": "graustark_cottage", "far": 48, "art": "assets/vn/plates/chapter_v5_ch21.jpg", "test": 4, "more": "Joanna's patched green shotgun house in the ruins on a mild afternoon, the world mending: a small flagstone path she laid herself from a crooked picket gate to the steps, a bed of herbs, a rain barrel and a washing line, a patched tin roof with a crow on it, a broken striped tower beside it, broken concrete and an old bridge behind, new green coming through. The painting is of the riverbank the same day: take its honey light, its colours and its hand.",
+ "angles": [
+  {"name": "the gate and the path", "at": [49.0, 1.7, 392.8, -0.019, -0.316, 62]},
+  {"name": "low along the flagstones", "at": [51.2, 0.65, 388.0, 0.15, -0.197, 62]},
+  {"name": "across to the lighthouse and the ruin", "at": [54.2, 1.65, 386.6, 0.004, 1.23, 62]},
+  {"name": "at the gate", "at": [51.3, 1.65, 390.2, -0.018, -0.133, 64]},
+  {"name": "from the washing line", "at": [56.6, 1.65, 388.6, -0.044, 0.577, 62]},
+  {"name": "the herb bed", "at": [58.6, 1.65, 384.6, -0.163, 0.719, 62]},
+  {"name": "from the lighthouse", "at": [47.4, 1.7, 387.6, -0.037, -0.751, 62]},
+  {"name": "from the steps to the gate", "at": [51.6, 1.9, 385.2, -0.269, 3.09, 66]},
+  {"name": "high over the garden", "at": [56.8, 6.0, 392.5, -0.475, 0.572, 62]},
+  {"name": "the west side and the roof", "at": [46.0, 1.7, 379.6, 0.131, -1.736, 66]}],
+ "look": [[49.0, 1.7, 392.8, -0.019, -0.316, 54], [50.43, 1.78, 392.65, -0.028, -0.179, 54], [49.64, 1.67, 391.49, -0.019, -0.293, 54], [47.91, 1.81, 391.89, -0.031, -0.452, 54]]}

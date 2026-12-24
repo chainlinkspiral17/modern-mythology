@@ -1,0 +1,11 @@
+{"title": "Room 217, the hospice, night", "order": 36, "preset": "hospice_room_night", "far": 22, "art": "assets/vn/plates/chapter_v5_ch13.jpg", "test": 4, "more": "Room 217 of the hospice at three in the morning: a hospital bed with metal rails and a knitted blanket, beige-green walls, a beach print above the bed, the small light under the cabinet over the sink as almost the only light, an empty visitor's chair, a drip stand and monitor, and a single white rose in a small clear glass on the windowsill before a dark marsh. Nobody in the bed.",
+ "angles": [
+  {"name": "the bed, the sink light and the window", "at": [-1.2, 1.55, -1.7, -0.129, -0.601, 62]},
+  {"name": "from the door side", "at": [1.8, 1.6, -0.8, -0.158, 0.376, 60]},
+  {"name": "the visitor's chair", "at": [0.3, 1.55, -1.8, -0.189, 0.701, 62]},
+  {"name": "the sink and the lit cabinet", "at": [0.9, 1.5, -2.9, -0.148, -0.785, 62]},
+  {"name": "from the sink, across the bed", "at": [2.2, 1.6, -3.5, -0.165, 1.493, 62]},
+  {"name": "low by the rail of the bed", "at": [-1.5, 0.85, -2.3, 0.014, -0.806, 62]},
+  {"name": "high in the corner", "at": [-2.6, 2.4, -0.5, -0.361, -0.715, 64]},
+  {"name": "over the foot of the bed", "at": [-1.6, 1.6, -2.2, -0.141, -1.395, 58]}],
+ "look": [[-1.2, 1.55, -1.7, -0.129, -0.601, 54], [-0.66, 1.55, -1.6, -0.136, -0.463, 54], [-0.83, 1.48, -2.11, -0.129, -0.578, 54], [-1.5, 1.56, -2.15, -0.139, -0.738, 54]]}

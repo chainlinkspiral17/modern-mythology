@@ -1,0 +1,12 @@
+{"title": "Jimmy's rented apartment, New Orleans", "order": 38, "preset": "new_orleans_apartment", "far": 22, "art": "assets/vn/plates/chapter_v5_ch15.jpg", "test": 4, "more": "The grimy New Orleans apartment where Jimmy wakes before dawn: a rented sofa with a tangled blanket, a kitchenette with a greasy microwave, a half-empty bottle and cloudy glasses on the formica, a stained floor with takeout boxes, a bass on its stand, and a yellowed lace curtain on tall shuttered windows over a wet street with an iron balcony and one gas lamp. Sick yellow light.",
+ "angles": [
+  {"name": "the kitchenette", "at": [1.9, 1.6, -2.4, -0.13, 0.667, 62]},
+  {"name": "the rented sofa", "at": [0.7, 1.6, -1.6, -0.237, 1.215, 62]},
+  {"name": "the lace curtain and the street", "at": [-0.9, 1.6, -2.7, -0.065, 2.634, 62]},
+  {"name": "low by the coffee table", "at": [0.1, 0.8, -1.2, -0.025, 0.475, 62]},
+  {"name": "high by the window", "at": [2.7, 2.8, -0.6, -0.408, 0.878, 64]},
+  {"name": "the shuttered windows", "at": [1.6, 1.75, -5.0, -0.077, 2.765, 62]},
+  {"name": "the greasy microwave", "at": [0.2, 1.5, -4.0, -0.196, -0.464, 62]},
+  {"name": "the bass in the corner", "at": [0.3, 1.6, -2.8, -0.222, -0.825, 62]},
+  {"name": "to the television and the bedroom door", "at": [-1.7, 1.6, -3.6, -0.139, -1.772, 62]}],
+ "look": [[1.9, 1.6, -2.4, -0.13, 0.667, 54], [2.16, 1.6, -2.9, -0.137, 0.805, 54], [1.61, 1.53, -2.89, -0.13, 0.69, 54], [1.37, 1.61, -2.24, -0.139, 0.53, 54]]}

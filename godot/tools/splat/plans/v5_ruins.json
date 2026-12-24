@@ -1,0 +1,13 @@
+{"title": "The ruins of Graustark", "order": 47, "preset": "graustark_ruins", "far": 48, "art": "assets/vn/plates/chapter_v5_ch17.jpg", "test": 4, "more": "The ruins of Graustark after the sinkhole: roofless shells of brick and stained concrete, doorways that open onto nothing but sky, rusted beams, heaps of rubble and glass, a broken striped tower with its top fallen beside it, Joanna's one patched house standing among them, a dead bridge overhead, puddles, a fractured skyline, and a big low moon behind bruised cloud. Sepia, rust and violet, quiet, no fire. Any writing on the walls is faint and unreadable.",
+ "angles": [
+  {"name": "across the ruins from the corner", "at": [60.5, 3.0, 391.8, -0.031, 0.811, 62]},
+  {"name": "high over the ruins", "at": [58.5, 9.5, 396.5, -0.374, 0.668, 62]},
+  {"name": "the tower and its fallen lantern", "at": [48, 1.7, 394.8, 0.04, 0.74, 64]},
+  {"name": "low over the broken ground", "at": [57.8, 0.8, 391.2, 0.11, 0.855, 62]},
+  {"name": "the back of the patched house", "at": [61.5, 1.7, 373, 0.019, 2.15, 62]},
+  {"name": "the shell from under the bridge", "at": [51.5, 1.7, 367.5, -0.015, 2.473, 62]},
+  {"name": "to the bridge and the far shell", "at": [46.8, 1.7, 376.5, 0.069, -0.544, 62]},
+  {"name": "between the tower and the shell", "at": [48.4, 1.7, 381.4, -0.021, 0.859, 64]},
+  {"name": "high from the west", "at": [31.5, 8.5, 380.5, -0.527, -1.283, 62]},
+  {"name": "from the north rubble", "at": [31.5, 4.4, 371.5, -0.261, -2.017, 62]}],
+ "look": [[60.5, 3.0, 391.8, -0.031, 0.811, 54], [61.08, 3.07, 390.14, -0.038, 0.947, 54], [59.39, 2.95, 390.41, -0.031, 0.834, 54], [58.93, 3.1, 392.52, -0.041, 0.676, 54]]}

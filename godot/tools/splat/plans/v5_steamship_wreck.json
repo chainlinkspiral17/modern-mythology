@@ -1,0 +1,13 @@
+{"title": "The wreck of the Minstral's Green", "order": 44, "preset": "graustark_wreck", "far": 48, "art": "assets/backgrounds/vol5_prelude_minstrals_green_hull.jpg", "test": 4, "more": "The Minstral's Green, an old green steamship rusting on the riverbank like a beached metal whale: listing hull with peeling paint and broken windows, a tall stack, a broken paddlewheel under its rusted cover, cypress trees hung with moss, cypress knees, mud, lily pads and slow water, broken pavement with wildflowers pushing through. Thick honey-yellow morning light.",
+ "angles": [
+  {"name": "the hull and the paddlewheel", "at": [48.5, 0.2, 136.5, 0.067, 0.5, 62]},
+  {"name": "low over the lily pads", "at": [46.0, -1.7, 138.0, 0.208, 0.381, 62]},
+  {"name": "from the south bank", "at": [43.0, 0.6, 140.6, 0.041, 0.136, 62]},
+  {"name": "the broken paddle cover", "at": [47.4, -0.4, 131.6, 0.108, 0.576, 62]},
+  {"name": "high over the wreck", "at": [53, 8.5, 138, -0.443, 0.741, 62]},
+  {"name": "the stern from the bank", "at": [32.6, 1.65, 137.6, -0.012, -0.579, 62]},
+  {"name": "from upriver", "at": [50.5, -0.3, 114.5, 0.103, 2.373, 62]},
+  {"name": "out from the Frog's seat", "at": [43.0, 3.7, 125.2, -0.483, -2.41, 66]},
+  {"name": "the broken pavement and the flowers", "at": [40.4, 1.0, 141.0, -0.178, 0.731, 62]},
+  {"name": "square on, across the water", "at": [55.5, 0.2, 124.8, 0.085, 1.429, 62]}],
+ "look": [[48.5, 0.2, 136.5, 0.067, 0.5, 54], [49.52, 0.34, 135.16, 0.058, 0.638, 54], [47.89, 0.31, 134.91, 0.067, 0.523, 54], [46.85, 0.36, 136.7, 0.056, 0.363, 54]]}

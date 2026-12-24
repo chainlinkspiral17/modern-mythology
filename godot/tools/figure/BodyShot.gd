@@ -36,6 +36,10 @@ func _ready() -> void:
 		[{}, {}, Vector2.ZERO, 0.0, 1.0],
 		[{"at": Vector3(0.10, 1.12, 0.26), "fingers": Vector3(-0.9, 0.2, 0.3), "palm": Vector3(0, -0.2, -1), "curl": 0.55}, {"at": Vector3(-0.12, 1.08, 0.27), "fingers": Vector3(0.9, 0.25, 0.3), "palm": Vector3(0, 0.3, -1), "curl": 0.6}, Vector2.ZERO, 0.0, 0.0],
 		[{"at": Vector3(0.16, 1.60, 0.16), "fingers": Vector3(-0.5, 0.8, 0.1), "palm": Vector3(-0.8, -0.2, -0.6), "curl": 0.5}, {}, Vector2(-0.03, 0), -0.1, 0.0]]
+	var more: Array = [{}, {"seat": 0.77, "knees": 0.16, "feet_up": 0.18, "feet_out": 0.22}, {"seat": 0.45}, {"walk": 0.1}, {"walk": 0.35}, {"walk": 0.8}]
+	if args.has("move"):
+		for i in poses.size():
+			poses[i] = [{}, {}, Vector2.ZERO, 0.0, 0.0]
 	var doc := GLTFDocument.new()
 	for i in poses.size():
 		for v in 2:
@@ -55,8 +59,17 @@ func _ready() -> void:
 			b.lean = poses[i][2]
 			b.turn = poses[i][3]
 			b.talking = poses[i][4]
+			if args.has("move"):
+				for k: String in more[i]:
+					if k != "walk":
+						b.set(k, more[i][k])
+					else:
+						b.pace = 1.15
 			for f in 240:
 				b.step(1.0 / 60.0)
+			if args.has("move") and more[i].has("walk"):
+				b._phase = float(more[i]["walk"])
+				b.step(0.0001)
 			sk.set_bone_pose_rotation(sk.find_bone("neck"), b.level().get_rotation_quaternion())
 	for f in 6:
 		await get_tree().process_frame

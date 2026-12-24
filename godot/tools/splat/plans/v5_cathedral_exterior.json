@@ -1,0 +1,13 @@
+{"title": "Frasier's warehouse, outside", "order": 21, "preset": "cathedral_exterior", "far": 48, "art": "assets/vn/plates/chapter_v5_ch01.jpg", "test": 4, "more": "Outside Frasier Temple's warehouse at the industrial edge of Graustark, humid twilight: a great slumping rust-coloured brick and iron building with buttresses, tall dirty windows glowing amber from the machines inside, dishes and aerials on the roof, kudzu vines thick as wrists choking the chain-link fence, old trucks, oil drums, cracked concrete with weeds, one yard lamp. The painting shows the inside of the same building: take its light, rust and hand.",
+ "angles": [
+  {"name": "the warehouse from the yard", "at": [272, 3.0, -342.5, 0.084, -0.741, 62]},
+  {"name": "up at the windows", "at": [299, 2.9, -349.0, 0.428, -0.18, 64]},
+  {"name": "from the far corner of the yard", "at": [305, 3.0, -344, 0.062, 0.785, 64]},
+  {"name": "the front and its windows", "at": [287, 3.0, -341.0, 0.089, -0.464, 64]},
+  {"name": "the oil drums and the lamp", "at": [278.5, 2.9, -347, -0.026, -0.755, 62]},
+  {"name": "high over the yard", "at": [269, 9.5, -338.5, -0.303, -0.717, 62]},
+  {"name": "from the fence to the front wall", "at": [264.6, 3.0, -350.5, 0.042, -1.208, 62]},
+  {"name": "along the kudzu fence", "at": [266.8, 3.0, -342.5, 0.008, -0.258, 62]},
+  {"name": "the trucks and the long wall", "at": [268.5, 3.0, -354, 0.049, -0.858, 64]},
+  {"name": "low on the cracked concrete", "at": [276, 2.0, -344.5, 0.122, -0.659, 62]}],
+ "look": [[272.0, 3.0, -342.5, 0.084, -0.741, 54], [273.66, 3.15, -341.95, 0.077, -0.621, 54], [273.36, 3.15, -343.63, 0.084, -0.721, 54], [271.25, 3.17, -344.05, 0.075, -0.861, 54]]}

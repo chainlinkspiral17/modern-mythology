@@ -1,0 +1,13 @@
+{"title": "The Roberts' kitchen", "order": 27, "preset": "roberts_kitchen", "far": 22, "art": "assets/vn/plates/chapter_v5_ch06.jpg", "test": 4, "more": "The kitchen of Philip and Mackenzie Roberts's old house in the morning: worn wood counters, a dripping faucet in a deep sink under a sunny window with plants, chipped cream paint, salvaged lumber and secondhand furniture, an old fridge with papers on it, terracotta floor and rugs, and open doorways to the living room with its loom and to the dining table.",
+ "angles": [
+  {"name": "along the sink to the fridge", "at": [-3.1, 1.6, -5.3, -0.121, -1.449, 62]},
+  {"name": "from the sink to the front door", "at": [-1.9, 1.65, -5.6, -0.13, -2.542, 64]},
+  {"name": "high, over the island", "at": [-4.8, 2.3, -5.6, -0.287, -1.926, 62]},
+  {"name": "from the living room to the island", "at": [-3.0, 1.6, -2.6, -0.145, -0.833, 64]},
+  {"name": "across the island to the sink", "at": [2.8, 1.62, -2.1, -0.093, 0.785, 62]},
+  {"name": "the sink and its window", "at": [-1.2, 1.55, -4.7, -0.197, 0.41, 62]},
+  {"name": "low, along the floor of the kitchen", "at": [1.9, 0.85, -5.5, -0.012, 1.64, 62]},
+  {"name": "the living room and the loom", "at": [-1.9, 1.6, -4.3, -0.211, 2.356, 66]},
+  {"name": "the dining room", "at": [1.5, 1.6, -3.7, -0.183, -2.234, 64]},
+  {"name": "from the dining room to the stove", "at": [4.7, 1.6, -4.3, -0.122, 1.281, 60]}],
+ "look": [[-3.1, 1.6, -5.3, -0.121, -1.449, 54], [-2.76, 1.6, -4.73, -0.127, -1.311, 54], [-2.43, 1.52, -5.29, -0.121, -1.426, 54], [-2.93, 1.61, -5.93, -0.129, -1.586, 54]]}

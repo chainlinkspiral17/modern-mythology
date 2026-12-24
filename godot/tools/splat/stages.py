@@ -32,43 +32,49 @@ class Stage:
 
 
 def van(s, z0, inside=False, col='#d8d6cc', band='#2f7a5a'):
-    """nose to -z, floor at .55; the door side is +x, at the curb"""
-    b, W, F, T = s.box, 1.8, .55, 1.95; x = W / 2
+    """nose to -z, floor at .55; the door side is +x, at the curb. Draft 2 (2026-12-24): the roof, the windows and the
+    windshield where Andy's painting of it has them, after angle 1 came back with a taller van than the set"""
+    b, W, F, T = s.box, 2.2, .55, 2.36; x = W / 2; dark = '#7a2c26'
     for sx in (-1, 1):
         for zz in (-1.45, 1.35): s.cyl(sx * (x + .02), .33, z0 + zz, .66, .22, .66, '#1c1c1e', roll=90)
         b(sx * x, .55, z0, .06, .5, 4.6, band if not inside else col)
-        if sx < 0 or not inside: b(sx * x, .95, z0, .06, .36, 4.6, col)
-        else: b(sx * x, .95, z0 - 1.55, .06, .36, 1.5, col); b(sx * x, .95, z0 + 1.35, .06, .36, 1.9, col)      # the open sliding door
-        b(sx * x, 1.88, z0 + .1, .07, .14, 4.2, col)
-        for zz in ([-1.62, -.78, .38, 1.35, 2.24] if sx < 0 or not inside else [-1.62, -.82, .40, 1.35, 2.24]): b(sx * x, 1.45, z0 + zz, .07, .78, .09, col)
-        s.add('pane', sx * x, 1.45, z0 - 1.2, .02, .74, .8, '#8fb0b8')
-        for zz, L in ((.86, .9), (1.8, .8)) + (((-.2, 1.08),) if sx < 0 or not inside else ()): s.add('pane', sx * x, 1.45, z0 + zz, .02, .74, L, '#8fb0b8')
-    b(0, T, z0 + .15, W, .06, 4.2, col); b(0, F - .04, z0, W, .08, 4.6, '#3a3a3c'); b(0, .8, z0 + 2.3, W, .6, .06, col); b(0, 1.88, z0 + 2.27, W, .14, .07, col); s.add('pane', 0, 1.45, z0 + 2.29, 1.6, .74, .02, '#8fb0b8')
-    b(0, .74, z0 - 2.3, W, .62, .08, col); b(0, 1.08, z0 - 2.12, W, .06, .45, col); b(0, .45, z0 - 2.36, W + .04, .16, .1, '#8a8a8a')
-    for sx in (-1, 1): s.bar((sx * (x - .04), 1.1, z0 - 2.25), (sx * (x - .08), 1.9, z0 - 1.78), .08, col); s.cyl(sx * .62, .82, z0 - 2.35, .22, .05, .22, '#f2e9c0', pitch=90)
-    s.add('pane', 0, 1.5, z0 - 2.02, 1.62, .92, .02, '#8fb0b8', pitch=-30)
-    for zz in (-1.1, -.4, .3, 1.0, 1.7): b(0, 2.12, z0 + zz, 1.5, .04, .05, '#6b5f55')
-    for sx in (-1, 1): b(sx * .72, 2.12, z0 + .3, .04, .06, 3.2, '#6b5f55')
+        if sx < 0 or not inside: b(sx * x, 1.0, z0, .06, .42, 4.6, col)
+        else: b(sx * x, 1.0, z0 - 1.55, .06, .42, 1.5, col); b(sx * x, 1.0, z0 + 1.35, .06, .42, 1.9, col)      # the open sliding door, that does not slide
+        b(sx * x, 2.10, z0 + .1, .08, .14, 4.2, dark if inside else col); b(sx * (x - .03), 1.21, z0 + .1 if sx < 0 or not inside else z0 + 1.35, .1, .05, 4.2 if sx < 0 or not inside else 1.9, dark if inside else col)
+        for zz in ([-1.72, -.90, .38, 1.35, 2.24] if sx < 0 or not inside else [-1.72, -.84, .44, 1.35, 2.24]): b(sx * x, 1.62, z0 + zz, .09, .86, .13, dark if inside else col)
+        s.bar((sx * (x - .02), 2.13, z0 + .15 - 2.1), (sx * (x - .02), 2.13, z0 + 2.25), .05, col)
+        b(sx * .87, 2.255, z0 + .15, .52, .05, 4.2, col, roll=-sx * 26)                               # the roof curves down to the windows
+        s.add('pane', sx * x, 1.63, z0 - 1.31, .02, .82, .68, '#8fb0b8')
+        for zz, L in ((.90, .8), (1.8, .76)) + (((-.26, 1.14),) if sx < 0 or not inside else ()): s.add('pane', sx * x, 1.63, z0 + zz, .02, .82, L, '#8fb0b8')
+    b(0, T, z0 + .15, 1.32, .05, 4.2, col); b(0, F - .04, z0, W, .08, 4.6, '#3a3a3c'); b(0, .87, z0 + 2.3, W, .7, .06, col); b(0, 2.14, z0 + 2.27, W, .2, .07, col); s.add('pane', 0, 1.63, z0 + 2.29, 1.9, .82, .02, '#8fb0b8')
+    b(0, .78, z0 - 2.3, W, .70, .08, col); b(0, 1.14, z0 - 2.10, W, .06, .45, col); b(0, .45, z0 - 2.36, W + .04, .16, .1, '#8a8a8a')
+    for sx in (-1, 1): s.bar((sx * (x - .03), 1.17, z0 - 2.08), (sx * (x - .07), 2.12, z0 - 1.80), .10, dark if inside else col); s.cyl(sx * .78, .82, z0 - 2.35, .24, .05, .24, '#f2e9c0', pitch=90)
+    b(0, 2.16, z0 - 1.83, W - .1, .12, .1, col); b(0, 2.27, z0 - 1.92, W - .3, .24, .06, col, pitch=14); b(0, 2.28, z0 + 2.24, W - .3, .24, .06, col); s.add('pane', 0, 1.64, z0 - 1.95, 2.04, .98, .02, '#8fb0b8', pitch=-16)
+    for zz in (-1.1, -.4, .3, 1.0, 1.7): b(0, T + .1, z0 + zz, 1.5, .04, .05, '#6b5f55')
+    for sx in (-1, 1): b(sx * .72, T + .1, z0 + .3, .04, .06, 3.2, '#6b5f55')
     if not inside: return
     red, tape = '#8e2420', ['#c9a23a', '#2f7a5a', '#2c4f8c', '#c86a3a', '#8a3a7a', '#d8d2c0']
-    def seat(sx, zz, w=.6, k=0):
-        b(sx, F + .3, z0 + zz, w, .16, .5, red); b(sx, F + .12, z0 + zz, w * .8, .24, .36, '#4a4a4c'); b(sx, F + .60, z0 + zz + .27, w, .54, .13, red, pitch=-8)
-        for i in range(3): b(sx + (-.2 + .19 * i), F + .60 + .06 * (i - 1), z0 + zz + .343, .07 + .05 * (i % 2), .38, .012, tape[(k + i) % 6], pitch=-8, roll=[0, 90, 0][(k + i) % 3] * (i == 1))
-    for r, zz in enumerate((-.30, .62, 1.54)):                        # three rows of two behind the driver
-        for i, sx in enumerate((-.5, .5)): seat(sx, zz, .62, r * 2 + i)
-    seat(-.46, -1.2, .52, 1); seat(.46, -1.2, .52, 4)                  # his, and the one where nobody sits
-    s.cyl(.4, F + .52, z0 - 1.2, .09, .3, .09, '#9aa0a4'); b(.58, F + .43, z0 - 1.18, .14, .09, .1, '#a8763a')      # the thermos and the change tin
-    b(0, 1.0, z0 - 1.86, 1.66, .26, .42, '#5a2a24'); b(-.46, 1.15, z0 - 1.74, .4, .1, .16, '#3a1f1c')
-    s.cyl(-.46, 1.12, z0 - 1.55, .4, .03, .4, '#1c1c1e', pitch=62); b(0, 1.0, z0 - 1.63, .34, .12, .03, '#1c1c1e')
-    for i, sx in enumerate((-.1, .06, .22)): s.cyl(sx, 1.2, z0 - 1.88, .065, .15, .065, ['#7a5230', '#4f78b8', '#6b4a32'][i]); s.add('ball', sx, 1.3, z0 - 1.88, .055, .06, .055, '#caa27c')
-    b(0, 1.8, z0 - 1.72, .3, .09, .04, '#1c1c1e'); s.bar((0, 1.76, z0 - 1.7), (0, 1.42, z0 - 1.7), .02, '#c9a23a'); b(0, 1.4, z0 - 1.7, .05, .07, .02, '#c9a23a')
-    b(x + .04, 1.2, z0 + 1.5, .05, 1.36, 1.2, col)                     # the door, slid back
-    b(.6, .32, z0 - .2, .5, .05, 1.1, '#6a6a6c')                       # its step
+    def seat(sx, zz, w=.66, k=0, top=1.42, c=red, mend=True):
+        b(sx, F + .30, z0 + zz, w, .17, .5, c); b(sx, F + .12, z0 + zz, w * .8, .24, .36, '#4a4a4c'); h = top - F - .36; b(sx, F + .33 + h / 2, z0 + zz + .27, w, h, .13, c, pitch=-6); s.cyl(sx, top - .035, z0 + zz + .305, .15, w - .02, .15, c, roll=90)
+        if mend:
+            for i in range(3): b(sx + (-.2 + .19 * i), F + .33 + h / 2 + .05 * (i - 1), z0 + zz + .345, .07 + .05 * (i % 2), .38, .012, tape[(k + i) % 6], pitch=-6, roll=[0, 90, 0][(k + i) % 3] * (i == 1))
+    for r, zz in enumerate((-.70, -.02, .66)):                         # "Six seats behind the driver, in three rows of two"
+        for i, sx in enumerate((-.62, .62)): seat(sx, zz, .68, r * 2 + i)
+    seat(-.60, -1.42, .52, 1, 1.68, '#4a1a1a', False); seat(.60, -1.42, .52, 4, 1.60, '#4a1a1a', False)      # his, and the one where nobody sits
+    s.cyl(.52, F + .56, z0 - 1.4, .09, .32, .09, '#9aa0a4'); b(.70, F + .46, z0 - 1.38, .14, .12, .12, '#a8763a')      # the thermos and the change tin
+    b(0, 1.02, z0 - 1.86, 2.04, .34, .40, '#3a2422'); b(-.60, 1.22, z0 - 1.74, .5, .12, .18, '#2a1816'); b(0, .78, z0 - 1.78, .46, .3, .24, '#2a2020')
+    s.cyl(-.60, 1.22, z0 - 1.58, .42, .03, .42, '#1c1c1e', pitch=62); b(0, 1.04, z0 - 1.65, .40, .12, .03, '#1c1c1e')
+    for i, sx in enumerate((.12, .34, .54)): s.cyl(sx, 1.29, z0 - 1.86, .085, .20, .085, ['#7a5230', '#4f78b8', '#6b4a32'][i]); s.add('ball', sx, 1.42, z0 - 1.86, .06, .07, .06, '#caa27c')
+    b(0, 2.0, z0 - 1.68, .40, .12, .04, '#1c1c1e')
+    for sx in (-.05, .03): s.bar((sx, 1.95, z0 - 1.64), (sx * .5, 1.34, z0 - 1.64), .025, '#c9a23a')
+    b(0, 1.28, z0 - 1.64, .06, .10, .02, '#c9a23a'); s.cyl(0, 2.31, z0 - .3, .12, .06, .12, '#f2d8a0')
+    b(x + .05, 1.36, z0 + 1.5, .05, 1.6, 1.2, col)                     # the door, slid back
+    b(.75, .32, z0 - .2, .5, .05, 1.1, '#6a6a6c')                      # its step
 
 
 def avenue():
     """the stand on Avenida Sin Nombre: the curb, the almond trees, vans nose to tail; the first is Don Ezequiel's"""
-    s = Stage(); s.add('dome', 0, 0, 0, 94, 94, 94, '#6a6278'); s.box(-6, -.05, -8, 16, .1, 84, '#4b4c52'); s.box(3.35, .05, -8, 4.1, .2, 84, '#7c7468'); s.box(1.38, .08, -8, .2, .24, 84, '#b89a3c'); s.box(-13.6, .05, -8, 3.2, .2, 84, '#6d675e')
+    s = Stage(); s.add('dome', 0, 0, 0, 230, 230, 230, '#6a6278'); s.box(-6, -.05, -8, 16, .1, 84, '#4b4c52'); s.box(3.35, .05, -8, 4.1, .2, 84, '#7c7468'); s.box(1.38, .08, -8, .2, .24, 84, '#b89a3c'); s.box(-13.6, .05, -8, 3.2, .2, 84, '#6d675e')
     van(s, 0, inside=True)
     for i in range(1, 7): van(s, 5.35 * i, col=['#cfd2cc', '#c8c4b8', '#d8b8c0', '#c7cfd6', '#d6d2c4', '#bfc8c0'][i - 1], band=['#2f7a5a', '#8c3a5a', '#2c4f8c', '#2f7a5a', '#a8763a', '#5a5a8c'][i - 1])
     for i, z in enumerate((-15.5, -8.6, 3.3, 9.5, 16.0, 23.0)): s.tree(2.3, z, 6.2, 2.0, seed=i); s.box(2.3, .16, z, 1.0, .12, 1.0, '#5a4a3c')
@@ -91,7 +97,7 @@ def avenue():
 
 def whataburger():
     """an orange A-frame on the feeder road, the only lit thing for a mile"""
-    s = Stage(); s.add('dome', 0, 0, 0, 94, 94, 94, '#2a2f42'); s.box(0, -.05, 4, 90, .1, 90, '#45464c'); W, L, H = 11.0, 13.0, 8.4; zf = -4.0; o, w = '#d9702a', '#e8e4da'
+    s = Stage(); s.add('dome', 0, 0, 0, 230, 230, 230, '#2a2f42'); s.box(0, -.05, 4, 90, .1, 90, '#45464c'); W, L, H = 11.0, 13.0, 8.4; zf = -4.0; o, w = '#d9702a', '#e8e4da'
     s.box(0, .08, zf - L / 2, W + 2.2, .18, L + 1.6, '#8f8a80')
     roof = math.hypot(W / 2 + .9, H); ang = math.degrees(math.atan2(H, W / 2 + .9))
     for sx in (-1, 1):
@@ -138,7 +144,7 @@ def whataburger():
 
 def glass_house():
     """the north hill, the summer it went up: the slab, the frame, half the panes in, the scaffold at the high corner"""
-    s = Stage(); s.add('dome', 0, 0, 0, 94, 94, 94, '#b8c4cc'); L, D, H = 24.0, 10.0, 6.4; steel, glass = '#7a7f82', '#a8c8cc'
+    s = Stage(); s.add('dome', 0, 0, 0, 230, 230, 230, '#b8c4cc'); L, D, H = 24.0, 10.0, 6.4; steel, glass = '#7a7f82', '#a8c8cc'
     s.box(6.5, -.55, 0, 37, 1.0, 44, '#7a7a54'); s.box(-15, -2.55, 0, 8.4, .8, 60, '#6a6c4c', roll=31)                 # the hill and its edge
     s.box(-30.5, -2.0, 0, 34, .3, 92, '#5f7f8a', roll=-9.4); sea = lambda x: -4.6 + (-14 - x) * .1655          # the bay, tipped up so its far edge stands at the eye
     for x, z, h, r in ((-36, -10, 6.5, 5), (-34, -16, 3.5, 3), (-39, 9, 4.5, 4), (-31, 19, 2.6, 2.4)): s.add('cone', x, sea(x) + h * .5, z, r, h * 1.1, r, '#4a4a48')

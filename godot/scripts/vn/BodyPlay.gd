@@ -22,6 +22,11 @@ var lean := Vector2.ZERO         ## x to the left, y forward, in metres at the s
 var turn := 0.0                  ## how far the chest turns to the left, radians
 var clock := 0.0
 var hold := ""                   ## "l" or "r": that hand keeps its place at the hip
+var seat := -1.0                 ## the height of what it sits on, or below 0: it stands
+var knees := 0.10                ## how far apart, sitting (0.3 straddles a stool)
+var feet_out := 0.36             ## how far before the seat its feet stand
+var feet_up := 0.0               ## on a foot ring
+var pace := 0.0                  ## walking, metres a second; whoever moves the figure says how fast
 var nod := 0.0                   ## the head bent to the work, radians
 
 var _sk: Skeleton3D
@@ -38,6 +43,10 @@ var _lean := Vector2.ZERO
 var _turn := 0.0
 var _nod := 0.0
 var _seed := 0.0
+var _sit := 0.0
+var _seat := 0.5
+var _go := 0.0
+var _phase := 0.0
 
 
 func wear(skeleton: Skeleton3D, seed_: float = 0.0) -> bool:
@@ -84,12 +93,23 @@ func step(delta: float) -> void:
 	# weight from foot to foot, breath, and a little push with the voice
 	var shift := sin(t * 0.37) * 0.6 + sin(t * 0.23 + 1.7) * 0.4
 	var breath := sin(t * 1.45)
-	var hips := Vector3(shift * 0.012 + _lean.x * 0.35, -absf(shift) * 0.004 - _lean.y * 0.03, _lean.y * 0.10)
+	_sit = lerpf(_sit, 1.0 if seat >= 0.0 else 0.0, 1.0 - exp(-4.0 * delta))
+	if seat >= 0.0:
+		_seat = seat
+	_go = lerpf(_go, pace, 1.0 - exp(-6.0 * delta))
+	_phase = fposmod(_phase + delta * _go / 1.36, 1.0)              # two steps to 1.36 m
+	var walk := clampf(_go / 1.1, 0.0, 1.0)
+	shift *= (1.0 - _sit * 0.8) * (1.0 - walk)
+	var hips := Vector3(shift * 0.012 + _lean.x * 0.35, -absf(shift) * 0.004 - _lean.y * 0.03, _lean.y * 0.10 * (1.0 - _sit))
+	hips += Vector3(sin(_phase * TAU) * 0.018, -0.022 + cos(_phase * TAU * 2.0) * 0.016, 0.0) * walk
+	hips.y += (_seat + 0.085 - (_rest["hips"] as Vector3).y) * _sit
 	_rot.clear()
 	_pos.clear()
 	_put("root", Basis.IDENTITY)
 	_pos["hips"] = _rest["hips"] + hips
 	_rot["hips"] = Basis.from_euler(Vector3(_lean.y * 0.5, _turn * 0.15, shift * 0.022))
+	if walk > 0.01:                          # the hips turn with the leg that goes, the chest against it
+		_rot["hips"] = (_rot["hips"] as Basis) * Basis.from_euler(Vector3(0.03, cos(_phase * TAU) * 0.10, sin(_phase * TAU) * 0.03) * walk)
 	_put("spine", (_rot["hips"] as Basis) * Basis.from_euler(Vector3(_lean.y * 0.75, _turn * 0.35, -shift * 0.03 - _lean.x * 0.9)))
 	_put("chest", (_rot["spine"] as Basis) * Basis.from_euler(Vector3(_lean.y * 0.55 - breath * 0.008 + _loud * 0.012, _turn * 0.5, -shift * 0.006 - _lean.x * 0.5)))
 	# the head stays level over all that; FacePlay turns it afterwards through the pose it sets
@@ -155,6 +175,13 @@ func _arm(s: String, delta: float, breath: float, t: float) -> void:
 		goal["elbow"] = Vector3(0.45 * x, -0.25 - maxf(0.0, (order["at"] as Vector3).y - 1.1) * 3.0, -0.8)
 	if order.is_empty():                      # a hanging arm goes with the body, and lifts when the voice does
 		var pull: Vector3 = (_pos["chest"] as Vector3) - (_rest["chest"] as Vector3)
+		if _sit > 0.01:                       # sitting, a free hand lies on its thigh
+			goal["at"] = (goal["at"] as Vector3).lerp(Vector3((0.13 + knees * 0.35) * x, _seat + 0.21, 0.24), _sit)
+			goal["fingers"] = (goal["fingers"] as Vector3).lerp(Vector3(-0.25 * x, -0.12, 1.0), _sit)
+			goal["palm"] = (goal["palm"] as Vector3).lerp(Vector3(-0.1 * x, -1.0, 0.0), _sit)
+			pull *= 1.0 - _sit
+		var gait := clampf(_go / 1.1, 0.0, 1.0)
+		goal["at"] = (goal["at"] as Vector3) + Vector3(0, 0.03, -cos(_phase * TAU) * 0.17 * -x) * gait
 		goal["at"] = (goal["at"] as Vector3) + pull * 0.8 + Vector3(sin(t * 0.61 + x) * 0.006, 0, sin(t * 0.53 + x * 2.0) * 0.008)
 		if s == ("r" if fmod(t, 14.0) < 8.0 else "l"):
 			_beat[s] = lerpf(_beat[s], smoothstep(0.12, 0.6, _loud), 1.0 - exp(-3.0 * delta))
@@ -221,14 +248,27 @@ func _leg(s: String) -> void:
 	var from: Vector3 = _pos[th]
 	var ra: Vector3 = (_rest[sn] as Vector3) - (_rest[th] as Vector3)
 	var rb: Vector3 = (_rest[ft] as Vector3) - (_rest[sn] as Vector3)
-	var to: Vector3 = (_rest[ft] as Vector3) - from
+	var x := 1.0 if s == "l" else -1.0
+	var foot: Vector3 = _rest[ft]
+	var tip := 0.0
+	if _sit > 0.001:
+		foot = foot.lerp(Vector3((0.10 + knees) * x, foot.y + feet_up, foot.z + feet_out), _sit)
+	if _go > 0.02:                            # on the ground it goes back as fast as the body goes on; then it swings forward
+		var p := fposmod(_phase + (0.0 if s == "l" else 0.5), 1.0)
+		var gait := clampf(_go / 1.1, 0.0, 1.0)
+		var z := lerpf(0.42, -0.42, p / 0.62) if p < 0.62 else lerpf(-0.42, 0.42, smoothstep(0.0, 1.0, (p - 0.62) / 0.38))
+		foot += Vector3(-foot.x * 0.35, 0.0 if p < 0.62 else sin((p - 0.62) / 0.38 * PI) * 0.09, z) * gait
+		tip = (smoothstep(0.42, 0.62, p) * 0.5 if p < 0.62 else 0.5 * (1.0 - smoothstep(0.62, 0.85, p)) - 0.25 * smoothstep(0.8, 1.0, p)) * gait
+		foot.y += maxf(tip, 0.0) * 0.12
+	var to: Vector3 = foot - from
 	var la := ra.length()
 	var lb := rb.length()
 	var d := clampf(to.length(), 0.3, (la + lb) * 0.9995)
 	to = to.normalized()
 	var ca := clampf((la * la + d * d - lb * lb) / (2.0 * la * d), -1.0, 1.0)
-	var pole := (Vector3(0, 0, 1) - to * to.z).normalized()
+	var pole := Vector3(0, 0, 1).lerp(Vector3(knees * 1.6 * x, 0.75, 1.0), _sit)
+	pole = (pole - to * pole.dot(to)).normalized()
 	var a := (to * ca + pole * sqrt(1.0 - ca * ca)).normalized()
 	_rot[th] = Basis(Quaternion(ra.normalized(), a))
 	_put(sn, Basis(Quaternion(rb.normalized(), (to * d - a * la).normalized())))
-	_put(ft, Basis.IDENTITY)
+	_put(ft, Basis.from_euler(Vector3(tip, 0.0, 0.0)))

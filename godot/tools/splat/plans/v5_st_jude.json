@@ -1,0 +1,13 @@
+{"title": "St. Jude's Acadian Church, Sunday", "order": 25, "preset": "graustark_st_jude", "far": 48, "art": "assets/vn/plates/chapter_v5_ch05.jpg", "test": 4, "more": "The front of St. Jude's Acadian Church on a hot Sunday morning: pale old stone, a deep doorway with dark doors above worn steps, a carved saint, a great oak hung with Spanish moss, a folding table with a white cloth, and a long black car waiting at the curb, low golden sun raking over wet-looking stone.",
+ "angles": [
+  {"name": "the steps, the oak and the black car", "at": [-212.6, 1.75, -168.8, 0.06, -0.692, 62]},
+  {"name": "low by the black car", "at": [-211.8, 0.75, -172.2, 0.068, -1.017, 62]},
+  {"name": "up at the tower", "at": [-197.5, 1.75, -172.2, 0.381, 0.225, 66]},
+  {"name": "the doors", "at": [-199.6, 1.75, -174.0, 0.095, 0.042, 62]},
+  {"name": "from across the street", "at": [-196, 1.65, -168.4, 0.109, 0.286, 62]},
+  {"name": "from the table on the lawn", "at": [-189.8, 1.7, -177.5, 0.026, 1.213, 62]},
+  {"name": "along the curb", "at": [-193.8, 1.7, -170.4, -0.013, 1.026, 62]},
+  {"name": "from the porch to the street", "at": [-200, 2.15, -180.8, -0.092, 2.828, 66]},
+  {"name": "high from the street", "at": [-193, 6.5, -166.5, -0.307, 0.58, 62]},
+  {"name": "from under the oak", "at": [-211.0, 1.7, -184.2, -0.016, -2.172, 62]}],
+ "look": [[-212.6, 1.75, -168.8, 0.06, -0.692, 54], [-210.91, 1.88, -168.33, 0.053, -0.572, 54], [-211.29, 1.86, -170.0, 0.06, -0.672, 54], [-213.42, 1.91, -170.31, 0.051, -0.811, 54]]}

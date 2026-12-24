@@ -7,6 +7,34 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Hero Studio ANGLES, draft 2 (2026-12-23, night)
+
+Andy painted the first places. The diner's twelve angles came back as one room
+(4.2 M splats, 26 MB). "the van inside isn't working. breaking down on behind the
+driver and the open door." / "Whataburger breaking down, too."
+
+- The van: the stand-in had a lower roof and smaller windows than the painting, so
+  angle 1's paint lay on the wrong things. Set rebuilt after the painting; a
+  painting whose outlines sit elsewhere in 15 % of the frame now says so (the
+  diner's are at 0-4 %, the van's was at 36 %).
+- The Whataburger: paint seen through its glass was carried onto the open sky, and
+  the stand-in sky's edge read as a white arch, which became a second restaurant.
+  Panes are now known as panes, the sky is carried by direction alone.
+- The sky and the dark behind doors are in the splat, on a shell past everything.
+- A changed set photographs itself again; paintings it no longer fits are kept in
+  painted/older_set, a repainted one in painted/before.
+- Volume 5: 28 more places, 256 angles (plans/v5_*.json).
+- Bodies: BodyPlay sits, straddles a stool, walks. rig_plain.py readies a hero
+  whose face does not move.
+Next: two sightings of one side of a thing differ in light where they meet (the
+van's flank at the Whataburger); close angles of booth six; the warehouse's three
+front windows hang past its corner (build_graustark.py).
+Wishlist (Andy): moving water, lights and their glow, rain, fire and smoke that
+speed up and slow down with the scene; movement blur; psychological effects;
+binaural sound and soundscapes; camera work with rare tilted shots; the other
+volumes' places, most used and most detailed sets first; basic sets for places
+that have none.
+
 ## North star
 
 Every pillar reads as a finished, art-directed work: the VN as a

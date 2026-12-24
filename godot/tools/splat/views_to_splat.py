@@ -35,8 +35,10 @@ def main():
         gx, gy = np.zeros_like(p), np.zeros_like(p); gx[:, 1:-1] = p[:, 2:] - p[:, :-2]; gy[1:-1] = p[:-2] - p[2:]
         n = np.cross(gx, gy); ln = np.linalg.norm(n, axis=-1, keepdims=True); n = n / np.maximum(ln, 1e-12)
         face = -(n * p).sum(-1) / np.maximum(np.linalg.norm(p, axis=-1), 1e-6)
+        # the sky, and the dark behind a door: a painted shell all round, just past everything else
+        sky = z > 49.5; r = np.linalg.norm(p, axis=-1, keepdims=True); shell = p / np.maximum(r, 1e-6) * (a.far + 8); p = np.where(sky[..., None], shell, p); n = np.where(sky[..., None], -shell / (a.far + 8), n); face = np.where(sky, 1, face); ln = np.where(sky[..., None], 1, ln); z = np.where(sky, -shell[..., 2], z)
         # not across an edge: there the slope is a lie
-        jump = np.maximum(np.abs(gx[..., 2]), np.abs(gy[..., 2])); ok = (z > .15) & (z < a.far) & (face > .10) & (jump < .02 + .10 * z) & (ln[..., 0] > 0); ok[:2] = ok[-2:] = False; ok[:, :2] = ok[:, -2:] = False
+        jump = np.maximum(np.abs(gx[..., 2]), np.abs(gy[..., 2])); ok = (z > .15) & ((z < a.far) | sky) & (face > .10) & (jump < .02 + .10 * z) & (ln[..., 0] > 0); ok[:2] = ok[-2:] = False; ok[:, :2] = ok[:, -2:] = False
         c, s = np.cos(v['rot'][1]), np.sin(v['rot'][1]); cp, sp = np.cos(v['rot'][0]), np.sin(v['rot'][0])
         R = np.array([[c, 0, s], [0, 1, 0], [-s, 0, c]]) @ np.array([[1, 0, 0], [0, cp, -sp], [0, sp, cp]])
         P.append((p[ok] @ R.T + v['pos']).astype('f')); N.append((n[ok] @ R.T).astype('f')); C.append(rgb[ok]); Q.append((z[ok] / np.maximum(face[ok], .2)).astype('f')); bend = np.minimum((n[2:, 1:-1] * n[:-2, 1:-1]).sum(-1), (n[1:-1, 2:] * n[1:-1, :-2]).sum(-1)); flat = jump < .02 + .10 * z; flat[1:-1, 1:-1] &= bend > .85; rim = cv2.distanceTransform(flat.astype(np.uint8), cv2.DIST_L2, 5); wide = np.maximum(face, .3) ** -.75; wide = np.clip(rim / 1.45, 1, wide); F.append((z * 2 * ty / h * wide)[ok].astype('f')); L.append(np.full(ok.sum(), v["late"], np.uint8))      # no big splat hangs over an edge

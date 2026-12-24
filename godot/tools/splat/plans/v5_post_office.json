@@ -1,0 +1,11 @@
+{"title": "The post office on Elm Street", "order": 43, "preset": "graustark_post_office", "far": 40, "art": "assets/vn/plates/chapter_v5_ch20.jpg", "test": 4, "more": "The old post office on Elm Street in Graustark, a Tuesday morning in late April: a long dark wooden counter with brass clerk's windows and the outgoing-mail bin, a wall of small numbered brass boxes, a map and notices on ochre walls, worn polished tiles with one thin crack running from the bin to the door, and the heavy door standing open on a violet and orange storm sky.",
+ "angles": [
+  {"name": "along the counter to the open door", "at": [-0.4, 1.5, -4.4, -0.142, -2.152, 66]},
+  {"name": "the wall of boxes", "at": [1.0, 1.6, -2.2, -0.113, -1.222, 62]},
+  {"name": "low along the crack", "at": [0.5, 0.6, -4.5, 0.022, -2.816, 62]},
+  {"name": "from the front window along the wall", "at": [-3.4, 1.65, -1.0, -0.148, -1.455, 60]},
+  {"name": "high in the corner", "at": [-3.9, 2.9, -0.6, -0.386, -0.974, 64]},
+  {"name": "the clerk's window and the outgoing bin", "at": [-1.0, 1.5, -3.6, -0.158, 0.785, 62]},
+  {"name": "the front window and the notices", "at": [1.0, 1.6, -3.7, -0.07, 1.948, 62]},
+  {"name": "from the door", "at": [3.7, 1.7, -1.7, -0.106, 1.046, 62]}],
+ "look": [[-0.4, 1.5, -4.4, -0.142, -2.152, 58], [-0.51, 1.49, -3.7, -0.147, -2.013, 58], [0.13, 1.4, -3.93, -0.142, -2.129, 58], [-0.09, 1.5, -4.62, -0.146, -2.226, 58]]}
