@@ -895,6 +895,7 @@ func set_expression(expression: String) -> void:
 # them) acts its mood and blinks. The Meshy heroes have none: for them
 # this section finds nothing and does nothing.
 const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
 const FACE_EASE := 9.0             # 1/s: a mood crosses a face in about a quarter of a second
 const NECK_SHARE := 0.38           # of a turn of the head, the neck does this much
 var _mouth: Dictionary = {}
@@ -904,12 +905,14 @@ var _face_now: Dictionary = {}     # morph name -> weight on screen
 var _play: FacePlay = null         # what the face does by itself (draft 2)
 var _bones: Skeleton3D = null
 var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
+var body: BodyPlay = null          ## arms, hands, weight (BodyPlay.gd); null for a figure without tools/figure/rig_body.py's bones
 
 
 func _find_face(root: Node3D) -> void:
 	_face = null
 	_play = null
 	_bones = null
+	body = null
 	_bone.clear()
 	_face_ids.clear()
 	_face_now.clear()
@@ -926,6 +929,9 @@ func _find_face(root: Node3D) -> void:
 			if _bones != null:
 				for b: String in ["neck", "head", "eye_l", "eye_r"]:
 					_bone[b] = _bones.find_bone(b)
+				body = BodyPlay.new()
+				if not body.wear(_bones, float(hash(_loaded_glb_path) % 97)):
+					body = null
 			return
 
 
@@ -972,9 +978,18 @@ func _move_face(delta: float) -> void:
 	if _bones == null or not is_instance_valid(_bones):
 		return
 	var h: Vector3 = _play.head
+	var level := Quaternion.IDENTITY
+	if body != null:
+		var loud := 0.0
+		for m: String in _mouth:
+			loud += float(_mouth[m]) * (1.0 if m in ["v_aa", "v_oh", "v_eh"] else 0.4)
+		body.talking = clampf(loud, 0.0, 1.0)
+		body.step(delta)
+		level = body.level().get_rotation_quaternion()
 	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]]:
 		if int(_bone.get(part[0], -1)) >= 0:
-			_bones.set_bone_pose_rotation(int(_bone[part[0]]), Quaternion.from_euler(h * float(part[1])))
+			var own := Quaternion.from_euler(h * float(part[1]))
+			_bones.set_bone_pose_rotation(int(_bone[part[0]]), level * own if part[0] == "neck" else own)
 	for b: String in ["eye_l", "eye_r"]:
 		if int(_bone.get(b, -1)) >= 0:
 			_bones.set_bone_pose_rotation(int(_bone[b]), Quaternion.from_euler(Vector3(_play.eyes.x, _play.eyes.y, 0.0)))
@@ -1767,7 +1782,10 @@ func _skin_material(src: BaseMaterial3D, sh: Dictionary) -> ShaderMaterial:
 	if has_n:
 		sm.set_shader_parameter("normal_tex", src.normal_texture)
 	sm.set_shader_parameter("normal_depth", float(sh.get("normal_scale", 0.35)))
-	sm.set_shader_parameter("lift", float(sh.get("lift", 0.45)))
+	# (2026-12-23) the lift that keeps a face out of its own shadow washed the
+	# pupils and irises out to one pale grey at a talking distance
+	var is_eye: bool = String(src.resource_name).contains("eyes")
+	sm.set_shader_parameter("lift", 0.06 if is_eye else float(sh.get("lift", 0.45)))
 	sm.set_shader_parameter("lift_knee", float(sh.get("lift_knee", 0.45)))
 	sm.set_shader_parameter("sat", float(sh.get("sat", 1.0)))
 	var tint: Color = sh.get("tint", Color(1, 1, 1))
