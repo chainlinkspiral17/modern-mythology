@@ -121340,6 +121340,576 @@
    "md5": "28706479fa1a9b9b922617c22b896911",
    "size": 1366583
   },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v000.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "17824d89a20b75d308f5633f0c5b1427",
+   "size": 2893776
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v000.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "f12f9a44e7fcf43f073130725c0a48c0",
+   "size": 1750188
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v001.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "fdd94951366d7a7a1808ad1de624c967",
+   "size": 2920706
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v001.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "c8cb1a09241a2572a88e93a842241faa",
+   "size": 24357
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "7e3f4b66e4a3c936d080c9c256ac40ec",
+   "size": 2543654
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v002.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e3cddb486509a7fa52c382588fffe094",
+   "size": 2743170
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v002.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4553494e8da0538e06bfee9bb302d17a",
+   "size": 18418
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "90831a8dd418c106d525001b70a40126",
+   "size": 2568825
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v003.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "fbd32c924703e985dff7bb9fbb73eec6",
+   "size": 2902938
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v003.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "6b62435d84875744670337557f3b8b2e",
+   "size": 27202
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "1e41efe5f16377064ba5860c9a11c8b3",
+   "size": 2780898
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v004.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "9f048e3a596b1724d9c1ac590eb5b8d7",
+   "size": 3004503
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v004.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "1f0b3695337893473e7b40ed838b4d39",
+   "size": 38212
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "05c1c5d76d2ef98dd26ef1581b246c39",
+   "size": 2666825
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v005.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "1e8c1c9b562c8441f42f0157de50f712",
+   "size": 2742922
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v005.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b5bb1ecb8bb959b9b81acc7c512e0ec2",
+   "size": 43756
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "c10f23b6879775ef6c833aff5a9995ae",
+   "size": 2697447
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v006.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "6ddfe602cdf6e2d7ab7fcc640b22c3bc",
+   "size": 3055316
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v006.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "eb6ba9038dfe224e0446e777b5ad6dc4",
+   "size": 48546
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "491eb3f6f6ee4771bd445978745d7227",
+   "size": 3310853
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v007.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b3eeda19d27c1c549f1772f13e5cb216",
+   "size": 3032278
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v007.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "60b67d98ea6c4453983066a580aba751",
+   "size": 44563
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "8528a4bf8098a61f4b6f703df148d6f8",
+   "size": 3129321
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v008.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "61e88663b4e3678fac5d292aadf76cc2",
+   "size": 2630753
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v008.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4af90d25649c2b929e3bdfb84b960f33",
+   "size": 33238
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "c127b97e3555ad353aa57f248bf19abd",
+   "size": 2682307
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v009.back.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "3b56581e11ac889c26fa0468382cae38",
+   "size": 2777030
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v009.open.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "6eb311b7f1d06b2e9a8f4e769970e993",
+   "size": 33588
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4cfb204fea71f54d1036680ab22ed228",
+   "size": 2452183
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "586511b1a222d220e98d4be8aa6335d4",
+   "size": 837921
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e80e3ce45ebd6121d61e000aa2a27bc9",
+   "size": 664831
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "ef57e4b8cc0c5014d8dc6cd2aaa10e5d",
+   "size": 957973
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "cc196907206a8d82ea672291564cb152",
+   "size": 678962
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "394c36de5978646db6d7bf3f1b5b8d57",
+   "size": 880984
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "79fb6c8881f95e43881f09c480aaf8f3",
+   "size": 619709
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "27a186aea19d4c7415e2798fe072d6e7",
+   "size": 1005368
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2f95397c258a21ebef65660db2feef0b",
+   "size": 1434437
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "258a6ab002360cc215f2fe3d81bb3150",
+   "size": 853397
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/d009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d50dbef20e0f29baa78e18b69242573f",
+   "size": 567273
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "586511b1a222d220e98d4be8aa6335d4",
+   "size": 837921
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e80e3ce45ebd6121d61e000aa2a27bc9",
+   "size": 664831
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "ef57e4b8cc0c5014d8dc6cd2aaa10e5d",
+   "size": 957973
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "cc196907206a8d82ea672291564cb152",
+   "size": 678962
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "394c36de5978646db6d7bf3f1b5b8d57",
+   "size": 880984
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "79fb6c8881f95e43881f09c480aaf8f3",
+   "size": 619709
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "27a186aea19d4c7415e2798fe072d6e7",
+   "size": 1005368
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2f95397c258a21ebef65660db2feef0b",
+   "size": 1434437
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "258a6ab002360cc215f2fe3d81bb3150",
+   "size": 853397
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/d009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d50dbef20e0f29baa78e18b69242573f",
+   "size": 567273
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "be7584e9b51aa65b8124079369623590",
+   "size": 3202640
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "cc0664925aed878daaf5f4dbbef54c61",
+   "size": 3165248
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4a756f04770ab3c8e0054b793a032dff",
+   "size": 3103721
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "58f67fd4005fec656071d71a81ea50c9",
+   "size": 3275465
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2fc7a8b4aefdc3b28454d4a663f59a9d",
+   "size": 3288708
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "67e0918ce9289e28bfec479225377a9c",
+   "size": 2986936
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "8cb680775554c6e4a1669fdb5d02d004",
+   "size": 3359263
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d31d276a5a9b8021d0809ec950149186",
+   "size": 3258175
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "53b799000aa221a9ec7c0bd4547dba08",
+   "size": 2821228
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/fuse/v009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e8f4304e4164df57c3f9e5a3c2535126",
+   "size": 2872999
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "bc691bf8af0738be093c46d8d39ff930",
+   "size": 851093
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "6c10fbcbe990f99685ab62f3c7839391",
+   "size": 673506
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "98a265edabd5cddd49654e87226d5391",
+   "size": 967398
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "7ba4389578744dd2ed4106e7a5426dae",
+   "size": 690028
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "3c6262bbcf3469553c060179869f8c01",
+   "size": 898485
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "67bc7a459b30d29d1c479c74b5a84a53",
+   "size": 623072
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "11884f632ad9ec8ee75d998a7ea48e5f",
+   "size": 1016525
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "5bcc5c18a70d2ea7f0bca498c1c3a4bf",
+   "size": 1441386
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "258a6ab002360cc215f2fe3d81bb3150",
+   "size": 853397
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/g009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d50dbef20e0f29baa78e18b69242573f",
+   "size": 567273
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look000.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e87f46ce15fb1df41c9e3fabbaf59bb0",
+   "size": 788059
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look001.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b18e1204b82e53822a73b2cbcc934e78",
+   "size": 785387
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look002.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "38bdf96f55ab763f78676a048176deef",
+   "size": 779152
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look003.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "61ab8a672f122bd7f23c99218a4adf22",
+   "size": 773903
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look004.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "7360f443fdc58f5c7f9fd2a6bd1be9d7",
+   "size": 767544
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look005.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "a04f6456209077d191f7c19951e0d06f",
+   "size": 767070
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look006.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4c150e63a146c167c4aec8fad68bfa2d",
+   "size": 766913
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look007.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "792b7e63ead2ca6f03d35d6f0b5c9d53",
+   "size": 761873
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look008.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2258b6fc5319ab7839f3c810fec4b898",
+   "size": 748590
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look009.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "ad8b1f8d8aaaa3a07cd11cd0c43fe1d8",
+   "size": 717312
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look010.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "16ceb7c45ec3fda370bfaf71fba77f59",
+   "size": 694783
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look011.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "a85d44161eed0d618af72795d88a2490",
+   "size": 688216
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look012.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "79e97a27487ad4d3bd00bcc2636710b4",
+   "size": 684843
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look013.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d6edcdd33ba28ce2d67f726b8a2525b9",
+   "size": 688044
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look014.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2b79b95b0136594e14239f91e7738dc2",
+   "size": 699011
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look015.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "20efe7b9211e7633b5f7ab9cd44b7c15",
+   "size": 711476
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look016.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "540b8f29e36e2f8e3ac9bed16d22720a",
+   "size": 725870
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look017.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b75de0a38bed16be949c4ff72b1ca9ad",
+   "size": 735624
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look018.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "878dba74de9adb4f0884805b4c488256",
+   "size": 741111
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look019.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "c08e4648b69dcb14138408eed18b5dbe",
+   "size": 743427
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look020.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "9dcb4cda7810a2ce5df78c306c261f78",
+   "size": 757789
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look021.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "29e87469d6e004ea47d9cf6ff3f4bde0",
+   "size": 774809
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look022.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "84f465401ae7e87c03f1ee58cf066dfe",
+   "size": 782292
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/look023.jpg": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "57bcf776d5d81220cfc1281a07d6c408",
+   "size": 787926
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "be7584e9b51aa65b8124079369623590",
+   "size": 3202640
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "cc0664925aed878daaf5f4dbbef54c61",
+   "size": 3165248
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "4a756f04770ab3c8e0054b793a032dff",
+   "size": 3103721
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "58f67fd4005fec656071d71a81ea50c9",
+   "size": 3275465
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "2fc7a8b4aefdc3b28454d4a663f59a9d",
+   "size": 3288708
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "67e0918ce9289e28bfec479225377a9c",
+   "size": 2986936
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "8cb680775554c6e4a1669fdb5d02d004",
+   "size": 3359263
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "d31d276a5a9b8021d0809ec950149186",
+   "size": 3258175
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "53b799000aa221a9ec7c0bd4547dba08",
+   "size": 2821228
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/painted/v009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "e8f4304e4164df57c3f9e5a3c2535126",
+   "size": 2872999
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v000.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "7debed58a3691473fe7bb06e689ffc5f",
+   "size": 2182337
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v001.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "3806fe7461e2970ca0c07d1fee993d60",
+   "size": 2454655
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v002.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b8c4e91eb131c62802eab371b4f83115",
+   "size": 2012157
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v003.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "3db1feed9d4f224b298d7a25b3705b45",
+   "size": 2318832
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v004.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "868a3b4f308f3dc46011ae514d82b0e5",
+   "size": 2544677
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v005.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "604472177ccef60245379f64b6bc17d8",
+   "size": 2334280
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v006.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "a1ec9538bedc136e799da1eeb60eda39",
+   "size": 2458572
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v007.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "b308f4c63b744e504b606b52c2556fc1",
+   "size": 2472865
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v008.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "77ef6224de219f9cb17925cd5e3d8c88",
+   "size": 2988733
+  },
+  "godot/assets/concept/scenes/angles/v5_dambrosios_formal/v009.png": {
+   "at": "2026-12-24T23:11:07+00:00",
+   "md5": "945ff8a8eb50fc83c5d94fbe7dc66cbe",
+   "size": 2100102
+  },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v000.back.png": {
    "at": "2026-12-24T22:50:39+00:00",
    "md5": "d060bdf570fa07124bf53b378ca4c7d4",
