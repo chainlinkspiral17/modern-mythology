@@ -9,16 +9,20 @@ extends Node
 const DEEP := """
 shader_type spatial;
 render_mode unshaded, depth_test_disabled, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float reach = 50.0;      // how far the distances go: 50 m in a room, hundreds outdoors
 uniform sampler2D dep : hint_depth_texture, filter_nearest, repeat_disable;
 void vertex() { POSITION = vec4(VERTEX.xy, 1.0, 1.0); }
 void fragment() {
 	float d = texture(dep, SCREEN_UV).r;
 	vec4 v = INV_PROJECTION_MATRIX * vec4(vec3(SCREEN_UV, d) * 2.0 - 1.0, 1.0);
 	// three digits of 96 steps, kept out of the darks, where the renderer bends them
-	float k = clamp(-v.z / v.w, 0.0, 50.0) / 50.0 * 884735.0;
+	float k = clamp(-v.z / v.w, 0.0, reach) / reach * 884735.0;
 	ALBEDO = (64.0 + 2.0 * vec3(floor(k / 9216.0), floor(mod(k, 9216.0) / 96.0), floor(mod(k, 96.0)))) / 255.0;
 }
 """
+
+
+var _reach := 50.0
 
 
 func _ready() -> void:
@@ -27,6 +31,7 @@ func _ready() -> void:
 	for i in ua.size() - 1:
 		if ua[i].begins_with("--"):
 			args[ua[i].trim_prefix("--")] = ua[i + 1]
+	_reach = float(args.get("reach", "50"))
 	add_to_group("trip_local")
 	if args.has("stage"):
 		await _stage(args)
@@ -49,10 +54,19 @@ func _ready() -> void:
 	if args.has("add"):                       # things the set lacks and the painting has
 		_shapes(String(args["add"]), vp)
 	var cam: Camera3D = bg.call("get_camera")
+	cam.far = maxf(cam.far, _reach * 1.25)
+	if args.has("drop"):                      # things of the set that this place is painted without
+		for pat: String in String(args["drop"]).split(",", false):
+			for it: Node in vp.find_children(pat, "Node3D", true, false):
+				(it as Node3D).visible = false
 	var plain := Environment.new()
 	plain.background_mode = Environment.BG_COLOR
 	plain.background_color = Color.BLACK
 	var quad := _deep_quad(cam)
+	if args.has("mesh"):                      # the set's own shape, for paint_set.py
+		_dump(vp, String(args["mesh"]))
+		get_tree().quit(0)
+		return
 	if args.has("at"):                        # named angles instead of a walk: "x,y,z,pitch,yaw,fov; …"
 		if args.has("size"):                   # the picture is this big whatever the window is
 			(vp.get_parent() as SubViewportContainer).stretch = false
@@ -177,6 +191,7 @@ func _deep_quad(cam: Camera3D) -> MeshInstance3D:
 	var m := ShaderMaterial.new()
 	m.shader = Shader.new()
 	m.shader.code = DEEP
+	m.set_shader_parameter("reach", _reach)
 	m.render_priority = 127
 	quad.material_override = m
 	quad.visible = false
@@ -196,7 +211,7 @@ func _stage(args: Dictionary) -> void:
 	add_child(vp)
 	var cam := Camera3D.new()
 	cam.near = 0.05
-	cam.far = 400.0
+	cam.far = maxf(400.0, _reach * 1.25)
 	vp.add_child(cam)
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
@@ -212,6 +227,12 @@ func _stage(args: Dictionary) -> void:
 	vp.add_child(sun)
 	_shapes(String(args["stage"]), vp)
 	cam.current = true
+	if args.has("mesh"):
+		for i in 5:
+			await get_tree().process_frame
+		_dump(vp, String(args["mesh"]))
+		get_tree().quit(0)
+		return
 	var plain := Environment.new()
 	plain.background_mode = Environment.BG_COLOR
 	plain.background_color = Color.BLACK
@@ -265,3 +286,85 @@ func _shapes(path: String, into: Node) -> void:
 		mi.material_override = mat
 		mi.transform = Transform3D(Basis.from_euler(Vector3(deg_to_rad(it[8]), deg_to_rad(it[7]), deg_to_rad(it[9]))).scaled_local(s), Vector3(it[1], it[2], it[3]))
 		into.add_child(mi)
+
+
+## Every solid triangle of the set where it stands, and its glass apart. FILE.json says what they are
+## (name, triangles, colour, "glass", "both" sides seen), FILE.bin holds nine f32 a triangle.
+func _dump(root: Node, path: String) -> void:
+	var what: Array = []
+	var out := FileAccess.open(path + ".bin", FileAccess.WRITE)
+	for n: Node in root.find_children("*", "GeometryInstance3D", true, false):
+		var g := n as GeometryInstance3D
+		if not g.is_visible_in_tree() or g.transparency > 0.95:
+			continue
+		var mesh: Mesh = null
+		var places: Array[Transform3D] = []
+		if g is MeshInstance3D:
+			mesh = (g as MeshInstance3D).mesh
+			places = [g.global_transform]
+		elif g is MultiMeshInstance3D and (g as MultiMeshInstance3D).multimesh != null:
+			var mm := (g as MultiMeshInstance3D).multimesh
+			mesh = mm.mesh
+			for i in (mm.instance_count if mm.visible_instance_count < 0 else mm.visible_instance_count):
+				places.append(g.global_transform * mm.get_instance_transform(i))
+		if mesh == null or g.extra_cull_margin > 10000.0:
+			continue
+		for i in mesh.get_surface_count():
+			var m: Material = g.material_override
+			if m == null and g is MeshInstance3D:
+				m = (g as MeshInstance3D).get_active_material(i)
+			elif m == null:
+				m = mesh.surface_get_material(i)
+			var kind := "solid"
+			var col := Color(0.5, 0.5, 0.5)
+			var both := false
+			if m is BaseMaterial3D:
+				var b := m as BaseMaterial3D
+				col = b.albedo_color
+				both = b.cull_mode == BaseMaterial3D.CULL_DISABLED
+				if b.blend_mode != BaseMaterial3D.BLEND_MODE_MIX or b.no_depth_test:
+					continue
+				if b.transparency == BaseMaterial3D.TRANSPARENCY_ALPHA:
+					kind = "glass"
+			elif m is ShaderMaterial and (m as ShaderMaterial).shader != null:
+				var code := (m as ShaderMaterial).shader.code
+				both = code.contains("cull_disabled")
+				if code.contains("blend_add") or code.contains("depth_draw_never") or code.contains("depth_test_disabled") or code.contains("POSITION ="):
+					continue
+				if code.contains("ALPHA =") and not code.contains("ALPHA_SCISSOR") and not code.contains("discard"):
+					kind = "glass"
+			var a := mesh.surface_get_arrays(i)
+			if a.is_empty() or a[Mesh.ARRAY_VERTEX] == null or (mesh is ArrayMesh and (mesh as ArrayMesh).surface_get_primitive_type(i) != Mesh.PRIMITIVE_TRIANGLES):
+				continue
+			var v: PackedVector3Array = a[Mesh.ARRAY_VERTEX]
+			var ix: PackedInt32Array = a[Mesh.ARRAY_INDEX] if a[Mesh.ARRAY_INDEX] != null else PackedInt32Array(range(v.size()))
+			for t: Transform3D in places:
+				var w := t * v
+				var f := PackedVector3Array()
+				f.resize(ix.size())
+				var turned := t.basis.determinant() < 0.0
+				for k in ix.size():
+					f[k] = w[ix[k]]
+				if turned:
+					for k in range(0, ix.size() - 2, 3):
+						var h := f[k + 1]
+						f[k + 1] = f[k + 2]
+						f[k + 2] = h
+				out.store_buffer(f.to_byte_array())
+				what.append({"name": String(root.get_path_to(g)), "tris": ix.size() / 3, "colour": [col.r, col.g, col.b], "kind": kind, "both": both})
+	out.close()
+	var j := FileAccess.open(path + ".json", FileAccess.WRITE)
+	j.store_string(JSON.stringify(what))
+	j.close()
+	# the pictures hanging there, for the look (J): where, how big, which way they face
+	var art: Array = []
+	for pv: Variant in (load("res://scripts/vn/HeroArt.gd") as GDScript).call("placements"):
+		var pic: Dictionary = pv
+		var t := (pic["quad"] as Node3D).global_transform
+		var b := t.basis.orthonormalized().get_rotation_quaternion()
+		var size: Vector2 = pic.get("size", Vector2.ONE)
+		art.append({"slug": pic.get("slug", ""), "stem": pic.get("stem", ""), "name": pic.get("name", ""), "inspect": pic.get("inspect", false), "at": [t.origin.x, t.origin.y, t.origin.z], "turn": [b.x, b.y, b.z, b.w], "size": [size.x, size.y]})
+	var h := FileAccess.open(path + ".art.json", FileAccess.WRITE)
+	h.store_string(JSON.stringify(art, "	"))
+	h.close()
+	print("[PlaceCapture] %d things" % what.size())

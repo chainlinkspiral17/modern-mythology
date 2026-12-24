@@ -122,7 +122,8 @@ const place = () => st.d && (st.d.places.find(p => p.id === st.id) || st.d.place
 const ticks = p => st.ticks[p.id] || (st.ticks[p.id] = new Set(first(p)));
 function first(p) {                                   // what to paint next: angle 1 alone, then the rest of the test, then everything
   if (!p.angles[0].painted) return [0];
-  const open = p.angles.filter(a => !a.painted || (a.check && !a.check.good)).map(a => a.k), test = open.filter(k => k < p.test);
+  // a painting that strays is not ticked again by itself: only you buy it twice
+  const open = p.angles.filter(a => !a.painted).map(a => a.k), test = open.filter(k => k < p.test);
   return test.length ? test : open;
 }
 function picture(src, alt) { const i = el('img', 'pic'); i.src = src; i.alt = alt; i.loading = 'lazy'; i.onclick = () => { $('zoom-img').src = src; $('zoom').showModal(); }; return i; }
@@ -141,7 +142,7 @@ function render() {
     const c = el('div', 'angle'), src = a.painted || a.ask || a.blocking; c.append(src ? picture(src, a.name) : el('div', 'none', 'press 1 to see this angle'));
     const bar = el('div', 'bar'), lab = el('label'), tick = el('input'); tick.type = 'checkbox'; tick.checked = t.has(a.k); tick.onchange = () => { tick.checked ? t.add(a.k) : t.delete(a.k); cost(); };
     lab.append(tick, document.createTextNode(` ${a.k + 1}. ${a.name}`)); const s = el('span', 'state', a.painted ? 'painted' : 'not painted');
-    if (a.check) { s.textContent = a.check.good ? 'matches' : 'strays: repaint'; s.className = 'state ' + (a.check.good ? 'good' : 'off'); s.title = `outlines kept ${Math.round(a.check.outlines * 100)}%, shifted ${a.check.shifted} px and put back, paint ${a.check.apart}/255 from its neighbors`; }
+    if (a.check) { s.textContent = a.check.good ? 'matches' : 'strays: you decide'; s.className = 'state ' + (a.check.good ? 'good' : 'off'); s.title = `outlines kept ${Math.round(a.check.outlines * 100)}%, shifted ${a.check.shifted} px and put back, paint ${a.check.apart}/255 from its neighbors`; }
     bar.append(lab, s); c.append(bar);
     c.ondragover = e => { e.preventDefault(); c.classList.add('drop'); }; c.ondragleave = () => c.classList.remove('drop');
     c.ondrop = async e => { e.preventDefault(); c.classList.remove('drop'); const f = e.dataTransfer.files[0]; if (!f) return; msg('Fitting your picture to the angle…'); try { const r = await api('POST', `/api/angles/take?place=${p.id}&k=${a.k}`, f, true); await load(); msg(r.says, 'ok'); } catch (x) { msg(x.message, 'err'); } };

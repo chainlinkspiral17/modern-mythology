@@ -7,6 +7,23 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Exteriors at full scale, draft 1 (2026-12-24)
+
+"think the backgrounds don't have enough reference, it's all just the building and immediate
+environs, needs to be proper scale of the whole exterior. and landscape" / "you can probably
+fudge the exteriors with facade/theme park scale of illusion, but it has to be just right." /
+"I would like to get as close to 360 degree coverage for the immediate exterior location."
+
+- Distances went to 50 m and the painter saw blank sky past 40. A plan now says how far
+  ("reach", 420 m outdoors), and the first image pales with distance, as air does.
+- tools/splat/land.py puts the country round a place: true size up to the fence, then fronts
+  in layers. In: the riverboat and Frasier's warehouse.
+- tools/splat/coverage.py turns the camera round at the plan's "stand" points and picks the
+  angles that leave least open: 16 a place, 94 % and 97 % of what stands within 30 m.
+- The outline check judges what stands within 40 m only, and is easier on railings and leaves.
+Next: the same for every other exterior; the painted sky in the set version; a pale
+riverbank light for the boat's far side.
+
 ## Hero Studio ANGLES, draft 2 (2026-12-23, night)
 
 Andy painted the first places. The diner's twelve angles came back as one room

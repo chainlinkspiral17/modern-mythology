@@ -107,8 +107,8 @@ def _work(what, place, req):
                     _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
                     note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
                     if not note["good"]:
-                        if note.get("elsewhere", 0) >= .15 or note["outlines"] <= .75: _say("The painter drew parts of angle %d in other places than the set has them. Paint from there would land on the wrong things." % (k + 1))
-                        raise RuntimeError("angle %d strays from the rest, so I stopped before buying more. Look at it, then paint it again." % (k + 1))
+                        if note.get("elsewhere", 0) >= .18 or note["outlines"] <= .70: _say("The painter drew parts of angle %d in other places than the set has them. Paint from there would land on the wrong things." % (k + 1))
+                        raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
         _say("Done.")

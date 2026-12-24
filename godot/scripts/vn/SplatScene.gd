@@ -162,7 +162,7 @@ func _walk_camera() -> void:
 	if camera == null:
 		camera = Camera3D.new()
 		camera.near = 0.08
-		camera.far = 80.0
+		camera.far = 520.0        # an exterior has its country round it
 		add_child(camera)
 
 

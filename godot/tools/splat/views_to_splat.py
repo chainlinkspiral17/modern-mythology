@@ -25,9 +25,9 @@ def main():
     views = [dict(v, dir=d, late=i) for i, d in enumerate([a.views] + ([a.fill] if a.fill else [])) for f in sorted(glob.glob(d + '/views*.json')) for v in json.load(open(f))]
     stops = np.array([v['pos'] for v in views]); P, C, N, Q, F, L = [], [], [], [], [], []
     for v in views:
-        rgb = cv2.imread('%s/v%03d.png' % (v['dir'], v['k'])); d = cv2.imread('%s/d%03d.png' % (v['dir'], v['k']))
+        rgb = cv2.imread('%s/v%03d.png' % (v['dir'], v['k'])); d = cv2.imread('%s/d%03d.png' % (v['dir'], v['k'])); f = v['dir'] + '/reach.txt'; reach = float(open(f).read()) if os.path.exists(f) else 50.
         if rgb is None or d is None: continue
-        rgb = rgb[..., ::-1]; g_ = np.clip(np.round((d[..., ::-1].astype(np.float32) - 64) / 2), 0, 95); z = (g_ @ np.array([9216, 96, 1], np.float32)) * 50 / 884735
+        rgb = rgb[..., ::-1]; g_ = np.clip(np.round((d[..., ::-1].astype(np.float32) - 64) / 2), 0, 95); z = (g_ @ np.array([9216, 96, 1], np.float32)) * reach / 884735
         h, w = z.shape; ty = np.tan(np.radians(v['fov']) / 2); tx = ty * w / h
         if v['keep'] == 0: tx = np.tan(np.radians(v['fov']) / 2); ty = tx * h / w
         X, Y = np.meshgrid(((np.arange(w) + .5) / w * 2 - 1) * tx, (1 - (np.arange(h) + .5) / h * 2) * ty)
@@ -36,13 +36,19 @@ def main():
         n = np.cross(gx, gy); ln = np.linalg.norm(n, axis=-1, keepdims=True); n = n / np.maximum(ln, 1e-12)
         face = -(n * p).sum(-1) / np.maximum(np.linalg.norm(p, axis=-1), 1e-6)
         # the sky, and the dark behind a door: a painted shell all round, just past everything else
-        sky = z > 49.5; r = np.linalg.norm(p, axis=-1, keepdims=True); shell = p / np.maximum(r, 1e-6) * (a.far + 8); p = np.where(sky[..., None], shell, p); n = np.where(sky[..., None], -shell / (a.far + 8), n); face = np.where(sky, 1, face); ln = np.where(sky[..., None], 1, ln); z = np.where(sky, -shell[..., 2], z)
+        sky = z > .98 * reach; r = np.linalg.norm(p, axis=-1, keepdims=True); shell = p / np.maximum(r, 1e-6) * (a.far + 8); p = np.where(sky[..., None], shell, p); n = np.where(sky[..., None], -shell / (a.far + 8), n); face = np.where(sky, 1, face); ln = np.where(sky[..., None], 1, ln); z = np.where(sky, -shell[..., 2], z)
         # not across an edge: there the slope is a lie
-        jump = np.maximum(np.abs(gx[..., 2]), np.abs(gy[..., 2])); ok = (z > .15) & ((z < a.far) | sky) & (face > .10) & (jump < .02 + .10 * z) & (ln[..., 0] > 0); ok[:2] = ok[-2:] = False; ok[:, :2] = ok[:, -2:] = False
+        jump = np.maximum(np.abs(gx[..., 2]), np.abs(gy[..., 2]))
+        # landscape is a front that faces us: flat ground running off to the horizon would be all edge otherwise
+        w_ = 1 / np.maximum(z, .05); bend_ = np.zeros_like(w_); bend_[:, 1:-1] = np.abs(w_[:, 2:] + w_[:, :-2] - 2 * w_[:, 1:-1]); bend_[1:-1] = np.maximum(bend_[1:-1], np.abs(w_[2:] + w_[:-2] - 2 * w_[1:-1])); out = (z > 30) & ~sky
+        jump = np.where(out & (bend_ * z < .02), 0, jump); n = np.where(out[..., None], -p / np.maximum(r, 1e-6), n); face = np.where(out, 1, face)
+        ok = (z > .15) & ((z < a.far) | sky) & (face > .10) & (jump < .02 + .10 * z) & (ln[..., 0] > 0); ok[:2] = ok[-2:] = False; ok[:, :2] = ok[:, -2:] = False
         c, s = np.cos(v['rot'][1]), np.sin(v['rot'][1]); cp, sp = np.cos(v['rot'][0]), np.sin(v['rot'][0])
         R = np.array([[c, 0, s], [0, 1, 0], [-s, 0, c]]) @ np.array([[1, 0, 0], [0, cp, -sp], [0, sp, cp]])
         P.append((p[ok] @ R.T + v['pos']).astype('f')); N.append((n[ok] @ R.T).astype('f')); C.append(rgb[ok]); Q.append((z[ok] / np.maximum(face[ok], .2)).astype('f')); bend = np.minimum((n[2:, 1:-1] * n[:-2, 1:-1]).sum(-1), (n[1:-1, 2:] * n[1:-1, :-2]).sum(-1)); flat = jump < .02 + .10 * z; flat[1:-1, 1:-1] &= bend > .85; rim = cv2.distanceTransform(flat.astype(np.uint8), cv2.DIST_L2, 5); wide = np.maximum(face, .3) ** -.75; wide = np.clip(rim / 1.45, 1, wide); F.append((z * 2 * ty / h * wide)[ok].astype('f')); L.append(np.full(ok.sum(), v["late"], np.uint8))      # no big splat hangs over an edge
     P, N, C, Q, F, L = map(np.concatenate, (P, N, C, Q, F, L)); print('%d views, %.1f M pixels' % (len(views), len(P) / 1e6))
+    # what lies past 45 m is drawn in towards us, in its own direction and order: places keep to 90 m, so the near things keep their fine steps
+    mid = stops.mean(0); v = P - mid; r = np.linalg.norm(v, axis=1, keepdims=True); pull = np.where(r > 45, (45 + 45 * (1 - 45 / np.maximum(r, 45))) / np.maximum(r, 1e-6), 1).astype('f'); P = (mid + v * pull).astype('f'); F = F * pull[:, 0]
     # a splat is as big as the pixel that saw it was wide out there; the finest sighting of a patch wins,
     # and a coarser one only comes in where no finer one lies
     lev = np.clip(np.ceil(np.log2(np.maximum(F * 1.45, a.min) / a.min) * 2), 0, 14).astype(np.int8); side = ((N > .5) @ [1, 2, 4] + (N < -.5) @ [8, 16, 32]).astype(np.int64)
