@@ -226,6 +226,11 @@ func _stage(args: Dictionary) -> void:
 	sun.light_energy = 0.75
 	vp.add_child(sun)
 	_shapes(String(args["stage"]), vp)
+	for pat: String in String(args.get("drop", "")).split(",", false):
+		for it: Node in vp.find_children(pat, "Node3D", true, false):
+			(it as Node3D).visible = false
+	if args.has("add"):                       # the country round it (land.py)
+		_shapes(String(args["add"]), vp)
 	cam.current = true
 	if args.has("mesh"):
 		for i in 5:

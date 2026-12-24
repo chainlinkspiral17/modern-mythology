@@ -20,7 +20,7 @@ def main():
     for s in st:
         for p in (-.55, -.05, .5):
             for i in range(8 if p else 12): pool.append([*s, p, round(-math.pi + 2 * math.pi * (i + .5 * (p > 0)) / 8, 3), 68])
-    parts = 4; jobs = []
+    parts = a.parts; jobs = []
     for k in range(parts):
         d = '%s/p%d' % (a.out, k); os.makedirs(d, exist_ok=True); open(d + '/reach.txt', 'w').write(str(reach))
         if a.pool: jobs.append(subprocess.Popen(['xvfb-run', '-a', '-s', '-screen 0 512x288x24', a.godot, '--path', t.GODOT, '--rendering-driver', 'opengl3', '--audio-driver', 'Dummy', '--resolution', size, 'res://tools/splat/PlaceCapture.tscn', '--'] + t.where(plan, a) + ['--out', d, '--paint', '0', '--size', size, '--reach', str(reach), '--at', ';'.join(','.join('%.4f' % x for x in c) for c in pool[k::parts])], env=dict(os.environ, MM_NO_POST='1'), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))

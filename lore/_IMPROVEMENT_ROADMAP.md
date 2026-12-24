@@ -7,6 +7,16 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Exteriors at full scale, batch 1 of the rest (2026-12-24)
+
+Meadowlark Circle, the New Auburn lot, the Pit Stop's back lot, the
+Gallatin water tower, the Glass House, the Whataburger and Avenida Sin
+Nombre now stand in their whole country (tools/splat/land_b.py), 14 to 16
+angles each. The avenue's and the Whataburger's old angles keep their
+places in the list, but the land shows in most of them, so paintings
+made before this are put aside as moved. Next: volumes 8 and 9, the rest
+of volume 5, then volumes 1 to 4.
+
 ## Exteriors at full scale, draft 1 (2026-12-24)
 
 "think the backgrounds don't have enough reference, it's all just the building and immediate
