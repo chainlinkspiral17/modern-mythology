@@ -548,6 +548,7 @@ LOOK_ELSE = "The LAST image is a sheet of swatches cut from a finished painting 
 ELSE = re.compile(r"painting(?: given)? (?:is|shows) (?:not of|of another|of an? |another|a (?:room|garage|classroom)|the (?:outside|store from outside|museum from outside|ruin next door|classroom across)|of the (?:riverbank|kitchen downstairs|comic shop))", re.I)      # plans whose drawing is of another room
 LOOK_REF = " The images between them are the same place already finished: use the same paint, colours, materials and light, with no variation. Take from them how things look, never which things are there: they were seen from other spots."
 LOOK_ROOM = "The other {images} the very same room, already finished, seen from {spots}. Whatever is in this view and in {them} is one and the same thing: give it the same pattern, colours, wood, cloth, trim, number of drawers and knobs, the same small things standing on it, and the same light, as if one camera had turned. Where a thing stands and how big it is comes from the first image alone; what the first image does not show stays out."
+LOOK_LIKE = "The other {images} the very same place, already finished, seen from {spots}. What stands in this view and in {them} is one and the same thing: give it the same build, colours, sign, lamps, lit windows, wear and light, as if the camera had flown there. Where a thing stands and how big it is comes from the first image alone; what the first image does not show stays out."
 LOOK_ONLY = "The other image is the same place already finished, looking another way: use the same hand, paint, colours, materials, light and depth of shadow, with no variation. Take from it how things look, never which things are there."
 CARRIED = "Parts of the first image are already finished paint: keep those exactly as they are, and continue the same paint over the pale parts, so that no seam shows.\n"
 
@@ -838,6 +839,11 @@ def reference(out, to, views, plan):
         worth, part = clear_part(full, S.z > .98 * S.reach); score = (share + .05 + (.02 if v['k'] == 0 else 0)) * worth
         if worth > .12 and (best is None or score > best[0]): best = (score, f, part, S.w, S.h)
     if best is None: return [], bool(away), 0.
+    named = [q for q in ('%s/painted/v%03d.png' % (out, k) for k in plan.get('like', {}).get(str(to), [])) if q in knows][:2]
+    if named:                                               # the plan says whose look this view takes: from high over the river no painted angle shares much, and the nearest one hardly shows the boat
+        fs = []
+        for i, q in enumerate(named): fs.append('%s/ask/v%03d.ref%s.png' % (out, to, '' if i == 0 else '2')); shutil.copy(q, fs[-1])
+        return fs, bool(away), float(np.any(list(knows.values()), axis=0).mean())
     allof = float(np.any(list(knows.values()), axis=0).mean())
     if room:                                                # whole pictures: what is in both views must be the same thing
         got = [best[1]]; rest = {q: float((m & ~knows[best[1]]).mean()) for q, m in knows.items() if q != best[1]}
@@ -902,7 +908,7 @@ def main():
     shared = [0.]                                              # how much of this view the finished angles have seen
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
         V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away, shared[0] = reference(a.out, a.to, views, plan) if a.to else ([], False, 0.); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
-        look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else LOOK_ROOM.format(images='image is' if len(ref) == 1 else 'images are', spots='another spot' if len(ref) == 1 else 'other spots', them='it' if len(ref) == 1 else 'them') if ref and is_room(plan) else LOOK_ONLY if ref else ''
+        look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else (LOOK_ROOM if is_room(plan) else LOOK_LIKE).format(images='image is' if len(ref) == 1 else 'images are', spots='another spot' if len(ref) == 1 else 'other spots', them='it' if len(ref) == 1 else 'them') if ref and (is_room(plan) or str(a.to) in plan.get('like', {})) else LOOK_ONLY if ref else ''
         return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ref + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views, plan=plan)
     elif a.do == 'words': w, r = asking(carry(a.out, a.to, views, plan=plan)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
