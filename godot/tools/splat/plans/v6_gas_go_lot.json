@@ -1,0 +1,307 @@
+{
+ "title": "The Gas & Go, the lot behind the car wash",
+ "order": 71.5,
+ "preset": "nexcorp_gas_go_handoff",
+ "set": "nexcorp_gas_go",
+ "far": 260,
+ "reach": 260,
+ "art": "assets/vn/plates/chapter_v6_ch02.jpg",
+ "test": 1,
+ "drop": [
+  "NexMan_*",
+  "Pickup_Bed_Manila_Envelope"
+ ],
+ "more": "The lot behind the car wash of a chain gas station in a planned Texas suburb, eleven minutes past three on a hot, bright Sunday in June. It is where the staff park; from the street and from the counter nobody sees it. Two vehicles stand side by side on the faded lines, noses to the north, their backs to the car wash: at the west, next to the store's wall, a big black pickup truck, dusty along the sills, with a white Louisiana plate under its tailgate; beside it a tall white work van with a dark blue band along each side and a ladder on its roof. Both are parked and empty to the eye, the pickup's glass dark. The surfaces: white painted boards over a navy foot on the store and on the car wash, a blue like a bruise, with a navy band under the roof; grey steel doors, meters, pipes, downspouts, lamps; sun-bleached grey asphalt with long cracks, oil stains and darker patches, a paler concrete pad under the parking lines, low concrete wheel stops; a board fence of dry brown wood; a white block pen with navy slat gates round two dumpsters; clipped hedges, live oaks. The sun stands high in the south-west: the car wash's back wall and a narrow strip at its foot lie in clear blue shade, everything farther out in hard white light with short dark shadows to the north-east. What lies round it: NORTH and NORTH-EAST, over the board fence, a planned street of tidy houses, one and two storeys, white and cream walls, brown and terracotta roofs, green lawns, live oaks; EAST, past the drive with its two vacuum posts, a low cream building with a red band and roll-up doors; SOUTH, in front of the store, a wide flat canopy with white and navy pumps on four islands, then a four-lane avenue with pink crepe myrtles on its median, low shops and another chain's red-fronted store across it; all the way round a soft line of woods under a wide, clean, pale blue sky. No palm trees anywhere. The farther off, the paler, softer and simpler. Nobody is in the picture. Signs, plates, labels and the band on the van carry colour and shape but no readable words and no numbers, and nothing gets a sign that has none in the first image. The painting is of an evening in another store: take its hand and its deep colour, but keep this place in full afternoon daylight.",
+ "stand": [
+  [
+   14.5,
+   1.6,
+   -7.0
+  ],
+  [
+   24.0,
+   1.6,
+   -7.5
+  ],
+  [
+   7.4,
+   1.6,
+   -8.2
+  ],
+  [
+   29.0,
+   1.7,
+   1.5
+  ]
+ ],
+ "angles": [
+  {
+   "name": "the lot, the pickup and the van",
+   "at": [
+    26.5,
+    3.0,
+    -10.6,
+    -0.1,
+    2.05,
+    62
+   ]
+  },
+  {
+   "name": "high over Gallatin: the pumps, the store, the car wash and the lot behind it",
+   "at": [
+    -3.0,
+    20.0,
+    31.0,
+    -0.42,
+    -0.42,
+    60
+   ]
+  },
+  {
+   "name": "the station from across Gallatin",
+   "at": [
+    -9.0,
+    2.6,
+    26.8,
+    -0.02,
+    -0.6,
+    64
+   ]
+  },
+  {
+   "name": "at the driver's window",
+   "at": [
+    7.05,
+    1.6,
+    -6.9,
+    -0.05,
+    3.3,
+    66
+   ]
+  },
+  {
+   "name": "the two noses and the car wash's back wall",
+   "at": [
+    15.0,
+    1.65,
+    -12.6,
+    -0.05,
+    2.8,
+    64
+   ]
+  },
+  {
+   "name": "the store's back door, the fence and the houses",
+   "at": [
+    16.0,
+    1.65,
+    -4.6,
+    -0.04,
+    1.22,
+    68
+   ]
+  },
+  {
+   "name": "the dumpsters and the houses over the fence",
+   "at": [
+    12.6,
+    1.65,
+    -7.2,
+    -0.03,
+    -0.75,
+    68
+   ]
+  },
+  {
+   "name": "the lane east of the lot",
+   "at": [
+    14.5,
+    1.65,
+    -5.0,
+    -0.04,
+    -1.75,
+    68
+   ]
+  },
+  {
+   "name": "round the end of the car wash",
+   "at": [
+    28.5,
+    1.9,
+    3.6,
+    -0.05,
+    1.05,
+    66
+   ]
+  },
+  {
+   "name": "the car wash's mouth and Gallatin",
+   "at": [
+    29.5,
+    1.8,
+    -6.5,
+    -0.03,
+    2.65,
+    68
+   ]
+  },
+  {
+   "name": "the tailgate, in the gap Skip sees through",
+   "at": [
+    6.35,
+    1.6,
+    2.0,
+    -0.12,
+    -0.95,
+    66
+   ]
+  },
+  {
+   "name": "down on the lot from the store's roof",
+   "at": [
+    6.7,
+    5.6,
+    -10.6,
+    -0.36,
+    -2.1,
+    74
+   ]
+  }
+ ],
+ "once": [
+  {
+   "what": "big black pickup truck, nose to the north, right beside the store's wall",
+   "box": [
+    7.35,
+    -0.02,
+    -4.3,
+    9.85,
+    1.9,
+    1.2
+   ]
+  },
+  {
+   "what": "tall white work van with a navy band and a ladder on its roof, nose to the north",
+   "box": [
+    10.1,
+    -0.02,
+    -4.27,
+    12.7,
+    2.55,
+    1.28
+   ]
+  },
+  {
+   "what": "white block pen with navy slat gates round two dumpsters",
+   "box": [
+    16.4,
+    0,
+    -14.5,
+    22.5,
+    1.97,
+    -10.4
+   ]
+  },
+  {
+   "what": "car wash: a long low tunnel, white boards over a navy foot, open at both ends with hanging cloth strips",
+   "box": [
+    6.5,
+    0,
+    2.0,
+    21.7,
+    4.4,
+    6.6
+   ]
+  },
+  {
+   "what": "flat canopy over the pumps, a navy band round its edge",
+   "box": [
+    -17.2,
+    3.9,
+    1.4,
+    4.2,
+    4.9,
+    10.7
+   ]
+  },
+  {
+   "what": "tall price sign on two posts, a navy box over a white one",
+   "box": [
+    -19.4,
+    0,
+    16.0,
+    -16.6,
+    6.8,
+    17.2
+   ]
+  },
+  {
+   "what": "two white and navy vacuum posts",
+   "box": [
+    31.9,
+    0,
+    4.0,
+    33.4,
+    2.6,
+    9.0
+   ]
+  },
+  {
+   "what": "stack of wooden pallets",
+   "box": [
+    8.2,
+    0,
+    -13.9,
+    9.6,
+    0.8,
+    -12.6
+   ]
+  },
+  {
+   "what": "red-fronted store across the avenue",
+   "box": [
+    -9.02,
+    -0.12,
+    35.28,
+    21.02,
+    7.32,
+    55.72
+   ]
+  }
+ ],
+ "look": [
+  [
+   24.5,
+   2.6,
+   -10.2,
+   -0.09,
+   2.02,
+   56
+  ],
+  [
+   23.0,
+   2.4,
+   -9.6,
+   -0.09,
+   1.98,
+   56
+  ],
+  [
+   21.4,
+   2.2,
+   -9.0,
+   -0.08,
+   1.93,
+   56
+  ],
+  [
+   25.6,
+   2.9,
+   -9.2,
+   -0.1,
+   1.95,
+   56
+  ]
+ ],
+ "inside": false
+}
