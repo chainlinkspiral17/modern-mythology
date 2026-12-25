@@ -1,0 +1,412 @@
+{
+ "title": "Cosmic Comics, outside",
+ "order": 69.5,
+ "glb": "cosmic_comics_outside",
+ "far": 420,
+ "reach": 420,
+ "art": "assets/vn/plates/chapter_v6_ch12.jpg",
+ "test": 1,
+ "more": "A small strip mall on a wide street in a planned Texas suburb, twenty-two minutes past three on a hot, bright Sunday in June: one long low flat-roofed building of tan and brown stucco, a shop to each bay between plain piers, with a wing at its east end that looks west over the shared parking lot. In its middle, wedged between a beauty supply shop and a hair salon, stands the comic shop: a brown-pink stucco front a little darker than its neighbours, a long pale yellow sign board with purple letters, a deep purple scalloped awning, a black-framed glass door, two windows with purple reveals. On the left window's glass a big faded figure is painted, an invented giant of this shop's own and like no known character: a tall violet helmet with two horns, a pale mauve face, blue shoulders, both arms raised, plain flat shapes that the sun has bleached. The only words anywhere are COSMIC COMICS on the yellow sign, SALLY BEAUTY in plain red letters on the white board to its left and GREAT CLIPS in plain navy letters on the white board to its right; every other sign board, poster and window carries plain blocks of colour, no letters and no numbers, and none of the three names stands on any other building. The surfaces: sun-bleached light grey asphalt with long tarred cracks, darker patches and a few oil stains, white stall lines a little worn, pale concrete walks and kerbs with a low planted edge, matte stucco with faint rain streaks, dusty shop glass that gives back the sky with the lit rooms dim behind it. The sun stands high in the south-west: hard light on the fronts, a strip of deep shade under each awning and cornice, short dark shadows toward the north-east, heat over the asphalt, a pale clear blue sky with a few small white clouds. Round about: a planted island with black two-headed lamp posts, a grass verge with live oaks and pink crepe myrtles, a wide grey street with yellow middle lines, a long low row of brick and stucco shops across it with terracotta, ochre and green awnings, wooden poles and thin wires, a side street with low brick houses under brown and terracotta roofs, more roofs and trees, a dark line of woods all round. Behind the strip a narrow service alley with steel doors, a bicycle rack and a board fence. The farther off, the paler, softer and simpler. No palm trees. The street is empty of moving cars. No people. The painting is of another place: take its hand and its grain, and keep this one in flat bright afternoon light. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and add nothing.",
+ "stand": [
+  [
+   -3,
+   1.55,
+   11
+  ],
+  [
+   9.5,
+   1.5,
+   13
+  ],
+  [
+   -18,
+   1.5,
+   25
+  ],
+  [
+   -14,
+   1.6,
+   -24.5
+  ]
+ ],
+ "angles": [
+  {
+   "name": "high over Linden: the strip and its lot",
+   "at": [
+    -27,
+    16,
+    44.5,
+    -0.38,
+    -0.52,
+    62
+   ]
+  },
+  {
+   "name": "high from the east end of the strip",
+   "at": [
+    27,
+    14,
+    44,
+    -0.33,
+    0.64,
+    62
+   ]
+  },
+  {
+   "name": "the shop from the lot's mouth on Linden",
+   "at": [
+    -2.8,
+    1.6,
+    27.6,
+    0.05,
+    -0.06,
+    56
+   ]
+  },
+  {
+   "name": "the strip over Linden, tree high",
+   "at": [
+    8,
+    6.2,
+    43.8,
+    -0.07,
+    0.2,
+    60
+   ]
+  },
+  {
+   "name": "the shop between its two neighbours",
+   "at": [
+    -6,
+    1.6,
+    14.5,
+    0.03,
+    -0.25,
+    70
+   ]
+  },
+  {
+   "name": "the shop front",
+   "at": [
+    0.3,
+    1.6,
+    7.2,
+    0.12,
+    0.03,
+    70
+   ]
+  },
+  {
+   "name": "the painted window",
+   "at": [
+    -3.0,
+    1.6,
+    2.7,
+    0.0,
+    0.05,
+    62
+   ]
+  },
+  {
+   "name": "along the walk to the east",
+   "at": [
+    -9.6,
+    1.6,
+    1.5,
+    -0.02,
+    -1.36,
+    70
+   ]
+  },
+  {
+   "name": "along the walk to the west",
+   "at": [
+    12.0,
+    1.6,
+    1.7,
+    -0.02,
+    1.36,
+    70
+   ]
+  },
+  {
+   "name": "out over the lot from the shop's door",
+   "at": [
+    0.6,
+    1.6,
+    1.6,
+    -0.03,
+    3.1,
+    74
+   ]
+  },
+  {
+   "name": "the east wing and the cafe tables",
+   "at": [
+    11.5,
+    1.6,
+    13.4,
+    0.02,
+    -1.42,
+    70
+   ]
+  },
+  {
+   "name": "the west end, the side street and the houses",
+   "at": [
+    -25.5,
+    1.7,
+    13.0,
+    -0.01,
+    1.75,
+    70
+   ]
+  },
+  {
+   "name": "across Linden to the shops, from the lot's mouth",
+   "at": [
+    0.6,
+    1.6,
+    28.6,
+    0.0,
+    3.0,
+    70
+   ]
+  },
+  {
+   "name": "the back door and the rack in the alley",
+   "at": [
+    -4.2,
+    1.65,
+    -27.4,
+    -0.05,
+    -2.05,
+    70
+   ]
+  }
+ ],
+ "once": [
+  {
+   "what": "pale yellow sign board with the comic shop's name in purple letters",
+   "box": [
+    -3.95,
+    3.5,
+    0.18,
+    3.95,
+    4.6,
+    0.38
+   ]
+  },
+  {
+   "what": "long purple awning with a scalloped edge",
+   "box": [
+    -4.95,
+    2.4,
+    0.1,
+    4.95,
+    3.25,
+    1.45
+   ]
+  },
+  {
+   "what": "faded giant painted on the glass of the left window: violet horned helmet, mauve face, blue shoulders, both arms raised",
+   "box": [
+    -4.25,
+    0.78,
+    -0.1,
+    -1.75,
+    2.32,
+    -0.02
+   ]
+  },
+  {
+   "what": "black-framed glass door of the comic shop",
+   "box": [
+    -1.02,
+    -0.02,
+    -0.1,
+    1.02,
+    2.24,
+    0.12
+   ]
+  },
+  {
+   "what": "white sign board with SALLY BEAUTY in plain red letters",
+   "box": [
+    -13.9,
+    3.1,
+    0.1,
+    -6.3,
+    4.6,
+    0.4
+   ]
+  },
+  {
+   "what": "white sign board with GREAT CLIPS in plain navy letters",
+   "box": [
+    6.3,
+    3.1,
+    0.1,
+    13.9,
+    4.6,
+    0.4
+   ]
+  },
+  {
+   "what": "faded red four-door car, nose to the shops",
+   "box": [
+    -9.2,
+    -0.15,
+    3.7,
+    -7.0,
+    1.4,
+    8.6
+   ]
+  },
+  {
+   "what": "silver estate car, nose to the shops",
+   "box": [
+    4.3,
+    -0.15,
+    3.8,
+    6.5,
+    1.7,
+    8.7
+   ]
+  },
+  {
+   "what": "white four-door car in the second row",
+   "box": [
+    -6.5,
+    -0.15,
+    14.7,
+    -4.3,
+    1.4,
+    19.7
+   ]
+  },
+  {
+   "what": "dark grey four-door car in the second row",
+   "box": [
+    1.6,
+    -0.15,
+    14.6,
+    3.8,
+    1.4,
+    19.6
+   ]
+  },
+  {
+   "what": "tan pickup in the second row",
+   "box": [
+    9.6,
+    -0.15,
+    14.1,
+    12.0,
+    1.7,
+    19.9
+   ]
+  },
+  {
+   "what": "navy four-door car, nose to the shops",
+   "box": [
+    -17.3,
+    -0.15,
+    3.6,
+    -15.1,
+    1.4,
+    8.6
+   ]
+  },
+  {
+   "what": "teal scalloped awning over the cafe with two small round tables under it",
+   "box": [
+    24.9,
+    0,
+    11.4,
+    27.2,
+    3.5,
+    19.6
+   ]
+  },
+  {
+   "what": "grey steel block of letter boxes",
+   "box": [
+    22.4,
+    0,
+    2.0,
+    23.6,
+    1.6,
+    2.6
+   ]
+  },
+  {
+   "what": "purple steel door in the back wall",
+   "box": [
+    4.1,
+    -0.05,
+    -21.7,
+    5.5,
+    2.3,
+    -21.2
+   ]
+  },
+  {
+   "what": "bicycle rack of four steel hoops",
+   "box": [
+    0.9,
+    -0.1,
+    -22.6,
+    3.0,
+    0.9,
+    -21.8
+   ]
+  },
+  {
+   "what": "green dumpster in the alley behind the comic shop",
+   "box": [
+    7.1,
+    -0.1,
+    -24.0,
+    9.3,
+    1.45,
+    -21.9
+   ]
+  }
+ ],
+ "look": [
+  [
+   -6,
+   1.6,
+   14.5,
+   0.03,
+   -0.25,
+   56
+  ],
+  [
+   -5,
+   1.62,
+   13.2,
+   0.04,
+   -0.22,
+   56
+  ],
+  [
+   -7,
+   1.6,
+   15.2,
+   0.03,
+   -0.3,
+   56
+  ],
+  [
+   -4.4,
+   1.58,
+   14.8,
+   0.03,
+   -0.2,
+   56
+  ]
+ ],
+ "inside": false
+}
