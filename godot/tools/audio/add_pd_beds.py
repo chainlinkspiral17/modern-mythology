@@ -4,7 +4,8 @@
 (2026-12-18) The user: "More music in the folder." Pass 756 filled the catalog tracks that had no audio; 102
 scenes were still SILENT (no catalog track names them at all, so the MusicDirector's chapter queue has nothing to
 play). A BED is a placement in resources/music/pd_cc_placements.json that carries `catalog_new`
-({vol, title, desc, chapters}): one file from the Drive's PD/CC folder for a group of silent scenes. This script
+({vol, title, desc, chapters, chars?}): one file from the Drive's PD/CC folder for a group of silent scenes, or
+(2026-12-25, SCUMM and Por Puesto) a character's theme: `chars` names them and `chapters` stays empty. This script
 writes (or updates) its catalog entry in resources/music_catalog.json — the JSON is the source of truth and is
 only ever written by tools — and music_pd_pull.py brings the file to its `src` like any other placement.
 
@@ -47,7 +48,7 @@ def entry_for(p):
         "composer": p.get("artist") or "—",
         "desc": new["desc"],
         "unlock": {"type": "heard"},
-        "chars": [],
+        "chars": list(new.get("chars") or []),
         "chapters": list(new["chapters"]),
         "pd_bed": True,
     }

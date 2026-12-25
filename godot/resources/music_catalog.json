@@ -7906,5 +7906,1558 @@
    "vol7_ch7_six_oclock"
   ],
   "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_small_wood",
+  "vol": 8,
+  "title": "Small Wood · The Missing Link",
+  "src": "assets/audio/bgm/vol8_pd_small_wood.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "The diner on Front Street, and the room above it that Doll Pruitt kept empty for eight years until a boy came in out of the rain “in a coat too big for him in the arms.” Later it is Pearl at the end of the counter, doing the books “with her reading glasses on her head and the radio on low,” and three cases of ginger beer kept for a regular who is late.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch1_first_winter",
+   "vol8_ch1_second_year",
+   "vol8_ch1_fourth_year",
+   "vol8_ch1_eleventh_year",
+   "vol8_ch1_seventeenth_year",
+   "vol8_ch6_six_years",
+   "vol8_ch6_six_years_b",
+   "vol8_ch7_portraits_that_talk_back"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_the_coil",
+  "vol": 8,
+  "title": "The Coil",
+  "src": "assets/audio/bgm/vol8_pd_the_coil.mp3",
+  "composer": "The Rogue Sources",
+  "desc": "A tall bronze spiral in the side yard, “wound tight at the center and loosening outward like a fern that had decided against it.” On certain nights, with the wind out of the southwest, the breath in it turns into words, and the sculptor writes them in a ledger with the date, the hour and the direction of the wind.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch2_coil",
+   "vol8_ch2_coil_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_carried_up",
+  "vol": 8,
+  "title": "Carried Up the Hill",
+  "src": "assets/audio/bgm/vol8_pd_carried_up.mp3",
+  "composer": "Andy (to confirm)",
+  "desc": "The men of Small Wood carry the glass up the hill pane by pane on their backs, singing, “because there was nothing else to do with that much weight but sing.” Two of them are the Sorensen brothers, eight years after the night Lars Pruitt drowned, still telling each other “I told you so.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch3_glass_house",
+   "vol8_ch3_glass_house_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_sharp",
+  "vol": 8,
+  "title": "Sharp · Third Floor, Under Glass",
+  "src": "assets/audio/bgm/vol8_pd_sharp.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "Jay Rose’s booth at the top of Sharp, “under a glass ceiling that showed the stars over the bay,” with two turntables and crates of records he had never seen and somehow knew every one of. He plays every Friday and Saturday, and the town dances “like people who had just been told they were allowed to.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch4_man_who_pays_for_plain",
+   "vol8_ch4_man_who_pays_for_plain_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_thirty_one_keys",
+  "vol": 8,
+  "title": "Thirty-One Keys",
+  "src": "assets/audio/bgm/vol8_pd_thirty_one_keys.mp3",
+  "composer": "Nickolai",
+  "desc": "Beatriz Ocampo keeps the glass house for a man who leaves her a ring of keys. She counts them, “because she was a housekeeper and that was what you did with keys,” and the thirty-first doesn’t fit anything. Eight years on she turns it in the light from the window and has a feeling that she knows who it is for.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch5_housekeeper",
+   "vol8_ch5_housekeeper_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_crab_claw_chaos",
+  "vol": 8,
+  "title": "Crab Claw Chaos · The Cabinet",
+  "src": "assets/audio/bgm/vol8_pd_crab_claw_chaos.mp3",
+  "composer": "Brevyn",
+  "desc": "Summer of the ninety-fifth year, a heat wave. Lars Pruitt goes headfirst into the dumpster behind the old fish market for a dollar and comes out with a cartridge: a crab “with its claws up in the air like a boxer.” In the arcade under Sharp, the cabinet is waiting for it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch8_dumpster",
+   "vol8_ch8_high_score",
+   "vol8_ch8_game",
+   "vol8_ch8_phone",
+   "vol8_ch8_insert_key"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_no_such_key",
+  "vol": 8,
+  "title": "A Key That Wasn’t There",
+  "src": "assets/audio/bgm/vol8_pd_no_such_key.mp3",
+  "composer": "Andy (to confirm)",
+  "desc": "Tomas Lund had the best voice in Small Wood until the new bell went into the chapel, in a key “that went between the keys like a draft goes between the boards of a floor.” His daughter Bea grows up in a house where a man hums under his breath at the sink “and then caught himself and stopped, every night, like somebody stepping back from the edge of a pier.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch9_girl_carried_through_the_chapel",
+   "vol8_ch9_girl_carried_through_the_chapel_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_made_woman",
+  "vol": 8,
+  "title": "The Made Woman",
+  "src": "assets/audio/bgm/vol8_pd_made_woman.wav",
+  "composer": "Andy (to confirm)",
+  "desc": "“He came back in the ninetieth year, and he had aged.” He brings Esther up the pier with him, and they have a week. “You get made,” she tells Beatriz over the onions, with the radio on. “Everybody gets made. Then you’re here, and it’s yours.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch10_made_woman",
+   "vol8_ch10_made_woman_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_ariaster",
+  "vol": 8,
+  "title": "Nine in the Morning, in the Fog",
+  "src": "assets/audio/bgm/vol8_pd_ariaster.mp3",
+  "composer": "Cvijaxo",
+  "desc": "A girl of seven, maybe eight, comes up the pier out of the fog “from the sea end, where nobody came from,” in a yellow raincoat with the sleeves rolled four times at the wrists. Arthur Finch has stood at that rail for seventy-some years of the town’s time, thinking about a girl in a yellow coat.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch11_ariaster",
+   "vol8_ch11_ariaster_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_whistle_at_six",
+  "vol": 8,
+  "title": "Ravensway · The Whistle at Six",
+  "src": "assets/audio/bgm/vol8_pd_whistle_at_six.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "The whistle comes up from the foundry “like something being pulled out of the ground by its root,” and every dog in Ravensway lies down. The men walk up the hill with their pails and stand at a locked gate. Gregor Halasz has worn the key on a bootlace for thirty-one years and never once put it in the lock, “because nobody had told him to.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch12_shift_change",
+   "vol8_ch12_shift_change_b",
+   "vol8_ch13_quiet_man",
+   "vol8_ch13_quiet_man_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_through_the_wall",
+  "vol": 8,
+  "title": "Lullabies Through the Wall",
+  "src": "assets/audio/bgm/vol8_pd_through_the_wall.mp3",
+  "composer": "Vlad Shegal",
+  "desc": "“Nobody in Ravensway sang except to babies, and there were almost no babies.” Margit Szabo learned her one tune through the plaster of the house next door, from a mother singing “in a low voice that came through the plaster as if through water,” and kept it in her mouth for years.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch14_lullabies",
+   "vol8_ch14_lullabies_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_first_snow",
+  "vol": 8,
+  "title": "Places Set for the Dead",
+  "src": "assets/audio/bgm/vol8_pd_first_snow.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "Hedda’s husband dies in the week of the first snow, “and the next evening at six he got up out of the ground behind the water tower and walked up the hill to the gate with the other men.” Every house keeps a plate for its own. On Cinder Row, Marta Kos doesn’t set one, and the whole town comes to stand in the snow under a window and sing.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch15_places_set_for_the_dead",
+   "vol8_ch15_places_set_for_the_dead_b",
+   "vol8_ch16_ilse",
+   "vol8_ch16_ilse_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_the_pour",
+  "vol": 8,
+  "title": "The Pour",
+  "src": "assets/audio/bgm/vol8_pd_the_pour.mp3",
+  "composer": "Graffiti Mechanism",
+  "desc": "Winter, 2027: a stick in a waxed paper sleeve on Ines Rocha’s desk. “I left people in it,” Dickens Dean says. “Without anything to do.” She goes in to mend it, and the river comes. One of the dead tells the rest: “We were called, the way the whistle called the dogs down, the way the river calls the rain.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch17_pour",
+   "vol8_ch17_pour_b",
+   "vol8_ch17_pour_c",
+   "vol8_ch18_last_ghost",
+   "vol8_ch18_last_ghost_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_her_actual_face",
+  "vol": 8,
+  "title": "Her Actual Face",
+  "src": "assets/audio/bgm/vol8_pd_her_actual_face.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "“When the river went down, the church had a new back wall.” Rosa Halasz goes up Cinder Hill alone with the baby tied to her front, because she has to see. The town has been raised on lullabies “to a girl who hadn’t come, and the girl had come, and had asked them to stop singing.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch19_her_actual_face",
+   "vol8_ch19_her_actual_face_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_the_count",
+  "vol": 8,
+  "title": "The Count",
+  "src": "assets/audio/bgm/vol8_pd_the_count.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "Lutz climbs the iron stair in the dark with a stub of chalk, sits on an upturned bucket and counts what is on the seven stacks. From the street below Rosa can only hum: “Two notes, the second lower. The way you’d say a number back.” But “a count has to be said twice by two,” and one morning Ilka comes up the stair.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch20_count",
+   "vol8_ch20_count_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_one_tree",
+  "vol": 8,
+  "title": "Larkspur Drive · The One Tree",
+  "src": "assets/audio/bgm/vol8_pd_one_tree.mp3",
+  "composer": "Nickolai",
+  "desc": "Htown, the summer Delia is eleven: a hundred and three degrees for thirty-one days, and her sister rides a bicycle in a circle around the only tree on Larkspur Drive “for all of them.” Years later, on a Sunday, Teo Ortega meets his cousin in the same yard and hates her “for about four minutes, which was how long it took her to show him the thing with the ants.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch21_one_tree",
+   "vol8_ch21_one_tree_b",
+   "vol8_ch28_niece",
+   "vol8_ch28_niece_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_freon",
+  "vol": 8,
+  "title": "Freon",
+  "src": "assets/audio/bgm/vol8_pd_freon.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "What Ray Moreau tells every apprentice: “you never win. You don’t fix heat. Nobody fixes heat. Heat is the house.” What you do is move it, for a while, from one room to another, “and stand in the doorway and feel the cold come out, and watch the face of the one you did it for.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch22_freon",
+   "vol8_ch22_freon_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_ten_past_one",
+  "vol": 8,
+  "title": "Booth Six · Ten Past One",
+  "src": "assets/audio/bgm/vol8_pd_ten_past_one.mp3",
+  "composer": "Fedorov Mark",
+  "desc": "“He came in at ten past one, every time, and sat in booth six, and ordered a water.” Esther works the overnight at the Whataburger on the feeder road, an orange A-frame in the dark, “the only lit thing for a mile in either direction except the freeway, like a boat.” You feed people. You don’t ask why they are awake.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch23_man_at_the_whataburger",
+   "vol8_ch23_man_at_the_whataburger_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_alvarado",
+  "vol": 8,
+  "title": "Alvarado Tire & Brake",
+  "src": "assets/audio/bgm/vol8_pd_alvarado.mp3",
+  "composer": "Hollywood Video Game Kill-bot",
+  "desc": "Joel Treviño can change a tire in four minutes and eleven seconds, with the impact gun screaming and the radio playing Selena. In the office behind the counter Ruth Moreau keeps the books for forty-one years, the last three with an arm that hums when you put your hand on it, “like a refrigerator, like something in the walls of a house at night.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch24_first_husband",
+   "vol8_ch24_first_husband_b",
+   "vol8_ch26_books_at_the_tire_shop",
+   "vol8_ch26_books_at_the_tire_shop_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_fourteen_months",
+  "vol": 8,
+  "title": "Fourteen Months",
+  "src": "assets/audio/bgm/vol8_pd_fourteen_months.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "The night her sister leaves, Delia is on the bathroom floor with her arm in the tub, trying to get a four-year-old to let go of a rubber duck. When Esther comes back she is standing in the kitchen doorway in a yellow raincoat, really wet, “in a city where it hadn’t rained in nine weeks.” Delia hits her. “Fourteen months.” “I know.” “You don’t know.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch25_door",
+   "vol8_ch25_door_b",
+   "vol8_ch27_visits",
+   "vol8_ch27_visits_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_place_at_the_table",
+  "vol": 8,
+  "title": "The Place at the Table",
+  "src": "assets/audio/bgm/vol8_pd_place_at_the_table.mp3",
+  "composer": "Yokandesh",
+  "desc": "At ninety-one Delia has “outlived everybody she’d ever argued with, which she said was the only way to win an argument in her family.” She still has the table set for six on Sundays. “Because I’m stubborn,” she says. “Because my mother was stubborn. Because I’m not done.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch29_place_at_the_table",
+   "vol8_ch29_place_at_the_table_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_index_everything",
+  "vol": 8,
+  "title": "Arcadeum · Index Everything",
+  "src": "assets/audio/bgm/vol8_pd_index_everything.mp3",
+  "composer": "Matt Builds Character",
+  "desc": "The Collector’s first memory is a man’s voice, tired, a little hoarse: “Index everything.” Then a door, and silence, and forty cabinets and a broom. It has catalogued them ever since, pushing a cart with a squeaking wheel, and what it cannot decide it files under UNRESOLVED.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch30_new_inquiry",
+   "vol8_ch30_new_inquiry_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_the_schism",
+  "vol": 8,
+  "title": "The Schism",
+  "src": "assets/audio/bgm/vol8_pd_the_schism.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "Ellery Voss comes out of an unfinished game called FERRY with seven lines, and for the first year she says them to everyone. “The river’s high tonight.” “Have you got the fare?” “Next.” Then the readers split over the Old Player in the farthest hall, and whether he is the Maker or a man at a game, and a wall goes up between them, built out of three hundred cabinets. “They called it the Partition.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch31_schism",
+   "vol8_ch31_schism_b",
+   "vol8_ch35_commentaries_on_the_last_game",
+   "vol8_ch35_i_the_text",
+   "vol8_ch35_ii_the_reading_of_the",
+   "vol8_ch35_iii_the_reading_of_the",
+   "vol8_ch35_iv_a_reading_by_number",
+   "vol8_ch35_v_a_reading_of_the",
+   "vol8_ch35_vi_an_unsigned_reading",
+   "vol8_ch35_vii_from_the_lectern"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_index_of_lives",
+  "vol": 8,
+  "title": "The Index of Lives",
+  "src": "assets/audio/bgm/vol8_pd_index_of_lives.mp3",
+  "composer": "Bordo",
+  "desc": "The Analyst has never left a question unanswered, which it would say was “not a virtue but a condition, like a limp.” The earliest entry it reads out is a club: “a woman in a booth above the floor with her hands on two turning records,” and music of the kind “that goes on under everything like a heart.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch32_index_of_lives",
+   "vol8_ch32_index_of_lives_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_one_point",
+  "vol": 8,
+  "title": "One Point",
+  "src": "assets/audio/bgm/vol8_pd_one_point.mp3",
+  "composer": "Evil Karma",
+  "desc": "The Old Player comes every day for a hundred years, and the Collector has a card for each: “Came. Played. Went.” The Dreamer sits on the floor beside his stool in the green light, listening to the bip. “There was a rhythm to it under the noise, like the beat in the music in the club in entry one, a heart.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch33_one_point",
+   "vol8_ch33_one_point_b",
+   "vol8_ch34_forty_one_seconds",
+   "vol8_ch34_forty_one_seconds_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_dreamer_kneels",
+  "vol": 8,
+  "title": "The Dreamer Kneels",
+  "src": "assets/audio/bgm/vol8_pd_dreamer_kneels.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "“It is sitting on a floor. That is the first thing.” There is green light, and a crab painted on a cabinet, and three words on the screen: THANK YOU FOR. Beside the cabinet there is a stool. “Nobody is on it. It doesn’t know who is supposed to be on it.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch36_dreamer_kneels",
+   "vol8_ch36_dreamer_kneels_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_the_letter",
+  "vol": 8,
+  "title": "The Letter",
+  "src": "assets/audio/bgm/vol8_pd_the_letter.mp3",
+  "composer": "Igor Leontyev",
+  "desc": "“Will you come with me?” she asks the Analyst, wiping her face with the heel of her hand. “Nobody had ever asked it to come anywhere.” It had been asked eleven hundred thousand questions. It goes with her to the first cabinet in the hall of unfinished games, the one with a beach in it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch37_letter",
+   "vol8_ch37_letter_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_goodbyes",
+  "vol": 8,
+  "title": "Goodbyes",
+  "src": "assets/audio/bgm/vol8_pd_goodbyes.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "Dusk on the pattern shop roof, “the time for windows”: Lutz counts the lit ones aloud and Ilka says them back. On Larkspur, Ruthie sets seven places now, “the way she always had,” and stands back and looks at the seventh one a long time, and leaves it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch38_goodbyes",
+   "vol8_ch38_goodbyes_b",
+   "vol8_ch38_goodbyes_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_mind_the_gulls",
+  "vol": 8,
+  "title": "Mind the Gulls",
+  "src": "assets/audio/bgm/vol8_pd_mind_the_gulls.mp3",
+  "composer": "Mystified",
+  "desc": "The coil has not stopped talking in nine years, every voice it ever caught, “like a radio left on in an empty house with the dial slipping.” Wren writes down all of it. Then one night, a child’s voice nobody knows: “Is this thing on?” And under it, because the seat was warm, the answer: “Yes. Come in. Mind the gulls.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol8_ch39_last_visit",
+   "vol8_ch39_last_visit_b",
+   "vol8_ch39_last_visit_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_aria_theme",
+  "vol": 8,
+  "title": "Aria · Yellow Raincoat",
+  "src": "assets/audio/bgm/vol8_pd_aria_theme.wav",
+  "composer": "Andy (to confirm)",
+  "desc": "A backpack with a cartoon cat on it, a blunt fringe with one stripe of blue in it, “done badly, at home, at the kitchen sink.” She walks “the way kids walk when they’ve decided to be brave: very upright, very fast, looking at everything.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "aria",
+   "the_kid"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_dickens_theme",
+  "vol": 8,
+  "title": "Dickens · A Bad Year",
+  "src": "assets/audio/bgm/vol8_pd_dickens_theme.wav",
+  "composer": "Andy (to confirm)",
+  "desc": "The boy over the diner, the quiet man on the steps of number two, the man in booth six with a water he doesn’t drink: three nameplates for one tired face. “I made this in a bad year,” he says.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "dickens",
+   "the_quiet_man",
+   "the_man"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_esther_theme",
+  "vol": 8,
+  "title": "Esther · Overnight",
+  "src": "assets/audio/bgm/vol8_pd_esther_theme.mp3",
+  "composer": "Cvijaxo",
+  "desc": "Her name tag says ESTHER in letters punched out with a label gun, “crooked, the T higher than the rest.” She likes the overnight. “Nobody else did. That was why she got it.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "esther"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_delia_theme",
+  "vol": 8,
+  "title": "Delia · Forks Straight",
+  "src": "assets/audio/bgm/vol8_pd_delia_theme.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "The sister who stays. She watched the bicycle go round from the front step at eleven, and she is still at the same table at ninety-one, “the bottom of the fork lined up with the bottom of the plate, and the plate one thumb from the edge.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "delia"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_arthur_theme",
+  "vol": 8,
+  "title": "Arthur Finch · Plain Wood",
+  "src": "assets/audio/bgm/vol8_pd_arthur_theme.wav",
+  "composer": "Andy (to confirm)",
+  "desc": "He stands at the end of the pier “with a piece of plain wood in each hand, the way he always was.” Out there it is twelve past three in the morning in the back office of the Driftwood Motel, “with the vacancy sign buzzing and a three-legged dog asleep on his foot.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "arthur"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_ray_ruth_theme",
+  "vol": 8,
+  "title": "Ray & Ruth · Moreau’s House",
+  "src": "assets/audio/bgm/vol8_pd_ray_ruth_theme.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "Ray sells cold for a living and comes home on the feeder road with the water up to the hubcaps. Ruth washes his shirts in a bucket in the bathtub and hangs them on the fence, and keeps the count of everything in a green ledger with twelve columns.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "ray",
+   "ruth"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_analyst_theme",
+  "vol": 8,
+  "title": "The Analyst · Observation",
+  "src": "assets/audio/bgm/vol8_pd_analyst_theme.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "It keeps every question it has ever been asked on a slip of paper in a long low drawer under the lectern, “and every slip had something written on the back.” The first thing it says to the Collector, after listening for six hours: “Observation: you do not know.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "the_analyst"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_collector_theme",
+  "vol": 8,
+  "title": "The Collector · Item One",
+  "src": "assets/audio/bgm/vol8_pd_collector_theme.mp3",
+  "composer": "Marsh Goblins",
+  "desc": "Tall, in a long gray coat, ink on its hands, the handle of a cart in one of them. Item one in the catalogue is the broom: “Broom, push, red, unintended.” It still has the card.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "the_collector"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_dreamer_theme",
+  "vol": 8,
+  "title": "The Dreamer · Another Ripple",
+  "src": "assets/audio/bgm/vol8_pd_dreamer_theme.wav",
+  "composer": "Andy (to confirm)",
+  "desc": "Its first memory is a beach at evening and a girl with her back turned, and the feeling of “standing behind someone you love, very close, and not being able to make them turn around.” The first thing it ever says is “another ripple in the deep stream.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "the_dreamer"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_wagner_theme",
+  "vol": 8,
+  "title": "Wagner & Pearl · The Dead Hour",
+  "src": "assets/audio/bgm/vol8_pd_wagner_theme.mp3",
+  "composer": "Zipp",
+  "desc": "Ten in the morning, three stools from the door, a skateboard on the stool beside him so nobody else could take it. “What do you have that’s like it?” “Nothing’s like it,” says Pearl. “That’s the point of it.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "wagner",
+   "pearl"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol8_pd_ilse_theme",
+  "vol": 8,
+  "title": "Ilse · Toes to the Wall",
+  "src": "assets/audio/bgm/vol8_pd_ilse_theme.mp3",
+  "composer": "Lezet",
+  "desc": "A pair of black leather shoes for a child of about six, “with a strap across each and a button, and the soles were hardly marked.” Marta keeps them on a shelf in her kitchen for years, “toes to the wall, with the straps tucked in.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "ilse"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_the_van",
+  "vol": 9,
+  "title": "Don Ezequiel’s Van",
+  "src": "assets/audio/bgm/vol9_pd_the_van.mp3",
+  "composer": "Fedorov Mark",
+  "desc": "“They say in Por Puesto that the city was not founded but filled, the way a van is filled, one fare at a time, and that it will not leave until the last seat is paid.” Three saints on the dashboard, and La Colectora in the door, singing the route as if the stops were the names of saints: Poblano, Mercado, Puente, Escalones, Cielo.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch1_seat_paid",
+   "vol9_ch2_six_bodies",
+   "vol9_ch12_accursed_fortnight",
+   "vol9_ch62_morning_after",
+   "vol9_ch62_morning_after_b",
+   "vol9_ch62_morning_after_c",
+   "vol9_ch63_next_payday",
+   "vol9_ch63_next_payday_b",
+   "vol9_ch63_next_payday_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_night_fares",
+  "vol": 9,
+  "title": "Three Tellings",
+  "src": "assets/audio/bgm/vol9_pd_night_fares.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "Three strangers get in at three different stops and tell La Colectora about the same place, and none of them had been asked. “We have carried ten thousand stories that way. Most of them were about money or love or the government, which in Por Puesto is one story told three ways.” By the sixth day the money runs out and the saints are facing each other, “as if conferring.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch22_three_tellings",
+   "vol9_ch22_three_tellings_b",
+   "vol9_ch22_three_tellings_c",
+   "vol9_ch32_middle_of_the_fortnight",
+   "vol9_ch32_middle_of_the_fortnight_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_cart_with_one_wheel",
+  "vol": 9,
+  "title": "What the Road Carries",
+  "src": "assets/audio/bgm/vol9_pd_cart_with_one_wheel.mp3",
+  "composer": "Steam Flow",
+  "desc": "Fever, and the van runs every route all night. “You think we are a van. We are a van. We are also older than that.” Before the vans there were buses, and before the buses trams, and before that “a cart with one wheel that squeaked in a key the city still sings in.” In the exercise book, very small: “the ice is melting.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch42_what_the_road_carries",
+   "vol9_ch42_what_the_road_carries_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_twenty_third_hook",
+  "vol": 9,
+  "title": "Twenty-Two",
+  "src": "assets/audio/bgm/vol9_pd_twenty_third_hook.mp3",
+  "composer": "Mystified",
+  "desc": "On the eve of a parade the masks come up out of the cellar under the cathedral, off their hooks one by one, in canvas bags “that smell of camphor and candle smoke.” The van has slept beside them for fifty years, and it counts. Twenty-two go up the ramp. There is a twenty-third hook.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch53_twenty_two",
+   "vol9_ch53_twenty_two_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_ribbon",
+  "vol": 9,
+  "title": "Ribbon",
+  "src": "assets/audio/bgm/vol9_pd_ribbon.mp3",
+  "composer": "Nickolai",
+  "desc": "The minister stands “behind a ribbon as wide as a bedsheet holding a pair of scissors as long as his forearm,” and the parade comes up the avenue toward him with all twenty-two masks in front, “the Tower made of cardboard and set alight on purpose, Death on stilts handing out sweets.” Far above it a bird thinks nothing about it at all, and sings.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch61_ribbon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_terminal_cielo",
+  "vol": 9,
+  "title": "Terminal Cielo",
+  "src": "assets/audio/bgm/vol9_pd_terminal_cielo.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "“We know what the dead weigh. They weigh something. Not much. The weight of a coat.” The six are in their seats and the last one is paid. At the top, “the saints faced forward. Don Ezequiel took his hands off the wheel, and closed his eyes, and slept.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch69_terminal_cielo",
+   "vol9_ch69_terminal_cielo_b",
+   "vol9_ch69_terminal_cielo_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_hand_in_the_dust",
+  "vol": 9,
+  "title": "The Hand in the Dust",
+  "src": "assets/audio/bgm/vol9_pd_hand_in_the_dust.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "Payday night in Poblano. Maribel holds the camera up to her mother’s piano, which nobody plays, “and depressed the shutter for as long as she could.” Under the stairs, in red light, the print comes up with something in it. She writes on the back in pencil: “Exposure: 4 min. Subject: unknown. Keeper.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch3_hand_in_the_dust",
+   "vol9_ch11_developer",
+   "vol9_ch11_developer_b",
+   "vol9_ch19_unfinished",
+   "vol9_ch19_unfinished_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_one_face",
+  "vol": 9,
+  "title": "The Book He Never Bound",
+  "src": "assets/audio/bgm/vol9_pd_one_face.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "The professor illuminates everybody’s books but one. “In the book,” he says at last, “that I never bound.” The accounts for the road are in it, and the last page was already written when they came to him: “It said: one face.” And in each new print, whatever walked through the piano picture is nearer.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch27_live_on_the_news",
+   "vol9_ch27_live_on_the_news_b",
+   "vol9_ch35_la_hondonada",
+   "vol9_ch35_la_hondonada_b",
+   "vol9_ch41_binder",
+   "vol9_ch48_receipts",
+   "vol9_ch48_receipts_b",
+   "vol9_ch48_receipts_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_first_parade",
+  "vol": 9,
+  "title": "The First Parade",
+  "src": "assets/audio/bgm/vol9_pd_first_parade.mp3",
+  "composer": "Cvijaxo",
+  "desc": "“In the beginning the valley was a lake, and the lake had no name, because there was no one to be thirsty for it.” Mark writes how the first parade began; days later Maribel stands on the TropiArepa roof with the shutter open “from the first drum to the fall of the ribbon.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch36_first_parade",
+   "vol9_ch36_first_parade_b",
+   "vol9_ch36_first_parade_c",
+   "vol9_ch59_open",
+   "vol9_ch59_open_b",
+   "vol9_ch59_open_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_the_window",
+  "vol": 9,
+  "title": "The Professor’s Window",
+  "src": "assets/audio/bgm/vol9_pd_the_window.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "“Exposure: none. For once she did not open the shutter. She only watched.” The van stops at the yellow door and Maribel gets in with a print on her knees. Upstairs Mark stands at the glass with his bag packed at his feet. “The house is very quiet now that everyone has gone.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch67_binding",
+   "vol9_ch67_binding_b",
+   "vol9_ch67_binding_c",
+   "vol9_ch70_seventh_fare",
+   "vol9_ch70_seventh_fare_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_low_nest",
+  "vol": 9,
+  "title": "Low Nest",
+  "src": "assets/audio/bgm/vol9_pd_low_nest.mp3",
+  "composer": "Cvijaxo",
+  "desc": "Gris is “four or so dozen days old and already off exploring the ground around her Mother’s Tree,” in a nest her mother built too low. Three branches up the Cantora sings the east wind every morning, and one night Gris reaches the top of the third step and holds it, and “the Cantora said nothing at all, which was praise.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch4_low_nest_1",
+   "vol9_ch4_low_nest_2",
+   "vol9_ch4_low_nest_3",
+   "vol9_ch4_low_nest_4",
+   "vol9_ch4_low_nest_5",
+   "vol9_ch4_low_nest_6",
+   "vol9_ch4_low_nest_7",
+   "vol9_ch14_glide_1",
+   "vol9_ch14_glide_2",
+   "vol9_ch14_glide_3",
+   "vol9_ch14_glide_4",
+   "vol9_ch14_glide_5",
+   "vol9_ch14_glide_6",
+   "vol9_ch14_glide_7",
+   "vol9_ch14_glide_8",
+   "vol9_ch14_glide_9",
+   "vol9_ch14_glide_10",
+   "vol9_ch14_glide_11",
+   "vol9_ch14_glide_12",
+   "vol9_ch14_glide_13",
+   "vol9_ch14_glide_14",
+   "vol9_ch14_glide_15",
+   "vol9_ch26_east_wind_1",
+   "vol9_ch26_east_wind_2",
+   "vol9_ch26_east_wind_3",
+   "vol9_ch26_east_wind_4",
+   "vol9_ch26_east_wind_5",
+   "vol9_ch26_east_wind_6",
+   "vol9_ch26_east_wind_7",
+   "vol9_ch26_east_wind_8",
+   "vol9_ch26_east_wind_9",
+   "vol9_ch26_east_wind_10",
+   "vol9_ch26_east_wind_11",
+   "vol9_ch26_east_wind_12",
+   "vol9_ch26_east_wind_13"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_tree_comes_down",
+  "vol": 9,
+  "title": "The Tree Comes Down",
+  "src": "assets/audio/bgm/vol9_pd_tree_comes_down.mp3",
+  "composer": "Steam Flow",
+  "desc": "“The machines came into the grove before light, yellow and patient, with the faces of old beetles.” Gris has eaten beetles. “She had never seen beetles that ate trees.” In the end she lands beside a boy with no legs at the end of the broken road. “It was the first thing she had ever chosen.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch33_tree_comes_down_1",
+   "vol9_ch33_tree_comes_down_2",
+   "vol9_ch33_tree_comes_down_3",
+   "vol9_ch33_tree_comes_down_4",
+   "vol9_ch33_tree_comes_down_5",
+   "vol9_ch33_tree_comes_down_6",
+   "vol9_ch33_tree_comes_down_7",
+   "vol9_ch33_tree_comes_down_8",
+   "vol9_ch33_tree_comes_down_9",
+   "vol9_ch33_tree_comes_down_10",
+   "vol9_ch33_tree_comes_down_11",
+   "vol9_ch33_tree_comes_down_12",
+   "vol9_ch33_tree_comes_down_13"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_what_a_bird_sees",
+  "vol": 9,
+  "title": "What a Bird Sees",
+  "src": "assets/audio/bgm/vol9_pd_what_a_bird_sees.mp3",
+  "composer": "Cvijaxo",
+  "desc": "“There is a color beyond violet that has no name in any human language, and a bird sees it as plainly as you see red.” Gris finds her sister in the Bird Seller’s cage, sees the whole city painted in it on parade night, and goes east on the roof rack of the van, “out over the water, east, into the wind.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch51_cage_1",
+   "vol9_ch51_cage_2",
+   "vol9_ch51_cage_3",
+   "vol9_ch51_cage_4",
+   "vol9_ch51_cage_5",
+   "vol9_ch51_cage_6",
+   "vol9_ch51_cage_7",
+   "vol9_ch51_cage_8",
+   "vol9_ch51_cage_9",
+   "vol9_ch51_cage_10",
+   "vol9_ch51_cage_11",
+   "vol9_ch51_cage_12",
+   "vol9_ch51_cage_13",
+   "vol9_ch51_cage_14",
+   "vol9_ch58_what_a_bird_sees_1",
+   "vol9_ch58_what_a_bird_sees_2",
+   "vol9_ch58_what_a_bird_sees_3",
+   "vol9_ch58_what_a_bird_sees_4",
+   "vol9_ch58_what_a_bird_sees_5",
+   "vol9_ch58_what_a_bird_sees_6",
+   "vol9_ch58_what_a_bird_sees_7",
+   "vol9_ch58_what_a_bird_sees_8",
+   "vol9_ch58_what_a_bird_sees_9",
+   "vol9_ch58_what_a_bird_sees_10",
+   "vol9_ch58_what_a_bird_sees_11",
+   "vol9_ch58_what_a_bird_sees_12",
+   "vol9_ch68_east_1",
+   "vol9_ch68_east_2",
+   "vol9_ch68_east_3",
+   "vol9_ch68_east_4",
+   "vol9_ch68_east_5",
+   "vol9_ch68_east_6",
+   "vol9_ch68_east_7",
+   "vol9_ch68_east_8",
+   "vol9_ch68_east_9",
+   "vol9_ch68_east_10",
+   "vol9_ch68_east_11",
+   "vol9_ch68_east_12"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_la_costilla",
+  "vol": 9,
+  "title": "La Costilla · The Crew",
+  "src": "assets/audio/bgm/vol9_pd_la_costilla.mp3",
+  "composer": "Nickolai",
+  "desc": "The long rib of concrete where the highway stops in the air “and simply forgets to continue.” Torso sleeps under it on his board, with Chispa and Lupe and Pelón and the Canary and the twins. “He has heard every word the city has for what he is and has decided none of them are his. What he is, is fast.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch5_wrapper",
+   "vol9_ch5_wrapper_b",
+   "vol9_ch13_thousand_steps",
+   "vol9_ch13_thousand_steps_b",
+   "vol9_ch13_thousand_steps_c",
+   "vol9_ch20_three_hustles_and_a_parrot",
+   "vol9_ch20_three_hustles_and_a_parrot_b",
+   "vol9_ch21_under_the_tongue",
+   "vol9_ch47_everybody_stays_awake",
+   "vol9_ch47_everybody_stays_awake_b",
+   "vol9_ch47_everybody_stays_awake_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_cemetery_of_elevators",
+  "vol": 9,
+  "title": "The Cemetery of Elevators",
+  "src": "assets/audio/bgm/vol9_pd_cemetery_of_elevators.mp3",
+  "composer": "Richard Wilmer",
+  "desc": "“The trucks came under La Costilla an hour before dawn on the seventh day, with their lights off.” Torso gets one of his crew out and hides in an elevator car on a scrap heap behind the stadium. “At midnight the car began to hum.” In the morning he goes up the fallen tree to the place where the road ends.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch30_barrier_line",
+   "vol9_ch34_cemetery_of_elevators",
+   "vol9_ch34_cemetery_of_elevators_b",
+   "vol9_ch40_high_place",
+   "vol9_ch40_high_place_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_leche_y_miel",
+  "vol": 9,
+  "title": "La Tierra de Leche y Miel",
+  "src": "assets/audio/bgm/vol9_pd_leche_y_miel.mp3",
+  "composer": "Yokandesh",
+  "desc": "On the first carton it was an arrow pointing off the cardboard into nothing, with a question mark. On the last map the gap is crossed out and the line goes straight on, off the edge of the paper “and then off the back too, onto his own wrist in gold paint.” Underneath, in capitals: “THIS WAY.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch55_la_tierra_de_leche_y",
+   "vol9_ch55_la_tierra_de_leche_y_b",
+   "vol9_ch55_la_tierra_de_leche_y_c",
+   "vol9_ch64_fare",
+   "vol9_ch64_fare_b",
+   "vol9_ch64_fare_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_delivery_log",
+  "vol": 9,
+  "title": "Delivery Log, Day 1",
+  "src": "assets/audio/bgm/vol9_pd_delivery_log.mp3",
+  "composer": "Yokandesh",
+  "desc": "“On payday the market woke up rich and went to bed poor, and in between it did everything it had been putting off for two weeks.” Stuttgart rides Farmacia Kalb’s parcels through it. Parcel 9, Clínica del Puente: “Label says 2 kg. Feels like more.” By evening there are sixty children in a queue, and none of them shouting.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch6_label_weight",
+   "vol9_ch10_queue"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_three_point_four",
+  "vol": 9,
+  "title": "3.4 kg. 3.4 kg.",
+  "src": "assets/audio/bgm/vol9_pd_three_point_four.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "He weighs the clinic’s parcels on his father’s sausage scale before he signs for them, and writes it down: “Both 2 kg on the label.” Dra. Benavides tells him what is in the children’s vitamins. Then the men in ironed white shirts are at the stand, and they have read the manifest. “Change the route,” he notes. “Tell Papa nothing, in a very honest voice.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch16_dr_r",
+   "vol9_ch16_dr_r_b",
+   "vol9_ch16_dr_r_c",
+   "vol9_ch23_reagent",
+   "vol9_ch23_reagent_b",
+   "vol9_ch29_los_planchados"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_nesting_dolls",
+  "vol": 9,
+  "title": "Nesting Dolls",
+  "src": "assets/audio/bgm/vol9_pd_nesting_dolls.mp3",
+  "composer": "Mystified",
+  "desc": "One doll inside another: the clinic, the pharmacy, the doctor, whoever is paying for the road. “Doll 3: who pays Vialsol.” It is worked out at a yellow door in Poblano, on “the thinnest day in Por Puesto,” and three mornings later every wall in the city has the names on it, and people are reading them “as if the wall were a hymn sheet.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch39_second_doll",
+   "vol9_ch39_second_doll_b",
+   "vol9_ch43_deepest_house_in_poblano",
+   "vol9_ch43_deepest_house_in_poblano_b",
+   "vol9_ch52_last_doll",
+   "vol9_ch52_last_doll_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_the_apron",
+  "vol": 9,
+  "title": "The Apron",
+  "src": "assets/audio/bgm/vol9_pd_the_apron.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "“The trouble with being a delivery boy in a city that wants you dead is that you have to keep making the deliveries.” On the day of the opening he borrows his father’s apron off the hook: “Condition: grease. Smell: onions, 1994 to present.” Then he stands up in front of the cameras and starts to talk, “slowly, very loud.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch49_last_delivery",
+   "vol9_ch49_last_delivery_b",
+   "vol9_ch49_last_delivery_c",
+   "vol9_ch56_apron",
+   "vol9_ch56_apron_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_ruta_99",
+  "vol": 9,
+  "title": "RUTA 99 · Rehearsal, After Close",
+  "src": "assets/audio/bgm/vol9_pd_ruta_99.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "“Eleven towns, fourteen days,” out of the back of TropiArepa in a bus called La Tia. Working titles: “Fourteen Days / Arepa Moon / Six Seats (no words yet) / That Song About Your Sister (rename).” Timtam writes the songs, “and the songs are not about anybody.” Then a boy with no legs hitches a ride on the bumper.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch7_grill",
+   "vol9_ch7_grill_b",
+   "vol9_ch15_bumper",
+   "vol9_ch15_bumper_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_bar_with_no_name",
+  "vol": 9,
+  "title": "The Bar With No Name",
+  "src": "assets/audio/bgm/vol9_pd_bar_with_no_name.mp3",
+  "composer": "Yokandesh",
+  "desc": "Los Caños, eight hundred people and one bar, high in the mountains; it has no name because everyone knows where it is. Set list on a beer mat, and at number four “The Kid on the Bumper (NEW, half the words).” By the toilets there is a jukebox, red and chrome, its back panel “held on by a neat rusted cage of chicken wire.” Timtam’s father fixed it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch24_bar_with_no_name",
+   "vol9_ch24_bar_with_no_name_b",
+   "vol9_ch24_bar_with_no_name_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_road_through_the_green",
+  "vol": 9,
+  "title": "The Road Through the Green",
+  "src": "assets/audio/bgm/vol9_pd_road_through_the_green.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "“HOME. NOW.” The fever is on the radio and the high road is shut, so La Tia takes the old one, “inside something green and breathing.” Below the road there are bowls of old smooth concrete with moss in their seams, going down and down. On the fourteenth day he and Stuttgart take the back row of the van, with a guitar case and no guitar in it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch38_road_through_the_green",
+   "vol9_ch38_road_through_the_green_b",
+   "vol9_ch38_road_through_the_green_c",
+   "vol9_ch65_back_row",
+   "vol9_ch65_back_row_b",
+   "vol9_ch65_back_row_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_who_paid_for_the_road",
+  "vol": 9,
+  "title": "Who Paid for the Road · One Night Only",
+  "src": "assets/audio/bgm/vol9_pd_who_paid_for_the_road.mp3",
+  "composer": "Yokandesh",
+  "desc": "“ONE NIGHT ONLY. VENUE: THE WHOLE CITY.” Every wall Timtam ever painted has been painted out, so the band paints them again, with the names. “Who pays for the seat, who pays for the road, who pays for the friend when the friend’s in the hole,” and in the end he finds the next line. On the back of receipt eleven, in somebody else’s hand: “Paid.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch44_forty",
+   "vol9_ch44_forty_b",
+   "vol9_ch44_forty_c",
+   "vol9_ch50_who_paid_for_the_road",
+   "vol9_ch50_who_paid_for_the_road_b",
+   "vol9_ch50_who_paid_for_the_road_c",
+   "vol9_ch57_ruta_99_1_one_night",
+   "vol9_ch57_page_one",
+   "vol9_ch57_page_two",
+   "vol9_ch57_page_three",
+   "vol9_ch57_page_four",
+   "vol9_ch57_page_five",
+   "vol9_ch57_page_six",
+   "vol9_ch57_page_seven",
+   "vol9_ch57_page_eight",
+   "vol9_ch57_page_nine",
+   "vol9_ch57_page_ten",
+   "vol9_ch57_back_cover"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_touch",
+  "vol": 9,
+  "title": "Touch",
+  "src": "assets/audio/bgm/vol9_pd_touch.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "“Miriam wakes at five because she says the dark is quieter then, and I wake at five because Miriam does.” Miriam has been blind nineteen years and Chupa keeps a pillowcase on every mirror. Every morning, with her fingertips, Miriam reads her face. “Well,” she says. “That’s how it starts.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch8_touch",
+   "vol9_ch17_books_for_a_blind_woman",
+   "vol9_ch25_route",
+   "vol9_ch25_route_b",
+   "vol9_ch25_route_c",
+   "vol9_ch31_small_print",
+   "vol9_ch31_small_print_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_barrio_espejo",
+  "vol": 9,
+  "title": "Barrio Espejo",
+  "src": "assets/audio/bgm/vol9_pd_barrio_espejo.mp3",
+  "composer": "Yuga_yg",
+  "desc": "White roses every year with a doctor’s number on the tag. “You’ll have to look at yourself eventually,” Dr. Ramos says. “You’re our best work.” For four years she has gone the long way round the street of mirrored houses: “it adds forty minutes to the walk.” On the eve of the parade she goes straight through it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch37_face_of_the_new_road",
+   "vol9_ch37_face_of_the_new_road_b",
+   "vol9_ch46_night_ward",
+   "vol9_ch46_night_ward_b",
+   "vol9_ch54_barrio_espejo",
+   "vol9_ch54_barrio_espejo_b",
+   "vol9_ch54_barrio_espejo_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_two_seats",
+  "vol": 9,
+  "title": "Two Seats to the Coast",
+  "src": "assets/audio/bgm/vol9_pd_two_seats.mp3",
+  "composer": "Yokandesh",
+  "desc": "“We’re going to the coast,” Miriam says; she decided in the night. She photographed the beauty queens there once, on the stages that are rusting in the sand, and one of them was Chupa’s mother: “she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch66_two_seats_to_the_coast",
+   "vol9_ch66_two_seats_to_the_coast_b",
+   "vol9_ch66_two_seats_to_the_coast_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_page_one",
+  "vol": 9,
+  "title": "Page 1. Draft.",
+  "src": "assets/audio/bgm/vol9_pd_page_one.mp3",
+  "composer": "Nickolai",
+  "desc": "“Do not show anyone.” Mark comes in through the tunnel, which is the city’s mouth: “You go in through the teeth.” The professor gives him the room at the top of the house, and letters arrive on the hall table with no stamp and no postmark, telling him where to look. “Don’t look in the piano. Everyone looks in the piano.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch9_arrival",
+   "vol9_ch9_arrival_b",
+   "vol9_ch18_never_bound",
+   "vol9_ch18_never_bound_b",
+   "vol9_ch18_never_bound_c",
+   "vol9_ch28_ledger",
+   "vol9_ch28_ledger_b",
+   "vol9_ch45_humboldt",
+   "vol9_ch45_humboldt_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_cerro_del_ojo",
+  "vol": 9,
+  "title": "The Hotel on the Mountain",
+  "src": "assets/audio/bgm/vol9_pd_cerro_del_ojo.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "The night before the parade Mark rides the cable car nobody has ridden, up to a hotel that closed when the tourists stopped coming. The people it carries up, they say, “are the ones who have died that day, going to check in.” There is a figure in a long coat in the chair by the windows. The last letter says: “Write it all down. Don’t get in.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol9_ch60_hotel_on_the_mountain",
+   "vol9_ch60_hotel_on_the_mountain_b",
+   "vol9_ch60_hotel_on_the_mountain_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_professor_theme",
+  "vol": 9,
+  "title": "The Professor · Exact Squares",
+  "src": "assets/audio/bgm/vol9_pd_professor_theme.mp3",
+  "composer": "Brevyn",
+  "desc": "An illuminator of books who cuts his bread into exact squares with a bookbinder’s knife, “and between the third square and the fourth his eyes go up the stairs.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "the_professor"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_miriam_theme",
+  "vol": 9,
+  "title": "Miriam · See",
+  "src": "assets/audio/bgm/vol9_pd_miriam_theme.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "She has not seen her own face in nineteen years, “and it had never once done her any harm.” She photographed queens. “She says see. She has always said see.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "miriam"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_chupa_theme",
+  "vol": 9,
+  "title": "Chupa · The Long Way Round",
+  "src": "assets/audio/bgm/vol9_pd_chupa_theme.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "She knows the long way “the way a prisoner knows the walls of her cell, by touch, with her eyes shut”: past the laundromat with its steamed windows, past the shoemaker’s curtain, nine steps with a hand on the wall.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "chupa"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_stuttgart_theme",
+  "vol": 9,
+  "title": "Stuttgart · Note to Self",
+  "src": "assets/audio/bgm/vol9_pd_stuttgart_theme.mp3",
+  "composer": "Pollux",
+  "desc": "A rider with a log he keeps to the minute, and a father who splits sausages and doesn’t ask. “Note to self: find out what a kilo and a half of nothing is for.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "stuttgart"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_timtam_theme",
+  "vol": 9,
+  "title": "Timtam · Named After a Biscuit",
+  "src": "assets/audio/bgm/vol9_pd_timtam_theme.mp3",
+  "composer": "Nickolai",
+  "desc": "His mother came from Australia at twenty-two “on a boat with a guitar and a boyfriend and left the boy on the boat and kept the guitar.” When he was born what she missed most was a chocolate biscuit. “It could have been worse,” she says. “I also missed Vegemite.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "timtam"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_torso_theme",
+  "vol": 9,
+  "title": "Torso · Every Payday Is His Birthday",
+  "src": "assets/audio/bgm/vol9_pd_torso_theme.mp3",
+  "composer": "Zipp",
+  "desc": "Nine or ten; nobody has the paper. He has decided his birthday is payday, every payday, “and so by his own count he is two hundred and something years old and still the youngest thing on the street.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "torso"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_maribel_theme",
+  "vol": 9,
+  "title": "Maribel · Keeper",
+  "src": "assets/audio/bgm/vol9_pd_maribel_theme.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "She came home with a camera and her mother’s slanting capitals. “I came back,” she tells her father, “because I keep seeing it.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "maribel"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_benavides_theme",
+  "vol": 9,
+  "title": "Dra. Benavides · What They Weigh",
+  "src": "assets/audio/bgm/vol9_pd_benavides_theme.mp3",
+  "composer": "Cvijaxo",
+  "desc": "A pharmacy “so small it was really a cupboard with a counter,” between a shut bindery and a shop that sells only saints. She pulls the blind, drops a reagent on the powder, “and the powder went the color of a bruise, and she grunted.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "dra._benavides"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_mark_theme",
+  "vol": 9,
+  "title": "Mark · No Omissions",
+  "src": "assets/audio/bgm/vol9_pd_mark_theme.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "A writer with a fortnight and an instruction: “everyone, everything, no omissions.” He counts where people look, and strikes out his own sentences. “Too pretty,” he notes beside one.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "mark"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_colectora_theme",
+  "vol": 9,
+  "title": "La Colectora · All the Way",
+  "src": "assets/audio/bgm/vol9_pd_colectora_theme.mp3",
+  "composer": "Chenard Walcker",
+  "desc": "She hangs out of the door with one hand on the rail and forgets no fare. He drives “as though he owes the road.” “That one doesn’t pay,” she says. “That one never pays,” says Don Ezequiel.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "la_colectora",
+   "don_ezequiel"
+  ],
+  "chapters": [],
+  "pd_bed": true
+ },
+ {
+  "id": "vol9_pd_lupe_theme",
+  "vol": 9,
+  "title": "Lupe · The Way Other People Breathe",
+  "src": "assets/audio/bgm/vol9_pd_lupe_theme.mp3",
+  "composer": "Nickolai",
+  "desc": "“Lupe is eleven, the oldest of them, and lies the way other people breathe.” Her first rule for Torso: “never offer what they can see you have.”",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [
+   "lupe"
+  ],
+  "chapters": [],
+  "pd_bed": true
  }
 ]

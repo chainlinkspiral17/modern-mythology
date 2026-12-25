@@ -1823,3 +1823,104 @@ Left out: Natural Snow Buildings and *Inner World 11* (no derivatives), Pier Sol
 | `vol7_pd_small_things` | The Small Things the Town Was Doing | Różowy — Bordo | CC BY 3.0 | none |
 | `vol7_pd_first_station` | He Was on a Path | Birdsong in the woods, Sidobre — kaoss012 (radio aporee) | Public Domain Mark 1.0 | none |
 | `vol7_pd_thirty_eight` | For Finn, from the Crow | i need to focus this problem needs to be solved — Rrrrrose Azerty | CC0 1.0 | none |
+
+## 12. Round 5 (2026-12-25): SCUMM and Por Puesto
+
+The user: "tracks from my google drive for placeholder for SCUMM and por puesto with track art and the lore liner notes and such."
+and "the tracks should pull from both chapters and major characters." Shown as a list first; the answer was "Add all 80". Draft 1.
+
+40 for each volume: 29 for the chapters (every scene of Volumes 8 and 9 has one) and 11 character themes. Chosen by measuring,
+not by ear: audition and swap. No score cue sheets were written for these volumes; the tracks are the player's and the chapter shuffle's.
+
+- Non-commercial, to replace before a sale: 31. Share-alike: 5. All flagged `license_check`.
+- Taken to be the user's own and **not confirmed** (artist "Andy (to confirm)", flagged too): `vol8_pd_carried_up`, `vol8_pd_no_such_key`, `vol8_pd_made_woman`, `vol8_pd_aria_theme`, `vol8_pd_dickens_theme`, `vol8_pd_arthur_theme`, `vol8_pd_dreamer_theme`.
+- Four of the SCUMM loops are WAVs with a second WAV header inside the sound; `music_pd_pull.py` keeps the inner file, so there is no tick on the loop.
+- Art: the scene's own painting, `assets/backgrounds/<name>.jpg`, else its original `assets/concept/meshy/<name>/front.png` (both from the Drive; neither is in the repo).
+
+**Next to the 54 open slots** on `claude/mythology-game-fiction-ji1t2g` (`add_volume_tracks.py`: score notes for music still to be made, no audio):
+those are the user's own score to come, these are placeholders to hear now, and both can stand in the player. To keep a later merge clean, the four
+ids both drafts used are `vol8_pd_dickens_theme`, `vol8_pd_esther_theme`, `vol8_pd_wagner_theme` and `vol9_pd_torso_theme` here, and two titles
+are "Crab Claw Chaos · The Cabinet" and "Who Paid for the Road · One Night Only". After the merge, run `add_pd_beds.py` and `music_liner_notes.py` again.
+
+| catalog id | in the player | file | licence | flag |
+|---|---|---|---|---|
+| `vol8_pd_small_wood` | Small Wood · The Missing Link | Dim The Lights — Come Taste The Misery | CC BY 3.0 | none |
+| `vol8_pd_the_coil` | The Coil | The Source — The Rogue Sources | CC0 1.0 | none |
+| `vol8_pd_carried_up` | Carried Up the Hill | Salt on the Line — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_sharp` | Sharp · Third Floor, Under Glass | Wake Up — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol8_pd_thirty_one_keys` | Thirty-One Keys | Msg — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol8_pd_crab_claw_chaos` | Crab Claw Chaos · The Cabinet | Recharge — Brevyn | CC BY 4.0 | none |
+| `vol8_pd_no_such_key` | A Key That Wasn’t There | Cedar Rings and Salt — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_made_woman` | The Made Woman | Shadows of Small Wood — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_ariaster` | Nine in the Morning, in the Fog | Fallen — Cvijaxo | CC BY 3.0 | none |
+| `vol8_pd_whistle_at_six` | Ravensway · The Whistle at Six | 11 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol8_pd_through_the_wall` | Lullabies Through the Wall | This Is My Lullaby For You (live) — Vlad Shegal | CC0 1.0 | none |
+| `vol8_pd_first_snow` | Places Set for the Dead | Love Is The Last Vampire — Come Taste The Misery | CC BY 3.0 | none |
+| `vol8_pd_the_pour` | The Pour | Paper Pants — Graffiti Mechanism | CC0 1.0 | none |
+| `vol8_pd_her_actual_face` | Her Actual Face | 17 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol8_pd_the_count` | The Count | 5 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol8_pd_one_tree` | Larkspur Drive · The One Tree | Ricksha — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol8_pd_freon` | Freon | No Pain No Gain — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol8_pd_ten_past_one` | Booth Six · Ten Past One | Prom Night — Fedorov Mark | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol8_pd_alvarado` | Alvarado Tire & Brake | He's A Cyborg — Hollywood Video Game Kill-bot | CC0 1.0 | none |
+| `vol8_pd_fourteen_months` | Fourteen Months | Every Time I Bleed — Come Taste The Misery | CC BY 3.0 | none |
+| `vol8_pd_place_at_the_table` | The Place at the Table | Você Aqui (part. Carla Villar) — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol8_pd_index_everything` | Arcadeum · Index Everything | Con.science Digestion — Matt Builds Character | CC0 1.0 | none |
+| `vol8_pd_the_schism` | The Schism | 14 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol8_pd_index_of_lives` | The Index of Lives | Scena 3 — Bordo | CC BY 4.0 | none |
+| `vol8_pd_one_point` | One Point | Transformation Of Consciousness — Evil Karma | CC0 1.0 | none |
+| `vol8_pd_dreamer_kneels` | The Dreamer Kneels | 34 Ghosts IV — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol8_pd_the_letter` | The Letter | Don't Be Sad — Igor Leontyev | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol8_pd_goodbyes` | Goodbyes | Then I Believe You — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol8_pd_mind_the_gulls` | Mind the Gulls | track 30318078.0 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol8_pd_aria_theme` | Aria · Yellow Raincoat | SCUMM loop 2 — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_dickens_theme` | Dickens · A Bad Year | SCUMM loop 4 — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_esther_theme` | Esther · Overnight | Insomniac — Cvijaxo | CC BY 3.0 | none |
+| `vol8_pd_delia_theme` | Delia · Forks Straight | I Want to Change You — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol8_pd_arthur_theme` | Arthur Finch · Plain Wood | SCUMM loop 5 — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_ray_ruth_theme` | Ray & Ruth · Moreau’s House | If You Think I Won't Do This — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol8_pd_analyst_theme` | The Analyst · Observation | Retain Decreed Permission — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol8_pd_collector_theme` | The Collector · Item One | Tunguska In My Heart (intro) — Marsh Goblins | CC0 1.0 | none |
+| `vol8_pd_dreamer_theme` | The Dreamer · Another Ripple | SCUMM loop 6 — Andy (to confirm) | Andy's own, to confirm | license_check |
+| `vol8_pd_wagner_theme` | Wagner & Pearl · The Dead Hour | Coffee Break — Zipp | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol8_pd_ilse_theme` | Ilse · Toes to the Wall | Redundancy — Lezet | CC0 1.0 | none |
+| `vol9_pd_the_van` | Don Ezequiel’s Van | Bus Driver — Fedorov Mark | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_night_fares` | Three Tellings | Ghost Of Love — Come Taste The Misery | CC BY 3.0 | none |
+| `vol9_pd_cart_with_one_wheel` | What the Road Carries | Dehumanizing Memorial Of Life — Steam Flow | CC0 1.0 | none |
+| `vol9_pd_twenty_third_hook` | Twenty-Two | Red Pink and Blue 2 — Mystified | Public Domain Mark 1.0 | none |
+| `vol9_pd_ribbon` | Ribbon | Rutabegga — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol9_pd_terminal_cielo` | Terminal Cielo | You're Assuming the Gravity Wouldn't Crush You Instantly — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol9_pd_hand_in_the_dust` | The Hand in the Dust | 9 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_one_face` | The Book He Never Bound | Oil on Glass — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol9_pd_first_parade` | The First Parade | Trance of Life — Cvijaxo | CC BY 3.0 | none |
+| `vol9_pd_the_window` | The Professor’s Window | 30 Ghosts IV — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_low_nest` | Low Nest | Serpent - From The Ground — Cvijaxo | CC BY 3.0 | none |
+| `vol9_pd_tree_comes_down` | The Tree Comes Down | Railway To Nowhere — Steam Flow | CC0 1.0 | none |
+| `vol9_pd_what_a_bird_sees` | What a Bird Sees | Shine — Cvijaxo | CC BY 3.0 | none |
+| `vol9_pd_la_costilla` | La Costilla · The Crew | Turmeric — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol9_pd_cemetery_of_elevators` | The Cemetery of Elevators | Climbing The Walls (11 Mix) — Richard Wilmer | CC0 1.0 | none |
+| `vol9_pd_leche_y_miel` | La Tierra de Leche y Miel | Voando Alto — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_delivery_log` | Delivery Log, Day 1 | Tem Que Sambar — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_three_point_four` | 3.4 kg. 3.4 kg. | 7 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_nesting_dolls` | Nesting Dolls | track 40531585.25 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol9_pd_the_apron` | The Apron | Behold The New Design — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol9_pd_ruta_99` | RUTA 99 · Rehearsal, After Close | Stone Dead Ballerina — Come Taste The Misery | CC BY 3.0 | none |
+| `vol9_pd_bar_with_no_name` | The Bar With No Name | Um Lugar — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_road_through_the_green` | The Road Through the Green | Forehead Tears Shall — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol9_pd_who_paid_for_the_road` | Who Paid for the Road · One Night Only | Não Pare — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_touch` | Touch | 25 Ghosts III — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_barrio_espejo` | Barrio Espejo | Odna Tisyacha Roz Na Zerkalnom Stole — Yuga_yg | CC0 1.0 | none |
+| `vol9_pd_two_seats` | Two Seats to the Coast | Princesa, Rainha — Yokandesh | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_page_one` | Page 1. Draft. | Celery — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol9_pd_cerro_del_ojo` | The Hotel on the Mountain | 22 Ghosts III — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_professor_theme` | The Professor · Exact Squares | Retreat — Brevyn | CC BY 4.0 | none |
+| `vol9_pd_miriam_theme` | Miriam · See | Geisha — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol9_pd_chupa_theme` | Chupa · The Long Way Round | 15 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_stuttgart_theme` | Stuttgart · Note to Self | Illness Expecation — Pollux | CC0 1.0 | none |
+| `vol9_pd_timtam_theme` | Timtam · Named After a Biscuit | Kitty Cat — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol9_pd_torso_theme` | Torso · Every Payday Is His Birthday | Pour Quoi Royale — Zipp | CC BY-NC 3.0 (non-commercial) | license_check |
+| `vol9_pd_maribel_theme` | Maribel · Keeper | 24 Ghosts III — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_benavides_theme` | Dra. Benavides · What They Weigh | Serpent — Cvijaxo | CC BY 3.0 | none |
+| `vol9_pd_mark_theme` | Mark · No Omissions | 29 Ghosts IV — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol9_pd_colectora_theme` | La Colectora · All the Way | Cassava Piece — Chenard Walcker | CC Sampling Plus 1.0 | license_check |
+| `vol9_pd_lupe_theme` | Lupe · The Way Other People Breathe | Wild Rice — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |

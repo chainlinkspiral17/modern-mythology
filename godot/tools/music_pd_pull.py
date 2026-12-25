@@ -104,6 +104,21 @@ def clear_siblings(p, dest):
             os.remove(sib + ".credits.txt")
 
 
+def one_header(path):
+    """A few of the Drive's WAVs hold a whole second WAV inside the first one's sound,
+    so the inner header plays as a tick each time round. Keep the inner file (the local
+    copy only). Reads the file whatever its name; anything else is left as it is."""
+    with open(path, "rb") as f:
+        head = f.read(64)
+        if head[:4] != b"RIFF" or head[36:40] != b"data" or head[44:48] != b"RIFF" or head[52:56] != b"WAVE":
+            return False
+        f.seek(44)
+        inner = f.read()
+    with open(path, "wb") as f:
+        f.write(inner)
+    return True
+
+
 def pull(rc, rem, p, play):
     """Bring one placement's file. Returns "" when it is here, else the reason."""
     dest = target(p)
@@ -118,6 +133,7 @@ def pull(rc, rem, p, play):
         if os.path.exists(part):
             os.remove(part)
         return ((r.stderr or "").strip().splitlines() or ["no file"])[-1]
+    one_header(part)
     clear_siblings(p, dest)
     os.replace(part, dest)
     open(dest + ".credits.txt", "w", encoding="utf-8").write(credits_text(p))

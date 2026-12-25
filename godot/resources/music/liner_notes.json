@@ -2987,10 +2987,10 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Maya",
    "quote": {
-    "text": "i love this for you. and for em. and the band. this is the most normal thing that's happened to anyone i know in months",
+    "text": "\"Somebody told me. Before you knew yourself, kind of? Which sounds insane. Okay. I wrote down what I'm supposed to say—\"",
     "who": "Maya",
-    "scene": "vol6_ch14_live_oak",
-    "scene_title": "Ch 14 — Live Oak"
+    "scene": "vol6_ch3_back_room",
+    "scene_title": "Ch 3 — Cosmic Comics Back Room"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_maya_theme.jpg",
@@ -8460,7 +8460,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Empress cameo · Dean Arrives finale stinger. The Dean-walks-out-with-the-note moment. Single brass note + the dining-room ambient cooling down + the small specific clink of a glass set back on the formica without being drunk from. 40s.",
    "quote": {
-    "text": "\"Please give my best to Mr. D'Ambrosio. And — congratulations. [wave amp=6 freq=2]I understand they'll be lovely.[/wave]\"",
+    "text": "\"Please give my best to Mr. D'Ambrosio. And — congratulations. I understand they'll be lovely.\"",
     "who": "Dean",
     "scene": "vol5_ch3_empress",
     "scene_title": "The Empress"
@@ -20100,6 +20100,3948 @@
     "viz": "ghost_wire"
    },
    "hue": 0.343
+  },
+  "vol8_pd_small_wood": {
+   "title": "Small Wood · The Missing Link",
+   "artist": "Come Taste The Misery",
+   "original_title": "Dim The Lights",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Stone Dead Ballerina, CC BY 3.0 on its Internet Archive page · https://archive.org/details/jamendo-194093",
+   "theme_of": [],
+   "lore": "The diner on Front Street, and the room above it that Doll Pruitt kept empty for eight years until a boy came in out of the rain “in a coat too big for him in the arms.” Later it is Pearl at the end of the counter, doing the books “with her reading glasses on her head and the radio on low,” and three cases of ginger beer kept for a regular who is late.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_first_winter",
+     "title": "The Room Above the Diner — The first winter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_second_year",
+     "title": "The Room Above the Diner — The second year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_fourth_year",
+     "title": "The Room Above the Diner — The fourth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_eleventh_year",
+     "title": "The Room Above the Diner — The eleventh year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_seventeenth_year",
+     "title": "The Room Above the Diner — The seventeenth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years_b",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch7_portraits_that_talk_back",
+     "title": "Portraits That Talk Back"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He played music on the deck while he worked, loud, through a speaker the size of a lunchbox, music Pearl had never heard, music that sounded like a war happening in a cathedral,",
+    "who": "",
+    "scene": "vol8_ch6_six_years",
+    "scene_title": "Six Years"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_small_wood.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg",
+    "res://assets/concept/meshy/vol8_missing_link_counter/front.png",
+    "res://assets/backgrounds/vol8_doll_house_bed.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter_day.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.019
+  },
+  "vol8_pd_the_coil": {
+   "title": "The Coil",
+   "artist": "The Rogue Sources",
+   "original_title": "The Source",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "A tall bronze spiral in the side yard, “wound tight at the center and loosening outward like a fern that had decided against it.” On certain nights, with the wind out of the southwest, the breath in it turns into words, and the sculptor writes them in a ledger with the date, the hour and the direction of the wind.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil_b",
+     "title": "The Coil"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "There are fourteen now. The coil went quiet after he left, for more than ninety years: not the whisper, the whisper never stopped, but the words.",
+    "who": "",
+    "scene": "vol8_ch2_coil_b",
+    "scene_title": "The Coil"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_the_coil.jpg",
+    "res://assets/backgrounds/vol8_sculptors_yard.jpg",
+    "res://assets/concept/meshy/vol8_sculptors_yard/front.png",
+    "res://assets/backgrounds/vol8_agnes_house_gull_lane.jpg",
+    "res://assets/backgrounds/vol8_sculptor_kitchen.jpg",
+    "res://assets/backgrounds/vol8_sculptors_yard_day.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.016
+  },
+  "vol8_pd_carried_up": {
+   "title": "Carried Up the Hill",
+   "artist": "Andy (to confirm)",
+   "original_title": "Salt on the Line",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [],
+   "lore": "The men of Small Wood carry the glass up the hill pane by pane on their backs, singing, “because there was nothing else to do with that much weight but sing.” Two of them are the Sorensen brothers, eight years after the night Lars Pruitt drowned, still telling each other “I told you so.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house",
+     "title": "The Glass House"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house_b",
+     "title": "The Glass House"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "His brother ahead of him on the road with a pane on his back, singing off-key. Marit at the top with a thermos.",
+    "who": "",
+    "scene": "vol8_ch3_glass_house",
+    "scene_title": "The Glass House"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_carried_up.jpg",
+    "res://assets/backgrounds/vol8_north_hill_glass_house.jpg",
+    "res://assets/concept/meshy/vol8_north_hill_glass_house/front.png",
+    "res://assets/backgrounds/vol8_chapel_bluff.jpg",
+    "res://assets/backgrounds/vol8_glass_house_study.jpg",
+    "res://assets/backgrounds/vol8_nils_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.836
+  },
+  "vol8_pd_sharp": {
+   "title": "Sharp · Third Floor, Under Glass",
+   "artist": "The Kyoto Connection",
+   "original_title": "Wake Up",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "theme_of": [],
+   "lore": "Jay Rose’s booth at the top of Sharp, “under a glass ceiling that showed the stars over the bay,” with two turntables and crates of records he had never seen and somehow knew every one of. He plays every Friday and Saturday, and the town dances “like people who had just been told they were allowed to.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch4_man_who_pays_for_plain",
+     "title": "The Man Who Pays for Plain Wood"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch4_man_who_pays_for_plain_b",
+     "title": "The Man Who Pays for Plain Wood"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "There’s Sharp. It’s got three dance floors. It’s got a jukebox. It doesn’t have a—",
+    "who": "Dickens",
+    "scene": "vol8_ch4_man_who_pays_for_plain",
+    "scene_title": "The Man Who Pays for Plain Wood"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_sharp.jpg",
+    "res://assets/backgrounds/vol8_sharp_club.jpg",
+    "res://assets/concept/meshy/vol8_sharp_club/front.png",
+    "res://assets/backgrounds/vol8_beach_below_pier.jpg",
+    "res://assets/backgrounds/vol8_pier7_shed.jpg",
+    "res://assets/backgrounds/vol8_pier_end.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.489
+  },
+  "vol8_pd_thirty_one_keys": {
+   "title": "Thirty-One Keys",
+   "artist": "Nickolai",
+   "original_title": "Msg",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "Beatriz Ocampo keeps the glass house for a man who leaves her a ring of keys. She counts them, “because she was a housekeeper and that was what you did with keys,” and the thirty-first doesn’t fit anything. Eight years on she turns it in the light from the window and has a feeling that she knows who it is for.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch5_housekeeper",
+     "title": "The Housekeeper"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch5_housekeeper_b",
+     "title": "The Housekeeper"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Not like Per. Slower. Greta doesn’t paint anymore. Mr. Hennessey burned his books. Tomas Lund doesn’t sing at the chapel since you fixed the bell.",
+    "who": "Beatriz",
+    "scene": "vol8_ch5_housekeeper",
+    "scene_title": "The Housekeeper"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_thirty_one_keys.jpg",
+    "res://assets/backgrounds/vol8_glass_house_round_room.jpg",
+    "res://assets/concept/meshy/vol8_glass_house_round_room/front.png",
+    "res://assets/backgrounds/vol8_chapel_interior.jpg",
+    "res://assets/backgrounds/vol8_coast_store_crab.jpg",
+    "res://assets/backgrounds/vol8_front_street.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.655
+  },
+  "vol8_pd_crab_claw_chaos": {
+   "title": "Crab Claw Chaos · The Cabinet",
+   "artist": "Brevyn",
+   "original_title": "Recharge",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Summer of the ninety-fifth year, a heat wave. Lars Pruitt goes headfirst into the dumpster behind the old fish market for a dollar and comes out with a cartridge: a crab “with its claws up in the air like a boxer.” In the arcade under Sharp, the cabinet is waiting for it.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_dumpster",
+     "title": "Crab Claw Chaos — THE DUMPSTER"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_high_score",
+     "title": "Crab Claw Chaos — HIGH SCORE"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_game",
+     "title": "Crab Claw Chaos — THE GAME"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_phone",
+     "title": "Crab Claw Chaos — THE PHONE"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_insert_key",
+     "title": "Crab Claw Chaos — INSERT KEY"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A sound on the line like somebody sitting down hard. Then a breath, a long one, the kind you take before you step off the end of a pier.",
+    "who": "",
+    "scene": "vol8_ch8_phone",
+    "scene_title": "Crab Claw Chaos — THE PHONE"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_crab_claw_chaos.jpg",
+    "res://assets/backgrounds/vol8_arcade_under_sharp.jpg",
+    "res://assets/concept/meshy/vol8_arcade_under_sharp/front.png",
+    "res://assets/backgrounds/vol8_fish_market_dumpster.jpg",
+    "res://assets/backgrounds/vol8_missing_link_phone_booth.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.465
+  },
+  "vol8_pd_no_such_key": {
+   "title": "A Key That Wasn’t There",
+   "artist": "Andy (to confirm)",
+   "original_title": "Cedar Rings and Salt",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [],
+   "lore": "Tomas Lund had the best voice in Small Wood until the new bell went into the chapel, in a key “that went between the keys like a draft goes between the boards of a floor.” His daughter Bea grows up in a house where a man hums under his breath at the sink “and then caught himself and stopped, every night, like somebody stepping back from the edge of a pier.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch9_girl_carried_through_the_chapel",
+     "title": "The Girl Carried Through the Chapel"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch9_girl_carried_through_the_chapel_b",
+     "title": "The Girl Carried Through the Chapel"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Not the bell’s note. There was no note. The bell.",
+    "who": "",
+    "scene": "vol8_ch9_girl_carried_through_the_chapel",
+    "scene_title": "The Girl Carried Through the Chapel"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_no_such_key.jpg",
+    "res://assets/backgrounds/vol8_chapel_interior.jpg",
+    "res://assets/concept/meshy/vol8_chapel_interior/front.png",
+    "res://assets/backgrounds/vol8_chapel_organ_loft.jpg",
+    "res://assets/backgrounds/vol8_lund_house_gull_lane.jpg",
+    "res://assets/backgrounds/vol8_north_hill_glass_house.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.003
+  },
+  "vol8_pd_made_woman": {
+   "title": "The Made Woman",
+   "artist": "Andy (to confirm)",
+   "original_title": "Shadows of Small Wood",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [],
+   "lore": "“He came back in the ninetieth year, and he had aged.” He brings Esther up the pier with him, and they have a week. “You get made,” she tells Beatriz over the onions, with the radio on. “Everybody gets made. Then you’re here, and it’s yours.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch10_made_woman",
+     "title": "The Made Woman"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch10_made_woman_b",
+     "title": "The Made Woman"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "It was the first time it had turned since he left. Down in the town she heard the bell buoy ring once, out of time.",
+    "who": "",
+    "scene": "vol8_ch10_made_woman",
+    "scene_title": "The Made Woman"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_made_woman.jpg",
+    "res://assets/backgrounds/vol8_glass_house_kitchen.jpg",
+    "res://assets/concept/meshy/vol8_glass_house_kitchen/front.png",
+    "res://assets/backgrounds/vol8_north_hill_glass_house.jpg",
+    "res://assets/backgrounds/vol8_glass_house_study.jpg",
+    "res://assets/backgrounds/vol8_chapel_interior.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.75
+  },
+  "vol8_pd_ariaster": {
+   "title": "Nine in the Morning, in the Fog",
+   "artist": "Cvijaxo",
+   "original_title": "Fallen",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "A girl of seven, maybe eight, comes up the pier out of the fog “from the sea end, where nobody came from,” in a yellow raincoat with the sleeves rolled four times at the wrists. Arthur Finch has stood at that rail for seventy-some years of the town’s time, thinking about a girl in a yellow coat.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster",
+     "title": "Ariaster"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster_b",
+     "title": "Ariaster"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A sound like static on an old radio, sharp and dry. And the fog went wrong.",
+    "who": "",
+    "scene": "vol8_ch11_ariaster",
+    "scene_title": "Ariaster"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_ariaster.jpg",
+    "res://assets/backgrounds/vol8_pier_end.jpg",
+    "res://assets/concept/meshy/vol8_pier_end/front.png",
+    "res://assets/backgrounds/vol8_gull_lane_door.jpg",
+    "res://assets/backgrounds/vol8_real_driftwood_motel_office.jpg",
+    "res://assets/backgrounds/vol8_pier7_shed.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.328
+  },
+  "vol8_pd_whistle_at_six": {
+   "title": "Ravensway · The Whistle at Six",
+   "artist": "Nine Inch Nails",
+   "original_title": "11 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "The whistle comes up from the foundry “like something being pulled out of the ground by its root,” and every dog in Ravensway lies down. The men walk up the hill with their pails and stand at a locked gate. Gregor Halasz has worn the key on a bootlace for thirty-one years and never once put it in the lock, “because nobody had told him to.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change_b",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch13_quiet_man",
+     "title": "The Quiet Man"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch13_quiet_man_b",
+     "title": "The Quiet Man"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The quiet man laughed, which Gregor had never heard him do, a short, wet, startled sound.",
+    "who": "",
+    "scene": "vol8_ch13_quiet_man",
+    "scene_title": "The Quiet Man"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_whistle_at_six.jpg",
+    "res://assets/backgrounds/vol8_foundry_gate.jpg",
+    "res://assets/concept/meshy/vol8_foundry_gate/front.png",
+    "res://assets/backgrounds/vol8_casting_house_floor.jpg",
+    "res://assets/backgrounds/vol8_casting_house_pit.jpg",
+    "res://assets/backgrounds/vol8_fence_gap.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.964
+  },
+  "vol8_pd_through_the_wall": {
+   "title": "Lullabies Through the Wall",
+   "artist": "Vlad Shegal",
+   "original_title": "This Is My Lullaby For You (live)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "“Nobody in Ravensway sang except to babies, and there were almost no babies.” Margit Szabo learned her one tune through the plaster of the house next door, from a mother singing “in a low voice that came through the plaster as if through water,” and kept it in her mouth for years.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "It was exactly the sound of the six o’clock whistle coming up out of the ground, and when Katarin held a note at the end of a song the dogs on Tannery Street lay down.",
+    "who": "",
+    "scene": "vol8_ch14_lullabies_b",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_through_the_wall.jpg",
+    "res://assets/backgrounds/vol8_margit_house.jpg",
+    "res://assets/concept/meshy/vol8_margit_house/front.png",
+    "res://assets/backgrounds/vol8_church_vestry.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_cinder_row.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.675
+  },
+  "vol8_pd_first_snow": {
+   "title": "Places Set for the Dead",
+   "artist": "Come Taste The Misery",
+   "original_title": "Love Is The Last Vampire",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Stone Dead Ballerina, CC BY 3.0 on its Internet Archive page · https://archive.org/details/jamendo-194093",
+   "theme_of": [],
+   "lore": "Hedda’s husband dies in the week of the first snow, “and the next evening at six he got up out of the ground behind the water tower and walked up the hill to the gate with the other men.” Every house keeps a plate for its own. On Cinder Row, Marta Kos doesn’t set one, and the whole town comes to stand in the snow under a window and sing.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead_b",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse",
+     "title": "Ilse"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse_b",
+     "title": "Ilse"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She opened her mouth and sang the first one. The river and the whistle. The floor and the door. Somebody will keep the floor.",
+    "who": "",
+    "scene": "vol8_ch15_places_set_for_the_dead",
+    "scene_title": "Places Set for the Dead"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_first_snow.jpg",
+    "res://assets/backgrounds/vol8_tannery_street_dawn.jpg",
+    "res://assets/concept/meshy/vol8_tannery_street_dawn/front.png",
+    "res://assets/backgrounds/vol8_varga_bedroom.jpg",
+    "res://assets/backgrounds/vol8_varga_front_room.jpg",
+    "res://assets/backgrounds/vol8_kos_bedroom.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.505
+  },
+  "vol8_pd_the_pour": {
+   "title": "The Pour",
+   "artist": "Graffiti Mechanism",
+   "original_title": "Paper Pants",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Winter, 2027: a stick in a waxed paper sleeve on Ines Rocha’s desk. “I left people in it,” Dickens Dean says. “Without anything to do.” She goes in to mend it, and the river comes. One of the dead tells the rest: “We were called, the way the whistle called the dogs down, the way the river calls the rain.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch17_pour",
+     "title": "The Pour"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch17_pour_b",
+     "title": "The Pour"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch17_pour_c",
+     "title": "The Pour"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch18_last_ghost",
+     "title": "The Last Ghost"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch18_last_ghost_b",
+     "title": "The Last Ghost"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He was there. The little humming room, the blue light, the radio low. The old man’s hand. The waiting.",
+    "who": "",
+    "scene": "vol8_ch18_last_ghost",
+    "scene_title": "The Last Ghost"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_the_pour.jpg",
+    "res://assets/backgrounds/vol8_casting_house_pit.jpg",
+    "res://assets/concept/meshy/vol8_casting_house_pit/front.png",
+    "res://assets/backgrounds/vol8_ines_apartment.jpg",
+    "res://assets/backgrounds/vol8_oneironautics_studio.jpg",
+    "res://assets/backgrounds/vol8_rail_yard.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.462
+  },
+  "vol8_pd_her_actual_face": {
+   "title": "Her Actual Face",
+   "artist": "Nine Inch Nails",
+   "original_title": "17 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "“When the river went down, the church had a new back wall.” Rosa Halasz goes up Cinder Hill alone with the baby tied to her front, because she has to see. The town has been raised on lullabies “to a girl who hadn’t come, and the girl had come, and had asked them to stop singing.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face_b",
+     "title": "Her Actual Face"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Yeah. That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.",
+    "who": "Aria",
+    "scene": "vol8_ch19_her_actual_face",
+    "scene_title": "Her Actual Face"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_her_actual_face.jpg",
+    "res://assets/backgrounds/vol8_church_altar_wall.jpg",
+    "res://assets/concept/meshy/vol8_church_altar_wall/front.png",
+    "res://assets/backgrounds/vol8_cinder_hill_church.jpg",
+    "res://assets/backgrounds/vol8_church_nave.jpg",
+    "res://assets/backgrounds/vol8_hedda_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.154
+  },
+  "vol8_pd_the_count": {
+   "title": "The Count",
+   "artist": "Nine Inch Nails",
+   "original_title": "5 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "Lutz climbs the iron stair in the dark with a stub of chalk, sits on an upturned bucket and counts what is on the seven stacks. From the street below Rosa can only hum: “Two notes, the second lower. The way you’d say a number back.” But “a count has to be said twice by two,” and one morning Ilka comes up the stair.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch20_count",
+     "title": "The Count"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch20_count_b",
+     "title": "The Count"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "And she had done it every morning since. A hum, two notes, up to the roof from the street.",
+    "who": "",
+    "scene": "vol8_ch20_count",
+    "scene_title": "The Count"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_the_count.jpg",
+    "res://assets/backgrounds/vol8_pattern_shop_roof.jpg",
+    "res://assets/concept/meshy/vol8_pattern_shop_roof/front.png",
+    "res://assets/backgrounds/vol8_pattern_shop_roof_dusk.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_casting_house_floor.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.207
+  },
+  "vol8_pd_one_tree": {
+   "title": "Larkspur Drive · The One Tree",
+   "artist": "Nickolai",
+   "original_title": "Ricksha",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "Htown, the summer Delia is eleven: a hundred and three degrees for thirty-one days, and her sister rides a bicycle in a circle around the only tree on Larkspur Drive “for all of them.” Years later, on a Sunday, Teo Ortega meets his cousin in the same yard and hates her “for about four minutes, which was how long it took her to show him the thing with the ants.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree_b",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch28_niece",
+     "title": "The Niece"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch28_niece_b",
+     "title": "The Niece"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He turned it back on. The compressor kicked. The fan started. The noise like bolts in a can started up again, worse, and the sound under it was gone.",
+    "who": "",
+    "scene": "vol8_ch28_niece",
+    "scene_title": "The Niece"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_one_tree.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard.jpg",
+    "res://assets/concept/meshy/vol8_larkspur_front_yard/front.png",
+    "res://assets/backgrounds/vol8_botanica_airline.jpg",
+    "res://assets/backgrounds/vol8_esther_bedroom.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard_night.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.122
+  },
+  "vol8_pd_freon": {
+   "title": "Freon",
+   "artist": "The Kyoto Connection",
+   "original_title": "No Pain No Gain",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "theme_of": [],
+   "lore": "What Ray Moreau tells every apprentice: “you never win. You don’t fix heat. Nobody fixes heat. Heat is the house.” What you do is move it, for a while, from one room to another, “and stand in the doorway and feel the cold come out, and watch the face of the one you did it for.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon_b",
+     "title": "Freon"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "That was the thing. Esther was listening. Ray had never in fifteen years seen his older daughter listen to anyone like that.",
+    "who": "",
+    "scene": "vol8_ch22_freon",
+    "scene_title": "Freon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_freon.jpg",
+    "res://assets/backgrounds/vol8_feeder_road.jpg",
+    "res://assets/concept/meshy/vol8_feeder_road/front.png",
+    "res://assets/backgrounds/vol8_airline_public_pool.jpg",
+    "res://assets/backgrounds/vol8_attic_spring_branch.jpg",
+    "res://assets/backgrounds/vol8_fiesta_bus_shelter.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.454
+  },
+  "vol8_pd_ten_past_one": {
+   "title": "Booth Six · Ten Past One",
+   "artist": "Fedorov Mark",
+   "original_title": "Prom Night",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Retrovision (Mixgalaxy MIXG032, 2013), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG032",
+   "theme_of": [],
+   "lore": "“He came in at ten past one, every time, and sat in booth six, and ordered a water.” Esther works the overnight at the Whataburger on the feeder road, an orange A-frame in the dark, “the only lit thing for a mile in either direction except the freeway, like a boat.” You feed people. You don’t ask why they are awake.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger_b",
+     "title": "The Man at the Whataburger"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I’m sorry. I know how that sounds. I know exactly how that sounds.",
+    "who": "Dickens",
+    "scene": "vol8_ch23_man_at_the_whataburger_b",
+    "scene_title": "The Man at the Whataburger"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_ten_past_one.jpg",
+    "res://assets/backgrounds/vol8_whataburger_booth.jpg",
+    "res://assets/concept/meshy/vol8_whataburger_booth/front.png",
+    "res://assets/backgrounds/vol8_interchange_top_ramp.jpg",
+    "res://assets/backgrounds/vol8_library_steps.jpg",
+    "res://assets/backgrounds/vol8_volvo_freeways.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.083
+  },
+  "vol8_pd_alvarado": {
+   "title": "Alvarado Tire & Brake",
+   "artist": "Hollywood Video Game Kill-bot",
+   "original_title": "He's A Cyborg",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Joel Treviño can change a tire in four minutes and eleven seconds, with the impact gun screaming and the radio playing Selena. In the office behind the counter Ruth Moreau keeps the books for forty-one years, the last three with an arm that hums when you put your hand on it, “like a refrigerator, like something in the walls of a house at night.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband_b",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch26_books_at_the_tire_shop",
+     "title": "The Books at the Tire Shop"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch26_books_at_the_tire_shop_b",
+     "title": "The Books at the Tire Shop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "And the man, from across the lot, said something to her. Not loud. Just enough to carry in the quiet after the bells.",
+    "who": "",
+    "scene": "vol8_ch24_first_husband",
+    "scene_title": "The First Husband"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_alvarado.jpg",
+    "res://assets/backgrounds/vol8_alvarado_tire_brake.jpg",
+    "res://assets/concept/meshy/vol8_alvarado_tire_brake/front.png",
+    "res://assets/backgrounds/vol8_fountain_terrace.jpg",
+    "res://assets/backgrounds/vol8_hospital_garage.jpg",
+    "res://assets/backgrounds/vol8_moreau_carport.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.068
+  },
+  "vol8_pd_fourteen_months": {
+   "title": "Fourteen Months",
+   "artist": "Come Taste The Misery",
+   "original_title": "Every Time I Bleed",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Stone Dead Ballerina, CC BY 3.0 on its Internet Archive page · https://archive.org/details/jamendo-194093",
+   "theme_of": [],
+   "lore": "The night her sister leaves, Delia is on the bathroom floor with her arm in the tub, trying to get a four-year-old to let go of a rubber duck. When Esther comes back she is standing in the kitchen doorway in a yellow raincoat, really wet, “in a city where it hadn’t rained in nine weeks.” Delia hits her. “Fourteen months.” “I know.” “You don’t know.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch25_door",
+     "title": "The Door"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch25_door_b",
+     "title": "The Door"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch27_visits",
+     "title": "Visits"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch27_visits_b",
+     "title": "Visits"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She could hear the house. She knew every sound in it. The refrigerator in the kitchen, cycling.",
+    "who": "",
+    "scene": "vol8_ch25_door",
+    "scene_title": "The Door"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_fourteen_months.jpg",
+    "res://assets/backgrounds/vol8_moreau_hall.jpg",
+    "res://assets/concept/meshy/vol8_moreau_hall/front.png",
+    "res://assets/backgrounds/vol8_back_bedroom.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard_dusk.jpg",
+    "res://assets/backgrounds/vol8_moreau_bathroom.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.719
+  },
+  "vol8_pd_place_at_the_table": {
+   "title": "The Place at the Table",
+   "artist": "Yokandesh",
+   "original_title": "Você Aqui (part. Carla Villar)",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "At ninety-one Delia has “outlived everybody she’d ever argued with, which she said was the only way to win an argument in her family.” She still has the table set for six on Sundays. “Because I’m stubborn,” she says. “Because my mother was stubborn. Because I’m not done.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch29_place_at_the_table",
+     "title": "The Place at the Table"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch29_place_at_the_table_b",
+     "title": "The Place at the Table"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He knelt on the floor in front of her chair in the quiet house with his hand on her face, and he listened, the way she’d been listening. There was nothing.",
+    "who": "",
+    "scene": "vol8_ch29_place_at_the_table_b",
+    "scene_title": "The Place at the Table"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_place_at_the_table.jpg",
+    "res://assets/backgrounds/vol8_moreau_kitchen.jpg",
+    "res://assets/concept/meshy/vol8_moreau_kitchen/front.png",
+    "res://assets/backgrounds/vol8_teo_house_spring_branch.jpg",
+    "res://assets/backgrounds/vol8_esther_bedroom_day.jpg",
+    "res://assets/vn/plates/chapter_v8_ch29.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.055
+  },
+  "vol8_pd_index_everything": {
+   "title": "Arcadeum · Index Everything",
+   "artist": "Matt Builds Character",
+   "original_title": "Con.science Digestion",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "The Collector’s first memory is a man’s voice, tired, a little hoarse: “Index everything.” Then a door, and silence, and forty cabinets and a broom. It has catalogued them ever since, pushing a cart with a squeaking wheel, and what it cannot decide it files under UNRESOLVED.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry_b",
+     "title": "A New Inquiry"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The Analyst was quiet for longer than the Collector had ever known it to be quiet.",
+    "who": "",
+    "scene": "vol8_ch30_new_inquiry_b",
+    "scene_title": "A New Inquiry"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_index_everything.jpg",
+    "res://assets/backgrounds/vol8_arcadeum_halls.jpg",
+    "res://assets/concept/meshy/vol8_arcadeum_halls/front.png",
+    "res://assets/backgrounds/vol8_analysts_room.jpg",
+    "res://assets/backgrounds/vol8_farthest_hall.jpg",
+    "res://assets/backgrounds/vol8_first_hall.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.125
+  },
+  "vol8_pd_the_schism": {
+   "title": "The Schism",
+   "artist": "Nine Inch Nails",
+   "original_title": "14 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "Ellery Voss comes out of an unfinished game called FERRY with seven lines, and for the first year she says them to everyone. “The river’s high tonight.” “Have you got the fare?” “Next.” Then the readers split over the Old Player in the farthest hall, and whether he is the Maker or a man at a game, and a wall goes up between them, built out of three hundred cabinets. “They called it the Partition.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism_b",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_commentaries_on_the_last_game",
+     "title": "Commentaries on the Last Game"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_i_the_text",
+     "title": "Commentaries on the Last Game — I. The Text"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_ii_the_reading_of_the",
+     "title": "Commentaries on the Last Game — II. The Reading of the Singular"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_iii_the_reading_of_the",
+     "title": "Commentaries on the Last Game — III. The Reading of the Plural"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_iv_a_reading_by_number",
+     "title": "Commentaries on the Last Game — IV. A Reading by Number"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_v_a_reading_of_the",
+     "title": "Commentaries on the Last Game — V. A Reading of the Turned"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_vi_an_unsigned_reading",
+     "title": "Commentaries on the Last Game — VI. An Unsigned Reading"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_vii_from_the_lectern",
+     "title": "Commentaries on the Last Game — VII. From the Lectern"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The farthest hall was dark and green and very quiet. The Old Player was on his stool. He was older than ever.",
+    "who": "",
+    "scene": "vol8_ch31_schism_b",
+    "scene_title": "The Schism"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_the_schism.jpg",
+    "res://assets/backgrounds/vol8_the_partition.jpg",
+    "res://assets/concept/meshy/vol8_the_partition/front.png",
+    "res://assets/backgrounds/vol8_ferry_river.jpg",
+    "res://assets/backgrounds/vol8_singular_chapel.jpg",
+    "res://assets/backgrounds/vol8_unfinished_games_hall.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.922
+  },
+  "vol8_pd_index_of_lives": {
+   "title": "The Index of Lives",
+   "artist": "Bordo",
+   "original_title": "Scena 3",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "rj003, CC BY 4.0 in the file's own tags",
+   "theme_of": [],
+   "lore": "The Analyst has never left a question unanswered, which it would say was “not a virtue but a condition, like a limp.” The earliest entry it reads out is a club: “a woman in a booth above the floor with her hands on two turning records,” and music of the kind “that goes on under everything like a heart.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives",
+     "title": "The Index of Lives"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives_b",
+     "title": "The Index of Lives"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The organist plays a note that isn’t a note. The window lets down its light. The town kneels.",
+    "who": "",
+    "scene": "vol8_ch32_index_of_lives",
+    "scene_title": "The Index of Lives"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_index_of_lives.jpg",
+    "res://assets/backgrounds/vol8_three_worlds_shelf.jpg",
+    "res://assets/concept/meshy/vol8_three_worlds_shelf/front.png",
+    "res://assets/backgrounds/vol8_long_reading_room_dusk.jpg",
+    "res://assets/backgrounds/vol8_analysts_room.jpg",
+    "res://assets/vn/plates/chapter_v8_ch32.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.684
+  },
+  "vol8_pd_one_point": {
+   "title": "One Point",
+   "artist": "Evil Karma",
+   "original_title": "Transformation Of Consciousness",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "The Old Player comes every day for a hundred years, and the Collector has a card for each: “Came. Played. Went.” The Dreamer sits on the floor beside his stool in the green light, listening to the bip. “There was a rhythm to it under the noise, like the beat in the music in the club in entry one, a heart.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point_b",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds",
+     "title": "Forty-One Seconds"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds_b",
+     "title": "Forty-One Seconds"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The low ceaseless noise that had been under everything since the first day, the noise like a city breathing, stopped.",
+    "who": "",
+    "scene": "vol8_ch34_forty_one_seconds",
+    "scene_title": "Forty-One Seconds"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_one_point.jpg",
+    "res://assets/backgrounds/vol8_first_hall.jpg",
+    "res://assets/concept/meshy/vol8_first_hall/front.png",
+    "res://assets/backgrounds/vol8_yachats_beach.jpg",
+    "res://assets/backgrounds/vol8_glass_house_room.jpg",
+    "res://assets/backgrounds/vol8_unfinished_games_hall.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.211
+  },
+  "vol8_pd_dreamer_kneels": {
+   "title": "The Dreamer Kneels",
+   "artist": "Nine Inch Nails",
+   "original_title": "34 Ghosts IV",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "“It is sitting on a floor. That is the first thing.” There is green light, and a crab painted on a cabinet, and three words on the screen: THANK YOU FOR. Beside the cabinet there is a stool. “Nobody is on it. It doesn’t know who is supposed to be on it.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch36_dreamer_kneels",
+     "title": "The Dreamer Kneels"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch36_dreamer_kneels_b",
+     "title": "The Dreamer Kneels"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The Collector makes a sound. Small. It puts one of its ink-stained hands over its mouth and keeps it there.",
+    "who": "",
+    "scene": "vol8_ch36_dreamer_kneels",
+    "scene_title": "The Dreamer Kneels"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_dreamer_kneels.jpg",
+    "res://assets/backgrounds/vol8_farthest_hall.jpg",
+    "res://assets/concept/meshy/vol8_farthest_hall/front.png",
+    "res://assets/vn/plates/chapter_v8_ch36.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.486
+  },
+  "vol8_pd_the_letter": {
+   "title": "The Letter",
+   "artist": "Igor Leontyev",
+   "original_title": "Don't Be Sad",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Retrovision (Mixgalaxy MIXG032, 2013), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG032",
+   "theme_of": [],
+   "lore": "“Will you come with me?” she asks the Analyst, wiping her face with the heel of her hand. “Nobody had ever asked it to come anywhere.” It had been asked eleven hundred thousand questions. It goes with her to the first cabinet in the hall of unfinished games, the one with a beach in it.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch37_letter",
+     "title": "The Letter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch37_letter_b",
+     "title": "The Letter"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Behind the Analyst there was no sound at all for a while, and then the sound of someone sitting down on a gritty floor, and of a coat settling. The Analyst did not turn.",
+    "who": "",
+    "scene": "vol8_ch37_letter",
+    "scene_title": "The Letter"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_the_letter.jpg",
+    "res://assets/backgrounds/vol8_beach_cabinet.jpg",
+    "res://assets/concept/meshy/vol8_beach_cabinet/front.png",
+    "res://assets/backgrounds/vol8_farthest_hall.jpg",
+    "res://assets/backgrounds/vol8_unfinished_games_hall.jpg",
+    "res://assets/vn/plates/chapter_v8_ch37.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.067
+  },
+  "vol8_pd_goodbyes": {
+   "title": "Goodbyes",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "Then I Believe You",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Dusk on the pattern shop roof, “the time for windows”: Lutz counts the lit ones aloud and Ilka says them back. On Larkspur, Ruthie sets seven places now, “the way she always had,” and stands back and looks at the seventh one a long time, and leaves it.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes",
+     "title": "Goodbyes"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes_b",
+     "title": "Goodbyes"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes_c",
+     "title": "Goodbyes"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nothing. Then the hum. Two notes, the second lower. The way you’d say a number back.",
+    "who": "",
+    "scene": "vol8_ch38_goodbyes",
+    "scene_title": "Goodbyes"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_goodbyes.jpg",
+    "res://assets/backgrounds/vol8_oak_village_room.jpg",
+    "res://assets/concept/meshy/vol8_oak_village_room/front.png",
+    "res://assets/backgrounds/vol8_rosas_front_room.jpg",
+    "res://assets/backgrounds/vol8_airline_cemetery.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_step.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.319
+  },
+  "vol8_pd_mind_the_gulls": {
+   "title": "Mind the Gulls",
+   "artist": "Mystified",
+   "original_title": "track 30318078.0",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "The coil has not stopped talking in nine years, every voice it ever caught, “like a radio left on in an empty house with the dial slipping.” Wren writes down all of it. Then one night, a child’s voice nobody knows: “Is this thing on?” And under it, because the seat was warm, the answer: “Yes. Come in. Mind the gulls.”",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_b",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_c",
+     "title": "The Last Visit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nobody has played the organ properly since Bea Lund. No singing. Just the fog against the windows and the bell buoy once out in the bay.",
+    "who": "",
+    "scene": "vol8_ch39_last_visit_b",
+    "scene_title": "The Last Visit"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_mind_the_gulls.jpg",
+    "res://assets/backgrounds/vol8_low_tide_shelf.jpg",
+    "res://assets/concept/meshy/vol8_low_tide_shelf/front.png",
+    "res://assets/backgrounds/vol8_chapel_home_sunroom.jpg",
+    "res://assets/backgrounds/vol8_chapel_exterior.jpg",
+    "res://assets/backgrounds/vol8_sculptors_yard.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.701
+  },
+  "vol8_pd_aria_theme": {
+   "title": "Aria · Yellow Raincoat",
+   "artist": "Andy (to confirm)",
+   "original_title": "SCUMM loop 2",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [
+    "aria",
+    "the_kid"
+   ],
+   "lore": "A backpack with a cartoon cat on it, a blunt fringe with one stripe of blue in it, “done badly, at home, at the kitchen sink.” She walks “the way kids walk when they’ve decided to be brave: very upright, very fast, looking at everything.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Aria, The Kid",
+   "quote": {
+    "text": "I’m sorry I don’t remember her. The girl. She sounds brave.",
+    "who": "Aria",
+    "scene": "vol8_ch38_goodbyes",
+    "scene_title": "Goodbyes"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_aria_theme.jpg",
+    "res://assets/backgrounds/vol8_coast_store_crab.jpg",
+    "res://assets/concept/meshy/vol8_coast_store_crab/front.png",
+    "res://assets/gallery/aria.png",
+    "res://assets/gallery/the_kid.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.586
+  },
+  "vol8_pd_dickens_theme": {
+   "title": "Dickens · A Bad Year",
+   "artist": "Andy (to confirm)",
+   "original_title": "SCUMM loop 4",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [
+    "dickens",
+    "the_quiet_man",
+    "the_man"
+   ],
+   "lore": "The boy over the diner, the quiet man on the steps of number two, the man in booth six with a water he doesn’t drink: three nameplates for one tired face. “I made this in a bad year,” he says.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Dickens, The Quiet Man, The Man",
+   "quote": {
+    "text": "There’s Sharp. It’s got three dance floors. It’s got a jukebox. It doesn’t have a—",
+    "who": "Dickens",
+    "scene": "vol8_ch4_man_who_pays_for_plain",
+    "scene_title": "The Man Who Pays for Plain Wood"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_dickens_theme.jpg",
+    "res://assets/backgrounds/vol8_humming_room.jpg",
+    "res://assets/concept/meshy/vol8_humming_room/front.png",
+    "res://assets/gallery/dickens.png",
+    "res://assets/gallery/the_quiet_man.png",
+    "res://assets/gallery/the_man.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.052
+  },
+  "vol8_pd_esther_theme": {
+   "title": "Esther · Overnight",
+   "artist": "Cvijaxo",
+   "original_title": "Insomniac",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [
+    "esther"
+   ],
+   "lore": "Her name tag says ESTHER in letters punched out with a label gun, “crooked, the T higher than the rest.” She likes the overnight. “Nobody else did. That was why she got it.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Esther",
+   "quote": {
+    "text": "It’s like being the only person awake in a house. All the time. Even when he’s there. Even when the baby’s there.",
+    "who": "Esther",
+    "scene": "vol8_ch27_visits",
+    "scene_title": "Visits"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_esther_theme.jpg",
+    "res://assets/backgrounds/vol8_whataburger_lot.jpg",
+    "res://assets/concept/meshy/vol8_whataburger_lot/front.png",
+    "res://assets/gallery/esther.png",
+    "res://assets/backgrounds/vol8_glass_house_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.011
+  },
+  "vol8_pd_delia_theme": {
+   "title": "Delia · Forks Straight",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "I Want to Change You",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [
+    "delia"
+   ],
+   "lore": "The sister who stays. She watched the bicycle go round from the front step at eleven, and she is still at the same table at ninety-one, “the bottom of the fork lined up with the bottom of the plate, and the plate one thumb from the edge.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Delia",
+   "quote": {
+    "text": "You don’t know. You don’t know anything. Fourteen months ago, Es. On a Thursday. In the morning. In that room.",
+    "who": "Delia",
+    "scene": "vol8_ch27_visits",
+    "scene_title": "Visits"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_delia_theme.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_step.jpg",
+    "res://assets/concept/meshy/vol8_larkspur_front_step/front.png",
+    "res://assets/gallery/delia.png"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.505
+  },
+  "vol8_pd_arthur_theme": {
+   "title": "Arthur Finch · Plain Wood",
+   "artist": "Andy (to confirm)",
+   "original_title": "SCUMM loop 5",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [
+    "arthur"
+   ],
+   "lore": "He stands at the end of the pier “with a piece of plain wood in each hand, the way he always was.” Out there it is twelve past three in the morning in the back office of the Driftwood Motel, “with the vacancy sign buzzing and a three-legged dog asleep on his foot.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Arthur",
+   "quote": {
+    "text": "He died in the glass house. The real one. Up at Yachats. At four in the morning, playing a video game. Which is about right.",
+    "who": "Arthur",
+    "scene": "vol8_ch39_last_visit",
+    "scene_title": "The Last Visit"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_arthur_theme.jpg",
+    "res://assets/backgrounds/vol8_pier7_shed.jpg",
+    "res://assets/concept/meshy/vol8_pier7_shed/front.png",
+    "res://assets/gallery/arthur.png",
+    "res://assets/backgrounds/vol8_chapel_home_sunroom.jpg",
+    "res://assets/backgrounds/vol8_gull_lane_door.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.174
+  },
+  "vol8_pd_ray_ruth_theme": {
+   "title": "Ray & Ruth · Moreau’s House",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "If You Think I Won't Do This",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [
+    "ray",
+    "ruth"
+   ],
+   "lore": "Ray sells cold for a living and comes home on the feeder road with the water up to the hubcaps. Ruth washes his shirts in a bucket in the bathtub and hangs them on the fence, and keeps the count of everything in a green ledger with twelve columns.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Ray, Ruth",
+   "quote": {
+    "text": "I’ve seen you three summers. At the pool. Here. Now. Three summers. You haven’t changed your shirt.",
+    "who": "Ray",
+    "scene": "vol8_ch22_freon",
+    "scene_title": "Freon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_ray_ruth_theme.jpg",
+    "res://assets/backgrounds/vol8_moreau_carport.jpg",
+    "res://assets/concept/meshy/vol8_moreau_carport/front.png",
+    "res://assets/gallery/ray.png",
+    "res://assets/gallery/ruth.png",
+    "res://assets/backgrounds/vol8_feeder_road.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.776
+  },
+  "vol8_pd_analyst_theme": {
+   "title": "The Analyst · Observation",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Retain Decreed Permission",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [
+    "the_analyst"
+   ],
+   "lore": "It keeps every question it has ever been asked on a slip of paper in a long low drawer under the lectern, “and every slip had something written on the back.” The first thing it says to the Collector, after listening for six hours: “Observation: you do not know.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of The Analyst",
+   "quote": {
+    "text": "You said, I’m the one who keeps the place warm. Let me keep it warm one more time. Then you can have it.",
+    "who": "The Analyst",
+    "scene": "vol8_ch36_dreamer_kneels",
+    "scene_title": "The Dreamer Kneels"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_analyst_theme.jpg",
+    "res://assets/backgrounds/vol8_long_reading_room.jpg",
+    "res://assets/concept/meshy/vol8_long_reading_room/front.png",
+    "res://assets/gallery/the_analyst.png"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.411
+  },
+  "vol8_pd_collector_theme": {
+   "title": "The Collector · Item One",
+   "artist": "Marsh Goblins",
+   "original_title": "Tunguska In My Heart (intro)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [
+    "the_collector"
+   ],
+   "lore": "Tall, in a long gray coat, ink on its hands, the handle of a cart in one of them. Item one in the catalogue is the broom: “Broom, push, red, unintended.” It still has the card.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of The Collector",
+   "quote": {
+    "text": "You said, may I, and she said yes. And she held your hands. Both of them. While you did it.",
+    "who": "The Collector",
+    "scene": "vol8_ch36_dreamer_kneels",
+    "scene_title": "The Dreamer Kneels"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_collector_theme.jpg",
+    "res://assets/backgrounds/vol8_the_stacks.jpg",
+    "res://assets/concept/meshy/vol8_the_stacks/front.png",
+    "res://assets/gallery/the_collector.png"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.056
+  },
+  "vol8_pd_dreamer_theme": {
+   "title": "The Dreamer · Another Ripple",
+   "artist": "Andy (to confirm)",
+   "original_title": "SCUMM loop 6",
+   "licence": "Andy's own, to confirm",
+   "status": "placeholder · licence to confirm",
+   "source": "taken to be the author's own music, to confirm",
+   "theme_of": [
+    "the_dreamer"
+   ],
+   "lore": "Its first memory is a beach at evening and a girl with her back turned, and the feeling of “standing behind someone you love, very close, and not being able to make them turn around.” The first thing it ever says is “another ripple in the deep stream.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of The Dreamer",
+   "quote": {
+    "text": "Will you stay a while? Both of you. I don’t know why I’m asking. It just seems like the kind of place where someone should stay.",
+    "who": "The Dreamer",
+    "scene": "vol8_ch36_dreamer_kneels_b",
+    "scene_title": "The Dreamer Kneels"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_dreamer_theme.jpg",
+    "res://assets/backgrounds/vol8_yachats_beach.jpg",
+    "res://assets/concept/meshy/vol8_yachats_beach/front.png",
+    "res://assets/gallery/the_dreamer.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.007
+  },
+  "vol8_pd_wagner_theme": {
+   "title": "Wagner & Pearl · The Dead Hour",
+   "artist": "Zipp",
+   "original_title": "Coffee Break",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Retrovision (Mixgalaxy MIXG032, 2013), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG032",
+   "theme_of": [
+    "wagner",
+    "pearl"
+   ],
+   "lore": "Ten in the morning, three stools from the door, a skateboard on the stool beside him so nobody else could take it. “What do you have that’s like it?” “Nothing’s like it,” says Pearl. “That’s the point of it.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Wagner, Pearl",
+   "quote": {
+    "text": "Right there. Past the bench. There’s a lip. You can’t see it. You have to fall off it to find out.",
+    "who": "Wagner",
+    "scene": "vol8_ch6_six_years",
+    "scene_title": "Six Years"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_wagner_theme.jpg",
+    "res://assets/backgrounds/vol8_seawall.jpg",
+    "res://assets/concept/meshy/vol8_seawall/front.png",
+    "res://assets/gallery/wagner.png",
+    "res://assets/gallery/pearl.png",
+    "res://assets/backgrounds/vol8_arcade_under_sharp.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.922
+  },
+  "vol8_pd_ilse_theme": {
+   "title": "Ilse · Toes to the Wall",
+   "artist": "Lezet",
+   "original_title": "Redundancy",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [
+    "ilse"
+   ],
+   "lore": "A pair of black leather shoes for a child of about six, “with a strap across each and a button, and the soles were hardly marked.” Marta keeps them on a shelf in her kitchen for years, “toes to the wall, with the straps tucked in.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Ilse",
+   "quote": {
+    "text": "She doesn’t sleep as much. She stays up. She has a light by her bed now, a little one, shaped like a moon. And her mama sings to her but she says, I’m too big, Mama. I’m fine. You can go.",
+    "who": "Ilse",
+    "scene": "vol8_ch16_ilse",
+    "scene_title": "Ilse"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_pd_ilse_theme.jpg",
+    "res://assets/backgrounds/vol8_kos_bedroom.jpg",
+    "res://assets/concept/meshy/vol8_kos_bedroom/front.png",
+    "res://assets/gallery/ilse.png",
+    "res://assets/backgrounds/vol8_kos_kitchen.jpg",
+    "res://assets/backgrounds/vol8_foundry_gate_dusk.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.756
+  },
+  "vol9_pd_the_van": {
+   "title": "Don Ezequiel’s Van",
+   "artist": "Fedorov Mark",
+   "original_title": "Bus Driver",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Retrovision (Mixgalaxy MIXG032, 2013), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG032",
+   "theme_of": [],
+   "lore": "“They say in Por Puesto that the city was not founded but filled, the way a van is filled, one fare at a time, and that it will not leave until the last seat is paid.” Three saints on the dashboard, and La Colectora in the door, singing the route as if the stops were the names of saints: Poblano, Mercado, Puente, Escalones, Cielo.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch1_seat_paid",
+     "title": "Seat Paid"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch2_six_bodies",
+     "title": "Six Bodies"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch12_accursed_fortnight",
+     "title": "The Accursed Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch62_morning_after",
+     "title": "The Morning After"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch62_morning_after_b",
+     "title": "The Morning After"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch62_morning_after_c",
+     "title": "The Morning After"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch63_next_payday",
+     "title": "Next Payday"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch63_next_payday_b",
+     "title": "Next Payday"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch63_next_payday_c",
+     "title": "Next Payday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "and was not a slogan, and was the east-wind song, very badly, the way a parrot sings a song it has only heard once from a young grey bird at dawn. The Bird Seller began to cry.",
+    "who": "",
+    "scene": "vol9_ch63_next_payday_b",
+    "scene_title": "Next Payday"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_the_van.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van.jpg",
+    "res://assets/concept/meshy/vol9_ezequiel_van/front.png",
+    "res://assets/backgrounds/vol9_escalones_steps.jpg",
+    "res://assets/backgrounds/vol9_the_stand.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall_night.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.413
+  },
+  "vol9_pd_night_fares": {
+   "title": "Three Tellings",
+   "artist": "Come Taste The Misery",
+   "original_title": "Ghost Of Love",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Stone Dead Ballerina, CC BY 3.0 on its Internet Archive page · https://archive.org/details/jamendo-194093",
+   "theme_of": [],
+   "lore": "Three strangers get in at three different stops and tell La Colectora about the same place, and none of them had been asked. “We have carried ten thousand stories that way. Most of them were about money or love or the government, which in Por Puesto is one story told three ways.” By the sixth day the money runs out and the saints are facing each other, “as if conferring.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings_b",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings_c",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch32_middle_of_the_fortnight",
+     "title": "The Middle of the Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch32_middle_of_the_fortnight_b",
+     "title": "The Middle of the Fortnight"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "When the van goes over the cobbles in Poblano it lifts its head once, at the sound of something we cannot hear, and sings three notes, rising. Then it puts its head down again.",
+    "who": "",
+    "scene": "vol9_ch32_middle_of_the_fortnight_b",
+    "scene_title": "The Middle of the Fortnight"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_night_fares.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van_day.jpg",
+    "res://assets/concept/meshy/vol9_ezequiel_van_day/front.png",
+    "res://assets/backgrounds/vol9_avenue_roadworks.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van.jpg",
+    "res://assets/backgrounds/vol9_escalones_steps.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.841
+  },
+  "vol9_pd_cart_with_one_wheel": {
+   "title": "What the Road Carries",
+   "artist": "Steam Flow",
+   "original_title": "Dehumanizing Memorial Of Life",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Fever, and the van runs every route all night. “You think we are a van. We are a van. We are also older than that.” Before the vans there were buses, and before the buses trams, and before that “a cart with one wheel that squeaked in a key the city still sings in.” In the exercise book, very small: “the ice is melting.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch42_what_the_road_carries",
+     "title": "What the Road Carries"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch42_what_the_road_carries_b",
+     "title": "What the Road Carries"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "We drive all night, every route, Poblano Mercado Puente Escalones Cielo, and La Colectora sings it hoarse, and the city is very strange. The streets are full and silent.",
+    "who": "",
+    "scene": "vol9_ch42_what_the_road_carries",
+    "scene_title": "What the Road Carries"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_cart_with_one_wheel.jpg",
+    "res://assets/backgrounds/vol9_the_van_night.jpg",
+    "res://assets/concept/meshy/vol9_the_van_night/front.png",
+    "res://assets/backgrounds/vol9_the_van.jpg",
+    "res://assets/backgrounds/vol9_sin_nombre_red_light.jpg",
+    "res://assets/backgrounds/vol9_the_van_dawn.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.755
+  },
+  "vol9_pd_twenty_third_hook": {
+   "title": "Twenty-Two",
+   "artist": "Mystified",
+   "original_title": "Red Pink and Blue 2",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "On the eve of a parade the masks come up out of the cellar under the cathedral, off their hooks one by one, in canvas bags “that smell of camphor and candle smoke.” The van has slept beside them for fifty years, and it counts. Twenty-two go up the ramp. There is a twenty-third hook.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch53_twenty_two",
+     "title": "Twenty-Two"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch53_twenty_two_b",
+     "title": "Twenty-Two"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "We have carried a great deal of weight in fifty years. Sacks of rice and coffins and once a piano, upright, with a man playing it.",
+    "who": "",
+    "scene": "vol9_ch53_twenty_two_b",
+    "scene_title": "Twenty-Two"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_twenty_third_hook.jpg",
+    "res://assets/backgrounds/vol9_van_depot.jpg",
+    "res://assets/concept/meshy/vol9_van_depot/front.png",
+    "res://assets/backgrounds/vol9_escalones_foot.jpg",
+    "res://assets/vn/plates/chapter_v9_ch53.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.75
+  },
+  "vol9_pd_ribbon": {
+   "title": "Ribbon",
+   "artist": "Nickolai",
+   "original_title": "Rutabegga",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "The minister stands “behind a ribbon as wide as a bedsheet holding a pair of scissors as long as his forearm,” and the parade comes up the avenue toward him with all twenty-two masks in front, “the Tower made of cardboard and set alight on purpose, Death on stilts handing out sweets.” Far above it a bird thinks nothing about it at all, and sings.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch61_ribbon",
+     "title": "Ribbon"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "from the far end of the empty deck, where the highway rose toward the mountain and the sky, came a sound like rain on a tin roof, slap, slap, slap,",
+    "who": "",
+    "scene": "vol9_ch61_ribbon",
+    "scene_title": "Ribbon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_ribbon.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp.jpg",
+    "res://assets/concept/meshy/vol9_avenue_ribbon_onramp/front.png",
+    "res://assets/vn/plates/chapter_v9_ch61.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.845
+  },
+  "vol9_pd_terminal_cielo": {
+   "title": "Terminal Cielo",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "You're Assuming the Gravity Wouldn't Crush You Instantly",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "“We know what the dead weigh. They weigh something. Not much. The weight of a coat.” The six are in their seats and the last one is paid. At the top, “the saints faced forward. Don Ezequiel took his hands off the wheel, and closed his eyes, and slept.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch69_terminal_cielo",
+     "title": "Terminal Cielo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch69_terminal_cielo_b",
+     "title": "Terminal Cielo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch69_terminal_cielo_c",
+     "title": "Terminal Cielo"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere down the hill a radio was playing a bolero about a woman who would wait until the sea ran dry. La Colectora did not sing.",
+    "who": "",
+    "scene": "vol9_ch69_terminal_cielo",
+    "scene_title": "Terminal Cielo"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_terminal_cielo.jpg",
+    "res://assets/backgrounds/vol9_terminal_cielo.jpg",
+    "res://assets/concept/meshy/vol9_terminal_cielo/front.png",
+    "res://assets/backgrounds/vol9_highway_over_city.jpg",
+    "res://assets/backgrounds/vol9_mountain_tunnel.jpg",
+    "res://assets/backgrounds/vol9_the_van.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.404
+  },
+  "vol9_pd_hand_in_the_dust": {
+   "title": "The Hand in the Dust",
+   "artist": "Nine Inch Nails",
+   "original_title": "9 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "Payday night in Poblano. Maribel holds the camera up to her mother’s piano, which nobody plays, “and depressed the shutter for as long as she could.” Under the stairs, in red light, the print comes up with something in it. She writes on the back in pencil: “Exposure: 4 min. Subject: unknown. Keeper.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch3_hand_in_the_dust",
+     "title": "The Hand in the Dust"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer_b",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished",
+     "title": "The Unfinished"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished_b",
+     "title": "The Unfinished"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A radio playing a cumbia, then a bolero, then the news. The great low hum that the valley makes at dusk, which is the sound of a million people all going home at once.",
+    "who": "",
+    "scene": "vol9_ch19_unfinished",
+    "scene_title": "The Unfinished"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_hand_in_the_dust.jpg",
+    "res://assets/backgrounds/vol9_music_room.jpg",
+    "res://assets/concept/meshy/vol9_music_room/front.png",
+    "res://assets/backgrounds/vol9_house_hall_night.jpg",
+    "res://assets/backgrounds/vol9_maribel_room.jpg",
+    "res://assets/backgrounds/vol9_music_room_day.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.551
+  },
+  "vol9_pd_one_face": {
+   "title": "The Book He Never Bound",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "Oil on Glass",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The professor illuminates everybody’s books but one. “In the book,” he says at last, “that I never bound.” The accounts for the road are in it, and the last page was already written when they came to him: “It said: one face.” And in each new print, whatever walked through the piano picture is nearer.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news_b",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada_b",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch41_binder",
+     "title": "The Binder"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch48_receipts",
+     "title": "Receipts"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch48_receipts_b",
+     "title": "Receipts"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch48_receipts_c",
+     "title": "Receipts"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "and she was humming, she realized, the chant from the parades of her childhood, carnival, carne calle valle, and the sound of her humming had a second voice under it.",
+    "who": "",
+    "scene": "vol9_ch48_receipts_c",
+    "scene_title": "Receipts"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_one_face.jpg",
+    "res://assets/backgrounds/vol9_darkroom.jpg",
+    "res://assets/concept/meshy/vol9_darkroom/front.png",
+    "res://assets/backgrounds/vol9_anselmo_office.jpg",
+    "res://assets/backgrounds/vol9_la_hondonada_square.jpg",
+    "res://assets/backgrounds/vol9_fermin_stationers.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.675
+  },
+  "vol9_pd_first_parade": {
+   "title": "The First Parade",
+   "artist": "Cvijaxo",
+   "original_title": "Trance of Life",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "“In the beginning the valley was a lake, and the lake had no name, because there was no one to be thirsty for it.” Mark writes how the first parade began; days later Maribel stands on the TropiArepa roof with the shutter open “from the first drum to the fall of the ribbon.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch36_first_parade",
+     "title": "The First Parade"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch36_first_parade_b",
+     "title": "The First Parade"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch36_first_parade_c",
+     "title": "The First Parade"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch59_open",
+     "title": "Open"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch59_open_b",
+     "title": "Open"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch59_open_c",
+     "title": "Open"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Below her the drums had found the beat of the chorus from the walls, and the whole avenue was singing it.",
+    "who": "",
+    "scene": "vol9_ch59_open_c",
+    "scene_title": "Open"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_first_parade.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_roof.jpg",
+    "res://assets/concept/meshy/vol9_tropiarepa_roof/front.png",
+    "res://assets/backgrounds/vol9_first_lake_tree.jpg",
+    "res://assets/backgrounds/vol9_candle_shop.jpg",
+    "res://assets/backgrounds/vol9_house_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.841
+  },
+  "vol9_pd_the_window": {
+   "title": "The Professor’s Window",
+   "artist": "Nine Inch Nails",
+   "original_title": "30 Ghosts IV",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "“Exposure: none. For once she did not open the shutter. She only watched.” The van stops at the yellow door and Maribel gets in with a print on her knees. Upstairs Mark stands at the glass with his bag packed at his feet. “The house is very quiet now that everyone has gone.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch67_binding",
+     "title": "Binding"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch67_binding_b",
+     "title": "Binding"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch67_binding_c",
+     "title": "Binding"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch70_seventh_fare",
+     "title": "The Seventh Fare"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch70_seventh_fare_b",
+     "title": "The Seventh Fare"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "and his face did something she had seen it do only once before, on the first night, when he stood in the doorway of the music room and looked at the dust on the piano bench.",
+    "who": "",
+    "scene": "vol9_ch67_binding_b",
+    "scene_title": "Binding"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_the_window.jpg",
+    "res://assets/backgrounds/vol9_professor_library.jpg",
+    "res://assets/concept/meshy/vol9_professor_library/front.png",
+    "res://assets/backgrounds/vol9_darkroom.jpg",
+    "res://assets/backgrounds/vol9_the_van.jpg",
+    "res://assets/backgrounds/vol9_music_room_day.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.185
+  },
+  "vol9_pd_low_nest": {
+   "title": "Low Nest",
+   "artist": "Cvijaxo",
+   "original_title": "Serpent - From The Ground",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Gris is “four or so dozen days old and already off exploring the ground around her Mother’s Tree,” in a nest her mother built too low. Three branches up the Cantora sings the east wind every morning, and one night Gris reaches the top of the third step and holds it, and “the Cantora said nothing at all, which was praise.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_1",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_2",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_3",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_4",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_5",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_6",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_7",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_1",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_2",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_3",
+     "title": "Glide"
+    }
+   ],
+   "plays_in_more": 25,
+   "heard_in": "",
+   "quote": {
+    "text": "She sang a white van at a stand with saints on its dashboard. She sang a girl leaning out of a door, singing places.",
+    "who": "",
+    "scene": "vol9_ch4_low_nest_3",
+    "scene_title": "Low Nest"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_low_nest.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree.jpg",
+    "res://assets/concept/meshy/vol9_mothers_tree/front.png",
+    "res://assets/backgrounds/vol9_grove_edge.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_dusk.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_night.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.498
+  },
+  "vol9_pd_tree_comes_down": {
+   "title": "The Tree Comes Down",
+   "artist": "Steam Flow",
+   "original_title": "Railway To Nowhere",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "With Trains And Bones (GT458, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt458SteamFlow-WithTrainsAndBones",
+   "theme_of": [],
+   "lore": "“The machines came into the grove before light, yellow and patient, with the faces of old beetles.” Gris has eaten beetles. “She had never seen beetles that ate trees.” In the end she lands beside a boy with no legs at the end of the broken road. “It was the first thing she had ever chosen.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_1",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_2",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_3",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_4",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_5",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_6",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_7",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_8",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_9",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_10",
+     "title": "The Tree Comes Down"
+    }
+   ],
+   "plays_in_more": 3,
+   "heard_in": "",
+   "quote": {
+    "text": "One of them came close. He was the man who had come up the path with the lamp and the long yellow tape on the night of the drums, the night the Minister came, and he had a new tape now,",
+    "who": "",
+    "scene": "vol9_ch33_tree_comes_down_4",
+    "scene_title": "The Tree Comes Down"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_tree_comes_down.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_grove_dawn.jpg",
+    "res://assets/concept/meshy/vol9_mothers_tree_grove_dawn/front.png",
+    "res://assets/backgrounds/vol9_roads_of_the_air.jpg",
+    "res://assets/backgrounds/vol9_la_hondonada_lanes.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_grove.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.195
+  },
+  "vol9_pd_what_a_bird_sees": {
+   "title": "What a Bird Sees",
+   "artist": "Cvijaxo",
+   "original_title": "Shine",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "“There is a color beyond violet that has no name in any human language, and a bird sees it as plainly as you see red.” Gris finds her sister in the Bird Seller’s cage, sees the whole city painted in it on parade night, and goes east on the roof rack of the van, “out over the water, east, into the wind.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_1",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_2",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_3",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_4",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_5",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_6",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_7",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_8",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_9",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_10",
+     "title": "The Cage"
+    }
+   ],
+   "plays_in_more": 28,
+   "heard_in": "",
+   "quote": {
+    "text": "She was singing a little three-note thing the Bird Seller whistled to all of them in the mornings when he fed them, a song that meant seed and sit still and you are mine.",
+    "who": "",
+    "scene": "vol9_ch51_cage_5",
+    "scene_title": "The Cage"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_what_a_bird_sees.jpg",
+    "res://assets/backgrounds/vol9_sky_over_avenue.jpg",
+    "res://assets/concept/meshy/vol9_sky_over_avenue/front.png",
+    "res://assets/backgrounds/vol9_city_from_air.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_stump.jpg",
+    "res://assets/backgrounds/vol9_costilla_pillars.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.105
+  },
+  "vol9_pd_la_costilla": {
+   "title": "La Costilla · The Crew",
+   "artist": "Nickolai",
+   "original_title": "Turmeric",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "The long rib of concrete where the highway stops in the air “and simply forgets to continue.” Torso sleeps under it on his board, with Chispa and Lupe and Pelón and the Canary and the twins. “He has heard every word the city has for what he is and has decided none of them are his. What he is, is fast.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch5_wrapper",
+     "title": "The Wrapper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch5_wrapper_b",
+     "title": "The Wrapper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch13_thousand_steps",
+     "title": "A Thousand Steps"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch13_thousand_steps_b",
+     "title": "A Thousand Steps"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch13_thousand_steps_c",
+     "title": "A Thousand Steps"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch20_three_hustles_and_a_parrot",
+     "title": "Three Hustles and a Parrot"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch20_three_hustles_and_a_parrot_b",
+     "title": "Three Hustles and a Parrot"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch21_under_the_tongue",
+     "title": "Under the Tongue"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake",
+     "title": "Everybody Stays Awake"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake_b",
+     "title": "Everybody Stays Awake"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "Water goes up in plastic drums on men’s backs, a drum a trip, forty trips a day. Gas goes up in orange cylinders.",
+    "who": "",
+    "scene": "vol9_ch13_thousand_steps_b",
+    "scene_title": "A Thousand Steps"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_la_costilla.jpg",
+    "res://assets/backgrounds/vol9_la_costilla.jpg",
+    "res://assets/concept/meshy/vol9_la_costilla/front.png",
+    "res://assets/backgrounds/vol9_market_corner.jpg",
+    "res://assets/backgrounds/vol9_plaza_liberators.jpg",
+    "res://assets/backgrounds/vol9_bird_seller_stall.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.829
+  },
+  "vol9_pd_cemetery_of_elevators": {
+   "title": "The Cemetery of Elevators",
+   "artist": "Richard Wilmer",
+   "original_title": "Climbing The Walls (11 Mix)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "“The trucks came under La Costilla an hour before dawn on the seventh day, with their lights off.” Torso gets one of his crew out and hides in an elevator car on a scrap heap behind the stadium. “At midnight the car began to hum.” In the morning he goes up the fallen tree to the place where the road ends.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch30_barrier_line",
+     "title": "Barrier Line"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch34_cemetery_of_elevators",
+     "title": "The Cemetery of Elevators"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch34_cemetery_of_elevators_b",
+     "title": "The Cemetery of Elevators"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch40_high_place",
+     "title": "The High Place"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch40_high_place_b",
+     "title": "The High Place"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Except, people said, at night. At night, some of the cars still moved. You would hear them. A hum, a clank, the sound of a cable that was not there.",
+    "who": "",
+    "scene": "vol9_ch34_cemetery_of_elevators_b",
+    "scene_title": "The Cemetery of Elevators"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_cemetery_of_elevators.jpg",
+    "res://assets/backgrounds/vol9_cementerio_de_ascensores.jpg",
+    "res://assets/concept/meshy/vol9_cementerio_de_ascensores/front.png",
+    "res://assets/backgrounds/vol9_wilmer_scrap_cart.jpg",
+    "res://assets/backgrounds/vol9_empty_elevator_car.jpg",
+    "res://assets/backgrounds/vol9_costilla_deck_edge_dusk.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.587
+  },
+  "vol9_pd_leche_y_miel": {
+   "title": "La Tierra de Leche y Miel",
+   "artist": "Yokandesh",
+   "original_title": "Voando Alto",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "On the first carton it was an arrow pointing off the cardboard into nothing, with a question mark. On the last map the gap is crossed out and the line goes straight on, off the edge of the paper “and then off the back too, onto his own wrist in gold paint.” Underneath, in capitals: “THIS WAY.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch55_la_tierra_de_leche_y",
+     "title": "La Tierra de Leche y Miel"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch55_la_tierra_de_leche_y_b",
+     "title": "La Tierra de Leche y Miel"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch55_la_tierra_de_leche_y_c",
+     "title": "La Tierra de Leche y Miel"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch64_fare",
+     "title": "Fare"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch64_fare_b",
+     "title": "Fare"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch64_fare_c",
+     "title": "Fare"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "It went on and on, ring after ring, the lights and the drums, until the whole of Por Puesto was humming like the inside of a bus.",
+    "who": "",
+    "scene": "vol9_ch55_la_tierra_de_leche_y_b",
+    "scene_title": "La Tierra de Leche y Miel"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_leche_y_miel.jpg",
+    "res://assets/backgrounds/vol9_new_road.jpg",
+    "res://assets/concept/meshy/vol9_new_road/front.png",
+    "res://assets/backgrounds/vol9_placido_lean_to.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp_day.jpg",
+    "res://assets/backgrounds/vol9_costilla_deck_edge.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.683
+  },
+  "vol9_pd_delivery_log": {
+   "title": "Delivery Log, Day 1",
+   "artist": "Yokandesh",
+   "original_title": "Tem Que Sambar",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "“On payday the market woke up rich and went to bed poor, and in between it did everything it had been putting off for two weeks.” Stuttgart rides Farmacia Kalb’s parcels through it. Parcel 9, Clínica del Puente: “Label says 2 kg. Feels like more.” By evening there are sixty children in a queue, and none of them shouting.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch6_label_weight",
+     "title": "Label Weight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch10_queue",
+     "title": "The Queue"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere along it a radio was playing a lullaby, the old one about the little boat, turned down low, on a loop. He did not ask about that either.",
+    "who": "",
+    "scene": "vol9_ch10_queue",
+    "scene_title": "The Queue"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_delivery_log.jpg",
+    "res://assets/backgrounds/vol9_mercado_de_abajo.jpg",
+    "res://assets/concept/meshy/vol9_mercado_de_abajo/front.png",
+    "res://assets/backgrounds/vol9_calle_vidrio.jpg",
+    "res://assets/backgrounds/vol9_clinica_del_puente.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.246
+  },
+  "vol9_pd_three_point_four": {
+   "title": "3.4 kg. 3.4 kg.",
+   "artist": "Nine Inch Nails",
+   "original_title": "7 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "He weighs the clinic’s parcels on his father’s sausage scale before he signs for them, and writes it down: “Both 2 kg on the label.” Dra. Benavides tells him what is in the children’s vitamins. Then the men in ironed white shirts are at the stand, and they have read the manifest. “Change the route,” he notes. “Tell Papa nothing, in a very honest voice.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch16_dr_r",
+     "title": "Dr. R."
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch16_dr_r_b",
+     "title": "Dr. R."
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch16_dr_r_c",
+     "title": "Dr. R."
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent_b",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch29_los_planchados",
+     "title": "Los Planchados"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He rode it the long way, between drops, past the overpasses. On the second morning they were quiet, the way a man is quiet the morning after a fight he does not remember starting.",
+    "who": "",
+    "scene": "vol9_ch16_dr_r",
+    "scene_title": "Dr. R."
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_three_point_four.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg",
+    "res://assets/concept/meshy/vol9_farmacia_kalb/front.png",
+    "res://assets/backgrounds/vol9_clinic_lobby.jpg",
+    "res://assets/backgrounds/vol9_benavides_pharmacy.jpg",
+    "res://assets/backgrounds/vol9_father_stall.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.124
+  },
+  "vol9_pd_nesting_dolls": {
+   "title": "Nesting Dolls",
+   "artist": "Mystified",
+   "original_title": "track 40531585.25",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "One doll inside another: the clinic, the pharmacy, the doctor, whoever is paying for the road. “Doll 3: who pays Vialsol.” It is worked out at a yellow door in Poblano, on “the thinnest day in Por Puesto,” and three mornings later every wall in the city has the names on it, and people are reading them “as if the wall were a hymn sheet.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch39_second_doll",
+     "title": "The Second Doll"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch39_second_doll_b",
+     "title": "The Second Doll"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch43_deepest_house_in_poblano",
+     "title": "The Deepest House in Poblano"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch43_deepest_house_in_poblano_b",
+     "title": "The Deepest House in Poblano"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch52_last_doll",
+     "title": "The Last Doll"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch52_last_doll_b",
+     "title": "The Last Doll"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Through the wall of the cupboard he could hear the radio in the car. A bolero. Very scratchy.",
+    "who": "",
+    "scene": "vol9_ch39_second_doll_b",
+    "scene_title": "The Second Doll"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_nesting_dolls.jpg",
+    "res://assets/backgrounds/vol9_saint_shop_courtyard.jpg",
+    "res://assets/concept/meshy/vol9_saint_shop_courtyard/front.png",
+    "res://assets/backgrounds/vol9_kalb_office.jpg",
+    "res://assets/backgrounds/vol9_market_quarter_roofs.jpg",
+    "res://assets/backgrounds/vol9_poblano_candle_street.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.525
+  },
+  "vol9_pd_the_apron": {
+   "title": "The Apron",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "Behold The New Design",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "“The trouble with being a delivery boy in a city that wants you dead is that you have to keep making the deliveries.” On the day of the opening he borrows his father’s apron off the hook: “Condition: grease. Smell: onions, 1994 to present.” Then he stands up in front of the cameras and starts to talk, “slowly, very loud.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch49_last_delivery",
+     "title": "Last Delivery"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch49_last_delivery_b",
+     "title": "Last Delivery"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch49_last_delivery_c",
+     "title": "Last Delivery"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch56_apron",
+     "title": "The Apron"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch56_apron_b",
+     "title": "The Apron"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The guard was a fat young man from Los Mil Escalones with a gold tooth and a transistor radio in his breast pocket playing the baseball from somewhere it was still last night. He knew me.",
+    "who": "",
+    "scene": "vol9_ch49_last_delivery",
+    "scene_title": "Last Delivery"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_the_apron.jpg",
+    "res://assets/backgrounds/vol9_papas_sausage_stand.jpg",
+    "res://assets/concept/meshy/vol9_papas_sausage_stand/front.png",
+    "res://assets/backgrounds/vol9_market_row_c.jpg",
+    "res://assets/backgrounds/vol9_ministry_of_roads.jpg",
+    "res://assets/backgrounds/vol9_market_alleys.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.067
+  },
+  "vol9_pd_ruta_99": {
+   "title": "RUTA 99 · Rehearsal, After Close",
+   "artist": "Come Taste The Misery",
+   "original_title": "Stone Dead Ballerina",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Stone Dead Ballerina, CC BY 3.0 on its Internet Archive page · https://archive.org/details/jamendo-194093",
+   "theme_of": [],
+   "lore": "“Eleven towns, fourteen days,” out of the back of TropiArepa in a bus called La Tia. Working titles: “Fourteen Days / Arepa Moon / Six Seats (no words yet) / That Song About Your Sister (rename).” Timtam writes the songs, “and the songs are not about anybody.” Then a boy with no legs hitches a ride on the bumper.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill_b",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Each time, at the stop, he found himself listening, not to the silence but to something inside it, a sound just under hearing, like an engine idling three streets away, waiting for someone.",
+    "who": "",
+    "scene": "vol9_ch7_grill_b",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_ruta_99.jpg",
+    "res://assets/backgrounds/vol9_la_tia.jpg",
+    "res://assets/concept/meshy/vol9_la_tia/front.png",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "moon_water"
+   },
+   "hue": 0.056
+  },
+  "vol9_pd_bar_with_no_name": {
+   "title": "The Bar With No Name",
+   "artist": "Yokandesh",
+   "original_title": "Um Lugar",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "Los Caños, eight hundred people and one bar, high in the mountains; it has no name because everyone knows where it is. Set list on a beer mat, and at number four “The Kid on the Bumper (NEW, half the words).” By the toilets there is a jukebox, red and chrome, its back panel “held on by a neat rusted cage of chicken wire.” Timtam’s father fixed it.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_b",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_c",
+     "title": "The Bar With No Name"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Timtam was quiet. Inside the bar Yaya was laughing at something Lázaro had said, and someone had put the jukebox on, an old bolero, very scratchy.",
+    "who": "",
+    "scene": "vol9_ch24_bar_with_no_name_b",
+    "scene_title": "The Bar With No Name"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_bar_with_no_name.jpg",
+    "res://assets/backgrounds/vol9_bar_with_no_name.jpg",
+    "res://assets/concept/meshy/vol9_bar_with_no_name/front.png",
+    "res://assets/backgrounds/vol9_los_canos_bar_step.jpg",
+    "res://assets/backgrounds/vol9_los_canos_road.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.239
+  },
+  "vol9_pd_road_through_the_green": {
+   "title": "The Road Through the Green",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Forehead Tears Shall",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [],
+   "lore": "“HOME. NOW.” The fever is on the radio and the high road is shut, so La Tia takes the old one, “inside something green and breathing.” Below the road there are bowls of old smooth concrete with moss in their seams, going down and down. On the fourteenth day he and Stuttgart take the back row of the van, with a guitar case and no guitar in it.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_b",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_c",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row_b",
+     "title": "Back Row"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row_c",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Song three, “Six Seats,” as Timtam sang it under his breath in the back row with no guitar, which was the only time it was ever performed:",
+    "who": "",
+    "scene": "vol9_ch65_back_row_c",
+    "scene_title": "Back Row"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_road_through_the_green.jpg",
+    "res://assets/backgrounds/vol9_old_road_jungle.jpg",
+    "res://assets/concept/meshy/vol9_old_road_jungle/front.png",
+    "res://assets/backgrounds/vol9_herminia_kitchen.jpg",
+    "res://assets/backgrounds/vol9_old_road_shoulder.jpg",
+    "res://assets/backgrounds/vol9_green_bowls.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.873
+  },
+  "vol9_pd_who_paid_for_the_road": {
+   "title": "Who Paid for the Road · One Night Only",
+   "artist": "Yokandesh",
+   "original_title": "Não Pare",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "“ONE NIGHT ONLY. VENUE: THE WHOLE CITY.” Every wall Timtam ever painted has been painted out, so the band paints them again, with the names. “Who pays for the seat, who pays for the road, who pays for the friend when the friend’s in the hole,” and in the end he finds the next line. On the back of receipt eleven, in somebody else’s hand: “Paid.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch44_forty",
+     "title": "Forty"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch44_forty_b",
+     "title": "Forty"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch44_forty_c",
+     "title": "Forty"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road_b",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road_c",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_ruta_99_1_one_night",
+     "title": "RUTA 99 #1 (One Night Only)"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_one",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE ONE"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_two",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE TWO"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_three",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE THREE"
+    }
+   ],
+   "plays_in_more": 8,
+   "heard_in": "",
+   "quote": {
+    "text": "After that Timtam did not speak until Stuttgart had finished. Outside, very faintly, from somewhere down in the city, there came the sound of drums, though there was no parade.",
+    "who": "",
+    "scene": "vol9_ch44_forty_b",
+    "scene_title": "Forty"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_who_paid_for_the_road.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall_night.jpg",
+    "res://assets/concept/meshy/vol9_butchers_wall_night/front.png",
+    "res://assets/backgrounds/vol9_timtam_walls.jpg",
+    "res://assets/backgrounds/vol9_calle_vidrio_pavement.jpg",
+    "res://assets/backgrounds/vol9_clinic_front_steps.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.251
+  },
+  "vol9_pd_touch": {
+   "title": "Touch",
+   "artist": "Nine Inch Nails",
+   "original_title": "25 Ghosts III",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "“Miriam wakes at five because she says the dark is quieter then, and I wake at five because Miriam does.” Miriam has been blind nineteen years and Chupa keeps a pillowcase on every mirror. Every morning, with her fingertips, Miriam reads her face. “Well,” she says. “That’s how it starts.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch8_touch",
+     "title": "Touch"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch17_books_for_a_blind_woman",
+     "title": "Books for a Blind Woman"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route_b",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route_c",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print",
+     "title": "The Small Print"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print_b",
+     "title": "The Small Print"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The only sounds are the refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn, and the clock in the hall, and Miriam breathing through the wall,",
+    "who": "",
+    "scene": "vol9_ch8_touch",
+    "scene_title": "Touch"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_touch.jpg",
+    "res://assets/backgrounds/vol9_miriam_house.jpg",
+    "res://assets/concept/meshy/vol9_miriam_house/front.png",
+    "res://assets/backgrounds/vol9_city_bus.jpg",
+    "res://assets/backgrounds/vol9_miriam_house_dawn.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van_day.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.509
+  },
+  "vol9_pd_barrio_espejo": {
+   "title": "Barrio Espejo",
+   "artist": "Yuga_yg",
+   "original_title": "Odna Tisyacha Roz Na Zerkalnom Stole",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "White roses every year with a doctor’s number on the tag. “You’ll have to look at yourself eventually,” Dr. Ramos says. “You’re our best work.” For four years she has gone the long way round the street of mirrored houses: “it adds forty minutes to the walk.” On the eve of the parade she goes straight through it.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch37_face_of_the_new_road",
+     "title": "The Face of the New Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch37_face_of_the_new_road_b",
+     "title": "The Face of the New Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch46_night_ward",
+     "title": "The Night Ward"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch46_night_ward_b",
+     "title": "The Night Ward"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo_b",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo_c",
+     "title": "Barrio Espejo"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "In the corner the quiet one smiles at me, very kindly. Or he smiles at her. I cannot tell any more, and I understand that this is the point.",
+    "who": "",
+    "scene": "vol9_ch37_face_of_the_new_road",
+    "scene_title": "The Face of the New Road"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_barrio_espejo.jpg",
+    "res://assets/backgrounds/vol9_barrio_espejo.jpg",
+    "res://assets/concept/meshy/vol9_barrio_espejo/front.png",
+    "res://assets/backgrounds/vol9_black_car.jpg",
+    "res://assets/backgrounds/vol9_celestino_office.jpg",
+    "res://assets/backgrounds/vol9_clinic_cot_ward.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.347
+  },
+  "vol9_pd_two_seats": {
+   "title": "Two Seats to the Coast",
+   "artist": "Yokandesh",
+   "original_title": "Princesa, Rainha",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Viva Como Queira (Mixgalaxy MIXG010, 2010), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG010",
+   "theme_of": [],
+   "lore": "“We’re going to the coast,” Miriam says; she decided in the night. She photographed the beauty queens there once, on the stages that are rusting in the sand, and one of them was Chupa’s mother: “she had the worst teeth on the coast and the best laugh, and she won anyway, because of the laugh.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch66_two_seats_to_the_coast",
+     "title": "Two Seats to the Coast"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch66_two_seats_to_the_coast_b",
+     "title": "Two Seats to the Coast"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch66_two_seats_to_the_coast_c",
+     "title": "Two Seats to the Coast"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one.",
+    "who": "Miriam",
+    "scene": "vol9_ch66_two_seats_to_the_coast",
+    "scene_title": "Two Seats to the Coast"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_two_seats.jpg",
+    "res://assets/backgrounds/vol9_playa_reinas.jpg",
+    "res://assets/concept/meshy/vol9_playa_reinas/front.png",
+    "res://assets/backgrounds/vol9_coast_mothers_door.jpg",
+    "res://assets/backgrounds/vol9_miriam_house_night.jpg",
+    "res://assets/backgrounds/vol9_miriam_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.318
+  },
+  "vol9_pd_page_one": {
+   "title": "Page 1. Draft.",
+   "artist": "Nickolai",
+   "original_title": "Celery",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "“Do not show anyone.” Mark comes in through the tunnel, which is the city’s mouth: “You go in through the teeth.” The professor gives him the room at the top of the house, and letters arrive on the hall table with no stamp and no postmark, telling him where to look. “Don’t look in the piano. Everyone looks in the piano.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch9_arrival",
+     "title": "Arrival"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch9_arrival_b",
+     "title": "Arrival"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch18_never_bound",
+     "title": "Never Bound"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch18_never_bound_b",
+     "title": "Never Bound"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch18_never_bound_c",
+     "title": "Never Bound"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch28_ledger",
+     "title": "Ledger"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch28_ledger_b",
+     "title": "Ledger"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch45_humboldt",
+     "title": "The Humboldt"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch45_humboldt_b",
+     "title": "The Humboldt"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The parades from payday have stopped but the drums have not, quite. There is always one drum, somewhere.",
+    "who": "",
+    "scene": "vol9_ch18_never_bound_b",
+    "scene_title": "Never Bound"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_page_one.jpg",
+    "res://assets/backgrounds/vol9_tunnel_mouth.jpg",
+    "res://assets/concept/meshy/vol9_tunnel_mouth/front.png",
+    "res://assets/backgrounds/vol9_airport_terminal.jpg",
+    "res://assets/backgrounds/vol9_house_hall.jpg",
+    "res://assets/backgrounds/vol9_mark_room.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "murmuration"
+   },
+   "hue": 0.919
+  },
+  "vol9_pd_cerro_del_ojo": {
+   "title": "The Hotel on the Mountain",
+   "artist": "Nine Inch Nails",
+   "original_title": "22 Ghosts III",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [],
+   "lore": "The night before the parade Mark rides the cable car nobody has ridden, up to a hotel that closed when the tourists stopped coming. The people it carries up, they say, “are the ones who have died that day, going to check in.” There is a figure in a long coat in the chair by the windows. The last letter says: “Write it all down. Don’t get in.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch60_hotel_on_the_mountain",
+     "title": "The Hotel on the Mountain"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch60_hotel_on_the_mountain_b",
+     "title": "The Hotel on the Mountain"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch60_hotel_on_the_mountain_c",
+     "title": "The Hotel on the Mountain"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A drum on a corner tries a rhythm and another drum two streets away answers it wrong, and the first drum tries again.",
+    "who": "",
+    "scene": "vol9_ch60_hotel_on_the_mountain",
+    "scene_title": "The Hotel on the Mountain"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_cerro_del_ojo.jpg",
+    "res://assets/backgrounds/vol9_hotel_cumbre_lobby.jpg",
+    "res://assets/concept/meshy/vol9_hotel_cumbre_lobby/front.png",
+    "res://assets/backgrounds/vol9_footballer_van.jpg",
+    "res://assets/backgrounds/vol9_ojo_cable_car.jpg",
+    "res://assets/backgrounds/vol9_ojo_cable_station.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.089
+  },
+  "vol9_pd_professor_theme": {
+   "title": "The Professor · Exact Squares",
+   "artist": "Brevyn",
+   "original_title": "Retreat",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [
+    "the_professor"
+   ],
+   "lore": "An illuminator of books who cuts his bread into exact squares with a bookbinder’s knife, “and between the third square and the fourth his eyes go up the stairs.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of The Professor",
+   "quote": {
+    "text": "He used to say that a book is the only thing a man can make that is finished and still goes on happening.",
+    "who": "The Professor",
+    "scene": "vol9_ch41_binder",
+    "scene_title": "The Binder"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_professor_theme.jpg",
+    "res://assets/backgrounds/vol9_house_hall.jpg",
+    "res://assets/concept/meshy/vol9_house_hall/front.png",
+    "res://assets/gallery/the_professor.png"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.378
+  },
+  "vol9_pd_miriam_theme": {
+   "title": "Miriam · See",
+   "artist": "The Kyoto Connection",
+   "original_title": "Geisha",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "theme_of": [
+    "miriam"
+   ],
+   "lore": "She has not seen her own face in nineteen years, “and it had never once done her any harm.” She photographed queens. “She says see. She has always said see.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Miriam",
+   "quote": {
+    "text": "She used to whistle through it to annoy the judges. Celestino was at the back that year. With the quiet one.",
+    "who": "Miriam",
+    "scene": "vol9_ch66_two_seats_to_the_coast",
+    "scene_title": "Two Seats to the Coast"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_miriam_theme.jpg",
+    "res://assets/backgrounds/vol9_miriam_kitchen.jpg",
+    "res://assets/concept/meshy/vol9_miriam_kitchen/front.png",
+    "res://assets/gallery/miriam.png",
+    "res://assets/backgrounds/vol9_poblano_descent.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.855
+  },
+  "vol9_pd_chupa_theme": {
+   "title": "Chupa · The Long Way Round",
+   "artist": "Nine Inch Nails",
+   "original_title": "15 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [
+    "chupa"
+   ],
+   "lore": "She knows the long way “the way a prisoner knows the walls of her cell, by touch, with her eyes shut”: past the laundromat with its steamed windows, past the shoemaker’s curtain, nine steps with a hand on the wall.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Chupa",
+   "quote": {
+    "text": "I know. I can only carry one. Someone else is coming for them.",
+    "who": "Chupa",
+    "scene": "vol9_ch46_night_ward_b",
+    "scene_title": "The Night Ward"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_chupa_theme.jpg",
+    "res://assets/backgrounds/vol9_chupa_long_way.jpg",
+    "res://assets/concept/meshy/vol9_chupa_long_way/front.png",
+    "res://assets/gallery/chupa.png",
+    "res://assets/backgrounds/vol9_clinic_back_gate.jpg",
+    "res://assets/backgrounds/vol9_clinic_childrens_ward.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.713
+  },
+  "vol9_pd_stuttgart_theme": {
+   "title": "Stuttgart · Note to Self",
+   "artist": "Pollux",
+   "original_title": "Illness Expecation",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [
+    "stuttgart"
+   ],
+   "lore": "A rider with a log he keeps to the minute, and a father who splits sausages and doesn’t ask. “Note to self: find out what a kilo and a half of nothing is for.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Stuttgart",
+   "quote": {
+    "text": "Because I carry them. The boxes. To the clinic. And the boxes weigh too much.",
+    "who": "Stuttgart",
+    "scene": "vol9_ch21_under_the_tongue",
+    "scene_title": "Under the Tongue"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_stuttgart_theme.jpg",
+    "res://assets/backgrounds/vol9_stuttgart_rooms.jpg",
+    "res://assets/concept/meshy/vol9_stuttgart_rooms/front.png",
+    "res://assets/gallery/stuttgart.png"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.498
+  },
+  "vol9_pd_timtam_theme": {
+   "title": "Timtam · Named After a Biscuit",
+   "artist": "Nickolai",
+   "original_title": "Kitty Cat",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [
+    "timtam"
+   ],
+   "lore": "His mother came from Australia at twenty-two “on a boat with a guitar and a boyfriend and left the boy on the boat and kept the guitar.” When he was born what she missed most was a chocolate biscuit. “It could have been worse,” she says. “I also missed Vegemite.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Timtam",
+   "quote": {
+    "text": "The cheese is fine. The cheese is singing.",
+    "who": "Timtam",
+    "scene": "vol9_ch7_grill",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_timtam_theme.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/concept/meshy/vol9_tropiarepa/front.png",
+    "res://assets/gallery/timtam.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.995
+  },
+  "vol9_pd_torso_theme": {
+   "title": "Torso · Every Payday Is His Birthday",
+   "artist": "Zipp",
+   "original_title": "Pour Quoi Royale",
+   "licence": "CC BY-NC 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC 3.0",
+   "source": "Retrovision (Mixgalaxy MIXG032, 2013), CC BY-NC 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/MIXG032",
+   "theme_of": [
+    "torso"
+   ],
+   "lore": "Nine or ten; nobody has the paper. He has decided his birthday is payday, every payday, “and so by his own count he is two hundred and something years old and still the youngest thing on the street.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Torso",
+   "quote": {
+    "text": "She cries when you wake her. She doesn’t know where she is. And then she sleeps again anyway.",
+    "who": "Torso",
+    "scene": "vol9_ch21_under_the_tongue",
+    "scene_title": "Under the Tongue"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_torso_theme.jpg",
+    "res://assets/backgrounds/vol9_costilla_deck_edge.jpg",
+    "res://assets/concept/meshy/vol9_costilla_deck_edge/front.png",
+    "res://assets/gallery/torso.png",
+    "res://assets/backgrounds/vol9_costilla_pillars.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.122
+  },
+  "vol9_pd_maribel_theme": {
+   "title": "Maribel · Keeper",
+   "artist": "Nine Inch Nails",
+   "original_title": "24 Ghosts III",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [
+    "maribel"
+   ],
+   "lore": "She came home with a camera and her mother’s slanting capitals. “I came back,” she tells her father, “because I keep seeing it.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Maribel",
+   "quote": {
+    "text": "That doesn’t sound like enough to hide for fifty years.",
+    "who": "Maribel",
+    "scene": "vol9_ch41_binder",
+    "scene_title": "The Binder"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_maribel_theme.jpg",
+    "res://assets/backgrounds/vol9_maribel_room.jpg",
+    "res://assets/concept/meshy/vol9_maribel_room/front.png",
+    "res://assets/gallery/maribel.png"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.928
+  },
+  "vol9_pd_benavides_theme": {
+   "title": "Dra. Benavides · What They Weigh",
+   "artist": "Cvijaxo",
+   "original_title": "Serpent",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [
+    "dra._benavides"
+   ],
+   "lore": "A pharmacy “so small it was really a cupboard with a counter,” between a shut bindery and a shop that sells only saints. She pulls the blind, drops a reagent on the powder, “and the powder went the color of a bruise, and she grunted.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Dra. Benavides",
+   "quote": {
+    "text": "He reads everything he binds. If you ever want to keep a secret in Poblano, don’t take it to the yellow door.",
+    "who": "Dra. Benavides",
+    "scene": "vol9_ch23_reagent",
+    "scene_title": "Reagent"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_benavides_theme.jpg",
+    "res://assets/backgrounds/vol9_benavides_pharmacy.jpg",
+    "res://assets/concept/meshy/vol9_benavides_pharmacy/front.png",
+    "res://assets/gallery/dra._benavides.png",
+    "res://assets/backgrounds/vol9_father_stall.jpg",
+    "res://assets/backgrounds/vol9_market_quarter_roofs.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.762
+  },
+  "vol9_pd_mark_theme": {
+   "title": "Mark · No Omissions",
+   "artist": "Nine Inch Nails",
+   "original_title": "29 Ghosts IV",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "theme_of": [
+    "mark"
+   ],
+   "lore": "A writer with a fortnight and an instruction: “everyone, everything, no omissions.” He counts where people look, and strikes out his own sentences. “Too pretty,” he notes beside one.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Mark",
+   "quote": {
+    "text": "I paid for a seat. The professor wrote it in his ledger. The first night.",
+    "who": "Mark",
+    "scene": "vol9_ch60_hotel_on_the_mountain_b",
+    "scene_title": "The Hotel on the Mountain"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_mark_theme.jpg",
+    "res://assets/backgrounds/vol9_mark_room.jpg",
+    "res://assets/concept/meshy/vol9_mark_room/front.png",
+    "res://assets/gallery/mark.png",
+    "res://assets/backgrounds/vol9_candle_shop.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.747
+  },
+  "vol9_pd_colectora_theme": {
+   "title": "La Colectora · All the Way",
+   "artist": "Chenard Walcker",
+   "original_title": "Cassava Piece",
+   "licence": "CC Sampling Plus 1.0",
+   "status": "placeholder · licence to confirm",
+   "source": "CC Sampling Plus 1.0 in the files' own tags: meant for sampling, so check before a release",
+   "theme_of": [
+    "la_colectora",
+    "don_ezequiel"
+   ],
+   "lore": "She hangs out of the door with one hand on the rail and forgets no fare. He drives “as though he owes the road.” “That one doesn’t pay,” she says. “That one never pays,” says Don Ezequiel.",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of La Colectora, Don Ezequiel",
+   "quote": {
+    "text": "That means all of you. Whenever you want. You just come to the stand and tell them Torso’s paid.",
+    "who": "La Colectora",
+    "scene": "vol9_ch64_fare_b",
+    "scene_title": "Fare"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_colectora_theme.jpg",
+    "res://assets/backgrounds/vol9_the_stand.jpg",
+    "res://assets/concept/meshy/vol9_the_stand/front.png",
+    "res://assets/gallery/la_colectora.png",
+    "res://assets/gallery/don_ezequiel.png",
+    "res://assets/backgrounds/vol9_the_stand_day.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.872
+  },
+  "vol9_pd_lupe_theme": {
+   "title": "Lupe · The Way Other People Breathe",
+   "artist": "Nickolai",
+   "original_title": "Wild Rice",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [
+    "lupe"
+   ],
+   "lore": "“Lupe is eleven, the oldest of them, and lies the way other people breathe.” Her first rule for Torso: “never offer what they can see you have.”",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Lupe",
+   "quote": {
+    "text": "It was last night. I was there. I was lying on my back on it. It doesn’t mean we can sell it now. It means it’s the van’s turn.",
+    "who": "Lupe",
+    "scene": "vol9_ch64_fare",
+    "scene_title": "Fare"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_pd_lupe_theme.jpg",
+    "res://assets/backgrounds/vol9_costilla_pillars.jpg",
+    "res://assets/concept/meshy/vol9_costilla_pillars/front.png",
+    "res://assets/gallery/lupe.png",
+    "res://assets/backgrounds/vol9_clinic_back_gate.jpg",
+    "res://assets/backgrounds/vol9_clinic_childrens_ward.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.845
   }
  }
 }

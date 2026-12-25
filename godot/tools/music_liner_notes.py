@@ -133,6 +133,7 @@ def mood_of(t):
 
 def clean(text):
     t = DIRECTIVE.sub("", str(text or ""))
+    t = re.sub(r"\[/?(?:b|i|u|s|color|font|font_size|center|right|wave|shake|fade)\b[^\]]*\]", "", t)   # a cut quote can keep one half of a [i]…[/i]
     t = re.sub(r"\s+", " ", t).strip()
     return t
 
