@@ -21,6 +21,9 @@ var beats: Dictionary = {}
 var _view := SubViewport.new()
 var people := ShaderMaterial.new()           ## the portraits' drawn look, on the people only
 var people_level := 1.0
+const SAT := 1.02
+var _drawn := {}
+var _fresh := true
 var tune := {}                               ## tools only: laid over the look
 
 
@@ -121,6 +124,7 @@ var _gone := 1.0
 var soft := true                             ## stills want the new picture at once
 
 func _on_cut(over: float) -> void:
+	_fresh = true
 	if not soft or over <= 0.0 or _copy.size != _view.size:
 		_was.visible = false
 		return
@@ -156,10 +160,16 @@ func _process(delta: float) -> void:
 	set_.merge(Portrait3D.SHADING_DEFAULT["look"], true)
 	set_.merge(d["look"], true)
 	set_["look_temp"] = 0.0                    # the stage's own lamps give the warmth
+	set_["look_sat"] = SAT                     # and a mood doesn't change anybody's colour: John alone was paler than John beside Frasier
+	set_["look_contrast"] = Portrait3D.LOOK_BASE["look_contrast"]
 	for k: String in MORE:
 		set_[k] = float(set_[k]) * float(MORE[k])
 	set_.merge(tune, true)
+	var slow := 1.0 if _fresh or not soft else 1.0 - exp(-1.6 * minf(delta, 0.1))      # another face coming into the picture changes the hand that draws it, but not at once
+	_fresh = false
 	for k: String in set_:
+		_drawn[k] = lerpf(float(_drawn.get(k, set_[k])), float(set_[k]), slow)
+		set_[k] = _drawn[k]
 		people.set_shader_parameter(k, set_[k])
 	people.set_shader_parameter("look", AMOUNT * people_level)
 	# one brush for everybody: fine enough for the smallest face that matters, or its eyes run together
