@@ -1,156 +1,20 @@
-{
- "title": "The Ark, fallen to ruin",
- "order": 150,
- "glb": "ark_hillside",
- "far": 48,
- "art": "assets/backgrounds/vol2_ark_hillside.jpg",
- "test": 4,
- "more": "A steep hillside above the Pacific late in the day, and at the top of it an ark: a huge home-made wooden ship forty metres long, grey and brown, never launched, propped on tree trunks, planks missing, ribs showing, a great hole broken in its side and a plank ramp up to a way in; hollow, with the bare beams of its decks and empty stalls inside. All down the slope below it stand dozens of empty animal cages of rough poles, their doors hanging, grown round with ferns and long grass. A small tin-roofed shack with a workbench on its porch, a stack of lumber, a dirt path, hand-painted wooden signs by the road with arrows, dark firs, sea stacks in the low gold sun. No people, no animals, no readable lettering. The painting shows the same hill: take its gold light, its rotting wood and its hand.",
- "note": "Draft 1. The ark lies as in the painting; its size (40 m) is my reading of 'dreadnaught' and 'the scale of the project staggering'. Inside it: v2_ark_hull.",
+{"title": "The Ark, fallen to ruin", "order": 150, "glb": "ark_hillside", "far": 400, "art": "assets/backgrounds/vol2_ark_hillside.jpg", "test": 4, "more": "A steep hillside above the Pacific late in the day, and at the top of it an ark: a huge home-made wooden ship forty metres long, grey and brown, never launched, propped on tree trunks, planks missing, ribs showing, a great hole broken in its side and a plank ramp up to a way in; hollow, with the bare beams of its decks and empty stalls inside. All down the slope below it stand dozens of empty animal cages of rough poles, their doors hanging, grown round with ferns and long grass. A small tin-roofed shack with a workbench on its porch, a stack of lumber, a dirt path, hand-painted wooden signs by the road with arrows, dark firs, sea stacks in the low gold sun. The hillside goes on up behind the ark into more firs; the coast road runs along its foot with a dark wood of firs across it, low wooded coast hills stand inland, and to the west the land drops to the ocean and its sea stacks. The farther off, the paler, softer and simpler. No people, no animals, no readable lettering. The painting shows the same hill: take its gold light, its rotting wood and its hand.", "note": "Draft 1. The ark lies as in the painting; its size (40 m) is my reading of 'dreadnaught' and 'the scale of the project staggering'. Inside it: v2_ark_hull.", "reach": 420, "stand": [[1.6, 1.65, 7.8], [3.4, 1.85, 1.4], [-4.4, 1.65, 7.0], [3.0, 3.19, -2.4], [-4.4, 3.67, -4.2]], "named": 11, "add": "land_ark_hillside",
  "angles": [
-  {
-   "name": "from the road, the signs",
-   "at": [
-    1.6,
-    1.65,
-    7.8,
-    0.312,
-    -0.08,
-    70
-   ]
-  },
-  {
-   "name": "up the path between the cages",
-   "at": [
-    3.4,
-    1.85,
-    1.4,
-    0.361,
-    -0.233,
-    70
-   ]
-  },
-  {
-   "name": "the offering box and the painted boards",
-   "at": [
-    -4.4,
-    1.65,
-    7.0,
-    0.201,
-    -0.457,
-    70
-   ]
-  },
-  {
-   "name": "the shack",
-   "at": [
-    3.0,
-    3.19,
-    -2.4,
-    0.186,
-    0.867,
-    70
-   ]
-  },
-  {
-   "name": "its porch and its bench",
-   "at": [
-    -4.4,
-    3.67,
-    -4.2,
-    0.226,
-    0.728,
-    70
-   ]
-  },
-  {
-   "name": "from the lumber, up to the ark",
-   "at": [
-    -2.6,
-    5.72,
-    -9.4,
-    0.394,
-    -0.395,
-    72
-   ]
-  },
-  {
-   "name": "half way up",
-   "at": [
-    5.6,
-    5.76,
-    -9.0,
-    0.358,
-    -0.251,
-    72
-   ]
-  },
-  {
-   "name": "the cages",
-   "at": [
-    5.2,
-    2.88,
-    -2.0,
-    0.22,
-    -0.775,
-    72
-   ]
-  },
-  {
-   "name": "under the ark, all its length",
-   "at": [
-    3.4,
-    7.53,
-    -15.6,
-    0.301,
-    -0.373,
-    76
-   ]
-  },
-  {
-   "name": "back down to the road",
-   "at": [
-    6.4,
-    8.56,
-    -20.4,
-    -0.317,
-    2.905,
-    72
-   ]
-  }
- ],
- "look": [
-  [
-   1.6,
-   1.65,
-   7.8,
-   0.312,
-   -0.08,
-   56
-  ],
-  [
-   2.069,
-   1.65,
-   7.587,
-   0.314,
-   -0.065,
-   56
-  ],
-  [
-   1.775,
-   1.57,
-   7.312,
-   0.319,
-   -0.076,
-   56
-  ],
-  [
-   1.168,
-   1.7,
-   7.565,
-   0.312,
-   -0.096,
-   56
-  ]
- ]
-}
+  {"name": "the hill, the road and the woods", "at": [15, 6.5, 22, 0.058, 0.256, 66]},
+  {"name": "from the road, the signs", "at": [1.6, 1.65, 7.8, 0.312, -0.08, 70]},
+  {"name": "up the path between the cages", "at": [3.4, 1.85, 1.4, 0.361, -0.233, 70]},
+  {"name": "the offering box and the painted boards", "at": [-4.4, 1.65, 7.0, 0.201, -0.457, 70]},
+  {"name": "the shack", "at": [3.0, 3.19, -2.4, 0.186, 0.867, 70]},
+  {"name": "its porch and its bench", "at": [-4.4, 3.67, -4.2, 0.226, 0.728, 70]},
+  {"name": "from the lumber, up to the ark", "at": [-2.6, 5.72, -9.4, 0.394, -0.395, 72]},
+  {"name": "half way up", "at": [5.6, 5.76, -9.0, 0.358, -0.251, 72]},
+  {"name": "the cages", "at": [5.2, 2.88, -2.0, 0.22, -0.775, 72]},
+  {"name": "under the ark, all its length", "at": [3.4, 7.53, -15.6, 0.301, -0.373, 76]},
+  {"name": "back down to the road", "at": [6.4, 8.56, -20.4, -0.317, 2.905, 72]},
+  {"name": "down to the road and the wood across it", "at": [-4.4, 3.67, -4.2, -0.05, -3.142, 68]},
+  {"name": "along the fence to the shack", "at": [1.6, 1.65, 7.8, -0.05, 0.785, 68]},
+  {"name": "past the cage, along the hill's foot", "at": [-4.4, 3.67, -4.2, -0.05, -1.571, 68]},
+  {"name": "the fence and the bend of the road", "at": [3.0, 3.19, -2.4, -0.05, 2.356, 68]},
+  {"name": "over the rail to the shack", "at": [-4.4, 1.65, 7.0, -0.05, 0.785, 68]},
+  {"name": "the coast road the other way", "at": [3.0, 3.19, -2.4, -0.05, -2.356, 68]}],
+ "look": [[1.6, 1.65, 7.8, 0.312, -0.08, 56], [2.069, 1.65, 7.587, 0.314, -0.065, 56], [1.775, 1.57, 7.312, 0.319, -0.076, 56], [1.168, 1.7, 7.565, 0.312, -0.096, 56]]}

@@ -1,145 +1,18 @@
-{
- "title": "The walled park, overgrown and dark",
- "order": 168,
- "glb": "ivy_wall_door",
- "far": 60,
- "art": "assets/backgrounds/vol4_ivy_wall_door.jpg",
- "test": 4,
- "more": "Behind the metal door: a giant park closed in on every side by the same towering ivy-covered brick walls and left alone for a hundred years. A path almost gone under long grass and ferns winds off between huge old trees with roots like walls, their crowns joined into one roof, vines hanging to the ground, a great trunk fallen across the way under moss, brambles, stones. Dark, green-black, deep, a little cold light sifting down from very high up and lying on the path. No people, no animals, no lettering. The painting shows the outside of its wall by day: take only its ivy, its brick and its hand; in here it is dark.",
- "note": "Draft 1. No painting of the inside exists: art is the outside of the same wall.",
+{"title": "The walled park, overgrown and dark", "order": 168, "glb": "ivy_wall_door", "far": 400, "art": "assets/backgrounds/vol4_ivy_wall_door.jpg", "test": 4, "more": "Behind the metal door: a giant park closed in on every side by the same towering ivy-covered brick walls and left alone for a hundred years. A path almost gone under long grass and ferns winds off between huge old trees with roots like walls, their crowns joined into one roof, vines hanging to the ground, a great trunk fallen across the way under moss, brambles, stones. Dark, green-black, deep, a little cold light sifting down from very high up and lying on the path. No people, no animals, no lettering. The painting shows the outside of its wall by day: take only its ivy, its brick and its hand; in here it is dark.", "note": "Draft 1. No painting of the inside exists: art is the outside of the same wall.", "reach": 420, "stand": [[0.1, 1.6, -2.0], [1.6, 1.5, -5.6], [-1.2, 1.6, -10.6], [2.6, 1.85, -17.6]], "named": 9,
  "angles": [
-  {
-   "name": "just inside",
-   "at": [
-    0.1,
-    1.6,
-    -2.0,
-    0.05,
-    -0.075,
-    74
-   ]
-  },
-  {
-   "name": "low in the ferns",
-   "at": [
-    0.4,
-    0.75,
-    -4.2,
-    0.06,
-    -0.186,
-    76
-   ]
-  },
-  {
-   "name": "up into the roof",
-   "at": [
-    1.6,
-    1.5,
-    -5.6,
-    0.577,
-    -0.347,
-    82
-   ]
-  },
-  {
-   "name": "the first trees",
-   "at": [
-    -1.6,
-    1.6,
-    -3.4,
-    0.067,
-    -0.671,
-    74
-   ]
-  },
-  {
-   "name": "under the vines",
-   "at": [
-    -1.2,
-    1.6,
-    -10.6,
-    0.111,
-    1.149,
-    74
-   ]
-  },
-  {
-   "name": "the fallen trunk",
-   "at": [
-    2.4,
-    1.6,
-    -8.6,
-    -0.021,
-    0.501,
-    74
-   ]
-  },
-  {
-   "name": "the wall from inside",
-   "at": [
-    4.4,
-    1.6,
-    -5.4,
-    0.134,
-    1.803,
-    74
-   ]
-  },
-  {
-   "name": "the way in, from the path",
-   "at": [
-    1.5,
-    1.6,
-    -8.4,
-    0.013,
-    2.89,
-    74
-   ]
-  },
-  {
-   "name": "looking back over the trunk",
-   "at": [
-    2.6,
-    1.85,
-    -17.6,
-    -0.003,
-    2.879,
-    74
-   ]
-  }
- ],
- "look": [
-  [
-   0.1,
-   1.6,
-   -2.0,
-   0.05,
-   -0.075,
-   56
-  ],
-  [
-   0.567,
-   1.6,
-   -2.216,
-   0.05,
-   -0.052,
-   56
-  ],
-  [
-   0.272,
-   1.52,
-   -2.489,
-   0.055,
-   -0.068,
-   56
-  ],
-  [
-   -0.334,
-   1.65,
-   -2.233,
-   0.048,
-   -0.098,
-   56
-  ]
- ]
-}
+  {"name": "just inside", "at": [0.1, 1.6, -2.0, 0.05, -0.075, 74]},
+  {"name": "low in the ferns", "at": [0.4, 0.75, -4.2, 0.06, -0.186, 76]},
+  {"name": "up into the roof", "at": [1.6, 1.5, -5.6, 0.577, -0.347, 82]},
+  {"name": "the first trees", "at": [-1.6, 1.6, -3.4, 0.067, -0.671, 74]},
+  {"name": "under the vines", "at": [-1.2, 1.6, -10.6, 0.111, 1.149, 74]},
+  {"name": "the fallen trunk", "at": [2.4, 1.6, -8.6, -0.021, 0.501, 74]},
+  {"name": "the wall from inside", "at": [4.4, 1.6, -5.4, 0.134, 1.803, 74]},
+  {"name": "the way in, from the path", "at": [1.5, 1.6, -8.4, 0.013, 2.89, 74]},
+  {"name": "looking back over the trunk", "at": [2.6, 1.85, -17.6, -0.003, 2.879, 74]},
+  {"name": "past the trunk to the side wall", "at": [-1.2, 1.6, -10.6, -0.05, -1.571, 68]},
+  {"name": "where the path goes in", "at": [2.6, 1.85, -17.6, -0.05, 0.785, 68]},
+  {"name": "up into the crowns", "at": [2.6, 1.85, -17.6, 0.5, -1.963, 68]},
+  {"name": "down among the ferns", "at": [2.6, 1.85, -17.6, -0.55, -0.785, 68]},
+  {"name": "over the crowns to the wall", "at": [2.6, 1.85, -17.6, 0.5, 1.963, 68]},
+  {"name": "along the wall, the whole wood", "at": [0.1, 1.6, -2.0, -0.05, 0.785, 68]}],
+ "look": [[0.1, 1.6, -2.0, 0.05, -0.075, 56], [0.567, 1.6, -2.216, 0.05, -0.052, 56], [0.272, 1.52, -2.489, 0.055, -0.068, 56], [-0.334, 1.65, -2.233, 0.048, -0.098, 56]]}

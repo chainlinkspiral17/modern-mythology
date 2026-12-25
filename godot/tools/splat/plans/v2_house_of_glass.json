@@ -1,156 +1,20 @@
-{
- "title": "The House of Glass, a piece of marketing",
- "order": 156,
- "glb": "house_of_glass",
- "far": 48,
- "art": "assets/backgrounds/vol2_glass_apartment_ext_day.jpg",
- "test": 4,
- "more": "The front of a new apartment building, modern and stylish but not very big, as in a brochure: three storeys of floor-to-ceiling glass in thin dark metal, pale concrete, tall fins of warm timber slats, balconies with glass rails and plants, a flat canopy with small lights over a pair of tall glass doors standing open, and behind them a bright lobby with a ring lamp, a sofa, easy chairs, a counter and lift doors. Small black camera domes are fixed under the ceiling and low on the walls. Pale paving, concrete planters of grasses and young trees, benches; to the west roofs, firs, a headland and the ocean with rock stacks. Clean bright afternoon, long soft shadows, too perfect. No people, no lettering. The painting shows the same building: take its light, its clean surfaces and its hand.",
- "note": "Draft 1. The painting carries the words 'What is the House of Glass?'; they are the voice-over's title and are not part of the place.",
+{"title": "The House of Glass, a piece of marketing", "order": 156, "glb": "house_of_glass", "far": 400, "art": "assets/backgrounds/vol2_glass_apartment_ext_day.jpg", "test": 4, "more": "The front of a new apartment building, modern and stylish but not very big, as in a brochure: three storeys of floor-to-ceiling glass in thin dark metal, pale concrete, tall fins of warm timber slats, balconies with glass rails and plants, a flat canopy with small lights over a pair of tall glass doors standing open, and behind them a bright lobby with a ring lamp, a sofa, easy chairs, a counter and lift doors. Small black camera domes are fixed under the ceiling and low on the walls. Pale paving, concrete planters of grasses and young trees, benches; to the west roofs, firs, a headland and the ocean with rock stacks. Clean bright afternoon, long soft shadows, too perfect. A quiet street with parked cars runs before the forecourt, plain wooden houses and small gardens across it and to the east, then firs and low wooded hills; to the west the ground falls to roofs, a headland and the ocean. The farther off, the paler, softer and simpler. No people, no lettering. The painting shows the same building: take its light, its clean surfaces and its hand.", "note": "Draft 1. The painting carries the words 'What is the House of Glass?'; they are the voice-over's title and are not part of the place.", "reach": 420, "stand": [[-3.0, 1.65, 11.8], [-8.0, 1.65, 8.4], [2.6, 1.65, 7.0], [12.6, 1.65, 9.8], [-11.6, 1.7, 6.2]], "named": 11, "add": "land_house_of_glass",
  "angles": [
-  {
-   "name": "the front, as in the advertisement",
-   "at": [
-    -3.0,
-    1.65,
-    11.8,
-    0.096,
-    -0.492,
-    70
-   ]
-  },
-  {
-   "name": "the balconies",
-   "at": [
-    -8.0,
-    1.65,
-    8.4,
-    0.33,
-    -0.695,
-    76
-   ]
-  },
-  {
-   "name": "walking up to the doors",
-   "at": [
-    2.6,
-    1.65,
-    7.0,
-    0.015,
-    -0.236,
-    68
-   ]
-  },
-  {
-   "name": "along the front from the east",
-   "at": [
-    12.6,
-    1.65,
-    9.8,
-    0.091,
-    1.037,
-    70
-   ]
-  },
-  {
-   "name": "among the planters",
-   "at": [
-    -11.6,
-    1.7,
-    6.2,
-    0.03,
-    -1.249,
-    72
-   ]
-  },
-  {
-   "name": "to the sea",
-   "at": [
-    -6.0,
-    1.65,
-    9.6,
-    -0.029,
-    1.089,
-    72
-   ]
-  },
-  {
-   "name": "under the canopy",
-   "at": [
-    5.6,
-    1.65,
-    3.2,
-    0.006,
-    0.385,
-    74
-   ]
-  },
-  {
-   "name": "the counter and the lifts",
-   "at": [
-    -0.2,
-    1.65,
-    -2.6,
-    -0.036,
-    -1.062,
-    74
-   ]
-  },
-  {
-   "name": "the lobby",
-   "at": [
-    5.0,
-    1.65,
-    -0.9,
-    -0.06,
-    0.778,
-    76
-   ]
-  },
-  {
-   "name": "from the sofa, back out",
-   "at": [
-    2.4,
-    1.6,
-    -7.4,
-    -0.022,
-    -3.037,
-    76
-   ]
-  }
- ],
- "look": [
-  [
-   -3.0,
-   1.65,
-   11.8,
-   0.096,
-   -0.492,
-   56
-  ],
-  [
-   -2.485,
-   1.65,
-   11.792,
-   0.098,
-   -0.46,
-   56
-  ],
-  [
-   -2.645,
-   1.57,
-   11.423,
-   0.106,
-   -0.482,
-   56
-  ],
-  [
-   -3.302,
-   1.7,
-   11.411,
-   0.094,
-   -0.525,
-   56
-  ]
- ]
-}
+  {"name": "the building, its street and the town", "at": [-23, 6.5, 31, -0.054, -0.601, 62]},
+  {"name": "the front, as in the advertisement", "at": [-3.0, 1.65, 11.8, 0.096, -0.492, 70]},
+  {"name": "the balconies", "at": [-8.0, 1.65, 8.4, 0.33, -0.695, 76]},
+  {"name": "walking up to the doors", "at": [2.6, 1.65, 7.0, 0.015, -0.236, 68]},
+  {"name": "along the front from the east", "at": [12.6, 1.65, 9.8, 0.091, 1.037, 70]},
+  {"name": "among the planters", "at": [-11.6, 1.7, 6.2, 0.03, -1.249, 72]},
+  {"name": "to the sea", "at": [-6.0, 1.65, 9.6, -0.029, 1.089, 72]},
+  {"name": "under the canopy", "at": [5.6, 1.65, 3.2, 0.006, 0.385, 74]},
+  {"name": "the counter and the lifts", "at": [-0.2, 1.65, -2.6, -0.036, -1.062, 74]},
+  {"name": "the lobby", "at": [5.0, 1.65, -0.9, -0.06, 0.778, 76]},
+  {"name": "from the sofa, back out", "at": [2.4, 1.6, -7.4, -0.022, -3.037, 76]},
+  {"name": "from the doors across the street", "at": [2.6, 1.65, 7.0, -0.05, -3.142, 68]},
+  {"name": "the houses and their cars", "at": [-8.0, 1.65, 8.4, -0.05, -3.142, 68]},
+  {"name": "round the building's end", "at": [-11.6, 1.7, 6.2, -0.05, 0.0, 68]},
+  {"name": "along the front to the sea", "at": [2.6, 1.65, 7.0, -0.05, 1.571, 68]},
+  {"name": "the planter and the neighbours", "at": [12.6, 1.65, 9.8, -0.05, -0.785, 68]},
+  {"name": "the street from the corner", "at": [12.6, 1.65, 9.8, -0.05, 2.356, 68]}],
+ "look": [[-3.0, 1.65, 11.8, 0.096, -0.492, 56], [-2.485, 1.65, 11.792, 0.098, -0.46, 56], [-2.645, 1.57, 11.423, 0.106, -0.482, 56], [-3.302, 1.7, 11.411, 0.094, -0.525, 56]]}

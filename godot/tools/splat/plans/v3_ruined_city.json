@@ -1,156 +1,20 @@
-{
- "title": "The ruined city where the pod lands",
- "order": 142,
- "glb": "ruined_city",
- "far": 48,
- "art": "assets/backgrounds/vol3_ruined_city_night.jpg",
- "test": 4,
- "more": "A city after its fall, at night, as a frightened boy sees it: a wide broken street with a huge fallen street sign lying across it, its thick pole torn out of the pavement and thick black cables hanging at odd angles, and under it a riveted metal egg twice a man's height with one round dark window. On both sides the buildings are only stubs of foundation, brick and steel charred black and white with smoke and ash, bent girders, heaps of rubble, burnt cars; small fires burn far apart with bricks and beams set round them to sit on; the ruins of towers stand against a low lit sky. Thick air, ash, wet black ground throwing back the orange of the fires. No people, no flying machines, no searchlights, no readable lettering. The painting shows the same street: take its darkness, its few fires and its hand.",
- "note": "Draft 1. The same street, sign and egg as v3_pod_street_dawn, in the same places, so one can turn into the other. Used by vol 3 ch 1 and vol 4 ch 9. The painting shows no egg; the text (ch 17) says it was under the sign.",
+{"title": "The ruined city where the pod lands", "order": 142, "glb": "ruined_city", "far": 400, "art": "assets/backgrounds/vol3_ruined_city_night.jpg", "test": 4, "more": "A city after its fall, at night, as a frightened boy sees it: a wide broken street with a huge fallen street sign lying across it, its thick pole torn out of the pavement and thick black cables hanging at odd angles, and under it a riveted metal egg twice a man's height with one round dark window. On both sides the buildings are only stubs of foundation, brick and steel charred black and white with smoke and ash, bent girders, heaps of rubble, burnt cars; small fires burn far apart with bricks and beams set round them to sit on; the ruins of towers stand against a low lit sky. Thick air, ash, wet black ground throwing back the orange of the fires. It is the same on every side: stubs of walls, heaps of brick, a few small fires far apart, then the ragged black shells of towers, and more of them, paler, in the smoke behind. The farther off, the paler, softer and simpler. No people, no flying machines, no searchlights, no readable lettering. The painting shows the same street: take its darkness, its few fires and its hand.", "note": "Draft 1. The same street, sign and egg as v3_pod_street_dawn, in the same places, so one can turn into the other. Used by vol 3 ch 1 and vol 4 ch 9. The painting shows no egg; the text (ch 17) says it was under the sign.", "reach": 420, "stand": [[3.9, 1.6, 1.6], [1.3, 1.5, -4.3], [-4.6, 1.45, -2.2], [8.2, 1.6, -10.4], [3.6, 1.7, -16.0]], "named": 11, "add": "land_ruined_city",
  "angles": [
-  {
-   "name": "across the road to the sign and the egg",
-   "at": [
-    3.9,
-    1.6,
-    1.6,
-    0.0,
-    0.456,
-    70
-   ]
-  },
-  {
-   "name": "the porthole",
-   "at": [
-    1.3,
-    1.5,
-    -4.3,
-    0.0,
-    0.503,
-    64
-   ]
-  },
-  {
-   "name": "under the sign, the cables",
-   "at": [
-    -4.6,
-    1.45,
-    -2.2,
-    0.047,
-    -0.711,
-    72
-   ]
-  },
-  {
-   "name": "the building behind him",
-   "at": [
-    5.0,
-    1.65,
-    -0.4,
-    0.035,
-    -0.532,
-    74
-   ]
-  },
-  {
-   "name": "crouched beside it",
-   "at": [
-    2.6,
-    0.95,
-    -7.0,
-    0.162,
-    1.633,
-    76
-   ]
-  },
-  {
-   "name": "one small fire",
-   "at": [
-    8.2,
-    1.6,
-    -10.4,
-    -0.109,
-    -1.633,
-    72
-   ]
-  },
-  {
-   "name": "back past the sign, south",
-   "at": [
-    3.6,
-    1.7,
-    -16.0,
-    0.005,
-    2.846,
-    70
-   ]
-  },
-  {
-   "name": "the west side",
-   "at": [
-    2.0,
-    1.65,
-    -12.6,
-    0.034,
-    1.515,
-    72
-   ]
-  },
-  {
-   "name": "up the street, north",
-   "at": [
-    -3.2,
-    1.65,
-    -11.2,
-    0.043,
-    -0.342,
-    70
-   ]
-  },
-  {
-   "name": "from the top of the rubble",
-   "at": [
-    8.6,
-    3.4,
-    -20.6,
-    -0.127,
-    2.443,
-    72
-   ]
-  }
- ],
- "look": [
-  [
-   3.9,
-   1.6,
-   1.6,
-   0.0,
-   0.456,
-   56
-  ],
-  [
-   4.194,
-   1.6,
-   1.177,
-   0.0,
-   0.497,
-   56
-  ],
-  [
-   3.801,
-   1.52,
-   1.092,
-   0.008,
-   0.468,
-   56
-  ],
-  [
-   3.408,
-   1.65,
-   1.618,
-   -0.005,
-   0.414,
-   56
-  ]
- ]
-}
+  {"name": "the broken street and the ruins round it", "at": [-5, 5.5, 18, -0.129, -0.229, 64]},
+  {"name": "across the road to the sign and the egg", "at": [3.9, 1.6, 1.6, 0.0, 0.456, 70]},
+  {"name": "the porthole", "at": [1.3, 1.5, -4.3, 0.0, 0.503, 64]},
+  {"name": "under the sign, the cables", "at": [-4.6, 1.45, -2.2, 0.047, -0.711, 72]},
+  {"name": "the building behind him", "at": [5.0, 1.65, -0.4, 0.035, -0.532, 74]},
+  {"name": "crouched beside it", "at": [2.6, 0.95, -7.0, 0.162, 1.633, 76]},
+  {"name": "one small fire", "at": [8.2, 1.6, -10.4, -0.109, -1.633, 72]},
+  {"name": "back past the sign, south", "at": [3.6, 1.7, -16.0, 0.005, 2.846, 70]},
+  {"name": "the west side", "at": [2.0, 1.65, -12.6, 0.034, 1.515, 72]},
+  {"name": "up the street, north", "at": [-3.2, 1.65, -11.2, 0.043, -0.342, 70]},
+  {"name": "from the top of the rubble", "at": [8.6, 3.4, -20.6, -0.127, 2.443, 72]},
+  {"name": "past the slab to the towers", "at": [1.3, 1.5, -4.3, -0.05, -2.356, 68]},
+  {"name": "the girders and the bricks", "at": [3.6, 1.7, -16.0, -0.05, -1.571, 68]},
+  {"name": "past the egg down the street", "at": [8.2, 1.6, -10.4, -0.05, 2.356, 68]},
+  {"name": "the slabs and the burnt car", "at": [-4.6, 1.45, -2.2, -0.05, -2.356, 68]},
+  {"name": "the fire on the street", "at": [3.6, 1.7, -16.0, -0.05, 0.0, 68]},
+  {"name": "the ruins across the way", "at": [3.9, 1.6, 1.6, -0.05, 1.571, 68]}],
+ "look": [[3.9, 1.6, 1.6, 0.0, 0.456, 56], [4.194, 1.6, 1.177, 0.0, 0.497, 56], [3.801, 1.52, 1.092, 0.008, 0.468, 56], [3.408, 1.65, 1.618, -0.005, 0.414, 56]]}

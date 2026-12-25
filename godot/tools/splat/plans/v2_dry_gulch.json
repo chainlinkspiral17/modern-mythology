@@ -1,156 +1,20 @@
-{
- "title": "Dry Gulch, the chainsaw town",
- "order": 154,
- "glb": "dry_gulch",
- "far": 48,
- "art": "assets/backgrounds/vol2_chainsaw_ghost_town.jpg",
- "test": 4,
- "more": "A home-made ghost town in the wet woods of the Oregon coast, all of it cut and nailed together by one man: one muddy street with puddles between crooked false fronts of grey split planks, boarded walks under sagging roofs, a leaning church with a bell at the end. It is peopled by life-sized statues carved out of whole logs with a chainsaw, standing on their stumps, rough faceted planes, cracked, bleached grey, furred with moss and mould: a boy in a cap holding a camera to his face, women in bonnets, men in wide hats, a cloaked cigar-store figure, a child, a horse, an owl on a post. Firs, low cloud, a grey sea far off, flat rainy light. Everything is wood, everything rots. No living people, no readable lettering. The painting shows the same street: take its grey light, its wet wood and its hand.",
- "note": "Draft 1. Which trades the fronts are, the horse, the owl and the sitting man come from the painting; the text names the ghost town, the statues, the wooden Indians and the boy with the camera.",
+{"title": "Dry Gulch, the chainsaw town", "order": 154, "glb": "dry_gulch", "far": 400, "art": "assets/backgrounds/vol2_chainsaw_ghost_town.jpg", "test": 4, "more": "A home-made ghost town in the wet woods of the Oregon coast, all of it cut and nailed together by one man: one muddy street with puddles between crooked false fronts of grey split planks, boarded walks under sagging roofs, a leaning church with a bell at the end. It is peopled by life-sized statues carved out of whole logs with a chainsaw, standing on their stumps, rough faceted planes, cracked, bleached grey, furred with moss and mould: a boy in a cap holding a camera to his face, women in bonnets, men in wide hats, a cloaked cigar-store figure, a child, a horse, an owl on a post. Firs, low cloud, a grey sea far off, flat rainy light. Everything is wood, everything rots. The woods close in behind both rows of fronts, wet firs on every side; a muddy lane goes out past the gate between them, low hills lie under the cloud, and to the north-east the grey sea. The farther off, the paler, softer and simpler. No living people, no readable lettering. The painting shows the same street: take its grey light, its wet wood and its hand.", "note": "Draft 1. Which trades the fronts are, the horse, the owl and the sitting man come from the painting; the text names the ghost town, the statues, the wooden Indians and the boy with the camera.", "reach": 420, "stand": [[-1.3, 1.6, 0.2], [-2.6, 1.6, -5.6], [4.4, 1.85, -2.2], [0.6, 1.65, -19.5], [0.5, 1.65, -14.6]], "named": 11, "add": "land_dry_gulch",
  "angles": [
-  {
-   "name": "the boy taking a photograph",
-   "at": [
-    -1.3,
-    1.6,
-    0.2,
-    -0.042,
-    0.109,
-    66
-   ]
-  },
-  {
-   "name": "face to face with it",
-   "at": [
-    -1.45,
-    1.55,
-    -1.75,
-    -0.037,
-    0.405,
-    62
-   ]
-  },
-  {
-   "name": "the other side of the street",
-   "at": [
-    -2.6,
-    1.6,
-    -5.6,
-    0.0,
-    -1.064,
-    72
-   ]
-  },
-  {
-   "name": "on the boarded walk",
-   "at": [
-    4.4,
-    1.85,
-    -2.2,
-    -0.024,
-    0.074,
-    66
-   ]
-  },
-  {
-   "name": "the store and its wooden Indian",
-   "at": [
-    -0.6,
-    1.6,
-    -8.0,
-    -0.019,
-    0.866,
-    70
-   ]
-  },
-  {
-   "name": "back the way he came",
-   "at": [
-    0.6,
-    1.65,
-    -19.5,
-    0.009,
-    3.062,
-    70
-   ]
-  },
-  {
-   "name": "down to the church",
-   "at": [
-    0.5,
-    1.65,
-    -14.6,
-    0.1,
-    0.035,
-    64
-   ]
-  },
-  {
-   "name": "just inside the gate",
-   "at": [
-    0.2,
-    1.6,
-    3.9,
-    0.0,
-    0.164,
-    70
-   ]
-  },
-  {
-   "name": "in under the gate",
-   "at": [
-    0.8,
-    1.6,
-    7.6,
-    0.009,
-    0.154,
-    70
-   ]
-  },
-  {
-   "name": "from the saw, the gate",
-   "at": [
-    1.9,
-    1.65,
-    11.0,
-    0.008,
-    0.521,
-    72
-   ]
-  }
- ],
- "look": [
-  [
-   -1.3,
-   1.6,
-   0.2,
-   -0.042,
-   0.109,
-   56
-  ],
-  [
-   -0.88,
-   1.6,
-   -0.098,
-   -0.044,
-   0.166,
-   56
-  ],
-  [
-   -1.22,
-   1.52,
-   -0.312,
-   -0.035,
-   0.127,
-   56
-  ],
-  [
-   -1.769,
-   1.65,
-   0.05,
-   -0.05,
-   0.053,
-   56
-  ]
- ]
-}
+  {"name": "the gate, the street and the wet woods", "at": [3.4, 7.2, 27, -0.111, 0.083, 62]},
+  {"name": "the boy taking a photograph", "at": [-1.3, 1.6, 0.2, -0.042, 0.109, 66]},
+  {"name": "face to face with it", "at": [-1.45, 1.55, -1.75, -0.037, 0.405, 62]},
+  {"name": "the other side of the street", "at": [-2.6, 1.6, -5.6, 0.0, -1.064, 72]},
+  {"name": "on the boarded walk", "at": [4.4, 1.85, -2.2, -0.024, 0.074, 66]},
+  {"name": "the store and its wooden Indian", "at": [-0.6, 1.6, -8.0, -0.019, 0.866, 70]},
+  {"name": "back the way he came", "at": [0.6, 1.65, -19.5, 0.009, 3.062, 70]},
+  {"name": "down to the church", "at": [0.5, 1.65, -14.6, 0.1, 0.035, 64]},
+  {"name": "just inside the gate", "at": [0.2, 1.6, 3.9, 0.0, 0.164, 70]},
+  {"name": "in under the gate", "at": [0.8, 1.6, 7.6, 0.009, 0.154, 70]},
+  {"name": "from the saw, the gate", "at": [1.9, 1.65, 11.0, 0.008, 0.521, 72]},
+  {"name": "the whole street from the church end", "at": [0.5, 1.65, -14.6, -0.05, -3.142, 68]},
+  {"name": "the bonnet and the child", "at": [0.6, 1.65, -19.5, -0.05, 1.571, 68]},
+  {"name": "the sheriff's side", "at": [0.6, 1.65, -19.5, -0.05, -1.571, 68]},
+  {"name": "the gate and the wood outside", "at": [-1.3, 1.6, 0.2, -0.05, -2.356, 68]},
+  {"name": "from the walk across the street", "at": [4.4, 1.85, -2.2, -0.05, 1.571, 68]},
+  {"name": "past the boy, out through the gate", "at": [-2.6, 1.6, -5.6, -0.05, -3.142, 68]}],
+ "look": [[-1.3, 1.6, 0.2, -0.042, 0.109, 56], [-0.88, 1.6, -0.098, -0.044, 0.166, 56], [-1.22, 1.52, -0.312, -0.035, 0.127, 56], [-1.769, 1.65, 0.05, -0.05, 0.053, 56]]}

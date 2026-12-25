@@ -1,155 +1,20 @@
-{
- "title": "Esther's street",
- "order": 166,
- "glb": "esther_neighborhood",
- "far": 60,
- "art": "assets/backgrounds/vol4_esther_neighborhood.jpg",
- "test": 4,
- "more": "An old urban neighborhood street at dusk, almost too perfect, as if somebody had made it for one person: on the left a row of tall gabled houses with white porches, turned posts, lit windows, hydrangeas and front steps; on the right brick shops with striped awnings, warm glass fronts, benches and planters; iron street lamps with glowing lanterns down both sides, street trees, a few parked cars, clean pavement with lamplight lying on it, a church spire far off at the very end. A green bicycle with a wicker basket and a brown saddle leans at the first lamp. Violet and rose sky, gold windows. No people, no readable lettering on the shops. The painting shows the same street: take its light and its hand.",
+{"title": "Esther's street", "order": 166, "glb": "esther_neighborhood", "far": 400, "art": "assets/backgrounds/vol4_esther_neighborhood.jpg", "test": 4, "more": "An old urban neighborhood street at dusk, almost too perfect, as if somebody had made it for one person: on the left a row of tall gabled houses with white porches, turned posts, lit windows, hydrangeas and front steps; on the right brick shops with striped awnings, warm glass fronts, benches and planters; iron street lamps with glowing lanterns down both sides, street trees, a few parked cars, clean pavement with lamplight lying on it, a church spire far off at the very end. A green bicycle with a wicker basket and a brown saddle leans at the first lamp. Violet and rose sky, gold windows. The neighborhood goes on behind both rows: more streets of tall gabled houses with lit windows, gardens and big trees, then a soft line of trees and the low violet outline of the town. The farther off, the paler, softer and simpler. No people, no readable lettering on the shops. The painting shows the same street: take its light and its hand.", "reach": 420, "stand": [[-1.4, 1.6, 5.8], [-3.6, 1.6, 2.6], [-7.6, 1.65, 3.2], [-8.0, 1.6, -5.2], [-1.8, 1.6, -16.0]], "named": 11, "add": "land_esther_neighborhood",
  "angles": [
-  {
-   "name": "the street",
-   "at": [
-    -1.4,
-    1.6,
-    5.8,
-    0.017,
-    -0.057,
-    70
-   ]
-  },
-  {
-   "name": "the bicycle under the lamp",
-   "at": [
-    -3.6,
-    1.6,
-    2.6,
-    -0.047,
-    0.484,
-    70
-   ]
-  },
-  {
-   "name": "the porches",
-   "at": [
-    -7.6,
-    1.65,
-    3.2,
-    0.037,
-    0.195,
-    72
-   ]
-  },
-  {
-   "name": "low by the wheel",
-   "at": [
-    -5.2,
-    0.75,
-    1.0,
-    0.056,
-    0.106,
-    74
-   ]
-  },
-  {
-   "name": "where he shows up",
-   "at": [
-    -8.0,
-    1.6,
-    -5.2,
-    -0.022,
-    -2.834,
-    72
-   ]
-  },
-  {
-   "name": "across to the shops",
-   "at": [
-    -5.6,
-    1.6,
-    -3.4,
-    0.022,
-    -1.044,
-    72
-   ]
-  },
-  {
-   "name": "back down the street",
-   "at": [
-    -1.8,
-    1.6,
-    -16.0,
-    0.0,
-    -3.103,
-    72
-   ]
-  },
-  {
-   "name": "from the shops to the houses",
-   "at": [
-    7.4,
-    1.6,
-    -10.2,
-    0.036,
-    1.953,
-    74
-   ]
-  },
-  {
-   "name": "under the awnings",
-   "at": [
-    7.6,
-    1.65,
-    1.4,
-    0.014,
-    -0.039,
-    72
-   ]
-  },
-  {
-   "name": "the middle of the road",
-   "at": [
-    1.0,
-    1.6,
-    -11.0,
-    0.033,
-    0.041,
-    70
-   ]
-  }
- ],
- "look": [
-  [
-   -1.4,
-   1.6,
-   5.8,
-   0.017,
-   -0.057,
-   56
-  ],
-  [
-   -0.937,
-   1.6,
-   5.576,
-   0.018,
-   -0.047,
-   56
-  ],
-  [
-   -1.237,
-   1.52,
-   5.308,
-   0.019,
-   -0.054,
-   56
-  ],
-  [
-   -1.838,
-   1.65,
-   5.575,
-   0.016,
-   -0.067,
-   56
-  ]
- ]
-}
+  {"name": "the street, its houses and the town", "at": [-6, 9, 24, -0.135, -0.091, 64]},
+  {"name": "the street", "at": [-1.4, 1.6, 5.8, 0.017, -0.057, 70]},
+  {"name": "the bicycle under the lamp", "at": [-3.6, 1.6, 2.6, -0.047, 0.484, 70]},
+  {"name": "the porches", "at": [-7.6, 1.65, 3.2, 0.037, 0.195, 72]},
+  {"name": "low by the wheel", "at": [-5.2, 0.75, 1.0, 0.056, 0.106, 74]},
+  {"name": "where he shows up", "at": [-8.0, 1.6, -5.2, -0.022, -2.834, 72]},
+  {"name": "across to the shops", "at": [-5.6, 1.6, -3.4, 0.022, -1.044, 72]},
+  {"name": "back down the street", "at": [-1.8, 1.6, -16.0, 0.0, -3.103, 72]},
+  {"name": "from the shops to the houses", "at": [7.4, 1.6, -10.2, 0.036, 1.953, 74]},
+  {"name": "under the awnings", "at": [7.6, 1.65, 1.4, 0.014, -0.039, 72]},
+  {"name": "the middle of the road", "at": [1.0, 1.6, -11.0, 0.033, 0.041, 70]},
+  {"name": "square to the first porch", "at": [-1.4, 1.6, 5.8, -0.05, 1.571, 68]},
+  {"name": "the houses from the road", "at": [-1.8, 1.6, -16.0, -0.05, 2.356, 68]},
+  {"name": "the shops from the houses' side", "at": [-3.6, 1.6, 2.6, -0.05, -1.571, 68]},
+  {"name": "the porch over the hydrangeas", "at": [-8.0, 1.6, -5.2, -0.05, 1.571, 68]},
+  {"name": "the steps and the side street", "at": [-7.6, 1.65, 3.2, -0.05, 2.356, 68]},
+  {"name": "square to the awnings", "at": [-1.8, 1.6, -16.0, -0.05, -1.571, 68]}],
+ "look": [[-1.4, 1.6, 5.8, 0.017, -0.057, 56], [-0.937, 1.6, 5.576, 0.018, -0.047, 56], [-1.237, 1.52, 5.308, 0.019, -0.054, 56], [-1.838, 1.65, 5.575, 0.016, -0.067, 56]]}

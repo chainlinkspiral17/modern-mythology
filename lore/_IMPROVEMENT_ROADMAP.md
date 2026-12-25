@@ -31,6 +31,15 @@ process." / "recursive d'ambrosio's leaking everywhere" / "paddlewheel issue".
   stages/land_*.marks.json), and each angle hears which it faces and which it doesn't.
   A builder can mark more of them: s.mark(what, corner, corner).
 
+## Exteriors at full scale, batch 4: volumes 1 to 4 (2026-12-24, night)
+
+Eighteen plans. Fifteen got a country of their own in tools/splat/land_c.py (the ark's woods and coast road, the ghost town's wet
+wood, the apartment house's street, the farmhouse yard, the highway's lots and lights, the whole city under the helipad, the desert
+and the oil field closed all round, the pod's city, the ruins to the horizon, the coast past the blue sand, Esther's next streets,
+the roofs over the alley, the ivy wall run out of sight, the vacant lot's street and yards), a first angle over the whole place, and
+14 to 17 angles that see 90 to 97 % of what stands near. The Deep End pool, the daycare and the walled park only needed angles.
+Every exterior plan now has its surroundings; what is left is painting them. Next: the splat of each as its paintings arrive.
+
 ## Exteriors at full scale, batch 3 (2026-12-24, night)
 
 The steamship wreck and the seven outdoor places of volume 5's prologue scenes (Clinton's porch, the milk and honey lot, the river

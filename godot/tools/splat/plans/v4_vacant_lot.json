@@ -1,155 +1,20 @@
-{
- "title": "The vacant lot with the stump",
- "order": 163,
- "glb": "vacant_lot",
- "far": 60,
- "art": "assets/backgrounds/vol4_vacant_lot_dusk.jpg",
- "test": 4,
- "more": "A vacant lot at the edge of a small town at sundown: knee-high dry weeds and wildflowers, patches of bare stony ground, one broad old stump grey and cracked with thick roots, wide enough to sit on, a chain-link fence round it all with a stretch of it fallen where people cut through, power poles, low sheds and one brick block behind the fence, a water tower black against a low orange sun, big dark trees on the left. Warm backlight in the seed heads, long shadows. No people, no glowing figure, no butterflies, no lettering. The painting shows the same lot: take its light and its hand.",
+{"title": "The vacant lot with the stump", "order": 163, "glb": "vacant_lot", "far": 400, "art": "assets/backgrounds/vol4_vacant_lot_dusk.jpg", "test": 4, "more": "A vacant lot at the edge of a small town at sundown: knee-high dry weeds and wildflowers, patches of bare stony ground, one broad old stump grey and cracked with thick roots, wide enough to sit on, a chain-link fence round it all with a stretch of it fallen where people cut through, power poles, low sheds and one brick block behind the fence, a water tower black against a low orange sun, big dark trees on the left. Warm backlight in the seed heads, long shadows. A quiet street of small plain houses with lit windows runs past the open side of the lot, more houses and yards stand to the left and right under big trees, and past them dark treelines and flat fields. The farther off, the paler, softer and simpler. No people, no glowing figure, no butterflies, no lettering. The painting shows the same lot: take its light and its hand.", "reach": 420, "stand": [[-2.6, 1.6, 7.8], [-3.6, 1.6, 3.6], [4.6, 1.6, 1.4], [0.0, 1.55, 0.05], [4.8, 1.6, -4.6]], "named": 11, "add": "land_vacant_lot",
  "angles": [
-  {
-   "name": "the lot",
-   "at": [
-    -2.6,
-    1.6,
-    7.8,
-    -0.027,
-    -0.186,
-    70
-   ]
-  },
-  {
-   "name": "the stump",
-   "at": [
-    -3.6,
-    1.6,
-    3.6,
-    -0.131,
-    -0.639,
-    70
-   ]
-  },
-  {
-   "name": "low in the weeds",
-   "at": [
-    -1.4,
-    0.8,
-    4.4,
-    0.007,
-    -0.344,
-    74
-   ]
-  },
-  {
-   "name": "where he lands",
-   "at": [
-    -0.9,
-    1.55,
-    2.7,
-    -0.082,
-    -0.495,
-    72
-   ]
-  },
-  {
-   "name": "the trees",
-   "at": [
-    4.6,
-    1.6,
-    1.4,
-    0.0,
-    0.946,
-    72
-   ]
-  },
-  {
-   "name": "sitting on the stump",
-   "at": [
-    0.0,
-    1.55,
-    0.05,
-    -0.056,
-    -0.598,
-    76
-   ]
-  },
-  {
-   "name": "from the clearing, back to the stump",
-   "at": [
-    4.8,
-    1.6,
-    -4.6,
-    -0.104,
-    2.442,
-    74
-   ]
-  },
-  {
-   "name": "toward the water tower",
-   "at": [
-    -5.2,
-    1.6,
-    0.8,
-    0.019,
-    -0.655,
-    70
-   ]
-  },
-  {
-   "name": "the way she came in",
-   "at": [
-    3.6,
-    1.6,
-    -7.6,
-    -0.047,
-    2.885,
-    74
-   ]
-  },
-  {
-   "name": "the fallen fence",
-   "at": [
-    -6.6,
-    1.6,
-    -2.4,
-    -0.069,
-    -2.673,
-    74
-   ]
-  }
- ],
- "look": [
-  [
-   -2.6,
-   1.6,
-   7.8,
-   -0.027,
-   -0.186,
-   56
-  ],
-  [
-   -2.112,
-   1.6,
-   7.637,
-   -0.027,
-   -0.165,
-   56
-  ],
-  [
-   -2.375,
-   1.52,
-   7.334,
-   -0.024,
-   -0.18,
-   56
-  ],
-  [
-   -3.005,
-   1.65,
-   7.52,
-   -0.03,
-   -0.206,
-   56
-  ]
- ]
-}
+  {"name": "the lot, the street and the town", "at": [17, 7, 24, -0.137, 0.505, 64]},
+  {"name": "the lot", "at": [-2.6, 1.6, 7.8, -0.027, -0.186, 70]},
+  {"name": "the stump", "at": [-3.6, 1.6, 3.6, -0.131, -0.639, 70]},
+  {"name": "low in the weeds", "at": [-1.4, 0.8, 4.4, 0.007, -0.344, 74]},
+  {"name": "where he lands", "at": [-0.9, 1.55, 2.7, -0.082, -0.495, 72]},
+  {"name": "the trees", "at": [4.6, 1.6, 1.4, 0.0, 0.946, 72]},
+  {"name": "sitting on the stump", "at": [0.0, 1.55, 0.05, -0.056, -0.598, 76]},
+  {"name": "from the clearing, back to the stump", "at": [4.8, 1.6, -4.6, -0.104, 2.442, 74]},
+  {"name": "toward the water tower", "at": [-5.2, 1.6, 0.8, 0.019, -0.655, 70]},
+  {"name": "the way she came in", "at": [3.6, 1.6, -7.6, -0.047, 2.885, 74]},
+  {"name": "the fallen fence", "at": [-6.6, 1.6, -2.4, -0.069, -2.673, 74]},
+  {"name": "across the weeds to the big trees' side", "at": [-2.6, 1.6, 7.8, -0.05, -1.571, 68]},
+  {"name": "the way in through the fence", "at": [-2.6, 1.6, 7.8, -0.55, 1.571, 68]},
+  {"name": "down in the weeds", "at": [4.8, 1.6, -4.6, -0.55, 0.785, 68]},
+  {"name": "the trees over the far fence", "at": [4.8, 1.6, -4.6, -0.05, -1.571, 68]},
+  {"name": "the slab in the weeds", "at": [4.6, 1.6, 1.4, -0.55, -3.142, 68]},
+  {"name": "back to the street and its houses", "at": [-3.6, 1.6, 3.6, -0.05, -3.142, 68]}],
+ "look": [[-2.6, 1.6, 7.8, -0.027, -0.186, 56], [-2.112, 1.6, 7.637, -0.027, -0.165, 56], [-2.375, 1.52, 7.334, -0.024, -0.18, 56], [-3.005, 1.65, 7.52, -0.03, -0.206, 56]]}

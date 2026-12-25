@@ -1,156 +1,20 @@
-{
- "title": "The roof of the room, a hill that should be woods",
- "order": 155,
- "glb": "room_roof",
- "far": 48,
- "art": "assets/backgrounds/vol2_room_roof_dusk.jpg",
- "test": 4,
- "more": "From the low roof of an old farmhouse at dusk: worn dark shingles running down to a gutter, a yellowed boarded wall behind with one window pushed open, plank blinds inside it. Below, a long field of dry grass runs down to an empty road, a derelict white house stands off to the left with black holes for windows, brambles, a wire fence, poles. Past the road, where dark woods ought to be, a steep hill is lit from top to bottom: hundreds of tiny flat-roofed houses stacked one on another, little warm lights on little warm lights, stairs winding between them. The last orange of the sun low on the left, the land going blue-brown. No people, no readable lettering. The painting shows the same view: take its sky, its lights and its hand.",
- "note": "Draft 1. The house is small_wood_farmhouse's, seen from its north roof; the hill is not Small Wood's. Lights beyond 50 m stay on the far layer.",
+{"title": "The roof of the room, a hill that should be woods", "order": 155, "glb": "room_roof", "far": 400, "art": "assets/backgrounds/vol2_room_roof_dusk.jpg", "test": 4, "more": "From the low roof of an old farmhouse at dusk: worn dark shingles running down to a gutter, a yellowed boarded wall behind with one window pushed open, plank blinds inside it. Below, a long field of dry grass runs down to an empty road, a derelict white house stands off to the left with black holes for windows, brambles, a wire fence, poles. Past the road, where dark woods ought to be, a steep hill is lit from top to bottom: hundreds of tiny flat-roofed houses stacked one on another, little warm lights on little warm lights, stairs winding between them. The last orange of the sun low on the left, the land going blue-brown. Behind the house lies a rough yard with a rail fence, and dark woods close it in on that side and on both ends of the field; only the hill across the road is lit. The farther off, the paler, softer and simpler. No people, no readable lettering. The painting shows the same view: take its sky, its lights and its hand.", "note": "Draft 1. The house is small_wood_farmhouse's, seen from its north roof; the hill is not Small Wood's. Lights beyond 50 m stay on the far layer.", "reach": 420, "stand": [[1.4, 5.21, -1.1], [-3.0, 4.69, -2.8], [0.4, 3.63, -4.3], [4.0, 4.47, -3.5], [-6.2, 4.88, -2.0]], "named": 11, "add": "land_room_roof",
  "angles": [
-  {
-   "name": "from the roof, the field and the hill",
-   "at": [
-    1.4,
-    5.212,
-    -1.1,
-    -0.17,
-    -0.092,
-    72
-   ]
-  },
-  {
-   "name": "the hill of lights",
-   "at": [
-    -3.0,
-    4.688,
-    -2.8,
-    -0.011,
-    -0.441,
-    64
-   ]
-  },
-  {
-   "name": "sitting by the gutter",
-   "at": [
-    0.4,
-    3.627,
-    -4.3,
-    -0.16,
-    -0.25,
-    72
-   ]
-  },
-  {
-   "name": "the second house, its windows gone",
-   "at": [
-    2.6,
-    4.935,
-    -2.0,
-    -0.203,
-    0.702,
-    68
-   ]
-  },
-  {
-   "name": "over the edge to the grass",
-   "at": [
-    -4.6,
-    4.381,
-    -3.8,
-    -0.402,
-    0.332,
-    72
-   ]
-  },
-  {
-   "name": "along the shingles, west",
-   "at": [
-    4.0,
-    4.473,
-    -3.5,
-    -0.067,
-    1.684,
-    70
-   ]
-  },
-  {
-   "name": "back at the wall and the eave",
-   "at": [
-    3.0,
-    4.135,
-    -4.6,
-    0.101,
-    2.139,
-    72
-   ]
-  },
-  {
-   "name": "the window they came out by",
-   "at": [
-    -1.4,
-    4.362,
-    -3.7,
-    0.08,
-    -2.576,
-    72
-   ]
-  },
-  {
-   "name": "in at the window",
-   "at": [
-    1.15,
-    5.077,
-    -1.05,
-    -0.123,
-    3.066,
-    68
-   ]
-  },
-  {
-   "name": "along the shingles, east",
-   "at": [
-    -6.2,
-    4.885,
-    -2.0,
-    -0.116,
-    -1.497,
-    70
-   ]
-  }
- ],
- "look": [
-  [
-   1.4,
-   5.212,
-   -1.1,
-   -0.17,
-   -0.092,
-   56
-  ],
-  [
-   1.871,
-   5.212,
-   -1.307,
-   -0.171,
-   -0.081,
-   56
-  ],
-  [
-   1.581,
-   5.132,
-   -1.585,
-   -0.17,
-   -0.089,
-   56
-  ],
-  [
-   0.97,
-   5.262,
-   -1.341,
-   -0.172,
-   -0.104,
-   56
-  ]
- ]
-}
+  {"name": "the roof, the field and the lit hill", "at": [12.5, 11, 3, -0.189, 0.361, 68]},
+  {"name": "from the roof, the field and the hill", "at": [1.4, 5.212, -1.1, -0.17, -0.092, 72]},
+  {"name": "the hill of lights", "at": [-3.0, 4.688, -2.8, -0.011, -0.441, 64]},
+  {"name": "sitting by the gutter", "at": [0.4, 3.627, -4.3, -0.16, -0.25, 72]},
+  {"name": "the second house, its windows gone", "at": [2.6, 4.935, -2.0, -0.203, 0.702, 68]},
+  {"name": "over the edge to the grass", "at": [-4.6, 4.381, -3.8, -0.402, 0.332, 72]},
+  {"name": "along the shingles, west", "at": [4.0, 4.473, -3.5, -0.067, 1.684, 70]},
+  {"name": "back at the wall and the eave", "at": [3.0, 4.135, -4.6, 0.101, 2.139, 72]},
+  {"name": "the window they came out by", "at": [-1.4, 4.362, -3.7, 0.08, -2.576, 72]},
+  {"name": "in at the window", "at": [1.15, 5.077, -1.05, -0.123, 3.066, 68]},
+  {"name": "along the shingles, east", "at": [-6.2, 4.885, -2.0, -0.116, -1.497, 70]},
+  {"name": "over the edge to the yard and the field", "at": [-6.2, 4.88, -2.0, -0.55, 1.571, 68]},
+  {"name": "past the chimney to the woods", "at": [4.0, 4.47, -3.5, -0.05, -1.571, 68]},
+  {"name": "the grass below the gutter", "at": [4.0, 4.47, -3.5, -0.55, 0.0, 68]},
+  {"name": "round the corner of the wall", "at": [-6.2, 4.88, -2.0, -0.05, -3.142, 68]},
+  {"name": "the roof's corner over the field", "at": [-6.2, 4.88, -2.0, -0.55, 0.0, 68]},
+  {"name": "the chimney and the wall", "at": [1.4, 5.21, -1.1, -0.05, -1.571, 68]}],
+ "look": [[1.4, 5.212, -1.1, -0.17, -0.092, 56], [1.871, 5.212, -1.307, -0.171, -0.081, 56], [1.581, 5.132, -1.585, -0.17, -0.089, 56], [0.97, 5.262, -1.341, -0.172, -0.104, 56]]}
