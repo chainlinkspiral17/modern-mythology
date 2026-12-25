@@ -20,6 +20,7 @@ the scene JSON. This does the merge the way the files mean it:
   * voice_rewrites.json: both sides' entries (an entry the user's KEEP removed
     stays removed) — and every line the user voiced whose WORDS the branch has
     since changed is added, so the Voice Studio (1c) lists it as REWRITTEN;
+  * voice_said.json (what each take says): both sides' takes;
   * anything else that conflicts stops the merge (git merge --abort) and says
     what, so a person can look.
 
@@ -123,11 +124,15 @@ def main(argv):
                 stop.append(p)
                 continue
             done.append(p)
-        elif p in ("godot/tools/voice_map.json", "godot/tools/voice_rewrites.json"):
+        elif p in ("godot/tools/voice_map.json", "godot/tools/voice_rewrites.json", "godot/tools/voice_said.json"):
             b, o, t = (json.loads(show(s, p) or "{}") for s in (1, 2, 3))
             m = deep_merge(b, o, t)
             if p.endswith("voice_map.json"):
                 Path(p).write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            elif p.endswith("voice_said.json"):
+                sys.path.insert(0, str(Path("godot/tools").resolve()))
+                import voice_said
+                Path(p).write_text(voice_said.dump(m.get("scenes", {})), encoding="utf-8")
             else:
                 Path(p).write_text(json.dumps(m, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             done.append(p)
@@ -142,7 +147,8 @@ def main(argv):
                          "merged (your commit is safe):\n  " + "\n  ".join(stop))
     # the voice map's two copies, rebuilt from the merged map
     sys.path.insert(0, str(Path("godot/tools").resolve()))
-    if any(p.startswith("godot/tools/voice_") and p != "godot/tools/voice_rewrites.json" for p in done):
+    if any(p.startswith("godot/tools/voice_") and p not in ("godot/tools/voice_rewrites.json",
+                                                         "godot/tools/voice_said.json") for p in done):
         import voice_ids
         voice_ids.save_ids({}, source="merge: the user's voice IDs with the branch's")
     # lines the user voiced whose words the branch has changed since

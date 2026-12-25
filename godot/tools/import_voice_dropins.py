@@ -355,6 +355,12 @@ def collect(args_paths):
     return sorted(set(zips))
 
 
+def zip_node(info, i):
+    """The zip's own node i: the line as it was when it was recorded."""
+    nodes = (info["json"] or {}).get("nodes") or []
+    return nodes[i] if i < len(nodes) and isinstance(nodes[i], dict) else {}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("paths", nargs="+", help="zips, or folders holding voice_dropin_*.zip")
@@ -394,6 +400,7 @@ def main(argv=None):
     if skipped_known:
         print(f"{skipped_known} zip(s) already imported earlier — skipped (--again redoes them)")
     scenes_changed = {}                   # path → current scene dict
+    said = {}                             # path → {node: (words, speaker) as recorded} for voice_said.json
     originals = {}                        # path → the file's text as read
     set_this_run = set()                  # (scene, new idx) wired earlier in this run
     totals = {"wired": 0, "close": 0, "kept": 0, "lost": 0, "zips": 0, "noscene": 0}
@@ -464,6 +471,8 @@ def main(argv=None):
             node["voice"] = rel
             node.pop("voice_part", None)     # it told which part of the OLD take was the line's
             set_this_run.add((sid, new_i))
+            was = zip_node(info, old_i)
+            said.setdefault(sp, {})[new_i] = (was.get("text"), was.get("char"))
             wired += 1
             if how != "exact":
                 close += 1
@@ -494,6 +503,7 @@ def main(argv=None):
             for n, r in zip(run, rels):
                 nodes[n]["voice"] = r
                 nodes[n].pop("voice_part", None)
+                said.setdefault(sp, {})[n] = (None, zip_node(info, old_i).get("char"))
                 set_this_run.add((sid, n))
             wired += len(run)
             nsplit += 1
@@ -527,6 +537,9 @@ def main(argv=None):
     else:
         for sp, cur in scenes_changed.items():
             sp.write_text(patch_text(originals[sp], cur), encoding="utf-8")
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import voice_said
+            voice_said.note(cur.get("id") or sp.stem, cur, sp, said.get(sp, {}))
         STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
         report += ["", f"**Totals:** {totals['zips']} zip(s), {totals['wired']} line(s) wired "
                    f"({totals['close']} close), {totals['kept']} kept, {totals['lost']} skipped, "

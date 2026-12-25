@@ -39,8 +39,9 @@ on the Drive with the voice lines (DRIVE_DIRS).
     python3 godot/tools/voice_recast.py needs [<vol>]   (rewritten / never voiced)
 
 The Voice Studio's NEEDS A VOICE panel (1c) uses needs(): every line whose
-words were rewritten after its take, and every line with no take, by volume or
-voice — the redub's table, generate (each line in its own voice) and KEEP.
+words were rewritten after its take (listed in voice_rewrites.json, or found
+by voice_said.py: what each take says), every line given to another character
+since, and every line with no take, by volume or voice — the redub's table, generate (each line in its own voice) and KEEP.
 """
 import json
 import re
@@ -53,6 +54,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import voice_common as VC  # noqa: E402
+import voice_said as VS  # noqa: E402
 
 TOOLS = Path(__file__).resolve().parent
 TAKES = TOOLS / "voice_takes"
@@ -68,6 +70,27 @@ def _rewrites():
         return {}
 
 
+class _Changed:
+    """Why a line's take no longer fits it: "words", "speaker" or "". The list
+    a rewrite was written into (voice_rewrites.json), and what every take is
+    known to say (voice_said.json, 2026-12-25), so a reworded line is found
+    even when nobody listed it."""
+
+    def __init__(self, vmap):
+        self.listed = _rewrites()
+        self.said = VS.load()
+        self.chars = vmap.get("characters", {})
+
+    def __call__(self, sid, i, node, key, take):
+        why = VS.changed(self.said, self.chars, sid, take, node, key)
+        if why:
+            return why
+        e = self.listed.get(f"{sid}#{i}")
+        if e is None or (take and e.get("take") and e["take"] != take):
+            return ""                     # the list names lines by number: this one is another line's
+        return "speaker" if e.get("speaker") and "new" not in e else "words"
+
+
 def _forget_rewrite(scene_id, index):
     """A new take was kept for a rewritten line: it no longer needs one."""
     try:
@@ -76,6 +99,40 @@ def _forget_rewrite(scene_id, index):
         return
     if d.get("lines", {}).pop(f"{scene_id}#{index}", None) is not None:
         REWRITES.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _note_said(scene_id, data, index, old_take, old_part, archived, rel, text=None):
+    """voice_said.json after KEEP (`text`: the new take says these words) or
+    RESTORE (`text` a 1-tuple, the archived file: what it was known to say
+    comes back with it; nothing known, no record).
+    The take moved aside keeps its record under "replaced/<its file>"."""
+    said = VS.load()
+    d = said.setdefault(scene_id, {})
+    rec = d.pop(VS.take_key(scene_id, old_take, old_part), None) if old_take and archived else None
+    if rec and old_part:
+        rec = "part " + rec.partition(" ")[2]       # the whole recording says more than its part did
+    back = d.pop("replaced/" + Path(text[0]).name, None) if isinstance(text, tuple) else None
+    if rec:
+        d["replaced/" + Path(archived[0]).name] = rec
+    k = VS.take_key(scene_id, rel)
+    d.pop(k, None)
+    vmap = _vmap()
+    aliases = VC.alias_table(vmap)
+    vol = VC.scene_vol_number(data, _scene_file(scene_id))
+    lines = []
+    for j, n in enumerate(data.get("nodes") or []):
+        if isinstance(n, dict) and n.get("t") in VC.VOICE_KINDS and n.get("voice"):
+            key = VC.resolve_char(vmap, "" if n["t"] == "narrate" else (n.get("char") or ""), n["t"],
+                                  scene_id, aliases, vol)[0]
+            if j == index:
+                if back:
+                    d[k] = back
+                elif not isinstance(text, tuple):
+                    d[k] = VS.record(text, key)
+            else:
+                lines.append((n["voice"], n, key))
+    VS.learn(said, scene_id, lines)
+    VS.save(said)
 MODELS_CHANGED = VC.REPO / ".godot" / "models_changed"     # play.sh re-imports when it is there
 KEEP_EXTS = {".mp3", ".ogg"}
 CONVERT_EXTS = {".webm", ".wav", ".m4a", ".opus", ".flac"}
@@ -192,17 +249,19 @@ def cast():
     _SCAN.clear()
     _NAMED.clear()
     vmap = _vmap()
-    rew = _rewrites()
+    changed = _Changed(vmap)
     out = {}
     for sid, _vol, i, n, key, chain in _iter_lines(vmap):
         who = _speaker(vmap, chain)
+        take = _take_on_disk(sid, i, n)
+        why = changed(sid, i, n, key, take)
         for k in {key, who}:
             r = out.setdefault(k, {"key": k, "lines": 0, "voiced": 0, "scenes": set(),
                                    "voice_id": ((vmap.get("characters", {}).get(k) or {}).get("voice_id") or "")})
             r["lines"] += 1
             r["scenes"].add(sid)
-            r["rewritten"] = r.get("rewritten", 0) + (1 if f"{sid}#{i}" in rew else 0)
-            if _take_on_disk(sid, i, n):
+            r["rewritten"] = r.get("rewritten", 0) + (1 if why else 0)
+            if take:
                 r["voiced"] += 1
     rows = []
     for r in out.values():
@@ -219,7 +278,7 @@ def performance(key):
     _SCAN.clear()
     _NAMED.clear()
     vmap = _vmap()
-    rew = _rewrites()
+    changed = _Changed(vmap)
     lines = []
     for sid, vol, i, n, k, chain in _iter_lines(vmap):
         who = _speaker(vmap, chain)
@@ -228,13 +287,14 @@ def performance(key):
             continue
         take = _take_on_disk(sid, i, n)
         pend = _pending(sid, i)
+        why = changed(sid, i, n, k, take)
         lines.append({
             "scene": sid, "vol": vol, "index": i, "kind": n["t"], "char": n.get("char") or "",
             "text": n.get("text", ""), "chain": chain, "role": role, "speaker": who,
             "take": take, "take_url": ("/" + take) if take else "",
             "pending": pend, "pending_url": ("/" + pend) if pend else "",
             "replaced": len(_replaced(sid, i)),
-            "rewritten": f"{sid}#{i}" in rew,
+            "rewritten": bool(why), "why": why,
         })
     entry = vmap.get("characters", {}).get(key) or {}
     return {"key": key, "voice_id": (entry.get("voice_id") or ""), "lines": lines,
@@ -247,18 +307,19 @@ def scene_lines(scene_id):
     _SCAN.clear()
     _NAMED.clear()
     vmap = _vmap()
-    rew = _rewrites()
+    changed = _Changed(vmap)
     lines = []
     for sid, vol, i, n, k, chain in _iter_lines(vmap, only=scene_id):
         take = _take_on_disk(sid, i, n)
         pend = _pending(sid, i)
+        why = changed(sid, i, n, k, take)
         lines.append({
             "scene": sid, "vol": vol, "index": i, "kind": n["t"], "char": n.get("char") or "",
             "text": n.get("text", ""), "chain": chain, "role": "own", "speaker": _speaker(vmap, chain),
             "take": take, "take_url": ("/" + take) if take else "",
             "pending": pend, "pending_url": ("/" + pend) if pend else "",
             "replaced": len(_replaced(sid, i)),
-            "rewritten": f"{sid}#{i}" in rew,
+            "rewritten": bool(why), "why": why,
         })
     return {"scene": scene_id, "lines": lines}
 
@@ -274,14 +335,15 @@ def needs(vol=None, what="both", key=None, summary_only=False):
     _SCAN.clear()
     _NAMED.clear()
     vmap = _vmap()
-    rew = _rewrites()
+    changed = _Changed(vmap)
     chars = vmap.get("characters", {})
     want_vol = None if vol in (None, "", "all") else str(vol)
     lines = []
     vols, voices = {}, {}
     for sid, v, i, n, k, chain in _iter_lines(vmap):
         take = _take_on_disk(sid, i, n)
-        need = "rewritten" if f"{sid}#{i}" in rew else ("missing" if not take else "")
+        why = changed(sid, i, n, k, take)
+        need = "rewritten" if why else ("missing" if not take else "")
         if not need:
             continue
         who = _speaker(vmap, chain)
@@ -301,7 +363,7 @@ def needs(vol=None, what="both", key=None, summary_only=False):
             "take": take, "take_url": ("/" + take) if take else "",
             "pending": pend, "pending_url": ("/" + pend) if pend else "",
             "replaced": len(_replaced(sid, i)),
-            "rewritten": need == "rewritten", "need": need,
+            "rewritten": need == "rewritten", "need": need, "why": why,
         })
     summary = {"vols": vols,
                "voices": sorted(voices.values(), key=lambda r: (-(r["rewritten"] + r["missing"]), r["key"]))}
@@ -504,6 +566,7 @@ def keep(scene_id, index):
     src = TOOLS / pend
     ext = src.suffix.lower()
     own = _own_take(data, index)
+    part = node.get("voice_part")
     keep_stem = Path(own).stem if own else ""
     archived = _archive_current(scene_id, index, data)
     vd = VC.VOICE_ROOT / scene_id
@@ -519,6 +582,7 @@ def keep(scene_id, index):
     _set_voice_key(scene_file, data, index, rel)
     levels = _drop_levels(scene_id, index, [own, rel])
     _forget_rewrite(scene_id, index)
+    _note_said(scene_id, data, index, own, part, archived, rel, node.get("text", ""))
     _mark_changed()
     return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
 
@@ -532,6 +596,7 @@ def restore(scene_id, index):
     last = old[-1]
     name = last.name.rsplit(".", 1)[0]          # NNN.ext.<stamp>[-k] → NNN.ext
     own = _own_take(data, index)
+    part = node.get("voice_part")
     keep_stem = Path(own).stem if own else ""
     archived = _archive_current(scene_id, index, data)
     vd = VC.VOICE_ROOT / scene_id
@@ -541,6 +606,7 @@ def restore(scene_id, index):
     rel = dst.relative_to(VC.REPO).as_posix()
     _set_voice_key(scene_file, data, index, rel)
     levels = _drop_levels(scene_id, index, [own, rel])
+    _note_said(scene_id, data, index, own, part, archived, rel, (last.name,))
     _mark_changed()
     return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
 
@@ -557,13 +623,22 @@ def discard(scene_id, index):
 
 
 def main(argv):
-    if not argv or argv[0] not in ("cast", "lines"):
+    if not argv or argv[0] not in ("cast", "lines", "needs"):
         print(__doc__)
         return 1
     if argv[0] == "cast":
         for r in cast():
             print(f"{r['key']:<28} {r['lines']:>5} lines  {r['voiced']:>5} with a take  {r['scenes']:>4} scenes"
                   + ("" if r["voice_id"] else "  (no voice ID)"))
+        return 0
+    if argv[0] == "needs":
+        d = needs(vol=argv[1] if len(argv) > 1 else None, what="rewritten")
+        for l in d["lines"]:
+            print(f"{l['scene']:<34} #{l['index']:03d} {'voice' if l['why'] == 'speaker' else 'words':<6}"
+                  f"{l['speaker']:<20} {VC.speakable_text(l['text'])[:70]}")
+        for v, c in sorted(d["summary"]["vols"].items(), key=lambda x: int(x[0])):
+            print(f"vol {v}: {c['rewritten']} rewritten, {c['missing']} never voiced")
+        print(f"{len(d['lines'])} rewritten line(s) listed, {d['chars']} characters to speak")
         return 0
     p = performance(argv[1])
     for l in p["lines"]:

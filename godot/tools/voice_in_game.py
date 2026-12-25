@@ -11,7 +11,7 @@ chapter by chapter:
 
   in game    — the key names a file that is there (with how many changed since --since)
   waiting    — a new take saved but not KEPT: not in the game yet
-  old words  — still flagged REWRITTEN (voice_rewrites.json): the take in the
+  old words  — still flagged REWRITTEN (voice_rewrites.json, voice_said.py): the take in the
                game says words the line no longer has
   no take    — the line has never been voiced
   BROKEN     — a key names a file that is not there (the line plays silent),
@@ -58,7 +58,8 @@ def main(argv):
     rng = chapter_range(a.chapters)
     since = (datetime.strptime(a.since, "%Y-%m-%d").timestamp() if a.since
              else time.time() - 3 * 86400)
-    rew = VR._rewrites()
+    vmap = VR._vmap()
+    changed, aliases = VR._Changed(vmap), VC.alias_table(vmap)
     rows, problems = {}, []
     newest = 0.0
     for path in VC.find_scenes(vol_filter=a.vol, index_order=True):
@@ -109,9 +110,13 @@ def main(argv):
                 problems.append(("missing file", sid, i, f"the scene names {key}, which is not on disk"))
             else:
                 r["none"] += 1
-            if f"{sid}#{i}" in rew:
+            ck = VC.resolve_char(vmap, "" if n["t"] == "narrate" else (n.get("char") or ""), n["t"], sid, aliases,
+                                 VC.scene_vol_number(data, path))[0]
+            why = changed(sid, i, n, ck, key)
+            if why:
                 r["old"] += 1
-                problems.append(("old words", sid, i, "the take in the game says the old words"))
+                problems.append(("old words", sid, i, "the take in the game says the old words" if why == "words"
+                                 else "the take in the game is another character's voice"))
     if not rows:
         print("no scenes matched")
         return 1

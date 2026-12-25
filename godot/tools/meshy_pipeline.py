@@ -478,6 +478,7 @@ GIT_SAVE_PATHS = [
     # of SAVE, they stayed stale on the branch and a later pull that touched
     # them would have stopped on the user's own edits
     "godot/tools/voice_rewrites.json",
+    "godot/tools/voice_said.json",         # what each take says (voice_said.py, 2026-12-25)
     "godot/resources/audio/voice_levels.json",
     # big files live on Google Drive, not in git (2026-09-30, the user:
     # "I don't want to crowd up git with large models and files") — even

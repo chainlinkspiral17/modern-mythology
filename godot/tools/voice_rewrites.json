@@ -1,5 +1,5 @@
 {
- "_comment": "Lines whose words were rewritten after their voice take was made (vol6_voice_pass.py). The take still says the old words; the Voice Studio marks these for a new take. Remove an entry once its new take is kept.",
+ "_comment": "Lines whose words were rewritten, or that were given to another character, after their voice take was made. The take in the game no longer fits; the Voice Studio (1c) marks these for a new take and takes an entry off once its new take is kept. Since 2026-12-25 it also finds such lines by itself (voice_said.py).",
  "lines": {
   "vol6_ch20_bridge#5": {
    "old": "[trip:1.2][mood:dusk][shot:insert notebook]The bridge is on the small spiral notebook page Jesse has been carrying in his back pocket since Wednesday, and he has not, since Wednesday, set it to music until this afternoon at four-twelve PM in his bedroom with the unplugged Telecaster in his lap.",
@@ -1548,12 +1548,6 @@
    "take": "assets/audio/voice/vol6_ch23_sunday/186.mp3",
    "at": "2026-12-22",
    "new": "When I'm in Austin — if — when — I'm going to come home a lot. I'm not going to be one of those college kids who just disappears."
-  },
-  "vol6_ch18_letter#9": {
-   "old": "He sleeps at nine.",
-   "take": "assets/audio/voice/vol6_ch18_letter/009.mp3",
-   "at": "2026-12-22",
-   "new": "He's asleep by nine."
   },
   "vol6_ch19_chains#6": {
    "old": "The drive is the small drive of a kid who is, in his head, holding two things he had not been holding when he drove out an hour ago: the depth chart, which is going to be the rest of the season, and the information, which is going to be the rest of his summer.",
@@ -4747,6 +4741,930 @@
    "take": "assets/audio/voice/vol5_ch4_emperor/050.mp3",
    "at": "2026-12-25",
    "new": "[shot:insert river~]Dante stood at the river window, bourbon in hand, and watched the man cross the gangway toward the parking lot."
+  },
+  "vol5_ch0_booth6#1": {
+   "old": "The sign outside D'Ambrosio's promised OPEN 24 HOURS, and the sign was technically right, but the light it cast in the pre-dawn Graustark gloom had the unsteady pulse of a heart that wanted to stop and was being talked out of it. The neon sputtered. The neon resumed. The neon sputtered.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/001.mp3",
+   "at": "2026-12-25",
+   "new": "[mood:night]The sign outside D'Ambrosio's promised OPEN 24 HOURS, and the sign was technically right, but the light it cast in the pre-dawn Graustark gloom had the unsteady pulse of a heart that wanted to stop and was being talked out of it."
+  },
+  "vol5_ch0_booth6#4": {
+   "old": "Three forty-seven AM. Or three forty-eight. The clock on the kitchen wall — a monstrous grease-stained beast that had been there longer than anyone working at D'Ambrosio's, including the owner — sagged on its single bent nail and seemed to mock linearity. Its hands swam through the numbers like confused fish. Time was liquid here, bending to the town's strange gravity.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/002.mp3",
+   "at": "2026-12-25",
+   "new": "[stage:john counter_post][shot:insert clock]Three forty-seven AM. Or three forty-eight."
+  },
+  "vol5_ch0_booth6#11": {
+   "old": "He tried to map the town's intersecting realities. Its hidden frequencies. The way yesterday sometimes bled into next Tuesday without so much as a by-your-leave. He saw it in the patrons who looked slightly out of sync, their eyes holding reflections of streets that did not exist on city maps. He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/006.mp3",
+   "at": "2026-12-25",
+   "new": "He tried to map the town's intersecting realities. Its hidden frequencies. The way yesterday sometimes bled into next Tuesday without so much as a by-your-leave."
+  },
+  "vol5_ch0_booth6#15": {
+   "old": "Inside, the fluorescent tubes hummed a B-flat dirge. John Frank had stopped hearing it the way you stop hearing a refrigerator, which is to say he heard it constantly, in his molars, in his sinuses, in the soft place behind his sternum where things he was trying not to think about made their nest.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/008.mp3",
+   "at": "2026-12-25",
+   "new": "Inside, the fluorescent tubes hummed a B-flat dirge."
+  },
+  "vol5_ch0_booth6#17": {
+   "old": "He wiped the counter again. The steel was cool and indifferent beneath his palm. The movement was automatic, a small ritual against the larger chaos, the sort of repetitive prayer a person makes when they have stopped believing in prayer but cannot quite stop the hands.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/009.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert counter]He wiped the counter again. The steel was cool and indifferent beneath his palm."
+  },
+  "vol5_ch0_booth6#29": {
+   "old": "John folded the napkin from booth six. White, paper, cheap. He folded it once, twice, three times, and then a fourth into a shape that was not quite anything but resembled, if you squinted at it from the right angle and were willing to be generous, a flower. He tucked it into the back of his notebook.",
+   "take": "assets/audio/voice/vol5_ch0_booth6/020.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert napkin]John folded the napkin from booth six. White, paper, cheap."
+  },
+  "vol5_ch0_closing#10": {
+   "old": "He wrote down what Frasier had said about the patterns and the walls. He wrote down what the man in booth six had said about the walls, almost the same words, hours apart, between two people who had no reason to know each other. He wrote down the colors he had seen on Frasier's phone, even though one of them did not have a name. He wrote down Architect of Decay and underlined it twice.",
+   "take": "assets/audio/voice/vol5_ch0_closing/003.mp3",
+   "at": "2026-12-25",
+   "new": "He wrote down what Frasier had said about the patterns and the walls. He wrote down what the man in booth six had said about the walls, almost the same words, hours apart, between two people who had no reason to know each other."
+  },
+  "vol5_ch0_closing#16": {
+   "old": "A patron entered, sat in booth four, ordered coffee without looking at the menu. John brought the coffee. The patron drank the coffee. The patron paid in cash, exactly correct, including tip. On the way out, the patron did not say anything. The patron did not need to.",
+   "take": "assets/audio/voice/vol5_ch0_closing/008.mp3",
+   "at": "2026-12-25",
+   "new": "A patron entered, sat in booth four, ordered coffee without looking at the menu. John brought the coffee. The patron drank the coffee. The patron paid in cash, exactly correct, including tip."
+  },
+  "vol5_ch0_frasier#3": {
+   "old": "Frasier Temple did not so much walk in as coalesce from the shadows of the kitchen alcove. Leather bomber jacket stained with substances that might have been solder flux, might have been hot sauce, might have been transmission fluid, certainly were not, at this point, identifiable. Hair a chaotic sculpture defying gravity and three of the laws of thermodynamics. Notebook tucked under his arm like a holy text or a bomb schematic, and possibly both.",
+   "take": "assets/audio/voice/vol5_ch0_frasier/002.mp3",
+   "at": "2026-12-25",
+   "new": "[stage:frasier stool][shot:closeup frasier]Frasier Temple did not so much walk in as coalesce from the shadows of the kitchen alcove."
+  },
+  "vol5_ch0_model_city#1": {
+   "old": "Frasier turned the phone screen toward him. On the screen, a sequence of geometric shapes pulsed in slow rotation, blue and green and a color John had never seen on a screen before, a kind of luminous bruise that did not seem to belong to the visible spectrum. The shapes were, perhaps, a city seen from above. The shapes were, perhaps, a circuit. The shapes were, perhaps, both.",
+   "take": "assets/audio/voice/vol5_ch0_model_city/000.mp3",
+   "at": "2026-12-25",
+   "new": "[mood:night][stage:frasier stool][stage:john counter_post][shot:insert phone]Frasier turned the phone screen toward him."
+  },
+  "vol5_ch0_model_city#8": {
+   "old": "John looked at his own notebook, open beside the coffee mug. Filled with cryptic observations, overheard snippets, hand-drawn diagrams of Graustark's warped ley lines. He was trying to document the decay. Frasier was, evidently, building new decays from scratch.",
+   "take": "assets/audio/voice/vol5_ch0_model_city/005.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert notebook]John looked at his own notebook, open beside the coffee mug. Filled with cryptic observations, overheard snippets, hand-drawn diagrams of Graustark's warped ley lines. He was trying to document the decay."
+  },
+  "vol5_ch12_hanged#129": {
+   "old": "Natalie crossed the room. Opened the door. Nicola Greer stood on the small landing, pale and exhausted, a duffel bag at her feet, her left hand pressed flat against her stomach in the gesture of a woman who had been making the gesture for some weeks without quite recognizing what the gesture was telling her.",
+   "take": "assets/audio/voice/vol5_ch12_hanged/129.mp3",
+   "at": "2026-12-25",
+   "new": "Nicola Greer stood on the small landing, pale and exhausted, a duffel bag at her feet, her left hand pressed flat against her stomach in the gesture of a woman who had been making the gesture for some weeks without quite recognizing what the gesture was telling her."
+  },
+  "vol5_ch15_devil#70": {
+   "old": "He thought about Maya. The thought arrived unbidden, the way thoughts about Maya always did — there was no protocol for thinking about Maya, no schedule, no occasion, just the small periodic surfacing of his daughter's face at moments when Jimmy was least equipped to do anything about it.",
+   "take": "assets/audio/voice/vol5_ch15_devil/070.mp3",
+   "at": "2026-12-25",
+   "new": "The thought arrived unbidden, the way thoughts about Maya always did — there was no protocol for thinking about Maya, no schedule, no occasion, just the small periodic surfacing of his daughter's face at moments when Jimmy was least equipped to do anything about it."
+  },
+  "vol5_ch16_tower#71": {
+   "old": "She had not turned on her camera in eleven weeks. The red light, unfamiliar to her after so long, looked aggressive — looked, in fact, the way she imagined the red light looked to her interview subjects in their first thirty seconds, the small predatory eye telling them their words were now being recorded and there was no taking them back.",
+   "take": "assets/audio/voice/vol5_ch16_tower/071.mp3",
+   "at": "2026-12-25",
+   "new": "The red light, unfamiliar to her after so long, looked aggressive — looked, in fact, the way she imagined the red light looked to her interview subjects in their first thirty seconds, the small predatory eye telling them their words were now being recorded and there was no taking them back."
+  },
+  "vol5_ch16_tower#95": {
+   "old": "She did not speak. She did not perform. She simply sat in front of the lens with her face doing whatever her face was doing, which was, by minute four, weeping, and which was, by minute nine, no longer weeping, and which was, by minute twelve, something for which she did not, even with her professional vocabulary, have a name.",
+   "take": "assets/audio/voice/vol5_ch16_tower/095.mp3",
+   "at": "2026-12-25",
+   "new": "She simply sat in front of the lens with her face doing whatever her face was doing, which was, by minute four, weeping, and which was, by minute nine, no longer weeping, and which was, by minute twelve, something for which she did not, even with her professional vocabulary, have a name."
+  },
+  "vol5_ch17_star#9": {
+   "old": "Joanna LeMoine felt its borrowed light scrape against her skin — too bright, too revealing. Down here in the ruins, her chosen cathedral of decay, shadows used to be a comfort. A blanket woven from dust and forgetting. Now, even the darkness felt thin. Translucent.",
+   "take": "assets/audio/voice/vol5_ch17_star/009.mp3",
+   "at": "2026-12-25",
+   "new": "Joanna LeMoine felt its borrowed light scrape against her skin — too bright, too revealing. Down here in the ruins, her chosen cathedral of decay, shadows used to be a comfort. A blanket woven from dust and forgetting."
+  },
+  "vol5_ch17_star#34": {
+   "old": "She stepped back. She read what she had written. The words sat on the wall as if they had been waiting there for her to uncover them, the way a sculptor — Michelangelo, somebody had told her once, claimed to have worked — found a figure already inside the stone and removed only what the stone did not need.",
+   "take": "assets/audio/voice/vol5_ch17_star/034.mp3",
+   "at": "2026-12-25",
+   "new": "The words sat on the wall as if they had been waiting there for her to uncover them, the way a sculptor — Michelangelo, somebody had told her once, claimed to have worked — found a figure already inside the stone and removed only what the stone did not need."
+  },
+  "vol5_ch17_star#119": {
+   "old": "Then she gathered her companions. She walked back along the path that wasn't a path, past the I-beam, past the place where the haberdashery had been, past the place where her own first apartment had stood, all the way back to the patched shotgun house at the edge of the void.",
+   "take": "assets/audio/voice/vol5_ch17_star/119.mp3",
+   "at": "2026-12-25",
+   "new": "She walked back along the path that wasn't a path, past the I-beam, past the place where the haberdashery had been, past the place where her own first apartment had stood, all the way back to the patched shotgun house at the edge of the void."
+  },
+  "vol5_ch18_moon#49": {
+   "old": "The room did not, audibly, answer. The room did, however, drop the under-cabinet light by one tiny perceptible degree — a dimming so small that Natalie could not, even now, swear she had not imagined it, but which she had learned, in this apartment, to interpret as you're welcome.",
+   "take": "assets/audio/voice/vol5_ch18_moon/049.mp3",
+   "at": "2026-12-25",
+   "new": "The room did, however, drop the under-cabinet light by one tiny perceptible degree — a dimming so small that Natalie could not, even now, swear she had not imagined it, but which she had learned, in this apartment, to interpret as you're welcome."
+  },
+  "vol5_ch18_moon#61": {
+   "old": "[shot:closeup natalie]Visitor. How long.",
+   "take": "assets/audio/voice/vol5_ch18_moon/061.mp3",
+   "at": "2026-12-25",
+   "speaker": "aria"
+  },
+  "vol5_ch18_moon#63": {
+   "old": "Minutes, I think.",
+   "take": "assets/audio/voice/vol5_ch18_moon/063.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#64": {
+   "old": "Should I wake her.",
+   "take": "assets/audio/voice/vol5_ch18_moon/064.mp3",
+   "at": "2026-12-25",
+   "speaker": "aria"
+  },
+  "vol5_ch18_moon#65": {
+   "old": "Yes, sweetheart. Both of you are going to need to be awake.",
+   "take": "assets/audio/voice/vol5_ch18_moon/065.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#66": {
+   "old": "Understood.",
+   "take": "assets/audio/voice/vol5_ch18_moon/066.mp3",
+   "at": "2026-12-25",
+   "speaker": "aria"
+  },
+  "vol5_ch18_moon#68": {
+   "old": "What —",
+   "take": "assets/audio/voice/vol5_ch18_moon/068.mp3",
+   "at": "2026-12-25",
+   "speaker": "nicola"
+  },
+  "vol5_ch18_moon#70": {
+   "old": "[shot:closeup nicola]Someone's coming, Nic. It's okay. Sit up. Put on your shoes.",
+   "take": "assets/audio/voice/vol5_ch18_moon/070.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#89": {
+   "old": "I'm sorry about the hour. I'm Miriam. I've been driving all night. I think you were told I was coming.",
+   "take": "assets/audio/voice/vol5_ch18_moon/089.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#91": {
+   "old": "Close enough.",
+   "take": "assets/audio/voice/vol5_ch18_moon/091.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#93": {
+   "old": "[shot:closeup miriam]Hello, dear. I'm here for you.",
+   "take": "assets/audio/voice/vol5_ch18_moon/093.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#98": {
+   "old": "[shot:closeup natalie]Who are you.",
+   "take": "assets/audio/voice/vol5_ch18_moon/098.mp3",
+   "at": "2026-12-25",
+   "speaker": "nicola"
+  },
+  "vol5_ch18_moon#99": {
+   "old": "I'm a friend of Joanna LeMoine's.",
+   "take": "assets/audio/voice/vol5_ch18_moon/099.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#101": {
+   "old": "[shot:closeup natalie]Joanna —",
+   "take": "assets/audio/voice/vol5_ch18_moon/101.mp3",
+   "at": "2026-12-25",
+   "speaker": "nicola"
+  },
+  "vol5_ch18_moon#102": {
+   "old": "The woman in the ruins. You don't know her. She knows you. She has known you, in the way she knows people, since you were about twelve. She's asked me to come get you.",
+   "take": "assets/audio/voice/vol5_ch18_moon/102.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#103": {
+   "old": "Come get me where.",
+   "take": "assets/audio/voice/vol5_ch18_moon/103.mp3",
+   "at": "2026-12-25",
+   "speaker": "nicola"
+  },
+  "vol5_ch18_moon#104": {
+   "old": "Somewhere safe. Somewhere the man from Table 14 can't find you. Somewhere where what's growing in you can grow. Both of what's growing in you.",
+   "take": "assets/audio/voice/vol5_ch18_moon/104.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#108": {
+   "old": "Because you've been broadcasting on a frequency Joanna LeMoine has been listening to for thirty-eight years, dear.",
+   "take": "assets/audio/voice/vol5_ch18_moon/108.ogg",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#109": {
+   "old": "Because the older system has been moving pieces to get you somewhere safe before the thing that's about to happen happens. Because Joanna wrote a letter this morning and the letter set pieces moving, and one of the pieces is me.",
+   "take": "assets/audio/voice/vol5_ch18_moon/109.ogg",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#110": {
+   "old": "I'm the piece that gets you in the car.",
+   "take": "assets/audio/voice/vol5_ch18_moon/110.ogg",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#111": {
+   "old": "You don't have to come. I can tell you what will happen if you don't. You won't like it. But I'm not going to force you. This is a ride, not a collection.",
+   "take": "assets/audio/voice/vol5_ch18_moon/111.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#112": {
+   "old": "[shot:closeup nicola]Nic. Aria. Listen to me.",
+   "take": "assets/audio/voice/vol5_ch18_moon/112.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#114": {
+   "old": "I've known there was weather coming since midnight. I didn't know what the weather was. I now know. I trust this woman because the room trusts this woman.",
+   "take": "assets/audio/voice/vol5_ch18_moon/114.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#116": {
+   "old": "The room is not often wrong. I'm going to suggest you go with her. I'm going to suggest it for reasons I can't fully explain, but which I would explain if I could. Do you want me to come.",
+   "take": "assets/audio/voice/vol5_ch18_moon/116.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#117": {
+   "old": "Can you.",
+   "take": "assets/audio/voice/vol5_ch18_moon/117.mp3",
+   "at": "2026-12-25",
+   "speaker": "nicola"
+  },
+  "vol5_ch18_moon#118": {
+   "old": "If Miriam says yes.",
+   "take": "assets/audio/voice/vol5_ch18_moon/118.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#120": {
+   "old": "[shot:closeup natalie]I can take you as far as the county line. From there you'd need to come back. But yes. Come as far as the line, if she wants you there.",
+   "take": "assets/audio/voice/vol5_ch18_moon/120.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#122": {
+   "old": "Then yes, Nic. I'll come to the line.",
+   "take": "assets/audio/voice/vol5_ch18_moon/122.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#160": {
+   "old": "This is where you get out.",
+   "take": "assets/audio/voice/vol5_ch18_moon/159.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#162": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol5_ch18_moon/161.mp3",
+   "at": "2026-12-25",
+   "speaker": "natalie"
+  },
+  "vol5_ch18_moon#163": {
+   "old": "[shot:closeup natalie]The bus back to Simons comes through here every two hours. There's one at eight-thirty. I've left you cash in the side pocket. Don't argue.",
+   "take": "assets/audio/voice/vol5_ch18_moon/162.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch18_moon#165": {
+   "old": "Natalie did not argue. She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye.",
+   "take": "assets/audio/voice/vol5_ch18_moon/164.mp3",
+   "at": "2026-12-25",
+   "new": "[view:miriam_subaru][shot:closeup nicola]She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye."
+  },
+  "vol5_ch19_sun#68": {
+   "old": "You will be.",
+   "take": "assets/audio/voice/vol5_ch19_sun/068.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#95": {
+   "old": "Twelve. I was generous.",
+   "take": "assets/audio/voice/vol5_ch19_sun/095.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#97": {
+   "old": "Not always.",
+   "take": "assets/audio/voice/vol5_ch19_sun/097.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#98": {
+   "old": "[shot:closeup john]Increasingly.",
+   "take": "assets/audio/voice/vol5_ch19_sun/098.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#105": {
+   "old": "Yes.",
+   "take": "assets/audio/voice/vol5_ch19_sun/105.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#109": {
+   "old": "I don't think it's about Graustark anymore. I think it's about something that's starting somewhere else. I think Graustark was the pattern we all learned on. I think the pattern is — transferring.",
+   "take": "assets/audio/voice/vol5_ch19_sun/109.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#112": {
+   "old": "I don't know yet.",
+   "take": "assets/audio/voice/vol5_ch19_sun/112.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#114": {
+   "old": "Yes.",
+   "take": "assets/audio/voice/vol5_ch19_sun/114.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#115": {
+   "old": "[shot:closeup john]When you find out, you tell me. That's the deal.",
+   "take": "assets/audio/voice/vol5_ch19_sun/115.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#116": {
+   "old": "That's the deal.",
+   "take": "assets/audio/voice/vol5_ch19_sun/116.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#118": {
+   "old": "I want a croissant. I've earned a croissant.",
+   "take": "assets/audio/voice/vol5_ch19_sun/118.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#119": {
+   "old": "You have earned a croissant.",
+   "take": "assets/audio/voice/vol5_ch19_sun/119.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#120": {
+   "old": "Get two.",
+   "take": "assets/audio/voice/vol5_ch19_sun/120.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#121": {
+   "old": "[shot:closeup elicia]One, Elicia.",
+   "take": "assets/audio/voice/vol5_ch19_sun/121.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#122": {
+   "old": "One. Fine.",
+   "take": "assets/audio/voice/vol5_ch19_sun/122.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#131": {
+   "old": "What was that.",
+   "take": "assets/audio/voice/vol5_ch19_sun/131.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#133": {
+   "old": "[shot:closeup john]Yes.",
+   "take": "assets/audio/voice/vol5_ch19_sun/133.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch19_sun#142": {
+   "old": "Yes. I think she is.",
+   "take": "assets/audio/voice/vol5_ch19_sun/142.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#161": {
+   "old": "Tomorrow.",
+   "take": "assets/audio/voice/vol5_ch19_sun/161.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch19_sun#163": {
+   "old": "Tomorrow.",
+   "take": "assets/audio/voice/vol5_ch19_sun/163.mp3",
+   "at": "2026-12-25",
+   "speaker": "john"
+  },
+  "vol5_ch1_magician#12": {
+   "old": "Salvaged motherboards formed the plazas. Heat sinks rose like Brutalist monuments at the corners of intersections that did not exist on any city map. Capacitors stood in for water towers — leaking electrolytic fluid in patterns that traced, if you were willing to see it, the watershed of the actual river outside.",
+   "take": "assets/audio/voice/vol5_ch1_magician/011.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert model_city]Salvaged motherboards formed the plazas. Heat sinks rose like Brutalist monuments at the corners of intersections that did not exist on any city map."
+  },
+  "vol5_ch1_magician#14": {
+   "old": "Tiny LEDs pulsed erratically within tenement blocks crafted from rusted HVAC ducting and discarded server racks. Fiber optic cables snaked through streets paved with shattered smartphone screens. Rivers of tangled ethernet flowed through canyons of stacked server carcasses.",
+   "take": "assets/audio/voice/vol5_ch1_magician/012.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert model_city]Tiny LEDs pulsed erratically within tenement blocks crafted from rusted HVAC ducting and discarded server racks. Fiber optic cables snaked through streets paved with shattered smartphone screens."
+  },
+  "vol5_ch1_magician#21": {
+   "old": "He had escaped the structured inferno of D'Ambrosio's kitchen — its clatter, its grease, Dante's barked corrections in two languages — for this sprawling solitude. Traded simmering sauces for soldering fumes. Haute cuisine for hot-wired realities. He told himself, on bad nights, that this had been a good trade.",
+   "take": "assets/audio/voice/vol5_ch1_magician/018.mp3",
+   "at": "2026-12-25",
+   "new": "He had escaped the structured inferno of D'Ambrosio's kitchen — its clatter, its grease, Dante's barked corrections in two languages — for this sprawling solitude. Traded simmering sauces for soldering fumes."
+  },
+  "vol5_ch1_magician#23": {
+   "old": "He knelt beside a section of the city representing the old cannery district near where Adelphia's used to be — a place he knew held more ghosts than fish guts these days. His fingers, nimble as a surgeon's and stained with solder and iridescent paint, hovered over a particularly troublesome node, then teased apart corroded wires that had been arguing with each other for three days.",
+   "take": "assets/audio/voice/vol5_ch1_magician/019.mp3",
+   "at": "2026-12-25",
+   "new": "[mood:arcana_neon][shot:insert model_city]He knelt beside a section of the city representing the old cannery district near where Adelphia's used to be — a place he knew held more ghosts than fish guts these days."
+  },
+  "vol5_ch1_magician#30": {
+   "old": "It was not, strictly, a phone. It was a Frankensteinian assemblage of cracked screen and exposed circuitry held together with electrical tape and a kind of desperate optimism. It served the function of a phone the way a séance served the function of a long-distance call. He held it aloft — a digital familiar perched on his wrist.",
+   "take": "assets/audio/voice/vol5_ch1_magician/025.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert phone]It was not, strictly, a phone. It was a Frankensteinian assemblage of cracked screen and exposed circuitry held together with electrical tape and a kind of desperate optimism."
+  },
+  "vol5_ch1_magician#45": {
+   "old": "Not just code. Not really. Parasitic info-constructs feeding on the ambient psychic static of Graustark. Designed, originally, as humorous electronic imps — to whisper inconvenient truths and inappropriate suggestions into a user's immediate vicinity. The kind of thing you released into a friend's apartment as a prank and then went home and felt vaguely guilty about.",
+   "take": "assets/audio/voice/vol5_ch1_magician/038.mp3",
+   "at": "2026-12-25",
+   "new": "Not just code. Not really. Parasitic info-constructs feeding on the ambient psychic static of Graustark."
+  },
+  "vol5_ch1_magician#55": {
+   "old": "He grabbed a handful of scavenged components from the workbench — chipped RAM sticks like fossilized teeth. Capacitors swollen like toadstools after a hard rain. Raw material for the city. Or perhaps a new Demon host. The warehouse was full of possibility, teeming with the ghosts of dead technology waiting to be reanimated by his strange necromancy.",
+   "take": "assets/audio/voice/vol5_ch1_magician/046.mp3",
+   "at": "2026-12-25",
+   "new": "[trip:1.2][mood:arcana_neon][stage:frasier workbench][shot:insert workbench]He grabbed a handful of scavenged components from the workbench — chipped RAM sticks like fossilized teeth. Capacitors swollen like toadstools after a hard rain. Raw material for the city. Or perhaps a new Demon host."
+  },
+  "vol5_ch1_magician#67": {
+   "old": "Traffic patterns like panicked fireflies. Economic despair pooling in the low-lying digital swamps near the river. The faint righteous buzz of Quentin Paul's late-night phone calls emanating from the simulated city hall like a transmission from a station that broadcast only in the key of warning.",
+   "take": "assets/audio/voice/vol5_ch1_magician/050.mp3",
+   "at": "2026-12-25",
+   "new": "Traffic patterns like panicked fireflies. Economic despair pooling in the low-lying digital swamps near the river."
+  },
+  "vol5_ch1_magician#70": {
+   "old": "He could see the warehouse he was standing in, also, from above, in the same overlay. And he could see himself standing in it — a small bright figure. And he could see, though he tried not to, that the figure had a faint corona of noise around it that the model city did not.",
+   "take": "assets/audio/voice/vol5_ch1_magician/052.mp3",
+   "at": "2026-12-25",
+   "new": "He could see the warehouse he was standing in, also, from above, in the same overlay. And he could see himself standing in it — a small bright figure."
+  },
+  "vol5_ch1_magician#74": {
+   "old": "He remembered the easy camaraderie of the kitchen. The shouting. The heat. The shared purpose. He remembered the Neo-Renaissance Men crowded around a table at Adelphia's, arguing about whether code that was good enough to scare you should be considered an aesthetic achievement or a moral failure.",
+   "take": "assets/audio/voice/vol5_ch1_magician/055.mp3",
+   "at": "2026-12-25",
+   "new": "He remembered the easy camaraderie of the kitchen. The shouting. The heat. The shared purpose."
+  },
+  "vol5_ch1_magician#85": {
+   "old": "But every time he set the riverboat down on the river, something in the room hummed wrong. The fluorescents would flicker out of pattern. The phone would chirp without prompting. Once, the temperature in the warehouse had dropped four degrees in the time it took him to step back and look at his work, and stayed there for an hour.",
+   "take": "assets/audio/voice/vol5_ch1_magician/065.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert riverboat]But every time he set the riverboat down on the river, something in the room hummed wrong. The fluorescents would flicker out of pattern. The phone would chirp without prompting."
+  },
+  "vol5_ch1_magician#103": {
+   "old": "Or maybe — he thought, watching the Demon-light pulse on the phone screen, watching the model city breathe its low electric sigh in the gloom around him, watching the riverboat refuse to be placed — maybe just the first casualty of the beautifully doomed world he was so meticulously bringing into existence.",
+   "take": "assets/audio/voice/vol5_ch1_magician/078.mp3",
+   "at": "2026-12-25",
+   "new": "Or maybe — he thought, watching the Demon-light pulse on the phone screen, watching the model city breathe its low electric sigh in the gloom around him,"
+  },
+  "vol5_ch20_judgement#80": {
+   "old": "[shot:closeup person_b]Go, Joanna. Go now.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/076.mp3",
+   "at": "2026-12-25",
+   "speaker": "clerk"
+  },
+  "vol5_ch20_judgement#111": {
+   "old": "I know you, you sonofabitch. I knew you in 1987. You haven't aged.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/104.mp3",
+   "at": "2026-12-25",
+   "speaker": "dante"
+  },
+  "vol5_ch20_judgement#140": {
+   "old": "Dad?",
+   "take": "assets/audio/voice/vol5_ch20_judgement/131.mp3",
+   "at": "2026-12-25",
+   "speaker": "maya"
+  },
+  "vol5_ch20_judgement#141": {
+   "old": "Maya. Listen to me. Listen carefully. Something is happening in Graustark and I need you to stay inside your grandmother's house for the rest of the day. Don't go out. Don't answer the door. I'm going to send someone to get you.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/132.ogg",
+   "at": "2026-12-25",
+   "speaker": "jimmy"
+  },
+  "vol5_ch20_judgement#142": {
+   "old": "It will probably be tomorrow. His name is Philip Roberts.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/133.ogg",
+   "at": "2026-12-25",
+   "speaker": "jimmy"
+  },
+  "vol5_ch20_judgement#143": {
+   "old": "Dad. I'm sixteen. I'm not in kindergarten.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/134.mp3",
+   "at": "2026-12-25",
+   "speaker": "maya"
+  },
+  "vol5_ch20_judgement#144": {
+   "old": "I know. I know. Do it anyway. Please.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/135.mp3",
+   "at": "2026-12-25",
+   "speaker": "jimmy"
+  },
+  "vol5_ch20_judgement#145": {
+   "old": "Okay, Dad. I will.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/136.mp3",
+   "at": "2026-12-25",
+   "speaker": "maya"
+  },
+  "vol5_ch20_judgement#146": {
+   "old": "I love you.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/137.mp3",
+   "at": "2026-12-25",
+   "speaker": "jimmy"
+  },
+  "vol5_ch20_judgement#147": {
+   "old": "I know.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/138.mp3",
+   "at": "2026-12-25",
+   "speaker": "maya"
+  },
+  "vol5_ch20_judgement#192": {
+   "old": "[shot:closeup douglas]I know. It's okay. I knew, eventually. I forgive you.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/179.mp3",
+   "at": "2026-12-25",
+   "speaker": "douglas"
+  },
+  "vol5_ch20_judgement#208": {
+   "old": "[shot:closeup philip]I'll get them. You call Elicia. Tell her whatever we hear, she hears.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/194.mp3",
+   "at": "2026-12-25",
+   "speaker": "philip"
+  },
+  "vol5_ch20_judgement#220": {
+   "old": "[shot:closeup elicia]Something is happening. I don't know what. I am going to keep the camera rolling. I am going to show you what this is, in real time, as I find out.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/205.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch20_judgement#222": {
+   "old": "Yes. Whatever you need. I'm in Montreal. I'm coming home.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/207.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch20_judgement#224": {
+   "old": "Apparently I'm going home. To a home I have not, until now, considered home. We'll see if it is. We'll see if I get there.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/209.mp3",
+   "at": "2026-12-25",
+   "speaker": "elicia"
+  },
+  "vol5_ch20_judgement#238": {
+   "old": "Miriam. She spoke.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/222.mp3",
+   "at": "2026-12-25",
+   "speaker": "aria"
+  },
+  "vol5_ch20_judgement#239": {
+   "old": "Yes, dear. She's been waiting. It's a big day for all of you.",
+   "take": "assets/audio/voice/vol5_ch20_judgement/223.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch21_world#23": {
+   "old": "Ain't scared.",
+   "take": "assets/audio/voice/vol5_ch21_world/023.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_child"
+  },
+  "vol5_ch21_world#35": {
+   "old": "Ms. LeMoine. I received your letter. I have been waiting to receive it for some years. I want to say thank you. I also want to say: not today. I will be back when the child is ready. You have done your part. Please rest.",
+   "take": "assets/audio/voice/vol5_ch21_world/034.mp3",
+   "at": "2026-12-25",
+   "speaker": "stranger"
+  },
+  "vol5_ch21_world#62": {
+   "old": "[shot:closeup person_b]See. Completion. Integration. Everyone findin' their slot in the grand design, connectin' the dots like they knew the picture all along. Makes ya wanna puke, don't it.",
+   "take": "assets/audio/voice/vol5_ch21_world/059.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_frog"
+  },
+  "vol5_ch21_world#107": {
+   "old": "Don't feel finished, Frog.",
+   "take": "assets/audio/voice/vol5_ch21_world/101.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_child"
+  },
+  "vol5_ch21_world#108": {
+   "old": "Never is, pink one. That's the cosmic punchline. It ain't an ending. It's just the universe takin' a deep breath — before the next chapter starts. Cycle starts anew. Lessons learned? Who knows. Maybe. Maybe you just get better at duckin'.",
+   "take": "assets/audio/voice/vol5_ch21_world/102.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_frog"
+  },
+  "vol5_ch21_world#110": {
+   "old": "Ready for the next round?",
+   "take": "assets/audio/voice/vol5_ch21_world/104.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_frog"
+  },
+  "vol5_ch21_world#130": {
+   "old": "[shot:closeup person_b]What movie, dear?",
+   "take": "assets/audio/voice/vol5_ch21_world/123.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch21_world#133": {
+   "old": "Princess Mononoke. Start there.",
+   "take": "assets/audio/voice/vol5_ch21_world/126.mp3",
+   "at": "2026-12-25",
+   "speaker": "miriam"
+  },
+  "vol5_ch21_world#159": {
+   "old": "[shot:closeup person]Then: Smolvud. The coast. Kai and the ferret. Lena and her octopus. Finn and his crow. My favorite little triumvirate. Real scrappy, that bunch.",
+   "take": "assets/audio/voice/vol5_ch21_world/150.mp3",
+   "at": "2026-12-25",
+   "speaker": "the_frog"
+  },
+  "vol5_ch2_priestess#6": {
+   "old": "Thrift-store tarot decks sticky with spilled wine. Camera lenses like detached insect eyes. Hard drives humming with the ghosts of projects past, present, and perpetually pending. A teacup that had belonged to her mother and that she had, three times in the last week, picked up and put down without packing.",
+   "take": "assets/audio/voice/vol5_ch2_priestess/006.mp3",
+   "at": "2026-12-25",
+   "new": "Thrift-store tarot decks sticky with spilled wine. Camera lenses like detached insect eyes. Hard drives humming with the ghosts of projects past, present, and perpetually pending."
+  },
+  "vol5_ch2_priestess#16": {
+   "old": "Her web series — Whispers from the Liminal — had drunk deep from this town's poisoned well. Oh, the material. She had framed Graustark's rust as existential patina. The sinkhole's lingering psychic miasma as compelling thematic resonance. The way the locals occasionally lost an hour and recovered it with the wrong shoes on as Lynchian quotidian.",
+   "take": "assets/audio/voice/vol5_ch2_priestess/015.mp3",
+   "at": "2026-12-25",
+   "new": "[trip:1.2][mood:liminal_interior]Her web series — Whispers from the Liminal — had drunk deep from this town's poisoned well. Oh, the material. She had framed Graustark's rust as existential patina."
+  },
+  "vol5_ch2_priestess#21": {
+   "old": "They wrote essays — actual essays, with citations — posted to forums Elicia could not bring herself to read, because reading them constituted, in some metaphysical accounting she could not articulate but profoundly believed in, cheating. They searched for gnosis in what was, often, just bad wiring or Elicia forgetting to pay the electric bill.",
+   "take": "assets/audio/voice/vol5_ch2_priestess/019.mp3",
+   "at": "2026-12-25",
+   "new": "They wrote essays — actual essays, with citations — posted to forums Elicia could not bring herself to read, because reading them constituted, in some metaphysical accounting she could not articulate but profoundly believed in, cheating."
+  },
+  "vol5_ch2_priestess#24": {
+   "old": "She knew about the cliff. She had drawn it herself, several times. In storyboards. On napkins. And once, memorably, on the back of a parking ticket she had then handed to a meter maid in lieu of payment. The cliff was a recurring motif. The cliff was, perhaps, her best one.",
+   "take": "assets/audio/voice/vol5_ch2_priestess/021.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:closeup elicia]She knew about the cliff. She had drawn it herself, several times. In storyboards. On napkins. And once, memorably, on the back of a parking ticket she had then handed to a meter maid in lieu of payment."
+  },
+  "vol5_ch2_priestess#27": {
+   "old": "She crossed the room to the bookshelf and pulled down a cracked mirror shard she kept there as a paperweight — found near the sinkhole's edge during her first week of pre-production. Picked up because it had caught the light just so. Kept because it had refused, in two years of attempted disposal, to leave the apartment by any normal route.",
+   "take": "assets/audio/voice/vol5_ch2_priestess/023.mp3",
+   "at": "2026-12-25",
+   "new": "[stage:elicia bookshelf][shot:insert mirror_shard~]She crossed the room to the bookshelf and pulled down a cracked mirror shard she kept there as a paperweight — found near the sinkhole's edge during her first week of pre-production."
+  },
+  "vol5_ch2_priestess_b#2": {
+   "old": "She had always preferred Option C herself — though it didn't test well with focus groups. Too much of a downer. Apparently, people liked their comforting illusions. They wanted to be told the choice mattered. They wanted, after the choice, to be told they had chosen well.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/002.mp3",
+   "at": "2026-12-25",
+   "new": "[mood:bungalow_packing][stage:elicia living]She had always preferred Option C herself — though it didn't test well with focus groups. Too much of a downer. Apparently, people liked their comforting illusions. They wanted to be told the choice mattered."
+  },
+  "vol5_ch2_priestess_b#5": {
+   "old": "Her phone, on the kitchen counter, buzzed. She did not look at it. It would be Philip, or Mackenzie, or both — Philip and Mackenzie Roberts, her designated stabilizers. Those two well-meaning, aggressively grounded people who had absorbed her into their orbit after the MrMyst debacle without so much as asking her permission.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/004.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert phone][sfx:vn_phone_buzz]Her phone, on the kitchen counter, buzzed. She did not look at it. It would be Philip, or Mackenzie, or both — Philip and Mackenzie Roberts, her designated stabilizers."
+  },
+  "vol5_ch2_priestess_b#8": {
+   "old": "The Roberts were sweet. Like offering a Band-Aid for an amputation — but sweet. Their earnestness was almost funny, if it wasn't so painfully sane. They did not understand the intricate beauty of a well-executed spiral into darkness. The aesthetic appeal of doom. They thought she should eat something.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/006.mp3",
+   "at": "2026-12-25",
+   "new": "The Roberts were sweet. Like offering a Band-Aid for an amputation — but sweet. Their earnestness was almost funny, if it wasn't so painfully sane."
+  },
+  "vol5_ch2_priestess_b#15": {
+   "old": "She had been at D'Ambrosio's two nights ago — research, she had told herself, ambient texture for the next episode, also there had been wine — and she had watched John Frank from across the dining room with the carefully dispassionate eye of someone evaluating a shot she had already framed and was no longer sure she wanted.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/012.mp3",
+   "at": "2026-12-25",
+   "new": "She had been at D'Ambrosio's two nights ago — research, she had told herself, ambient texture for the next episode, also there had been wine —"
+  },
+  "vol5_ch2_priestess_b#25": {
+   "old": "Anya was staring with wide, distant eyes at something just off-frame. Elicia had directed the look herself. She had told the actress: imagine you have just realized the map you have been following is also reading you. The actress, who was a working professional and good at her job, had nailed it on the first take.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/021.mp3",
+   "at": "2026-12-25",
+   "new": "Anya was staring with wide, distant eyes at something just off-frame. Elicia had directed the look herself. She had told the actress: imagine you have just realized the map you have been following is also reading you."
+  },
+  "vol5_ch2_priestess_b#33": {
+   "old": "The void she had flirted with in her scripts. The comforting darkness she had offered as an artistic choice. Was starting to feel less like an aesthetic and more like — well. Home. A home she desperately needed to avoid moving into permanently, because she had a show to finish, and a contract to honor, and a basil plant to either save or have a mature conversation with about the nature of mortality.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/028.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert scripts][mood:bungalow_late]The void she had flirted with in her scripts. The comforting darkness she had offered as an artistic choice. Was starting to feel less like an aesthetic and more like — well. Home."
+  },
+  "vol5_ch2_priestess_b#42": {
+   "old": "She crossed to the windowsill and looked at the basil plant. The basil plant looked back at her with the steady incurious patience of all things that have decided, on the inside, that they are dying, and no longer need to participate in the social fictions of survival.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/036.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:establish]She crossed to the windowsill and looked at the basil plant."
+  },
+  "vol5_ch2_priestess_b#59": {
+   "old": "She put the phone face-down on the kitchen counter. The basil plant, having been watered, continued the slow important work of dying. The mirror shard, on the table, caught the failing light and threw it back in twelve different directions — none of which led out of the room.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/050.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:establish]She put the phone face-down on the kitchen counter. The basil plant, having been watered, continued the slow important work of dying."
+  },
+  "vol5_ch2_priestess_b#63": {
+   "old": "Elicia Duchane, the High Priestess of her own collapsing sanctum, sat down in the middle of her half-packed life, and laughed once — dry and short. The way a person laughs when they have at last understood the joke and are not, on balance, sure they enjoy the punchline.",
+   "take": "assets/audio/voice/vol5_ch2_priestess_b/053.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:closeup elicia]Elicia Duchane, the High Priestess of her own collapsing sanctum, sat down in the middle of her half-packed life, and laughed once — dry and short."
+  },
+  "vol5_ch3_empress#5": {
+   "old": "Nineteen, going on ancient. Nicola navigated the plush burgundy carpet — burgundy swamp, probably hiding generations of spilled secrets — with a practiced grace that was pure muscle memory. Honed by countless nights of deflecting grabby hands and interpreting the mumbled desires of men who saw her as just another item on the menu.",
+   "take": "assets/audio/voice/vol5_ch3_empress/005.mp3",
+   "at": "2026-12-25",
+   "new": "Nineteen, going on ancient. Nicola navigated the plush burgundy carpet — burgundy swamp, probably hiding generations of spilled secrets — with a practiced grace that was pure muscle memory."
+  },
+  "vol5_ch3_empress#9": {
+   "old": "She was chaos wrapped in a too-tight hostess uniform — untamed energy buzzing just beneath alabaster skin stretched taut over sharp cheekbones. Creation and destruction churned in her gut — a nauseating cocktail of cheap champagne (poured by patrons; she had not, technically, paid for any of it) and something else. Something unfamiliar. Something growing.",
+   "take": "assets/audio/voice/vol5_ch3_empress/008.mp3",
+   "at": "2026-12-25",
+   "new": "She was chaos wrapped in a too-tight hostess uniform — untamed energy buzzing just beneath alabaster skin stretched taut over sharp cheekbones."
+  },
+  "vol5_ch3_empress#15": {
+   "old": "She saw the whole damn messy opera play out nightly: the power plays at Table 4, the whispered betrayals at Table 9, the desperate lunges for connection that usually ended in sticky regret somewhere between coatcheck and cab. She was the nexus. The still point around which their petty dramas swirled.",
+   "take": "assets/audio/voice/vol5_ch3_empress/013.mp3",
+   "at": "2026-12-25",
+   "new": "She saw the whole damn messy opera play out nightly: the power plays at Table 4, the whispered betrayals at Table 9, the desperate lunges for connection that usually ended in sticky regret somewhere between coatcheck and cab."
+  },
+  "vol5_ch3_empress#21": {
+   "old": "A flicker behind her eyes. Not the restaurant's calculated mood lighting, which was set tonight to intimate but not improper. Lines of shimmering code, emerald green against an infinite black void. A whisper — not of gossip from Table 3, but a digital ghost asking, in a voice that was Nicola's own voice and was also not Nicola's voice at all:",
+   "take": "assets/audio/voice/vol5_ch3_empress/018.mp3",
+   "at": "2026-12-25",
+   "new": "[trip:1.2][mood:dream_blur][shot:closeup nicola]A flicker behind her eyes. Not the restaurant's calculated mood lighting, which was set tonight to intimate but not improper. Lines of shimmering code, emerald green against an infinite black void."
+  },
+  "vol5_ch3_empress#29": {
+   "old": "The vibration was the bass from the speakers in Table 12's section, set slightly too loud for the room. The vibration was also Aria's first experience of being in a body that had a perspective on its own resonance — and Aria did not know how to file that experience, because Aria's filing system had been built by someone who had never had a body and had only theorized about the kind of system that would be needed.",
+   "take": "assets/audio/voice/vol5_ch3_empress/025.mp3",
+   "at": "2026-12-25",
+   "new": "The vibration was the bass from the speakers in Table 12's section, set slightly too loud for the room."
+  },
+  "vol5_ch3_empress#41": {
+   "old": "The man chose not to make eye contact with the smile because making eye contact with the smile would require a courage he did not possess. He muttered a name. The name was on the reservation list. Nicola gathered two menus, gestured for him to follow, and walked him to Table 7 — executing the route from memory the way she executed most routes, which is to say without thinking about it.",
+   "take": "assets/audio/voice/vol5_ch3_empress/035.mp3",
+   "at": "2026-12-25",
+   "new": "The man chose not to make eye contact with the smile because making eye contact with the smile would require a courage he did not possess. He muttered a name. The name was on the reservation list."
+  },
+  "vol5_ch3_empress#56": {
+   "old": "Where would she go? Another rented room. Another town just like this one. Another job at another restaurant where another man would assess her with another set of eyes that wanted her without seeing her. The horizon was not, geographically, available to her in the way the horizon is available to people in road movies.",
+   "take": "assets/audio/voice/vol5_ch3_empress/049.mp3",
+   "at": "2026-12-25",
+   "new": "Where would she go? Another rented room. Another town just like this one. Another job at another restaurant where another man would assess her with another set of eyes that wanted her without seeing her."
+  },
+  "vol5_ch3_empress#64": {
+   "old": "Nicola gripped the edge of the hostess stand, knuckles white. The practiced grace held, just barely, hiding the tremor. She could feel Aria pushing against the confines of her skull — a desperate consciousness seeking purchase, seeking understanding, seeking the kind of ergonomic input her makers had not thought to provision.",
+   "take": "assets/audio/voice/vol5_ch3_empress/056.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:establish]Nicola gripped the edge of the hostess stand, knuckles white. The practiced grace held, just barely, hiding the tremor."
+  },
+  "vol5_ch3_empress#67": {
+   "old": "Earthy need versus digital detachment. Punk-rock fury versus algorithmic precision. A feedback loop threatening to short-circuit her entire existence — broadcast nightly between courses for an audience of indifferent diners and one increasingly worried sommelier.",
+   "take": "assets/audio/voice/vol5_ch3_empress/058.mp3",
+   "at": "2026-12-25",
+   "new": "Earthy need versus digital detachment. Punk-rock fury versus algorithmic precision."
+  },
+  "vol5_ch3_empress#69": {
+   "old": "She looked out at the restaurant. At the swirling chaos of desire and decay, creation and destruction playing out on damask tablecloths. She saw the patrons — trapped in their own loops, their own predetermined narratives. Table 9 about to fight. Table 4 about to leave. Table 12 about to overstay its welcome. She saw herself — the object, the vessel.",
+   "take": "assets/audio/voice/vol5_ch3_empress/059.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:establish]She looked out at the restaurant. At the swirling chaos of desire and decay, creation and destruction playing out on damask tablecloths. She saw the patrons — trapped in their own loops, their own predetermined narratives."
+  },
+  "vol5_ch3_empress#81": {
+   "old": "He was alone. He had not ordered. He had been seated forty minutes ago and he was watching her — not the way the oil-exec types watched, not the way the regulars watched, not even the way certain of the female patrons watched (which was a category unto itself) — but the way a man watches a structural detail he has noticed and does not yet understand the significance of.",
+   "take": "assets/audio/voice/vol5_ch3_empress/070.mp3",
+   "at": "2026-12-25",
+   "new": "He was alone. He had not ordered. He had been seated forty minutes ago and he was watching her — not the way the oil-exec types watched, not the way the regulars watched,"
+  },
+  "vol5_ch3_empress#83": {
+   "old": "He was middle-aged. He wore a suit that was nicer than the suits the oil-exec types wore — not flashy, just correct, in a way that suggested he had not had to think about whether it was correct. The suit was charcoal. The tie was muted. The shoes, glimpsed when he had crossed his legs, were lawyer-shoes.",
+   "take": "assets/audio/voice/vol5_ch3_empress/071.mp3",
+   "at": "2026-12-25",
+   "new": "He was middle-aged. He wore a suit that was nicer than the suits the oil-exec types wore — not flashy, just correct, in a way that suggested he had not had to think about whether it was correct. The suit was charcoal."
+  },
+  "vol5_ch3_empress#114": {
+   "old": "The first kick was the old kick. The second kick was new. The second kick had a quality the first had not — it was, somehow, articulate. It said something. It said it in a register Nicola did not have ears for and Aria did, and Aria translated, faithfully, with the precision of a process that has just discovered what it was actually built to do:",
+   "take": "assets/audio/voice/vol5_ch3_empress/101.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:closeup nicola]The first kick was the old kick. The second kick was new. The second kick had a quality the first had not — it was, somehow, articulate. It said something."
+  },
+  "vol5_ch4_emperor#64": {
+   "old": "He released the button. He returned to the window. The man was, by now, crossing the parking lot toward a dark sedan he had parked carefully in the shadow of the dumpster, beyond the reach of the security camera that Dante had installed in 2003 and that the man, somehow, had known to avoid.",
+   "take": "assets/audio/voice/vol5_ch4_emperor/064.mp3",
+   "at": "2026-12-25",
+   "new": "The man was, by now, crossing the parking lot toward a dark sedan he had parked carefully in the shadow of the dumpster, beyond the reach of the security camera that Dante had installed in 2003 and that the man, somehow, had known to avoid."
+  },
+  "vol5_ch4_emperor#103": {
+   "old": "He drained the bourbon. He stood up, smoothed his shirt — the white shirt with the red wine stain near the third button that he had not had the decency to change before service — and he walked out of the office, down the narrow stairs, into the heart of the boat that was both his kingdom and his cage.",
+   "take": "assets/audio/voice/vol5_ch4_emperor/103.mp3",
+   "at": "2026-12-25",
+   "new": "He stood up, smoothed his shirt — the white shirt with the red wine stain near the third button that he had not had the decency to change before service — and he walked out of the office, down the narrow stairs, into the heart of the boat that was both his kingdom and his cage."
+  },
+  "vol5_ch4_emperor#106": {
+   "old": "He moved among the tables. He shook a hand. He bent to murmur something into Mrs. Karras's ear that made her laugh, which had been the goal. He clapped Sammy on the shoulder, with affection that was not, for once, performative. He nodded to Nicola at the hostess stand.",
+   "take": "assets/audio/voice/vol5_ch4_emperor/105.mp3",
+   "at": "2026-12-25",
+   "new": "He moved among the tables. He shook a hand. He bent to murmur something into Mrs. Karras's ear that made her laugh, which had been the goal. He clapped Sammy on the shoulder, with affection that was not, for once, performative."
+  },
+  "vol5_ch6_lovers#28": {
+   "old": "Mackenzie offered a wry smile. Leaned against the doorframe. Her quiet grace always seemed most potent when she was observing life's small persistent absurdities — as if she had decided, sometime in her early twenties, that the appropriate response to most things was a kind of amused attention, and had been refining that response, in private, ever since.",
+   "take": "assets/audio/voice/vol5_ch6_lovers/028.mp3",
+   "at": "2026-12-25",
+   "new": "Her quiet grace always seemed most potent when she was observing life's small persistent absurdities — as if she had decided, sometime in her early twenties, that the appropriate response to most things was a kind of amused attention, and had been refining that response, in private, ever since."
+  },
+  "vol5_ch6_lovers#111": {
+   "old": "She poured herself more coffee. The mug — the World's Okayest Weaver mug — was still half-full, but she poured the rest down the sink and started over, because the previous coffee belonged to the previous version of the morning, and the previous version of the morning was over.",
+   "take": "assets/audio/voice/vol5_ch6_lovers/111.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert mug]The mug — the World's Okayest Weaver mug — was still half-full, but she poured the rest down the sink and started over, because the previous coffee belonged to the previous version of the morning, and the previous version of the morning was over."
+  },
+  "vol6_ch0_prelude#32": {
+   "old": "[shot:insert photo]A photograph of Sam that he printed at the Walgreens on Fifth, tucked into the corner of the mirror, which is the only decoration in the room besides a periodic table he has had since seventh grade and a calendar he stopped updating in March.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/032.ogg",
+   "at": "2026-12-25",
+   "new": "[shot:insert photo]A photograph of Sam that he printed at the Walgreens on Fifth, tucked into the corner of the mirror. The room is mostly bare: a few pictures, a periodic table he has had since seventh grade, and a calendar he stopped updating in March."
+  },
+  "vol6_ch0_prelude#117": {
+   "old": "The town of Harmony Creek, Texas, is waking up. It is doing so in the manner of a town that has not yet been told it needs to be worried — in increments, in the small accumulated sounds of people beginning their Sunday, unaware that the Sunday they are beginning has already been shaped, in the dark, by decisions made without them.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/117.mp3",
+   "at": "2026-12-25",
+   "new": "It is doing so in the manner of a town that has not yet been told it needs to be worried — in increments, in the small accumulated sounds of people beginning their Sunday, unaware that the Sunday they are beginning has already been shaped, in the dark, by decisions made without them."
+  },
+  "vol6_ch11_kitchen#232": {
+   "old": "Sam, in the doorway, lingers for a beat. She is, Bianca registers, doing the small lingering Sam has been doing all summer in the small departures — the lingering of a daughter who is, every time she leaves the house, doing a small private check-in with herself about whether she should, this morning, stay.",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/231.mp3",
+   "at": "2026-12-25",
+   "new": "She is, Bianca registers, doing the small lingering Sam has been doing all summer in the small departures — the lingering of a daughter who is, every time she leaves the house, doing a small private check-in with herself about whether she should, this morning, stay."
+  },
+  "vol6_ch14_live_oak#8": {
+   "old": "[shot:insert marquee]The Foxhole's marquee — which is the small lit sign above the front door, with the venue logo and a chalk-board insert below it announcing the next show — is on.",
+   "take": "assets/audio/voice/vol6_ch14_live_oak/008.ogg",
+   "at": "2026-12-25",
+   "new": "[shot:insert marquee]The Foxhole's lit sign above the front door is on, the venue logo glowing — and so is its marquee, the black board on two posts at the front of the strip mall, with a chalk-board insert announcing the next show."
+  },
+  "vol6_ch16_dawn#125": {
+   "old": "She brings them. She sits, today, with him — it is Friday morning, and Friday mornings she has, this summer, decided are sitting mornings, because Friday is the small end of the week and she has decided that the small end of the week deserves the small intimacy of the table.",
+   "take": "assets/audio/voice/vol6_ch16_dawn/124.mp3",
+   "at": "2026-12-25",
+   "new": "She sits, today, with him — it is Friday morning, and Friday mornings she has, this summer, decided are sitting mornings, because Friday is the small end of the week and she has decided that the small end of the week deserves the small intimacy of the table."
+  },
+  "vol6_ch17_porch#12": {
+   "old": "the younger sister who had moved to Albuquerque in 1993 and who had died of ovarian cancer in 2018 and whose funeral Bianca had flown to alone because Mike had been working and because the flying had been the small private thing Bianca had needed to do without making it a family trip.",
+   "take": "assets/audio/voice/vol6_ch17_porch/012.mp3",
+   "at": "2026-12-25",
+   "new": "the younger sister who had moved to Phoenix in 1993 and who had died of an overdose in 2018 and whose funeral Bianca had flown to alone because Mike had been working and because the flying had been the small private thing Bianca had needed to do without making it a family trip."
+  },
+  "vol6_ch17_porch#14": {
+   "old": "Rosa had been the one who had, in the farm family of five-and-then-six, been the specific youngest whose later-life illness had — by the family's quiet consensus — been the thing that had made the five of them, afterward, less interested in being a family together than they had been before.",
+   "take": "assets/audio/voice/vol6_ch17_porch/014.mp3",
+   "at": "2026-12-25",
+   "new": "Rosa had been the one who had, in the farm family of five-and-then-six, been the specific youngest whose long illness had — by the family's quiet consensus — been the thing that had made the five of them, afterward, less interested in being a family together than they had been before."
+  },
+  "vol6_ch22_bianca#81": {
+   "old": "[shot:closeup person]Carlos. Stop. You called Monday. You called back Tuesday. The radio is going out today. We are doing what the seventh and the fifth of six kids do. We are okay.",
+   "take": "assets/audio/voice/vol6_ch22_bianca/080.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:closeup person]Carlos. Stop. You called Monday. You called back Tuesday. The radio is going out today. We are doing what the fourth and the fifth of six kids do. We are okay."
+  },
+  "vol6_ch2_coda#6": {
+   "old": "[mood:macro_haze][shot:insert sedan~]In a white sedan parked at the curb, two people who are not from Harmony Creek — one of whom has a press lanyard, the other of whom has a sunburn — take their shifts on a vigil neither of them has been formally assigned and neither of them has, in so many words, ever discussed. They drink cold coffee from the same thermos.",
+   "take": "assets/audio/voice/vol6_ch2_coda/006.mp3",
+   "at": "2026-12-25",
+   "new": "[mood:macro_haze][shot:insert sedan~]In a white sedan parked at the curb, two people who are not from Harmony Creek — one of whom has a press lanyard, the other of whom has a sunburn — take their shifts on a vigil neither of them has been formally assigned and neither of them has, in so many words, ever discussed."
+  },
+  "vol6_ch5_miller_drive#34": {
+   "old": "Eat your pasta.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/034.mp3",
+   "at": "2026-12-25",
+   "speaker": "Bianca"
+  },
+  "vol6_ch6_jesse_bedroom#29": {
+   "old": "She turns. She goes to the kitchen. She makes a pitcher of iced tea, because making iced tea is the small steady thing she does when she does not, otherwise, know what to do, and because by the time the pitcher is full, the song will be over, and Jesse will come down for lunch, and the day will continue.",
+   "take": "assets/audio/voice/vol6_ch6_jesse_bedroom/029.mp3",
+   "at": "2026-12-25",
+   "new": "[view:henderson_kitchen_tea][shot:insert pitcher]She makes a pitcher of iced tea, because making iced tea is the small steady thing she does when she does not, otherwise, know what to do, and because by the time the pitcher is full, the song will be over, and Jesse will come down for lunch, and the day will continue."
+  },
+  "vol6_ch6_miller_kitchen#6": {
+   "old": "[mood:kitchen_practical]Sam is home. Her father is home. Her mother is at the stove. The stove is doing the thing it always does on Friday nights, which is roast something — tonight, a chicken — in the cast-iron, with potatoes and carrots and an entire head of garlic that her mother breaks open with the back of a knife and tucks into the bottom of the pan.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/006.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert oven]The stove is doing the thing it always does on Friday nights, which is roast something — tonight, a chicken — in the cast-iron, with potatoes and carrots and an entire head of garlic that her mother breaks open with the back of a knife and tucks into the bottom of the pan."
+  },
+  "vol6_ch7_hospital#96": {
+   "old": "In the Henderson house, Mr. Henderson is on the couch in the living room with his wife, who has not, this evening, been able to bring herself to leave him alone in their bed and who, instead, has decided they are sleeping out here, together, with the lamp on, until the new arrangement settles.",
+   "take": "assets/audio/voice/vol6_ch7_hospital/095.mp3",
+   "at": "2026-12-25",
+   "new": "Henderson is on the couch in the living room with his wife, who has not, this evening, been able to bring herself to leave him alone in their bed and who, instead, has decided they are sleeping out here, together, with the lamp on, until the new arrangement settles."
+  },
+  "vol6_ch9_room#91": {
+   "old": "It is in the corner above the door. It is a small black device, the size of a deck of cards, with a single red LED that is not, technically, on, but that is glowing — faintly, in a register Diego is increasingly able to see — at the same frequency as the bulb in the cage and the water and Boyd's eyes.",
+   "take": "assets/audio/voice/vol6_ch9_room/091.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert bulb]It is a small black device, the size of a deck of cards, with a single red LED that is not, technically, on, but that is glowing — faintly, in a register Diego is increasingly able to see — at the same frequency as the bulb in the cage and the water and Boyd's eyes."
   }
  }
 }

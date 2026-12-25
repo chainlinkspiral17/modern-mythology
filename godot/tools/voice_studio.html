@@ -169,7 +169,7 @@
 
     <div class="step" id="needStep">
       <h2>1c · Every line that needs a voice</h2>
-      <p>Every line whose words were REWRITTEN after its take, and every line with NO take yet — in one volume or all of them, for every voice or one. Like 1b: each new take is saved at once and waits beside the game until you KEEP it (the take it replaces is kept too). Generate reads each line in its own voice. Needs Hero Studio running.</p>
+      <p>Every line whose words were REWRITTEN after its take (or that was given to another character since), and every line with NO take yet — in one volume or all of them, for every voice or one. Like 1b: each new take is saved at once and waits beside the game until you KEEP it (the take it replaces is kept too). Generate reads each line in its own voice. Needs Hero Studio running.</p>
       <select id="needVol"><option value="">— the volumes load from Hero Studio —</option></select>
       <label><input type="checkbox" id="needRew" checked> words REWRITTEN (the take says the old words)</label>
       <label><input type="checkbox" id="needMissing"> NEVER VOICED (no take yet)</label>
@@ -436,7 +436,7 @@ $('sceneFile').addEventListener('change', async (e) => {
           index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
           charKey: l.chain[0], chain: l.chain, text: l.text,
           scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
-          take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
+          take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten, why: l.why || '',
           audioBlob: null, audioUrl: null, status: '',
         }));
         $('sceneStatus').textContent += ` · ${lines.filter(l => l.take_url).length} with a take in the game · ` +
@@ -1307,7 +1307,7 @@ async function loadPerformance(key) {
       index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
       charKey: l.chain[0], chain: l.chain, text: l.text,
       scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: l.role,
-      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten, why: l.why || '',
       audioBlob: null, audioUrl: null, status: '',
     }));
     const own = lines.filter(l => l.role === 'own').length;
@@ -1396,7 +1396,9 @@ function refreshPerfRow(listIdx) {
   if (line.rewritten && !line.pending_url) {
     const w = document.createElement('div');
     w.className = 'status warn';
-    w.textContent = 'WORDS REWRITTEN — the take in the game still says the old words: make a new one';
+    w.textContent = line.why === 'speaker'
+      ? 'ANOTHER CHARACTER — the take in the game was recorded in someone else\'s voice: make a new one'
+      : 'WORDS REWRITTEN — the take in the game still says the old words: make a new one';
     target.appendChild(w);
   }
   if (line.take_url) target.appendChild(_player(HS + line.take_url, 'in the game now'));
@@ -1535,7 +1537,8 @@ loadCast();
 // The user: "In the voice tool make a section like the character redub, but
 // for all the changed or lines needing voice." Hero Studio (voice_recast.needs)
 // lists every line whose words were rewritten after its take
-// (voice_rewrites.json) and every line with no take, by volume and voice; the
+// (voice_rewrites.json, or found by comparing with what each take says:
+// voice_said.py) and every line with no take, by volume and voice; the
 // table, the saved-at-once new takes and KEEP are 1b's.
 let _needTimer = null, needSummary = null;
 function needCounts(c) { return `${c.rewritten} rewritten · ${c.missing} never voiced`; }
@@ -1596,7 +1599,7 @@ async function loadNeeds() {
       index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
       charKey: l.chain[0], chain: l.chain, text: l.text, speaker: l.speaker, need: l.need,
       scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
-      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten, why: l.why || '',
       audioBlob: null, audioUrl: null, status: '',
     }));
     const r = lines.filter(l => l.need === 'rewritten').length;

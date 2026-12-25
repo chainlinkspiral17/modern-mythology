@@ -48,6 +48,7 @@ def wire_scene(path, dry_run, overwrite):
     scene_id = data.get("id", path.stem)
     nodes = data.get("nodes", [])
     files = scan_voice_dir(scene_id)
+    wired = []
     stats = {"added": 0, "kept": 0, "replaced": 0, "skipped_kind": 0,
              "missing_node": [], "files_seen": len(files)}
 
@@ -67,9 +68,12 @@ def wire_scene(path, dry_run, overwrite):
         else:
             stats["added"] += 1
         node["voice"] = src
+        wired.append(idx)
 
     if not dry_run and (stats["added"] or stats["replaced"]):
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+        import voice_said
+        voice_said.note(data.get("id") or path.stem, data, path, {i: (None, None) for i in wired})
     return stats
 
 
