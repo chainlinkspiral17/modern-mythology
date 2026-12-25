@@ -1,0 +1,428 @@
+{
+ "title": "The Kwik Stop, outside",
+ "order": 70.5,
+ "glb": "kwik_stop_outside",
+ "far": 420,
+ "reach": 420,
+ "art": "assets/vn/plates/chapter_v6_ch02.jpg",
+ "test": 1,
+ "more": "A small independent gas station and corner shop where two streets cross in a planned Texas suburb, a quarter to three on a hot, bright Sunday in June. The shop: one low flat-roofed building, cream stucco on its sides and back with one red band, its whole front painted red over a low foot of brown-red brick, a deep red fascia over the walk, two windows and a double glass door with the lit shelves dim behind them. Before it a wide lot, a flat pale canopy on four white posts over two white pumps with navy tops, a navy band round the canopy's edge with a thin red line under it, and at the corner a red sign on two white posts over a small bed of clipped bushes. The only words anywhere are the shop's own name, KWIK STOP, on the sign at the corner and on the fascia; the price board, the pumps, the racks and every other sign carry plain blocks of colour, no letters and no numbers. In the stall at the lot's west edge a white four-door car stands by itself, nose to the south, its back to the walk, no number plate on its front bumper. A dark sedan stands at the east pump, a worn brown pickup in a stall. The surfaces: sun-bleached grey asphalt with long tarred cracks, darker patches and a few oil stains, worn yellow stall lines, pale concrete walks and kerbs, faded red paint, galvanised steel, dusty glass that gives back the sky. The sun stands high in the south-west: hard light, short dark shadows toward the north-east, deep shade under the canopy, heat over the asphalt, a pale clear blue sky with a few small white clouds. Round about: two wide grey streets with yellow middle lines, signals on steel arms, wooden poles and thin wires; low brick and board houses with brown and terracotta roofs, clipped lawns gone a little yellow, live oaks and pink crepe myrtles; across the crossing another gas station, white with a navy band; an office with blinds down across the street; far off a pale water tower and a dark line of woods. The farther off, the paler, softer and simpler. No palm trees. This shop's name and sign are on no other building. The streets are empty of moving cars. No people. The painting is of another place: take its hand and its grain, and keep this one in flat bright afternoon light. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and add nothing.",
+ "stand": [
+  [
+   -6,
+   1.6,
+   8.5
+  ],
+  [
+   9.5,
+   1.6,
+   8.5
+  ],
+  [
+   -19,
+   1.6,
+   24
+  ],
+  [
+   11.5,
+   1.6,
+   -11.5
+  ],
+  [
+   -10,
+   1.6,
+   14
+  ]
+ ],
+ "angles": [
+  {
+   "name": "high over the corner of Linden and Gallatin",
+   "at": [
+    -27.5,
+    17,
+    31.2,
+    -0.4,
+    -0.74,
+    62
+   ]
+  },
+  {
+   "name": "high over the yard: the roof, the crossing and the Gas & Go",
+   "at": [
+    24,
+    15,
+    -25,
+    -0.36,
+    2.52,
+    62
+   ]
+  },
+  {
+   "name": "the shop from across Linden",
+   "at": [
+    3,
+    1.7,
+    29.2,
+    0.04,
+    0.1,
+    66
+   ]
+  },
+  {
+   "name": "the shop and its sign from across Gallatin",
+   "at": [
+    -24,
+    1.8,
+    9.5,
+    0.02,
+    -1.42,
+    68
+   ]
+  },
+  {
+   "name": "the white sedan at the lot's edge",
+   "at": [
+    -4.6,
+    1.6,
+    8.6,
+    -0.06,
+    0.95,
+    64
+   ]
+  },
+  {
+   "name": "past the white sedan to the pumps",
+   "at": [
+    -13.6,
+    1.65,
+    -1.2,
+    -0.04,
+    -2.35,
+    66
+   ]
+  },
+  {
+   "name": "the west pump and Gallatin",
+   "at": [
+    0.2,
+    1.6,
+    13.6,
+    -0.03,
+    1.2,
+    66
+   ]
+  },
+  {
+   "name": "the shop front",
+   "at": [
+    -1.5,
+    1.6,
+    6.4,
+    0.0,
+    -0.05,
+    74
+   ]
+  },
+  {
+   "name": "along the front walk to Gallatin",
+   "at": [
+    6.6,
+    1.6,
+    1.3,
+    -0.03,
+    1.4,
+    68
+   ]
+  },
+  {
+   "name": "under the canopy from the east drive",
+   "at": [
+    14.5,
+    2.4,
+    19.0,
+    -0.02,
+    0.75,
+    68
+   ]
+  },
+  {
+   "name": "the crossing and the Gas & Go",
+   "at": [
+    -7.5,
+    1.7,
+    12.0,
+    -0.02,
+    2.35,
+    68
+   ]
+  },
+  {
+   "name": "out over Linden from the front door",
+   "at": [
+    0.5,
+    1.65,
+    1.4,
+    -0.03,
+    3.1,
+    72
+   ]
+  },
+  {
+   "name": "the neighbour's lot and Linden to the east",
+   "at": [
+    8.6,
+    1.7,
+    12.5,
+    -0.03,
+    -1.25,
+    68
+   ]
+  },
+  {
+   "name": "the yard behind the shop",
+   "at": [
+    -7.0,
+    1.65,
+    -13.4,
+    -0.04,
+    -1.4,
+    68
+   ]
+  }
+ ],
+ "once": [
+  {
+   "what": "red box sign with the shop's name on two white posts, a dark board with rows of plain red blocks under it",
+   "box": [
+    -13.4,
+    0,
+    16.9,
+    -9.9,
+    7.4,
+    17.5
+   ]
+  },
+  {
+   "what": "round bed of clipped bushes at the sign's feet",
+   "box": [
+    -13.1,
+    0,
+    16.1,
+    -9.6,
+    0.95,
+    18.3
+   ]
+  },
+  {
+   "what": "flat pale canopy on four white posts, navy band and thin red line round its edge",
+   "box": [
+    -7.1,
+    0.1,
+    9.4,
+    7.1,
+    5.4,
+    17.6
+   ]
+  },
+  {
+   "what": "white four-door car, empty to the eye, nose to the south, no front number plate",
+   "box": [
+    -10.9,
+    -0.02,
+    2.0,
+    -8.7,
+    1.5,
+    6.9
+   ]
+  },
+  {
+   "what": "dark grey four-door car at the pump",
+   "box": [
+    4.2,
+    -0.02,
+    11.1,
+    6.3,
+    1.5,
+    15.9
+   ]
+  },
+  {
+   "what": "worn brown pickup, nose to the shop",
+   "box": [
+    5.9,
+    -0.02,
+    1.8,
+    8.1,
+    1.85,
+    7.4
+   ]
+  },
+  {
+   "what": "grey steel cage of gas bottles with a navy top",
+   "box": [
+    -6.0,
+    0,
+    0.7,
+    -4.7,
+    1.55,
+    1.6
+   ]
+  },
+  {
+   "what": "light blue ice chest with a white and navy panel",
+   "box": [
+    2.85,
+    0,
+    0.45,
+    4.15,
+    0.86,
+    1.35
+   ]
+  },
+  {
+   "what": "red newspaper box",
+   "box": [
+    -2.15,
+    0,
+    0.55,
+    -1.45,
+    1.15,
+    1.05
+   ]
+  },
+  {
+   "what": "blue newspaper box",
+   "box": [
+    1.45,
+    0,
+    0.55,
+    2.15,
+    1.15,
+    1.05
+   ]
+  },
+  {
+   "what": "tall cream thermometer on the wall",
+   "box": [
+    -5.4,
+    1.2,
+    0.08,
+    -5.0,
+    2.2,
+    0.2
+   ]
+  },
+  {
+   "what": "weathered steel air unit on the flat roof",
+   "box": [
+    -2.45,
+    3.1,
+    -6.5,
+    1.3,
+    4.8,
+    -4.7
+   ]
+  },
+  {
+   "what": "green dumpster in an open pen of grey blocks",
+   "box": [
+    10.6,
+    0,
+    -16.9,
+    14.0,
+    1.95,
+    -14.1
+   ]
+  },
+  {
+   "what": "stack of wooden pallets",
+   "box": [
+    6.9,
+    0,
+    -11.6,
+    8.3,
+    0.5,
+    -10.5
+   ]
+  },
+  {
+   "what": "white gas station with a navy band and foot, over the crossing",
+   "box": [
+    -46.7,
+    0,
+    30.9,
+    -27.9,
+    5.7,
+    49.3
+   ]
+  },
+  {
+   "what": "tan shop building with a dark green awning, the next lot",
+   "box": [
+    23.8,
+    0,
+    -8.2,
+    40.2,
+    5.5,
+    3.3
+   ]
+  },
+  {
+   "what": "low brick office with a brown gabled roof and its blinds down",
+   "box": [
+    11.2,
+    0,
+    38.3,
+    28.8,
+    5.8,
+    51.8
+   ]
+  },
+  {
+   "what": "pale steel water tower on six legs, far off",
+   "box": [
+    -42,
+    0,
+    184,
+    -30,
+    19,
+    196
+   ]
+  }
+ ],
+ "look": [
+  [
+   -3.6,
+   1.6,
+   9.0,
+   -0.06,
+   0.98,
+   56
+  ],
+  [
+   -4.6,
+   1.6,
+   8.6,
+   -0.06,
+   0.95,
+   56
+  ],
+  [
+   -5.2,
+   1.62,
+   9.4,
+   -0.06,
+   0.86,
+   56
+  ],
+  [
+   -3.0,
+   1.58,
+   8.0,
+   -0.06,
+   1.05,
+   56
+  ]
+ ],
+ "inside": false
+}
