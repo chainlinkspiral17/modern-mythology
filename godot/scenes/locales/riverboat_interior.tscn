@@ -540,6 +540,12 @@ position = Vector3(-0.500, 6.650, -2.300)
 rotation = Vector3(-0.0400, -2.9700, 0.0)
 metadata/fov = 40.0
 
+; (2026-12-25, Andy: "Yes, river window") he watches the man go from the river window: out over the gallery's rail to the quay and the lot
+[node name="shot_insert_river__riverboat_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.700, 6.800, -1.150)
+rotation = Vector3(-0.0600, 0.5200, 0.0)
+metadata/fov = 52.0
+
 [node name="shot_insert_bourbon" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.300, 6.600, -1.250)
 rotation = Vector3(-0.1598, -0.7141, 0.0)

@@ -4741,6 +4741,12 @@
    "take": "assets/audio/voice/vol7_ch2_afternoon/097.mp3",
    "at": "2026-12-23",
    "new": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is four blocks. Come over. Eat soup. Sleep on the couch. Drive up tomorrow."
+  },
+  "vol5_ch4_emperor#50": {
+   "old": "[shot:insert window~]Dante stood at the leaded window, bourbon in hand, and watched the man cross the gangway toward the parking lot.",
+   "take": "assets/audio/voice/vol5_ch4_emperor/050.mp3",
+   "at": "2026-12-25",
+   "new": "[shot:insert river~]Dante stood at the river window, bourbon in hand, and watched the man cross the gangway toward the parking lot."
   }
  }
 }
