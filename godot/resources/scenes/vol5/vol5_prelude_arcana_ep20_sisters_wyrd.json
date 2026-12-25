@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep20_sisters_wyrd",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 5",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 17 · Sisters Wyrd",
+  "title": "Whispers from the Liminal — ep. 16 · Sisters Wyrd",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 17 · Sisters Wyrd",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 16 · Sisters Wyrd",
       "sub": "",
       "duration": 2400
     },
@@ -74,7 +78,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_5"
     }
   ]
 }

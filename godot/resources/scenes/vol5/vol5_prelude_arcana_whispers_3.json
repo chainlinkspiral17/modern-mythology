@@ -1,0 +1,79 @@
+{
+  "id": "vol5_prelude_arcana_whispers_3",
+  "vol": 5,
+  "chapter": "Interlude 3",
+  "between": [
+    4,
+    5
+  ],
+  "type": "interlude",
+  "title": "Neighbors",
+  "nodes": [
+    {
+      "t": "bg",
+      "src": "assets/backgrounds/vol5_prelude_whispers_channel.jpg"
+    },
+    {
+      "t": "bgm",
+      "src": "assets/audio/bgm/vol5_whispers_theme.mp3"
+    },
+    {
+      "t": "hide",
+      "pos": "left"
+    },
+    {
+      "t": "hide",
+      "pos": "center"
+    },
+    {
+      "t": "hide",
+      "pos": "right"
+    },
+    {
+      "t": "interlude",
+      "text": "Whispers from the Liminal",
+      "sub": "a channel page · past midnight",
+      "duration": 2200,
+      "keep": true,
+      "when_not_flag": "vol5_prelude_whispers_3_opened"
+    },
+    {
+      "t": "flag",
+      "key": "vol5_prelude_whispers_3_opened",
+      "val": true
+    },
+    {
+      "t": "choice",
+      "prompt": "Whispers from the Liminal",
+      "opts": [
+        {
+          "text": "ep. 5 · the backyard dogs",
+          "scene": "vol5_prelude_arcana_ep07_backyard_dogs"
+        },
+        {
+          "text": "ep. 6 · The Autumn Crop",
+          "scene": "vol5_prelude_arcana_ep08_autumn_crop"
+        },
+        {
+          "text": "ep. 7 · the sound of the silence of",
+          "scene": "vol5_prelude_arcana_ep10_sound_of_silence"
+        },
+        {
+          "text": "ep. 8 · writ fer rain",
+          "scene": "vol5_prelude_arcana_ep11_writ_fer_rain"
+        },
+        {
+          "text": "ep. 9 · pour 1",
+          "scene": "vol5_prelude_arcana_ep12_pour_1"
+        },
+        {
+          "text": "Leave it."
+        }
+      ]
+    },
+    {
+      "t": "jump",
+      "scene": "vol5_prelude_arcana_whispers_4"
+    }
+  ]
+}

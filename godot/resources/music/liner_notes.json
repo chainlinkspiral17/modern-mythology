@@ -8853,12 +8853,27 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_channel",
-     "title": "Whispers from the Liminal"
+     "title": "UMBRA and Iris"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_whispers",
      "title": "Whispers from the Liminal — what to watch"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_whispers_3",
+     "title": "Neighbors"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_whispers_4",
+     "title": "Roads and cities"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_whispers_5",
+     "title": "Ravensway and the hill"
     }
    ],
    "plays_in_more": 0,
@@ -8874,7 +8889,7 @@
     "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/backgrounds/vol5_prelude_whispers_channel.jpg",
     "res://assets/vn/plates/chapter_v5_ch02.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg",
     "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
    ],
    "mood": {
@@ -8910,7 +8925,7 @@
    "art": [
     "res://assets/cg/sleeve_vol5_prelude_low_bar.jpg",
     "res://assets/backgrounds/vol5_prelude_low_bar.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_6.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -8931,7 +8946,7 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_john_shift",
-     "title": "John. — the dinner rush"
+     "title": "John."
     }
    ],
    "plays_in_more": 0,
@@ -8940,14 +8955,14 @@
     "text": "It breathes of basil and garlic roasted pine nut. Fine. I’ll have that. She’ll have the sea bass, her usual way. He remembers the details. The chef will not.",
     "who": "",
     "scene": "vol5_prelude_arcana_john_shift",
-    "scene_title": "John. — the dinner rush"
+    "scene_title": "John."
    },
    "art": [
     "res://assets/cg/sleeve_vol5_prelude_dinner_rush.jpg",
     "res://assets/backgrounds/vol5_prelude_restaurant_floor.jpg",
     "res://assets/backgrounds/vol5_prelude_waiter_pen.jpg",
     "res://assets/backgrounds/vol5_prelude_steamship_gallery.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_6.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -10033,12 +10048,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep15_lynchs_peak",
-     "title": "Whispers from the Liminal — ep. 13 · hometown something? (excerpt)"
+     "title": "Whispers from the Liminal — ep. 12 · hometown something? (excerpt)"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep19_ravensway",
-     "title": "Whispers from the Liminal — ep. 16 · ravensway"
+     "title": "Whispers from the Liminal — ep. 15 · ravensway"
     }
    ],
    "plays_in_more": 0,
@@ -10047,14 +10062,15 @@
     "text": "What can you tell us about this individual? Moves mountains by song. That voice, and to hear it ring is to die partway.",
     "who": "",
     "scene": "vol5_prelude_arcana_ep19_ravensway",
-    "scene_title": "Whispers from the Liminal — ep. 16 · ravensway"
+    "scene_title": "Whispers from the Liminal — ep. 15 · ravensway"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_very_bad_idea.jpg",
     "res://assets/backgrounds/vol5_prelude_ep01_umbra.jpg",
     "res://assets/backgrounds/vol5_prelude_ep15_lynchs_peak.jpg",
     "res://assets/backgrounds/vol5_prelude_ep19_ravensway.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_interlude_4.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -10089,7 +10105,7 @@
    "art": [
     "res://assets/cg/sleeve_vol5_pd_in_flux.jpg",
     "res://assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -10110,17 +10126,17 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep04_iris_title",
-     "title": "Whispers from the Liminal — ep. 3 · Iris · title screen"
+     "title": "Whispers from the Liminal — ep. 2 · Iris · title screen"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep05_iris",
-     "title": "Whispers from the Liminal — ep. 4 · iris"
+     "title": "Whispers from the Liminal — ep. 3 · iris"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep06_old_woman",
-     "title": "Whispers from the Liminal — ep. 5 · The old woman before you"
+     "title": "Whispers from the Liminal — ep. 4 · The old woman before you"
     }
    ],
    "plays_in_more": 0,
@@ -10129,14 +10145,14 @@
     "text": "Some days, it's so just hard to get out of bed. I just want to listen to the birds, the sounds of morning, the low cries of far off men and their machines.",
     "who": "",
     "scene": "vol5_prelude_arcana_ep04_iris_title",
-    "scene_title": "Whispers from the Liminal — ep. 3 · Iris · title screen"
+    "scene_title": "Whispers from the Liminal — ep. 2 · Iris · title screen"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_iris.jpg",
     "res://assets/backgrounds/vol5_prelude_ep04_iris_title.jpg",
     "res://assets/backgrounds/vol5_prelude_ep05_iris.jpg",
     "res://assets/backgrounds/vol5_prelude_ep06_old_woman.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg"
    ],
    "mood": {
     "palette": "bone",
@@ -10157,7 +10173,7 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep07_backyard_dogs",
-     "title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
+     "title": "Whispers from the Liminal — ep. 5 · the backyard dogs"
     }
    ],
    "plays_in_more": 0,
@@ -10166,13 +10182,13 @@
     "text": "Sounds lovely, why aren’t you with them?",
     "who": "Breaker",
     "scene": "vol5_prelude_arcana_ep07_backyard_dogs",
-    "scene_title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
+    "scene_title": "Whispers from the Liminal — ep. 5 · the backyard dogs"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_backyard_dogs.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -10193,12 +10209,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep08_autumn_crop",
-     "title": "Whispers from the Liminal — ep. 7 · The Autumn Crop"
+     "title": "Whispers from the Liminal — ep. 6 · The Autumn Crop"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep18_sigsbees_deep",
-     "title": "Whispers from the Liminal — ep. 15 · the city in miniature"
+     "title": "Whispers from the Liminal — ep. 14 · the city in miniature"
     }
    ],
    "plays_in_more": 0,
@@ -10207,13 +10223,14 @@
     "text": "Beatrice also helped Little Ron with his computer, which was maybe two years newer than Bernie’s, yet worse off in every way.",
     "who": "",
     "scene": "vol5_prelude_arcana_ep08_autumn_crop",
-    "scene_title": "Whispers from the Liminal — ep. 7 · The Autumn Crop"
+    "scene_title": "Whispers from the Liminal — ep. 6 · The Autumn Crop"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_autumn_crop.jpg",
     "res://assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
     "res://assets/backgrounds/vol5_prelude_ep18_sigsbees_deep.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_interlude_4.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -10234,12 +10251,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep10_sound_of_silence",
-     "title": "Whispers from the Liminal — ep. 8 · the sound of the silence of"
+     "title": "Whispers from the Liminal — ep. 7 · the sound of the silence of"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep22_hanged_man",
-     "title": "Whispers from the Liminal — ep. 19 · the hanged man"
+     "title": "Whispers from the Liminal — ep. 18 · the hanged man"
     }
    ],
    "plays_in_more": 0,
@@ -10248,13 +10265,14 @@
     "text": "What is a day but a chance. What is life but a stage to dance. And sing. And prance. And ring the bell, and speak the spell. Incant.”",
     "who": "",
     "scene": "vol5_prelude_arcana_ep10_sound_of_silence",
-    "scene_title": "Whispers from the Liminal — ep. 8 · the sound of the silence of"
+    "scene_title": "Whispers from the Liminal — ep. 7 · the sound of the silence of"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_still_here.jpg",
     "res://assets/backgrounds/vol5_prelude_ep10_sound_of_silence.jpg",
     "res://assets/backgrounds/vol5_prelude_ep22_hanged_man.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_interlude_5.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -10275,12 +10293,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep11_writ_fer_rain",
-     "title": "Whispers from the Liminal — ep. 9 · writ fer rain"
+     "title": "Whispers from the Liminal — ep. 8 · writ fer rain"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep12_pour_1",
-     "title": "Whispers from the Liminal — ep. 10 · pour 1"
+     "title": "Whispers from the Liminal — ep. 9 · pour 1"
     }
    ],
    "plays_in_more": 0,
@@ -10289,13 +10307,13 @@
     "text": "Tandem sideshow conjoined genii Bad habit of finishing each other’s- Jung, Freud, Kant, Tesla, Einstein- Sentence.",
     "who": "",
     "scene": "vol5_prelude_arcana_ep11_writ_fer_rain",
-    "scene_title": "Whispers from the Liminal — ep. 9 · writ fer rain"
+    "scene_title": "Whispers from the Liminal — ep. 8 · writ fer rain"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_writ_fer_rain.jpg",
     "res://assets/backgrounds/vol5_prelude_ep11_writ_fer_rain.jpg",
     "res://assets/backgrounds/vol5_prelude_ep12_pour_1.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -10341,12 +10359,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep13_paper_cuts",
-     "title": "Whispers from the Liminal — ep. 11 · paper cuts & the star key"
+     "title": "Whispers from the Liminal — ep. 10 · paper cuts & the star key"
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep23_visitation",
-     "title": "Whispers from the Liminal — ep. 20 · visitation"
+     "title": "Whispers from the Liminal — ep. 19 · visitation"
     }
    ],
    "plays_in_more": 0,
@@ -10384,7 +10402,7 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep14_milk_and_honey",
-     "title": "Whispers from the Liminal — ep. 12 · Land of Milk & Honey"
+     "title": "Whispers from the Liminal — ep. 11 · Land of Milk & Honey"
     }
    ],
    "plays_in_more": 0,
@@ -10393,12 +10411,12 @@
     "text": "You live here, with us, in this purgatory, and you like it, because what else is there for you out there?",
     "who": "",
     "scene": "vol5_prelude_arcana_ep14_milk_and_honey",
-    "scene_title": "Whispers from the Liminal — ep. 12 · Land of Milk & Honey"
+    "scene_title": "Whispers from the Liminal — ep. 11 · Land of Milk & Honey"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_milk_and_honey.jpg",
     "res://assets/backgrounds/vol5_prelude_ep14_milk_and_honey.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_4.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -10419,12 +10437,12 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep17_one_hundred_places",
-     "title": "Whispers from the Liminal — ep. 14 · one hundred places."
+     "title": "Whispers from the Liminal — ep. 13 · one hundred places."
     },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep21_field_guide",
-     "title": "Whispers from the Liminal — ep. 18 · a field guide, left on a park bench"
+     "title": "Whispers from the Liminal — ep. 17 · a field guide, left on a park bench"
     }
    ],
    "plays_in_more": 0,
@@ -10433,13 +10451,14 @@
     "text": "arrive at a time in life where all answers dry up days stretch long & night creeps into a stretch of- well- forever.",
     "who": "",
     "scene": "vol5_prelude_arcana_ep21_field_guide",
-    "scene_title": "Whispers from the Liminal — ep. 18 · a field guide, left on a park bench"
+    "scene_title": "Whispers from the Liminal — ep. 17 · a field guide, left on a park bench"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_one_hundred_places.jpg",
     "res://assets/backgrounds/vol5_prelude_ep17_one_hundred_places.jpg",
     "res://assets/backgrounds/vol5_prelude_ep21_field_guide.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_4.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_interlude_5.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -10460,7 +10479,7 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep20_sisters_wyrd",
-     "title": "Whispers from the Liminal — ep. 17 · Sisters Wyrd"
+     "title": "Whispers from the Liminal — ep. 16 · Sisters Wyrd"
     }
    ],
    "plays_in_more": 0,
@@ -10469,12 +10488,12 @@
     "text": "He was on the way to Tulsa, where it all began. Where the girls were born and raised. Where they played as normal girls do, in a city",
     "who": "",
     "scene": "vol5_prelude_arcana_ep20_sisters_wyrd",
-    "scene_title": "Whispers from the Liminal — ep. 17 · Sisters Wyrd"
+    "scene_title": "Whispers from the Liminal — ep. 16 · Sisters Wyrd"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_sisters_wyrd.jpg",
     "res://assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_5.jpg"
    ],
    "mood": {
     "palette": "bone",
@@ -10946,7 +10965,7 @@
    "art": [
     "res://assets/cg/sleeve_vol5_pd_in_flux_hallway.jpg",
     "res://assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -10967,7 +10986,7 @@
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep07_backyard_dogs",
-     "title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
+     "title": "Whispers from the Liminal — ep. 5 · the backyard dogs"
     }
    ],
    "plays_in_more": 0,
@@ -10976,13 +10995,13 @@
     "text": "Sounds lovely, why aren’t you with them?",
     "who": "Breaker",
     "scene": "vol5_prelude_arcana_ep07_backyard_dogs",
-    "scene_title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
+    "scene_title": "Whispers from the Liminal — ep. 5 · the backyard dogs"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_porch_lounge.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg"
    ],
    "mood": {
     "palette": "moonlight",

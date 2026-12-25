@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep22_hanged_man",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 5",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 19 · the hanged man",
+  "title": "Whispers from the Liminal — ep. 18 · the hanged man",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 19 · the hanged man",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 18 · the hanged man",
       "sub": "",
       "duration": 2400
     },
@@ -82,7 +86,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_5"
     }
   ]
 }

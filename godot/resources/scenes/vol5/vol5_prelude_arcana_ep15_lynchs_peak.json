@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep15_lynchs_peak",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 4",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 13 · hometown something? (excerpt)",
+  "title": "Whispers from the Liminal — ep. 12 · hometown something? (excerpt)",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 13 · hometown something? (excerpt)",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 12 · hometown something? (excerpt)",
       "sub": "",
       "duration": 2400
     },
@@ -192,7 +196,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_4"
     }
   ]
 }

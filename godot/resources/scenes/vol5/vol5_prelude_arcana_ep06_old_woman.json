@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep06_old_woman",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 2",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 5 · The old woman before you",
+  "title": "Whispers from the Liminal — ep. 4 · The old woman before you",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 5 · The old woman before you",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 4 · The old woman before you",
       "sub": "",
       "duration": 2400
     },

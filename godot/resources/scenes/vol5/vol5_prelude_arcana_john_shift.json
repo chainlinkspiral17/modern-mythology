@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_john_shift",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 6",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "John. — the dinner rush",
+  "title": "John.",
   "nodes": [
     {
       "t": "bg",
@@ -29,7 +33,8 @@
       "t": "interlude",
       "text": "The First Tier",
       "sub": "the gallery · a portrait lights",
-      "duration": 2000
+      "duration": 2000,
+      "keep": true
     },
     {
       "t": "narrate",

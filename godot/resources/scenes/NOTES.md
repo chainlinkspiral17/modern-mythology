@@ -15,6 +15,29 @@ dead-ends. Drift is still reported by `tools/validate_scenes.py`.
 Run `python3 tools/validate_scenes.py` (also enforced in CI) before
 committing scene changes.
 
+A volume's `finale` must be the LAST id in its list: its `end` runs into the
+next volume. (`vol4_board_gaps` sat after `vol4_finale` until 2026-12-25, so
+finishing Volume 4 went back to the desk and never reached Volume 5.)
+
+## The interludes between Volumes 4 and 5 (2026-12-25)
+
+Andy: "the major arcana prologue should be broken into multiple interludes
+between vol 4 and 5." and "remove the doubles." `vol5_interludes.json` is the
+plan: which scenes make an interlude, their order, their titles. Edit it, then
+
+```bash
+python3 godot/tools/arcana_interludes.py          # writes the scenes, index.json, the catalog
+python3 godot/tools/arcana_interludes.py --check  # exit 1 when something is out of step
+```
+
+- Each interlude is its own chapter (`"chapter": "Interlude 3"`,
+  `"between": [4, 5]`), so it has a title page and a row in the menu.
+- Scene ids never change. `"retired": true` marks a scene taken out of play
+  (`vol5_prelude_arcana_ep02_in_flux`, the same story as `vol4_story_influx_a`
+  to `_c`): not in `index.json`, but a save made inside it still opens.
+- A `"keep": true` interlude card plays even right after a title page.
+- Volume 5's opening credits play at its first scene that is not an interlude.
+
 ## Files intentionally absent from index.json
 
 These are listed in `tools/scene_allowlist.txt` so the validator treats them

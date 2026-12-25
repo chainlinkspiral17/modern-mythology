@@ -1,0 +1,22 @@
+{
+ "_doc": "The Major Arcana prologue as interludes between Volumes 4 and 5 (Andy, 2026-12-25). Change the grouping, the order or the titles HERE, then run: python3 godot/tools/arcana_interludes.py",
+ "between": [4, 5],
+ "channel": {
+  "episode_title": "Whispers from the Liminal — ep. {n} · {name}",
+  "episode_card": "WHISPERS FROM THE LIMINAL · ep. {n} · {name}",
+  "option": "ep. {n} · {name}",
+  "leave": "Leave it."
+ },
+ "interludes": [
+  {"title": "Prologue :: The Liar King", "plate": "Prologue", "scenes": ["liar_king"]},
+  {"title": "UMBRA and Iris", "episodes": ["ep01_umbra", "ep04_iris_title", "ep05_iris", "ep06_old_woman"]},
+  {"title": "Neighbors", "episodes": ["ep07_backyard_dogs", "ep08_autumn_crop", "ep10_sound_of_silence", "ep11_writ_fer_rain", "ep12_pour_1"]},
+  {"title": "Roads and cities", "episodes": ["ep13_paper_cuts", "ep14_milk_and_honey", "ep15_lynchs_peak", "ep17_one_hundred_places", "ep18_sigsbees_deep"]},
+  {"title": "Ravensway and the hill", "episodes": ["ep19_ravensway", "ep20_sisters_wyrd", "ep21_field_guide", "ep22_hanged_man", "ep23_visitation"]},
+  {"title": "John.", "scenes": ["john_shift", "john_bar"]}
+ ],
+ "then": "vol5_ch0_booth6",
+ "retired": {
+  "ep02_in_flux": "The same story as vol4_story_influx_a, b and c (Andy, 2026-12-25: \"remove the doubles.\"). Out of play; the file stays so that a save made inside it still opens and goes on to its interlude's page."
+ }
+}

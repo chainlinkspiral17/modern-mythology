@@ -1,7 +1,11 @@
 {
   "id": "vol5_prelude_arcana_john_bar",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 6",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
   "title": "John. — after work",
   "nodes": [

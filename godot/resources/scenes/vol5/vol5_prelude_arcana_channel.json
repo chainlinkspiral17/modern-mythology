@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_channel",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 2",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal",
+  "title": "UMBRA and Iris",
   "nodes": [
     {
       "t": "bg",
@@ -29,7 +33,8 @@
       "t": "interlude",
       "text": "Whispers from the Liminal",
       "sub": "a channel page · past midnight",
-      "duration": 2200
+      "duration": 2200,
+      "keep": true
     },
     {
       "t": "narrate",
@@ -37,7 +42,7 @@
     },
     {
       "t": "narrate",
-      "text": "No schedule. No running order. Every episode is already up."
+      "text": "No schedule. No running order."
     },
     {
       "t": "flag",

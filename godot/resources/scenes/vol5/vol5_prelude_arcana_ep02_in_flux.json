@@ -1,7 +1,12 @@
 {
   "id": "vol5_prelude_arcana_ep02_in_flux",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 2",
+  "retired": true,
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
   "title": "Whispers from the Liminal — ep. 2 · In/Flux",
   "nodes": [

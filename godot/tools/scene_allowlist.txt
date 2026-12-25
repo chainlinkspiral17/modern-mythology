@@ -64,3 +64,6 @@ vol7_ch21_stub
 vol7_ch22_stub
 vol7_ch23_stub
 vol7_ch9_stub
+#
+# --- Vol 5 interludes: scenes taken out of play (vol5_interludes.json, "retired").
+vol5_prelude_arcana_ep02_in_flux

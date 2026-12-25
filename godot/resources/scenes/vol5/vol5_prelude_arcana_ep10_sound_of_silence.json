@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep10_sound_of_silence",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 3",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 8 · the sound of the silence of",
+  "title": "Whispers from the Liminal — ep. 7 · the sound of the silence of",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 8 · the sound of the silence of",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 7 · the sound of the silence of",
       "sub": "",
       "duration": 2400
     },
@@ -90,7 +94,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_3"
     }
   ]
 }

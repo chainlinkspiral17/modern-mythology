@@ -1,7 +1,12 @@
 {
   "id": "vol5_prelude_arcana_liar_king",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 1",
+  "between": [
+    4,
+    5
+  ],
+  "plate": "Prologue",
   "type": "chapter",
   "title": "Prologue :: The Liar King",
   "nodes": [

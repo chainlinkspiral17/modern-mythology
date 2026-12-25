@@ -1,0 +1,79 @@
+{
+  "id": "vol5_prelude_arcana_whispers_5",
+  "vol": 5,
+  "chapter": "Interlude 5",
+  "between": [
+    4,
+    5
+  ],
+  "type": "interlude",
+  "title": "Ravensway and the hill",
+  "nodes": [
+    {
+      "t": "bg",
+      "src": "assets/backgrounds/vol5_prelude_whispers_channel.jpg"
+    },
+    {
+      "t": "bgm",
+      "src": "assets/audio/bgm/vol5_whispers_theme.mp3"
+    },
+    {
+      "t": "hide",
+      "pos": "left"
+    },
+    {
+      "t": "hide",
+      "pos": "center"
+    },
+    {
+      "t": "hide",
+      "pos": "right"
+    },
+    {
+      "t": "interlude",
+      "text": "Whispers from the Liminal",
+      "sub": "a channel page · past midnight",
+      "duration": 2200,
+      "keep": true,
+      "when_not_flag": "vol5_prelude_whispers_5_opened"
+    },
+    {
+      "t": "flag",
+      "key": "vol5_prelude_whispers_5_opened",
+      "val": true
+    },
+    {
+      "t": "choice",
+      "prompt": "Whispers from the Liminal",
+      "opts": [
+        {
+          "text": "ep. 15 · ravensway",
+          "scene": "vol5_prelude_arcana_ep19_ravensway"
+        },
+        {
+          "text": "ep. 16 · Sisters Wyrd",
+          "scene": "vol5_prelude_arcana_ep20_sisters_wyrd"
+        },
+        {
+          "text": "ep. 17 · a field guide, left on a park bench",
+          "scene": "vol5_prelude_arcana_ep21_field_guide"
+        },
+        {
+          "text": "ep. 18 · the hanged man",
+          "scene": "vol5_prelude_arcana_ep22_hanged_man"
+        },
+        {
+          "text": "ep. 19 · visitation",
+          "scene": "vol5_prelude_arcana_ep23_visitation"
+        },
+        {
+          "text": "Leave it."
+        }
+      ]
+    },
+    {
+      "t": "jump",
+      "scene": "vol5_prelude_arcana_john_shift"
+    }
+  ]
+}

@@ -467,9 +467,9 @@ func start(vol: int, scene_id: String = "", slot: int = -1, start_node: int = 0)
 	# Open on black; the first scene arrives through its chapter card
 	# (fresh sessions always deserve the plate) or a fade-in.
 	_set_veil(1.0)
-	# A volume begun from its first page opens with its credits.
-	var first: Dictionary = SceneDataDB.get_first_scene(vol)
-	if start_node == 0 and scene_id == String(first.get("id", "")):
+	# A volume begun from its first page opens with its credits (the
+	# interludes before it are not its first page).
+	if start_node == 0 and scene_id == SceneDataDB.get_opening_scene_id(vol):
 		await _play_volume_movie(vol, "opening")
 	_load_scene(scene_id, start_node)
 	var sc := SceneDataDB.get_scene(scene_id)
@@ -755,7 +755,7 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 			ttl = _last_chapter_title
 		var parts: PackedStringArray = PackedStringArray()
 		if ch != "":
-			parts.append("CH %s" % ch.to_upper())
+			parts.append(SceneDataDB.chapter_label(ch, "CH").to_upper())
 		if ttl != "":
 			parts.append(ttl)
 		_hud.call("set_chapter", ("·  " + "  ·  ".join(parts)) if parts.size() > 0 else "")
@@ -2929,7 +2929,8 @@ var _plate_opened: bool = false
 
 
 func _do_interlude(n: Dictionary) -> void:
-	if _plate_opened:
+	# "keep": this card says something the title page did not
+	if _plate_opened and not bool(n.get("keep", false)):
 		_run_next()
 		return
 	_dlg.visible = false
@@ -4372,8 +4373,12 @@ func _change_scene(next: String) -> void:
 		_director.call("release")
 	# Crossing into another volume: the one ending rolls its closing
 	# credits and the next its opening, at full black.
+	# Interludes between the two volumes come after the closing credits, and
+	# the opening ones wait for the volume's own first page.
+	var next_between: bool = SceneDataDB.is_between_volumes(next_scene)
 	if next_vol != prev_vol:
 		await _play_volume_movie(prev_vol, "closing")
+	if not next_between and (next_vol != prev_vol or SceneDataDB.is_between_volumes(_scene_data)):
 		await _play_volume_movie(next_vol, "opening")
 	_load_scene(next)
 	if chapter_break and titled:
@@ -4461,10 +4466,14 @@ func _present_chapter_card(scene: Dictionary) -> void:
 	_chapter_card.z_index = UI_Z + 50
 	add_child(_chapter_card)
 	var ch := str(scene.get("chapter", "")).strip_edges()
-	_chapter_card.call("set_plate", _vol, scene.get("chapter", 0))
+	# "plate": a title page painted under another chapter name
+	_chapter_card.call("set_plate", _vol, scene.get("plate", scene.get("chapter", 0)))
 	var kicker := "VOLUME %d" % _vol
+	if SceneDataDB.is_between_volumes(scene):
+		var pair: Array = scene.get("between")
+		kicker = "BETWEEN VOLUMES %d AND %d" % [int(pair[0]), int(pair[1])]
 	if ch != "":
-		kicker += "   ·   CHAPTER %s" % ch.to_upper()
+		kicker += "   ·   " + SceneDataDB.chapter_label(ch, "CHAPTER").to_upper()
 	_chapter_card.call("present", kicker, String(scene.get("title", "")),
 		func() -> void:
 			if _chapter_card != null and is_instance_valid(_chapter_card):

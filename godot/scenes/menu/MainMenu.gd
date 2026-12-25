@@ -446,11 +446,11 @@ func _populate_chapters(vol: int) -> void:
 		# five scenes inside "vi. stacks" and reads as missing without it).
 		var badge_parts: Array = []
 		if ch_str != "":
-			badge_parts.append("Ch %s" % ch_str)
+			badge_parts.append(SceneDataDB.chapter_label(ch_str, "Ch"))
 		var n_scenes: int = int(ch_counts.get(ch_str, 0))
 		if n_scenes > 1:
 			badge_parts.append("%d scenes" % n_scenes)
-		if scene_type != "" and scene_type != "chapter":
+		if scene_type != "" and scene_type != "chapter" and not SceneDataDB.is_between_volumes(scene):
 			badge_parts.append(scene_type.to_upper())
 		if not badge_parts.is_empty():
 			var badge := Label.new()

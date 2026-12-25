@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep23_visitation",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 5",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 20 · visitation",
+  "title": "Whispers from the Liminal — ep. 19 · visitation",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 20 · visitation",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 19 · visitation",
       "sub": "",
       "duration": 2400
     },
@@ -58,7 +62,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_5"
     }
   ]
 }

@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep13_paper_cuts",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 4",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 11 · paper cuts & the star key",
+  "title": "Whispers from the Liminal — ep. 10 · paper cuts & the star key",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 11 · paper cuts & the star key",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 10 · paper cuts & the star key",
       "sub": "",
       "duration": 2400
     },
@@ -242,7 +246,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_4"
     }
   ]
 }

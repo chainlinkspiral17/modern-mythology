@@ -25,6 +25,11 @@ func get_scene(scene_id: String) -> Dictionary:
 		var list: Array = _vol_index[vol_key]
 		if scene_id in list:
 			return _load_scene_file(vol_key, scene_id)
+	# (2026-12-25) A scene taken out of play ("retired": true, on disk but not
+	# in index.json) still opens: a save made inside it points here.
+	var vk: String = scene_id.get_slice("_", 0).trim_prefix("vol")
+	if _vol_index.has(vk) and FileAccess.file_exists(SCENES_BASE + "vol" + vk + "/" + scene_id + ".json"):
+		return _load_scene_file(vk, scene_id)
 	push_warning("SceneDataDB: scene not found: " + scene_id)
 	return {}
 
@@ -75,6 +80,37 @@ func get_first_scene(vol_num: int) -> Dictionary:
 	if chapters.is_empty():
 		return {}
 	return chapters[0]
+
+
+# ── Interludes between two volumes (2026-12-25) ───────────────────────────────
+# Andy: "the major arcana prologue should be broken into multiple interludes
+# between vol 4 and 5." Their scenes sit at the head of volume 5's list, each
+# interlude a chapter of its own ("Interlude 3"), and carry "between": [4, 5].
+# resources/scenes/vol5_interludes.json is the plan, tools/arcana_interludes.py
+# writes it into the scenes.
+
+func is_between_volumes(scene: Dictionary) -> bool:
+	return scene.get("between") is Array
+
+
+## Where a volume itself begins: its first scene that is not an interlude
+## before it. Its opening credits play here.
+func get_opening_scene_id(vol_num: int) -> String:
+	for sid: String in _vol_index.get(str(vol_num), []):
+		if not is_between_volumes(get_scene(sid)):
+			return sid
+	return ""
+
+
+## How a chapter is named on a title page, in the HUD and in the menu:
+## "CHAPTER 3", "Ch 3" — but an interlude is only "Interlude 3".
+func chapter_label(chapter_v: Variant, word: String) -> String:
+	var ch: String = str(chapter_v).strip_edges()
+	if chapter_v is float and float(chapter_v) == floorf(float(chapter_v)):
+		ch = str(int(chapter_v))
+	if ch == "" or ch.begins_with("Interlude"):
+		return ch
+	return word + " " + ch
 
 
 func get_next_scene_id(scene_id: String) -> String:

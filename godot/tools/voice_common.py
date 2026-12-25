@@ -279,7 +279,8 @@ def find_scenes(patterns=None, vol_filter=None, index_order=False):
                 continue
             if patterns and not any(fnmatch.fnmatch(path.stem, p) for p in patterns):
                 continue
-            if load_scene(path) is None:
+            data = load_scene(path)
+            if data is None or data.get("retired"):      # out of play (vol5_interludes.json): nothing to record
                 continue
             paths.append(path)
         if index_order:

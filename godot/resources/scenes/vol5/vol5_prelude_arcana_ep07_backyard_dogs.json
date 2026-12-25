@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep07_backyard_dogs",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 3",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 6 · the backyard dogs",
+  "title": "Whispers from the Liminal — ep. 5 · the backyard dogs",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 6 · the backyard dogs",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 5 · the backyard dogs",
       "sub": "",
       "duration": 2400
     },
@@ -336,7 +340,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_3"
     }
   ]
 }

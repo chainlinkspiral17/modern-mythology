@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep04_iris_title",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 2",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 3 · Iris · title screen",
+  "title": "Whispers from the Liminal — ep. 2 · Iris · title screen",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 3 · Iris · title screen",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 2 · Iris · title screen",
       "sub": "",
       "duration": 2400
     },

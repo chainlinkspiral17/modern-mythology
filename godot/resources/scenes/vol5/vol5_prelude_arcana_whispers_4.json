@@ -1,0 +1,79 @@
+{
+  "id": "vol5_prelude_arcana_whispers_4",
+  "vol": 5,
+  "chapter": "Interlude 4",
+  "between": [
+    4,
+    5
+  ],
+  "type": "interlude",
+  "title": "Roads and cities",
+  "nodes": [
+    {
+      "t": "bg",
+      "src": "assets/backgrounds/vol5_prelude_whispers_channel.jpg"
+    },
+    {
+      "t": "bgm",
+      "src": "assets/audio/bgm/vol5_whispers_theme.mp3"
+    },
+    {
+      "t": "hide",
+      "pos": "left"
+    },
+    {
+      "t": "hide",
+      "pos": "center"
+    },
+    {
+      "t": "hide",
+      "pos": "right"
+    },
+    {
+      "t": "interlude",
+      "text": "Whispers from the Liminal",
+      "sub": "a channel page · past midnight",
+      "duration": 2200,
+      "keep": true,
+      "when_not_flag": "vol5_prelude_whispers_4_opened"
+    },
+    {
+      "t": "flag",
+      "key": "vol5_prelude_whispers_4_opened",
+      "val": true
+    },
+    {
+      "t": "choice",
+      "prompt": "Whispers from the Liminal",
+      "opts": [
+        {
+          "text": "ep. 10 · paper cuts & the star key",
+          "scene": "vol5_prelude_arcana_ep13_paper_cuts"
+        },
+        {
+          "text": "ep. 11 · Land of Milk & Honey",
+          "scene": "vol5_prelude_arcana_ep14_milk_and_honey"
+        },
+        {
+          "text": "ep. 12 · hometown something? (excerpt)",
+          "scene": "vol5_prelude_arcana_ep15_lynchs_peak"
+        },
+        {
+          "text": "ep. 13 · one hundred places.",
+          "scene": "vol5_prelude_arcana_ep17_one_hundred_places"
+        },
+        {
+          "text": "ep. 14 · the city in miniature",
+          "scene": "vol5_prelude_arcana_ep18_sigsbees_deep"
+        },
+        {
+          "text": "Leave it."
+        }
+      ]
+    },
+    {
+      "t": "jump",
+      "scene": "vol5_prelude_arcana_whispers_5"
+    }
+  ]
+}

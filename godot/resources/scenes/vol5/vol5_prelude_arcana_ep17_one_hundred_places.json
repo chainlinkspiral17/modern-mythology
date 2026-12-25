@@ -1,9 +1,13 @@
 {
   "id": "vol5_prelude_arcana_ep17_one_hundred_places",
   "vol": 5,
-  "chapter": "Prologue",
+  "chapter": "Interlude 4",
+  "between": [
+    4,
+    5
+  ],
   "type": "interlude",
-  "title": "Whispers from the Liminal — ep. 14 · one hundred places.",
+  "title": "Whispers from the Liminal — ep. 13 · one hundred places.",
   "nodes": [
     {
       "t": "bg",
@@ -23,7 +27,7 @@
     },
     {
       "t": "interlude",
-      "text": "WHISPERS FROM THE LIMINAL · ep. 14 · one hundred places.",
+      "text": "WHISPERS FROM THE LIMINAL · ep. 13 · one hundred places.",
       "sub": "",
       "duration": 2400
     },
@@ -86,7 +90,7 @@
     },
     {
       "t": "jump",
-      "scene": "vol5_prelude_arcana_whispers"
+      "scene": "vol5_prelude_arcana_whispers_4"
     }
   ]
 }
