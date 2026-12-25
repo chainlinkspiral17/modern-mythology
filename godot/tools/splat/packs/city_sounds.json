@@ -1,0 +1,26 @@
+{
+ "title": "The sounds of the two openings",
+ "angles": "v5_riverfront",
+ "makes": [
+  "city_night.sound.bin",
+  "city_rain.sound.bin",
+  "city_inside.sound.bin",
+  "city_drip.sound.bin",
+  "city_train.sound.bin",
+  "city_barge.sound.bin",
+  "city_creak.sound.bin"
+ ],
+ "reads": [],
+ "code": [
+  "assets/audio/bgm/vol5_where_the_bar_used_to_be.wav",
+  "tools/splat/city_sounds.py"
+ ],
+ "steps": [
+  [
+   "{python}",
+   "tools/splat/city_sounds.py",
+   "--out",
+   "{splats}"
+  ]
+ ]
+}
