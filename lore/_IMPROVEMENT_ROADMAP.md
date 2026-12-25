@@ -27253,6 +27253,9 @@ of areas missing texture or detail."
 - **What only Frasier sees**: the text's "streams of pulsing data" run green through the model city
   while he wears the shunt (a shot's fx `streams`), a hint, gone when he takes it off.
 - **John's cloth** is a cloth.
+- The stranger's coat no longer goes where his hand goes, and he has five fingers a side: `tools/figure/coat_from_arm.py`
+  finds which of his skin is arm and which is cloth, `Fingers.gd` puts it on at load. The papers in his pockets were behind
+  his palms all along. John's rolled cuffs lie flat (`tools/figure/smooth_sleeves.py`). The models stay as they are.
 - Next: the spots no painting looks at (new angles, listed for Andy); the riverfront with `whole` and
   `trust`; what the grain costs on the Deck.
 

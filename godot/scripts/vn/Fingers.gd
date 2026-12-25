@@ -79,6 +79,7 @@ static func fit(sk: Skeleton3D, who: String) -> bool:
 			sides.append(s)
 	if sides.is_empty():
 		return false
+	_part(sk, who)
 	var joints := {}
 	for s: String in sides:
 		var g := _space(sk, s)
@@ -102,6 +103,140 @@ static func fit(sk: Skeleton3D, who: String) -> bool:
 	for n: Node in sk.find_children("*", "MeshInstance3D", true, false):
 		_deal(n as MeshInstance3D, sk, sides, joints)
 	return true
+
+
+## Some coats were made in one piece with the arm in front of them, and went wherever the hand went:
+## NAME.skin.json says which of that skin is arm and which is cloth (tools/figure/coat_from_arm.py).
+## It can also move a few spots of the cloth, where a fold was made too sharp (tools/figure/smooth_sleeves.py)
+static func _part(sk: Skeleton3D, who: String) -> void:
+	var file := "res://resources/figures/%s.skin.json" % who
+	if not FileAccess.file_exists(file):
+		return
+	var j: Variant = JSON.parse_string(FileAccess.get_file_as_string(file))
+	if not j is Dictionary:
+		return
+	var n := int(j.get("count", 0))
+	var raw := _column(j, "skin", "size")
+	var ns := int(j.get("shape_count", 0))
+	var raws := _column(j, "shape", "shape_size")
+	if raw.size() != n * 15 or raws.size() != ns * 18:
+		push_warning("Fingers: %s could not be read" % file)
+		return
+	var cell := _cells(raw, n)
+	var cells := _cells(raws, ns)
+	var low := float(j.get("cut_below", -9.0))
+	for m: Node in sk.find_children("*", "MeshInstance3D", true, false):
+		var mi := m as MeshInstance3D
+		if mi.skin == null or not mi.mesh is ArrayMesh or mi.mesh.get_blend_shape_count() > 0:
+			continue
+		var bind := {}
+		for i in mi.skin.get_bind_count():
+			var nm := String(mi.skin.get_bind_name(i))
+			bind[nm if nm != "" else sk.get_bone_name(mi.skin.get_bind_bone(i))] = i
+		var to := PackedInt32Array()
+		for nm: String in j.get("bones", []):
+			to.append(bind.get(nm, 0))
+		var rows: Array = mi.mesh.get("_surfaces")
+		var hit := 0
+		for si in rows.size():
+			var row: Dictionary = rows[si]
+			var a := mi.mesh.surface_get_arrays(si)
+			var at: PackedVector3Array = a[Mesh.ARRAY_VERTEX]
+			if (a[Mesh.ARRAY_BONES] as PackedInt32Array).size() != at.size() * 4:
+				continue
+			var skin: PackedByteArray = row["skin_data"]
+			var body: PackedByteArray = row["vertex_data"]
+			var plain := (int(row["format"]) & Mesh.ARRAY_FLAG_COMPRESS_ATTRIBUTES) == 0 and int(row["format"]) & Mesh.ARRAY_FORMAT_NORMAL != 0
+			var turn := 8 if int(row["format"]) & Mesh.ARRAY_FORMAT_TANGENT else 4
+			var kind := PackedByteArray()          # 0 nobody asked, 1 cloth, 2 arm
+			kind.resize(at.size())
+			for v in at.size():
+				var p := at[v]
+				if p.y > 1.35 or p.y < 0.55:
+					continue
+				if ns > 0 and plain:
+					var u := _find(cells, p)
+					if u >= 0:
+						hit += 1
+						for c in 3:
+							body.encode_float(v * 12 + c * 4, raws.decode_s16((ns * (3 + c) + u) * 2) * 5e-5)
+						var o := Vector3(raws.decode_s16((ns * 6 + u) * 2), raws.decode_s16((ns * 7 + u) * 2), raws.decode_s16((ns * 8 + u) * 2)).normalized().octahedron_encode()
+						body.encode_u16(at.size() * 12 + v * turn, clampi(roundi(o.x * 65535.0), 0, 65535))
+						body.encode_u16(at.size() * 12 + v * turn + 2, clampi(roundi(o.y * 65535.0), 0, 65535))
+				var i := _find(cell, p) if n > 0 else -1
+				if i < 0:
+					continue
+				hit += 1
+				kind[v] = 1 + raw[n * 14 + i]
+				for c in 4:
+					skin.encode_u16(v * 16 + c * 2, to[raw[n * (6 + c) + i]])
+					skin.encode_u16(v * 16 + 8 + c * 2, raw[n * (10 + c) + i] * 257)
+			if hit == 0:
+				continue
+			row["skin_data"] = skin
+			row["vertex_data"] = body
+			row["index_data"] = _apart(row["index_data"], at, kind, low)
+			var lods: Array = row.get("lods", [])
+			for l in range(1, lods.size(), 2):
+				lods[l] = _apart(lods[l], at, kind, low)
+			row["lods"] = lods
+			rows[si] = row
+		if hit == 0:
+			continue
+		var over := []
+		for si in rows.size():
+			over.append(mi.get_surface_override_material(si))
+		var mesh := ArrayMesh.new()
+		mesh.set("_surfaces", rows)
+		mi.mesh = mesh
+		for si in over.size():
+			mi.set_surface_override_material(si, over[si])
+
+
+static func _column(j: Dictionary, k: String, size: String) -> PackedByteArray:
+	return Marshalls.base64_to_raw(j[k]).decompress(int(j[size]), FileAccess.COMPRESSION_DEFLATE) if j.has(k) else PackedByteArray()
+
+
+# a place, to a fifth of a millimetre -> its row
+static func _cells(raw: PackedByteArray, n: int) -> Dictionary:
+	var out := {}
+	for i in n:
+		var key := Vector3i(roundi(raw.decode_s16(i * 2) / 4.0), roundi(raw.decode_s16((n + i) * 2) / 4.0), roundi(raw.decode_s16((n * 2 + i) * 2) / 4.0))
+		if not out.has(key):
+			out[key] = i
+	return out
+
+
+static func _find(cell: Dictionary, p: Vector3) -> int:
+	var q := p * 5000.0
+	var key := Vector3i(q.round())
+	var i: int = cell.get(key, -1)
+	if i < 0:                                      # on the edge between two cells
+		var near := Vector3i((q + (q - Vector3(key)).sign()).round())
+		for k in range(1, 8):
+			i = cell.get(Vector3i(near.x if k & 1 else key.x, near.y if k & 2 else key.y, near.z if k & 4 else key.z), -1)
+			if i >= 0:
+				break
+	return i
+
+
+# the few triangles that tie the arm to the cloth, folded away
+static func _apart(ix: PackedByteArray, at: PackedVector3Array, kind: PackedByteArray, low: float) -> PackedByteArray:
+	var wide := 4 if at.size() > 65536 else 2
+	var c := PackedInt32Array()
+	c.resize(3)
+	for t in range(0, ix.size(), wide * 3):
+		var have := 0
+		var top := 0.0
+		for e in 3:
+			c[e] = ix.decode_u32(t + e * 4) if wide == 4 else ix.decode_u16(t + e * 2)
+			have |= kind[c[e]]
+			top = maxf(top, at[c[e]].y)
+		if have == 3 and top < low:
+			for e in range(1, 3):
+				if wide == 4: ix.encode_u32(t + e * 4, c[0])
+				else: ix.encode_u16(t + e * 2, c[0])
+	return ix
 
 
 ## the skin of the hand, given to the fingers

@@ -21,4 +21,10 @@ In a stage file:
 
 A new hold: try the thing on the posed skin first and look at it from four sides, then use it everywhere. Do not nudge it shot by shot.
 
-Next: the stranger's hands, Frasier's left, softer cuffs at John's elbows.
+## A coat that goes where the hand goes
+
+`tools/figure/coat_from_arm.py WHO` writes `resources/figures/WHO.skin.json`: which spots of the skin are arm and which are the cloth behind it, and what the cloth follows instead. `Fingers.gd` puts it on at load and folds away the few triangles that tied the two together. The stranger has one (2026-12-25); his papers were in his pockets all along, behind his palms.
+
+`tools/figure/smooth_sleeves.py` does the same kind of thing for John: the points of his rolled sleeves stood out as spikes when he bent an arm, and now lie flat.
+
+Next: Frasier's left.
