@@ -67,7 +67,7 @@ def _older(plan, w):
     if not f.exists() or not any((w / "painted").glob("v[0-9][0-9][0-9].png")): return None
     views = json.loads(f.read_text()); at = [v["at"] for v in plan["angles"]]
     done = [int(q.name[1:4]) for q in (w / "painted").glob("v[0-9][0-9][0-9].png")]; at_ = {v["k"]: v["pos"] + v["rot"] for v in views}
-    if "painted_on" in plan and all(k in at_ and k < len(at) and all(abs(p - q) < .002 for p, q in zip(at_[k], at[k])) for k in done): return None      # a set built again round these very paintings: they come along by themselves (angle_tool.py built_round)
+    if "painted_on" in plan and all(k in at_ and k < len(at) and any(all(abs(p - q) < .002 for p, q in zip(at_[k], c)) for c in spots(plan["angles"][k])) for k in done): return None      # a set built again round these very paintings: they come along by themselves (angle_tool.py built_round)
     same = len(views) <= len(at) and all(abs(p - q) < .002 for v, a in zip(views, at) for p, q in zip(v["pos"] + v["rot"], a))
     return None if same and not (w / "next" / "moved.json").exists() else views
 

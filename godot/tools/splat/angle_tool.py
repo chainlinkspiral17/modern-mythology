@@ -442,6 +442,12 @@ def not_from(plan, k, fits, out):
     fits[boxes_of(plan, k, *fits.shape[:2], out)] = 0; return fits
 
 
+def spots(angle):
+    """where a painting of this angle may have been made from: the plan's camera, or ("was") the one it was asked from, when the picture itself showed that it was drawn from a step beside it (Graciela's room:
+    the painter kept to the room but not to the lens, and laid from the spot it was really drawn from a picture lands within a finger's breadth instead of two hands)"""
+    return [angle['at']] + ([angle['was']] if 'was' in angle else [])
+
+
 def built_round(out, plan):
     """was the set of this plan built again round the very paintings that are in this folder? The plan names the earlier set ("painted_on"); its angles came first, new ones after them"""
     if 'painted_on' not in plan or not os.path.exists(out + '/views.json'): return False
@@ -928,7 +934,7 @@ def main():
             if built_round(a.out, plan):      # this set was built again round these very paintings (plan "painted_on"): from the same spot they stay
                 was = {v['k']: v for v in json.load(open(a.out + '/views.json'))}
                 for v in shot:
-                    if v['k'] in moved and v['k'] in was and np.abs(np.subtract(was[v['k']]['pos'] + was[v['k']]['rot'], v['pos'] + v['rot'])).max() < .01: moved[v['k']] = 0.
+                    if v['k'] in moved and v['k'] in was and any(max(abs(p - q) for p, q in zip(was[v['k']]['pos'] + was[v['k']]['rot'], c)) < .01 for c in spots(plan['angles'][v['k']])): moved[v['k']] = 0.
             json.dump(moved, open(to + '/moved.json', 'w')); off = [k + 1 for k in done if moved[k] > MOVED]
             if not off or a.adopt: adopt(a.out, plan)
             else: print('this set has changed since it was painted, and %d of your %d paintings do not stand right on the new one (angle %s). They stay in use, on the set they were painted on. Nothing was moved.' % (len(off), len(done), ', '.join(map(str, off))))

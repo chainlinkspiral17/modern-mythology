@@ -36258,19 +36258,10 @@
         {
           "locale": "graciela_bedroom",
           "label": "Altar_Photo",
-          "center": [
-            1.853,
-            1.07,
-            0.92
-          ],
-          "size": [
-            0.14,
-            0.16
-          ],
+          "center": [1.818, 0.965, 0.982],
+          "size": [0.118, 0.148],
           "facing": "-x",
-          "hide": [
-            "Altar_Photo"
-          ]
+          "hide": ["Altar_Memory_0_Portrait"]
         }
       ],
       "inspect": true
@@ -36298,19 +36289,10 @@
         {
           "locale": "graciela_bedroom",
           "label": "Photo",
-          "center": [
-            -1.727,
-            3.42,
-            1.03
-          ],
-          "size": [
-            0.18,
-            0.22
-          ],
-          "facing": "+x",
-          "hide": [
-            "Photo_2_Img"
-          ]
+          "center": [-1.255, 4.383, 1.76],
+          "size": [0.465, 0.595],
+          "facing": "-y",
+          "hide": ["Wall_Photo_N0_Portrait"]
         }
       ],
       "inspect": true
@@ -36338,19 +36320,10 @@
         {
           "locale": "graciela_bedroom",
           "label": "Photo",
-          "center": [
-            -1.727,
-            2.96,
-            1.02
-          ],
-          "size": [
-            0.16,
-            0.2
-          ],
+          "center": [-1.885, 0.62, 1.62],
+          "size": [0.205, 0.262],
           "facing": "+x",
-          "hide": [
-            "Photo_0_Img"
-          ]
+          "hide": ["Wall_Photo_W3_Portrait"]
         }
       ],
       "inspect": true
@@ -59523,22 +59496,10 @@
         {
           "locale": "graciela_bedroom",
           "label": "Guadalupe_Image",
-          "center": [
-            1.858,
-            1.45,
-            1.62
-          ],
-          "size": [
-            0.36,
-            0.54
-          ],
+          "center": [1.872, 1.415, 1.655],
+          "size": [0.386, 0.576],
           "facing": "-x",
-          "hide": [
-            "Guadalupe_Image",
-            "Guadalupe_Figure",
-            "Guadalupe_Mandorla",
-            "Guadalupe_Robe"
-          ]
+          "hide": ["Altar_Guadalupe_Print_"]
         }
       ]
     },
@@ -59609,20 +59570,10 @@
         {
           "locale": "graciela_bedroom",
           "label": "SacredHeart_Img",
-          "center": [
-            1.6,
-            0.157,
-            1.6
-          ],
-          "size": [
-            0.28,
-            0.38
-          ],
+          "center": [1.67, 0.128, 1.64],
+          "size": [0.28, 0.38],
           "facing": "+y",
-          "hide": [
-            "SacredHeart_Img",
-            "SacredHeart_Heart"
-          ]
+          "hide": ["Heart_Print_Relief"]
         }
       ]
     },
