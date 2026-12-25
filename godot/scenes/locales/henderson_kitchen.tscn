@@ -207,6 +207,23 @@ light_energy = 1.25
 shadow_enabled = false
 omni_range = 6.80
 
+; (2026-12-24, draft 6) the night outside the two windows: with the three directionals stripped the yard and the
+; street were pitch black and the window showed cut-out shapes on the sky. A low moon, its shadows on so that the
+; ceiling and the walls keep it out of the room, and the glow of the street lamp by the drive (View_Lamp_Front_0)
+[node name="Moon_Outside__hk_night" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.8638, -0.3626, 0.3498, 0.0000, 0.6943, 0.7197, -0.5039, -0.6216, 0.5997, 0, 9, 4)
+light_color = Color(0.50, 0.62, 0.92, 1)
+light_energy = 0.95
+shadow_enabled = true
+
+[node name="Street_Lamp_Glow__hk_night" type="OmniLight3D" parent="."]
+position = Vector3(11.400, 5.800, 12.150)
+light_color = Color(1.0, 0.84, 0.58, 1)
+light_energy = 3.0
+omni_range = 17.0
+omni_attenuation = 1.2
+shadow_enabled = false
+
 [node name="Back_BackYardCool" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -6)
 light_color = Color(0.62, 0.74, 0.86, 1)

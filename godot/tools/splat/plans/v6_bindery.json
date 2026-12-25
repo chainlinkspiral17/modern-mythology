@@ -1,11 +1,519 @@
-{"title": "The Bindery, New Auburn", "order": 73, "preset": "bindery", "far": 30, "art": "assets/vn/plates/chapter_v6_ch12.jpg", "test": 4, "more": "A narrow used bookshop on a June afternoon: tall walnut bookcases down both walls, full of old books from the floor to the ceiling, a rolling ladder, two tables of books making one aisle under green-shaded lamps, a wooden counter with a register, a front window of books in lazy attractive chaos, a bell over the door, a ceiling fan turning on a single wooden beam, warm dust in the light. The painting is of another shop: take its light through the front glass and its hand, but keep this shop in browns, greens and old paper.",
+{
+ "title": "The Bindery, New Auburn",
+ "order": 73,
+ "preset": "bindery",
+ "set": "bindery",
+ "far": 190,
+ "art": "assets/vn/plates/chapter_v6_ch12.jpg",
+ "test": 4,
+ "more": "A narrow used bookshop on the main street of a small Texas town, a bright day in June. Pale daylight comes in through the glass front and falls off down the long room; under the ceiling a line of green-shaded lamps is on, warm and low, and dust hangs in the light. An old shop nobody hurries, dark and comfortable, everything in it still easy to read. The surfaces: walls that are shelves from the floor almost to the ceiling, dark walnut with rounded edges and small brass label holders; old book spines of cloth and leather in browns, greens, oxblood and cream, with now and then a plain paper label; aged ochre plaster; a pressed-tin ceiling painted cream long ago, with one long dark wooden beam down its middle that carries three slow fans; worn oak boards with a faded red runner; brass, green enamel, cork, cardboard, paper gone the colour of tea. Through the glass front, to the south: a concrete sidewalk, a small parking lot with a few cars, a strip of grass with live oaks, a wide quiet street, a row of low brick and stucco shops with awnings and blank sign boards, roofs and trees behind them, far off the highway on its bank, a clear pale summer sky. Through the wide opening in the east wall: a second room of bookshelves, and in its north wall a window onto a back lane, a fence and dark cedars. No palm trees. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people. Every sign, label, book spine and paper is blank. The painting is of another shop: take its light through the front glass and its hand, not its things, and keep this shop in browns, greens and old paper.",
+ "stand": [
+  [
+   0.35,
+   1.6,
+   -0.85
+  ],
+  [
+   -0.55,
+   1.6,
+   -5.0
+  ],
+  [
+   -0.95,
+   1.6,
+   -9.3
+  ],
+  [
+   1.05,
+   1.6,
+   -2.65
+  ]
+ ],
+ "reach": 190,
+ "once": [
+  {
+   "what": "tall wooden ladder leaning on a brass rail",
+   "box": [
+    -1.61,
+    -0.02,
+    -6.063,
+    -0.94,
+    3.094,
+    -5.557
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "panelled wooden counter",
+   "box": [
+    0.65,
+    -0.02,
+    -2.312,
+    2.05,
+    1.03,
+    -1.49
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "old brass cash register with round keys",
+   "box": [
+    1.395,
+    0.99,
+    -2.086,
+    1.953,
+    1.475,
+    -1.605
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "brass reading lamp with a green half-round shade, on the counter",
+   "box": [
+    1.2,
+    0.99,
+    -2.023,
+    1.54,
+    1.41,
+    -1.817
+   ]
+  },
+  {
+   "what": "two short shelves of set-aside books behind the counter",
+   "box": [
+    1.74,
+    1.24,
+    -3.24,
+    2.02,
+    2.24,
+    -2.3
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "cork board of small pale slips behind the counter",
+   "box": [
+    1.94,
+    1.36,
+    -2.26,
+    2.02,
+    2.08,
+    -1.3
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "small framed picture of a hill with one tree, high over the counter",
+   "box": [
+    1.929,
+    2.24,
+    -2.11,
+    2.02,
+    2.76,
+    -1.45
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "small framed picture of a green fern, over the coffee maker",
+   "box": [
+    1.93,
+    1.4,
+    -0.95,
+    2.02,
+    2.04,
+    -0.45
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "low cabinet with a coffee maker, a red can and four mugs",
+   "box": [
+    1.481,
+    -0.02,
+    -1.15,
+    1.965,
+    1.205,
+    -0.27
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "round wooden stool behind the counter",
+   "box": [
+    1.238,
+    -0.022,
+    -2.992,
+    1.662,
+    0.672,
+    -2.568
+   ]
+  },
+  {
+   "what": "cork board of notices beside the front window",
+   "box": [
+    -2.02,
+    1.24,
+    -1.18,
+    -1.936,
+    2.08,
+    -0.14
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "small framed picture of a sailing boat, high beside the front window",
+   "box": [
+    -2.02,
+    2.22,
+    -1.03,
+    -1.932,
+    2.78,
+    -0.29
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "front window with untidy piles of books on a low panelled platform",
+   "box": [
+    -2.08,
+    -0.02,
+    -1.011,
+    -0.08,
+    2.62,
+    0.12
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dark front door with one long pane of glass and a brass knob",
+   "box": [
+    0.024,
+    0.005,
+    -0.137,
+    0.96,
+    2.13,
+    0.137
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "small old brass bell on a curled spring over the door",
+   "box": [
+    0.462,
+    2.052,
+    -0.258,
+    0.638,
+    2.274,
+    -0.04
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "open cardboard box of paperbacks on the floor by the door",
+   "box": [
+    0.117,
+    -0.02,
+    -1.641,
+    0.68,
+    0.374,
+    -1.039
+   ]
+  },
+  {
+   "what": "plain blank white envelope lying on the floor boards",
+   "box": [
+    0.62,
+    -0.02,
+    -3.025,
+    0.88,
+    0.029,
+    -2.87
+   ]
+  },
+  {
+   "what": "standing rack of magazines",
+   "box": [
+    1.52,
+    -0.02,
+    -10.69,
+    2.02,
+    2.27,
+    -9.25
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wide opening with a dark walnut casing, into the second room",
+   "box": [
+    1.895,
+    -0.02,
+    -9.24,
+    2.305,
+    2.785,
+    -7.16
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "two-sided wooden book cart on wheels",
+   "box": [
+    0.445,
+    -0.02,
+    -10.31,
+    1.455,
+    1.06,
+    -9.81
+   ]
+  },
+  {
+   "what": "small blank card in a wooden block on the front of a shelf",
+   "box": [
+    -1.667,
+    1.58,
+    -9.62,
+    -1.59,
+    1.73,
+    -9.22
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "old globe on top of the bookcase",
+   "box": [
+    -1.978,
+    2.982,
+    -6.628,
+    -1.622,
+    3.452,
+    -6.272
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "window over a cushioned seat, in the second room",
+   "box": [
+    3.89,
+    -0.02,
+    -11.255,
+    5.91,
+    2.75,
+    -10.59
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "low two-sided bookcase in the middle of the second room",
+   "box": [
+    3.58,
+    -0.02,
+    -7.74,
+    5.66,
+    1.3,
+    -7.1
+   ]
+  },
+  {
+   "what": "green bicycle in a steel rack on the sidewalk",
+   "box": [
+    0.9,
+    -0.02,
+    0.858,
+    2.62,
+    1.032,
+    1.482
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from the door down the aisle", "at": [0.85, 1.6, -1.0, -0.068, 0.236, 64]},
-  {"name": "the counter", "at": [-1.25, 1.6, -3.3, -0.183, -2.124, 64]},
-  {"name": "from the tables back to the window", "at": [-0.55, 1.6, -5.6, -0.103, -3.02, 64]},
-  {"name": "the long shelves", "at": [0.0, 1.6, -2.4, -0.072, 0.58, 64]},
-  {"name": "the back shelves", "at": [1.45, 1.6, -7.3, -0.118, 1.115, 64]},
-  {"name": "low, along the tables", "at": [-1.1, 0.8, -2.3, 0.026, -0.567, 62]},
-  {"name": "from the back corner", "at": [-1.45, 1.65, -8.1, -0.12, -2.579, 64]},
-  {"name": "high, down on the tables", "at": [1.35, 2.65, -7.7, -0.442, 2.698, 66]}],
- "look": [[0.85, 1.6, -1.0, -0.068, 0.236, 56], [0.64, 1.62, -1.77, -0.086, 0.231, 56], [0.08, 1.6, -1.21, -0.073, 0.089, 56], [1.54, 1.6, -1.4, -0.07, 0.39, 56]]}
+  {
+   "name": "from the door down the aisle",
+   "at": [
+    0.1,
+    1.62,
+    -0.85,
+    -0.04,
+    -0.02,
+    66.0
+   ]
+  },
+  {
+   "name": "high, down on the tables",
+   "at": [
+    1.45,
+    2.75,
+    -1.35,
+    -0.55,
+    -0.0,
+    70.0
+   ]
+  },
+  {
+   "name": "low, along the tables",
+   "at": [
+    -1.2,
+    1.15,
+    -2.75,
+    0.12,
+    -0.524,
+    70.0
+   ]
+  },
+  {
+   "name": "the side room and the back wall",
+   "at": [
+    -1.1,
+    1.6,
+    -5.0,
+    -0.06,
+    -0.8,
+    70.0
+   ]
+  },
+  {
+   "name": "the back left from the side room",
+   "at": [
+    2.615,
+    1.142,
+    -8.362,
+    0.415,
+    1.713,
+    72.0
+   ]
+  },
+  {
+   "name": "from the Borges shelf to the front",
+   "at": [
+    -1.1,
+    1.75,
+    -9.6,
+    -0.04,
+    -2.45,
+    70.0
+   ]
+  },
+  {
+   "name": "from the back, the fans and the window",
+   "at": [
+    1.204,
+    1.679,
+    -9.778,
+    0.324,
+    2.455,
+    72.0
+   ]
+  },
+  {
+   "name": "between the tables to the window",
+   "at": [
+    0.95,
+    1.15,
+    -7.6,
+    0.12,
+    -3.142,
+    70.0
+   ]
+  },
+  {
+   "name": "the west shelves from the door",
+   "at": [
+    1.232,
+    1.757,
+    -0.792,
+    0.185,
+    1.12,
+    72.0
+   ]
+  },
+  {
+   "name": "high, down on the window",
+   "at": [
+    1.289,
+    2.8,
+    -1.926,
+    -0.458,
+    2.225,
+    72.0
+   ]
+  },
+  {
+   "name": "the counter from Hal's side",
+   "at": [
+    1.5,
+    1.65,
+    -2.95,
+    -0.16,
+    2.72,
+    68.0
+   ]
+  },
+  {
+   "name": "the door, the bike and the lot",
+   "at": [
+    -1.2,
+    2.0,
+    -2.75,
+    -0.55,
+    -2.618,
+    70.0
+   ]
+  },
+  {
+   "name": "high, over the counter and the coffee",
+   "at": [
+    -1.394,
+    2.8,
+    -0.863,
+    -0.527,
+    -1.466,
+    72.0
+   ]
+  },
+  {
+   "name": "up past the counter",
+   "at": [
+    -1.2,
+    1.15,
+    -3.6,
+    0.38,
+    -2.094,
+    70.0
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.85,
+   1.6,
+   -1.0,
+   -0.068,
+   0.236,
+   56
+  ],
+  [
+   0.64,
+   1.62,
+   -1.77,
+   -0.086,
+   0.231,
+   56
+  ],
+  [
+   0.08,
+   1.6,
+   -1.21,
+   -0.073,
+   0.089,
+   56
+  ],
+  [
+   1.54,
+   1.6,
+   -1.4,
+   -0.07,
+   0.39,
+   56
+  ]
+ ],
+ "inside": true
+}

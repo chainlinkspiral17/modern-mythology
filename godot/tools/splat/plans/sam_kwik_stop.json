@@ -1,13 +1,595 @@
-{"title": "The Kwik Stop, where Sam works", "order": 3, "preset": "kwik_stop_interior", "far": 30, "art": "assets/vn/plates/chapter_v6_ch01.jpg", "test": 4, "more": "The Kwik Stop where Sam works, early morning in Texas: pale counter with the register, shelves of snacks, a wall of glass-door coolers glowing white and blue with bottles, slushie machines, big windows with washed-out sky and live oaks, worn linoleum, tired fluorescent light.",
+{
+ "title": "The Kwik Stop, where Sam works",
+ "order": 3,
+ "preset": "kwik_stop_interior",
+ "set": "kwik_stop",
+ "far": 260,
+ "art": "assets/vn/plates/chapter_v6_ch01.jpg",
+ "test": 4,
+ "more": "The Kwik Stop where Sam works, a small tired corner store in a planned Texas suburb, early in the morning. Washed-out daylight comes in through the glass front door and the two front windows and lies on the floor; the old ceiling tubes are on, a little yellow, and the glass-door coolers glow white and blue. The surfaces: worn pale linoleum tiles with dark seams and scuffs, cream painted walls, a red painted front wall, white ceiling tiles with a few water stains in a brown grid, grey steel shelving, bright small packages in even rows, a wood-look laminate counter with a dark top, black rubber mats, glass with cold condensation on it. Out of the front door and the two windows, all in the south wall: this store's own lot with yellow parking lines and a flat fuel canopy on dark blue posts, then a quiet two-lane street, lawns and live oaks, a low brick office under a gabled roof, another chain's white filling station across the corner with live oaks and one pink crepe myrtle, ranch houses to the west, a far line of dark scrub with a small pale water tower, and a hot pale sky. The farther off, the paler, softer and simpler. No palm trees anywhere. This store's own name and sign are never on a building outside. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the picture. Packages, notices, posters and screens carry colour and shape but no readable words and no numbers; only the one sign over the front door has the store's name. The painting is of a clerk and a customer in this store in deep shade: take its hand, its cool glow on glass and its worn surfaces, not its people, its letters or its things.",
+ "stand": [
+  [
+   5.28,
+   1.65,
+   -3.0
+  ],
+  [
+   1.3,
+   1.6,
+   -4.6
+  ],
+  [
+   0.9,
+   1.6,
+   -7.5
+  ],
+  [
+   0.3,
+   1.6,
+   -1.0
+  ]
+ ],
+ "reach": 260,
+ "painted_on": [
+  "564d5ce871e4"
+ ],
+ "once": [
+  {
+   "what": "door, double and all of glass, onto the parking lot",
+   "box": [
+    -1.55,
+    0.0,
+    -0.06,
+    1.55,
+    2.4,
+    0.04
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "window behind the small tables, with a few faded stickers on its glass",
+   "box": [
+    -4.75,
+    0.75,
+    -0.21,
+    -2.25,
+    2.35,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "window by the red candy machines",
+   "box": [
+    2.25,
+    0.75,
+    -0.21,
+    4.75,
+    2.35,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "KWIK STOP name sign, cream and red, over the front door",
+   "box": [
+    -1.62,
+    2.28,
+    -0.145,
+    1.62,
+    2.72,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "cork board of cards and flyers",
+   "box": [
+    4.92,
+    1.22,
+    -0.15,
+    5.86,
+    2.04,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "round convex mirror",
+   "box": [
+    1.93,
+    2.238,
+    -0.35,
+    2.57,
+    2.862,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "three red candy machines with clear globes",
+   "box": [
+    1.68,
+    -0.02,
+    -0.52,
+    2.92,
+    1.42,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "cash machine",
+   "box": [
+    4.53,
+    -0.02,
+    -1.34,
+    5.07,
+    1.52,
+    -0.77
+   ]
+  },
+  {
+   "what": "wall of cigarettes in three long rows",
+   "box": [
+    5.807,
+    1.38,
+    -6.227,
+    5.92,
+    2.25,
+    -2.854
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "line of small paper notices over the cigarettes",
+   "box": [
+    5.859,
+    2.22,
+    -6.04,
+    5.92,
+    2.89,
+    -2.94
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "lottery board with a row of coloured tickets under it",
+   "box": [
+    5.854,
+    1.93,
+    -2.72,
+    5.92,
+    2.39,
+    -2.08
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "black payphone",
+   "box": [
+    5.55,
+    0.98,
+    -1.6,
+    5.93,
+    1.72,
+    -1.16
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "back door behind a curtain of grey plastic strips",
+   "box": [
+    5.8,
+    0.0,
+    -8.02,
+    5.99,
+    2.24,
+    -6.69
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "round office clock high by the back door",
+   "box": [
+    5.86,
+    1.865,
+    -8.285,
+    5.94,
+    2.335,
+    -7.815
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "row of four glass-door coolers full of bottles and cans",
+   "box": [
+    -3.07,
+    -0.02,
+    -9.02,
+    3.07,
+    2.42,
+    -8.47
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "long navy and cream banner over the coolers",
+   "box": [
+    -2.44,
+    2.31,
+    -8.92,
+    2.44,
+    2.79,
+    -8.853
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "round wall clock left of the coolers",
+   "box": [
+    -3.42,
+    1.98,
+    -8.92,
+    -2.98,
+    2.42,
+    -8.828
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "blue bug lamp",
+   "box": [
+    -4.47,
+    2.03,
+    -8.92,
+    -3.93,
+    2.37,
+    -8.774
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "door of the restroom, plain grey",
+   "box": [
+    3.18,
+    -0.015,
+    -8.92,
+    4.02,
+    2.075,
+    -8.8
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "tall blue staff locker",
+   "box": [
+    4.04,
+    -0.02,
+    -8.895,
+    4.86,
+    1.92,
+    -8.505
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "coffee counter with three glass pots, a donut case and a slushie machine",
+   "box": [
+    -5.92,
+    -0.02,
+    -6.12,
+    -4.68,
+    1.87,
+    -2.88
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "grey ice chest with a blue panel",
+   "box": [
+    -6.02,
+    -0.02,
+    -1.87,
+    -4.78,
+    1.7,
+    -0.53
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "black rack of magazines",
+   "box": [
+    -5.906,
+    -0.02,
+    -2.95,
+    -5.28,
+    1.92,
+    -1.75
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "peg board of snack bags",
+   "box": [
+    -5.89,
+    1.38,
+    -7.12,
+    -5.769,
+    2.22,
+    -5.88
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "wall calendar over the coffee",
+   "box": [
+    -5.92,
+    1.88,
+    -5.62,
+    -5.874,
+    2.42,
+    -5.18
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "red fire extinguisher",
+   "box": [
+    -5.92,
+    0.59,
+    -8.32,
+    -5.68,
+    1.77,
+    -7.63
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "cash register on the counter",
+   "box": [
+    4.73,
+    1.05,
+    -3.52,
+    5.418,
+    1.59,
+    -3.08
+   ]
+  },
+  {
+   "what": "white freezer chest with a red panel, in front of the coolers",
+   "box": [
+    -2.02,
+    -0.02,
+    -7.545,
+    -0.38,
+    0.96,
+    -6.795
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from behind the counter", "at": [5.28, 1.75, -3.0, -0.04, 1.178, 62]},
-  {"name": "the counter from the shop", "at": [2.6, 1.6, -2.6, -0.06, -1.15, 60]},
-  {"name": "the coolers", "at": [3.4, 1.6, -5.9, -0.02, 0.75, 68]},
-  {"name": "the door and the windows", "at": [1.0, 1.65, -1.9, -0.02, 2.6, 70]},
-  {"name": "down the aisle", "at": [-4.3, 1.6, -6.6, -0.04, -2.05, 64]},
-  {"name": "the slushies and the coffee", "at": [-2.2, 1.6, -1.3, -0.05, 1.35, 62]},
-  {"name": "across the counter to the coolers", "at": [4.9, 1.7, -2.2, -0.06, 0.72, 62]},
-  {"name": "from the door", "at": [0.2, 1.7, -0.6, -0.05, 0.25, 68]},
-  {"name": "high in the corner", "at": [5.2, 2.9, -0.6, -0.38, 0.95, 68]},
-  {"name": "low, along the shelves", "at": [1.8, 0.8, -1.4, 0.02, 1.1, 62]}],
- "look": [[4.9, 1.75, -3.0, -0.04, 1.178, 56], [4.4, 1.7, -2.6, -0.04, 0.9, 56], [3.4, 1.65, -3.2, -0.03, 1.1, 56], [4.7, 1.8, -3.6, -0.04, 1.35, 56]]}
+  {
+   "name": "from behind the counter",
+   "at": [
+    5.28,
+    1.75,
+    -3.0,
+    -0.04,
+    1.178,
+    62
+   ]
+  },
+  {
+   "name": "the counter from the shop",
+   "at": [
+    2.6,
+    1.6,
+    -2.6,
+    -0.06,
+    -1.15,
+    60
+   ]
+  },
+  {
+   "name": "the coolers",
+   "at": [
+    3.4,
+    1.6,
+    -5.9,
+    -0.02,
+    0.75,
+    68
+   ]
+  },
+  {
+   "name": "the door and the windows",
+   "at": [
+    1.0,
+    1.65,
+    -1.9,
+    -0.02,
+    2.6,
+    70
+   ]
+  },
+  {
+   "name": "down the aisle",
+   "at": [
+    -4.3,
+    1.6,
+    -6.6,
+    -0.04,
+    -2.05,
+    64
+   ]
+  },
+  {
+   "name": "the slushies and the coffee",
+   "at": [
+    -2.2,
+    1.6,
+    -1.3,
+    -0.05,
+    1.35,
+    62
+   ]
+  },
+  {
+   "name": "across the counter to the coolers",
+   "at": [
+    4.9,
+    1.7,
+    -2.2,
+    -0.06,
+    0.72,
+    62
+   ]
+  },
+  {
+   "name": "from the door",
+   "at": [
+    0.2,
+    1.7,
+    -0.6,
+    -0.05,
+    0.25,
+    68
+   ]
+  },
+  {
+   "name": "high in the corner",
+   "at": [
+    5.2,
+    2.9,
+    -0.6,
+    -0.38,
+    0.95,
+    68
+   ]
+  },
+  {
+   "name": "low, along the shelves",
+   "at": [
+    1.8,
+    0.8,
+    -1.4,
+    0.02,
+    1.1,
+    62
+   ]
+  },
+  {
+   "name": "high over the counter to the front",
+   "at": [
+    5.14,
+    2.45,
+    -5.45,
+    -0.42,
+    2.513,
+    74.0
+   ]
+  },
+  {
+   "name": "from the back door along the counter",
+   "at": [
+    5.14,
+    1.95,
+    -7.95,
+    -0.1,
+    2.513,
+    74.0
+   ]
+  },
+  {
+   "name": "from the magazines to the door side",
+   "at": [
+    -3.54,
+    1.45,
+    -0.95,
+    0.06,
+    -1.885,
+    74.0
+   ]
+  },
+  {
+   "name": "between the two rows of shelves",
+   "at": [
+    3.28,
+    1.45,
+    -4.45,
+    0.06,
+    1.257,
+    74.0
+   ]
+  },
+  {
+   "name": "from the middle aisle to the coolers",
+   "at": [
+    0.8,
+    1.45,
+    -6.45,
+    -0.1,
+    -0.314,
+    74.0
+   ]
+  },
+  {
+   "name": "high over the coffee to the shop",
+   "at": [
+    -4.78,
+    2.45,
+    -3.95,
+    -0.42,
+    -1.728,
+    74.0
+   ]
+  },
+  {
+   "name": "low, from the cooler end to the door",
+   "at": [
+    3.28,
+    0.95,
+    -7.95,
+    0.06,
+    2.827,
+    74.0
+   ]
+  }
+ ],
+ "look": [
+  [
+   4.9,
+   1.75,
+   -3.0,
+   -0.04,
+   1.178,
+   56
+  ],
+  [
+   4.4,
+   1.7,
+   -2.6,
+   -0.04,
+   0.9,
+   56
+  ],
+  [
+   3.4,
+   1.65,
+   -3.2,
+   -0.03,
+   1.1,
+   56
+  ],
+  [
+   4.7,
+   1.8,
+   -3.6,
+   -0.04,
+   1.35,
+   56
+  ]
+ ],
+ "inside": true
+}

@@ -131,7 +131,7 @@ def where(plan, a):
 def set_id(plan):
     """changes whenever the cameras or the stand-in set change, or how they are photographed"""
     import hashlib
-    h = hashlib.sha1((('3' if 'preset' in plan else '2') + json.dumps([plan['angles'], plan.get('preset')] + [plan[k] for k in ('reach', 'drop', 'light') if k in plan], sort_keys=True)).encode())
+    h = hashlib.sha1((('3' if 'preset' in plan else '2') + json.dumps([[{k: v for k, v in q.items() if k != 'outside'} for q in plan['angles']], plan.get('preset')] + [plan[k] for k in ('reach', 'drop', 'light') if k in plan], sort_keys=True)).encode())
     for k in ('stage', 'add'):
         if k in plan: h.update(open(os.path.join(HERE, 'stages', plan[k] + '.json'), 'rb').read())
     if 'glb' in plan or 'set' in plan: h.update(open(os.path.join(GODOT, 'tools/blender/locales', 'build_%s.py' % (plan.get('glb') or plan['set'])), 'rb').read())      # the builder, not the model: two machines build it alike but not byte for byte
@@ -657,6 +657,7 @@ def walls_seen(V):
 def room_words(V, plan, views=(), out=''):
     """Andy, 2026-12-24: "it keeps repeating wall hangings", "maybe label each wall as NESW". The words of a plan name everything in the room, and each angle hung all of it on whatever wall it saw. Now each hears which walls it faces and what hangs there, and that a bare wall stays bare"""
     if not is_room(plan): return ''
+    if V.k < len(plan.get('angles', [])) and plan['angles'][V.k].get('outside'): return OUTSIDE      # a look from the drive or the back lot of a room
     here, away, stood, H = {}, [], [], hangings(plan); others = [View(out, v, (512, 288)) for v in views if v['k'] != V.k] if H else []
     for h in H:
         n, x = on_wall(V, h); name = h['what'] + (' of ' + h['shows'] if h.get('shows') and 'calendar' not in h['what'] else ', its picture ' + h['shows'] if h.get('shows') else '') + (' (part of it, cut by the edge of the picture)' if n < .55 and h['kind'] == 'hangs' else '')
@@ -671,7 +672,7 @@ def room_words(V, plan, views=(), out=''):
         s += ' The walls are called north, east, south and west here only to tell them apart: never write that in the picture.'
         for w in 'NESW':
             if w in here: s += ' On the %s wall: %s.' % (WALL[w], ', '.join(t for _, t in sorted(here[w])) if here[w] else 'nothing hangs in this view')
-        if stood: s += ' Standing on the furniture, never hanging on a wall: %s.' % ', '.join(t for _, t in sorted(stood))
+        if stood: s += ' Standing in the room, never hanging on a wall: %s.' % ', '.join(t for _, t in sorted(stood))
         gone = sorted(set(away)); s += ' Not in this view: %s.' % ', '.join('%s (%s wall)' % g for g in gone[:14]) if gone else ''
     return s + ' Where a wall is bare in the first image it stays bare, however empty: no poster, picture, photograph, calendar, chart, map, flag, mirror or shelf that the first image does not have. No two pictures on the walls are alike, and none shows this place itself unless it says so here.' + INSIDE
 
@@ -772,6 +773,7 @@ def swatches(art, out):
 GROWS = {('v6_', 'sam_kwik_stop'): ' No palm trees anywhere: not in a window, not on the horizon, not in a picture or a calendar. The trees of this Texas town are live oaks and crepe myrtles.'}      # Andy, 2026-12-24: palms "keep coming up"
 
 
+OUTSIDE = '\nTHIS ONE LOOK: we stand OUT OF DOORS here, in the open air by this place, and look at what lies round it. The words above tell of its rooms as well: what has no shape in the first image is out of this view, so leave it out, and put no room, wall or window frame round the picture that the first image does not have. The name of the place is written nowhere.'      # an angle with "outside": true
 INSIDE = ' We stand INSIDE this place, so its own front, roof and sign can never be seen through a window: outside are only the things named here or shown by the first image, at their own hour, and where it shows nothing out there, plain ground, trees and sky. The name of the place is written nowhere, not outside, not on a picture, unless these words put it there.'      # Andy, 2026-12-24: "again the issue of rendering the sign outside on another building of the space being occupied"
 
 

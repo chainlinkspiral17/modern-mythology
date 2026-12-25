@@ -187,6 +187,16 @@ light_color = Color(0.78, 0.86, 0.92, 1)
 light_energy = 0.25
 shadow_enabled = false
 
+; (kitchen draft 3, 2026-12-24) the June noon outside the kitchen's glass, for the kitchen's own views only: it lies on the
+; lot, the strip, the houses and the highway, and comes in only by the windows (shadow on; the roof keeps the rest out)
+[node name="Sun_Outside__pit_stop_kitchen__pit_stop_kitchen_phone__pit_stop_kitchen_ten" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.9013, 0.3544, -0.2493, -0.0000, 0.5755, 0.8178, 0.4333, -0.7371, 0.5186, 0, 12, 0)
+light_color = Color(1.0, 0.96, 0.88, 1)
+light_energy = 2.6
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 60.0
+
 ; (pass 65) the wall-pack over the back door — on all day, like every diner's
 [node name="Back_Door_Light_Practical" type="OmniLight3D" parent="."]
 position = Vector3(4.700, 2.40, -11.300)
@@ -658,7 +668,7 @@ metadata/fov = 34.0
 ; (pass 517) the swing door from the kitchen side: "He pushed back out through the swinging door" (vol6 ch2)
 [node name="shot_insert_swing_door__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.200, 1.500, -8.800)
-rotation = Vector3(-0.1440, -2.6549, 0.0)
+rotation = Vector3(-0.1050, -2.3984, 0.0)
 metadata/fov = 42.0
 
 ; (pass 601) insert: the ten on the back booth's table where he left it (ch4_pit_stop n49, n51)

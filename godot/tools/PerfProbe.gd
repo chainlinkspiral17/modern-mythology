@@ -16,6 +16,10 @@ extends SceneTree
 ## (2026-10-16) waits for scripts/StaticMerge.gd to finish and reports it;
 ## MM_STATIC_MERGE=0 measures the unmerged room. PROBE_SHOTS=<dir> saves the
 ## first view of each room as <dir>/<room>.png (diff merged vs unmerged).
+## (2026-12-24) `room@preset` measures one view's own set: what Background3D
+## leaves out for that preset (parts tagged for other views, its "strip"
+## list) is left out here too, before StaticMerge. A set that holds two
+## buildings for two groups of views is never drawn whole in the game.
 ## Draft 2: run inside GameEngine (post stack, hero art, characters), and a
 ## budget gate (draw calls per view) for run_all_audits.
 var rooms: Array = []
@@ -54,8 +58,15 @@ func _next() -> void:
 	if i >= rooms.size():
 		quit(0)
 		return
-	var ps: PackedScene = load("res://scenes/locales/%s.tscn" % rooms[i])
+	var asked: PackedStringArray = String(rooms[i]).split("@")
+	var ps: PackedScene = load("res://scenes/locales/%s.tscn" % asked[0])
 	node = ps.instantiate()
+	if asked.size() > 1:
+		var bg: Node = (load("res://scripts/vn/Background3D.gd") as GDScript).new()
+		bg.call("_strip_other_preset_lights", node, asked[1])
+		var spec: Dictionary = bg.get("CAMERA_PRESETS")[asked[1]]
+		bg.call("_strip_prefixes", node, spec.get("strip", []))
+		bg.free()
 	if OS.get_environment("PROBE_NO_LAMP_SHADOWS") == "1":     # A/B diagnosis
 		for l in node.find_children("*", "Light3D", true, false):
 			if not (l is DirectionalLight3D):

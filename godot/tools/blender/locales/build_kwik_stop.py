@@ -47,6 +47,7 @@ Output:
     godot/assets/3d/locales/kwik_stop.glb
 """
 
+# AUDIT: real kits  (tools/audit records this set through the real stage kits)
 import bpy
 import math
 import os
@@ -254,8 +255,16 @@ def build_shell():
     # ── Walls ────────────────────────────────────────────────────
     # West + East walls
     for sgn, xpos in [(-1, -6.0), (+1, +6.0)]:
-        make_box(f"Wall_X{sgn:+d}", (xpos, 4.5, CEIL_Z/2.0),
-                 (WALL_THICK, 9.4, CEIL_Z), COL_WALL_CREAM)
+        if sgn < 0:
+            make_box(f"Wall_X{sgn:+d}", (xpos, 4.5, CEIL_Z/2.0),
+                     (WALL_THICK, 9.4, CEIL_Z), COL_WALL_CREAM)
+        else:
+            # (draft 3, 2026-12-24) cut behind the back door's and the office
+            # door's leaves (y 6.71 .. 7.95, to z 2.10): the stock room is
+            # there now (build_stock_room). The room side is unchanged.
+            for nm, ya, yb, za, zb in (("", -0.2, 6.80, 0.0, CEIL_Z), ("_N", 7.90, 9.2, 0.0, CEIL_Z), ("_Over", 6.80, 7.90, 2.05, CEIL_Z)):
+                make_box(f"Wall_X{sgn:+d}{nm}", (xpos, (ya + yb) / 2.0, (za + zb) / 2.0),
+                         (WALL_THICK, yb - ya, zb - za), COL_WALL_CREAM)
         # Baseboard run
         # on the wall face, 1.2 cm proud (2026-09-23: inside the wall —
         # the same 0.06/0.06 pattern that buried 398 kit baseboards)
@@ -408,9 +417,11 @@ def build_counter():
     cx, cy = 5.0, 4.5
     # L-shape: long run N-S along east wall + short return at south
     # Front counter (customer-facing — west face)
+    # (draft 3, 2026-12-24) its front 56 cm; the clerk's side of the block is
+    # drawers, open bays and cupboards now (build_clerk_side)
     make_box("Counter_Front",
-             (cx, cy, 0.50),
-             (1.00, 4.40, 1.00), COL_COUNTER_FORMICA)
+             (cx - 0.22, cy, 0.50),
+             (0.56, 4.40, 1.00), COL_COUNTER_FORMICA)
     # Counter top (dark laminate)
     make_box("Counter_Top",
              (cx, cy, 1.04),
@@ -3315,7 +3326,19 @@ def build_reporter_sedan():
     view, or the cut to the unmapped east-side building and the van."""
     cx, cy = REPORTER_SEDAN_XY
     _kit_car("ReporterSedan", cx, cy, REPORTER_SEDAN_L, COL_SEDAN_WHITE, along="-Y")
-    _group_tagged((("ReporterSedan__kwik_stop_lot_night", ("ReporterSedan_",)),))
+    # (draft 3, 2026-12-24) "No front plate. Texas requires a front plate."
+    # (ch1 n24, ch2 n32): the kit car's front plate comes off this one; the
+    # rear keeps one, on the trunk's face (its tail is toward the store).
+    try:
+        for o in [o for o in bpy.data.objects if o.name.startswith("ReporterSedan_Plate")]:
+            bpy.data.objects.remove(o, do_unlink=True)
+    except Exception:
+        pass
+    make_box("ReporterSedan_Rear_Plate", (cx, cy + REPORTER_SEDAN_L / 2.0 - 0.0975, 0.62), (0.30, 0.025, 0.15), (0.90, 0.88, 0.82, 1.0))
+    # `kwik_stop_sedan` is a view Background3D.gd does not have yet: the lot by
+    # day with the sedan in it (ch1 n23, ch2 n29). Until it does, the second
+    # tag names nothing and the car stays in the night view alone.
+    _group_tagged((("ReporterSedan__kwik_stop_lot_night__kwik_stop_sedan", ("ReporterSedan_",)),))
 
 
 def build_forecourt_world():
@@ -3356,12 +3379,828 @@ def build_forecourt_world():
     make_box("GasGo_Canopy_Band", (-36.0, -30.48, 4.75), (12.0, 0.04, 0.40), teal)
     for ci, (gx, gy) in enumerate(((-41.0, -31.5), (-31.0, -31.5), (-41.0, -35.5), (-31.0, -35.5))):
         make_box(f"GasGo_Col_{ci}", (gx, gy, 2.30), (0.36, 0.36, 4.60), white)
-    # the cedar scrub beyond: a broken line of dark crowns, not one wall
+    # (draft 3) the cedar scrub beyond is build_far_view()'s: crowns on the
+    # same line and as tall as the blocks that stood here
+
+
+# ════════════════════════════════════════════════════════════════
+# DRAFT 3 (2026-12-24) · WHAT THE TEN PAINTED ANGLES LEAVE OPEN
+# Andy has painted the ten angles of tools/splat/plans/sam_kwik_stop.json
+# and paid for them, and a painting is thrown away when more than 6 % of
+# what its angle sees has moved. So nothing here stands where one of those
+# ten looks nearer than the far side of the lot: the clerk's side of the
+# counter, the corner behind the ATM, a stock room behind the closed back
+# door, the store's own outside (fascia, parapet, the unit on the roof,
+# the yard with the dumpster), and the town past the lot.
+# ════════════════════════════════════════════════════════════════
+class _One:
+    """Everything made inside becomes ONE mesh called `name` (its see-through
+    parts `<name>_Glass`: scripts/LocaleGlass.gd reads a mesh's first colour)."""
+
+    def __init__(self, name):
+        self.name = name
+
+    def __enter__(self):
+        try:
+            self.was = set(o.name for o in bpy.data.objects)
+        except Exception:
+            self.was = None
+        return self
+
+    def __exit__(self, *exc):
+        if exc[0] is not None or self.was is None:
+            return False
+        try:
+            from _props.geometry import join_named
+            new = [o for o in bpy.data.objects if o.type == 'MESH' and o.name not in self.was]
+            clear = [o.name for o in new if o.data.color_attributes["Col"].data[0].color[3] < 0.98]
+            solid = [o.name for o in new if o.name not in clear]
+            for nm, parts in ((self.name, solid), (self.name + "_Glass", clear)):
+                if parts:
+                    join_named(nm, parts)
+        except Exception as e:          # the audits' recorder has no scene
+            print("[_One] left apart:", self.name, e)
+        return False
+
+
+def _tree3(name, x, y, h, r, col=(0.30, 0.40, 0.22, 1.0), seed=0):
+    """a broad crown of five lumps on a tapering trunk, about 380 triangles"""
+    import random
+    from _props.geometry import make_blob, make_taper_cyl
+    rnd = random.Random(seed + 11)
+    with _One(name):
+        make_taper_cyl(f"{name}_T", (x, y, h * 0.29 - 0.15), 0.05 + 0.028 * h, 0.06, h * 0.58 + 0.3, (0.36, 0.29, 0.22, 1.0), segments=7)
+        for i in range(5):
+            a = i * 2.399 + seed
+            q = 0.0 if i == 0 else r * 0.52
+            k = rnd.uniform(0.84, 1.16)
+            make_blob(f"{name}_C{i}", (x + math.cos(a) * q, y + math.sin(a) * q, h * (0.80 if i == 0 else 0.60 + 0.05 * i)),
+                      r * rnd.uniform(0.56, 0.72), (col[0] * k, col[1] * k, col[2] * k, 1.0), noise=0.20, seed=seed * 7 + i, squash=0.82)
+
+
+def _live_oak(name, x, y, h, r, seed=0):
+    """a Texas live oak: a short thick trunk that forks low, and a dark crown much wider than it is tall"""
+    import random
+    from _props.geometry import make_blob, make_taper_cyl
+    from _props.stage_kit import rod
+    rnd = random.Random(seed + 31)
+    bark = (0.33, 0.29, 0.25, 1.0)
+    with _One(name):
+        make_taper_cyl(f"{name}_T", (x, y, h * 0.17 - 0.10), 0.09 + 0.035 * h, 0.05 + 0.030 * h, h * 0.34 + 0.2, bark, segments=8)
+        for i in range(4):
+            a = seed + i * math.tau / 4 + rnd.uniform(-0.3, 0.3)
+            rod(f"{name}_L{i}", (x, y, h * 0.30), (x + math.cos(a) * r * 0.52, y + math.sin(a) * r * 0.52, h * 0.60), 0.045 * h * 0.5, bark, 6)
+            k = rnd.uniform(0.84, 1.14)
+            make_blob(f"{name}_Crown_{i}", (x + math.cos(a) * r * 0.50, y + math.sin(a) * r * 0.50, h * rnd.uniform(0.62, 0.70)),
+                      r * rnd.uniform(0.50, 0.60), (0.25 * k, 0.34 * k, 0.19 * k, 1.0), noise=0.20, seed=seed * 5 + i, squash=0.66)
+        make_blob(f"{name}_Crown_M", (x, y, h * 0.76), r * 0.66, (0.28, 0.37, 0.21, 1.0), noise=0.18, seed=seed * 5 + 9, squash=0.60)
+
+
+def _myrtle(name, x, y, h, r, seed=0):
+    """a crepe myrtle in June: pale stems leaning out of one foot, a vase of leaves, its flowers at the tips"""
+    from _props.geometry import make_blob
+    from _props.stage_kit import rod
+    leaf, bloom, bark = (0.33, 0.45, 0.25), (0.80, 0.42, 0.52), (0.62, 0.52, 0.42, 1.0)
+    with _One(name):
+        for i in range(4):
+            a = seed + i * math.tau / 4
+            ex, ey = x + math.cos(a) * r * 0.50, y + math.sin(a) * r * 0.50
+            rod(f"{name}_S{i}", (x + math.cos(a) * 0.07, y + math.sin(a) * 0.07, -0.10), (ex, ey, h * 0.62), 0.05, bark, 6)
+            k = 0.88 + 0.08 * (i % 3)
+            make_blob(f"{name}_Crown_{i}", (ex, ey, h * 0.68), r * 0.58, (leaf[0] * k, leaf[1] * k, leaf[2] * k, 1.0), noise=0.20, seed=seed * 5 + i, squash=0.86)
+            for j in range(2):
+                b = a + 0.45 * (2 * j - 1)
+                q = 0.92 + 0.10 * ((i + j) % 2)
+                make_blob(f"{name}_Crown_B{i}{j}", (x + math.cos(b) * r * 0.66, y + math.sin(b) * r * 0.66, h * (0.82 + 0.05 * j)), r * 0.30, (bloom[0] * q, bloom[1] * q, bloom[2] * q, 1.0), noise=0.22, seed=seed * 9 + i * 2 + j)
+        make_blob(f"{name}_Crown_M", (x, y, h * 0.80), r * 0.58, (*leaf, 1.0), noise=0.18, seed=seed + 77, squash=0.9)
+        make_blob(f"{name}_Crown_T", (x + 0.1, y, h * 0.93), r * 0.34, (*bloom, 1.0), noise=0.22, seed=seed + 78)
+
+
+def build_transom():
+    """The strip between the door's frame (2.14) and the wall over it (2.40)
+    was open to the sky: glazed."""
+    make_box("Door_Transom_Glass", (0.0, 0.0, 2.27), (3.10, 0.02, 0.26), COL_GLASS_WARM)
+
+
+def build_clerk_side():
+    """THE CLERK'S SIDE OF THE COUNTER. The counter was a solid metre-thick
+    block; its front 56 cm stay (Counter_Front) and behind them it is a
+    counter now: end panels flush with the old block's, a kick, five
+    partitions, drawers under the register ("She gets her wallet from the
+    small drawer under the counter", ch15 n231), two open bays with the bags,
+    the till rolls, the rag and the spray, two cupboards."""
+    from _props.stage_kit import bx
+    lam, dark, inn = COL_COUNTER_FORMICA, COL_COUNTER_DARK, (0.52, 0.44, 0.30, 1.0)
+    x0, x1, y0, y1 = 5.06, 5.50, 2.30, 6.70
+    with _One("Counter_Back"):
+        bx("cb_s", x0, x1, y0, y0 + 0.03, 0.0, 1.0, lam)
+        bx("cb_n", x0, x1, y1 - 0.03, y1, 0.0, 1.0, lam)
+        bx("cb_kick", x0, x1 - 0.05, y0 + 0.03, y1 - 0.03, 0.0, 0.10, dark)
+        bx("cb_floor", x0, x1 - 0.01, y0 + 0.03, y1 - 0.03, 0.10, 0.12, inn)
+        bx("cb_sub", x0, x1, y0 + 0.03, y1 - 0.03, 0.985, 1.012, dark)       # up against the top's underside
+        n, w = 6, (y1 - y0 - 0.06) / 6.0
+        ys = [y0 + 0.03 + k * w for k in range(n + 1)]
+        for k in range(1, n):
+            bx(f"cb_part_{k}", x0, x1 - 0.01, ys[k] - 0.01, ys[k] + 0.01, 0.12, 0.985, inn)
+        # bays 0 and 1, under the register: drawers with cup pulls
+        for k in (0, 1):
+            for d, (z0, z1) in enumerate(((0.13, 0.46), (0.48, 0.74), (0.76, 0.97))):
+                a, b = ys[k] + 0.02, ys[k + 1] - 0.02
+                bx(f"cb_drawer_{k}_{d}", x1 - 0.40, x1 + 0.005, a, b, z0, z1, lam)
+                bx(f"cb_pull_{k}_{d}", x1 + 0.005, x1 + 0.028, (a + b) / 2.0 - 0.07, (a + b) / 2.0 + 0.07, z1 - 0.075, z1 - 0.045, COL_METAL_STEEL)
+        # bays 2 and 3: open shelves
+        for k in (2, 3):
+            bx(f"cb_shelf_{k}", x0, x1 - 0.02, ys[k] + 0.01, ys[k + 1] - 0.01, 0.53, 0.55, inn)
+        for i in range(5):       # flat paper bags in a pile, each a little off
+            bx(f"cb_bags_{i}", x0 + 0.08, x1 - 0.06 + (i % 2) * 0.01, ys[2] + 0.08 + (i % 3) * 0.008, ys[2] + 0.42 + (i % 3) * 0.008,
+               0.55 + i * 0.035, 0.583 + i * 0.035, (0.70, 0.54, 0.34, 1.0) if i % 2 else (0.74, 0.58, 0.38, 1.0))
+        for i in range(4):       # till rolls
+            make_cyl(f"cb_roll_{i}", (x1 - 0.12, ys[2] + 0.50 + (i % 2) * 0.09, 0.58 + (i // 2) * 0.062), 0.04, 0.06, COL_PAPER, segments=12)
+        for i, (dy, h, c) in enumerate(((0.10, 0.30, (0.30, 0.52, 0.66, 1.0)), (0.22, 0.26, (0.84, 0.80, 0.34, 1.0)), (0.33, 0.24, (0.86, 0.86, 0.82, 1.0)))):
+            make_cyl(f"cb_bottle_{i}", (x1 - 0.14, ys[3] + dy, 0.12 + h * 0.36), 0.045, h * 0.72, c, segments=10)
+            make_cyl(f"cb_neck_{i}", (x1 - 0.14, ys[3] + dy, 0.12 + h * 0.80), 0.018, h * 0.18, c, segments=8)
+            bx(f"cb_trigger_{i}", x1 - 0.19, x1 - 0.10, ys[3] + dy - 0.018, ys[3] + dy + 0.018, 0.12 + h * 0.88, 0.12 + h, COL_METAL_BLACK)
+        from _props.geometry import make_blob
+        make_blob("cb_rag", (x1 - 0.13, ys[3] + 0.30, 0.575), 0.10, (0.78, 0.76, 0.70, 1.0), noise=0.22, seed=4, squash=0.34)
+        for i in range(3):
+            bx(f"cb_carton_{i}", x0 + 0.06, x1 - 0.08, ys[3] + 0.44, ys[3] + 0.68, 0.55 + i * 0.09, 0.635 + i * 0.09, COL_BOX_KRAFT)
+        bx("cb_bin", x0 + 0.08, x1 - 0.05, ys[2] + 0.12, ys[2] + 0.56, 0.12, 0.46, (0.26, 0.30, 0.36, 1.0))
+        # bays 4 and 5: cupboard doors
+        for k in (4, 5):
+            a, b = ys[k] + 0.02, ys[k + 1] - 0.02
+            bx(f"cb_door_{k}", x1 - 0.02, x1 + 0.005, a, b, 0.13, 0.97, lam)
+            bx(f"cb_door_{k}_field", x1 + 0.005, x1 + 0.012, a + 0.07, b - 0.07, 0.21, 0.89, (0.68, 0.58, 0.37, 1.0))
+            bx(f"cb_door_{k}_pull", x1 + 0.005, x1 + 0.032, (b - 0.06) if k == 4 else (a + 0.04), (b - 0.04) if k == 4 else (a + 0.06), 0.60, 0.76, COL_METAL_STEEL)
+    # (draft 4) the hot case had a bare box for a back and a lid: its two
+    # sliding doors on the clerk's side and the vents over the lamps, all of
+    # it 12 mm of relief (painted angles 1, 7 and 9 see this box)
+    with _One("HotCase_Clerk_Doors"):
+        steel, rub = (0.74, 0.74, 0.72, 1.0), (0.20, 0.19, 0.18, 1.0)
+        for k, (a, b) in enumerate(((4.08, 4.41), (4.39, 4.72))):
+            x = 5.251 + 0.004 * k
+            bx(f"hc_door_{k}", x - 0.003, x + 0.006, a, b, 1.12, 1.60, steel)
+            bx(f"hc_door_{k}_field", x + 0.006, x + 0.008, a + 0.035, b - 0.035, 1.17, 1.55, (0.86, 0.78, 0.58, 1.0))
+            h0 = a + 0.05 if k == 0 else b - 0.05
+            bx(f"hc_door_{k}_grip", x + 0.006, x + 0.014, h0 - 0.012, h0 + 0.012, 1.28, 1.44, rub)
+        bx("hc_track_lo", 5.249, 5.262, 4.06, 4.74, 1.085, 1.115, rub)
+        bx("hc_track_hi", 5.249, 5.262, 4.06, 4.74, 1.605, 1.635, rub)
+        bx("hc_top_trim_a", 4.76, 4.79, 4.06, 4.74, 1.668, 1.680, steel)
+        bx("hc_top_trim_b", 5.21, 5.24, 4.06, 4.74, 1.668, 1.680, steel)
+        for k in range(7):
+            y = 4.16 + k * 0.08
+            bx(f"hc_vent_{k}", 4.88, 5.12, y - 0.018, y + 0.018, 1.668, 1.678, (0.34, 0.32, 0.28, 1.0))
+    # the wall across the lane, under the cigarette rack: a raceway with its
+    # outlets, and the register's flex down to it
+    with _One("Raceway_East"):
+        bx("rw", 5.872, 5.90, 2.60, 6.50, 0.30, 0.36, (0.86, 0.84, 0.78, 1.0))
+        for i, y in enumerate((3.10, 4.40, 5.20, 6.20)):
+            bx(f"rw_o{i}", 5.862, 5.872, y - 0.05, y + 0.05, 0.305, 0.355, (0.74, 0.72, 0.66, 1.0))
+
+
+def build_southeast_corner():
+    """Behind the ATM: a bare red pier and 80 cm of floor nobody dressed.
+    The store's board of cards and flyers (no lettering: ruled lines), three
+    milk crates and the folded steps, the skirting the front wall never had."""
+    from _props.stage_kit import bx
+    wood = (0.50, 0.37, 0.24, 1.0)
+    with _One("CorkBoard_South"):
+        bx("kb_cork", 4.98, 5.80, 0.100, 0.118, 1.28, 1.98, (0.70, 0.54, 0.36, 1.0))
+        for a in ((4.94, 5.84, 1.24, 1.28), (4.94, 5.84, 1.98, 2.02), (4.94, 4.98, 1.28, 1.98), (5.80, 5.84, 1.28, 1.98)):
+            bx(f"kb_f{a[0]:.2f}{a[2]:.2f}", a[0], a[1], 0.100, 0.130, a[2], a[3], wood)
+        cols = (COL_PAPER, (0.92, 0.80, 0.42, 1.0), (0.70, 0.82, 0.86, 1.0), COL_PAPER_AGED, (0.90, 0.66, 0.60, 1.0), COL_PAPER, (0.78, 0.86, 0.68, 1.0), COL_PAPER)
+        for i, (x, z, w, h) in enumerate(((5.03, 1.66, 0.20, 0.27), (5.27, 1.70, 0.17, 0.22), (5.49, 1.62, 0.25, 0.32), (5.04, 1.34, 0.22, 0.28),
+                                          (5.30, 1.47, 0.13, 0.17), (5.30, 1.33, 0.10, 0.06), (5.48, 1.33, 0.16, 0.24), (5.67, 1.36, 0.10, 0.15))):
+            bx(f"kb_p{i}", x, x + w, 0.118, 0.124, z, z + h, cols[i])
+            for r in range(max(1, int(h / 0.055)) - 1):
+                bx(f"kb_p{i}r{r}", x + 0.025, x + w - 0.025 - (r % 3) * 0.02, 0.124, 0.126, z + h - 0.055 - r * 0.05, z + h - 0.038 - r * 0.05, (0.40, 0.38, 0.36, 1.0))
+    for ci, (z, c) in enumerate(((0.0, (0.20, 0.34, 0.56, 1.0)), (0.275, (0.62, 0.20, 0.16, 1.0)), (0.55, (0.20, 0.34, 0.56, 1.0)))):
+        _milk_crate(f"MilkCrate_{ci}", 5.66, 0.36, z, c, open_top=ci == 2)
+    # the folded steps against the wall, between the crates and the window
+    with _One("FoldingSteps"):
+        from _props.geometry import make_rot_box
+        for sx in (4.98, 5.34):
+            make_rot_box(f"fs_leg_{sx}", (sx, 0.235, 0.62), (0.04, 0.03, 1.24), COL_METAL_STEEL, roll=0.10)
+            make_rot_box(f"fs_back_{sx}", (sx, 0.290, 0.54), (0.03, 0.03, 1.06), COL_METAL_STEEL, roll=0.10)
+        for k in range(3):
+            make_rot_box(f"fs_step_{k}", (5.16, 0.245 - k * 0.026 + 0.02, 0.28 + k * 0.30), (0.36, 0.06, 0.20), (0.30, 0.30, 0.32, 1.0), roll=0.10)
+        make_rot_box("fs_top", (5.16, 0.180, 1.20), (0.40, 0.05, 0.10), (0.72, 0.24, 0.18, 1.0), roll=0.10)
+    with _One("Wall_S_E_Base"):
+        bx("sb_e", 1.60, 5.90, 0.100, 0.112, 0.0, 0.16, COL_WALL_BASEBOARD)
+
+
+def _milk_crate(name, x, y, z, col, open_top=True):
+    """a 33 cm crate: corner posts, three bands a side, a grid floor, hand holes"""
+    from _props.stage_kit import bx
+    s, h, t = 0.165, 0.27, 0.018
+    with _One(name):
+        bx(f"{name}f", x - s, x + s, y - s, y + s, z, z + 0.02, col)
+        for a, b in ((0.0, 0.07), (0.10, 0.15), (0.225, h)):
+            for sg in (-1, 1):
+                bx(f"{name}x{a}{sg}", x - s, x + s, y + sg * s - (t if sg > 0 else 0), y + sg * s + (0 if sg > 0 else t), z + a, z + b, col)
+                bx(f"{name}y{a}{sg}", x + sg * s - (t if sg > 0 else 0), x + sg * s + (0 if sg > 0 else t), y - s, y + s, z + a, z + b, col)
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                bx(f"{name}p{sx}{sy}", x + sx * (s - 0.02) - 0.02, x + sx * (s - 0.02) + 0.02, y + sy * (s - 0.02) - 0.02, y + sy * (s - 0.02) + 0.02, z, z + h, col)
+        for k in (-1, 0, 1):
+            for sg in (-1, 1):
+                bx(f"{name}rx{k}{sg}", x + k * 0.08 - 0.012, x + k * 0.08 + 0.012, y + sg * (s - t / 2) - t / 2, y + sg * (s - t / 2) + t / 2, z, z + (h if k else 0.15), col)
+                bx(f"{name}ry{k}{sg}", x + sg * (s - t / 2) - t / 2, x + sg * (s - t / 2) + t / 2, y + k * 0.08 - 0.012, y + k * 0.08 + 0.012, z, z + (h if k else 0.15), col)
+        if not open_top:
+            bx(f"{name}lid", x - s + t, x + s - t, y - s + t, y + s - t, z + h - 0.05, z + h - 0.03, (0.30, 0.28, 0.26, 1.0))
+
+
+# the stock room's rectangle, inside its walls
+SR = (6.10, 10.00, 4.30, 9.00, 2.85)
+
+
+def build_stock_room():
+    """BEHIND THE BACK DOOR. The two doors in the east wall (BackDoor, the
+    office's) opened onto the outside of the building. The wall is cut behind
+    their leaves (build_shell) and there is a room: racks of cartons, soda
+    flats on a pallet, "Buzz buzzing in the stockroom" (ch2) on the ceiling,
+    and the end Jen does "yesterday's deposit paperwork" at (ch15). The
+    leaves are shut in every view, so no angle sees it; a view that strips
+    them (BackDoor, Office_Door, Office_Light_Pocket, StripCurtain) has a
+    room to look into. Draft N+1: its own preset and plan."""
+    from _props.stage_kit import bx, rod
+    x0, x1, y0, y1, h = SR
+    wall, cmu = (0.86, 0.83, 0.75, 1.0), COL_WALL_CREAM
+    with _One("StockRoom_Walls"):
+        bx("sr_e0", x1, x1 + 0.15, y0 - 0.15, 7.10, 0.0, 3.10, cmu)          # the delivery door's opening, y 7.10 .. 8.10
+        bx("sr_e1", x1, x1 + 0.15, 8.10, y1 + 0.15, 0.0, 3.10, cmu)
+        bx("sr_e2", x1, x1 + 0.15, 7.10, 8.10, 2.10, 3.10, cmu)
+        bx("sr_s", x0, x1, y0 - 0.15, y0, 0.0, 3.10, cmu)
+        bx("sr_n", x0, x1, y1, y1 + 0.15, 0.0, 3.10, cmu)
+        for k in range(5):       # block courses, low relief
+            z = 0.40 + k * 0.50
+            bx(f"sr_c{k}a", x0, x1, y1 - 0.006, y1, z, z + 0.02, (0.76, 0.73, 0.65, 1.0))
+            bx(f"sr_c{k}b", x0, x1, y0, y0 + 0.006, z, z + 0.02, (0.76, 0.73, 0.65, 1.0))
+    make_box("StockRoom_Floor_Slab", ((x0 + x1) / 2 - 0.05, (y0 + y1) / 2, -0.05), (x1 - x0 + 0.14, y1 - y0 + 0.04, 0.10), (0.56, 0.54, 0.50, 1.0))
+    make_box("StockRoom_Ceiling", ((x0 + x1) / 2, (y0 + y1) / 2, 2.970), (x1 - x0 + 0.04, y1 - y0 + 0.04, 0.24), (0.80, 0.78, 0.72, 1.0))
+    with _One("StockRoom_DeliveryDoor"):
+        bx("sd_door_leaf", x1 + 0.05, x1 + 0.10, 7.14, 8.06, 0.02, 2.07, (0.46, 0.48, 0.50, 1.0))
+        for a in ((7.10, 7.14, 0.0, 2.10), (8.06, 8.10, 0.0, 2.10), (7.14, 8.06, 2.07, 2.10)):
+            bx(f"sd_f{a[0]}{a[2]}", x1 - 0.01, x1 + 0.16, a[0], a[1], a[2], a[3], (0.34, 0.35, 0.37, 1.0))
+        bx("sd_door_bar", x1 - 0.01, x1 + 0.03, 7.22, 7.98, 0.98, 1.06, COL_METAL_STEEL)
+        for y in (7.24, 7.96):
+            bx(f"sd_door_bar_end{y}", x1 + 0.02, x1 + 0.055, y - 0.04, y + 0.04, 0.96, 1.08, COL_METAL_STEEL)
+        bx("sd_door_pull", x1 + 0.10, x1 + 0.15, 7.24, 7.27, 0.95, 1.20, COL_METAL_STEEL)
+        bx("sd_door_kick", x1 + 0.095, x1 + 0.106, 7.18, 8.02, 0.05, 0.30, COL_METAL_STEEL)
+    # racks: along the south wall and the east wall short of the door
+    with _One("StockRoom_Racking"):
+        for tag, (rx0, rx1, ry0, ry1) in (("s", (6.35, 9.25, 4.36, 4.86)), ("e", (9.48, 9.96, 4.95, 6.95))):
+            for lx in (rx0, rx1 - 0.05):
+                for ly in (ry0, ry1 - 0.05):
+                    bx(f"rk_{tag}{lx}{ly}", lx, lx + 0.05, ly, ly + 0.05, 0.0, 2.15, COL_METAL_STEEL)
+            for z in (0.16, 0.72, 1.28, 1.84):
+                bx(f"rk_{tag}d{z}", rx0, rx1, ry0, ry1, z, z + 0.035, (0.60, 0.61, 0.62, 1.0))
+    with _One("StockRoom_Cartons"):
+        import random
+        rnd = random.Random(5)
+        for z in (0.195, 0.755, 1.315, 1.875):
+            u = 6.42
+            while u < 8.85:
+                w = rnd.choice((0.30, 0.36, 0.42)); k = rnd.uniform(0.85, 1.12); hh = rnd.choice((0.24, 0.32, 0.40))
+                if rnd.random() < 0.86:
+                    bx(f"sc_s{z}{u:.2f}", u, u + w, 4.42 + rnd.uniform(0, 0.04), 4.80, z, z + hh, (COL_BOX_KRAFT[0] * k, COL_BOX_KRAFT[1] * k, COL_BOX_KRAFT[2] * k, 1.0))
+                    bx(f"sc_st{z}{u:.2f}", u + w / 2 - 0.03, u + w / 2 + 0.03, 4.80, 4.803, z, z + hh, (0.62, 0.48, 0.30, 1.0))
+                u += w + 0.04
+            v = 5.05
+            while v < 6.55:
+                w = rnd.choice((0.30, 0.36, 0.42)); k = rnd.uniform(0.85, 1.12); hh = rnd.choice((0.24, 0.32, 0.38))
+                bx(f"sc_e{z}{v:.2f}", 9.54, 9.90, v, v + w, z, z + hh, (COL_BOX_KRAFT[0] * k, COL_BOX_KRAFT[1] * k, COL_BOX_KRAFT[2] * k, 1.0))
+                v += w + 0.04
+        # a pallet of soda flats in shrink wrap
+        for i in range(5):
+            bx(f"sc_pal{i}", 7.30, 8.40, 5.70 + i * 0.21, 5.80 + i * 0.21, 0.09, 0.12, (0.60, 0.46, 0.30, 1.0))
+        for i in range(3):
+            bx(f"sc_run{i}", 7.30 + i * 0.505, 7.39 + i * 0.505, 5.70, 6.64, 0.0, 0.09, (0.54, 0.41, 0.27, 1.0))
+        for lv in range(4):
+            for i in range(3):
+                for j in range(2):
+                    if lv == 3 and (i + j) % 2: continue
+                    c = ((0.62, 0.20, 0.16, 1.0), (0.22, 0.34, 0.56, 1.0), (0.36, 0.52, 0.30, 1.0))[(lv + i) % 3]
+                    bx(f"sc_fl{lv}{i}{j}", 7.33 + i * 0.35, 7.66 + i * 0.35, 5.72 + j * 0.46, 6.15 + j * 0.46, 0.12 + lv * 0.135, 0.245 + lv * 0.135, c)
+    # (draft 4) it stood 20 cm behind the back door; against the west wall, south of both doors now
+    with _One("StockRoom_HandTruck"):
+        for y in (5.32, 5.62):
+            rod(f"ht_{y}", (6.42, y, 0.10), (6.14, y, 1.28), 0.018, (0.66, 0.18, 0.14, 1.0), 8)
+        for z, x in ((0.40, 6.349), (0.75, 6.266), (1.27, 6.142)):
+            rod(f"ht_c{z}", (x, 5.32, z), (x, 5.62, z), 0.016, (0.66, 0.18, 0.14, 1.0), 8)
+        bx("ht_toe", 6.40, 6.66, 5.28, 5.66, 0.02, 0.045, COL_METAL_STEEL)
+        bx("ht_heel", 6.38, 6.43, 5.28, 5.66, 0.02, 0.20, COL_METAL_STEEL)
+        rod("ht_axle", (6.33, 5.24, 0.12), (6.33, 5.70, 0.12), 0.016, COL_METAL_STEEL, 8)
+        for y in (5.24, 5.70):
+            make_cyl(f"ht_w{y}", (6.33, y, 0.12), 0.12, 0.05, COL_METAL_BLACK, segments=14, axis='Y')
+    # the office end
+    with _One("StockRoom_Desk"):
+        top = (0.52, 0.40, 0.28, 1.0)
+        bx("dk_top", 8.05, 9.55, 8.25, 8.96, 0.72, 0.76, top)
+        for a in (8.08, 9.12):
+            bx(f"dk_ped{a}", a, a + 0.40, 8.32, 8.94, 0.06, 0.72, (0.48, 0.37, 0.26, 1.0))
+            bx(f"dk_plinth{a}", a + 0.02, a + 0.38, 8.35, 8.92, 0.0, 0.06, (0.24, 0.19, 0.14, 1.0))
+            for d in range(3):
+                bx(f"dk_dr{a}{d}", a + 0.02, a + 0.38, 8.305, 8.32, 0.09 + d * 0.21, 0.28 + d * 0.21, top)
+                bx(f"dk_pl{a}{d}", a + 0.14, a + 0.26, 8.28, 8.305, 0.18 + d * 0.21, 0.205 + d * 0.21, COL_METAL_STEEL)
+        bx("dk_led", 8.62, 9.02, 8.42, 8.70, 0.76, 0.785, (0.24, 0.34, 0.28, 1.0))     # the ledger, open
+        bx("dk_ledp", 8.64, 9.00, 8.44, 8.68, 0.785, 0.797, COL_PAPER)
+        for i in range(4):
+            bx(f"dk_pap{i}", 8.12 + i * 0.012, 8.36 + i * 0.012, 8.48 - i * 0.01, 8.80 - i * 0.01, 0.76 + i * 0.012, 0.771 + i * 0.012, COL_PAPER)
+        bx("dk_add", 9.14, 9.36, 8.46, 8.76, 0.76, 0.82, (0.80, 0.78, 0.70, 1.0))       # the adding machine and its tape
+        bx("dk_addr", 9.16, 9.34, 8.72, 8.78, 0.82, 0.88, (0.70, 0.68, 0.60, 1.0))
+        make_cyl("dk_tape", (9.25, 8.80, 0.86), 0.035, 0.06, COL_PAPER, segments=10, axis='X')
+        from _props.geometry import make_soft_box
+        make_soft_box("dk_bag", (8.46, 8.52, 0.80), (0.28, 0.20, 0.07), (0.20, 0.32, 0.30, 1.0), yaw=0.4, round=0.4)   # the deposit bag
+        bx("dk_board", 8.10, 9.30, 8.97, 9.00, 1.20, 1.90, (0.70, 0.54, 0.36, 1.0))
+        for i in range(6):
+            bx(f"dk_bp{i}", 8.16 + i * 0.19, 8.30 + i * 0.19, 8.962, 8.97, 1.32 + (i % 2) * 0.20, 1.52 + (i % 2) * 0.24, (COL_PAPER, COL_PAPER_AGED, (0.92, 0.80, 0.42, 1.0))[i % 3])
+    with _One("StockRoom_Chair"):
+        make_cyl("oc_seat", (8.85, 7.90, 0.46), 0.23, 0.07, (0.24, 0.26, 0.30, 1.0), segments=14)
+        make_cyl("oc_post", (8.85, 7.90, 0.265), 0.03, 0.35, COL_METAL_BLACK, segments=8)
+        make_cyl("oc_hub", (8.85, 7.90, 0.12), 0.055, 0.07, COL_METAL_BLACK, segments=10)
+        for k in range(5):
+            a = k * math.tau / 5
+            rod(f"oc_leg_{k}", (8.85, 7.90, 0.12), (8.85 + math.cos(a) * 0.27, 7.90 + math.sin(a) * 0.27, 0.05), 0.02, COL_METAL_BLACK, 6)
+            make_cyl(f"oc_wheel_{k}", (8.85 + math.cos(a) * 0.27, 7.90 + math.sin(a) * 0.27, 0.03), 0.03, 0.05, COL_METAL_BLACK, segments=8)
+        rod("oc_bk", (8.85, 7.70, 0.44), (8.85, 7.62, 0.80), 0.022, COL_METAL_BLACK, 6)
+        make_box("oc_back", (8.85, 7.60, 0.86), (0.40, 0.06, 0.28), (0.24, 0.26, 0.30, 1.0))
+    with _One("StockRoom_Files"):
+        for i in range(4):
+            bx(f"fc_{i}", 7.36, 7.82, 8.36, 8.92, 0.04 + i * 0.33, 0.35 + i * 0.33, (0.50, 0.52, 0.50, 1.0))
+            bx(f"fc_h{i}", 7.52, 7.66, 8.335, 8.36, 0.24 + i * 0.33, 0.265 + i * 0.33, COL_METAL_STEEL)
+        bx("fc_b", 7.37, 7.81, 8.38, 8.92, 0.0, 1.34, (0.44, 0.46, 0.44, 1.0))
+        bx("sf_body", 6.50, 7.02, 8.42, 8.94, 0.0, 0.62, (0.26, 0.28, 0.30, 1.0))       # the safe
+        bx("sf_door", 6.55, 6.97, 8.39, 8.42, 0.06, 0.56, (0.32, 0.34, 0.36, 1.0))
+        make_cyl("sf_dial", (6.68, 8.375, 0.34), 0.045, 0.03, COL_METAL_STEEL, segments=14, axis='Y')
+        bx("sf_lever", 6.82, 6.90, 8.36, 8.39, 0.325, 0.355, COL_METAL_STEEL)
+    with _One("StockRoom_Buzz_Fixture"):
+        bx("bz_pan", 7.30, 8.70, 6.50, 6.72, 2.74, 2.85, (0.90, 0.90, 0.86, 1.0))
+        for y in (6.55, 6.67):
+            make_cyl(f"bz_{y}", (8.0, y, 2.725), 0.019, 1.30, (1.0, 0.98, 0.90, 1.0), segments=8, axis='X')
+
+
+# the strokes of KWIK STOP on a 1 x 1 em: (x0, z0, x1, z1)
+_GLYPHS = {
+    "K": (0.62, ((0.08, 0.0, 0.08, 1.0), (0.08, 0.42, 0.56, 1.0), (0.22, 0.56, 0.58, 0.0))),
+    "W": (0.90, ((0.04, 1.0, 0.22, 0.0), (0.22, 0.0, 0.45, 0.80), (0.45, 0.80, 0.68, 0.0), (0.68, 0.0, 0.86, 1.0))),
+    "I": (0.20, ((0.10, 0.0, 0.10, 1.0),)),
+    "S": (0.60, ((0.54, 0.92, 0.08, 0.92), (0.08, 0.92, 0.08, 0.52), (0.08, 0.52, 0.52, 0.52), (0.52, 0.52, 0.52, 0.08), (0.52, 0.08, 0.04, 0.08))),
+    "T": (0.60, ((0.0, 0.92, 0.60, 0.92), (0.30, 0.92, 0.30, 0.0))),
+    "O": (0.64, ((0.08, 0.08, 0.08, 0.92), (0.08, 0.92, 0.56, 0.92), (0.56, 0.92, 0.56, 0.08), (0.56, 0.08, 0.08, 0.08))),
+    "P": (0.60, ((0.08, 0.0, 0.08, 1.0), (0.08, 0.92, 0.52, 0.92), (0.52, 0.92, 0.52, 0.46), (0.52, 0.46, 0.08, 0.46))),
+    " ": (0.42, ()),
+}
+
+
+def _letters_south(name, text, x, y, z, em, col, depth=0.07):
+    """raised letters on a wall that faces south, read from the lot; x is the left end"""
+    from _props.geometry import make_rot_box
+    u = x
+    for i, ch in enumerate(text):
+        w, strokes = _GLYPHS[ch]
+        for k, (a, b, c, d) in enumerate(strokes):
+            L = math.hypot(c - a, d - b) * em + 0.15 * em
+            make_rot_box(f"{name}_{i}_{k}", (u + (a + c) / 2 * em, y - depth / 2, z + (b + d) / 2 * em), (L, depth, 0.16 * em), col,
+                         pitch=-math.atan2(d - b, c - a))
+        u += (w + 0.16) * em
+    return u - 0.16 * em
+
+
+def _letters_width(text, em):
+    return (sum(_GLYPHS[c][0] + 0.16 for c in text) - 0.16) * em
+
+
+def build_store_outside():
+    """THE STORE FROM OUTSIDE: it was an open-topped red box 3 m high with
+    void round it. The fascia over the walk with its sign (the KWIK STOP the
+    pole sign and the inside of the front wall already carry), a brick
+    wainscot and steel trim round the glass, parapet and coping, the flat
+    roof with "a unit on the roof that has been serviced exactly once in
+    seven years" (ch1), downspouts, the meter, wall lights, the yard behind
+    with the dumpster ("the low corner of the lot by the dumpster", ch4)."""
+    from _props.stage_kit import bx, rod
+    from _props.geometry import make_wedge, make_lathe
+    red, cream, steel = COL_BRAND_RED, COL_WALL_CREAM, COL_METAL_STEEL
+    coping, brick, navy = (0.72, 0.72, 0.70, 1.0), (0.52, 0.30, 0.24, 1.0), COL_BRAND_NAVY
+    XE = 10.15                                   # the stock room's outer east face
+    # ── the fascia, an overhang over the walk
+    with _One("Front_Fascia"):
+        bx("ff_box", -6.30, 6.30, -0.98, -0.10, 3.10, 4.10, (0.92, 0.89, 0.82, 1.0))
+        bx("ff_red", -6.32, 6.32, -1.00, -0.98, 3.22, 3.98, red)
+        bx("ff_line", -6.32, 6.32, -1.005, -0.98, 3.10, 3.18, navy)
+        bx("ff_cap", -6.36, 6.36, -1.04, -0.06, 4.10, 4.17, coping)
+        for i in range(-3, 4):                    # the panel joints
+            bx(f"ff_j{i}", i * 1.8 - 0.015, i * 1.8 + 0.015, -1.004, -0.99, 3.22, 3.98, (0.58, 0.13, 0.11, 1.0))
+        em = 0.52
+        W = _letters_width("KWIK STOP", em)
+        bx("ff_sign", -W / 2 - 0.35, W / 2 + 0.35, -1.05, -1.00, 3.26, 3.94, (0.96, 0.94, 0.86, 1.0))
+        _letters_south("ff_l", "KWIK STOP", -W / 2, -1.05, 3.34, em, red)
+        for i in range(5):                        # the soffit's downlights
+            make_cyl(f"ff_dl{i}", (-5.0 + i * 2.5, -0.55, 3.095), 0.10, 0.03, (0.96, 0.94, 0.86, 1.0), segments=12)
+    # ── the front wall's outer face: brick to the sills, steel round the glass
+    with _One("Front_Brick_Wainscot"):
+        # (kept low and away from the openings: seen from inside through the
+        # glass, its edge would stand in the painted angles)
+        for a, b in ((-6.10, -1.85), (1.85, 6.10)):
+            bx(f"fw_{a}", a, b, -0.135, -0.10, -0.02, 0.66, brick)
+            bx(f"fw_sill{a}", a, b, -0.145, -0.10, 0.66, 0.71, (0.66, 0.62, 0.54, 1.0))
+            for k in range(7):
+                z = 0.06 + k * 0.088
+                bx(f"fw_c{k}{a}", a, b, -0.139, -0.135, z, z + 0.014, (0.66, 0.58, 0.50, 1.0))
+    with _One("Front_Trim"):
+        for cx in (-3.50, 3.50):
+            for a in ((cx - 1.32, cx - 1.26, 0.80, 2.37), (cx + 1.26, cx + 1.32, 0.80, 2.37), (cx - 1.32, cx + 1.32, 2.31, 2.37)):
+                bx(f"ft_{cx}{a[0]}{a[2]}", a[0], a[1], -0.115, -0.10, a[2], a[3], steel)
+        for x in (-5.45, 5.45):                   # wall lights on the piers
+            bx(f"ft_wl{x}", x - 0.09, x + 0.09, -0.22, -0.10, 2.38, 2.62, COL_METAL_BLACK)
+            bx(f"ft_wg{x}", x - 0.07, x + 0.07, -0.20, -0.11, 2.36, 2.38, (0.98, 0.90, 0.68, 1.0))
+    # ── parapet and roof
+    with _One("Roof_Parapet"):
+        for a in ((-6.20, -6.00, -0.10, 9.20), (6.00, 6.20, -0.10, 4.35), (-6.20, XE, 9.00, 9.20), (XE - 0.20, XE, 4.15, 9.00), (6.00, XE, 4.15, 4.35)):
+            bx(f"rp_{a[0]}{a[2]}", a[0], a[1], a[2], a[3], 3.10, 3.75, cream)
+        for a in ((-6.24, -5.96, -0.06, 9.24), (5.96, 6.24, -0.06, 4.39), (-6.24, XE + 0.04, 8.96, 9.24), (XE - 0.24, XE + 0.04, 4.11, 8.96), (5.96, XE + 0.04, 4.11, 4.39)):
+            bx(f"rpc_{a[0]}{a[2]}", a[0], a[1], a[2], a[3], 3.75, 3.80, coping)
+    with _One("Roof_Membrane"):
+        bx("rm_a", -6.00, 6.00, -0.10, 9.00, 3.10, 3.14, (0.78, 0.76, 0.70, 1.0))
+        bx("rm_b", 6.00, XE - 0.20, 4.35, 9.00, 3.10, 3.14, (0.76, 0.74, 0.68, 1.0))
+        for i in range(-2, 3):
+            bx(f"rm_s{i}", i * 2.2 - 0.04, i * 2.2 + 0.04, -0.10, 9.00, 3.14, 3.146, (0.66, 0.64, 0.58, 1.0))
+    with _One("Roof_Unit_AC"):
+        ux, uy, met = -1.20, 5.60, (0.68, 0.67, 0.62, 1.0)
+        bx("ac_curb", ux - 1.20, ux + 1.20, uy - 0.80, uy + 0.80, 3.14, 3.40, (0.52, 0.52, 0.50, 1.0))
+        bx("ac_body", ux - 1.15, ux + 1.15, uy - 0.75, uy + 0.75, 3.40, 4.55, met)
+        bx("ac_top", ux - 1.19, ux + 1.19, uy - 0.79, uy + 0.79, 4.55, 4.62, (0.60, 0.59, 0.55, 1.0))
+        for i in range(12):                       # the coil's louvres, south and west
+            z = 3.50 + i * 0.08
+            bx(f"ac_l{i}", ux - 0.25, ux + 1.05, uy - 0.785, uy - 0.75, z, z + 0.035, (0.42, 0.42, 0.40, 1.0))
+            bx(f"ac_m{i}", ux - 1.185, ux - 1.15, uy - 0.55, uy + 0.55, z, z + 0.035, (0.42, 0.42, 0.40, 1.0))
+        bx("ac_panel", ux - 1.05, ux - 0.40, uy - 0.775, uy - 0.75, 3.50, 4.42, (0.74, 0.73, 0.68, 1.0))
+        bx("ac_rust", ux - 0.98, ux - 0.62, uy - 0.78, uy - 0.774, 3.46, 3.66, (0.50, 0.32, 0.20, 1.0))
+        for fx in (ux - 0.55, ux + 0.55):
+            make_lathe(f"ac_f{fx}", (fx, uy, 4.62), [(0.46, 0.0), (0.46, 0.14), (0.41, 0.14), (0.41, 0.02), (0.0, 0.02)], (0.40, 0.40, 0.38, 1.0), segments=16)
+            for k in range(3):
+                a = k * math.pi / 3
+                rod(f"ac_g{fx}{k}", (fx - math.cos(a) * 0.44, uy - math.sin(a) * 0.44, 4.76), (fx + math.cos(a) * 0.44, uy + math.sin(a) * 0.44, 4.76), 0.014, steel, 5)
+        rod("ac_line", (ux + 1.15, uy + 0.4, 3.55), (ux + 2.4, uy + 0.4, 3.24), 0.035, (0.70, 0.68, 0.62, 1.0), 8)
+        rod("ac_line2", (ux + 2.4, uy + 0.4, 3.24), (ux + 2.4, uy + 3.3, 3.24), 0.035, (0.70, 0.68, 0.62, 1.0), 8)
+    with _One("Roof_Vents"):
+        for x, y, hh in ((3.6, 7.8, 0.55), (4.1, 7.8, 0.40), (-4.6, 7.6, 0.45), (4.4, 2.2, 0.60)):
+            make_cyl(f"rv_{x}{y}", (x, y, 3.14 + hh / 2), 0.06, hh, (0.44, 0.44, 0.42, 1.0), segments=10)
+            make_cyl(f"rvb_{x}{y}", (x, y, 3.17), 0.14, 0.06, (0.36, 0.36, 0.34, 1.0), segments=10)
+        bx("rv_hatch", 7.2, 8.0, 5.2, 6.0, 3.14, 3.46, (0.62, 0.62, 0.58, 1.0))
+    # ── the sides and the back
+    with _One("Store_Side_Wall_Relief"):
+        rel = (0.84, 0.78, 0.66, 1.0)
+        for i in range(4):
+            y = 0.20 + i * 2.90
+            bx(f"sw_w{i}", -6.14, -6.10, y - 0.15, y + 0.15, -0.02, 3.10, rel)
+        for i in range(5):
+            x = -5.6 + i * 3.8
+            bx(f"sw_n{i}", x - 0.15, x + 0.15, 9.15 if x > 6 else 9.10, 9.19, -0.02, 3.10, rel)
+        bx("sw_w_baseboard", -6.13, -6.10, -0.10, 9.10, -0.02, 0.30, (0.60, 0.50, 0.40, 1.0))
+        bx("sw_e_baseboard", 6.10, 6.13, -0.10, 4.15, -0.02, 0.30, (0.60, 0.50, 0.40, 1.0))
+        bx("sw_n_baseboard", -6.10, 6.10, 9.10, 9.13, -0.02, 0.30, (0.60, 0.50, 0.40, 1.0))
+        bx("sw_wr", -6.125, -6.10, -0.10, 9.10, 2.62, 2.92, red)                       # the red band goes round
+        bx("sw_er", 6.10, 6.125, -0.10, 4.15, 2.62, 2.92, red)
+        bx("sw_ar", XE, XE + 0.025, 4.15, 9.15, 2.62, 2.92, red)
+        bx("sw_sr", 6.13, XE, 4.125, 4.15, 2.62, 2.92, red)
+        bx("sw_nr", -6.10, 6.10, 9.10, 9.125, 2.62, 2.92, red)
+        bx("sw_nr2", 6.10, XE, 9.15, 9.175, 2.62, 2.92, red)
+    with _One("Store_Downspouts"):
+        for x, y in ((-6.18, 2.0), (-6.18, 7.4)):
+            bx(f"ds_{y}", x - 0.05, x + 0.05, y - 0.05, y + 0.05, 0.10, 3.30, (0.80, 0.78, 0.72, 1.0))
+            bx(f"dsh_{y}", x - 0.10, x + 0.06, y - 0.12, y + 0.12, 3.22, 3.46, (0.80, 0.78, 0.72, 1.0))
+        for x in (-3.0, 3.0):
+            bx(f"dn_{x}", x - 0.05, x + 0.05, 9.13, 9.23, 0.10, 3.30, (0.80, 0.78, 0.72, 1.0))
+            bx(f"dnh_{x}", x - 0.12, x + 0.12, 9.12, 9.28, 3.22, 3.46, (0.80, 0.78, 0.72, 1.0))
+        bx("em_box", 6.10, 6.26, 2.60, 2.96, 1.20, 1.74, (0.58, 0.60, 0.60, 1.0))          # the meter and its riser
+        make_cyl("em_dial", (6.29, 2.78, 1.58), 0.10, 0.08, (0.70, 0.74, 0.76, 1.0), segments=14, axis='X')
+        rod("em_up", (6.17, 2.78, 1.74), (6.17, 2.78, 3.75), 0.03, steel, 8)
+        rod("em_dn", (6.17, 2.78, 0.0), (6.17, 2.78, 1.20), 0.03, steel, 8)
+        for a in ((XE, 7.60, 2.42), (0.0, None, 2.42)):
+            if a[1]:
+                bx("wl_e", a[0], a[0] + 0.13, a[1] - 0.12, a[1] + 0.12, 2.28, 2.54, COL_METAL_BLACK)
+            else:
+                bx("wl_n", a[0] - 0.12, a[0] + 0.12, 9.10, 9.24, 2.28, 2.54, COL_METAL_BLACK)
+    # ── the yard behind and the drive up the east side
+    make_box("Asphalt_Side", (10.05, 2.05, -0.04), (7.90, 4.10, 0.04), COL_ASPHALT)
+    make_box("Asphalt_Side_E", (12.10, 6.70, -0.04), (3.80, 5.20, 0.04), COL_ASPHALT)
+    make_box("Asphalt_Yard", (3.00, 13.20, -0.04), (22.0, 7.80, 0.04), COL_ASPHALT)
+    make_box("Walk_Back", (2.00, 9.75, -0.012), (16.3, 1.10, 0.05), (0.62, 0.60, 0.56, 1.0))
+    block = (0.62, 0.60, 0.55, 1.0)
+    with _One("Dumpster_Enclosure"):
+        bx("de_n", 10.70, 13.90, 16.60, 16.80, -0.02, 1.80, block)
+        bx("de_e", 13.70, 13.90, 14.20, 16.60, -0.02, 1.80, block)
+        bx("de_w", 10.70, 10.90, 14.20, 16.60, -0.02, 1.80, block)
+        for a in ((10.66, 13.94, 16.56, 16.84), (13.66, 13.94, 14.16, 16.56), (10.66, 10.94, 14.16, 16.56)):
+            bx(f"dec{a[0]}{a[2]}", a[0], a[1], a[2], a[3], 1.80, 1.86, (0.50, 0.48, 0.44, 1.0))
+        for k in range(8):
+            z = 0.18 + k * 0.20
+            bx(f"dei{k}", 10.90, 13.70, 16.594, 16.60, z, z + 0.014, (0.50, 0.48, 0.44, 1.0))
+            bx(f"dew{k}", 10.694, 10.70, 14.20, 16.80, z, z + 0.014, (0.50, 0.48, 0.44, 1.0))
+    with _One("Dumpster"):
+        from _props.geometry import make_prism, make_rot_box
+        gr = (0.20, 0.34, 0.26, 1.0)
+        make_prism("dp_body", (12.30, 15.55, 0.72), [(-0.80, -0.55), (0.72, -0.55), (0.86, 0.42), (0.86, 0.66), (-0.86, 0.36), (-0.86, 0.30)], 1.90, gr, axis="X")
+        for x in (11.33, 13.27):
+            bx(f"dp_fork{x}", x - 0.05, x + 0.05, 14.95, 16.05, 0.78, 0.96, (0.16, 0.27, 0.21, 1.0))
+        for i in range(5):
+            bx(f"dp_rib{i}", 11.50 + i * 0.40, 11.56 + i * 0.40, 14.64, 14.75, 0.22, 1.04, (0.16, 0.27, 0.21, 1.0))
+        for k, x in enumerate((11.82, 12.78)):
+            make_rot_box(f"dp_lid{k}", (x, 15.52, 1.245 + 0.0), (0.93, 1.74, 0.04), (0.10, 0.10, 0.11, 1.0), roll=0.173)
+        for x in (11.5, 13.1):
+            make_cyl(f"dp_w{x}", (x, 14.95, 0.08), 0.09, 0.08, COL_METAL_BLACK, segments=10, axis='X')
+    for i, (x, y, r, c) in enumerate(((11.30, 14.05, 0.30, COL_BAG_BLACK), (11.78, 13.92, 0.24, COL_BAG_BLACK))):
+        from _props.geometry import make_blob
+        make_blob(f"Yard_Bin_Bag_{i}", (x, y, r * 0.62), r, c, noise=0.22, seed=i + 2, rings=7, segments=11, squash=0.78)
+    with _One("Yard_Pallets"):
+        for lv in range(4):
+            z = lv * 0.11 - 0.02
+            for i in range(3):
+                bx(f"yp_r{lv}{i}", 7.0, 8.2, 10.55 + i * 0.44, 10.65 + i * 0.44, z, z + 0.09, (0.50, 0.40, 0.28, 1.0))
+            for i in range(6):
+                bx(f"yp_d{lv}{i}", 7.0 + i * 0.22, 7.12 + i * 0.22, 10.55, 11.53, z + 0.09, z + 0.11, (0.58, 0.46, 0.32, 1.0))
+    # the board fence on the lot's north line and its return
+    with _One("Yard_Fence"):
+        fc = (0.52, 0.42, 0.31, 1.0)
+        n = 27
+        for i in range(n * 7):
+            k = 0.88 + 0.06 * ((i * 5) % 5)
+            x = -13.0 + i / 7.0
+            bx(f"yf_b{i}", x + 0.006, x + 0.137, 17.30, 17.325, 0.0, 1.86 + 0.02 * ((i * 3) % 3), (fc[0] * k, fc[1] * k, fc[2] * k, 1.0), chamfer=0.0)
+        for i in range(12):
+            x = -13.0 + i * 27.0 / 11
+            bx(f"yf_p{i}", x - 0.05, x + 0.05, 17.325, 17.425, 0.0, 1.92, (0.42, 0.34, 0.25, 1.0), chamfer=0.0)
+        for z in (0.35, 1.45):
+            bx(f"yf_r{z}", -13.0, 14.0, 17.325, 17.375, z, z + 0.09, (0.42, 0.34, 0.25, 1.0), chamfer=0.0)
+    # the lot's curbs where no painted angle looks: the east line, the yard
+    with _One("Curb_Asphalt_Edge"):
+        cc = (0.66, 0.64, 0.58, 1.0)
+        bx("cl_e", 14.0, 14.16, -18.8, 17.2, -0.06, 0.12, cc)
+        bx("cl_w", -8.16, -8.0, 9.30, 17.2, -0.06, 0.12, cc)
+        bx("cl_n", -8.16, 14.16, 17.10, 17.26, -0.06, 0.12, cc)
+
+
+def _shopfront(name, x0, x1, y0, y1, h, front, col, trim, bays=3, awning=None, seed=0):
+    """a plain low commercial building with depth in its front and no
+    lettering: body, parapet cap, glass set back between piers, a door, an
+    awning, a unit on the roof. `front` is the y the street face is on
+    ('+Y' or '-Y')."""
+    from _props.stage_kit import bx
+    s = 1 if front == '+Y' else -1
+    yf = y1 if s > 0 else y0
+    Y = lambda a, b: (min(yf + s * a, yf + s * b), max(yf + s * a, yf + s * b))
+    with _One(f"{name}_Body"):
+        bx(f"{name}b", x0, x1, *sorted((yf - s * 0.45, y0 if s > 0 else y1)), -0.05, h, col, chamfer=0.0)
+        bx(f"{name}cap", x0 - 0.10, x1 + 0.10, y0 - 0.10, y1 + 0.10, h, h + 0.14, trim, chamfer=0.0)
+        bx(f"{name}lint", x0, x1, *Y(-0.45, 0.0), 2.75, h, col, chamfer=0.0)
+        w = (x1 - x0) / bays
+        for k in range(bays + 1):
+            x = x0 + k * w
+            a, b = max(x0, x - 0.28), min(x1, x + 0.28)
+            bx(f"{name}p{k}", a, b, *Y(-0.45, 0.0), -0.05, 2.75, col, chamfer=0.0)
+        for k in range(bays):
+            a, b = x0 + k * w + 0.28, x0 + (k + 1) * w - 0.28
+            bx(f"{name}s{k}", a, b, *Y(-0.45, -0.06), -0.05, 0.60, trim, chamfer=0.0)
+            bx(f"{name}g{k}", a, b, *Y(-0.45, -0.36), 0.60, 2.75, (0.24, 0.30, 0.34, 1.0), chamfer=0.0)
+            for m in range(1, 4):
+                x = a + (b - a) * m / 4
+                bx(f"{name}m{k}{m}", x - 0.03, x + 0.03, *Y(-0.38, -0.30), 0.60, 2.75, (0.70, 0.70, 0.68, 1.0), chamfer=0.0)
+            if k == bays // 2:
+                x = (a + b) / 2
+                bx(f"{name}d{k}", x - 0.52, x + 0.52, *Y(-0.40, -0.04), 0.0, 2.20, (0.34, 0.36, 0.38, 1.0), chamfer=0.0)
+                bx(f"{name}dg{k}", x - 0.40, x + 0.40, *Y(-0.06, -0.02), 0.30, 2.08, (0.20, 0.25, 0.29, 1.0), chamfer=0.0)
+        bx(f"{name}ac", x0 + (x1 - x0) * 0.62, x0 + (x1 - x0) * 0.62 + 1.9, (y0 + y1) / 2 - 0.7, (y0 + y1) / 2 + 0.7, h + 0.1, h + 1.1, (0.62, 0.62, 0.58, 1.0), chamfer=0.0)
+        if awning:
+            from _props.geometry import make_wedge
+            y = yf + s * 0.60
+            make_wedge(f"{name}aw", ((x0 + x1) / 2, y, 2.92), (x1 - x0 - 0.6, 1.2, 0.55), awning, high_end='-Y' if s > 0 else '+Y')
+
+
+def _office_across(name, x0, x1, y0, y1):
+    """THE OFFICE ACROSS LINDEN, a low brick professional building under a
+    gabled roof, its blinds down: what ch3 n30 needs past the van ("the lot
+    of a dentist's office that's closed on Tuesdays"). No lettering."""
+    from _props.stage_kit import bx
+    from _props.geometry import make_gable, make_blob
+    brick, trim = (0.60, 0.42, 0.34, 1.0), (0.90, 0.87, 0.80, 1.0)
+    h, cx = 3.0, (x0 + x1) / 2
+    with _One(f"{name}_Brick_Body"):
+        bx("oa_b", x0, x1, y0, y1, -0.05, h, brick, chamfer=0.0)
+        bx("oa_por", cx - 2.1, cx + 2.1, y1, y1 + 0.12, -0.05, h, (0.66, 0.48, 0.40, 1.0), chamfer=0.0)
+    with _One(f"{name}_Roof"):
+        make_gable("oa_r", (cx, (y0 + y1) / 2, h + 1.35), (x1 - x0 + 1.4, y1 - y0 + 1.4, 2.7), (0.38, 0.35, 0.32, 1.0), ridge_axis='X')
+        make_gable("oa_r2", (cx, y1 + 0.9, h + 0.95), (5.2, 5.4, 1.9), (0.38, 0.35, 0.32, 1.0), ridge_axis='Y')
+    with _One(f"{name}_Trim"):
+        bx("oa_f", x0 - 0.7, x1 + 0.7, y1 + 0.68, y1 + 0.76, h - 0.06, h + 0.16, trim, chamfer=0.0)
+        for x in (cx - 2.2, cx + 2.2):
+            bx(f"oa_c{x}", x - 0.16, x + 0.16, y1 + 2.9, y1 + 3.22, 0.0, h, trim, chamfer=0.0)
+        bx("oa_fp", cx - 2.6, cx + 2.6, y1 + 2.82, y1 + 3.30, h, h + 0.22, trim, chamfer=0.0)
+        bx("oa_dt", cx - 0.62, cx + 0.62, y1 + 0.12, y1 + 0.17, 0.0, 2.35, trim, chamfer=0.0)
+        bx("oa_d", cx - 0.50, cx + 0.50, y1 + 0.17, y1 + 0.21, 0.04, 2.20, (0.22, 0.30, 0.34, 1.0), chamfer=0.0)
+        n = int((x1 - x0) / 2.6)
+        for k in range(n):
+            x = x0 + (k + 0.5) * (x1 - x0) / n
+            if abs(x - cx) < 2.4:
+                continue
+            bx(f"oa_wt{k}", x - 0.72, x + 0.72, y1, y1 + 0.05, 0.85, 2.35, trim, chamfer=0.0)
+            for j in range(9):                    # the blinds, down
+                bx(f"oa_bl{k}{j}", x - 0.62, x + 0.62, y1 + 0.05, y1 + 0.07, 0.95 + j * 0.145, 1.07 + j * 0.145, (0.80, 0.79, 0.74, 1.0), chamfer=0.0)
+    make_box(f"{name}_Asphalt", (cx, y1 + 5.9, -0.035), (x1 - x0 + 6.0, 5.2, 0.05), (0.27, 0.27, 0.28, 1.0))
+    with _One(f"{name}_Line_Paint"):
+        for k in range(8):
+            bx(f"oa_ln{k}", cx - 9.8 + k * 2.8 - 0.05, cx - 9.8 + k * 2.8 + 0.05, y1 + 3.4, y1 + 7.4, -0.010, -0.004, (0.82, 0.80, 0.74, 1.0), chamfer=0.0)
+    with _One(f"{name}_Shrub_Row"):
+        for k in range(9):
+            x = x0 + 1.0 + k * (x1 - x0 - 2.0) / 8
+            if abs(x - cx) > 2.8:
+                make_blob(f"oa_s{k}", (x, y1 + 0.75, 0.40), 0.62, (0.26, 0.38, 0.22, 1.0), noise=0.16, seed=k, squash=0.72)
+
+
+def _rake_boards(prefix, cx, cy, front, w=11.0, d=8.0, h=2.9):
+    """make_ranch_house lays its gable trim LEVEL across the gable, so half of
+    each board stands in the open air beside the roof (draft 4: seen from the
+    yard). Taken off, and boards laid down the two slopes in its place."""
+    from _props.stage_kit import beam
+    try:
+        for o in [o for o in bpy.data.objects if o.name.startswith(f"{prefix}_Gable_Trim_")]:
+            bpy.data.objects.remove(o, do_unlink=True)
+    except Exception:                      # the audits' recorder has no scene
+        pass
+    z_e, rise, run = 0.12 + h, d * 0.28, d / 2.0 + 0.55
+    for u in (-(w / 2.0 + 0.45), w / 2.0 + 0.45):
+        for v in (-run, run):
+            P = (lambda q, z: (cx + u, cy + q, z)) if front[1] == "Y" else (lambda q, z: (cx + q, cy + u, z))
+            beam(f"{prefix}_Rake_{u:.1f}_{v:.1f}", P(v, z_e - 0.03), P(0.0, z_e + rise - 0.05), 0.05, 0.16, (0.90, 0.88, 0.82, 1.0))
+
+
+def build_town_past_the_lot():
+    """THE TOWN ROUND THE LOT (draft 3). Past the two streets there was a
+    flat field and a row of blocks. From the text: a planned community of
+    houses (Harmony Creek Estates), shop streets, the cedar scrub, "The
+    water tower stands at the south end of Gallatin ... sixty-two feet tall"
+    (ch0). Kept low and far where the painted angles look out (south and
+    south-west: tools/splat/plans/sam_kwik_stop.json, angles 4 and 6), full
+    where they do not."""
+    from _props.stage_kit import bx, rod
+    from _props.stage_kit_b import car
+    from _props.buildings import make_ranch_house
+    from _props.geometry import make_blob, make_lathe
+    concrete, road = (0.62, 0.60, 0.56, 1.0), (0.24, 0.24, 0.25, 1.0)
+    lawn, field = (0.42, 0.50, 0.27, 1.0), (0.50, 0.48, 0.32, 1.0)
+    # ── the ground and the streets go on past their old ends
+    with _One("Ground_Field_Far"):
+        bx("gf_s", -330, 330, -460, -160, -0.12, -0.08, field, chamfer=0.0)
+        bx("gf_n", -330, 330, 80, 300, -0.12, -0.08, field, chamfer=0.0)
+        bx("gf_w", -330, -150, -160, 80, -0.12, -0.08, field, chamfer=0.0)
+        bx("gf_e", 150, 330, -160, 80, -0.12, -0.08, field, chamfer=0.0)
+    with _One("Street_Far"):
+        bx("sf_e", 80, 200, -28.3, -20.3, -0.06, -0.01, road, chamfer=0.0)
+        bx("sf_w", -200, -80, -28.3, -20.3, -0.06, -0.01, road, chamfer=0.0)
+        bx("sf_n", -22.5, -14.5, 40, 170, -0.06, -0.01, road, chamfer=0.0)
+        bx("sf_s", -22.5, -14.5, -170, -80, -0.06, -0.01, road, chamfer=0.0)
+    with _One("Walk_Far_Side"):
+        bx("wf_s0", -14.5, 80, -29.8, -28.3, -0.06, -0.008, concrete, chamfer=0.0)
+        bx("wf_s1", -80, -22.5, -29.8, -28.3, -0.06, -0.008, concrete, chamfer=0.0)
+        bx("wf_nw", -80, -22.5, -20.3, -18.8, -0.06, -0.008, concrete, chamfer=0.0)
+        bx("wf_w", -24.0, -22.5, -18.8, 80, -0.06, -0.008, concrete, chamfer=0.0)
+        bx("wf_ws", -24.0, -22.5, -80, -29.8, -0.06, -0.008, concrete, chamfer=0.0)
+        bx("wf_es", -14.5, -13.0, -80, -29.8, -0.06, -0.008, concrete, chamfer=0.0)
+    with _One("Curb_Street"):
+        cc = (0.68, 0.66, 0.60, 1.0)
+        for a in ((-22.62, -22.5, -18.8, 80), (-14.5, -14.38, -10.0, 40)):
+            bx(f"cs_{a[0]}{a[2]}", *a, -0.06, 0.07, cc, chamfer=0.0)
+        for a in ((-14.3, 80, -28.42, -28.3), (15.0, 80, -20.3, -20.18)):
+            bx(f"cs_{a[0]}{a[2]}", *a, -0.06, 0.07, cc, chamfer=0.0)
+    with _One("Lawn_Verges"):
+        bx("ll_n", -13.0, 60, 17.5, 40, -0.08, -0.03, lawn, chamfer=0.0)
+        bx("ll_e", 14.2, 18.4, -18.8, 17.5, -0.08, -0.02, lawn, chamfer=0.0)
+        bx("ll_w", -66, -24.0, -18.8, 60, -0.08, -0.03, lawn, chamfer=0.0)
+        bx("ll_nw", -13.0, -8.2, 0.1, 17.5, -0.08, -0.03, lawn, chamfer=0.0)
+        bx("ll_nw2", -8.2, -6.2, 0.1, 9.2, -0.08, -0.03, lawn, chamfer=0.0)
+    # ── the houses: behind the fence to the north (their backs), and across
+    #    Gallatin to the west (their fronts)
+    walls = ((0.80, 0.74, 0.62, 1.0), (0.70, 0.72, 0.68, 1.0), (0.78, 0.68, 0.58, 1.0), (0.84, 0.80, 0.72, 1.0))
+    roofs = ((0.36, 0.33, 0.30, 1.0), (0.42, 0.34, 0.28, 1.0), (0.32, 0.34, 0.36, 1.0))
+    for k, (x, y, front) in enumerate(((-4.0, 28.0, "+Y"), (11.0, 28.6, "+Y"), (26.5, 28.0, "+Y"),
+                                       (-42.0, -8.0, "+X"), (-42.6, 6.5, "+X"), (-42.0, 21.5, "+X"), (-42.4, 37.0, "+X"))):
+        with _One(f"Town_House_{k}"):
+            make_ranch_house(f"th{k}", x, y, front, walls[k % 4], roofs[k % 3], garage=(k % 2 == 0), porch=(front == "+X"), shrubs=(front == "+X"), lit=(False, False, False))
+            _rake_boards(f"th{k}", x, y, front)
+    with _One("Town_Driveway_Slabs"):
+        for y in (-11.6, 17.9):
+            bx(f"td_{y}", -37.6, -24.0, y - 1.5, y + 1.5, -0.05, -0.02, concrete, chamfer=0.0)
+    # ── the east neighbour, past a planted strip
+    make_box("East_Shop_Asphalt", (30.4, -7.0, -0.045), (24.0, 23.6, 0.05), (0.26, 0.26, 0.27, 1.0))
+    _shopfront("East_Shop", 24.0, 40.0, -2.0, 8.0, 4.3, '-Y', (0.72, 0.64, 0.52, 1.0), (0.54, 0.46, 0.38, 1.0), bays=4, awning=(0.24, 0.36, 0.34, 1.0))
+    with _One("East_Shop_Line_Paint"):
+        for k in range(7):
+            bx(f"el_{k}", 23.0 + k * 2.8, 23.1 + k * 2.8, -9.0, -4.2, -0.020, -0.012, (0.82, 0.80, 0.74, 1.0), chamfer=0.0)
+    # ── across Linden
+    _office_across("South_Office", 12.0, 28.0, -51.0, -42.0)
+    make_box("South_Office_Lawn", (20.0, -46.0, -0.055), (40.0, 32.0, 0.03), lawn)
+    # ── parked cars, plain and shut
+    for k, (x, y, yaw, c) in enumerate(((27.2, -6.6, 0.0, (0.34, 0.38, 0.44, 1)), (35.6, -6.7, math.pi, (0.62, 0.60, 0.55, 1)), (17.4, -36.4, 0.0, (0.44, 0.22, 0.18, 1)))):
+        with _One(f"Town_Parked_Sedan_{k}"):
+            car(f"tp{k}", x, y, 0.0, yaw, c)
+    # ── trees
+    trees = ((16.3, -16.0, 6.5, 2.4), (16.5, -8.5, 7.2, 2.7), (16.2, -1.0, 6.0, 2.3), (16.4, 7.5, 7.6, 2.8), (16.6, 14.0, 6.6, 2.4),
+             (-10.6, 13.0, 7.0, 2.6), (-10.4, 5.6, 5.6, 2.0), (3.6, 21.0, 8.0, 3.0), (18.8, 22.0, 8.6, 3.2), (-10.0, 22.4, 7.6, 2.8), (33.5, 21.5, 7.8, 3.0),
+             (-31.6, -0.6, 6.2, 2.4), (-30.2, 13.8, 6.8, 2.6), (-31.8, 29.5, 6.4, 2.4), (-49.5, 0.0, 8.8, 3.3), (-50.0, 14.5, 9.4, 3.5), (-49.0, 30.0, 8.6, 3.2),
+             (44.0, -14.0, 7.4, 2.8), (45.0, 2.0, 8.4, 3.2), (32.5, -33.0, 7.0, 2.7), (36.0, -44.0, 8.4, 3.2))
+    for k, (x, y, h, r) in enumerate(trees):
+        c = (0.30 + 0.03 * (k % 3), 0.40 + 0.02 * (k % 4), 0.22, 1.0)
+        _tree3(f"Town_Tree_{k}", x, y, h, r, c, seed=k)
+    # ── street lamps on the two corners and down Linden
+    from _props.stage_kit_b import street_lamp
+    for k, (x, y, yaw) in enumerate(((-12.2, -19.4, -math.pi / 2), (22.0, -19.5, -math.pi / 2), (52.0, -19.5, -math.pi / 2), (4.0, -29.2, math.pi / 2), (38.0, -29.2, math.pi / 2),
+                                     (-23.3, 4.0, 0.0), (-23.3, 34.0, 0.0))):
+        if k == 0:
+            continue                               # the pole sign and the lot light stand on that corner
+        with _One(f"Street_Light_Post_{k}"):
+            street_lamp(f"sl{k}", x, y, 0.0, h=8.0, arm=1.9, yaw=yaw)
+
+
+def build_far_view():
+    """What the painted angles do see, far off: the Gas & Go with its glass,
+    pumps, cars and trees (ch15: "Sam can see his customers from the Kwik
+    Stop window"), the scrub as crowns instead of blocks on the same line,
+    the water tower down Gallatin, and scrub all the way round."""
+    from _props.stage_kit import bx, rod
+    from _props.stage_kit_b import car
+    from _props.geometry import make_blob, make_lathe, make_cyl as _cyl
+    white, teal = (0.86, 0.86, 0.84, 1.0), (0.20, 0.45, 0.48, 1.0)
+    make_box("GasGo_Asphalt", (-37.5, -38.8, -0.05), (27.0, 20.8, 0.05), (0.27, 0.27, 0.28, 1.0))
+    with _One("GasGo_Front"):
+        bx("gg_glass", -45.0, -31.0, -39.0, -38.96, 0.50, 3.00, (0.22, 0.29, 0.33, 1.0), chamfer=0.0)
+        for i in range(8):
+            x = -45.0 + i * 2.0
+            bx(f"gg_m{i}", x - 0.05, x + 0.05, -38.96, -38.88, 0.0, 3.05, (0.74, 0.75, 0.74, 1.0), chamfer=0.0)
+        bx("gg_h", -45.1, -30.9, -38.96, -38.86, 3.00, 3.12, (0.74, 0.75, 0.74, 1.0), chamfer=0.0)
+        bx("gg_s", -45.1, -30.9, -38.96, -38.84, 0.0, 0.50, (0.52, 0.52, 0.50, 1.0), chamfer=0.0)
+        bx("gg_cap", -46.15, -29.85, -49.15, -38.85, 4.50, 4.66, (0.70, 0.70, 0.68, 1.0), chamfer=0.0)
+        bx("gg_e", -30.0, -29.96, -49.0, -39.0, 3.35, 4.05, teal, chamfer=0.0)
+        bx("gg_ac", -41.0, -38.6, -45.0, -43.2, 4.6, 5.7, (0.62, 0.62, 0.58, 1.0), chamfer=0.0)
+    with _One("GasGo_Forecourt"):
+        for a in ((-42.0, -30.0, -36.52, -36.48), (-42.02, -41.98, -36.5, -30.5), (-30.02, -29.98, -36.5, -30.5)):
+            bx(f"gg_cb{a[0]}{a[2]}", *a, 4.55, 4.95, teal, chamfer=0.0)
+        for x in (-41.0, -31.0):
+            bx(f"gg_i{x}", x - 0.7, x + 0.7, -36.2, -30.8, -0.02, 0.15, (0.70, 0.68, 0.62, 1.0), chamfer=0.0)
+        for x, y in ((-41.0, -33.5), (-31.0, -33.5)):
+            bx(f"gg_p{x}", x - 0.30, x + 0.30, y - 0.45, y + 0.45, 0.15, 1.95, white, chamfer=0.0)
+            bx(f"gg_ps{x}", x - 0.32, x + 0.32, y - 0.30, y + 0.30, 1.10, 1.65, (0.16, 0.18, 0.20, 1.0), chamfer=0.0)
+            bx(f"gg_pt{x}", x - 0.32, x + 0.32, y - 0.47, y + 0.47, 1.95, 2.25, teal, chamfer=0.0)
+    for k, (x, y, yaw, c) in enumerate(((-33.4, -33.2, 0.0, (0.66, 0.66, 0.64, 1)), (-43.6, -34.0, math.pi, (0.24, 0.30, 0.42, 1)), (-28.0, -45.6, math.pi / 2, (0.52, 0.24, 0.20, 1)))):
+        with _One(f"GasGo_Customer_Sedan_{k}"):
+            car(f"gc{k}", x, y, 0.0, yaw, c)
+    # its trees (draft 4: three palms stood here; Andy, 2026-12-24: no palms in
+    # Texas, the text's trees are live oaks and crepe myrtles)
+    _myrtle("GasGo_Myrtle_Tree_0", -26.4, -31.4, 4.6, 1.7, seed=2)
+    _live_oak("GasGo_Oak_Tree_0", -49.8, -32.4, 6.2, 3.3, seed=1)
+    _live_oak("GasGo_Oak_Tree_1", -25.6, -50.4, 6.8, 3.7, seed=4)
+    # the tower, sixty-two feet: a tank on six legs, its riser, its catwalk
+    tx, ty, H = -36.0, -190.0, 18.9
+    with _One("Water_Tower"):
+        tank = (0.80, 0.83, 0.82, 1.0)
+        make_lathe("wt_tank", (tx, ty, 0.0), [(0.0, H - 6.6), (2.4, H - 6.3), (4.0, H - 5.2), (4.3, H - 4.4), (4.3, H - 1.8), (3.2, H - 0.7), (0.5, H - 0.05), (0.0, H)], tank, segments=18)
+        make_lathe("wt_walk", (tx, ty, 0.0), [(4.3, H - 4.7), (5.0, H - 4.7), (5.0, H - 3.8), (4.93, H - 3.8), (4.93, H - 4.6), (4.3, H - 4.6)], (0.62, 0.64, 0.63, 1.0), segments=18, loop=True)
+        _cyl("wt_riser", (tx, ty, (H - 6.4) / 2), 0.55, H - 6.4, tank, segments=10)
+        for k in range(6):
+            a = k * math.tau / 6
+            rod(f"wt_leg_{k}", (tx + math.cos(a) * 5.4, ty + math.sin(a) * 5.4, -0.1), (tx + math.cos(a) * 4.1, ty + math.sin(a) * 4.1, H - 4.9), 0.24, tank, 8)
+            b = (k + 1) * math.tau / 6
+            for z, r in ((5.0, 4.92), (9.6, 4.46)):
+                rod(f"wt_b{k}{z}", (tx + math.cos(a) * r, ty + math.sin(a) * r, z), (tx + math.cos(b) * r, ty + math.sin(b) * r, z), 0.10, tank, 6)
+    # the scrub: crowns on the old blocks' line and as tall, then on round
+    import random
+    rnd = random.Random(12)
+
+    def scrub(name, x, y, along, w, h, d=5.0):
+        with _One(name):
+            n = 6
+            for i in range(n):
+                u = (i + 0.5) / n * w - w / 2
+                hh = h * rnd.uniform(0.80, 1.06)
+                r = w / n * 0.78
+                k = rnd.uniform(0.84, 1.18)
+                off = rnd.uniform(-0.8, 0.8)
+                px, py = (x + u, y + off) if along == 'X' else (x + off, y + u)
+                make_blob(f"{name}{i}", (px, py, hh * 0.46), r, (0.20 * k, 0.27 * k, 0.18 * k, 1.0), noise=0.18, seed=i + int(abs(x) + abs(y)), rings=6, segments=9, squash=hh * 0.54 / r)
+            sx, sy = (w, d * 0.6) if along == 'X' else (d * 0.6, w)
+            bx(f"{name}low", x - sx / 2, x + sx / 2, y - sy / 2, y + sy / 2, -0.1, h * 0.42, (0.17, 0.23, 0.15, 1.0), chamfer=0.0)
+
     for ti in range(16):
-        tx = -150.0 + ti * 20.0
-        th = 6.0 + (ti * 37 % 5) * 1.1
-        make_box(f"Scrub_Treeline_{ti}", (tx, -96.0 - (ti % 3) * 4.0, th / 2.0 - 0.08),
-                 (19.0, 6.0, th), (0.20, 0.27, 0.18, 1.0))
+        x, w = -150.0 + ti * 20.0, 20.5
+        if ti == 6: x, w = -32.4, 15.0             # Gallatin goes through between these two,
+        if ti == 7: x, w = -6.2, 13.0              # and the tower stands at its end
+        scrub(f"Scrub_Treeline_{ti}", x, -96.0 - (ti % 3) * 4.0, 'X', w, 6.0 + (ti * 37 % 5) * 1.1)
+    for k in range(4):
+        scrub(f"Scrub_Far_South_{k}", -84.0 + k * 34.0, -214.0 - (k % 2) * 4.0, 'X', 35.0, 9.0 + (k * 29 % 5) * 0.8)
+    for k in range(9):
+        scrub(f"Scrub_North_{k}", -128.0 + k * 32.0, 74.0 + (k % 3) * 3.0, 'X', 33.0, 8.0 + (k * 23 % 5) * 0.9)
+    for k in range(6):
+        scrub(f"Scrub_West_{k}", -92.0 - (k % 3) * 3.0, -82.0 + k * 29.0, 'Y', 30.0, 8.2 + (k * 31 % 5) * 0.8)
+        scrub(f"Scrub_East_{k}", 108.0 + (k % 3) * 3.0, -82.0 + k * 29.0, 'Y', 30.0, 8.0 + (k * 29 % 5) * 0.9)
 
 
 def main():
@@ -3387,6 +4226,13 @@ def main():
     build_red_peugeot()
     build_reporter_sedan()
     build_window_table_2026_11()
+    build_transom()
+    build_clerk_side()
+    build_southeast_corner()
+    build_stock_room()
+    build_store_outside()
+    build_town_past_the_lot()
+    build_far_view()
     # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
     from _props import pack_props as PK
     if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):

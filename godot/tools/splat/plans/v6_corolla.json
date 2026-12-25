@@ -1,11 +1,473 @@
-{"title": "In Sam's Corolla, watching the Gas & Go", "order": 75, "preset": "vehicle_cab_corolla_night", "far": 48, "art": "assets/cg/sleeve_vol6_tanya_theme.jpg", "test": 4, "more": "The inside of a teenager's old Corolla parked at night in the Kwik Stop lot: worn cloth seats, a steering wheel, a dim dashboard, a rearview mirror, an apron on the passenger seat, and through the windshield a night street with dark trees and, small and far off, the glow of a lit gas station canopy. The painting is of another car: take its dark, its small warm lights and its hand.",
+{
+ "title": "In Sam's Corolla, watching the Gas & Go",
+ "order": 75,
+ "preset": "vehicle_cab_corolla_night",
+ "set": "vehicle_cab",
+ "stand": [
+  [
+   -14.37,
+   1.24,
+   -0.45
+  ],
+  [
+   -14.0,
+   1.24,
+   -0.1
+  ],
+  [
+   -14.0,
+   1.24,
+   0.42
+  ]
+ ],
+ "reach": 320,
+ "far": 320,
+ "art": "assets/cg/sleeve_vol6_tanya_theme.jpg",
+ "test": 4,
+ "more": "An old small sedan, a girl's Corolla, parked at night in the lot of the Kwik Stop with its engine off, seen from inside and from close round it. Late evening in June: a deep blue night with a bright moon behind the car, high in the south. Moonlight lies on the road, the roofs and the seats; inside, one weak warm dome lamp, the pale glow of a phone and the amber of a radio. Dark and quiet, but every thing can still be made out. The surfaces: worn blue-grey cloth, scuffed black and tan plastic, grey carpet, ribbed rubber mats, a pale old roof lining, thin silver-blue paint outside, dark asphalt with faded yellow lines. Through the windshield, to the north: wheel stops, a row of low shrubs, the sidewalk, a four-lane avenue with live oaks on its median, and across it a gas station, the only bright place in the street: cold white light under a flat navy canopy and behind the store's glass. Out of the left windows, to the west: empty stalls, a mown strip, a side street with signals, a dark office. Out of the right windows, to the east: another chain's two pumps under a red and cream canopy, and closed shops far along the avenue. Out of the back window, to the south: the lot, the red store with yellow light in its windows at one side, a board fence and the dark roofs of a street of houses with live oaks over them. The street lamps give small pools of orange light. No palm trees. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the car. Screens, signs and packages carry colour and shape but no readable words and no numbers. The painting is of another car, by a moonlit marsh: take its deep blue dark, its small warm lights and its hand, not its things.",
+ "once": [
+  {
+   "what": "black steering wheel",
+   "box": [
+    -14.593,
+    0.695,
+    -1.274,
+    -14.147,
+    1.105,
+    -0.819
+   ]
+  },
+  {
+   "what": "cluster of three round gauges behind the wheel",
+   "box": [
+    -14.582,
+    0.84,
+    -1.278,
+    -14.158,
+    1.019,
+    -1.18
+   ]
+  },
+  {
+   "what": "phone in a holder on the dash, its screen a chat of pale and blue bubbles",
+   "box": [
+    -13.887,
+    0.936,
+    -1.28,
+    -13.746,
+    1.146,
+    -1.137
+   ]
+  },
+  {
+   "what": "radio with an amber display, over three heater knobs",
+   "box": [
+    -14.161,
+    0.536,
+    -1.229,
+    -13.839,
+    0.939,
+    -1.078
+   ]
+  },
+  {
+   "what": "glove box",
+   "box": [
+    -13.8,
+    0.565,
+    -1.26,
+    -13.33,
+    0.79,
+    -1.12
+   ]
+  },
+  {
+   "what": "gear lever on a console with two cup holders",
+   "box": [
+    -14.143,
+    0.27,
+    -1.22,
+    -13.857,
+    0.712,
+    -0.018
+   ]
+  },
+  {
+   "what": "rearview mirror",
+   "box": [
+    -14.15,
+    1.3,
+    -0.92,
+    -13.85,
+    1.47,
+    -0.75
+   ]
+  },
+  {
+   "what": "lit dome lamp in the roof",
+   "box": [
+    -14.12,
+    1.45,
+    -0.29,
+    -13.88,
+    1.53,
+    -0.11
+   ]
+  },
+  {
+   "what": "pair of sun visors, folded up",
+   "box": [
+    -14.57,
+    1.38,
+    -0.89,
+    -13.43,
+    1.52,
+    -0.67
+   ]
+  },
+  {
+   "what": "driver's seat",
+   "box": [
+    -14.689,
+    0.26,
+    -0.982,
+    -14.075,
+    1.296,
+    -0.044
+   ]
+  },
+  {
+   "what": "front passenger seat",
+   "box": [
+    -13.925,
+    0.26,
+    -0.982,
+    -13.311,
+    1.296,
+    -0.044
+   ]
+  },
+  {
+   "what": "red apron thrown on the passenger seat",
+   "box": [
+    -13.854,
+    0.413,
+    -0.994,
+    -13.314,
+    0.675,
+    -0.342
+   ]
+  },
+  {
+   "what": "small brown paper bag",
+   "box": [
+    -13.658,
+    0.548,
+    -0.578,
+    -13.428,
+    0.784,
+    -0.382
+   ]
+  },
+  {
+   "what": "back bench with three headrests",
+   "box": [
+    -14.795,
+    0.26,
+    -0.02,
+    -13.205,
+    1.201,
+    0.86
+   ]
+  },
+  {
+   "what": "shelf under the back window with two speakers",
+   "box": [
+    -14.76,
+    0.99,
+    0.74,
+    -13.24,
+    1.12,
+    1.33
+   ]
+  },
+  {
+   "what": "navy gas station store with lit glass, across the avenue",
+   "box": [
+    -19.25,
+    -0.27,
+    -55.25,
+    -6.75,
+    4.87,
+    -39.92
+   ]
+  },
+  {
+   "what": "flat navy canopy over four pump islands, across the avenue",
+   "box": [
+    -30.15,
+    -0.12,
+    -40.05,
+    -8.85,
+    4.84,
+    -30.95
+   ]
+  },
+  {
+   "what": "car wash with four windows, beside the navy store",
+   "box": [
+    -6.62,
+    -0.22,
+    -39.52,
+    8.72,
+    5.12,
+    -34.88
+   ]
+  },
+  {
+   "what": "tall navy price sign at the corner across the avenue",
+   "box": [
+    -32.4,
+    -0.1,
+    -25.5,
+    -29.6,
+    6.82,
+    -24.3
+   ]
+  },
+  {
+   "what": "red store with cream trim, the Kwik Stop",
+   "box": [
+    -7.94,
+    -0.27,
+    11.745,
+    4.85,
+    4.72,
+    22.75
+   ]
+  },
+  {
+   "what": "red and cream canopy over two pump islands",
+   "box": [
+    -8.62,
+    -0.12,
+    -4.42,
+    5.62,
+    5.22,
+    3.82
+   ]
+  },
+  {
+   "what": "red sign on two posts at the corner of the lot",
+   "box": [
+    -26.4,
+    -0.1,
+    -2.6,
+    -23.6,
+    7.4,
+    -1.4
+   ]
+  },
+  {
+   "what": "lamp post on a concrete foot in the lot",
+   "box": [
+    -20.0,
+    -0.1,
+    2.6,
+    -17.5,
+    7.1,
+    3.4
+   ]
+  },
+  {
+   "what": "two-storey office with dark windows, across the side street",
+   "box": [
+    -74.1,
+    -0.1,
+    0.2,
+    -54.5,
+    9.1,
+    14.8
+   ]
+  }
+ ],
  "angles": [
-  {"name": "between the seats, out the windshield", "at": [-14.0, 1.2, -0.42, -0.144, -0.0, 70]},
-  {"name": "the wheel, from the passenger side", "at": [-13.42, 1.22, -0.5, -0.208, 0.893, 70]},
-  {"name": "the passenger seat, from the wheel", "at": [-14.5, 1.22, -0.62, -0.33, -1.213, 70]},
-  {"name": "what she watches", "at": [-14.42, 1.25, -0.62, -0.024, -0.059, 62]},
-  {"name": "the driver's seat", "at": [-13.45, 1.22, -1.05, -0.278, 2.052, 70]},
-  {"name": "back over the seats", "at": [-14.0, 1.28, -1.15, -0.186, -3.142, 70]},
-  {"name": "from the back seat", "at": [-14.0, 1.22, 0.5, -0.087, 0.009, 68]},
-  {"name": "the mirror and the roof", "at": [-14.0, 1.0, -0.35, 0.255, -0.0, 70]}],
- "look": [[-14.0, 1.2, -0.42, -0.144, -0.0, 62], [-14.2, 1.22, -0.55, -0.157, -0.159, 62], [-14.4, 1.24, -0.62, -0.058, -0.125, 62], [-13.8, 1.2, -0.6, -0.165, 0.295, 62]]}
+  {
+   "name": "from the back seat, the car and what she watches",
+   "at": [
+    -13.72,
+    1.27,
+    0.36,
+    -0.13,
+    0.24,
+    72
+   ]
+  },
+  {
+   "name": "her place: over the wheel to the Gas & Go",
+   "at": [
+    -14.37,
+    1.24,
+    -0.38,
+    -0.1,
+    -0.1,
+    72
+   ]
+  },
+  {
+   "name": "over the car's roof: Gallatin and the Gas & Go",
+   "at": [
+    -14.0,
+    3.4,
+    -0.2,
+    -0.42,
+    0.0,
+    74
+   ]
+  },
+  {
+   "name": "the car from the empty stall behind it, the street beyond",
+   "at": [
+    -16.6,
+    2.2,
+    2.8,
+    -0.42,
+    -0.698,
+    74
+   ]
+  },
+  {
+   "name": "her lap, the wheel and the pedals",
+   "at": [
+    -14.42,
+    1.22,
+    -0.35,
+    -0.6,
+    0.0,
+    74
+   ]
+  },
+  {
+   "name": "the console and the passenger's side, from the back",
+   "at": [
+    -14.0,
+    1.22,
+    0.3,
+    -0.6,
+    -0.349,
+    74
+   ]
+  },
+  {
+   "name": "across the seats to the right rear door, from the wheel",
+   "at": [
+    -14.45,
+    1.27,
+    -0.8,
+    -0.62,
+    -2.3,
+    74
+   ]
+  },
+  {
+   "name": "back at her seat and the back bench, from the dash",
+   "at": [
+    -13.58,
+    1.12,
+    -1.0,
+    -0.12,
+    2.793,
+    74
+   ]
+  },
+  {
+   "name": "the passenger's door and the Kwik Stop's pumps",
+   "at": [
+    -14.2,
+    1.22,
+    -0.5,
+    -0.35,
+    -2.443,
+    74
+   ]
+  },
+  {
+   "name": "her side: the seat, both left doors",
+   "at": [
+    -14.0,
+    1.22,
+    0.0,
+    -0.6,
+    1.396,
+    74
+   ]
+  },
+  {
+   "name": "the car from the pumps' side, Fifth beyond",
+   "at": [
+    -11.4,
+    1.7,
+    -0.3,
+    -0.25,
+    1.745,
+    74
+   ]
+  },
+  {
+   "name": "over the roof: the lot, the back fence and Fifth",
+   "at": [
+    -14.0,
+    3.4,
+    -0.2,
+    -0.25,
+    2.094,
+    74
+   ]
+  },
+  {
+   "name": "over the roof: the Kwik Stop and its canopy",
+   "at": [
+    -14.0,
+    3.4,
+    -0.2,
+    -0.25,
+    -2.094,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   -13.72,
+   1.27,
+   0.36,
+   -0.13,
+   0.24,
+   66
+  ],
+  [
+   -13.9,
+   1.25,
+   0.1,
+   -0.12,
+   0.12,
+   64
+  ],
+  [
+   -14.37,
+   1.24,
+   -0.38,
+   -0.08,
+   -0.1,
+   60
+  ],
+  [
+   -14.0,
+   1.22,
+   -0.42,
+   -0.12,
+   -0.05,
+   64
+  ]
+ ]
+}

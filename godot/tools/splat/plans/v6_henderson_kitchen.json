@@ -1,12 +1,440 @@
-{"title": "The Hendersons' kitchen, night", "order": 80, "preset": "henderson_kitchen_night", "far": 26, "art": "assets/vn/plates/chapter_v6_ch20.jpg", "test": 4, "more": "The Henderson family's kitchen after ten at night: a wooden table and chairs under one hanging lamp, a sink under a dark window, a stove, a refrigerator with photographs, a door to the basement, a sideboard, a doorway to the front hall with its stair, the dishwasher running, warm lamp light over the table and blue night in the windows.",
+{
+ "title": "The Hendersons' kitchen, night",
+ "order": 80,
+ "preset": "henderson_kitchen_night",
+ "set": "henderson_kitchen",
+ "far": 145,
+ "reach": 145,
+ "art": "assets/vn/plates/chapter_v6_ch20.jpg",
+ "test": 4,
+ "more": "The Henderson family's kitchen in a planned Texas suburb, after ten at night in early June. One hanging lamp is lit low over the table and lays a warm round of light on it; a small ceiling light is dim; the corners are in soft shadow, but everything in them can still be made out. A plain, solid family kitchen, twenty years in use. The surfaces: warm cream plaster, rust-coloured vinyl floor in large squares, dark wood trim, medium brown cupboards, a butcher-block worktop, white enamel, stainless steel, dark turned wood. Out of the north window over the sink: the back yard at night, a board fence, a garden shed, a live oak, the neighbours' brick house with a lit pane. Out of the south window: the front lawn, a walk, the sidewalk, a quiet street under one street lamp, houses across it, live oaks, a deep blue night sky. Through the doorway in the west wall: the front hall with a coat rail and a stair going up, and beyond it the dining room with green walls and one small lit lamp. No palm trees. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people. Any label is blank. The painting is of another night at such a table, with two people and their photographs: take its lamp light, its dark blue and its hand, not its people and not its things.",
+ "stand": [
+  [
+   1.15,
+   1.6,
+   -1.15
+  ],
+  [
+   -1.55,
+   1.6,
+   -3.95
+  ],
+  [
+   -2.35,
+   1.6,
+   -1.6
+  ],
+  [
+   1.75,
+   1.6,
+   -3.75
+  ]
+ ],
+ "once": [
+  {
+   "what": "window over the sink, onto the back yard",
+   "box": [
+    -2.515,
+    0.995,
+    -5.48,
+    -0.735,
+    2.355,
+    -5.27
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "window onto the front lawn",
+   "box": [
+    0.555,
+    0.78,
+    -0.23,
+    2.345,
+    2.23,
+    0.19
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "round wall clock",
+   "box": [
+    -0.235,
+    1.865,
+    -5.44,
+    0.235,
+    2.335,
+    -5.349
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "wall calendar with a landscape picture and no lettering",
+   "box": [
+    -3.17,
+    1.33,
+    -3.52,
+    -3.114,
+    1.871,
+    -3.08
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "framed picture of a red barn in a field, over the sideboard",
+   "box": [
+    -1.635,
+    1.295,
+    -0.154,
+    -0.665,
+    1.925,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "small wooden rack of spice jars",
+   "box": [
+    2.98,
+    1.12,
+    -4.43,
+    3.17,
+    1.82,
+    -3.67
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "hanging lamp with a dark metal shade over the table",
+   "box": [
+    -0.2,
+    2.145,
+    -2.95,
+    0.2,
+    2.62,
+    -2.55
+   ]
+  },
+  {
+   "what": "wooden table with four chairs",
+   "box": [
+    -1.031,
+    -0.02,
+    -3.601,
+    1.031,
+    0.926,
+    -1.899
+   ]
+  },
+  {
+   "what": "chair pushed back by itself",
+   "box": [
+    1.039,
+    -0.02,
+    -1.861,
+    1.661,
+    0.926,
+    -1.239
+   ]
+  },
+  {
+   "what": "white refrigerator with small photographs and magnets on its door",
+   "box": [
+    2.311,
+    -0.02,
+    -3.37,
+    3.12,
+    2.01,
+    -2.63
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "closed brown door to the basement",
+   "box": [
+    2.778,
+    -0.02,
+    -2.12,
+    3.28,
+    2.18,
+    -1.08
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "white stove with a kettle, a white hood over it",
+   "box": [
+    1.225,
+    -0.02,
+    -5.42,
+    2.025,
+    1.86,
+    -4.648
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "steel double sink with a tap",
+   "box": [
+    -2.067,
+    0.708,
+    -5.398,
+    -1.183,
+    1.293,
+    -4.868
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "white dishwasher front",
+   "box": [
+    -1.04,
+    0.08,
+    -4.8,
+    -0.41,
+    0.92,
+    -4.699
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "dark microwave oven",
+   "box": [
+    -0.12,
+    0.919,
+    -5.31,
+    0.42,
+    1.255,
+    -4.864
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "black coffee maker",
+   "box": [
+    -2.753,
+    0.92,
+    -5.24,
+    -2.405,
+    1.44,
+    -4.86
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "dark sideboard with a few cookbooks and a bowl of fruit",
+   "box": [
+    -1.95,
+    0.06,
+    -0.62,
+    -0.35,
+    1.15,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "green plant in a clay pot on the floor",
+   "box": [
+    -0.202,
+    -0.02,
+    -0.903,
+    0.517,
+    0.603,
+    -0.181
+   ]
+  },
+  {
+   "what": "doorway into the front hall",
+   "box": [
+    -3.55,
+    0.0,
+    -2.18,
+    -3.05,
+    2.25,
+    -0.8
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "rail with two coats, in the hall",
+   "box": [
+    -5.571,
+    0.82,
+    -1.007,
+    -5.34,
+    1.685,
+    -0.13
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "small table lamp, lit, in the dining room",
+   "box": [
+    -9.971,
+    -0.02,
+    -2.928,
+    -9.32,
+    1.234,
+    -2.02
+   ]
+  },
+  {
+   "what": "brass chandelier, unlit, in the dining room",
+   "box": [
+    -8.102,
+    1.77,
+    -2.639,
+    -7.548,
+    2.62,
+    -2.061
+   ]
+  }
+ ],
  "angles": [
-  {"name": "over the table to the sink", "at": [1.0, 1.6, -0.95, -0.156, 0.437, 64]},
-  {"name": "the sink, where she stands", "at": [0.45, 1.5, -3.95, -0.189, 1.116, 62]},
-  {"name": "the refrigerator and the basement door", "at": [-1.7, 1.55, -1.6, -0.124, -1.361, 64]},
-  {"name": "to the hall doorway", "at": [1.6, 1.6, -3.9, -0.097, 1.971, 64]},
-  {"name": "the table, close", "at": [-1.45, 1.45, -3.7, -0.313, -2.159, 62]},
-  {"name": "low, across the floor", "at": [-2.4, 0.8, -1.3, -0.012, -0.942, 62]},
-  {"name": "the stove end", "at": [-1.5, 1.6, -4.1, -0.144, -1.425, 62]},
-  {"name": "back to the front window", "at": [0.9, 1.6, -4.2, -0.171, 2.867, 64]},
-  {"name": "high, down on the table", "at": [2.75, 2.3, -0.5, -0.41, 0.875, 66]}],
- "look": [[1.0, 1.6, -0.95, -0.156, 0.437, 56], [0.6, 1.6, -1.64, -0.192, 0.416, 56], [1.4, 1.62, -1.64, -0.178, 0.613, 56], [0.2, 1.58, -0.95, -0.16, 0.248, 56]]}
+  {
+   "name": "over the table to the sink, the clock and the hall",
+   "at": [
+    2.4,
+    1.6,
+    -0.62,
+    -0.09,
+    0.82,
+    68.0
+   ]
+  },
+  {
+   "name": "from the doorway corner to the stove and the refrigerator",
+   "at": [
+    -2.55,
+    1.6,
+    -0.75,
+    -0.1,
+    -0.95,
+    68.0
+   ]
+  },
+  {
+   "name": "from the stove corner over the table to the doorway",
+   "at": [
+    2.22,
+    2.072,
+    -4.406,
+    -0.414,
+    2.051,
+    72.0
+   ]
+  },
+  {
+   "name": "from the sink corner to the refrigerator and the front window",
+   "at": [
+    -2.65,
+    2.1,
+    -4.3,
+    -0.25,
+    -2.094,
+    70.0
+   ]
+  },
+  {
+   "name": "low, across to the front wall",
+   "at": [
+    -1.041,
+    1.202,
+    -4.284,
+    0.099,
+    -3.344,
+    72.0
+   ]
+  },
+  {
+   "name": "down past the table to the basement door",
+   "at": [
+    0.634,
+    1.966,
+    -1.149,
+    -0.55,
+    -1.101,
+    72.0
+   ]
+  },
+  {
+   "name": "low, along the cupboards to the stove",
+   "at": [
+    -2.65,
+    1.0,
+    -1.7,
+    0.12,
+    -0.524,
+    70.0
+   ]
+  },
+  {
+   "name": "through the doorway into the hall and the dining room",
+   "at": [
+    -2.65,
+    1.55,
+    -1.7,
+    0.12,
+    1.571,
+    70.0
+   ]
+  },
+  {
+   "name": "out of the window over the sink",
+   "at": [
+    -1.2,
+    1.55,
+    -4.3,
+    -0.12,
+    0.524,
+    70.0
+   ]
+  },
+  {
+   "name": "down through the front window to the lawn",
+   "at": [
+    1.256,
+    2.025,
+    -0.555,
+    -0.55,
+    -3.182,
+    72.0
+   ]
+  }
+ ],
+ "look": [
+  [
+   2.2,
+   1.58,
+   -0.8,
+   -0.05,
+   0.873,
+   60
+  ],
+  [
+   1.0,
+   1.6,
+   -0.95,
+   -0.156,
+   0.437,
+   56
+  ],
+  [
+   -1.4,
+   1.55,
+   -4.2,
+   -0.11,
+   -2.097,
+   56
+  ],
+  [
+   2.5,
+   1.6,
+   -3.9,
+   -0.081,
+   1.951,
+   58
+  ]
+ ],
+ "inside": true
+}

@@ -4760,6 +4760,12 @@ const CAMERA_PRESETS := {
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"vehicle_cab_corolla_night": {
+		# (2026-12-24) SAM'S OWN CAR AND STREET at night (SamCar_*, SamView_*: build_vehicle_cab.py, draft 9): the other vehicles
+		# of this set and their roadside turnout stay out of it
+		"strip": ["Corolla_", "Altima_", "JD_", "Truck_", "Cab_", "Dash_", "Gauge_", "Radio_", "Climate_", "Hazard_Button", "Phone", "Steering_",
+			"Ignition_", "Pedal_", "Floor_Mat_", "Glovebox_", "Seat_", "Seatbelt_", "Rear_Bench_", "Console", "Cupholder_", "Shifter_", "Sun_Visor_",
+			"Rearview_", "Dome_Light", "Cooler_", "Bed_Rope", "Wear_", "Ding", "Cord_1", "Socket_12V", "Key_Ring", "Freshener", "Gravel_", "Turnout_",
+			"Road_", "Mile_Marker", "Fence_", "Picnic_", "Trash_Barrel", "Sedan", "Scrub_", "FarTrees", "Ground_Far"],
 		"scene": "res://scenes/locales/vehicle_cab.tscn",
 		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
 		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin

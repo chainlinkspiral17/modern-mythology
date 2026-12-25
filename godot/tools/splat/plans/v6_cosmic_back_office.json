@@ -1,11 +1,537 @@
-{"title": "The back office of Cosmic Comics", "order": 78, "preset": "cosmic_comics_back_office", "far": 22, "art": "assets/cg/panel_vol6_rick_notebook.jpg", "test": 4, "more": "The back office of a comic book shop: a cluttered desk with a lamp, papers, comics and mugs, a corkboard, a small fireproof box under the desk, an overturned milk crate for a seat, long boxes of comics, a light table, filing cabinets, a mini-fridge, a calendar of cats from 2022, a one-way mirror onto the shop and a bolted door, lamp light on dark wood and deep shadow behind.",
+{
+ "title": "The back office of Cosmic Comics",
+ "order": 78,
+ "preset": "cosmic_comics_back_office",
+ "set": "cosmic_comics_interior",
+ "far": 60,
+ "art": "assets/cg/panel_vol6_rick_notebook.jpg",
+ "test": 4,
+ "more": "The back room of a comic book shop in a small Texas town, an L of office and storage, on a June day. It has no window to the outside: one bare bulb on a cord lights it at any hour, warm and yellow, with a small pool of desk-lamp light in the corner; the light falls off quickly and the far ends lie in soft brown dusk, dark but still easy to read. A working room nobody has ever decorated: crowded, tidy in its own way, patient. The surfaces: old plaster in one warm tan colour on every wall of both rooms, with a few hairline cracks (where a wall looks rosy or violet in the first image, that is only light from the shop), a grey boarded ceiling with a tin duct, brown vinyl squares worn pale where people walk, dark stained wood, grey enamelled steel, brown and white cardboard, bundles of new books in clear shrink-wrap with two pale bands round each, paper, cork. Through the open door in the south wall and the glass beside it: the comic shop, long and violet, its white tube lights on, daylight still in its front windows far away. Through the wide opening in the west wall: the storage, with a shut dark door at its far end. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people. Papers, labels, screens and covers carry lines, shapes and colours, no letters and no numbers. The painting is of a desk seen close at night: take its lamp light, its dark worn wood and its deep shadow, not its things.",
+ "stand": [
+  [
+   4.2,
+   1.6,
+   -17.8
+  ],
+  [
+   3.0,
+   1.6,
+   -19.0
+  ],
+  [
+   4.6,
+   1.6,
+   -20.0
+  ],
+  [
+   -0.6,
+   1.6,
+   -19.9
+  ]
+ ],
+ "reach": 60,
+ "once": [
+  {
+   "what": "bare bulb on a black cord with a pull chain, burning warm",
+   "box": [
+    3.522,
+    1.73,
+    -18.677,
+    3.69,
+    2.62,
+    -18.523
+   ]
+  },
+  {
+   "what": "dark wooden desk with a black screen, a keyboard, papers and a small black lamp that is on",
+   "box": [
+    2.33,
+    -0.02,
+    -21.105,
+    4.17,
+    1.22,
+    -20.11
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "wide cork board with seven pinned pages over the desk",
+   "box": [
+    2.84,
+    1.09,
+    -21.12,
+    4.36,
+    2.11,
+    -21.03
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "grey steel back door with a brass deadbolt and a slide bolt",
+   "box": [
+    4.22,
+    -0.02,
+    -21.31,
+    5.38,
+    2.18,
+    -20.969
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "calendar with one sitting orange cat on it",
+   "box": [
+    5.748,
+    1.3,
+    -19.0,
+    5.823,
+    1.964,
+    -18.56
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "two clipboards on nails",
+   "box": [
+    5.746,
+    1.28,
+    -19.795,
+    5.82,
+    1.7,
+    -19.225
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "tin duct boxed along the ceiling",
+   "box": [
+    5.28,
+    2.295,
+    -21.115,
+    5.815,
+    2.619,
+    -16.115
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "steel rack with longboxes and bundles, beside the little refrigerator",
+   "box": [
+    5.274,
+    -0.02,
+    -18.26,
+    5.81,
+    1.94,
+    -17.08
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "small white refrigerator with a black microwave on it",
+   "box": [
+    5.185,
+    -0.02,
+    -17.045,
+    5.815,
+    1.13,
+    -16.455
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "small black safe with a pile of papers on it",
+   "box": [
+    5.25,
+    -0.02,
+    -20.67,
+    5.79,
+    0.695,
+    -20.068
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "two short stacks of open and shut longboxes on the floor",
+   "box": [
+    5.162,
+    -0.02,
+    -19.113,
+    5.828,
+    0.75,
+    -18.397
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "two cartons with a bundle of new books on top and a pile of bundles before them",
+   "box": [
+    4.851,
+    -0.02,
+    -19.673,
+    5.78,
+    0.83,
+    -19.186
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "open brown panel door into the shop, with a slide bolt",
+   "box": [
+    3.942,
+    -0.0,
+    -17.04,
+    4.158,
+    2.05,
+    -16.114
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "inside window in a dark frame that looks into the shop",
+   "box": [
+    1.4,
+    1.18,
+    -16.19,
+    2.7,
+    2.22,
+    -16.035
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "grey electric box with a pipe going up",
+   "box": [
+    4.6,
+    1.16,
+    -16.245,
+    5.0,
+    2.62,
+    -16.11
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dark blue apron on a short hook rail",
+   "box": [
+    4.2,
+    0.95,
+    -16.239,
+    4.61,
+    1.72,
+    -16.11
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "two grey filing cabinets side by side, with a black coffee maker and a red tin on top",
+   "box": [
+    1.385,
+    -0.02,
+    -17.747,
+    2.075,
+    1.65,
+    -16.703
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "short shelf over the filing cabinets with one red plastic toy with a handle and a small keyboard",
+   "box": [
+    1.38,
+    1.432,
+    -17.463,
+    1.73,
+    1.696,
+    -16.77
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "plank shelf of coloured book spines",
+   "box": [
+    1.38,
+    1.495,
+    -19.26,
+    1.66,
+    2.02,
+    -17.98
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "drawing table with a white glass top and one inked page",
+   "box": [
+    1.395,
+    -0.02,
+    -19.05,
+    2.015,
+    0.854,
+    -18.19
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "red plastic milk crate, upside down, a seat",
+   "box": [
+    2.54,
+    -0.02,
+    -19.12,
+    2.94,
+    0.342,
+    -18.72
+   ]
+  },
+  {
+   "what": "black office chair on five wheels",
+   "box": [
+    2.925,
+    -0.018,
+    -20.072,
+    3.575,
+    1.09,
+    -19.425
+   ]
+  },
+  {
+   "what": "long steel racks of cardboard longboxes down one side of the storage",
+   "box": [
+    -3.27,
+    -0.02,
+    -21.1,
+    0.67,
+    2.194,
+    -20.454
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "two wooden pallets with cartons and bundles",
+   "box": [
+    -1.69,
+    -0.02,
+    -19.48,
+    0.82,
+    1.098,
+    -18.56
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "plank shelf of boxed supplies over the pallets",
+   "box": [
+    -1.52,
+    1.4,
+    -18.82,
+    0.87,
+    1.989,
+    -18.48
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "red hand truck leaning on the wall",
+   "box": [
+    -2.297,
+    -0.02,
+    -19.05,
+    -1.743,
+    1.306,
+    -18.59
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "shut dark panel door with a brass knob, at the end of the storage",
+   "box": [
+    -3.42,
+    -0.02,
+    -20.37,
+    -3.265,
+    2.17,
+    -19.23
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "broom beside the storage door",
+   "box": [
+    -3.386,
+    -0.02,
+    -20.61,
+    -3.105,
+    1.442,
+    -20.27
+   ],
+   "wall": "W"
+  }
+ ],
  "angles": [
-  {"name": "the desk and the lamp", "at": [4.4, 1.55, -18.4, -0.252, 0.562, 62]},
-  {"name": "from the door", "at": [4.45, 1.6, -17.3, -0.224, 0.753, 64]},
-  {"name": "the milk crate, close", "at": [2.65, 1.4, -18.4, -0.36, -0.483, 62]},
-  {"name": "the long boxes and the service door", "at": [2.75, 1.55, -19.0, -0.23, -1.265, 64]},
-  {"name": "the light table and the files", "at": [4.3, 1.55, -19.3, -0.171, 2.133, 64]},
-  {"name": "low, across the floor", "at": [4.45, 0.7, -17.6, -0.016, 0.575, 62]},
-  {"name": "back to the shop door", "at": [4.35, 1.6, -20.1, -0.139, 2.521, 58]},
-  {"name": "high, down on the room", "at": [5.45, 2.4, -17.7, -0.524, 0.919, 66]}],
- "look": [[4.4, 1.55, -18.4, -0.252, 0.562, 54], [4.0, 1.55, -19.09, -0.35, 0.579, 54], [4.8, 1.57, -19.09, -0.287, 0.856, 54], [3.71, 1.55, -18.0, -0.245, 0.273, 54]]}
+  {
+   "name": "from the shop door, the desk and the lamp",
+   "at": [
+    4.45,
+    1.62,
+    -17.35,
+    -0.17,
+    0.62,
+    70
+   ]
+  },
+  {
+   "name": "high, over the files to the desk",
+   "at": [
+    2.21,
+    2.1,
+    -17.26,
+    -0.2,
+    -0.69,
+    68
+   ]
+  },
+  {
+   "name": "the long boxes and the calendar",
+   "at": [
+    2.55,
+    1.6,
+    -18.75,
+    -0.16,
+    -1.45,
+    70
+   ]
+  },
+  {
+   "name": "over the desk to the storage",
+   "at": [
+    5.04,
+    1.73,
+    -19.48,
+    -0.36,
+    1.2,
+    68
+   ]
+  },
+  {
+   "name": "back to the shop door, the light table and the files",
+   "at": [
+    3.87,
+    1.76,
+    -20.52,
+    -0.36,
+    2.6,
+    68
+   ]
+  },
+  {
+   "name": "the bulb, the shelf and the storage door",
+   "at": [
+    4.98,
+    1.47,
+    -20.3,
+    0.24,
+    2.28,
+    68
+   ]
+  },
+  {
+   "name": "through the door and the mirror into the shop",
+   "at": [
+    4.13,
+    1.46,
+    -18.32,
+    -0.08,
+    2.41,
+    68
+   ]
+  },
+  {
+   "name": "the steel rack and the shop door",
+   "at": [
+    2.17,
+    1.52,
+    -20.49,
+    -0.08,
+    -2.46,
+    68
+   ]
+  },
+  {
+   "name": "down the storage",
+   "at": [
+    0.15,
+    1.89,
+    -19.41,
+    -0.2,
+    1.13,
+    68
+   ]
+  },
+  {
+   "name": "through the opening, the cartons on their pallets",
+   "at": [
+    1.22,
+    1.45,
+    -20.48,
+    -0.2,
+    2.13,
+    68
+   ]
+  },
+  {
+   "name": "from the storage back to the office",
+   "at": [
+    -2.71,
+    1.54,
+    -19.2,
+    0.08,
+    -1.2,
+    68
+   ]
+  },
+  {
+   "name": "down on the pallets and the storage floor",
+   "at": [
+    -2.78,
+    2.03,
+    -19.96,
+    -0.36,
+    -2.03,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   4.45,
+   1.62,
+   -17.35,
+   -0.17,
+   0.62,
+   60
+  ],
+  [
+   4.1,
+   1.58,
+   -17.75,
+   -0.16,
+   0.5,
+   60
+  ],
+  [
+   4.6,
+   1.6,
+   -17.75,
+   -0.16,
+   0.72,
+   60
+  ],
+  [
+   3.8,
+   1.56,
+   -17.95,
+   -0.16,
+   0.32,
+   60
+  ]
+ ],
+ "inside": true
+}

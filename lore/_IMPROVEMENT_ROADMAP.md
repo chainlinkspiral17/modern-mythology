@@ -26,8 +26,39 @@ window and door, nothing afloat, and no big blank face.
   on them read as floating. A line `# AUDIT: real kits` in the builder runs the real kit. About 60 builders still go without it;
   switching it on for all of them turns up old findings in about 30 sets.
 
-Draft 2 targets: the seven other places of these chapters (Graciela's kitchen by morning, Cosmic Comics and its office, the Kwik
-Stop, the Bindery, the Pit Stop's kitchen, the Corolla, the Hendersons' kitchen); read the first paintings of these four.
+Draft 2 targets: read the first paintings of these four.
+
+### The other eight (2026-12-24, late night)
+
+Graciela's kitchen by morning, Cosmic Comics and its office, the Kwik Stop (1), the Bindery, the Pit Stop's kitchen and the
+Corolla (2), the Hendersons' kitchen (3).
+
+| set | angles | near seen | far seen |
+|---|---|---|---|
+| Graciela's kitchen | 12 | 97.9 % | 89.7 % |
+| Cosmic Comics | 14 | 96.8 % | 85.0 % |
+| its office | 12 | 97.1 % | 100 % |
+| the Kwik Stop | 10 painted + 7 | 95.2 % | 55.8 % |
+| the Bindery | 14 | 96.5 % | 77.6 % |
+| the Pit Stop's kitchen | 14 | 97.1 % | 86.2 % |
+| the Corolla | 13 | 96.1 % | 94.8 % |
+| the Hendersons' kitchen | 10 | 98.8 % | 43.3 % |
+
+- **The Kwik Stop's ten painted angles stay first and stay right:** by the painting tool's own rule none of them moved by more
+  than 0.2 % of its picture (it sets one aside at 6 %). `painted_on` names the state they were painted from.
+- **Cosmic Comics:** its five wall posters were one striped bill five times over; now they are five different ones.
+- **The Pit Stop's kitchen** has its own building (`_k3` in the builder), seen by the three kitchen views only; the dining room,
+  the back booth and the lot keep theirs. The new dining room is better: moving the names from `OTHER_VIEWS` to `KITCHEN_VIEWS`
+  switches the others over, once their close-ups have been looked at.
+- **The Corolla** strips the other vehicles' parts (its `strip` in Background3D.gd) and has a night one can read outside.
+- `"outside": true` on an angle: it is taken from the drive or the back lot of a room, so the painter isn't told that it
+  stands inside.
+- **Perf gate:** a set over its cap as a whole is measured again view by view (`PerfProbe` takes `room@preset`), because the game
+  never draws parts tagged for other views. The Pit Stop's kitchen draws 1,940 calls at its worst, just under the cap of 2,000.
+- `marker_reaim.py` ignores `--help` and re-aims every set: always name one.
+
+Draft 2 targets: join the Pit Stop kitchen's small parts; the triangles (Cosmic Comics, the Pit Stop's kitchen and the Corolla each have about 100,000 more than before:
+measure them on the Steam Machine); the day Corolla; read the first paintings.
 
 ## Volume 6's prologue, nine sets built deep (2026-12-25)
 

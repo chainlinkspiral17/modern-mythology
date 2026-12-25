@@ -18,6 +18,11 @@ baseline is held to BUDGET alone.
         builder / scene / GLB changed against BASE (run_changed_audits.sh)
     python3 godot/tools/audit/perf_gate.py --update ROOM …  # record them
 
+(2026-12-24) A set may hold two buildings for two groups of views (the Pit
+Stop's kitchen and its dining room): the game never draws both, because
+Background3D leaves out what is tagged for other views. So a room over its cap
+as a whole is measured again view by view, and its worst view counts.
+
 Needs Godot (GODOT_BIN, or godot4 / godot on PATH) and, without a display,
 xvfb-run. Without Godot it says so and passes: counts are exact on any GPU,
 so the next session with Godot catches what this one could not.
@@ -88,6 +93,13 @@ def probe(rooms):
     return got
 
 
+def views_of(room):
+    """the presets of Background3D.gd that show this room"""
+    src = (GODOT_DIR / "scripts" / "vn" / "Background3D.gd").read_text(errors="replace")
+    return [name for name, body in re.findall(r'^\t"([a-z0-9_]+)": \{(.*?)^\t\}', src, re.M | re.S)
+            if f'"res://scenes/locales/{room}.tscn"' in body]
+
+
 def main():
     args = sys.argv[1:]
     update = "--update" in args
@@ -114,6 +126,14 @@ def main():
         draw = int(g.get("draw", 0))
         was = int((base.get(room) or {}).get("draw", 0))
         cap = max(BUDGET, int(was * SLACK))
+        if draw > cap and re.search(r"__[a-z]", (GODOT_DIR / "tools" / "blender" / "locales" / f"build_{room}.py").read_text(errors="replace")
+                                    if (GODOT_DIR / "tools" / "blender" / "locales" / f"build_{room}.py").exists() else ""):
+            seen = {v: (probe([f"{room}@{v}"]) or {}).get(f"{room}@{v}") for v in views_of(room)}
+            if seen and all(seen.values()):
+                worst = max(seen, key=lambda v: int(seen[v].get("draw", 0)))
+                print(f"   ··  {room}: {draw} draw calls whole, which no view shows; its worst view is {worst}")
+                g = seen[worst]
+                draw = int(g.get("draw", 0))
         ok = draw <= cap
         fails += 0 if ok else 1
         print(f"   {'ok' if ok else 'OVER'}  {room}: {draw} draw calls (baseline {was or '—'}, cap {cap})")

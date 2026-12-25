@@ -1,12 +1,562 @@
-{"title": "The Pit Stop kitchen at lunch", "order": 76, "preset": "pit_stop_kitchen", "far": 26, "art": "assets/vn/plates/chapter_v6_ch01.jpg", "test": 4, "more": "The kitchen of the Pit Stop diner in the middle of a lunch rush: a flat-top grill, a range and fryers under one long steel hood with a ticket rail, a steel prep table, a pass window with heat lamps, a dish pit, a walk-in cooler, a hand sink under the window on the parking lot, a swinging door, worn tile, fluorescent light on greasy steel. The painting is of another room: take its cool light, its colours and its hand.",
+{
+ "title": "The Pit Stop kitchen at lunch",
+ "order": 76,
+ "preset": "pit_stop_kitchen",
+ "set": "pit_stop_interior",
+ "far": 160,
+ "reach": 160,
+ "art": "assets/vn/plates/chapter_v6_ch01.jpg",
+ "test": 4,
+ "more": "The kitchen of the Pit Stop, a small diner on the state highway in a Texas town, in the middle of a lunch rush on a hot, bright day in June. Cool fluorescent tubes in the ceiling, a warm glow under the steel hood, the red line of the heat lamps in the pass. A working kitchen, twenty years old, scrubbed every night and greasy by noon. The surfaces: brushed stainless steel with scratches, fingerprints and burnt edges, black iron, dark red quarry tile with worn paths, black rubber mats, sage-green washable wall panels to head height with steel strips over them, cream paint above gone yellow, white tile behind the line, a stained white tiled ceiling, white china, brown cardboard. Through the window in the north wall: the back lot in full white sun, a dumpster in its pen, an old pickup, a slat fence, a mown strip, board fences, the roofs of a street of low houses and live oaks. Through the screen door in the north wall: the same lot and the alley behind the other shops. Through the pass and the open swing door in the south wall: the dining room, warm and bright, red booths, a long counter with stools, wood wainscot, and past its front windows a five-lane highway with low shops across it. No palm trees. The diner's own name and sign are never on a building outside. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the picture. Papers, labels, screens and signs carry colour and shape but no readable words and no numbers. The painting is of another place, a store with a cooler: take its cool light, its colours, its glass and metal and its hand, not its things.",
+ "stand": [
+  [
+   3.35,
+   1.6,
+   -7.5
+  ],
+  [
+   -0.5,
+   1.6,
+   -9.3
+  ],
+  [
+   3.5,
+   1.6,
+   -9.3
+  ],
+  [
+   -2.0,
+   1.6,
+   -7.7
+  ]
+ ],
+ "once": [
+  {
+   "what": "window over the hand sink, looking on the back lot",
+   "box": [
+    -3.975,
+    1.03,
+    -11.055,
+    -2.425,
+    2.275,
+    -10.78
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "small white hand sink",
+   "box": [
+    -3.475,
+    0.5,
+    -10.91,
+    -2.925,
+    1.07,
+    -10.445
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "steel range with six burners and an oven, a stockpot on it",
+   "box": [
+    -2.415,
+    0.08,
+    -10.92,
+    -1.43,
+    1.321,
+    -9.904
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "long black flat-top grill over four steel drawers",
+   "box": [
+    -1.42,
+    0.08,
+    -10.92,
+    0.42,
+    1.02,
+    -9.938
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "two-well fryer with wire baskets",
+   "box": [
+    0.43,
+    0.08,
+    -10.92,
+    1.27,
+    1.29,
+    -9.919
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "cold table with a white cutting board and a row of cut vegetables",
+   "box": [
+    1.27,
+    0.08,
+    -10.93,
+    2.93,
+    1.043,
+    -9.949
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "long steel hood with a rail of white tickets",
+   "box": [
+    -2.446,
+    1.925,
+    -10.9,
+    3.046,
+    2.66,
+    -9.802
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "steel shelf of plates and tubs with hanging ladles",
+   "box": [
+    -1.38,
+    1.255,
+    -10.9,
+    1.26,
+    1.725,
+    -10.538
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "wire shelf of cartons and paper rolls beside the back door",
+   "box": [
+    3.142,
+    -0.02,
+    -10.898,
+    4.098,
+    2.164,
+    -10.422
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "door to the back lot, a dark screen door",
+   "box": [
+    4.145,
+    -0.02,
+    -11.2,
+    5.255,
+    2.18,
+    -10.86
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "steel dish sink with three bowls and a tall sprayer",
+   "box": [
+    4.617,
+    -0.012,
+    -10.084,
+    5.41,
+    1.679,
+    -8.266
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "shelf with three blue racks of glasses",
+   "box": [
+    4.97,
+    1.695,
+    -10.145,
+    5.41,
+    1.967,
+    -8.205
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "grey breaker panel",
+   "box": [
+    5.258,
+    1.29,
+    -10.65,
+    5.41,
+    1.95,
+    -10.23
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wall calendar",
+   "box": [
+    5.354,
+    1.29,
+    -8.29,
+    5.41,
+    1.81,
+    -7.97
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "door to the office, dark brown wood",
+   "box": [
+    5.208,
+    -0.012,
+    -7.995,
+    5.42,
+    2.22,
+    -6.805
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "open swing door with a small square window",
+   "box": [
+    3.97,
+    -0.02,
+    -7.2,
+    4.22,
+    2.12,
+    -6.086
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "pass window to the dining room, with a red heat lamp and a ticket strip over it",
+   "box": [
+    -0.67,
+    1.035,
+    -6.355,
+    2.07,
+    2.26,
+    -5.76
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "cork board with four papers",
+   "box": [
+    -2.11,
+    2.05,
+    -6.162,
+    -1.11,
+    2.67,
+    -6.088
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "clipboard with one white sheet",
+   "box": [
+    2.46,
+    1.34,
+    -6.166,
+    2.74,
+    1.73,
+    -6.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "red fire extinguisher",
+   "box": [
+    2.032,
+    0.9,
+    -6.301,
+    2.3,
+    1.443,
+    -6.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "steel bench with a mixer, a slicer and a toaster",
+   "box": [
+    -2.6,
+    -0.015,
+    -6.74,
+    -0.7,
+    1.52,
+    -6.092
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "rail with three aprons, two white and one black",
+   "box": [
+    -3.612,
+    0.951,
+    -6.23,
+    -2.621,
+    1.84,
+    -6.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "rail with a blue jacket and a cap, behind the open swing door",
+   "box": [
+    4.435,
+    0.931,
+    -6.37,
+    5.3,
+    1.801,
+    -6.087
+   ]
+  },
+  {
+   "what": "grey walk-in cooler with one white steel door",
+   "box": [
+    -5.42,
+    -0.012,
+    -8.742,
+    -3.57,
+    2.625,
+    -6.08
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "round thermometer and a temperature log on the cooler",
+   "box": [
+    -3.72,
+    1.235,
+    -8.385,
+    -3.642,
+    1.715,
+    -7.885
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "shelves of cartons, red cans and flour sacks",
+   "box": [
+    -5.398,
+    -0.02,
+    -10.788,
+    -4.862,
+    1.88,
+    -8.902
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "steel work table in the middle, with plates, a cutting board and squeeze bottles",
+   "box": [
+    -0.626,
+    -0.012,
+    -8.708,
+    1.926,
+    1.192,
+    -7.87
+   ]
+  },
+  {
+   "what": "two small framed landscapes and a poster in the dining room",
+   "box": [
+    5.348,
+    1.18,
+    -4.41,
+    5.42,
+    2.02,
+    -1.22
+   ],
+   "wall": "E"
+  }
+ ],
  "angles": [
-  {"name": "from the swinging door down the line", "at": [3.7, 1.65, -6.75, -0.104, 1.021, 62]},
-  {"name": "the grill, where Ben stands", "at": [1.5, 1.6, -9.0, -0.188, 0.983, 62]},
-  {"name": "Ben's window", "at": [-1.3, 1.6, -9.0, -0.148, 0.974, 64]},
-  {"name": "the walk-in", "at": [0.7, 1.6, -7.25, -0.096, 1.387, 62]},
-  {"name": "the pass", "at": [-1.6, 1.6, -7.4, -0.13, -1.957, 64]},
-  {"name": "low, along the line", "at": [2.6, 0.85, -9.3, 0.018, 1.497, 62]},
-  {"name": "the dish pit", "at": [2.3, 1.6, -8.0, -0.165, -1.067, 64]},
-  {"name": "from the back door", "at": [4.5, 1.6, -10.2, -0.105, 2.027, 62]},
-  {"name": "high, over the prep table", "at": [-3.1, 2.45, -9.2, -0.319, -1.842, 66]}],
- "look": [[3.7, 1.65, -6.75, -0.104, 1.021, 54], [3.01, 1.67, -7.15, -0.124, 1.017, 54], [3.7, 1.63, -7.55, -0.107, 1.138, 54], [2.93, 1.67, -6.54, -0.118, 0.919, 54]]}
+  {
+   "name": "from the swinging door down the line",
+   "at": [
+    3.5,
+    1.65,
+    -7.0,
+    -0.104,
+    1.03,
+    62
+   ]
+  },
+  {
+   "name": "from the crates across the island to the line",
+   "at": [
+    -2.35,
+    2.0,
+    -7.1,
+    -0.24,
+    -0.98,
+    70
+   ]
+  },
+  {
+   "name": "from the window corner to the pass and the door",
+   "at": [
+    -2.6,
+    1.6,
+    -9.3,
+    -0.12,
+    -1.95,
+    66
+   ]
+  },
+  {
+   "name": "from the grill to the pass and the swing door",
+   "at": [
+    -0.1,
+    1.7,
+    -9.45,
+    -0.12,
+    3.5,
+    72
+   ]
+  },
+  {
+   "name": "through the pass, the dining room",
+   "at": [
+    0.9,
+    1.55,
+    -7.25,
+    -0.06,
+    3.05,
+    62
+   ]
+  },
+  {
+   "name": "through the swing door",
+   "at": [
+    3.3,
+    1.6,
+    -7.95,
+    -0.2,
+    -2.98,
+    68
+   ]
+  },
+  {
+   "name": "the dish pit and the back door",
+   "at": [
+    2.4,
+    1.6,
+    -8.3,
+    -0.1,
+    -1.25,
+    70
+   ]
+  },
+  {
+   "name": "the aprons, the crates, the walk-in",
+   "at": [
+    -1.4,
+    1.6,
+    -8.75,
+    -0.14,
+    2.3,
+    72
+   ]
+  },
+  {
+   "name": "Ben's window",
+   "at": [
+    -2.2,
+    1.6,
+    -8.9,
+    -0.1,
+    0.75,
+    72
+   ]
+  },
+  {
+   "name": "low, along the line, under the hood",
+   "at": [
+    2.7,
+    1.15,
+    -9.4,
+    0.25,
+    1.35,
+    72
+   ]
+  },
+  {
+   "name": "high, from the corner by the office door",
+   "at": [
+    4.95,
+    2.45,
+    -6.65,
+    -0.42,
+    0.72,
+    72
+   ]
+  },
+  {
+   "name": "from the back door",
+   "at": [
+    4.3,
+    1.65,
+    -9.9,
+    -0.16,
+    2.35,
+    70
+   ]
+  },
+  {
+   "name": "out back, past the pickup to the houses",
+   "at": [
+    6.5,
+    2.2,
+    -13.5,
+    -0.1,
+    0.45,
+    72
+   ],
+   "outside": true
+  },
+  {
+   "name": "out front, over the state highway",
+   "at": [
+    3.5,
+    2.2,
+    3.2,
+    -0.2,
+    2.88,
+    72
+   ],
+   "outside": true
+  }
+ ],
+ "look": [
+  [
+   3.7,
+   1.65,
+   -6.75,
+   -0.104,
+   1.021,
+   54
+  ],
+  [
+   3.01,
+   1.67,
+   -7.15,
+   -0.124,
+   1.017,
+   54
+  ],
+  [
+   3.7,
+   1.63,
+   -7.55,
+   -0.107,
+   1.138,
+   54
+  ],
+  [
+   2.93,
+   1.67,
+   -6.54,
+   -0.118,
+   0.919,
+   54
+  ]
+ ],
+ "inside": true
+}

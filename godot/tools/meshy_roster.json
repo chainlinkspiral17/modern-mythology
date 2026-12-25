@@ -14631,6 +14631,9 @@
           "facing": "up",
           "hide": [
             "Altima_Map_Folded"
+          ],
+          "not_presets": [
+            "vehicle_cab_corolla_night"
           ]
         }
       ],
@@ -14674,7 +14677,8 @@
           ],
           "not_presets": [
             "vehicle_cab_civic",
-            "vehicle_cab_civic_night"
+            "vehicle_cab_civic_night",
+            "vehicle_cab_corolla_night"
           ]
         }
       ],
@@ -14752,6 +14756,9 @@
           "facing": "-y",
           "hide": [
             "Mile_Marker_Sign"
+          ],
+          "not_presets": [
+            "vehicle_cab_corolla_night"
           ]
         }
       ],
@@ -26004,6 +26011,34 @@
           "facing": "+y",
           "hide": [
             "Strip_Across_Sign"
+          ],
+          "not_presets": [
+            "pit_stop_kitchen",
+            "pit_stop_kitchen_phone",
+            "pit_stop_kitchen_ten"
+          ]
+        },
+        {
+          "locale": "pit_stop_interior",
+          "label": "Strip_Across_Sign",
+          "center": [
+            -2.0,
+            -35.76,
+            4.14
+          ],
+          "size": [
+            1.6,
+            0.7
+          ],
+          "facing": "+y",
+          "hide": [
+            "Strip_Across_Sign"
+          ],
+          "not_presets": [
+            "pit_stop_interior",
+            "pit_stop_back_booth",
+            "pit_stop_back_booth_bill",
+            "pit_stop_back_lot"
           ]
         }
       ],
