@@ -126480,6 +126480,146 @@
    "md5": "5786862b76f9210dd32d4c08b56a8537",
    "size": 1933405
   },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v001.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "4bfbac505f5af89be3b87c6ce996a3b5",
+   "size": 3600123
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v001.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "2d1ddb793283b1b514c8f3896c1a6a43",
+   "size": 21505
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v001.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "cf2fbbc74bf668e3c821f8b7606382d9",
+   "size": 2542992
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v001.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c61d24d6f2ab2cd4bf647d1cda83c37b",
+   "size": 3585027
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v002.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "66e279e85060e1a423a1ac29761a2c35",
+   "size": 3628852
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v002.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "15c736232e33c4e9a1b68d857e7dad25",
+   "size": 15941
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v002.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "22817c65bc97a45d11a171b8b3e54c6c",
+   "size": 2109604
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v002.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
+   "size": 3651822
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v003.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "fa9c6c492271b7cd384b18a046339c2d",
+   "size": 3423540
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v003.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "2465920c01e562e55f1700aa82434f62",
+   "size": 12001
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v003.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "e0222ce1a841c17a221ab1bcfd753afc",
+   "size": 2345572
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v003.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
+   "size": 3651822
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v004.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "2afc29b6a592978905cd926df6aa5238",
+   "size": 3863859
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v004.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "8c0dba6d904308282d2cb383ebc8a86d",
+   "size": 20072
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v004.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "7a8990502a55c4a89c10a470fce414d1",
+   "size": 2723571
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v004.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
+   "size": 3651822
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v005.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "418518b483621903b11c8a9e31a4b5ad",
+   "size": 3638046
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v005.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "333c2ba5eb72bdd7703414d6339f86db",
+   "size": 16616
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v005.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "8fe0ff1e7c1f3bfeb4b1bcd5bd10f3aa",
+   "size": 2366012
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v005.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c61d24d6f2ab2cd4bf647d1cda83c37b",
+   "size": 3585027
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v006.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "6a102f27cc4a5dc6d5f5dfe01529da39",
+   "size": 3736022
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v006.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "023d63b47ba86cbb08ec73f052108862",
+   "size": 28395
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v006.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "281edd4e7ac070f4f7e5458e96832a1a",
+   "size": 3375911
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v006.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c61d24d6f2ab2cd4bf647d1cda83c37b",
+   "size": 3585027
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v007.back.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "edf6bb353e2cc2f7de013486340b64c7",
+   "size": 3378367
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v007.open.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c46a30bd43f5e5cb24bf3db3a43b2e90",
+   "size": 26108
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v007.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "9f39c4944601ca83eba5f57cf8643738",
+   "size": 2593795
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/ask/v007.ref.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
+   "size": 3651822
+  },
   "godot/assets/concept/scenes/angles/v6_sam_bedroom/d000.png": {
    "at": "2026-12-25T01:54:57+00:00",
    "md5": "dd952d2ef1b2f29be392cbb3295b4480",
@@ -126519,6 +126659,86 @@
    "at": "2026-12-25T01:54:57+00:00",
    "md5": "f2288ad5b60fcbd2008590a0b93b3684",
    "size": 909085
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d000.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "dd952d2ef1b2f29be392cbb3295b4480",
+   "size": 987306
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d001.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "249894ff385bf82bd5c7cdfa3187a655",
+   "size": 1097107
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d002.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b36b6e754c3b41b7d8d3d0ffbd8d6f43",
+   "size": 688172
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d003.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b116d59b6799a5146507ad342d7b82f3",
+   "size": 651276
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d004.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "118dc91b7cccb9936fdc9778914e294b",
+   "size": 983571
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d005.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "757894a54e7f7c5909ab41b186f74819",
+   "size": 902140
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d006.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "d37781d3f3c6f6dfa5d347c33e4fa9d8",
+   "size": 1110378
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/d007.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f2288ad5b60fcbd2008590a0b93b3684",
+   "size": 909085
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v000.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
+   "size": 3651822
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v001.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "81cfc1447d9ec19d56f92bf475a12d54",
+   "size": 3734480
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v002.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c80f9326f9160a1953bb2a61f4b9247a",
+   "size": 3755564
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v003.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c61d24d6f2ab2cd4bf647d1cda83c37b",
+   "size": 3585027
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v004.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "e8565e0abaa1b59a5faef221dd8cdc4f",
+   "size": 3907666
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v005.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "687e8417f99d98288f7d9897a99e0178",
+   "size": 3854408
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v006.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "2d25d1a6c1b2478620d1070495139a0e",
+   "size": 3821357
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/fuse/v007.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b34fb88065838c1b77f575044a41ac88",
+   "size": 3403882
   },
   "godot/assets/concept/scenes/angles/v6_sam_bedroom/g000.png": {
    "at": "2026-12-25T01:54:57+00:00",
@@ -126560,6 +126780,126 @@
    "md5": "85e84d55cb6da72618841150e8bd2525",
    "size": 909303
   },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look000.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "a46a4ad0d5a6804e44a3487eb4b70c8c",
+   "size": 1039231
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look001.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "84d4d22a2b6b7f41dd6a19dab6fa03a2",
+   "size": 1037916
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look002.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "57bcfdb34384ed375708c06ba21e5728",
+   "size": 1032182
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look003.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "82b4da31f6e247c322d014d86f63f249",
+   "size": 1020218
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look004.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "af718bc8878581c7b68593726d259a89",
+   "size": 1006252
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look005.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "a03ac0e294a1e679a8d03fc1a2d32317",
+   "size": 995565
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look006.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "a46c4c4eb392d14201f8c8e39e4be45f",
+   "size": 989921
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look007.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "af16cc1d1885cb8e15b76fe8f868b40a",
+   "size": 991821
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look008.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "8b1e2eedc49ebeca923a3aa076d828d3",
+   "size": 994584
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look009.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "1acc1092835db406459c85079020c195",
+   "size": 997177
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look010.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "a33ca63f633d77f75e32f15a93c7c8a9",
+   "size": 1003883
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look011.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "9ece6c1378d25e0263c35d0d2ca43dd7",
+   "size": 1011173
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look012.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "ef73a504f34f7e0ff26b89f1c5dddff4",
+   "size": 1012322
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look013.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "816716572120864addb94f98f28dce47",
+   "size": 1012510
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look014.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "079d0adbfc9eabd3381ae79d892d71ac",
+   "size": 1019509
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look015.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "ee64d89f5e4a39f9c054adbfa1a05472",
+   "size": 1018030
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look016.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "56c819a536b6c176537bfe05cf75c7a4",
+   "size": 1024562
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look017.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b4771c608c680301d5ff855aae581bea",
+   "size": 1029746
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look018.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "0b34818861331f54af08a5e52fcccd2c",
+   "size": 1029706
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look019.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "0a69c455015188b288a572e50da34d1f",
+   "size": 1030514
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look020.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "73889bb340dd0d2ecf86854e782d6adc",
+   "size": 1030968
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look021.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "517368026e83495e43036c0e5aeff3a5",
+   "size": 1027341
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look022.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "5442066055387f81e76ab20151cb95f5",
+   "size": 1030937
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/look023.jpg": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "1908a29d32ece87598d488d32d8b3b58",
+   "size": 1036790
+  },
   "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v000.fits.png": {
    "at": "2026-12-25T01:54:57+00:00",
    "md5": "d34af69aa24787c1c71da5b1fedf1934",
@@ -126569,6 +126909,76 @@
    "at": "2026-12-25T01:54:57+00:00",
    "md5": "f1791d29ae4a1d7ffad9685fbeb5536c",
    "size": 3651822
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v001.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "7de97e4e5b68141ebec9c6297df989d7",
+   "size": 186963
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v001.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "81cfc1447d9ec19d56f92bf475a12d54",
+   "size": 3734480
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v002.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "80a01c33aa3b72bd6a5eeb51c5cfa878",
+   "size": 152364
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v002.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c80f9326f9160a1953bb2a61f4b9247a",
+   "size": 3755564
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v003.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b03acf53a471775ad5e878816eea3f64",
+   "size": 96973
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v003.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "c61d24d6f2ab2cd4bf647d1cda83c37b",
+   "size": 3585027
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v004.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "698789d8a09533949798ef426a14baa8",
+   "size": 85709
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v004.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "e8565e0abaa1b59a5faef221dd8cdc4f",
+   "size": 3907666
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v005.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "88d8d0320cbf70f1100d25a659d2624f",
+   "size": 73553
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v005.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "687e8417f99d98288f7d9897a99e0178",
+   "size": 3854408
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v006.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "d03cc04dd3044137536d90bb4f3e804e",
+   "size": 147671
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v006.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "2d25d1a6c1b2478620d1070495139a0e",
+   "size": 3821357
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v007.fits.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "ddbea4af8c5369aa564f28ff93cbc634",
+   "size": 128490
+  },
+  "godot/assets/concept/scenes/angles/v6_sam_bedroom/painted/v007.png": {
+   "at": "2026-12-25T02:01:31+00:00",
+   "md5": "b34fb88065838c1b77f575044a41ac88",
+   "size": 3403882
   },
   "godot/assets/concept/scenes/angles/v6_sam_bedroom/v000.png": {
    "at": "2026-12-25T01:54:57+00:00",
