@@ -6,7 +6,7 @@
  "far": 260,
  "art": "assets/vn/plates/chapter_v6_ch01.jpg",
  "test": 4,
- "more": "The Kwik Stop where Sam works, a small tired corner store in a planned Texas suburb, early in the morning. Washed-out daylight comes in through the glass front door and the two front windows and lies on the floor; the old ceiling tubes are on, a little yellow, and the glass-door coolers glow white and blue. The surfaces: worn pale linoleum tiles with dark seams and scuffs, cream painted walls, a red painted front wall, white ceiling tiles with a few water stains in a brown grid, grey steel shelving, bright small packages in even rows, a wood-look laminate counter with a dark top, black rubber mats, glass with cold condensation on it. Out of the front door and the two windows, all in the south wall: this store's own lot with yellow parking lines and a flat fuel canopy on dark blue posts, then a quiet two-lane street, lawns and live oaks, a low brick office under a gabled roof, another chain's white filling station across the corner with live oaks and one pink crepe myrtle, ranch houses to the west, a far line of dark scrub with a small pale water tower, and a hot pale sky. The farther off, the paler, softer and simpler. No palm trees anywhere. This store's own name and sign are never on a building outside. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the picture. Packages, notices, posters and screens carry colour and shape but no readable words and no numbers; only the one sign over the front door has the store's name. The painting is of a clerk and a customer in this store in deep shade: take its hand, its cool glow on glass and its worn surfaces, not its people, its letters or its things.",
+ "more": "The Kwik Stop where Sam works, a small tired corner store in a planned Texas suburb, early in the morning. Washed-out daylight comes in through the glass front door and the two front windows and lies on the floor; the old ceiling tubes are on, a little yellow, and the glass-door coolers glow white and blue. The surfaces: worn pale linoleum tiles with dark seams and scuffs, cream painted walls, a red painted front wall, white ceiling tiles with a few water stains in a brown grid, grey steel shelving, bright small packages in even rows, a wood-look laminate counter with a dark top, black rubber mats, glass with cold condensation on it. Out of the front door and the two windows, all in the south wall: this store's own lot with yellow parking lines and a flat fuel canopy on dark blue posts, then a quiet two-lane street, lawns and live oaks, a low brick office under a gabled roof, another chain's white filling station across the corner with live oaks and one pink crepe myrtle, ranch houses to the west, a far line of dark scrub with a small pale water tower, and a hot pale sky. The farther off, the paler, softer and simpler. No palm trees anywhere. This store's own name and sign are never on a building outside. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Cigarettes and tobacco are only on the wall behind the counter, never on the two rows of shelves. Nobody is in the picture. Packages, notices, posters and screens carry colour and shape but no readable words and no numbers; only the one sign over the front door has the store's name. The painting is of a clerk and a customer in this store in deep shade: take its hand, its cool glow on glass and its worn surfaces, not its people, its letters or its things.",
  "stand": [
   [
    5.28,
@@ -33,6 +33,60 @@
  "painted_on": [
   "564d5ce871e4"
  ],
+ "like": {
+  "1": [
+   11,
+   10
+  ],
+  "2": [
+   14,
+   0
+  ],
+  "3": [
+   15,
+   0
+  ],
+  "4": [
+   11,
+   15
+  ],
+  "5": [
+   0,
+   13
+  ],
+  "6": [
+   0,
+   11
+  ],
+  "7": [
+   0,
+   15
+  ],
+  "8": [
+   10,
+   11
+  ],
+  "9": [
+   0,
+   15
+  ],
+  "10": [
+   11,
+   13
+  ],
+  "12": [
+   0,
+   15
+  ],
+  "15": [
+   0,
+   13
+  ],
+  "16": [
+   11,
+   0
+  ]
+ },
  "once": [
   {
    "what": "door, double and all of glass, onto the parking lot",
@@ -130,7 +184,7 @@
    ]
   },
   {
-   "what": "wall of cigarettes in three long rows",
+   "what": "wall of cigarettes in three long rows, the only cigarettes in the store",
    "box": [
     5.807,
     1.38,
@@ -365,6 +419,65 @@
     -0.38,
     0.96,
     -6.795
+   ]
+  },
+  {
+   "what": "front row of shelves, the side to the door, stocked with boxes of cereal, crackers and cookies and round cans of potato chips",
+   "box": [
+    -2.95,
+    0.3,
+    -3.35,
+    2.95,
+    2.3,
+    -3.18
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "front row of shelves, the side to the coolers, stocked with boxes of cereal and crackers on top, then packets of cookies, then jars of peanut butter and jam",
+   "box": [
+    -2.95,
+    0.3,
+    -3.84,
+    2.95,
+    2.3,
+    -3.65
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "back row of shelves, the side to the door, stocked with bottles of sauce and small jars of spice on top, then cans of soup and beans, then boxes of pasta",
+   "box": [
+    -2.95,
+    0.3,
+    -5.35,
+    2.95,
+    2.3,
+    -5.2
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "back row of shelves, the side to the coolers, stocked with bags of potato chips on top, then small packets of snacks, then cans of soda and juice",
+   "box": [
+    -2.95,
+    0.3,
+    -5.86,
+    2.95,
+    2.3,
+    -5.65
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "narrow hanging banner with a yellow edge and a blank cream middle, up by the ceiling near the counter, with no words on it and never the store's name",
+   "box": [
+    2.28,
+    2.4,
+    -3.05,
+    3.72,
+    2.8,
+    -2.96
    ]
   }
  ],

@@ -1,7 +1,9 @@
 """sam_kwik_stop.py — the Kwik Stop: the palms in its windows become the plan's own live oaks, a dark broad row behind the lot; plus the plate on the
-door mat, the 8 on the red sign and the bare rods under the ceiling. Made against angles 1, 5 and 9 (v000, v004, v008), the ones at hand."""
+door mat, the 8 on the red sign and the bare rods under the ceiling. Made against angles 1, 5 and 9 (v000, v004, v008), the ones at hand.
+Angles 11 and 12 (v010, v011), painted on the set built again: the hanging banner for the cash machine had come out as a second name sign. It is blank again, as the set has it."""
 from touch import *
-OF={0:'76889c28de582a799bbd8a5c6f495ed2',4:'49cd9f75d1fbcda8e92fa0dfb638f337',8:'46d2db9145dae450c91e92dbe06eba68'}
+OF={0:'76889c28de582a799bbd8a5c6f495ed2',4:'49cd9f75d1fbcda8e92fa0dfb638f337',8:'46d2db9145dae450c91e92dbe06eba68',
+    10:'8fa07e960240c9bb3183271bd1f2dafa',11:'89a0d5229a9719728fc3fbca8f2eff31'}
 
 def noise(shape,seed,sig):
     n=cv2.GaussianBlur(np.random.default_rng(seed).normal(0,1,shape).astype(np.float32),(0,0),sig); return n/n.std()
@@ -168,3 +170,11 @@ def v008(p):
     pole=poly(o,[(660,790),(669,790),(677,858),(676,862),(671,863),(668,860)]); p.keep=pole; flat=lambda c: np.ones_like(p.im)*np.array(c,np.float32)
     p.put(flat((22,18,16)),.55*disc(at(.145)+np.float32([-3,3]),3)); p.put(flat((48,44,42)),disc(at(.108),.5)); g=np.clip((X-640)/60.,0,1)[...,None]
     p.put(np.array((92,86,84),np.float32)*(1.12-.35*g)+grain(o.shape,2.2),disc(at(.105,3),.5)); p.keep[:]=False; p.put(flat((40,36,35)),.5*disc(at(.045,3)+np.float32([0,1]),1.2)*(~pole))
+
+def blank(p,plate,grow=3):
+    """the red letters off a cream plate: its own paint carried on under them, with its light and its grain"""
+    o=p.o; q=poly(o,plate); red=(o[...,2]-o[...,1]>34)&q; m=dil(red,grow)&q; ok=q&~dil(red,grow+1); base,W=smooth(o,ok,9); wide,_=smooth(o,ok,26); k=np.clip(W*4,0,1)[...,None]
+    fine=o-smooth(o,ok,3)[0]; s=float(np.clip(fine[ok],-9,9).std()); new=base*k+wide*(1-k)+.8*s*noise(ok.shape,11,1.1)[...,None]+.9*noise(ok.shape,12,14.)[...,None]
+    p.put(new.astype(np.float32),cv2.GaussianBlur(m.astype(np.float32),(0,0),.9))
+def v010(p): blank(p,[(964,121),(1254,142),(1253,207),(964,199)])
+def v011(p): blank(p,[(749,381),(960,398),(960,435),(749,424)],2)

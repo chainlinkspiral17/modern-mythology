@@ -85,6 +85,27 @@ def bc1(img):
     return out.tobytes()
 
 
+def behind(V, painted, fix):
+    """a set built again and painted anew, with paintings of the earlier set still there (their notes say "refit"): dim evening pictures beside bright morning ones. If the fixes ask
+    for it ("earlier_behind": true), the earlier ones are used only where no new one looks, in the tone of the new ones. One that is painted again has a new note, and counts in full"""
+    for v in V: v.lead = 1.
+    if not fix.get('earlier_behind'): return
+    note = lambda v: json.load(open('%s/v%03d.json' % (painted, v.k))) if os.path.exists('%s/v%03d.json' % (painted, v.k)) else {}
+    old = [v for v in V if note(v).get('refit')]; new = [v for v in V if v not in old]
+    if not old or not new: return
+    V.sort(key=lambda v: v in old)                              # the new ones first: the others are measured against them
+    for v in old:
+        v.lead = .1; P = v.points()[::6, ::6]; far = v.z[::6, ::6] > .98 * v.reach; h, w = P.shape[:2]; mine = cv2.resize(v.low, (v.w, v.h), interpolation=cv2.INTER_AREA)[::6, ::6]; ok = v.ok[::6, ::6] > .6; A, B = [], []
+        for s in new:
+            x, y, z = s.look(P); on = (z > .2) & (x > 1) & (y > 1) & (x < s.w - 2) & (y < s.h - 2) & ok & ~far; xi, yi = np.where(on, x, 0).astype(int), np.where(on, y, 0).astype(int); on &= (np.abs(s.z[yi, xi] - z) < .05 + .02 * z) & (s.ok[yi, xi] > .6)
+            A.append(mine[on]); B.append(s.low[np.clip((yi[on] * s.sy).astype(int), 0, s.low.shape[0] - 1), np.clip((xi[on] * s.sx).astype(int), 0, s.low.shape[1] - 1)])
+        A, B = np.log(np.concatenate(A) + 6), np.log(np.concatenate(B) + 6)
+        if len(A) < 400: say('angle %d is of the earlier set: used only where no new one looks' % (v.k + 1)); continue
+        k = np.clip((np.percentile(B, 85, 0) - np.percentile(B, 15, 0)) / np.maximum(np.percentile(A, 85, 0) - np.percentile(A, 15, 0), .2), .7, 1.15); a0, b0 = np.median(A, 0), np.median(B, 0)
+        v.im = np.clip(np.exp(b0 + (np.log(v.im + 6) - a0) * k) - 6, 0, 255).astype('f'); v.low = cv2.GaussianBlur(v.im, (0, 0), v.im.shape[1] / 90)
+        say('angle %d is of the earlier set: used only where no new one looks, made %.1f times as bright to go with them' % (v.k + 1, float(np.exp(b0 - a0).mean())))
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--set', required=True); ap.add_argument('--views', required=True); ap.add_argument('--painted', required=True); ap.add_argument('--stage', help='free pictures of the unpainted set, for what no painting saw'); ap.add_argument('--out', required=True)
     ap.add_argument('--fine', type=float, default=420, help='texels a metre at the most'); ap.add_argument('--plain', type=float, default=70, help='texels a metre where no painting looks'); ap.add_argument('--width', type=int, default=8192); ap.add_argument('--tall', type=int, default=8192); ap.add_argument('--ground', type=float, default=.55, help='how dark the shadow where things meet'); ap.add_argument('--show'); ap.add_argument('--fixes'); ap.add_argument('--marks', help='what was marked in the splat studio'); ap.add_argument('--shots', help='only what the shots of this stage see: FILE#WING (in_shots.py)'); ap.add_argument('--hold', help='keep the painted part here, to try the rest again quickly'); ap.add_argument('--jobs', type=int, default=os.cpu_count())
@@ -114,6 +135,7 @@ def main():
         for x0, y0, x1, y1 in fix.get('skip', {}).get(str(v.k), []) if ours else []: v.ok[int(y0 * v.h):int(np.ceil(y1 * v.h)), int(x0 * v.w):int(np.ceil(x1 * v.w))] = 0
         if ours and fix.get('sky', {}).get(str(v.k)):                    # what was painted into the open sky and does not stand there ("sky": the same kind of boxes)
             up = cv2.resize((v.z > .98 * v.reach).astype(np.uint8), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST) > 0; im, mended = sky_beside(im, up, fix['sky'][str(v.k)]); v.im = im.astype('f'); v.low = cv2.GaussianBlur(v.im, (0, 0), im.shape[1] / 90); v.ok = np.where(cv2.resize(mended.astype(np.uint8), (v.w, v.h), interpolation=cv2.INTER_NEAREST) > 0, 1, v.ok)
+    behind(V, a.painted, fix)
     # the glare of one painting against the next: each is brought to what they agree on, slowly over the picture (draft 2: more than one number a painting)
     def seen(Q, N, two, v):
         """how well this painting saw these spots, and where in it they are"""
@@ -153,15 +175,18 @@ def main():
         some = cell[::5]; some = some[small[c[own[some]]]]
         for s in range(0, len(some), 1 << 19):
             Q, t = place(some[s:s + (1 << 19)])
-            for i, v in enumerate(V): q = seen(Q, nn[t], two[t], v)[0]; sharp[i] += np.bincount(c[t], q, minlength=nc); got[i] += np.bincount(c[t], q > 0, minlength=nc)
+            for i, v in enumerate(V): q = seen(Q, nn[t], two[t], v)[0]; sharp[i] += np.bincount(c[t], q, minlength=nc) * v.lead; got[i] += np.bincount(c[t], q > 0, minlength=nc)
         got = got[sharp.argmax(0), np.arange(nc)] / np.maximum(np.bincount(c[own[some]], minlength=nc), 1)      # how much of a side its own painting looked at
         sharp = (sharp / np.maximum(sharp.max(0), 1e-9)) ** 16; sharp[:, ~small] = 1; say('%d small sides, each from one painting' % small.sum())
     def job(s):
-        cc = cell[s:s + (1 << 19)]; Q, t = place(cc); NN, TW = nn[t], two[t]; sh = np.zeros((len(cc), 3), 'f'); wh = np.zeros(len(cc), 'f') + 1e-9; sl = sh.copy(); wl = wh.copy(); ws = wh.copy()
+        cc = cell[s:s + (1 << 19)]; Q, t = place(cc); NN, TW = nn[t], two[t]; sh = np.zeros((len(cc), 3), 'f'); wh = np.zeros(len(cc), 'f') + 1e-9; sl = sh.copy(); wl = wh.copy(); ws = wh.copy(); top = np.zeros(len(cc), 'f')
         for k_, v in enumerate(V):
             q, x, y = seen(Q, NN, TW, v); i = np.where(q > 0)[0]
             if not len(i): continue
-            n_ = len(i); ii = np.concatenate([i, np.full(-n_ % 1024, i[-1])]); X, Y = (x[ii] + .5) * v.sx - .5, (y[ii] + .5) * v.sy - .5; im = pick(v.im, X, Y)[:n_]; low = pick(v.low, X, Y)[:n_]; q = q[i]; pull = sharp[k_, c[t[i]]] + 1e-7; a1 = np.where(small[c[t[i]]], q * 1e-3, q ** 6 * 1e-9) * pull; a2 = q ** 1.2 * pull ** .5; sh[i] += (im - low) * a1[:, None]; wh[i] += a1; sl[i] += low * a2[:, None]; wl[i] += a2; ws[i] += q ** 1.2
+            n_ = len(i); ii = np.concatenate([i, np.full(-n_ % 1024, i[-1])]); X, Y = (x[ii] + .5) * v.sx - .5, (y[ii] + .5) * v.sy - .5; im = pick(v.im, X, Y)[:n_]; low = pick(v.low, X, Y)[:n_]; q = q[i]; pull = sharp[k_, c[t[i]]] + 1e-7; a1 = np.where(small[c[t[i]]], q * 1e-3, q ** 6 * 1e-9) * pull; a2 = q ** 1.2 * pull ** .5
+            if v.lead == 1: top[i] = np.maximum(top[i], q)
+            else: g = np.clip((q / np.maximum(top[i], 1e-6) - 6) / 12, 0, 1); a1 = a1 * g; a2 = a2 * g      # of the earlier set (behind): only where the new ones see nothing, or hardly graze it
+            sh[i] += (im - low) * a1[:, None]; wh[i] += a1; sl[i] += low * a2[:, None]; wl[i] += a2; ws[i] += q ** 1.2
         off_ = np.minimum.reduce([np.linalg.norm(Q - e_, axis=1) for e_ in eyes])                                                            # far things are painted small: they count as seen all the same (2026-12-25: the sky and the houses out of a window went dark)
         return s, np.clip(sh / wh[:, None] + sl / wl[:, None] + .5, 0, 255).astype(np.uint8), (np.clip(ws / (a.plain * .25 * np.minimum(1, 8 / np.maximum(off_, .1))) ** 1.2, 0, 1) * 255).astype(np.uint8)
     from multiprocessing.pool import ThreadPool

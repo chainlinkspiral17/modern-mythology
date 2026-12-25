@@ -7,7 +7,7 @@
  "reach": 175,
  "art": "assets/vn/plates/chapter_v6_ch02.jpg",
  "test": 4,
- "more": "A chain gas station's store in a planned Texas suburb, three in the afternoon on a hot, bright day in June. It was a Texaco until 2021; the new owners painted it navy blue, a blue like a bruise. Daylight pours in from the pumps through the big front windows and the double glass door; the ceiling's tubes are on and lose against it. The surfaces: white painted walls with a navy rail, pale wood-look floor tiles with a few blue-grey ones, a white tiled ceiling, dark laminate counters and cupboards, grey steel lockers, glass in aluminium frames, cardboard, bright plastic packages. Outside the front glass, to the south: white and navy pumps on four islands under a wide flat canopy, the hot grey lot, a four-lane avenue with pink crepe myrtles on its median, signals at the corner, another chain's red-fronted store across the road, low shops, live oaks, roofs, a clean pale blue sky. East of the store: a car wash and its lane. No palm trees anywhere. This store's own name and sign are never on a building outside. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the picture. Signs, screens, posters and packages carry colour and shape but no readable words and no numbers. The painting is of an evening in another store: take its hand, its deep colour and its rich glow on glass and packages, but keep this place in full afternoon daylight.",
+ "more": "A chain gas station's store in a planned Texas suburb, three in the afternoon on a hot, bright day in June. It was a Texaco until 2021; the new owners painted it navy blue, a blue like a bruise. Daylight pours in from the pumps through the big front windows and the double glass door; the ceiling's tubes are on and lose against it. The surfaces: white painted walls with a navy rail, pale wood-look floor tiles with a few blue-grey ones, a white tiled ceiling, dark laminate counters and cupboards, grey steel lockers, glass in aluminium frames, cardboard, bright plastic packages. Outside the front glass, to the south: white and navy pumps on four islands under a wide flat canopy, the hot grey lot, a four-lane avenue with pink crepe myrtles on its median, signals at the corner, another chain's red-fronted store across the road, low shops, live oaks, roofs, a clean pale blue sky. East of the store: a car wash and its lane. No palm trees anywhere. This store's own name and sign are never on a building outside. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Cigarettes and tobacco are only on the wall behind the counter, never on the row of shelves. Nobody is in the picture. Signs, screens, posters and packages carry colour and shape but no readable words and no numbers. The painting is of an evening in another store: take its hand, its deep colour and its rich glow on glass and packages, but keep this place in full afternoon daylight.",
  "stand": [
   [
    3.4,
@@ -258,6 +258,30 @@
     7.32,
     55.72
    ]
+  },
+  {
+   "what": "one short row of shelves, the side to the front windows, stocked with bags of chips, round chip cans and cookies on the top shelf, candy bars, jerky and nuts on the middle one, bottles of motor oil and jugs of washer fluid on the lowest",
+   "box": [
+    -3.3,
+    0.4,
+    -3.78,
+    1.7,
+    1.8,
+    -3.6
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "one short row of shelves, the side to the back wall, stocked with bags of chips, round chip cans and cookies on the top shelf, candy bars, jerky and nuts on the middle one, bottles of motor oil and jugs of washer fluid on the lowest",
+   "box": [
+    -3.3,
+    0.4,
+    -4.4,
+    1.7,
+    1.8,
+    -4.22
+   ],
+   "wall": "S"
   }
  ],
  "angles": [
