@@ -4909,5 +4909,446 @@
    "vol5_ch1_magician"
   ],
   "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_harmony",
+  "vol": 6,
+  "title": "The Harmony Is Aspirational",
+  "src": "assets/audio/bgm/vol6_pd_harmony.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Harmony Creek Estates, incorporated 1987: 'The name was chosen by a committee.' The creek is real and smells of warm algae. 'The harmony is aspirational.' The sprinklers on Meadowlark Circle come on at 6:12, 'in sequence, lot by lot', and one cracked head throws its crooked little jet at the sidewalk.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch2_gas_oracles"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_missing_step",
+  "vol": 6,
+  "title": "A Step Missing in the Dark",
+  "src": "assets/audio/bgm/vol6_pd_missing_step.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Sam Miller finds things: 'lost keys, lost cats, the one bad egg in the carton before anybody cracks it.' This morning something is wrong and she can't find it. 'I know it the way you know there's a step missing in the dark.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch1_stranger",
+   "vol6_ch1_bedroom",
+   "vol6_ch2_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_not_there",
+  "vol": 6,
+  "title": "Diego Ramos Is Not",
+  "src": "assets/audio/bgm/vol6_pd_not_there.mp3",
+  "composer": "Monplaisir",
+  "desc": "An open duffel, half packed. A glass with a finger of water in it. A picture of Sam from the Walgreens on Fifth. 'The photograph is still there. The duffel bag is still there. The water glass is still there. Diego Ramos is not.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch1_graciela",
+   "vol6_ch2_pit_stop_kitchen"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_waiting_words",
+  "vol": 6,
+  "title": "Waiting for the Words",
+  "src": "assets/audio/bgm/vol6_pd_waiting_words.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "Graciela Ramos has survived 'four hurricanes and two husbands'. She heard the truck start, and the engine getting smaller until it was nothing. 'She did not get up.' She holds a rosary she isn't using and waits for the words to arrive.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch1_shift_change",
+   "vol6_ch1_graciela",
+   "vol6_ch2_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_you_have_to_wait",
+  "vol": 6,
+  "title": "You Have to Wait",
+  "src": "assets/audio/bgm/vol6_pd_you_have_to_wait.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "In the old half-bath off the garage, under the red light, Mr. Henderson slides paper into the tray. 'That's the thing about film. You have to wait.' Then the van comes up out of the grey, and at the edge of the frame a black pickup with Louisiana plates.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_lists",
+  "vol": 6,
+  "title": "Lists Are the Only Way I Can Think",
+  "src": "assets/audio/bgm/vol6_pd_lists.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Maya Daigle, awake at 6:16 with a spiral notebook, writing 'in the fast, cramped hand nobody else can read'. Things she knows. Who knew. 'And he went anyway. Classic idiot-hero move. I already hate it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch2_cosmic",
+   "vol6_ch2_maya_bedroom"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_what_i_know",
+  "vol": 6,
+  "title": "What I Know",
+  "src": "assets/audio/bgm/vol6_pd_what_i_know.mp3",
+  "composer": "Monplaisir",
+  "desc": "Ben Kowalski, seventeen and six-foot-four, at the old desk behind the Pit Stop with a legal pad. 'Most of this town decided a long time ago that he isn't much of a talker', so they talk in front of him. 'He's been listening since March.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch2_pit_stop_kitchen",
+   "vol6_ch2_dumpster"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_bruise",
+  "vol": 6,
+  "title": "The Color of a Bruise",
+  "src": "assets/audio/bgm/vol6_pd_bruise.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The Texaco on Gallatin went NexCorp navy in 2021: 'the color of a bruise that doesn't know it's a bruise yet.' Ackerly has told himself it will be fine in seven towns. 'He is telling himself this in the eighth.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude",
+   "vol6_ch1_gas_and_go",
+   "vol6_ch2_gas_oracles"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_give_me_the_week",
+  "vol": 6,
+  "title": "Give Me the Week",
+  "src": "assets/audio/bgm/vol6_pd_give_me_the_week.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Chief Mike Miller, a man who is 'always the last person in any room to say what he actually thinks'. A reporter has texted before sunrise. He types: 'Understood. Give me the week.' He's buying time, 'which is what he does when he doesn't know yet what he thinks'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch0_prelude"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_buzz",
+  "vol": 6,
+  "title": "Buzz Is Not Fine",
+  "src": "assets/audio/bgm/vol6_pd_buzz.mp3",
+  "composer": "Brevyn",
+  "desc": "The Kwik Stop: air 'filtered through lint and the ghost of every hot dog that has ever sweated on the roller grill', a cartoon hamburger named Gary with one good eye, and a fluorescent tube in the stockroom. 'Buzz is NOT fine. Buzz is trying to tell us something.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_stranger",
+   "vol6_ch1_shift_change",
+   "vol6_ch2_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_man_at_cooler",
+  "vol": 6,
+  "title": "The Man at the Cooler",
+  "src": "assets/audio/bgm/vol6_pd_man_at_cooler.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "A golf shirt, a new sunburn. He opens the back cooler and stands in front of it 'longer than anyone ever stands in front of a back cooler'. 'He's not looking at the beer. Oh my God. He's looking at me. He's looking at me in the glass.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_stranger",
+   "vol6_ch2_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_not_his_problem",
+  "vol": 6,
+  "title": "Not His Problem",
+  "src": "assets/audio/bgm/vol6_pd_not_his_problem.mp3",
+  "composer": "Brevyn",
+  "desc": "Skip Donnelly, shift supervisor, divorced, vaping. 'He has never asked about the rebranding.' Going out to see if everything is okay creates a conversation. 'A conversation creates a situation. A situation creates paperwork.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_gas_and_go"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_mural",
+  "vol": 6,
+  "title": "The Mural on Linden",
+  "src": "assets/audio/bgm/vol6_pd_mural.mp3",
+  "composer": "Galactic1",
+  "desc": "Cosmic Comics sits 'wedged between the Sally Beauty and the Great Clips', under a painted Galactus the owner 'has been meaning to update since 2018 and has not'. Maya sorts the pile marked DO NOT SORT YET.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_cosmic_comics",
+   "vol6_ch2_cosmic"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_shortwave",
+  "vol": 6,
+  "title": "1776 kHz",
+  "src": "assets/audio/bgm/vol6_pd_shortwave.mp3",
+  "composer": "Mystified",
+  "desc": "Maya's grandmother runs a shortwave at 1776 kHz. The water tower picks it up and sends it back through the subdivision, lower. 'The dogs hear it. You hear it.' And under the vacuum cleaner, 'four beats on, four beats off', a clicking that doesn't belong to a vacuum.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_cosmic_comics",
+   "vol6_ch1_maya_bedroom"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_keep_noticing",
+  "vol": 6,
+  "title": "Keep Noticing",
+  "src": "assets/audio/bgm/vol6_pd_keep_noticing.mp3",
+  "composer": "Monplaisir",
+  "desc": "'your job, for now, is to keep noticing. that is the thing you are best at.' F.T. says it, and Rick says it word for word. Maya lies down on top of the bedspread. 'She lets it go through her anyway. And somehow, she sleeps.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_maya_bedroom",
+   "vol6_ch2_cosmic",
+   "vol6_ch2_maya_bedroom"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_ordinary_day",
+  "vol": 6,
+  "title": "An Ordinary Day in Front of Her Father",
+  "src": "assets/audio/bgm/vol6_pd_ordinary_day.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'Your shift ended at four.' The big easy Dad smile she's been getting her whole life. 'She has never once, until right now, wondered what's behind it.' Under the table his phone is tipped so she can't see the screen.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_garage",
+   "vol6_ch2_gas_go_lot"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_find_you",
+  "vol": 6,
+  "title": "I'm Going to Find You",
+  "src": "assets/audio/bgm/vol6_pd_find_you.mp3",
+  "composer": "Monplaisir",
+  "desc": "'And I'm going to find you, Diego. You absolute idiot. I'm going to find you.' Under the panic and the jokes 'something has already been decided. Whatever this costs, she's going to pay it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_bedroom"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_hum_holds",
+  "vol": 6,
+  "title": "The Hum, Everywhere, Holds",
+  "src": "assets/audio/bgm/vol6_pd_hum_holds.mp3",
+  "composer": "Mystified",
+  "desc": "Under the subdivision the water tower begins its evening cycle, 'below human hearing, but felt, if you were listening the way Maya Daigle had been learning to listen, in the teeth.' The dogs on Meadowlark bark once. 'The summer, as promised, has begun.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch1_bedroom",
+   "vol6_ch2_coda"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_friend_of_friend",
+  "vol": 6,
+  "title": "The Friend of the Friend",
+  "src": "assets/audio/bgm/vol6_pd_friend_of_friend.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "A woman with a press lanyard asks for Rick. 'Tell him it's the friend of the friend. From the piece.' Which is 'the most spy-novel sentence anyone has ever said in this store'. If anybody else walks in: 'tap the glass twice with your key.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_cosmic"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_quiet_type",
+  "vol": 6,
+  "title": "The Quiet Type",
+  "src": "assets/audio/bgm/vol6_pd_quiet_type.mp3",
+  "composer": "Brevyn",
+  "desc": "The lunch rush at the Pit Stop is 'a steady shuffle', and Ben can handle it one-handed, because his left wrist is in a brace he hasn't explained. 'thought so. you're the quiet type, aren't ya.' Ben had nodded.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_pit_stop_kitchen"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_big_thing",
+  "vol": 6,
+  "title": "It's Not a Big Thing. It's a Big Thing.",
+  "src": "assets/audio/bgm/vol6_pd_big_thing.mp3",
+  "composer": "Toxic Chicken",
+  "desc": "Jesse Henderson, 'all knees and elbows', in a tee shirt for Suburban Blight, which is his own band. 'It's not a big thing. It's a big thing.' He looks like a kid who didn't sleep because of something he saw.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_pit_stop_kitchen",
+   "vol6_ch2_dumpster"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_negatives",
+  "vol": 6,
+  "title": "The Negatives Don't Have the People",
+  "src": "assets/audio/bgm/vol6_pd_negatives.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'The negatives don't have the people. The prints do.' A tall woman with blue dreadlocks. A small figure on the far lawn, waiting 'in the patient way adults get bored at school pageants'. A man in a charcoal suit. 'This one's looking at your dad.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_dumpster"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_borges_section",
+  "vol": 6,
+  "title": "The Borges Section",
+  "src": "assets/audio/bgm/vol6_pd_borges_section.mp3",
+  "composer": "Cvijaxo",
+  "desc": "The Bindery on Live Oak Street has 'stopped trying to sell its books' and reached 'a kind of stable ecology with them'. Hal reads a Portuguese hardcover and doesn't look up. 'You didn't ask my name.' 'Was I supposed to?' 'Good girl.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_bindery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_she_pedals",
+  "vol": 6,
+  "title": "She Pedals",
+  "src": "assets/audio/bgm/vol6_pd_she_pedals.mp3",
+  "composer": "Brevyn",
+  "desc": "New Auburn is forty minutes each way, on a bike, in June, in Texas. The envelope is warm against her ribs and she hasn't opened it. Overhead, a crow. 'This crow is simply a crow.' She doesn't know yet that most of them aren't.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_bindery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_period",
+  "vol": 6,
+  "title": "A Period Means You're in Trouble",
+  "src": "assets/audio/bgm/vol6_pd_period.mp3",
+  "composer": "Brevyn",
+  "desc": "Sam sits in a parked Corolla with both hands on the wheel, looking at 'the place the truck was the day before it wasn't. Different thing.' She texts a girl from bio. 'Do you want to come by, with a period. Not a question mark. A period.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_gas_go_lot"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_done_pretending",
+  "vol": 6,
+  "title": "Done Pretending",
+  "src": "assets/audio/bgm/vol6_pd_done_pretending.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "Her grandmother is awake in the dark, waiting for this exact knock. The radio, 1989, a grandfather who took a picture he should not have taken. 'It cost him fifteen years.' 'I am still afraid. But I'm done pretending I'm not.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch2_maya_bedroom"
+  ],
+  "pd_bed": true
  }
 ]

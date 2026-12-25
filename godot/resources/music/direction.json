@@ -218,6 +218,330 @@
      "fade": 6
     }
    ]
+  },
+  "vol6_ch0_prelude": {
+   "score": true,
+   "track": "vol6_pd_harmony",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 12,
+     "track": "vol6_pd_missing_step",
+     "fade": 5
+    },
+    {
+     "at": 26,
+     "track": "vol6_pd_not_there",
+     "fade": 5
+    },
+    {
+     "at": 35,
+     "track": "vol6_pd_waiting_words",
+     "fade": 5
+    },
+    {
+     "at": 46,
+     "track": "vol6_pd_you_have_to_wait",
+     "fade": 5
+    },
+    {
+     "at": 57,
+     "track": "vol6_pd_lists",
+     "fade": 4
+    },
+    {
+     "at": 72,
+     "track": "vol6_pd_what_i_know",
+     "fade": 4
+    },
+    {
+     "at": 86,
+     "track": "vol6_pd_bruise",
+     "fade": 5
+    },
+    {
+     "at": 97,
+     "track": "vol6_pd_give_me_the_week",
+     "fade": 5
+    },
+    {
+     "at": 113,
+     "track": "vol6_pd_harmony",
+     "fade": 5
+    },
+    {
+     "at": 119,
+     "track": "vol6_pd_missing_step",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch1_stranger": {
+   "score": true,
+   "track": "vol6_pd_buzz",
+   "fade": 2,
+   "beats": [
+    {
+     "at": 12,
+     "track": "vol6_pd_man_at_cooler",
+     "fade": 3
+    },
+    {
+     "at": 24,
+     "track": "vol6_pd_missing_step",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch1_gas_and_go": {
+   "score": true,
+   "track": "vol6_pd_not_his_problem",
+   "fade": 2,
+   "beats": [
+    {
+     "at": 9,
+     "track": "vol6_pd_bruise",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch1_cosmic_comics": {
+   "score": true,
+   "track": "vol6_pd_mural",
+   "fade": 3,
+   "beats": [
+    {
+     "at": 13,
+     "track": "vol6_pd_shortwave",
+     "fade": 3
+    }
+   ]
+  },
+  "vol6_ch1_maya_bedroom": {
+   "score": true,
+   "track": "vol6_pd_shortwave",
+   "fade": 3,
+   "beats": [
+    {
+     "at": 12,
+     "track": "vol6_pd_keep_noticing",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch1_shift_change": {
+   "score": true,
+   "track": "vol6_pd_buzz",
+   "fade": 3,
+   "beats": [
+    {
+     "at": 13,
+     "track": "vol6_pd_waiting_words",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch1_graciela": {
+   "score": true,
+   "track": "vol6_pd_waiting_words",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 11,
+     "track": "vol6_pd_not_there",
+     "fade": 5
+    },
+    {
+     "at": 24,
+     "track": "vol6_pd_waiting_words",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch1_garage": {
+   "score": true,
+   "track": "vol6_pd_ordinary_day",
+   "fade": 3,
+   "beats": []
+  },
+  "vol6_ch1_bedroom": {
+   "score": true,
+   "track": "vol6_pd_missing_step",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 7,
+     "track": "vol6_pd_find_you",
+     "fade": 5
+    },
+    {
+     "at": 11,
+     "track": "vol6_pd_hum_holds",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch2_gas_oracles": {
+   "score": true,
+   "track": "vol6_pd_harmony",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 13,
+     "track": "vol6_pd_bruise",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch2_cosmic": {
+   "score": true,
+   "track": "vol6_pd_mural",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 13,
+     "track": "vol6_pd_friend_of_friend",
+     "fade": 4
+    },
+    {
+     "at": 33,
+     "track": "vol6_pd_lists",
+     "fade": 5
+    },
+    {
+     "at": 41,
+     "track": "vol6_pd_keep_noticing",
+     "fade": 6
+    },
+    {
+     "at": 66,
+     "track": "vol6_pd_mural",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch2_pit_stop_kitchen": {
+   "score": true,
+   "track": "vol6_pd_quiet_type",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 9,
+     "track": "vol6_pd_what_i_know",
+     "fade": 5
+    },
+    {
+     "at": 24,
+     "track": "vol6_pd_not_there",
+     "fade": 5
+    },
+    {
+     "at": 38,
+     "track": "vol6_pd_big_thing",
+     "fade": 4
+    },
+    {
+     "at": 59,
+     "track": "vol6_pd_quiet_type",
+     "fade": 3
+    }
+   ]
+  },
+  "vol6_ch2_kwik_stop": {
+   "score": true,
+   "track": "vol6_pd_buzz",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 8,
+     "track": "vol6_pd_man_at_cooler",
+     "fade": 3
+    },
+    {
+     "at": 33,
+     "track": "vol6_pd_missing_step",
+     "fade": 5
+    },
+    {
+     "at": 36,
+     "track": "vol6_pd_waiting_words",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch2_dumpster": {
+   "score": true,
+   "track": "vol6_pd_big_thing",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 15,
+     "track": "vol6_pd_negatives",
+     "fade": 5
+    },
+    {
+     "at": 27,
+     "track": "vol6_pd_what_i_know",
+     "fade": 5
+    },
+    {
+     "at": 52,
+     "track": "vol6_pd_negatives",
+     "fade": 5
+    },
+    {
+     "at": 71,
+     "track": "vol6_pd_what_i_know",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch2_bindery": {
+   "score": true,
+   "track": "vol6_pd_borges_section",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 41,
+     "track": "vol6_pd_she_pedals",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch2_gas_go_lot": {
+   "score": true,
+   "track": "vol6_pd_period",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 26,
+     "track": "vol6_pd_ordinary_day",
+     "fade": 5
+    }
+   ]
+  },
+  "vol6_ch2_maya_bedroom": {
+   "score": true,
+   "track": "vol6_pd_lists",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 16,
+     "track": "vol6_pd_keep_noticing",
+     "fade": 6
+    },
+    {
+     "at": 21,
+     "track": "vol6_pd_done_pretending",
+     "fade": 6
+    }
+   ]
+  },
+  "vol6_ch2_coda": {
+   "score": true,
+   "track": "vol6_pd_hum_holds",
+   "fade": 6,
+   "beats": []
   }
  },
  "locales": {
@@ -654,6 +978,136 @@
    "start": 1.5,
    "in": 1.5,
    "out": 124,
+   "xfade": 5
+  },
+  "vol6_pd_harmony": {
+   "lufs": -16.6,
+   "out": 131.5,
+   "xfade": 5
+  },
+  "vol6_pd_missing_step": {
+   "lufs": -15.1,
+   "out": 110.5,
+   "xfade": 5
+  },
+  "vol6_pd_not_there": {
+   "lufs": -19.1,
+   "out": 85.5,
+   "xfade": 5
+  },
+  "vol6_pd_waiting_words": {
+   "lufs": -13.5,
+   "out": 181.5,
+   "xfade": 5
+  },
+  "vol6_pd_you_have_to_wait": {
+   "lufs": -18.6,
+   "out": 237.0,
+   "xfade": 5
+  },
+  "vol6_pd_lists": {
+   "lufs": -13.9,
+   "out": 183.0,
+   "xfade": 5
+  },
+  "vol6_pd_what_i_know": {
+   "lufs": -16.0,
+   "out": 74.5,
+   "xfade": 5
+  },
+  "vol6_pd_bruise": {
+   "lufs": -15.1,
+   "out": 156.9,
+   "xfade": 5
+  },
+  "vol6_pd_give_me_the_week": {
+   "lufs": -15.2,
+   "out": 165.0,
+   "xfade": 5
+  },
+  "vol6_pd_buzz": {
+   "lufs": -18.1,
+   "out": 72.0,
+   "xfade": 5
+  },
+  "vol6_pd_man_at_cooler": {
+   "lufs": -19.3,
+   "out": 105.8,
+   "xfade": 5
+  },
+  "vol6_pd_not_his_problem": {
+   "lufs": -18.5,
+   "out": 56.9,
+   "xfade": 5
+  },
+  "vol6_pd_mural": {
+   "lufs": -15.2,
+   "out": 99.0,
+   "xfade": 5
+  },
+  "vol6_pd_shortwave": {
+   "lufs": -18.2,
+   "out": 119.0,
+   "xfade": 5
+  },
+  "vol6_pd_keep_noticing": {
+   "lufs": -17.5,
+   "out": 101.5,
+   "xfade": 5
+  },
+  "vol6_pd_ordinary_day": {
+   "lufs": -19.8,
+   "out": 129.5,
+   "xfade": 5
+  },
+  "vol6_pd_find_you": {
+   "lufs": -12.8,
+   "out": 207.0,
+   "xfade": 5
+  },
+  "vol6_pd_hum_holds": {
+   "lufs": -20.8,
+   "out": 248.5,
+   "xfade": 5
+  },
+  "vol6_pd_friend_of_friend": {
+   "lufs": -18.5,
+   "out": 128.0,
+   "xfade": 5
+  },
+  "vol6_pd_quiet_type": {
+   "lufs": -20.0,
+   "out": 72.0,
+   "xfade": 5
+  },
+  "vol6_pd_big_thing": {
+   "lufs": -18.0,
+   "out": 88.5,
+   "xfade": 5
+  },
+  "vol6_pd_negatives": {
+   "lufs": -18.8,
+   "out": 119.5,
+   "xfade": 5
+  },
+  "vol6_pd_borges_section": {
+   "lufs": -13.5,
+   "out": 156.5,
+   "xfade": 5
+  },
+  "vol6_pd_she_pedals": {
+   "lufs": -20.6,
+   "out": 83.0,
+   "xfade": 5
+  },
+  "vol6_pd_period": {
+   "lufs": -21.3,
+   "out": 98.1,
+   "xfade": 5
+  },
+  "vol6_pd_done_pretending": {
+   "lufs": -11.7,
+   "out": 278.0,
    "xfade": 5
   }
  }

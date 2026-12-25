@@ -8,6 +8,9 @@ extends Node
 ##   godot --headless --path godot res://tools/VnAutoTrace.tscn -- \
 ##     --scene vol5_ch1_magician [--from 1] [--lines 60] [--speed 4] [--pace tight|edited|roomy] --out /abs/trace.tsv
 ##
+## --nudge: a page AUTO cannot leave by itself is written down ("stalled")
+## and pressed on after 12 s, so a whole scene can be traced.
+##
 ## Run it --headless: a software renderer on a heavy set draws slower than
 ## Godot's longest frame step (133 ms), so the GAME clock falls behind the
 ## audio clock and every voice seems to stop early. With no renderer the
@@ -62,6 +65,7 @@ var _last_usec: int = 0
 var _restore_pace: String = "edited"
 var _frames: int = 0
 var _worst_dt: float = 0.0
+var _nudge_t: float = 0.0
 
 
 func _ready() -> void:
@@ -177,6 +181,7 @@ func _process(delta: float) -> void:
 	_music_at = tune_at
 	if idx != _last_idx:
 		_idle_t = 0.0
+		_nudge_t = 0.0
 		for j in range(max(_last_idx + 1, 0), idx + 1):
 			if j < 0 or j >= _nodes.size() or not (_nodes[j] is Dictionary):
 				continue
@@ -196,6 +201,12 @@ func _process(delta: float) -> void:
 		_last_idx = idx
 	else:
 		_idle_t += delta
+		# --nudge: a page AUTO cannot leave by itself (a phone text hides the
+		# dialogue box it watches) is written down and pressed on, as a reader would
+		if _args.has("nudge") and _idle_t > 12.0 and _idle_t - _nudge_t > 6.0 and bool(_eng.get("_waiting")):
+			_nudge_t = _idle_t
+			_row("stalled", "", idx)
+			_eng.call("_advance")
 	# done: the asked-for lines played, the scene ended, or nothing has moved
 	# for two game minutes (a choice auto-play cannot leave, a stalled page)
 	if _lines > _max_lines or idx >= _nodes.size() - 1 or _idle_t > 120.0:

@@ -3099,31 +3099,6 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch1_bedroom",
-     "title": "Ch 1 — I Am Going to Find Diego"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch1_garage",
-     "title": "Ch 1 — The Garage"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch1_stranger",
-     "title": "Ch 1 — The Man at the Cooler"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_gas_go_lot",
-     "title": "Ch 2 — The Gas & Go Lot"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_kwik_stop",
-     "title": "Ch 2 — Kwik Stop"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch3_jesse_bedroom",
      "title": "Ch 3 — Jesse's Bedroom"
     },
@@ -3146,21 +3121,45 @@
      "vol": 6,
      "scene": "vol6_ch4_sam_list",
      "title": "Ch 4 — Wednesday List"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_meadowlark",
+     "title": "Ch 5 — Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_open",
+     "title": "Ch 6 — The Actual Clock"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_slushie",
+     "title": "Ch 6 — Blue Raspberry"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_text",
+     "title": "Ch 6 — In Sixty-Two Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_kitchen",
+     "title": "Ch 6 — The Chicken"
     }
    ],
-   "plays_in_more": 10,
+   "plays_in_more": 5,
    "heard_in": "",
    "quote": {
-    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
+    "text": "Yeah. It was — yeah. Jesse's band played a song for me.",
     "who": "Sam",
-    "scene": "vol6_ch1_bedroom",
-    "scene_title": "Ch 1 — I Am Going to Find Diego"
+    "scene": "vol6_ch5_meadowlark",
+    "scene_title": "Ch 5 — Three Things"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_sam_theme.jpg",
-    "res://assets/art/hero/sam_bedroom_window.png",
-    "res://assets/art/hero/sam_bedroom_window_view.png",
-    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg",
     "res://assets/gallery/sam.png"
    ],
    "mood": {
@@ -3263,26 +3262,6 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch1_cosmic_comics",
-     "title": "Ch 1 — Cosmic Comics"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_bindery",
-     "title": "Ch 2 — The Bindery"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_cosmic",
-     "title": "Ch 2 — Cosmic Comics"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_maya_bedroom",
-     "title": "Ch 2 — Maya's Bedroom"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch3_back_room",
      "title": "Ch 3 — Cosmic Comics Back Room"
     },
@@ -3310,23 +3289,43 @@
      "vol": 6,
      "scene": "vol6_ch7_hospital",
      "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_kowalski_kitchen",
+     "title": "Ch 8 — Anita's Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_porch",
+     "title": "Ch 12 — The Staying"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
     }
    ],
-   "plays_in_more": 6,
+   "plays_in_more": 2,
    "heard_in": "",
    "quote": {
-    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
+    "text": "I sat with my grandmother at the radio last night for an hour. She sent Morse to my grandfather. She's done it every night since Thursday — since you and me in the truck.",
     "who": "Maya",
-    "scene": "vol6_ch2_maya_bedroom",
-    "scene_title": "Ch 2 — Maya's Bedroom"
+    "scene": "vol6_ch7_ben_room",
+    "scene_title": "Ch 7 — Daisy and the Butterfly"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_maya_theme.jpg",
-    "res://assets/art/hero/bindery_plain_envelope.png",
-    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
     "res://assets/art/hero/caldwell_porch_night_framed_print.png",
     "res://assets/art/hero/maya_bedroom_dock_photograph.png",
-    "res://assets/art/hero/maya_bedroom_framed_print.png"
+    "res://assets/art/hero/maya_bedroom_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_1.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -3487,16 +3486,6 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch0_prelude",
-     "title": "Prelude — Harmony Creek Estates"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch1_shift_change",
-     "title": "Ch 1 — Jen"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch3_pit_stop_office",
      "title": "Ch 3 — Pit Stop Back Office"
     },
@@ -3522,6 +3511,11 @@
     },
     {
      "vol": 6,
+     "scene": "vol6_ch1_shift_change",
+     "title": "Ch 1 — Jen"
+    },
+    {
+     "vol": 6,
      "scene": "vol6_ch1_stranger",
      "title": "Ch 1 — The Man at the Cooler"
     },
@@ -3534,9 +3528,14 @@
      "vol": 6,
      "scene": "vol6_ch2_dumpster",
      "title": "Ch 2 — Back Dumpster"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_kwik_stop",
+     "title": "Ch 2 — Kwik Stop"
     }
    ],
-   "plays_in_more": 9,
+   "plays_in_more": 8,
    "heard_in": "",
    "quote": {
     "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
@@ -3546,11 +3545,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_kwik_stop_interior.jpg",
-    "res://assets/cg/panel_vol6_first_print.jpg",
-    "res://assets/cg/panel_vol6_water_tower.jpg",
-    "res://assets/art/hero/calendar_diego.png",
-    "res://assets/art/hero/darkroom_dryprint.png",
-    "res://assets/art/hero/darkroom_dryprint_2.png"
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png",
+    "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
+    "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/art/hero/kwik_stop_window_2.png"
    ],
    "mood": {
     "palette": "fog",
@@ -3865,11 +3864,6 @@
    "theme_of": [],
    "lore": "Sixty-eight degrees, year-round, by corporate decree.",
    "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_gas_oracles",
-     "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
-    },
     {
      "vol": 6,
      "scene": "vol6_ch3_circle_k",
@@ -11927,6 +11921,1074 @@
     "viz": "cathedral_drift"
    },
    "hue": 0.802
+  },
+  "vol6_pd_harmony": {
+   "title": "The Harmony Is Aspirational",
+   "artist": "Marilyn Roxie",
+   "original_title": "Clockwork Horse",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "Harmony Creek Estates, incorporated 1987: 'The name was chosen by a committee.' The creek is real and smells of warm algae. 'The harmony is aspirational.' The sprinklers on Meadowlark Circle come on at 6:12, 'in sequence, lot by lot', and one cracked head throws its crooked little jet at the sidewalk.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_gas_oracles",
+     "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_harmony.jpg",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg",
+    "res://assets/art/hero/calendar_diego.png",
+    "res://assets/art/hero/darkroom_dryprint.png",
+    "res://assets/art/hero/darkroom_dryprint_2.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.791
+  },
+  "vol6_pd_missing_step": {
+   "title": "A Step Missing in the Dark",
+   "artist": "Marilyn Roxie",
+   "original_title": "Shh!",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "Sam Miller finds things: 'lost keys, lost cats, the one bad egg in the carton before anybody cracks it.' This morning something is wrong and she can't find it. 'I know it the way you know there's a step missing in the dark.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_bedroom",
+     "title": "Ch 1 — I Am Going to Find Diego"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_stranger",
+     "title": "Ch 1 — The Man at the Cooler"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_kwik_stop",
+     "title": "Ch 2 — Kwik Stop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
+    "who": "Sam",
+    "scene": "vol6_ch1_bedroom",
+    "scene_title": "Ch 1 — I Am Going to Find Diego"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_missing_step.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg",
+    "res://assets/art/hero/calendar_diego.png",
+    "res://assets/art/hero/darkroom_dryprint.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/art/hero/darkroom_dryprint_2.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.402
+  },
+  "vol6_pd_not_there": {
+   "title": "Diego Ramos Is Not",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 4",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "An open duffel, half packed. A glass with a finger of water in it. A picture of Sam from the Walgreens on Fifth. 'The photograph is still there. The duffel bag is still there. The water glass is still there. Diego Ramos is not.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_graciela",
+     "title": "Ch 1 — Graciela"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "who": "",
+    "scene": "vol6_ch2_pit_stop_kitchen",
+    "scene_title": "Ch 2 — Pit Stop Kitchen"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_not_there.jpg",
+    "res://assets/art/hero/calendar_diego.png",
+    "res://assets/art/hero/darkroom_dryprint.png",
+    "res://assets/art/hero/darkroom_dryprint_2.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.071
+  },
+  "vol6_pd_waiting_words": {
+   "title": "Waiting for the Words",
+   "artist": "The Kyoto Connection",
+   "original_title": "Hachiko (The Faithful Dog)",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "Graciela Ramos has survived 'four hurricanes and two husbands'. She heard the truck start, and the engine getting smaller until it was nothing. 'She did not get up.' She holds a rosary she isn't using and waits for the words to arrive.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_graciela",
+     "title": "Ch 1 — Graciela"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_shift_change",
+     "title": "Ch 1 — Jen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_kwik_stop",
+     "title": "Ch 2 — Kwik Stop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_waiting_words.jpg",
+    "res://assets/art/hero/darkroom_dryprint.png",
+    "res://assets/art/hero/darkroom_dryprint_2.png",
+    "res://assets/art/hero/darkroom_dryprint_3.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.721
+  },
+  "vol6_pd_you_have_to_wait": {
+   "title": "You Have to Wait",
+   "artist": "Marilyn Roxie",
+   "original_title": "Dripping Faucet",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "In the old half-bath off the garage, under the red light, Mr. Henderson slides paper into the tray. 'That's the thing about film. You have to wait.' Then the van comes up out of the grey, and at the edge of the frame a black pickup with Louisiana plates.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_you_have_to_wait.jpg",
+    "res://assets/art/hero/darkroom_dryprint_2.png",
+    "res://assets/art/hero/darkroom_dryprint_3.png",
+    "res://assets/art/hero/darkroom_dryprint_4.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.849
+  },
+  "vol6_pd_lists": {
+   "title": "Lists Are the Only Way I Can Think",
+   "artist": "Marilyn Roxie",
+   "original_title": "Indigo",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Maya Daigle, awake at 6:16 with a spiral notebook, writing 'in the fast, cramped hand nobody else can read'. Things she knows. Who knew. 'And he went anyway. Classic idiot-hero move. I already hate it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_cosmic",
+     "title": "Ch 2 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_maya_bedroom",
+     "title": "Ch 2 — Maya's Bedroom"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_lists.jpg",
+    "res://assets/art/hero/darkroom_dryprint_3.png",
+    "res://assets/art/hero/darkroom_dryprint_4.png",
+    "res://assets/art/hero/darkroom_dryprint_5.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.69
+  },
+  "vol6_pd_what_i_know": {
+   "title": "What I Know",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 10",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "Ben Kowalski, seventeen and six-foot-four, at the old desk behind the Pit Stop with a legal pad. 'Most of this town decided a long time ago that he isn't much of a talker', so they talk in front of him. 'He's been listening since March.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_dumpster",
+     "title": "Ch 2 — Back Dumpster"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "who": "",
+    "scene": "vol6_ch2_pit_stop_kitchen",
+    "scene_title": "Ch 2 — Pit Stop Kitchen"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_what_i_know.jpg",
+    "res://assets/art/hero/darkroom_dryprint_4.png",
+    "res://assets/art/hero/darkroom_dryprint_5.png",
+    "res://assets/art/hero/darkroom_dryprint_6.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.088
+  },
+  "vol6_pd_bruise": {
+   "title": "The Color of a Bruise",
+   "artist": "Marilyn Roxie",
+   "original_title": "Overshadowed",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "The Texaco on Gallatin went NexCorp navy in 2021: 'the color of a bruise that doesn't know it's a bruise yet.' Ackerly has told himself it will be fine in seven towns. 'He is telling himself this in the eighth.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_gas_and_go",
+     "title": "Ch 1 — NexCorp Gas & Go"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_gas_oracles",
+     "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_bruise.jpg",
+    "res://assets/art/hero/darkroom_dryprint_5.png",
+    "res://assets/art/hero/darkroom_dryprint_6.png",
+    "res://assets/art/hero/miller_kitchen_hall_photo_chief.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.998
+  },
+  "vol6_pd_give_me_the_week": {
+   "title": "Give Me the Week",
+   "artist": "Marilyn Roxie",
+   "original_title": "West",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Chief Mike Miller, a man who is 'always the last person in any room to say what he actually thinks'. A reporter has texted before sunrise. He types: 'Understood. Give me the week.' He's buying time, 'which is what he does when he doesn't know yet what he thinks'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_give_me_the_week.jpg",
+    "res://assets/art/hero/darkroom_dryprint_6.png",
+    "res://assets/art/hero/miller_kitchen_hall_photo_chief.png",
+    "res://assets/art/hero/miller_kitchen_hall_photo_family.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.138
+  },
+  "vol6_pd_buzz": {
+   "title": "Buzz Is Not Fine",
+   "artist": "Brevyn",
+   "original_title": "Batteries (Recharge)",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "The Kwik Stop: air 'filtered through lint and the ghost of every hot dog that has ever sweated on the roller grill', a cartoon hamburger named Gary with one good eye, and a fluorescent tube in the stockroom. 'Buzz is NOT fine. Buzz is trying to tell us something.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_shift_change",
+     "title": "Ch 1 — Jen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_stranger",
+     "title": "Ch 1 — The Man at the Cooler"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_kwik_stop",
+     "title": "Ch 2 — Kwik Stop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The back cooler hums against the far wall. In its glass, the aisle; in the aisle, him — not looking at it.",
+    "who": "",
+    "scene": "vol6_ch2_kwik_stop",
+    "scene_title": "Ch 2 — Kwik Stop"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_buzz.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.37
+  },
+  "vol6_pd_man_at_cooler": {
+   "title": "The Man at the Cooler",
+   "artist": "Marilyn Roxie",
+   "original_title": "Tumble Out",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "A golf shirt, a new sunburn. He opens the back cooler and stands in front of it 'longer than anyone ever stands in front of a back cooler'. 'He's not looking at the beer. Oh my God. He's looking at me. He's looking at me in the glass.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_stranger",
+     "title": "Ch 1 — The Man at the Cooler"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_kwik_stop",
+     "title": "Ch 2 — Kwik Stop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The back cooler hums against the far wall. In its glass, the aisle; in the aisle, him — not looking at it.",
+    "who": "",
+    "scene": "vol6_ch2_kwik_stop",
+    "scene_title": "Ch 2 — Kwik Stop"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_man_at_cooler.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.105
+  },
+  "vol6_pd_not_his_problem": {
+   "title": "Not His Problem",
+   "artist": "Brevyn",
+   "original_title": "Happy Trails! - Intro",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Skip Donnelly, shift supervisor, divorced, vaping. 'He has never asked about the rebranding.' Going out to see if everything is okay creates a conversation. 'A conversation creates a situation. A situation creates paperwork.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_gas_and_go",
+     "title": "Ch 1 — NexCorp Gas & Go"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The driver reaches into the glovebox and takes out a little stack of index cards held together with a rubber band. Every card has a handwritten address on it.",
+    "who": "",
+    "scene": "vol6_ch1_gas_and_go",
+    "scene_title": "Ch 1 — NexCorp Gas & Go"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_not_his_problem.jpg",
+    "res://assets/art/hero/nexcorp_gas_go_manila_envelope.png",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.18
+  },
+  "vol6_pd_mural": {
+   "title": "The Mural on Linden",
+   "artist": "Galactic1",
+   "original_title": "Hyperion",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Cosmic Comics sits 'wedged between the Sally Beauty and the Great Clips', under a painted Galactus the owner 'has been meaning to update since 2018 and has not'. Maya sorts the pile marked DO NOT SORT YET.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_cosmic_comics",
+     "title": "Ch 1 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_cosmic",
+     "title": "Ch 2 — Cosmic Comics"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She returns to alphabetizing. Twenty minutes later, the reporter leaves. She nods at Maya again on the way out. She does not speak. The bell chimes.",
+    "who": "",
+    "scene": "vol6_ch2_cosmic",
+    "scene_title": "Ch 2 — Cosmic Comics"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_mural.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.488
+  },
+  "vol6_pd_shortwave": {
+   "title": "1776 kHz",
+   "artist": "Mystified",
+   "original_title": "track 14681419.3",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "Maya's grandmother runs a shortwave at 1776 kHz. The water tower picks it up and sends it back through the subdivision, lower. 'The dogs hear it. You hear it.' And under the vacuum cleaner, 'four beats on, four beats off', a clicking that doesn't belong to a vacuum.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_cosmic_comics",
+     "title": "Ch 1 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_maya_bedroom",
+     "title": "Ch 1 — The Message"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "\"Yes! Totally. I just forgot my charger. Which is a thing people forget. Constantly.\"",
+    "who": "Maya",
+    "scene": "vol6_ch1_cosmic_comics",
+    "scene_title": "Ch 1 — Cosmic Comics"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_shortwave.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/art/hero/maya_bedroom_laptop_screen.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.434
+  },
+  "vol6_pd_keep_noticing": {
+   "title": "Keep Noticing",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 6",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "'your job, for now, is to keep noticing. that is the thing you are best at.' F.T. says it, and Rick says it word for word. Maya lies down on top of the bedspread. 'She lets it go through her anyway. And somehow, she sleeps.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_maya_bedroom",
+     "title": "Ch 1 — The Message"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_cosmic",
+     "title": "Ch 2 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_maya_bedroom",
+     "title": "Ch 2 — Maya's Bedroom"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
+    "who": "Maya",
+    "scene": "vol6_ch2_maya_bedroom",
+    "scene_title": "Ch 2 — Maya's Bedroom"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_keep_noticing.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/art/hero/maya_bedroom_laptop_screen.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.209
+  },
+  "vol6_pd_ordinary_day": {
+   "title": "An Ordinary Day in Front of Her Father",
+   "artist": "Marilyn Roxie",
+   "original_title": "The Shogun's Plans",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'Your shift ended at four.' The big easy Dad smile she's been getting her whole life. 'She has never once, until right now, wondered what's behind it.' Under the table his phone is tipped so she can't see the screen.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_garage",
+     "title": "Ch 1 — The Garage"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_gas_go_lot",
+     "title": "Ch 2 — The Gas & Go Lot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She tosses the phone on the seat, starts the Corolla, and drives home with the radio up too loud so she doesn't have to think.",
+    "who": "",
+    "scene": "vol6_ch2_gas_go_lot",
+    "scene_title": "Ch 2 — The Gas & Go Lot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_ordinary_day.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.164
+  },
+  "vol6_pd_find_you": {
+   "title": "I'm Going to Find You",
+   "artist": "Monplaisir",
+   "original_title": "les crocs de glaces caressent le grain de ma peau",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Un jour je saurai (2019), CC0",
+   "theme_of": [],
+   "lore": "'And I'm going to find you, Diego. You absolute idiot. I'm going to find you.' Under the panic and the jokes 'something has already been decided. Whatever this costs, she's going to pay it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_bedroom",
+     "title": "Ch 1 — I Am Going to Find Diego"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
+    "who": "Sam",
+    "scene": "vol6_ch1_bedroom",
+    "scene_title": "Ch 1 — I Am Going to Find Diego"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_find_you.jpg",
+    "res://assets/art/hero/sam_bedroom_window.png",
+    "res://assets/art/hero/sam_bedroom_window_view.png",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.374
+  },
+  "vol6_pd_hum_holds": {
+   "title": "The Hum, Everywhere, Holds",
+   "artist": "Mystified",
+   "original_title": "Masking",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "Under the subdivision the water tower begins its evening cycle, 'below human hearing, but felt, if you were listening the way Maya Daigle had been learning to listen, in the teeth.' The dogs on Meadowlark bark once. 'The summer, as promised, has begun.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch1_bedroom",
+     "title": "Ch 1 — I Am Going to Find Diego"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_coda",
+     "title": "Ch 2 — The Hum, Everywhere, Holds"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
+    "who": "Sam",
+    "scene": "vol6_ch1_bedroom",
+    "scene_title": "Ch 1 — I Am Going to Find Diego"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_hum_holds.jpg",
+    "res://assets/art/hero/sam_bedroom_window_view.png",
+    "res://assets/art/hero/sam_bedroom_window.png",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.061
+  },
+  "vol6_pd_friend_of_friend": {
+   "title": "The Friend of the Friend",
+   "artist": "Marilyn Roxie",
+   "original_title": "Raqs Sharqi",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "A woman with a press lanyard asks for Rick. 'Tell him it's the friend of the friend. From the piece.' Which is 'the most spy-novel sentence anyone has ever said in this store'. If anybody else walks in: 'tap the glass twice with your key.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_cosmic",
+     "title": "Ch 2 — Cosmic Comics"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She returns to alphabetizing. Twenty minutes later, the reporter leaves. She nods at Maya again on the way out. She does not speak. The bell chimes.",
+    "who": "",
+    "scene": "vol6_ch2_cosmic",
+    "scene_title": "Ch 2 — Cosmic Comics"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_friend_of_friend.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.055
+  },
+  "vol6_pd_quiet_type": {
+   "title": "The Quiet Type",
+   "artist": "Brevyn",
+   "original_title": "Pachyderm Road",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "The lunch rush at the Pit Stop is 'a steady shuffle', and Ben can handle it one-handed, because his left wrist is in a brace he hasn't explained. 'thought so. you're the quiet type, aren't ya.' Ben had nodded.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "who": "",
+    "scene": "vol6_ch2_pit_stop_kitchen",
+    "scene_title": "Ch 2 — Pit Stop Kitchen"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_quiet_type.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.332
+  },
+  "vol6_pd_big_thing": {
+   "title": "It's Not a Big Thing. It's a Big Thing.",
+   "artist": "Toxic Chicken",
+   "original_title": "Another Sad Moment",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Jesse Henderson, 'all knees and elbows', in a tee shirt for Suburban Blight, which is his own band. 'It's not a big thing. It's a big thing.' He looks like a kid who didn't sleep because of something he saw.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_dumpster",
+     "title": "Ch 2 — Back Dumpster"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "who": "",
+    "scene": "vol6_ch2_pit_stop_kitchen",
+    "scene_title": "Ch 2 — Pit Stop Kitchen"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_big_thing.jpg",
+    "res://assets/art/hero/pit_stop_interior_print.png",
+    "res://assets/art/hero/pit_stop_interior_prints.png",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "violet",
+    "viz": "veil"
+   },
+   "hue": 0.789
+  },
+  "vol6_pd_negatives": {
+   "title": "The Negatives Don't Have the People",
+   "artist": "Marilyn Roxie",
+   "original_title": "Friggjar Rockr",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'The negatives don't have the people. The prints do.' A tall woman with blue dreadlocks. A small figure on the far lawn, waiting 'in the patient way adults get bored at school pageants'. A man in a charcoal suit. 'This one's looking at your dad.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_dumpster",
+     "title": "Ch 2 — Back Dumpster"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "\"Can I take pictures of them with my phone, give them back, and you put them back on the line before he's home.\"",
+    "who": "Ben",
+    "scene": "vol6_ch2_dumpster",
+    "scene_title": "Ch 2 — Back Dumpster"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_negatives.jpg",
+    "res://assets/art/hero/pit_stop_interior_prints.png",
+    "res://assets/art/hero/pit_stop_interior_print.png",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.151
+  },
+  "vol6_pd_borges_section": {
+   "title": "The Borges Section",
+   "artist": "Cvijaxo",
+   "original_title": "Rue Mariette",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The Bindery on Live Oak Street has 'stopped trying to sell its books' and reached 'a kind of stable ecology with them'. Hal reads a Portuguese hardcover and doesn't look up. 'You didn't ask my name.' 'Was I supposed to?' 'Good girl.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_bindery",
+     "title": "Ch 2 — The Bindery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Maya comes in. The bell over this door is different too — lower, mellower. An older bell.",
+    "who": "",
+    "scene": "vol6_ch2_bindery",
+    "scene_title": "Ch 2 — The Bindery"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_borges_section.jpg",
+    "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/art/hero/bindery_display.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.791
+  },
+  "vol6_pd_she_pedals": {
+   "title": "She Pedals",
+   "artist": "Brevyn",
+   "original_title": "Birds",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "New Auburn is forty minutes each way, on a bike, in June, in Texas. The envelope is warm against her ribs and she hasn't opened it. Overhead, a crow. 'This crow is simply a crow.' She doesn't know yet that most of them aren't.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_bindery",
+     "title": "Ch 2 — The Bindery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Maya comes in. The bell over this door is different too — lower, mellower. An older bell.",
+    "who": "",
+    "scene": "vol6_ch2_bindery",
+    "scene_title": "Ch 2 — The Bindery"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_she_pedals.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/art/hero/bindery_display.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.694
+  },
+  "vol6_pd_period": {
+   "title": "A Period Means You're in Trouble",
+   "artist": "Brevyn",
+   "original_title": "River",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Sam sits in a parked Corolla with both hands on the wheel, looking at 'the place the truck was the day before it wasn't. Different thing.' She texts a girl from bio. 'Do you want to come by, with a period. Not a question mark. A period.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_gas_go_lot",
+     "title": "Ch 2 — The Gas & Go Lot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She tosses the phone on the seat, starts the Corolla, and drives home with the radio up too loud so she doesn't have to think.",
+    "who": "",
+    "scene": "vol6_ch2_gas_go_lot",
+    "scene_title": "Ch 2 — The Gas & Go Lot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_period.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.895
+  },
+  "vol6_pd_done_pretending": {
+   "title": "Done Pretending",
+   "artist": "The Kyoto Connection",
+   "original_title": "Voyage III - The Space Between Us",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "Her grandmother is awake in the dark, waiting for this exact knock. The radio, 1989, a grandfather who took a picture he should not have taken. 'It cost him fifteen years.' 'I am still afraid. But I'm done pretending I'm not.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_maya_bedroom",
+     "title": "Ch 2 — Maya's Bedroom"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
+    "who": "Maya",
+    "scene": "vol6_ch2_maya_bedroom",
+    "scene_title": "Ch 2 — Maya's Bedroom"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_done_pretending.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.009
   }
  }
 }
