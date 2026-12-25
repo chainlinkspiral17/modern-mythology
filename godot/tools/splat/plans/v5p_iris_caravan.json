@@ -1,19 +1,96 @@
-{"title": "The caravan in the desert, the last evening", "order": 105, "glb": "iris_trailer", "far": 400, "art": "assets/backgrounds/vol5_prelude_ep06_old_woman.jpg", "test": 1, "more": "A handful of old trailers in the Arizona desert, 1964, at the close of day: a silver trailer with a plank step, an awning and wind chimes, a pale trail between sage and Joshua trees, a neighbour's trailer half shut in with planks and adobe blocks, another with an easel and a chair on its roof, poles and wires, and at the end of the trail the low adobe museum with its cupola. A burning orange and violet sky with one long pale missile trail curving up it, low mountains, wind. No people. Paint the whole country round it as far as the first image shows it: open desert thinning out to the mountains on every side, a dry wash, the track running out to a two-lane road with its poles, a windpump and its tank, mesas and three ranges one behind another. The farther off, the paler, softer and simpler. The painting shows the same place: take its sky, its dusk and its hand.", "reach": 420, "add": "land_iris_caravan", "stand": [[4.6, 1.15, 3.4], [6, 1.1, -9.4], [5.6, 1.15, -19.5], [10, 1.2, -28.5]], "named": 8,
+{
+ "title": "The caravan in the desert, the last evening",
+ "order": 120,
+ "glb": "iris_trailer",
+ "set": "iris_trailer",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep06_old_woman.jpg",
+ "test": 1,
+ "more": "A handful of old trailers in the desert. Arizona, 1964, the close of the last day: a burning orange and violet sky, the sun just down behind low mountains in the north-west, long warm light and blue shade. A silver trailer with a plank step, a striped awning and a wind chime; a pale trail edged with stones between sage and Joshua trees; a neighbour's trailer half shut in with boards and adobe blocks; another with an easel and a painting on its roof; poles and wires; at the end of the trail the museum, adobe under a hipped roof of odd tin sheets with a glazed cupola and a plank porch, a warm light in it. One long pale missile trail curves up the sky in the north, where the first image has it, and nowhere else. The desert runs out to mountains on every side: the farther off, the paler, softer and simpler. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No people, no animals, no writing anywhere, no palm trees. The painting shows the same place: take its sky, its dusk and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   4.6,
+   1.15,
+   3.4
+  ],
+  [
+   6,
+   1.1,
+   -9.4
+  ],
+  [
+   5.6,
+   1.15,
+   -19.5
+  ],
+  [
+   9,
+   1.2,
+   -29.5
+  ]
+ ],
+ "look": [
+  [
+   4.9,
+   1.3,
+   4.2,
+   0.02,
+   -0.05,
+   56
+  ],
+  [
+   5.25,
+   1.3,
+   3.95,
+   0.02,
+   0.0,
+   56
+  ],
+  [
+   4.8,
+   1.22,
+   3.8,
+   0.02,
+   -0.05,
+   56
+  ],
+  [
+   4.6,
+   1.35,
+   4.1,
+   0.02,
+   -0.1,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the one missile trail, long and pale, curving up the sky", "box": [-73.705, 25.739, -399.146, 80.316, 231.528, -391.102]},
+  {"what": "her silver trailer", "box": [-1.377, -0.36, -8.97, 1.377, 2.427, 0.37]},
+  {"what": "the wind chime under the awning", "box": [3.015, 0.905, -2.855, 3.225, 1.76, -2.645]},
+  {"what": "the trailer half shut in with boards and adobe", "box": [-8.822, -0.655, -21.02, -5.85, 2.64, -12.93]},
+  {"what": "the trailer with the easel on its roof", "box": [14.65, -0.655, -18.67, 17.622, 2.64, -10.58]},
+  {"what": "the blue banded trailer with an awning", "box": [-6.07, -0.655, -29.222, 1.82, 2.64, -25.01]},
+  {"what": "the green banded trailer", "box": [20.85, -0.655, -29.87, 23.822, 2.64, -22.38]},
+  {"what": "the far trailer with washing on a line", "box": [-11.622, -0.655, 10.04, -5.78, 2.64, 17.77]},
+  {"what": "the museum with its tin roof and cupola", "box": [1.425, -0.42, -45.585, 16.575, 7.97, -32.415]},
+  {"what": "the stacked adobe blocks by the trail", "box": [7.705, -0.675, -8.845, 11.671, 0.375, -4.583]},
+  {"what": "the windpump and its tank", "box": [-39.868, -0.806, -46.65, -30.16, 10.306, -40.06]}
+ ],
  "angles": [
-  {"name": "the caravan, the desert and the mountains", "at": [4, 7.5, 17, -0.15, -0.08, 66]},
-  {"name": "from her door up the trail", "at": [4.6, 1.15, 3.4, -0.002, -0.043, 66]},
-  {"name": "her trailer", "at": [6.6, 1.05, -3.2, -0.065, 1.534, 70]},
-  {"name": "Devin's trailer", "at": [1.6, 1.1, -13.6, -0.039, 1.186, 66]},
-  {"name": "Rafael's roof", "at": [8.6, 1.05, -9.4, 0.069, -1.012, 66]},
-  {"name": "up the trail to the museum", "at": [5.6, 1.15, -18.5, 0.02, -0.192, 64]},
-  {"name": "back down the trail", "at": [8.4, 1.2, -27.5, -0.036, 2.913, 66]},
-  {"name": "the museum's front", "at": [5.4, 1.2, -29.0, 0.051, -0.595, 68]},
-  {"name": "the green trailer and Rafael's, from the pole", "at": [10, 1.2, -28.5, -0.05, -2.356, 68]},
-  {"name": "down the trail to her trailer's end", "at": [5.6, 1.15, -19.5, -0.05, -3.142, 68]},
-  {"name": "between the trailers to the museum", "at": [6, 1.1, -9.4, -0.05, 0.785, 68]},
-  {"name": "from the museum's step", "at": [10, 1.2, -28.5, -0.05, 1.571, 68]},
-  {"name": "the open desert past the pole", "at": [4.6, 1.15, 3.4, -0.05, -1.571, 68]},
-  {"name": "the far trailer", "at": [4.6, 1.15, 3.4, -0.05, 2.356, 68]},
-  {"name": "square to the museum's doors", "at": [10, 1.2, -28.5, -0.05, 0.0, 68]},
-  {"name": "the fallen bricks and the desert", "at": [6, 1.1, -9.4, -0.05, -2.356, 68]}],
- "look": [[4.6, 1.15, 3.4, -0.002, -0.043, 56], [5.06, 1.15, 3.169, -0.002, -0.023, 56], [4.756, 1.07, 2.906, 0.001, -0.037, 56], [4.159, 1.2, 3.181, -0.004, -0.062, 56]]}
+  {"name": "from her door up the trail", "at": [4.9, 1.3, 4.2, 0.02, -0.05, 68.0]},
+  {"name": "over all of it, from the museum", "at": [12.65, 8.65, -27.5, -0.36, 2.62, 74.0]},
+  {"name": "over all of it, from the south", "at": [13.0, 7.0, 9.7, -0.36, 0.52, 74.0]},
+  {"name": "the yards from above", "at": [1.4, 6.3, -29.5, -0.38, 3.93, 74.0]},
+  {"name": "her trailer", "at": [6.4, 1.2, -1.4, 0.0, 1.5, 74.0]},
+  {"name": "Devin's trailer", "at": [-1.5, 1.2, -12.6, -0.04, 1.2, 76.0]},
+  {"name": "Rafael's roof", "at": [10.4, 3.7, -8.3, -0.12, -0.85, 66.0]},
+  {"name": "up the trail to the museum", "at": [7.0, 1.4, -23.0, 0.08, -0.2, 72.0]},
+  {"name": "the museum's porch", "at": [9.0, 0.95, -30.2, 0.22, 0.0, 78.0]},
+  {"name": "back down the trail", "at": [7.4, 1.5, -27.3, -0.02, 2.95, 68.0]},
+  {"name": "John's trailer", "at": [-3.0, 1.4, -21.2, 0.04, 0.2, 72.0]},
+  {"name": "behind her trailer", "at": [-4.4, 1.3, 5.0, 0.06, 5.35, 74.0]},
+  {"name": "the open desert, the south and east", "at": [15.4, 2.4, 1.5, -0.04, -2.2, 74.0]},
+  {"name": "the green trailer and the shed", "at": [14.2, 1.8, -30.0, 0.03, -1.45, 74.0]}
+ ]
+}

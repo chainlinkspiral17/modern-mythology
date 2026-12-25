@@ -1,155 +1,86 @@
 {
  "title": "Bernie's housing unit, in autumn",
- "order": 115,
+ "order": 125,
  "glb": "bernie_unit_and_hillside",
- "far": 40,
+ "set": "bernie_unit_and_hillside",
+ "far": 70,
  "art": "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
- "test": 4,
- "more": "The small living room of an old woman's public housing unit on a fall afternoon: plants kept like pets on every ledge, shelf and patch of floor, her own quiet fabric collages hung from sticks — a red sun over fields, a leaf, patchwork squares — a beige computer more than ten years old on a wooden desk, a wooden easy chair with an unfinished quilt over it, a stack of paperbacks, a green sofa with rust-coloured pillows, a worn red rug, one window on orange trees and brick blocks. Warm low sun, clean, a little crowded, loved. No people. The painting shows the same room: take its autumn light, its greens and rusts and its hand.",
- "angles": [
-  {
-   "name": "from the door to the window",
-   "at": [
-    1.5,
-    1.55,
-    -1.0,
-    -0.083,
-    0.464,
-    72
-   ]
-  },
-  {
-   "name": "the desk and the old computer",
-   "at": [
-    -0.5,
-    1.5,
-    -2.7,
-    -0.173,
-    0.921,
-    70
-   ]
-  },
-  {
-   "name": "her chair by the window",
-   "at": [
-    -0.6,
-    1.5,
-    -3.6,
-    -0.178,
-    -0.552,
-    68
-   ]
-  },
-  {
-   "name": "the sofa and the quilt",
-   "at": [
-    -1.0,
-    1.55,
-    -4.5,
-    -0.131,
-    -1.763,
-    72
-   ]
-  },
-  {
-   "name": "from the window, back",
-   "at": [
-    -0.9,
-    1.6,
-    -5.9,
-    -0.11,
-    -2.884,
-    74
-   ]
-  },
-  {
-   "name": "the fabric pictures",
-   "at": [
-    0.7,
-    1.5,
-    -3.1,
-    -0.026,
-    -0.405,
-    70
-   ]
-  },
-  {
-   "name": "the kitchen corner",
-   "at": [
-    0.9,
-    1.55,
-    -2.6,
-    -0.143,
-    1.862,
-    72
-   ]
-  },
-  {
-   "name": "the doors",
-   "at": [
-    -1.3,
-    1.6,
-    -3.9,
-    -0.11,
-    -2.47,
-    72
-   ]
-  },
-  {
-   "name": "from the sofa, low",
-   "at": [
-    2.15,
-    1.15,
-    -3.3,
-    -0.051,
-    1.175,
-    72
-   ]
-  },
-  {
-   "name": "high in the corner",
-   "at": [
-    2.85,
-    2.3,
-    -0.5,
-    -0.289,
-    0.733,
-    76
-   ]
-  }
+ "test": 1,
+ "more": "The small living room of an old woman's public housing unit on a fall afternoon. Low warm sun comes in at the one dark-framed window and lies in patches on the polished terrazzo; the corners stay dim. Plants kept like pets on every ledge and patch of floor, each leaf its own; her own pictures of cloth sewn on cloth, hung from sticks; a beige computer more than ten years old on a wooden desk; a wooden easy chair with a quilt begun over it; a stack of paperbacks; an olive green sofa with a rust pillow and a knitted throw; a flat woven rug in rust, maroon and grey. Beyond the glass orange and gold trees before brick towers and a pale sky. Worn, clean, a little crowded, loved. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No hanging and no picture appears twice: a red sun over fields, a leaf stem, an arch, a large patchwork, a river, each hangs once. No people, no writing anywhere, no palm trees. The painting shows the same room: take its autumn light, its greens and rusts and its hand.",
+ "stand": [
+  [
+   0.2,
+   1.5,
+   -2.2
+  ],
+  [
+   -0.8,
+   1.5,
+   -4.4
+  ],
+  [
+   1.5,
+   1.5,
+   -4.4
+  ]
  ],
  "look": [
   [
-   1.5,
-   1.55,
+   1.75,
+   1.45,
    -1.0,
-   -0.083,
-   0.464,
+   -0.06,
+   0.3,
    56
   ],
   [
-   1.791,
-   1.55,
-   -1.425,
-   -0.086,
-   0.541,
+   2.1,
+   1.45,
+   -1.25,
+   -0.06,
+   0.35,
    56
   ],
   [
-   1.397,
-   1.47,
-   -1.508,
-   -0.076,
-   0.488,
+   1.65,
+   1.37,
+   -1.4,
+   -0.06,
+   0.3,
    56
   ],
   [
-   1.008,
-   1.6,
-   -0.978,
-   -0.094,
-   0.387,
+   1.45,
+   1.5,
+   -1.1,
+   -0.06,
+   0.25,
    56
   ]
+ ],
+ "inside": true,
+ "once": [
+  {"what": "the cloth picture of a red sun over fields", "box": [0.32, 1.062, -6.62, 1.44, 2.546, -6.519]},
+  {"what": "the narrow cloth with a stem of leaves", "box": [1.64, 1.3, -6.62, 2.2, 2.366, -6.522]},
+  {"what": "the cloth with an arch", "box": [3.125, 1.083, -5.43, 3.22, 2.206, -4.67]},
+  {"what": "the large patchwork", "box": [3.103, 1.143, -4.25, 3.22, 2.566, -2.85]},
+  {"what": "the cloth with a river", "box": [-3.22, 0.982, -3.07, -3.13, 2.366, -2.37]},
+  {"what": "the old beige computer", "box": [-3.195, 0.177, -5.471, -2.502, 1.235, -4.253]},
+  {"what": "the easy chair with the quilt begun", "box": [0.219, -0.025, -5.72, 1.211, 0.905, -4.678]},
+  {"what": "the reading lamp on its tall stem", "box": [1.4, -0.02, -6.602, 2.234, 1.64, -5.64]},
+  {"what": "the round table with five paperbacks", "box": [-0.29, -0.021, -5.69, 0.25, 0.694, -5.15]},
+  {"what": "the green sofa", "box": [2.172, -0.02, -4.477, 3.17, 0.975, -2.123]},
+  {"what": "the green watering can", "box": [-0.61, -0.02, -6.169, -0.112, 0.318, -5.931]},
+  {"what": "the hooks with two sweatshirts", "box": [0.813, 0.989, -0.197, 1.802, 1.77, 0.075]}
+ ],
+ "angles": [
+  {"name": "from the door to the window", "at": [1.75, 1.45, -1.0, -0.06, 0.3, 70.0]},
+  {"name": "the desk and the old computer", "at": [-1.5, 1.55, -2.9, -0.18, 0.72, 74.0]},
+  {"name": "her chair by the window", "at": [-0.6, 1.5, -3.6, -0.12, -0.72, 74.0]},
+  {"name": "from the window, back", "at": [-0.9, 1.65, -5.6, -0.12, 3.05, 76.0]},
+  {"name": "the kitchen side", "at": [1.3, 1.5, -4.2, -0.1, 2.2, 74.0]},
+  {"name": "the sofa wall from the kitchen", "at": [-1.98, 1.47, -0.7, -0.15, -1.04, 74.0]},
+  {"name": "over the table to the sofa", "at": [-1.91, 2.03, -4.75, -0.36, -1.83, 74.0]},
+  {"name": "the window and what grows in it", "at": [-0.75, 1.55, -4.3, -0.1, 0.16, 72.0]}
  ]
 }

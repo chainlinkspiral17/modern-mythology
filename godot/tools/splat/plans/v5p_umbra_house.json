@@ -2,121 +2,27 @@
  "title": "The brothers' house, a very late round",
  "order": 117,
  "glb": "umbra_house",
- "far": 40,
+ "set": "umbra_house",
+ "far": 60,
  "art": "assets/backgrounds/vol5_prelude_ep01_umbra.jpg",
- "test": 4,
- "more": "The front room of a shared house, very late at night, after a long evening: five seats drawn round one low table with a scotch bottle, five glasses, a full ashtray and spilled cards — a cracked red leather armchair, an olive sofa with a brother's blankets and pillow on it, a low wooden chair with a plaid throw, a kitchen chair, a floor cushion — a worn patterned rug, walls of books and stacked game boxes, one amber lamp, black windows with lit blocks outside. Smoke hangs in the lamplight, everything else is deep brown shadow. No people. The painting shows the same room: take its one warm lamp, its smoke and its hand.",
- "angles": [
-  {
-   "name": "in at the table",
-   "at": [
-    0.6,
-    1.5,
-    -0.95,
-    -0.16,
-    0.064,
-    70
-   ]
-  },
-  {
-   "name": "the bottle and the glasses",
-   "at": [
-    -0.65,
-    1.35,
-    -2.35,
-    -0.383,
-    -0.594,
-    64
-   ]
-  },
-  {
-   "name": "the leather chair and the lamp",
-   "at": [
-    0.75,
-    1.45,
-    -2.7,
-    -0.155,
-    0.628,
-    68
-   ]
-  },
-  {
-   "name": "the sofa under the windows",
-   "at": [
-    -0.7,
-    1.5,
-    -3.0,
-    -0.142,
-    -0.667,
-    70
-   ]
-  },
-  {
-   "name": "the shelves",
-   "at": [
-    1.6,
-    1.5,
-    -3.6,
-    -0.071,
-    1.429,
-    70
-   ]
-  },
-  {
-   "name": "from the windows, back",
-   "at": [
-    0.0,
-    1.6,
-    -5.35,
-    -0.143,
-    -2.987,
-    74
-   ]
-  },
-  {
-   "name": "the kitchen opening",
-   "at": [
-    -1.9,
-    1.55,
-    -3.9,
-    -0.078,
-    -1.964,
-    70
-   ]
-  },
-  {
-   "name": "from the kitchen",
-   "at": [
-    3.75,
-    1.6,
-    -1.35,
-    -0.132,
-    0.985,
-    72
-   ]
-  },
-  {
-   "name": "low, from the cushion",
-   "at": [
-    2.6,
-    1.0,
-    -3.4,
-    -0.078,
-    1.299,
-    72
-   ]
-  },
-  {
-   "name": "high in the corner",
-   "at": [
-    -3.4,
-    2.5,
-    -0.55,
-    -0.331,
-    -0.803,
-    74
-   ]
-  }
+ "test": 1,
+ "more": "The front room of two brothers' house, very late at night, after a long evening of five friends; they have just gone, and nobody is in it. One lamp burns, on the small round table at the left end of the sofa: warm amber light lies on the sofa, the red leather chair, the low table and the middle of the rug, and cigarette smoke hangs in it in thin flat layers. From there it dies away quickly; the shelves, the ceiling and the corners are deep brown shadow. The windows are black, with the lit blocks of a city across the street. The surfaces: tobacco-coloured plaster, dark stained wood round doors and windows, worn wide boards, a deep red patterned rug, cracked red leather, olive cloth, dark wood rubbed pale at the edges, amber whisky in heavy glasses. In the doorway to the east a small kitchen lies in half dark. Through the windows, to the north: brick blocks of flats with a few warm windows, fire stairs, taller blocks behind them, a deep blue-black sky. The farther off, the softer and simpler. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No picture hangs twice. No people, no writing anywhere, no palm trees. The painting is of this same room: take its one warm lamp, its smoke and its hand.",
+ "stand": [
+  [
+   0.6,
+   1.6,
+   -1.0
+  ],
+  [
+   -0.6,
+   1.6,
+   -3.0
+  ],
+  [
+   2.0,
+   1.6,
+   -4.6
+  ]
  ],
  "look": [
   [
@@ -128,28 +34,68 @@
    56
   ],
   [
-   1.033,
+   0.95,
    1.5,
-   -1.228,
-   -0.168,
-   0.166,
-   56
-  ],
-  [
-   0.703,
-   1.42,
-   -1.458,
+   -1.2,
    -0.16,
-   0.097,
+   0.114,
    56
   ],
   [
-   0.138,
+   0.5,
+   1.42,
+   -1.35,
+   -0.16,
+   0.064,
+   56
+  ],
+  [
+   0.3,
    1.55,
-   -1.121,
-   -0.177,
-   -0.036,
+   -1.05,
+   -0.16,
+   0.014,
    56
   ]
+ ],
+ "inside": true,
+ "once": [
+  {"what": "the one lit lamp, a turned wooden body and a pleated amber shade", "box": [-0.781, -0.011, -6.814, -0.299, 1.331, -6.079]},
+  {"what": "cracked red leather club chair with a plaid throw over its corner", "box": [-2.594, -0.02, -5.861, -1.37, 0.975, -4.7]},
+  {"what": "olive sofa with a bed pillow at one end, a blue blanket and a sheet pushed to the other", "box": [-0.047, -0.02, -6.42, 2.607, 0.922, -5.273]},
+  {"what": "heavy low table with a square whisky bottle, a second bottle, five glasses, a full ashtray, spilled cards and an open book", "box": [-0.637, -0.02, -4.303, 0.997, 0.745, -3.257]},
+  {"what": "low wooden armchair with dark cushions and a green plaid throw", "box": [-1.956, -0.025, -2.9, -0.884, 0.971, -1.81]},
+  {"what": "plain wooden kitchen chair", "box": [1.103, -0.023, -2.657, 1.724, 0.947, -2.013]},
+  {"what": "two floor cushions, one on the other", "box": [2.227, -0.03, -4.847, 3.013, 0.394, -4.083]},
+  {"what": "round table with a board game left in the middle of play, two tin folding chairs at it", "box": [2.013, -0.02, -4.007, 3.739, 0.842, -2.142]},
+  {"what": "two tall bookcases full of books, a trailing plant on top of each", "box": [-4.043, -0.02, -6.65, -3.587, 2.589, -3.41], "wall": "W"},
+  {"what": "low shelf of board games in boxes, a record player on it", "box": [-4.032, -0.02, -2.76, -3.625, 1.503, -1.14], "wall": "W"},
+  {"what": "guitar leaning in the corner", "box": [-3.958, -0.027, -1.0, -3.707, 1.085, -0.569]},
+  {"what": "writing desk with an old beige computer and its keyboard", "box": [-3.18, -0.02, -0.717, -1.305, 1.188, 0.02], "wall": "S"},
+  {"what": "cork board thick with pinned papers", "box": [-3.095, 1.34, -0.072, -1.905, 2.1, 0.02], "wall": "S"},
+  {"what": "front door, shut", "box": [1.968, -0.02, -0.092, 3.232, 2.278, 0.276], "wall": "S"},
+  {"what": "three coats on a row of pegs", "box": [0.764, 0.609, -0.215, 2.076, 1.77, 0.077], "wall": "S"},
+  {"what": "olive canvas duffel bag", "box": [0.021, -0.035, -0.759, 1.079, 0.502, -0.241]},
+  {"what": "dark blue suitcase with its handle up", "box": [-0.64, -0.025, -0.331, -0.117, 1.021, -0.022]},
+  {"what": "framed picture of green hills", "box": [-1.7, 1.51, -6.819, -1.14, 2.29, -6.749], "wall": "N"},
+  {"what": "framed picture of a small sailing boat", "box": [-2.776, 1.602, -6.819, -1.924, 2.238, -6.749], "wall": "N"},
+  {"what": "framed picture of three coloured discs", "box": [3.949, 1.37, -4.38, 4.019, 2.23, -3.72], "wall": "E"},
+  {"what": "small framed sprig of leaves", "box": [3.949, 1.41, -6.53, 4.019, 1.99, -6.07], "wall": "E"},
+  {"what": "framed picture of two bare trees in still water", "box": [-0.32, 1.49, -0.051, 0.42, 2.03, 0.019], "wall": "S"},
+  {"what": "dartboard with three darts in it", "box": [3.815, 1.475, -2.665, 4.02, 1.965, -2.175], "wall": "E"},
+  {"what": "cast iron radiator", "box": [3.755, -0.02, -5.368, 3.945, 0.669, -4.435], "wall": "E"},
+  {"what": "open doorway to a small kitchen with a chequered floor", "box": [3.95, -0.02, -2.11, 4.25, 2.37, -0.29], "wall": "E"}
+ ],
+ "angles": [
+  {"name": "in at the table", "at": [0.6, 1.5, -0.95, -0.16, 0.064, 70.0]},
+  {"name": "the sofa under the windows", "at": [-0.7, 1.5, -3.0, -0.142, -0.667, 70.0]},
+  {"name": "from the windows, back", "at": [0.0, 1.6, -5.35, -0.143, -2.987, 74.0]},
+  {"name": "from the corner by the plant", "at": [3.19, 1.41, -5.7, 0.05, 2.62, 74.0]},
+  {"name": "over the game table to the shelves", "at": [3.32, 1.91, -1.44, -0.4, 1.05, 74.0]},
+  {"name": "from the desk across the rug", "at": [-1.15, 2.12, -0.91, -0.4, 5.5, 74.0]},
+  {"name": "the bottle and the glasses", "at": [-0.65, 1.35, -2.35, -0.383, -0.594, 64.0]},
+  {"name": "the sofa and the city", "at": [0.34, 2.05, -4.25, -0.4, 5.5, 74.0]},
+  {"name": "from the shelves to the door", "at": [-2.95, 1.73, -3.2, -0.15, 4.19, 74.0]},
+  {"name": "down over the table to the lamp", "at": [2.62, 2.16, -2.98, -0.4, 0.79, 74.0]}
  ]
 }

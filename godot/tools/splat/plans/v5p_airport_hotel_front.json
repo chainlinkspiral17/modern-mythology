@@ -1,0 +1,84 @@
+{
+ "title": "The airport hotel from its forecourt",
+ "order": 124,
+ "glb": "airport_hotel",
+ "set": "airport_hotel",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
+ "test": 1,
+ "more": "Night outside an airport hotel. A seven-storey block in taupe concrete with rows of windows, a few of them lit amber, a thin lit edge along its roof; at its foot a warm glass lobby and a broad canopy on round pale columns, its lamps making pools of light on paving and asphalt; two white shuttle buses, short steel bollards with a glowing ring. Across the road a wire fence, an airfield with blue and white lights, long lit terminals with aircraft at them, a control tower, one airliner coming in low with its lamps on; a blue-black sky with a brown glow at the horizon. The road, the drives and the parking bays stay clear and join as the first image shows them. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No people, no writing anywhere, no signs, no palm trees. The painting shows this hotel's lobby on the same night: take its light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   1,
+   1.7,
+   -13.4
+  ],
+  [
+   8,
+   1.7,
+   -30
+  ],
+  [
+   -10,
+   1.7,
+   -22
+  ]
+ ],
+ "look": [
+  [
+   15.0,
+   1.7,
+   -34.0,
+   0.2,
+   2.75,
+   56
+  ],
+  [
+   15.35,
+   1.7,
+   -34.25,
+   0.2,
+   2.8,
+   56
+  ],
+  [
+   14.9,
+   1.62,
+   -34.4,
+   0.2,
+   2.75,
+   56
+  ],
+  [
+   14.7,
+   1.75,
+   -34.1,
+   0.2,
+   2.7,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the white shuttle bus under the canopy", "box": [-8.92, -0.21, -19.85, -1.08, 2.85, -16.95]},
+  {"what": "the second shuttle bus on the road", "box": [-13.42, -0.21, -28.45, -5.58, 2.85, -25.55]},
+  {"what": "the control tower and the terminals", "box": [-193.02, -0.32, -292.02, 188.02, 54.62, -230.58]},
+  {"what": "the airliner coming in to land", "box": [58.932, 29.806, -145.957, 92.298, 40.3, -115.055]},
+  {"what": "the canopy on its four round columns", "box": [-6.87, -0.18, -23.17, 6.07, 3.89, -11.43]},
+  {"what": "the red car in the bays", "box": [21.465, -0.162, -29.31, 23.835, 1.376, -24.49]},
+  {"what": "the bench on the covered terrace", "box": [7.93, -0.02, -6.59, 9.47, 0.47, -6.11]}
+ ],
+ "angles": [
+  {"name": "the hotel and its canopy from over the road", "at": [15.0, 1.7, -34.0, 0.2, 2.75, 78.0]},
+  {"name": "the airfield under the canopy's edge", "at": [2.0, 1.9, -13.0, 0.02, 0.05, 70.0]},
+  {"name": "the front from the west", "at": [-14.0, 1.7, -32.0, 0.16, -2.6, 74.0]},
+  {"name": "the airfield from the road", "at": [8.0, 1.7, -36.0, 0.1, 0.1, 70.0]},
+  {"name": "along the front, east", "at": [-15.7, 2.3, -13.3, 0.05, -1.04, 76.0]},
+  {"name": "the covered terrace and the canopy, west", "at": [9.07, 1.76, -12.95, 0.05, 1.83, 76.0]},
+  {"name": "the canopy and the bays from the road", "at": [-0.57, 2.38, -35.9, -0.14, -2.61, 76.0]},
+  {"name": "the terrace from the doors", "at": [-1.24, 1.95, -13.56, -0.15, -1.83, 76.0]},
+  {"name": "the road, west", "at": [6.0, 2.2, -31.0, -0.02, 1.35, 72.0]},
+  {"name": "the road, east", "at": [-6.0, 2.2, -36.0, -0.02, -1.45, 72.0]},
+  {"name": "behind the bus", "at": [-13.5, 1.65, -22.7, -0.1, -2.35, 76.0]}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": "An airport hotel, checking in at night",
+ "order": 123,
+ "glb": "airport_hotel",
+ "set": "airport_hotel",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
+ "test": 1,
+ "more": "Night at an airport hotel. The lobby is warm and nearly empty: lamps let into the ceiling, a glowing line under the desk's stone top, two brushed table lamps with cream shades; walnut panelling, sand-coloured walls, a carpet woven in slate, dark blue and ochre. Beyond the glass a canopy on round pale columns, a white shuttle bus, wet-looking dark asphalt, an airfield's blue and white lights, long lit terminals, a control tower and one airliner coming in low under a blue-black sky with a brown glow at the horizon. The painting behind the desk is one calm landscape, a low sun in mist over still water; the two pictures on the east wall are small and different from it. The screens glow a plain soft blue with nothing on them. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No picture hangs twice. No people, no writing anywhere, no signs, no palm trees. The painting is of this same lobby: take its light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   1,
+   1.6,
+   -4
+  ],
+  [
+   3,
+   1.6,
+   -8
+  ],
+  [
+   0.5,
+   1.6,
+   -9.5
+  ]
+ ],
+ "look": [
+  [
+   1.6,
+   1.6,
+   -1.2,
+   -0.03,
+   0.1,
+   56
+  ],
+  [
+   1.95,
+   1.6,
+   -1.45,
+   -0.03,
+   0.15,
+   56
+  ],
+  [
+   1.5,
+   1.52,
+   -1.6,
+   -0.03,
+   0.1,
+   56
+  ],
+  [
+   1.3,
+   1.65,
+   -1.3,
+   -0.03,
+   0.05,
+   56
+  ]
+ ],
+ "inside": true,
+ "once": [
+  {"what": "the large painting behind the desk", "box": [-5.574, 0.88, -5.87, -5.49, 2.56, -2.83]},
+  {"what": "the brass luggage cart with two cases", "box": [0.145, -0.02, -1.342, 1.355, 1.85, -0.558]},
+  {"what": "the round coffee table", "box": [3.85, -0.02, -6.75, 4.85, 0.546, -5.75]},
+  {"what": "the lamp on the side table by the armchairs", "box": [5.218, -0.02, -7.68, 5.88, 1.227, -6.991]},
+  {"what": "the slate blue armchair", "box": [2.734, -0.02, -6.068, 3.768, 0.842, -5.034]},
+  {"what": "the coffee station with two urns", "box": [5.779, 0.0, -4.81, 6.4, 1.3, -2.79]},
+  {"what": "the abstract picture over the coffee station", "box": [6.349, 1.255, -4.47, 6.419, 2.245, -3.13]},
+  {"what": "the picture of leaves on the east wall", "box": [6.349, 1.155, -1.92, 6.419, 2.245, -1.08]},
+  {"what": "the plant on the desk", "box": [-2.881, 1.08, -3.054, -1.732, 1.839, -1.887]},
+  {"what": "the back office door, half open", "box": [-4.482, -0.02, -10.05, -3.318, 2.258, -9.124]},
+  {"what": "the white shuttle bus under the canopy", "box": [-8.92, -0.21, -19.85, -1.08, 2.85, -16.95]}
+ ],
+ "angles": [
+  {"name": "the desk and the glass doors, from the lifts", "at": [1.6, 1.6, -1.2, -0.03, 0.1, 72.0]},
+  {"name": "from the clerk's side", "at": [-3.9, 1.75, -3.2, -0.14, -1.0, 74.0]},
+  {"name": "from the armchairs to the desk", "at": [5.37, 1.97, -9.25, -0.15, 1.83, 76.0]},
+  {"name": "from the doors, in", "at": [0.02, 1.84, -9.7, 0.02, -2.35, 76.0]},
+  {"name": "the glass front", "at": [3.14, 1.6, -7.27, 0.05, 0.26, 76.0]},
+  {"name": "the ceiling over the desk", "at": [0.51, 1.57, -3.75, 0.3, 1.57, 76.0]},
+  {"name": "the corner by the plants", "at": [2.78, 1.53, -9.57, 0.05, 1.05, 76.0]},
+  {"name": "the armchairs from above", "at": [1.69, 2.06, -8.32, -0.4, -1.04, 76.0]}
+ ]
+}

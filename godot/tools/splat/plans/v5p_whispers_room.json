@@ -1,0 +1,93 @@
+{
+ "title": "The room with the laptop, late",
+ "order": 103,
+ "glb": "whispers_room",
+ "set": "whispers_room",
+ "far": 60,
+ "art": "assets/backgrounds/vol5_prelude_whispers_channel.jpg",
+ "test": 1,
+ "more": "A small rented room high in a city, long after midnight, and nobody in it. The only light inside is the cool grey-blue glow of the laptop's screen: it lies on the keys, the mug and the wet-dark wood of the table round it, and fades out before it reaches the walls. A little blue night comes in at the window. Everything else is deep blue-black shadow in which the edges of things can just be made out; the lamp is off. The surfaces: dark plaster walls painted grey blue, dark oiled boards, a scarred wooden table, navy cloth, brown wood, white enamel gone grey in the dark, grey tiles. Through the window, to the north: blocks of flats across a street and taller ones behind them, black against a deep blue sky, a scatter of small warm windows lit. The farther off, the paler, softer and simpler. The page on the laptop's screen is shapes and dim colours only: a column of small squares, a dark banner, a few pale bars and five tiny pictures of places at night. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people, no writing anywhere, no palm trees. The painting is of this same table: take its darkness, its one cold light and its hand.",
+ "stand": [
+  [
+   -0.6,
+   1.6,
+   -1.2
+  ],
+  [
+   1.3,
+   1.6,
+   -3.3
+  ],
+  [
+   -1.1,
+   1.6,
+   -3.6
+  ]
+ ],
+ "look": [
+  [
+   -0.35,
+   1.45,
+   -1.05,
+   -0.32,
+   -0.22,
+   56
+  ],
+  [
+   0.0,
+   1.45,
+   -1.3,
+   -0.32,
+   -0.17,
+   56
+  ],
+  [
+   -0.45,
+   1.37,
+   -1.45,
+   -0.32,
+   -0.22,
+   56
+  ],
+  [
+   -0.65,
+   1.5,
+   -1.15,
+   -0.32,
+   -0.27,
+   56
+  ]
+ ],
+ "inside": true,
+ "once": [
+  {"what": "open laptop, its screen awake: a dark page with five tiny pictures of places at night", "box": [-0.086, 0.729, -2.491, 0.335, 1.01, -2.1]},
+  {"what": "dark mug of coffee", "box": [-0.403, 0.73, -2.183, -0.245, 0.869, -2.057]},
+  {"what": "pot plant with trailing leaves", "box": [-0.776, 0.482, -2.844, -0.205, 1.146, -2.235]},
+  {"what": "sheaf of blank paper with a pen, and a phone lying dark", "box": [0.402, 0.73, -2.609, 0.732, 0.782, -1.998]},
+  {"what": "unlit table lamp with a round body and a pleated shade", "box": [-2.301, 0.72, -4.761, -1.899, 1.387, -4.359]},
+  {"what": "low wooden sideboard with three doors", "box": [-2.395, -0.022, -4.805, -1.045, 0.76, -4.292], "wall": "N"},
+  {"what": "framed picture of two bare trees standing in still water", "box": [-2.17, 1.33, -4.819, -1.27, 1.99, -4.749], "wall": "N"},
+  {"what": "tall narrow bookcase full of books, three boxes on its lowest shelf", "box": [-0.92, -0.02, -4.83, 0.08, 2.096, -4.46], "wall": "N"},
+  {"what": "framed picture of one sprig of leaves", "box": [-2.519, 1.34, -4.57, -2.449, 1.9, -4.13], "wall": "W"},
+  {"what": "string of small photographs pegged along a cord", "box": [-2.521, 1.424, -3.931, -2.445, 1.739, -1.829], "wall": "W"},
+  {"what": "navy two-seat sofa made up as a bed, a pillow and a rumpled grey blanket on it", "box": [-2.47, -0.02, -3.744, -1.537, 0.897, -1.696]},
+  {"what": "white refrigerator with a few notes on its door", "box": [1.8, -0.02, -3.9, 2.52, 1.75, -3.16], "wall": "E"},
+  {"what": "white gas stove with a kettle on it", "box": [1.8, -0.02, -2.62, 2.52, 1.25, -1.96], "wall": "E"},
+  {"what": "window with two sashes, dark curtains drawn aside, a radiator under it", "box": [0.011, -0.02, -5.025, 2.289, 2.467, -4.555], "wall": "N"},
+  {"what": "front door, shut", "box": [1.108, -0.02, -0.092, 2.292, 2.238, 0.276], "wall": "S"},
+  {"what": "door standing ajar on a dark bathroom", "box": [-3.093, -0.02, -1.412, -2.424, 2.238, -0.288], "wall": "W"},
+  {"what": "coat and hooded top on a row of pegs", "box": [-0.004, 0.664, -0.238, 1.045, 1.75, 0.075], "wall": "S"},
+  {"what": "framed picture of a small sailing boat", "box": [-1.73, 1.26, -0.051, -0.95, 1.84, 0.019], "wall": "S"},
+  {"what": "low bookcase with an open book and a small vase on it", "box": [-1.955, -0.02, -0.35, -0.725, 1.11, 0.03], "wall": "S"}
+ ],
+ "angles": [
+  {"name": "the laptop on the table", "at": [-0.35, 1.45, -1.05, -0.32, -0.22, 62.0]},
+  {"name": "from the corner by the lamp, over it all", "at": [-1.71, 1.93, -4.16, -0.15, 3.67, 76.0]},
+  {"name": "from the front door across the table", "at": [1.79, 1.91, -0.86, -0.15, 0.79, 76.0]},
+  {"name": "the kitchen side", "at": [-1.97, 1.82, -1.08, -0.4, 5.24, 76.0]},
+  {"name": "down past the table to the sofa", "at": [1.54, 1.97, -2.83, -0.4, 0.79, 76.0]},
+  {"name": "by the window, down to the south wall", "at": [0.9, 1.92, -4.09, -0.4, 3.14, 76.0]},
+  {"name": "from the sideboard to the stove", "at": [-1.8, 1.41, -3.72, -0.15, 4.45, 76.0]},
+  {"name": "across to the bathroom door", "at": [-0.56, 1.9, -3.64, -0.4, 2.36, 76.0]}
+ ]
+}

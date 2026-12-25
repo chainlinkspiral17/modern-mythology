@@ -1,19 +1,98 @@
-{"title": "Clinton's porch, a fine afternoon", "order": 112, "glb": "clinton_porch", "far": 400, "art": "assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg", "test": 1, "more": "The porch of a well-kept suburban house late on a fine afternoon: painted boards, a white picket rail and square posts, cream siding with dark green shutters, two iron chairs with pale cushions, a blue cooler of canned beer standing open between them, ferns, steps down to a clipped lawn; beyond it the quiet street, houses and broad trees, and next door a white tent with chairs pushed back from a party that is over. Low golden sun, long shadows, everything in order. No people, no dogs. Paint the whole neighbourhood as far as the first image shows it: the street running on both ways between low houses and round trees, back yards and the next street's roofs over their fences, the same again behind the houses opposite, and last a wood and a water tower. The farther off, the paler, softer and simpler. The painting shows the same porch: take its gold light, its calm and its hand.", "reach": 420, "add": "land_clinton_porch", "stand": [[-4.2, 2.3, -2.3], [0.55, 2.35, -2.0], [4.2, 2.3, -0.9], [-1, 1.55, 5.5]], "named": 7,
+{
+ "title": "Clinton's porch, a fine afternoon",
+ "order": 122,
+ "glb": "clinton_porch",
+ "set": "clinton_porch",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg",
+ "test": 1,
+ "more": "The porch of a well-kept suburban house late on a fine afternoon. A low golden sun in the south-west comes in under the porch roof and lays the shadows of the rail and the posts long across the boards; warm haze over the street, a peach and pale blue sky. Painted boards, a white picket rail and square posts, cream lap siding, dark louvred shutters, a red door, black iron chairs with taupe cushions and a blue pillow each, a dark blue cooler open between two of them with cans in its ice, ferns, white hydrangeas; steps down to a clipped lawn. Beyond it the quiet street with its kerbs, walks and concrete drives, low houses and round trees; over the way a white canopy with chairs pushed back from a party that is over. Everything in order. The street, walks and drives stay clear and join as the first image shows them. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No people, no dogs, no writing anywhere, no palm trees. The painting is of this same porch: take its gold light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   -1.5,
+   2.3,
+   -1.2
+  ],
+  [
+   2.6,
+   2.3,
+   -1.6
+  ],
+  [
+   2.4,
+   1.5,
+   5
+  ],
+  [
+   -6,
+   1.6,
+   9
+  ]
+ ],
+ "look": [
+  [
+   -4.05,
+   2.2,
+   -2.2,
+   -0.14,
+   -2.0,
+   56
+  ],
+  [
+   -3.7,
+   2.2,
+   -2.45,
+   -0.14,
+   -1.95,
+   56
+  ],
+  [
+   -4.15,
+   2.12,
+   -2.6,
+   -0.14,
+   -2.0,
+   56
+  ],
+  [
+   -4.35,
+   2.25,
+   -2.3,
+   -0.14,
+   -2.05,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the cooler with cans in its ice, its lid up", "box": [-3.046, 0.68, -2.498, -2.194, 1.601, -1.876]},
+  {"what": "the iron chair by the cooler, on the west", "box": [-4.199, 0.669, -2.308, -3.025, 1.74, -1.148]},
+  {"what": "the iron chair by the cooler, on the east", "box": [-2.022, 0.669, -2.681, -1.098, 1.74, -1.617]},
+  {"what": "the third iron chair, at the porch's east end", "box": [3.433, 0.669, -2.603, 4.577, 1.743, -1.426]},
+  {"what": "the red front door", "box": [-0.182, 0.68, -3.292, 1.082, 3.008, -2.924]},
+  {"what": "the hanging basket", "box": [-0.534, 2.09, -1.029, 0.311, 3.58, -0.189]},
+  {"what": "the fern in its pot", "box": [-4.803, 0.644, -3.096, -3.722, 1.582, -1.942]},
+  {"what": "the small round table with an open book", "box": [-0.9, 0.687, -2.7, -0.34, 1.265, -2.14]},
+  {"what": "the dark blue car on the drive", "box": [-11.585, -0.012, -3.862, -9.215, 1.526, 1.062]},
+  {"what": "the white garage with its gable", "box": [-13.47, -0.12, -14.02, -7.33, 4.446, -7.062]},
+  {"what": "the white canopy over the way, with its table and chairs", "box": [4.259, -0.192, 29.77, 11.709, 2.955, 33.725]},
+  {"what": "the white hydrangeas at the porch's end", "box": [5.07, 0.523, -2.886, 6.524, 1.465, -0.246]}
+ ],
  "angles": [
-  {"name": "the house, its street and the neighbours", "at": [0, 7.5, 20, -0.16, 0.05, 64]},
-  {"name": "along the porch to the street", "at": [-4.2, 2.3, -2.45, -0.124, -2.151, 68]},
-  {"name": "the chairs and the cooler", "at": [-0.4, 2.25, -0.75, -0.323, 1.198, 68]},
-  {"name": "from the front door, out", "at": [0.55, 2.35, -2.7, -0.118, 3.118, 68]},
-  {"name": "back along the porch", "at": [4.3, 2.3, -0.75, -0.134, 1.43, 68]},
-  {"name": "up the steps from the walk", "at": [2.4, 1.55, 4.6, 0.007, 0.225, 66]},
-  {"name": "the neighbours' tent", "at": [3.05, 2.05, 0.55, -0.074, -1.875, 60]},
-  {"name": "the porch from the walk", "at": [-1, 1.55, 5.5, -0.05, -0.785, 68]},
-  {"name": "the drive and the porch's end", "at": [-1, 1.55, 5.5, -0.05, 0.785, 68]},
-  {"name": "from the rail to the drive", "at": [-4.2, 2.3, -2.3, -0.05, 2.356, 68]},
-  {"name": "past the window, along the rail", "at": [-4.2, 2.3, -2.3, -0.05, -1.571, 68]},
-  {"name": "up into the lawn tree", "at": [-1, 1.55, 5.5, 0.5, 1.963, 68]},
-  {"name": "over the far rail to the tent", "at": [4.2, 2.3, -0.9, -0.55, -1.571, 68]},
-  {"name": "the window by the chairs", "at": [4.2, 2.3, -0.9, -0.05, 0.0, 68]},
-  {"name": "between the posts to the street", "at": [4.2, 2.3, -0.9, -0.05, -3.142, 68]},
-  {"name": "from the lamp to the far chair", "at": [0.55, 2.35, -2.0, -0.05, -1.571, 68]}],
- "look": [[-4.2, 2.3, -2.45, -0.124, -2.151, 56], [-4.238, 2.3, -1.937, -0.127, -2.099, 56], [-3.856, 2.22, -2.063, -0.122, -2.135, 56], [-3.786, 2.35, -2.717, -0.132, -2.203, 56]]}
+  {"name": "along the porch to the street", "at": [-4.05, 2.2, -2.2, -0.14, -2.0, 72.0]},
+  {"name": "back along the porch", "at": [3.2, 2.35, -1.1, -0.16, 1.6, 74.0]},
+  {"name": "the chairs and the cooler", "at": [-0.5, 2.25, -0.75, -0.3, 1.12, 70.0]},
+  {"name": "from the front door, out", "at": [0.45, 2.3, -2.7, -0.06, 3.1, 76.0]},
+  {"name": "up the steps", "at": [2.4, 1.5, 5.2, 0.1, 0.05, 70.0]},
+  {"name": "the porch from the lawn", "at": [-1.0, 1.6, 7.5, 0.0, 0.7, 70.0]},
+  {"name": "the drive and the west end", "at": [-9.1, 1.6, 11.0, 0.08, -0.72, 74.0]},
+  {"name": "the house from over the street", "at": [1.85, 6.5, 25.0, -0.28, 0.2, 72.0]},
+  {"name": "over the lawn to the houses opposite", "at": [2.0, 7.0, 12.0, -0.28, 3.14, 72.0]},
+  {"name": "the lawn trees, looking up", "at": [-7.3, 1.5, 7.7, 0.42, -2.09, 78.0]},
+  {"name": "the canopy and what is under it", "at": [9.6, 2.0, 24.2, -0.06, 3.0, 66.0]},
+  {"name": "the east end and the hydrangeas", "at": [3.9, 2.35, -1.7, -0.2, -1.62, 74.0]},
+  {"name": "down the street, west", "at": [-1.0, 3.0, 19.0, -0.1, 2.0, 70.0]},
+  {"name": "down the street, east", "at": [2.0, 3.0, 19.0, -0.1, -1.65, 70.0]},
+  {"name": "the big oak from the walk", "at": [1.6, 1.6, 4.6, 0.24, -1.75, 78.0]}
+ ]
+}

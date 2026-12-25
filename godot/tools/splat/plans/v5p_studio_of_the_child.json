@@ -1,155 +1,86 @@
 {
  "title": "The studio the child never leaves",
- "order": 114,
+ "order": 127,
  "glb": "studio_of_the_child",
- "far": 48,
+ "set": "studio_of_the_child",
+ "far": 150,
  "art": "assets/backgrounds/vol5_prelude_ep10_sound_of_silence.jpg",
- "test": 4,
- "more": "One small room where three people live and never go out, a rainy afternoon: a big unmade bed under a knitted cover, a wide window at the end with its blinds pulled up on a wet grey city, a table with a coat on its chair, a television glowing on a shelf, a small dark fridge and a counter, a split bag of round cereal and pieces kicked all across the brown carpet, crayons, a child's drawings, a tiny round mirror fallen from a purse, wooden blocks. Grey window light and one bluish screen, everything else dim. No people. The painting shows the same room: take its rain light, its quiet and its hand.",
- "angles": [
-  {
-   "name": "from the door to the window",
-   "at": [
-    0.75,
-    1.5,
-    -0.9,
-    -0.063,
-    0.095,
-    72
-   ]
-  },
-  {
-   "name": "the cereal on the carpet",
-   "at": [
-    0.1,
-    1.35,
-    -2.0,
-    -0.324,
-    -0.546,
-    68
-   ]
-  },
-  {
-   "name": "the bed",
-   "at": [
-    1.6,
-    1.5,
-    -3.0,
-    -0.184,
-    1.086,
-    70
-   ]
-  },
-  {
-   "name": "the counter and the screen",
-   "at": [
-    -0.2,
-    1.55,
-    -3.0,
-    -0.193,
-    -1.201,
-    72
-   ]
-  },
-  {
-   "name": "the pane",
-   "at": [
-    0.25,
-    1.5,
-    -4.7,
-    -0.02,
-    0.1,
-    72
-   ]
-  },
-  {
-   "name": "from the window, back",
-   "at": [
-    0.55,
-    1.6,
-    -6.55,
-    -0.141,
-    3.016,
-    74
-   ]
-  },
-  {
-   "name": "the mother's chair",
-   "at": [
-    0.75,
-    1.5,
-    -3.1,
-    -0.267,
-    2.302,
-    70
-   ]
-  },
-  {
-   "name": "as high as a child",
-   "at": [
-    -0.1,
-    0.9,
-    -1.7,
-    -0.067,
-    -0.25,
-    72
-   ]
-  },
-  {
-   "name": "the two doors",
-   "at": [
-    -1.9,
-    1.55,
-    -3.0,
-    -0.131,
-    -2.263,
-    72
-   ]
-  },
-  {
-   "name": "high over it all",
-   "at": [
-    2.55,
-    2.4,
-    -0.6,
-    -0.359,
-    0.665,
-    76
-   ]
-  }
+ "test": 1,
+ "more": "One small room where three people live and never go out, on a rainy afternoon. Grey window light and one bluish television, a small warm lamp under the kitchen cupboards, everything else dim. A big unmade bed under a pale cover and a dark knitted throw; a wide window at the end, its blinds drawn up on a wet grey city, rain running down the glass; a high table with a jacket on its chair; a television on a wooden shelf with records; a small dark fridge at the end of the counter, a white stove. On the worn brown carpet a split bag of round cereal, rings of it kicked all the way across, crayons, a child's three drawings, a tiny round mirror lying open, a brown purse, wooden blocks, a toy truck. The middle of the floor stays clear. Behind, a hall door with three locks and a chain, coats, an easy chair and a laptop glowing on a stool. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No picture hangs twice. No people, no writing anywhere, no palm trees. The painting shows the same room: take its rain light, its quiet and its hand.",
+ "stand": [
+  [
+   0.6,
+   1.4,
+   -2.5
+  ],
+  [
+   0.6,
+   1.5,
+   -5.2
+  ],
+  [
+   -0.3,
+   1.4,
+   -1.6
+  ]
  ],
  "look": [
   [
-   0.75,
-   1.5,
-   -0.9,
-   -0.063,
-   0.095,
+   0.45,
+   1.15,
+   -1.5,
+   -0.08,
+   0.02,
    56
   ],
   [
-   1.174,
-   1.5,
-   -1.192,
-   -0.066,
-   0.169,
+   0.8,
+   1.15,
+   -1.75,
+   -0.08,
+   0.07,
    56
   ],
   [
-   0.837,
-   1.42,
-   -1.411,
-   -0.055,
-   0.118,
+   0.35,
+   1.07,
+   -1.9,
+   -0.08,
+   0.02,
    56
   ],
   [
-   0.283,
-   1.55,
-   -1.056,
-   -0.073,
-   0.022,
+   0.15,
+   1.2,
+   -1.6,
+   -0.08,
+   -0.03,
    56
   ]
+ ],
+ "inside": true,
+ "once": [
+  {"what": "the split bag of cereal", "box": [1.712, -0.046, -4.738, 2.268, 0.177, -4.274]},
+  {"what": "the tiny round mirror, open", "box": [1.338, -0.089, -2.942, 1.505, 0.031, -2.798]},
+  {"what": "the television with a tower in the rain", "box": [2.646, 0.2, -5.7, 3.02, 1.487, -4.209]},
+  {"what": "the small dark fridge", "box": [2.341, -0.02, -3.96, 3.0, 0.89, -3.36]},
+  {"what": "the jacket on the chair", "box": [1.105, 0.453, -5.8, 1.749, 1.12, -5.486]},
+  {"what": "the brown purse", "box": [0.407, -0.019, -2.191, 1.047, 0.225, -1.746]},
+  {"what": "the stuffed rabbit on the bed", "box": [-2.216, 0.63, -4.309, -1.652, 0.809, -3.839]},
+  {"what": "the toy truck", "box": [-1.184, -0.02, -2.405, -0.884, 0.155, -2.182]},
+  {"what": "the open laptop on its stool", "box": [-3.02, -0.016, -1.89, -1.633, 0.701, -0.98]},
+  {"what": "the easy chair with a shawl", "box": [-1.59, -0.025, -1.911, -0.508, 0.979, -0.746]},
+  {"what": "the bookcase with a trailing plant", "box": [-3.058, -0.02, -6.92, -2.485, 2.273, -5.92]},
+  {"what": "the window print in its black frame", "box": [2.959, 1.37, -6.8, 3.019, 2.07, -6.3]}
+ ],
+ "angles": [
+  {"name": "from the carpet to the window, as high as a child", "at": [0.45, 1.15, -1.5, -0.08, 0.02, 74.0]},
+  {"name": "the cereal, the drawings and the counter", "at": [-0.2, 1.45, -2.4, -0.3, -0.95, 74.0]},
+  {"name": "the bed and the wall of pictures", "at": [1.5, 1.6, -2.7, -0.22, 1.0, 74.0]},
+  {"name": "from the window, back", "at": [0.2, 1.6, -5.9, -0.14, 3.0, 76.0]},
+  {"name": "the pane", "at": [-0.45, 1.5, -5.0, -0.04, -0.3, 72.0]},
+  {"name": "over the bed to the door", "at": [-1.59, 1.83, -5.22, -0.17, -2.35, 76.0]},
+  {"name": "the pillows, the prints and her chair", "at": [1.77, 1.92, -5.2, -0.17, 2.09, 76.0]},
+  {"name": "her chair and the bathroom", "at": [0.9, 1.6, -2.9, -0.16, 2.45, 74.0]}
  ]
 }

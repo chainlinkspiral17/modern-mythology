@@ -1,0 +1,90 @@
+{
+ "title": "An eave over the lake, in the rain",
+ "order": 128,
+ "glb": "eave_over_the_lake",
+ "set": "eave_over_the_lake",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep11_writ_fer_rain.jpg",
+ "test": 1,
+ "more": "Late afternoon in steady rain at a low concrete house above a lake. A deep eave of dark wet boards and rafters; water gathers along its edge bead by bead, and one long drop is about to let go. Board-marked concrete, black steel posts, a stone coping shining with wet, puddles on big stone slabs, a few brown leaves. One warm lamp on behind the window and one by the door, everything else slate grey, blue-black and cold green. Below the wall wet spruces and undergrowth turning yellow, stone steps down to a wooden landing with a small dark boat; a wide grey lake with a paler path of light on it; wooded hills on the far shore half lost in cloud; a heavy sky with a torn bright band low down. The farther off, the paler and softer. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No people, no writing anywhere, no palm trees. The painting shows this same eave close to: take its wet blacks, its light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   0,
+   1.6,
+   -2
+  ],
+  [
+   -3.4,
+   1.5,
+   -2
+  ],
+  [
+   4.5,
+   1.6,
+   -5.5
+  ]
+ ],
+ "look": [
+  [
+   -4.55,
+   1.32,
+   -1.55,
+   0.15,
+   -0.27,
+   56
+  ],
+  [
+   -4.2,
+   1.32,
+   -1.8,
+   0.15,
+   -0.22,
+   56
+  ],
+  [
+   -4.65,
+   1.24,
+   -1.95,
+   0.15,
+   -0.27,
+   56
+  ],
+  [
+   -4.85,
+   1.37,
+   -1.65,
+   0.15,
+   -0.32,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the long drop about to let go", "box": [-1.661, 2.062, -4.643, -1.579, 2.247, -4.561]},
+  {"what": "the chain that leads the water down, and its stone basin", "box": [5.68, -0.44, -4.997, 6.44, 2.36, -4.243]},
+  {"what": "the bench for two", "box": [-0.57, -0.024, -0.86, 1.07, 0.944, -0.268]},
+  {"what": "the plaid blanket over the bench", "box": [-0.584, 0.097, -0.924, -0.141, 0.965, -0.175]},
+  {"what": "the open book and two mugs on the bench", "box": [-0.195, 0.443, -0.781, 0.921, 0.579, -0.479]},
+  {"what": "the furled umbrella by the door", "box": [3.381, -0.012, -0.326, 3.553, 1.041, 0.001]},
+  {"what": "the stacked firewood", "box": [-4.765, -0.02, -0.58, -3.215, 0.92, -0.06]},
+  {"what": "the red-brown door", "box": [1.98, -0.02, -0.022, 3.02, 2.24, 0.392]},
+  {"what": "the small boat at the landing", "box": [6.919, -15.02, -68.167, 8.768, -13.922, -64.404]},
+  {"what": "the armchair behind the window", "box": [-1.32, -0.02, 1.93, 0.391, 1.143, 3.131]}
+ ],
+ "angles": [
+  {"name": "under the eave, out over the lake", "at": [-4.55, 1.32, -1.55, 0.15, -0.27, 62.0]},
+  {"name": "the drop", "at": [-2.3, 1.95, -3.2, 0.2, -0.45, 46.0]},
+  {"name": "along the terrace, west", "at": [3.6, 1.6, -2.9, -0.08, 1.5, 76.0]},
+  {"name": "along the terrace, east", "at": [-4.1, 1.6, -2.7, -0.05, -1.65, 74.0]},
+  {"name": "the house from the steps", "at": [5.0, 1.7, -9.5, 0.06, 2.65, 76.0]},
+  {"name": "over the parapet, down to the landing", "at": [1.2, 2.2, -5.0, -0.22, -0.1, 76.0]},
+  {"name": "up from the landing", "at": [8.0, -9.5, -46.0, 0.12, 3.05, 72.0]},
+  {"name": "the lamp-lit window from the parapet", "at": [-1.92, 1.5, -4.0, 0.1, 3.14, 76.0]},
+  {"name": "the boards and rafters, east end", "at": [2.09, 1.75, -0.66, 0.32, 0.79, 76.0]},
+  {"name": "the boards and rafters over the firewood", "at": [-3.33, 1.76, -0.9, 0.55, 0.26, 76.0]},
+  {"name": "the parapet from the garden", "at": [-3.5, 2.99, -10.06, -0.34, -2.36, 76.0]},
+  {"name": "the bench and the door", "at": [-1.39, 1.6, -2.06, -0.15, -2.1, 76.0]},
+  {"name": "the west shore", "at": [-9.0, 3.5, -12.0, -0.12, 0.7, 74.0]},
+  {"name": "the east shore", "at": [9.0, 3.5, -14.0, -0.12, -0.8, 74.0]}
+ ]
+}

@@ -1,17 +1,90 @@
-{"title": "Liza's hillside, the autumn lawn", "order": 116, "glb": "bernie_unit_and_hillside", "far": 400, "art": "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg", "test": 1, "more": "A wide steep lawn on a hillside below an old white-trimmed house on a clear fall afternoon, half of it mown in neat pale stripes, a red electric riding mower stopped across the slope, heaps of raked orange leaves, a wheelbarrow, a small red shed, a split-rail fence at the foot, big orange and gold trees, and the roofs of a small town in the valley. Low golden light, long blue shadows. No people. Paint the whole country round it as far as the first image shows it: the same slope on both sides with woods and another house or two, a wood along the top behind the house, and below the road the small town going on over the valley floor to a stream and a far wooded hill. The farther off, the paler, softer and simpler. The painting shows a room of the same story and the same autumn afternoon, not this hill: take only its palette, its light and its hand.", "reach": 420, "add": "land_liza_hillside", "drop": ["Grounds", "Blocks_*", "Unit_*", "Low_*"], "stand": [[191.5, 4.9, 12.5], [200.6, 6.4, 6.6], [213.5, 7.7, 2], [199, 8.9, -2.5]], "named": 8,
+{
+ "title": "Liza's hillside, the autumn lawn",
+ "order": 126,
+ "glb": "liza_hillside",
+ "set": "liza_hillside",
+ "far": 420,
+ "art": "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
+ "test": 1,
+ "more": "A wide lawn on a hillside on a clear fall afternoon, low golden light from the south-west, long blue shadows. A white farmhouse with green shutters and a porch the whole way along stands on the hill's shoulder, a car beside it at the head of a gravel drive that runs down to the road; half the lawn is mown in stripes, light and dark by turns, and a red electric riding mower has stopped where the last stripe ends; heaps of raked orange leaves, two rakes, a wheelbarrow, paper leaf bags; a red shed with white doors; a split-rail fence at the foot. Oaks and maples in orange, gold and dark red, a wood along the top behind the house. Below the fence a street of the small town with its walks and concrete drives, a white church among the roofs, fields and a stream, a far wooded hill going pale. The farther off, the paler, softer and simpler. The road, the walks and the drives stay clear and join as the first image shows them. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. No people, no writing anywhere, no palm trees. The painting shows a room of the same story on the same afternoon, not this hill: take only its palette, its light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   196,
+   5.4,
+   11
+  ],
+  [
+   203,
+   7.4,
+   4
+  ],
+  [
+   215,
+   9,
+   1
+  ],
+  [
+   198,
+   9.8,
+   -3
+  ]
+ ],
+ "look": [
+  [
+   181.0,
+   14.0,
+   30.0,
+   -0.2,
+   -0.62,
+   56
+  ],
+  [
+   181.35,
+   14.0,
+   29.75,
+   -0.2,
+   -0.57,
+   56
+  ],
+  [
+   180.9,
+   13.92,
+   29.6,
+   -0.2,
+   -0.62,
+   56
+  ],
+  [
+   180.7,
+   14.05,
+   29.9,
+   -0.2,
+   -0.67,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the red riding mower", "box": [196.33, 2.314, 9.69, 198.24, 3.62, 11.004]},
+  {"what": "the white farmhouse with its porch", "box": [202.48, -0.49, -21.634, 227.946, 16.06, 34.055]},
+  {"what": "the blue-grey car beside the house", "box": [219.215, 8.438, -20.558, 221.585, 9.976, -15.842]},
+  {"what": "the red shed", "box": [184.305, 5.761, -8.416, 189.095, 10.617, -2.88]},
+  {"what": "the orange charging cord coiled on the shed", "box": [188.8, 7.452, -5.559, 189.0, 8.081, -5.141]},
+  {"what": "the green wheelbarrow full of leaves", "box": [209.262, 4.723, 4.706, 211.177, 5.561, 5.953]},
+  {"what": "the three paper bags of leaves", "box": [206.646, 5.595, 1.467, 207.833, 6.799, 2.746]},
+  {"what": "the pumpkins by the steps", "box": [206.578, 8.379, -11.638, 209.16, 9.208, -10.152]}
+ ],
  "angles": [
-  {"name": "the hillside, the house and the neighbours", "at": [181, 14, 30, -0.2, -0.62, 68]},
-  {"name": "across the slope to the house", "at": [191.5, 4.9, 12.5, 0.125, -0.609, 66]},
-  {"name": "the mower", "at": [195.0, 4.6, 11.2, 0.127, -0.588, 62]},
-  {"name": "up to the porch", "at": [203.5, 8.6, -1.5, 0.099, -0.4, 66]},
-  {"name": "the leaves and the barrow", "at": [200.6, 6.0, 6.6, -0.132, -1.274, 66]},
-  {"name": "the shed", "at": [192.6, 8.0, 0.6, 0.1, 0.706, 64]},
-  {"name": "the valley", "at": [199.0, 8.9, -2.5, -0.189, -3.025, 66]},
-  {"name": "from the porch, down the hill", "at": [208.9, 10.5, -12.2, -0.252, 2.713, 70]},
-  {"name": "down the slope to the shed", "at": [200.6, 6.4, 6.6, -0.05, 1.571, 68]},
-  {"name": "square to the house, over the leaves", "at": [213.5, 7.7, 2, -0.05, 0.0, 68]},
-  {"name": "the fence and the street below", "at": [213.5, 7.7, 2, -0.55, -3.142, 68]},
-  {"name": "up past the garden steps", "at": [213.5, 7.7, 2, -0.05, 1.571, 68]},
-  {"name": "the street end of the slope", "at": [191.5, 4.9, 12.5, -0.05, 1.571, 68]},
-  {"name": "the lawn and the end of the house", "at": [199, 8.9, -2.5, -0.05, 0.0, 68]}],
- "look": [[191.5, 4.9, 12.5, 0.125, -0.609, 56], [192.012, 4.9, 12.552, 0.126, -0.592, 56], [191.897, 4.82, 12.167, 0.131, -0.604, 56], [191.245, 4.95, 12.078, 0.124, -0.626, 56]]}
+  {"name": "the hillside, the house and the town road", "at": [181.0, 14.0, 30.0, -0.2, -0.62, 68.0]},
+  {"name": "the mower where he left it", "at": [193.3, 3.5, 13.8, -0.02, -0.7, 66.0]},
+  {"name": "the leaves, the barrow and the drive", "at": [200.6, 6.2, 6.6, -0.1, -1.3, 70.0]},
+  {"name": "over the lawn to the town", "at": [199.0, 9.2, -2.5, -0.1, -3.0, 72.0]},
+  {"name": "from the porch, down the hill", "at": [208.9, 10.6, -12.2, -0.2, 2.75, 74.0]},
+  {"name": "up the drive", "at": [231.0, 3.5, 24.0, 0.08, 0.35, 72.0]},
+  {"name": "the house from its lawn", "at": [216.0, 9.0, 3.4, 0.02, 0.35, 72.0]},
+  {"name": "the shed under the maple", "at": [194.4, 8.2, 3.2, 0.06, 0.78, 72.0]},
+  {"name": "up over the lawn from the fence", "at": [209.4, 10.6, 23.4, -0.22, 0.7, 74.0]},
+  {"name": "the valley from over the roofs", "at": [200.0, 25.0, 8.0, -0.26, 3.14, 74.0]},
+  {"name": "the woods on the east side", "at": [214.0, 12.0, 6.0, 0.02, -1.5, 74.0]}
+ ]
+}

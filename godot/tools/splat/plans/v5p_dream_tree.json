@@ -1,0 +1,87 @@
+{
+ "title": "The great tree in the desert, the dream",
+ "order": 118,
+ "glb": "dream_tree",
+ "set": "dream_tree",
+ "far": 400,
+ "art": "assets/backgrounds/vol5_prelude_ep04_iris_title.jpg",
+ "test": 1,
+ "more": "A desert at sunrise in a dream, seen by someone flying. The sun is just over the low hills in the east, so the light is long and gold, with blue shadows, a pale peach sky and a few thin clouds. Red sand and long dunes, a river winding from snowy mountains in the north-west, spires of banded rock with a breath of mist about them, and one table of layered rock in rust, cream, plum and ochre with a single enormous tree upon it: a broad low crown of deep green leaves touched with gold, a huge fluted trunk, roots as thick as people running over the rock, down its face and on into a deep round pit. The river falls into the pit as one white fall and lands in a green pool. Everything that stands here already has its shape in the first image: paint each thing once, where it is, and add no second one. There is only this one great tree, only this one waterfall. No people, no animals, no buildings, no writing anywhere, no palm trees. The painting is of this same place: take its light and its hand.",
+ "reach": 420,
+ "stand": [
+  [
+   -8,
+   2.6,
+   24
+  ],
+  [
+   15,
+   16.4,
+   -11
+  ],
+  [
+   1,
+   3.4,
+   13
+  ],
+  [
+   20,
+   -18.6,
+   18
+  ]
+ ],
+ "look": [
+  [
+   -24.0,
+   13.0,
+   36.0,
+   -0.12,
+   -0.55,
+   56
+  ],
+  [
+   -23.65,
+   13.0,
+   35.75,
+   -0.12,
+   -0.5,
+   56
+  ],
+  [
+   -24.1,
+   12.92,
+   35.6,
+   -0.12,
+   -0.55,
+   56
+  ],
+  [
+   -24.3,
+   13.05,
+   35.9,
+   -0.12,
+   -0.6,
+   56
+  ]
+ ],
+ "once": [
+  {"what": "the one enormous tree on its table of rock", "box": [-5.98, 13.463, -39.525, 46.924, 36.642, 5.754]},
+  {"what": "the one white waterfall going down into the round pit", "box": [2.838, -20.12, 3.902, 9.928, -0.53, 11.698]},
+  {"what": "the green pool at the bottom of the pit", "box": [2.98, -20.92, 1.78, 20.22, -20.515, 19.02]},
+  {"what": "the river winding down from the mountains", "box": [-191.483, -0.7, -241.216, 8.027, 6.05, 10.904]}
+ ],
+ "angles": [
+  {"name": "the tree, the river and the mountains", "at": [-24.0, 13.0, 36.0, -0.12, -0.55, 68.0]},
+  {"name": "down into the pit from beside the river", "at": [4.85, 8.58, 1.09, -0.4, 3.67, 76.0]},
+  {"name": "at the bottom, looking up at the fall", "at": [14.95, -17.52, 17.91, 0.3, 0.26, 76.0]},
+  {"name": "the east side of the table", "at": [34.27, 11.53, 7.75, -0.4, 1.57, 76.0]},
+  {"name": "under the tree, west", "at": [17.82, 16.16, -17.1, -0.25, 2.62, 76.0]},
+  {"name": "under the tree, the trunk", "at": [14.5, 16.2, -9.2, 0.22, -0.72, 78.0]},
+  {"name": "under the tree, the south edge", "at": [11.55, 17.89, -9.41, -0.4, 3.93, 76.0]},
+  {"name": "behind the fall", "at": [9.33, -18.0, 11.54, 0.3, 4.19, 76.0]},
+  {"name": "the pit's far wall", "at": [16.25, -17.5, 14.09, 0.45, 2.36, 76.0]},
+  {"name": "the pit's near wall", "at": [12.97, -17.24, 18.46, -0.4, 5.76, 76.0]},
+  {"name": "the desert side of the pit", "at": [3.17, 8.74, 27.4, -0.4, 6.02, 76.0]},
+  {"name": "the mountains and the spires", "at": [-19.95, 3.84, 12.86, 0.02, 1.05, 76.0]}
+ ]
+}
