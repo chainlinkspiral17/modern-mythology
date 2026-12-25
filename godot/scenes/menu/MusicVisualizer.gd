@@ -30,6 +30,20 @@ extends Control
 ## (the old Peak Meter id, so old saves land on it) draws whatever mode
 ## and palette the playing track asks for, and eases between them.
 ##
+## DRAFT 4 (2026-12-25). The user: "the visualizers should also be
+## expanded" and "a splat of the album art might be neat as a visualizer."
+## ALBUM IN DEPTH stands the playing track's cover up as a cloud of soft
+## splats in a small 3D view of its own (album_splat.gdshader): the bright
+## forward of the dark, each ring of the cover lifted by its own band, a
+## ring of light running out from the centre on the beat, the camera
+## drifting slowly round it; drawn into the trail buffer like any pen, so
+## it leaves a short ghost. No cover: the mood's own field of light. The
+## two new volumes get a register each, with a palette and a mode:
+## CARNIVAL MASK (Por Puesto: "jungle", a mask made of the spectrum, the
+## eyes lit by the beat, its old faces growing back into smoke) and COLOUR
+## CYCLE (SCUMM, Andy's 256-colour exception: "arcade", banded light whose
+## colours step round a ramp the way that era's scenes cycled theirs).
+##
 ## Audio: the BGM bus spectrum (16 log bands, our own analyzer) and
 ## TripSync's beat clock (pulse, ring_t, beat_phase, bar_phase) when the
 ## autoload is there; our own onset detector when it is not.
@@ -41,6 +55,8 @@ const FREQ_LO := 60.0
 const FREQ_HI := 8000.0
 const FEEDBACK_SHADER := preload("res://assets/shaders/minter_feedback.gdshader")
 const SHOW_SHADER := preload("res://assets/shaders/minter_show.gdshader")
+const ALBUM_SHADER := preload("res://assets/shaders/album_splat.gdshader")
+const ALBUM_SIDE := 104         # splats along the cover's longer side (about 10,800 for a square cover)
 const BIG_AREA := 420000.0      # px² above which the buffer runs at half size
 
 # id, display name, unlock clause (the player overlay reads this table).
@@ -56,6 +72,9 @@ const VIZ := [
 	{"id": "night_signal", "name": "Night Signal", "unlock": {}},
 	{"id": "highway_tunnel", "name": "Highway Tunnel", "unlock": {}},
 	{"id": "butterfly_beams", "name": "Butterfly Beams", "unlock": {}},
+	{"id": "album_splat", "name": "Album in Depth", "unlock": {}},
+	{"id": "carnival_mask", "name": "Carnival Mask", "unlock": {}},
+	{"id": "colour_cycle", "name": "Colour Cycle", "unlock": {}},
 	{"id": "vu_needle", "name": "Peacock Fan", "unlock": {"type": "heard_count", "min": 5}},
 	{"id": "spectrum_bars", "name": "Spectrum Sun", "unlock": {"type": "heard_count", "min": 15}},
 	{"id": "cassette_reels", "name": "Cassette Reels",
@@ -76,11 +95,16 @@ const PALETTES := {
 	"fog":       {"hue": 0.38, "spread": 0.05, "sat": 0.10, "val": 0.72, "trail_hue": 0.00, "desat": 0.50},
 	"violet":    {"hue": 0.76, "spread": 0.07, "sat": 0.34, "val": 0.74, "trail_hue": 0.00, "desat": 0.30},
 	"bone":      {"hue": 0.10, "spread": 0.03, "sat": 0.12, "val": 0.84, "trail_hue": 0.00, "desat": 0.45},
+	# draft 4: the two new volumes' registers. Por Puesto: greens, oranges, pinks and purples
+	# (tropical birds and frogs), never a yellow wash; SCUMM: a 256-colour sunset ramp
+	"jungle":    {"hue": 0.94, "spread": 0.40, "sat": 0.78, "val": 0.92, "trail_hue": 0.20, "desat": 0.12},
+	"arcade":    {"hue": 0.72, "spread": 0.22, "sat": 0.62, "val": 0.86, "trail_hue": 0.00, "desat": 0.05},
 }
 # the mode a palette draws when a track names no mode of its own
 const PALETTE_VIZ := {
 	"neon": "neon_rose", "sodium": "highway_tunnel", "ember": "cathedral_drift", "moonlight": "ghost_wire",
 	"tide": "moon_water", "fog": "fog_lantern", "violet": "veil", "bone": "murmuration",
+	"jungle": "carnival_mask", "arcade": "colour_cycle",
 }
 
 # Per mode: the trail. zoom (per s, x/y), spin (rad/s), decay (rate/s),
@@ -106,6 +130,12 @@ const TRAILS := {
 	"cathedral_drift": {"zoom": Vector2(0.03, 0.0), "spin": 0.0, "decay": 1.5, "hue": 0.25, "glow": 1.0,
 		"drift": Vector2(0.0, -0.16), "warp": 0.0022},
 	"steamboat_wheel": {"zoom": Vector2(0.06, 0.06), "spin": 0.0, "decay": 2.4, "hue": 0.8, "glow": 0.8},
+	# draft 4: the cover holds still and leaves only a short ghost; the masks grow back into smoke; the
+	# colour bands are redrawn whole each frame (the cycling is the motion)
+	"album_splat":     {"zoom": Vector2(0.0, 0.0), "spin": 0.0, "decay": 5.5, "hue": 0.0, "glow": 0.42},
+	"carnival_mask":   {"zoom": Vector2(0.07, 0.07), "spin": 0.0, "decay": 1.5, "hue": 0.15, "glow": 0.7,
+		"drift": Vector2(0.0, -0.012), "warp": 0.0018, "desat": 0.1},
+	"colour_cycle":    {"zoom": Vector2(0.0, 0.0), "spin": 0.0, "decay": 6.0, "hue": 0.0, "glow": 0.55},
 }
 
 var mode: String = AUTO_ID
@@ -170,6 +200,18 @@ var _rose_k: float = 4.0
 var _liss: Vector2 = Vector2(3.0, 2.0)
 var _sides: int = 5
 var _rng := RandomNumberGenerator.new()
+# ALBUM IN DEPTH: the cover (set_art), its own small 3D world, the beat's ring
+var _art: Texture2D = null
+var _art_dirty: bool = true
+var _art_vp: SubViewport = null
+var _art_cam: Camera3D = null
+var _art_mm: MultiMeshInstance3D = null
+var _art_mat: ShaderMaterial = null
+var _art_ring: float = 9.0
+var _art_aspect: float = 1.0
+var _band_arr := PackedFloat32Array()
+# COLOUR CYCLE: how far round the ramp the colours have stepped
+var _cyc: float = 0.0
 
 
 ## The pen draws the new light into whichever buffer is being written.
@@ -254,6 +296,15 @@ func set_mood(mood: Dictionary, instant: bool = false) -> void:
 	_mood_viz = v
 
 
+## The PLAYING track's cover for ALBUM IN DEPTH (null: the mood's own field
+## of light). Built again only when it changes.
+func set_art(tex: Texture2D) -> void:
+	if tex == _art and _art_mm != null:
+		return
+	_art = tex
+	_art_dirty = true
+
+
 func _clear_bodies() -> void:
 	_sparks.clear()
 	_embers.clear()
@@ -287,6 +338,8 @@ func _process(dt: float) -> void:
 	if not is_visible_in_tree():
 		for vp in _vp:
 			vp.render_target_update_mode = SubViewport.UPDATE_DISABLED
+		if _art_vp != null:
+			_art_vp.render_target_update_mode = SubViewport.UPDATE_DISABLED
 		return
 	_dt = clampf(dt, 0.001, 0.1)
 	_t += _dt
@@ -299,6 +352,7 @@ func _process(dt: float) -> void:
 	_ease_palette()
 	_sample()
 	_step_bodies()
+	_album_step()
 	_render()
 
 
@@ -626,6 +680,9 @@ func _pen_draw(pen: Node2D) -> void:
 		"cassette_reels":  _draw_reels(pen, s, px)
 		"cathedral_drift": _draw_embers(pen, s, px)
 		"steamboat_wheel": _draw_wheel(pen, s, px)
+		"album_splat":     _draw_album(pen, s, px)
+		"carnival_mask":   _draw_mask(pen, s, px)
+		"colour_cycle":    _draw_cycle(pen, s, px)
 		_:                 _draw_fog(pen, s, px)
 	_draw_sparks(pen, s, px)
 
@@ -915,6 +972,261 @@ func _draw_wheel(pen: Node2D, s: Vector2, px: float) -> void:
 	pen.draw_arc(c, r * 0.18, 0.0, TAU, 24, _col(_hue + 0.25, 1.0), 1.6 * px, true)
 	var wl: float = c.y + r + 3.0 * px
 	pen.draw_line(Vector2(0, wl), Vector2(s.x, wl), _col(_hue + 0.55, 0.5 + 0.5 * _low, 0.8), 1.2 * px, true)
+
+
+# ── Draft 4 ─────────────────────────────────────────────────────────
+# ALBUM IN DEPTH: the cover's own small 3D world, made once per cover.
+func _album_step() -> void:
+	if _am != "album_splat":
+		if _art_vp != null:
+			_art_vp.render_target_update_mode = SubViewport.UPDATE_DISABLED
+		return
+	if _art_vp == null:
+		_art_vp = SubViewport.new()
+		_art_vp.name = "AlbumDepth"
+		_art_vp.own_world_3d = true
+		_art_vp.transparent_bg = true
+		_art_vp.gui_disable_input = true
+		_art_vp.size = Vector2i(16, 16)
+		_art_cam = Camera3D.new()
+		_art_cam.fov = 36.0
+		_art_cam.near = 0.05
+		_art_cam.far = 40.0
+		_art_vp.add_child(_art_cam)
+		_art_mm = MultiMeshInstance3D.new()
+		_art_mat = ShaderMaterial.new()
+		_art_mat.shader = ALBUM_SHADER
+		_art_mm.material_override = _art_mat
+		_art_mm.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_art_vp.add_child(_art_mm)
+		add_child(_art_vp)
+		_art_cam.current = true
+	if _art_dirty:
+		_art_dirty = false
+		_album_build()
+	if _buf_size.x > 0 and _art_vp.size != _buf_size:
+		_art_vp.size = _buf_size
+	_art_vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	# the camera drifts slowly round the cover at its own pace; the beat never moves it
+	var aspect_vp: float = float(maxi(_buf_size.x, 1)) / float(maxi(_buf_size.y, 1))
+	var half_h: float = 1.0 / maxf(_art_aspect, 0.01) if _art_aspect >= 1.0 else 1.0
+	var half_w: float = 1.0 if _art_aspect >= 1.0 else _art_aspect
+	var fit: float = maxf(half_h, half_w / maxf(aspect_vp, 0.01))
+	var dist: float = fit / tan(deg_to_rad(_art_cam.fov * 0.5)) * 1.16
+	var yaw: float = 0.30 * sin(_t * 0.061)
+	var pitch: float = 0.13 * sin(_t * 0.043 + 1.3)
+	var eye := Vector3(sin(yaw) * cos(pitch), sin(pitch), cos(yaw) * cos(pitch)) * dist
+	_art_cam.position = eye
+	_art_cam.look_at(Vector3.ZERO, Vector3.UP)
+	if _beat:
+		_art_ring = 0.0
+	_art_ring = minf(_art_ring + _dt * 0.95, 9.0)
+	if _band_arr.size() != FREQ_BINS:
+		_band_arr.resize(FREQ_BINS)
+	for i in FREQ_BINS:
+		_band_arr[i] = _bands[i]
+	_art_mat.set_shader_parameter("clock", _t)
+	_art_mat.set_shader_parameter("low_e", _low)
+	_art_mat.set_shader_parameter("mid_e", _mid)
+	_art_mat.set_shader_parameter("high_e", _high)
+	_art_mat.set_shader_parameter("pulse", _pulse)
+	_art_mat.set_shader_parameter("bands", _band_arr)
+	_art_mat.set_shader_parameter("ring", _art_ring)
+	# a cover keeps its colours; a dark mood only holds them back a little
+	_art_mat.set_shader_parameter("hold", 1.0 - 0.25 * _moody() * (1.0 - _p_sat))
+	_art_mat.set_shader_parameter("tint", Vector3(1.0, 1.0, 1.0) * (0.94 + 0.14 * _bright()))
+
+
+## One splat per cover pixel at ALBUM_SIDE across: colour, depth (brightness,
+## softened, so whole shapes stand forward), a random, distance from centre.
+func _album_build() -> void:
+	var img: Image = null
+	if _art != null:
+		img = _art.get_image()
+	if img == null or img.is_empty():
+		img = _album_field()
+	else:
+		img = img.duplicate() as Image
+		if img.is_compressed():
+			img.decompress()
+		img.convert(Image.FORMAT_RGBA8)
+	_art_aspect = float(img.get_width()) / maxf(1.0, float(img.get_height()))
+	var w: int = ALBUM_SIDE
+	var h: int = ALBUM_SIDE
+	if _art_aspect >= 1.0:
+		h = maxi(8, int(round(float(ALBUM_SIDE) / _art_aspect)))
+	else:
+		w = maxi(8, int(round(float(ALBUM_SIDE) * _art_aspect)))
+	img.resize(w, h, Image.INTERPOLATE_CUBIC)
+	var data: PackedByteArray = img.get_data()
+	var lum := PackedFloat32Array()
+	lum.resize(w * h)
+	for i in w * h:
+		lum[i] = (0.3 * float(data[i * 4]) + 0.59 * float(data[i * 4 + 1]) + 0.11 * float(data[i * 4 + 2])) / 255.0
+	var soft: PackedFloat32Array = _box_blur(_box_blur(lum, w, h, 2), w, h, 2)
+	var lo: float = 1.0
+	var hi: float = 0.0
+	for v in soft:
+		lo = minf(lo, v)
+		hi = maxf(hi, v)
+	var span: float = maxf(hi - lo, 0.05)
+	var cell: float = 2.0 / float(maxi(w, h))
+	var buf := PackedFloat32Array()
+	buf.resize(w * h * 20)
+	var k: int = 0
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 0xA1B0
+	for y in h:
+		for x in w:
+			var i: int = y * w + x
+			var px: float = (float(x) + 0.5 - float(w) * 0.5) * cell
+			var py: float = (float(h) * 0.5 - float(y) - 0.5) * cell
+			# a 3x4 transform, row-major (MultiMesh's own buffer layout): scale `cell`, at (px, py, 0)
+			buf[k] = cell
+			buf[k + 3] = px
+			buf[k + 5] = cell
+			buf[k + 7] = py
+			buf[k + 10] = cell
+			buf[k + 12] = float(data[i * 4]) / 255.0
+			buf[k + 13] = float(data[i * 4 + 1]) / 255.0
+			buf[k + 14] = float(data[i * 4 + 2]) / 255.0
+			buf[k + 15] = float(data[i * 4 + 3]) / 255.0
+			buf[k + 16] = (soft[i] - lo) / span
+			buf[k + 17] = rng.randf()
+			buf[k + 18] = Vector2(px, py).length()
+			buf[k + 19] = lum[i]
+			k += 20
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_3D
+	mm.use_colors = true
+	mm.use_custom_data = true
+	var quad := QuadMesh.new()
+	quad.size = Vector2(1.0, 1.0)
+	mm.mesh = quad
+	mm.instance_count = w * h
+	mm.buffer = buf
+	_art_mm.multimesh = mm
+
+
+## No cover on this machine: a field of the mood's own light to stand up instead.
+func _album_field() -> Image:
+	var n: int = 64
+	var img := Image.create(n, n, false, Image.FORMAT_RGBA8)
+	for y in n:
+		for x in n:
+			var u := Vector2((float(x) + 0.5) / float(n) - 0.5, (float(y) + 0.5) / float(n) - 0.5)
+			var r: float = u.length() * 2.0
+			var ang: float = atan2(u.y, u.x)
+			var v: float = clampf(1.05 - r, 0.0, 1.0) * (0.55 + 0.45 * sin(ang * 5.0 + r * 9.0))
+			img.set_pixel(x, y, _col(r * 0.5 + ang / TAU * 0.3, 0.25 + 0.75 * v))
+	return img
+
+
+func _box_blur(src: PackedFloat32Array, w: int, h: int, r: int) -> PackedFloat32Array:
+	var tmp := PackedFloat32Array()
+	tmp.resize(w * h)
+	var out := PackedFloat32Array()
+	out.resize(w * h)
+	for y in h:
+		for x in w:
+			var acc: float = 0.0
+			var n: int = 0
+			for d in range(-r, r + 1):
+				var xx: int = clampi(x + d, 0, w - 1)
+				acc += src[y * w + xx]
+				n += 1
+			tmp[y * w + x] = acc / float(n)
+	for y in h:
+		for x in w:
+			var acc2: float = 0.0
+			var n2: int = 0
+			for d in range(-r, r + 1):
+				var yy: int = clampi(y + d, 0, h - 1)
+				acc2 += tmp[yy * w + x]
+				n2 += 1
+			out[y * w + x] = acc2 / float(n2)
+	return out
+
+
+func _draw_album(pen: Node2D, s: Vector2, _px: float) -> void:
+	if _art_vp == null:
+		return
+	pen.draw_texture_rect(_art_vp.get_texture(), Rect2(Vector2.ZERO, s), false)
+
+
+# CARNIVAL MASK (Por Puesto): a mask made of the spectrum, mirrored down its
+# middle; three painted rims in the jungle colours, a crest of feathers from
+# the highs, the eyes lit by the beat. The trail grows its old faces back
+# into the smoke.
+func _draw_mask(pen: Node2D, s: Vector2, px: float) -> void:
+	var c := Vector2(s.x * 0.5, s.y * 0.54)
+	var unit: float = minf(s.x, s.y) * 0.34 * (0.92 + 0.10 * _low)
+	var n: int = 48
+	for rim in 3:
+		var scale: float = 1.0 - float(rim) * 0.17
+		var right := PackedVector2Array()
+		for j in range(n + 1):
+			var th: float = -PI * 0.5 + PI * float(j) / float(n)          # chin (bottom) to crown (top), right side
+			var b: float = _bands[clampi(int(float(j) / float(n) * float(FREQ_BINS)), 0, FREQ_BINS - 1)]
+			# a mask's line: wide at the cheeks, a point at the chin, a brow
+			var base: float = 0.78 + 0.22 * cos(th * 2.0) - 0.18 * maxf(0.0, -sin(th)) * maxf(0.0, -sin(th))
+			var r: float = unit * scale * (base + 0.22 * b)
+			right.append(c + Vector2(cos(th) * r * 0.82, -sin(th) * r * 1.08))
+		var pts := PackedVector2Array()
+		for j in range(right.size() - 1, -1, -1):
+			var p: Vector2 = right[j]
+			pts.append(Vector2(2.0 * c.x - p.x, p.y))
+		pts.append_array(right)
+		var col: Color = _col(float(rim) / 3.0 + _hue * 0.4, _bright() * (1.0 - 0.12 * float(rim)))
+		var cols := PackedColorArray()
+		cols.resize(pts.size())
+		cols.fill(Color(col, 0.9))
+		_glow_line(pen, pts, cols, (2.2 - 0.4 * float(rim)) * px)
+	# the crest: feathers from the highs, mirrored
+	for f in 7:
+		var b2: float = _bands[clampi(9 + f, 0, FREQ_BINS - 1)]
+		var a: float = -PI * 0.5 + (float(f) - 3.0) * 0.17
+		var base_p := c + Vector2((float(f) - 3.0) * unit * 0.09, -unit * 0.95)
+		var tip := base_p + Vector2(cos(a), sin(a)) * unit * (0.18 + 0.55 * b2)
+		pen.draw_line(base_p, tip, _col(0.55 + float(f) * 0.06 + _hue * 0.4, _bright(), 0.85), (1.6 + 1.2 * b2) * px, true)
+	# the eyes: almonds, dark inside, lit with the beat
+	for side: float in [-1.0, 1.0]:
+		var e := c + Vector2(side * unit * 0.30, -unit * 0.12)
+		var eye := PackedVector2Array()
+		for j in range(25):
+			var t2: float = TAU * float(j) / 24.0
+			eye.append(e + Vector2(cos(t2) * unit * 0.15, sin(t2) * unit * 0.065 * (1.0 + 0.35 * absf(cos(t2)))))
+		var lit: float = 0.25 + 0.75 * _pulse
+		pen.draw_colored_polygon(eye, Color(0.0, 0.0, 0.0, 0.7))
+		pen.draw_polyline(eye, _col(0.33 + _hue * 0.4, 0.6 + 0.4 * lit, 0.6 + 0.4 * lit), (1.4 + 1.6 * _pulse) * px, true)
+		pen.draw_circle(e, unit * 0.022 * (0.6 + 1.6 * _pulse), _col(0.1, 1.0, lit))
+
+
+# COLOUR CYCLE (SCUMM, the 256-colour register): bands of light across the
+# frame, each lit by its own part of the spectrum, their colours stepping
+# round a ramp the way that era's waterfalls and sunsets cycled their paint.
+func _draw_cycle(pen: Node2D, s: Vector2, px: float) -> void:
+	_cyc += _dt * (5.0 + 9.0 * _energy)
+	var rows: int = 28
+	var ramp: int = 16
+	var step: int = int(_cyc)
+	var hgt: float = s.y / float(rows)
+	for r in rows:
+		var u: float = float(r) / float(rows - 1)
+		var b: float = _bands[clampi(int((1.0 - u) * float(FREQ_BINS)), 0, FREQ_BINS - 1)]
+		var idx: int = (r + step) % ramp
+		var col: Color = _col(float(idx) / float(ramp), (0.22 + 0.60 * b) * _bright())
+		pen.draw_rect(Rect2(0.0, float(r) * hgt, s.x, hgt + 1.0), col)
+	# the waterfall: a column whose colours run down twice as fast, wider with the bass
+	var wf: float = s.x * (0.08 + 0.06 * _low)
+	var x0: float = s.x * 0.5 - wf * 0.5
+	var cells: int = rows * 2
+	var ch: float = s.y / float(cells)
+	for r2 in cells:
+		var idx2: int = posmod(r2 - step * 2, ramp)
+		pen.draw_rect(Rect2(x0, float(r2) * ch, wf, ch + 1.0), _col(float(idx2) / float(ramp) + 0.5, 0.65 + 0.35 * _bright()))
+	if _pulse > 0.4:
+		pen.draw_rect(Rect2(0.0, 0.0, s.x, s.y), Color(1.0, 1.0, 1.0, 0.06 * _pulse), false, 3.0 * px)
 
 
 func _draw_sparks(pen: Node2D, s: Vector2, px: float) -> void:
