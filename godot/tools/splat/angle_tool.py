@@ -953,8 +953,9 @@ def main():
     if plan and os.path.exists(a.out + '/set.json') and json.load(open(a.out + '/set.json')).get('set') != set_id(plan): plan = dict(plan, earlier=True, once=[t for t in plan.get('once', []) if 'wall' not in t])      # these pictures belong to an earlier set: its things stood elsewhere
     art = a.art or art_of(plan); note_walls(a.out, views, plan)
     shared = [0.]                                              # how much of this view the finished angles have seen
+    led = a.to > 0 or 'painted_on' in plan                     # angle 1 sets the look of a place, so nothing goes along with it; but in a set built round kept paintings those lead, and angle 1 painted again follows them
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
-        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away, shared[0] = reference(a.out, a.to, views, plan) if a.to else ([], False, 0.); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
+        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away, shared[0] = reference(a.out, a.to, views, plan) if led else ([], False, 0.); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
         look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else (LOOK_ROOM if is_room(plan) else LOOK_LIKE).format(images='image is' if len(ref) == 1 else 'images are', spots='another spot' if len(ref) == 1 else 'other spots', them='it' if len(ref) == 1 else 'them') if ref and (is_room(plan) or str(a.to) in plan.get('like', {})) else LOOK_ONLY if ref else ''
         return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=told(a.to, plan) + far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ref + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views, plan=plan)
@@ -967,7 +968,7 @@ def main():
         if not a.yes: print('This buys one picture from OpenAI (%s, %s). Say --yes to go ahead.' % (a.model, a.quality)); return
         sys.path.insert(0, os.path.dirname(HERE)); import meshy_pipeline as mp; w, r = asking(have.any())
         refs = sum('.ref' in x for x in r); print('going along: %.0f%% finished paint, and %d finished picture%s of this place to go by' % (100 * have.mean(), refs, '' if refs == 1 else 's'))
-        if a.to and shared[0] > SHARES and not have.any() and not refs and not a.anyway: print('Nothing was bought: %.0f%% of this view is already in your finished angles, but none of that paint could go along, so it would have come out as another room' % (100 * shared[0])); sys.exit(7)      # it would come out as another place
+        if led and shared[0] > SHARES and not have.any() and not refs and not a.anyway: print('Nothing was bought: %.0f%% of this view is already in your finished angles, but none of that paint could go along, so it would have come out as another room' % (100 * shared[0])); sys.exit(7)      # it would come out as another place
         open('%s/ask/v%03d.txt' % (a.out, a.to), 'w').write(w)
         got = mp.openai_generate(w, '16:9', a.model, mp.get_api_key('openai'), refs=r, quality=a.quality, size=a.size); tmp = '%s/ask/v%03d.back.png' % (a.out, a.to)
         for e in ('back.png', 'patch.png', 'patch.json'):      # a picture that was paid for is never written over, and its patch goes with it
