@@ -1,0 +1,17 @@
+{"title": "The beach where the sand is blue", "order": 162, "glb": "blue_sand_beach", "far": 400, "art": "assets/backgrounds/vol4_blue_sand_beach.jpg", "test": 4, "more": "A small wild beach only the locals know, at sunset: the sand is truly blue, dark and wet and shining, with black volcanic rock standing out of it, long ropes of brown kelp with bulbs and blades trailed across it, thin laces of foam, and one long breaker crashing thick white all the way across. A steep black headland with firs closes the left side, a lava shelf the right, sea stacks stand off the point, driftwood and a grassy bluff behind. An old canvas bag of black stones and an orange and pink bottle of lotion lie on the sand. The sun sits exactly on the horizon and lays an orange road over the wet blue sand. Grassy bluff and dark firs stand behind the beach, and past both points the black coast goes on, headland after headland, with more sea stacks off it and low wooded hills inland. The farther off, the paler, softer and simpler. No people, no crabs, no lettering. The painting shows the same beach: take its light and its hand.", "note": "Draft 1. The sea and the foam stand still here; the crabs of the painting are animals and are left to the game.", "reach": 420, "stand": [[1.5, 2.69, 6.5], [3.2, 2.44, 2.0], [-0.6, 1.35, 0.2], [2.2, 1.99, -6.2], [-2.6, 2.22, -3.2]], "named": 11, "add": "land_blue_sand_beach",
+ "angles": [
+  {"name": "the beach, both headlands and the coast", "at": [15, 11.5, 17, -0.239, 0.62, 70]},
+  {"name": "down to the water", "at": [1.5, 2.69, 6.5, -0.057, 0.082, 70]},
+  {"name": "the bag of black rock", "at": [3.4, 2.43, 4.2, -0.202, 0.456, 70]},
+  {"name": "the kelp and the rocks", "at": [3.2, 2.44, 2.0, -0.161, 0.641, 72]},
+  {"name": "low over the blue", "at": [-0.6, 1.35, 0.2, -0.043, 0.099, 74]},
+  {"name": "the wet edge", "at": [2.2, 1.99, -6.2, -0.075, 0.562, 74]},
+  {"name": "the other shelf", "at": [-2.6, 2.22, -3.2, -0.083, -0.932, 74]},
+  {"name": "the headland", "at": [6.4, 1.95, -6.4, 0.08, 1.262, 70]},
+  {"name": "knee deep, along the breaker", "at": [-0.5, 1.55, -16.6, -0.025, 1.081, 74]},
+  {"name": "knee deep, back to the sand", "at": [1.8, 1.38, -18.6, -0.003, 2.911, 76]},
+  {"name": "under the bluff", "at": [-5.4, 2.56, -9.0, 0.002, -2.8, 76]},
+  {"name": "the foot of the headland", "at": [1.5, 2.69, 6.5, -0.05, 1.571, 68]},
+  {"name": "the bluff behind, the driftwood", "at": [1.5, 2.69, 6.5, -0.05, -2.356, 68]},
+  {"name": "down on the kelp and the wet sand", "at": [-2.6, 2.22, -3.2, -0.55, 1.571, 68]}],
+ "look": [[1.5, 2.69, 6.5, -0.057, 0.082, 56], [1.928, 2.69, 6.214, -0.057, 0.094, 56], [1.594, 2.61, 5.991, -0.056, 0.086, 56], [1.035, 2.74, 6.338, -0.059, 0.07, 56]]}

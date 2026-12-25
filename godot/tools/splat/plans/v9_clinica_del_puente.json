@@ -1,0 +1,166 @@
+{
+ "title": "The Clínica del Puente",
+ "order": 200,
+ "glb": "clinica_del_puente",
+ "far": 60,
+ "art": "assets/backgrounds/vol9_clinica_del_puente.jpg",
+ "test": 4,
+ "more": "A clinic that is a plain white box beside a concrete overpass, two floors, stained and rained on. Fourteen white-painted concrete steps with a blue handrail climb from the pavement to its doors, which stand open, a blue cross on each, on a lobby painted hospital green with rows of blue plastic chairs and a corridor to a second door with a small round window. A long banner across the front with no words, only a little emblem of a road running into a sun; two floodlights on brackets on the parapet; a low fence, a guard's booth, a drift of white paper cups swept against the wall, a concrete bench. A side street climbs along its left wall under the overpass past a grey steel delivery door with a buzzer and no handle; behind, a generator and a long low wing with a white roof. A billboard with a blank face on a scaffold, a bus shelter, old street fronts opposite, houses stacked up green hills under low cloud. Dusk, wet ground, hard white floodlight against blue shade. No people, no queue, no lettering. The painting shows the same clinic at street level: keep the steps of the first image, take the painting's light and its hand.",
+ "angles": [
+  {
+   "name": "across the road, the white box",
+   "at": [
+    -7.8,
+    1.7,
+    9.2,
+    0.129,
+    -0.535,
+    74
+   ]
+  },
+  {
+   "name": "up the steps to the doors",
+   "at": [
+    1.9,
+    1.6,
+    1.4,
+    0.241,
+    0.248,
+    72
+   ]
+  },
+  {
+   "name": "round the corner, the side street",
+   "at": [
+    -12.4,
+    1.6,
+    1.6,
+    0.092,
+    -0.272,
+    74
+   ]
+  },
+  {
+   "name": "the delivery door",
+   "at": [
+    -12.3,
+    3.1,
+    -6.2,
+    0.017,
+    -0.822,
+    74
+   ]
+  },
+  {
+   "name": "in the doorway, the green inside",
+   "at": [
+    0.3,
+    3.85,
+    -4.2,
+    -0.045,
+    0.064,
+    76
+   ]
+  },
+  {
+   "name": "from the top step, the street",
+   "at": [
+    -0.9,
+    3.95,
+    -4.4,
+    -0.149,
+    2.598,
+    76
+   ]
+  },
+  {
+   "name": "from the bench",
+   "at": [
+    -6.4,
+    1.25,
+    1.9,
+    0.188,
+    -0.892,
+    78
+   ]
+  },
+  {
+   "name": "under the overpass",
+   "at": [
+    -12.9,
+    1.6,
+    8.9,
+    0.195,
+    -0.204,
+    80
+   ]
+  },
+  {
+   "name": "the booth and the billboard",
+   "at": [
+    3.6,
+    1.6,
+    3.4,
+    0.167,
+    -0.983,
+    74
+   ]
+  },
+  {
+   "name": "from the east, along the front",
+   "at": [
+    10.8,
+    1.7,
+    3.6,
+    0.092,
+    1.146,
+    74
+   ]
+  },
+  {
+   "name": "down the side street from the wing",
+   "at": [
+    -11.6,
+    4.0,
+    -15.8,
+    -0.155,
+    -3.03,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   -7.8,
+   1.7,
+   9.2,
+   0.129,
+   -0.535,
+   56
+  ],
+  [
+   -7.336,
+   1.7,
+   9.3,
+   0.131,
+   -0.509,
+   56
+  ],
+  [
+   -7.578,
+   1.62,
+   8.913,
+   0.137,
+   -0.532,
+   56
+  ],
+  [
+   -8.136,
+   1.75,
+   8.885,
+   0.127,
+   -0.56,
+   56
+  ]
+ ]
+}

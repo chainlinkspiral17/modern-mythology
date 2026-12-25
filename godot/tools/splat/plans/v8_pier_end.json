@@ -1,0 +1,16 @@
+{"title": "The end of the pier", "order": 182, "glb": "pier_end", "far": 400, "art": "assets/backgrounds/vol8_pier_end.jpg", "test": 1, "more": "The far end of a long wooden pier in a gray sea fog, nine in the morning: wet black planks, three-board rails with moss on them, a small weathered shed of gray boards with its own old plank door standing open on a rusted latch, crab pots, rope, two iron bollards, a red and white life ring, a lamp still burning. Inside the shed a shut iron-banded chest, a stool, a small stove and shelf upon shelf of plain pieces of driftwood. Past the shed the rail stops and the planks simply end over the water. Back along the pier and round the bay to the right the lamps of a little waterfront street, a chapel with a glowing round window, and high on the north hill a dark house all of glass among black firs, all half lost in fog; off to the left a twisted horn of rock and dim headlands. Soft violet-gray light, small warm lamps. No people, no lettering, no sign on the shed. The painting shows the same place: take its fog, its light and its hand. Paint the whole bay as far as the first image shows it: behind, the long pier running back to the seawall, Front Street and its row of small lit houses; above them the grassy north hill with black firs, the chapel and the dark glass house; to the left of the sea end the horn of rock and dim headlands; to the right a breakwater; ahead only gray water going out into the fog. The farther off, the paler, softer and simpler.", "reach": 420, "stand": [[0.35, 1.62, 9], [0.9, 1.62, 1], [1.6, 1.62, -3.4], [-0.8, 1.6, 6], [-0.9, 1.62, 18]], "named": 8,
+ "angles": [
+  {"name": "the shed, the pier, the town and the north hill", "at": [-7.5, 5.2, -9.5, -0.06, -2.62, 66]},
+  {"name": "to the shed and the sea end", "at": [0.35, 1.62, 11.8, 0.012, 0.102, 64]},
+  {"name": "the shed and its door", "at": [-1.0, 1.55, 7.35, -0.078, 0.238, 66]},
+  {"name": "the chest and the plain wood", "at": [-2.2, 1.5, 3.5, -0.281, 0.055, 76]},
+  {"name": "where the rail stops", "at": [0.95, 1.62, 0.95, -0.176, 0.191, 70]},
+  {"name": "back down the planks to the town", "at": [0.65, 1.66, -0.35, 0.023, -3.046, 62]},
+  {"name": "out to the horn of rock", "at": [-0.1, 1.62, -1.1, 0.068, 0.484, 62]},
+  {"name": "coming up from the town", "at": [-0.9, 1.62, 25.0, 0.012, -0.039, 56]},
+  {"name": "the rail and the water", "at": [0.35, 1.62, 9.0, -0.55, -1.571, 68.0]},
+  {"name": "the traps and the ropes", "at": [-0.8, 1.6, 6.0, -0.55, 2.356, 68.0]},
+  {"name": "past the shed to the shore", "at": [1.6, 1.62, -3.4, -0.05, -3.142, 68.0]},
+  {"name": "up the planks to the sea", "at": [-0.9, 1.62, 18.0, -0.55, 0.0, 68.0]},
+  {"name": "over the rail to the town and the hill", "at": [-0.9, 1.62, 18.0, -0.05, -2.356, 68.0]}],
+ "look": [[0.35, 1.62, 11.8, 0.012, 0.102, 56], [0.777, 1.62, 11.555, 0.012, 0.144, 56], [0.404, 1.54, 11.342, 0.02, 0.111, 56], [-0.078, 1.67, 11.743, 0.007, 0.062, 56]]}

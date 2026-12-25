@@ -1,0 +1,305 @@
+extends Node3D
+# SplatScene.gd — draft 1 (2026-12-23)
+# ════════════════════════════════════════════════════════════════
+# Shows a `.splat.bin` made by tools/splat/image_to_splat.py: one painted
+# background as a small 3D scene, as Gaussian splats or as voxels.
+#
+#   load_splat(path) -> bool      reads the file, builds both MultiMeshes
+#   set_look("splat" | "voxel")
+#   camera                        the picture's own viewpoint (Camera3D)
+#   drift(t)                      the slow VN camera move, t in seconds
+#
+# Draft 2 targets: a Background3D preset kind ("splat": path), a pad-driven
+# lean instead of the timed drift, characters standing at a real depth.
+# ════════════════════════════════════════════════════════════════
+
+const SPLAT_SHADER := preload("res://assets/shaders/gauss_splat.gdshader")
+const VOXEL_SHADER := preload("res://assets/shaders/voxel_world.gdshader")
+const FLOATS := 16                     # 3x4 transform + rgba, MultiMesh's own layout
+const HEADER := 28
+
+## metres the camera wanders from the picture's viewpoint, and its period
+@export var sway := Vector3(0.32, 0.07, 0.35)
+@export var period := 16.0
+## how much tighter than the picture the lens is: the margin the sway spends
+@export var tighten := 0.90
+
+var camera: Camera3D
+var splat_count := 0
+var voxel_count := 0
+var eye_height := 1.6          # metres from the picture's viewpoint down to its floor
+var _splats: MultiMeshInstance3D
+var _voxels: MultiMeshInstance3D
+var _fov := 40.0
+var _reach := 99.0
+var _aim := Vector3(0.0, 0.0, -14.0)
+
+
+func load_splat(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMSP" or f.get_32() != 1:
+		push_warning("SplatScene: cannot read %s" % path)
+		return false
+	splat_count = f.get_32()
+	voxel_count = f.get_32()
+	var fov_y := f.get_float()
+	var aspect := f.get_float()
+	eye_height = f.get_float()
+	f.seek(HEADER)
+	var stride := FLOATS * 4
+	var raw := f.get_buffer(f.get_length() - HEADER).decompress((splat_count + voxel_count) * stride, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != (splat_count + voxel_count) * stride:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	_splats = _batch(raw.slice(0, splat_count * stride), splat_count, quad, SPLAT_SHADER)
+	if voxel_count > 0:
+		_voxels = _batch(raw.slice(splat_count * stride), voxel_count, BoxMesh.new(), VOXEL_SHADER)
+	if camera == null:
+		camera = Camera3D.new()
+		camera.near = 0.1
+		camera.far = 400.0
+		add_child(camera)
+	_fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(fov_y) * 0.5) * tighten))
+	camera.fov = _fov
+	set_look("splat")
+	var half := tan(deg_to_rad(fov_y) * 0.5)
+	fx("lens", Vector2(half * aspect, half))
+	_reach = tan(deg_to_rad(_fov) * 0.5) * aspect
+	return true
+
+
+## a uniform of the splat shader (gauss_splat.gdshader lists them)
+func fx(key: String, value: Variant) -> void:
+	((_set if _set != null else _splats).material_override as ShaderMaterial).set_shader_parameter(key, value)
+
+
+func voxel_fx(key: String, value: Variant) -> void:
+	if _voxels != null:
+		(_voxels.material_override as ShaderMaterial).set_shader_parameter(key, value)
+
+
+## a figure recorded as splats (tools/splat/mesh_to_splat_video.py): the same
+## cloud, plus where each splat has moved to in every frame
+var clip_frames := 0
+var clip_fps := 0.0
+
+
+func load_clip(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMSV":
+		push_warning("SplatScene: cannot read %s" % path)
+		return false
+	splat_count = f.get_32()
+	clip_frames = f.get_32()
+	clip_fps = f.get_float()
+	var wide := f.get_32()
+	var rows := ceili(float(splat_count) / wide)
+	var head := splat_count * FLOATS * 4
+	var body := wide * rows * clip_frames * 6
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(head + body, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != head + body:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	_splats = _batch(raw.slice(0, head), splat_count, quad, SPLAT_SHADER)
+	var img := Image.create_from_data(wide, rows * clip_frames, false, Image.FORMAT_RGBH, raw.slice(head))
+	fx("motion", ImageTexture.create_from_image(img))
+	fx("motion_size", Vector3i(wide, rows, clip_frames))
+	if camera == null:
+		camera = Camera3D.new()
+		camera.near = 0.05
+		add_child(camera)
+	return true
+
+
+## where a place in the picture (fractions of its frame) is in the room
+func point_at(pic: Vector2, near := 0.012) -> Vector3:
+	var lens: Vector2 = (_splats.material_override as ShaderMaterial).get_shader_parameter("lens")
+	var buf := _splats.multimesh.buffer
+	var ds: Array[float] = []
+	var dir := Vector3((pic.x * 2.0 - 1.0) * lens.x, (1.0 - pic.y * 2.0) * lens.y, -1.0)
+	for i in range(0, splat_count, 3):
+		var o := i * FLOATS
+		var z := -buf[o + 11]
+		if z > 0.1 and absf(buf[o + 3] / z - dir.x) < near and absf(buf[o + 7] / z - dir.y) < near:
+			ds.append(z)
+	if ds.is_empty():
+		return dir * 6.0
+	ds.sort()
+	return dir * ds[ds.size() / 4]            # the near side of what is there
+
+
+## a place gathered from many pictures (tools/splat/views_to_splat.py): solid
+## splats in the game's own metres; the camera may go anywhere
+const PACKED_SHADER := preload("res://assets/shaders/surfel_packed.gdshader")
+const WALK_SHADER := preload("res://assets/shaders/surfel_splat.gdshader")
+
+
+const SET_SHADER := preload("res://assets/shaders/painted_set.gdshader")
+
+## The same paintings laid on the set's own shape instead of gathered as dots
+## (tools/splat/paint_set.py, "MMP1"): as fine as they were painted, whole where
+## no painting looked, and one look-up a pixel.
+func load_set(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMP1":
+		return false
+	var h: Variant = JSON.parse_string(f.get_buffer(f.get_32()).get_string_from_utf8())
+	if not h is Dictionary:
+		return false
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(int(h["raw"]), FileAccess.COMPRESSION_GZIP)
+	if raw.size() != int(h["raw"]):
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var n := int(h["points"])
+	var low := Vector3(h["low"][0], h["low"][1], h["low"][2])
+	var span := Vector3(h["span"][0], h["span"][1], h["span"][2])
+	var v := PackedVector3Array()
+	var uv := PackedVector2Array()
+	v.resize(n)
+	uv.resize(n)
+	for i in n:
+		var o := i * 10
+		v[i] = low + span * Vector3(raw.decode_u16(o), raw.decode_u16(o + 2), raw.decode_u16(o + 4)) / 65535.0
+		uv[i] = Vector2(raw.decode_u16(o + 6), raw.decode_u16(o + 8)) / 65535.0
+	var tris := int(h["tris"]) * 12
+	var a := []
+	a.resize(Mesh.ARRAY_MAX)
+	a[Mesh.ARRAY_VERTEX] = v
+	a[Mesh.ARRAY_TEX_UV] = uv
+	a[Mesh.ARRAY_INDEX] = raw.slice(n * 10, n * 10 + tris).to_int32_array()
+	var mesh := ArrayMesh.new()
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris))
+	if img == null or img.is_empty():
+		return false
+	var mat := ShaderMaterial.new()
+	mat.shader = SET_SHADER
+	mat.set_shader_parameter("paint", ImageTexture.create_from_image(img))
+	_set = MeshInstance3D.new()
+	_set.mesh = mesh
+	_set.material_override = mat
+	add_child(_set)
+	_walk_camera()
+	return true
+
+
+var _set: MeshInstance3D
+
+
+func set_material() -> ShaderMaterial:
+	return null if _set == null else _set.material_override as ShaderMaterial
+
+func load_walk(path: String) -> bool:
+	if OS.get_environment("MM_SPLAT") != "dots" and load_set(path.replace(".walk.bin", ".set.bin")):
+		return true
+	var f := FileAccess.open(path, FileAccess.READ)
+	var kind := "" if f == null else f.get_buffer(4).get_string_from_ascii()
+	if kind == "MMS2":
+		return _load_packed(f, path)
+	if kind != "MMSW":
+		push_warning("SplatScene: cannot read %s" % path)
+		return false
+	splat_count = f.get_32()
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(splat_count * FLOATS * 4, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != splat_count * FLOATS * 4:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	_splats = _batch(raw, splat_count, quad, WALK_SHADER)
+	_walk_camera()
+	return true
+
+
+func _walk_camera() -> void:
+	if camera == null:
+		camera = Camera3D.new()
+		camera.near = 0.08
+		camera.far = 520.0        # an exterior has its country round it
+		add_child(camera)
+
+
+## the same splats at 12 bytes each, kept on the card as three small pictures
+func _load_packed(f: FileAccess, path: String) -> bool:
+	splat_count = f.get_32()
+	var side := f.get_32()
+	var rows := f.get_32()
+	var low := Vector3(f.get_float(), f.get_float(), f.get_float())
+	var span := Vector3(f.get_float(), f.get_float(), f.get_float())
+	var finest := f.get_float()
+	var one := side * rows * 4
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(one * 3, FileAccess.COMPRESSION_GZIP)
+	if raw.size() != one * 3:
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	var mat := ShaderMaterial.new()
+	mat.shader = PACKED_SHADER
+	var names := ["where_xy", "where_z_facing", "paint_size"]
+	for i in 3:
+		mat.set_shader_parameter(names[i], ImageTexture.create_from_image(
+			Image.create_from_data(side, rows, false, Image.FORMAT_RGBA8, raw.slice(i * one, (i + 1) * one))))
+	mat.set_shader_parameter("row", side)
+	mat.set_shader_parameter("low", low)
+	mat.set_shader_parameter("span", span)
+	mat.set_shader_parameter("finest", finest)
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_2D
+	mm.mesh = quad
+	mm.instance_count = splat_count
+	_splats = MultiMeshInstance3D.new()
+	_splats.multimesh = mm
+	_splats.material_override = mat
+	_splats.custom_aabb = AABB(low, span).grow(1.0)
+	add_child(_splats)
+	_walk_camera()
+	return true
+
+
+func set_look(look: String) -> void:
+	_splats.visible = look != "voxel" or _voxels == null
+	if _voxels != null:
+		_voxels.visible = look == "voxel"
+
+
+## a camera that goes somewhere: `where` along the way to `target` (0 stays,
+## 1 arrives), looking at it by `turn`, through a lens `zoom` times longer
+func look_at_thing(target: Vector3, where: float, turn: float, zoom: float, wander: Vector3) -> void:
+	camera.position = target * where + wander
+	var ahead := Vector3(0, 0, -target.length()).lerp(target, turn)
+	ahead.y -= ahead.distance_to(camera.position) * 0.055 * turn / zoom      # the thing sits a little high: the words stand under it
+	camera.look_at(ahead + wander * 0.4)
+	camera.fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(_fov) * 0.5) / zoom))
+
+
+func drift(t: float) -> void:
+	var a := TAU * t / period
+	camera.position = Vector3(sin(a) * sway.x, sin(a * 2.0) * sway.y, (cos(a) - 1.0) * 0.5 * sway.z)
+	camera.look_at(_aim + Vector3(camera.position.x * 0.35, 0.0, 0.0))
+
+
+func _batch(data: PackedByteArray, count: int, mesh: Mesh, shader: Shader) -> MultiMeshInstance3D:
+	var mat := ShaderMaterial.new()
+	mat.shader = shader
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_3D
+	mm.use_colors = true
+	mm.mesh = mesh
+	mm.instance_count = count
+	mm.buffer = data.to_float32_array()
+	var mi := MultiMeshInstance3D.new()
+	mi.multimesh = mm
+	mi.material_override = mat
+	mi.custom_aabb = AABB(Vector3(-300, -300, -300), Vector3(600, 600, 600))
+	add_child(mi)
+	return mi
+
+
+## how far to the side the picture goes, as the tangent of the half angle
+func reach() -> float:
+	return _reach

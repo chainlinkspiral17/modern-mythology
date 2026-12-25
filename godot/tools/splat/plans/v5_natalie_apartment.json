@@ -1,0 +1,13 @@
+{"title": "Natalie's apartment, night", "order": 35, "preset": "natalie_apartment_night", "far": 22, "art": "assets/vn/plates/chapter_v5_ch12.jpg", "test": 4, "more": "Natalie's cluttered apartment in Simons after midnight: a green futon under a dark quilt, a patterned rug with tarot cards fanned out like fallen leaves, stacks of books leaning, worn dance shoes, chipped teacups with dried herbs, shelves of records and a turntable, plants, one warm lamp and the light under the kitchen cabinets, blue night and a streetlight through the blinds.",
+ "angles": [
+  {"name": "the rug and the futon", "at": [-2.6, 1.62, -0.7, -0.149, -1.107, 62]},
+  {"name": "down on the cards", "at": [-0.4, 1.95, -1.3, -0.638, -0.936, 62]},
+  {"name": "low, across the rug", "at": [-2.0, 0.65, -2.3, -0.011, -1.506, 60]},
+  {"name": "the desk and its window", "at": [-0.3, 1.6, -3.5, -0.189, -2.441, 64]},
+  {"name": "the window and the record player", "at": [1.6, 1.6, -3.7, -0.132, 1.941, 62]},
+  {"name": "the kitchenette", "at": [0.4, 1.6, -2.0, -0.133, 0.682, 64]},
+  {"name": "the records", "at": [-1.4, 1.45, -2.5, -0.31, 2.498, 64]},
+  {"name": "to the bedroom door", "at": [0.7, 1.6, -3.6, -0.187, -1.149, 64]},
+  {"name": "the futon, close", "at": [0.9, 1.55, -4.2, -0.308, -2.306, 62]},
+  {"name": "high in the corner", "at": [3.05, 2.3, -4.85, -0.324, 2.205, 66]}],
+ "look": [[-2.6, 1.62, -0.7, -0.149, -1.107, 54], [-2.2, 1.6, -0.75, -0.149, -1.09, 54], [-1.82, 1.5, -0.96, -0.149, -1.084, 54], [-2.67, 1.62, -1.5, -0.155, -1.245, 54]]}

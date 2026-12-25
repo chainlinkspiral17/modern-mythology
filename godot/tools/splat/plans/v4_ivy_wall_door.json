@@ -1,0 +1,18 @@
+{"title": "The ivy wall and its metal door", "order": 167, "glb": "ivy_wall_door", "far": 400, "art": "assets/backgrounds/vol4_ivy_wall_door.jpg", "test": 4, "more": "The foot of an enormous red-bricked wall covered in ivy, so high it goes up out of the picture and so long it runs out of sight, bare old brick showing here and there between hanging sheets of leaves. In it, in a worn brick arch, one plain grey steel door with straps and rivets, a small brass key standing in its lock. A pale gravel path runs along the wall between grass and brambles, trees lean in from the other side. Late soft daylight raking along the leaves, dust in the air. The wall runs on out of sight both ways; on this side lie rough meadow, hedges and big old trees, and soft low hills behind them. The farther off, the paler, softer and simpler. No people, no lettering. The painting shows the same wall: take its light and its hand.", "note": "Draft 1. Outside only; the park behind the door is v4_ivy_wall_park, in the same model.", "reach": 420, "stand": [[-4.6, 1.6, 3.4], [0.55, 1.45, 1.75], [3.6, 1.55, 4.6], [6.2, 1.6, 2.6]], "named": 9, "add": "land_ivy_wall_door",
+ "angles": [
+  {"name": "the wall running out of sight", "at": [-13, 3.4, 7.4, 0.058, -1.172, 74]},
+  {"name": "along the wall to the door", "at": [-4.6, 1.6, 3.4, 0.034, -1.169, 72]},
+  {"name": "low on the gravel", "at": [-2.4, 0.7, 3.7, 0.143, -1.095, 76]},
+  {"name": "the key in the lock", "at": [0.55, 1.45, 1.75, -0.143, 0.639, 66]},
+  {"name": "the door", "at": [1.0, 1.6, 3.6, -0.038, 0.441, 70]},
+  {"name": "the wall goes on", "at": [-1.6, 1.6, 2.9, 0.087, -1.509, 70]},
+  {"name": "high into the sky", "at": [-3.0, 1.6, 4.0, 0.753, -0.896, 82]},
+  {"name": "from the brambles", "at": [3.6, 1.55, 4.6, 0.03, 0.989, 74]},
+  {"name": "back the way she walked", "at": [6.2, 1.6, 2.6, 0.021, 1.542, 72]},
+  {"name": "up into the oaks over the path", "at": [0.55, 1.45, 1.75, 0.5, 2.749, 68]},
+  {"name": "the hedge and the trees", "at": [6.2, 1.6, 2.6, -0.05, -2.356, 68]},
+  {"name": "the long wall and the path", "at": [3.6, 1.55, 4.6, -0.05, -0.785, 68]},
+  {"name": "the hedge the other way", "at": [-4.6, 1.6, 3.4, -0.05, -2.356, 68]},
+  {"name": "over the hedge to the hills", "at": [-4.6, 1.6, 3.4, -0.05, 2.356, 68]},
+  {"name": "up the ivy", "at": [6.2, 1.6, 2.6, 0.5, 0.393, 68]}],
+ "look": [[-4.6, 1.6, 3.4, 0.034, -1.169, 56], [-4.194, 1.6, 3.716, 0.035, -1.116, 56], [-4.087, 1.52, 3.329, 0.046, -1.152, 56], [-4.592, 1.65, 2.908, 0.029, -1.222, 56]]}

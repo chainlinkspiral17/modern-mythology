@@ -655,6 +655,9 @@ func _exit_to_main_menu() -> void:
 	# Leaving for the main menu never silently drops progress: write an
 	# autosave first — into the active slot when one exists, else the
 	# most recently written occupied slot, else slot 1.
+	if test_run:
+		game_ended.emit()
+		return
 	var slot: int = _active_slot
 	if slot < 1:
 		var best_ts: float = -1.0
@@ -770,6 +773,8 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	# node before the target — bg / bgm / stage / flags — and re-assert
 	# the last mood/shot direction, so the resumed line lands in the
 	# world the reader left.
+	_stage_plan = StageView.plan(scene_id) if OS.get_environment("MM_NO_STAGE") != "1" and not _no_renderer() else {}
+	_stage_tick(start_at, true)
 	if start_at > 0:
 		_fast_forward_to(start_at)
 		if _music != null:
@@ -949,7 +954,7 @@ func _fast_forward_to(target: int) -> void:
 			"substrate":   _do_substrate(n2)
 			"composition": _do_composition(n2)
 			"bgm":         _do_bgm(n2)
-	if _director != null:
+	if _director != null and _stage_plan.is_empty():
 		if last_shot != "":
 			_director.call("set_line_speaker", "")
 			_director.call("resume_shot", last_shot, since_shot)
@@ -971,7 +976,7 @@ func _fast_forward_to(target: int) -> void:
 
 # Tell AudioMgr which catalog tracks belong to the current chapter.
 func _on_track_unlocked(_src: String, title: String) -> void:
-	if _toast != null:
+	if _toast != null and not test_run:
 		_toast.call("show_toast", {
 			"title":    "Music unlocked",
 			"subtitle": title,
@@ -1083,6 +1088,19 @@ func _clear_bg_composition() -> void:
 
 func _run_next() -> void:
 	var nodes: Array = _scene_data.get("nodes", [])
+	if not test_cut.is_empty():            # a test plays a cut of the scene, with stagings of its own between
+		if _cut_at >= test_cut.size():
+			AudioMgr.stop_voice()
+			game_ended.emit()
+			return
+		var c: Variant = test_cut[_cut_at]
+		_cut_at += 1
+		if c is Dictionary:
+			_dispatch(c)
+		else:
+			_node_idx = int(c) + 1
+			_dispatch(nodes[int(c)])
+		return
 	if _node_idx >= nodes.size():
 		_end_scene()
 		return
@@ -1091,7 +1109,66 @@ func _run_next() -> void:
 	_dispatch(node)
 
 
+# THE STAGED SCENES (2026-12-24): a scene with a file in resources/stages/ and
+# a painted splat to play in is shown there, its people standing in the room
+# and its camera directed line by line (scripts/vn/StageView.gd). The 3D view
+# and the portraits step aside for as long as it is up; with no file, or no
+# splat on the disk, nothing changes.
+const StageView := preload("res://scripts/vn/StageView.gd")
+var _stage_plan: Dictionary = {}
+var _stage_view: SubViewportContainer = null
+
+
+func _stage_on() -> bool:
+	return _stage_view != null and is_instance_valid(_stage_view) and _stage_view.visible
+
+
+## `opening`: the scene is only being laid out, its line is not running yet
+func _stage_tick(idx: int, opening: bool = false) -> void:
+	var on: bool = not _stage_plan.is_empty() and idx >= int(_stage_plan.get("from", 0))
+	if not on:
+		if _stage_on():
+			_stage_view.visible = false
+			_chars.visible = true
+			_dlg.call("set_scene_slots", null)
+		return
+	if _stage_view == null or not is_instance_valid(_stage_view):
+		_stage_view = StageView.new()
+		_bg.add_sibling(_stage_view)
+	if not _stage_on() or bool(_stage_plan.get("fresh", true)):
+		_stage_plan["fresh"] = false
+		if not bool(_stage_view.call("show_plan", _stage_plan)):
+			_stage_plan = {}
+			_stage_view.visible = false
+			return
+		_stage_view.call("settle", idx)
+		_stage_view.visible = true
+		_stage_view.get_parent().move_child(_stage_view, -1)
+		if _bg_3d_node != null and is_instance_valid(_bg_3d_node):
+			_bg_3d_node.visible = false
+		_bg.texture = null
+		_bg_composition.visible = false
+		_substrate.visible = false
+		# the people are in the picture. (draft 2) This used to be modulate.a = 0,
+		# and CharLayer.set_insert_quiet eased it back to 1 at the first look at
+		# an object: a second John over the staged one, the demon over the
+		# cathedral (Andy, 2026-12-24: "portraits are out of place and double up
+		# characters and obstruct the action"). Now nobody is put up at all.
+		_chars.call("hide_all")
+		_chars.visible = false
+	if not opening:
+		_stage_view.call("on_node", idx)
+	_dlg.call("set_scene_slots", _stage_view.call("slots"))
+
+
 func _dispatch(n: Dictionary) -> void:
+	_stage_tick(_node_idx - 1)
+	if test_talk_only and String(n.get("t", "")) in ["narrate", "think"]:
+		_run_next()
+		return
+	if (test_talk_only or not test_cut.is_empty()) and String(n.get("t", "")) in ["say", "think"] and not String(n.get("text", "")).contains("[shot:"):
+		n = n.duplicate()              # the faces are the test: come in close on whoever speaks
+		n["text"] = "[shot:closeup %s]%s" % [String(n.get("char", "")).to_lower(), String(n.get("text", ""))]
 	if _held_shows.has(_node_idx - 1):
 		var held: Dictionary = _held_shows[_node_idx - 1]
 		_held_shows.erase(_node_idx - 1)
@@ -1260,6 +1337,20 @@ func _directed(n: Dictionary) -> Dictionary:
 		if m.get_string(1) == "fx":
 			# a set's own effect, the line it is told on
 			_cue_fx(arg)
+			stripped = stripped.substr(m.get_end(0))
+			continue
+		if _stage_on() and m.get_string(1) in ["shot", "stage", "mood", "beat", "trip", "portrait", "panel"]:
+			# THE STAGE DIRECTS ITSELF: the cues written for the 3D view and its
+			# portraits have their answer in resources/stages/. The mood is kept
+			# for the first set after it, a beat keeps its sound.
+			if m.get_string(1) == "mood":
+				_live_mood = arg
+			elif m.get_string(1) == "beat":
+				var bt: Dictionary = VN_DIRECTOR_SCRIPT.BEATS.get(arg.to_lower(), {})
+				if String(bt.get("sting", "")) != "":
+					SFXBank.play(String(bt["sting"]), float(bt["vol"]))
+			elif m.get_string(1) == "panel" and arg != "off":
+				SaveSystem.mark_cg_seen("panel:" + arg)
 			stripped = stripped.substr(m.get_end(0))
 			continue
 		if _director != null:
@@ -1466,7 +1557,7 @@ func _directed_seen(n: Dictionary, kind: String) -> Dictionary:
 	var raw: String = _s(n, "text")
 	var cued: bool = raw.begins_with("[") and raw.find("[shot:") != -1
 	var d: Dictionary = _directed(n)
-	if _director != null:
+	if _director != null and not _stage_on():      # a stage's camera has its own shots
 		# a voice on the phone / in a text / a letter is not in the room:
 		# it never turns the camera (VnDirector._speaker_turn)
 		_director.call("consider_line", _s(d, "text"), kind, cued,
@@ -1702,7 +1793,7 @@ func _do_choice(n: Dictionary) -> void:
 			continue
 		opts.append(o)
 	if opts.is_empty():
-		_chars.visible = true
+		_chars.visible = not _stage_on()
 		_dlg.visible = true
 		_run_next()
 		return
@@ -1713,7 +1804,7 @@ func _do_choice(n: Dictionary) -> void:
 	_choices.call("present", n.get("prompt", ""), opts,
 		func(idx: int) -> void:
 			_choices.visible = false
-			_chars.visible = true
+			_chars.visible = not _stage_on()
 			_dlg.visible = true
 			var opt: Dictionary = opts[idx]
 			# An option may set a flag directly · the cheap way for a
@@ -1931,6 +2022,9 @@ func _do_show(n: Dictionary) -> void:
 
 func _show_now(n: Dictionary) -> void:
 	var char_name: String = n.get("char", "")
+	if _stage_on():                          # standing in the room already, or not in it
+		_cue_signature(char_name)
+		return
 	# a special-occasion 2D image for this character (2D is otherwise retired)
 	var sp2d: String = String(n.get("portrait_2d", ""))
 	if sp2d != "":
@@ -2365,7 +2459,7 @@ func _xf_register() -> String:
 func _xf_wait_ready() -> void:
 	for i in XF_READY_MAX:
 		await get_tree().process_frame
-		var loaded: bool = _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
+		var loaded: bool = _stage_on() or _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
 			or not _bg_3d_node.has_method("has_locale_loaded") \
 			or bool(_bg_3d_node.call("has_locale_loaded"))
 		if loaded and i >= 2:
@@ -2553,6 +2647,10 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	# whether or not the GLB is built, so tint before the GLB check.
 	if _chars != null:
 		_chars.call("set_locale_tint", preset_id)
+	if _stage_on():                          # the staged view stands in for this room
+		_bg.texture = null
+		_bg_3d_node.visible = false
+		return true
 	# Pre-check the locale GLB existence BEFORE clearing the PNG bg.
 	# Locale .glb files are build artifacts (not committed) so a
 	# fresh checkout that hasn't run the Blender builders yet would
@@ -2715,6 +2813,10 @@ func _do_jump(n: Dictionary) -> void:
 		_run_next()
 		return
 	var target: String = _s(n, "scene")
+	if test_run:
+		AudioMgr.stop_voice()
+		game_ended.emit()
+		return
 	if target != "":
 		# (2026-10-17) A jump to another scene is a scene change like an
 		# `end`: the same fade, and the chapter card when it crosses a
@@ -2804,6 +2906,36 @@ func _process(delta: float) -> void:
 				_advance()
 	_apply_bg_motion(delta)
 	_update_look_chip()
+	if CharLayer.live_faces:
+		_tick_mouths()
+
+
+## The speaker's mouth follows the recording (LipSync.gd); everyone else's
+## is shut. A portrait with no mouth shapes ignores it.
+func _tick_mouths() -> void:
+	var on: bool = _line_has_voice and AudioMgr.is_voice_playing() and not _mouth_track.is_empty()
+	var at: float = AudioMgr.voice_position() if on else 0.0
+	var who: String = String(_chars.call("char_key", String(_mouth_track.get("who", "")))) if on else ""
+	var cast: Array = _chars.call("get_active_portrait3d_list")
+	var heard := false                       # is the one who says it on stage?
+	for rec: Dictionary in cast:
+		heard = heard or (who != "" and String(rec.get("key", rec.get("name", ""))) == who)
+	for rec: Dictionary in cast:
+		var p: Node = rec.get("portrait3d", rec.get("node"))
+		if p == null or not p.has_method("set_mouth"):
+			continue
+		var mine: bool = on and String(rec.get("key", rec.get("name", ""))) == who
+		var thought: bool = bool(_mouth_track.get("thought", false))
+		p.call("set_mouth", LipSync.sample(_mouth_track, at) if mine and not thought else {})
+		var side: float = 0.0
+		if cast.size() > 1:                  # where the other one stands
+			side = float({"left": 1.0, "right": -1.0}.get(String(rec.get("pos", "")), 0.0))
+		var role: int = FacePlay.IDLE
+		if mine:
+			role = FacePlay.THINK if thought else FacePlay.SPEAK
+		elif on and heard and not thought:
+			role = FacePlay.LISTEN
+		p.call("set_talk", role, _mouth_track if on else {}, at, side)
 
 
 func _can_timed_advance() -> bool:
@@ -3578,13 +3710,18 @@ func _can_enter_stillness() -> bool:
 		return false
 	if (_choices != null and _choices.visible) or (_interlude != null and _interlude.visible):
 		return false
-	return _director != null and bool(_director.call("stillness_available"))
+	return _looker() != null and bool(_looker().call("stillness_available"))
+
+
+## who holds the camera of a look: the stage while it is up, else the 3D view's director
+func _looker() -> Object:
+	return _stage_view if _stage_on() else _director
 
 
 func _enter_stillness() -> void:
 	if _dlg.visible and _dlg.call("is_typing"):
 		_dlg.call("finish_typing")
-	var piece: Dictionary = _director.call("enter_stillness")
+	var piece: Dictionary = _looker().call("enter_stillness")
 	if piece.is_empty():
 		return
 	_still_on = true
@@ -3603,7 +3740,7 @@ func _enter_stillness() -> void:
 func _still_step(dir: int) -> void:
 	if _still_whole != null and is_instance_valid(_still_whole):
 		_still_whole.visible = false
-	var piece: Dictionary = _director.call("step_stillness", dir)
+	var piece: Dictionary = _looker().call("step_stillness", dir)
 	if not piece.is_empty():
 		_show_still_piece(piece)
 
@@ -3612,7 +3749,7 @@ func _exit_stillness() -> void:
 	if not _still_on:
 		return
 	_still_on = false
-	_director.call("exit_stillness")
+	_looker().call("exit_stillness")
 	AudioMgr.exit_stillness()
 	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip, _chars, _phone]:
 		if n != null and is_instance_valid(n) and _still_restore.has(n.get_instance_id()):
@@ -3627,15 +3764,16 @@ func _show_still_piece(piece: Dictionary) -> void:
 	var name: String = String(piece.get("name", ""))
 	_still_caption.text = name
 	_still_caption.visible = FirstPersonController.hud_visible
-	var count: int = int(_director.call("stillness_count"))
+	var count: int = int(_looker().call("stillness_count"))
 	var pad: bool = not Input.get_connected_joypads().is_empty()
-	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_director.call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
+	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_looker().call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
 		if count > 1 else ("%s  return" % ("Y" if pad else "J"))
 	_still_tex = HeroArtScript._texture(String(piece.get("slug", ""))) if String(piece.get("slug", "")) != "" else null
 	if _still_tex != null:
 		_still_hint.text += "     %s  whole picture" % ("X" if pad else "E")
 	_still_hint.visible = FirstPersonController.hud_visible
-	SaveSystem.mark_cg_seen("art:" + String(piece.get("slug", "")))
+	if String(piece.get("slug", "")) != "":
+		SaveSystem.mark_cg_seen("art:" + String(piece["slug"]))
 
 
 ## The look's picture whole, fit to the screen over the frame (E / pad X
@@ -3854,6 +3992,18 @@ func _play_line_voice(n: Dictionary) -> void:
 	_start_line_voice(n)
 
 
+const LipSync := preload("res://scripts/vn/LipSync.gd")
+const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const CharLayer := preload("res://scenes/game/CharLayer.gd")
+var _mouth_track: Dictionary = {}
+## A run from the gallery's Test Scenes: nothing is saved, and the scene's
+## own end is the end of the run.
+var test_run := false
+var test_cut: Array = []             # node numbers to play, in order; a Dictionary is a node of the test's own
+var _cut_at := 0
+var test_talk_only := false          # only the spoken lines (and what stages them)
+
+
 func _start_line_voice(n: Dictionary) -> void:
 	var src: String = _s(n, "voice")
 	# the far end of a call is heard through the phone (the speaker has no
@@ -3862,6 +4012,7 @@ func _start_line_voice(n: Dictionary) -> void:
 			and not bool(_chars.call("has_character", _s(n, "char")))
 	AudioMgr.play_voice(src, far_end)
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
+	_mouth_track = LipSync.track(src) if src != "" else {}
 	if src != "":
 		_sfx_tail_at = 0.0      # a new take: no sound is owed a beat yet
 		# this take is the one a late spot effect belongs to (set before
@@ -3869,6 +4020,8 @@ func _start_line_voice(n: Dictionary) -> void:
 		_vspan_first = _node_idx - 1
 		_vspan_last = _vspan_first
 		_vspan_cum = PackedFloat32Array([1.0])
+	if _stage_on() and src != "":
+		_stage_view.call("hear", _mouth_track, _s(n, "char") if _s(n, "t") == "say" else "", Callable(AudioMgr, "voice_position"))
 	_sfx_schedule_pending(n, _line_has_voice)
 	if src == "":
 		_pace_page_to_voice()   # a later page of a reading types at the voice's pace
@@ -4313,7 +4466,7 @@ func _narration_subject(text: String) -> String:
 func _ensure_portrait(char_name: String, expr: String) -> void:
 	if char_name == null or char_name.strip_edges() == "":
 		return
-	if _chars == null or not is_instance_valid(_chars):
+	if _chars == null or not is_instance_valid(_chars) or _stage_on():
 		return
 	if _chars.has_method("has_character") and _chars.has_character(char_name):
 		return

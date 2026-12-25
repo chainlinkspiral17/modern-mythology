@@ -1,0 +1,155 @@
+{
+ "title": "The shadiest bar in the most expensive part of town",
+ "order": 103,
+ "glb": "low_bar",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_low_bar.jpg",
+ "test": 4,
+ "more": "The shadiest bar in the most expensive part of town, late, the lights as low as they can possibly go: dark polished panelling, deep tufted brown leather booths round small tables with one candle each, club chairs, a long bar with leather stools and a wall of amber-lit bottles, brass, heavy drapes at tall windows with the city's lights far below, a worn red runner on black boards. Smoke clings in layers under the coffered ceiling. The painting shows the same room: take its near-darkness, its candle gold and its hand.",
+ "angles": [
+  {
+   "name": "in from the street door",
+   "at": [
+    0.9,
+    1.65,
+    -1.0,
+    -0.041,
+    0.027,
+    66
+   ]
+  },
+  {
+   "name": "the first booth and its candle",
+   "at": [
+    -1.7,
+    1.5,
+    -0.75,
+    -0.149,
+    0.693,
+    64
+   ]
+  },
+  {
+   "name": "along the bar",
+   "at": [
+    1.3,
+    1.6,
+    -2.0,
+    -0.03,
+    -0.41,
+    62
+   ]
+  },
+  {
+   "name": "across the room to the bottles",
+   "at": [
+    -2.9,
+    1.6,
+    -7.4,
+    -0.018,
+    -1.547,
+    66
+   ]
+  },
+  {
+   "name": "from the bar back to the booths",
+   "at": [
+    2.0,
+    1.65,
+    -8.9,
+    -0.082,
+    2.097,
+    66
+   ]
+  },
+  {
+   "name": "the tall windows",
+   "at": [
+    0.9,
+    1.6,
+    -9.0,
+    -0.023,
+    0.351,
+    66
+   ]
+  },
+  {
+   "name": "from the windows, the whole room",
+   "at": [
+    1.1,
+    1.7,
+    -14.2,
+    -0.049,
+    3.003,
+    68
+   ]
+  },
+  {
+   "name": "the last booth and the lounge",
+   "at": [
+    1.2,
+    1.6,
+    -11.0,
+    -0.093,
+    1.633,
+    66
+   ]
+  },
+  {
+   "name": "behind the bar",
+   "at": [
+    4.3,
+    1.65,
+    -11.2,
+    -0.05,
+    3.054,
+    66
+   ]
+  },
+  {
+   "name": "back to the door",
+   "at": [
+    -1.0,
+    1.6,
+    -7.4,
+    -0.038,
+    -2.756,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.9,
+   1.65,
+   -1.0,
+   -0.041,
+   0.027,
+   56
+  ],
+  [
+   1.343,
+   1.65,
+   -1.262,
+   -0.042,
+   0.069,
+   56
+  ],
+  [
+   1.021,
+   1.57,
+   -1.503,
+   -0.035,
+   0.04,
+   56
+  ],
+  [
+   0.445,
+   1.7,
+   -1.188,
+   -0.046,
+   -0.014,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "title": "The casting house, the floor",
+ "order": 175,
+ "glb": "casting_house",
+ "far": 60,
+ "art": "assets/backgrounds/vol8_casting_house_floor.jpg",
+ "test": 4,
+ "more": "The casting shed of an iron foundry at night, long and high and cold, its fires dead: five huge black riveted furnaces in a row down one side, each with an empty dark throat, three iron steps, a brass dial, and a number from one to five in old white paint gone the colour of milk teeth. A floor of worn iron plates, ladle rails overhead running off into the dark of the roof, a great iron ladle hanging on chains, a thread of water falling from the roof at the near end into a wet spot, a thick log book on a string from a hook at number five, black brick walls with no windows, the great doors open at the far end on a violet night, a river and a few warm lights. One small uneven pool of brass lamplight, more on the left than the right; everything else indigo and rust-brown dark. No fire in the furnaces, no people, no lettering beyond the numbers. The painting shows the same shed with its hearths lit: take its hand and its colours, not its fire.",
+ "angles": [
+  {
+   "name": "the row from number one",
+   "at": [
+    -0.75,
+    1.62,
+    -45.2,
+    0.018,
+    -3.073,
+    66
+   ]
+  },
+  {
+   "name": "the steps of number two",
+   "at": [
+    0.25,
+    1.55,
+    -37.6,
+    -0.041,
+    -2.057,
+    60
+   ]
+  },
+  {
+   "name": "number five and the log on its string",
+   "at": [
+    2.35,
+    1.62,
+    -16.95,
+    0.042,
+    -0.969,
+    62
+   ]
+  },
+  {
+   "name": "up the floor from the pit",
+   "at": [
+    -2.1,
+    1.62,
+    -19.8,
+    0.028,
+    -0.195,
+    64
+   ]
+  },
+  {
+   "name": "the ladle rails and the roof",
+   "at": [
+    -0.9,
+    1.55,
+    -30.2,
+    0.339,
+    -3.054,
+    70
+   ]
+  },
+  {
+   "name": "the north end, the thread of water",
+   "at": [
+    -0.6,
+    1.6,
+    -37.6,
+    -0.012,
+    0.341,
+    66
+   ]
+  },
+  {
+   "name": "across from the furnaces to the small door",
+   "at": [
+    2.3,
+    1.62,
+    -25.6,
+    -0.027,
+    1.939,
+    62
+   ]
+  },
+  {
+   "name": "sitting on the steps of number two",
+   "at": [
+    3.85,
+    1.25,
+    -35.6,
+    -0.034,
+    2.237,
+    72
+   ]
+  },
+  {
+   "name": "past number four to the great doors",
+   "at": [
+    -0.2,
+    1.62,
+    -27.5,
+    0.028,
+    -3.073,
+    58
+   ]
+  },
+  {
+   "name": "the bench by the wall",
+   "at": [
+    -4.9,
+    1.6,
+    -38.6,
+    -0.093,
+    0.785,
+    62
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.75,
+   1.62,
+   -45.2,
+   0.018,
+   -3.073,
+   56
+  ],
+  [
+   -1.185,
+   1.62,
+   -44.97,
+   0.018,
+   -3.052,
+   56
+  ],
+  [
+   -0.819,
+   1.54,
+   -44.744,
+   0.022,
+   -3.068,
+   56
+  ],
+  [
+   -0.324,
+   1.67,
+   -45.129,
+   0.016,
+   -3.093,
+   56
+  ]
+ ]
+}

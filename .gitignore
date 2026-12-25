@@ -171,3 +171,6 @@ godot/tools/audio/.rendered_tones.json
 # copy them here per machine, or point MM_PACK_ROOT at them. Not committed until the
 # pack licence is checked for a public repo.
 godot/tools/blender/packs/
+# textures Godot extracts from the made figure on import
+godot/assets/3d/characters/heroes/stand_in_figure_*.jpg
+godot/assets/3d/characters/heroes/*_live_*.jpg

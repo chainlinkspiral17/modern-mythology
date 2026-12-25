@@ -1,0 +1,155 @@
+{
+ "title": "The professor’s library and workbench",
+ "order": 196,
+ "glb": "professor_library",
+ "far": 45,
+ "art": "assets/backgrounds/vol9_professor_library.jpg",
+ "test": 4,
+ "more": "An old bookbinder's library upstairs, shelves from floor to ceiling on every wall, piles of books on the boards. A long worn table runs from the window into the room covered with the things of the trade: a wooden lying press with a book in it, a sewing frame strung with linen cords and a sheaf of folded leaves, a pot of paste with a brush standing in it, a stack of cut boards, bone folders, a small hammer, thread, silk in red and gold, a green-shaded lamp over little pots of red and gold, and at its end a skin of dark red leather, soft as a glove, hanging over the edge. By the window a smaller desk with a stack of blank paper and a pen. A library ladder. Through the tall window the old street with candles in its windows and stacked painted houses climbing a green hill to a mountain in cloud. Grey window light and one warm lamp. No people, no lettering. The painting shows the same room: take its light and its hand.",
+ "angles": [
+  {
+   "name": "down the table to the window",
+   "at": [
+    4.75,
+    1.6,
+    -2.15,
+    -0.141,
+    1.38,
+    74
+   ]
+  },
+  {
+   "name": "the red leather",
+   "at": [
+    4.35,
+    1.55,
+    -3.75,
+    -0.431,
+    2.241,
+    72
+   ]
+  },
+  {
+   "name": "the sewing frame",
+   "at": [
+    2.05,
+    1.45,
+    -4.0,
+    -0.397,
+    -2.631,
+    76
+   ]
+  },
+  {
+   "name": "the lamp and the pots",
+   "at": [
+    1.95,
+    1.5,
+    -1.75,
+    -0.331,
+    0.727,
+    74
+   ]
+  },
+  {
+   "name": "the desk by the window",
+   "at": [
+    2.15,
+    1.6,
+    -1.95,
+    -0.383,
+    2.107,
+    76
+   ]
+  },
+  {
+   "name": "out over Poblano",
+   "at": [
+    1.55,
+    1.75,
+    -1.95,
+    -0.199,
+    1.381,
+    74
+   ]
+  },
+  {
+   "name": "from the window, back",
+   "at": [
+    0.65,
+    1.65,
+    -2.0,
+    -0.102,
+    -1.496,
+    78
+   ]
+  },
+  {
+   "name": "the ladder and the door",
+   "at": [
+    2.4,
+    1.6,
+    -1.35,
+    -0.074,
+    -0.927,
+    74
+   ]
+  },
+  {
+   "name": "the south shelves",
+   "at": [
+    4.4,
+    1.6,
+    -3.9,
+    -0.094,
+    -3.142,
+    78
+   ]
+  },
+  {
+   "name": "from the door",
+   "at": [
+    5.95,
+    1.65,
+    -3.85,
+    -0.164,
+    1.919,
+    76
+   ]
+  }
+ ],
+ "look": [
+  [
+   4.75,
+   1.6,
+   -2.15,
+   -0.141,
+   1.38,
+   56
+  ],
+  [
+   4.688,
+   1.6,
+   -2.62,
+   -0.145,
+   1.49,
+   56
+  ],
+  [
+   4.405,
+   1.52,
+   -2.262,
+   -0.134,
+   1.392,
+   56
+  ],
+  [
+   4.567,
+   1.65,
+   -1.727,
+   -0.155,
+   1.272,
+   56
+  ]
+ ]
+}

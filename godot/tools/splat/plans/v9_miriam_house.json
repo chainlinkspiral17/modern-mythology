@@ -1,0 +1,166 @@
+{
+ "title": "Miriam’s house on Calle Vidrio",
+ "order": 198,
+ "glb": "miriam_house",
+ "far": 40,
+ "art": "assets/backgrounds/vol9_miriam_house.jpg",
+ "test": 4,
+ "more": "The ground floor of a narrow, tall old house, full of cardboard boxes stacked against every wall, and every mirror in it covered: tall white pillowcases pulled over the frames on the walls, one long one in the hall, two small ones going up the stairs. A dark red sofa, an old television with a striped dish towel over it, a sideboard with a tray under a tea towel, a round table with one open carton. Through a wide arch the kitchen, its sink under a window with grey light and a hill of stacked painted houses, a table with two cups, a low stool, a brick-red kettle with a cloth tied round its middle. Wooden stairs climb on the right; by the street door a hat stand with a black coat and a white stick; a hall cupboard stands open with one old taped box alone on its top shelf. Faded green and pink plaster, damp concrete floor. No people, no lettering. The painting shows the same house: take its light and its hand.",
+ "angles": [
+  {
+   "name": "the front room, to the kitchen",
+   "at": [
+    1.05,
+    1.6,
+    -0.95,
+    -0.083,
+    -0.203,
+    76
+   ]
+  },
+  {
+   "name": "the covered mirrors",
+   "at": [
+    2.35,
+    1.55,
+    -1.75,
+    -0.067,
+    0.857,
+    76
+   ]
+  },
+  {
+   "name": "the television and the stairs",
+   "at": [
+    1.0,
+    1.6,
+    -4.55,
+    -0.199,
+    -2.345,
+    74
+   ]
+  },
+  {
+   "name": "in from the street door",
+   "at": [
+    4.35,
+    1.6,
+    -0.32,
+    -0.062,
+    0.054,
+    70
+   ]
+  },
+  {
+   "name": "the hall mirror and the hat stand",
+   "at": [
+    3.6,
+    1.6,
+    -2.05,
+    -0.219,
+    -2.867,
+    84
+   ]
+  },
+  {
+   "name": "the hall cupboard",
+   "at": [
+    3.72,
+    1.55,
+    -5.15,
+    -0.057,
+    0.011,
+    80
+   ]
+  },
+  {
+   "name": "the kitchen",
+   "at": [
+    0.75,
+    1.6,
+    -5.75,
+    -0.154,
+    -0.527,
+    80
+   ]
+  },
+  {
+   "name": "the window over the sink",
+   "at": [
+    2.35,
+    1.5,
+    -7.75,
+    0.015,
+    0.227,
+    74
+   ]
+  },
+  {
+   "name": "from the sink, back to the street",
+   "at": [
+    2.55,
+    1.6,
+    -8.25,
+    -0.078,
+    3.005,
+    76
+   ]
+  },
+  {
+   "name": "up the stairs",
+   "at": [
+    3.72,
+    1.35,
+    -1.95,
+    0.391,
+    -0.272,
+    78
+   ]
+  },
+  {
+   "name": "down the stairs",
+   "at": [
+    4.45,
+    4.05,
+    -4.95,
+    -0.68,
+    3.035,
+    78
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.05,
+   1.6,
+   -0.95,
+   -0.083,
+   -0.203,
+   56
+  ],
+  [
+   1.521,
+   1.6,
+   -1.006,
+   -0.085,
+   -0.139,
+   56
+  ],
+  [
+   1.167,
+   1.52,
+   -1.294,
+   -0.076,
+   -0.196,
+   56
+  ],
+  [
+   0.629,
+   1.65,
+   -1.139,
+   -0.091,
+   -0.266,
+   56
+  ]
+ ]
+}

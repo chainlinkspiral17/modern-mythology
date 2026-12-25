@@ -1,0 +1,11 @@
+{"title": "Graciela's kitchen table", "order": 72, "preset": "ramos_kitchen_morning", "far": 26, "art": "assets/vn/plates/chapter_v6_ch11.jpg", "test": 4, "more": "Graciela Ramos's kitchen on Ashberry Drive on a June afternoon, flat white light lying on everything: a little round table with an oilcloth under the window, three chairs, coffee, a rosary and an old cordless phone on its charger, a hutch with plates, a sink and a stove under old cabinets, a baker's rack, framed saints, a back door. The painting is of another kitchen before dawn: take its hand, its wood and its warmth, but keep the daylight of this room.",
+ "angles": [
+  {"name": "from the hall to the round table", "at": [-0.25, 1.58, -0.45, -0.22, 0.443, 62]},
+  {"name": "across to the stove and the hutch", "at": [-1.35, 1.6, -0.4, -0.141, -0.591, 64]},
+  {"name": "the table, close", "at": [0.35, 1.45, -2.2, -0.253, 1.331, 62]},
+  {"name": "the sink and the stove", "at": [1.1, 1.55, -1.8, -0.146, 0.49, 62]},
+  {"name": "low, across the floor", "at": [1.2, 0.75, -3.5, 0.015, 1.98, 62]},
+  {"name": "the hutch and the back door", "at": [-0.35, 1.55, -3.6, -0.17, -2.167, 64]},
+  {"name": "from the sink back to the hall", "at": [0.95, 1.6, -3.9, -0.165, 2.603, 64]},
+  {"name": "high, down on the table", "at": [1.9, 2.3, -0.6, -0.454, 0.84, 64]}],
+ "look": [[-0.25, 1.58, -0.45, -0.22, 0.443, 54], [-0.5, 1.58, -0.88, -0.258, 0.429, 54], [0.0, 1.59, -0.88, -0.243, 0.58, 54], [-0.73, 1.58, -0.58, -0.241, 0.314, 54]]}

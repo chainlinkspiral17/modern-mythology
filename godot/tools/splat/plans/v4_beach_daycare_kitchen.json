@@ -1,0 +1,145 @@
+{
+ "title": "The beach house, the kitchen",
+ "order": 161,
+ "glb": "beach_daycare",
+ "far": 48,
+ "art": "assets/backgrounds/vol4_beach_daycare_kitchen.jpg",
+ "test": 4,
+ "more": "Grandma Tulsa's crumbling Victorian beach house in southern California, used as a children's daycare: its old kitchen: a wide run of windows over a white farmhouse sink with a brass tap, dark wooden counters, painted cream cupboards, a strawberry shortcake on a stand, a bowl of strawberries, a jug of daisies, wooden spoons in a crock, a boy's plate at the end of the counter and a stool drawn up to the window, an old enamel stove and round-cornered icebox, a small table with a bowl of lemons, crockery on open shelves, worn chequered floor. Outside the glass a covered porch with paint cans of yellow, posts, dune grass, the sand and the sea. Bright soft morning, clean colour. No people, no readable lettering. The painting shows the same kitchen: take its light and its hand.",
+ "note": "Draft 1. The kitchen stands in the same model as v4_beach_daycare, across the hall.",
+ "angles": [
+  {
+   "name": "the sink and the windows",
+   "at": [
+    -5.0,
+    2.4,
+    -6.0,
+    -0.079,
+    0.053,
+    76
+   ]
+  },
+  {
+   "name": "the shortcake",
+   "at": [
+    -4.6,
+    2.35,
+    -7.6,
+    -0.14,
+    0.785,
+    74
+   ]
+  },
+  {
+   "name": "the stool by the window",
+   "at": [
+    -6.2,
+    2.4,
+    -7.6,
+    -0.163,
+    -0.855,
+    74
+   ]
+  },
+  {
+   "name": "a boy's height at the counter",
+   "at": [
+    -3.3,
+    1.95,
+    -7.9,
+    0.0,
+    1.119,
+    76
+   ]
+  },
+  {
+   "name": "the table",
+   "at": [
+    -3.0,
+    2.4,
+    -5.4,
+    -0.153,
+    0.848,
+    76
+   ]
+  },
+  {
+   "name": "from the hall door",
+   "at": [
+    -2.75,
+    2.45,
+    -7.0,
+    -0.159,
+    1.442,
+    76
+   ]
+  },
+  {
+   "name": "the stove and the icebox",
+   "at": [
+    -3.4,
+    2.4,
+    -8.6,
+    -0.141,
+    2.125,
+    74
+   ]
+  },
+  {
+   "name": "back to the hall",
+   "at": [
+    -6.4,
+    2.4,
+    -8.7,
+    -0.137,
+    -2.23,
+    76
+   ]
+  },
+  {
+   "name": "over the table to the glass",
+   "at": [
+    -6.9,
+    2.4,
+    -5.15,
+    -0.09,
+    -0.638,
+    76
+   ]
+  }
+ ],
+ "look": [
+  [
+   -5.0,
+   2.4,
+   -6.0,
+   -0.079,
+   0.053,
+   56
+  ],
+  [
+   -4.564,
+   2.4,
+   -6.273,
+   -0.084,
+   0.178,
+   56
+  ],
+  [
+   -4.891,
+   2.32,
+   -6.506,
+   -0.066,
+   0.093,
+   56
+  ],
+  [
+   -5.46,
+   2.45,
+   -6.176,
+   -0.096,
+   -0.072,
+   56
+  ]
+ ]
+}

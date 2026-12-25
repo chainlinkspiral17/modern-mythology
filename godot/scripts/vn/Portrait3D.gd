@@ -617,6 +617,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	_push_look(delta)
+	_move_face(delta)
 	# Continuous mood motion. We rebuild the camera transform every
 	# frame from rest + mood offset + time-driven animation, so the
 	# state stays clean (no drift accumulation across mood changes).
@@ -748,6 +749,7 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 		inst.reparent(wrap)
 		_current_character = wrap
 	_loaded_glb_path = glb_path
+	_find_face(_current_character)
 	# Auto-orient + auto-scale to the portrait's target framing
 	_orient_and_scale_character(_current_character)
 	_shading = _resolve_shading(glb_path)
@@ -793,8 +795,7 @@ func _apply_character_lighting(glb_path: String) -> void:
 	var base: String = glb_path.get_file().get_basename().to_lower()
 	# GNM-generated portrait variants ("<name>_gnm.glb", from
 	# tools/portraits/gnm_portrait.py) inherit their character's rig.
-	if base.ends_with("_gnm"):
-		base = base.substr(0, base.length() - 4)
+	base = base.trim_suffix("_gnm").trim_suffix("_live")
 	if not CHARACTER_LIGHTING.has(base):
 		return
 	var lp: Dictionary = CHARACTER_LIGHTING[base]
@@ -887,6 +888,119 @@ func set_expression(expression: String) -> void:
 	_back.light_color  = bc
 	_back.light_energy = be * float(_roll.get("back_e", 1.0))
 	_compute_look()
+
+
+# ── A FACE THAT MOVES (draft 1, 2026-12-23) ──────────────────────
+# A model with morphs named as below (tools/figure/make_figure.py writes
+# them) acts its mood and blinks. The Meshy heroes have none: for them
+# this section finds nothing and does nothing.
+const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
+const FACE_EASE := 9.0             # 1/s: a mood crosses a face in about a quarter of a second
+const NECK_SHARE := 0.38           # of a turn of the head, the neck does this much
+var _mouth: Dictionary = {}
+var _face: MeshInstance3D = null
+var _face_ids: Dictionary = {}     # morph name -> index
+var _face_now: Dictionary = {}     # morph name -> weight on screen
+var _play: FacePlay = null         # what the face does by itself (draft 2)
+var _bones: Skeleton3D = null
+var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
+var aim := Vector2.ZERO            ## where the head is turned on top of its own play: pitch down, yaw left (SplatStage.gd)
+var calm := 0.0                       ## 0 the portrait's own liveliness .. 1 somebody in a scene who stays put (FacePlay)
+var eye_aim: Variant = null            ## a stage says where the eyes rest, seen from the head (pitch, yaw); null: they do as they like
+var body: BodyPlay = null          ## arms, hands, weight (BodyPlay.gd); null for a figure without tools/figure/rig_body.py's bones
+
+
+func _find_face(root: Node3D) -> void:
+	_face = null
+	_play = null
+	_bones = null
+	body = null
+	_bone.clear()
+	_face_ids.clear()
+	_face_now.clear()
+	for n: Node in _collect_mesh_instances(root):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi != null and mi.find_blend_shape_by_name(&"blink") >= 0:
+			_face = mi
+			for i in mi.get_blend_shape_count():
+				var m := String((mi.mesh as ArrayMesh).get_blend_shape_name(i))
+				_face_ids[m] = i
+				_face_now[m] = 0.0
+			_play = FacePlay.new(hash(root.name) ^ hash(_loaded_glb_path))
+			_bones = mi.get_node_or_null(mi.skeleton) as Skeleton3D
+			if _bones != null:
+				for b: String in ["neck", "head", "eye_l", "eye_r"]:
+					_bone[b] = _bones.find_bone(b)
+				body = BodyPlay.new()
+				if not body.wear(_bones, float(hash(_loaded_glb_path) % 97), _loaded_glb_path.get_file().get_basename().trim_suffix("_live")):
+					body = null
+				else:
+					body.hold = String(BodyPlay.HOLDS.get(_loaded_glb_path.get_file().get_basename().trim_suffix("_live"), ""))
+			return
+
+
+## Speech: how far each mouth shape is open right now, e.g. {"v_aa": 0.7}.
+## The shapes a wrapped hero carries are v_aa v_eh v_ee v_oh v_oo v_mm v_ff
+## v_ll v_ss (tools/figure/wrap_hero.py); {} closes the mouth. Heroes with no
+## such shapes ignore it.
+func set_mouth(shapes: Dictionary) -> void:
+	_mouth = shapes
+
+
+## What this figure is doing in the talk: FacePlay.SPEAK, LISTEN, THINK or
+## IDLE; the LipSync track being heard, whoever says it; how far into it; and
+## on which side the other one stands (-1 left, +1 right, 0 nobody).
+func set_talk(role: int, track: Dictionary = {}, at: float = 0.0, side: float = 0.0) -> void:
+	if _play != null:
+		_play.role = role
+		_play.track = track
+		_play.at = at
+		_play.side = side
+
+
+func can_speak() -> bool:
+	return _face_now.has("v_aa")
+
+
+func _move_face(delta: float) -> void:
+	if _face == null or not is_instance_valid(_face) or _play == null:
+		return
+	_play.mood = _mood_id
+	_play.calm = calm
+	var want: Dictionary = _play.step(delta)
+	var k: float = 1.0 - exp(-FACE_EASE * delta)
+	for m: String in _face_now:
+		var v: float
+		if m.begins_with("v_"):              # the curves are smooth already; only the end of a line needs easing
+			v = lerpf(float(_face_now[m]), float(_mouth.get(m, 0.0)), 1.0 - exp(-55.0 * delta))
+		elif m in ["blink", "wide", "brow_l", "brow_r"]:
+			v = float(want.get(m, 0.0))
+			if m == "blink" and eye_aim != null:   # the lid follows the eye down
+				v = maxf(v, clampf((eye_aim as Vector2).x, 0.0, 0.26) * 1.5)
+		else:
+			v = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
+		if absf(v - float(_face_now[m])) > 0.0005 or v == 0.0:
+			_face_now[m] = v
+			_face.set_blend_shape_value(int(_face_ids[m]), v)
+	if _bones == null or not is_instance_valid(_bones):
+		return
+	var h: Vector3 = _play.head
+	var level := Quaternion.IDENTITY
+	if body != null:
+		var loud := 0.0
+		for m: String in _mouth:
+			loud += float(_mouth[m]) * (1.0 if m in ["v_aa", "v_oh", "v_eh"] else 0.4)
+		body.talking = clampf(loud, 0.0, 1.0)
+		body.step(delta)
+		level = body.level().get_rotation_quaternion()
+	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]]:
+		if int(_bone.get(part[0], -1)) >= 0:
+			var own := Quaternion.from_euler(h * float(part[1]) + Vector3(aim.x, aim.y, 0.0) * (0.42 if part[0] == "neck" else 0.58))
+			_bones.set_bone_pose_rotation(int(_bone[part[0]]), level * own if part[0] == "neck" else own)
+	for b: String in ["eye_l", "eye_r"]:
+		if int(_bone.get(b, -1)) >= 0:
+			_bones.set_bone_pose_rotation(int(_bone[b]), Quaternion.from_euler(Vector3(_play.eyes.x, _play.eyes.y, 0.0) if eye_aim == null else Vector3(clampf((eye_aim as Vector2).x + _play.eyes.x * 0.3, -0.25, 0.26), clampf((eye_aim as Vector2).y + _play.eyes.y * 0.3, -0.55, 0.55), 0.0)))
 
 
 ## The look the current mood + room ask for (eased toward in _process).
@@ -1286,8 +1400,7 @@ func _eyes_y() -> float:
 	if _eyes_cache > 0.0:
 		return _eyes_cache
 	var key: String = _loaded_glb_path.get_file().get_basename()
-	if key.ends_with("_gnm"):
-		key = key.substr(0, key.length() - 4)
+	key = key.trim_suffix("_gnm").trim_suffix("_live")        # _live: wrap_hero.py's speaking face
 	var table: float = -1.0
 	if SHEET43_ECU_EYE.has(key):
 		var centre: float = minf(_neck_y + 0.095, TARGET_HEIGHT_M - 0.105) + 0.0029
@@ -1620,8 +1733,7 @@ func _measure_head(root: Node3D, neck: float) -> Vector2:
 ## roughness, no metal, a whisper of specular. Colour and texture keep.
 func _resolve_shading(glb_path: String) -> Dictionary:
 	var base: String = glb_path.get_file().get_basename().to_lower()
-	if base.ends_with("_gnm"):
-		base = base.substr(0, base.length() - 4)
+	base = base.trim_suffix("_gnm").trim_suffix("_live")
 	var sh: Dictionary = SHADING_DEFAULT.duplicate(true)
 	if CHARACTER_SHADING.has(base):
 		var over: Dictionary = CHARACTER_SHADING[base]
@@ -1678,7 +1790,10 @@ func _skin_material(src: BaseMaterial3D, sh: Dictionary) -> ShaderMaterial:
 	if has_n:
 		sm.set_shader_parameter("normal_tex", src.normal_texture)
 	sm.set_shader_parameter("normal_depth", float(sh.get("normal_scale", 0.35)))
-	sm.set_shader_parameter("lift", float(sh.get("lift", 0.45)))
+	# (2026-12-23) the lift that keeps a face out of its own shadow washed the
+	# pupils and irises out to one pale grey at a talking distance
+	var is_eye: bool = String(src.resource_name).contains("eyes")
+	sm.set_shader_parameter("lift", 0.06 if is_eye else float(sh.get("lift", 0.45)))
 	sm.set_shader_parameter("lift_knee", float(sh.get("lift_knee", 0.45)))
 	sm.set_shader_parameter("sat", float(sh.get("sat", 1.0)))
 	var tint: Color = sh.get("tint", Color(1, 1, 1))

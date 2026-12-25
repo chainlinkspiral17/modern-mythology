@@ -1,0 +1,11 @@
+{"title": "Anna's studio, three floors down", "order": 34, "preset": "houston_design_studio", "far": 48, "art": "assets/vn/plates/chapter_v5_ch11.jpg", "test": 4, "more": "Anna Logue's meticulously greige design office in the same Houston tower, three floors below the lawyers: a long oak desk with three monitors, a black chair, a desk lamp and plants, a pinned pitch board, a pale sofa, an air purifier, and a wall of glass over the city and the bayou in golden light. The painting shows her office in its lower half.",
+ "angles": [
+  {"name": "the desk and the glass", "at": [0.3, 1.55, -1.3, -0.135, -0.733, 60]},
+  {"name": "low by the chair", "at": [0.9, 0.95, -2.2, 0.0, -1.071, 62]},
+  {"name": "the desk from the glass end", "at": [1.4, 1.6, -5.2, -0.237, -2.563, 62]},
+  {"name": "the glass and the city", "at": [-0.9, 1.6, -2.2, -0.12, -0.582, 64]},
+  {"name": "high in the corner", "at": [-3.0, 2.5, -4.7, -0.301, -2.027, 64]},
+  {"name": "the sofa", "at": [-2.6, 1.6, -0.8, -0.144, -0.333, 62]},
+  {"name": "the pitch board", "at": [0.4, 1.6, -1.9, -0.137, 1.015, 62]},
+  {"name": "from the glass back to the door", "at": [-0.4, 1.65, -4.9, -0.212, -2.807, 64]}],
+ "look": [[0.3, 1.55, -1.3, -0.135, -0.733, 52], [0.87, 1.55, -1.12, -0.141, -0.595, 52], [0.76, 1.47, -1.69, -0.135, -0.71, 52], [0.04, 1.56, -1.82, -0.144, -0.871, 52]]}

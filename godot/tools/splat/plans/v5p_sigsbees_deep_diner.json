@@ -1,0 +1,155 @@
+{
+ "title": "Sigsbee's Deep, the city in miniature",
+ "order": 111,
+ "glb": "sigsbees_deep_diner",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_ep18_sigsbees_deep.jpg",
+ "test": 4,
+ "more": "A run-down diner in the evening that its owner has given over to one thing: the city of Graustark in tiny relief, on trestles, filling two thirds of the room — streets of little gabled houses with lit windows, a dark river with a lift bridge, casino towers glowing on the far bank, boats, tanks — before a painted marsh and dusk sky on the back walls. Goosenecked work lamps lean over it; a work bench with jars of paint and parts stands in the corner. In front a red booth, a cream table with ketchup and napkins, a counter with red stools by a dark kitchen hatch. Warm small lights, dust, brown shadow. No people, no lettering. The painting shows the same room: take its lamp gold, its depth and its hand.",
+ "angles": [
+  {
+   "name": "over the table to the city",
+   "at": [
+    -0.6,
+    1.6,
+    -2.2,
+    -0.085,
+    -0.372,
+    68
+   ]
+  },
+  {
+   "name": "high over the city",
+   "at": [
+    -3.0,
+    2.75,
+    -4.7,
+    -0.244,
+    -0.932,
+    68
+   ]
+  },
+  {
+   "name": "along the little town",
+   "at": [
+    -4.6,
+    1.55,
+    -4.7,
+    -0.088,
+    -0.96,
+    68
+   ]
+  },
+  {
+   "name": "the east end",
+   "at": [
+    7.3,
+    1.6,
+    -4.0,
+    -0.101,
+    0.884,
+    70
+   ]
+  },
+  {
+   "name": "from the kitchen door, across",
+   "at": [
+    -7.2,
+    1.65,
+    -7.0,
+    -0.077,
+    -1.84,
+    70
+   ]
+  },
+  {
+   "name": "the booths and the street",
+   "at": [
+    1.9,
+    1.6,
+    -4.4,
+    -0.098,
+    2.31,
+    70
+   ]
+  },
+  {
+   "name": "the counter and the hatch",
+   "at": [
+    -2.9,
+    1.6,
+    -4.3,
+    -0.087,
+    1.991,
+    68
+   ]
+  },
+  {
+   "name": "from the bench, over the roofs",
+   "at": [
+    -4.5,
+    1.65,
+    -12.4,
+    -0.097,
+    -2.165,
+    68
+   ]
+  },
+  {
+   "name": "his bench",
+   "at": [
+    -4.7,
+    1.6,
+    -8.4,
+    -0.105,
+    0.852,
+    68
+   ]
+  },
+  {
+   "name": "the bridge and the towers",
+   "at": [
+    0.9,
+    1.5,
+    -4.65,
+    -0.092,
+    -0.588,
+    62
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.6,
+   1.6,
+   -2.2,
+   -0.085,
+   -0.372,
+   56
+  ],
+  [
+   -0.09,
+   1.6,
+   -2.269,
+   -0.087,
+   -0.319,
+   56
+  ],
+  [
+   -0.292,
+   1.52,
+   -2.617,
+   -0.081,
+   -0.356,
+   56
+  ],
+  [
+   -0.947,
+   1.65,
+   -2.55,
+   -0.093,
+   -0.424,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{"title": "Maya's bedroom, by day", "order": 65, "preset": "maya_bedroom_day", "far": 22, "art": "assets/vn/plates/chapter_v6_ch12.jpg", "test": 4, "more": "Maya Daigle's bedroom at her grandmother's house in the first morning light: a neatly made bed with a bedspread, a desk with an old laptop, a spiral notebook and a lamp, a vanity with a mirror, a corkboard, a wall tapestry, a bookshelf, a crate with a record player, a box fan, string lights along the wall and a bright window. The painting is of the comic shop where she works: take only its light, its violet and blue colours and its hand.",
+ "angles": [
+  {"name": "from the door to the bed", "at": [1.35, 1.55, -1.95, -0.257, 0.554, 64]},
+  {"name": "from the desk side, wide", "at": [-1.4, 1.6, -0.45, -0.183, -0.521, 64]},
+  {"name": "the desk and the laptop", "at": [-0.1, 1.55, -2.5, -0.328, -2.146, 62]},
+  {"name": "the bed, close", "at": [-1.15, 1.4, -2.9, -0.358, -0.653, 62]},
+  {"name": "from the window back to the door", "at": [1.25, 1.6, -4.7, -0.178, 2.738, 66]},
+  {"name": "the corkboard and the tapestry", "at": [-0.05, 1.5, -1.75, -0.056, 0.931, 64]},
+  {"name": "low, across the rug", "at": [1.45, 0.65, -2.55, 0.046, 1.004, 62]},
+  {"name": "high, down on the room", "at": [-1.75, 2.25, -4.7, -0.475, -2.403, 66]}],
+ "look": [[1.35, 1.55, -1.95, -0.257, 0.554, 56], [0.95, 1.55, -2.64, -0.336, 0.564, 56], [0.55, 1.53, -1.95, -0.278, 0.316, 56], [1.75, 1.57, -2.64, -0.289, 0.796, 56]]}

@@ -35,8 +35,18 @@ class _VC(dict):
     @property
     def active(self): return list(self.values())[0] if self else None
 class _Poly:
-    def __init__(self, start, n, verts=()):
+    def __init__(self, start, n, verts=(), co=None):
         self.loop_indices = range(start, start + n); self.vertices = tuple(verts); self.material_index = 0
+        self._co = co
+    @property
+    def center(self):
+        """(2026-12-25) the splat stage kit paints ground by each face's centre"""
+        pts = [self._co[i] for i in self.vertices] if self._co else [(0.0, 0.0, 0.0)]
+        n = float(len(pts))
+        return _V3(sum(q[0] for q in pts) / n, sum(q[1] for q in pts) / n, sum(q[2] for q in pts) / n)
+class _V3(tuple):
+    def __new__(cls, x, y, z): return tuple.__new__(cls, (x, y, z))
+    x = property(lambda s: s[0]); y = property(lambda s: s[1]); z = property(lambda s: s[2])
 class _Co:
     """A vertex's position, read and written in place (the diner turns its
     clock hands by assigning v.co[1], v.co[2])."""
@@ -81,7 +91,7 @@ class Mesh(_Any):
         for f in faces:
             if len(f) < 3 or len(set(f)) != len(f) or any((not isinstance(i, int)) or i < 0 or i >= nv for i in f):
                 STATS["bad"].append((self.name, "bad face %r (nv=%d)" % (list(f)[:6], nv))); break
-            self.polygons.append(_Poly(start, len(f), f)); start += len(f)
+            self.polygons.append(_Poly(start, len(f), f, verts)); start += len(f)
         self._loops = start
         if not self.vertices._co and all(len(v) == 3 for v in verts):
             self.vertices._co = [tuple(v) for v in verts]

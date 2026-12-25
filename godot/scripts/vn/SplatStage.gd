@@ -1,0 +1,1206 @@
+extends Node3D
+## SplatStage — people, light and a directed camera inside a painted place
+## (draft 1, 2026-12-24). The place is a splat built by Hero Studio's ANGLES, in
+## the 3D set's own metres; the figures are the live heroes, lit by the lamps the
+## painting has, standing at real depth: the counter hides what is behind it.
+## Andy: "stage the diner scene with john and FT and the stranger." /
+## "interesting camera angles and camera movement and staging, professional
+## feeling, dutch camera angles used sparingly for cool moments".
+##
+##   var st := SplatStage.new(); add_child(st)
+##   st.open(spec)            {"splat": …, "light": …, "cast": {id: {…}}}
+##   st.shot({"from":[x,y,z],"to":[…],"look":[…],"look_to":[…],"fov":[a,b],"roll":[a,b],"t":4.0})
+##   st.act("john", {"do":"wipe","top":1.10})
+##   st.say("vol5_ch0_frasier/004")
+##   st.run([shot, shot, …])  one after another; each shot carries its "cues"
+##   st.leap([shot, …])       only where everybody ends up (a save, a skip)
+## A shot without "t" stays until the next one is asked for, still drifting.
+## Places are metres in the set; a figure's yaw 0 faces +z. A "look" may name
+## somebody: "john" looks at John's face.
+##
+## Draft 2 targets: shadows of the figures on the paint, a lens that lets the
+## distance go soft, hands that pick things up.
+
+const SplatScene := preload("res://scripts/vn/SplatScene.gd")
+const LipSync := preload("res://scripts/vn/LipSync.gd")
+const FacePlay := preload("res://scripts/vn/FacePlay.gd")
+const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
+const PORTRAIT := preload("res://scenes/vn/Portrait3D.tscn")
+const StageProps := preload("res://scripts/vn/StageProps.gd")
+const StageBeyond := preload("res://scripts/vn/StageBeyond.gd")
+const StageLife := preload("res://scripts/vn/StageLife.gd")
+const HEROES := "res://assets/3d/characters/heroes/"
+const BRUSH := preload("res://assets/shaders/splat_brush.gdshader")
+const MARK := preload("res://assets/shaders/stage_mark.gdshader")
+const VOICE := "assets/audio/voice/"
+
+var camera: Camera3D
+var marks: Array = []             # what the splat studio marked
+var _spec: Dictionary = {}
+var _patches: Array[Node3D] = []
+var _cuts := 0
+const CUTS := 14                   # painted_set.gdshader's clear boxes
+var life: Node3D                   # what moves when nobody does
+var _place: Node3D
+var _who: Dictionary = {}          # id -> {node, portrait, body, bones, act, at, yaw, aim, walk, face}
+var _shot: Dictionary = {}
+var _shot_t := 0.0
+var _clock := 0.0
+var _voice := AudioStreamPlayer.new()
+var _track: Dictionary = {}
+var _said := 0.0
+var _speaker := ""
+var _reel: Array = []              # the shots still to come
+var _cues: Array = []              # what still happens in this one
+var _props: Dictionary = {}        # name -> Node3D
+var _ear := Callable()             # seconds into the line, when somebody else plays it
+var _noise := AudioStreamPlayer.new()
+var pane: ShaderMaterial           # splat_brush over the place: what a shot's "fx" turns
+var _ring := 0.0
+var _fx_clock := 0.0
+var _stir := 0.0                   # 0..1, how much is happening: the voice, the shot's own heat, a slow swell
+var fx_level := 1.0                # the player's dial over all of it
+var talk_room := 0.0               # how far the picture sits up to leave the words their place (a share of its height)
+var _lamps: Array[OmniLight3D] = []
+var quiet := false                 # cues make no sound (the game plays its own)
+
+
+func open(spec: Dictionary) -> bool:
+	add_to_group("trip_local")                # the game's own full-screen looks stay off
+	add_child(_voice)
+	add_child(_noise)
+	if String(spec["splat"]) == "":            # an empty grey room, for looking at the figures themselves
+		_place = _grey_room()
+		add_child(_place)
+		for k: Array in spec.get("stools", []):          # [x, z, height]
+			for part: Array in [[0.17, 0.06, float(k[2]) - 0.03], [0.03, float(k[2]) - 0.06, (float(k[2]) - 0.06) * 0.5], [0.19, 0.03, 0.015]]:
+				var mi := MeshInstance3D.new()
+				var cy := CylinderMesh.new()
+				cy.top_radius = part[0]
+				cy.bottom_radius = part[0]
+				cy.height = part[1]
+				mi.mesh = cy
+				mi.position = Vector3(k[0], part[2], k[1])
+				var sm := StandardMaterial3D.new()
+				sm.albedo_color = Color(0.42, 0.10, 0.08) if part[2] > 0.5 else Color(0.5, 0.5, 0.52)
+				mi.material_override = sm
+				_place.add_child(mi)
+		camera = Camera3D.new()
+		add_child(camera)
+	else:
+		_place = SplatScene.new()
+		add_child(_place)
+		if not _place.call("load_walk", String(spec["splat"])):
+			return false
+		_read_tops(String(spec["splat"]))
+		camera = _place.get("camera")
+	marks = marks_of(String(spec["splat"]))
+	_spec = spec
+	recut()
+	for d: Dictionary in spec.get("dress", []):    # things always lying about: a drafting sheet over a rough bit of bench
+		_prop(String(d["prop"]), d)
+	camera.near = 0.05
+	camera.current = true
+	if bool(spec.get("brush", true)):
+		var over := MeshInstance3D.new()
+		var sheet := QuadMesh.new()
+		over.mesh = sheet
+		var bm := ShaderMaterial.new()
+		bm.shader = BRUSH
+		self.pane = bm
+		if _place.has_method("set_material") and _place.call("set_material") != null:
+			bm.set_shader_parameter("strength", 0.0)     # paint on the set's own shape needs no settling: finer, and fifty looks a pixel cheaper
+		over.material_override = bm
+		over.extra_cull_margin = 16000.0
+		over.position.z = -1.0
+		camera.add_child(over)
+	var mark := MeshInstance3D.new()             # from here on only people are drawn: the look goes over them and not the place
+	mark.mesh = QuadMesh.new()
+	(mark.mesh as QuadMesh).size = Vector2(60, 60)
+	var mm := ShaderMaterial.new()
+	mm.shader = MARK
+	mm.render_priority = 2
+	mark.material_override = mm
+	mark.extra_cull_margin = 16000.0
+	mark.position.z = -1.0
+	camera.add_child(mark)
+	var env := WorldEnvironment.new()
+	env.environment = Environment.new()
+	env.environment.background_mode = Environment.BG_COLOR
+	env.environment.background_color = Color.BLACK
+	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	var light: Dictionary = spec.get("light", {})
+	env.environment.ambient_light_color = _color(light.get("ambient", [0.30, 0.17, 0.08]))
+	env.environment.ambient_light_energy = float(light.get("ambient_energy", 0.5))
+	add_child(env)
+	for l: Dictionary in light.get("lamps", []):
+		var o := OmniLight3D.new()
+		o.position = _v(l["at"])
+		o.light_color = _color(l.get("color", [1.0, 0.66, 0.34])).lerp(Color(1.0, 0.86, 0.72), 0.30)      # a lamp colours the room more than it colours skin: full strength turned hands to brick
+		o.light_energy = float(l.get("energy", 1.0))
+		o.omni_range = float(l.get("range", 4.0))
+		o.omni_attenuation = 1.2
+		o.shadow_enabled = bool(l.get("shadow", false))
+		add_child(o)
+		_lamps.append(o)
+	for id: String in spec.get("cast", {}):
+		_bring(id, spec["cast"][id])
+	if spec.has("beyond"):
+		var out := StageBeyond.new()
+		add_child(out)
+		out.open(spec["beyond"])
+		_beyond = out
+	relight()
+	_env = env.environment
+	for n: String in spec.get("wings", {}):
+		_open_wing(n, spec["wings"][n])
+	return true
+
+
+# ── another place the same scene goes to: the steps outside while the talk is
+# in. It stands far off in the same world, so that whoever walks out of the one
+# is there in the other, and a cut between them is a cut. In a set file:
+#   "wings": {"outside": {"splat", "at": [x, y, z], "light", "life"}}
+# and a shot there says "wing": "outside"; its places are the wing's own.
+var _wings: Dictionary = {}        # name -> {place, at, life, lamps, ambient, energy}
+var _wing := ""
+var _env: Environment
+var _beyond: Node3D
+
+func _open_wing(id: String, d: Dictionary) -> void:
+	if not FileAccess.file_exists(String(d["splat"]).replace(".walk.bin", ".set.bin")):
+		return                                 # not painted yet: its shots are left out (see run)
+	var p: Node3D = SplatScene.new()
+	add_child(p)
+	if not p.call("load_set", String(d["splat"])):
+		p.queue_free()
+		return
+	(p.get("camera") as Camera3D).current = false
+	camera.current = true
+	p.position = _v(d["at"])
+	p.visible = false
+	var lamps: Array[OmniLight3D] = []
+	var light: Dictionary = d.get("light", {})
+	for l: Dictionary in light.get("lamps", []):
+		var o := OmniLight3D.new()
+		o.position = _v(l["at"]) + p.position
+		o.light_color = _color(l.get("color", [1.0, 0.66, 0.34])).lerp(Color(1.0, 0.86, 0.72), 0.30)      # a lamp colours the room more than it colours skin: full strength turned hands to brick
+		o.light_energy = float(l.get("energy", 1.0))
+		o.omni_range = float(l.get("range", 4.0))
+		o.omni_attenuation = 1.2
+		add_child(o)
+		lamps.append(o)
+	_wings[id] = {"place": p, "at": p.position, "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", [])}
+
+
+func _to_wing(id: String) -> void:
+	if id == _wing or (id != "" and not _wings.has(id)):
+		return
+	_wing = id
+	_place.visible = id == ""
+	if _beyond != null:
+		_beyond.visible = id == ""
+	if life != null:
+		life.call("away", id != "")
+	for n: String in _wings:
+		var w: Dictionary = _wings[n]
+		(w["place"] as Node3D).visible = n == id
+		if w["life"] != null:
+			w["life"].call("away", n != id)
+		elif n == id and not (w["spec"] as Dictionary).is_empty():
+			var l: Node3D = StageLife.new()
+			add_child(l)
+			l.position = w["at"]
+			l.call("open", w["spec"], (w["place"] as Node).call("set_material"), w["lamps"], false)
+			w["life"] = l
+	_heights = [] if id == "" else _wings[id]["ground"]
+	for k: String in _who:
+		(_who[k]["body"] as RefCounted).set("ground", Callable() if _heights.is_empty() else ground_at)
+	var light: Dictionary = _spec.get("light", {})
+	_env.ambient_light_color = _color(light.get("ambient", [0.30, 0.17, 0.08])) if id == "" else _wings[id]["ambient"]
+	_env.ambient_light_energy = float(light.get("ambient_energy", 0.5)) if id == "" else float(_wings[id]["energy"])
+	_env.background_color = Color.BLACK if id == "" else _wings[id]["sky"]
+
+
+# how high the tables of the place are (tools/figure/tops.py)
+var _tops := PackedByteArray()
+var _tops_at := Vector3.ZERO       # x0, z0, cell
+var _tops_w := 0
+var _tops_h := 0
+
+func _read_tops(splat: String) -> void:
+	var path := splat.replace(".walk.bin", ".tops.bin")
+	_tops = PackedByteArray()
+	if not FileAccess.file_exists(path):
+		return
+	var b := FileAccess.get_file_as_bytes(path)
+	_tops_at = Vector3(b.decode_float(0), b.decode_float(4), b.decode_float(8))
+	_tops_w = b.decode_s32(12)
+	_tops_h = b.decode_s32(16)
+	_tops = b.slice(20)
+
+
+func top_at(p: Vector3) -> float:
+	if _wing != "":
+		return 0.0
+	var i := int((p.x - _tops_at.x) / _tops_at.z)
+	var j := int((p.z - _tops_at.y) / _tops_at.z)
+	if i < 0 or j < 0 or i >= _tops_w or j >= _tops_h:
+		return 0.0
+	var v := _tops[j * _tops_w + i]
+	return 0.0 if v == 0 else 0.5 + v * 0.004
+
+
+## the ground of the wing we are in: [[x0, z0, x1, z1, height at x0, height at x1], …]; the first that holds the place counts
+var _heights: Array = []
+
+func ground_at(p: Vector3) -> float:
+	if _wing == "":
+		return p.y
+	var by: Vector3 = _wings[_wing]["at"]
+	for g: Array in _heights:
+		var x := p.x - by.x
+		var z := p.z - by.z
+		if x >= g[0] and x <= g[2] and z >= g[1] and z <= g[3]:
+			return by.y + lerpf(g[4], g[5], (x - g[0]) / maxf(0.001, g[2] - g[0]))
+	return p.y
+
+
+## a shot in a wing, its places brought to where the wing stands
+func _there(s: Dictionary) -> Dictionary:
+	var id := String(s.get("wing", ""))
+	if id == "" or not _wings.has(id):
+		return s
+	var by: Vector3 = _wings[id]["at"]
+	var o := s.duplicate(true)
+	for k: String in ["from", "to", "look", "look2", "look_to"]:
+		if o.has(k) and o[k] is Array and o[k].size() == 3:
+			o[k] = [o[k][0] + by.x, o[k][1] + by.y, o[k][2] + by.z]
+	for c: Dictionary in o.get("cues", []):
+		for k: String in ["at", "to", "look"]:
+			if c.has(k) and c[k] is Array and c[k].size() == 3 and not c.has("grip") and not c.has("hand"):
+				c[k] = [c[k][0] + by.x, c[k][1] + by.y, c[k][2] + by.z]
+	for k: String in ["focus", "source"]:
+		if o.has("fx") and o["fx"].has(k) and o["fx"][k] is Array and o["fx"][k].size() == 3:
+			o["fx"][k] = [o["fx"][k][0] + by.x, o["fx"][k][1] + by.y, o["fx"][k][2] + by.z]
+	return o
+
+
+## the shots that can be shown: one in a wing that is not painted yet is left out
+func _shown(shots: Array) -> Array:
+	var out := []
+	for s: Dictionary in shots:
+		if String(s.get("wing", "")) == "" or _wings.has(String(s["wing"])):
+			out.append(_there(s))
+	return out
+
+
+## what was marked in the splat studio (tools/SplatStudio.gd): windows to cut
+## open, holes to cover, things to take away, lights that live
+## (they sit with the place's paintings, so SAVE in the Hero Tool takes them to the Drive and git leaves them alone)
+static func marks_file(splat: String) -> String:
+	return "res://assets/concept/scenes/angles/%s/marks.json" % splat.get_file().trim_suffix(".json").trim_suffix(".bin").trim_suffix(".walk").trim_suffix(".set")
+
+
+static func marks_of(splat: String) -> Array:
+	var f := marks_file(splat)
+	if splat == "" or not FileAccess.file_exists(f):
+		return []
+	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(f))
+	return d["marks"] if d is Dictionary and d.has("marks") else []
+
+
+## the paint left out: [[x0, y0, z0, x1, y1, z1], …]: loose bits where somebody
+## stands, the glass of the windows, what the studio marked
+func recut() -> void:
+	var out: Array = (_spec.get("clear", []) as Array) + (_spec.get("beyond", {}).get("panes", []) as Array)
+	for q: Node3D in _patches:
+		q.queue_free()
+	_patches.clear()
+	for m: Dictionary in marks:
+		if String(m["kind"]) in ["window", "hovering"] and not bool(m.get("built", false)):
+			out.append(m["box"])
+		elif String(m["kind"]) == "hole":
+			var a := Vector3(m["box"][0], m["box"][1], m["box"][2])
+			var b := Vector3(m["box"][3], m["box"][4], m["box"][5])
+			var mi := MeshInstance3D.new()
+			var bx := BoxMesh.new()
+			bx.size = b - a
+			mi.mesh = bx
+			mi.position = (a + b) * 0.5
+			var sm := StandardMaterial3D.new()
+			sm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			var c: Array = m.get("colour", [0.05, 0.035, 0.025])
+			sm.albedo_color = Color(c[0], c[1], c[2])
+			mi.material_override = sm
+			add_child(mi)
+			_patches.append(mi)
+	if not _place.has_method("fx") or (out.is_empty() and _cuts == 0):
+		return
+	if out.size() > CUTS:
+		push_warning("SplatStage: %d places cut out of the paint, the first %d count. Build the set again to bake them in." % [out.size(), CUTS])
+		out.resize(CUTS)
+	_cuts = out.size()
+	var lo := PackedVector3Array()
+	var hi := PackedVector3Array()
+	for c: Array in out:
+		lo.append(Vector3(c[0], c[1], c[2]))
+		hi.append(Vector3(c[3], c[4], c[5]))
+	lo.resize(CUTS)
+	hi.resize(CUTS)
+	_place.call("fx", "clear_low", lo)
+	_place.call("fx", "clear_high", hi)
+	_place.call("fx", "clears", _cuts)
+
+
+func relight() -> void:
+	var l: Dictionary = (_spec.get("life", {}) as Dictionary).duplicate(true)
+	for m: Dictionary in marks:
+		if String(m["kind"]) == "light":
+			if not l.has("lights"):
+				l["lights"] = []
+			(l["lights"] as Array).push_front({"at": m["at"], "reach": m.get("size", 1.5), "kind": m.get("light", "lamp"), "much": m.get("much", 0.2), "colour": m.get("colour", [1.0, 0.7, 0.4])})
+	if life != null:
+		life.call("close")
+		life = null
+	if l.is_empty():
+		return
+	life = StageLife.new()
+	add_child(life)
+	life.call("open", l, _place.call("set_material") if _place.has_method("set_material") else null, _lamps, false)
+
+
+static func _grey_room() -> Node3D:
+	var room := Node3D.new()
+	var tiles := ImageTexture.create_from_image(_checks())
+	for k in 2:
+		var mi := MeshInstance3D.new()
+		var q := QuadMesh.new()
+		q.size = Vector2(24, 24)
+		q.orientation = PlaneMesh.FACE_Y if k == 0 else PlaneMesh.FACE_Z
+		mi.mesh = q
+		mi.position = Vector3(0, 0, 0) if k == 0 else Vector3(0, 6, -5)
+		var m := StandardMaterial3D.new()
+		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		m.albedo_texture = tiles
+		m.uv1_scale = Vector3(24, 24, 1)
+		mi.material_override = m
+		room.add_child(mi)
+	return room
+
+
+static func _checks() -> Image:
+	var im := Image.create(64, 64, true, Image.FORMAT_RGB8)
+	for y in 64:
+		for x in 64:
+			var on := (x < 32) != (y < 32)
+			im.set_pixel(x, y, Color(0.30, 0.31, 0.33) if on else Color(0.34, 0.35, 0.37))
+	im.generate_mipmaps()
+	return im
+
+
+func _bring(id: String, c: Dictionary) -> void:
+	var w := {"act": {"do": "stand"}, "at": _v(c["at"]), "yaw": float(c.get("yaw", 0.0)), "aim": null, "aim_now": Vector2.ZERO, "to": null, "speed": 0.0}
+	var holder := Node3D.new()
+	add_child(holder)
+	w["node"] = holder
+	var path := HEROES + String(c["model"]) + ".glb"
+	if bool(c.get("face", true)):             # a face that moves: Portrait3D keeps it alive, the figure itself stands here
+		var p := PORTRAIT.instantiate() as SubViewportContainer
+		add_child(p)
+		p.visible = false
+		(p.get_node("SubViewport") as SubViewport).render_target_update_mode = SubViewport.UPDATE_DISABLED
+		p.call("load_character", path, String(c.get("mood", "neutral")))
+		var fig: Node3D = p.get("_current_character")
+		fig.reparent(holder, false)
+		for mi: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
+			for i in mi.mesh.get_surface_count():
+				var m := mi.get_surface_override_material(i) as ShaderMaterial
+				if m == null:
+					continue
+				if float(m.get_shader_parameter("lift")) > 0.1:
+					m.set_shader_parameter("lift", float(c.get("lift", 0.16)))
+				m.shader = _over(m.shader)
+				m.render_priority = 3
+		w["portrait"] = p
+		p.process_priority = -1                 # the body moves first, then what it holds goes along in the same picture
+		w["body"] = p.get("body")
+		w["bones"] = p.get("_bones")
+	else:
+		var fig := _load_glb(path)
+		holder.add_child(fig)
+		var sk := fig.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
+		var b := BodyPlay.new()
+		b.wear(sk, 11.0, String(c["model"]).trim_suffix("_live"))
+		w["body"] = b
+		w["bones"] = sk
+		for mi: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
+			for i in mi.mesh.get_surface_count():
+				var m := mi.get_active_material(i) as BaseMaterial3D
+				if m != null:
+					m = m.duplicate()
+					m.roughness = 1.0
+					m.metallic = 0.0
+					m.metallic_specular = 0.1
+					m.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT_WRAP
+					m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+					m.depth_draw_mode = BaseMaterial3D.DEPTH_DRAW_ALWAYS
+					m.render_priority = 3
+					mi.set_surface_override_material(i, m)
+	if not _tops.is_empty() and w["body"] != null:
+		(w["body"] as RefCounted).set("tops", top_at)
+	holder.position = w["at"]
+	holder.rotation.y = w["yaw"]
+	var dark := MeshInstance3D.new()            # the dark under the feet: the paint takes no shadow by itself
+	var q := QuadMesh.new()
+	q.size = Vector2(1.1, 1.1)
+	q.orientation = PlaneMesh.FACE_Y
+	dark.mesh = q
+	var sm := StandardMaterial3D.new()
+	sm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	sm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	var g := GradientTexture2D.new()
+	g.fill = GradientTexture2D.FILL_RADIAL
+	g.fill_from = Vector2(0.5, 0.5)
+	g.fill_to = Vector2(0.5, 0.0)
+	g.gradient = Gradient.new()
+	g.gradient.set_color(0, Color(0, 0, 0, 0.75))
+	g.gradient.set_color(1, Color(0, 0, 0, 0))
+	sm.albedo_texture = g
+	sm.render_priority = 1
+	dark.material_override = sm
+	dark.position.y = 0.02
+	holder.add_child(dark)
+	if c.has("key"):                            # a light that goes with them, high and to one side: the paint takes no light, so only people show it
+		var k: Array = c["key"]                  # [strength, r, g, b]
+		for side in [1.0, -1.0]:
+			if side < 0.0 and not bool(c.get("rim", true)):       # eight lamps reach a figure and no more: a bright set leaves this one out
+				continue
+			var l := OmniLight3D.new()
+			l.light_color = Color(k[1], k[2], k[3]) if side > 0.0 else Color(0.80, 0.84, 1.0)
+			l.light_energy = float(k[0]) * (1.0 if side > 0.0 else 0.17)
+			l.omni_range = 2.6
+			l.position = Vector3(0.75 * side, 2.05, 1.05 if side > 0.0 else -0.7)
+			holder.add_child(l)
+	if c.has("bounce"):                         # light thrown back up by a counter or a table: [strength, r, g, b, height, how far before them]
+		var k: Array = c["bounce"]
+		var l := OmniLight3D.new()
+		l.light_color = Color(k[1], k[2], k[3])
+		l.light_energy = float(k[0])
+		l.omni_range = 1.7
+		l.position = Vector3(0, float(k[4]), float(k[5]))
+		holder.add_child(l)
+	w["own"] = 0
+	w["layer"] = 1 << (_who.size() + 1)          # its own layer, so the lamps can be dealt out person by person
+	for each: Node in holder.find_children("*", "GeometryInstance3D", true, false):
+		(each as GeometryInstance3D).layers = int(w["layer"])
+	for each: Node in holder.find_children("*", "OmniLight3D", true, false):
+		(each as OmniLight3D).light_cull_mask = int(w["layer"])
+		w["own"] = int(w.get("own", 0)) + 1
+	_who[id] = w
+	holder.visible = bool(c.get("here", true))
+
+
+static var _drawn_late: Dictionary = {}
+
+## the same skin, drawn after the brush has gone over the place
+static func _over(sh: Shader) -> Shader:
+	if not _drawn_late.has(sh):
+		var late := Shader.new()
+		var code := sh.code
+		var at := code.find("void fragment()")
+		at = code.find("{", at) + 1
+		late.code = (code.substr(0, at) + "\n\tALPHA = 1.0;" + code.substr(at)).replace("render_mode ", "render_mode depth_draw_always, ")
+		_drawn_late[sh] = late
+	return _drawn_late[sh]
+
+
+static func _load_glb(path: String) -> Node3D:
+	if ResourceLoader.exists(path):
+		return (load(path) as PackedScene).instantiate() as Node3D
+	var st := GLTFState.new()
+	var doc := GLTFDocument.new()
+	doc.append_from_file(ProjectSettings.globalize_path(path), st)
+	return doc.generate_scene(st) as Node3D
+
+
+func here(id: String, yes: bool) -> void:
+	(_who[id]["node"] as Node3D).visible = yes
+
+
+## what somebody does until told otherwise: stand, wipe, lean, sit, walk, hold; "at" and "yaw" put them there at once
+func act(id: String, a: Dictionary) -> void:
+	var w: Dictionary = _who[id]
+	var b: RefCounted = w["body"]
+	if a.has("at") and float(a.get("at_s", 0.0)) > 0.05 and not bool(a.get("now", false)) and _v(a["at"]).distance_to(w["at"]) < 0.1:
+		a = a.duplicate()                       # in the middle of a shot, where they are already: they move there, nobody is put there
+		a.erase("at")
+	if a.has("at") or bool(a.get("now", false)):
+		w["settle"] = 4                         # in a new place nobody is still turning toward the last thing
+	if a.has("at"):
+		w["at"] = _v(a["at"])
+		w["to"] = null
+		(w["node"] as Node3D).position = w["at"]
+		b.call("land")
+	if a.has("yaw"):
+		w["yaw"] = float(a["yaw"])
+		if a.has("at"):
+			(w["node"] as Node3D).rotation.y = w["yaw"]
+	if a.has("look"):
+		w["aim"] = a["look"]
+	if a.has("mood") and w.has("portrait"):
+		(w["portrait"] as Node).call("set_expression", String(a["mood"]))
+	if a.has("here"):
+		here(id, bool(a["here"]))
+	if not a.has("do"):
+		return
+	w["act"] = a
+	b.set("seat", -1.0)
+	b.set("pace", 0.0)
+	b.set("lean", Vector2(float(a.get("side", 0.0)), float(a.get("lean", 0.0))))      # whoever reaches down bends to it
+	b.set("turn", 0.0)
+	b.set("nod", 0.0)
+	for h: String in ["l", "r"]:              # a hand that is told where to go next goes there from where it is; only a free one lets go
+		if not a.has(h):
+			b.call("hand", h, {})
+	w["to"] = null
+	match String(a["do"]):
+		"walk":
+			w["to"] = _v(a["to"])
+			w["speed"] = float(a.get("speed", 1.05))
+		"sit":
+			b.set("seat", float(a.get("seat", 0.77)))
+			for k: String in ["knees", "feet_out", "feet_up"]:
+				if a.has(k):
+					b.set(k, float(a[k]))
+			b.set("lean", Vector2(float(a.get("side", 0.0)), float(a.get("lean", 0.0))))
+			b.set("nod", float(a.get("nod", 0.0)))
+	if bool(a.get("now", false)) or a.has("at"):      # put there, so already so when the shot begins
+		b.set("place", (w["node"] as Node3D).global_transform)
+		if w["to"] != null:                     # already on the way: in the middle of a step
+			b.set("pace", w["speed"])
+		var t0 := Time.get_ticks_usec()
+		for i in 36:                            # few and long: this is one frame of the game
+			_hands(id)
+			b.call("step", 1.0 / 8.0)
+		if OS.has_environment("MM_TIMES"):
+			print("[stage] %s put in place in %.1f ms" % [id, (Time.get_ticks_usec() - t0) / 1000.0])
+
+
+func say(line: String) -> void:
+	var src := VOICE + line + ".mp3"
+	_track = LipSync.track(src)
+	_said = 0.0
+	_ear = Callable()
+	_voice.stream = load("res://" + src)
+	if not _track.has("len"):
+		_track = {"len": _voice.stream.get_length()}
+	_voice.play()
+	_speaker = String(_track.get("who", "")).to_lower().split(" ")[0]
+
+
+## somebody else plays the line; `at` answers how far into it the voice is
+func hear(track: Dictionary, who: String, at: Callable) -> void:
+	_track = track
+	_ear = at
+	_said = 0.0
+	_speaker = who.to_lower().split(" ")[0]
+
+
+func run(shots: Array) -> void:
+	for c: Dictionary in _cues:                 # whoever had something to do yet has done it
+		_do(c, true)
+	_cues.clear()
+	for s: Dictionary in _reel:
+		for c: Dictionary in s.get("cues", []):
+			_do(c, true)
+	_reel = _shown(shots)
+	_next()
+
+
+func running() -> bool:
+	return not _reel.is_empty() or _shot_t < float(_shot.get("t", 0.0))
+
+
+func leap(all: Array) -> void:
+	var shots := _shown(all)
+	for s: Dictionary in shots:
+		for c: Dictionary in s.get("cues", []):
+			_do(c, true)
+	if not shots.is_empty():
+		shot(shots[-1])
+
+
+func _next() -> void:
+	if _reel.is_empty():
+		return
+	var s: Dictionary = _reel.pop_front()
+	_cues = (s.get("cues", []) as Array).duplicate()
+	_cues.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return float(a.get("at_s", 0.0)) < float(b.get("at_s", 0.0)))
+	_shot_t = 0.0
+	_due()
+	_settle()
+	shot(s)
+
+
+func _due() -> void:
+	while not _cues.is_empty() and float(_cues[0].get("at_s", 0.0)) <= _shot_t:
+		_do(_cues.pop_front(), false)
+
+
+func _do(c: Dictionary, late: bool) -> void:
+	if c.has("who"):
+		act(String(c["who"]), c)
+		if late and c.has("to"):
+			act(String(c["who"]), {"at": c["to"]})
+			if c.has("then"):
+				act(String(c["who"]), c["then"])
+	if c.has("prop"):
+		_prop(String(c["prop"]), c)
+	if late or quiet:
+		return
+	if c.has("say"):
+		say(String(c["say"]))
+	if c.has("sound") and ResourceLoader.exists(String(c["sound"])):
+		_noise.stream = load(String(c["sound"]))
+		_noise.volume_db = float(c.get("db", -8.0))
+		_noise.play()
+
+
+## a thing in the scene: {"prop": "phone", "hand": ["frasier", "r"], "off": [..], "tip": [deg..]}, {"prop": "cup", "at": [..], "yaw": ..} or {"prop": "cup", "gone": true}
+func _prop(id: String, c: Dictionary) -> void:
+	if _props.has(id):
+		(_props[id] as Node3D).queue_free()
+		_props.erase(id)
+	if bool(c.get("gone", false)):
+		return
+	var p: Node3D = StageProps.make(id.get_slice("#", 0))
+	if c.has("grip"):                          # goes where that hand goes, but keeps facing the way it is told, in the figure's own space
+		(_who[String(c["grip"][0])]["node"] as Node3D).add_child(p)
+		p.set_meta("grip", c["grip"])
+		p.set_meta("off", _v(c.get("off", [0, 0, 0])))
+		_props[id] = p
+	elif c.has("held"):
+		(_who[String(c["held"]["by"])]["node"] as Node3D).add_child(p)
+		p.set_meta("held", c["held"])
+		_props[id] = p
+	elif c.has("hand"):
+		var sk: Skeleton3D = _who[String(c["hand"][0])]["bones"]
+		var grip := BoneAttachment3D.new()
+		sk.add_child(grip)
+		grip.bone_name = "hand_" + String(c["hand"][1])
+		grip.add_child(p)
+		_props[id] = grip
+	else:
+		add_child(p)
+		_props[id] = p
+	p.position = _v(c.get("off", c.get("at", [0, 0, 0])))
+	var tip := _v(c.get("tip", [0, 0, 0])) * (PI / 180.0)
+	p.rotation = Vector3(tip.x, tip.y + deg_to_rad(float(c.get("yaw", 0.0))), tip.z)
+	_carry(p)                                  # in the hand from its first picture
+
+
+## THE CAMERA STAYS (draft 2). Andy, 2026-12-24: "cuts between shots feel bad."
+## Draft 1 set up a new camera for nearly every line, many of them a few
+## degrees from the last. Now a shot can carry an "id": the same id again on
+## the next line is the same camera, still running; an id seen earlier in the
+## scene is picked up where it was left, as a cutter goes back to a take.
+## "over" is how long the whole drift of such a camera lasts (its "t" only says
+## when the next shot of the same line comes). "glide": seconds for the camera
+## to travel there from where it is, instead of a cut.
+var _cam_t := 0.0
+var _left := {}                              # id → how far into its drift
+var _cut := true                             # this frame begins a new picture
+var _ride := {}                              # a glide under way
+
+## A new picture is about to be drawn: whoever shows the stage lets the old one
+## go over so many seconds (StageView.gd). Andy, 2026-12-24: "Cuts still seem
+## harsh and there seems to be some jerkiness to them." A shot's "mix" says how
+## long; 0 is a hard cut, for when a blow should land.
+signal cut_to(over: float)
+const MIX := 0.42
+var _ease_in := 1.0                          # after a cut the camera gathers its speed
+
+static func _pops(s: Dictionary) -> bool:
+	for c: Dictionary in s.get("cues", []):
+		if float(c.get("at_s", 0.0)) < 0.05 and (bool(c.get("now", false)) or c.has("prop")):
+			return true
+	return false
+
+
+func shot(s: Dictionary) -> void:
+	var was := String(_shot.get("id", ""))
+	var id := String(s.get("id", ""))
+	if was != "":
+		_left[was] = _cam_t
+	var goes_on := id != "" and id == was
+	if not goes_on:
+		_cam_t = float(_left.get(id, 0.0)) if id != "" else 0.0
+		_ride = {}
+		if s.has("glide") and not _shot.is_empty():
+			_ride = {"at": camera.transform, "fov": camera.fov, "t": 0.0, "over": float(s["glide"])}
+		_cut = true
+		_ease_in = 0.0
+		if _ride.is_empty() and not _shot.is_empty():
+			cut_to.emit(float(s.get("mix", MIX)))
+	elif _pops(s):                              # the same picture, but a thing in it changes at once
+		cut_to.emit(float(s.get("mix", MIX)))
+	_shot = s
+	_shot_t = 0.0
+	_to_wing(String(s.get("wing", "")))
+	if life != null:
+		life.set("level", float(s.get("life", 1.0)))
+	_aim_camera()
+
+
+func face_of(id: String) -> Vector3:
+	var sk: Skeleton3D = _who[id]["bones"]
+	return sk.global_transform * (sk.get_bone_global_pose(sk.find_bone("head")) * Vector3(0, 0.07, 0.06))
+
+
+## a figure takes eight lamps at most. Past that the renderer drops some as it
+## likes, and not the same ones for the face as for the neck: a seam. So each
+## person gets the few of the room that light them most, with room left for
+## their own and for a phone held near.
+const LAMPS := 7
+
+func _deal_lamps() -> void:
+	var masks: Array[int] = []
+	masks.resize(_lamps.size())
+	masks.fill(1)                                  # things without a figure's layer (a cup on the counter) take what comes
+	for id: String in _who:
+		var at: Vector3 = (_who[id]["node"] as Node3D).position + Vector3(0, 1.3, 0)
+		var by: Array = []
+		for i in _lamps.size():
+			var far := _lamps[i].position.distance_to(at) / _lamps[i].omni_range
+			by.append([_lamps[i].light_energy * maxf(0.0, 1.0 - far * far * far * far) / (0.05 + far), i])
+		by.sort_custom(func(a: Array, b: Array) -> bool: return a[0] > b[0])
+		for k in mini(LAMPS - int(_who[id]["own"]), by.size()):
+			masks[int(by[k][1])] |= int(_who[id]["layer"])
+	for i in _lamps.size():
+		_lamps[i].light_cull_mask = masks[i]
+
+
+## where people stand in this shot's frame, in the text column's words (left,
+## center, right), so the words can take the free side. Seen late in
+## the move, where it rests; somebody small in the distance doesn't count.
+func slots() -> Array:
+	var out: Array = []
+	if _shot.is_empty():
+		return out
+	# where the camera will be a few seconds into the line
+	var on := clampf((_cam_t + 4.0) / float(_shot.get("over", _shot.get("t", 12.0))), 0.0, 1.0) if _shot.has("over") else 0.75
+	var from := _v(_shot["from"]).lerp(_v(_shot.get("to", _shot["from"])), on)
+	var look := _point(_shot["look"])
+	if _shot.has("look_to"):
+		look = look.lerp(_point(_shot["look_to"]), on)
+	if from.distance_to(look) < 0.01:
+		return out
+	var eye := Transform3D(Basis.looking_at(look - from), from)
+	var fov: Array = _shot.get("fov", [40.0, 40.0])
+	var tall := tan(deg_to_rad(lerpf(float(fov[0]), float(fov[1]), on) * 0.5))
+	var win := get_viewport().get_visible_rect().size if is_inside_tree() else Vector2(16, 9)
+	for id: String in _who:
+		var n: Node3D = _who[id]["node"]
+		if not n.visible:
+			continue
+		var p := eye.affine_inverse() * (n.position + Vector3(0, 1.45 if _who[id]["bones"] == null else clampf(face_of(id).y - n.global_position.y, 0.9, 1.8), 0))
+		if p.z > -0.2 or 0.23 / (-p.z * tall * 2.0) < 0.07:
+			continue
+		var x := 0.5 + p.x / (-p.z * tall * 2.0 * win.x / win.y)
+		var y := 0.5 - p.y / (-p.z * tall * 2.0)
+		if x < -0.05 or x > 1.05 or y > 1.0 or y < -0.6:
+			continue
+		var s := "left" if x < 0.42 else ("right" if x > 0.58 else "center")
+		if not out.has(s):
+			out.append(s)
+	return out
+
+
+## how the portraits' drawn look should lie on the people now: the settings of whoever is nearest, and how tall their face is on the screen
+func drawn() -> Dictionary:
+	var best := {"tall": 0.0, "small": 9.0, "look": {}}
+	for id: String in _who:
+		var w: Dictionary = _who[id]
+		if not (w["node"] as Node3D).visible:
+			continue
+		var at := face_of(id)
+		var far := -(camera.global_transform.affine_inverse() * at).z
+		if far < 0.1 or absf(camera.unproject_position(at).x / maxf(1.0, camera.get_viewport().get_visible_rect().size.x) - 0.5) > 0.6:
+			continue
+		var tall := 0.24 / (2.0 * far * tan(deg_to_rad(camera.fov * 0.5)))
+		if tall > float(best["tall"]):
+			best["tall"] = tall
+			best["look"] = w["portrait"].get("_look_now") if w.has("portrait") else {}
+		if tall > 0.05:
+			best["small"] = minf(float(best["small"]), tall)
+	return best
+
+
+## a hitch (a voice being read from the disk) slows everybody for a moment; it never makes them jump
+var most_step := 0.05
+
+func _process(real: float) -> void:
+	var delta := minf(real, most_step)
+	_clock += delta
+	_said = float(_ear.call()) if _ear.is_valid() else _said + real
+	_people(delta)
+	for p: Node3D in _props.values():
+		_carry(p)
+	_deal_lamps()
+	if not _thing.is_empty():
+		_thing_t += delta
+		_aim_camera()
+		return
+	_shot_t += delta
+	_ease_in = minf(1.0, _ease_in + delta / 0.9)
+	_cam_t += delta * lerpf(0.15, 1.0, smoothstep(0.0, 1.0, _ease_in))
+	_due()
+	if not _reel.is_empty() and _shot_t >= float(_shot.get("t", 8.0)):
+		_next()
+	else:
+		_aim_camera()
+
+
+## everybody one step on
+func _people(delta: float) -> void:
+	var on := _said < float(_track.get("len", 0.0))
+	for id: String in _who:
+		var w: Dictionary = _who[id]
+		var node: Node3D = w["node"]
+		var b: RefCounted = w["body"]
+		if w["to"] != null:
+			var way: Vector3 = (w["to"] as Vector3) - node.position
+			way.y = 0.0
+			var far := way.length()
+			if far < 0.03:
+				w["to"] = null
+				b.set("pace", 0.0)
+				if (w["act"] as Dictionary).has("then"):
+					act(id, w["act"]["then"])
+			else:
+				var off := absf(wrapf(atan2(way.x, way.z) - node.rotation.y, -PI, PI))      # first round, then off
+				var v := minf(float(w["speed"]), far * 1.7 + 0.12) * clampf(cos(off), 0.12, 1.0)
+				b.set("pace", v)
+				node.position += way / far * minf(v * delta, far)
+				if not _heights.is_empty():
+					node.position.y = ground_at(node.position)
+				w["yaw"] = atan2(way.x, way.z)
+		var round := wrapf(float(w["yaw"]) - node.rotation.y, -PI, PI)      # nobody spins on the spot: a turn starts and ends softly
+		w["spin"] = lerpf(float(w.get("spin", 0.0)), clampf(round * 2.6, -1.9, 1.9), 1.0 - exp(-5.0 * delta))
+		node.rotation.y += float(w["spin"]) * delta
+		b.set("place", node.global_transform)
+		b.set("spin", w["spin"])
+		_hands(id)
+		var talks := on and id.begins_with(_speaker) and _speaker != ""
+		# the head goes where it is told to look, as far as a neck goes; the eyes play on top
+		var want := Vector2.ZERO
+		var snap := int(w.get("settle", 0)) > 0
+		if w["aim"] != null:
+			var there: Vector3 = face_of(String(w["aim"])) if w["aim"] is String else _v(w["aim"])
+			var from := face_of(id)
+			var d := (node.global_transform.basis.inverse() * (there - from)).normalized()
+			want = Vector2(clampf(-asin(clampf(d.y, -1, 1)), -0.5, 0.6), clampf(atan2(d.x, d.z), -1.15, 1.15))
+		w["aim_to"] = (w.get("aim_to", w["aim_now"]) as Vector2).lerp(want, 1.0 if snap else 1.0 - exp(-8.0 * delta))      # by way of a second one: a head starts slowly
+		w["aim_now"] = (w["aim_now"] as Vector2).lerp(w["aim_to"], 1.0 if snap else 1.0 - exp(-8.0 * delta))
+		b.set("gaze", want)
+		if snap:
+			w["settle"] = int(w["settle"]) - 1
+			b.call("settle")
+		var aim: Vector2 = w["aim_now"]
+		if w.has("portrait"):
+			var p: Node = w["portrait"]
+			p.set("aim", aim)
+			p.set("calm", float(w.get("calm", CALM)))
+			# the eyes get there first and stay on it, whatever the head is doing
+			if w["aim"] == null:
+				p.set("eye_aim", null)
+			else:
+				var sk: Skeleton3D = w["bones"]
+				var to_eye := (sk.global_transform.basis * sk.get_bone_global_pose(sk.find_bone("head")).basis).inverse() * ((face_of(String(w["aim"])) if w["aim"] is String else _v(w["aim"])) - face_of(id))
+				to_eye = to_eye.normalized()
+				var gaze := Vector2(-asin(clampf(to_eye.y, -1, 1)), atan2(to_eye.x, to_eye.z))
+				if to_eye.z < 0.1:                  # behind them: as far as it goes
+					gaze.y = 0.5 * signf(to_eye.x)
+				w["eyes"] = (w.get("eyes", Vector2.ZERO) as Vector2).lerp(gaze, 1.0 if snap else 1.0 - exp(-14.0 * delta))
+				p.set("eye_aim", w["eyes"])
+			p.call("set_mouth", LipSync.sample(_track, _said) if talks and _track.has("curves") else {})
+			p.call("set_talk", FacePlay.SPEAK if talks else (FacePlay.LISTEN if on else FacePlay.IDLE), _track if on and _track.has("curves") else {}, _said, 0.0)
+		else:
+			b.set("talking", 0.35 + 0.2 * sin(_clock * 9.0) if talks else 0.0)
+			b.call("step", delta)
+			var sk: Skeleton3D = w["bones"]
+			sk.set_bone_pose_rotation(sk.find_bone("neck"), ((b.call("level") as Basis) * Basis.from_euler(Vector3(aim.x * 0.4, aim.y * 0.4, 0))).get_rotation_quaternion())
+			sk.set_bone_pose_rotation(sk.find_bone("head"), Quaternion.from_euler(Vector3(aim.x * 0.6 + sin(_clock * 0.7) * 0.015, aim.y * 0.6 + sin(_clock * 0.43) * 0.02, 0)))
+
+
+## what is held goes with the hand
+func _carry(p: Node3D) -> void:
+	if p.has_meta("held"):                     # {"by": who, "side", "along", "out", "aside", "turn"}: lies in that hand and turns with it, its face out of the palm
+		var h: Dictionary = p.get_meta("held")
+		var g: Transform3D = _who[String(h["by"])]["body"].call("grip", String(h.get("side", "r")))
+		p.transform = g * Transform3D(Basis(Vector3(0, 0, 1), deg_to_rad(float(h.get("turn", 0.0)))), Vector3(float(h.get("aside", 0.0)), float(h.get("along", 0.12)), float(h.get("out", 0.024))))
+		return
+	if p.has_meta("grip"):
+		var g: Array = p.get_meta("grip")
+		var body: Object = _who[String(g[0])]["body"]
+		var held := body.call("where", "hand_" + String(g[1])) as Vector3
+		if g.size() > 2:                       # this far from the wrist to the knuckles: 0.8 is the middle of an open palm
+			held = held.lerp(body.call("where", "fing1_" + String(g[1])) as Vector3, float(g[2]))
+		p.position = held + (p.get_meta("off") as Vector3)
+
+
+## whoever was put somewhere new is wholly there before the picture is drawn
+func _settle() -> void:
+	for i in 5:
+		var any := false
+		for id: String in _who:
+			if int(_who[id].get("settle", 0)) > 0:
+				any = true
+				if _who[id].has("portrait"):
+					(_who[id]["portrait"] as Node).call("_process", 0.002)
+		if not any:
+			return
+		_people(0.002)
+	for p: Node3D in _props.values():
+		_carry(p)
+
+
+
+# hands and weight for what the figure is doing, every frame
+func _hands(id: String) -> void:
+	var w: Dictionary = _who[id]
+	var a: Dictionary = w["act"]
+	var b: RefCounted = w["body"]
+	var top := float(a.get("top", 1.10))
+	match String(a.get("do", "")):
+		"wipe":
+			b.call("wipe", String(a.get("hand", "r")), top, float(a.get("out", 0.36)))
+			b.call("lay", "l" if a.get("hand", "r") == "r" else "r", Vector3(0.30 if a.get("hand", "r") == "r" else -0.30, top, 0.24), Vector3(-0.25, 0, 1))
+		"lean":                                  # both hands on the counter, the weight on them
+			b.call("lay", "l", Vector3(0.33, top, 0.27), Vector3(-0.35, 0, 1))
+			b.call("lay", "r", Vector3(-0.33, top, 0.27), Vector3(0.35, 0, 1))
+			b.set("lean", Vector2(sin(_clock * 0.4) * 0.01, float(a.get("lean", 0.10))))
+		"sit":
+			if a.get("arm") != null:                     # a forearm along the counter
+				b.call("lay", String(a["arm"]), _v(a.get("arm_at", [-0.16, top, 0.36])), _v(a.get("arm_to", [0.9, 0, 0.4])), 0.25)
+	# any hand can be told exactly where to be: {"r": {"at": [x,y,z], "fingers": …, "palm": …, "curl": …, "elbow": …, "jig": [x,y,z,beats a second]}}
+	for h: String in ["l", "r"]:
+		if a.has(h):
+			var o: Dictionary = a[h]
+			var at := _v(o["at"])
+			if bool(o.get("world", false)):
+				at = (w["node"] as Node3D).global_transform.affine_inverse() * at
+			if o.has("jig"):
+				var j: Array = o["jig"]
+				var c := _clock * float(j[3]) * TAU
+				at += Vector3(sin(c) * float(j[0]), absf(sin(c * 0.5)) * float(j[1]), cos(c * 0.63) * float(j[2]))
+			var order := {"at": at}
+			for k: String in ["fingers", "palm", "elbow"]:
+				if o.has(k):
+					order[k] = _v(o[k])
+			order["with"] = float(o.get("with", 0.0 if o.has("jig") or bool(o.get("world", false)) else 0.9))
+			for k: String in ["curl", "ease"]:
+				if o.has(k):
+					order[k] = float(o[k])
+			b.call("hand", h, order)
+	if a.has("bow"):
+		b.set("nod", float(a["bow"]))
+
+
+## how still people in a scene keep (FacePlay): Andy, 2026-12-24, "characters move too much"
+const CALM := 0.8
+
+# Somebody behind a camera doesn't follow a face that nods or breathes: the frame
+# holds while the face stays near where it was, and drifts after it when it goes.
+var _held: Variant = null
+var _held_v := Vector3.ZERO
+
+func _steady(to: Vector3) -> Vector3:
+	if _held == null or _cut:
+		_held = to
+		_held_v = Vector3.ZERO
+		return to
+	var d := minf(get_process_delta_time(), 0.1)
+	var off: Vector3 = to - (_held as Vector3)
+	var pull := smoothstep(0.02, 0.16, off.length())         # nothing for two centimetres, all of it past sixteen
+	var w := lerpf(0.35, 3.2, pull)
+	_held_v += (off * w * w - _held_v * 2.0 * w) * d         # no overshoot
+	_held = (_held as Vector3) + _held_v * d
+	return _held
+
+
+## the reader lets the text go and looks at one thing ({} : back to the scene, which waited)
+var _thing := {}
+var _thing_t := 0.0
+var _stood := []
+
+func look_at_thing(l: Dictionary) -> void:
+	if _thing.is_empty() and not l.is_empty():      # nobody stands in the way of a look
+		_stood = []
+		for id: String in _who:
+			var n: Node3D = _who[id]["node"]
+			if n.visible:
+				n.visible = false
+				_stood.append(n)
+	_thing = l
+	_thing_t = 0.0
+	_cut = true
+	if l.is_empty():
+		for n: Node3D in _stood:
+			n.visible = true
+		_stood = []
+	_aim_camera()
+
+
+## where the first shot will stand, before it is called
+func prime(s: Dictionary) -> void:
+	var eye := _v(s["from"])
+	var it := _point(s["look"])
+	if eye.distance_to(it) > 0.01:
+		camera.position = eye
+		camera.look_at(it)
+		camera.fov = float((s.get("fov", [40.0]) as Array)[0])
+
+
+func _aim_camera() -> void:
+	if not _thing.is_empty():
+		var near := 1.0 - exp(-_thing_t / 9.0)      # a slow way in, never quite there
+		var eye := _v(_thing["from"])
+		var it := _v(_thing["look"])
+		camera.position = eye.lerp(it, 0.16 * near) + Vector3(sin(_clock * 0.5), sin(_clock * 0.37) * 0.6, 0) * 0.003
+		camera.look_at(it, Vector3.UP if absf((it - eye).normalized().y) < 0.97 else Vector3.FORWARD)
+		camera.fov = float(_thing.get("fov", 28.0))
+		if pane != null:
+			for k: String in ["lens", "trip", "thin"]:
+				pane.set_shader_parameter(k, 0.0)
+		return
+	if _shot.is_empty():
+		return
+	var dur := float(_shot.get("over", _shot.get("t", 12.0)))
+	var u := clampf(_cam_t / dur, 0.0, 1.0)
+	match String(_shot.get("ease", "glide")):
+		"glide": u = lerpf(u, smoothstep(0.0, 1.0, u), 0.7)        # already moving when the cut comes, never quite at rest
+		"settle": u = 1.0 - pow(1.0 - u, 2.6)
+		"creep": u = u * u
+	var from := _v(_shot["from"])
+	var at := from.lerp(_v(_shot.get("to", _shot["from"])), u)
+	if _shot.has("arc"):                        # the way there bends
+		at += _v(_shot["arc"]) * sin(u * PI)
+	var look := _point(_shot["look"])
+	if _shot.has("look_to"):
+		look = look.lerp(_point(_shot["look_to"]), u)
+	look = _steady(look)
+	var hand := float(_shot.get("hand", 0.35))       # held by somebody who breathes
+	at += Vector3(sin(_clock * 0.9) + sin(_clock * 0.53 + 1.0), sin(_clock * 1.1 + 2.0) * 0.7, 0) * 0.004 * hand
+	camera.position = at
+	camera.look_at(look + Vector3(0, sin(_clock * 0.7) * 0.004 * hand, 0))
+	var roll: Array = _shot.get("roll", [0.0, 0.0])
+	if talk_room > 0.0:
+		camera.rotate_object_local(Vector3(1, 0, 0), -deg_to_rad(camera.fov * talk_room * float(_shot.get("room", 1.0))))
+	camera.rotate_object_local(Vector3(0, 0, 1), deg_to_rad(lerpf(float(roll[0]), float(roll[1]), u) + sin(_clock * 0.61) * 0.12 * hand))
+	_turn_fx(u)
+	var fov: Array = _shot.get("fov", [40.0, 40.0])
+	camera.fov = lerpf(float(fov[0]), float(fov[1]), u)
+	if not _ride.is_empty():
+		_ride["t"] = float(_ride["t"]) + minf(get_process_delta_time(), 0.1)
+		var k := clampf(float(_ride["t"]) / float(_ride["over"]), 0.0, 1.0)
+		k = k * k * k * (k * (k * 6.0 - 15.0) + 10.0)
+		var a: Transform3D = _ride["at"]
+		var b := camera.transform
+		camera.transform = Transform3D(Basis(a.basis.get_rotation_quaternion().slerp(b.basis.get_rotation_quaternion(), k)), a.origin.lerp(b.origin, k))
+		camera.fov = lerpf(float(_ride["fov"]), camera.fov, k)
+		if k >= 1.0:
+			_ride = {}
+	_cut = false
+
+
+## {"fx": {"lens": .6, "focus": "john", "trip": [0, .7], "thin": [0, .8], "spread": [0, 9], "source": "stranger"}}:
+## a number holds, a pair goes from the first to the second over the shot. Andy:
+## "They shouldn't be full strength, but variable." So trip and thin are the
+## most a shot may reach, never past FX_MOST, and what shows breathes under
+## that: with the voice, with "heat" (0 calm .. 1 frantic, which also runs its
+## clock faster) and with a slow swell of its own; the shader lets it gather in
+## patches rather than cover the room.
+## "mind": whose way of seeing the room this is, and how much of it (Andy,
+## 2026-12-23: "Substrate is centered around FT. John, maybe things coming in
+## and out of focus. The Stranger, psychedelic, but more red/Violet and black
+## than rainbow."): {"mind": "frasier", "much": [0, 1]}. Anything a shot says
+## itself goes over it.
+const MINDS := {
+	"frasier": {"thin": 0.24, "round": 1.0, "source": "frasier", "lens": 0.30, "heat": 0.35},
+	"john": {"lens": 0.55, "rack": 0.75, "heat": 0.2},
+	"stranger": {"trip": 0.20, "ember": 1.0, "source": "stranger", "lens": 0.25, "heat": 0.4},
+}
+const FX_MOST := {"lens": 0.7, "trip": 0.20, "thin": 0.24}      # Andy, 2026-12-24: "Subtle character shaders. No very obvious substrate running through the whole background. Hints. Not sledgehammers."
+
+var _fx_was := {}
+
+func _turn_fx(u: float) -> void:
+	if pane == null:
+		return
+	var fx: Dictionary = (_shot.get("fx", {}) as Dictionary).duplicate()
+	var much := 1.0
+	if fx.has("mind") and MINDS.has(String(fx["mind"])):
+		var m: Variant = fx.get("much", 0.8)
+		much = lerpf(float(m[0]), float(m[1]), u) if m is Array else float(m)
+		fx.merge(MINDS[String(fx["mind"])])
+	var h: Variant = fx.get("heat", 0.35)
+	var heat: float = lerpf(float(h[0]), float(h[1]), u) if h is Array else float(h)
+	var d := minf(get_process_delta_time(), 0.1) if is_processing() else 1.0 / 15.0
+	_fx_clock += d * lerpf(0.5, 2.6, heat)
+	var swell := 0.5 + 0.32 * sin(_fx_clock * 0.53) + 0.18 * sin(_fx_clock * 0.31 + 1.7)
+	var loud := 0.0
+	if _track.has("curves") and _said < float(_track.get("len", 0.0)):
+		for v: Variant in LipSync.sample(_track, _said).values():
+			loud = maxf(loud, float(v))
+	_stir = lerpf(_stir, clampf(swell * 0.55 + heat * 0.35 + loud * 0.35, 0.0, 1.0), 1.0 - exp(-2.2 * d))
+	for k: String in ["lens", "trip", "thin", "spread"]:
+		var v: Variant = fx.get(k, 30.0 if k == "spread" else 0.0)
+		var x: float = lerpf(float(v[0]), float(v[1]), u) if v is Array else float(v)
+		if FX_MOST.has(k):
+			x = minf(x, float(FX_MOST[k])) * fx_level
+		if k == "trip" or k == "thin":
+			x *= lerpf(0.35, 1.0, _stir) * much
+		if not (_cut and _ride.is_empty()):       # within one picture an effect comes and goes, it never jumps
+			x = lerpf(float(_fx_was.get(k, x)), x, 1.0 - exp(-1.8 * d))
+		_fx_was[k] = x
+		pane.set_shader_parameter(k, x)
+	var worn: Array[Vector4] = [Vector4.ZERO, Vector4.ZERO, Vector4.ZERO, Vector4.ZERO]       # "worn": [[x, y, z, wide], …], where the substrate shows
+	var spots: Array = fx.get("worn", [])
+	for i in mini(spots.size(), 4):
+		var at := _point((spots[i] as Array).slice(0, spots[i].size() - 1))
+		worn[i] = Vector4(at.x, at.y, at.z, float(spots[i][-1]))
+	pane.set_shader_parameter("worn", worn)
+	if fx.has("source"):
+		pane.set_shader_parameter("source", _point(fx["source"]))
+	pane.set_shader_parameter("round_him", float(fx.get("round", 0.0)))
+	pane.set_shader_parameter("ember", float(fx.get("ember", 0.0)))
+	var sharp: float = camera.position.distance_to(_point(fx["focus"])) if fx.has("focus") else 3.0
+	if fx.has("rack"):                          # the eye wanders: near, far, back to him, never quite in time
+		var w := sin(_clock * 0.62) * 0.7 + sin(_clock * 0.27 + 0.8) * 0.5
+		sharp *= exp(signf(w) * maxf(absf(w) - 0.25, 0.0) * float(fx["rack"]) * much)
+	if not _cut:
+		sharp = lerpf(float(_fx_was.get("focus", sharp)), sharp, 1.0 - exp(-3.0 * d))
+	_fx_was["focus"] = sharp
+	pane.set_shader_parameter("focus", sharp)
+	_ring = fmod(_fx_clock * 2.0, 15.0)
+	pane.set_shader_parameter("ring", _ring)
+	pane.set_shader_parameter("clock", _fx_clock)
+	pane.set_shader_parameter("beat", _stir)
+
+
+func _point(p: Variant) -> Vector3:
+	if p is String:
+		return face_of(p)
+	if p is Array and (p as Array).size() == 4:          # ["john", dx, dy, dz]
+		return face_of(String(p[0])) + Vector3(p[1], p[2], p[3])
+	return _v(p)
+
+
+static func _v(a: Variant) -> Vector3:
+	return a if a is Vector3 else Vector3(a[0], a[1], a[2])
+
+
+static func _color(a: Array) -> Color:
+	return Color(a[0], a[1], a[2])

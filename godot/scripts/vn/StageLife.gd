@@ -1,0 +1,375 @@
+extends Node3D
+## StageLife — what moves in a painted place when nobody does (draft 1,
+## 2026-12-24). Andy: "the scenes are too static, there needs to be ambient
+## light changes, dust motes, things that bring life to the scene." / "the
+## jukebox light humming."
+## A set file's "life" says what there is:
+##   "lights": [{"at", "reach" metres, "colour", "kind": lamp | tube | juke | far | ember, "much" 0..1}]
+##       the paint near each one swells and sinks with it, and so does the
+##       light on the people (their own lamp nearest to it)
+##   "dust":   [{"from", "to", "count"}]     motes in the light, in a box of air
+##   "steam":  [[x, y, z], …]
+##   "sounds": [{"at", "file", "db", "reach"}]   louder as the camera nears
+## A shot turns it up or down with "life": 0 still .. 1 .. 2 restless. All of it
+## is small: a room at rest, not a show.
+
+const MOST := 10
+var mat: ShaderMaterial                    # the painted set, or null while the place is still dots
+var level := 1.0
+var _lights: Array = []
+var _t := 0.0
+var _now := 1.0
+var _lamp_of: Array = []                   # for each light the stage lamp that follows it, and that lamp's own strength
+var _seeds: Array[float] = []
+var _bulbs: Array = []
+var _dust: Array[MultiMeshInstance3D] = []
+var _steam: Array[MeshInstance3D] = []
+
+const MOTE := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform float much = 1.0;
+uniform vec3 by = vec3(0.0);          // where this place stands: a batch without places of its own has no MODEL_MATRIX to ask
+uniform vec3 low;
+uniform vec3 span;
+uniform vec3 tone : source_color = vec3(1.0, 0.78, 0.5);
+uniform vec4 lamp[10];
+uniform int lamps = 0;
+varying float glow;
+varying vec2 q;
+float h(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
+void vertex() {
+	float i = float(INSTANCE_ID);
+	vec3 r = vec3(h(i + 1.0), h(i + 31.0), h(i + 71.0));
+	vec3 p = r * span;
+	p += vec3(clock * 0.012 * (h(i + 5.0) - 0.35), -clock * 0.010 * (0.3 + h(i + 9.0)), clock * 0.010 * (h(i + 13.0) - 0.5));
+	p += vec3(sin(clock * 0.21 + r.x * 40.0), sin(clock * 0.17 + r.y * 40.0), sin(clock * 0.19 + r.z * 40.0)) * 0.07;
+	p = low + mod(p, span);
+	float near = 0.0;
+	for (int k = 0; k < lamps; k++) {
+		float d = distance(p, lamp[k].xyz) / lamp[k].w;
+		near += exp(-d * d * 3.0);
+	}
+	vec3 v = (VIEW_MATRIX * vec4(p + by, 1.0)).xyz;
+	float size = 0.0016 + 0.0022 * h(i + 17.0);
+	size = max(size, -v.z * 0.0009);                     // never thinner than a pixel or so: it would sparkle
+	q = VERTEX.xy;
+	float turn = 0.45 + 0.55 * sin(clock * (0.5 + h(i + 23.0)) + i);      // it catches the light and loses it
+	glow = clamp(near, 0.0, 1.0) * max(turn, 0.0) * smoothstep(0.35, 0.9, -v.z) * (1.0 - smoothstep(5.0, 9.0, -v.z)) * pow(0.0024 / size, 1.2);
+	POSITION = PROJECTION_MATRIX * vec4(v + vec3(VERTEX.xy * size, 0.0), 1.0);
+}
+void fragment() {
+	float a = 1.0 - smoothstep(0.2, 1.0, length(q));
+	ALBEDO = tone * a * glow * much * 0.55;
+}
+"""
+
+## rain: a box of it goes with the camera, wrapped, so that a few hundred drops fill a night; none falls under a roof
+const RAIN := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform float much = 1.0;
+uniform vec3 by = vec3(0.0);          // where this place stands: a batch without places of its own has no MODEL_MATRIX to ask
+uniform vec3 span = vec3(16.0, 9.0, 16.0);
+uniform vec3 tone : source_color = vec3(0.62, 0.70, 0.86);
+uniform vec2 wind = vec2(0.6, 0.25);
+uniform vec4 lamp[10];
+uniform vec3 lamp_tone[10];
+uniform int lamps = 0;
+uniform vec3 dry_low[6];
+uniform vec3 dry_high[6];
+uniform int dries = 0;
+uniform float ground = 0.0;
+varying vec3 light_;
+varying vec2 q;
+float h(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
+void vertex() {
+	float i = float(INSTANCE_ID);
+	vec3 r = vec3(h(i + 1.0), h(i + 31.0), h(i + 71.0));
+	float fast = 7.4 + 2.2 * h(i + 5.0);
+	vec3 eye = INV_VIEW_MATRIX[3].xyz - by;
+	vec3 fall = vec3(wind.x, -fast, wind.y);
+	vec3 low = eye - span * 0.5;
+	vec3 p = low + mod(r * span + fall * clock - low, span);
+	float ok = step(ground, p.y);
+	for (int k = 0; k < dries; k++) { if (all(greaterThan(p, dry_low[k])) && all(lessThan(p, dry_high[k]))) { ok = 0.0; } }
+	light_ = tone * 0.55;
+	for (int k = 0; k < lamps; k++) { float d = distance(p, lamp[k].xyz) / (lamp[k].w * 1.6); light_ += lamp_tone[k] * exp(-d * d * 2.0) * 0.85; }
+	vec3 v = (VIEW_MATRIX * vec4(p + by, 1.0)).xyz;
+	vec3 along = normalize(mat3(VIEW_MATRIX) * fall);
+	vec3 side = normalize(cross(along, v));
+	float wide = max(0.0011, -v.z * 0.00042);
+	light_ *= ok * much * smoothstep(0.5, 1.6, -v.z) * (1.0 - smoothstep(span.x * 0.32, span.x * 0.5, -v.z)) * (0.0011 / wide) * (0.55 + 0.45 * h(i + 9.0));
+	q = VERTEX.xy;
+	POSITION = PROJECTION_MATRIX * vec4(v + side * VERTEX.x * wide + along * VERTEX.y * fast * 0.013, 1.0);
+}
+void fragment() {
+	ALBEDO = light_ * (1.0 - q.x * q.x) * smoothstep(1.0, 0.2, abs(q.y)) * 1.2;
+}
+"""
+
+## and where it lands: a ring that opens and is gone, on boards, asphalt and water
+const RING := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform float much = 1.0;
+uniform vec3 by = vec3(0.0);          // where this place stands: a batch without places of its own has no MODEL_MATRIX to ask
+uniform vec4 plot[6];          // x0, z0, x1, z1
+uniform vec2 high[6];          // the height at x0 and at x1
+uniform int plots = 1;
+uniform vec3 tone : source_color = vec3(0.62, 0.70, 0.86);
+uniform vec4 lamp[10];
+uniform vec3 lamp_tone[10];
+uniform int lamps = 0;
+varying vec3 light_;
+varying float age;
+float h(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
+void vertex() {
+	float i = float(INSTANCE_ID);
+	float t = clock * (1.7 + 0.9 * h(i + 3.0)) + h(i + 7.0) * 9.0;
+	age = fract(t);
+	float n = floor(t);
+	int k = int(mod(i, float(plots)));
+	vec2 u = vec2(h(i * 1.7 + n * 3.1), h(i * 2.3 + n * 5.7));
+	vec3 p = vec3(mix(plot[k].x, plot[k].z, u.x), mix(high[k].x, high[k].y, u.x) + 0.012, mix(plot[k].y, plot[k].w, u.y));
+	light_ = tone * 0.45;
+	for (int j = 0; j < lamps; j++) { float d = distance(p, lamp[j].xyz) / (lamp[j].w * 1.8); light_ += lamp_tone[j] * exp(-d * d * 2.0) * 0.8; }
+	float r = 0.012 + 0.060 * age;
+	vec3 w = p + by + vec3(VERTEX.x * r, 0.0, VERTEX.y * r);
+	light_ *= much * (1.0 - age) * (1.0 - age) * (1.0 - smoothstep(9.0, 16.0, distance(w, INV_VIEW_MATRIX[3].xyz)));
+	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w, 1.0);
+}
+void fragment() {
+	float d = length(UV * 2.0 - 1.0);
+	float a = smoothstep(0.62, 0.85, d) * smoothstep(1.0, 0.88, d) + 0.5 * exp(-d * d * 30.0) * step(age, 0.18);
+	ALBEDO = light_ * a * 0.55;
+}
+"""
+
+const WISP := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform float much = 1.0;
+uniform float seed = 0.0;
+float n2(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); vec4 s = fract(sin(vec4(dot(i, vec2(12.7, 311.7)), dot(i + vec2(1, 0), vec2(12.7, 311.7)), dot(i + vec2(0, 1), vec2(12.7, 311.7)), dot(i + vec2(1, 1), vec2(12.7, 311.7)))) * 43758.5); return mix(mix(s.x, s.y, f.x), mix(s.z, s.w, f.x), f.y); }
+void vertex() {
+	vec3 up = vec3(0.0, 1.0, 0.0);
+	vec3 at = MODEL_MATRIX[3].xyz;
+	vec3 side = normalize(cross(up, at - INV_VIEW_MATRIX[3].xyz));
+	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(at + side * VERTEX.x + up * (VERTEX.y + 0.5 * 0.34), 1.0);
+}
+void fragment() {
+	float y = 1.0 - UV.y;
+	float bend = (n2(vec2(y * 3.0 - clock * 0.55, seed)) - 0.5) * 0.7 * y;
+	float w = mix(0.10, 0.34, y);
+	float a = exp(-pow((UV.x - 0.5 - bend * 0.5) / w, 2.0) * 3.0) * smoothstep(0.0, 0.12, y) * pow(1.0 - y, 1.3);
+	a *= 0.45 + 0.75 * n2(vec2(UV.x * 5.0 + seed, y * 6.0 - clock * 0.9));
+	ALBEDO = vec3(1.0, 0.86, 0.68) * a * 0.13 * much;
+}
+"""
+
+
+func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool) -> void:
+	mat = set_mat
+	_lights = (spec.get("lights", []) as Array).slice(0, MOST)
+	var at := PackedVector4Array()
+	var col := PackedVector3Array()
+	for l: Dictionary in _lights:
+		var p := Vector3(l["at"][0], l["at"][1], l["at"][2])
+		at.append(Vector4(p.x, p.y, p.z, float(l.get("reach", 1.6))))
+		var c: Array = l.get("colour", [1.0, 0.72, 0.42])
+		col.append(Vector3(c[0], c[1], c[2]))
+		_seeds.append(randf() * 100.0)
+		var best: OmniLight3D = null
+		for o: OmniLight3D in lamps:
+			if o.position.distance_to(p + position) < 1.8 and (best == null or o.position.distance_to(p + position) < best.position.distance_to(p + position)):
+				best = o
+		_lamp_of.append([best, best.light_energy if best != null else 0.0])
+		if l.has("bulb"):                          # painted dark, and it is on
+			var tube := MeshInstance3D.new()
+			var bm := BoxMesh.new()
+			bm.size = Vector3(l["bulb"][0], l["bulb"][1], l["bulb"][2])
+			tube.mesh = bm
+			tube.position = p
+			var tm := StandardMaterial3D.new()
+			tm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			tube.material_override = tm
+			add_child(tube)
+			_bulbs.append([tube, _seeds.size() - 1, Color(c[0], c[1], c[2])])
+	at.resize(MOST)
+	col.resize(MOST)
+	if mat != null:
+		mat.set_shader_parameter("light_at", at)
+		mat.set_shader_parameter("light_colour", col)
+		mat.set_shader_parameter("lights", _lights.size())
+	for d: Dictionary in spec.get("dust", []):
+		var mm := MultiMesh.new()
+		mm.transform_format = MultiMesh.TRANSFORM_2D
+		var quad := QuadMesh.new()
+		quad.size = Vector2(2, 2)
+		mm.mesh = quad
+		mm.instance_count = int(d.get("count", 260))
+		var mi := MultiMeshInstance3D.new()
+		mi.multimesh = mm
+		var m := ShaderMaterial.new()
+		m.shader = Shader.new()
+		m.shader.code = MOTE
+		var low := Vector3(d["from"][0], d["from"][1], d["from"][2])
+		var span := Vector3(d["to"][0], d["to"][1], d["to"][2]) - low
+		m.set_shader_parameter("by", position)
+		m.set_shader_parameter("low", low)
+		m.set_shader_parameter("span", span)
+		m.set_shader_parameter("lamp", at)
+		m.set_shader_parameter("lamps", _lights.size())
+		m.render_priority = 1
+		mi.material_override = m
+		mi.custom_aabb = AABB(low, span).grow(0.5)
+		add_child(mi)
+		_dust.append(mi)
+	for s: Array in spec.get("steam", []):
+		var w := MeshInstance3D.new()
+		var sheet := QuadMesh.new()
+		sheet.size = Vector2(0.16, 0.34)
+		w.mesh = sheet
+		w.position = Vector3(s[0], s[1], s[2])
+		var wm := ShaderMaterial.new()
+		wm.shader = Shader.new()
+		wm.shader.code = WISP
+		wm.set_shader_parameter("seed", randf() * 30.0)
+		wm.render_priority = 1
+		w.material_override = wm
+		w.extra_cull_margin = 0.5
+		add_child(w)
+		_steam.append(w)
+	if spec.has("rain"):
+		_open_rain(spec["rain"], at, col)
+	if silent:
+		return
+	for s: Dictionary in spec.get("sounds", []):
+		if not ResourceLoader.exists(String(s["file"])):
+			continue
+		var a := AudioStreamPlayer3D.new()
+		var st: AudioStream = load(String(s["file"]))
+		if st is AudioStreamOggVorbis:
+			(st as AudioStreamOggVorbis).loop = true
+		a.stream = st
+		a.position = Vector3(s["at"][0], s["at"][1], s["at"][2])
+		a.volume_db = float(s.get("db", -10.0))
+		a.unit_size = float(s.get("near", 1.6))
+		a.max_distance = float(s.get("reach", 9.0))
+		a.attenuation_model = AudioStreamPlayer3D.ATTENUATION_INVERSE_DISTANCE
+		a.bus = "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master"
+		add_child(a)
+		a.play()
+
+
+## "rain": {"count": 900, "wind": [x, z], "floor": y, "dry": [[x0, y0, z0, x1, y1, z1], …], "plots": [[x0, z0, x1, z1, height at x0, height at x1], …], "tone": [r, g, b]}
+func _open_rain(d: Dictionary, at: PackedVector4Array, col: PackedVector3Array) -> void:
+	for kind in 2:
+		var mm := MultiMesh.new()
+		mm.transform_format = MultiMesh.TRANSFORM_2D
+		var quad := QuadMesh.new()
+		quad.size = Vector2(2, 2)
+		mm.mesh = quad
+		mm.instance_count = int(d.get("count", 900)) if kind == 0 else int(d.get("rings", 420))
+		var mi := MultiMeshInstance3D.new()
+		mi.multimesh = mm
+		var m := ShaderMaterial.new()
+		m.shader = Shader.new()
+		m.shader.code = RAIN if kind == 0 else RING
+		m.set_shader_parameter("lamp", at)
+		m.set_shader_parameter("by", position)
+		m.set_shader_parameter("lamp_tone", col)
+		m.set_shader_parameter("lamps", _lights.size())
+		var tone: Array = d.get("tone", [0.62, 0.70, 0.86])
+		m.set_shader_parameter("tone", Color(tone[0], tone[1], tone[2]))
+		if kind == 0:
+			var w: Array = d.get("wind", [0.6, 0.25])
+			m.set_shader_parameter("wind", Vector2(w[0], w[1]))
+			m.set_shader_parameter("ground", float(d.get("floor", 0.0)))
+			var lo := PackedVector3Array()
+			var hi := PackedVector3Array()
+			for b: Array in d.get("dry", []):
+				lo.append(Vector3(b[0], b[1], b[2]))
+				hi.append(Vector3(b[3], b[4], b[5]))
+			m.set_shader_parameter("dries", lo.size())
+			lo.resize(6)
+			hi.resize(6)
+			m.set_shader_parameter("dry_low", lo)
+			m.set_shader_parameter("dry_high", hi)
+		else:
+			var plot := PackedVector4Array()
+			var high := PackedVector2Array()
+			for b: Array in d.get("plots", []):
+				plot.append(Vector4(b[0], b[1], b[2], b[3]))
+				high.append(Vector2(b[4], b[5]))
+			if plot.is_empty():
+				continue
+			m.set_shader_parameter("plots", plot.size())
+			plot.resize(6)
+			high.resize(6)
+			m.set_shader_parameter("plot", plot)
+			m.set_shader_parameter("high", high)
+		m.render_priority = 1
+		mi.material_override = m
+		mi.custom_aabb = AABB(Vector3(-100, -20, -100), Vector3(200, 60, 200))
+		add_child(mi)
+		_dust.append(mi)
+
+
+## the scene is in another place for now: nothing here is seen or heard
+func away(yes: bool) -> void:
+	visible = not yes
+	for a: Node in get_children():
+		if a is AudioStreamPlayer3D:
+			(a as AudioStreamPlayer3D).stream_paused = yes
+
+
+func _wave(kind: String, t: float) -> float:
+	match kind:
+		"juke":                                # colour turning behind glass, and a transformer that is never quite steady
+			return 0.62 * sin(t * 0.9) + 0.30 * sin(t * 2.3 + 1.0) + 0.10 * sin(t * 13.0) * maxf(0.0, sin(t * 0.7))
+		"tube":                                # steady, steady, and then not
+			var gate := sin(t * 0.37) + sin(t * 0.83 + 2.0) + sin(t * 0.21 + 4.0)
+			return 0.12 * sin(t * 1.1) - (1.6 if gate > 2.25 and sin(t * 31.0) + sin(t * 47.0) > 0.35 else 0.0)
+		"far":                                 # lights across water
+			return 0.5 * sin(t * 1.7) + 0.5 * sin(t * 2.9 + 1.3)
+		"ember":                               # small lights that work at something
+			return 0.55 * sin(t * 2.1) + 0.45 * sin(t * 3.7 + 0.6) + 0.3 * sin(t * 0.5)
+	return 0.7 * sin(t * 0.43) + 0.3 * sin(t * 1.31 + 2.0)      # a lamp on a long wire
+
+
+func _process(delta: float) -> void:
+	_t += delta
+	_now = lerpf(_now, level, 1.0 - exp(-1.5 * delta))
+	var on := PackedFloat32Array()
+	for i in _lights.size():
+		var l: Dictionary = _lights[i]
+		var x := _wave(String(l.get("kind", "lamp")), _t + _seeds[i]) * float(l.get("much", 0.10)) * _now
+		on.append(x + float(l.get("base", 0.0)))      # base: brighter than it was painted
+		var o: OmniLight3D = _lamp_of[i][0]
+		if o != null:
+			o.light_energy = float(_lamp_of[i][1]) * (1.0 + x * 0.8)
+	for b: Array in _bulbs:
+		var up := clampf(0.92 + (on[int(b[1])] - float(_lights[int(b[1])].get("base", 0.0))) * 1.2, 0.12, 1.0)
+		((b[0] as MeshInstance3D).material_override as StandardMaterial3D).albedo_color = (b[2] as Color).lerp(Color.WHITE, 0.45) * up
+	on.resize(MOST)
+	if mat != null:
+		mat.set_shader_parameter("light_on", on)
+	for d: MultiMeshInstance3D in _dust:
+		(d.material_override as ShaderMaterial).set_shader_parameter("clock", _t)
+		(d.material_override as ShaderMaterial).set_shader_parameter("much", clampf(_now, 0.0, 1.6))
+	for w: MeshInstance3D in _steam:
+		(w.material_override as ShaderMaterial).set_shader_parameter("clock", _t)
+		(w.material_override as ShaderMaterial).set_shader_parameter("much", clampf(_now, 0.0, 1.4))
+
+
+func close() -> void:
+	for l: Array in _lamp_of:
+		if l[0] != null:
+			(l[0] as OmniLight3D).light_energy = float(l[1])
+	queue_free()

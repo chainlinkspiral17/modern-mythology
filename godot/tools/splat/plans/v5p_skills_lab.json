@@ -1,0 +1,155 @@
+{
+ "title": "The computer lab, first bell",
+ "order": 109,
+ "glb": "skills_lab",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
+ "test": 4,
+ "more": "The computer skills lab of a Texas middle school in the middle 2000s, early morning before the sun is well up: double rows of beige tube monitors just waking to their start-up screens, towers, keyboards, moulded chairs pushed about, backpacks dropped by the wall, bright motivational posters and hand-made signs hung from the ceiling tiles over the seats, purple carpet speckled white, a whiteboard, a wide window onto the hallway with its lockers. Flat school light, a little cold. No people, no readable lettering. The painting shows the classroom across the hall in the same school: take its light, its purple carpet and its hand.",
+ "angles": [
+  {
+   "name": "in at the door",
+   "at": [
+    2.4,
+    1.65,
+    -1.7,
+    -0.079,
+    -0.745,
+    72
+   ]
+  },
+  {
+   "name": "down the first row",
+   "at": [
+    3.1,
+    1.6,
+    -5.4,
+    -0.101,
+    -1.542,
+    70
+   ]
+  },
+  {
+   "name": "from the back corner",
+   "at": [
+    10.0,
+    1.7,
+    -10.4,
+    -0.077,
+    2.425,
+    72
+   ]
+  },
+  {
+   "name": "the window on the hallway",
+   "at": [
+    8.9,
+    1.65,
+    -2.4,
+    -0.046,
+    1.195,
+    70
+   ]
+  },
+  {
+   "name": "the last row and the posters",
+   "at": [
+    3.0,
+    1.65,
+    -7.6,
+    -0.069,
+    -1.093,
+    72
+   ]
+  },
+  {
+   "name": "along the wall of machines",
+   "at": [
+    9.9,
+    1.65,
+    -1.95,
+    -0.082,
+    -0.083,
+    68
+   ]
+  },
+  {
+   "name": "back to the whiteboard",
+   "at": [
+    6.6,
+    1.7,
+    -10.4,
+    -0.064,
+    3.099,
+    70
+   ]
+  },
+  {
+   "name": "over a shoulder, at a screen",
+   "at": [
+    6.1,
+    1.4,
+    -2.55,
+    -0.285,
+    0.332,
+    66
+   ]
+  },
+  {
+   "name": "the backpacks by the wall",
+   "at": [
+    4.6,
+    1.6,
+    -10.4,
+    -0.17,
+    2.524,
+    72
+   ]
+  },
+  {
+   "name": "high over the room",
+   "at": [
+    2.3,
+    2.75,
+    -10.5,
+    -0.213,
+    -2.416,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   2.4,
+   1.65,
+   -1.7,
+   -0.079,
+   -0.745,
+   56
+  ],
+  [
+   2.9,
+   1.65,
+   -1.578,
+   -0.081,
+   -0.693,
+   56
+  ],
+  [
+   2.838,
+   1.57,
+   -1.976,
+   -0.074,
+   -0.729,
+   56
+  ],
+  [
+   2.205,
+   1.7,
+   -2.152,
+   -0.086,
+   -0.797,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "what": "water tower",
+  "box": [
+   -64.5,
+   13.5,
+   -134.5,
+   -51.5,
+   28.3,
+   -121.5
+  ]
+ },
+ {
+  "what": "refinery (its stacks, columns, flare and smoke)",
+  "box": [
+   94.0,
+   8.1,
+   -174.2,
+   174.0,
+   36.4,
+   -154.9
+  ]
+ }
+]

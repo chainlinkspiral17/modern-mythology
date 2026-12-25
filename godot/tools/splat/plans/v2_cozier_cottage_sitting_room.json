@@ -1,0 +1,156 @@
+{
+ "title": "The Cozier Cottage, cocoa and cookies",
+ "order": 153,
+ "glb": "cozier_cottage",
+ "far": 30,
+ "art": "assets/backgrounds/vol2_bed_breakfast_christmas.jpg",
+ "test": 4,
+ "more": "The front rooms of a restored old house at Christmas, warm and clean: a hall with a red rug, a staircase and a dark desk with a guest register, a family album and an instant camera; through a wide opening a sitting room with a tall tree in the bay window hung with lights and glass balls, parcels under it, a brick fireplace with a fire, stockings and garlands, a green sofa, two red easy chairs, a low table with four cups of hot cocoa and a plate of cookies, a full bookcase, lamps. Through the big panes the night is black with a few small white lights along the sill. Gold lamplight and firelight, brown shadows. No people, no readable lettering. The painting shows the outside of the same house: take its warm lights and its hand.",
+ "note": "Draft 1. No painting shows this room; the palette is the house's own.",
+ "angles": [
+  {
+   "name": "from the hall, the tree",
+   "at": [
+    -0.4,
+    2.35,
+    -4.9,
+    -0.099,
+    2.462,
+    74
+   ]
+  },
+  {
+   "name": "the tree in the bay",
+   "at": [
+    -2.4,
+    2.3,
+    -3.0,
+    -0.103,
+    2.853,
+    74
+   ]
+  },
+  {
+   "name": "cocoa and cookies",
+   "at": [
+    -1.7,
+    2.05,
+    -5.35,
+    -0.399,
+    2.139,
+    68
+   ]
+  },
+  {
+   "name": "the fire",
+   "at": [
+    -2.6,
+    2.25,
+    -3.7,
+    -0.162,
+    1.368,
+    72
+   ]
+  },
+  {
+   "name": "from the bay, the whole room",
+   "at": [
+    -4.6,
+    2.35,
+    -0.5,
+    -0.126,
+    -0.326,
+    74
+   ]
+  },
+  {
+   "name": "from the fire, the sofa",
+   "at": [
+    -5.7,
+    2.3,
+    -3.8,
+    -0.199,
+    -0.833,
+    74
+   ]
+  },
+  {
+   "name": "the opening to the hall",
+   "at": [
+    -3.6,
+    2.3,
+    -3.0,
+    -0.138,
+    -1.451,
+    72
+   ]
+  },
+  {
+   "name": "the register and the album",
+   "at": [
+    2.8,
+    2.3,
+    -4.6,
+    -0.216,
+    2.423,
+    74
+   ]
+  },
+  {
+   "name": "from the front door",
+   "at": [
+    1.2,
+    2.35,
+    -0.45,
+    -0.021,
+    -0.141,
+    74
+   ]
+  },
+  {
+   "name": "the front door from the back hall",
+   "at": [
+    1.1,
+    2.35,
+    -7.6,
+    -0.078,
+    -3.037,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.4,
+   2.35,
+   -4.9,
+   -0.099,
+   2.462,
+   56
+  ],
+  [
+   -0.907,
+   2.35,
+   -4.989,
+   -0.103,
+   2.539,
+   56
+  ],
+  [
+   -0.819,
+   2.27,
+   -4.596,
+   -0.093,
+   2.486,
+   56
+  ],
+  [
+   -0.176,
+   2.4,
+   -4.462,
+   -0.11,
+   2.385,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "title": "The egg, sealed and quiet",
+ "order": 141,
+ "glb": "time_pod",
+ "far": 12,
+ "art": "assets/backgrounds/vol3_meld_time_pod_interior.jpg",
+ "test": 4,
+ "more": "The inside of a time machine the size of a small room and the shape of an egg, built by hand in the 1940s: curved walls of dull brass and steel plates, heavy ribs, hundreds of rivets, a round porthole with a thick bolted rim and thick dark glass misted at its edge, one worn brown leather seat with one pale glowing button on its arm, a bank of round dials and small lamps on either side breathing green light, pipes, gas bottles, a hatch with a hand wheel, a grated floor, and on the floor against the riveted seam one blue-grey feather. Almost dark: the green of the instruments and one weak lamp in the crown, everything else deep brown. No people, no readable lettering, nothing outside the glass but dark. The painting shows the same pod: take its brass, its green lights and its hand.",
+ "note": "Draft 1. The same egg stands in v3_ruined_city and v3_pod_street_dawn. Also used by vol 4 chapter 9.",
+ "angles": [
+  {
+   "name": "the seat and the glass",
+   "at": [
+    0.0,
+    1.42,
+    1.02,
+    -0.163,
+    -0.0,
+    82
+   ]
+  },
+  {
+   "name": "at the porthole",
+   "at": [
+    -0.52,
+    1.6,
+    -0.12,
+    0.0,
+    -0.601,
+    78
+   ]
+  },
+  {
+   "name": "the button",
+   "at": [
+    0.42,
+    1.3,
+    0.98,
+    -0.501,
+    0.137,
+    74
+   ]
+  },
+  {
+   "name": "low on the grating",
+   "at": [
+    -0.15,
+    0.42,
+    1.0,
+    0.305,
+    -0.219,
+    86
+   ]
+  },
+  {
+   "name": "up into the crown",
+   "at": [
+    0.35,
+    0.85,
+    0.72,
+    0.942,
+    0.404,
+    86
+   ]
+  },
+  {
+   "name": "the west bank",
+   "at": [
+    0.72,
+    1.45,
+    0.45,
+    -0.1,
+    1.157,
+    80
+   ]
+  },
+  {
+   "name": "the east bank",
+   "at": [
+    -0.72,
+    1.45,
+    0.45,
+    -0.1,
+    -1.157,
+    80
+   ]
+  },
+  {
+   "name": "from the seat, the hatch",
+   "at": [
+    0.0,
+    1.52,
+    -0.34,
+    -0.354,
+    -3.142,
+    86
+   ]
+  },
+  {
+   "name": "the feather against the seam",
+   "at": [
+    0.12,
+    1.2,
+    0.42,
+    -0.979,
+    2.409,
+    72
+   ]
+  },
+  {
+   "name": "behind the seat, down",
+   "at": [
+    0.75,
+    1.75,
+    -0.62,
+    -0.675,
+    2.304,
+    84
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.0,
+   1.42,
+   1.02,
+   -0.163,
+   -0.0,
+   56
+  ],
+  [
+   0.45,
+   1.42,
+   0.77,
+   -0.182,
+   0.279,
+   56
+  ],
+  [
+   0.135,
+   1.34,
+   0.52,
+   -0.164,
+   0.102,
+   56
+  ],
+  [
+   -0.45,
+   1.47,
+   0.82,
+   -0.205,
+   -0.271,
+   56
+  ]
+ ]
+}

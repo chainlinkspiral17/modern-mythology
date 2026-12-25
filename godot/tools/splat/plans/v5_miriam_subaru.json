@@ -1,0 +1,11 @@
+{"title": "Miriam's Subaru on the cane-field road", "order": 40, "preset": "miriam_subaru", "far": 48, "art": "assets/vn/plates/chapter_v5_ch21.jpg", "test": 4, "more": "Inside Miriam's 2009 Subaru wagon, dark green and immaculate, on a two-lane road through Louisiana cane fields just after sunrise: plain cloth seats, a folded blanket, a thermos between the seats, low honey-gold light slanting in through the passenger window, tall cane on both sides and power lines running ahead. The painting is not of the car: take only its morning light, its colours and its hand.",
+ "angles": [
+  {"name": "between the front seats", "at": [0, 1.44, 0.95, -0.12, -0.04, 62]},
+  {"name": "the passenger side from the back seat", "at": [-0.35, 1.32, 0.95, -0.186, -0.702, 66]},
+  {"name": "the driver's side from the back seat", "at": [0.35, 1.32, 0.95, -0.186, 0.702, 66]},
+  {"name": "the passenger seat in front", "at": [-0.1, 1.42, 0.12, -0.509, -0.741, 66]},
+  {"name": "the wheel and the road", "at": [0.4, 1.35, -0.1, -0.19, 0.695, 66]},
+  {"name": "from the dash to the back seat", "at": [0, 1.42, -0.8, -0.231, 3.142, 68]},
+  {"name": "the road over the hood", "at": [-0.1, 1.4, -0.35, -0.112, -0.113, 66]},
+  {"name": "the back bench", "at": [-0.05, 1.38, 0.05, -0.532, -2.834, 68]}],
+ "look": [[0.0, 1.44, 0.95, -0.12, -0.04, 54], [0.18, 1.46, 0.88, -0.153, 0.179, 54], [0.03, 1.42, 0.75, -0.12, -0.001, 54], [-0.18, 1.47, 0.87, -0.164, -0.257, 54]]}

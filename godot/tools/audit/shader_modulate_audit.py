@@ -51,6 +51,7 @@ SCREEN_PASS = {
     "minter_feedback.gdshader": "the music player's light-synth trail buffer (a SubViewport's own rect)",
     "trip_feedback_show.gdshader": "TripSync's full-screen show pass; strength is a uniform",
     "vn_transition.gdshader": "GameEngine's scene transition: `progress` is a uniform, the rect is shown and hidden",
+    "stage_people.gdshader": "StageView's drawn look over its own stage SubViewport rect; it fades by the `over` uniform",
 }
 
 

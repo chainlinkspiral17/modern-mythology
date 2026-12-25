@@ -1,0 +1,12 @@
+{"title": "Elicia's apartment, Montreal", "order": 39, "preset": "elicia_apartment", "far": 40, "art": "assets/vn/plates/chapter_v5_ch16.jpg", "test": 4, "more": "Elicia's Montreal apartment at dusk, in ruins: script pages and data slates all over the floor, cables, a camera on a tripod facing the desk, dead monitors, a heavy glass award, teacups, a whiteboard of notes, a sagging sofa, one warm lamp, and the bruise-coloured evening city with its lights behind the window.",
+ "angles": [
+  {"name": "the desk past the camera", "at": [1.6, 1.6, -2.9, -0.14, 1.549, 62]},
+  {"name": "low, over the papers", "at": [-0.6, 0.75, -2.4, 0.037, 1.107, 62]},
+  {"name": "the dead monitors", "at": [-1.3, 1.5, -1.9, -0.257, 0.91, 62]},
+  {"name": "the boards on the wall", "at": [0.2, 1.6, -2.5, -0.115, 0.58, 64]},
+  {"name": "from the front door", "at": [0, 1.8, -0.45, -0.176, 0.105, 62]},
+  {"name": "the counter and the ring light", "at": [0.2, 1.6, -3.0, -0.232, -0.975, 62]},
+  {"name": "the record shelf", "at": [-1.0, 1.6, -3.4, -0.188, -1.914, 62]},
+  {"name": "from the boards back to the sofa", "at": [-0.9, 1.65, -4.6, -0.235, -2.719, 64]},
+  {"name": "high in the corner", "at": [3.0, 2.35, -0.6, -0.35, 1.04, 64]}],
+ "look": [[1.6, 1.6, -2.9, -0.14, 1.549, 54], [1.33, 1.59, -3.55, -0.145, 1.688, 54], [0.9, 1.5, -3.01, -0.14, 1.572, 54], [1.33, 1.6, -2.26, -0.147, 1.411, 54]]}

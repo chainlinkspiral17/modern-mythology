@@ -1332,14 +1332,15 @@ def _build_magician_cathedral():
     ht._make_box_local("Magician_Cath_Roof_Plate",
                        (cx, cy, gz + H + 0.6),
                        (W + 1.2, D + 0.4, 1.2), COL_TIN_RUSTED)
-    # Arched windows boarded with sheet metal — 6 on each long side,
-    # offset between buttresses
+    # Arched windows boarded with sheet metal — one in each of the four gaps
+    # between the buttresses (2026-12-24: six were dealt out over twice the
+    # wall's length, so three hung in the air past the corner)
     for side_sgn in (-1, +1):
         side_y = cy + side_sgn * (D / 2 + 0.05)
-        for w in range(6):
+        for w in range(4):
             # Slot between buttresses
-            t = -1 + (2 * w + 1) / 12
-            wx = cx + t * (W * 0.80)
+            t = -1 + (2 * w + 1) / 4
+            wx = cx + t * (W / 2 - 1.8)
             ht._make_box_local(
                 f"Magician_Cath_Window_{side_sgn:+d}_{w}",
                 (wx, side_y, gz + 5.5),

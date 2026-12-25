@@ -1,0 +1,11 @@
+{"title": "Graciela's bedroom in the dark", "order": 63, "preset": "graciela_bedroom", "far": 22, "art": "assets/vn/plates/chapter_v6_ch07.jpg", "test": 4, "more": "Graciela Ramos's bedroom down the hall before sunrise: a dark wood bed under a woven blanket with a rosary lying on it, a home altar on a chest with candles and a framed Virgin of Guadalupe, a rocking chair with a crocheted afghan, a dresser with family photographs under a lace-curtained window, warm candle glow and deep shadow. The painting is of another room: take only its dark, its warm light and its hand.",
+ "angles": [
+  {"name": "from the door to the bed and the altar", "at": [-1.2, 1.6, -0.42, -0.214, -0.625, 64]},
+  {"name": "across to the window", "at": [1.2, 1.55, -0.55, -0.178, 0.749, 64]},
+  {"name": "the altar, close", "at": [0.05, 1.45, -1.35, -0.212, -1.463, 62]},
+  {"name": "the edge of the bed", "at": [1.25, 1.45, -2.25, -0.41, 1.004, 62]},
+  {"name": "low, from the window side", "at": [-1.1, 0.8, -2.0, -0.037, -1.344, 62]},
+  {"name": "the rocking chair", "at": [0.15, 1.5, -0.5, -0.385, 1.027, 64]},
+  {"name": "the bed, from the window side", "at": [-1.1, 1.5, -2.45, -0.38, -0.889, 62]},
+  {"name": "high, down on the room", "at": [1.5, 2.25, -0.6, -0.512, 0.724, 66]}],
+ "look": [[-1.2, 1.6, -0.42, -0.214, -0.625, 56], [-0.63, 1.58, -0.99, -0.263, -0.581, 56], [-1.41, 1.62, -1.19, -0.25, -0.818, 56], [-0.43, 1.6, -0.21, -0.226, -0.408, 56]]}

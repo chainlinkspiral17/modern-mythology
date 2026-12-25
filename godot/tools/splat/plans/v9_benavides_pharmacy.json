@@ -1,0 +1,155 @@
+{
+ "title": "Dra. Benavides’s pharmacy",
+ "order": 197,
+ "glb": "benavides_pharmacy",
+ "far": 24,
+ "art": "assets/backgrounds/vol9_benavides_pharmacy.jpg",
+ "test": 4,
+ "more": "A pharmacy so small it is really a cupboard with a counter, on a street corner of the old bookbinders' quarter. Behind the worn wooden counter a wall of hundreds of small wooden drawers with brass pulls and blank paper labels goes up to the ceiling, with two shelves of brown and blue bottles let into it, the top row turned with their backs to the room. On the counter a big glass jar of lollipops, an old till, a brass balance, a white tile under a small lamp, a mortar, an old cloth-bound book. A step-ladder on wheels, one wooden stool, a dark red curtain half drawn on a back nook with a cot and a gas ring. Through the side window, across a narrow gap, a shelf of plaster saints in the window of the shop next door looks in. A slatted blind at the lane window. Light the brown of old tea, camphor and floor polish. No people, no lettering, no book-restoring sign. The painting shows the same shop: take its light and its hand.",
+ "angles": [
+  {
+   "name": "in from the street door",
+   "at": [
+    2.35,
+    1.6,
+    -0.28,
+    -0.112,
+    0.032,
+    82
+   ]
+  },
+  {
+   "name": "the counter, the jar, the till",
+   "at": [
+    0.72,
+    1.55,
+    -0.62,
+    -0.206,
+    -0.667,
+    80
+   ]
+  },
+  {
+   "name": "through the gap, the saints next door",
+   "at": [
+    0.62,
+    1.6,
+    -1.32,
+    -0.058,
+    -1.669,
+    72
+   ]
+  },
+  {
+   "name": "behind the counter, the drawers",
+   "at": [
+    1.3,
+    1.6,
+    -2.6,
+    -0.051,
+    -1.176,
+    84
+   ]
+  },
+  {
+   "name": "the white tile and the lamp",
+   "at": [
+    2.35,
+    1.6,
+    -2.92,
+    -0.542,
+    -2.688,
+    80
+   ]
+  },
+  {
+   "name": "back to the door",
+   "at": [
+    2.0,
+    1.6,
+    -2.95,
+    -0.117,
+    -3.024,
+    82
+   ]
+  },
+  {
+   "name": "the curtain and the nook",
+   "at": [
+    1.72,
+    1.6,
+    -1.42,
+    -0.189,
+    0.508,
+    80
+   ]
+  },
+  {
+   "name": "the lane window and its blind",
+   "at": [
+    3.2,
+    1.6,
+    -1.45,
+    -0.064,
+    1.699,
+    80
+   ]
+  },
+  {
+   "name": "the nook, from the curtain",
+   "at": [
+    0.62,
+    1.55,
+    -3.95,
+    -0.471,
+    -0.628,
+    84
+   ]
+  },
+  {
+   "name": "up the wall of drawers",
+   "at": [
+    1.95,
+    1.35,
+    -0.95,
+    0.386,
+    -0.205,
+    82
+   ]
+  }
+ ],
+ "look": [
+  [
+   2.35,
+   1.6,
+   -0.28,
+   -0.112,
+   0.032,
+   56
+  ],
+  [
+   2.795,
+   1.6,
+   -0.444,
+   -0.116,
+   0.182,
+   56
+  ],
+  [
+   2.383,
+   1.52,
+   -0.641,
+   -0.097,
+   0.048,
+   56
+  ],
+  [
+   1.897,
+   1.65,
+   -0.366,
+   -0.13,
+   -0.116,
+   56
+  ]
+ ]
+}

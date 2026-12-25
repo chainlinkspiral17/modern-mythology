@@ -173,7 +173,7 @@ OPENAI_MODELS = {
     "chatgpt-image-latest":   "std",
 }
 OPENAI_DEFAULT_MODEL = "gpt-image-2"
-OPENAI_QUALITIES = ("low", "medium", "high", "auto")
+OPENAI_QUALITIES = ("low", "medium", "high", "xhigh", "auto")
 OPENAI_SIZES = {
     "free": {"1:1": "1024x1024", "3:4": "1152x1536", "4:3": "1536x1152", "9:16": "864x1536",
              "16:9": "1536x864", "2:3": "1024x1536", "3:2": "1536x1024", "4:5": "1024x1280",
@@ -2872,13 +2872,13 @@ def _openai_explain(msg):
     return msg
 
 
-def openai_generate(prompt, aspect, model, api_key, refs=(), count=1, quality="medium", log=print):
+def openai_generate(prompt, aspect, model, api_key, refs=(), count=1, quality="medium", log=print, size=None):
     """GPT Image (the ChatGPT image models). Text only → /images/generations;
     with reference images (side/back views, scene paint-overs) →
     /images/edits as image[] files. A parameter a model rejects (size,
     quality, input_fidelity) is dropped or relaxed and the call retried."""
     family = OPENAI_MODELS.get(model, "free" if model.startswith("gpt-image-2") else "std")
-    size = OPENAI_SIZES[family].get(aspect, "1024x1024")
+    size = size if size and family == "free" else OPENAI_SIZES[family].get(aspect, "1024x1024")
     n = max(1, min(10, int(count)))
     body = {"model": model, "prompt": prompt[:32000], "n": n, "size": size}
     if quality and quality != "auto":
@@ -3747,6 +3747,20 @@ class JobRunner:
             log(f"ERROR: {e}")
 
 
+def _angle_studio():
+    if str(TOOLS / "splat") not in sys.path:
+        sys.path.insert(0, str(TOOLS / "splat"))
+    import angle_studio
+    return angle_studio
+
+
+def _character_studio():
+    if str(TOOLS / "figure") not in sys.path:
+        sys.path.insert(0, str(TOOLS / "figure"))
+    import character_studio
+    return character_studio
+
+
 def make_handler(runner, roster_path):
     class Handler(SimpleHTTPRequestHandler):
         # Static: /hero_uploader/... and anything under godot/tools; plus
@@ -3866,6 +3880,12 @@ def make_handler(runner, roster_path):
                 import voice_recast
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
                 return self._json(voice_recast.performance((q.get("key") or [""])[0]))
+            if p == "/api/angles":                  # ANGLES: a place painted from many angles → one splat
+                return self._json(_angle_studio().places({"low": 0.05, "medium": 0.07, "high": 0.12, "xhigh": 0.17}))
+            if p == "/api/characters":              # CHARACTERS: bones and joints for a model, and its checks
+                return self._json(_character_studio().figures(load_roster(roster_path)))
+            if p == "/api/angles/job":
+                return self._json(_angle_studio().job())
             if p == "/api/scenes":
                 return self._json({"scenes": list_scene_frames()})
             if p == "/api/audio":
@@ -4042,6 +4062,26 @@ def make_handler(runner, roster_path):
                 try:
                     req = json.loads(self._body().decode("utf-8") or "{}")
                     return self._json(set_prop_tier(str(req.get("slug") or ""), str(req.get("tier") or ""), roster_path))
+                except Exception as ex:  # noqa: BLE001
+                    return self._json({"error": str(ex)}, 400)
+            if p == "/api/characters/run":
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                try:
+                    return self._json(_character_studio().start(json.loads(self._body().decode("utf-8") or "{}"), sys.modules[__name__]))
+                except Exception as ex:  # noqa: BLE001
+                    return self._json({"error": str(ex)}, 400)
+            if p in ("/api/angles/run", "/api/angles/take"):
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                try:
+                    if p == "/api/angles/take":
+                        q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                        return self._json(_angle_studio().take_picture((q.get("place") or [""])[0], int((q.get("k") or ["0"])[0]), self._body()))
+                    req = json.loads(self._body().decode("utf-8") or "{}")
+                    if req.get("what") == "paint" and not get_api_key("openai", required=False):
+                        raise ValueError("no OpenAI key yet: add it under KEYS on the first page")
+                    return self._json(_angle_studio().start(req, OPENAI_MODELS, OPENAI_QUALITIES))
                 except Exception as ex:  # noqa: BLE001
                     return self._json({"error": str(ex)}, 400)
             roster = load_roster(roster_path)

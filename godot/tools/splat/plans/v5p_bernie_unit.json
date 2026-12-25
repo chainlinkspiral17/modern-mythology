@@ -1,0 +1,155 @@
+{
+ "title": "Bernie's housing unit, in autumn",
+ "order": 115,
+ "glb": "bernie_unit_and_hillside",
+ "far": 40,
+ "art": "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
+ "test": 4,
+ "more": "The small living room of an old woman's public housing unit on a fall afternoon: plants kept like pets on every ledge, shelf and patch of floor, her own quiet fabric collages hung from sticks — a red sun over fields, a leaf, patchwork squares — a beige computer more than ten years old on a wooden desk, a wooden easy chair with an unfinished quilt over it, a stack of paperbacks, a green sofa with rust-coloured pillows, a worn red rug, one window on orange trees and brick blocks. Warm low sun, clean, a little crowded, loved. No people. The painting shows the same room: take its autumn light, its greens and rusts and its hand.",
+ "angles": [
+  {
+   "name": "from the door to the window",
+   "at": [
+    1.5,
+    1.55,
+    -1.0,
+    -0.083,
+    0.464,
+    72
+   ]
+  },
+  {
+   "name": "the desk and the old computer",
+   "at": [
+    -0.5,
+    1.5,
+    -2.7,
+    -0.173,
+    0.921,
+    70
+   ]
+  },
+  {
+   "name": "her chair by the window",
+   "at": [
+    -0.6,
+    1.5,
+    -3.6,
+    -0.178,
+    -0.552,
+    68
+   ]
+  },
+  {
+   "name": "the sofa and the quilt",
+   "at": [
+    -1.0,
+    1.55,
+    -4.5,
+    -0.131,
+    -1.763,
+    72
+   ]
+  },
+  {
+   "name": "from the window, back",
+   "at": [
+    -0.9,
+    1.6,
+    -5.9,
+    -0.11,
+    -2.884,
+    74
+   ]
+  },
+  {
+   "name": "the fabric pictures",
+   "at": [
+    0.7,
+    1.5,
+    -3.1,
+    -0.026,
+    -0.405,
+    70
+   ]
+  },
+  {
+   "name": "the kitchen corner",
+   "at": [
+    0.9,
+    1.55,
+    -2.6,
+    -0.143,
+    1.862,
+    72
+   ]
+  },
+  {
+   "name": "the doors",
+   "at": [
+    -1.3,
+    1.6,
+    -3.9,
+    -0.11,
+    -2.47,
+    72
+   ]
+  },
+  {
+   "name": "from the sofa, low",
+   "at": [
+    2.15,
+    1.15,
+    -3.3,
+    -0.051,
+    1.175,
+    72
+   ]
+  },
+  {
+   "name": "high in the corner",
+   "at": [
+    2.85,
+    2.3,
+    -0.5,
+    -0.289,
+    0.733,
+    76
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.5,
+   1.55,
+   -1.0,
+   -0.083,
+   0.464,
+   56
+  ],
+  [
+   1.791,
+   1.55,
+   -1.425,
+   -0.086,
+   0.541,
+   56
+  ],
+  [
+   1.397,
+   1.47,
+   -1.508,
+   -0.076,
+   0.488,
+   56
+  ],
+  [
+   1.008,
+   1.6,
+   -0.978,
+   -0.094,
+   0.387,
+   56
+  ]
+ ]
+}

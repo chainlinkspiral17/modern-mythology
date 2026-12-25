@@ -1,0 +1,156 @@
+{
+ "title": "Lizza Beth's bathroom",
+ "order": 165,
+ "glb": "looking_forward_bath",
+ "far": 12,
+ "art": "assets/backgrounds/vol4_looking_forward_bath.jpg",
+ "test": 4,
+ "more": "A family bathroom at dusk made ready by a girl for one evening a week of her own: a big white oval tub brimming with pink-lit foam under a high window on a violet sky, water running from a curved tap, steam, candles; on the tiled ledge three bottles of scented bubble bath, a jar of bath beads, small bottles of scented oil; on the marble vanity a pink winecooler, an old cellular phone with a stubby antenna flashing blue and pink, a shut dark library book, a handwritten list, three nail polishes, an eyelash curler, a flat cloth scrunchie, a round mirror on a stand, white flowers. Pink towels, a flowered curtain, a panelled door with a robe on its hook, a red and cream striped mat, a wicker basket, warm stone floor tiles. Candle gold and rose inside, blue outside. The room is empty: no people, no readable lettering. The painting shows the same room: take its light and its hand.",
+ "note": "Draft 1. The book is only a plain shut library book. A mirror cannot be painted three ways at once: it is a dull panel here.",
+ "angles": [
+  {
+   "name": "the tub made ready",
+   "at": [
+    1.75,
+    1.55,
+    -0.75,
+    -0.293,
+    0.162,
+    76
+   ]
+  },
+  {
+   "name": "the ledge",
+   "at": [
+    1.55,
+    1.5,
+    -1.72,
+    -0.364,
+    -0.177,
+    74
+   ]
+  },
+  {
+   "name": "sitting on the edge",
+   "at": [
+    2.55,
+    1.2,
+    -1.95,
+    -0.225,
+    1.153,
+    76
+   ]
+  },
+  {
+   "name": "her things on the vanity",
+   "at": [
+    1.35,
+    1.5,
+    -1.3,
+    -0.513,
+    1.31,
+    72
+   ]
+  },
+  {
+   "name": "low by the mat",
+   "at": [
+    2.55,
+    0.75,
+    -1.05,
+    0.0,
+    0.879,
+    78
+   ]
+  },
+  {
+   "name": "the mirror",
+   "at": [
+    1.6,
+    1.55,
+    -0.7,
+    -0.12,
+    1.297,
+    76
+   ]
+  },
+  {
+   "name": "from the door",
+   "at": [
+    3.15,
+    1.55,
+    -1.55,
+    -0.292,
+    1.285,
+    78
+   ]
+  },
+  {
+   "name": "the phone and the book",
+   "at": [
+    1.1,
+    1.45,
+    -1.95,
+    -0.45,
+    2.442,
+    74
+   ]
+  },
+  {
+   "name": "the door and the robe",
+   "at": [
+    0.8,
+    1.55,
+    -1.75,
+    -0.19,
+    -1.609,
+    78
+   ]
+  },
+  {
+   "name": "the south side",
+   "at": [
+    1.45,
+    1.55,
+    -2.0,
+    -0.353,
+    -2.637,
+    78
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.75,
+   1.55,
+   -0.75,
+   -0.293,
+   0.162,
+   56
+  ],
+  [
+   2.154,
+   1.55,
+   -1.069,
+   -0.318,
+   0.361,
+   56
+  ],
+  [
+   1.803,
+   1.47,
+   -1.265,
+   -0.325,
+   0.23,
+   56
+  ],
+  [
+   1.274,
+   1.6,
+   -0.875,
+   -0.331,
+   -0.033,
+   56
+  ]
+ ]
+}

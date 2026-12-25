@@ -168,6 +168,44 @@ def box_is_shape(verts):
     return True
 
 
+def _move_boxes(idx, at=(0.0, 0.0, 0.0), yaw=0.0, pitch=0.0, roll=0.0, s=1.0):
+    """(2026-12-25) the splat stages' kit builds a thing at the origin and then moves
+    its vertices (stage_kit_b.placed, stage_kit_c8.placed_last): the recorder moves
+    the recorded boxes the same way (roll about y, pitch about x, yaw about z, then
+    to `at`), each to the bounds of its turned corners. Unfollowed, every house of a
+    street stood at the origin: 28,128 clips on Poblano's street alone."""
+    cr, sr, cp, sp, cy, sy = math.cos(roll), math.sin(roll), math.cos(pitch), math.sin(pitch), math.cos(yaw), math.sin(yaw)
+    square = all(abs(math.sin(2.0 * t)) < 1e-6 for t in (yaw, pitch, roll))
+    upright = abs(math.sin(pitch)) < 1e-6 and abs(math.sin(roll)) < 1e-6
+    for i in idx:
+        name, c, h = BOXES[i]
+        pts = []
+        for dx in (-1.0, 1.0):
+            for dy in (-1.0, 1.0):
+                for dz in (-1.0, 1.0):
+                    x, y, z = (c[0] + dx * h[0]) * s, (c[1] + dy * h[1]) * s, (c[2] + dz * h[2]) * s
+                    x, z = x * cr + z * sr, -x * sr + z * cr
+                    y, z = y * cp - z * sp, y * sp + z * cp
+                    pts.append((at[0] + x * cy - y * sy, at[1] + x * sy + y * cy, at[2] + z))
+        lo = [min(q[k] for q in pts) for k in range(3)]; hi = [max(q[k] for q in pts) for k in range(3)]
+        BOXES[i] = (name, tuple((lo[k] + hi[k]) / 2.0 for k in range(3)), tuple(max(0.005, (hi[k] - lo[k]) / 2.0) for k in range(3)))
+        if not square:
+            TRUE_BOXES.discard(name)
+        if not upright:
+            Z_CYLS.discard(name)
+
+
+def _rec_placed(build, at=(0, 0, 0), yaw=0.0, pitch=0.0, roll=0.0, s=1.0):
+    n0 = len(BOXES)
+    build()
+    _move_boxes(range(n0, len(BOXES)), tuple(float(v) for v in at), float(yaw), float(pitch), float(roll), float(s))
+
+
+def _rec_placed_last(name, x, y, z, yaw, h):
+    pre = str(name) + "_"
+    _move_boxes([i for i, b in enumerate(BOXES) if b[0].startswith(pre)], (float(x), float(y), float(z) + float(h)), float(yaw))
+
+
 def _rec_raw_mesh(name, verts, faces=None, base_color=None, *a, **k):
     xs = [float(v[0]) for v in verts]; ys = [float(v[1]) for v in verts]; zs = [float(v[2]) for v in verts]
     if not xs:
@@ -483,7 +521,10 @@ def install_stubs():
                      # (pass 421) curbs, walks, curb cuts, driveways and
                      # lawns built as raw meshes along a street's path:
                      # stubbed, Meadowlark recorded no street edge at all
-                     "streets"):
+                     "streets",
+                     # (2026-12-25) the splat stages' kit: builders take it
+                     # with `import *`, which a stub cannot answer (__all__)
+                     "stage_kit", "stage_kit_b", "stage_kit_c8", "stage_kit_c9"):
         mpath = os.path.join(BLENDER, "_props", real_mod + ".py")
         if not os.path.exists(mpath):
             continue
@@ -495,6 +536,10 @@ def install_stubs():
         exec(compile(open(mpath).read(), mpath, "exec"), real.__dict__)
         if real_mod in RAW_MESH_MODULES:
             real.__dict__["_finalize_mesh"] = _rec_raw_mesh
+        if real_mod == "stage_kit_b":
+            real.__dict__["placed"] = _rec_placed
+        if real_mod == "stage_kit_c8":
+            real.__dict__["placed_last"] = _rec_placed_last
     # (pass 376) THE OTHER PEOPLE. human_sculpt.human_figure builds a person
     # straight on bpy, past every recorder: Graustark's street people, the
     # parishioners at St. Jude, Harmony Creek's neighbours and the New
@@ -567,8 +612,39 @@ def camera_presets():
     return out
 
 
+# (2026-12-25) THE SPLAT STAGES. The angle tool's stand-in sets (tools/splat/; they
+# build with _props.stage_kit*, or are cut from a set that does) are not game rooms:
+# pale shapes that tell the painter where things stand. The room gates skipped them
+# by accident until the merge (their kit crashed the recorder); now they skip them
+# by rule, until the recorder keeps a turned part turned — its square bounds made
+# a turned chair's back "poke" through its seat, a curved street's row houses
+# "clip" each other by metres. MEASURE_STAGES=1 measures them anyway (the build
+# check, blender_dryrun_audit, always runs them).
+MEASURE_STAGES = os.environ.get("MEASURE_STAGES", "") == "1"
+
+
+def is_splat_stage(path):
+    try:
+        src = open(path, encoding="utf-8", errors="replace").read()
+    except OSError:
+        return False
+    if "_props.stage_kit" in src:
+        return True
+    for m in re.findall(r"^\s*(?:import|from)\s+(build_[a-z0-9_]+)", src, re.M):
+        q = os.path.join(os.path.dirname(path), m + ".py")
+        if os.path.exists(q) and "_props.stage_kit" in open(q, encoding="utf-8", errors="replace").read():
+            return True
+    return False
+
+
+def skipped_stage(path):
+    return not MEASURE_STAGES and is_splat_stage(path)
+
+
 def run_builder(path):
     BOXES.clear()
+    if skipped_stage(path):
+        return [], None
     safety = sys.modules.get("_props.safety")
     grids = getattr(safety, "CEILING_GRIDS", None)
     if isinstance(grids, list):

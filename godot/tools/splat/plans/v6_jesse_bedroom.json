@@ -1,0 +1,11 @@
+{"title": "Jesse's bedroom, night", "order": 79, "preset": "jesse_bedroom", "far": 22, "art": "assets/vn/plates/chapter_v6_ch05.jpg", "test": 4, "more": "Jesse Henderson's bedroom at a quarter to ten at night: a bed with a dark blanket, clear floor beside it where he sits with his back against the bed, a Telecaster on its stand and its open case, a small amplifier, a crate of records, a turntable on the desk, a dresser, band posters, a plant, two windows with the night behind them, one lamp. The painting is of a garage at a band's night: take its rose and blue light, its dark and its hand.",
+ "angles": [
+  {"name": "from the door to the bed", "at": [1.25, 1.55, -0.95, -0.218, 0.693, 64]},
+  {"name": "low, on the floor by the bed", "at": [0.95, 0.8, -2.1, -0.156, 0.945, 62]},
+  {"name": "the posters", "at": [1.2, 1.55, -2.9, -0.1, 1.802, 64]},
+  {"name": "from the window back to the door", "at": [0.35, 1.6, -4.1, -0.195, -3.128, 66]},
+  {"name": "the guitar and the amplifier", "at": [-0.35, 1.45, -2.1, -0.338, -1.868, 62]},
+  {"name": "the desk and the window", "at": [-0.3, 1.5, -2.6, -0.228, -0.62, 64]},
+  {"name": "the bed, from the window side", "at": [-0.1, 1.5, -4.0, -0.428, 2.324, 62]},
+  {"name": "high, down on the room", "at": [1.85, 2.25, -3.6, -0.543, 2.124, 66]}],
+ "look": [[1.25, 1.55, -0.95, -0.218, 0.693, 56], [0.68, 1.53, -1.52, -0.265, 0.669, 56], [1.46, 1.55, -1.72, -0.243, 0.884, 56], [0.48, 1.57, -0.74, -0.24, 0.488, 56]]}

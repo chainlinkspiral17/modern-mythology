@@ -1,0 +1,144 @@
+{
+ "title": "The museum of Grace Knight, the first section",
+ "order": 106,
+ "glb": "iris_trailer",
+ "far": 30,
+ "art": "assets/backgrounds/vol5_prelude_ep06_old_woman.jpg",
+ "test": 4,
+ "more": "The first room of a small homemade desert museum, 1964: whitewashed thick adobe walls, plank floor, rough ceiling beams, black and white photographs of a painter and her friends in dark frames on the walls and on two standing boards, a bench, a guest book on a table, a glass-topped case, tin lamps. The last orange light of the day comes through the open door and the deep small windows. No people, no lettering. The painting shows the museum from outside in the same hour: take its light and its hand.",
+ "angles": [
+  {
+   "name": "in at the door",
+   "at": [
+    9.0,
+    1.35,
+    -34.5,
+    0.0,
+    -0.0,
+    72
+   ]
+  },
+  {
+   "name": "the west wall",
+   "at": [
+    8.3,
+    1.3,
+    -35.0,
+    -0.017,
+    1.01,
+    70
+   ]
+  },
+  {
+   "name": "the east wall",
+   "at": [
+    9.7,
+    1.3,
+    -35.0,
+    -0.017,
+    -1.01,
+    70
+   ]
+  },
+  {
+   "name": "back to the door",
+   "at": [
+    9.0,
+    1.35,
+    -39.6,
+    -0.042,
+    -3.142,
+    74
+   ]
+  },
+  {
+   "name": "between the boards, to the case",
+   "at": [
+    6.9,
+    1.35,
+    -39.4,
+    -0.092,
+    2.342,
+    72
+   ]
+  },
+  {
+   "name": "the other side",
+   "at": [
+    11.1,
+    1.35,
+    -39.4,
+    -0.092,
+    -2.342,
+    72
+   ]
+  },
+  {
+   "name": "the portrait through the opening",
+   "at": [
+    9.8,
+    1.35,
+    -37.0,
+    0.015,
+    0.168,
+    66
+   ]
+  },
+  {
+   "name": "the back of the board",
+   "at": [
+    4.1,
+    1.35,
+    -34.6,
+    -0.041,
+    -0.611,
+    72
+   ]
+  },
+  {
+   "name": "the guest book",
+   "at": [
+    13.8,
+    1.35,
+    -34.8,
+    -0.091,
+    1.016,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   9.0,
+   1.35,
+   -34.5,
+   0.0,
+   -0.0,
+   56
+  ],
+  [
+   9.45,
+   1.35,
+   -34.75,
+   0.0,
+   0.062,
+   56
+  ],
+  [
+   9.135,
+   1.27,
+   -35.0,
+   0.011,
+   0.019,
+   56
+  ],
+  [
+   8.55,
+   1.4,
+   -34.7,
+   -0.007,
+   -0.062,
+   56
+  ]
+ ]
+}

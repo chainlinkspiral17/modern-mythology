@@ -7,6 +7,109 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Hero Studio ANGLES, draft 3 (2026-12-24, evening)
+
+Andy: "the tool for checking if it matches is failing." / "the close-up details on the
+location are muddy and smeared." / "find a max level of detail for every step of the
+process." / "recursive d'ambrosio's leaking everywhere" / "paddlewheel issue".
+
+- The check asked only for contrast near each outline, which a busy night picture has
+  everywhere: a painting of another view scored up to 72 with the line at 70. It now
+  compares the shape of the outlines. Riverboat, bungalow and dining room: the right
+  view scores 42 to 86, a wrong one 5 to 26, line at 40.
+- A plan can say what exists only once ("once": the boat, its wheel, the moon). Each
+  angle is told whether it is in view, the picture it copies the hand from is cut to
+  leave it out, and a second one is caught. A second moon is painted out.
+- The smears were the tool's: it stretched far paint over near things, sent that as
+  finished, and laid it over the painter's picture again. The painter's strokes now
+  stay. "Redo the finish (free)" does the saved paintings over from ask/v###.back.png.
+- The words name the detail by how close things stand; the closest angles go first.
+- The riverfront's painted set has an open paddlewheel (land.py paddlewheel), and lost
+  the D'Ambrosio's sign on a pole in the lot, which the painter grew into a second boat.
+- The far landscape repeated too: the warehouse has its refinery on all 16 horizons, and
+  the set has it on 8. land.py now writes the landmarks beside the shapes (mark, into
+  stages/land_*.marks.json), and each angle hears which it faces and which it doesn't.
+  A builder can mark more of them: s.mark(what, corner, corner).
+
+## Exteriors at full scale, batch 4: volumes 1 to 4 (2026-12-24, night)
+
+Eighteen plans. Fifteen got a country of their own in tools/splat/land_c.py (the ark's woods and coast road, the ghost town's wet
+wood, the apartment house's street, the farmhouse yard, the highway's lots and lights, the whole city under the helipad, the desert
+and the oil field closed all round, the pod's city, the ruins to the horizon, the coast past the blue sand, Esther's next streets,
+the roofs over the alley, the ivy wall run out of sight, the vacant lot's street and yards), a first angle over the whole place, and
+14 to 17 angles that see 90 to 97 % of what stands near. The Deep End pool, the daycare and the walled park only needed angles.
+Every exterior plan now has its surroundings; what is left is painting them. Next: the splat of each as its paintings arrive.
+
+## Exteriors at full scale, batch 3 (2026-12-24, night)
+
+The steamship wreck and the seven outdoor places of volume 5's prologue scenes (Clinton's porch, the milk and honey lot, the river
+shallows, the hill, Liza's hillside, Iris's caravan, the rainy bench), each with its country round it and 12 to 16 angles that see
+94 to 97 % of what stands near. Also three rooms of volume 8 (the Missing Link's counter and booth, the first cabinet).
+Next: volumes 2 to 4 (tools/splat/land_c.py), then the sets the other threads rebuild.
+
+## Exteriors at full scale, batch 1 of the rest (2026-12-24)
+
+Meadowlark Circle, the New Auburn lot, the Pit Stop's back lot, the
+Gallatin water tower, the Glass House, the Whataburger and Avenida Sin
+Nombre now stand in their whole country (tools/splat/land_b.py), 14 to 16
+angles each. The avenue's and the Whataburger's old angles keep their
+places in the list, but the land shows in most of them, so paintings
+made before this are put aside as moved. Next: volumes 8 and 9, the rest
+of volume 5, then volumes 1 to 4.
+
+Batch 2, the same evening: the painting sets of volumes 8 and 9 (26
+places, draft 1; the seven outdoor ones of volume 9 and the end of the pier
+at full scale), and Volume 5's St. Jude, Armory Park, ruins, cottage, chalk wall and
+jetty. A set that comes
+from Blender is now built by the tool itself, the first time and whenever
+its builder has changed. Where a finished background isn't cut yet, its
+concept picture sets the look.
+
+## Exteriors at full scale, draft 1 (2026-12-24)
+
+"think the backgrounds don't have enough reference, it's all just the building and immediate
+environs, needs to be proper scale of the whole exterior. and landscape" / "you can probably
+fudge the exteriors with facade/theme park scale of illusion, but it has to be just right." /
+"I would like to get as close to 360 degree coverage for the immediate exterior location."
+
+- Distances went to 50 m and the painter saw blank sky past 40. A plan now says how far
+  ("reach", 420 m outdoors), and the first image pales with distance, as air does.
+- tools/splat/land.py puts the country round a place: true size up to the fence, then fronts
+  in layers. In: the riverboat and Frasier's warehouse.
+- tools/splat/coverage.py turns the camera round at the plan's "stand" points and picks the
+  angles that leave least open: 16 a place, 94 % and 97 % of what stands within 30 m.
+- The outline check judges what stands within 40 m only, and is easier on railings and leaves.
+Next: the same for every other exterior; the painted sky in the set version; a pale
+riverbank light for the boat's far side.
+
+## Hero Studio ANGLES, draft 2 (2026-12-23, night)
+
+Andy painted the first places. The diner's twelve angles came back as one room
+(4.2 M splats, 26 MB). "the van inside isn't working. breaking down on behind the
+driver and the open door." / "Whataburger breaking down, too."
+
+- The van: the stand-in had a lower roof and smaller windows than the painting, so
+  angle 1's paint lay on the wrong things. Set rebuilt after the painting; a
+  painting whose outlines sit elsewhere in 15 % of the frame now says so (the
+  diner's are at 0-4 %, the van's was at 36 %).
+- The Whataburger: paint seen through its glass was carried onto the open sky, and
+  the stand-in sky's edge read as a white arch, which became a second restaurant.
+  Panes are now known as panes, the sky is carried by direction alone.
+- The sky and the dark behind doors are in the splat, on a shell past everything.
+- A changed set photographs itself again; paintings it no longer fits are kept in
+  painted/older_set, a repainted one in painted/before.
+- Volume 5: 28 more places, 256 angles (plans/v5_*.json).
+- Bodies: BodyPlay sits, straddles a stool, walks. rig_plain.py readies a hero
+  whose face does not move.
+Next: two sightings of one side of a thing differ in light where they meet (the
+van's flank at the Whataburger); close angles of booth six; the warehouse's three
+front windows hang past its corner (build_graustark.py).
+Wishlist (Andy): moving water, lights and their glow, rain, fire and smoke that
+speed up and slow down with the scene; movement blur; psychological effects;
+binaural sound and soundscapes; camera work with rare tilted shots; the other
+volumes' places, most used and most detailed sets first; basic sets for places
+that have none.
+
 ## North star
 
 Every pillar reads as a finished, art-directed work: the VN as a
@@ -27054,6 +27157,108 @@ in ITS studio's register per the aesthetic bible), BBS system
 prompts. The leakage grep (commit/TODO/authored/playable/
 placeholder/scaffold — minus diegetic scaffolding) runs in every
 voice pass.
+
+## SPLAT SCENES + MADE FIGURES — draft 1 (2026-12-23)
+
+Andy asked about World Labs' Martel (backgrounds) and Humanoit (figures),
+then: "could you approximate something?" Draft 1 of each, both our own code:
+- `tools/splat/image_to_splat.py` + `SplatScene.gd` + `gauss_splat.gdshader`:
+  one painted background becomes a small 3D scene (Gaussian splats, or voxels)
+  in the Compatibility renderer, no plugin. Esther's street is the sample
+  (`assets/3d/splats/esther_street.splat.bin`, ~740k splats).
+- `tools/figure/make_figure.py`: a rigged figure with six face morphs from
+  MakeHuman's CC0 body; `Portrait3D` moves the face by mood and blinks
+  (models without morphs are untouched). `stand_in_figure` is nobody in the books.
+See them: `tools/SplatSceneTest.tscn`, `tools/FigureSheet.tscn` (commands in
+the scripts). NOT wired into any chapter. NOT measured on the Deck.
+NEXT (draft 2): Deck frame time first (SplatSceneTest live prints it); a
+Background3D preset kind for splats; whole objects behind the near ones; the
+open mouth's teeth, brows, looser clothes; a figure spec per character;
+`*.splat.bin` in export_presets' include_filter before any build.
+
+### draft 2 (2026-12-24): live faces, the TEST SCENES page, splats that move
+
+- `scenes/menu/TestScenes.gd` + `TestSceneView.gd`: a page of its own, first
+  section in the gallery. 17 rows in one table (`SCENES`): book scenes played by
+  GameEngine in `test_run` (no saves touched), splat places, one walk, splat video.
+  The viewer's bar prints ms a frame.
+- Live faces for Frasier, John and Sam (`tools/figure/wrap_hero.py` + a spec each):
+  a MakeHuman CC0 head wrapped onto the hero model, moods, nine mouth shapes, brow
+  and lid units, eye bones. `FacePlay.gd` acts them; `tools/voice/lipsync.py` reads
+  mouth shapes, beats and pauses off the recordings into `resources/lipsync/`.
+  They show in the test scenes only (`CharLayer.live_faces`); chapters are unchanged.
+- LOOK in splats: `SplatScene.look_at_thing` + a lens (focus, aperture).
+- A room to walk through: `PlaceCapture` photographs a locale GLB, `views_to_splat.py`
+  makes one cloud of it (`diner.walk.bin`, 538k), drawn by `surfel_splat.gdshader`.
+- Splat video: `mesh_to_splat_video.py` (Frasier) and `still_to_film.py` (the sea).
+
+NEXT (draft 3): Deck frame time, scene by scene, off the viewer's bar. Teeth and
+tongue; small lines at Sam's nose wings; lines 121 and 122 of vol6_ch0 and the
+imp's 032 and 070 align weakly. Sam's face sits on the apron model: rebuild on
+`sam_miller.glb`. If the live faces are wanted in the chapters, a setting for them.
+
+### ANGLES, draft 1 (2026-12-23): a place painted from many angles, one true splat
+
+Andy, on the painted cut-out clips: "it still looks like 2D planes cut out and not a 3D
+gaussian splat", "We should be building the tool for this process", "Make it a
+section of the Hero Tool", "We will need consistency and little variation between
+generations", "3D models should just be used for basic staging information".
+- Hero Studio -> ANGLES (`hero_uploader/angles.html`, `splat/angle_studio.py`):
+  show the angles, paint the ticked ones with the OpenAI key, build the splat,
+  drag through it. Asks before it buys; stops when a picture strays.
+- `splat/angle_tool.py`: the painter gets a pale clay blocking with everything
+  already painted carried in from the other angles; what comes back is put back
+  over the stage to the pixel and checked (`painted/v###.json`). Only painted
+  pictures go into the splat.
+- `splat/plans/*.json`: eight places, 80 angles. `splat/stages.py`: blockings for
+  places without a 3D set (the van and Avenida Sin Nombre share one, so the van
+  stands in its street), and the model city the cathedral set lacked.
+- Splat files hold 12 bytes a splat (`surfel_packed.gdshader`).
+Tried here with a stand-in painter only. Next targets: the first real painting;
+gaps behind things (more angles where the splat is open); live 3D John and
+Frasier inside; the Deck's ms a frame at 2 to 3 million splats.
+
+### STAGED SCENES, draft 3 (2026-12-24, evening): calmer people, real hands, hints instead of effects
+
+Andy's notes on draft 2, and what changed: "animation is juddery and characters tremble" (the paint's own noise and restless
+idles; both gone, people stand still and attend to each other) · "cuts between shots feel bad" (eyelines and distances redone,
+dissolves where the light jumps) · portraits doubling the staged people (GameEngine: the stage directs itself) · "windows are
+just paintings" (StageBeyond: a town, a river and rain beyond the glass) · "characters lose mass and twist like paper"
+(soft_joints.py) · the stranger's hood (mend_hood.py) and mouth (graft_mouth.py) · "Subtle character shaders. Hints. Not
+sledgehammers." (SplatStage.FX_MOST) · "Basic continuity errors" (tools/figure/continuity.py reads a filmed scene and names
+every hand, prop and position that jumps at a cut; Frasier's phone now rests in his hand, comes out of his jacket and goes back)
+· "he just disappears" (John watches the stranger go, and the bell). BodyPlay: a hand that changes orders turns the short way and
+never snaps. Coffee steams, the jukebox glows and hums, dust hangs in the lamps (StageLife).
+New tools: **tools/studio.sh** opens the SPLAT STUDIO (flag holes, lights, windows and what stands beyond them, saved in
+tools/splat/fixes/); **characters.html** in the Hero Tool checks a model's bones, hands and joints; paint_set.py lays the
+paintings on the 3D set's own surfaces (*.set.bin), so nothing is missing where no picture looked.
+Next: the stranger down the gangway in the rain (waits for the painted riverfront); a clip of the exit for Andy; chapters 2 and
+on with the figures that are most complete; the wishlist (moving water, precipitation, fire and smoke with a speed, binaural sound).
+
+### STAGED SCENES, draft 2 (2026-12-24): chapters 0 and 1 played inside the splats
+
+Andy: "get ch 0,1 fully staged and directed within the splats"; "John's model is
+looking deformed. His jaw looks broken, too"; "nothing feels very natural";
+"Characters should also have the graphic novel filter as they do in the visual
+novel"; of the effects, "They shouldn't be full strength, but variable".
+- `scripts/vn/StageView.gd` + `SplatStage.gd`: a scene with a file in
+  `resources/stages/` plays in its painted splat, live figures at their real
+  depth, the camera directed line by line. 204 shots. `MM_NO_STAGE=1` turns it off.
+- Whose eyes we see with: Frasier's substrate in moving patches round him, John's
+  focus coming and going, the stranger's red, violet and black.
+- `scripts/vn/BodyPlay.gd` draft 2: the bodies move on recordings of people
+  (`assets/3d/motion/`, credits beside it; `tools/figure/takes.py` makes them),
+  hands and feet placed on top. Eyes rest on what a person looks at.
+- `tools/figure/fix_neck.py`: chins were tied to the neck bone on all three.
+- The portraits' drawn look lies over the people only (`stage_mark`, `stage_people`).
+- Text boxes take the side nobody stands on (`SplatStage.slots`).
+- `tools/StageFilm.tscn`: a scene as a film or as stills, without the game round it.
+- 54 more places have sets and camera plans for ANGLES (volumes 1 to 6).
+
+Next targets: the warehouse from outside (nodes 0 to 5) and closer paintings of
+the bench and booth six; the diner's back wall, black where nothing is painted;
+hands that hold things finger by finger; the Deck's ms a frame with the look pass
+on; volumes 8, 9 and 10's places; then the next chapters, most worked on first.
 
 ## THE DRAFTING PROGRAM (standing · 2026-08-03 · read first)
 

@@ -167,6 +167,8 @@ def record_builder(path):
     MESH_NAMES.clear()
     A.RAW_IMPRECISE.clear()
     SPHERES.clear()
+    if A.skipped_stage(path):
+        return [], None          # a splat stand-in stage (locale_geometry_audit.is_splat_stage); the globals stay empty, for the gates that read them
     # (2026-11-09) the ceiling grids fixtures snap to (safety.on_ceiling_grid)
     # are this builder's alone — one set's grid leaked into the next
     _saf = sys.modules.get("_props.safety")

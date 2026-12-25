@@ -1,0 +1,155 @@
+{
+ "title": "The gallery of portraits and the crystal ball",
+ "order": 101,
+ "glb": "steamship_interior",
+ "far": 30,
+ "art": "assets/backgrounds/vol5_prelude_steamship_gallery.jpg",
+ "test": 4,
+ "more": "The hidden round gallery inside the haunted steamship: a tall drum of dark carved wood with three tiers of old portraits in dull gold frames, iron-railed balconies, candle lamps, a star inlaid in the polished floor, a few steps to a pair of shut doors. In the middle a crystal ball glows blue-white on a black pedestal, and above it hangs one shining sheet of paper. The portraits are dim and shadowy, only half to be made out. The painting shows the same room: take its darkness, its small gold lights and its hand.",
+ "angles": [
+  {
+   "name": "in from the passage",
+   "at": [
+    -5.0,
+    1.65,
+    -24.0,
+    0.068,
+    -0.0,
+    72
+   ]
+  },
+  {
+   "name": "the ball and the paper",
+   "at": [
+    -6.6,
+    1.6,
+    -27.6,
+    0.043,
+    -0.54,
+    58
+   ]
+  },
+  {
+   "name": "round the west side",
+   "at": [
+    -10.2,
+    1.65,
+    -28.2,
+    0.084,
+    -1.093,
+    68
+   ]
+  },
+  {
+   "name": "from the steps, back to the way in",
+   "at": [
+    -5.0,
+    2.2,
+    -35.0,
+    -0.071,
+    -3.142,
+    72
+   ]
+  },
+  {
+   "name": "round the east side",
+   "at": [
+    0.4,
+    1.65,
+    -32.0,
+    0.103,
+    1.997,
+    68
+   ]
+  },
+  {
+   "name": "up the tiers",
+   "at": [
+    -3.0,
+    1.5,
+    -26.0,
+    0.425,
+    0.437,
+    74
+   ]
+  },
+  {
+   "name": "the first tier, close",
+   "at": [
+    -7.0,
+    1.7,
+    -31.0,
+    0.134,
+    1.09,
+    64
+   ]
+  },
+  {
+   "name": "up the other side",
+   "at": [
+    -7.4,
+    1.7,
+    -34.2,
+    0.369,
+    -2.49,
+    74
+   ]
+  },
+  {
+   "name": "from the first balcony",
+   "at": [
+    1.1,
+    5.6,
+    -29.0,
+    -0.481,
+    1.361,
+    70
+   ]
+  },
+  {
+   "name": "the east portraits",
+   "at": [
+    -3.0,
+    1.7,
+    -29.2,
+    0.147,
+    -0.855,
+    64
+   ]
+  }
+ ],
+ "look": [
+  [
+   -5.0,
+   1.65,
+   -24.0,
+   0.068,
+   -0.0,
+   56
+  ],
+  [
+   -4.55,
+   1.65,
+   -24.25,
+   0.071,
+   0.071,
+   56
+  ],
+  [
+   -4.865,
+   1.57,
+   -24.5,
+   0.087,
+   0.022,
+   56
+  ],
+  [
+   -5.45,
+   1.7,
+   -24.2,
+   0.062,
+   -0.07,
+   56
+  ]
+ ]
+}

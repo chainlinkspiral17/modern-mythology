@@ -1,0 +1,156 @@
+{
+ "title": "The case with the machine in it",
+ "order": 169,
+ "glb": "museum_case",
+ "far": 30,
+ "art": "assets/backgrounds/vol4_museum_case.jpg",
+ "test": 4,
+ "more": "A tall dim museum hall of pale stone piers and polished marble, and in the middle of it one great glass case on a black plinth, lit from above. In the case a huge old machine sits on a block with its hands on its knees and looks straight out: worn yellow paint half cleaned away to bare grey metal, dark joints and hoses, two round pale eyes, no ears and no mouth, more than twice the height of a man even sitting. Before the glass a black reading desk with an engraved plate, a rope on brass posts to either side, an empty guard's chair in each wing, small lit cases of lesser machines, long grey banners with a plain gear ring. Warm low light, reflections in the glass and in the floor. No people, no readable lettering. The painting shows the same hall: take its light and its hand, but the machine SITS.",
+ "note": "Draft 1. The text seats the machine (nodes 31 and 33), the painting stands it up: the set follows the text. 'What she sees' stands just outside her glass, on the step of the case.",
+ "angles": [
+  {
+   "name": "before the window",
+   "at": [
+    0.0,
+    1.6,
+    6.6,
+    0.136,
+    -0.0,
+    70
+   ]
+  },
+  {
+   "name": "the boy's place",
+   "at": [
+    0.35,
+    1.25,
+    2.2,
+    0.35,
+    0.08,
+    78
+   ]
+  },
+  {
+   "name": "the inscription",
+   "at": [
+    -1.7,
+    1.6,
+    2.9,
+    0.052,
+    -0.425,
+    72
+   ]
+  },
+  {
+   "name": "the west wing",
+   "at": [
+    -3.6,
+    1.6,
+    4.6,
+    0.061,
+    0.392,
+    72
+   ]
+  },
+  {
+   "name": "the guard's chair",
+   "at": [
+    -6.0,
+    1.6,
+    1.8,
+    0.123,
+    -0.663,
+    74
+   ]
+  },
+  {
+   "name": "across the front, low",
+   "at": [
+    -4.7,
+    0.8,
+    3.2,
+    0.137,
+    -0.901,
+    76
+   ]
+  },
+  {
+   "name": "the east wing",
+   "at": [
+    3.6,
+    1.6,
+    4.8,
+    0.049,
+    -0.507,
+    72
+   ]
+  },
+  {
+   "name": "from the door, the whole hall",
+   "at": [
+    1.4,
+    1.6,
+    10.3,
+    0.103,
+    0.13,
+    70
+   ]
+  },
+  {
+   "name": "the east side of her",
+   "at": [
+    6.2,
+    1.6,
+    0.9,
+    0.134,
+    0.898,
+    74
+   ]
+  },
+  {
+   "name": "what she sees",
+   "at": [
+    0.9,
+    2.9,
+    -0.35,
+    -0.131,
+    3.028,
+    78
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.0,
+   1.6,
+   6.6,
+   0.136,
+   -0.0,
+   56
+  ],
+  [
+   0.45,
+   1.6,
+   6.35,
+   0.14,
+   0.045,
+   56
+  ],
+  [
+   0.135,
+   1.52,
+   6.1,
+   0.151,
+   0.014,
+   56
+  ],
+  [
+   -0.45,
+   1.65,
+   6.4,
+   0.134,
+   -0.045,
+   56
+  ]
+ ]
+}

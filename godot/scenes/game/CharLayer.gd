@@ -43,6 +43,11 @@ func allow_special_2d(char_name: String, path: String) -> void:
 	else:
 		_special_2d[char_key(char_name)] = path
 const PORTRAIT_3D_GLB_ROOT := "res://assets/3d/characters/heroes/"
+## (2026-12-23) the heroes whose faces move and speak ("<hero>_live.glb",
+## tools/figure/wrap_hero.py), where one exists. Off in the books; the
+## gallery's Test Scenes turn it on for their own run.
+static var live_faces := false
+const LIVE_ONLY := {"sam": "sam_miller_live.glb", "dickens": "dickens_dean_live.glb", "dickens_dean": "dickens_dean_live.glb"}   # where the still hero is not on this disk
 
 # Demons get their own GLB root + a SHARED Portrait3D scene with the
 # digital-static shader pushed to strength=1 (via set_demon_mode).
@@ -543,6 +548,17 @@ func char_key(char_name: String) -> String:
 # without needing a PORTRAIT_3D_KEY_TO_GLB entry — just drop the
 # GLB into assets/3d/characters/heroes/ with the canonical name.
 func _resolve_portrait_3d_glb(key: String) -> String:
+	var path := _resolve_still_glb(key)
+	if live_faces and path != "":
+		var live := path.get_basename() + "_live.glb"
+		if ResourceLoader.exists(live) or FileAccess.file_exists(live):
+			return live
+	elif live_faces and LIVE_ONLY.has(key) and ResourceLoader.exists(PORTRAIT_3D_GLB_ROOT + String(LIVE_ONLY[key])):
+		return PORTRAIT_3D_GLB_ROOT + String(LIVE_ONLY[key])
+	return path
+
+
+func _resolve_still_glb(key: String) -> String:
 	# Demons checked FIRST so a key listed in both registries
 	# routes to the demon model (and triggers digital-static mode).
 	if PORTRAIT_3D_DEMON_KEY_TO_GLB.has(key):

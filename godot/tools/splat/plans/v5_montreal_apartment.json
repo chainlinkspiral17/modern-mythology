@@ -1,0 +1,11 @@
+{"title": "John's apartment, Montreal", "order": 37, "preset": "montreal_apartment", "far": 22, "art": "assets/vn/plates/chapter_v5_ch14.jpg", "test": 4, "more": "John Frank's apartment in Montreal on a late morning: a desk buried in drifts of paper and open notebooks with a brass lamp and a mug, film posters and pages from old journals on the walls, crowded bookshelves, a worn plum sofa, a cast-iron radiator, and a tall window to the brick alley with its drainpipe, dust turning in a shaft of warm sunlight.",
+ "angles": [
+  {"name": "the desk and the window", "at": [-0.7, 1.5, -2.0, -0.166, 0.237, 66]},
+  {"name": "the desk, close", "at": [-1.1, 1.5, -2.5, -0.316, 0.857, 62]},
+  {"name": "low by the sofa", "at": [1.0, 0.8, -1.7, -0.015, 0.722, 62]},
+  {"name": "from the corner lamp", "at": [-2.0, 1.6, -0.7, -0.113, -0.745, 62]},
+  {"name": "the kitchenette and the table", "at": [0.4, 1.55, -1.9, -0.173, -0.62, 64]},
+  {"name": "the bookshelf", "at": [-0.4, 1.6, -3.6, -0.154, -2.209, 62]},
+  {"name": "from the window back", "at": [0.2, 1.65, -4.4, -0.196, 2.783, 66]},
+  {"name": "high by the bookshelf", "at": [2.0, 2.4, -0.6, -0.452, 0.888, 66]}],
+ "look": [[-0.7, 1.5, -2.0, -0.166, 0.237, 58], [-0.35, 1.5, -2.27, -0.174, 0.376, 58], [-0.74, 1.43, -2.44, -0.166, 0.26, 58], [-1.13, 1.51, -2.06, -0.178, 0.099, 58]]}

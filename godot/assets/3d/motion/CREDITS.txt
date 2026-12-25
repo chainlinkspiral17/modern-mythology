@@ -1,0 +1,11 @@
+Recorded movement for the 3D characters (takes.json, takes.bin; made by tools/figure/takes.py)
+
+"The data used in this project was obtained from mocap.cs.cmu.edu. The database
+was created with funding from NSF EIA-0196217."
+
+CMU Graphics Lab Motion Capture Database. Its FAQ (mocap.cs.cmu.edu/faqs.php):
+"The motion capture data may be copied, modified, or redistributed without
+permission." The notes that come with Bruce Hahn's BVH conversion (cgspeed.com,
+github.com/meshula/cmu-mocap) quote its front page: "This data is free for use
+in research and commercial projects worldwide", and add no restriction of
+their own.

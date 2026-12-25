@@ -1,0 +1,155 @@
+{
+ "title": "The Long Reading Room",
+ "order": 172,
+ "glb": "long_reading_room",
+ "far": 40,
+ "art": "assets/backgrounds/vol8_long_reading_room.jpg",
+ "test": 4,
+ "more": "The oldest room in a library of games, night: a high narrow chamber, dark carved wood, shelves of printed manuals and strategy guides up both walls to the ribs of the roof, ladders on brass rails, a long bank of card-index drawers with brass pulls along the left, rows of plain benches facing the front, and at the front a lectern built from the control panel of an unknown arcade cabinet, a joystick and worn buttons, an open book under a small brass lamp. A worn green runner down the middle, reading tables with green glass lamps under a tall traceried window full of blue night. A plain gray door by the lectern with a coat drawn on it in chalk. Small pools of warm lamplight in violet dark. No people, no lettering. The painting shows the same room: take its light and its hand.",
+ "angles": [
+  {
+   "name": "from the front, past the catalogue and the lectern",
+   "at": [
+    0.25,
+    1.62,
+    -0.55,
+    0.057,
+    0.012,
+    66
+   ]
+  },
+  {
+   "name": "the lectern",
+   "at": [
+    0.35,
+    1.62,
+    -4.05,
+    -0.209,
+    -2.595,
+    58
+   ]
+  },
+  {
+   "name": "what the lectern looks at",
+   "at": [
+    1.55,
+    1.72,
+    -1.35,
+    -0.111,
+    0.278,
+    68
+   ]
+  },
+  {
+   "name": "from the middle bench to the front",
+   "at": [
+    0.0,
+    1.45,
+    -9.6,
+    0.012,
+    -3.101,
+    62
+   ]
+  },
+  {
+   "name": "the card catalogue",
+   "at": [
+    -0.75,
+    1.5,
+    -5.9,
+    -0.081,
+    2.447,
+    64
+   ]
+  },
+  {
+   "name": "up the shelves and the ladder",
+   "at": [
+    1.6,
+    1.55,
+    -7.4,
+    0.341,
+    0.92,
+    68
+   ]
+  },
+  {
+   "name": "the window and the reading tables",
+   "at": [
+    -0.45,
+    1.62,
+    -13.2,
+    0.106,
+    -0.109,
+    66
+   ]
+  },
+  {
+   "name": "in from the door",
+   "at": [
+    -2.35,
+    1.65,
+    -20.2,
+    -0.004,
+    -2.901,
+    68
+   ]
+  },
+  {
+   "name": "the gray door with the chalk coat",
+   "at": [
+    -0.6,
+    1.6,
+    -2.75,
+    -0.078,
+    -1.914,
+    58
+   ]
+  },
+  {
+   "name": "up into the roof",
+   "at": [
+    0.6,
+    1.55,
+    -17.4,
+    0.368,
+    3.025,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.25,
+   1.62,
+   -0.55,
+   0.057,
+   0.012,
+   56
+  ],
+  [
+   0.698,
+   1.62,
+   -0.755,
+   0.058,
+   0.066,
+   56
+  ],
+  [
+   0.345,
+   1.54,
+   -1.001,
+   0.07,
+   0.024,
+   56
+  ],
+  [
+   -0.171,
+   1.67,
+   -0.645,
+   0.051,
+   -0.038,
+   56
+  ]
+ ]
+}

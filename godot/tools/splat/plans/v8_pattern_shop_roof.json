@@ -1,0 +1,18 @@
+{"title": "The roof of the pattern shop", "order": 178, "glb": "pattern_shop_roof", "far": 400, "art": "assets/backgrounds/vol8_pattern_shop_roof.jpg", "test": 1, "more": "The flat tar roof of a long low brick building in a foundry town at first light: worn tar sheets with a few puddles, rows and rows of small chalk numbers across it, fresh near the stair and faded to nothing at the far edge, one upturned zinc bucket to sit on and a stub of chalk, a low brick parapet, an iron stair coming up the outside wall, a brick head-house with a shut door and a small lamp, vents, a skylight. Across the yard stand dead cranes, the long slate roof of the casting house and seven tall brick stacks in a row against the sky, the seventh the tallest, by the river's bend. Below on the other side a cobbled street with a pump, narrow houses climbing a slope with yellow lamps, a water tower with a clock, a church on its hill, a rail yard with standing trucks. Low sun at the horizon, coral and violet cloud, everything wet. The stacks are bare: no birds. No people, no lettering beyond the chalk numbers. The painting shows the same roof: take its sky, its light and its hand. Paint the whole foundry town as far as the first image shows it: north across the yard the casting house, the dead cranes and the seven stacks, and behind them the river's bend; south below the parapet the cobbled street and the narrow houses climbing their slope to the church; east the rail yard with its standing trucks; west the water tower with the clock; low hills all round. The farther off, the paler, softer and simpler.", "reach": 420, "stand": [[-7.6, 1.68, 3.3], [-3.4, 1.72, -3.3], [1.9, 1.55, 1.7], [6.2, 1.65, 2.3], [9.6, 1.62, -0.1]], "named": 9,
+ "angles": [
+  {"name": "the roof, the works and the town", "at": [-12.6, 6, 7.6, -0.1, -0.52, 68]},
+  {"name": "the roof, the stacks and the bend", "at": [-7.6, 1.68, 3.3, 0.016, -0.546, 66]},
+  {"name": "the rows of chalk", "at": [1.9, 1.55, 1.7, -0.243, 1.266, 64]},
+  {"name": "the top of the iron stair, the first number", "at": [-7.3, 1.62, 0.9, -0.276, 2.548, 62]},
+  {"name": "down into the yard", "at": [-3.4, 1.72, -3.35, -0.312, 0.151, 66]},
+  {"name": "over the edge to the street and the pump", "at": [-3.6, 1.78, 4.05, -0.631, 2.777, 70]},
+  {"name": "the town and its slope, the church on the hill", "at": [4.6, 1.68, 0.6, 0.034, 1.29, 62]},
+  {"name": "the rail yard and the bend", "at": [6.2, 1.65, 2.3, -0.062, -0.933, 62]},
+  {"name": "back along the roof to the head-house", "at": [-5.4, 1.62, 3.3, -0.048, 0.943, 64]},
+  {"name": "along the street to the water tank", "at": [-7.6, 1.68, 3.3, -0.05, -2.356, 68.0]},
+  {"name": "the yard edge and the bend", "at": [-3.4, 1.72, -3.3, -0.05, -1.571, 68.0]},
+  {"name": "the vent and the tank", "at": [9.6, 1.62, -0.1, -0.05, -3.142, 68.0]},
+  {"name": "the skylight, close", "at": [9.6, 1.62, -0.1, -0.55, 0.785, 68.0]},
+  {"name": "over the parapet to the row houses", "at": [6.2, 1.65, 2.3, -0.05, 2.356, 68.0]},
+  {"name": "the rail yard past the parapet", "at": [9.6, 1.62, -0.1, -0.05, -1.571, 68.0]}],
+ "look": [[-7.6, 1.68, 3.3, 0.016, -0.546, 56], [-7.112, 1.68, 3.363, 0.016, -0.532, 56], [-7.281, 1.6, 2.967, 0.019, -0.543, 56], [-7.907, 1.73, 2.996, 0.015, -0.56, 56]]}

@@ -1,0 +1,11 @@
+{"title": "Elicia's bungalow, packing boxes", "order": 22, "preset": "bungalow_interior", "far": 22, "art": "assets/vn/plates/chapter_v5_ch02.jpg", "test": 4, "more": "Elicia's rented bungalow in Graustark at sunset, half packed: cardboard boxes gaping along the warped hardwood floor, stacked books, an armchair and floor lamps, crumbling plaster walls with pinned pictures, and through a doorway the small studio with her camera, microphone and editing desk. Orange evening light at the windows, warm lamp light and deep brown shadow inside.",
+ "angles": [
+  {"name": "across the boxes", "at": [1.2, 1.6, -0.35, -0.172, 1.024, 66]},
+  {"name": "low, over the boxes to the armchair", "at": [1.12, 0.95, -1.5, -0.068, 1.724, 64]},
+  {"name": "the window and the armchair", "at": [0.7, 1.5, -1.8, -0.161, 2.195, 64]},
+  {"name": "high, over the living room", "at": [1.1, 2.35, -0.6, -0.644, 1.06, 68]},
+  {"name": "along the boxes to the bookshelf", "at": [-0.9, 1.6, -0.35, -0.347, -0.553, 66]},
+  {"name": "to the studio doorway", "at": [0.6, 1.65, -1.7, -0.189, -1.615, 62]},
+  {"name": "the editing desk", "at": [1.95, 1.6, -2.3, -0.318, -2.136, 64]},
+  {"name": "from the studio back", "at": [4.4, 1.7, -2.5, -0.237, 2.075, 66]}],
+ "look": [[1.2, 1.6, -0.35, -0.172, 1.024, 58], [1.22, 1.6, -0.47, -0.174, 1.057, 58], [0.82, 1.51, -0.66, -0.172, 1.047, 58], [0.81, 1.61, -0.06, -0.182, 0.886, 58]]}

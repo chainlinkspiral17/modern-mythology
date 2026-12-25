@@ -1,0 +1,155 @@
+{
+ "title": "The casting house, the pit",
+ "order": 176,
+ "glb": "casting_house",
+ "far": 60,
+ "art": "assets/backgrounds/vol8_casting_house_pit.jpg",
+ "test": 4,
+ "more": "The molding pit at the south end of a dead iron foundry at night: a long rectangle sunk three metres into a floor of iron plates, walls of old brick, an iron ladder at each corner, a pipe rail round three sides, a clay runner coming to its open lip under a great hanging ladle, small marks scratched in rows on one wall with a nail, a few wooden molds on its floor. Past it the south wall, old black brick going up into the dark, with one narrow black crack from the floor to the height of a child's head, and the great doors standing open on the yard, dead cranes, slag, a dark river and a church with lit windows on its hill. A crooked pool of brass lamplight at the rim, deep violet dark elsewhere, no fire. The pit is empty. No people, no lettering. The painting shows the same pit: take its light and its hand, without the burning hearth, the windows and the notice.",
+ "angles": [
+  {
+   "name": "over the pit from its open side",
+   "at": [
+    0.6,
+    1.85,
+    -18.5,
+    -0.044,
+    -3.126,
+    64
+   ]
+  },
+  {
+   "name": "the rim and the ladder at the northwest corner",
+   "at": [
+    -4.65,
+    1.65,
+    -19.3,
+    -0.435,
+    -2.7,
+    64
+   ]
+  },
+  {
+   "name": "down in it, the scratched marks",
+   "at": [
+    0.35,
+    -1.45,
+    -10.6,
+    -0.042,
+    0.896,
+    66
+   ]
+  },
+  {
+   "name": "up from the bottom to the ladle",
+   "at": [
+    -0.9,
+    -1.45,
+    -7.2,
+    0.291,
+    -0.097,
+    74
+   ]
+  },
+  {
+   "name": "the crack in the south wall",
+   "at": [
+    -4.75,
+    1.4,
+    -4.1,
+    -0.147,
+    2.77,
+    56
+   ]
+  },
+  {
+   "name": "the ladle, the runner and the pit",
+   "at": [
+    -1.75,
+    1.85,
+    -22.0,
+    -0.145,
+    -2.987,
+    64
+   ]
+  },
+  {
+   "name": "from the great doors back up the shed",
+   "at": [
+    2.75,
+    1.65,
+    -1.3,
+    -0.081,
+    0.198,
+    70
+   ]
+  },
+  {
+   "name": "along the west rim",
+   "at": [
+    -4.7,
+    1.65,
+    -2.0,
+    -0.187,
+    -0.147,
+    66
+   ]
+  },
+  {
+   "name": "over the east rail, straight down",
+   "at": [
+    4.55,
+    1.85,
+    -13.2,
+    -0.647,
+    2.181,
+    70
+   ]
+  },
+  {
+   "name": "the south wall from the pit floor",
+   "at": [
+    1.3,
+    -1.4,
+    -15.2,
+    0.17,
+    2.954,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.6,
+   1.85,
+   -18.5,
+   -0.044,
+   -3.126,
+   56
+  ],
+  [
+   0.153,
+   1.85,
+   -18.293,
+   -0.044,
+   -3.103,
+   56
+  ],
+  [
+   0.507,
+   1.77,
+   -18.049,
+   -0.04,
+   -3.121,
+   56
+  ],
+  [
+   1.021,
+   1.9,
+   -18.406,
+   -0.046,
+   3.135,
+   56
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+{"title": "Cafe Olimpico, Montreal", "order": 42, "preset": "cafe_olimpico", "far": 30, "art": "assets/vn/plates/chapter_v5_ch19.jpg", "test": 4, "more": "Cafe Olimpico in Montreal on a bright late morning in May: a small round table in the back corner under a window with a hard shaft of sun and floating dust, dark marble tables, bentwood chairs, a big old chrome espresso machine on a worn wooden bar, pastries, framed old photographs and pennants on ochre walls, a red booth, and tall front windows to the street.",
+ "angles": [
+  {"name": "the back corner table under the window", "at": [-0.7, 1.55, -2.0, -0.155, 0.859, 62]},
+  {"name": "the wall of pictures", "at": [0.3, 1.6, -1.4, -0.118, 1.476, 62]},
+  {"name": "low, to the table at the front", "at": [-0.4, 0.95, -2.0, -0.015, 2.142, 62]},
+  {"name": "from the bar to the street", "at": [0.9, 1.65, -4.3, -0.133, 2.65, 64]},
+  {"name": "to the front window", "at": [-1.2, 1.6, -3.9, -0.122, -2.316, 62]},
+  {"name": "from the street door", "at": [-0.7, 1.65, -0.7, -0.129, -0.376, 62]},
+  {"name": "the espresso machine", "at": [1.9, 1.6, -3.3, -0.106, 0.975, 62]},
+  {"name": "the booth", "at": [0.1, 1.6, -2.2, -0.248, -1.268, 62]},
+  {"name": "high by the front window", "at": [3.3, 2.6, -0.7, -0.342, 0.978, 64]}],
+ "look": [[-0.7, 1.55, -2.0, -0.155, 0.859, 54], [-0.57, 1.55, -2.45, -0.163, 0.998, 54], [-1.01, 1.48, -2.35, -0.155, 0.882, 54], [-1.1, 1.56, -1.79, -0.166, 0.721, 54]]}

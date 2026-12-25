@@ -1,0 +1,155 @@
+{
+ "title": "The church on Cinder Hill, the nave",
+ "order": 177,
+ "glb": "church_nave",
+ "far": 50,
+ "art": "assets/backgrounds/vol8_church_nave.jpg",
+ "test": 4,
+ "more": "The nave of a small stone church built by hand on a hill above a foundry town, night: dark open roof trusses, oak pews either side of a flagged aisle, brass oil lamps on chains, narrow leaded windows of plain blue night glass. Along the walls seven arched niches, in each a pale stone girl in a fine robe, barefoot, hands folded, her face left as a smooth oval with only a soft rise for a nose and two shallow dishes for eyes; the first one by the doors has her face struck away in a rough hollow. A small lamp burns under each. At the front two steps, a plain stone altar with a white cloth and four candles, and behind it a plain plastered wall. At the back great oak doors under an empty wooden loft with a ladder. Warm lamplight low, violet dark up in the beams. No people, no lettering, no cross. The painting shows the same nave: take its light and its hand, but the wall behind the altar is bare plaster and the figures are these girls.",
+ "angles": [
+  {
+   "name": "up the nave from the doors",
+   "at": [
+    0.1,
+    1.62,
+    -1.9,
+    0.043,
+    0.006,
+    66
+   ]
+  },
+  {
+   "name": "the first niche, the gouged girl",
+   "at": [
+    -1.75,
+    1.6,
+    -3.0,
+    0.2,
+    1.205,
+    58
+   ]
+  },
+  {
+   "name": "the girls along the west wall",
+   "at": [
+    2.05,
+    1.62,
+    -6.35,
+    0.07,
+    0.857,
+    62
+   ]
+  },
+  {
+   "name": "from the front pew to the altar and the bare wall",
+   "at": [
+    -0.35,
+    1.35,
+    -13.4,
+    0.103,
+    -0.103,
+    64
+   ]
+  },
+  {
+   "name": "from the altar step back to the doors and the loft",
+   "at": [
+    0.45,
+    1.98,
+    -17.6,
+    0.049,
+    3.106,
+    64
+   ]
+  },
+  {
+   "name": "the east wall, three girls",
+   "at": [
+    -2.35,
+    1.72,
+    -15.9,
+    0.049,
+    -2.331,
+    62
+   ]
+  },
+  {
+   "name": "the last pew and the ladder to the loft",
+   "at": [
+    -1.9,
+    1.55,
+    -3.35,
+    0.114,
+    -1.829,
+    68
+   ]
+  },
+  {
+   "name": "the great oak doors",
+   "at": [
+    -0.45,
+    1.6,
+    -7.1,
+    0.021,
+    -3.064,
+    58
+   ]
+  },
+  {
+   "name": "up into the beams",
+   "at": [
+    0.0,
+    1.5,
+    -8.6,
+    0.617,
+    -0.051,
+    72
+   ]
+  },
+  {
+   "name": "down from the loft",
+   "at": [
+    -0.6,
+    5.72,
+    -2.1,
+    -0.345,
+    -0.06,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   0.1,
+   1.62,
+   -1.9,
+   0.043,
+   0.006,
+   56
+  ],
+  [
+   0.549,
+   1.62,
+   -2.103,
+   0.043,
+   0.032,
+   56
+  ],
+  [
+   0.197,
+   1.54,
+   -2.351,
+   0.049,
+   0.012,
+   56
+  ],
+  [
+   -0.321,
+   1.67,
+   -1.998,
+   0.04,
+   -0.019,
+   56
+  ]
+ ]
+}

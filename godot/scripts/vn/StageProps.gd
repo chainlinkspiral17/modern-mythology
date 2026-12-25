@@ -1,0 +1,209 @@
+extends RefCounted
+## StageProps — the small things people hold in a staged scene, made here
+## rather than modelled (draft 1, 2026-12-24): Frasier's phone with the city
+## that is a circuit, John's notebook, the folded napkin, the paperback, a
+## cup, the rag. SplatStage.gd puts them in a hand or on the counter.
+## Draft 2 targets: covers painted from the concept art, steam off the cup.
+
+const CITY := preload("res://assets/shaders/model_city.gdshader")
+
+
+## two thin threads of steam that rise, lean and come apart. `pace` is how fast: a scene that holds its breath can slow it
+const STEAM := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform vec3 tone : source_color = vec3(0.95, 0.84, 0.70);
+uniform float much = 1.4;
+uniform float pace = 1.0;
+varying vec2 q;
+float thread(vec2 p, float seed, float t) {
+	float up = p.y;
+	float x = p.x - (sin(up * 5.0 - t * 1.1 + seed) * 0.13 + sin(up * 11.0 - t * 1.9 + seed * 2.3) * 0.05) * up - 0.16 * up * sin(t * 0.23 + seed);
+	float wide = mix(0.035, 0.17, up);
+	float body = exp(-x * x / (wide * wide));
+	float torn = 0.55 + 0.45 * sin(up * 7.0 - t * 1.6 + seed * 3.1 + x * 6.0);
+	return body * torn * smoothstep(0.0, 0.14, up) * pow(1.0 - up, 1.6);
+}
+void vertex() {
+	q = vec2(VERTEX.x * 2.0 / 0.13, UV.y);
+	vec3 at = (MODEL_MATRIX * vec4(0.0, 0.0, 0.0, 1.0)).xyz;       // it stands up and faces us, whichever way the cup is turned
+	vec3 side = normalize(cross(vec3(0.0, 1.0, 0.0), INV_VIEW_MATRIX[3].xyz - at));
+	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(at + side * VERTEX.x + vec3(0.0, VERTEX.y, 0.0), 1.0);
+}
+void fragment() {
+	float t = TIME * pace;
+	vec2 p = vec2(q.x * 0.5, 1.0 - UV.y);
+	ALBEDO = tone * much * (thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x));
+}
+"""
+
+
+static func _steam(to: Node3D, at: Vector3, size: Vector2) -> void:
+	var mi := MeshInstance3D.new()
+	var quad := QuadMesh.new()
+	quad.size = size
+	mi.mesh = quad
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = STEAM
+	m.render_priority = 4
+	mi.material_override = m
+	mi.position = at
+	mi.extra_cull_margin = 0.3
+	to.add_child(mi)
+
+
+static func make(id: String) -> Node3D:
+	var n := Node3D.new()
+	match id:
+		"phone":                          # chipped, wires out, a screen that lights the face over it
+			_box(n, Vector3(0.082, 0.165, 0.016), Vector3.ZERO, Color(0.09, 0.08, 0.075))
+			_box(n, Vector3(0.022, 0.05, 0.010), Vector3(0.045, 0.045, -0.006), Color(0.10, 0.22, 0.11))
+			for i in 3:
+				_box(n, Vector3(0.003, 0.055 + 0.012 * i, 0.003), Vector3(-0.044 + 0.004 * i, 0.075, -0.006 - 0.003 * i), [Color(0.6, 0.12, 0.08), Color(0.75, 0.55, 0.1), Color(0.1, 0.25, 0.5)][i], Vector3(0, 0, 0.3 - 0.25 * i))
+			var face := MeshInstance3D.new()
+			var q := QuadMesh.new()
+			q.size = Vector2(0.070, 0.142)
+			face.mesh = q
+			face.position.z = 0.0086
+			var m := ShaderMaterial.new()
+			m.shader = CITY
+			m.render_priority = 4
+			face.material_override = m
+			n.add_child(face)
+			var glow := OmniLight3D.new()
+			glow.light_color = Color(0.62, 0.78, 1.0)
+			glow.light_energy = 0.20
+			glow.omni_range = 0.8
+			glow.position.z = 0.14
+			n.add_child(glow)
+		"notebook":                       # open, John's hand all over it
+			for side in [-1.0, 1.0]:
+				_box(n, Vector3(0.150, 0.004, 0.215), Vector3(side * 0.077, 0.002, 0), Color(0.16, 0.10, 0.07))
+				_box(n, Vector3(0.142, 0.008, 0.205), Vector3(side * 0.073, 0.008, 0), Color(0.80, 0.70, 0.52))
+				for i in 9:
+					var long := 0.055 + 0.05 * absf(sin(i * 2.3 + side))
+					_box(n, Vector3(long, 0.0006, 0.0022), Vector3(side * 0.073 - 0.052 + long * 0.5, 0.0125, -0.082 + i * 0.019), Color(0.13, 0.11, 0.16))
+		"closed_notebook":
+			_box(n, Vector3(0.150, 0.022, 0.215), Vector3.ZERO, Color(0.16, 0.10, 0.07))
+			_box(n, Vector3(0.144, 0.016, 0.209), Vector3(0.004, 0, 0.001), Color(0.80, 0.70, 0.52))
+		"paperback":
+			_box(n, Vector3(0.105, 0.17, 0.004), Vector3(-0.047, 0, 0.012), Color(0.36, 0.12, 0.08), Vector3(0, 0.45, 0))
+			_box(n, Vector3(0.105, 0.17, 0.004), Vector3(0.047, 0, 0.012), Color(0.36, 0.12, 0.08), Vector3(0, -0.45, 0))
+			_box(n, Vector3(0.100, 0.163, 0.008), Vector3(-0.046, 0, 0.018), Color(0.74, 0.65, 0.48), Vector3(0, 0.45, 0))
+			_box(n, Vector3(0.100, 0.163, 0.008), Vector3(0.046, 0, 0.018), Color(0.74, 0.65, 0.48), Vector3(0, -0.45, 0))
+		"flower":                         # not quite anything; generously, a flower
+			for i in 7:
+				var a := i * TAU / 7.0
+				_box(n, Vector3(0.030, 0.0016, 0.042), Vector3(sin(a) * 0.024, 0.010 + 0.004 * (i % 3), cos(a) * 0.024), Color(0.90, 0.86, 0.78), Vector3(-0.55 - 0.2 * (i % 2), a, 0.15 * sin(i * 2.0)))
+			_box(n, Vector3(0.020, 0.012, 0.020), Vector3(0, 0.010, 0), Color(0.84, 0.79, 0.70), Vector3(0.3, 0.6, 0))
+		"napkin":
+			_box(n, Vector3(0.125, 0.004, 0.125), Vector3.ZERO, Color(0.88, 0.84, 0.76), Vector3(0, 0.2, 0))
+			_box(n, Vector3(0.115, 0.003, 0.066), Vector3(0.004, 0.006, 0.020), Color(0.92, 0.88, 0.80), Vector3(0.12, 0.23, 0))
+		"cup":
+			_round(n, 0.075, 0.078, 0.008, Vector3(0, 0.004, 0), Color(0.80, 0.75, 0.66))
+			_round(n, 0.032, 0.042, 0.082, Vector3(0, 0.048, 0), Color(0.86, 0.81, 0.72))
+			_round(n, 0.0375, 0.0375, 0.002, Vector3(0, 0.0895, 0), Color(0.09, 0.045, 0.025))
+			_ring(n, 0.013, 0.021, Vector3(0.050, 0.051, 0), Color(0.86, 0.81, 0.72))
+			_steam(n, Vector3(0, 0.205, 0), Vector2(0.13, 0.24))
+		"rag":
+			_box(n, Vector3(0.17, 0.010, 0.13), Vector3.ZERO, Color(0.70, 0.66, 0.58), Vector3(0, 0.3, 0.02))
+			_box(n, Vector3(0.12, 0.014, 0.10), Vector3(0.02, 0.006, 0.01), Color(0.74, 0.70, 0.62), Vector3(0.05, -0.4, 0))
+		"riverboat":                      # D'Ambrosio's, small enough for a palm
+			_box(n, Vector3(0.150, 0.014, 0.046), Vector3(0, 0.007, 0), Color(0.13, 0.045, 0.035))
+			for k in 3:
+				_box(n, Vector3(0.138 - 0.020 * k, 0.003, 0.046 - 0.003 * k), Vector3(-0.004 * k, 0.016 + 0.017 * k, 0), Color(0.42, 0.38, 0.31))
+				_box(n, Vector3(0.112 - 0.022 * k, 0.014, 0.030 - 0.003 * k), Vector3(-0.004 * k, 0.0245 + 0.017 * k, 0), Color(0.34, 0.31, 0.25))
+				for i in 6 - k:
+					for side in [-1.0, 1.0]:
+						_glow(n, Vector3(0.006, 0.006, 0.001), Vector3(-0.044 + 0.017 * i, 0.0245 + 0.017 * k, side * (0.0154 - 0.0015 * k)), Color(0.85, 0.46, 0.14))
+			_box(n, Vector3(0.018, 0.013, 0.016), Vector3(0.012, 0.073, 0), Color(0.40, 0.36, 0.29))
+			for side in [-1.0, 1.0]:
+				_round(n, 0.0028, 0.0034, 0.052, Vector3(0.036, 0.074, side * 0.009), Color(0.07, 0.06, 0.06))
+			for i in 8:
+				_box(n, Vector3(0.002, 0.034, 0.030), Vector3(-0.082, 0.020, 0), Color(0.22, 0.06, 0.045), Vector3(0, 0, i * PI / 8.0))
+		"iron":                           # a soldering iron, lit
+			_round(n, 0.011, 0.009, 0.115, Vector3.ZERO, Color(0.10, 0.20, 0.24))
+			_round(n, 0.0030, 0.0035, 0.070, Vector3(0, -0.090, 0), Color(0.42, 0.40, 0.38))
+			_glow(n, Vector3(0.003, 0.018, 0.003), Vector3(0, -0.130, 0), Color(1.0, 0.42, 0.10))
+			var hot := OmniLight3D.new()
+			hot.light_color = Color(1.0, 0.55, 0.22)
+			hot.light_energy = 0.7
+			hot.omni_range = 0.7
+			hot.position = Vector3(0, -0.13, 0)
+			n.add_child(hot)
+		"board":
+			_box(n, Vector3(0.16, 0.004, 0.11), Vector3.ZERO, Color(0.06, 0.20, 0.11))
+			for i in 9:
+				_box(n, Vector3(0.012 + 0.010 * (i % 3), 0.008, 0.012), Vector3(-0.06 + 0.045 * (i % 4), 0.006, -0.035 + 0.034 * (i / 4)), Color(0.05, 0.05, 0.06))
+		"plan":                           # the drafting sheet on the bench, one corner up
+			var st := SurfaceTool.new()
+			st.begin(Mesh.PRIMITIVE_TRIANGLES)
+			for i in 24 * 16:
+				for c: Vector2 in [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 0), Vector2(1, 1), Vector2(0, 1)]:
+					var uv := (Vector2(i % 24, i / 24) + c) / Vector2(24, 16)
+					var up := 0.10 * pow(maxf(0.0, uv.x + 1.0 - uv.y - 1.45), 2.0) + 0.0025 * sin(uv.x * 9.0 + uv.y * 4.0) + 0.0025
+					st.set_uv(uv)
+					st.set_smooth_group(0)
+					st.add_vertex(Vector3((uv.x - 0.5) * 0.93, up, (uv.y - 0.5) * 0.62))
+			st.generate_normals()
+			_piece(n, st.commit(), Vector3.ZERO, Color(0.80, 0.70, 0.50), Vector3.ZERO)
+			var sheet := (n.get_child(0) as MeshInstance3D).material_override as StandardMaterial3D
+			sheet.albedo_texture = load("res://assets/3d/props/bench_plan.jpg")
+			sheet.cull_mode = BaseMaterial3D.CULL_DISABLED
+		"pen":
+			_round(n, 0.004, 0.003, 0.135, Vector3.ZERO, Color(0.07, 0.07, 0.10))
+		"bills":
+			_box(n, Vector3(0.155, 0.002, 0.066), Vector3.ZERO, Color(0.36, 0.42, 0.30), Vector3(0, 0.3, 0))
+			_box(n, Vector3(0.155, 0.002, 0.066), Vector3(0.02, 0.002, 0.012), Color(0.40, 0.46, 0.33), Vector3(0, 0.05, 0))
+	return n
+
+
+static func _box(to: Node3D, size: Vector3, at: Vector3, color: Color, turned := Vector3.ZERO) -> void:
+	var b := BoxMesh.new()
+	b.size = size
+	_piece(to, b, at, color, turned)
+
+
+## a thing that gives its own light
+static func _glow(to: Node3D, size: Vector3, at: Vector3, color: Color) -> void:
+	_box(to, size, at, color)
+	var m := (to.get_child(to.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D
+	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+
+
+static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3, color: Color) -> void:
+	var c := CylinderMesh.new()
+	c.bottom_radius = low
+	c.top_radius = high
+	c.height = tall
+	c.radial_segments = 28
+	c.rings = 1
+	_piece(to, c, at, color, Vector3.ZERO)
+
+
+## the ear of a cup
+static func _ring(to: Node3D, inner: float, outer: float, at: Vector3, color: Color) -> void:
+	var t := TorusMesh.new()
+	t.inner_radius = inner
+	t.outer_radius = outer
+	t.rings = 20
+	t.ring_segments = 8
+	_piece(to, t, at, color, Vector3(PI * 0.5, 0, 0))
+
+
+static func _piece(to: Node3D, mesh: Mesh, at: Vector3, color: Color, turned: Vector3) -> void:
+	var mi := MeshInstance3D.new()
+	mi.mesh = mesh
+	var m := StandardMaterial3D.new()
+	m.albedo_color = color
+	m.roughness = 0.9
+	m.metallic_specular = 0.2
+	m.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT_WRAP
+	m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA          # drawn after the brush, with the people
+	m.depth_draw_mode = BaseMaterial3D.DEPTH_DRAW_ALWAYS
+	m.render_priority = 3
+	mi.material_override = m
+	mi.position = at
+	mi.rotation = turned
+	to.add_child(mi)

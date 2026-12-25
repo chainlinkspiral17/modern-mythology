@@ -1,0 +1,11 @@
+{"title": "Antonio's office, New Orleans", "order": 28, "preset": "new_orleans_office", "far": 30, "art": "assets/vn/plates/chapter_v5_ch07.jpg", "test": 4, "more": "Antonio's small, hot office over the warehouse he is rebuilding in New Orleans, late on an August afternoon: a heavy desk with rolled architectural plans, a bourbon bottle, a telephone and a brass lamp, plaster worn down to brick, pinned permits, a hard hat on the file cabinet, a tired window air conditioner, and a leaded window to a sunlit street with old trees and iron fences.",
+ "angles": [
+  {"name": "across the desk to the window", "at": [1.45, 1.62, -2.75, -0.213, 2.464, 70]},
+  {"name": "the leaded window and the files", "at": [-1.4, 1.65, -1.35, -0.186, -1.958, 68]},
+  {"name": "to the back door", "at": [-1.45, 1.65, -2.0, -0.158, -1.796, 68]},
+  {"name": "from the front door", "at": [-1.45, 1.6, -0.65, -0.21, -0.832, 70]},
+  {"name": "high in the corner", "at": [-1.45, 2.45, -0.35, -0.591, -0.785, 70]},
+  {"name": "the wall of permits", "at": [1.15, 1.6, -1.2, -0.16, 1.172, 68]},
+  {"name": "low at the desk", "at": [1.35, 0.95, -1.35, -0.059, 1.187, 66]},
+  {"name": "down on the plans", "at": [0.75, 2.0, -0.95, -0.709, 0.54, 64]}],
+ "look": [[1.45, 1.62, -2.75, -0.213, 2.464, 62], [1.34, 1.62, -2.78, -0.215, 2.498, 62], [1.13, 1.52, -2.45, -0.213, 2.487, 62], [1.61, 1.62, -2.46, -0.222, 2.361, 62]]}

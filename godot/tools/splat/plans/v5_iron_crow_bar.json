@@ -1,0 +1,13 @@
+{"title": "The Iron Crow, New Orleans", "order": 29, "preset": "new_orleans_bar", "far": 22, "art": "assets/vn/plates/chapter_v5_ch08.jpg", "test": 4, "more": "The Iron Crow, a dim New Orleans bar at night: a corner booth of cracked dark red leather with a sticky polished table, candles and beer bottles, red and gold neon on the walls, a football game on the television over the long back bar full of bottles, a pool table, old machines, and rain and street light at the windows.",
+ "angles": [
+  {"name": "over Douglas's table to the bar", "at": [-5.35, 1.5, -0.55, -0.042, -0.574, 64]},
+  {"name": "back along the bar", "at": [-5.3, 1.65, -5.6, -0.063, -1.285, 62]},
+  {"name": "low by the pool table", "at": [1.0, 0.95, -1.4, -0.011, 0.846, 62]},
+  {"name": "from the street door", "at": [3.6, 1.65, -0.9, -0.071, 0.943, 64]},
+  {"name": "the corner booth", "at": [-3.2, 1.55, -3.0, -0.191, 2.297, 62]},
+  {"name": "along the bar", "at": [4.2, 1.65, -5.2, -0.053, 1.3, 62]},
+  {"name": "over the pool table to the street", "at": [-4.3, 1.65, -5.0, -0.086, -2.029, 64]},
+  {"name": "the chalk table", "at": [3.4, 1.6, -3.7, -0.238, -2.498, 64]},
+  {"name": "the machines on the far wall", "at": [1.4, 1.6, -4.6, -0.073, 1.758, 62]},
+  {"name": "high over the room", "at": [5.7, 3.3, -4.9, -0.36, 1.819, 64]}],
+ "look": [[-5.35, 1.5, -0.55, -0.042, -0.574, 56], [-4.81, 1.51, -0.47, -0.044, -0.5, 56], [-4.7, 1.46, -1.31, -0.042, -0.551, 56], [-5.77, 1.52, -1.14, -0.046, -0.675, 56]]}

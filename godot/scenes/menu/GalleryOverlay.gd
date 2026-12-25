@@ -128,6 +128,11 @@ func _rebuild() -> void:
 	content.add_theme_constant_override("separation", 14)
 	scroll.add_child(content)
 
+	# TEST SCENES (2026-12-23): the page of rendering experiments, first in
+	# the list while they are being judged.
+	content.add_child(_section_label("TEST SCENES"))
+	content.add_child(_make_test_scenes_tile())
+
 	# Gallery games section — surfaces inset playable games whose
 	# unlock flags have fired. COMMUNITY PLANNED appears once the
 	# reader finishes Summer's Start (Planned Community part 1).
@@ -518,6 +523,38 @@ func _make_tarot_gauntlet_tile() -> Control:
 	_apply_font(count, SkinDB.F_CINZEL, 8, Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.42))
 	vbox.add_child(count)
 	tile.pressed.connect(_open_gauntlet_chapter_picker)
+	return tile
+
+
+const TEST_SCENES := preload("res://scenes/menu/TestScenes.gd")
+
+func _make_test_scenes_tile() -> Control:
+	var tile := Button.new()
+	tile.custom_minimum_size = Vector2(THUMB_W * 2, THUMB_H)
+	tile.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	tile.clip_contents = true
+	for state: String in ["normal", "hover", "focus", "pressed"]:
+		var st := StyleBoxFlat.new()
+		st.bg_color = Color(0.05, 0.07, 0.08) if state == "normal" else Color(0.07, 0.10, 0.12)
+		st.border_color = Color(0.45, 0.70, 0.78, 0.65 if state == "normal" else 0.95)
+		st.set_border_width_all(1)
+		tile.add_theme_stylebox_override(state, st)
+	var vbox := VBoxContainer.new()
+	vbox.anchor_right = 1.0
+	vbox.anchor_bottom = 1.0
+	vbox.alignment = BoxContainer.ALIGNMENT_CENTER
+	vbox.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	tile.add_child(vbox)
+	for line: Array in [["TEST SCENES", 14, C_GOLD], ["splats, blocks, live faces, splat video", 12, C_TXT]]:
+		var l := Label.new()
+		l.text = String(line[0])
+		l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		_apply_font(l, SkinDB.F_CINZEL if int(line[1]) == 14 else SkinDB.F_IMFELL_R, int(line[1]), line[2])
+		vbox.add_child(l)
+	tile.pressed.connect(func() -> void:
+		var page: Control = TEST_SCENES.new()
+		page.z_index = 25
+		add_child(page))
 	return tile
 
 

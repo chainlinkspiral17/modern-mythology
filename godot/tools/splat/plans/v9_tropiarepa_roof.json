@@ -1,0 +1,18 @@
+{"title": "The roof of TropiArepa over the avenue", "order": 203, "glb": "tropiarepa", "far": 400, "art": "assets/backgrounds/vol9_tropiarepa_roof.jpg", "test": 1, "more": "A flat tarred roof with a chipped painted parapet, patched black tar, a round water tank on iron legs with a faded painted pineapple in sunglasses, an open iron hatch with a ladder coming up, crates of empty soda bottles, a vent pipe, an aerial, strings of small coloured lamps on poles. Below lies a long avenue strung with carnival lamps, from a pale cathedral with two bell towers at one end to a new concrete on-ramp at the other with a red ribbon across its top, the new road climbing beyond it on grey legs beside an old broken viaduct, market tarps next door, and all round a bowl of green hills stacked with small painted houses under a mountain. Low sun through cloud, warm on the stone, damp tar. No people, no lettering. The painting shows the same roof: take its light and its hand. Paint the city all the way round as far as the first image shows it, in every direction behind the parapet: north the ramp and the old viaduct under the mountain, east the fronts across the avenue, south the avenue down to the cathedral, west the blocks of the quarter and the hill behind them. The farther off, the paler, softer and simpler.", "reach": 420, "stand": [[-19.2, 5.45, 33], [-14.6, 5.45, 27.4], [-11.8, 5.45, 31], [-22.2, 5.4, 27.6], [-16.4, 5.4, 30.4]], "named": 8,
+ "angles": [
+  {"name": "the roof over the avenue, the ramp and the hills", "at": [-25, 9.6, 36.5, -0.17, -0.62, 70]},
+  {"name": "across the roof to the ramp", "at": [-19.2, 5.45, 33.2, -0.024, -0.378, 76]},
+  {"name": "the hatch and the tank", "at": [-14.6, 5.45, 27.2, -0.052, 1.951, 76]},
+  {"name": "at the parapet, the ribbon", "at": [-11.6, 5.45, 28.6, 0.001, -0.168, 66]},
+  {"name": "at the parapet, the cathedral", "at": [-11.8, 5.45, 29.8, 0.031, -3.011, 66]},
+  {"name": "down into the avenue", "at": [-11.35, 5.5, 31.2, -0.398, -0.963, 76]},
+  {"name": "over the market tarps", "at": [-17.4, 5.5, 26.9, -0.197, 0.336, 74]},
+  {"name": "back from the avenue corner", "at": [-11.5, 5.45, 33.3, -0.05, 1.07, 76]},
+  {"name": "round the tank to the avenue", "at": [-22.2, 5.4, 27.6, -0.05, -2.356, 68.0]},
+  {"name": "behind the tank", "at": [-22.2, 5.4, 27.6, -0.05, 2.356, 68.0]},
+  {"name": "the length of the roof", "at": [-11.8, 5.45, 31.0, -0.05, 1.571, 68.0]},
+  {"name": "the crates and the market", "at": [-22.2, 5.4, 27.6, -0.05, -0.785, 68.0]},
+  {"name": "over the parapet, the avenue", "at": [-11.8, 5.45, 31.0, -0.05, -2.356, 68.0]},
+  {"name": "the open hatch and the ladder", "at": [-22.2, 5.4, 27.6, -0.55, 0.785, 68.0]},
+  {"name": "past the tank to the apartment block", "at": [-19.2, 5.45, 33.0, -0.05, 1.571, 68.0]}],
+ "look": [[-19.2, 5.45, 33.2, -0.024, -0.378, 56], [-18.726, 5.45, 33.227, -0.024, -0.366, 56], [-19.025, 5.37, 32.882, -0.022, -0.377, 56], [-19.581, 5.5, 32.941, -0.025, -0.391, 56]]}

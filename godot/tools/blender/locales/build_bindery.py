@@ -149,7 +149,7 @@ def build_wall_cases():
             y1 = min(y0 + 1.8, ROOM_D - 0.3)
             cy = (y0 + y1) / 2.0
             # verticals + back panel
-            make_box(f"Case_{side}{b}_Back", (wx + (0.10 if side == "W" else -0.10), cy,
+            make_box(f"Case_{side}{b}_Back", (wx + (-0.15 if side == "W" else 0.15), cy,      # against the wall (2026-12-24: it stood in front of the books)
                      1.45), (0.04, y1 - y0, 2.9), COL_CASE)
             for yy in (y0, y1):
                 make_box(f"Case_{side}{b}_V_{yy:.1f}", (wx, yy, 1.45),

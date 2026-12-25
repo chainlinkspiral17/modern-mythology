@@ -1,0 +1,155 @@
+{
+ "title": "Iris's silver trailer, inside",
+ "order": 104,
+ "glb": "iris_trailer",
+ "far": 48,
+ "art": "assets/backgrounds/vol5_prelude_ep05_iris.jpg",
+ "test": 4,
+ "more": "Inside an old woman's silver travel trailer in the Arizona desert, 1964, the last evening: a low arched ceiling of riveted panels, a small enamel range and a sink with a washed plate, wooden cupboards, a steel-edged table and green vinyl chairs under one big window, a shelf of tins, paintings leaning in rows against the wall, a woven blanket on the bed at the far end, slatted blinds. Low orange dusk through the windows, violet hills outside. No cat, no people. The painting shows the same trailer: take its dusk light, its warmth and its hand.",
+ "angles": [
+  {
+   "name": "down the trailer to the bed",
+   "at": [
+    -0.1,
+    1.55,
+    -0.95,
+    -0.071,
+    -0.021,
+    74
+   ]
+  },
+  {
+   "name": "the table and the big window",
+   "at": [
+    -0.62,
+    1.5,
+    -1.75,
+    -0.198,
+    -0.778,
+    72
+   ]
+  },
+  {
+   "name": "the kitchen",
+   "at": [
+    0.75,
+    1.5,
+    -1.25,
+    -0.164,
+    0.647,
+    72
+   ]
+  },
+  {
+   "name": "the paintings and the shelf",
+   "at": [
+    -0.55,
+    1.5,
+    -3.1,
+    -0.189,
+    -0.758,
+    72
+   ]
+  },
+  {
+   "name": "back from the partition",
+   "at": [
+    -0.05,
+    1.6,
+    -5.05,
+    -0.149,
+    -3.109,
+    78
+   ]
+  },
+  {
+   "name": "the sink, from the table",
+   "at": [
+    0.25,
+    1.5,
+    -4.05,
+    -0.276,
+    2.009,
+    74
+   ]
+  },
+  {
+   "name": "the bed and the small cabinet",
+   "at": [
+    -0.05,
+    1.6,
+    -5.55,
+    -0.36,
+    0.089,
+    76
+   ]
+  },
+  {
+   "name": "from the bed",
+   "at": [
+    -0.25,
+    1.55,
+    -6.3,
+    -0.133,
+    -3.056,
+    76
+   ]
+  },
+  {
+   "name": "the daybed and the door",
+   "at": [
+    -0.05,
+    1.55,
+    -3.4,
+    -0.253,
+    -3.125,
+    76
+   ]
+  },
+  {
+   "name": "low along the floor",
+   "at": [
+    -0.45,
+    0.85,
+    -1.15,
+    0.012,
+    -0.288,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.1,
+   1.55,
+   -0.95,
+   -0.071,
+   -0.021,
+   56
+  ],
+  [
+   0.355,
+   1.55,
+   -1.19,
+   -0.073,
+   0.045,
+   56
+  ],
+  [
+   0.046,
+   1.47,
+   -1.447,
+   -0.064,
+   -0.001,
+   56
+  ],
+  [
+   -0.546,
+   1.6,
+   -1.16,
+   -0.08,
+   -0.087,
+   56
+  ]
+ ]
+}

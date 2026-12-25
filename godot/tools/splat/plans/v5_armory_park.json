@@ -1,0 +1,16 @@
+{"title": "The park by the Old Armory, dusk", "order": 26, "preset": "graustark_armory_park", "far": 400, "art": "assets/vn/plates/chapter_v5_ch05.jpg", "test": 1, "more": "A small empty park beside the Old Armory in Graustark, humid Sunday dusk: a chipped park bench, an abandoned bandstand with peeling white posts and a green roof, cracked paths through dull grass, two old lamps, a big oak, and the long brick armory with its dark windows. Paint the whole town round it as far as the first image shows it: to the east and north quiet streets of small wooden houses with porches, a few windows lit, picket fences and live oaks, then sheds, a water tower and tall pines; to the south the highway with its poles, a few low brick shops, freight cars on the railway and a dark wood; to the west, past the armory, the levee and its trees. The farther off, the paler, softer and simpler. No lettering on the shops. The painting shows another place on the same Sunday: take its gold light going out, its colours and its hand.", "reach": 420, "add": "land_armory_park", "stand": [[235.2, 4.5, 350.2], [225.6, 4.6, 340.5], [237.6, 4.6, 331.6], [243.2, 4.5, 343.4], [238.0, 5.2, 326.4], [222, 4.5, 320.5]], "named": 6,
+ "angles": [
+  {"name": "the park and the town round it", "at": [256, 9.8, 359.5, -0.13, 0.76, 62]},
+  {"name": "John's bench and the bandstand", "at": [235.2, 4.5, 350.2, -0.033, 0.126, 62]},
+  {"name": "from behind the bench", "at": [227.2, 4.75, 348.4, -0.078, -0.469, 62]},
+  {"name": "out from inside the bandstand", "at": [238.4, 5.2, 328.7, -0.135, 2.693, 66]},
+  {"name": "the bandstand", "at": [232.6, 4.5, 333.4, -0.053, -0.635, 64]},
+  {"name": "the bandstand from the oak", "at": [247.5, 4.5, 331.5, 0.0, 1.144, 62]},
+  {"name": "the houses to the north and the bandstand", "at": [225.6, 7.0, 340.5, -0.3, -0.393, 70]},
+  {"name": "across the paths to the highway", "at": [237.6, 7.0, 331.6, -0.3, 2.749, 70]},
+  {"name": "the armory's corner and the yard behind", "at": [222, 6.9, 320.5, -0.3, 1.963, 70]},
+  {"name": "the houses to the east", "at": [237.6, 7.0, 331.6, -0.3, -1.963, 70]},
+  {"name": "the north walk and the bandstand", "at": [222, 6.9, 320.5, -0.3, -1.178, 70]},
+  {"name": "the lawn, toward the highway", "at": [222, 6.9, 320.5, -0.3, -2.749, 70]},
+  {"name": "the armory and the road west", "at": [235.2, 4.5, 350.2, -0.05, 1.571, 68]}],
+ "look": [[235.2, 4.5, 350.2, -0.033, 0.126, 54], [236.7, 4.57, 349.29, -0.039, 0.246, 54], [235.22, 4.44, 348.42, -0.033, 0.146, 54], [233.53, 4.6, 349.77, -0.042, 0.007, 54]]}

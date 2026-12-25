@@ -1,0 +1,35 @@
+[
+ {
+  "what": "water tower",
+  "box": [
+   229.5,
+   16.2,
+   -268.5,
+   242.5,
+   31.0,
+   -255.5
+  ]
+ },
+ {
+  "what": "refinery (its stacks, columns, flare and smoke)",
+  "box": [
+   440.9,
+   13.4,
+   -427.0,
+   466.6,
+   55.4,
+   -317.0
+  ]
+ },
+ {
+  "what": "refinery (its stacks, columns, flare and smoke)",
+  "box": [
+   470.1,
+   11.3,
+   -418.0,
+   499.5,
+   46.0,
+   -282.0
+  ]
+ }
+]
