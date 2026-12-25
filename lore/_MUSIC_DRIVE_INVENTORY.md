@@ -1619,3 +1619,207 @@ standards; a punk compilation and a comedy set (excluded)). Chosen without liste
 | new beds | `vol5_pd_in_flux_hallway` | Off Into the World — brevyn | license_check | low |
 | new beds | `vol5_pd_porch_lounge` | Olive, the Lounge cat — Marilyn Roxie | license_check | low |
 | fill | `vol3_eight_track_twang` | Love Me Tender — unknown (Low And Slow LP) | license_check | low |
+
+## 11. Round 4 (2026-12-25): the score of Volumes 5, 6 and 7
+
+The user: "I'd like the new temp tracks and expanded soundtrack for vol 5-7 to be ready for the morning using the
+google drive cc tracks." and "fill holes of style, tone, and fit where appropriate." and "I want pretty music, too
+that hits a chord." Draft 1. Chosen by measuring (tempo, key, loudness, spectrum), not by ear: audition and swap.
+
+**Licences** (each read on the album's Internet Archive or Free Music Archive page, or in the files' own tags):
+
+- Short Circuits (2020), CC BY 4.0 on its Internet Archive page (Brevyn): 28
+- Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page (Marilyn Roxie): 26
+- Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page (4.09, Galactic1, Mugwump, Mystified, Oldboy Melody, Postmeshische, Sean Derrick Cooper Marquardt, The Finer Points Of Sadism, The Human Kind, Topi Reta, Toxic Chicken, Vziel Projet vs Dylan Houser, X-zlif, Xtremlawyer): 18
+- New Limerent Object (2009), CC BY 3.0 on its Internet Archive page (Marilyn Roxie): 10
+- The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page (Marilyn Roxie): 9
+- Ghosts I-IV (2008), released under CC BY-NC-SA (Nine Inch Nails): 8
+- Wake Up, CC BY-SA 3.0 on its Free Music Archive page (The Kyoto Connection): 8
+- rj001, CC BY 3.0 in the files' own tags (Bordo): 8
+- Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page (Softspace): 7
+- Free To Use (2017), CC0 on its Internet Archive page (Monplaisir): 6
+- My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release (Mystified): 6
+- Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page (Mystified): 5
+- Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags (Cvijaxo): 5
+- The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page (Rrrrrose Azerty): 5
+- The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page (Nickolai): 4
+- A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page (Thomas Park (DJ Frankenstone)): 4
+- Un jour je saurai (2019), CC0 (Monplaisir): 3
+- Footage / East (Yarn Audio YARN014, 2015), CC BY in the files' own tags (Chump Change): 2
+- This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags (Lo-fi is sci-fi): 2
+- Nothing to lose (Jamendo, 2018), CC BY 3.0 in the file's own tags (Oilboy's Aftersun): 1
+- With Trains And Bones (GT458, 2012), CC0 on its Internet Archive page (Steam Flow): 1
+- field recording, woods near Burlats, France, 2026, public domain on its Internet Archive page (Kaoss012 (radio aporee)): 1
+
+The non-commercial ones (Nine Inch Nails, Nickolai, and Fosel in Volume 4) are flagged `license_check` and must be replaced before the game is sold; share-alike is flagged too.
+Left out: Natural Snow Buildings and *Inner World 11* (no derivatives), Pier Solar (a commercial game's score), 1984, Noisesurfer, Wisp and Le Sang des Hommes (no licence found).
+
+| catalog id | in the player | file | licence | flag |
+|---|---|---|---|---|
+| `vol5_pd_in_flux_hallway` | In/Flux (Prelude) · Second Reel | Off Into the World — brevyn | CC BY 4.0 | none |
+| `vol5_pd_riverboat_sign` | Open 24 Hours | Riverboat — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_b_flat_dirge` | A B-Flat Dirge | In the Basement (At Night) — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_walls_are_thin` | The Walls Are Thin | Lost In Prehistory — Mystified | CC0 1.0 | none |
+| `vol5_pd_paper_flower` | Something Like a Flower | Something, Softly — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_rattling_bones` | Coalesced from the Shadows | Rattling Bones — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_restless` | The Demons Are Restless | Secret Tapes 9 — Mystified | Public Domain Mark 1.0 | none |
+| `vol5_pd_luminous_bruise` | A Kind of Luminous Bruise | Potion II — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_way_down` | How to Fly on the Way Down | (Re)Discovery II — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_booth_six_song` | The Song from Booth Six | Cafe in Paris — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_something_starting` | Something Is Starting | Turning 'Round — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_fool_took_his` | The Fool, Listening | Mountain — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_god_of_rust` | A God of Rust | 2 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol5_pd_kingdom_floor` | The Kingdom Covered the Floor | Space Jungles — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_ninety_three_seven` | Ninety-Three Point Seven Percent | 6 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol5_pd_gods_eye` | God's-Eye View | Yomi — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_also_lonely` | It Was Also Lonely | Moon — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_impossible_weight` | Impossible Weight | 13 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol5_pd_tempting_the_void` | Tempting the Void | 18 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol5_pd_soldered_on` | The Magician Soldered On | 36 Ghosts IV — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol6_pd_harmony` | The Harmony Is Aspirational | Clockwork Horse — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_missing_step` | A Step Missing in the Dark | Shh! — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_not_there` | Diego Ramos Is Not | Free To Use 4 — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_waiting_words` | Waiting for the Words | Hachiko (The Faithful Dog) — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol6_pd_you_have_to_wait` | You Have to Wait | Dripping Faucet — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_lists` | Lists Are the Only Way I Can Think | Indigo — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_what_i_know` | What I Know | Free To Use 10 — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_bruise` | The Color of a Bruise | Overshadowed — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_give_me_the_week` | Give Me the Week | West — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_buzz` | Buzz Is Not Fine | Batteries (Recharge) — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_man_at_cooler` | The Man at the Cooler | Tumble Out — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_not_his_problem` | Not His Problem | Happy Trails! - Intro — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_mural` | The Mural on Linden | Hyperion — Galactic1 | CC0 1.0 | none |
+| `vol6_pd_shortwave` | 1776 kHz | track 14681419.3 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol6_pd_keep_noticing` | Keep Noticing | Free To Use 6 — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_ordinary_day` | An Ordinary Day in Front of Her Father | The Shogun's Plans — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_find_you` | I'm Going to Find You | les crocs de glaces caressent le grain de ma peau — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_hum_holds` | The Hum, Everywhere, Holds | Masking — Mystified | Public Domain Mark 1.0 | none |
+| `vol6_pd_friend_of_friend` | The Friend of the Friend | Raqs Sharqi — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_quiet_type` | The Quiet Type | Pachyderm Road — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_big_thing` | It's Not a Big Thing. It's a Big Thing. | Another Sad Moment — Toxic Chicken | CC0 1.0 | none |
+| `vol6_pd_negatives` | The Negatives Don't Have the People | Friggjar Rockr — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_borges_section` | The Borges Section | Rue Mariette — Cvijaxo | CC BY 3.0 | none |
+| `vol6_pd_she_pedals` | She Pedals | Birds — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_period` | A Period Means You're in Trouble | River — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_done_pretending` | Done Pretending | Voyage III - The Space Between Us — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol6_pd_who_starts` | Nobody Knows Who's Supposed to Start | Free To Use 5 — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_nobodys_cat` | Nobody's Cat | Atnm (About That Cat) — X-zlif | CC0 1.0 | none |
+| `vol6_pd_static` | Static on the Line | Radar Jam — Mystified | Public Domain Mark 1.0 | none |
+| `vol6_pd_triumvirate` | Triumvirate. Correct. Try Again. | The Tower — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_one_who_asks` | The One Who Asks | Pharaoh — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_dr_nakamura` | Save It Under Dr. Nakamura | Credits Theme — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_grid_failure` | Grid Failure | Dewiacje — Bordo | CC BY 3.0 | none |
+| `vol6_pd_green_pickup` | The Green Pickup | Temple — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_sixty_seconds` | Sixty Seconds. Fifty-Nine. | Cleanup — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_nine_minutes` | Nine Minutes | Demented Daze — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_took_so_long` | Sorry It Took So Long | Voyage I - Waterfall — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol6_pd_still_warm` | It's Still Warm | une fleur pour recouvrir mon corps — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_butterfly_leaves` | The Butterfly Leaves | Seaside Marketplace — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_boat_ramp` | The Boat Ramp | Sundown — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_courtroom` | Courtroom 4 | Gregorian — X-zlif | CC0 1.0 | none |
+| `vol6_pd_bulb_hums` | The Bulb Hums | The Radiant Child (First Act: The Awaking Assiduous Awareness) — Sean Derrick Cooper Marquardt | CC0 1.0 | none |
+| `vol6_pd_centro` | Ambient Music | Eat the beat — Oilboy's Aftersun | CC BY 3.0 | none |
+| `vol6_pd_smear` | Not-Nothing | Arabian Prince — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_still_life` | The Only BT in the Car | In The Sky — Xtremlawyer | CC0 1.0 | none |
+| `vol6_pd_extra_sauce` | Extra Sauce | Back To The Flower Power — Topi Reta | CC0 1.0 | none |
+| `vol6_pd_four_eleven` | Four Eleven | True Story - Forest Path — Cvijaxo | CC BY 3.0 | none |
+| `vol6_pd_friday_table` | The Four-Thirty Table | The Music In You — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol6_pd_say_her_name` | You Said It Today | un drapeau fait de jupons — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_cosmic_saturday` | I'm Not Bragging | Up a Tree — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_the_staying` | The Staying | Ordinary Snake (Instrumental) — Cvijaxo | CC BY 3.0 | none |
+| `vol6_pd_two_a_days` | Two-a-Days | Hunt for Success — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_missing_bolt` | The Rack with the Missing Bolt | Birds And Tigers — Xtremlawyer | CC0 1.0 | none |
+| `vol6_pd_ordinary_thing` | The First Ordinary Thing | Credits Rolling — Marilyn Roxie | CC BY 3.0 | none |
+| `vol6_pd_so_open` | He Is So Open | Finale — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_red_peugeot` | The Red Peugeot | Table-talk 1882 — 4.09 | CC0 1.0 | none |
+| `vol6_pd_one_twenty` | So This Is the Help I Can Give | Frozen Lake — Brevyn | CC BY 4.0 | none |
+| `vol6_pd_every_third_beat` | Every Third Beat | East (feat. Deserved) — Chump Change | CC BY 3.0 | none |
+| `vol6_pd_here_we_are` | Here We Are Anyway | Niepamiętany — Bordo | CC BY 3.0 | none |
+| `vol6_pd_just_folding` | I Was Just Folding the Cardboard | Free To Use 8 — Monplaisir | CC0 1.0 | none |
+| `vol6_pd_one_day_left` | One Day Left | Raindrop — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_option_c` | The Comforting Void | Reveal the Magic — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol5_pd_mirror_shard` | A Dozen Elicias | Fairy Music Box — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_casserole` | Casserole? | Free To Use 7 — Monplaisir | CC0 1.0 | none |
+| `vol5_pd_he_waved` | He Waved | Mountain View — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_static_cling` | Labels Were Just Static Cling | Different But Equivalent — Oldboy Melody | CC0 1.0 | none |
+| `vol5_pd_who_am_i` | Who Am I. Where Is My Father. | Ghost In The Shell — Xtremlawyer | CC0 1.0 | none |
+| `vol5_pd_two_heartbeats` | Two Heartbeats. Maybe Three. | (Re)Discovery — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_where_were_going` | I Know Where We're Going | Tiger Lotus — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_helm_of_nothing` | At the Helm of Nothing | Entering the Citadel — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_calling_card` | Time's Calling Card | Sad Ballad — Mugwump | CC0 1.0 | none |
+| `vol5_pd_fear_of_him` | The Fear of Him Was the Point | track 16933748.27 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol5_pd_tight_smiles` | Tight Smiles and Too Much Hairspray | Smiling Eyes — Softspace | CC BY 2.5 | none |
+| `vol5_pd_hollandaise` | Its Own Special Circle of Hell | Asia — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_two_speeds` | Gone and About to Be Gone | Footage (feat. Deserved) — Chump Change | CC BY 3.0 | none |
+| `vol5_pd_straight_enough` | It's Straight Enough | track 16933748.6 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol5_pd_option_four` | Option Four | track 14681419.12 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol5_pd_operated` | I Am the Operated | track 40531585.9 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol5_pd_gutter_saints` | The One He Played for No Audience | Budyń — Bordo | CC BY 3.0 | none |
+| `vol5_pd_the_score` | The Score | Psy — Bordo | CC BY 3.0 | none |
+| `vol5_pd_ouroboros` | A Picture of Itself Eating Itself | Phase IV — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol5_pd_letter_to_j` | Tell Maya I Think About Her | 1 Ghosts I — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol5_pd_library_of_decay` | The Crow Had No Name | Noah's Raven — Cvijaxo | CC BY 3.0 | none |
+| `vol5_pd_chalk_verses` | I Am Only Beginning to Learn, to Read | Off Her Lips — Softspace | CC BY 2.5 | none |
+| `vol5_pd_void_breathes` | The Void Breathed Up | Shadowed Forest — Softspace | CC BY 2.5 | none |
+| `vol5_pd_cork_hat` | The Figure in the Cork Hat | Frog Eats Mouse (Feline Persuasion) — The Finer Points Of Sadism | CC0 1.0 | none |
+| `vol5_pd_pink_one` | Pink One | West Forest (Bit Version) — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_temple_to_control` | A Temple to Control | Clouds Cast Shadows — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_the_wheel` | The Wheel Is Simply the Wheel | Battleground — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_kind_of_contract` | It's Not That Kind of Contract | Temple II — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_the_painter` | Three-Eleven AM | Guru — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_kerning` | Still Wrong | Climbing the Citadel — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_corporate_idol` | The Perfect Shade of Millennial Pink | M110 — Galactic1 | CC0 1.0 | none |
+| `vol5_pd_older_weather` | Weather Belonging to the Older System | Contemplation — Softspace | CC BY 2.5 | none |
+| `vol5_pd_step_stool` | Slightly Above the Right Shoulder | Ume No Kaori (feat. Sunawai) — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol5_pd_do_it_twice` | We'll Do It Twice | Arabian Princess — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_needle_kissed` | The Needle Kissed Anyway | UFO 1 (Mister Vapor Remix) — Mystified | Public Domain Mark 1.0 | none |
+| `vol5_pd_white_rose` | Well. There You Are. | Summer Longings — Softspace | CC BY 2.5 | none |
+| `vol5_pd_two_presences` | Is One of You Henry, After All | Improvised One — Softspace | CC BY 2.5 | none |
+| `vol5_pd_narwhal` | The Narwhal Mug | In Cities — Cvijaxo | CC BY 3.0 | none |
+| `vol5_pd_twelve_minutes` | I Want a Croissant | Back in Arabia — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_chair_down` | The Chair Had to Come Down | The Calm Before The Storm — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol5_pd_take_two` | Take Two | Voyage II - Satori — The Kyoto Connection | CC BY-SA 3.0 | license_check |
+| `vol5_pd_begun_planting` | She Had, on Waking, Begun Planting | Regrowth — Brevyn | CC BY 4.0 | none |
+| `vol5_pd_azrael` | The Mail Was Received | Final Boss — Marilyn Roxie | CC BY 3.0 | none |
+| `vol5_pd_displaced_dreamers` | From a Chorus of Displaced Dreamers | track 30318078.16 — Mystified | CC BY-SA 4.0 | license_check |
+| `vol5_pd_stars_collapsing` | The Sound of Stars Collapsing | Luminous Blue Variables — Postmeshische | CC0 1.0 | none |
+| `vol5_pd_tem_waiting` | She Was, Without Yet Knowing It, Waiting | Glacier — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_rain_and_i` | The Rain and I Have Been Having a Conversation | Wypada tylko ładnie grać — Bordo | CC BY 3.0 | none |
+| `vol7_pd_thing_again` | I Want It to Be a Thing Again | And There I Was — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_underpaintings` | Eleven Underpaintings | Take It (Interlude) — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_hot_chocolate` | Hot-Chocolate Wren | Apricot — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol7_pd_the_patch` | The Patch | Fandorin — The Human Kind | CC0 1.0 | none |
+| `vol7_pd_one_repair` | This Is Going to Take Me About an Hour | Moment Many Insects — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol7_pd_just_a_favor` | Doesn't Matter. Just Doing a Favor. | Silent Night, Bloody Night — lo-fi is sci-fi | CC BY 3.0 | none |
+| `vol7_pd_anything_of_mine` | Don't Eat Anything of Mine | Pork Chops — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol7_pd_chillwave` | ChillWave Video | Manhattans — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol7_pd_four_in_the_morning` | Four in the Morning, March '94 | childhood memories are stupid trauma fuel — Rrrrrose Azerty | CC0 1.0 | none |
+| `vol7_pd_yellow_slicker` | Yellow Slicker | Electronic Angel — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_the_margery` | The Margery | HMS — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_path_is_breath` | The Path Is the Breath | Approaching Lilies Breath — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol7_pd_being_walked` | The Corridors Know They're Being Walked | Dead Secret — Steam Flow | CC0 1.0 | none |
+| `vol7_pd_like_a_while` | I've Been Waiting. Like, a While. | Elemental Duel — Brevyn | CC BY 4.0 | none |
+| `vol7_pd_warm_since_july` | Warm Since the Second Week of July | Nearer (Interlude) — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_the_count` | A Count of Brushstrokes | Complete Thought — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_the_shores` | The Second Stack from the Headland | The Shores — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_two_crossings` | Two Creek Crossings | Koniec okupacji — Bordo | CC BY 3.0 | none |
+| `vol7_pd_your_glad` | That's Your Glad | Przemocny — Bordo | CC BY 3.0 | none |
+| `vol7_pd_the_cat` | The Cat Just Got Called the Cat | Lag-time — Nickolai | CC BY-NC-SA 3.0 (non-commercial) | license_check |
+| `vol7_pd_sunday_dawn` | The Brioche Is for the Listening | Sun — Softspace | CC BY 2.5 | none |
+| `vol7_pd_third_watcher` | Who Did You Think Was Refilling Them, Honey? | Accomplished Before Sunset — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol7_pd_three_hundred_loaves` | The Bread Has Been the Signal | i am the spider on the ceiling — Rrrrrose Azerty | CC0 1.0 | none |
+| `vol7_pd_second_pool` | Thirty-Eight Times | 28 Ghosts IV — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol7_pd_rake_the_gravel` | Somebody's Been Keeping House for a Dead Man | Toppling Floors — Brevyn | CC BY 4.0 | none |
+| `vol7_pd_south_window` | Dean Alone at the South Window | feel like i'm high on stain remover, again — Rrrrrose Azerty | CC0 1.0 | none |
+| `vol7_pd_god_commute` | We Watched a God Commute | 感嘆符 (!) — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_thimble` | A Bell the Size of a Thimble | Idea leuconoe — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_empty_sky` | Remarked on the Empty Sky | Only Second Then — Thomas Park (DJ Frankenstone) | Public Domain Mark 1.0 | none |
+| `vol7_pd_the_managing` | She Was Replaying What She Had Said | Exploding Head Revelation — Rrrrrose Azerty | CC0 1.0 | none |
+| `vol7_pd_ferret_says` | First Time It Talked | The Man Of Tulips (pop version) — Vziel Projet vs Dylan Houser | CC0 1.0 | none |
+| `vol7_pd_code_tuesday` | Code Tuesday | Dodge — Brevyn | CC BY 4.0 | none |
+| `vol7_pd_turned_itself_on` | The Radio Turned Itself On | Old Tape Noise — Mystified | Public Domain Mark 1.0 | none |
+| `vol7_pd_seven_and_a_half` | Seven and a Half Arms | Den of Stars — Marilyn Roxie | CC BY 3.0 | none |
+| `vol7_pd_forty_one_years` | I'm Sorry It Took Me Forty-One Years | 12 Ghosts II — Nine Inch Nails | CC BY-NC-SA 3.0 US (non-commercial) | license_check |
+| `vol7_pd_small_things` | The Small Things the Town Was Doing | Różowy — Bordo | CC BY 3.0 | none |
+| `vol7_pd_first_station` | He Was on a Path | Birdsong in the woods, Sidobre — kaoss012 (radio aporee) | Public Domain Mark 1.0 | none |
+| `vol7_pd_thirty_eight` | For Finn, from the Crow | i need to focus this problem needs to be solved — Rrrrrose Azerty | CC0 1.0 | none |

@@ -4077,7 +4077,7 @@
   "vol": 4,
   "title": "Things That Never Were",
   "src": "assets/audio/bgm/vol4_pd_drawer_stories.mp3",
-  "composer": "unknown (The Left Hand Of Darkness)",
+  "composer": "Fosel",
   "desc": "The drawer's long prose: Iris's cast of desert ghosts and Orange Kitty; a Dickens Dean story about his father John and The Timber Grande, a lived-in virtual world; Staturo's collected history of the Tamarin Ocean explorers and the empty, crumbling opalescent cities of Caen.",
   "unlock": {
    "type": "heard"
@@ -4119,7 +4119,7 @@
   "vol": 4,
   "title": "Retinal Burn (Darkroom)",
   "src": "assets/audio/bgm/vol4_pd_darkroom.mp3",
-  "composer": "unknown (The Left Hand Of Darkness)",
+  "composer": "Fosel",
   "desc": "Three drafts of one darkroom poem: cathode rays burning through in three colours, light 'from all stars, mostly just our star', the chemical burn and the trace image, the negative reversed, amber moments in baths of poison.",
   "unlock": {
    "type": "heard"
@@ -7024,6 +7024,886 @@
   "chapters": [
    "vol5_ch19_sun",
    "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_rain_and_i",
+  "vol": 7,
+  "title": "The Rain and I Have Been Having a Conversation",
+  "src": "assets/audio/bgm/vol7_pd_rain_and_i.mp3",
+  "composer": "Bordo",
+  "desc": "The cabin above Smolvud, before six. Fifty-five degrees, cedar smoke, kerosene, rosemary in a clay dish. 'I was already up. The rain and I have been having a conversation.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch1_finn",
+   "vol7_ch2_morning",
+   "vol7_ch3_apartment",
+   "vol7_ch4_finn",
+   "vol7_ch8_finn_speaks",
+   "vol7_ch9_tuesday",
+   "vol7_ch10_morning",
+   "vol7_ch11_stick",
+   "vol7_ch11_bowl",
+   "vol7_ch12_morning",
+   "vol7_ch12_lena",
+   "vol7_ch12_kai",
+   "vol7_ch13_marina",
+   "vol7_ch14_painting",
+   "vol7_ch14_figure",
+   "vol7_ch14_petra",
+   "vol7_ch15_loft",
+   "vol7_ch16_shop",
+   "vol7_ch16_eight",
+   "vol7_ch20_calls",
+   "vol7_ch21_cabin",
+   "vol7_ch22_portal",
+   "vol7_epilogue_morning",
+   "vol7_epilogue_submission",
+   "vol7_ch7_bridge",
+   "vol7_ch7_night",
+   "vol7_ch7_six_oclock"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_thing_again",
+  "vol": 7,
+  "title": "I Want It to Be a Thing Again",
+  "src": "assets/audio/bgm/vol7_pd_thing_again.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Lena and Tem, a couch, two cups, the rain. 'I want to say one thing about April and then I want to never have to say it again.' And then, a while after: 'I want it to be a thing again.' 'They both held their cups. Neither of them moved.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch2_afternoon",
+   "vol7_ch3_apartment",
+   "vol7_ch3_studio",
+   "vol7_ch4_finn",
+   "vol7_ch8_dark",
+   "vol7_ch8_monday",
+   "vol7_ch8_aria",
+   "vol7_ch10_morning",
+   "vol7_ch7_night"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_underpaintings",
+  "vol": 7,
+  "title": "Eleven Underpaintings",
+  "src": "assets/audio/bgm/vol7_pd_underpaintings.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The back room behind the Daily Grind, a canvas six feet by eight. 'I've started it eleven times. I've stripped it back eleven times.' She 'stood in front of it for forty minutes'. 'The painting stayed the painting.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_interlude_ii",
+   "vol7_ch3_apartment",
+   "vol7_ch3_studio",
+   "vol7_ch14_petra",
+   "vol7_ch20_each"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_hot_chocolate",
+  "vol": 7,
+  "title": "Hot-Chocolate Wren",
+  "src": "assets/audio/bgm/vol7_pd_hot_chocolate.mp3",
+  "composer": "Nickolai",
+  "desc": "Friday at the Daily Grind. Wren is fifteen, with hair the blue Margit's has carried since 2046, and wants the marshmallow. 'Yes. With the marshmallow. Obviously.' She is also reading a book about a man who fixes radios.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch2_morning",
+   "vol7_ch2_afternoon",
+   "vol7_ch16_aud"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_patch",
+  "vol": 7,
+  "title": "The Patch",
+  "src": "assets/audio/bgm/vol7_pd_the_patch.mp3",
+  "composer": "The Human Kind",
+  "desc": "There is a hole in the thirty-foot sanderling on Main. 'The patch wasn't a thing painted onto the wall. The patch was a hole in the wall that opened onto nothing.' Tem, by text: 'yeah. don't touch it. i'll come down later.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch2_morning",
+   "vol7_ch4_alone",
+   "vol7_ch6_tem_call",
+   "vol7_ch11_bowl",
+   "vol7_ch6_sunday"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_one_repair",
+  "vol": 7,
+  "title": "This Is Going to Take Me About an Hour",
+  "src": "assets/audio/bgm/vol7_pd_one_repair.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "Board Lords. A thirteen-year-old's board, his father's before him, 'a 2034 Tess'. 'Sit down. All three of you. There's coffee.' And the bill: 'Bring me a sandwich from the bakery on Hemlock and we're square.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch2_morning",
+   "vol7_ch5_roy",
+   "vol7_ch9_tuesday",
+   "vol7_ch10_per",
+   "vol7_ch12_kai",
+   "vol7_ch14_figure",
+   "vol7_ch16_shop",
+   "vol7_ch16_aud"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_just_a_favor",
+  "vol": 7,
+  "title": "Doesn't Matter. Just Doing a Favor.",
+  "src": "assets/audio/bgm/vol7_pd_just_a_favor.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "Roy Hummel, orange Hawaiian shirt under a wax canvas coat, comes into the shop with the smile. 'He put a hand on the counter without leaning on it.' 'He is friendly to a degree that is not friendly.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch5_roy",
+   "vol7_ch5_cabin",
+   "vol7_ch8_roy",
+   "vol7_ch8_monday",
+   "vol7_ch8_aria",
+   "vol7_ch9_tuesday",
+   "vol7_ch13_porch",
+   "vol7_ch14_painting",
+   "vol7_ch15_bread",
+   "vol7_ch17_roy",
+   "vol7_ch7_night"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_anything_of_mine",
+  "vol": 7,
+  "title": "Don't Eat Anything of Mine",
+  "src": "assets/audio/bgm/vol7_pd_anything_of_mine.mp3",
+  "composer": "Nickolai",
+  "desc": "Finn puts the crow on the back of the chair, puts the cap on, and lies down under the wool blanket. 'Ninety minutes. Don't eat anything of mine.' 'The crow tapped the back of the chair with its beak.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch12_morning",
+   "vol7_ch12_lena",
+   "vol7_ch12_kai",
+   "vol7_ch15_loft",
+   "vol7_ch17_dawn",
+   "vol7_ch17_bakery",
+   "vol7_ch18_stick",
+   "vol7_ch18_home",
+   "vol7_ch19_cedar",
+   "vol7_ch21_leaving"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_chillwave",
+  "vol": 7,
+  "title": "ChillWave Video",
+  "src": "assets/audio/bgm/vol7_pd_chillwave.mp3",
+  "composer": "Nickolai",
+  "desc": "'ChillWave Video was Saturday-afternoon quiet, the way Cale ran it.' There is a stick in the back. 'I've been holding it for someone. I didn't know who.' 'Get home dry. It's supposed to pick up around six.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch3_studio",
+   "vol7_ch6_chillwave",
+   "vol7_ch6_get_going",
+   "vol7_ch21_leaving",
+   "vol7_ch21_cabin",
+   "vol7_ch21_tower",
+   "vol7_ch6_cale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_four_in_the_morning",
+  "vol": 7,
+  "title": "Four in the Morning, March '94",
+  "src": "assets/audio/bgm/vol7_pd_four_in_the_morning.mp3",
+  "composer": "Rrrrrose Azerty",
+  "desc": "Cale, about Nate Dean at sixteen, and the basement on the Alsea. 'You either kept up or you didn't.' 'He said she's not anywhere yet. She's what's going to come from the work. I thought he was tired.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch6_nate",
+   "vol7_ch6_pattern_persistence",
+   "vol7_ch13_cale",
+   "vol7_ch6_cale",
+   "vol7_ch7_six_oclock"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_yellow_slicker",
+  "vol": 7,
+  "title": "Yellow Slicker",
+  "src": "assets/audio/bgm/vol7_pd_yellow_slicker.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "A figure at the end of an alley that has no way in. 'The hood was up. The hair curling under the hood.' Twelve seconds. She walks into the brick. 'She was here.' 'I'm not going to be okay for a few minutes.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch6_pattern_persistence",
+   "vol7_ch8_the_daughter",
+   "vol7_ch8_aria",
+   "vol7_ch11_per",
+   "vol7_ch11_kestrel",
+   "vol7_ch12_morning",
+   "vol7_ch12_lena",
+   "vol7_ch12_kai",
+   "vol7_ch13_marina",
+   "vol7_ch14_figure",
+   "vol7_ch14_petra",
+   "vol7_ch16_aud",
+   "vol7_ch16_eight",
+   "vol7_ch17_aria",
+   "vol7_ch20_door",
+   "vol7_ch20_each",
+   "vol7_ch20_wall",
+   "vol7_ch6_cale",
+   "vol7_ch7_six_oclock"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_margery",
+  "vol": 7,
+  "title": "The Margery",
+  "src": "assets/audio/bgm/vol7_pd_the_margery.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Per, at the cabin table. 'My father went into the water in November'. The Margery was a commercial boat, off Yaquina Head. Forty-two years on, to the man who kept the fourth bowl: 'I have been waiting to be in a room with you my whole life'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch10_cabin",
+   "vol7_ch11_per",
+   "vol7_ch11_bowl",
+   "vol7_ch13_cale",
+   "vol7_ch13_marina",
+   "vol7_ch15_bread",
+   "vol7_ch17_roy",
+   "vol7_ch17_aria",
+   "vol7_ch18_pool",
+   "vol7_ch19_per",
+   "vol7_ch19_roy",
+   "vol7_ch19_cedar",
+   "vol7_ch19_ring",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_path_is_breath",
+  "vol": 7,
+  "title": "The Path Is the Breath",
+  "src": "assets/audio/bgm/vol7_pd_path_is_breath.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "Kestrel Mountain, first station. 'The mountain is the body. The path is the breath. The cloud is the mind.' Kai: 'Okay. Sure. Body, breath, mind. Got it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch10_morning",
+   "vol7_ch11_stick",
+   "vol7_ch11_kestrel",
+   "vol7_ch11_bowl",
+   "vol7_ch16_aud"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_being_walked",
+  "vol": 7,
+  "title": "The Corridors Know They're Being Walked",
+  "src": "assets/audio/bgm/vol7_pd_being_walked.mp3",
+  "composer": "Steam Flow",
+  "desc": "Behind a hedge with red berries there is a hallway. Tem, before: 'The best way I can say it: the corridors know they're being walked.' 'The hedge is always there. The hedge is the way out.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch11_stick",
+   "vol7_ch11_kestrel",
+   "vol7_ch22_portal"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_like_a_while",
+  "vol": 7,
+  "title": "I've Been Waiting. Like, a While.",
+  "src": "assets/audio/bgm/vol7_pd_like_a_while.mp3",
+  "composer": "Brevyn",
+  "desc": "The boy at the desk is the imprint of Nate Dean at sixteen, on 'just what happened in this basement'. 'I don't know what he had for breakfast'. Some of the network thought silicon was a heresy. 'Heavy, right?'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch11_kestrel",
+   "vol7_ch11_bowl",
+   "vol7_ch16_shop",
+   "vol7_ch22_drive"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_warm_since_july",
+  "vol": 7,
+  "title": "Warm Since the Second Week of July",
+  "src": "assets/audio/bgm/vol7_pd_warm_since_july.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Four cedar bowls, one carver. The people on them have started to move. 'The figures. Slowly. A quarter inch at a time. The crow's head turned a few degrees while we ate dinner last night.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch4_finn",
+   "vol7_ch8_the_vessel",
+   "vol7_ch10_morning",
+   "vol7_ch10_per",
+   "vol7_ch10_cabin",
+   "vol7_ch11_per",
+   "vol7_ch11_kestrel",
+   "vol7_ch11_bowl",
+   "vol7_ch12_kai",
+   "vol7_ch13_cale",
+   "vol7_ch13_marina",
+   "vol7_ch14_painting",
+   "vol7_ch15_bread",
+   "vol7_ch17_roy",
+   "vol7_ch17_aria",
+   "vol7_ch19_roy",
+   "vol7_ch19_cedar",
+   "vol7_ch19_ring",
+   "vol7_ch20_wall",
+   "vol7_ch21_cabin",
+   "vol7_ch7_night"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_count",
+  "vol": 7,
+  "title": "A Count of Brushstrokes",
+  "src": "assets/audio/bgm/vol7_pd_the_count.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Lena wakes up with a number in her head. Forty-three. Three hundred and eighteen. 'The count's becoming a count of brushstrokes.' At the alley wall 'the brush did not, in those hours, leave the wall'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch10_morning",
+   "vol7_ch12_lena",
+   "vol7_ch13_cale",
+   "vol7_ch14_painting"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_shores",
+  "vol": 7,
+  "title": "The Second Stack from the Headland",
+  "src": "assets/audio/bgm/vol7_pd_the_shores.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Cape Perpetua, a little after eight. Finn, the crow, eight pieces of cedar on a wet platform. 'The fog was in the trees below the platform.' Then it lifts, and there is somebody standing on the sea.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_interlude_ii",
+   "vol7_ch11_per",
+   "vol7_ch12_morning",
+   "vol7_ch18_pool",
+   "vol7_ch20_each",
+   "vol7_ch20_wall",
+   "vol7_ch22_drive",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_two_crossings",
+  "vol": 7,
+  "title": "Two Creek Crossings",
+  "src": "assets/audio/bgm/vol7_pd_two_crossings.mp3",
+  "composer": "Bordo",
+  "desc": "The road up to the cabin. 'The road was the road. Two creek crossings. The Sitka stand opened into the alders'. A Toyota, an F-150, a borrowed wagon. Very Kai: 'He just told me the number. I said thanks. He said okay. He kept driving.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_finn",
+   "vol7_ch2_morning",
+   "vol7_ch2_afternoon",
+   "vol7_ch5_cabin",
+   "vol7_ch10_cabin",
+   "vol7_ch12_morning",
+   "vol7_ch13_cale",
+   "vol7_ch14_painting",
+   "vol7_ch15_loft",
+   "vol7_ch15_wagon",
+   "vol7_ch16_eight",
+   "vol7_ch17_dawn",
+   "vol7_ch18_home",
+   "vol7_ch19_per",
+   "vol7_ch19_cedar",
+   "vol7_ch20_calls",
+   "vol7_ch21_cabin",
+   "vol7_ch21_tower",
+   "vol7_ch22_drive",
+   "vol7_ch22_portal",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_your_glad",
+  "vol": 7,
+  "title": "That's Your Glad",
+  "src": "assets/audio/bgm/vol7_pd_your_glad.mp3",
+  "composer": "Bordo",
+  "desc": "The cabin porch, eleven at night. Cale has been waiting to be inside for thirty years. 'You keep picking your thumb. That's your glad.' And later: 'Come in before the crow starts judging you.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch6_why_lena",
+   "vol7_ch13_cale",
+   "vol7_ch13_marina",
+   "vol7_ch13_porch",
+   "vol7_ch14_figure",
+   "vol7_ch21_leaving",
+   "vol7_ch6_cale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_cat",
+  "vol": 7,
+  "title": "The Cat Just Got Called the Cat",
+  "src": "assets/audio/bgm/vol7_pd_the_cat.mp3",
+  "composer": "Nickolai",
+  "desc": "The Salty Tome, Monday. Petra's cat 'was old enough that her name had stopped getting used'. 'Morning. Your coffee's on the desk. It's perfect. You'll hate it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch8_monday",
+   "vol7_ch8_aria",
+   "vol7_ch14_petra"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_sunday_dawn",
+  "vol": 7,
+  "title": "The Brioche Is for the Listening",
+  "src": "assets/audio/bgm/vol7_pd_sunday_dawn.mp3",
+  "composer": "Softspace",
+  "desc": "Hans's bakery, Sunday, before six. 'The table needs the brioche before it has Roy.' It is the recipe in his brother's eighth poem. They hold it. They eat it. Something in the room lies down.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch17_dawn",
+   "vol7_ch17_bakery",
+   "vol7_ch17_aria"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_third_watcher",
+  "vol": 7,
+  "title": "Who Did You Think Was Refilling Them, Honey?",
+  "src": "assets/audio/bgm/vol7_pd_third_watcher.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "Aud, seventy-three, of the Missing Link, of the pie. 'I have been the third watcher. Tem is the first. Roy is the second.' 'You worked for the foundation. You. Aud. Of the pie.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch9_evening",
+   "vol7_ch16_aud",
+   "vol7_ch17_bakery",
+   "vol7_ch17_roy",
+   "vol7_ch21_leaving",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_three_hundred_loaves",
+  "vol": 7,
+  "title": "The Bread Has Been the Signal",
+  "src": "assets/audio/bgm/vol7_pd_three_hundred_loaves.mp3",
+  "composer": "Rrrrrose Azerty",
+  "desc": "Roy, hat in his hand, twenty-one years late. 'Hans. I owe you twenty-one years of conversation.' 'I packed a bag. I gave notice on the boat. I took the bus up.' He came for the bread because the bread was how two men said it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch13_porch",
+   "vol7_ch15_bread",
+   "vol7_ch17_bakery",
+   "vol7_ch17_roy",
+   "vol7_ch17_aria",
+   "vol7_ch19_roy",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_second_pool",
+  "vol": 7,
+  "title": "Thirty-Eight Times",
+  "src": "assets/audio/bgm/vol7_pd_second_pool.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "Tideline Survey, the second pool. Brandon Tillman came here thirty-eight times to sit with his dead: Maria, Eli, Iris, a dog from Tillamook. 'Thank you. For sitting with him. Brandon. Thirty-eight times.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch12_morning",
+   "vol7_ch13_marina",
+   "vol7_ch17_bakery",
+   "vol7_ch18_pool",
+   "vol7_ch18_home",
+   "vol7_ch19_cedar",
+   "vol7_ch20_each",
+   "vol7_ch22_floors",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_rake_the_gravel",
+  "vol": 7,
+  "title": "Somebody's Been Keeping House for a Dead Man",
+  "src": "assets/audio/bgm/vol7_pd_rake_the_gravel.mp3",
+  "composer": "Brevyn",
+  "desc": "The tower at old-Yachats, seven floors, nobody home for ten years. 'They rake the gravel. They mow the edges.' There is a bell-panel in the door and it knows what you are carrying. 'Somebody dumb enough. Hi.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch4_finn",
+   "vol7_ch5_cabin",
+   "vol7_ch21_tower",
+   "vol7_ch22_drive",
+   "vol7_ch22_floors",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_south_window",
+  "vol": 7,
+  "title": "Dean Alone at the South Window",
+  "src": "assets/audio/bgm/vol7_pd_south_window.mp3",
+  "composer": "Rrrrrose Azerty",
+  "desc": "Second floor of the tower, the east wall, small framed photographs. 'Dean alone at the studio's south window looking at the ocean in '32, a year after his wife had died.' 'He was at the studio. He was at the work.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch6_the_stick",
+   "vol7_ch22_drive",
+   "vol7_ch22_floors",
+   "vol7_ch22_portal",
+   "vol7_ch6_cale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_god_commute",
+  "vol": 7,
+  "title": "We Watched a God Commute",
+  "src": "assets/audio/bgm/vol7_pd_god_commute.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Fourth floor. Through six inches of milky glass, a room with thicker air, and a young woman with blue hair and purple glasses on her way out. 'So we watched her travel. Commute. We watched a god commute.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch22_portal"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_thimble",
+  "vol": 7,
+  "title": "A Bell the Size of a Thimble",
+  "src": "assets/audio/bgm/vol7_pd_thimble.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "At the bottom of the second pool there is a carved hand, and the hand is holding a bell. 'The bell the size of a thimble. The hand open.' It is in a drawer in town. It is also in Finn's shirt pocket.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch18_pool",
+   "vol7_ch18_home",
+   "vol7_ch19_cedar",
+   "vol7_epilogue_submission"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_empty_sky",
+  "vol": 7,
+  "title": "Remarked on the Empty Sky",
+  "src": "assets/audio/bgm/vol7_pd_empty_sky.mp3",
+  "composer": "Thomas Park (DJ Frankenstone)",
+  "desc": "The drones come in off the bluff before dawn and mend the town. They fly straight past the hole in the mural. 'Nobody, that morning or any morning, remarked on the empty sky.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch2_morning",
+   "vol7_ch9_tuesday"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_the_managing",
+  "vol": 7,
+  "title": "She Was Replaying What She Had Said",
+  "src": "assets/audio/bgm/vol7_pd_the_managing.mp3",
+  "composer": "Rrrrrose Azerty",
+  "desc": "Tem drives up the hill alone. 'She was replaying what she had said.' She had steered the whole morning and called it honesty. 'Lena had been kind about it. Lena was kind. That did not make the managing less of what it was.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch2_afternoon",
+   "vol7_ch4_alone",
+   "vol7_ch8_the_apology",
+   "vol7_ch10_morning",
+   "vol7_ch7_six_oclock"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_ferret_says",
+  "vol": 7,
+  "title": "First Time It Talked",
+  "src": "assets/audio/bgm/vol7_pd_ferret_says.mp3",
+  "composer": "Vziel Projet vs Dylan Houser",
+  "desc": "Kai, on his dream. 'They're running. The ferret stops by the rack farthest from the door. It looks at me. And it says' his name. 'I know. I counted. Forty-one. You were very consistent.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_morning",
+   "vol7_ch10_morning",
+   "vol7_ch16_shop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_code_tuesday",
+  "vol": 7,
+  "title": "Code Tuesday",
+  "src": "assets/audio/bgm/vol7_pd_code_tuesday.mp3",
+  "composer": "Brevyn",
+  "desc": "Finn has forgotten to eat for a day. 'Okay. Get up. Code Tuesday. Aud's open.' It is not an emergency. It is the opposite of one. 'I know I'm right. I'm always right about you. It's exhausting.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch9_evening",
+   "vol7_ch12_kai",
+   "vol7_ch16_eight",
+   "vol7_ch17_aria",
+   "vol7_ch7_six_oclock"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_turned_itself_on",
+  "vol": 7,
+  "title": "The Radio Turned Itself On",
+  "src": "assets/audio/bgm/vol7_pd_turned_itself_on.mp3",
+  "composer": "Mystified",
+  "desc": "Finn's grandfather's shortwave, in a duffel, in the back of a truck, not plugged into anything. 'The radio in the truck turned itself on.' 'Finn had not turned it on. The hum came through the canvas of the duffel.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_interlude_ii",
+   "vol7_ch2_morning",
+   "vol7_ch2_afternoon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_seven_and_a_half",
+  "vol": 7,
+  "title": "Seven and a Half Arms",
+  "src": "assets/audio/bgm/vol7_pd_seven_and_a_half.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The Starfish Nebula, on the alley wall opposite Lena's kitchen, is being eaten from the bottom left. She had cut the octopus's eighth arm short in 2050. 'I'll do the whole thing. Tomorrow. I promise.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch3_apartment",
+   "vol7_ch8_monday",
+   "vol7_ch10_morning",
+   "vol7_ch12_lena",
+   "vol7_ch14_painting",
+   "vol7_ch16_aud"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_forty_one_years",
+  "vol": 7,
+  "title": "I'm Sorry It Took Me Forty-One Years",
+  "src": "assets/audio/bgm/vol7_pd_forty_one_years.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "Marit is eighty. The foundation's woman has just come in out of the dark with rain on her coat. 'I have been waiting for you my whole life.' 'I'm sorry it took me forty-one years.' 'I am glad to be at the table with you.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch11_per",
+   "vol7_ch13_marina",
+   "vol7_ch15_loft",
+   "vol7_ch15_wagon",
+   "vol7_ch17_bakery",
+   "vol7_ch19_per",
+   "vol7_ch19_roy",
+   "vol7_ch20_wall",
+   "vol7_epilogue_gallery"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_small_things",
+  "vol": 7,
+  "title": "The Small Things the Town Was Doing",
+  "src": "assets/audio/bgm/vol7_pd_small_things.mp3",
+  "composer": "Bordo",
+  "desc": "Monday, before seven, the alley behind The Salty Tome. 'People started arriving before seven.' The mechanic. The co-op. A mother nobody has met. 'I'm sorry it's so cold.' 'Greta gave me her coat. It's enough.' One thermos, four mugs, thirty-five people.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch19_cedar",
+   "vol7_ch20_calls",
+   "vol7_ch20_wall",
+   "vol7_ch21_leaving"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_first_station",
+  "vol": 7,
+  "title": "He Was on a Path",
+  "src": "assets/audio/bgm/vol7_pd_first_station.mp3",
+  "composer": "kaoss012 (radio aporee)",
+  "desc": "Kestrel Mountain, before anything happens. 'He was in a body. The body had hands. He looked at the hands. The hands were not his hands.' Far below, a town in a valley. Somebody has remembered birds.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch11_kestrel"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol7_pd_thirty_eight",
+  "vol": 7,
+  "title": "For Finn, from the Crow",
+  "src": "assets/audio/bgm/vol7_pd_thirty_eight.mp3",
+  "composer": "Rrrrrose Azerty",
+  "desc": "The crow has been bringing Finn burnt wood for nine months. 'The crow. The crow gave me something.' Three pieces, then six, then the one with a face. Brandon Tillman taught her to do it before he died.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol7_ch1_finn",
+   "vol7_ch2_morning",
+   "vol7_ch2_afternoon",
+   "vol7_ch4_finn",
+   "vol7_ch5_cabin",
+   "vol7_ch6_brandon",
+   "vol7_ch9_evening",
+   "vol7_ch12_morning",
+   "vol7_ch12_lena",
+   "vol7_ch18_stick",
+   "vol7_ch6_cale",
+   "vol7_ch7_six_oclock"
   ],
   "pd_bed": true
  }

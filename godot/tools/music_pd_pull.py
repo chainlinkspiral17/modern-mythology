@@ -24,10 +24,14 @@ import os
 import shutil
 import subprocess
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GODOT = os.path.normpath(os.path.join(HERE, ".."))
 PLACEMENTS = os.path.join(GODOT, "resources", "music", "pd_cc_placements.json")
+WORKERS = 4              # files at a time
+PLAY_FIRST = "567"       # --play brings these volumes' tracks before the rest
 
 
 def rclone_bin():
@@ -100,6 +104,26 @@ def clear_siblings(p, dest):
             os.remove(sib + ".credits.txt")
 
 
+def pull(rc, rem, p, play):
+    """Bring one placement's file. Returns "" when it is here, else the reason."""
+    dest = target(p)
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    part = dest + ".part"                         # beside it first: an old take only goes when the new one is here
+    # drive-read: Drive → this machine's game folder, by file id (the destination is local)
+    cmd = [rc, "backend", "copyid", rem, p["file_id"], part]
+    if play:
+        cmd += ["--contimeout", "10s", "--timeout", "30s", "--retries", "1", "--low-level-retries", "2"]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0 or not os.path.exists(part):
+        if os.path.exists(part):
+            os.remove(part)
+        return ((r.stderr or "").strip().splitlines() or ["no file"])[-1]
+    clear_siblings(p, dest)
+    os.replace(part, dest)
+    open(dest + ".credits.txt", "w", encoding="utf-8").write(credits_text(p))
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--list", action="store_true")
@@ -128,30 +152,33 @@ def main():
     got = failed = 0
     skipped = len(rows) - len(todo)
     if a.play:
+        # the volumes being played now come first
+        todo.sort(key=lambda p: PLAY_FIRST.find(p["catalog_id"][3:4]) % 9)
         print("· music: %d temp track(s) to bring from the Drive (once) …" % len(todo), flush=True)
-    for p in todo:
-        dest = target(p)
-        if a.play and failed >= 2 and not got:
-            print("  the Drive is not answering: the game starts with the music that is here")
-            return 1
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        part = dest + ".part"                     # beside it first: an old take only goes when the new one is here
-        # drive-read: Drive → this machine's game folder, by file id (the destination is local)
-        cmd = [rc, "backend", "copyid", rem, p["file_id"], part]
-        if a.play:
-            cmd += ["--contimeout", "10s", "--timeout", "30s", "--retries", "1", "--low-level-retries", "2"]
-        r = subprocess.run(cmd, capture_output=True, text=True)
-        if r.returncode != 0 or not os.path.exists(part):
-            if os.path.exists(part):
-                os.remove(part)
-            failed += 1
-            print("  ✗ %s  (%s)" % (p["src"], (r.stderr or "").strip().splitlines()[-1:] or "no file"))
-            continue
-        clear_siblings(p, dest)
-        os.replace(part, dest)
-        open(dest + ".credits.txt", "w", encoding="utf-8").write(credits_text(p))
-        got += 1
-        print("  ✓ %s  ← %s  [%s]" % (os.path.relpath(dest, GODOT), p.get("title", "?"), p.get("license", "?")))
+    down = threading.Event()
+
+    def one(p):
+        if down.is_set():
+            return p, None
+        return p, pull(rc, rem, p, a.play)
+
+    # (2026-12-25) four at a time: one after another, a night's worth of new tracks kept the game waiting ten minutes
+    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        for p, err in ex.map(one, todo):
+            if err is None:
+                continue
+            if err:
+                failed += 1
+                print("  ✗ %s  (%s)" % (p["src"], err), flush=True)
+                if a.play and failed >= 2 and not got:
+                    down.set()
+                continue
+            got += 1
+            print("  ✓ %d/%d %s  ← %s  [%s]" % (got, len(todo), os.path.relpath(target(p), GODOT), p.get("title", "?"),
+                                                p.get("license", "?")), flush=True)
+    if down.is_set():
+        print("  the Drive is not answering: the game starts with the music that is here")
+        return 1
     print("pulled %d, already here %d, failed %d%s" % (got, skipped, failed,
           "" if a.play else " — then: bash godot/tools/music_drive.sh push"))
     return 1 if failed else 0

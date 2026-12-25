@@ -824,73 +824,12 @@
     "lena"
    ],
    "lore": "Acoustic guitar single-note phrase, repeated, mid-period Mark Hollis register. Lena's signature.",
-   "plays_in": [
-    {
-     "vol": 7,
-     "scene": "vol7_ch2_morning",
-     "title": "Smolvud, Friday"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch3_apartment",
-     "title": "Saturday"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch3_studio",
-     "title": "Saturday Afternoon"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_brandon",
-     "title": "Ch 6 — Brandon"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_cale",
-     "title": "Cale"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_chillwave",
-     "title": "Ch 6 — ChillWave"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_get_going",
-     "title": "Ch 6 — Get Going"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_pattern_persistence",
-     "title": "Ch 6 — Pattern Persistence"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_sunday",
-     "title": "Sunday Morning"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_tem_call",
-     "title": "Ch 6 — The Call"
-    }
-   ],
-   "plays_in_more": 9,
-   "heard_in": "",
-   "quote": {
-    "text": "Until then: don't play it. Don't put a stick in it. Don't stand near it. If somebody else is playing it, stay far enough back that you can't read the screen. Do you understand me?",
-    "who": "lena",
-    "scene": "vol7_ch2_morning",
-    "scene_title": "Smolvud, Friday"
-   },
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Lena",
    "art": [
     "res://assets/cg/sleeve_vol2_lena_theme.jpg",
-    "res://assets/cg/panel_vol7_bus_schedule.jpg",
-    "res://assets/art/hero/board_lords_interior_across_facade.png",
-    "res://assets/art/hero/board_lords_interior_mural.png",
-    "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
-    "res://assets/art/hero/board_lords_interior_sanderling_mural_2.png"
+    "res://assets/gallery/lena.png"
    ],
    "mood": {
     "palette": "fog",
@@ -3827,28 +3766,8 @@
    "plays_in": [
     {
      "vol": 7,
-     "scene": "vol7_ch7_bridge",
-     "title": "vol7_ch7_bridge"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_interlude_ii",
-     "title": "Frequency Interlude II"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch6_cale_opening",
-     "title": "Ch 6 — Sunday Morning"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_six_oclock",
-     "title": "Ch 7 — Six O'Clock"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch12_lena",
-     "title": "vol7_ch12_lena"
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
     },
     {
      "vol": 7,
@@ -3862,35 +3781,55 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch6_cale_opening",
+     "title": "Ch 6 — Sunday Morning"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch6_sunday",
      "title": "Sunday Morning"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch6_tem_call",
-     "title": "Ch 6 — The Call"
+     "scene": "vol7_ch7_night",
+     "title": "Six O'Clock — Night"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch6_why_lena",
-     "title": "Ch 6 — Why Me"
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_goodnight",
+     "title": "Ch 7 — Goodnight"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_six_oclock",
+     "title": "Ch 7 — Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_aria",
+     "title": "Monday — Afternoon"
     }
    ],
-   "plays_in_more": 12,
+   "plays_in_more": 18,
    "heard_in": "",
    "quote": {
-    "text": "I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
+    "text": "He says if I show up for less than a year he'd rather I not show up at all. He says he's in a good window.",
     "who": "lena",
-    "scene": "vol7_ch12_lena",
-    "scene_title": ""
+    "scene": "vol7_ch3_apartment",
+    "scene_title": "Saturday"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_apartment_rain.jpg",
-    "res://assets/cg/panel_vol7_bus_schedule.jpg",
+    "res://assets/art/hero/daily_grind_front_window_view.png",
     "res://assets/art/hero/daily_grind_interior_hill.png",
-    "res://assets/art/hero/lena_apartment_nebula_1.png",
-    "res://assets/art/hero/lena_apartment_study_kite.png",
-    "res://assets/art/hero/lena_apartment_study_mural.png"
+    "res://assets/art/hero/daily_grind_interior_win_s_0_glass.png",
+    "res://assets/art/hero/daily_grind_interior_win_s_1_glass.png",
+    "res://assets/art/hero/daily_grind_interior_win_s_2_glass.png"
    ],
    "mood": {
     "palette": "tide",
@@ -3995,43 +3934,70 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_kitchen",
+     "title": "Ch 7 — The Kitchen"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_the_table",
+     "title": "Ch 7 — The Table"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_tuesday",
+     "title": "Tuesday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_cabin",
+     "title": "Wednesday — The Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_per",
+     "title": "Wednesday — The Shop"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch15_bread",
      "title": "vol7_ch15_bread"
     },
     {
      "vol": 7,
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch15_wagon",
      "title": "vol7_ch15_wagon"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch17_bakery",
-     "title": "vol7_ch17_bakery"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch17_roy",
-     "title": "vol7_ch17_roy"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch18_stick",
-     "title": "Sunday Afternoon"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 5,
    "heard_in": "",
    "quote": {
-    "text": "the bell was the bell that had been at the door of the house since the house was built",
-    "who": "",
-    "scene": "vol7_ch15_bread",
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
+    "who": "cale",
+    "scene": "vol7_ch13_marina",
     "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_bread_table.jpg",
-    "res://assets/art/hero/hans_bakery_side_window.png",
-    "res://assets/vn/plates/chapter_v7_ch15.jpg",
-    "res://assets/vn/plates/chapter_v7_ch17.jpg"
+    "res://assets/art/hero/lena_apartment_front_window.png",
+    "res://assets/art/hero/board_lords_interior_mural.png",
+    "res://assets/art/hero/cabin_interior_gable_e_night.png",
+    "res://assets/art/hero/cabin_interior_gable_w_night.png",
+    "res://assets/art/hero/cabin_interior_kitchen_window_night.png"
    ],
    "mood": {
     "palette": "ember",
@@ -4056,13 +4022,18 @@
     },
     {
      "vol": 7,
-     "scene": "vol7_ch16_aud",
-     "title": "vol7_ch16_aud"
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch17_aria",
-     "title": "vol7_ch17_aria"
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
     }
    ],
    "plays_in_more": 0,
@@ -4098,19 +4069,33 @@
     "marit"
    ],
    "lore": "An older voice humming a hymn fragment, very close to the mic. (No legible vocal.)",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_per",
+     "title": "Sunday Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_calls",
+     "title": "vol7_ch20_calls"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Marit",
+   "heard_in": "",
    "quote": {
-    "text": "I have not — I have not been a poet in my life. I am — I am going to read it to myself first and then I will read it to the table.",
+    "text": "Tomorrow I am — tomorrow you will come down at noon and you will take me to the cabin. We will go together. Tonight is the cast's. Go.",
     "who": "marit",
-    "scene": "vol7_ch15_bread",
-    "scene_title": ""
+    "scene": "vol7_ch19_per",
+    "scene_title": "Sunday Evening"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_marit_theme.jpg",
-    "res://assets/gallery/marit.png",
-    "res://assets/art/hero/hans_bakery_side_window.png"
+    "res://assets/art/hero/cabin_interior_gable_e_night.png",
+    "res://assets/art/hero/cabin_interior_gable_w_night.png",
+    "res://assets/art/hero/cabin_interior_kitchen_window_night.png",
+    "res://assets/art/hero/cabin_interior_loft_window_night.png",
+    "res://assets/art/hero/cabin_interior_north_window_night.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4130,6 +4115,16 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch19_ring",
+     "title": "vol7_ch19_ring"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_door",
+     "title": "3:02 AM"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch17_aria",
      "title": "vol7_ch17_aria"
     }
@@ -4137,14 +4132,17 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "the bell was the bell that had been at the door of the house since the house was built",
+    "text": "Olaf carved the bell-piece in 2008 and the bell-piece is, in 2052, on the table at the cabin Olaf started and Eddvard finished in 2011.",
     "who": "",
-    "scene": "vol7_ch17_aria",
+    "scene": "vol7_ch19_ring",
     "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_milestone_bell.jpg",
+    "res://assets/cg/vol7_cabin_door_302am.png",
     "res://assets/cg/vol7_four_bowls_cedar.png",
+    "res://assets/vn/plates/chapter_v7_ch19.jpg",
+    "res://assets/vn/plates/chapter_v7_ch20.jpg",
     "res://assets/vn/plates/chapter_v7_ch17.jpg"
    ],
    "mood": {
@@ -4170,6 +4168,11 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch19_ring",
+     "title": "vol7_ch19_ring"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch15_bread",
      "title": "vol7_ch15_bread"
     },
@@ -4187,9 +4190,9 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "the bell was the bell that had been at the door of the house since the house was built",
+    "text": "Olaf carved the bell-piece in 2008 and the bell-piece is, in 2052, on the table at the cabin Olaf started and Eddvard finished in 2011.",
     "who": "",
-    "scene": "vol7_ch15_bread",
+    "scene": "vol7_ch19_ring",
     "scene_title": ""
    },
    "art": [
@@ -4217,22 +4220,33 @@
     "wren"
    ],
    "lore": "Two notes of a wooden whistle, the first held, the second never quite arriving. Wren's signature.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_eight",
+     "title": "vol7_ch16_eight"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Wren",
+   "heard_in": "",
    "quote": {
-    "text": "She looked at me for a long beat and then she said yeah, kid, it's for you. She gave it to me for two tokens.",
+    "text": "Yeah. After lunch. I wanted to go this morning but Mom needed me to watch my brother until ten, and then she needed me till lunch.",
     "who": "wren",
-    "scene": "vol7_ch2_morning",
-    "scene_title": "Smolvud, Friday"
+    "scene": "vol7_ch16_aud",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_wren_theme.jpg",
-    "res://assets/gallery/wren.png",
-    "res://assets/art/hero/board_lords_interior_mural.png",
-    "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
-    "res://assets/art/hero/board_lords_interior_sanderling_mural_2.png",
-    "res://assets/art/hero/board_lords_interior_sanderling_mural_3.png"
+    "res://assets/art/hero/chillwave_front_window_w.png",
+    "res://assets/art/hero/salty_tome_front_window.png",
+    "res://assets/cg/vol7_smolvud_alley_night.png",
+    "res://assets/vn/plates/chapter_v7_ch16.jpg",
+    "res://assets/gallery/wren.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4254,56 +4268,21 @@
    "plays_in": [
     {
      "vol": 7,
-     "scene": "vol7_ch1_finn",
-     "title": "Ch 1 — Finn"
-    },
-    {
-     "vol": 7,
      "scene": "vol7_ch1_morning",
      "title": "The Cabin, Morning"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch2_afternoon",
-     "title": "Smolvud, Friday Afternoon"
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch4_finn",
-     "title": "Tem at the Cabin — Afternoon"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch7_night",
-     "title": "Six O'Clock — Night"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch7_six_oclock",
-     "title": "Six O'Clock"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_goodnight",
-     "title": "Ch 7 — Goodnight"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_kitchen",
-     "title": "Ch 7 — The Kitchen"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_the_apology",
-     "title": "Ch 7 — The Apology"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_the_table",
-     "title": "Ch 7 — The Table"
+     "scene": "vol7_ch20_wall",
+     "title": "vol7_ch20_wall"
     }
    ],
-   "plays_in_more": 20,
+   "plays_in_more": 0,
    "heard_in": "",
    "quote": {
     "text": "or that the substrate I've been pushing into it by playing has been pushing back into me, in ways I haven't noticed.",
@@ -4313,11 +4292,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_tem_theme.jpg",
-    "res://assets/cg/panel_vol7_tower_patch_note.jpg",
-    "res://assets/art/hero/cabin_interior_south_window_w.png",
     "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
     "res://assets/art/hero/cabin_interior_forest_band_3.png",
-    "res://assets/art/hero/cabin_interior_south_window_e.png"
+    "res://assets/art/hero/cabin_interior_south_window_e.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/cg/vol7_the_wall_milk_crate.png"
    ],
    "mood": {
     "palette": "ember",
@@ -4339,21 +4318,32 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch14_figure",
+     "title": "vol7_ch14_figure"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch14_petra",
      "title": "vol7_ch14_petra"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I'd been driving back from a property thing in old-Waldport. I pulled over at the creamery to take a call.",
+    "text": "I'm making coffee. All three of you, in. Door's open. The store doesn't open till ten. Come in.",
     "who": "petra",
-    "scene": "vol7_ch14_petra",
+    "scene": "vol7_ch14_figure",
     "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_petra_theme.jpg",
     "res://assets/vn/plates/chapter_v7_ch14.jpg",
+    "res://assets/vn/plates/chapter_v7_ch21.jpg",
     "res://assets/gallery/petra.png"
    ],
    "mood": {
@@ -4376,65 +4366,25 @@
    "plays_in": [
     {
      "vol": 7,
-     "scene": "vol7_ch5_roy",
-     "title": "Roy"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_roy",
-     "title": "Ch 7 — Roy"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch9_evening",
-     "title": "Tuesday Evening"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch9_tuesday",
-     "title": "Tuesday"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch10_morning",
-     "title": "Wednesday Morning"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch10_per",
-     "title": "Wednesday — The Shop"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch12_kai",
-     "title": "vol7_ch12_kai"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch16_aud",
-     "title": "vol7_ch16_aud"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch16_shop",
-     "title": "Board Lords"
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "\"He said all right, I'll tell them you don't know. He said have a nice Sunday, told me to say hi to Lena, and left.\"",
-    "who": "Kai",
-    "scene": "vol7_ch8_roy",
-    "scene_title": "Ch 7 — Roy"
+    "text": "He said he'd be in town by early afternoon. The road is wet. He'll get here when he gets here.",
+    "who": "kai",
+    "scene": "vol7_ch2_morning",
+    "scene_title": "Smolvud, Friday"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_kai_theme.jpg",
-    "res://assets/art/hero/kai_apartment_north_window.png",
-    "res://assets/art/hero/lena_apartment_front_window_night.png",
-    "res://assets/art/hero/lena_apartment_nebula_1.png",
-    "res://assets/art/hero/lena_apartment_nook_window_0_night.png",
-    "res://assets/art/hero/lena_apartment_nook_window_1_night.png"
+    "res://assets/art/hero/board_lords_interior_across_facade.png",
+    "res://assets/art/hero/board_lords_interior_mural.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_2.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_3.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4461,18 +4411,13 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch10_per",
+     "title": "Wednesday — The Shop"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch11_per",
      "title": "The Cabin, Afternoon"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch19_per",
-     "title": "Sunday Evening"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch19_roy",
-     "title": "vol7_ch19_roy"
     }
    ],
    "plays_in_more": 0,
@@ -4485,11 +4430,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_per_theme.jpg",
+    "res://assets/art/hero/board_lords_interior_mural.png",
     "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
     "res://assets/art/hero/cedar_tower_bowls_book.png",
     "res://assets/art/hero/lena_apartment_study_octopus.png",
-    "res://assets/vn/plates/chapter_v7_ch10.jpg",
-    "res://assets/vn/plates/chapter_v7_ch11.jpg"
+    "res://assets/vn/plates/chapter_v7_ch10.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4535,18 +4480,8 @@
    "plays_in": [
     {
      "vol": 7,
-     "scene": "vol7_ch5_cabin",
-     "title": "Sunday Morning"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_finn_speaks",
-     "title": "Ch 7 — Finn Speaks"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_the_daughter",
-     "title": "Ch 7 — The Daughter"
+     "scene": "vol7_ch1_finn",
+     "title": "Ch 1 — Finn"
     },
     {
      "vol": 7,
@@ -4557,16 +4492,6 @@
      "vol": 7,
      "scene": "vol7_ch18_home",
      "title": "vol7_ch18_home"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch18_pool",
-     "title": "vol7_ch18_pool"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch19_cedar",
-     "title": "vol7_ch19_cedar"
     }
    ],
    "plays_in_more": 0,
@@ -4579,11 +4504,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_finn_theme.jpg",
-    "res://assets/cg/panel_vol7_freq_log.jpg",
-    "res://assets/cg/panel_vol7_daughter_photo.jpg",
-    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
     "res://assets/art/hero/cape_perpetua_overlook_bluff.png",
-    "res://assets/art/hero/cape_perpetua_overlook_canvas.png"
+    "res://assets/art/hero/cape_perpetua_overlook_canvas.png",
+    "res://assets/art/hero/finn_apartment_alley_window.png",
+    "res://assets/art/hero/finn_apartment_alley_window_night.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4627,8 +4552,23 @@
    "plays_in": [
     {
      "vol": 7,
-     "scene": "vol7_ch13_cale",
-     "title": "The Cabin, Evening"
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_alone",
+     "title": "Tem at the Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_cabin",
+     "title": "Sunday Morning"
     },
     {
      "vol": 7,
@@ -4637,18 +4577,8 @@
     },
     {
      "vol": 7,
-     "scene": "vol7_ch10_morning",
-     "title": "Wednesday Morning"
-    },
-    {
-     "vol": 7,
      "scene": "vol7_ch11_bowl",
      "title": "vol7_ch11_bowl"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch11_per",
-     "title": "The Cabin, Afternoon"
     },
     {
      "vol": 7,
@@ -4657,40 +4587,35 @@
     },
     {
      "vol": 7,
-     "scene": "vol7_ch13_porch",
-     "title": "vol7_ch13_porch"
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch17_dawn",
-     "title": "Sunday"
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
     },
     {
      "vol": 7,
-     "scene": "vol7_ch18_home",
-     "title": "vol7_ch18_home"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch19_cedar",
-     "title": "vol7_ch19_cedar"
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
     }
    ],
-   "plays_in_more": 19,
+   "plays_in_more": 22,
    "heard_in": "",
    "quote": {
-    "text": "Outside, the rain on the cedar roof had thinned to a sound that was almost not a sound.",
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
     "who": "",
-    "scene": "vol7_ch11_bowl",
-    "scene_title": ""
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_cabin_woodstove.jpg",
-    "res://assets/cg/panel_vol7_three_instructions.jpg",
-    "res://assets/art/hero/lena_apartment_front_window_night.png",
-    "res://assets/art/hero/lena_apartment_nebula_1.png",
-    "res://assets/art/hero/lena_apartment_nook_window_0_night.png",
-    "res://assets/art/hero/lena_apartment_nook_window_1_night.png"
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png",
+    "res://assets/art/hero/cabin_interior_south_window_e.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/art/hero/cabin_interior_gable_e_night.png"
    ],
    "mood": {
     "palette": "ember",
@@ -4753,11 +4678,56 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch13_marina",
      "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_bread",
+     "title": "vol7_ch15_bread"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_wagon",
+     "title": "vol7_ch15_wagon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_roy",
+     "title": "vol7_ch17_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 2,
    "heard_in": "",
    "quote": {
     "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
@@ -4767,11 +4737,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_marina_morning.jpg",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png",
+    "res://assets/art/hero/lena_apartment_study_octopus.png",
     "res://assets/art/hero/cabin_interior_gable_e_night.png",
-    "res://assets/art/hero/cabin_interior_gable_w_night.png",
-    "res://assets/art/hero/cabin_interior_kitchen_window_night.png",
-    "res://assets/art/hero/cabin_interior_loft_window_night.png",
-    "res://assets/art/hero/cabin_interior_north_window_night.png"
+    "res://assets/art/hero/cabin_interior_gable_w_night.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4801,8 +4771,28 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch16_eight",
      "title": "vol7_ch16_eight"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_shop",
+     "title": "Board Lords"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_stick",
+     "title": "Sunday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_ring",
+     "title": "vol7_ch19_ring"
     },
     {
      "vol": 7,
@@ -4823,9 +4813,9 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "If something happens in the hour — you see something, you feel something, the face does something — tell us after. Not during. We're quiet.",
-    "who": "lena",
-    "scene": "vol7_ch16_eight",
+    "text": "He looked at the door. The bell didn't ring. The shop was quiet.",
+    "who": "",
+    "scene": "vol7_ch16_aud",
     "scene_title": ""
    },
    "art": [
@@ -4833,8 +4823,8 @@
     "res://assets/art/hero/aria_alley_face.png",
     "res://assets/art/hero/cabin_interior_loft_window.png",
     "res://assets/art/hero/salty_tome_interior_nebula_1.png",
-    "res://assets/art/hero/cabin_interior_kitchen_window.png",
-    "res://assets/cg/vol7_smolvud_alley_night.png"
+    "res://assets/art/hero/chillwave_front_window_w.png",
+    "res://assets/art/hero/salty_tome_front_window.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4889,6 +4879,11 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch8_monday",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch10_per",
      "title": "Wednesday — The Shop"
     },
@@ -4933,11 +4928,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_shop_signal_bell.jpg",
+    "res://assets/art/hero/lena_apartment_nebula_2.png",
+    "res://assets/art/hero/salty_tome_interior_nebula_1.png",
     "res://assets/art/hero/board_lords_interior_mural.png",
     "res://assets/art/hero/finn_apartment_south_window.png",
-    "res://assets/art/hero/finn_apartment_south_window_night.png",
-    "res://assets/art/hero/kai_apartment_north_window.png",
-    "res://assets/vn/plates/chapter_v7_ch10.jpg"
+    "res://assets/art/hero/finn_apartment_south_window_night.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -4949,19 +4944,45 @@
    "title": "Werner",
    "artist": "Felted Classics",
    "original_title": "The Art of Letting Go Slowly",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Drive folder 'jamendo-638723'",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [
     "werner"
    ],
    "lore": "A slow upright piano with the una corda pedal in. The bread-maker's signature.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_bread",
+     "title": "vol7_ch15_bread"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Werner",
+   "heard_in": "",
+   "quote": {
+    "text": "the bell was the bell that had been at the door of the house since the house was built",
+    "who": "",
+    "scene": "vol7_ch15_bread",
+    "scene_title": ""
+   },
    "art": [
     "res://assets/cg/sleeve_vol7_werner_theme.jpg",
-    "res://assets/gallery/werner.png"
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png",
+    "res://assets/art/hero/lena_apartment_study_octopus.png",
+    "res://assets/art/hero/hans_bakery_side_window.png",
+    "res://assets/cg/vol7_estuary_7_opening.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -7140,9 +7161,9 @@
    "title": "Slide Carousel",
    "artist": "Marilyn Roxie",
    "original_title": "Snowtape",
-   "licence": "CC BY-NC-SA (unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'MarilynRoxie-NewLimerentObject2009' (Marilyn Roxie, a CC netlabel artist; per-release licence not in the Drive)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Tulsa, mid-eighties. Projector fan, the clack of the next slide, a family safari on a bedsheet.",
    "plays_in": [
@@ -7446,9 +7467,9 @@
    "title": "Backyard, Tulsa Night",
    "artist": "Marilyn Roxie",
    "original_title": "Out in the Moonlight",
-   "licence": "CC BY-NC-SA (unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'MarilynRoxie-NewLimerentObject2009' (Marilyn Roxie, a CC netlabel artist; per-release licence not in the Drive)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page",
    "theme_of": [
     "niles",
     "marty"
@@ -7580,9 +7601,9 @@
    "title": "Coast Radio",
    "artist": "Marilyn Roxie",
    "original_title": "Drift Along-Distortion",
-   "licence": "CC BY-NC-SA (unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'MarilynRoxie-NewLimerentObject2009' (Marilyn Roxie, a CC netlabel artist; per-release licence not in the Drive)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Weeks later, the Pacific. A car radio losing its station to the surf.",
    "plays_in": [
@@ -9022,9 +9043,9 @@
    "title": "Wear My Ink",
    "artist": "Felted Classics",
    "original_title": "Just One More Minute of Us",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327102); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Afterwards, Faust's apartment by day: Joan dressing, her back bare, asking to be painted 'with thoughts that are warm, strong, and fierce' before tonight's battle. Close and quiet; a brush that 'is coarse and scratches'.",
    "plays_in": [
@@ -9221,12 +9242,17 @@
    "title": "Leaving Briar Falls",
    "artist": "Felted Classics",
    "original_title": "Please, Stay a Little Longer",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327111); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The rest stop, afternoon: the family climbs back into the minivan, the dog last; the faux wood trim catches the light 'briefly'; after the curve takes the plate, the falls' mist rises in the windless air and the 707 key is still tied to the railing.",
    "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    },
     {
      "vol": 2,
      "scene": "vol2_bf_end",
@@ -9236,13 +9262,14 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "The Walkman goes into the pocket of the sweatshirt. The Diet Pepsi is half gone and the father is going to finish it in the next mile.",
-    "who": "",
-    "scene": "vol2_bf_end",
-    "scene_title": "Briar Falls — leaving"
+    "text": "I'm going to take you down to Hans's. You're going to lie down. Greta has the bed made for you in the upstairs room.",
+    "who": "per",
+    "scene": "vol7_ch21_leaving",
+    "scene_title": "Monday"
    },
    "art": [
     "res://assets/cg/sleeve_vol2_pd_leaving_briar_falls.jpg",
+    "res://assets/vn/plates/chapter_v7_ch21.jpg",
     "res://assets/vn/plates/chapter_v2_ch01.jpg"
    ],
    "mood": {
@@ -9255,9 +9282,9 @@
    "title": "The Pull of the Moon",
    "artist": "Marilyn Roxie",
    "original_title": "Seagull Room",
-   "licence": "CC BY-NC-SA (unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'MarilynRoxie-NewLimerentObject2009' (Marilyn Roxie, a CC netlabel artist; per-release licence not in the Drive)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Small Wood: reading Frank's book the night before the hearing; the pier, crab pots and fighting gulls, Frank's litany ('I hate the ocean and the pull of the moon. I hate the tides'); Becca at the car; a dark road; the hearing. Grey sea-town melancholy.",
    "plays_in": [
@@ -9325,9 +9352,9 @@
    "title": "A Small Mercy",
    "artist": "Felted Classics",
    "original_title": "The Loneliness of an Empty Room",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327104); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The Small Wood cemetery: a minister who 'doesn't know your aunt at all', Jo beside you ('She left you the house'), the small wood at the cemetery's edge catching the afternoon light; 'A small mercy. A small wood. Small volumes of everything.' Then the closing plate, Small Wood Volumes by D.N. Dean.",
    "plays_in": [
@@ -9354,9 +9381,9 @@
    "title": "Southbound",
    "artist": "Felted Classics",
    "original_title": "Everything I Wanted to Say",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327108); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The leaving, 2003: Christine's last tender night in the Oregon apartment, Janessa's packing lists at LAX, Justin's SAAB and the hug at the airport 'that lasts too long and not nearly long enough', the window seat and the loud cabin air, Terry driving into the night toward the hospital. Grief held under the breath.",
    "plays_in": [
@@ -9402,9 +9429,9 @@
    "title": "The Catwalks",
    "artist": "Felted Classics",
    "original_title": "The Ghost of Your Footsteps",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327103); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Houston: Janessa walked nearly a mile of air-conditioned catwalks between hospitals for a live-virus shot, magazines about September 11th in the waiting room, then back up to MD Anderson; her last memory of Dad 'isn't going to be of a dead man.'",
    "plays_in": [
@@ -9657,11 +9684,11 @@
   },
   "vol4_pd_drawer_stories": {
    "title": "Things That Never Were",
-   "artist": "unknown (The Left Hand Of Darkness)",
+   "artist": "Fosel",
    "original_title": "From Nowhere Into Where",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'The_Left_Hand_Of_Darkness' (artist not named in the Drive)",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Left Hand Of Darkness, CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold",
    "theme_of": [],
    "lore": "The drawer's long prose: Iris's cast of desert ghosts and Orange Kitty; a Dickens Dean story about his father John and The Timber Grande, a lived-in virtual world; Staturo's collected history of the Tamarin Ocean explorers and the empty, crumbling opalescent cities of Caen.",
    "plays_in": [
@@ -9777,11 +9804,11 @@
   },
   "vol4_pd_darkroom": {
    "title": "Retinal Burn (Darkroom)",
-   "artist": "unknown (The Left Hand Of Darkness)",
+   "artist": "Fosel",
    "original_title": "Micrographia",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'The_Left_Hand_Of_Darkness' (artist not named in the Drive)",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Left Hand Of Darkness, CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold",
    "theme_of": [],
    "lore": "Three drafts of one darkroom poem: cathode rays burning through in three colours, light 'from all stars, mostly just our star', the chemical burn and the trace image, the negative reversed, amber moments in baths of poison.",
    "plays_in": [
@@ -10074,9 +10101,9 @@
    "title": "Iris, 1964",
    "artist": "Felted Classics",
    "original_title": "Written in Dust, Not in Ink",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327109); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Iris's three episodes: waking old to cool morning light and birds ('Thank you, Sun'), the silverstream trailer as the world ends in the evening sky, the last tin of cat food for Orange Kitty, the last joint; 'Arizona in the year 1964', thirty-three minutes left.",
    "plays_in": [
@@ -10198,9 +10225,9 @@
    "title": "Still Here",
    "artist": "Felted Classics",
    "original_title": "I'm Still Here, If You Care",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327110); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Two rooms nobody looks after: a boy almost four in a studio, father passed out on the floor, mother lost in a screen, cheerios kicked across the floor; a young man in the corner of a one-bedroom after a hard breakup, headphones on, fruit molding in the bowl.",
    "plays_in": [
@@ -10239,9 +10266,9 @@
    "title": "Writ Fer Rain",
    "artist": "Felted Classics",
    "original_title": "The Rain Behind Your Smile",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327107); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The channel's verse: rain beading on 'a face long gaunt', Excelsior Middle, the conjoined genii finishing each other's sentences; then pour 1: 'I am in love. It makes the world tremble.'",
    "plays_in": [
@@ -10280,12 +10307,37 @@
    "title": "A Place Where We Still Exist",
    "artist": "Felted Classics",
    "original_title": "",
-   "licence": "CC (Jamendo, variant unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "Jamendo album download (track id 2327106); CC variant unverified",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "A Place Where We Still Exist, CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Other worlds met in sleep: after an accident she follows a soft glow into his world and wakes paralysed, wanting only to ask him 'who are you?'; a man wakes 'having spent the day with my family. My love and children, lost to me upon waking.'",
    "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_calls",
+     "title": "vol7_ch20_calls"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_each",
+     "title": "vol7_ch20_each"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_portal",
+     "title": "vol7_ch22_portal"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_ep13_paper_cuts",
@@ -10300,16 +10352,18 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "They listen to music together and talk about life because sometime life is all there is to talk about.",
+    "text": "the bell was the bell that had been at the door of the house since the house was built",
     "who": "",
-    "scene": "vol5_prelude_arcana_ep13_paper_cuts",
-    "scene_title": "Whispers from the Liminal — ep. 11 · paper cuts & the star key"
+    "scene": "vol7_ch17_aria",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_visitation.jpg",
     "res://assets/backgrounds/vol5_prelude_ep13_paper_cuts.jpg",
     "res://assets/backgrounds/vol5_prelude_ep23_waking.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/art/hero/cabin_interior_gable_e_night.png",
+    "res://assets/art/hero/cabin_interior_gable_w_night.png",
+    "res://assets/art/hero/cabin_interior_kitchen_window_night.png"
    ],
    "mood": {
     "palette": "violet",
@@ -10356,9 +10410,9 @@
    "title": "One Hundred Places",
    "artist": "rrrrrose azerty",
    "original_title": "dot dot dot nothing happens dot dot dot",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'rrrrrose-azerty-the-wave-my-heart-cannot-take-2021' (rrrrrose azerty, the wave my heart cannot take, 2021)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Two found documents: a numbered list of one hundred places ('1 home', '9 an empty lot where we can dream together at last'); a student's Major Arcana field guide left on a park bench, plasteek pages glowing in the rain, menus 'unspooling in an endless loop'.",
    "plays_in": [
@@ -10793,9 +10847,9 @@
    "title": "Low Tide · Second Reel",
    "artist": "Marilyn Roxie",
    "original_title": "The Cove",
-   "licence": "CC BY-NC-SA (unverified)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'MarilynRoxie-NewLimerentObject2009' (Marilyn Roxie, a CC netlabel artist; per-release licence not in the Drive)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The beach just outside in the southern California heat: Grandma Tulsa, The Sea Shells and the Very Scary Storm Cloud, wet footsteps on the stairs, a jellyfish boy reading a picture book.",
    "plays_in": [
@@ -11265,6 +11319,11 @@
      "vol": 5,
      "scene": "vol5_ch21_world",
      "title": "The World"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
     }
    ],
    "plays_in_more": 0,
@@ -11280,8 +11339,8 @@
     "res://assets/cg/sleeve_vol5_demon_moth.jpg",
     "res://assets/cg/panel_vol5_model_city.jpg",
     "res://assets/art/hero/graustark_post_office_window.png",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg",
-    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+    "res://assets/cg/vol7_freq_interlude_ii.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -13688,20 +13747,26 @@
      "vol": 6,
      "scene": "vol6_ch21_cosmic",
      "title": "Ch 21 — Cosmic, Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "fine. Bought three issues. No harm. It stayed dim under the register the rest of the day. Note on your desk. Sorry this is long. See you tomorrow.",
-    "who": "Maya",
-    "scene": "vol6_ch21_cosmic",
-    "scene_title": "Ch 21 — Cosmic, Saturday"
+    "text": "I note for the record: the same hum, picked up by a different ear.",
+    "who": "",
+    "scene": "vol7_interlude_ii",
+    "scene_title": "Frequency Interlude II"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_triumvirate.jpg",
     "res://assets/cg/panel_vol6_speak_and_spell.jpg",
     "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/cg/vol7_freq_interlude_ii.png",
     "res://assets/vn/plates/chapter_v6_ch04.jpg",
     "res://assets/vn/plates/chapter_v6_ch21.jpg"
    ],
@@ -16602,19 +16667,26 @@
      "vol": 5,
      "scene": "vol5_ch21_world",
      "title": "The World"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "That black egg doohickey hangs quiet 'round the neck today — dark and cool against the skin. Not humming like sometimes.",
+    "text": "I note for the record: the same hum, picked up by a different ear.",
     "who": "",
-    "scene": "vol5_ch21_world",
-    "scene_title": "The World"
+    "scene": "vol7_interlude_ii",
+    "scene_title": "Frequency Interlude II"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_pink_one.jpg",
-    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+    "res://assets/cg/vol7_freq_interlude_ii.png",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg",
+    "res://assets/vn/plates/chapter_v7_ch00.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -16694,6 +16766,16 @@
      "vol": 5,
      "scene": "vol5_ch14_temperance",
      "title": "Temperance"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
     }
    ],
    "plays_in_more": 0,
@@ -17545,6 +17627,2479 @@
     "viz": "moon_water"
    },
    "hue": 0.994
+  },
+  "vol7_pd_rain_and_i": {
+   "title": "The Rain and I Have Been Having a Conversation",
+   "artist": "Bordo",
+   "original_title": "Wypada tylko ładnie grać",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The cabin above Smolvud, before six. Fifty-five degrees, cedar smoke, kerosene, rosemary in a clay dish. 'I was already up. The rain and I have been having a conversation.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_bridge",
+     "title": "vol7_ch7_bridge"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_finn",
+     "title": "Ch 1 — Finn"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_apartment",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_night",
+     "title": "Six O'Clock — Night"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_finn_speaks",
+     "title": "Ch 7 — Finn Speaks"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_tuesday",
+     "title": "Tuesday"
+    }
+   ],
+   "plays_in_more": 18,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_rain_and_i.jpg",
+    "res://assets/art/hero/cabin_interior_south_window_e.png",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png",
+    "res://assets/cg/panel_vol7_freq_log.jpg",
+    "res://assets/art/hero/daily_grind_interior_hill.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.362
+  },
+  "vol7_pd_thing_again": {
+   "title": "I Want It to Be a Thing Again",
+   "artist": "Marilyn Roxie",
+   "original_title": "And There I Was",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Lena and Tem, a couch, two cups, the rain. 'I want to say one thing about April and then I want to never have to say it again.' And then, a while after: 'I want it to be a thing again.' 'They both held their cups. Neither of them moved.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_apartment",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_studio",
+     "title": "Saturday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_night",
+     "title": "Six O'Clock — Night"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_dark",
+     "title": "Ch 7 — The Dark"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_aria",
+     "title": "Monday — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_monday",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_thing_again.jpg",
+    "res://assets/art/hero/lena_apartment_front_window.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/art/hero/lena_apartment_front_window_night.png",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.51
+  },
+  "vol7_pd_underpaintings": {
+   "title": "Eleven Underpaintings",
+   "artist": "Marilyn Roxie",
+   "original_title": "Take It (Interlude)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "The back room behind the Daily Grind, a canvas six feet by eight. 'I've started it eleven times. I've stripped it back eleven times.' She 'stood in front of it for forty minutes'. 'The painting stayed the painting.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_apartment",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_studio",
+     "title": "Saturday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_petra",
+     "title": "vol7_ch14_petra"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_each",
+     "title": "vol7_ch20_each"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I note for the record: the same hum, picked up by a different ear.",
+    "who": "",
+    "scene": "vol7_interlude_ii",
+    "scene_title": "Frequency Interlude II"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_underpaintings.jpg",
+    "res://assets/art/hero/lena_studio_canvas_1.png",
+    "res://assets/art/hero/lena_studio_win_n_glass.png",
+    "res://assets/art/hero/lena_apartment_study_swatches.png",
+    "res://assets/art/hero/lena_apartment_nebula_1.png",
+    "res://assets/art/hero/lena_apartment_study_kite.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.068
+  },
+  "vol7_pd_hot_chocolate": {
+   "title": "Hot-Chocolate Wren",
+   "artist": "Nickolai",
+   "original_title": "Apricot",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "Friday at the Daily Grind. Wren is fifteen, with hair the blue Margit's has carried since 2046, and wants the marshmallow. 'Yes. With the marshmallow. Obviously.' She is also reading a book about a man who fixes radios.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The hum came through the canvas and then a voice came through. The voice said one thing and then the radio cut out.",
+    "who": "finn",
+    "scene": "vol7_ch2_afternoon",
+    "scene_title": "Smolvud, Friday Afternoon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_hot_chocolate.jpg",
+    "res://assets/art/hero/daily_grind_front_window_view.png",
+    "res://assets/art/hero/daily_grind_interior_win_s_0_glass.png",
+    "res://assets/art/hero/daily_grind_side_window_view.png",
+    "res://assets/art/hero/daily_grind_interior_hill.png",
+    "res://assets/art/hero/daily_grind_interior_win_s_1_glass.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.132
+  },
+  "vol7_pd_the_patch": {
+   "title": "The Patch",
+   "artist": "The Human Kind",
+   "original_title": "Fandorin",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "There is a hole in the thirty-foot sanderling on Main. 'The patch wasn't a thing painted onto the wall. The patch was a hole in the wall that opened onto nothing.' Tem, by text: 'yeah. don't touch it. i'll come down later.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_alone",
+     "title": "Tem at the Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_sunday",
+     "title": "Sunday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_tem_call",
+     "title": "Ch 6 — The Call"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_patch.jpg",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_2.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_3.png",
+    "res://assets/cg/panel_vol7_bus_schedule.jpg",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.779
+  },
+  "vol7_pd_one_repair": {
+   "title": "This Is Going to Take Me About an Hour",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Moment Many Insects",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [],
+   "lore": "Board Lords. A thirteen-year-old's board, his father's before him, 'a 2034 Tess'. 'Sit down. All three of you. There's coffee.' And the bill: 'Bring me a sandwich from the bakery on Hemlock and we're square.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_roy",
+     "title": "Roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_tuesday",
+     "title": "Tuesday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_per",
+     "title": "Wednesday — The Shop"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_kai",
+     "title": "vol7_ch12_kai"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_figure",
+     "title": "vol7_ch14_figure"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_shop",
+     "title": "Board Lords"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The voice cut. The static returned briefly. The radio turned itself off.",
+    "who": "",
+    "scene": "vol7_ch2_morning",
+    "scene_title": "Smolvud, Friday"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_one_repair.jpg",
+    "res://assets/art/hero/board_lords_interior_mural.png",
+    "res://assets/art/hero/board_lords_interior_across_facade.png",
+    "res://assets/art/hero/kai_apartment_north_window.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_2.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.86
+  },
+  "vol7_pd_just_a_favor": {
+   "title": "Doesn't Matter. Just Doing a Favor.",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "Silent Night, Bloody Night",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Roy Hummel, orange Hawaiian shirt under a wax canvas coat, comes into the shop with the smile. 'He put a hand on the counter without leaning on it.' 'He is friendly to a degree that is not friendly.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_cabin",
+     "title": "Sunday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_roy",
+     "title": "Roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_night",
+     "title": "Six O'Clock — Night"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_roy",
+     "title": "Ch 7 — Roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_aria",
+     "title": "Monday — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_monday",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_tuesday",
+     "title": "Tuesday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_porch",
+     "title": "vol7_ch13_porch"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_painting",
+     "title": "Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_bread",
+     "title": "vol7_ch15_bread"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "They ate the rest in a quiet that was not the quiet of a held breath but the quiet of a meal getting eaten by four people who had said the things they needed to say to start eating again.",
+    "who": "",
+    "scene": "vol7_ch7_night",
+    "scene_title": "Six O'Clock — Night"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_just_a_favor.jpg",
+    "res://assets/art/hero/board_lords_interior_across_facade.png",
+    "res://assets/art/hero/salty_tome_front_window.png",
+    "res://assets/art/hero/kai_apartment_north_window.png",
+    "res://assets/art/hero/lena_apartment_nebula_2.png",
+    "res://assets/art/hero/salty_tome_interior_nebula_1.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.15
+  },
+  "vol7_pd_anything_of_mine": {
+   "title": "Don't Eat Anything of Mine",
+   "artist": "Nickolai",
+   "original_title": "Pork Chops",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "Finn puts the crow on the back of the chair, puts the cap on, and lies down under the wool blanket. 'Ninety minutes. Don't eat anything of mine.' 'The crow tapped the back of the chair with its beak.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_kai",
+     "title": "vol7_ch12_kai"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_lena",
+     "title": "vol7_ch12_lena"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_morning",
+     "title": "Thursday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_dawn",
+     "title": "Sunday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_home",
+     "title": "vol7_ch18_home"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_stick",
+     "title": "Sunday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_cedar",
+     "title": "vol7_ch19_cedar"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
+    "who": "lena",
+    "scene": "vol7_ch12_lena",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_anything_of_mine.jpg",
+    "res://assets/art/hero/finn_apartment_coat_canvas.png",
+    "res://assets/art/hero/finn_apartment_alley_window_night.png",
+    "res://assets/art/hero/cape_perpetua_overlook_canvas.png",
+    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/finn_apartment_south_window.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.405
+  },
+  "vol7_pd_chillwave": {
+   "title": "ChillWave Video",
+   "artist": "Nickolai",
+   "original_title": "Manhattans",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "'ChillWave Video was Saturday-afternoon quiet, the way Cale ran it.' There is a stick in the back. 'I've been holding it for someone. I didn't know who.' 'Get home dry. It's supposed to pick up around six.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_studio",
+     "title": "Saturday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_chillwave",
+     "title": "Ch 6 — ChillWave"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_get_going",
+     "title": "Ch 6 — Get Going"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_cabin",
+     "title": "vol7_ch21_cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_tower",
+     "title": "vol7_ch21_tower"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "ChillWave Video was Saturday-afternoon quiet, the way Cale ran it. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
+    "who": "",
+    "scene": "vol7_ch3_studio",
+    "scene_title": "Saturday Afternoon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_chillwave.jpg",
+    "res://assets/art/hero/chillwave_front_window_w.png",
+    "res://assets/cg/panel_vol7_estuary7_label.jpg",
+    "res://assets/art/hero/lena_studio_win_n_glass.png",
+    "res://assets/art/hero/lena_studio_canvas_1.png",
+    "res://assets/art/hero/cabin_interior_kitchen_window.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.051
+  },
+  "vol7_pd_four_in_the_morning": {
+   "title": "Four in the Morning, March '94",
+   "artist": "Rrrrrose Azerty",
+   "original_title": "childhood memories are stupid trauma fuel",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page · https://archive.org/details/rrrrrose-azerty-the-wave-my-heart-cannot-take-2021",
+   "theme_of": [],
+   "lore": "Cale, about Nate Dean at sixteen, and the basement on the Alsea. 'You either kept up or you didn't.' 'He said she's not anywhere yet. She's what's going to come from the work. I thought he was tired.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_nate",
+     "title": "Ch 6 — Nate"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_pattern_persistence",
+     "title": "Ch 6 — Pattern Persistence"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I am not — I am not blaming you for the deciding. I have been quiet about my own things for years and I am not in any position to blame you.",
+    "who": "finn",
+    "scene": "vol7_ch7_six_oclock",
+    "scene_title": "Six O'Clock"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_four_in_the_morning.jpg",
+    "res://assets/art/hero/cedar_tower_ephoto.png",
+    "res://assets/art/hero/cedar_tower_ephoto_3.png",
+    "res://assets/art/hero/cedar_tower_dean_portrait.png",
+    "res://assets/art/hero/lena_apartment_front_window.png",
+    "res://assets/vn/plates/chapter_v7_ch06.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.091
+  },
+  "vol7_pd_yellow_slicker": {
+   "title": "Yellow Slicker",
+   "artist": "Marilyn Roxie",
+   "original_title": "Electronic Angel",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "A figure at the end of an alley that has no way in. 'The hood was up. The hair curling under the hood.' Twelve seconds. She walks into the brick. 'She was here.' 'I'm not going to be okay for a few minutes.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_pattern_persistence",
+     "title": "Ch 6 — Pattern Persistence"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_the_daughter",
+     "title": "Ch 7 — The Daughter"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_aria",
+     "title": "Monday — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_kai",
+     "title": "vol7_ch12_kai"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_lena",
+     "title": "vol7_ch12_lena"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_morning",
+     "title": "Thursday"
+    }
+   ],
+   "plays_in_more": 9,
+   "heard_in": "",
+   "quote": {
+    "text": "The carver told Nate — sixty years ago now — that the bowls are listening devices. They've been listening for a voice for a hundred and twenty years.",
+    "who": "nate",
+    "scene": "vol7_ch11_kestrel",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_yellow_slicker.jpg",
+    "res://assets/art/hero/aria_alley_face.png",
+    "res://assets/cg/panel_vol7_daughter_photo.jpg",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/lena_apartment_front_window.png",
+    "res://assets/art/hero/kestrel_mountain_mountain.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.905
+  },
+  "vol7_pd_the_margery": {
+   "title": "The Margery",
+   "artist": "Marilyn Roxie",
+   "original_title": "HMS",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Per, at the cabin table. 'My father went into the water in November'. The Margery was a commercial boat, off Yaquina Head. Forty-two years on, to the man who kept the fourth bowl: 'I have been waiting to be in a room with you my whole life'.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_cabin",
+     "title": "Wednesday — The Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_bread",
+     "title": "vol7_ch15_bread"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_roy",
+     "title": "vol7_ch17_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_pool",
+     "title": "vol7_ch18_pool"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_cedar",
+     "title": "vol7_ch19_cedar"
+    }
+   ],
+   "plays_in_more": 4,
+   "heard_in": "",
+   "quote": {
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
+    "who": "cale",
+    "scene": "vol7_ch13_marina",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_margery.jpg",
+    "res://assets/art/hero/hans_bakery_wedding_photo.png",
+    "res://assets/vn/plates/chapter_v7_ch19.jpg",
+    "res://assets/art/hero/cedar_tower_bowls_book.png",
+    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.087
+  },
+  "vol7_pd_path_is_breath": {
+   "title": "The Path Is the Breath",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Approaching Lilies Breath",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [],
+   "lore": "Kestrel Mountain, first station. 'The mountain is the body. The path is the breath. The cloud is the mind.' Kai: 'Okay. Sure. Body, breath, mind. Got it.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_stick",
+     "title": "vol7_ch11_stick"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Outside, the rain on the cedar roof had thinned to a sound that was almost not a sound.",
+    "who": "",
+    "scene": "vol7_ch11_bowl",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_path_is_breath.jpg",
+    "res://assets/art/hero/kestrel_mountain_mountain.png",
+    "res://assets/vn/plates/chapter_v7_ch11.jpg",
+    "res://assets/art/hero/lena_apartment_front_window_night.png",
+    "res://assets/art/hero/lena_apartment_nebula_1.png",
+    "res://assets/art/hero/lena_apartment_nook_window_0_night.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.323
+  },
+  "vol7_pd_being_walked": {
+   "title": "The Corridors Know They're Being Walked",
+   "artist": "Steam Flow",
+   "original_title": "Dead Secret",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "With Trains And Bones (GT458, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt458SteamFlow-WithTrainsAndBones",
+   "theme_of": [],
+   "lore": "Behind a hedge with red berries there is a hallway. Tem, before: 'The best way I can say it: the corridors know they're being walked.' 'The hedge is always there. The hedge is the way out.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_stick",
+     "title": "vol7_ch11_stick"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_portal",
+     "title": "vol7_ch22_portal"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The carver told Nate — sixty years ago now — that the bowls are listening devices. They've been listening for a voice for a hundred and twenty years.",
+    "who": "nate",
+    "scene": "vol7_ch11_kestrel",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_being_walked.jpg",
+    "res://assets/vn/plates/chapter_v7_ch11.jpg",
+    "res://assets/art/hero/kestrel_mountain_mountain.png",
+    "res://assets/cg/vol7_tower_portal_door.png",
+    "res://assets/vn/plates/chapter_v7_ch22.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.61
+  },
+  "vol7_pd_like_a_while": {
+   "title": "I've Been Waiting. Like, a While.",
+   "artist": "Brevyn",
+   "original_title": "Elemental Duel",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "The boy at the desk is the imprint of Nate Dean at sixteen, on 'just what happened in this basement'. 'I don't know what he had for breakfast'. Some of the network thought silicon was a heresy. 'Heavy, right?'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_shop",
+     "title": "Board Lords"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_drive",
+     "title": "The Tower"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Outside, the rain on the cedar roof had thinned to a sound that was almost not a sound.",
+    "who": "",
+    "scene": "vol7_ch11_bowl",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_like_a_while.jpg",
+    "res://assets/art/hero/cedar_tower_ephoto_2.png",
+    "res://assets/cg/panel_vol7_tower_patch_note.jpg",
+    "res://assets/art/hero/cedar_tower_ephoto_4.png",
+    "res://assets/art/hero/kestrel_mountain_mountain.png",
+    "res://assets/art/hero/highway_101_sea_horizon.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.619
+  },
+  "vol7_pd_warm_since_july": {
+   "title": "Warm Since the Second Week of July",
+   "artist": "Marilyn Roxie",
+   "original_title": "Nearer (Interlude)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Four cedar bowls, one carver. The people on them have started to move. 'The figures. Slowly. A quarter inch at a time. The crow's head turned a few degrees while we ate dinner last night.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_night",
+     "title": "Six O'Clock — Night"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_the_vessel",
+     "title": "Ch 7 — The Vessel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_cabin",
+     "title": "Wednesday — The Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_per",
+     "title": "Wednesday — The Shop"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_bowl",
+     "title": "vol7_ch11_bowl"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    }
+   ],
+   "plays_in_more": 12,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_warm_since_july.jpg",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png",
+    "res://assets/art/hero/cabin_interior_window_night.png",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.404
+  },
+  "vol7_pd_the_count": {
+   "title": "A Count of Brushstrokes",
+   "artist": "Marilyn Roxie",
+   "original_title": "Complete Thought",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Lena wakes up with a number in her head. Forty-three. Three hundred and eighteen. 'The count's becoming a count of brushstrokes.' At the alley wall 'the brush did not, in those hours, leave the wall'.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_lena",
+     "title": "vol7_ch12_lena"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_painting",
+     "title": "Friday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
+    "who": "lena",
+    "scene": "vol7_ch12_lena",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_count.jpg",
+    "res://assets/art/hero/lena_apartment_study_mural.png",
+    "res://assets/art/hero/aria_alley_face.png",
+    "res://assets/art/hero/lena_apartment_nook_window_0_night.png",
+    "res://assets/art/hero/lena_apartment_front_window_night.png",
+    "res://assets/art/hero/lena_apartment_nebula_1.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.203
+  },
+  "vol7_pd_the_shores": {
+   "title": "The Second Stack from the Headland",
+   "artist": "Marilyn Roxie",
+   "original_title": "The Shores",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Cape Perpetua, a little after eight. Finn, the crow, eight pieces of cedar on a wet platform. 'The fog was in the trees below the platform.' Then it lifts, and there is somebody standing on the sea.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_morning",
+     "title": "Thursday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_pool",
+     "title": "vol7_ch18_pool"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_each",
+     "title": "vol7_ch20_each"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_wall",
+     "title": "vol7_ch20_wall"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_drive",
+     "title": "The Tower"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I note for the record: the same hum, picked up by a different ear.",
+    "who": "",
+    "scene": "vol7_interlude_ii",
+    "scene_title": "Frequency Interlude II"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_shores.jpg",
+    "res://assets/art/hero/cape_perpetua_overlook_bluff.png",
+    "res://assets/art/hero/cape_perpetua_overlook_canvas.png",
+    "res://assets/art/hero/highway_101_sea_horizon.png",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.107
+  },
+  "vol7_pd_two_crossings": {
+   "title": "Two Creek Crossings",
+   "artist": "Bordo",
+   "original_title": "Koniec okupacji",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The road up to the cabin. 'The road was the road. Two creek crossings. The Sitka stand opened into the alders'. A Toyota, an F-150, a borrowed wagon. Very Kai: 'He just told me the number. I said thanks. He said okay. He kept driving.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_finn",
+     "title": "Ch 1 — Finn"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_cabin",
+     "title": "Sunday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_cabin",
+     "title": "Wednesday — The Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_morning",
+     "title": "Thursday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_painting",
+     "title": "Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_wagon",
+     "title": "vol7_ch15_wagon"
+    }
+   ],
+   "plays_in_more": 11,
+   "heard_in": "",
+   "quote": {
+    "text": "The hum came through the canvas and then a voice came through. The voice said one thing and then the radio cut out.",
+    "who": "finn",
+    "scene": "vol7_ch2_afternoon",
+    "scene_title": "Smolvud, Friday Afternoon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_two_crossings.jpg",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png",
+    "res://assets/vn/plates/chapter_v7_ch04.jpg",
+    "res://assets/art/hero/daily_grind_interior_hill.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/art/hero/daily_grind_front_window_view.png"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.959
+  },
+  "vol7_pd_your_glad": {
+   "title": "That's Your Glad",
+   "artist": "Bordo",
+   "original_title": "Przemocny",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The cabin porch, eleven at night. Cale has been waiting to be inside for thirty years. 'You keep picking your thumb. That's your glad.' And later: 'Come in before the crow starts judging you.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_why_lena",
+     "title": "Ch 6 — Why Me"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_cale",
+     "title": "The Cabin, Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_porch",
+     "title": "vol7_ch13_porch"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_figure",
+     "title": "vol7_ch14_figure"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
+    "who": "cale",
+    "scene": "vol7_ch13_marina",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_your_glad.jpg",
+    "res://assets/art/hero/cabin_interior_gable_e_night.png",
+    "res://assets/art/hero/cabin_interior_west_window_night.png",
+    "res://assets/art/hero/cabin_interior_north_window_night.png",
+    "res://assets/art/hero/cabin_interior_gable_w_night.png",
+    "res://assets/art/hero/cabin_interior_kitchen_window_night.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.942
+  },
+  "vol7_pd_the_cat": {
+   "title": "The Cat Just Got Called the Cat",
+   "artist": "Nickolai",
+   "original_title": "Lag-time",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0",
+   "source": "The Installment (Blue Harvest, 2011), CC BY-NC-SA 3.0 on its Internet Archive page: it has to go if the game is ever sold · https://archive.org/details/Nickolai-theInstallment",
+   "theme_of": [],
+   "lore": "The Salty Tome, Monday. Petra's cat 'was old enough that her name had stopped getting used'. 'Morning. Your coffee's on the desk. It's perfect. You'll hate it.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_aria",
+     "title": "Monday — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_monday",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_petra",
+     "title": "vol7_ch14_petra"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I'm going to feel it missing for a while. It's been with me since Wednesday. It's been the leak, Cale — the leak listening to me. The listening's over. The face is on the wall.",
+    "who": "lena",
+    "scene": "vol7_ch14_petra",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_cat.jpg",
+    "res://assets/art/hero/salty_tome_front_window.png",
+    "res://assets/art/hero/salty_tome_interior_nebula_1.png",
+    "res://assets/art/hero/lena_apartment_nebula_2.png",
+    "res://assets/vn/plates/chapter_v7_ch08.jpg",
+    "res://assets/vn/plates/chapter_v7_ch14.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.248
+  },
+  "vol7_pd_sunday_dawn": {
+   "title": "The Brioche Is for the Listening",
+   "artist": "Softspace",
+   "original_title": "Sun",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "Hans's bakery, Sunday, before six. 'The table needs the brioche before it has Roy.' It is the recipe in his brother's eighth poem. They hold it. They eat it. Something in the room lies down.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_dawn",
+     "title": "Sunday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The bread is the listening done by hand. Cale, the family's way of making the listening into something a person can eat.",
+    "who": "hans",
+    "scene": "vol7_ch17_bakery",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_sunday_dawn.jpg",
+    "res://assets/art/hero/hans_bakery_side_window.png",
+    "res://assets/vn/plates/chapter_v7_ch17.jpg",
+    "res://assets/art/hero/cabin_interior_loft_window.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/cg/vol7_four_bowls_cedar.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.027
+  },
+  "vol7_pd_third_watcher": {
+   "title": "Who Did You Think Was Refilling Them, Honey?",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Accomplished Before Sunset",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [],
+   "lore": "Aud, seventy-three, of the Missing Link, of the pie. 'I have been the third watcher. Tem is the first. Roy is the second.' 'You worked for the foundation. You. Aud. Of the pie.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_evening",
+     "title": "Tuesday Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_roy",
+     "title": "vol7_ch17_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The bread is the listening done by hand. Cale, the family's way of making the listening into something a person can eat.",
+    "who": "hans",
+    "scene": "vol7_ch17_bakery",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_third_watcher.jpg",
+    "res://assets/vn/plates/chapter_v7_ch16.jpg",
+    "res://assets/vn/plates/chapter_v7_ch09.jpg",
+    "res://assets/art/hero/smolvud_coop_window_1.png",
+    "res://assets/art/hero/chillwave_front_window_w.png",
+    "res://assets/art/hero/salty_tome_front_window.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.282
+  },
+  "vol7_pd_three_hundred_loaves": {
+   "title": "The Bread Has Been the Signal",
+   "artist": "Rrrrrose Azerty",
+   "original_title": "i am the spider on the ceiling",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page · https://archive.org/details/rrrrrose-azerty-the-wave-my-heart-cannot-take-2021",
+   "theme_of": [],
+   "lore": "Roy, hat in his hand, twenty-one years late. 'Hans. I owe you twenty-one years of conversation.' 'I packed a bag. I gave notice on the boat. I took the bus up.' He came for the bread because the bread was how two men said it.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_porch",
+     "title": "vol7_ch13_porch"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_bread",
+     "title": "vol7_ch15_bread"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_roy",
+     "title": "vol7_ch17_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_roy",
+     "title": "vol7_ch19_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "the bell was the bell that had been at the door of the house since the house was built",
+    "who": "",
+    "scene": "vol7_ch15_bread",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_three_hundred_loaves.jpg",
+    "res://assets/vn/plates/chapter_v7_ch17.jpg",
+    "res://assets/art/hero/hans_bakery_wedding_photo.png",
+    "res://assets/art/hero/hans_bakery_side_window.png",
+    "res://assets/cg/vol7_four_bowls_cedar.png",
+    "res://assets/cg/vol7_estuary_7_opening.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.879
+  },
+  "vol7_pd_second_pool": {
+   "title": "Thirty-Eight Times",
+   "artist": "Nine Inch Nails",
+   "original_title": "28 Ghosts IV",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "Tideline Survey, the second pool. Brandon Tillman came here thirty-eight times to sit with his dead: Maria, Eli, Iris, a dog from Tillamook. 'Thank you. For sitting with him. Brandon. Thirty-eight times.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_morning",
+     "title": "Thursday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_home",
+     "title": "vol7_ch18_home"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_pool",
+     "title": "vol7_ch18_pool"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_cedar",
+     "title": "vol7_ch19_cedar"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_each",
+     "title": "vol7_ch20_each"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_floors",
+     "title": "vol7_ch22_floors"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
+    "who": "cale",
+    "scene": "vol7_ch13_marina",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_second_pool.jpg",
+    "res://assets/art/hero/tideline_survey_brandon_notebook.png",
+    "res://assets/art/hero/finn_apartment_brandon_notebook.png",
+    "res://assets/vn/plates/chapter_v7_ch18.jpg",
+    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/cape_perpetua_overlook_bluff.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.001
+  },
+  "vol7_pd_rake_the_gravel": {
+   "title": "Somebody's Been Keeping House for a Dead Man",
+   "artist": "Brevyn",
+   "original_title": "Toppling Floors",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "The tower at old-Yachats, seven floors, nobody home for ten years. 'They rake the gravel. They mow the edges.' There is a bell-panel in the door and it knows what you are carrying. 'Somebody dumb enough. Hi.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_cabin",
+     "title": "Sunday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_tower",
+     "title": "vol7_ch21_tower"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_drive",
+     "title": "The Tower"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_floors",
+     "title": "vol7_ch22_floors"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He set the disc-case on the kitchen table beside the two bowls and the cedar bell-piece. He looked at the three of them.",
+    "who": "",
+    "scene": "vol7_ch21_tower",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_rake_the_gravel.jpg",
+    "res://assets/art/hero/cedar_tower_studio_south.png",
+    "res://assets/cg/panel_vol7_tower_patch_note.jpg",
+    "res://assets/vn/plates/chapter_v7_ch22.jpg",
+    "res://assets/art/hero/highway_101_sea_horizon.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.756
+  },
+  "vol7_pd_south_window": {
+   "title": "Dean Alone at the South Window",
+   "artist": "Rrrrrose Azerty",
+   "original_title": "feel like i'm high on stain remover, again",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page · https://archive.org/details/rrrrrose-azerty-the-wave-my-heart-cannot-take-2021",
+   "theme_of": [],
+   "lore": "Second floor of the tower, the east wall, small framed photographs. 'Dean alone at the studio's south window looking at the ocean in '32, a year after his wife had died.' 'He was at the studio. He was at the work.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_the_stick",
+     "title": "Ch 6 — The Stick"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_drive",
+     "title": "The Tower"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_floors",
+     "title": "vol7_ch22_floors"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_portal",
+     "title": "vol7_ch22_portal"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She didn't say she knew we'd come up here, Tem. She didn't say she suspected it. She told me what was in the records because I asked.",
+    "who": "kai",
+    "scene": "vol7_ch22_drive",
+    "scene_title": "The Tower"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_south_window.jpg",
+    "res://assets/art/hero/cedar_tower_dean_portrait.png",
+    "res://assets/art/hero/cedar_tower_ephoto_5.png",
+    "res://assets/art/hero/cedar_tower_studio_south.png",
+    "res://assets/cg/panel_vol7_estuary7_label.jpg",
+    "res://assets/art/hero/highway_101_sea_horizon.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.689
+  },
+  "vol7_pd_god_commute": {
+   "title": "We Watched a God Commute",
+   "artist": "Marilyn Roxie",
+   "original_title": "感嘆符 (!)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "Fourth floor. Through six inches of milky glass, a room with thicker air, and a young woman with blue hair and purple glasses on her way out. 'So we watched her travel. Commute. We watched a god commute.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch22_portal",
+     "title": "vol7_ch22_portal"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "They ate the rye. The two bowls on the dining table, the bell-piece beside them, the disc-case on the kitchen table. By nine they were in bed — Kai in the chair by the stove,",
+    "who": "",
+    "scene": "vol7_ch22_portal",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_god_commute.jpg",
+    "res://assets/vn/plates/chapter_v7_ch22.jpg",
+    "res://assets/cg/panel_vol7_daughter_photo.jpg",
+    "res://assets/cg/vol7_tower_portal_door.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.044
+  },
+  "vol7_pd_thimble": {
+   "title": "A Bell the Size of a Thimble",
+   "artist": "Marilyn Roxie",
+   "original_title": "Idea leuconoe",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "At the bottom of the second pool there is a carved hand, and the hand is holding a bell. 'The bell the size of a thimble. The hand open.' It is in a drawer in town. It is also in Finn's shirt pocket.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_home",
+     "title": "vol7_ch18_home"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch18_pool",
+     "title": "vol7_ch18_pool"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_cedar",
+     "title": "vol7_ch19_cedar"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_submission",
+     "title": "vol7_epilogue_submission"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The sound has been forming in her for two years. It will come out of her when the gathering is right. Quiet. One note. At a pitch the people present will feel before they hear.",
+    "who": "old_man",
+    "scene": "vol7_ch18_pool",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_thimble.jpg",
+    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/cabin_interior_brandon_notebook.png",
+    "res://assets/art/hero/tideline_survey_brandon_notebook.png",
+    "res://assets/art/hero/finn_apartment_brandon_notebook.png",
+    "res://assets/cg/vol7_olafs_bell.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.376
+  },
+  "vol7_pd_empty_sky": {
+   "title": "Remarked on the Empty Sky",
+   "artist": "Thomas Park (DJ Frankenstone)",
+   "original_title": "Only Second Then",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "A Flame Was Behind The Mountain (treetrunk 766, 2022), public domain on its Internet Archive page · https://archive.org/details/AFlameWasBehindTheMountain",
+   "theme_of": [],
+   "lore": "The drones come in off the bluff before dawn and mend the town. They fly straight past the hole in the mural. 'Nobody, that morning or any morning, remarked on the empty sky.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_tuesday",
+     "title": "Tuesday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The voice cut. The static returned briefly. The radio turned itself off.",
+    "who": "",
+    "scene": "vol7_ch2_morning",
+    "scene_title": "Smolvud, Friday"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_empty_sky.jpg",
+    "res://assets/art/hero/daily_grind_interior_hill.png",
+    "res://assets/vn/plates/chapter_v7_ch02.jpg",
+    "res://assets/art/hero/board_lords_interior_sanderling_mural_3.png",
+    "res://assets/art/hero/board_lords_interior_across_facade.png",
+    "res://assets/art/hero/board_lords_interior_mural.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.561
+  },
+  "vol7_pd_the_managing": {
+   "title": "She Was Replaying What She Had Said",
+   "artist": "Rrrrrose Azerty",
+   "original_title": "Exploding Head Revelation",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page · https://archive.org/details/rrrrrose-azerty-the-wave-my-heart-cannot-take-2021",
+   "theme_of": [],
+   "lore": "Tem drives up the hill alone. 'She was replaying what she had said.' She had steered the whole morning and called it honesty. 'Lena had been kind about it. Lena was kind. That did not make the managing less of what it was.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_alone",
+     "title": "Tem at the Cabin"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_the_apology",
+     "title": "Ch 7 — The Apology"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_the_managing.jpg",
+    "res://assets/art/hero/cabin_interior_kitchen_window_night.png",
+    "res://assets/art/hero/cabin_interior_window_night.png",
+    "res://assets/vn/plates/chapter_v7_ch04.jpg",
+    "res://assets/cg/panel_vol7_tower_patch_note.jpg",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.659
+  },
+  "vol7_pd_ferret_says": {
+   "title": "First Time It Talked",
+   "artist": "Vziel Projet vs Dylan Houser",
+   "original_title": "The Man Of Tulips (pop version)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Kai, on his dream. 'They're running. The ferret stops by the rack farthest from the door. It looks at me. And it says' his name. 'I know. I counted. Forty-one. You were very consistent.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_morning",
+     "title": "The Cabin, Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_shop",
+     "title": "Board Lords"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+    "who": "",
+    "scene": "vol7_ch1_morning",
+    "scene_title": "The Cabin, Morning"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_ferret_says.jpg",
+    "res://assets/art/hero/kai_apartment_north_window.png",
+    "res://assets/art/hero/cabin_interior_loft_window_night.png",
+    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png",
+    "res://assets/art/hero/cabin_interior_south_window_e.png"
+   ],
+   "mood": {
+    "palette": "violet",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.316
+  },
+  "vol7_pd_code_tuesday": {
+   "title": "Code Tuesday",
+   "artist": "Brevyn",
+   "original_title": "Dodge",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Finn has forgotten to eat for a day. 'Okay. Get up. Code Tuesday. Aud's open.' It is not an emergency. It is the opposite of one. 'I know I'm right. I'm always right about you. It's exhausting.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_evening",
+     "title": "Tuesday Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_kai",
+     "title": "vol7_ch12_kai"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_eight",
+     "title": "vol7_ch16_eight"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_aria",
+     "title": "vol7_ch17_aria"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "the bell was the bell that had been at the door of the house since the house was built",
+    "who": "",
+    "scene": "vol7_ch17_aria",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_code_tuesday.jpg",
+    "res://assets/art/hero/finn_apartment_south_window_night.png",
+    "res://assets/art/hero/finn_apartment_south_window.png",
+    "res://assets/vn/plates/chapter_v7_ch09.jpg",
+    "res://assets/art/hero/lena_apartment_front_window.png",
+    "res://assets/cg/vol7_smolvud_alley_night.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.118
+  },
+  "vol7_pd_turned_itself_on": {
+   "title": "The Radio Turned Itself On",
+   "artist": "Mystified",
+   "original_title": "Old Tape Noise",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "Finn's grandfather's shortwave, in a duffel, in the back of a truck, not plugged into anything. 'The radio in the truck turned itself on.' 'Finn had not turned it on. The hum came through the canvas of the duffel.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_interlude_ii",
+     "title": "Frequency Interlude II"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I note for the record: the same hum, picked up by a different ear.",
+    "who": "",
+    "scene": "vol7_interlude_ii",
+    "scene_title": "Frequency Interlude II"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_turned_itself_on.jpg",
+    "res://assets/cg/panel_vol7_freq_log.jpg",
+    "res://assets/cg/panel_vol7_bus_schedule.jpg",
+    "res://assets/art/hero/finn_apartment_alley_window.png",
+    "res://assets/art/hero/daily_grind_front_window_view.png",
+    "res://assets/art/hero/daily_grind_interior_hill.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.738
+  },
+  "vol7_pd_seven_and_a_half": {
+   "title": "Seven and a Half Arms",
+   "artist": "Marilyn Roxie",
+   "original_title": "Den of Stars",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "New Limerent Object (2009), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-NewLimerentObject2009",
+   "theme_of": [],
+   "lore": "The Starfish Nebula, on the alley wall opposite Lena's kitchen, is being eaten from the bottom left. She had cut the octopus's eighth arm short in 2050. 'I'll do the whole thing. Tomorrow. I promise.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch3_apartment",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch8_monday",
+     "title": "Monday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch10_morning",
+     "title": "Wednesday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_lena",
+     "title": "vol7_ch12_lena"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch14_painting",
+     "title": "Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch16_aud",
+     "title": "vol7_ch16_aud"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The room had gotten quiet in the specific way rooms get quiet when a thing has been said that the room had been keeping out for a while. Lena could hear the rain on the kitchen window.",
+    "who": "",
+    "scene": "vol7_ch3_apartment",
+    "scene_title": "Saturday"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_seven_and_a_half.jpg",
+    "res://assets/art/hero/lena_apartment_nebula_1.png",
+    "res://assets/art/hero/lena_apartment_study_octopus.png",
+    "res://assets/art/hero/lena_apartment_nebula_2.png",
+    "res://assets/art/hero/lena_apartment_study_kite.png",
+    "res://assets/art/hero/lena_apartment_study_mural.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.516
+  },
+  "vol7_pd_forty_one_years": {
+   "title": "I'm Sorry It Took Me Forty-One Years",
+   "artist": "Nine Inch Nails",
+   "original_title": "12 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "Marit is eighty. The foundation's woman has just come in out of the dark with rain on her coat. 'I have been waiting for you my whole life.' 'I'm sorry it took me forty-one years.' 'I am glad to be at the table with you.'",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_per",
+     "title": "The Cabin, Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch13_marina",
+     "title": "vol7_ch13_marina"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_loft",
+     "title": "Saturday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch15_wagon",
+     "title": "vol7_ch15_wagon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch17_bakery",
+     "title": "vol7_ch17_bakery"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_per",
+     "title": "Sunday Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_roy",
+     "title": "vol7_ch19_roy"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_wall",
+     "title": "vol7_ch20_wall"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_epilogue_gallery",
+     "title": "vol7_epilogue_gallery"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
+    "who": "cale",
+    "scene": "vol7_ch13_marina",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_forty_one_years.jpg",
+    "res://assets/art/hero/cabin_interior_loft_window.png",
+    "res://assets/art/hero/hans_bakery_wedding_photo.png",
+    "res://assets/vn/plates/chapter_v7_ch15.jpg",
+    "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
+    "res://assets/art/hero/cedar_tower_bowls_book.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.518
+  },
+  "vol7_pd_small_things": {
+   "title": "The Small Things the Town Was Doing",
+   "artist": "Bordo",
+   "original_title": "Różowy",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Monday, before seven, the alley behind The Salty Tome. 'People started arriving before seven.' The mechanic. The co-op. A mother nobody has met. 'I'm sorry it's so cold.' 'Greta gave me her coat. It's enough.' One thermos, four mugs, thirty-five people.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch19_cedar",
+     "title": "vol7_ch19_cedar"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_calls",
+     "title": "vol7_ch20_calls"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_wall",
+     "title": "vol7_ch20_wall"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch21_leaving",
+     "title": "Monday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Olaf's hand. From 2008. A symbol piece he carved for the foundation. An open hand, holding a bell. The bell from Werner Junior's poem.",
+    "who": "finn",
+    "scene": "vol7_ch19_cedar",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_small_things.jpg",
+    "res://assets/art/hero/smolvud_coop_window_1.png",
+    "res://assets/vn/plates/chapter_v7_ch20.jpg",
+    "res://assets/vn/plates/chapter_v7_ch21.jpg",
+    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/cabin_interior_brandon_notebook.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.206
+  },
+  "vol7_pd_first_station": {
+   "title": "He Was on a Path",
+   "artist": "kaoss012 (radio aporee)",
+   "original_title": "Birdsong in the woods, Sidobre",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "field recording, woods near Burlats, France, 2026, public domain on its Internet Archive page · https://archive.org/details/aporee_72289_84417",
+   "theme_of": [],
+   "lore": "Kestrel Mountain, before anything happens. 'He was in a body. The body had hands. He looked at the hands. The hands were not his hands.' Far below, a town in a valley. Somebody has remembered birds.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch11_kestrel",
+     "title": "vol7_ch11_kestrel"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The carver told Nate — sixty years ago now — that the bowls are listening devices. They've been listening for a voice for a hundred and twenty years.",
+    "who": "nate",
+    "scene": "vol7_ch11_kestrel",
+    "scene_title": ""
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_first_station.jpg",
+    "res://assets/vn/plates/chapter_v7_ch10.jpg",
+    "res://assets/art/hero/kestrel_mountain_mountain.png",
+    "res://assets/art/hero/cabin_interior_forest_band_3.png",
+    "res://assets/vn/plates/chapter_v7_ch11.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "murmuration"
+   },
+   "hue": 0.849
+  },
+  "vol7_pd_thirty_eight": {
+   "title": "For Finn, from the Crow",
+   "artist": "Rrrrrose Azerty",
+   "original_title": "i need to focus this problem needs to be solved",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "The Wave My Heart Cannot Take (2021), CC0 on its Internet Archive page · https://archive.org/details/rrrrrose-azerty-the-wave-my-heart-cannot-take-2021",
+   "theme_of": [],
+   "lore": "The crow has been bringing Finn burnt wood for nine months. 'The crow. The crow gave me something.' Three pieces, then six, then the one with a face. Brandon Tillman taught her to do it before he died.",
+   "plays_in": [
+    {
+     "vol": 7,
+     "scene": "vol7_ch1_finn",
+     "title": "Ch 1 — Finn"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_afternoon",
+     "title": "Smolvud, Friday Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch2_morning",
+     "title": "Smolvud, Friday"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch4_finn",
+     "title": "Tem at the Cabin — Afternoon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch5_cabin",
+     "title": "Sunday Morning"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_brandon",
+     "title": "Ch 6 — Brandon"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch6_cale",
+     "title": "Cale"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch7_six_oclock",
+     "title": "Six O'Clock"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch9_evening",
+     "title": "Tuesday Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch12_lena",
+     "title": "vol7_ch12_lena"
+    }
+   ],
+   "plays_in_more": 2,
+   "heard_in": "",
+   "quote": {
+    "text": "The hum came through the canvas and then a voice came through. The voice said one thing and then the radio cut out.",
+    "who": "finn",
+    "scene": "vol7_ch2_afternoon",
+    "scene_title": "Smolvud, Friday Afternoon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol7_pd_thirty_eight.jpg",
+    "res://assets/art/hero/finn_apartment_brandon_notebook.png",
+    "res://assets/art/hero/finn_apartment_alley_window.png",
+    "res://assets/art/hero/cabin_interior_brandon_notebook.png",
+    "res://assets/art/hero/cabin_interior_south_window_w.png",
+    "res://assets/art/hero/daily_grind_front_window_view.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.343
   }
  }
 }

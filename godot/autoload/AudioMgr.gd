@@ -1288,7 +1288,9 @@ func can_play(src: String) -> bool:
 	if src == "" or src in _failed_srcs:
 		return false
 	var base := src.get_basename()
-	for p in [src, base + ".wav", base + ".temp.ogg", base + ".stems.json"]:
+	# .ogg / .mp3 beside the catalog's own extension count too: _load_audio plays them
+	# (2026-12-25: Werner's theme is an .ogg in the catalog and arrives from Drive as .mp3)
+	for p in [src, base + ".ogg", base + ".mp3", base + ".wav", base + ".temp.ogg", base + ".stems.json"]:
 		if _exists(p):
 			# a third-party temp (a cover / sample made from imported audio) is never playable in a release build
 			if (p == base + ".temp.ogg" or p == base + ".stems.json") and _third_party_blocked(base):
