@@ -171,23 +171,23 @@ var _beyond: Node3D
 
 func _open_wing(id: String, d: Dictionary) -> void:
 	var p: Node3D
-	if d.has("laid"):                          # a place built from Andy's painted angles (PaintedSet.gd): [its name, the shot it was laid for]
-		if not FileAccess.file_exists("res://assets/3d/splats/%s.%s.laid.bin" % d["laid"]):
-			return
+	if d.has("laid") and FileAccess.file_exists("res://assets/3d/splats/%s.%s.laid.bin" % d["laid"]):      # a place built from Andy's painted angles (PaintedSet.gd): [its name, the shot it was laid for]
 		p = PaintedSet.new()
 		add_child(p)
 		if not p.call("load_place", String(d["laid"][0]), String(d["laid"][1])):
 			p.queue_free()
-			return
-	else:
+			p = null
+	if p == null and d.has("splat"):           # the same place with the paint on its set: every machine can make that one (tools/splat/build_packs.py)
 		if not FileAccess.file_exists(String(d["splat"]).replace(".walk.bin", ".set.bin")):
-			return                                 # not painted yet: its shots are left out (see run)
+			return                                 # not made yet: its shots are left out (see run)
 		p = SplatScene.new()
 		add_child(p)
-		if not p.call("load_set", String(d["splat"])):
+		if not p.call("load_set", String(d["splat"]).replace(".walk.bin", ".set.bin")):
 			p.queue_free()
 			return
 		(p.get("camera") as Camera3D).current = false
+	if p == null:
+		return
 	camera.current = true
 	p.position = _v(d["at"])
 	p.visible = false

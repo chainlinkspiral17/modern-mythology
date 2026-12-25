@@ -25,7 +25,7 @@ import argparse, gzip, json, os, struct, sys, time
 import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from angle_tool import reach_of, View
-import set_fix
+import set_fix, in_shots
 T0 = time.time()
 def say(*a): print('%5.1f s ' % (time.time() - T0), *a, flush=True)
 
@@ -87,7 +87,7 @@ def bc1(img):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--set', required=True); ap.add_argument('--views', required=True); ap.add_argument('--painted', required=True); ap.add_argument('--stage', help='free pictures of the unpainted set, for what no painting saw'); ap.add_argument('--out', required=True)
-    ap.add_argument('--fine', type=float, default=420, help='texels a metre at the most'); ap.add_argument('--plain', type=float, default=70, help='texels a metre where no painting looks'); ap.add_argument('--width', type=int, default=8192); ap.add_argument('--tall', type=int, default=8192); ap.add_argument('--ground', type=float, default=.55, help='how dark the shadow where things meet'); ap.add_argument('--show'); ap.add_argument('--fixes'); ap.add_argument('--marks', help='what was marked in the splat studio'); ap.add_argument('--hold', help='keep the painted part here, to try the rest again quickly'); ap.add_argument('--jobs', type=int, default=os.cpu_count())
+    ap.add_argument('--fine', type=float, default=420, help='texels a metre at the most'); ap.add_argument('--plain', type=float, default=70, help='texels a metre where no painting looks'); ap.add_argument('--width', type=int, default=8192); ap.add_argument('--tall', type=int, default=8192); ap.add_argument('--ground', type=float, default=.55, help='how dark the shadow where things meet'); ap.add_argument('--show'); ap.add_argument('--fixes'); ap.add_argument('--marks', help='what was marked in the splat studio'); ap.add_argument('--shots', help='only what the shots of this stage see: FILE#WING (in_shots.py)'); ap.add_argument('--hold', help='keep the painted part here, to try the rest again quickly'); ap.add_argument('--jobs', type=int, default=os.cpu_count())
     a = ap.parse_args(); J = json.load(open(a.set + '.json')); P = np.fromfile(a.set + '.bin', '<f4').reshape(-1, 3, 3).astype(np.float64); cnt = np.array([j['tris'] for j in J]); obj = np.repeat(np.arange(len(J)), cnt); solid = np.array([j['kind'] == 'solid' for j in J]); both = np.array([j['both'] for j in J])
     home = np.mean([v['pos'] for v in json.load(open(a.views + '/views.json'))], 0); a_far = 120 if reach_of(a.views) < 60 else reach_of(a.views)      # what stands round where we look from, wherever the set has its middle
     P, obj = near_part(P, obj, home, a_far)
@@ -99,7 +99,11 @@ def main():
     if sky and not any('Sky_Dome' in j['name'] for j in J):          # outdoors, and a room whose window shows the sky: the painted sky, on a dome past everything
         R = 1.05 * a_far; el = np.radians(np.r_[-6, -2, np.linspace(1, 88, 15)]); az = np.linspace(0, 2 * np.pi, 49); g = home + R * np.stack([np.cos(el)[:, None] * np.sin(az), np.repeat(np.sin(el)[:, None], 49, 1), np.cos(el)[:, None] * np.cos(az)], -1)
         A, B, C, D = g[:-1, :-1], g[:-1, 1:], g[1:, 1:], g[1:, :-1]; T = np.concatenate([np.stack([A, B, C], 2), np.stack([A, C, D], 2)]).reshape(-1, 3, 3); m = T.mean(1) - home; flip = (-np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]) * m).sum(1) > 0; T[flip] = T[flip][:, [0, 2, 1]]; P = np.concatenate([P, T]); obj = np.r_[obj, np.full(len(T), len(J))]; both = np.r_[both, False]
-    views = [v for v in json.load(open(a.views + '/views.json')) if os.path.exists('%s/v%03d.png' % (a.painted, v['k']))]; V = [View(a.views, v) for v in views]; eyes = np.array([v.pos for v in V]); P, obj = cut(P, obj, eyes); area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; say(len(P), 'triangles', '%.0f m2' % area.sum(), len(V), 'paintings')
+    shown = in_shots.cameras(a.shots) if a.shots else []
+    if shown: k_ = in_shots.in_frame(P, shown); P, obj = P[k_], obj[k_]
+    views = [v for v in json.load(open(a.views + '/views.json')) if os.path.exists('%s/v%03d.png' % (a.painted, v['k']))]; V = [View(a.views, v) for v in views]; eyes = np.array([v.pos for v in V]); P, obj = cut(P, obj, eyes)
+    if shown: k_ = in_shots.in_frame(P, shown); P, obj = P[k_], obj[k_]; k_ = in_shots.not_hidden(P, shown); P, obj = P[k_], obj[k_]
+    area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; say(len(P), 'triangles', '%.0f m2' % area.sum(), len(V), 'paintings')
     for v in V:
         z = v.z; g = np.maximum.reduce([np.abs(np.diff(z, axis=0, append=z[-1:])), np.abs(np.diff(z, axis=1, append=z[:, -1:])), np.abs(np.diff(z, axis=0, prepend=z[:1])), np.abs(np.diff(z, axis=1, prepend=z[:, :1]))]); v.edge = cv2.distanceTransform((g < .03 + .04 * z).astype(np.uint8), cv2.DIST_L2, 3).astype('f')
         im = cv2.imread('%s/v%03d.png' % (a.painted, v.k))[..., ::-1].astype('f'); v.im = im; v.low = cv2.GaussianBlur(im, (0, 0), im.shape[1] / 90); v.sx, v.sy = im.shape[1] / v.w, im.shape[0] / v.h; v.f = v.w / 2 / v.tx * v.sx
@@ -150,7 +154,7 @@ def main():
         for s in range(0, len(cell), 1 << 21): cc = cell[s:s + (1 << 21)]; Q, _ = place(cc); sure[cc[((Q > b[:3]) & (Q < b[3:])).all(1)]] = 0
     say('painted; %.0f%% of the texels seen' % (100 * (sure[cell] > 127).mean()))
     if a.hold: np.savez(a.hold, rgb=rgb, sure=sure)
-    fill(a, rgb, sure, cell, place, own, c, nn, W); say('the rest filled')
+    fill(a, rgb, sure, cell, place, own, c, nn, W, (np.linalg.norm(P.mean(1) - home, axis=1) < 60).astype('f')); say('the rest filled')
     # out past the edges of every chart, so that smaller sizes do not take the dark in
     img = rgb.reshape(H, W, 3); have = (own >= 0).reshape(H, W).astype(np.uint8)
     for _ in range(6):
@@ -162,7 +166,7 @@ def main():
     save(a, P, at, img, W, H, part, fix.get('swing', [])); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
 
 
-def fill(a, rgb, sure, cell, place, own, chart, nn, W):
+def fill(a, rgb, sure, cell, place, own, chart, nn, W, near_by):
     """where no painting looked: the colour of what is seen nearest, changing slowly, and over it the grain of a painted patch that is like it (draft 2)"""
     from scipy.spatial import cKDTree
     rng = np.random.default_rng(1); H = len(own) // W; todo = cell[sure[cell] < 250]; s_ = cell[sure[cell] > 200]; s_ = rng.choice(s_, min(len(s_), 4000000), replace=False)
@@ -179,7 +183,7 @@ def fill(a, rgb, sure, cell, place, own, chart, nn, W):
     who = np.zeros(len(todo), np.int32); who[o] = np.repeat(np.arange(len(start)), stop - start); a_, b_ = pick2[:, 0], pick2[np.arange(len(pick2)), rng.integers(1, 6, len(pick2))]; x, y = todo % W, todo // W; fold = lambda v, off: np.abs((v + off) % (2 * B) - B + .5).astype(int).clip(0, B - 1)
     mask = cv2.resize(rng.random((H // 40, W // 40)).astype('f'), (W, H), interpolation=cv2.INTER_CUBIC).ravel()[todo]; m = np.clip((mask - .5) * 3 + .5, 0, 1); m = m * m * (3 - 2 * m)
     for s in range(0, len(todo), 1 << 21):
-        z = slice(s, s + (1 << 21)); v = who[z]; r1 = D[a_[v], fold(y[z], 0), fold(x[z], 0)]; r2 = D[b_[v], fold(y[z], 37), fold(x[z], 23)]; base = rgb[todo[z]].astype('f'); lum = base.mean(1, keepdims=True); g1, g2 = (np.clip((lum + 6) / (mean[q_[v]].mean(1, keepdims=True) + 6), .3, 1.5) for q_ in (a_, b_)); e = np.sqrt(1 - m[z])[:, None], np.sqrt(m[z])[:, None]; rgb[todo[z]] = np.clip(base + (r1 * g1 * e[0] + r2 * g2 * e[1]) * (1 - k[z]) + .5, 0, 255)
+        z = slice(s, s + (1 << 21)); v = who[z]; r1 = D[a_[v], fold(y[z], 0), fold(x[z], 0)]; r2 = D[b_[v], fold(y[z], 37), fold(x[z], 23)]; base = rgb[todo[z]].astype('f'); lum = base.mean(1, keepdims=True); g1, g2 = (np.clip((lum + 6) / (mean[q_[v]].mean(1, keepdims=True) + 6), .3, 1.5) for q_ in (a_, b_)); e = np.sqrt(1 - m[z])[:, None], np.sqrt(m[z])[:, None]; rgb[todo[z]] = np.clip(base + (r1 * g1 * e[0] + r2 * g2 * e[1]) * (1 - k[z]) * near_by[own[todo[z]]][:, None] + .5, 0, 255)      # the sky and the far bank stay soft: a painted patch up there reads as what it was cut from
 
 
 def marked(a, fix):

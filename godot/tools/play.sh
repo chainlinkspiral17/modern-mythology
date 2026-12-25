@@ -72,7 +72,8 @@ echo "· Godot: ${GODOT[*]}"
 # conflict, or commits on the server this checkout does not have. A fix that
 # is not on the machine looks exactly like a fix that did not work.
 if command -v git >/dev/null 2>&1 && git -C "$ROOT" rev-parse --git-dir >/dev/null 2>&1; then
-	BR="claude/mythology-game-fiction-ji1t2g"
+	BR="$(git -C "$ROOT" rev-parse --abbrev-ref HEAD 2>/dev/null)"      # the branch this checkout is on
+	case "$BR" in ""|HEAD) BR="claude/mythology-game-fiction-ji1t2g" ;; esac
 	echo "· build: $(git -C "$ROOT" log -1 --format='%h  %cd  %s' --date=format:'%m-%d %H:%M' 2>/dev/null)"
 	if [ -f "$(git -C "$ROOT" rev-parse --git-dir)/MERGE_HEAD" ] || [ -n "$(git -C "$ROOT" diff --name-only --diff-filter=U 2>/dev/null)" ]; then
 		echo ""

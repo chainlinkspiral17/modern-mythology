@@ -27248,9 +27248,11 @@ Next:
   machine that plays it: `tools/splat/build_packs.py`, run by `play.sh`, one recipe
   a place in `tools/splat/packs/NAME.json`. New `.bin` files under
   `assets/3d/splats/` are ignored by git.
-- The stranger's exit is staged on the riverboat's steps (booth6 node 26). It waits
-  for the riverboat's recipe (`lay_paint.py` and `pack_place.py` have to run on the
-  Steam Machine). Until then the game leaves the shot out.
+- The stranger's exit plays on the riverboat's steps (booth6 node 26), from
+  `packs/v5_riverfront_steps.json`: the set's paint laid by `paint_set.py`, only
+  what that shot sees (`--shots`, `in_shots.py`): 164,000 triangles instead of 4.5
+  million, 14 MB, about two minutes to make. When the riverboat's finer
+  `steps.laid.bin` is there, the game takes that one.
 - The diner's and the warehouse's `.set.bin` are still in git. New bakes of them
   should go through a recipe too.
 - The diner's counter top and a few plain patches still want detail.

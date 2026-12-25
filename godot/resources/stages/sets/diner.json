@@ -639,6 +639,7 @@
     "v5_riverfront",
     "steps"
    ],
+   "splat": "res://assets/3d/splats/v5_riverfront_steps.walk.bin",
    "at": [
     0,
     0,

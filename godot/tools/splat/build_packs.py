@@ -17,11 +17,13 @@ anyway and leaves that shot out (SplatStage.gd, PaintedSet.gd look first).
 
 ONE FILE PER PLACE, tools/splat/packs/NAME.json:
   title   what the player sees of it, in plain words
+  angles  the folder of ANGLES it is made from, when that has another name
   makes   the files, from godot/assets/3d/splats/
   reads   the paintings and pictures it needs, from the place's ANGLES folder
           (godot/assets/concept/scenes/angles/NAME); a * is any name, but at
           least one must be there
-  code    the scripts and plans it depends on, from godot/
+  code    the scripts and plans it depends on, from godot/; STAGE.json#WING is
+          only where that wing's cameras stand
   steps   the commands, one list of words each, run in godot/; or {"unless":
           "views.json", "do": [...]}, left out when that file is in the ANGLES
           folder already (the Drive holds pictures only). In a word:
@@ -66,7 +68,7 @@ class Sums:
 
 def reads(r):
     """the files it needs, and the names nothing answers to"""
-    here = ANGLES / r["place"]; got, lack = [], []
+    here = ANGLES / r["angles"]; got, lack = [], []
     for w in r["reads"]:
         f = sorted(p for p in here.glob(w) if p.is_file()); got += f
         if not f: lack.append(w)
@@ -80,7 +82,7 @@ def on_drive(r):
     if _list[0] is None:
         try: _list[0] = json.loads((HERE.parent / "drive_manifest.json").read_text()).get("files", {})
         except (OSError, ValueError): _list[0] = {}
-    at = "godot/assets/concept/scenes/angles/%s/" % r["place"]
+    at = "godot/assets/concept/scenes/angles/%s/" % r["angles"]
     names = [k[len(at):] for k in _list[0] if k.startswith(at)]
     return [n for n in names if any(n.count("/") == w.count("/") and fnmatch.fnmatch(n, w) for w in r["reads"])]
 
@@ -91,17 +93,26 @@ def fetch(r, lack):
     rc = mp._rclone()
     if not rc or not mp.drive_configured(): return "this machine has no Drive connection (bash godot/tools/drive_setup.sh makes one)"
     say("%s: fetching %d of its paintings from the Drive …" % (r["title"], len(lack)))
-    to = ANGLES / r["place"]; to.mkdir(parents=True, exist_ok=True)
-    cmd = [rc, "copy", "%s/godot/assets/concept/scenes/angles/%s" % (mp.DRIVE_REMOTE, r["place"]), str(to), "--ignore-existing", "--transfers", "4"]      # drive-read
+    to = ANGLES / r["angles"]; to.mkdir(parents=True, exist_ok=True)
+    cmd = [rc, "copy", "%s/godot/assets/concept/scenes/angles/%s" % (mp.DRIVE_REMOTE, r["angles"]), str(to), "--ignore-existing", "--transfers", "4"]      # drive-read
     for w in r["reads"]: cmd += ["--include", "/" + w]
     try: got = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
     except subprocess.TimeoutExpired: return "the Drive took too long"
     return "" if got.returncode == 0 else "the Drive said: " + (got.stderr or got.stdout).strip()[-200:]
 
 
+def cameras(f, wing):
+    """where the cameras of a stage's wing stand: the rest of its direction may change without anything being made again"""
+    try: beats = json.loads((GODOT / f).read_text())["beats"]
+    except (OSError, ValueError, KeyError): return ""
+    return json.dumps([[s.get(k) for k in ("from", "to", "look", "look_to", "fov")] for k_ in sorted(beats) for s in beats[k_] if isinstance(s, dict) and s.get("wing") == wing])
+
+
 def stamp(r, files, sums):
     h = hashlib.sha1(json.dumps([r["steps"], r["makes"]]).encode())
-    for p in files + [GODOT / c for c in r.get("code", [])]:
+    for c in r.get("code", []):
+        if "#" in c: h.update(cameras(*c.split("#")).encode())
+    for p in files + [GODOT / c for c in r.get("code", []) if "#" not in c]:
         h.update(p.name.encode()); h.update(sums.of(p).encode() if p.is_file() else b"-")
     return h.hexdigest()
 
@@ -136,12 +147,12 @@ def make(r, now):
     was = {}
     for m in r["makes"]:
         if (SPLATS / m).exists(): was[m] = work / (m + ".was"); shutil.move(str(SPLATS / m), str(was[m]))
-    say = {"python": py, "place": r["place"], "angles": str(ANGLES / r["place"]), "splats": str(SPLATS), "work": str(work), "godot": line}
+    say = {"python": py, "place": r["place"], "angles": str(ANGLES / r["angles"]), "splats": str(SPLATS), "work": str(work), "godot": line}
     log = work / "log.txt"; why = ""
     with open(log, "w") as f:
         for s in r["steps"]:
             if isinstance(s, dict):
-                if (ANGLES / r["place"] / s["unless"]).exists(): continue
+                if (ANGLES / r["angles"] / s["unless"]).exists(): continue
                 s = s["do"]
             cmd = []
             for w in s:
@@ -171,7 +182,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0]); p.add_argument("places", nargs="*"); p.add_argument("--check", action="store_true"); p.add_argument("--again", action="store_true"); a = p.parse_args()
     sums = Sums()
     for f in sorted(PACKS.glob("*.json")):
-        r = json.loads(f.read_text()); r["place"] = f.stem
+        r = json.loads(f.read_text()); r["place"] = f.stem; r.setdefault("angles", f.stem)
         if a.places and f.stem not in a.places: continue
         files, lack = reads(r)
         if lack and not a.check:

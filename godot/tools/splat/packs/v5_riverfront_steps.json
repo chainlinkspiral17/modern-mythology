@@ -1,0 +1,50 @@
+{
+ "title": "The riverboat's steps in the rain",
+ "angles": "v5_riverfront",
+ "makes": [
+  "v5_riverfront_steps.set.bin"
+ ],
+ "reads": [
+  "painted/v*.png",
+  "d*.png",
+  "v*.png"
+ ],
+ "code": [
+  "resources/stages/vol5_ch0_booth6.json#boat",
+  "tools/splat/plans/v5_riverfront.json",
+  "tools/splat/paint_set.py",
+  "tools/splat/in_shots.py",
+  "tools/splat/set_fix.py"
+ ],
+ "steps": [
+  {
+   "unless": "views.json",
+   "do": [
+    "{python}",
+    "tools/splat/angle_tool.py",
+    "shoot",
+    "--out",
+    "{angles}",
+    "--plan",
+    "tools/splat/plans/v5_riverfront.json",
+    "--godot",
+    "{godot}"
+   ]
+  },
+  [
+   "{python}",
+   "tools/splat/angle_tool.py",
+   "set",
+   "--out",
+   "{angles}",
+   "--plan",
+   "tools/splat/plans/v5_riverfront.json",
+   "--name",
+   "{place}",
+   "--shots",
+   "resources/stages/vol5_ch0_booth6.json#boat",
+   "--godot",
+   "{godot}"
+  ]
+ ]
+}
