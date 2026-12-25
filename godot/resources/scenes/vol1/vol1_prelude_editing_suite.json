@@ -127,7 +127,13 @@
       "char": "The Fool",
       "expr": "neutral",
       "text": "[shot:closeup person_b]All the questions you’ve asked yourself you’ve answered yourself — so to answer your question (pointing at each) no, you’re just afraid, you’re just a pussy. Within you is power.",
-      "voice": "assets/audio/voice/vol1_prelude_editing_suite/017.mp3"
+      "voice": "assets/audio/voice/vol1_prelude_editing_suite/017.mp3",
+      "voice_part": {
+        "skip": [
+          5.55,
+          6.8
+        ]
+      }
     },
     {
       "t": "say",

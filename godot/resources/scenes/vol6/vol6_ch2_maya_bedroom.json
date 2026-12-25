@@ -148,10 +148,14 @@
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/024.mp3"
     },
     {
+      "t": "narrate",
+      "text": "The soft tired voice of a woman who has been waiting for this exact knock."
+    },
+    {
       "t": "say",
       "char": "Grandmother",
       "expr": "neutral",
-      "text": "(in the soft tired voice of a woman who has been waiting for this exact knock) \"Maya, honey.\"",
+      "text": "\"Maya, honey.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/025.mp3"
     },
     {
@@ -203,7 +207,7 @@
       "t": "say",
       "char": "Grandmother",
       "expr": "neutral",
-      "text": "(eventually) \"There will be men in this house at some point. Not bad men. Men who look like bad men, and who act like bad men, and whose purpose is good. When they come, I need you to let me do the talking. Can you do that for me.\"",
+      "text": "\"There will be men in this house at some point. Not bad men. Men who look like bad men, and who act like bad men, and whose purpose is good. When they come, I need you to let me do the talking. Can you do that for me.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/033.mp3"
     },
     {
@@ -281,7 +285,7 @@
       "t": "say",
       "char": "Grandmother",
       "expr": "neutral",
-      "text": "(very gently) \"Go to sleep, honey. Tomorrow's a big day. We'll talk more. There's a lot you need to know, and I'm going to try to be the one to tell it. I have been afraid. I am still afraid. But I'm done pretending I'm not.\"",
+      "text": "\"Go to sleep, honey. Tomorrow's a big day. We'll talk more. There's a lot you need to know, and I'm going to try to be the one to tell it. I have been afraid. I am still afraid. But I'm done pretending I'm not.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/045.mp3"
     },
     {

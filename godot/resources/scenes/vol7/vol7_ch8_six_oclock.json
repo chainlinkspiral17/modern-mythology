@@ -101,7 +101,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"Sit,\" she said. \"Anywhere. Not the radiator. It bites.\""
+      "text": "\"Sit. Anywhere. Not the radiator. It bites.\""
     },
     {
       "t": "narrate",

@@ -95,7 +95,7 @@
       "t": "say",
       "char": "Tem",
       "expr": "neutral",
-      "text": "\"I have to say something,\" Tem said."
+      "text": "\"I have to say something.\""
     },
     {
       "t": "narrate",
@@ -108,10 +108,14 @@
       "text": "\"I want to say it now — after we've eaten, before we go any further. I've been sitting with it since this morning. I owe all of you an apology, and I want to give it before we decide what we do next.\""
     },
     {
+      "t": "narrate",
+      "text": "Kai set down his bread."
+    },
+    {
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "Kai set down his bread. \"Tem.\""
+      "text": "\"Tem.\""
     },
     {
       "t": "say",

@@ -47,7 +47,7 @@
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "[shot:closeup person]\"The crow was Brandon's,\" Finn said. \"Tem said so yesterday. The crow was Brandon's. The crow has been bringing me wood for nine months. The wood is from whatever Brandon was looking into."
+   "text": "[shot:closeup person]\"The crow was Brandon's. Tem said so yesterday. The crow was Brandon's. The crow has been bringing me wood for nine months. The wood is from whatever Brandon was looking into."
   },
   {
    "t": "say",
@@ -103,7 +103,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "calculating",
-   "text": "\"Or,\" Kai said, \"the wood is evidence. It's what Brandon collected to prove what Nate was doing. It's forensic. The crow isn't bringing you a daughter, Finn. It's bringing you the case file.\""
+   "text": "\"Or the wood is evidence. It's what Brandon collected to prove what Nate was doing. It's forensic. The crow isn't bringing you a daughter, Finn. It's bringing you the case file.\""
   },
   {
    "t": "narrate",

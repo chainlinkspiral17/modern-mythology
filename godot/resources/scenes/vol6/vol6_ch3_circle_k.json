@@ -178,10 +178,14 @@
    "voice": "assets/audio/voice/vol6_ch3_circle_k/029.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Way too casually:"
+  },
+  {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "(way too casually) \"Gonna hang out with Maya Daigle at Cosmic Comics. She works till five. I'll probably help her sort back issues. Super nerdy. You'd hate it.\"",
+   "text": "\"Gonna hang out with Maya Daigle at Cosmic Comics. She works till five. I'll probably help her sort back issues. Super nerdy. You'd hate it.\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/030.mp3"
   },
   {
@@ -216,10 +220,14 @@
    "voice": "assets/audio/voice/vol6_ch3_circle_k/035.mp3"
   },
   {
+   "t": "narrate",
+   "text": "[shot:closeup miller]Quieter — almost careful."
+  },
+  {
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "[shot:closeup miller](quieter — almost careful) \"She doing alright over there?\"",
+   "text": "\"She doing alright over there?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/036.mp3"
   },
   {
@@ -263,10 +271,14 @@
    "voice": "assets/audio/voice/vol6_ch3_circle_k/042.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Sam blinks."
+  },
+  {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "(blinking) \"...The list?\"",
+   "text": "\"...The list?\"",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/043.mp3"
   },
   {
@@ -299,8 +311,14 @@
    "t": "say",
    "char": "Chief Miller",
    "expr": "neutral",
-   "text": "\"Humor me, Sammy. Some weird things crossing my desk this week. Probably nothing. I just sleep better knowing where you are.\" A beat. \"And I'll know where you are.\"",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/048.mp3"
+   "text": "\"Humor me, Sammy. Some weird things crossing my desk this week. Probably nothing. I just sleep better knowing where you are. And I'll know where you are.\"",
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/048.mp3",
+   "voice_part": {
+    "skip": [
+     7.65,
+     8.95
+    ]
+   }
   },
   {
    "t": "say",

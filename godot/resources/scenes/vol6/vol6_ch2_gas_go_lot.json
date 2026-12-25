@@ -207,8 +207,25 @@
       "t": "say",
       "char": "Chief Miller",
       "expr": "neutral",
-      "text": "\"Plate's in the microwave.\" He doesn't look up. \"Where'd you go after work?\"",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/034.mp3"
+      "text": "\"Plate's in the microwave.\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/034.mp3",
+      "voice_part": {
+        "to": 1.35
+      }
+    },
+    {
+      "t": "narrate",
+      "text": "He doesn't look up."
+    },
+    {
+      "t": "say",
+      "char": "Chief Miller",
+      "expr": "neutral",
+      "text": "\"Where'd you go after work?\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/034.mp3",
+      "voice_part": {
+        "from": 3.2
+      }
     },
     {
       "t": "say",
@@ -257,8 +274,25 @@
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"One, actually.\" She keeps her voice flat. \"Same guy as yesterday. Golf shirt. Weird sunburn.\"",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/042.mp3"
+      "text": "\"One, actually.\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/042.mp3",
+      "voice_part": {
+        "to": 1.75
+      }
+    },
+    {
+      "t": "narrate",
+      "text": "She keeps her voice flat."
+    },
+    {
+      "t": "say",
+      "char": "Sam",
+      "expr": "neutral",
+      "text": "\"Same guy as yesterday. Golf shirt. Weird sunburn.\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/042.mp3",
+      "voice_part": {
+        "from": 3.9
+      }
     },
     {
       "t": "narrate",
@@ -269,8 +303,25 @@
       "t": "say",
       "char": "Chief Miller",
       "expr": "neutral",
-      "text": "(easily) \"Lot of regulars at a gas station.\" He takes a bite. Chews. \"Stay behind the counter, Sam. Let the cameras do the watching.\"",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/044.mp3"
+      "text": "\"Lot of regulars at a gas station.\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/044.mp3",
+      "voice_part": {
+        "to": 1.9
+      }
+    },
+    {
+      "t": "narrate",
+      "text": "He takes a bite. Chews."
+    },
+    {
+      "t": "say",
+      "char": "Chief Miller",
+      "expr": "neutral",
+      "text": "\"Stay behind the counter, Sam. Let the cameras do the watching.\"",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/044.mp3",
+      "voice_part": {
+        "from": 4.3
+      }
     },
     {
       "t": "say",

@@ -94,8 +94,14 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"The bolt is for the boxes. People steal boxes. Comics people are… intense.\" A pause. \"It's also a little ominous.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/016.mp3"
+   "text": "\"The bolt is for the boxes. People steal boxes. Comics people are… intense. It's also a little ominous.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/016.mp3",
+   "voice_part": {
+    "skip": [
+     8.5,
+     10.9
+    ]
+   }
   },
   {
    "t": "narrate",
@@ -132,8 +138,25 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"Diego.\" She winces. \"Sorry. I know. I mean — I know about Diego.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/022.mp3"
+   "text": "\"Diego.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/022.mp3",
+   "voice_part": {
+    "to": 1.05
+   }
+  },
+  {
+   "t": "narrate",
+   "text": "She winces."
+  },
+  {
+   "t": "say",
+   "char": "Maya",
+   "expr": "neutral",
+   "text": "\"Sorry. I know. I mean — I know about Diego.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/022.mp3",
+   "voice_part": {
+    "from": 2.15
+   }
   },
   {
    "t": "narrate",
@@ -151,8 +174,25 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]\"Somebody told me. Before you knew yourself, kind of? Which sounds insane. Okay. I wrote down what I'm supposed to say—\" she pulls a folded index card out of her pocket \"—and if any of it freaks you out, you can leave, and I won't, like, follow you. Socially.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/025.mp3"
+   "text": "[shot:closeup person_b]\"Somebody told me. Before you knew yourself, kind of? Which sounds insane. Okay. I wrote down what I'm supposed to say—\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/025.mp3",
+   "voice_part": {
+    "to": 10.7
+   }
+  },
+  {
+   "t": "narrate",
+   "text": "She pulls a folded index card out of her pocket."
+  },
+  {
+   "t": "say",
+   "char": "Maya",
+   "expr": "neutral",
+   "text": "\"—and if any of it freaks you out, you can leave, and I won't, like, follow you. Socially.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/025.mp3",
+   "voice_part": {
+    "from": 14.4
+   }
   },
   {
    "t": "say",
@@ -191,8 +231,25 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"Two's the bad one.\" She looks at the card instead of at Sam. \"Your dad knows. About Diego. I don't know if he did anything. But he knows, and he hasn't told you. He went to Graciela's on Sunday morning, and sat in his truck at the end of her driveway for a long time, and didn't knock.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/031.mp3"
+   "text": "\"Two's the bad one.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/031.mp3",
+   "voice_part": {
+    "to": 1.6
+   }
+  },
+  {
+   "t": "narrate",
+   "text": "She looks at the card instead of at Sam."
+  },
+  {
+   "t": "say",
+   "char": "Maya",
+   "expr": "neutral",
+   "text": "\"Your dad knows. About Diego. I don't know if he did anything. But he knows, and he hasn't told you. He went to Graciela's on Sunday morning, and sat in his truck at the end of her driveway for a long time, and didn't knock.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/031.mp3",
+   "voice_part": {
+    "from": 5.3
+   }
   },
   {
    "t": "narrate",
@@ -200,11 +257,18 @@
    "voice": "assets/audio/voice/vol6_ch3_back_room/032.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Her voice is very small."
+  },
+  {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "(very small) \"I'm sorry. I'm sorry it's me telling you. You should have somebody better.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/033.mp3"
+   "text": "\"I'm sorry. I'm sorry it's me telling you. You should have somebody better.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/033.mp3",
+   "voice_part": {
+    "from": 2.15
+   }
   },
   {
    "t": "say",
@@ -247,11 +311,18 @@
    "voice": "assets/audio/voice/vol6_ch3_back_room/039.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Her voice is not quite steady."
+  },
+  {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "(not quite steady) \"This is so much. Maya. This is so much information. I came here for, like, a coffee.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/040.mp3"
+   "text": "\"This is so much. Maya. This is so much information. I came here for, like, a coffee.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/040.mp3",
+   "voice_part": {
+    "from": 1.7
+   }
   },
   {
    "t": "say",
@@ -323,8 +394,14 @@
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
-   "text": "[shot:closeup person]\"You're kind of a lot.\" A beat. \"I like it.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/051.mp3"
+   "text": "[shot:closeup person]\"You're kind of a lot. I like it.\"",
+   "voice": "assets/audio/voice/vol6_ch3_back_room/051.mp3",
+   "voice_part": {
+    "skip": [
+     1.7,
+     3.7
+    ]
+   }
   },
   {
    "t": "narrate",

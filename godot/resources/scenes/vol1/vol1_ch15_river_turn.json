@@ -366,7 +366,10 @@
       "char": "Wagner",
       "expr": "neutral",
       "text": "[shot:closeup person_b](and he means it, completely, the most sincere thing anyone has said in the whole picture) Living in this land of milk honey.",
-      "voice": "assets/audio/voice/vol1_ch15_river_turn/059.mp3"
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/059.mp3",
+      "voice_part": {
+        "from": 6.2
+      }
     },
     {
       "t": "narrate",

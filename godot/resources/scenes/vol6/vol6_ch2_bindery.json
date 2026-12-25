@@ -118,11 +118,18 @@
    "voice": "assets/audio/voice/vol6_ch2_bindery/020.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Without looking up from his book:"
+  },
+  {
    "t": "say",
    "char": "Hal",
    "expr": "neutral",
-   "text": "(without looking up from his book) \"You want to buy that?\"",
-   "voice": "assets/audio/voice/vol6_ch2_bindery/021.mp3"
+   "text": "\"You want to buy that?\"",
+   "voice": "assets/audio/voice/vol6_ch2_bindery/021.mp3",
+   "voice_part": {
+    "from": 1.9
+   }
   },
   {
    "t": "say",
@@ -144,10 +151,14 @@
    "voice": "assets/audio/voice/vol6_ch2_bindery/024.mp3"
   },
   {
+   "t": "narrate",
+   "text": "Still not looking up:"
+  },
+  {
    "t": "say",
    "char": "Hal",
    "expr": "neutral",
-   "text": "(still not looking up) \"Tell Rick I said the pickle's extra on Mondays.\"",
+   "text": "\"Tell Rick I said the pickle's extra on Mondays.\"",
    "voice": "assets/audio/voice/vol6_ch2_bindery/025.mp3"
   },
   {

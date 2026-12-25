@@ -81,7 +81,10 @@ def main(argv):
                 continue
             r["lines"] += 1
             key = n.get("voice") or ""
-            if key and len(users.get(key, [])) > 1:
+            # lines that each say their own PART of one recording ("voice_part",
+            # AudioMgr.play_voice) share it on purpose
+            if key and len(users.get(key, [])) > 1 \
+                    and not all(data["nodes"][j].get("voice_part") for j in users[key]):
                 # (2026-12-23) two lines naming one take: one of them plays the
                 # other's words (the old KEEP; voice_repair_shared.py puts it back)
                 r["broken"] += 1

@@ -123,11 +123,18 @@
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/018.mp3"
     },
     {
+      "t": "narrate",
+      "text": "[shot:closeup person]To the pretzels, not to her:"
+    },
+    {
       "t": "say",
       "char": "Sunburn Man",
       "expr": "neutral",
-      "text": "[shot:closeup person](to the pretzels, not to her) \"Hot one.\"",
-      "voice": "assets/audio/voice/vol6_ch2_kwik_stop/019.mp3"
+      "text": "\"Hot one.\"",
+      "voice": "assets/audio/voice/vol6_ch2_kwik_stop/019.mp3",
+      "voice_part": {
+        "from": 2.45
+      }
     },
     {
       "t": "say",
@@ -163,11 +170,18 @@
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/024.mp3"
     },
     {
+      "t": "narrate",
+      "text": "And the lie just comes out, smooth as anything."
+    },
+    {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "(and the lie just comes out, smooth as anything) \"Mornings. Six to two. Living the dream.\"",
-      "voice": "assets/audio/voice/vol6_ch2_kwik_stop/025.mp3"
+      "text": "\"Mornings. Six to two. Living the dream.\"",
+      "voice": "assets/audio/voice/vol6_ch2_kwik_stop/025.mp3",
+      "voice_part": {
+        "from": 3.6
+      }
     },
     {
       "t": "narrate",
