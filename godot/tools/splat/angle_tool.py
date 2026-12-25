@@ -29,6 +29,7 @@ angles near what the scene looks at; soft splats at the edges of things.
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, sys
 import numpy as np, cv2
+import running            # beside this file: long steps, with their seconds and a time limit
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.dirname(os.path.dirname(HERE))
 
 
@@ -96,11 +97,22 @@ def built(name, kits=False):
     kit = os.path.join(GODOT, 'tools/blender'); by = os.path.join(kit, 'locales/build_%s.py' % name); p = os.path.join(GODOT, 'assets/3d/locales', name + '.glb'); src = [by] if os.path.exists(by) else []
     for f in src if kits else []: src += [q for w in re.findall(r'^\s*from (?:_props)?\.?(?:(\w+) import|\s*import ([\w, ]+))', open(f, errors='replace').read(), re.M) for m in (w[0] or w[1]).split(',') if m.strip().startswith(('deep_', name)) for q in [os.path.join(kit, '_props', m.split()[0] + '.py')] if os.path.exists(q) and q not in src]
     new = max([os.path.getmtime(f) for f in src] or [0])
-    if os.path.exists(p) and new <= os.path.getmtime(p) + 1: return p, False
-    print('building the 3D set with Blender first (a minute or two)', flush=True)
-    r = subprocess.run(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace')
-    if r.returncode or not os.path.exists(p) or new > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in r.stdout.splitlines() if 'Error' in l or l.startswith('✗')] or r.stdout.splitlines() or [''])[-1:])[:200])
-    return p, True
+    if finished(p) and new <= os.path.getmtime(p) + 1: return p, False
+    print('Building the 3D set with Blender first. Most take under a minute, a big one a few', flush=True)
+    code, out = running.watched(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], lambda s: print('Blender is still building the set, %d seconds so far' % s, flush=True), 60 * BLENDER_MINUTES)
+    if code is None: sys.exit("Blender was still building this set after %d minutes, so I ended it. Nothing was bought. Send Claude this line" % BLENDER_MINUTES)
+    if code or not finished(p) or new > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in out.splitlines() if 'Error' in l or l.startswith('✗')] or out.splitlines() or [''])[-1:])[:200])
+    print('Looking at the finished set in Godot', flush=True); return p, True
+
+
+BLENDER_MINUTES = 15
+
+
+def finished(glb):
+    """a model is there and complete: one that was cut off while it was written is shorter than it says it is"""
+    if not os.path.exists(glb): return False
+    with open(glb, 'rb') as f: head = f.read(12)
+    return len(head) == 12 and head[:4] == b'glTF' and int.from_bytes(head[8:], 'little') == os.path.getsize(glb)
 
 
 def model_of(plan):

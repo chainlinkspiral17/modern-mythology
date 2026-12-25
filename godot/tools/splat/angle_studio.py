@@ -14,6 +14,7 @@ their own (~/.cache/hero_studio_py) and nowhere else.
 import json, os, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import running            # ends a step whole, with all it started
 import patch as mend      # small faults mended by recipe (patch.py); needs no picture maths until it runs
 
 HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; PLANS = HERE / "plans"
@@ -194,7 +195,7 @@ def start(req, models, qualities):
     what, place = str(req.get("what", "")), str(req.get("place", ""))
     if what == "stop":
         _stop[0] = True; p = _proc[0]
-        if p: p.terminate()
+        if p: running.end(p)
         return {"job": job()}
     if what not in ("setup", "shoot", "paint", "redo", "build", "adopt", "back", "patch"): raise ValueError("unknown step")
     if what != "setup" and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")

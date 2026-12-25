@@ -184,7 +184,7 @@ function turn(p) {
 async function load() { try { st.d = await api('GET', '/api/angles'); render(); showJob(st.d.job); } catch (e) { msg('Hero Studio is not running: ' + e.message, 'err'); } }
 function showJob(j) {
   $('log').style.display = j.log.length ? 'block' : 'none'; const low = $('log').scrollTop + $('log').clientHeight > $('log').scrollHeight - 30; $('log').textContent = j.log.join('\n'); if (low) $('log').scrollTop = $('log').scrollHeight;
-  if (j.running) { const line = [...j.log].reverse().find(l => /^(Painting|Placing|Making|Patching|Finishing|Building|Looking|Setting)/.test(l)); msg((line || 'Working') + '…'); }
+  if (j.running) { const line = [...j.log].reverse().find(l => /^(Painting|Placing|Making|Patching|Finishing|Building|Looking|Setting)/.test(l)); msg((line || 'Working') + '… ' + (j.seconds > 90 ? Math.floor(j.seconds / 60) + ' min ' + j.seconds % 60 + ' s' : (j.seconds || 0) + ' s') + ' so far'); }
 }
 setInterval(async () => {
   if (!st.d) return; const was = st.d.job; if (!was.running && !st.poke) return; st.poke = false;
