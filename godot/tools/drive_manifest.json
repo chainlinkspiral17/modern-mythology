@@ -130160,6 +130160,736 @@
    "md5": "ffa0adbb78db2cc41be841a3218ce59b",
    "size": 1624339
   },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/before/v000.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "32a12427969ce727d618d51c95a22ead",
+   "size": 4413485
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v000.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "009599f295bec3dfb98118a49debc787",
+   "size": 4398413
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v000.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "159f88751d7cf164a6cf9f703b90eda3",
+   "size": 1006265
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v001.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b809abf85f81892f7cc0ec5bbbea54cd",
+   "size": 4357069
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v001.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "8efa5a796a14f4d4bac7238936370710",
+   "size": 936949
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v001.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v002.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "794c25a56864b14b4ce51cb5941aba34",
+   "size": 4530626
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v002.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b5b97b616034f24fee2a48cacdc27030",
+   "size": 1237458
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v002.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v003.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "cedbdb9cefd873a1979e3bacac259a12",
+   "size": 4850510
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v003.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "814bdb5e38eaef67c610ff4c6a2db59a",
+   "size": 1711940
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v003.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v004.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ff9a0940b38bf94e5af447051b2b2401",
+   "size": 4673743
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v004.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "e848cac0596d84bc3ac24cfed560923d",
+   "size": 990537
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v004.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v005.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "fad2dec6f6fd4dccc444752ee29e990a",
+   "size": 4325857
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v005.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "1ae84a36bf570a734819eca374cd2e42",
+   "size": 986833
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v005.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v006.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "d787bc7f65a18425df51a48b32dae847",
+   "size": 4241686
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v006.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "8b3d8c3bf257cf7c83fee9f74c15d49f",
+   "size": 1260239
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v006.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v007.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b01d5548ea89e4ae0f7cbe62170c26ae",
+   "size": 4529148
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v007.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ae54932c95bd0483214f1b5885a9eed8",
+   "size": 1010591
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v007.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ca7e20627a312da3e6bb6b4294bc1bf0",
+   "size": 4575692
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v008.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "77afbb3e9ba84979d903f6fea0111d81",
+   "size": 4811578
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v008.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "849b4a59cbafa97873c407982024038a",
+   "size": 1506353
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v008.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v009.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "356d4cbffd8c3c513fec15e9e164a222",
+   "size": 4855454
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v009.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "95808b5755f468db19f014f96e517c47",
+   "size": 1747062
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v009.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "e0552406783c3085a8046c8ac67da9ab",
+   "size": 4807493
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v010.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "920c6b21abe84b771ac71985e76ba469",
+   "size": 4751610
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v010.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "a4f3fcaf7636227d4d45e3bf5d3176b0",
+   "size": 1549721
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v010.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "0e23ebcb302b17c7eb574ba29e9fb2ab",
+   "size": 4749576
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v011.back.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "06f607fd173a7f644cf7b1c7fc01c22d",
+   "size": 4741785
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v011.open.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3609e99f1e2d45c00f17e955442aab2",
+   "size": 1613466
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/ask/v011.ref.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "8b64957df29fd064e38ae19c17ff2074",
+   "size": 884088
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3355c7e55cae26326a6d10a71e9bfd3",
+   "size": 570960
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "85e45cdcfa7d37bcf429f2749be40679",
+   "size": 925991
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9dfb1529d2d3520b94ef044b92bdb06c",
+   "size": 1208157
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "458496b090df735930c059b329592e83",
+   "size": 1005552
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9537b33d30dc03ddac412bebf2967e18",
+   "size": 716547
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "1dfdfbde193adef83a62cffd396b681c",
+   "size": 917393
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "16a776250d199b9e15ee9dc3b9643291",
+   "size": 965230
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "31c9004d56a6cde75f68743fa0d06be0",
+   "size": 1067261
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "eac0c031b9eb16740dfa5f5055865001",
+   "size": 1236209
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "63497b024bdfed4f72d5e0faa6c30499",
+   "size": 1081049
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/d011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "00c835a36b87024895676de2bf76c821",
+   "size": 979047
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "8b64957df29fd064e38ae19c17ff2074",
+   "size": 884088
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3355c7e55cae26326a6d10a71e9bfd3",
+   "size": 570960
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "85e45cdcfa7d37bcf429f2749be40679",
+   "size": 925991
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9dfb1529d2d3520b94ef044b92bdb06c",
+   "size": 1208157
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "458496b090df735930c059b329592e83",
+   "size": 1005552
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9537b33d30dc03ddac412bebf2967e18",
+   "size": 716547
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "1dfdfbde193adef83a62cffd396b681c",
+   "size": 917393
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "16a776250d199b9e15ee9dc3b9643291",
+   "size": 965230
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "31c9004d56a6cde75f68743fa0d06be0",
+   "size": 1067261
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "eac0c031b9eb16740dfa5f5055865001",
+   "size": 1236209
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "63497b024bdfed4f72d5e0faa6c30499",
+   "size": 1081049
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/d011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "00c835a36b87024895676de2bf76c821",
+   "size": 979047
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "71df85873f0b4f8be2a4bd87d39a35a5",
+   "size": 4206762
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "dd07443b2f727bd33943cdef19f9fbed",
+   "size": 4409571
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "e0552406783c3085a8046c8ac67da9ab",
+   "size": 4807493
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ca7e20627a312da3e6bb6b4294bc1bf0",
+   "size": 4575692
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "73c91d4fd1ca4272a055593495952fbf",
+   "size": 4185444
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b7abc197eeaa78656e93e57748bc0204",
+   "size": 4146367
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "589f58e0ecd5bb946546f11ac0a61720",
+   "size": 4489796
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "0e23ebcb302b17c7eb574ba29e9fb2ab",
+   "size": 4749576
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "22ee240c326a893246bafcc09dda03ac",
+   "size": 4839347
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "59863bdad72a6c5eb0b278708f32ab2b",
+   "size": 4700393
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/fuse/v011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c456688b98945d98706cecdbd4ef14ab",
+   "size": 4738415
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look000.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "7474fa7695cf8ccb69f9c9b48c8bd818",
+   "size": 1586750
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look001.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c47ad36b0e40ba1aff419114cb9d3d6d",
+   "size": 1588679
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look002.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "f95bd701650fb0f71a2b9b156de090d4",
+   "size": 1586983
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look003.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "07e1c108676af3e7b13a2946ad20520b",
+   "size": 1585390
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look004.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "02239148a7b03b33280a4729314b8e53",
+   "size": 1581728
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look005.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "8491c3f383d6ccb8a6b16b1303154b83",
+   "size": 1580662
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look006.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "422b927e0cf03b70ec9fd18217dc29a7",
+   "size": 1580217
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look007.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "811b515879f8ae8537f2829681795862",
+   "size": 1577633
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look008.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "bafc0148a6ea4d8a9f1a19b8b8606b36",
+   "size": 1575011
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look009.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "07d7bbf8eb1423496de74018c610f00e",
+   "size": 1571118
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look010.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "33b57119160d45394d2145820e9dc8de",
+   "size": 1567711
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look011.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "306729c8c248bc4a8f6cf96794466a3d",
+   "size": 1565917
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look012.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9b2a8b866bcc3c103f8725b167550684",
+   "size": 1564168
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look013.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "0564df3625c490bf71c433dbc413646e",
+   "size": 1565623
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look014.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9f38d769de67d60f34ed77903ba56131",
+   "size": 1566980
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look015.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c6fa9d8093c1af63afdddb1fe92e8758",
+   "size": 1571210
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look016.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "1a1c9a59e50c79f546f03bbb89c5a08f",
+   "size": 1574387
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look017.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "144b184ffe5397db8dde8b972a749106",
+   "size": 1575777
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look018.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "cc0a15b4ce88e495334df505c384f456",
+   "size": 1578096
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look019.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "68ecdb30bdccdb459898bc5e8f8e0770",
+   "size": 1578075
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look020.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "d22e605fe18f1f31affbe898691c3ab6",
+   "size": 1579584
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look021.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "6829958ca9673d1e66ab557403153fdb",
+   "size": 1583770
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look022.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "96af4f5213e5ae3920ef4016281e1b41",
+   "size": 1584940
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/look023.jpg": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "392e8cc5a858b1d6f8fbfde0f467876f",
+   "size": 1586415
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/before/v000.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "41dbc1e2d13326775c15bbf9cca6cbce",
+   "size": 65919
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/before/v000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "a7684fe7479279eda9831dfc2eb2e1c0",
+   "size": 4285391
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v000.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "4bcf80a2b936593af95beb4e8b8f9a96",
+   "size": 97982
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e5edc4465a5f1459f9015b7c9a0984",
+   "size": 4218483
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v001.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c1f69e22fb2b9feefe0e2e03f3ec5321",
+   "size": 95291
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "71df85873f0b4f8be2a4bd87d39a35a5",
+   "size": 4206762
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v002.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "3094a09e85e5be16325232861571efbe",
+   "size": 187683
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "dd07443b2f727bd33943cdef19f9fbed",
+   "size": 4409571
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v003.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ba089c55c5fa237e2518e022377951ec",
+   "size": 177946
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "e0552406783c3085a8046c8ac67da9ab",
+   "size": 4807493
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v004.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "4dbb26f549be803e56ddc2708091f757",
+   "size": 183294
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ca7e20627a312da3e6bb6b4294bc1bf0",
+   "size": 4575692
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v005.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "33363a925c6c54b42649c19c477f63cc",
+   "size": 111753
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "73c91d4fd1ca4272a055593495952fbf",
+   "size": 4185444
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v006.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "962b469844dc309472baab21752dcbf6",
+   "size": 120245
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b7abc197eeaa78656e93e57748bc0204",
+   "size": 4146367
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v007.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "9ce48f8093493cb8f7452abdc7dc81d6",
+   "size": 102789
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "589f58e0ecd5bb946546f11ac0a61720",
+   "size": 4489796
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v008.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "170e885cc796558fa57040e4a5d10dec",
+   "size": 220494
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "0e23ebcb302b17c7eb574ba29e9fb2ab",
+   "size": 4749576
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v009.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "de1ffb262bc7e1346c8c2c7390a75bc4",
+   "size": 189348
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "22ee240c326a893246bafcc09dda03ac",
+   "size": 4839347
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v010.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "b3e55e6d4a21b3aecfaeeceb6b7c8496",
+   "size": 161501
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "59863bdad72a6c5eb0b278708f32ab2b",
+   "size": 4700393
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v011.fits.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "7c3141b1ac4d1c1ed810e86e590d7b51",
+   "size": 202626
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/painted/v011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c456688b98945d98706cecdbd4ef14ab",
+   "size": 4738415
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v000.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "2c69e04f718f9091e701729a7da9d015",
+   "size": 501862
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v001.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "4a2231a7fac69a17b6218a2b43ba2d5d",
+   "size": 302147
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v002.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "f9c2061467c493861527545f00e48265",
+   "size": 412658
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v003.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "1b8185e7efd98de66d0f1c7038e4af8c",
+   "size": 425750
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v004.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "aba7af8c2a7c597cafa07489d57c82d9",
+   "size": 334355
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v005.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "3894a85db4e4f757d1971a3dc7e009c2",
+   "size": 297136
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v006.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "4950ffe7b0cb4f6a011a2e716b566fbf",
+   "size": 441410
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v007.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "ec60ac433a9ce0bd4183541dcdae9c49",
+   "size": 247551
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v008.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "faafc5f922b2e4610f4c773b050e64f1",
+   "size": 327925
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v009.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "341f119509dcbc49f931b13aa08a398c",
+   "size": 503581
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v010.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "75c3ec99ea0d7420795efdb5af1b1a90",
+   "size": 328394
+  },
+  "godot/assets/concept/scenes/angles/v5p_river_shallows/v011.png": {
+   "at": "2026-12-25T22:23:49+00:00",
+   "md5": "c3237450e2860223c4be6ec6b2cc8a77",
+   "size": 445176
+  },
   "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v000.back.png": {
    "at": "2026-12-25T22:07:56+00:00",
    "md5": "e1d68a60d5848d521d6b763bd5a8ed6f",
