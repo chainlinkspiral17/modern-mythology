@@ -34,9 +34,14 @@ func raise(path: String, painted: Node3D, shot := "") -> bool:
 	if not p is Dictionary:
 		return false
 	life = p
-	for what: String in ["people", "smoke", "blink", "flare", "roads"]:      # a part may live in some shots only: "in": ["yard"]
+	var more: Variant = JSON.parse_string(FileAccess.get_file_as_string(path.get_basename() + ".roads.json")) if FileAccess.file_exists(path.get_basename() + ".roads.json") else null
+	if more is Dictionary:                                                    # the cars' own file: nothing is made again from the paintings when it changes
+		life.merge(more, true)
+	for what: String in ["people", "smoke", "blink", "flare", "roads", "strips", "blinds"]:      # a part may live in some shots only: "in": ["yard"]
 		if life.has(what):
 			life[what] = (life[what] as Array).filter(func(e: Dictionary) -> bool: return shot == "" or not e.has("in") or shot in e["in"])
+	for r: Dictionary in life.get("roads", []):
+		r["shine"] = float((r.get("mirror", {}) as Dictionary).get(shot, 1.0))      # its lights in the wet: not where a shot has grass before the road
 	var place := String(life.get("place", ""))
 	var h := {}
 	if shot != "" and FileAccess.file_exists("%s%s.%s.life.bin" % [PaintedSet.WHERE, place, shot]):
@@ -69,6 +74,12 @@ func tick(clock: float, cam: Camera3D = null) -> void:
 	_drive(clock, cam)
 
 
+## how far the evening has gone on (PaintedSet.dusk): the road laid through goes with it
+func evening(much: float) -> void:
+	if _mats.has("road"):
+		(_mats["road"] as ShaderMaterial).set_shader_parameter("dusk", much)
+
+
 # ------------------------------------------------------------------ the parts
 
 func _mat(what: String) -> ShaderMaterial:
@@ -96,6 +107,8 @@ func _crowd(name_: String, look: String, mesh: Mesh, all: Array, of: String, fir
 	var mi := MultiMeshInstance3D.new()
 	mi.multimesh = mm
 	mi.material_override = _mat(look)
+	if look == "car":
+		mi.material_override.render_priority = -5
 	mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	mi.sorting_offset = float(first)
@@ -213,6 +226,13 @@ func _smoke() -> void:
 
 
 func _far() -> void:
+	for r: Dictionary in life.get("strips", []):
+		_ground_of("road", _strip(r), -10)
+	for b: Dictionary in life.get("blinds", []):
+		var c := _v(b["corner"])
+		var x := _v(b["across"])
+		var y := _v(b["down"])
+		_ground_of("blind", _mesh(PackedVector3Array([c, c + x, c + x + y, c + y]), PackedInt32Array([0, 1, 2, 0, 2, 3])), -20)
 	var glows := []
 	var streaks := []
 	var pools := []
@@ -258,13 +278,51 @@ func _far() -> void:
 			glows.append(_dot(Vector3.ZERO, l[2]))
 			streaks.append(_dot(Vector3.ZERO, 1.0))
 	if not cars.is_empty():
-		_crowd("car", "shape", _car(), cars, "far", 0, true)   # (a crowd without colours of its own comes out black)
+		_crowd("car", "car", _car(), cars, "far", 0, true)     # (a crowd without colours of its own comes out black)
 	if not pools.is_empty():
 		_crowd("pool", "pool", _ground(), pools, "far", 5)
 	if not streaks.is_empty():
 		_crowd("streak", "streak", _sheets([0.0]), streaks, "far", 6)
 	if not glows.is_empty():
 		_crowd("glow", "glow", _sheets([0.0]), glows, "far", 7)
+
+
+func _ground_of(what: String, mesh: Mesh, first: int) -> void:
+	var mi := MeshInstance3D.new()
+	mi.mesh = mesh
+	mi.material_override = _mat(what)
+	mi.material_override.render_priority = first
+	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(mi)
+	_parts["far"] = _parts.get("far", []) + [mi]
+
+
+## a road over the land: "way" is [how far east, how high] along "middle" (north to south), "half" its tarmac to one side; it comes and goes over "ends" metres
+static func _strip(r: Dictionary) -> ArrayMesh:
+	var way: Array = r["way"]
+	var half := float(r["half"])
+	var v := PackedVector3Array()
+	var uv := PackedVector2Array()
+	var uv2 := PackedVector2Array()
+	var ix := PackedInt32Array()
+	for i in way.size():
+		for a: Array in [[-half - 1.3, -0.35], [-half, 0.0], [half, 0.0], [half + 1.3, -0.35]]:
+			v.append(Vector3(way[i][0], float(way[i][1]) + float(a[1]), float(r["middle"]) + float(a[0])))
+			uv.append(Vector2(way[i][0], a[0]))
+			uv2.append(Vector2(half, minf(absf(way[i][0] - way[0][0]), absf(way[i][0] - way[-1][0])) / float(r.get("ends", 1.0))))
+		if i > 0:
+			for k in 3:
+				var o := (i - 1) * 4 + k
+				ix.append_array([o, o + 1, o + 5, o, o + 5, o + 4])
+	var all := []
+	all.resize(Mesh.ARRAY_MAX)
+	all[Mesh.ARRAY_VERTEX] = v
+	all[Mesh.ARRAY_TEX_UV] = uv
+	all[Mesh.ARRAY_TEX_UV2] = uv2
+	all[Mesh.ARRAY_INDEX] = ix
+	var m := ArrayMesh.new()
+	m.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, all)
+	return m
 
 
 static func _dot(at: Vector3, size: float) -> Array:
@@ -310,7 +368,8 @@ func _drive(clock: float, cam: Camera3D) -> void:
 func _one_car(l: Dictionary, r: Dictionary, clock: float, eye: Vector3, river: float) -> void:
 	var points: Array = r["points"]              # the road as it lies: up a ramp, over the bridge, down again
 	var whole: float = r["whole"]
-	var share := fposmod(float(l["share"]) + clock * float(r["speed"]) * (0.93 + 0.14 * fposmod(float(l["share"]) * 7.3, 1.0)) / whole, 1.0)
+	var share := fposmod(float(l["share"]) + clock * float(r["speed"]) / whole, 1.0)
+	# (one road, one speed: with a speed of its own a car ran into the one ahead)
 	var axle := func(s: float) -> Vector3:
 		s = clampf(s, 0.0, whole)
 		for i in points.size() - 1:
@@ -342,8 +401,8 @@ func _one_car(l: Dictionary, r: Dictionary, clock: float, eye: Vector3, river: f
 		var o := side * (0.62 if i == 0 else -0.62)
 		_put("glow", int(l["glow"]) + i, at + way * 2.25 + up * 0.64 + o, white * front * 0.9)
 		_put("glow", int(l["glow"]) + 2 + i, at - way * 2.25 + up * 0.72 + o, red * rear)
-	var w := white * front * 0.9
-	var d := red * rear * 0.8
+	var w := white * front * 0.9 * float(r.get("shine", 1.0))
+	var d := red * rear * 0.8 * float(r.get("shine", 1.0))
 	_put("streak", l["streak"], at + way * 2.25 + up * 0.64, Color(w.r, w.g, w.b, at.y - 0.05))
 	_put("streak", int(l["streak"]) + 1, at - way * 2.25 + up * 0.72, Color(d.r, d.g, d.b, at.y - 0.05))
 	var mm: MultiMesh = _many["pool"]

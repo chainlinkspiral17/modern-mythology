@@ -354,6 +354,8 @@ func _step(d: float) -> void:
 		_sets[one].set("clock", _life)
 		_sets[one].set("neon", lit)
 		_sets[one].set("dusk", _dusk(clock))
+		if _lives.has(one):
+			_lives[one].evening(_dusk(clock))
 	var end: float = _ends[-1]
 	_black.color.a = maxf(1.0 - smoothstep(0.0, float(plan["fade_in"]), clock), smoothstep(end - float(plan["fade_out"]), end, clock))
 	_sound(d, glow, end)

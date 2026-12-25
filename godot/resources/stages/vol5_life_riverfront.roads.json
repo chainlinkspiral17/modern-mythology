@@ -1,0 +1,63 @@
+{
+ "_note": "Read beside vol5_life_riverfront.json by PlaceLife.gd. In 'across' the board behind the neon sign is only in the painting, which lies on the street behind it; a blind stands where the board is, so that a car on the street goes behind it. The roads are those of that file, with the shots they are for. A file of its own, so that a change here asks nobody to make the opening again from the paintings.",
+ "blinds": [
+  {
+   "in": [
+    "across"
+   ],
+   "_": "the neon's board: a corner, along it, down it",
+   "corner": [-5.99, 9.62, -3.9],
+   "across": [0, 0, 8.1],
+   "down": [0, -3.1, 0]
+  }
+ ],
+ "roads": [
+  {
+   "in": [
+    "high",
+    "across",
+    "lot",
+    "rise",
+    "low"
+   ],
+   "_": "the bridge: one lane wide, so one way; its deck lies at 7.8 m, with a ramp at each end. Not in 'sign': the paint there shows the rails but no deck, and a car seemed to hang in the air",
+   "way": [
+    [166, 1.04, 95],
+    [148.4, 7.36, 95],
+    [146.4, 7.8, 95],
+    [-86.4, 7.8, 95],
+    [-88.4, 7.36, 95],
+    [-106.5, 1.17, 95]
+   ],
+   "speed": 10.5,
+   "cars": [
+    0.03,
+    0.21,
+    0.36,
+    0.62,
+    0.83
+   ],
+   "lane": 0,
+   "glow": 0.42,
+   "far": true
+  },
+  {
+   "_": "the street behind the lot",
+   "from": [-52.4, 0.08, 108],
+   "to": [-52.4, 0.08, -108],
+   "speed": 8.5,
+   "cars": [0.1, 0.62],
+   "lane": 0,
+   "glow": 0.34
+  },
+  {
+   "_": "the street, the other way",
+   "from": [-57.6, 0.08, -108],
+   "to": [-57.6, 0.08, 108],
+   "speed": 7.8,
+   "cars": [0.38, 0.9],
+   "lane": 0,
+   "glow": 0.34
+  }
+ ]
+}
