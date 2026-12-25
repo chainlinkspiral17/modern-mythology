@@ -286,12 +286,20 @@ def true_up(new, stage, z):
 NEAR = 40.      # what stands farther off is landscape: the painter may move a treetop there, and nobody walks up to it
 
 
+def near_of(z):
+    """how far off a view is judged. From high over the river the boat itself is 60 to 80 m away and hardly anything is close: there the check looks as far as the town (2026-12-25: two right pictures
+    scored 29 and 36 % because only far treetops were left to judge; now 68 and 80 %, and pictures of other views 10 to 14 %)"""
+    return NEAR if (z < NEAR).mean() >= .3 else 250.
+
+
+
+
 def tiles(img, stage, z, S=96, step=48, R=22):
     """piece by piece: does the painting have the set's outlines where they belong? 1 yes, -1 no, 0 nothing there to judge by (flat or black).
     DRAFT 3 (2026-12-24, Andy: "the tool for checking if it matches is failing"): the old check only asked whether there is contrast near each outline, and a busy night picture
     has contrast everywhere: a painting of quite another view scored 59 to 72 %, a right one 82 to 93 %, with the line at 70. This one compares the shape of the outlines:
     on the riverboat's saved paintings right ones score 52 to 86 % and wrong ones 5 to 25 %."""
-    hard = edges(z) & (z < NEAR); a = soft(hard.astype(np.float32), 1.6); b = np.clip(soft(lines(img), 1.2), 0, 3); g = cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY); h, w = z.shape; ys, xs = range(R, h - S - R, step), range(R, w - S - R, step)
+    hard = edges(z) & (z < near_of(z)); a = soft(hard.astype(np.float32), 1.6); b = np.clip(soft(lines(img), 1.2), 0, 3); g = cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY); h, w = z.shape; ys, xs = range(R, h - S - R, step), range(R, w - S - R, step)
     K = np.zeros((len(ys), len(xs)), np.float32)
     for i, y in enumerate(ys):
         for j, x in enumerate(xs):
@@ -367,7 +375,7 @@ def suits(img, out, to, views):
     outlines sharp and in place, right or not. But of 31 saved paintings of four bedrooms 27 suit their own angle best, and a painting of another angle passes for this one 1 time in 50"""
     b = cv2.resize(soft(np.clip(lines(img), 0, 3), 3), (512, 288), interpolation=cv2.INTER_AREA); R = 14; P = cv2.copyMakeBorder(b, R, R, R, R, cv2.BORDER_REFLECT); g = np.arange(-R, R + 1) / R; near = .15 * (g[:, None] ** 2 + g[None] ** 2); got = {}
     for v in views:
-        z = metres('%s/d%03d.png' % (out, v['k'])); e = cv2.resize(soft((edges(z) & (z < NEAR)).astype(np.float32), 3), (512, 288), interpolation=cv2.INTER_AREA); S = []
+        z = metres('%s/d%03d.png' % (out, v['k'])); e = cv2.resize(soft((edges(z) & (z < near_of(z))).astype(np.float32), 3), (512, 288), interpolation=cv2.INTER_AREA); S = []
         for y in range(0, 288 - 48 + 1, 24):
             for x in range(0, 512 - 64 + 1, 32):
                 q = e[y:y + 48, x:x + 64]
@@ -812,6 +820,11 @@ def marks_of(plan):
     f = os.path.join(HERE, 'stages', plan.get('add', '') + '.marks.json'); return json.load(open(f)) if 'add' in plan and os.path.exists(f) else []
 
 
+def told(k, plan):
+    """what the plan says of one view alone ("tell": {angle from 0: words}), for a thing the shapes of the first image leave open: which end of a boat it is, where the water stops"""
+    w = plan.get('tell', {}).get(str(k)); return '\nABOUT THIS VIEW: ' + w if w else ''
+
+
 def far_words(V, plan):
     """the words of a plan tell of the whole country round a place, and the painter put all of it on every horizon. So each angle hears what this one look shows, and which landmarks (land.py mark) it does not"""
     if is_room(plan): return ''
@@ -911,7 +924,7 @@ def main():
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
         V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away, shared[0] = reference(a.out, a.to, views, plan) if a.to else ([], False, 0.); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
         look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else (LOOK_ROOM if is_room(plan) else LOOK_LIKE).format(images='image is' if len(ref) == 1 else 'images are', spots='another spot' if len(ref) == 1 else 'other spots', them='it' if len(ref) == 1 else 'them') if ref and (is_room(plan) or str(a.to) in plan.get('like', {})) else LOOK_ONLY if ref else ''
-        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ref + ([plate] if plate else [])
+        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=told(a.to, plan) + far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ref + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views, plan=plan)
     elif a.do == 'words': w, r = asking(carry(a.out, a.to, views, plan=plan)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
     elif a.do == 'take': take(a.out, a.to, a.picture or sent(a.out, a.to), views, plan)

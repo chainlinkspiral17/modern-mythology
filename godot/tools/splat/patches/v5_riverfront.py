@@ -3,7 +3,8 @@ It is taken out and the sky is given back: brightness from the sky round it (dar
 own open sky, turned or mirrored and a little enlarged so that no cloud is met twice."""
 from touch import *
 
-OF = {4: '5f4781350a277e65697a9c45df6d7cdc', 7: 'b0bbcf1e819bcd2f1f9cc6d7b69842a6', 8: '51b15e4ff53531ffbda25fafde3e3cfe', 11: 'd4fbc7c71d6fc201b8d82439ea71ba1d'}
+OF = {4: '5f4781350a277e65697a9c45df6d7cdc', 7: 'b0bbcf1e819bcd2f1f9cc6d7b69842a6', 8: '51b15e4ff53531ffbda25fafde3e3cfe', 11: 'd4fbc7c71d6fc201b8d82439ea71ba1d',
+      16: 'f124717aa8f500427f654297993747be'}
 
 
 def noise(shape, sig, seed):
@@ -92,3 +93,21 @@ def v004(p):
         (dict(c=(1500, 170), at=(140, 120), s=1.2, rot=175), (140, 120, 260, 230)),
         (dict(c=(640, 120), at=(1910, 120), s=1.2, flip=True), (1910, 120, 260, 230)),
     ])
+
+
+def v016(p):
+    """a second paddlewheel stood on the bow, where the set has none (its one wheel is at the far end). The bow is built back from the storey above it"""
+    im = p.o; P = lambda *q: poly(im, q); wheel = P((1106, 650), (1118, 644), (1127, 640), (1160, 632), (1176, 636), (1192, 652), (1202, 672), (1203, 698), (1192, 714), (1160, 722), (1130, 716), (1108, 704))
+    line = [(1074, 654), (1186, 616)]; under = P((1040, 667), (1186, 618.5), (1230, 603), (1230, 760), (1040, 760))      # all that lies below the edge of the upper deck
+    # river first: where the wheel stood out past the boat, and under the bow
+    p.fill([(dil(wheel, 3) & under & ~rect(im, 1000, 600, 1105, 800), 60, 34)], bad=dil(wheel, 3))
+    # the storey: wall, rail and deck edge from the one above
+    src = np.array([(1092, 594), (1180, 566), (1186, 617), (1092, 647)], np.float32); dst = np.array([(1090, 648), (1181, 618), (1190, 662), (1088, 699)], np.float32)
+    M = cv2.getPerspectiveTransform(src, dst); w = cv2.warpPerspective(im.astype(np.float32), M, (im.shape[1], im.shape[0]), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    a = P((1105, 645), (1160, 626), (1181, 619.5), (1190, 662.5), (1105, 694)); a = cv2.GaussianBlur((a & under).astype(np.float32), (0, 0), .8)
+    shade = np.clip(.62 + .3 * (np.mgrid[0:im.shape[0], 0:im.shape[1]][0] - 618 + .335 * (np.mgrid[0:im.shape[0], 0:im.shape[1]][1] - 1181)) / 44, .55, .95)[..., None]
+    p.put(np.clip(w * shade, 0, 255), a)
+    # the hull below it, dark wet timber as on the long side
+    X = np.mgrid[0:im.shape[0], 0:im.shape[1]]; Y = X[0]; X = X[1]; edge = 699 - (X - 1088) * .363; d = Y - edge
+    hull = P((1063, 709), (1088, 700), (1190, 663), (1181, 688), (1158, 708), (1112, 719), (1078, 721), (1062, 717)); c = np.stack([8 + 0 * d, 13 - .25 * d, 22 - .6 * d], -1) * (1.2 - .5 * (np.abs((d % 5) - 2.5) > 1.7))[..., None] * (1 + .5 * cv2.resize(np.random.default_rng(5).normal(0, 1, (232, 60)).astype(np.float32), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_CUBIC))[..., None]
+    p.put(np.clip(c, 0, 255), cv2.GaussianBlur((hull & (d > 1)).astype(np.float32), (0, 0), .8))
