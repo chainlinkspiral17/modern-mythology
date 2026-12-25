@@ -130160,6 +130160,951 @@
    "md5": "ffa0adbb78db2cc41be841a3218ce59b",
    "size": 1624339
   },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v000.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7b8c9f8b514ab461033bf3c07bd57001",
+   "size": 4351044
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v000.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e02877c0d49082be125671b6b667167b",
+   "size": 2349742
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v001.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0989594e9e7dff9d302bcee22d1a177a",
+   "size": 4376157
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v001.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "72830ee2211a06007c11d198363ac2f1",
+   "size": 2111448
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v001.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v001.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v002.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "32721fae0547b5eff78276a2e0a07d63",
+   "size": 4381285
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v002.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b489d5f68c7b2e531abd2e9b61f50436",
+   "size": 2062627
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v002.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v002.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v003.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "166470bebd27f654b028cab3f275d6fa",
+   "size": 4338070
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v003.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f06e8fada17fc2c7c13d37a8078de5ef",
+   "size": 2217543
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v003.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v004.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "96c4efe6d042af7be89becb8272b7871",
+   "size": 4395627
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v004.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2f75b5063877e22d41126592999889d0",
+   "size": 2337342
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v004.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v004.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b45f9d6552733856ba09e860c1515324",
+   "size": 4767123
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v005.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0986e1279334e51f3a0f89154ede34ae",
+   "size": 4409488
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v005.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "842130e71abdf13b2a3dc53c18090476",
+   "size": 2452265
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v005.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "77a1c73df0b7303f001016856f97a4a1",
+   "size": 4144157
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v005.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v006.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "88044b4c4d763c97783d45c152150c8d",
+   "size": 4391676
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v006.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c2bd9fd62ffa6a4cc2d1af5b94126b97",
+   "size": 2197989
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v006.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "77a1c73df0b7303f001016856f97a4a1",
+   "size": 4144157
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v006.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v007.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9e65c29d6617f5139c6ce423e9c929de",
+   "size": 4461761
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v007.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7e5d1e3ea86313c94b1347497d10e2a",
+   "size": 2219113
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v007.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v007.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a7225410f6b915b94350ca87e429bbb0",
+   "size": 4321961
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v008.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "dc4707d5fc3463f8aa5af771bcad1083",
+   "size": 4160041
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v008.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ebb4d03f8016a3d6f43cc689f5c402aa",
+   "size": 2298070
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v008.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v008.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b45f9d6552733856ba09e860c1515324",
+   "size": 4767123
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v009.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6d11b2d8c27a49f82ed9fd2186be69e9",
+   "size": 4511705
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v009.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1a965e655278b47b8a3d2b6d9c10b4f3",
+   "size": 2581975
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v009.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9ef96826923b8ac2566ab7b2b95a0f57",
+   "size": 4372918
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v009.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v010.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "37f861c6acb60d48da2b47c3bd5550bf",
+   "size": 4425149
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v010.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cef91c8d502048490150c8213acc2a1b",
+   "size": 2231339
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v010.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "88d79845dcf600c288ea5967eb556b51",
+   "size": 4378043
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v010.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e005c3acb215f92c77c6166b92f75f90",
+   "size": 4299808
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v011.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c86e9a0843e3057f9eb68466e3de78fd",
+   "size": 4250598
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v011.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7b59a3f451724256c3b632f0642922da",
+   "size": 2175383
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v011.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8d598a25630368fff1feab5476c2c404",
+   "size": 4349105
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v011.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "77a1c73df0b7303f001016856f97a4a1",
+   "size": 4144157
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v012.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8bb1580ac5cc56cea854025d2ba55adb",
+   "size": 4449650
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v012.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "088623858d260a41a397cd3980784c20",
+   "size": 2451941
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v012.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e2070745cef74c85b50ff4d63675782",
+   "size": 4382029
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v012.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v013.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6b428b833e0c53476f2e61916b52eddf",
+   "size": 4273245
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v013.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4db7f3f979f618adf77bf22894ae4222",
+   "size": 2402971
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v013.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e2070745cef74c85b50ff4d63675782",
+   "size": 4382029
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v013.ref2.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7fc76f395de0ea72db7fe3866295c69e",
+   "size": 691790
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c8e16cc7f09d9e39b9cf29cd72560fbc",
+   "size": 668032
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8876e578befb4179538518560fc5e84c",
+   "size": 679955
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "57e124ca79388eeaac285bebca251905",
+   "size": 662621
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c0badf5f14fa5d690b822adddc31699d",
+   "size": 750596
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bf8faaf96c2dbe8779fc885d36228c89",
+   "size": 850506
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "885574fc69ff7b6d018171d447ae16c8",
+   "size": 735638
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5064c63b00f6a4b967a2cd68bca8c52f",
+   "size": 755191
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "06cd26f06652041f4a11a1bb156fd744",
+   "size": 755273
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "795136085b0b4b2d2e602961bfc1e63e",
+   "size": 793147
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3f9f5d831118f87bdf1cc3fc905e6892",
+   "size": 779774
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "19cdcbf1ee20dc609a22093abde44c35",
+   "size": 487525
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cc308ffde99a1bce92fb15804eb85cbd",
+   "size": 780693
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/d013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1aa5271cf18f57ed2e52aade6063dc79",
+   "size": 618367
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7fc76f395de0ea72db7fe3866295c69e",
+   "size": 691790
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c8e16cc7f09d9e39b9cf29cd72560fbc",
+   "size": 668032
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8876e578befb4179538518560fc5e84c",
+   "size": 679955
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "57e124ca79388eeaac285bebca251905",
+   "size": 662621
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c0badf5f14fa5d690b822adddc31699d",
+   "size": 750596
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bf8faaf96c2dbe8779fc885d36228c89",
+   "size": 850506
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "885574fc69ff7b6d018171d447ae16c8",
+   "size": 735638
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5064c63b00f6a4b967a2cd68bca8c52f",
+   "size": 755191
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "06cd26f06652041f4a11a1bb156fd744",
+   "size": 755273
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "795136085b0b4b2d2e602961bfc1e63e",
+   "size": 793147
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3f9f5d831118f87bdf1cc3fc905e6892",
+   "size": 779774
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "19cdcbf1ee20dc609a22093abde44c35",
+   "size": 487525
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cc308ffde99a1bce92fb15804eb85cbd",
+   "size": 780693
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/d013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1aa5271cf18f57ed2e52aade6063dc79",
+   "size": 618367
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e2070745cef74c85b50ff4d63675782",
+   "size": 4382029
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "57a97c99996908575a8fbe50f99d05c1",
+   "size": 4331987
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c2a3d1921ea651337cc9d849afe7b6e3",
+   "size": 4455957
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "deb4b105a167090d10e67102c9cac2fe",
+   "size": 4405099
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b6d32114ab03d17be6bd40c420082654",
+   "size": 4446356
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "645f6657138135588540e7efa15f0767",
+   "size": 4473873
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fc9ea923abb8fdd640f34765b15a1fcc",
+   "size": 4168364
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b45f9d6552733856ba09e860c1515324",
+   "size": 4767123
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3a267adeaa2966ab772b59f478d77c2c",
+   "size": 4424651
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "95603cb9aabeb10cee995e6df674f7d1",
+   "size": 4345910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "970e6a55807c9bec32cad22f815e4ec1",
+   "size": 4516867
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/fuse/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ae77e58e9163a86e07288b60a0f9547f",
+   "size": 4293268
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3d57bf4ca777d80866df20f4c7f29361",
+   "size": 642838
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "570f733dfd2de66c46f33b23687ac16d",
+   "size": 563128
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "371cd9a9502297dae0863213c45596c9",
+   "size": 683137
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3ca9cbf25200867d2ec4401eaa5a6b4f",
+   "size": 622924
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7206ca37535ea707c94c3d3a1babc79",
+   "size": 678284
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6147bf622b303a50d7be0b788d3793be",
+   "size": 846450
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6b5e1e4302515d9c59ffb7df7f0094ac",
+   "size": 732020
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5064c63b00f6a4b967a2cd68bca8c52f",
+   "size": 755191
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "baf62db68846898a4cf2c6b5413379e9",
+   "size": 731321
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7aef1739a74247816bcd36e1ce572a7c",
+   "size": 768199
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3f9f5d831118f87bdf1cc3fc905e6892",
+   "size": 779774
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "19cdcbf1ee20dc609a22093abde44c35",
+   "size": 487525
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0d604f3a031f722c2424c772c5433336",
+   "size": 576971
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/g013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "614820d02e4b8ded9c8e95f00a99bd52",
+   "size": 462531
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look000.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "301e87a5bf382142889dd14cea42bb31",
+   "size": 1404865
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look001.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c31ed620c11996c2063c731521b8a1a6",
+   "size": 1400817
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look002.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "59da97678da02a4bf06b285183094b08",
+   "size": 1390614
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look003.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bf1b993bf4768efd12c19973af49f71a",
+   "size": 1382628
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look004.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "56226d78268ef772c3091543a90829e4",
+   "size": 1372517
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look005.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "845abd07a52ad4bc986decebe476b484",
+   "size": 1364459
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look006.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e81191e94df4c38485497749b474b0e",
+   "size": 1363559
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look007.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3627ff712525e1c949ea3d58232f17eb",
+   "size": 1367328
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look008.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "85444c3c8579d17dd3c3cf8513a0cb13",
+   "size": 1377802
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look009.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "620b1243fbd91fb19e3332ea7afb59db",
+   "size": 1402084
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look010.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3569251bceec174e92156e43caab028d",
+   "size": 1416976
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look011.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "137ceb75dcad3cb6a6231e4b4ce73947",
+   "size": 1429018
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look012.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "913d146003200033dbfd056c19de0f9d",
+   "size": 1435272
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look013.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "738eb5ca17892e8733cbf98370fd5b0d",
+   "size": 1424271
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look014.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cf0951877ad693e2363723f0c7343797",
+   "size": 1406619
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look015.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "683a2a33bcb81ddde375dfe53221b5d1",
+   "size": 1368759
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look016.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0b51ba209d59bbb409207d612f972424",
+   "size": 1351700
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look017.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4293e90748794c6db5eda72a7fc28fa9",
+   "size": 1346619
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look018.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2e330299e2a4860a032e033f4422f7d6",
+   "size": 1350993
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look019.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b1364e7da05c5808d454caadb73cfb1e",
+   "size": 1352808
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look020.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "29b3d9f4cfb98533ec9cf8d8fa731b3e",
+   "size": 1356102
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look021.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "130ab0d5d29d51b3c09060965a51a856",
+   "size": 1364212
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look022.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b389fb686bc8f812f3590a0a60e44ab",
+   "size": 1381446
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/look023.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "470a22923de92faa397e694c0b219030",
+   "size": 1394844
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v000.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1e8cb7594dc78f66a07172874eecc9f3",
+   "size": 246230
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2b9d394b2fead3788f79d7a5872bb403",
+   "size": 4395375
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v001.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "347a77bb463c41fcf5d59e5e4c926d65",
+   "size": 163264
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e2070745cef74c85b50ff4d63675782",
+   "size": 4382029
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v002.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "44af02767b94661b32b9172f93e4ba5d",
+   "size": 127775
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "57a97c99996908575a8fbe50f99d05c1",
+   "size": 4331987
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v003.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d94837a6a7c958213d632a54d8d5ce4b",
+   "size": 203875
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7c875b98260b2c5df20ad770792ab95b",
+   "size": 4380610
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v004.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d923b8c889a70467e5f95b8df1905299",
+   "size": 274972
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c2a3d1921ea651337cc9d849afe7b6e3",
+   "size": 4455957
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v005.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5737364050dcfe830fe8fa5f6ee4d507",
+   "size": 182437
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "deb4b105a167090d10e67102c9cac2fe",
+   "size": 4405099
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v006.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ac34802f50deab4896aeec73d2389574",
+   "size": 162907
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b6d32114ab03d17be6bd40c420082654",
+   "size": 4446356
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v007.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f516dbcf89f81ee06b7ac56d247308fa",
+   "size": 190804
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "645f6657138135588540e7efa15f0767",
+   "size": 4473873
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v008.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5546dd8ce3dce22ae040c389dbfad428",
+   "size": 202532
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fc9ea923abb8fdd640f34765b15a1fcc",
+   "size": 4168364
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v009.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8c53e7ee6f8d3a9870c4edc531a448e8",
+   "size": 200877
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b45f9d6552733856ba09e860c1515324",
+   "size": 4767123
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v010.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "941d9b35bb82e5227dc5a16092527ad1",
+   "size": 153591
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3a267adeaa2966ab772b59f478d77c2c",
+   "size": 4424651
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v011.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0c3377e778a7d0dabe8715a1cf80f7d2",
+   "size": 90423
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "95603cb9aabeb10cee995e6df674f7d1",
+   "size": 4345910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v012.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e4727cfa23ffea495e58ec57aba94290",
+   "size": 267482
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "970e6a55807c9bec32cad22f815e4ec1",
+   "size": 4516867
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v013.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "be586332bc0f48bdec0f3078392ecdf8",
+   "size": 167051
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/painted/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ae77e58e9163a86e07288b60a0f9547f",
+   "size": 4293268
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4f77fa3bc2d8d7ec63dd6790560c47fa",
+   "size": 2780744
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "48662ab1198768e25b9f76b1f818763c",
+   "size": 2526829
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "40045c01ec291af95d7ecd9f8a278748",
+   "size": 2459556
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bd1e49006700c481a2c883bdb0e4624f",
+   "size": 2580432
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "89e5e0b20cc5a46a26a005a6a627ef15",
+   "size": 2540091
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d46bdc2e7c0354df972a2a71a71e4b24",
+   "size": 2776109
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "948ddf3e395a0eb990dad680ae0fe3d4",
+   "size": 2528916
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "541952e34b29900a6ce76d0f90978ad4",
+   "size": 2749951
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1ce906a805ea5fa734c6b3e39f5ca80e",
+   "size": 2498901
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e2507383dfd25c75dd4a517fcd1458d5",
+   "size": 2677122
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "027e8fac83d599b5f732f84211a7bcd0",
+   "size": 2674682
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7cf8dc29669834f3a7be16c87b1c4e94",
+   "size": 2862957
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "914db13cdbfa754f9753c3391941c988",
+   "size": 2536173
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bf51b4ad74e8bdcbcacb0447b81880a5",
+   "size": 2589733
+  },
   "godot/assets/concept/scenes/angles/v6_darkroom/ask/v000.back.png": {
    "at": "2026-12-25T02:30:40+00:00",
    "md5": "fbfe70cf4f2fca609ccf2a5c5a5dde74",
@@ -133145,6 +134090,11 @@
    "md5": "80eefb97de5de1f18f97c9799f1886c5",
    "size": 3381474
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/before/v013.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "648a176313f62084ccb270df545695dd",
+   "size": 4759378
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v000.back.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "4d7ab4bfcad87b01e56ab3bc22dd82db",
@@ -133185,6 +134135,11 @@
    "md5": "0bf3862c53da08f7d242a3a35657eefe",
    "size": 23430
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v002.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "06ff5707bcb148809ca44b65447b538e",
+   "size": 4329513
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v002.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "154fb748881307a7291e112061a8bae4",
@@ -133199,6 +134154,11 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "68e165e7503218f8917197c9a6258ece",
    "size": 27752
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v003.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7a745c7013b5596ce3590a6adf8393f5",
+   "size": 4647524
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v003.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133230,6 +134190,11 @@
    "md5": "addd6fcb0359df78c2c65558783de488",
    "size": 17459
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v005.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2ddcacc88f1ebc7cc96ef541c77e0e98",
+   "size": 4184953
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v005.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "523745f44b365455adbb38864ee4bcdd",
@@ -133244,6 +134209,11 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "25f484bcb5c56cef75ec7d49c6c2357f",
    "size": 22948
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v006.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "384c5c6ee708ff8309fc566bf22c10eb",
+   "size": 4019878
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v006.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133260,6 +134230,11 @@
    "md5": "0a35c12070b3a10f608e2a43f0bef0df",
    "size": 26063
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v007.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "07b783dc9b32e1f5a054b2ef90182f78",
+   "size": 4427531
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v007.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "37e3bfa95d36d17274db58df56842d5c",
@@ -133274,6 +134249,11 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "dad5f160f5c09947fccc4821864c1a7b",
    "size": 23319
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v008.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2937d52f396fb060017b84320804f537",
+   "size": 4520033
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v008.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133305,6 +134285,11 @@
    "md5": "c0b14a8287ca896501da9a1046539d3d",
    "size": 26182
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v010.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "08e8dc4f1765ca28dac7bf490846324b",
+   "size": 4338190
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v010.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "009f7725c14334d2c1b9d8347e4a300e",
@@ -133319,6 +134304,11 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "4d75692aee8a6197bb76a1afc1fe40c9",
    "size": 26677
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v011.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6a8f02aa876c8d3cee88a147aa6ab5df",
+   "size": 4366965
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v011.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133335,25 +134325,35 @@
    "md5": "d7d34d08cf5c7cb5b2b5902e2c4dc997",
    "size": 25095
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v012.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "48d4b364fef6a416b68a0bcc9c95276f",
+   "size": 4503166
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v012.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "cddf5386c2ada40bf30400d5fa4daa76",
    "size": 2614291
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v013.back.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "648a176313f62084ccb270df545695dd",
-   "size": 4759378
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8553333ba6cf7ba01927c09e0ef0d163",
+   "size": 4832016
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v013.open.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8d2031df737dbac69a408b89794edebb",
-   "size": 18338
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v013.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "d6ab00e741ffbfe0cd6ed6d5dd1cb7f4",
-   "size": 1924892
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b46bc4d9e00621b3f7c2d57e1e7e8b3a",
+   "size": 700696
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v013.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aa1c9727c7cd7eb7d9fa8da562960ed4",
+   "size": 1896194
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v014.back.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133364,6 +134364,11 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "8573a7f9086b3613fd62d1335dc52a71",
    "size": 21833
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v014.patch.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4fdfa0e77e09690e33a178a733f06faf",
+   "size": 4377192
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v014.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133385,85 +134390,260 @@
    "md5": "0c763ab2b4974036e1467e138093cd54",
    "size": 2528652
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v016.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "87f4d41bbced01c078897eb6be0b16c9",
+   "size": 4995093
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v016.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v016.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3d0743d47dde09882145cb525f8d2855",
+   "size": 1254926
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v016.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aa1c9727c7cd7eb7d9fa8da562960ed4",
+   "size": 1896194
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v017.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "efb9018c0ab351e1060f6d29e67d46d5",
+   "size": 4292898
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v017.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v017.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9252fdfd2af79f9d50d3de67d1dca5d5",
+   "size": 1033658
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v017.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "734129f2f1123fc30bd5a29659f2542c",
+   "size": 2123573
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v018.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "295a2d1428d499e173887dbe7c9ef00a",
+   "size": 4901674
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v018.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v018.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9d40d74ad090f262a330a0186fd3af5f",
+   "size": 1436475
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v018.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5a932bc95ba3fc1c81b70f882c269da8",
+   "size": 2100593
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v019.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0980c337fc4834297d3f79a8640e08d9",
+   "size": 4752411
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v019.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v019.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3f7af3a6f6e35c2ac59497dd3d2d56c1",
+   "size": 1246809
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v019.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aa1c9727c7cd7eb7d9fa8da562960ed4",
+   "size": 1896194
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v020.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e6daf87e7a0e324d2acda0e96dc6d5b2",
+   "size": 4729885
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v020.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v020.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ac664b594b5cb67f1a17f6e9f68c0ee8",
+   "size": 1388757
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v020.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7a9392931937d98b02f4d454b0c9ccaf",
+   "size": 2264081
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v021.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fbbfaa4c4ad38fca6f9d33eba82955e6",
+   "size": 4728772
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v021.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v021.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8a84f9d89c06b35fc04562e679c447c9",
+   "size": 786056
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v021.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aa1c9727c7cd7eb7d9fa8da562960ed4",
+   "size": 1896194
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v022.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7afb9f07b108d570d7b864205b85021",
+   "size": 4535405
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v022.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v022.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "40f22b9384b9c4dff353e7eb3828f8a6",
+   "size": 1349834
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/ask/v022.ref.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2147074c4c0f99566c32b1817f98c2d1",
+   "size": 2214437
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "4238f4e5c15ad703dc3dbc1eb8a7d7c6",
-   "size": 700104
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fa15c58f29fa82b5185b4e68f4d7db3b",
+   "size": 661645
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d001.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "695bcac27a38c4a36325ae409a56fb31",
-   "size": 491336
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9436578d4c6a4240ca4024b697678a02",
+   "size": 501359
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "50c8777c60cc06318bf59536b39bfdc6",
-   "size": 370864
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "48f10c454cca217f837ed4370b248e68",
+   "size": 366288
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b3f4961b1e88d44b7c67ce283278883d",
-   "size": 520170
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "49dd3c49dc1028e170ea325be176f0a4",
+   "size": 624621
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d004.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "4109819233e85c2c83087dfc2dbafe86",
-   "size": 525827
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6a1268d4ba37f45ed172114d01d455d1",
+   "size": 513972
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8744be8a138b4826704410bec1e559aa",
-   "size": 398917
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bca8f0c557472ae40396ea239b4b932b",
+   "size": 433676
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "22b39608b118873850ebd3bb083ccf2a",
-   "size": 371730
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c21e95d2c54e561eb6f27179b3485644",
+   "size": 436452
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "824bd091fc3291138236d7993df5ac94",
-   "size": 410607
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "39450514c098527c14bebe069bbdc0bb",
+   "size": 459438
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a6e473b3b468a27d1635f2e06495557c",
-   "size": 272821
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "95e5d16deb7a18ca6d127ab149225c40",
+   "size": 316126
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d009.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b08a53964c3a672e67ced749bfa88c84",
-   "size": 557486
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fa0704b2e7142319db39fe2afad4bb2c",
+   "size": 575805
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "cc721c71e12decf42d2c8f8160d93f5a",
-   "size": 457525
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d0adf5e1485de2395dad8fc23c8b1276",
+   "size": 472743
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "af4004d355b5869b95fcfc28b6008ebd",
-   "size": 354112
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "08c3357e5ad137348f19f462ca02400b",
+   "size": 403105
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d012.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "2cca9fa5a28f882f332e71d718c79874",
-   "size": 286579
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b5b77a0b4a067986dedbb0be8b411136",
+   "size": 343809
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d013.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "dca89bae6110fa8c2d3309b8513a6b5a",
-   "size": 466818
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a70ccedbd04b2edcf50a40fd3e9459f7",
+   "size": 454245
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d014.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "23f3ef8bc4013263c289a493c5e00430",
-   "size": 297794
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "76d376a31163ffd78b210351177112f5",
+   "size": 354037
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d015.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "c3cf72b98e045cf8eb4495a24efc3bb6",
-   "size": 383525
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fdd6aa9a97a5b2585bedabe052929742",
+   "size": 422531
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d016.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "05b4204fb595dde8b1f201a6ffb34352",
+   "size": 499329
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d017.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b5c9e5dd982fa46f39ee1b7e7abe4dc0",
+   "size": 578507
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d018.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6442c13272f083241e585de9cdad8360",
+   "size": 584055
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d019.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "167588dc5720eb21c3edbb161fa67adc",
+   "size": 612491
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d020.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7e2f3e176f9c17586edfb1f01f685da",
+   "size": 657099
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d021.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "93ff6ca52cf660962653836dae1f3e55",
+   "size": 485057
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/d022.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fc00907581d2e3b1368e0dad41324e94",
+   "size": 528260
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/fuse/d000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133825,6 +135005,116 @@
    "md5": "73caaff1ca03f4949e2df1f0665460e0",
    "size": 1100757
   },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before/v013.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7a58438d7195f018e1c86a8612d3d9e2",
+   "size": 115114
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3283177033453d81dfb3f65e54037f21",
+   "size": 4572532
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v002.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "89cab0edcae71355699a71647ad1ba4a",
+   "size": 101265
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a76c794d8330b04337477ce4171a88a7",
+   "size": 4286961
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v003.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "17d8444ca18e2ead040f94aff18e68ac",
+   "size": 181624
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6ca75a892248bab2064ef6e83c12590b",
+   "size": 4600775
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v005.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a3ea9204acef8aebdc7226285ce9f5e7",
+   "size": 115063
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7db3373d7515b0c4b97a3d70b096f668",
+   "size": 4165844
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v006.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "20ddd92b67e492881dd1bd05404feec3",
+   "size": 128087
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2c9f02eb0b75092595ed04a27a156cf5",
+   "size": 3995775
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v007.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cea72d376eeaa1057bb753f0e22e9b25",
+   "size": 140185
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e4ff067e0bb43f6741390bc2f53144c4",
+   "size": 4399340
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v008.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fa72f36cff845e3261fe8b2823fd3a5c",
+   "size": 123385
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4b25b173052b8385ea609125b31a9a89",
+   "size": 4448348
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v010.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bbbae302eb68055be8148ce02f3217a7",
+   "size": 119192
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ca5d92056637f9f67608a4a7631e7c13",
+   "size": 4314354
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v011.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "173b6b70ea160cdb3ede20abbda557a7",
+   "size": 122999
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b39a52144305c1fdc758fbe61de69ac9",
+   "size": 4348969
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v012.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7b778592291e35c0313636febc4e174",
+   "size": 169797
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b9fdcdc8dafe3f8eb8867f52575f4f37",
+   "size": 4488905
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v014.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "764ba6fc74842f2f439883cb7bf18025",
+   "size": 144365
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/before_patch/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5d270b5b5efdba96760f3f3049c1410c",
+   "size": 4310669
+  },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/laid_over/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "11accd4b6f4cfa7d21881be0a0fb77b0",
@@ -133926,9 +135216,9 @@
    "size": 4216195
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v000.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "3943c3b7dd245ae634040f41969dc182",
-   "size": 97108
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "30402d53cd10fd16f575364c54483da4",
+   "size": 122490
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133936,9 +135226,9 @@
    "size": 4162477
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v001.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b3d24ba6ffa04ba05871f179f6d1a6ea",
-   "size": 127401
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f8134111c2a5da7e19d611bc84767dec",
+   "size": 156231
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v001.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133946,29 +135236,29 @@
    "size": 4164575
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v002.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "0bfaacf42384c1f1f8da122753914bd0",
-   "size": 118652
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "689bceeb94ccf99cd745e0b34570b737",
+   "size": 93469
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a76c794d8330b04337477ce4171a88a7",
-   "size": 4286961
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7a0cabf9c4148c90b90db33a0cbed75a",
+   "size": 4305320
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v003.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "9af7bc4fd46c6a146a472d315c2dc2c4",
-   "size": 192716
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bf61cdc4d1c046fb82102984819ef260",
+   "size": 183948
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "6ca75a892248bab2064ef6e83c12590b",
-   "size": 4600775
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "82d8a0aa5e9ec4bad7950e4ace324853",
+   "size": 4635555
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v004.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8a71b1a918b6fa9e16ad10c5e0ac4b9f",
-   "size": 94188
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c6f16eeff2581091c65c3faef31a21f1",
+   "size": 118570
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v004.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -133976,49 +135266,49 @@
    "size": 3827764
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v005.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "e9aee04a2bbb414bc49c68ad195aa3a5",
-   "size": 100510
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bceaa9689560b1db2a92a33ecad6757b",
+   "size": 108447
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "7db3373d7515b0c4b97a3d70b096f668",
-   "size": 4165844
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cac3e4cf802ca765b9cb80101dae4a77",
+   "size": 4158771
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v006.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8388388f18b8570b3b9060116505bcf3",
-   "size": 128598
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aa2946931a308fa4ac1ea98b3a976f6a",
+   "size": 130554
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "2c9f02eb0b75092595ed04a27a156cf5",
-   "size": 3995775
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "03166c3edb5da9b093b80c2353c0437c",
+   "size": 3987857
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v007.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "e56da49fdfe38ac6c22e5ea9139fbdab",
-   "size": 130386
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "97493bc156138c643bbca7868c953a32",
+   "size": 142619
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "e4ff067e0bb43f6741390bc2f53144c4",
-   "size": 4399340
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b0a8659c39d83a43ec7d3cbf5f24e344",
+   "size": 4399069
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v008.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8c07c59f9a187040e9a0e7984cb372cd",
-   "size": 144078
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "273e52d6adbad9d026584e234f5c8897",
+   "size": 128950
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "4b25b173052b8385ea609125b31a9a89",
-   "size": 4448348
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ef12eed0e3aad767b936c378d541a300",
+   "size": 4491213
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v009.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "9f0a982d74ba07a730bd77f3cac2925c",
-   "size": 157937
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "98c18eb7c03e4fbbd2c40954fee15e77",
+   "size": 180592
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v009.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -134026,144 +135316,1109 @@
    "size": 4378474
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v010.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b6929d4b1590ba063cd499a43238d8b2",
-   "size": 63688
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0360a05853288e0d8b1349f6a66a0f00",
+   "size": 121331
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "ca5d92056637f9f67608a4a7631e7c13",
-   "size": 4314354
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1b0be6f31d01982986828d50be305f44",
+   "size": 4310100
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v011.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "d69112bfd43364a04d7c20e5af96cae3",
-   "size": 125331
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "37f3cd97cb15b0dfe64b56b87918903b",
+   "size": 122886
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b39a52144305c1fdc758fbe61de69ac9",
-   "size": 4348969
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b7cebcef9efdde3c486c9057e729eddd",
+   "size": 4343696
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v012.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "1e74bc293cd2d9c795124fc4caf95761",
-   "size": 173868
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4486521a6be6701c19a66fcf6a7fc91c",
+   "size": 165625
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v012.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b9fdcdc8dafe3f8eb8867f52575f4f37",
-   "size": 4488905
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2d825ea4f34a64451d5120ea5fafdcb8",
+   "size": 4493626
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v013.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "5a31c5054a680daa8e1c5917ee82b537",
-   "size": 119683
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a86765fb216e81d1fd8cca128156ad0d",
+   "size": 105805
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v013.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "3283177033453d81dfb3f65e54037f21",
-   "size": 4572532
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7bab658e2320bb020e9fa172e529601a",
+   "size": 4545360
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v014.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "8af7b42968e757040f7ca9d8cddc9cfa",
-   "size": 136632
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4a055be2a82a42e1c2e21729af2a3ebc",
+   "size": 147210
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v014.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "5d270b5b5efdba96760f3f3049c1410c",
-   "size": 4310669
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bbb8642bcded2779a3d00191130d0bdb",
+   "size": 4353319
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v015.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "fecd8c17f7f2f3ec00223c269ff7b983",
-   "size": 119785
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "04882a8dacfe170d53c18c3ff3ec1126",
+   "size": 131357
   },
   "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v015.png": {
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "f7ba20d3ef9f6224dfe45ce96639d716",
    "size": 4273053
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v016.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c86cc1b27eed252ce4311a90f387ec9f",
+   "size": 126723
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v016.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fd8ce63cb768cfee201c16351e1f4c2e",
+   "size": 4715911
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v017.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "76f86036c5852110fe8eb7e6f66efb33",
+   "size": 93498
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v017.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "dbe92a6eefdc03534026d91298f5197b",
+   "size": 4159662
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v018.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1bc6833ce6e09bcad2936a5a1e48b1b3",
+   "size": 191368
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v018.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "31b97aec125d25cd21a8a1b16df9ebfe",
+   "size": 4752408
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v019.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "13a450f672450b6883c58d5d1b8280a7",
+   "size": 103248
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v019.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3a967ce98bfbce51bf29678aafbb4e35",
+   "size": 4513888
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v020.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "252ef0bf2c4ed659f9aaeadd10f2acf7",
+   "size": 110247
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v020.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "357e5f4e780d3583318fc617288c8bed",
+   "size": 4550383
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v021.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "52eed930f31e239e624cb315d487e7dd",
+   "size": 115810
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v021.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "187ed41b71d404b8b30335047f7e1c31",
+   "size": 4480875
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v022.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1c18b50069b5d0996e73090d32337e2b",
+   "size": 172024
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/painted/v022.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9797c79fd0647c7e4f8c0480dfeb6833",
+   "size": 4465333
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v000.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4d7ab4bfcad87b01e56ab3bc22dd82db",
+   "size": 4281510
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v000.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "aebf959ecc3abe8296d35570d1b7d9da",
+   "size": 1180185
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v001.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "609865c97238983dd98c966165e4c571",
+   "size": 4281162
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v001.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7f0f19c74d462718530de91b407ef497",
+   "size": 26056
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "247ef1d7c7caf250f73acffdc89a2247",
+   "size": 1878078
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v002.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c9a13bcba59dfe5a323370458a28d832",
+   "size": 4439819
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v002.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0bf3862c53da08f7d242a3a35657eefe",
+   "size": 23430
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "154fb748881307a7291e112061a8bae4",
+   "size": 1923207
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v003.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3732366d6259a97d6001dee662d923bf",
+   "size": 4521614
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v003.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "68e165e7503218f8917197c9a6258ece",
+   "size": 27752
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b7cea2544a11f48645762e01d5f6535f",
+   "size": 2383878
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v004.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a72ec34c0dc5e194bbace78d290114f4",
+   "size": 3997653
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v004.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6c069e70756cf003ff1ff497fa2afbcf",
+   "size": 26977
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8e3a48d593c61cf42206767a0c58e2f6",
+   "size": 1949508
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v005.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bca1d766197a9f7efbe9981586318081",
+   "size": 4320830
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v005.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "addd6fcb0359df78c2c65558783de488",
+   "size": 17459
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "523745f44b365455adbb38864ee4bcdd",
+   "size": 2233343
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v006.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "919eb5f295238a5d175be03773a95d10",
+   "size": 4100061
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v006.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "25f484bcb5c56cef75ec7d49c6c2357f",
+   "size": 22948
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3501154fed2f55b111009173bb643f9a",
+   "size": 2101930
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v007.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9706ae6cd397d882ec4b92b90e3c80dd",
+   "size": 4540063
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v007.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0a35c12070b3a10f608e2a43f0bef0df",
+   "size": 26063
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "37e3bfa95d36d17274db58df56842d5c",
+   "size": 1927377
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v008.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "95980ed3a52fdffe3dd4c6bbe14c0616",
+   "size": 4550142
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v008.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "dad5f160f5c09947fccc4821864c1a7b",
+   "size": 23319
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b848478e368d28705db4ae4ff1e51f70",
+   "size": 2893101
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v009.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6294f1a031495dea7769f6678ff62b5f",
+   "size": 4394414
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v009.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c5439a532e4851ce7013d0f8d43f72c1",
+   "size": 28646
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d00e31defa07578ad87474aa488adb8a",
+   "size": 3238361
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v010.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c14d07285e215cc0e3213c0cf0de904d",
+   "size": 4484284
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v010.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c0b14a8287ca896501da9a1046539d3d",
+   "size": 26182
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "009f7725c14334d2c1b9d8347e4a300e",
+   "size": 2580438
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v011.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2d926d9bb97ea576545be8d1d0bc89a7",
+   "size": 4492966
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v011.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4d75692aee8a6197bb76a1afc1fe40c9",
+   "size": 26677
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8855300496fbf1f37053c9f144330328",
+   "size": 3326985
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v012.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "164fcbd09297be0d94ad67b9fead607a",
+   "size": 4459676
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v012.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d7d34d08cf5c7cb5b2b5902e2c4dc997",
+   "size": 25095
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cddf5386c2ada40bf30400d5fa4daa76",
+   "size": 2614291
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v013.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "648a176313f62084ccb270df545695dd",
+   "size": 4759378
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v013.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8d2031df737dbac69a408b89794edebb",
+   "size": 18338
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d6ab00e741ffbfe0cd6ed6d5dd1cb7f4",
+   "size": 1924892
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v014.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e4fa9921b64047787a2e049b43488ec",
+   "size": 4461859
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v014.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8573a7f9086b3613fd62d1335dc52a71",
+   "size": 21833
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c69db19512e52d36de3f030dbb038f1e",
+   "size": 3965776
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v015.back.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "48c26c8e68294851c7a9e9d8dccaa203",
+   "size": 4413770
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v015.open.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8e3845f0b5b725fcf19054c110d4ed6e",
+   "size": 27606
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/ask/v015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0c763ab2b4974036e1467e138093cd54",
+   "size": 2528652
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4238f4e5c15ad703dc3dbc1eb8a7d7c6",
+   "size": 700104
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "695bcac27a38c4a36325ae409a56fb31",
+   "size": 491336
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "50c8777c60cc06318bf59536b39bfdc6",
+   "size": 370864
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b3f4961b1e88d44b7c67ce283278883d",
+   "size": 520170
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4109819233e85c2c83087dfc2dbafe86",
+   "size": 525827
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8744be8a138b4826704410bec1e559aa",
+   "size": 398917
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "22b39608b118873850ebd3bb083ccf2a",
+   "size": 371730
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "824bd091fc3291138236d7993df5ac94",
+   "size": 410607
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a6e473b3b468a27d1635f2e06495557c",
+   "size": 272821
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b08a53964c3a672e67ced749bfa88c84",
+   "size": 557486
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cc721c71e12decf42d2c8f8160d93f5a",
+   "size": 457525
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "af4004d355b5869b95fcfc28b6008ebd",
+   "size": 354112
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2cca9fa5a28f882f332e71d718c79874",
+   "size": 286579
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "dca89bae6110fa8c2d3309b8513a6b5a",
+   "size": 466818
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "23f3ef8bc4013263c289a493c5e00430",
+   "size": 297794
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/d015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c3cf72b98e045cf8eb4495a24efc3bb6",
+   "size": 383525
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9ea237b112c9b66a0e7aad898bb9c06f",
+   "size": 700746
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cb4902915c7ebb06835fe342b0881565",
+   "size": 491339
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d041562db7cb1d3ef025e5d0158b4e43",
+   "size": 371188
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "189164a9514b719b2e2083991572bd59",
+   "size": 520755
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7980a069c86fba3018c657cf562c91e6",
+   "size": 525582
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6e420881c7af8012fe0e079c3af8a55d",
+   "size": 399315
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "23e6f16dbc999891a529e7fe372ed96e",
+   "size": 372258
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "017e860b1a39bca64302d3e20e5fb41c",
+   "size": 411010
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "644db0e82445622f7419c81848568e06",
+   "size": 273419
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5b57637398a16fe9242fde1037d46228",
+   "size": 557831
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4c65c100d714784d194f64010142ca68",
+   "size": 457638
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fa8fede63aab785e20806fa3e2bd9177",
+   "size": 354673
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f11d70b23e7f71dd9bef07a3dc1a39d2",
+   "size": 287323
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f35bb3c5d2a3d3c0efbcbb049b7f05b0",
+   "size": 467073
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "37badbc6c2b2595d1be9f4cef988ca7e",
+   "size": 298279
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/g015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9f326f3bdbd97fa24cd8625648a003ec",
+   "size": 384013
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look000.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "38dd04932af32ac583e29ffec5a7f47f",
+   "size": 1098906
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look001.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6c2b3880be7bd90e6c3f04eea480b968",
+   "size": 1097994
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look002.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0f277e8c0c4cd24c8a6f5ae6776d9691",
+   "size": 1081750
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look003.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2d9558ec86c101be15932db437676f9c",
+   "size": 1068724
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look004.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "179ff0be53be6b89c793ce14a921faec",
+   "size": 1059670
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look005.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e552c15ff0cf80d3b4d47e5fb4a60a4a",
+   "size": 1058766
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look006.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "69db4bd1c30143d26cb6c9c3434acbaf",
+   "size": 1059505
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look007.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d48a5c191d0dceb1785922a076fa09cf",
+   "size": 1059747
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look008.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fc5d7d8e7c8b0a8dc036e881b353644d",
+   "size": 1062611
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look009.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cfd2ac7ae4b1deddfa600808ffd4042d",
+   "size": 1066492
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look010.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8c0b2eddcfcccd33344b60e3ee921161",
+   "size": 1071540
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look011.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "471263517a784cdbe395bed12c6c483e",
+   "size": 1072868
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look012.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "200f8c35afe13a9cc2307f497a5f5786",
+   "size": 1073001
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look013.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c354af23c3a1468542284e5ee06e46a8",
+   "size": 1076623
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look014.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d2949a5a6bc1aaddd32aefede085a1a6",
+   "size": 1081422
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look015.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2fa36abe2e039023ad2a13760578a677",
+   "size": 1068457
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look016.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0b98dde7446cdb1cef160fd9c156dc6b",
+   "size": 1061942
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look017.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5593e22d19dc3717c6e2b258d5a3629a",
+   "size": 1063784
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look018.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3725e464f79211289089591a21c2b50a",
+   "size": 1062871
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look019.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "95445f339c24dd6ba6e4619c80da4365",
+   "size": 1065085
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look020.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "769a0dfbf447780b6cf4ce99f169e1df",
+   "size": 1068300
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look021.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7188cd4bf8f2d7786f40725b1ba6e06f",
+   "size": 1082152
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look022.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f274c273b7d2e47dbc7453658dabc0f6",
+   "size": 1092281
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/look023.jpg": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "73caaff1ca03f4949e2df1f0665460e0",
+   "size": 1100757
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "11accd4b6f4cfa7d21881be0a0fb77b0",
+   "size": 4162477
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7fdb8d31c40c4718a1721900c175e689",
+   "size": 4099076
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e1a646b6c9247b0085044a1605d24814",
+   "size": 4287746
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "393d6a0f00494f4d96d983f622e6d16f",
+   "size": 4438821
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "33a8548d06678099ff2097df630b8cb1",
+   "size": 3728774
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e0b70b4e2d14adf1968c664cf286a56a",
+   "size": 3795198
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fbd1a246fff5b82eaf944cc01edb7b01",
+   "size": 3959644
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c7f5059b13f27d2ff9ec8e9890561091",
+   "size": 4334483
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b6c416fbc0638954774637a956838f3a",
+   "size": 4397908
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7b89b66cf9e8ee859280b595355c9de7",
+   "size": 4207074
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "94affc51b87607a65625800760488dd4",
+   "size": 4256873
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0e777cc8be5f93c4a40e047f01f8b20d",
+   "size": 3989939
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c68d7e48a1d2a748715e3f1a9bcb2a12",
+   "size": 4356336
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "363e3b91b998a1204480bccd024a09c0",
+   "size": 4489724
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0b316deb0167a9c3058a47dc53ca88d8",
+   "size": 4222373
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/laid_over/v015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ace49df153078ae7c9947b05d0c5c183",
+   "size": 4161691
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/older_set/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a278475feaa2702daa553439c50f6c8f",
+   "size": 4017645
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/older_set/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ee63d4fbdccfc6f1d7ec322bd9fecda0",
+   "size": 4266952
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/older_set/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d26d1998169fede56467a11b813c3529",
+   "size": 4447279
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/older_set/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "eb7ada10b955f503da2307552af68769",
+   "size": 4216195
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v000.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3943c3b7dd245ae634040f41969dc182",
+   "size": 97108
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "11accd4b6f4cfa7d21881be0a0fb77b0",
+   "size": 4162477
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v001.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b3d24ba6ffa04ba05871f179f6d1a6ea",
+   "size": 127401
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f984350bd11de52d41d3ebf777a9694d",
+   "size": 4164575
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v002.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0bfaacf42384c1f1f8da122753914bd0",
+   "size": 118652
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a76c794d8330b04337477ce4171a88a7",
+   "size": 4286961
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v003.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9af7bc4fd46c6a146a472d315c2dc2c4",
+   "size": 192716
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "6ca75a892248bab2064ef6e83c12590b",
+   "size": 4600775
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v004.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8a71b1a918b6fa9e16ad10c5e0ac4b9f",
+   "size": 94188
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f2147ffdf9a95c72121475d0c897df1f",
+   "size": 3827764
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v005.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e9aee04a2bbb414bc49c68ad195aa3a5",
+   "size": 100510
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7db3373d7515b0c4b97a3d70b096f668",
+   "size": 4165844
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v006.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8388388f18b8570b3b9060116505bcf3",
+   "size": 128598
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "2c9f02eb0b75092595ed04a27a156cf5",
+   "size": 3995775
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v007.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e56da49fdfe38ac6c22e5ea9139fbdab",
+   "size": 130386
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "e4ff067e0bb43f6741390bc2f53144c4",
+   "size": 4399340
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v008.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8c07c59f9a187040e9a0e7984cb372cd",
+   "size": 144078
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4b25b173052b8385ea609125b31a9a89",
+   "size": 4448348
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v009.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9f0a982d74ba07a730bd77f3cac2925c",
+   "size": 157937
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cfb466bd28dc20cb7d6c2ec336074a80",
+   "size": 4378474
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v010.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b6929d4b1590ba063cd499a43238d8b2",
+   "size": 63688
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "ca5d92056637f9f67608a4a7631e7c13",
+   "size": 4314354
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v011.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "d69112bfd43364a04d7c20e5af96cae3",
+   "size": 125331
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b39a52144305c1fdc758fbe61de69ac9",
+   "size": 4348969
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v012.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1e74bc293cd2d9c795124fc4caf95761",
+   "size": 173868
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "b9fdcdc8dafe3f8eb8867f52575f4f37",
+   "size": 4488905
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v013.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5a31c5054a680daa8e1c5917ee82b537",
+   "size": 119683
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3283177033453d81dfb3f65e54037f21",
+   "size": 4572532
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v014.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8af7b42968e757040f7ca9d8cddc9cfa",
+   "size": 136632
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "5d270b5b5efdba96760f3f3049c1410c",
+   "size": 4310669
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v015.fits.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "fecd8c17f7f2f3ec00223c269ff7b983",
+   "size": 119785
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/painted/v015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f7ba20d3ef9f6224dfe45ce96639d716",
+   "size": 4273053
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "89f1fece8a21eb2ffc28fdfbb2854863",
    "size": 1540465
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v001.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "82c8dc01630bdd177880eaaf2948454a",
    "size": 1271699
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "4fd807fc47675a55e62fd02167b03b6a",
    "size": 1464591
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "6466245cc2f36bc636d24f31dcbcd94f",
    "size": 1752810
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v004.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "f5c41175368cc5121625d25a321edb9f",
    "size": 1312598
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "141617923984acc956ebe908df944a25",
    "size": 1381428
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "5fbf0e0bdf66bc5ca0bb2007179e7b19",
    "size": 1593323
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "2ad11540b2dfa2f89da83166a4720d73",
    "size": 1261407
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "5fa0b853a91e9d7ada3f3848db75620f",
    "size": 1742285
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v009.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "81b6f49583b8c7a2069a3e5f77a6bc80",
    "size": 1728231
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "81cc79213b37e403e783799ad0f0db72",
    "size": 1422298
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "d54a2f86d79b3d02461a9a3cda43141f",
    "size": 1591694
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v012.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "0f0f45f9ba56135ac3058e8f59b4cd0a",
    "size": 1819408
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v013.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "4ecc58b76d36132ee6d236a1e393dc49",
    "size": 932362
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v014.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "e6e302b0ed5745c1735932787b65fce7",
    "size": 1504633
   },
-  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v015.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/sets/50a4e0b68da5/v015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
    "md5": "6a98f0dd0f89287fcef8db13d07cfa29",
    "size": 1635133
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v000.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "33cb714bccf444ba2e804c52f8f1bc41",
+   "size": 1604286
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v001.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "94d271258ef351cbab1331339b782385",
+   "size": 1525901
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v002.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "bafbeb0c1124e60b605cab5f112dc4bf",
+   "size": 1424204
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v003.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "cde4e3765d96eacea16857ed44b3ec44",
+   "size": 1725594
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v004.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "4f44d411aed2fe47faaa9c44a9d23369",
+   "size": 1360395
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v005.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "7703d478f848afd9ab6a5cb817c47891",
+   "size": 1376433
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v006.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "3a6b1f5b3b25e80104361ba653f8a84c",
+   "size": 1616287
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v007.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "effdb7f6387c4628b9d63b8d92f91371",
+   "size": 1235149
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v008.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c0788a28eb1d5c96a4c174c6b16f35a2",
+   "size": 1874857
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v009.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f62bee7bb25d53e48939149394f6f28b",
+   "size": 1775237
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v010.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "954156a3f237159e7ae7bd435db3b92f",
+   "size": 1425579
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v011.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "20ff999fb37c361d6f80adc1956876ed",
+   "size": 1596993
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v012.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c37a555b304ae646fc05d56e9ae36362",
+   "size": 1915851
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v013.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "8cafd71c0b259631f221fef15a1ebb22",
+   "size": 923453
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v014.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "029b4a27ff3eb678176e182caf45edfa",
+   "size": 1522968
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v015.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "f63f85f8a7c430c962b744d4f7548e4f",
+   "size": 1644309
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v016.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "1e3cbe50ae4812e1830eb07789c595b5",
+   "size": 1697838
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v017.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "67b8675e35b7d6ae6fd6d2bb18d10f14",
+   "size": 1348719
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v018.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "c3821d8160c1820599236a30c97b0f50",
+   "size": 1886009
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v019.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "0659bd65f3c63bac371a8b6b405a8952",
+   "size": 1712179
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v020.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "889c4bd213defa137c5b639febb89812",
+   "size": 1733468
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v021.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "9dc33ead27a1a7df139c7b0a172c21ee",
+   "size": 1029466
+  },
+  "godot/assets/concept/scenes/angles/v6_meadowlark_circle/v022.png": {
+   "at": "2026-12-25T06:49:45+00:00",
+   "md5": "a90d541bab14621cb505bb7fe6caae3c",
+   "size": 1809045
   },
   "godot/assets/concept/scenes/angles/v6_pit_stop_kitchen/ask/swatches.png": {
    "at": "2026-12-25T05:37:53+00:00",
