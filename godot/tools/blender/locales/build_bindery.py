@@ -16,9 +16,9 @@ THE PLAN (Blender frame: Z up, y = 0 is the storefront, +y runs back):
           transoms over all three
   W wall  five bays of cases (Case_W0..W4), a rolling ladder leaning on
           its brass rail; Borges is the third shelf from the top of W4
-  E wall  the coffee cabinet, Hal's counter and his stool, two bays of
-          cases (E0, E1), the wide opening to the side room, the
-          periodicals rack
+  E wall  the coffee cabinet, Hal behind his counter with the wall at his
+          back (draft 5), two bays of cases (E0, E1), the wide opening to
+          the side room, the periodicals rack
   N wall  one long case
   middle  a runner, two tables of books, a book truck
   above   a pressed-tin ceiling, one long wooden beam, three fans and
@@ -42,9 +42,14 @@ envelope lies by the first table, where tools/meshy_roster.json lays its
 picture. The lot has a way in from the street, opposite the door; the
 lamps are named as the tscn names their lights (Pendant_S/M/N/B,
 CounterLamp); three small pictures show three different things.
-DRAFT 5 should: give Hal's end of the counter its own closeup marker,
-move the envelope AND its roster row under the Borges, hang the shop's
-lettering where the sign board is, and age the floor.
+DRAFT 5 (2026-12-25, the user, of clerks: "their backs should be against
+a wall") turned Hal's counter a quarter turn: it stood across the front
+with the whole shop behind him; it runs along the E wall now, Hal between
+it and his shelves, the register at the far end from the door, his way in
+past the coffee. The envelope lies under the Borges, where it falls (its roster row
+and its marker with it); Hal and Maya have closeup markers of their own.
+DRAFT 6 should: hang the shop's lettering where the sign board is, and age
+the floor.
 
 glTF export remaps to Godot (x, z, -y).
 """
@@ -120,16 +125,48 @@ def _geometry_source():
 R = _geometry_source()
 
 
+# ── a quarter turn: Hal's counter is still drawn lying along X, Hal to the north of it; inside `with turned(...)` it is laid
+# round so that what looked north looks east ──
+_TURN = None
+COUNTER_AT = ((1.35, 1.9), (0.91, 2.30))         # its middle as drawn, its middle as it stands
+
+
+class turned:
+    def __init__(self, at): self.at = at
+
+    def __enter__(self):
+        global _TURN
+        _TURN = self.at
+
+    def __exit__(self, *a):
+        global _TURN
+        _TURN = None
+
+
+def turn(p, at=None):
+    """where a point of the drawing stands"""
+    at = at or _TURN
+    if at is None: return tuple(p)
+    (ax, ay), (X, Y) = at
+    return (X + p[1] - ay, Y - p[0] + ax) + tuple(p[2:])
+
+
+# names of their own: the audits put their recorders in the makers' places
+def tbox(name, c, s, *a, **k): return make_box(name, turn(c), (s[1], s[0], s[2]) if _TURN else s, *a, **k)
+def tlathe(name, c, *a, **k): return make_lathe(name, turn(c), *a, **k)
+def ttube(name, path, *a, **k): return make_tube(name, [turn(p) for p in path], *a, **k)
+
+
 class Pile:
     """books, trim and small things gathered into ONE mesh, a colour to each face"""
 
     def __init__(self, name):
-        self.name, self.v, self.f, self.c, self.parts, self.tag = name, [], [], [], [], ""
+        self.name, self.v, self.f, self.c, self.parts, self.tag, self.at = name, [], [], [], [], "", _TURN
 
     def add(self, verts, faces, col):
         n = len(self.v)
         self.parts.append((n, len(verts), self.tag))
-        self.v += [tuple(p) for p in verts]
+        self.v += [turn(p, self.at) for p in verts] if self.at else [tuple(p) for p in verts]
         self.f += [[n + i for i in q] for q in faces]
         self.c += list(col) if isinstance(col, list) else [col] * len(faces)
 
@@ -552,34 +589,40 @@ def build_wall_cases():
 
 
 def build_counter():
-    """Hal's counter on the east side: panelled to the shop, open on
+    """Hal's counter along the east wall: panelled to the shop, open on
     his side; the register, books being priced, the reading lamp, his
-    book, his stool, and the wall behind."""
-    cx, cy = 1.35, 1.9
-    make_box("Counter_Top", (cx, cy, 0.985), (1.36, 0.78, 0.05), COL_COUNTER)
-    make_box("Counter_Front", (cx - 0.62, cy, 0.48), (0.05, 0.70, 0.96), COL_CASE)
-    make_box("Counter_Side_S", (cx + 0.01, cy - 0.325, 0.48), (1.27, 0.05, 0.96), COL_CASE)
-    t = Pile("Counter_Side_N"); N = _in_wall("S", cy + 0.35)      # d runs out of the counter toward Hal
-    t.six(cx - 0.645, cx + 0.645, cy - 0.30, cy + 0.33, 0.0, 0.10, shade(COL_CASE, 0.8))
-    for x in (cx - 0.60, cx + 0.0, cx + 0.60): t.six(x - 0.022, x + 0.022, cy - 0.30, cy + 0.35, 0.10, 0.96, COL_CASE_LT)
-    for z in (0.10, 0.44): t.six(cx - 0.60, cx + 0.60, cy - 0.30, cy + 0.34, z, z + 0.03, COL_CASE_LT)
+    book, his stool, and the wall at his back."""
+    with turned(COUNTER_AT): _build_counter()
+    build_counter_wall()
+
+
+def _build_counter():
+    cx, cy = COUNTER_AT[0]
+    tbox("Counter_Top", (cx, cy, 0.985), (1.36, 0.66, 0.05), COL_COUNTER)
+    for nm, s in (("Counter_Front", -1), ("Counter_End", 1)): tbox(nm, (cx + s * 0.62, cy, 0.48), (0.05, 0.58, 0.96), COL_CASE)      # its two ends
+    tbox("Counter_Side_S", (cx, cy - 0.265, 0.48), (1.19, 0.05, 0.96), COL_CASE)
+    t = Pile("Counter_Side_N")                                    # Hal's side of it
+    t.six(cx - 0.645, cx + 0.645, cy - 0.24, cy + 0.27, 0.0, 0.10, shade(COL_CASE, 0.8))
+    for x in (cx - 0.60, cx + 0.0, cx + 0.60): t.six(x - 0.022, x + 0.022, cy - 0.24, cy + 0.296, 0.10, 0.96, COL_CASE_LT)
+    for z in (0.10, 0.44): t.six(cx - 0.60, cx + 0.60, cy - 0.24, cy + 0.28, z, z + 0.03, COL_CASE_LT)
     for a, b in ((cx - 0.575, cx - 0.025), (cx + 0.025, cx + 0.575)):
-        t.six(a, b, cy + 0.10, cy + 0.352, 0.80, 0.94, shade(COL_CASE_LT, 1.1)); t.lathe(((a + b) / 2.0, cy + 0.372, 0.855), [(0.0, 0.0), (0.02, 0.006), (0.02, 0.026), (0.0, 0.032)], COL_BRASS, 8)
-    t.six(cx - 0.62, cx + 0.62, cy - 0.30, cy + 0.33, 0.94, 0.962, COL_CASE)
-    for i in range(3): t.six(cx - 0.52 + i * 0.012, cx - 0.12 + i * 0.012, cy - 0.10 + i * 0.01, cy + 0.26, 0.47 + i * 0.03, 0.496 + i * 0.03, (0.62, 0.50, 0.34, 1.0))     # paper bags
-    pile_of(t, cx + 0.30, cy + 0.12, 0.47, 5, 61, 0.26, 0.19, 0.12); pile_of(t, cx - 0.30, cy + 0.12, 0.13, 6, 62, 0.26, 0.19, 0.12)
-    t.six(cx + 0.08, cx + 0.52, cy - 0.12, cy + 0.26, 0.13, 0.36, COL_CARD)
+        t.six(a, b, cy + 0.04, cy + 0.292, 0.80, 0.94, shade(COL_CASE_LT, 1.1)); t.lathe(((a + b) / 2.0, cy + 0.312, 0.855), [(0.0, 0.0), (0.02, 0.006), (0.02, 0.026), (0.0, 0.032)], COL_BRASS, 8)
+    t.six(cx - 0.62, cx + 0.62, cy - 0.24, cy + 0.27, 0.94, 0.962, COL_CASE)
+    for i in range(3): t.six(cx - 0.52 + i * 0.012, cx - 0.12 + i * 0.012, cy - 0.16 + i * 0.01, cy + 0.20, 0.47 + i * 0.03, 0.496 + i * 0.03, (0.62, 0.50, 0.34, 1.0))     # paper bags
+    pile_of(t, cx + 0.30, cy + 0.06, 0.47, 5, 61, 0.26, 0.19, 0.12); pile_of(t, cx - 0.30, cy + 0.06, 0.13, 6, 62, 0.26, 0.19, 0.12)
+    t.six(cx + 0.08, cx + 0.52, cy - 0.18, cy + 0.20, 0.13, 0.36, COL_CARD)
     t.done()
     f = Pile("Counter_Panels"); lt = shade(COL_CASE, 1.22)
-    for a, b in ((cx - 0.58, cx - 0.20), (cx - 0.13, cx + 0.25), (cx + 0.32, cx + 0.61)): f.six(a, b, cy - 0.368, cy - 0.35, 0.20, 0.84, lt); f.six(a + 0.05, b - 0.05, cy - 0.378, cy - 0.366, 0.26, 0.78, shade(lt, 1.12))
-    for a, b in ((cy - 0.30, cy - 0.03), (cy + 0.03, cy + 0.30)): f.six(cx - 0.663, cx - 0.645, a, b, 0.20, 0.84, lt); f.six(cx - 0.673, cx - 0.661, a + 0.05, b - 0.05, 0.26, 0.78, shade(lt, 1.12))
-    f.six(cx - 0.675, cx + 0.65, cy - 0.38, cy - 0.35, 0.0, 0.14, COL_CASE_LT); f.six(cx - 0.675, cx - 0.645, cy - 0.35, cy + 0.36, 0.0, 0.14, COL_CASE_LT)
-    f.six(cx - 0.668, cx + 0.65, cy - 0.373, cy - 0.35, 0.90, 0.96, COL_CASE_LT); f.six(cx - 0.668, cx - 0.645, cy - 0.35, cy + 0.355, 0.90, 0.96, COL_CASE_LT)
+    for a, b in ((cx - 0.58, cx - 0.21), (cx - 0.185, cx + 0.185), (cx + 0.21, cx + 0.58)): f.six(a, b, cy - 0.308, cy - 0.29, 0.20, 0.84, lt); f.six(a + 0.05, b - 0.05, cy - 0.318, cy - 0.306, 0.26, 0.78, shade(lt, 1.12))
+    f.six(cx - 0.675, cx + 0.675, cy - 0.32, cy - 0.29, 0.0, 0.14, COL_CASE_LT); f.six(cx - 0.668, cx + 0.668, cy - 0.313, cy - 0.29, 0.90, 0.96, COL_CASE_LT)
+    for s in (-1, 1):
+        for a, b in ((cy - 0.25, cy - 0.02), (cy + 0.02, cy + 0.25)): f.six(cx + s * 0.663, cx + s * 0.645, a, b, 0.20, 0.84, lt); f.six(cx + s * 0.673, cx + s * 0.661, a + 0.045, b - 0.045, 0.26, 0.78, shade(lt, 1.12))
+        f.six(cx + s * 0.675, cx + s * 0.645, cy - 0.29, cy + 0.30, 0.0, 0.14, COL_CASE_LT); f.six(cx + s * 0.668, cx + s * 0.645, cy - 0.29, cy + 0.295, 0.90, 0.96, COL_CASE_LT)
     f.done()
     TOP = 1.01
-    # the register: old, mechanical, brass; its keys face Hal (north), its figures show both ways
-    rx, ry = cx + 0.30, cy - 0.06
-    make_box("Register", (rx, ry - 0.06, TOP + 0.20), (0.40, 0.26, 0.40), (0.34, 0.26, 0.14, 1.0))
+    # the register: old, mechanical, brass; its keys face Hal, its figures show both ways
+    rx, ry = cx - 0.34, cy - 0.06      # at the far end from the door
+    tbox("Register", (rx, ry - 0.06, TOP + 0.20), (0.40, 0.26, 0.40), (0.34, 0.26, 0.14, 1.0))
     r = Pile("Register_Keys"); br = COL_BRASS; dk = shade(COL_FRAME, 1.0)
     r.six(rx - 0.235, rx + 0.235, ry - 0.215, ry + 0.215, TOP, TOP + 0.115, shade(COL_CASE_LT, 1.05), cut=0.012); r.six(rx - 0.19, rx + 0.19, ry + 0.213, ry + 0.226, TOP + 0.022, TOP + 0.095, br)
     r.prism([(rx - 0.19, ry + 0.06, TOP + 0.115), (rx - 0.19, ry + 0.205, TOP + 0.115), (rx - 0.19, ry + 0.205, TOP + 0.15), (rx - 0.19, ry + 0.06, TOP + 0.29)], [(rx + 0.19, ry + 0.06, TOP + 0.115), (rx + 0.19, ry + 0.205, TOP + 0.115), (rx + 0.19, ry + 0.205, TOP + 0.15), (rx + 0.19, ry + 0.06, TOP + 0.29)], dk)
@@ -591,15 +634,15 @@ def build_counter():
     r.tube([(rx + 0.20, ry - 0.02, TOP + 0.20), (rx + 0.262, ry - 0.02, TOP + 0.20), (rx + 0.262, ry + 0.09, TOP + 0.27)], 0.012, (0.55, 0.52, 0.46, 1.0)); r.blob((rx + 0.262, ry + 0.10, TOP + 0.276), 0.022, dk, noise=0.0, squash=1.0)
     r.done()
     # books being priced, his hardcover face down, a mug, a saucer of pencils
-    c = Pile("CounterStack"); pile_of(c, cx - 0.46, cy - 0.16, TOP, 6, 71, 0.24, 0.17, 0.2, 0.1); pile_of(c, cx - 0.14, cy - 0.24, TOP, 3, 72, 0.22, 0.16, 0.2, 0.2)
-    c.lathe((cx - 0.50, cy + 0.24, TOP), [(0.0, 0.0), (0.036, 0.0), (0.040, 0.01), (0.040, 0.092), (0.034, 0.092), (0.032, 0.070), (0.0, 0.070)], (0.70, 0.66, 0.56, 1.0), 12); c.tube([(cx - 0.542, cy + 0.24, TOP + 0.022), (cx - 0.572, cy + 0.24, TOP + 0.035), (cx - 0.572, cy + 0.24, TOP + 0.065), (cx - 0.542, cy + 0.24, TOP + 0.078)], 0.0085, (0.70, 0.66, 0.56, 1.0))
-    c.lathe((cx + 0.02, cy - 0.30, TOP), [(0.0, 0.0), (0.040, 0.0), (0.044, 0.10), (0.036, 0.10), (0.034, 0.02), (0.0, 0.02)], (0.30, 0.34, 0.26, 1.0), 10)
-    for i in range(4): a = i * 1.7; c.box((cx + 0.02 + 0.014 * math.cos(a), cy - 0.30 + 0.014 * math.sin(a), TOP + 0.115), (0.013, 0.013, 0.16), SPINES[(i * 4 + 2) % 16], roll=0.12 * math.sin(a), pitch=0.12 * math.cos(a))
+    c = Pile("CounterStack"); pile_of(c, cx + 0.46, cy - 0.16, TOP, 6, 71, 0.24, 0.17, 0.2, 0.1); pile_of(c, cx + 0.15, cy - 0.20, TOP, 3, 72, 0.22, 0.16, 0.2, 0.2)
+    c.lathe((cx + 0.585, cy + 0.22, TOP), [(0.0, 0.0), (0.036, 0.0), (0.040, 0.01), (0.040, 0.092), (0.034, 0.092), (0.032, 0.070), (0.0, 0.070)], (0.70, 0.66, 0.56, 1.0), 12); c.tube([(cx + 0.543, cy + 0.22, TOP + 0.022), (cx + 0.513, cy + 0.22, TOP + 0.035), (cx + 0.513, cy + 0.22, TOP + 0.065), (cx + 0.543, cy + 0.22, TOP + 0.078)], 0.0085, (0.70, 0.66, 0.56, 1.0))
+    c.lathe((cx - 0.045, cy - 0.265, TOP), [(0.0, 0.0), (0.040, 0.0), (0.044, 0.10), (0.036, 0.10), (0.034, 0.02), (0.0, 0.02)], (0.30, 0.34, 0.26, 1.0), 10)
+    for i in range(4): a = i * 1.7; c.box((cx - 0.045 + 0.014 * math.cos(a), cy - 0.265 + 0.014 * math.sin(a), TOP + 0.115), (0.013, 0.013, 0.16), SPINES[(i * 4 + 2) % 16], roll=0.12 * math.sin(a), pitch=0.12 * math.cos(a))
     c.done()
-    h = Pile("Hal_Book"); open_book(h, cx - 0.16, cy + 0.14, TOP, 0.15, 1.05, (0.20, 0.30, 0.34, 1.0), True); h.done()
+    h = Pile("Hal_Book"); open_book(h, cx + 0.32, cy + 0.14, TOP, 0.15, 1.05, (0.20, 0.30, 0.34, 1.0), True); h.done()
     # brass reading lamp, a green half-round shade
-    lx, ly = cx + 0.02, cy + 0.02
-    make_lathe("CounterLamp_Post", (lx, ly, TOP), [(0.0, 0.0), (0.085, 0.0), (0.085, 0.014), (0.03, 0.035), (0.013, 0.05), (0.013, 0.30), (0.022, 0.31), (0.022, 0.33), (0.0, 0.33)], COL_BRASS, segments=14)
+    lx, ly = cx + 0.10, cy + 0.02
+    tlathe("CounterLamp_Post", (lx, ly, TOP), [(0.0, 0.0), (0.085, 0.0), (0.085, 0.014), (0.03, 0.035), (0.013, 0.05), (0.013, 0.30), (0.022, 0.31), (0.022, 0.33), (0.0, 0.33)], COL_BRASS, segments=14)
     s = Pile("CounterLamp_Shade"); n = 8; L = 0.15
     for i in range(n):
         a0, a1 = math.pi * i / n, math.pi * (i + 1) / n
@@ -607,13 +650,16 @@ def build_counter():
         ring = [(q[0][0] * 0.075, q[0][1] * 0.080), (q[1][0] * 0.075, q[1][1] * 0.080), (q[1][0] * 0.066, q[1][1] * 0.071), (q[0][0] * 0.066, q[0][1] * 0.071)]
         s.prism([(lx - L, ly + u, TOP + 0.30 + v) for u, v in ring], [(lx + L, ly + u, TOP + 0.30 + v) for u, v in ring], COL_SHADE)
     s.done()
-    make_box("CounterLamp_Bulb", (lx, ly, TOP + 0.335), (0.22, 0.035, 0.03), COL_LAMP)
+    tbox("CounterLamp_Bulb", (lx, ly, TOP + 0.335), (0.22, 0.035, 0.03), COL_LAMP)
     # his stool: a turned seat on four splayed legs and a ring
-    sx, sy = 1.45, 2.78
-    make_lathe("Stool_Seat", (sx, sy, 0.60), [(0.0, 0.0), (0.15, 0.0), (0.18, 0.015), (0.18, 0.035), (0.15, 0.052), (0.0, 0.040)], COL_CASE_LT, segments=18)
+    sx, sy = cx - 0.02, cy + 0.67
+    tlathe("Stool_Seat", (sx, sy, 0.60), [(0.0, 0.0), (0.15, 0.0), (0.18, 0.015), (0.18, 0.035), (0.15, 0.052), (0.0, 0.040)], COL_CASE_LT, segments=18)
     for li in range(4):
-        a = li * math.pi / 2.0 + 0.4; make_tube(f"Stool_Leg_{li}", [(sx + 0.10 * math.cos(a), sy + 0.10 * math.sin(a), 0.605), (sx + 0.19 * math.cos(a), sy + 0.19 * math.sin(a), 0.0)], 0.017, COL_CASE, segments=8)
-    make_tube("Stool_Ring", [(sx + 0.155 * math.cos(k * math.tau / 12), sy + 0.155 * math.sin(k * math.tau / 12), 0.235) for k in range(13)], 0.011, COL_BRASS, segments=6)
+        a = li * math.pi / 2.0 + 0.4; ttube(f"Stool_Leg_{li}", [(sx + 0.10 * math.cos(a), sy + 0.10 * math.sin(a), 0.605), (sx + 0.19 * math.cos(a), sy + 0.19 * math.sin(a), 0.0)], 0.017, COL_CASE, segments=8)
+    ttube("Stool_Ring", [(sx + 0.155 * math.cos(k * math.tau / 12), sy + 0.155 * math.sin(k * math.tau / 12), 0.235) for k in range(13)], 0.011, COL_BRASS, segments=6)
+
+
+def build_counter_wall():
     # the wall behind: the shelf of put-by books, a cork board, a framed picture, the switch
     E = _in_wall("E", WX); w = Pile("Counter_Wall")
     for z, sd in ((1.42, 81), (1.86, 82)):
@@ -752,12 +798,12 @@ def build_back():
     t.done()
     # the box of unsorted paperbacks by the counter: walls, a bottom, four flaps
     # out of the door's swing (2026-09-24, the user: doorways obstructed)
-    bx0, bx1, by0, by1, H = 0.24, 0.66, 1.17, 1.51, 0.30; b = Pile("SortBox"); cc = COL_CARD
+    bx0, bx1, by0, by1, H = 0.16, 0.58, 1.08, 1.42, 0.30; b = Pile("SortBox"); cc = COL_CARD
     b.six(bx0, bx1, by0, by1, 0.0, 0.012, cc)
     for q in ((bx0, bx1, by0, by0 + 0.012), (bx0, bx1, by1 - 0.012, by1), (bx0, bx0 + 0.012, by0, by1), (bx1 - 0.012, bx1, by0, by1)): b.six(*q, 0.0, H, cc)
     b.box(((bx0 + bx1) / 2, by0 - 0.055, H - 0.045), (0.40, 0.012, 0.15), shade(cc, 1.1), roll=-0.75); b.box(((bx0 + bx1) / 2, by1 + 0.055, H - 0.045), (0.40, 0.012, 0.15), shade(cc, 1.1), roll=0.75); b.box((bx0 - 0.05, (by0 + by1) / 2, H - 0.05), (0.012, 0.32, 0.15), shade(cc, 1.05), pitch=0.7)
     for r in range(2): book_row(b, lambda uu, d, zz, X=bx0 + 0.02 + 0.19 * r: (X + 0.175 - d, uu, zz), by0 + 0.02, by1 - 0.02, 0.045 + 0.03 * r, 0.165, 320 + r, 0.30, 1.0, 0.14, "round")
-    lying(b, 0.44, 1.33, 0.268, 0.18, 0.115, 0.024, SPINES[14], 1.2); lying(b, 0.54, 1.37, 0.268, 0.18, 0.115, 0.022, SPINES[1], 0.5)
+    lying(b, 0.36, 1.24, 0.268, 0.18, 0.115, 0.024, SPINES[14], 1.2); lying(b, 0.46, 1.28, 0.268, 0.18, 0.115, 0.022, SPINES[1], 0.5)
     b.done()
     # books that never got further than the floor
     f = Pile("Floor_Piles")
@@ -860,7 +906,7 @@ def build_hero_props_2026_09():
     """HERO PROPS FOR THE BLIND CUES (shot_marker_audit, 2026-09-01).
 
     THE ENVELOPE ("An envelope falls out. Plain. Sealed. Nothing
-    written on the outside.") on the boards by the first table, where
+    written on the outside.") on the boards under the Borges, where
     tools/meshy_roster.json lays its picture; THE CROW ("Overhead, a crow flies. ...
     simply a crow") perched on a ledge over the storefront, outside."""
     from _props.creatures import make_crow
@@ -878,7 +924,7 @@ def build_hero_props_2026_09():
     make_crow("Bindery_Crow", 0.0, -0.14, 2.64, facing=-1.0)
 
 
-ENVELOPE = (0.75, 2.95)         # where tools/meshy_roster.json lays its picture; tscn: shot_insert_envelope stands 0.60 m south of it
+ENVELOPE = (-1.28, 9.62)        # where tools/meshy_roster.json lays its picture; tscn: shot_insert_envelope stands 0.60 m south of it
 
 
 # ════════════════════════════════════════════════════════════════

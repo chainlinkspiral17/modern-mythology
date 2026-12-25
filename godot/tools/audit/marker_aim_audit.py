@@ -47,7 +47,7 @@ def _person_cues():
     named for them: closeup_lena matched Lena_Phone_Screen once floor-wear
     decals stopped counting. First names from the character index, plus
     the vol 7 cast the index does not carry."""
-    names = {"lena", "lily", "kai", "margit", "andy", "erica", "natalie", "jimmy", "douglas"}
+    names = {"lena", "lily", "kai", "margit", "andy", "erica", "natalie", "jimmy", "douglas", "maya", "hal"}
     try:
         import json
         with open(os.path.join(ROOT, "resources", "characters", "_index.json")) as f:

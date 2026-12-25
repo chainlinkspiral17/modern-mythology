@@ -49022,8 +49022,8 @@
           "locale": "bindery",
           "label": "Plain_Envelope",
           "center": [
-            0.75,
-            2.95,
+            -1.28,
+            9.62,
             0.0035
           ],
           "size": [

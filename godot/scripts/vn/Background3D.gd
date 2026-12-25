@@ -2256,14 +2256,15 @@ const CAMERA_PRESETS := {
 		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
 		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
 		# 3.2). Storefront window + belled door at z=0; tall walnut
-		# cases down both walls; Hal's counter east mid-shop; display
+		# cases down both walls; Hal's counter along the east wall by the
+		# door, Hal behind it (turned 2026-12-25); display
 		# tables make one aisle under three green-shaded pendants; the
 		# Borges bay is back-left. Camera just inside the door looking
 		# N down the aisle: counter frame-right, ladder far-left, the
 		# window display catching daylight behind. Eye 1.6.
-		"camera_origin": Vector3(0.85, 1.6, -1.1),
-		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
-		"fov": 58.0,
+		"camera_origin": Vector3(0.25, 1.6, -0.75),
+		"camera_rotation": Vector3(-0.060, -0.170, 0.0),
+		"fov": 62.0,
 		"env": {"ambient_color": Color(0.84, 0.80, 0.72, 1), "ambient_energy": 1.05, "fog_color": Color(0.70, 0.64, 0.54, 1)},
 		"suppress_input": true,
 	},
@@ -2274,7 +2275,8 @@ const CAMERA_PRESETS := {
 		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
 		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
 		# 3.2). Storefront window + belled door at z=0; tall walnut
-		# cases down both walls; Hal's counter east mid-shop; display
+		# cases down both walls; Hal's counter along the east wall by the
+		# door, Hal behind it (turned 2026-12-25); display
 		# tables make one aisle under three green-shaded pendants; the
 		# Borges bay is back-left. Camera just inside the door looking
 		# N down the aisle: counter frame-right, ladder far-left, the
@@ -2299,14 +2301,15 @@ const CAMERA_PRESETS := {
 		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
 		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
 		# 3.2). Storefront window + belled door at z=0; tall walnut
-		# cases down both walls; Hal's counter east mid-shop; display
+		# cases down both walls; Hal's counter along the east wall by the
+		# door, Hal behind it (turned 2026-12-25); display
 		# tables make one aisle under three green-shaded pendants; the
 		# Borges bay is back-left. Camera just inside the door looking
 		# N down the aisle: counter frame-right, ladder far-left, the
 		# window display catching daylight behind. Eye 1.6.
-		"camera_origin": Vector3(0.85, 1.6, -1.1),
-		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
-		"fov": 58.0,
+		"camera_origin": Vector3(0.25, 1.6, -0.75),
+		"camera_rotation": Vector3(-0.060, -0.170, 0.0),
+		"fov": 62.0,
 		"suppress_input": true,
 	},
 	"centro_stockroom": {
