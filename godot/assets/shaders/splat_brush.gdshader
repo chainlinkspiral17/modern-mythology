@@ -31,7 +31,8 @@ uniform float ring = 0.0;         // how far the ring has run, metres
 uniform vec3 source = vec3(0.0);  // where it all comes from, in the room
 uniform float thin = 0.0;
 uniform float spread = 30.0;      // islands only this far from `source`, metres
-uniform float round_him = 0.0;    // 1: islands gather about `source` as the camera sees it, on whatever is behind
+uniform float round_him = 0.0;    // 1: only where he touches the place, or just did (Andy, 2026-12-24: "It needs to hug surfaces he moves across or touches or comes in contact with, subtle. Almost imperceptible.")
+uniform vec4 touch[12];           // where that is, and how fresh: 1 now .. 0 long gone (SplatStage.gd, _touches)
 uniform vec4 worn[4];             // the named spots: x y z and how wide, metres; 0 wide is none
 uniform float beat = 0.0;         // 0..1, how much is happening right now
 uniform float clock = 0.0;        // its own time: a scene can hurry it or slow it down
@@ -144,18 +145,12 @@ void fragment() {
 			float wide = worn[i].w * (0.86 + 0.14 * sin(t * 0.8 + float(i) * 2.1));
 			deepness = max(deepness, (1.0 - distance(place, worn[i].xyz) / wide) * 2.2 + fray * 0.55);
 		}
-		if (!named && round_him > 0.5) {       // Andy, 2026-12-24: "Hints. Not sledgehammers.": a few letters beside him, now and then, and gone
-			vec3 eye = INV_VIEW_MATRIX[3].xyz;
-			float turn_ = t / 9.0;
-			float k_ = floor(turn_);
-			float up_ = fract(turn_);
-			float shows = smoothstep(0.0, 0.30, up_) * smoothstep(0.80, 0.45, up_) * step(0.40, hash(vec2(k_, 5.0)));
-			float side = hash(vec2(k_, 2.0)) < 0.5 ? -1.0 : 1.0;
-			vec3 spot = source + INV_VIEW_MATRIX[0].xyz * side * (0.34 + 0.22 * hash(vec2(k_, 3.0))) + INV_VIEW_MATRIX[1].xyz * (0.34 * hash(vec2(k_, 4.0)) - 0.10);
-			vec3 ahead = -INV_VIEW_MATRIX[2].xyz;
-			vec3 way = place - eye;
-			vec3 seen_ = eye + way * dot(source - eye, ahead) / max(dot(way, ahead), 0.05);     // where it stands in the picture, brought to his distance
-			deepness = (1.0 - distance(seen_, spot) / 0.24) * 1.1 + fray * 0.22 - (1.0 - shows) * 2.4 - 0.1 * (1.0 - step(0.5, hash(vec2(floor(place.x * 9.0), floor(place.y * 9.0)))));
+		if (!named && round_him > 0.5) {
+			for (int i = 0; i < 12; i++) {
+				if (touch[i].w <= 0.0) { continue; }
+				float wide = 0.17 + 0.07 * (1.0 - touch[i].w);          // it spreads a little as it goes out
+				deepness = max(deepness, (1.0 - distance(place, touch[i].xyz) / wide) * 1.5 + fray * 0.30 - (1.0 - touch[i].w) * 1.7);
+			}
 		} else if (!named) {
 			vec3 q = place * 0.85 + vec3(t * 0.045, -t * 0.03, t * 0.038);
 			float isle = sin(q.x * 1.9 + 1.3 * sin(q.z * 1.4)) * sin(q.y * 2.3 + 1.1 * sin(q.x * 1.2)) * sin(q.z * 1.7 + 0.9 * sin(q.y * 1.6)) * 2.1;
@@ -168,7 +163,8 @@ void fragment() {
 			vec3 nn = normalize(cross(dFdx(place), dFdy(place)));
 			vec3 an = abs(nn);
 			bool flat_ = an.y > max(an.x, an.z);
-			float step_ = 0.030 * exp2(floor(log2(max(far, 0.8) / 1.6) + 0.5));
+			float dots = 0.5 * VIEWPORT_SIZE.y * PROJECTION_MATRIX[1][1] / max(far, 0.3);                 // dots a metre, here
+			float step_ = 0.0028 * exp2(max(0.0, ceil(log2(7.0 / (dots * 0.0028)))));                       // as small as this screen can write: Andy, "the size of the ascii characters is far too large"
 			vec3 ax = flat_ ? vec3(1, 0, 0) : (an.x > an.z ? vec3(0, 0, 1) : vec3(1, 0, 0));
 			vec3 ay = flat_ ? vec3(0, 0, 1) : vec3(0, -1, 0);
 			vec2 g = vec2(dot(place, ax), dot(place, ay)) / step_;
@@ -176,7 +172,7 @@ void fragment() {
 			if (flat_ && dot(ay, INV_VIEW_MATRIX[2].xyz) < 0.0) { g.y = -g.y; ay = -ay; }
 			g.x *= 1.35;
 			float col = floor(g.x);
-			float pace = 1.2 + 3.4 * hash(vec2(col, 3.0));
+			float pace = 1.6 + 4.2 * hash(vec2(col, 3.0));
 			vec2 run = vec2(g.x, g.y - t * pace);                 // the column runs
 			vec2 cell = floor(run);
 			vec2 f = fract(run);
@@ -199,7 +195,7 @@ void fragment() {
 			float open = smoothstep(-0.10, 0.45, deepness + (broken - 0.5) * 0.7);
 			float rim = smoothstep(-0.2, 0.1, deepness) * smoothstep(0.55, 0.15, deepness);
 			code += ink * vec3(0.10, 0.55, 0.32) * rim * 0.16;
-			c = mix(c, code, open * clamp(thin * 1.8, 0.0, 0.7));
+			c = mix(c, code, open * (round_him > 0.5 ? clamp(thin * 6.5, 0.0, 0.5) : clamp(thin * 1.8, 0.0, 0.7)));
 		}
 	}
 

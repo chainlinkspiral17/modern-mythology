@@ -43,7 +43,9 @@ var feet_out := 0.36             ## how far before the seat its feet stand
 var feet_up := 0.0               ## on a foot ring
 var pace := 0.0                  ## walking, metres a second; whoever moves the figure says how fast
 var nod := 0.0                   ## the head bent to the work, radians
-var place := Transform3D.IDENTITY     ## where the figure stands in the world
+var place := Transform3D.IDENTITY     ## where the skeleton stands in the world, its size included
+var size := 1.0                  ## how large it is drawn: a figure is brought to its height, and its bones with it. Hands, seats and speeds are told in real metres
+var off := Vector3.ZERO          ## and how far its bones stand from the figure's own middle
 var spin := 0.0                  ## how fast it is being turned, radians a second: a foot steps to where that leads
 var ways: Dictionary = WAYS[""].duplicate()
 
@@ -213,6 +215,9 @@ func _layer(kind: String, delta: float, rate: float = 1.0) -> Array:
 ## tell a hand where to be. Keys: at (the wrist), fingers (where they point),
 ## palm (where it looks), curl 0..1, elbow (which way it points), {} gives it back to the recording
 func hand(side: String, order: Dictionary) -> void:
+	if order.has("at") and (size != 1.0 or off != Vector3.ZERO):
+		order = order.duplicate()
+		order["at"] = ((order["at"] as Vector3) - off) / size
 	_want[side] = order
 
 
@@ -289,13 +294,13 @@ func step(delta: float) -> void:
 	_sit_to = lerpf(_sit_to, 1.0 if seat >= 0.0 else 0.0, 1.0 - exp(-7.4 * delta))
 	_sit = lerpf(_sit, _sit_to, 1.0 - exp(-7.4 * delta))
 	if seat >= 0.0:
-		_seat = seat
+		_seat = seat / size
 	_go = lerpf(_go, pace, 1.0 - exp(-7.0 * delta))
 	var walk := smoothstep(0.03, 0.7, _go) * (1.0 - _sit)
 	# the recording underneath: standing, walking or sitting
 	var pose := _layer("stand", delta, 0.55)
 	if walk > 0.001:
-		var step_ := _layer("walk", delta, _go / (float(_takes[String(ways["walk"])]["speed"]) * _legs) / maxf(walk, 0.45))
+		var step_ := _layer("walk", delta, _go / size / (float(_takes[String(ways["walk"])]["speed"]) * _legs) / maxf(walk, 0.45))
 		pose = _mix(pose, step_, walk)
 	if _sit > 0.001:
 		pose = _mix(pose, _layer("sit", delta, 0.4), _sit)
@@ -591,7 +596,7 @@ func _over_the_table(s: String, n: Dictionary, delta: float, own: float) -> void
 		var low := tip.y + maxf(want, _lift[s]) - float(n["curl"]) * 0.11 * palm_down
 		up = clampf((there + 0.014 - low) / 0.165, 0.0, 1.2)
 	_tilt[s] = lerpf(_tilt[s], up, k)
-	n["at"] = (n["at"] as Vector3) + Vector3(0, _lift[s], 0)
+	n["at"] = (n["at"] as Vector3) + Vector3(0, _lift[s] / size, 0)
 	if _tilt[s] > 0.001:
 		n["fingers"] = f + Vector3(0, _tilt[s], 0)
 
@@ -665,7 +670,7 @@ func _leg(s: String, delta: float, pose: Array, walk: float) -> void:
 	var toe := sole * Vector3(0, 0, 1)
 	var pole: Vector3 = Basis(pose[0][j0] as Quaternion) * Vector3(0, 0, 1)
 	if _sit < 0.4:
-		var tr := _tread(s, delta, foot, float(pose[4 if s == "l" else 5]) > 0.5, walk, place.basis.get_euler().y + atan2(toe.x, toe.z))
+		var tr := _tread(s, delta, foot, float(pose[4 if s == "l" else 5]) > 0.5, walk, place.basis.orthonormalized().get_euler().y + atan2(toe.x, toe.z))
 		foot = place.affine_inverse() * (tr[0] as Vector3)
 		sole = Basis(Vector3.UP, tr[1]) * sole * Basis(Vector3(1, 0, 0), float(tr[2]) * 0.18)
 	else:

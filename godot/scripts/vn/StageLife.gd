@@ -13,6 +13,8 @@ extends Node3D
 ## A shot turns it up or down with "life": 0 still .. 1 .. 2 restless. All of it
 ## is small: a room at rest, not a show.
 
+##   "swing":  [{"name", "much" degrees, "light": n}]   what hangs from a wire (painted loose by paint_set.py), and which of the lights goes with it
+##   "energy": {"low", "high", "street", "much", "sparks"}   a place that is lit from inside: the model city
 const MOST := 10
 var mat: ShaderMaterial                    # the painted set, or null while the place is still dots
 var level := 1.0
@@ -24,6 +26,45 @@ var _seeds: Array[float] = []
 var _bulbs: Array = []
 var _dust: Array[MultiMeshInstance3D] = []
 var _steam: Array[MeshInstance3D] = []
+
+var _swing: Array = []                     # [node, where it hangs, how long, how far, seed, light or -1]
+var _energy := 0.0
+var _moved := PackedVector4Array()
+
+## sparks that rise off the model city and go out
+const SPARK := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform float much = 1.0;
+uniform vec3 by = vec3(0.0);
+uniform vec3 low;
+uniform vec3 span;
+varying vec3 tone;
+varying vec2 q;
+float h(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
+void vertex() {
+	float i = float(INSTANCE_ID);
+	float t = clock * mix(0.07, 0.19, h(i + 3.0)) + h(i + 7.0) * 9.0;
+	float age = fract(t);
+	float n = floor(t);
+	vec2 u = vec2(h(i * 1.7 + n * 3.1), h(i * 2.3 + n * 5.7));
+	vec3 p = low + vec3(u.x, 0.0, u.y) * span * vec3(1.0, 0.0, 1.0);
+	float up = age * mix(0.12, 1.0, pow(h(i + n), 2.0)) * span.y;
+	p += vec3(sin(clock * 0.6 + i) * 0.03 * age, up, cos(clock * 0.5 + i * 2.0) * 0.03 * age);
+	float k = smoothstep(0.0, 0.12, age) * pow(1.0 - age, 1.6) * (0.6 + 0.4 * sin(clock * 5.0 + i * 3.0));
+	tone = mix(vec3(1.0, 0.60, 0.20), vec3(0.25, 0.80, 1.0), step(0.84, h(i + 19.0))) * k;
+	vec3 v = (VIEW_MATRIX * vec4(p + by, 1.0)).xyz;
+	float size = max(0.0030, -v.z * 0.0013);
+	tone *= pow(0.0042 / size, 0.8) * smoothstep(0.25, 0.7, -v.z);
+	q = VERTEX.xy;
+	POSITION = PROJECTION_MATRIX * vec4(v + vec3(VERTEX.xy * size, 0.0), 1.0);
+}
+void fragment() {
+	float d = length(q);
+	ALBEDO = tone * (exp(-d * d * 9.0) + 0.18 * (1.0 - smoothstep(0.0, 1.0, d))) * much;
+}
+"""
 
 const MOTE := """
 shader_type spatial;
@@ -100,8 +141,8 @@ void vertex() {
 	vec3 v = (VIEW_MATRIX * vec4(p + by, 1.0)).xyz;
 	vec3 along = normalize(mat3(VIEW_MATRIX) * fall);
 	vec3 side = normalize(cross(along, v));
-	float wide = max(0.0011, -v.z * 0.00042);
-	light_ *= ok * much * smoothstep(0.5, 1.6, -v.z) * (1.0 - smoothstep(span.x * 0.32, span.x * 0.5, -v.z)) * (0.0011 / wide) * (0.55 + 0.45 * h(i + 9.0));
+	float wide = max(0.0014, -v.z * 0.00062);
+	light_ *= ok * much * smoothstep(0.5, 1.6, -v.z) * (1.0 - smoothstep(span.x * 0.32, span.x * 0.5, -v.z)) * (0.0021 / wide) * (0.55 + 0.45 * h(i + 9.0));
 	q = VERTEX.xy;
 	POSITION = PROJECTION_MATRIX * vec4(v + side * VERTEX.x * wide + along * VERTEX.y * fast * 0.013, 1.0);
 }
@@ -201,6 +242,7 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 			add_child(tube)
 			_bulbs.append([tube, _seeds.size() - 1, Color(c[0], c[1], c[2])])
 	at.resize(MOST)
+	_moved = at.duplicate()
 	col.resize(MOST)
 	if mat != null:
 		mat.set_shader_parameter("light_at", at)
@@ -245,6 +287,13 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 		w.extra_cull_margin = 0.5
 		add_child(w)
 		_steam.append(w)
+	var loose: Dictionary = get_meta("loose", {})
+	for d: Dictionary in spec.get("swing", []):
+		if loose.has(String(d["name"])):
+			var n: Node3D = loose[String(d["name"])]
+			_swing.append([n, n.position, float(d.get("long", 2.4)), float(d.get("much", 1.0)), randf() * 50.0, int(d.get("light", -1))])
+	if spec.has("energy") and mat != null:
+		_open_energy(spec["energy"])
 	if spec.has("rain"):
 		_open_rain(spec["rain"], at, col)
 	if silent:
@@ -259,12 +308,42 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 		a.stream = st
 		a.position = Vector3(s["at"][0], s["at"][1], s["at"][2])
 		a.volume_db = float(s.get("db", -10.0))
+		a.pitch_scale = float(s.get("pitch", 1.0))
 		a.unit_size = float(s.get("near", 1.6))
 		a.max_distance = float(s.get("reach", 9.0))
 		a.attenuation_model = AudioStreamPlayer3D.ATTENUATION_INVERSE_DISTANCE
 		a.bus = "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master"
 		add_child(a)
 		a.play()
+
+
+func _open_energy(d: Dictionary) -> void:
+	_energy = float(d.get("much", 1.0))
+	var low := Vector3(d["low"][0], d["low"][1], d["low"][2])
+	var high := Vector3(d["high"][0], d["high"][1], d["high"][2])
+	mat.set_shader_parameter("energy_low", low)
+	mat.set_shader_parameter("energy_high", high)
+	mat.set_shader_parameter("street", float(d.get("street", low.y)))
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_2D
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2, 2)
+	mm.mesh = quad
+	mm.instance_count = int(d.get("sparks", 220))
+	var mi := MultiMeshInstance3D.new()
+	mi.multimesh = mm
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = SPARK
+	low.y = float(d.get("street", low.y)) + 0.02
+	m.set_shader_parameter("by", position)
+	m.set_shader_parameter("low", low + Vector3(0.12, 0, 0.12))
+	m.set_shader_parameter("span", Vector3(high.x - low.x - 0.24, float(d.get("rise", 0.7)), high.z - low.z - 0.24))
+	m.render_priority = 1
+	mi.material_override = m
+	mi.custom_aabb = AABB(low, high - low).grow(1.0)
+	add_child(mi)
+	_dust.append(mi)
 
 
 ## "rain": {"count": 900, "wind": [x, z], "floor": y, "dry": [[x0, y0, z0, x1, y1, z1], …], "plots": [[x0, z0, x1, z1, height at x0, height at x1], …], "tone": [r, g, b]}
@@ -354,6 +433,27 @@ func _process(delta: float) -> void:
 		var o: OmniLight3D = _lamp_of[i][0]
 		if o != null:
 			o.light_energy = float(_lamp_of[i][1]) * (1.0 + x * 0.8)
+	for w: Array in _swing:                        # a pendulum's own time, two ways at once, and a draught that comes and goes
+		var beat := sqrt(9.8 / maxf(0.3, float(w[2])))
+		var t := _t + float(w[4])
+		var gust := 0.55 + 0.45 * sin(t * 0.13) * sin(t * 0.071 + 1.0)
+		var by := deg_to_rad(float(w[3])) * gust * _now
+		var turned := Basis.from_euler(Vector3(sin(t * beat) * by, 0, sin(t * beat * 0.97 + 1.3) * by * 0.7))
+		(w[0] as Node3D).basis = turned
+		if int(w[5]) >= 0:                         # its light goes with it, over the paint and over the people
+			var l0: Dictionary = _lights[int(w[5])]
+			var at0 := Vector3(l0["at"][0], l0["at"][1], l0["at"][2])
+			var off := turned * (at0 - (w[1] as Vector3)) - (at0 - (w[1] as Vector3))
+			if mat != null:
+				_moved[int(w[5])] = Vector4(at0.x + off.x * 3.0, at0.y + off.y, at0.z + off.z * 3.0, float(l0.get("reach", 1.6)))      # further than it hangs: the pool it throws swings wider
+			var o2: OmniLight3D = _lamp_of[int(w[5])][0]
+			if o2 != null:
+				o2.position = at0 + off + position
+	if mat != null and not _swing.is_empty():
+		mat.set_shader_parameter("light_at", _moved)
+	if mat != null and _energy > 0.0:
+		mat.set_shader_parameter("clock", _t)
+		mat.set_shader_parameter("energy", _energy * clampf(_now, 0.0, 2.0))
 	for b: Array in _bulbs:
 		var up := clampf(0.92 + (on[int(b[1])] - float(_lights[int(b[1])].get("base", 0.0))) * 1.2, 0.12, 1.0)
 		((b[0] as MeshInstance3D).material_override as StandardMaterial3D).albedo_color = (b[2] as Color).lerp(Color.WHITE, 0.45) * up

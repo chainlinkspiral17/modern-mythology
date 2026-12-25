@@ -635,7 +635,10 @@
  },
  "wings": {
   "boat": {
-   "splat": "res://assets/3d/splats/v5_riverfront.set.bin",
+   "laid": [
+    "v5_riverfront",
+    "steps"
+   ],
    "at": [
     0,
     0,
@@ -643,11 +646,11 @@
    ],
    "light": {
     "ambient": [
-     0.1,
-     0.13,
+     0.16,
+     0.16,
      0.2
     ],
-    "ambient_energy": 0.55,
+    "ambient_energy": 0.9,
     "sky": [
      0.012,
      0.016,
@@ -660,8 +663,8 @@
        2.1,
        0.1
       ],
-      "energy": 1.5,
-      "range": 4.2,
+      "energy": 3.0,
+      "range": 6.0,
       "color": [
        1,
        0.7,
@@ -712,14 +715,28 @@
      },
      {
       "at": [
-       -13,
-       3.2,
-       3.4
+       -13.2,
+       1.5,
+       -2.4
       ],
-      "energy": 1.5,
+      "energy": 3.2,
       "range": 7.0,
       "color": [
-       0.6,
+       1,
+       0.74,
+       0.46
+      ]
+     },
+     {
+      "at": [
+       -14.5,
+       2.0,
+       2.6
+      ],
+      "energy": 1.6,
+      "range": 7.0,
+      "color": [
+       0.62,
        0.72,
        1
       ]
@@ -860,7 +877,12 @@
      }
     ],
     "rain": {
-     "count": 1500,
+     "count": 2600,
+     "tone": [
+      1.0,
+      1.08,
+      1.25
+     ],
      "rings": 520,
      "floor": -1.1,
      "wind": [

@@ -117,6 +117,8 @@ func _stills(r: Array) -> void:
 			for who: Dictionary in (st.get("_who") as Dictionary).values():      # drawing takes long here: nobody may move on meanwhile by the wall's clock
 				if who.has("portrait"):
 					(who["portrait"] as Node).set_process(false)
+			if args.has("dry"):                    # --dry 1: nothing is drawn, only --poses and --joins are written
+				continue
 			await get_tree().process_frame
 			await RenderingServer.frame_post_draw
 			get_viewport().get_texture().get_image().save_jpg("%s/n%02d_%d%s.jpg" % [args["stills"], int(r[0]), k, "abcdefghijklmnop"[m]], 0.92)
@@ -130,13 +132,27 @@ var _poses: FileAccess
 var _tick := 0
 
 func _pose_row() -> void:
-	var row := {"node": _now_node, "who": {}}
+	var row := {"node": _now_node, "shot": st.get("_shot").get("id", ""), "wing": st.get("_wing"), "t": snappedf(float(st.get("_shot_t")), 0.01), "who": {}, "props": {}}
+	var cam: Camera3D = st.get("camera")
+	row["cam"] = [cam.position.x, cam.position.y, cam.position.z, -cam.basis.z.x, -cam.basis.z.y, -cam.basis.z.z, cam.fov]
+	for id: String in st.get("_props"):        # every piece of every thing: a box of its own size, and where it is
+		var pieces := []
+		for m: MeshInstance3D in (st.get("_props")[id] as Node3D).find_children("*", "MeshInstance3D", true, false):
+			if m.mesh is QuadMesh or m.mesh is ArrayMesh:
+				continue
+			var g := m.global_transform
+			var half := m.mesh.get_aabb().size * 0.5
+			var mid := g * m.mesh.get_aabb().get_center()
+			pieces.append([mid.x, mid.y, mid.z, g.basis.x.x, g.basis.x.y, g.basis.x.z, g.basis.y.x, g.basis.y.y, g.basis.y.z, g.basis.z.x, g.basis.z.y, g.basis.z.z, half.x, half.y, half.z, 1 if m.mesh is CylinderMesh else 0])
+		row["props"][id] = pieces
 	for id: String in st.get("_who"):
 		var w: Dictionary = st.get("_who")[id]
 		if not (w["node"] as Node3D).visible:
 			continue
 		var sk: Skeleton3D = w["bones"]
 		var o := {}
+		var by := sk.global_transform
+		o["_at"] = [by.basis.x.x, by.basis.x.y, by.basis.x.z, by.basis.y.x, by.basis.y.y, by.basis.y.z, by.basis.z.x, by.basis.z.y, by.basis.z.z, by.origin.x, by.origin.y, by.origin.z]
 		for i in sk.get_bone_count():
 			var t := sk.get_bone_global_pose(i)
 			var q := t.basis.get_rotation_quaternion()

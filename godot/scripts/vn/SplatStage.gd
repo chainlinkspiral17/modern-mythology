@@ -29,6 +29,8 @@ const PORTRAIT := preload("res://scenes/vn/Portrait3D.tscn")
 const StageProps := preload("res://scripts/vn/StageProps.gd")
 const StageBeyond := preload("res://scripts/vn/StageBeyond.gd")
 const StageLife := preload("res://scripts/vn/StageLife.gd")
+const StageImp := preload("res://scripts/vn/StageImp.gd")
+const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
 const HEROES := "res://assets/3d/characters/heroes/"
 const BRUSH := preload("res://assets/shaders/splat_brush.gdshader")
 const MARK := preload("res://assets/shaders/stage_mark.gdshader")
@@ -168,14 +170,24 @@ var _env: Environment
 var _beyond: Node3D
 
 func _open_wing(id: String, d: Dictionary) -> void:
-	if not FileAccess.file_exists(String(d["splat"]).replace(".walk.bin", ".set.bin")):
-		return                                 # not painted yet: its shots are left out (see run)
-	var p: Node3D = SplatScene.new()
-	add_child(p)
-	if not p.call("load_set", String(d["splat"])):
-		p.queue_free()
-		return
-	(p.get("camera") as Camera3D).current = false
+	var p: Node3D
+	if d.has("laid"):                          # a place built from Andy's painted angles (PaintedSet.gd): [its name, the shot it was laid for]
+		if not FileAccess.file_exists("res://assets/3d/splats/%s.%s.laid.bin" % d["laid"]):
+			return
+		p = PaintedSet.new()
+		add_child(p)
+		if not p.call("load_place", String(d["laid"][0]), String(d["laid"][1])):
+			p.queue_free()
+			return
+	else:
+		if not FileAccess.file_exists(String(d["splat"]).replace(".walk.bin", ".set.bin")):
+			return                                 # not painted yet: its shots are left out (see run)
+		p = SplatScene.new()
+		add_child(p)
+		if not p.call("load_set", String(d["splat"])):
+			p.queue_free()
+			return
+		(p.get("camera") as Camera3D).current = false
 	camera.current = true
 	p.position = _v(d["at"])
 	p.visible = false
@@ -209,9 +221,12 @@ func _to_wing(id: String) -> void:
 			w["life"].call("away", n != id)
 		elif n == id and not (w["spec"] as Dictionary).is_empty():
 			var l: Node3D = StageLife.new()
+			var made := (w["place"] as Node).has_method("set_material")
+			if made:
+				l.set_meta("loose", (w["place"] as Node).get("loose"))
 			add_child(l)
 			l.position = w["at"]
-			l.call("open", w["spec"], (w["place"] as Node).call("set_material"), w["lamps"], false)
+			l.call("open", w["spec"], (w["place"] as Node).call("set_material") if made else null, w["lamps"], false)
 			w["life"] = l
 	_heights = [] if id == "" else _wings[id]["ground"]
 	for k: String in _who:
@@ -276,7 +291,12 @@ func _there(s: Dictionary) -> Dictionary:
 	for k: String in ["from", "to", "look", "look2", "look_to"]:
 		if o.has(k) and o[k] is Array and o[k].size() == 3:
 			o[k] = [o[k][0] + by.x, o[k][1] + by.y, o[k][2] + by.z]
-	for c: Dictionary in o.get("cues", []):
+	var cues: Array = o.get("cues", []).duplicate()
+	for c: Dictionary in cues.duplicate():     # and what they do after that
+		while c.has("then"):
+			c = c["then"]
+			cues.append(c)
+	for c: Dictionary in cues:
 		for k: String in ["at", "to", "look"]:
 			if c.has(k) and c[k] is Array and c[k].size() == 3 and not c.has("grip") and not c.has("hand"):
 				c[k] = [c[k][0] + by.x, c[k][1] + by.y, c[k][2] + by.z]
@@ -366,6 +386,7 @@ func relight() -> void:
 	if l.is_empty():
 		return
 	life = StageLife.new()
+	life.set_meta("loose", _place.get("loose") if _place.get("loose") != null else {})
 	add_child(life)
 	life.call("open", l, _place.call("set_material") if _place.has_method("set_material") else null, _lamps, false)
 
@@ -576,7 +597,7 @@ func act(id: String, a: Dictionary) -> void:
 			b.set("lean", Vector2(float(a.get("side", 0.0)), float(a.get("lean", 0.0))))
 			b.set("nod", float(a.get("nod", 0.0)))
 	if bool(a.get("now", false)) or a.has("at"):      # put there, so already so when the shot begins
-		b.set("place", (w["node"] as Node3D).global_transform)
+		_measure(id)
 		if w["to"] != null:                     # already on the way: in the middle of a step
 			b.set("pace", w["speed"])
 		var t0 := Time.get_ticks_usec()
@@ -669,6 +690,9 @@ func _do(c: Dictionary, late: bool) -> void:
 
 ## a thing in the scene: {"prop": "phone", "hand": ["frasier", "r"], "off": [..], "tip": [deg..]}, {"prop": "cup", "at": [..], "yaw": ..} or {"prop": "cup", "gone": true}
 func _prop(id: String, c: Dictionary) -> void:
+	if id == "imp":
+		_imp(c)
+		return
 	if _props.has(id):
 		(_props[id] as Node3D).queue_free()
 		_props.erase(id)
@@ -698,6 +722,47 @@ func _prop(id: String, c: Dictionary) -> void:
 	var tip := _v(c.get("tip", [0, 0, 0])) * (PI / 180.0)
 	p.rotation = Vector3(tip.x, tip.y + deg_to_rad(float(c.get("yaw", 0.0))), tip.z)
 	_carry(p)                                  # in the hand from its first picture
+
+
+## the Demon on the phone (StageImp.gd): it stays where the phone is, through hands and tables, until it is told to go
+func _imp(c: Dictionary) -> void:
+	if bool(c.get("go", false)):
+		if _props.has("imp"):
+			_props["imp"].set("going", true)
+		return
+	if bool(c.get("gone", false)):
+		if _props.has("imp"):
+			(_props["imp"] as Node3D).queue_free()
+			_props.erase("imp")
+		return
+	if not _props.has("imp"):
+		var i: Node3D = StageImp.new()
+		add_child(i)
+		_props["imp"] = i
+		if bool(c.get("already", false)):
+			i.set("here", 1.0)
+	_props["imp"].set("going", false)
+	_props["imp"].set_meta("on", String(c.get("on", "phone")))
+	_props["imp"].set_meta("to", String(c.get("to", "frasier")))
+
+
+func _live(p: Node3D, delta: float) -> void:
+	if bool(p.get("going")) and float(p.get("here")) <= 0.0:
+		_props.erase("imp")
+		p.queue_free()
+		return
+	var on: Node3D = _props.get(String(p.get_meta("on")))
+	if on == null:                                # its phone went away: so does it
+		p.set("going", true)
+		on = p.get_meta("last") if p.has_meta("last") and is_instance_valid(p.get_meta("last")) else null
+	if on == null:
+		p.visible = false
+		return
+	var said := _said < float(_track.get("len", 0.0)) and String(_track.get("who", "")).to_lower().contains("demon")
+	p.set("speaks", said)
+	p.set("mouth", LipSync.sample(_track, _said) if said and _track.has("curves") else {})
+	var to := String(p.get_meta("to"))
+	p.call("live", delta, on.global_transform.orthonormalized(), face_of(to) if _who.has(to) else camera.global_position, camera.global_position)
 
 
 ## THE CAMERA STAYS (draft 2). Andy, 2026-12-24: "cuts between shots feel bad."
@@ -814,6 +879,21 @@ func slots() -> Array:
 		var s := "left" if x < 0.42 else ("right" if x > 0.58 else "center")
 		if not out.has(s):
 			out.append(s)
+	# what somebody holds up to be seen counts too, and what the shot says to keep clear (Andy, 2026-12-24, his picture of the words over the phone)
+	for id: String in ["phone", "imp", "riverboat", "iron"]:
+		if not _props.has(id) or not (_props[id].has_meta("held") or id == "imp"):
+			continue
+		var p := eye.affine_inverse() * (_props[id] as Node3D).global_position
+		if p.z > -0.1:
+			continue
+		var x := 0.5 + p.x / (-p.z * tall * 2.0 * win.x / win.y)
+		var y := 0.5 - p.y / (-p.z * tall * 2.0)
+		var s := "left" if x < 0.47 else ("right" if x > 0.53 else "center")
+		if x > 0.0 and x < 1.0 and y > 0.35 and y < 1.0 and not out.has(s):
+			out.append(s)
+	for s: String in _shot.get("keep", []):
+		if not out.has(s):
+			out.append(s)
 	return out
 
 
@@ -847,6 +927,10 @@ func _process(real: float) -> void:
 	_people(delta)
 	for p: Node3D in _props.values():
 		_carry(p)
+	if _props.has("imp"):
+		_live(_props["imp"], delta)
+	if _wing != "" and _wings[_wing]["place"] is PaintedSet:
+		_wings[_wing]["place"].set("clock", _clock)
 	_deal_lamps()
 	if not _thing.is_empty():
 		_thing_t += delta
@@ -860,6 +944,22 @@ func _process(real: float) -> void:
 		_next()
 	else:
 		_aim_camera()
+
+
+## A figure is drawn at its own height (Portrait3D brings each one to it), so its bones are a little smaller than the metres it
+## is told things in. Draft 3 forgot that: hands and what they held were up to six centimetres apart, and John's hands lay that far inside the counter.
+func _measure(id: String) -> void:
+	var w: Dictionary = _who[id]
+	var sk: Skeleton3D = w["bones"]
+	var b: RefCounted = w["body"]
+	var by := (w["node"] as Node3D).global_transform.affine_inverse() * sk.global_transform
+	b.set("place", sk.global_transform)
+	b.set("size", by.basis.get_scale().y)
+	b.set("off", Vector3(by.origin.x, 0.0, by.origin.z))
+
+
+func _bones_to(id: String) -> Transform3D:
+	return (_who[id]["node"] as Node3D).global_transform.affine_inverse() * (_who[id]["bones"] as Skeleton3D).global_transform
 
 
 ## everybody one step on
@@ -889,7 +989,7 @@ func _people(delta: float) -> void:
 		var round := wrapf(float(w["yaw"]) - node.rotation.y, -PI, PI)      # nobody spins on the spot: a turn starts and ends softly
 		w["spin"] = lerpf(float(w.get("spin", 0.0)), clampf(round * 2.6, -1.9, 1.9), 1.0 - exp(-5.0 * delta))
 		node.rotation.y += float(w["spin"]) * delta
-		b.set("place", node.global_transform)
+		_measure(id)
 		b.set("spin", w["spin"])
 		_hands(id)
 		var talks := on and id.begins_with(_speaker) and _speaker != ""
@@ -939,7 +1039,11 @@ func _carry(p: Node3D) -> void:
 	if p.has_meta("held"):                     # {"by": who, "side", "along", "out", "aside", "turn"}: lies in that hand and turns with it, its face out of the palm
 		var h: Dictionary = p.get_meta("held")
 		var g: Transform3D = _who[String(h["by"])]["body"].call("grip", String(h.get("side", "r")))
-		p.transform = g * Transform3D(Basis(Vector3(0, 0, 1), deg_to_rad(float(h.get("turn", 0.0)))), Vector3(float(h.get("aside", 0.0)), float(h.get("along", 0.12)), float(h.get("out", 0.024))))
+		if h.has("pos"):                       # fitted to the skin of that very hand (tools/figure/hold_fit.py): where its middle is, and its three axes
+			var ax: Array = h["axes"]
+			p.transform = _bones_to(String(h["by"])) * g * Transform3D(Basis(_v(ax[0]), _v(ax[1]), _v(ax[2])), _v(h["pos"]))
+			return
+		p.transform = _bones_to(String(h["by"])) * g * Transform3D(Basis(Vector3(0, 0, 1), deg_to_rad(float(h.get("turn", 0.0)))), Vector3(float(h.get("aside", 0.0)), float(h.get("along", 0.12)), float(h.get("out", 0.024))))
 		return
 	if p.has_meta("grip"):
 		var g: Array = p.get_meta("grip")
@@ -947,7 +1051,7 @@ func _carry(p: Node3D) -> void:
 		var held := body.call("where", "hand_" + String(g[1])) as Vector3
 		if g.size() > 2:                       # this far from the wrist to the knuckles: 0.8 is the middle of an open palm
 			held = held.lerp(body.call("where", "fing1_" + String(g[1])) as Vector3, float(g[2]))
-		p.position = held + (p.get_meta("off") as Vector3)
+		p.position = _bones_to(String(g[0])) * held + (p.get_meta("off") as Vector3)
 
 
 ## whoever was put somewhere new is wholly there before the picture is drawn
@@ -972,14 +1076,14 @@ func _hands(id: String) -> void:
 	var w: Dictionary = _who[id]
 	var a: Dictionary = w["act"]
 	var b: RefCounted = w["body"]
-	var top := float(a.get("top", 1.10))
+	var top := float(a.get("top", 1.10)) - (w["node"] as Node3D).position.y      # over the counter, from where he stands
 	match String(a.get("do", "")):
 		"wipe":
 			b.call("wipe", String(a.get("hand", "r")), top, float(a.get("out", 0.36)))
 			b.call("lay", "l" if a.get("hand", "r") == "r" else "r", Vector3(0.30 if a.get("hand", "r") == "r" else -0.30, top, 0.24), Vector3(-0.25, 0, 1))
 		"lean":                                  # both hands on the counter, the weight on them
-			b.call("lay", "l", Vector3(0.33, top, 0.27), Vector3(-0.35, 0, 1))
-			b.call("lay", "r", Vector3(-0.33, top, 0.27), Vector3(0.35, 0, 1))
+			b.call("lay", "l", Vector3(0.33, top, 0.32), Vector3(-0.35, 0, 1))
+			b.call("lay", "r", Vector3(-0.33, top, 0.32), Vector3(0.35, 0, 1))
 			b.set("lean", Vector2(sin(_clock * 0.4) * 0.01, float(a.get("lean", 0.10))))
 		"sit":
 			if a.get("arm") != null:                     # a forearm along the counter
@@ -989,7 +1093,9 @@ func _hands(id: String) -> void:
 		if a.has(h):
 			var o: Dictionary = a[h]
 			var at := _v(o["at"])
-			if bool(o.get("world", false)):
+			if o.has("of"):                                  # on somebody: {"of": ["john", "arm_r"], "at": so far from that joint, in the room's directions}
+				at += (_who[String(o["of"][0])]["bones"] as Skeleton3D).global_transform * ((_who[String(o["of"][0])]["body"] as RefCounted).call("where", String(o["of"][1])) as Vector3)
+			if bool(o.get("world", false)) or o.has("of"):
 				at = (w["node"] as Node3D).global_transform.affine_inverse() * at
 			if o.has("jig"):
 				var j: Array = o["jig"]
@@ -999,8 +1105,8 @@ func _hands(id: String) -> void:
 			for k: String in ["fingers", "palm", "elbow"]:
 				if o.has(k):
 					order[k] = _v(o[k])
-			order["with"] = float(o.get("with", 0.0 if o.has("jig") or bool(o.get("world", false)) else 0.9))
-			for k: String in ["curl", "ease"]:
+			order["with"] = float(o.get("with", 0.0 if o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
+			for k: String in ["curl", "ease", "thumb"]:
 				if o.has(k):
 					order[k] = float(o[k])
 			b.call("hand", h, order)
@@ -1128,11 +1234,11 @@ func _aim_camera() -> void:
 ## than rainbow."): {"mind": "frasier", "much": [0, 1]}. Anything a shot says
 ## itself goes over it.
 const MINDS := {
-	"frasier": {"thin": 0.24, "round": 1.0, "source": "frasier", "lens": 0.30, "heat": 0.35},
+	"frasier": {"thin": 0.18, "round": 1.0, "source": "frasier", "lens": 0.30, "heat": 0.35},
 	"john": {"lens": 0.55, "rack": 0.75, "heat": 0.2},
 	"stranger": {"trip": 0.20, "ember": 1.0, "source": "stranger", "lens": 0.25, "heat": 0.4},
 }
-const FX_MOST := {"lens": 0.7, "trip": 0.20, "thin": 0.24}      # Andy, 2026-12-24: "Subtle character shaders. No very obvious substrate running through the whole background. Hints. Not sledgehammers."
+const FX_MOST := {"lens": 0.7, "trip": 0.20, "thin": 0.18}      # Andy, 2026-12-24: "Subtle character shaders. No very obvious substrate running through the whole background. Hints. Not sledgehammers."
 
 var _fx_was := {}
 
@@ -1175,6 +1281,8 @@ func _turn_fx(u: float) -> void:
 	if fx.has("source"):
 		pane.set_shader_parameter("source", _point(fx["source"]))
 	pane.set_shader_parameter("round_him", float(fx.get("round", 0.0)))
+	if float(fx.get("round", 0.0)) > 0.5 and _who.has(String(fx.get("source", ""))):
+		_touches(String(fx["source"]), d)
 	pane.set_shader_parameter("ember", float(fx.get("ember", 0.0)))
 	var sharp: float = camera.position.distance_to(_point(fx["focus"])) if fx.has("focus") else 3.0
 	if fx.has("rack"):                          # the eye wanders: near, far, back to him, never quite in time
@@ -1188,6 +1296,44 @@ func _turn_fx(u: float) -> void:
 	pane.set_shader_parameter("ring", _ring)
 	pane.set_shader_parameter("clock", _fx_clock)
 	pane.set_shader_parameter("beat", _stir)
+
+
+## where somebody touches the place: under his hands when they rest on something,
+## under his feet, along the way he came. Each spot goes out a few seconds after he leaves it.
+const TOUCH_GOES := 2.6
+var _marks_: Array = []                    # [place, fresh]
+var _mark_of := ""
+
+func _touches(id: String, d: float) -> void:
+	if _mark_of != id or _cut and _marks_.is_empty():
+		_marks_.clear()
+		_mark_of = id
+	for m: Array in _marks_:
+		m[1] = float(m[1]) - d / TOUCH_GOES
+	var b: RefCounted = _who[id]["body"]
+	var by: Transform3D = (_who[id]["bones"] as Skeleton3D).global_transform
+	var home: Vector3 = (_who[id]["node"] as Node3D).global_position
+	for bone: String in ["fing1_l", "fing1_r", "foot_l", "foot_r"]:
+		var p: Vector3 = by * (b.call("where", bone) as Vector3)
+		var under := home.y if bone.begins_with("foot") else top_at(p)
+		var off := p.y - under - (0.07 if bone.begins_with("foot") else 0.02)
+		if under <= 0.01 and not bone.begins_with("foot") or off < -0.06 or off > 0.14:
+			continue
+		var close := 1.0 - 0.5 * smoothstep(0.03, 0.14, off)      # over it, not on it: less
+		p.y = under
+		var kept := false
+		for m: Array in _marks_:
+			if (m[0] as Vector3).distance_to(p) < 0.09:
+				m[1] = maxf(float(m[1]), minf(close, float(m[1]) + d / TOUCH_GOES + d * 1.2))      # it comes up slowly, too
+				kept = true
+				break
+		if not kept and _marks_.size() < 12:
+			_marks_.append([p, 0.35 if not _cut else close])
+	_marks_ = _marks_.filter(func(m: Array) -> bool: return float(m[1]) > 0.0)
+	var t: Array[Vector4] = []
+	for i in 12:
+		t.append(Vector4(_marks_[i][0].x, _marks_[i][0].y, _marks_[i][0].z, _marks_[i][1]) if i < _marks_.size() else Vector4.ZERO)
+	pane.set_shader_parameter("touch", t)
 
 
 func _point(p: Variant) -> Vector3:

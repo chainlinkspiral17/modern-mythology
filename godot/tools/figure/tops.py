@@ -7,13 +7,17 @@ between knee and chest in each cell; BodyPlay lifts wrist and fingertips over it
 OUT: f32 x0, z0, cell; i32 w, h; then w*h bytes, 0 = nothing there, else height = 0.5 + byte * 0.004 m.
 """
 import argparse, json, os, struct
+import sys
 import numpy as np, cv2
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'splat'))
+import set_fix
 
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('shape'); ap.add_argument('out'); ap.add_argument('--fixes'); a = ap.parse_args(); C = .025
     J = json.load(open(a.shape + '.json')); P = np.fromfile(a.shape + '.bin', '<f4').reshape(-1, 3, 3); fix = json.load(open(a.fixes)) if a.fixes and os.path.exists(a.fixes) else {}
     use = np.repeat([j['kind'] == 'solid' and not any(w in j['name'] for w in fix.get('drop', [])) for j in J], [j['tris'] for j in J])
+    P = set_fix.moved(P, J, np.repeat(np.arange(len(J)), [j['tris'] for j in J]), fix); extra = set_fix.boxes(fix.get('support', [])).astype('f'); P = np.concatenate([P, extra]); use = np.r_[use, np.ones(len(extra), bool)]
     n = np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]); n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-12); y = P[..., 1]; use &= (np.abs(n[:, 1]) > .75) & (y.min(1) > .52) & (y.max(1) < 1.36) & (np.abs(P[..., [0, 2]]).max((1, 2)) < 40)
     P = P[use]; o = P[..., [0, 2]].reshape(-1, 2).min(0) - .1; w, h = np.ceil((P[..., [0, 2]].reshape(-1, 2).max(0) + .1 - o) / C).astype(int); G = np.zeros((h, w), np.uint8)
     for t in P[np.argsort(P[..., 1].max(1))]:                   # the low ones first: the highest stays

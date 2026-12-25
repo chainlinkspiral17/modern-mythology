@@ -170,7 +170,8 @@ func load_set(path: String) -> bool:
 	a.resize(Mesh.ARRAY_MAX)
 	a[Mesh.ARRAY_VERTEX] = v
 	a[Mesh.ARRAY_TEX_UV] = uv
-	a[Mesh.ARRAY_INDEX] = raw.slice(n * 10, n * 10 + tris).to_int32_array()
+	var idx := raw.slice(n * 10, n * 10 + tris).to_int32_array()
+	a[Mesh.ARRAY_INDEX] = idx.slice(0, int(h.get("still", idx.size() / 3)) * 3)
 	var mesh := ArrayMesh.new()
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
 	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris))
@@ -183,11 +184,36 @@ func load_set(path: String) -> bool:
 	_set.mesh = mesh
 	_set.material_override = mat
 	add_child(_set)
+	loose.clear()
+	for l: Dictionary in h.get("loose", []):      # lamps and hooks that hang from a wire: each its own, turning about where it hangs
+		var top := Vector3(l["top"][0], l["top"][1], l["top"][2])
+		var v2 := PackedVector3Array()
+		var uv2 := PackedVector2Array()
+		for i in range(int(l["start"]) * 3, (int(l["start"]) + int(l["tris"])) * 3):
+			v2.append(v[idx[i]] - top)
+			uv2.append(uv[idx[i]])
+		if v2.is_empty():
+			continue
+		var b := []
+		b.resize(Mesh.ARRAY_MAX)
+		b[Mesh.ARRAY_VERTEX] = v2
+		b[Mesh.ARRAY_TEX_UV] = uv2
+		var one := ArrayMesh.new()
+		one.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, b)
+		var mi := MeshInstance3D.new()
+		mi.mesh = one
+		mi.material_override = mat.duplicate()
+		(mi.material_override as ShaderMaterial).set_shader_parameter("from", top)
+		mi.position = top
+		mi.extra_cull_margin = 0.5
+		add_child(mi)
+		loose[String(l["name"])] = mi
 	_walk_camera()
 	return true
 
 
 var _set: MeshInstance3D
+var loose: Dictionary = {}                 # name -> what hangs from a wire (StageLife.gd swings it)
 
 
 func set_material() -> ShaderMaterial:

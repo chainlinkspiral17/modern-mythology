@@ -2,7 +2,15 @@
  "_note": "What the splat studio marks. drop: things of the set left out, by a part of their name. mend: boxes [x0,y0,z0, x1,y1,z1] whose paint is thrown away and grown again from around them. drop_box: everything wholly inside these boxes left out.",
  "drop": [
   "TicketSpike",
-  "_Steam_"
+  "_Steam_",
+  "FrPhone",
+  "Gauntlet_DeckBase",
+  "NapkinDispenser_5",
+  "NapkinDispenser_Slot_5",
+  "NapkinDisp_Dome_5",
+  "Napkins_5_",
+  "Pepper_5",
+  "Pepper_Cap_5"
  ],
  "mend": [
   [
@@ -62,6 +70,187 @@
    -9.12,
    30,
    200
+  ]
+ ],
+ "solid": [
+  [
+   -7.0,
+   0,
+   3.08,
+   3.0,
+   1.1,
+   3.92,
+   "the counter"
+  ]
+ ],
+ "move": [
+  {
+   "_why": "the shelves of the pass stood where John stands: he was inside them. They go back, and there is an aisle",
+   "box": [
+    -7.45,
+    0.3,
+    3.86,
+    4.9,
+    3.45,
+    4.26
+   ],
+   "by": [
+    0,
+    0,
+    0.74
+   ],
+   "but": [
+    "Counter",
+    "JFRag",
+    "Floor",
+    "Grout",
+    "ServiceDoor",
+    "VestWall",
+    "BackBell",
+    "Mop",
+    "Booth",
+    "Pepper",
+    "Alcove",
+    "Salt"
+   ],
+   "squeeze": [
+    2.72,
+    4.85,
+    3.25
+   ]
+  },
+  {
+   "_why": "the foot of the same",
+   "box": [
+    -7.45,
+    0.012,
+    3.96,
+    4.9,
+    0.3,
+    4.23
+   ],
+   "by": [
+    0,
+    0,
+    0.74
+   ],
+   "but": [
+    "Counter",
+    "JFRag",
+    "Floor",
+    "Grout",
+    "ServiceDoor",
+    "VestWall",
+    "BackBell",
+    "Mop",
+    "Booth",
+    "Pepper",
+    "Alcove",
+    "Salt",
+    "Chunk"
+   ],
+   "squeeze": [
+    2.72,
+    4.85,
+    3.25
+   ]
+  },
+  {
+   "_why": "the pie case stood where John wipes and Frasier leans",
+   "box": [
+    -0.92,
+    1.08,
+    3.13,
+    -0.08,
+    1.95,
+    3.67
+   ],
+   "by": [
+    2.2,
+    0,
+    0
+   ],
+   "but": [
+    "Counter",
+    "JFRag"
+   ]
+  },
+  {
+   "_why": "two mugs under John's left hand",
+   "box": [
+    -1.24,
+    1.09,
+    3.58,
+    -1.06,
+    1.45,
+    3.8
+   ],
+   "by": [
+    -0.42,
+    0,
+    -0.1
+   ],
+   "but": [
+    "Counter"
+   ]
+  }
+ ],
+ "support": [
+  [
+   0.411,
+   1.125,
+   3.634,
+   0.429,
+   1.176,
+   3.656
+  ],
+  [
+   1.28,
+   1.115,
+   3.892,
+   1.72,
+   1.146,
+   4.208
+  ],
+  [
+   -0.426,
+   1.175,
+   3.294,
+   -0.214,
+   1.226,
+   3.506
+  ],
+  [
+   -0.806,
+   1.175,
+   3.294,
+   -0.594,
+   1.226,
+   3.506
+  ],
+  [
+   0.935,
+   1.27,
+   3.507,
+   0.965,
+   1.381,
+   3.533
+  ],
+  [
+   0.857,
+   1.095,
+   3.427,
+   1.043,
+   1.196,
+   3.613
+  ],
+  [
+   3.439,
+   0.965,
+   5.339,
+   3.461,
+   1.026,
+   5.361
   ]
  ]
 }

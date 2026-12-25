@@ -57,8 +57,27 @@ static func make(id: String) -> Node3D:
 	var n := Node3D.new()
 	match id:
 		"phone":                          # chipped, wires out, a screen that lights the face over it
-			_box(n, Vector3(0.082, 0.165, 0.016), Vector3.ZERO, Color(0.09, 0.08, 0.075))
-			_box(n, Vector3(0.022, 0.05, 0.010), Vector3(0.045, 0.045, -0.006), Color(0.10, 0.22, 0.11))
+			# its back is what a scene sees most: a case that has been opened and closed too often
+			_box(n, Vector3(0.082, 0.149, 0.014), Vector3.ZERO, Color(0.13, 0.115, 0.10))
+			_box(n, Vector3(0.066, 0.165, 0.014), Vector3.ZERO, Color(0.13, 0.115, 0.10))
+			for cx in [-1.0, 1.0]:
+				for cy in [-1.0, 1.0]:
+					_round(n, 0.008, 0.008, 0.014, Vector3(cx * 0.033, cy * 0.0745, 0), Color(0.13, 0.115, 0.10), Vector3(PI / 2, 0, 0))
+					_round(n, 0.0026, 0.0026, 0.003, Vector3(cx * 0.031, cy * 0.071, -0.0075), Color(0.45, 0.42, 0.37), Vector3(PI / 2, 0, 0))
+			_box(n, Vector3(0.070, 0.150, 0.0015), Vector3(0, 0, -0.0077), Color(0.21, 0.185, 0.155))
+			_box(n, Vector3(0.026, 0.034, 0.005), Vector3(-0.020, 0.052, -0.0095), Color(0.10, 0.095, 0.09))
+			for cy in [0.060, 0.045]:
+				_round(n, 0.0062, 0.0062, 0.004, Vector3(-0.022, cy, -0.0125), Color(0.40, 0.38, 0.34), Vector3(PI / 2, 0, 0))
+				_round(n, 0.0044, 0.0044, 0.005, Vector3(-0.022, cy, -0.0128), Color(0.03, 0.05, 0.09), Vector3(PI / 2, 0, 0))
+			_box(n, Vector3(0.0835, 0.017, 0.0168), Vector3(0, -0.030, -0.0006), Color(0.52, 0.47, 0.36), Vector3(0, 0, 0.05))      # tape
+			_box(n, Vector3(0.036, 0.024, 0.001), Vector3(0.010, 0.012, -0.0088), Color(0.62, 0.55, 0.40), Vector3(0, 0, -0.09))
+			for i in 3:
+				_box(n, Vector3(0.026 - 0.006 * i, 0.0016, 0.0006), Vector3(0.008, 0.018 - 0.006 * i, -0.0095), Color(0.16, 0.12, 0.10), Vector3(0, 0, -0.09))
+			_box(n, Vector3(0.022, 0.05, 0.005), Vector3(0.040, 0.050, -0.0095), Color(0.09, 0.24, 0.14))      # the board he has put on it
+			for i in 4:
+				_box(n, Vector3(0.0022, 0.0022, 0.0015), Vector3(0.033 + 0.0045 * i, 0.072, -0.0125), Color(0.78, 0.62, 0.30))
+			_box(n, Vector3(0.010, 0.010, 0.003), Vector3(0.041, 0.056, -0.013), Color(0.05, 0.05, 0.055))
+			_glow(n, Vector3(0.003, 0.003, 0.002), Vector3(0.036, 0.038, -0.0125), Color(0.35, 1.0, 0.55))
 			for i in 3:
 				_box(n, Vector3(0.003, 0.055 + 0.012 * i, 0.003), Vector3(-0.044 + 0.004 * i, 0.075, -0.006 - 0.003 * i), [Color(0.6, 0.12, 0.08), Color(0.75, 0.55, 0.1), Color(0.1, 0.25, 0.5)][i], Vector3(0, 0, 0.3 - 0.25 * i))
 			var face := MeshInstance3D.new()
@@ -77,6 +96,31 @@ static func make(id: String) -> Node3D:
 			glow.omni_range = 0.8
 			glow.position.z = 0.14
 			n.add_child(glow)
+		"bbs":                            # the back of the old machine on the bench: vents, sockets, a row of lamps that have never stopped blinking
+			_box(n, Vector3(0.44, 0.34, 0.004), Vector3.ZERO, Color(0.35, 0.315, 0.235))
+			_box(n, Vector3(0.425, 0.325, 0.004), Vector3(0, 0, 0.002), Color(0.41, 0.37, 0.275))
+			for i in 9:
+				_box(n, Vector3(0.19, 0.0055, 0.004), Vector3(-0.095, 0.125 - 0.017 * i, 0.0035), Color(0.045, 0.040, 0.035))
+				_box(n, Vector3(0.19, 0.0035, 0.007), Vector3(-0.095, 0.1305 - 0.017 * i, 0.0055), Color(0.47, 0.42, 0.31), Vector3(0.5, 0, 0))
+			for cx in [-1.0, 1.0]:
+				for cy in [-1.0, 1.0]:
+					_round(n, 0.0045, 0.0045, 0.003, Vector3(cx * 0.203, cy * 0.152, 0.005), Color(0.50, 0.46, 0.38), Vector3(PI / 2, 0, 0))
+			_box(n, Vector3(0.150, 0.062, 0.002), Vector3(0.108, 0.098, 0.0045), Color(0.70, 0.62, 0.44), Vector3(0, 0, 0.025))      # its name, on paper
+			_box(n, Vector3(0.118, 0.013, 0.001), Vector3(0.106, 0.110, 0.006), Color(0.17, 0.12, 0.10), Vector3(0, 0, 0.025))
+			for i in 2:
+				_box(n, Vector3(0.095 - 0.03 * i, 0.003, 0.001), Vector3(0.100 - 0.012 * i, 0.091 - 0.010 * i, 0.006), Color(0.30, 0.22, 0.17), Vector3(0, 0, 0.025))
+			for i in 3:                         # sockets, two with a lead in them
+				_box(n, Vector3(0.052, 0.018, 0.007), Vector3(-0.150 + 0.072 * i, -0.075, 0.006), Color(0.56, 0.53, 0.46))
+				_box(n, Vector3(0.043, 0.011, 0.004), Vector3(-0.150 + 0.072 * i, -0.075, 0.0095), Color(0.04, 0.04, 0.045))
+				if i != 1:
+					_box(n, Vector3(0.048, 0.022, 0.034), Vector3(-0.150 + 0.072 * i, -0.075, 0.024), Color(0.12, 0.11, 0.10))
+					_box(n, Vector3(0.011, 0.095, 0.011), Vector3(-0.150 + 0.072 * i, -0.125, 0.036), Color(0.10, 0.09, 0.085), Vector3(0.12, 0, 0.08 * (i - 1)))
+			_box(n, Vector3(0.172, 0.022, 0.003), Vector3(0.108, 0.030, 0.0045), Color(0.05, 0.045, 0.045))
+			for i in 8:
+				_lamp(n, Vector3(0.036 + 0.0205 * i, 0.030, 0.008), [Color(0.30, 1.0, 0.45), Color(1.0, 0.62, 0.16), Color(0.30, 1.0, 0.45), Color(0.30, 1.0, 0.45), Color(1.0, 0.20, 0.12), Color(0.30, 1.0, 0.45), Color(1.0, 0.62, 0.16), Color(0.30, 1.0, 0.45)][i], i)
+			_round(n, 0.030, 0.030, 0.004, Vector3(0.140, -0.075, 0.005), Color(0.10, 0.095, 0.085), Vector3(PI / 2, 0, 0))      # the fan
+			for i in 4:
+				_box(n, Vector3(0.056, 0.0022, 0.003), Vector3(0.140, -0.075, 0.0085), Color(0.45, 0.41, 0.33), Vector3(0, 0, i * PI / 4))
 		"notebook":                       # open, John's hand all over it
 			for side in [-1.0, 1.0]:
 				_box(n, Vector3(0.150, 0.004, 0.215), Vector3(side * 0.077, 0.002, 0), Color(0.16, 0.10, 0.07))
@@ -145,7 +189,7 @@ static func make(id: String) -> Node3D:
 					var up := 0.10 * pow(maxf(0.0, uv.x + 1.0 - uv.y - 1.45), 2.0) + 0.0025 * sin(uv.x * 9.0 + uv.y * 4.0) + 0.0025
 					st.set_uv(uv)
 					st.set_smooth_group(0)
-					st.add_vertex(Vector3((uv.x - 0.5) * 0.93, up, (uv.y - 0.5) * 0.62))
+					st.add_vertex(Vector3((uv.x - 0.5) * 0.88, up, (uv.y - 0.5) * 0.41))
 			st.generate_normals()
 			_piece(n, st.commit(), Vector3.ZERO, Color(0.80, 0.70, 0.50), Vector3.ZERO)
 			var sheet := (n.get_child(0) as MeshInstance3D).material_override as StandardMaterial3D
@@ -172,14 +216,25 @@ static func _glow(to: Node3D, size: Vector3, at: Vector3, color: Color) -> void:
 	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 
 
-static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3, color: Color) -> void:
+## a small lamp that blinks in its own time
+static func _lamp(to: Node3D, at: Vector3, color: Color, i: int) -> void:
+	_box(to, Vector3(0.0085, 0.0085, 0.004), at, color)
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = "shader_type spatial; render_mode unshaded, fog_disabled; uniform vec3 c; uniform float i; float h(float n) { return fract(sin(n * 91.3) * 4745.3); } void fragment() { float s = step(0.42, h(floor(TIME * (1.1 + 2.3 * h(i + 3.0)) + i * 5.0) + i * 17.0)); ALBEDO = c * mix(0.10, 1.15, s); }"
+	m.set_shader_parameter("c", Vector3(color.r, color.g, color.b))
+	m.set_shader_parameter("i", float(i))
+	(to.get_child(to.get_child_count() - 1) as MeshInstance3D).material_override = m
+
+
+static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3, color: Color, turned := Vector3.ZERO) -> void:
 	var c := CylinderMesh.new()
 	c.bottom_radius = low
 	c.top_radius = high
 	c.height = tall
 	c.radial_segments = 28
 	c.rings = 1
-	_piece(to, c, at, color, Vector3.ZERO)
+	_piece(to, c, at, color, turned)
 
 
 ## the ear of a cup
