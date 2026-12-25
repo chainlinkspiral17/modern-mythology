@@ -145180,6 +145180,26 @@
    "md5": "f9baaa3d5945bc6d700248b7832fe6b4",
    "size": 1214643
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v001.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cb654bbb058cd4ab22960b10b40eec3a",
+   "size": 4027277
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v001.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "fd67f58ce8315df7eb032b115ecd8549",
+   "size": 1219079
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v001.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d59854d787122f4e9602baf4a98f0903",
+   "size": 2710205
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v002.back.png": {
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "c81e65dc5e32d8a3a44e3516bc1fd32b",
@@ -145200,6 +145220,26 @@
    "md5": "1580db0f67d075a87c66aa87c9cac2bd",
    "size": 4083407
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v003.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "82de30cea2654b5f0b40f99e3c712100",
+   "size": 5152011
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v003.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4c74581c99645d212410b68112b539c6",
+   "size": 1856006
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v003.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2b5f842f93abcc39e7e6a800db4b7239",
+   "size": 5291655
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v004.back.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "61458961d2c48fdaddd00fa2350f2191",
@@ -145214,6 +145254,86 @@
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "ff6decc90df6931d899fbae6f6397624",
    "size": 2182783
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v005.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "80ef221f930430d902a33aabf4444a48",
+   "size": 5108826
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v005.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "33d21f7fb2e138716cc8cc8632203150",
+   "size": 1766655
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v005.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a5d91c89f232e411b24fed718a5cebcd",
+   "size": 1486106
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v006.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "8a2d8258e60d703939685b47d24f80f1",
+   "size": 5577692
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v006.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "73c4256e3114ef73691614910e5b89a7",
+   "size": 2114870
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v006.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "9da157341e6fb329347e53e676a33bc0",
+   "size": 3180778
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v007.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2294f2fd6d014221026a3c9efe0b0be7",
+   "size": 4208770
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v007.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c7c0ce978cc5cf95417c6d0010672de4",
+   "size": 1584356
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v007.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f591e9a6e56b3045d9cad34a326888d0",
+   "size": 1097937
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v008.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d77b25c1b964425ca310f32aa42d0340",
+   "size": 5523140
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v008.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "bf5bc089f1c2474003616d29c35a708f",
+   "size": 1842907
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v008.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c616fb999689d4b0c8136aacfb60d9b6",
+   "size": 4843041
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v009.back.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145274,6 +145394,46 @@
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "23e5fc5ab3132fa4623dffcc414028e9",
    "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v012.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "93bebff1c5c34824c197c15b6b7ccacb",
+   "size": 4773792
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v012.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "32d07ed4fdbf152300606cd939252215",
+   "size": 1599779
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v012.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "87b354dae98cb4eed641e2f19311f7cc",
+   "size": 4913374
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v013.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "bff55771794c7858cbdbd3884b06cd26",
+   "size": 5232781
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v013.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "02857fb5f088099257b6dd571e09c54e",
+   "size": 1593594
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v013.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "41716c86b6fe5600d27ade5dee2606f9",
+   "size": 4584331
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v014.back.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145375,6 +145535,156 @@
    "md5": "6b2cabd9c79209b10d3e2280e4bbbdb8",
    "size": 564547
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cba81bca432476d667d707ff79c0cf6b",
+   "size": 1078297
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4d56444dce2a7ef8ab2f872ec1929067",
+   "size": 831753
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a481ebeb94e1870a19b2fffdcddf620e",
+   "size": 706404
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2aba69d208f279f4fca4833bc081a5b8",
+   "size": 928280
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "5f68034347de1da907d7ba063a543c7f",
+   "size": 1023564
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "8a753466aa544c10a148776428c5f734",
+   "size": 693816
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "89fe43ea9ebffa3a758360098ad1693b",
+   "size": 891916
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b5106ddc3f02dc2099b285080d31255c",
+   "size": 733193
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "390e1155b0354be003ce0865f8f11f77",
+   "size": 746060
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d259944921fda2e0b40135d0fbcd545f",
+   "size": 728101
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a2db431636c67456fb08868bd807ffe3",
+   "size": 571879
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a1ffdeb57e2ea78eb11fd008701e1aba",
+   "size": 786539
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a052e7d8ccc357dac16438d9dbee35ae",
+   "size": 881239
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3cfab5bf67f847c63f5ad281bf9d4581",
+   "size": 799396
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/d014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3c69303b43341c78936df404775368d4",
+   "size": 688398
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "942a1ae84f1e3574c27223c642b6af7e",
+   "size": 3895775
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "23e5fc5ab3132fa4623dffcc414028e9",
+   "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "87b354dae98cb4eed641e2f19311f7cc",
+   "size": 4913374
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "81f3e1bfc597619a08c19238e8e6f6bb",
+   "size": 4880991
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c616fb999689d4b0c8136aacfb60d9b6",
+   "size": 4843041
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "57f8b0bfd4fab580cc5d6bbf385d8327",
+   "size": 5342582
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b46bf625a4c4e20df66242928d2d0b8d",
+   "size": 4087203
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2b5f842f93abcc39e7e6a800db4b7239",
+   "size": 5291655
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "30290263a8d08f496f4ab1d5ffe4abb8",
+   "size": 4970779
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "e0ca18e4889b1e3976a8633dc1421a78",
+   "size": 4659445
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "60d68e04635912965a893a4559a10072",
+   "size": 4776399
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f37fc80532a889c52f0c3ec0bc8df9d4",
+   "size": 4581297
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "9418f65c0ddf270fcf1f52da630b43eb",
+   "size": 4953911
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/fuse/v014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "07b39c8e2f774c8de4ed69d1edb69753",
+   "size": 4742618
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/g000.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "207fccb14a7a2e94ceba15f98aa1e0ed",
@@ -145450,6 +145760,146 @@
    "md5": "3c69303b43341c78936df404775368d4",
    "size": 688398
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look000.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "264487a6492bc27418d2a5d780b76fc0",
+   "size": 1206546
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look001.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4e5bee427e38cd8fd4f1aefcc03092c3",
+   "size": 1201286
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look002.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "7b8f6a7a8f442264d3e2c4ee3188ef69",
+   "size": 1191223
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look003.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "92ba5e490f6085ef0f3827661cea2e5e",
+   "size": 1175352
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look004.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "7e5db39678b7b6f47aa19e86c14700dc",
+   "size": 1163740
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look005.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c37ee1258bf182b424d74189607d87be",
+   "size": 1159680
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look006.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "711dbffd25ca97591cb13bc1829d2666",
+   "size": 1158023
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look007.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "6c63124589568ac290c3c18119713b36",
+   "size": 1153228
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look008.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cdda601f4b67e38704f0dd7a92ba9edf",
+   "size": 1137779
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look009.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "65e89e1c40d3999fa1a4f59671530142",
+   "size": 1151280
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look010.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f4e1ea09b4187a512d7c6f23a0d05a65",
+   "size": 1137926
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look011.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b7c8823aa70a07b8d5324579e1965691",
+   "size": 1130603
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look012.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "875529480b9aa5d31e013d8fae23f799",
+   "size": 1140362
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look013.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "8e697065ea7a37a16c1d12600fee8442",
+   "size": 1134390
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look014.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "fd55575ef0fd4d2fdaee93e44bfb9a94",
+   "size": 1170206
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look015.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4659818013eeff4fcd9130a6624136e5",
+   "size": 1176820
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look016.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a24bd68bb1f09e63b943cd7e6cbd6abe",
+   "size": 1191524
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look017.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2284557838de6a47b0d3f42f87c5f9cf",
+   "size": 1204836
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look018.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d74e215e25e23da00947d06e3061ab61",
+   "size": 1208428
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look019.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "184a0d0178c4723f51e9f35237c53f57",
+   "size": 1208605
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look020.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "49389afbd70a2fd038c5c4b8f9644dc4",
+   "size": 1207395
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look021.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a294da12f0301cb057c1b005680ea129",
+   "size": 1200038
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look022.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "912081e16a4b53062f9dee5c43418d38",
+   "size": 1202251
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/look023.jpg": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "0d797ac77d961f9a9d89dfc4a34b2986",
+   "size": 1203672
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/before_patch/v004.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "7104a7ae5dee20c8f50c774d194c4a62",
+   "size": 179825
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/before_patch/v004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "bf54582437137f00003b5b660a92ec25",
+   "size": 4877404
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/before_patch/v009.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "92b17996bcf9bccfc4f9170f1ea5eb17",
+   "size": 201155
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/before_patch/v009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
+   "size": 4967403
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v000.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "b6371826f3c43b90b6de8ab28486a728",
@@ -145459,6 +145909,16 @@
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "1580db0f67d075a87c66aa87c9cac2bd",
    "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v001.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b1eb8bc336a90b90e45bef3a51330dca",
+   "size": 185516
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "942a1ae84f1e3574c27223c642b6af7e",
+   "size": 3895775
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v002.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145470,25 +145930,75 @@
    "md5": "23e5fc5ab3132fa4623dffcc414028e9",
    "size": 4502808
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v003.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "966f1371253c9e4516af7df1330a626a",
+   "size": 153278
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "87b354dae98cb4eed641e2f19311f7cc",
+   "size": 4913374
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v004.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "7104a7ae5dee20c8f50c774d194c4a62",
    "size": 179825
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v004.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "bf54582437137f00003b5b660a92ec25",
-   "size": 4877404
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "81f3e1bfc597619a08c19238e8e6f6bb",
+   "size": 4880991
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v005.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "ac19968e8cbaf3b37b0015f575ecda36",
+   "size": 160805
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c616fb999689d4b0c8136aacfb60d9b6",
+   "size": 4843041
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v006.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "e1f9b76169ee050a95593963c49ceaa0",
+   "size": 185422
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "57f8b0bfd4fab580cc5d6bbf385d8327",
+   "size": 5342582
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v007.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1258f59bfd2ad1d9f22872eabe532d4e",
+   "size": 148622
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b46bf625a4c4e20df66242928d2d0b8d",
+   "size": 4087203
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v008.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "42791143a0e92eb3b87d007f2ad20ff8",
+   "size": 175176
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2b5f842f93abcc39e7e6a800db4b7239",
+   "size": 5291655
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v009.fits.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "92b17996bcf9bccfc4f9170f1ea5eb17",
-   "size": 201155
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a39a30807f3a6d7502efc196e5c3ba8c",
+   "size": 201154
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v009.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
-   "size": 4967403
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "30290263a8d08f496f4ab1d5ffe4abb8",
+   "size": 4970779
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v010.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145510,6 +146020,26 @@
    "md5": "60d68e04635912965a893a4559a10072",
    "size": 4776399
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v012.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "da8ccf2795d136089a45faecb06ced6d",
+   "size": 202339
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f37fc80532a889c52f0c3ec0bc8df9d4",
+   "size": 4581297
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v013.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d03a01f1446afbfe39a188cd26317446",
+   "size": 175187
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "9418f65c0ddf270fcf1f52da630b43eb",
+   "size": 4953911
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v014.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "9382620222c47ab6e3447884d9837db7",
@@ -145519,6 +146049,431 @@
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "07b39c8e2f774c8de4ed69d1edb69753",
    "size": 4742618
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/before/v014.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "940624df81f7ef03637922f06e89f126",
+   "size": 4703200
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v000.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c6240127dec8831f8f49e66d0d5745c3",
+   "size": 4149208
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v000.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f9baaa3d5945bc6d700248b7832fe6b4",
+   "size": 1214643
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v002.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "c81e65dc5e32d8a3a44e3516bc1fd32b",
+   "size": 4560477
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v002.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b2280794492f8c933c119e6c56df79b7",
+   "size": 5804
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "0984b070faccbcd7b7167b623c09f4fa",
+   "size": 1690507
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v002.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v004.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "61458961d2c48fdaddd00fa2350f2191",
+   "size": 5041986
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v004.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "ff6decc90df6931d899fbae6f6397624",
+   "size": 2182783
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v009.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "23673618b99108fbc95303e0bc476a5b",
+   "size": 5054037
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v009.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "6ade48045cd985e6c279944f4056e5e1",
+   "size": 1969170
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v010.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2aadd7670af4b7f72480d8991c9cf11b",
+   "size": 4772106
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v010.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3647c4263c935b678d1acb2f248e8c08",
+   "size": 7964
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b0a941ed5777e84298382a35fdd4ecc1",
+   "size": 1755667
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v010.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v011.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "91a3330f428b4260a157538ceff55bc6",
+   "size": 4879494
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v011.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d2c3f37355a227106774f40712e97b10",
+   "size": 7373
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a012478869dc0e97f566a4b3b23aa904",
+   "size": 1919628
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v011.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "23e5fc5ab3132fa4623dffcc414028e9",
+   "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v014.back.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f2ebb04ecce5dbc7cccd0fff868ff2f5",
+   "size": 5155760
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v014.open.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "669078bd17501a379256869e8b49643a",
+   "size": 2000328
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/ask/v014.ref.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
+   "size": 4967403
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cba81bca432476d667d707ff79c0cf6b",
+   "size": 1078297
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4d56444dce2a7ef8ab2f872ec1929067",
+   "size": 831753
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a481ebeb94e1870a19b2fffdcddf620e",
+   "size": 706404
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2aba69d208f279f4fca4833bc081a5b8",
+   "size": 928280
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "5f68034347de1da907d7ba063a543c7f",
+   "size": 1023564
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "8a753466aa544c10a148776428c5f734",
+   "size": 693816
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "89fe43ea9ebffa3a758360098ad1693b",
+   "size": 891916
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b5106ddc3f02dc2099b285080d31255c",
+   "size": 733193
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "390e1155b0354be003ce0865f8f11f77",
+   "size": 746060
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d259944921fda2e0b40135d0fbcd545f",
+   "size": 728101
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a2db431636c67456fb08868bd807ffe3",
+   "size": 571879
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a1ffdeb57e2ea78eb11fd008701e1aba",
+   "size": 786539
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a052e7d8ccc357dac16438d9dbee35ae",
+   "size": 881239
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3cfab5bf67f847c63f5ad281bf9d4581",
+   "size": 799396
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/d014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3c69303b43341c78936df404775368d4",
+   "size": 688398
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "207fccb14a7a2e94ceba15f98aa1e0ed",
+   "size": 1077462
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "01ef7a45c2386016e2689ba82c5de517",
+   "size": 829842
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d9b228430c1f58315ce4967ec0e2fce0",
+   "size": 684937
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2aba69d208f279f4fca4833bc081a5b8",
+   "size": 928280
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cc172d805e7dbdab82386ad5fbe8b198",
+   "size": 1020852
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "8a753466aa544c10a148776428c5f734",
+   "size": 693816
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "89fe43ea9ebffa3a758360098ad1693b",
+   "size": 891916
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "218b6f8d317f56c3b1cb779194263f86",
+   "size": 731600
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "390e1155b0354be003ce0865f8f11f77",
+   "size": 746060
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d259944921fda2e0b40135d0fbcd545f",
+   "size": 728101
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a2db431636c67456fb08868bd807ffe3",
+   "size": 571879
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a1ffdeb57e2ea78eb11fd008701e1aba",
+   "size": 786539
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "7cd10aae28a1450522bb1af59add4453",
+   "size": 879014
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3cfab5bf67f847c63f5ad281bf9d4581",
+   "size": 799396
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/g014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3c69303b43341c78936df404775368d4",
+   "size": 688398
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v000.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "b6371826f3c43b90b6de8ab28486a728",
+   "size": 209632
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v002.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "517f2f9f2ded895445bb4b28f570f9b9",
+   "size": 4253
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "23e5fc5ab3132fa4623dffcc414028e9",
+   "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v004.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "7104a7ae5dee20c8f50c774d194c4a62",
+   "size": 179825
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "bf54582437137f00003b5b660a92ec25",
+   "size": 4877404
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v009.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "92b17996bcf9bccfc4f9170f1ea5eb17",
+   "size": 201155
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
+   "size": 4967403
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v010.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "014d2bd55700c98c24b4481c56370021",
+   "size": 81018
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "e0ca18e4889b1e3976a8633dc1421a78",
+   "size": 4659445
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v011.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "535d47e826bb30690a83f488f1b7c5a0",
+   "size": 62757
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "60d68e04635912965a893a4559a10072",
+   "size": 4776399
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v014.fits.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "9382620222c47ab6e3447884d9837db7",
+   "size": 53165
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/painted/v014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "07b39c8e2f774c8de4ed69d1edb69753",
+   "size": 4742618
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v000.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "d4f831879ceb97358ebc55322f609ae4",
+   "size": 1847851
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v001.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "a276cf1ecd4363975ef0def46b7b5de1",
+   "size": 1539472
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v002.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1d748126e359b6a854646a43112444eb",
+   "size": 1471340
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v003.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4668de7a2742056efe82969c8c52d4b1",
+   "size": 1992201
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v004.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "fe612ee198ead6f9186eff9ea4fc0ad0",
+   "size": 1853644
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v005.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "1528d25bd132a486f9cd1089da05bcda",
+   "size": 1994959
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v006.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "837df3978ac529d3e3a91a18b5949f49",
+   "size": 2251854
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v007.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "ddd4a45576ba4383a2a31c6e4c25f4e6",
+   "size": 1573845
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v008.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "14f1fe0755e200fd32f6ca0f73e6df63",
+   "size": 1978719
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v009.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "19424de3facfc9c13e170afaef787c6f",
+   "size": 2033667
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v010.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "6804caf4222c66f653a00fddeacbaa88",
+   "size": 2224650
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v011.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "fc16af053d73c74c8e6a386d4d75a480",
+   "size": 1702369
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v012.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "3614f05dde66faaa6716dc23fb850bfb",
+   "size": 1770921
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v013.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "25360a8e8be77b343e915b96a0b51176",
+   "size": 1772618
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/0e18a3dd1fe3/v014.png": {
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "5d7c9e479480cd8a43b228700622dee8",
+   "size": 2117560
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v000.back.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145841,19 +146796,19 @@
    "size": 1820028
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v000.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "d4f831879ceb97358ebc55322f609ae4",
-   "size": 1847851
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "16addf515f7936b2585d566702a3b352",
+   "size": 1847877
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v001.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "a276cf1ecd4363975ef0def46b7b5de1",
-   "size": 1539472
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "5b171e44aaf989d4999141149bf8b499",
+   "size": 1539108
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v002.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "1d748126e359b6a854646a43112444eb",
-   "size": 1471340
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "cf40d4ad583a12a79e60e9b5f7323d1c",
+   "size": 1470960
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v003.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145861,9 +146816,9 @@
    "size": 1992201
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v004.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "fe612ee198ead6f9186eff9ea4fc0ad0",
-   "size": 1853644
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "f7b070716712bff0f4461258e873386e",
+   "size": 1853496
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v005.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145876,9 +146831,9 @@
    "size": 2251854
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v007.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "ddd4a45576ba4383a2a31c6e4c25f4e6",
-   "size": 1573845
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "e5f736833eb1eba4c4f1786aafe0973f",
+   "size": 1573973
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v008.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145886,9 +146841,9 @@
    "size": 1978719
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v009.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "19424de3facfc9c13e170afaef787c6f",
-   "size": 2033667
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "e2bc2eadc590218307410557e2fcbc6b",
+   "size": 2033609
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v010.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145896,14 +146851,14 @@
    "size": 2224650
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v011.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "fc16af053d73c74c8e6a386d4d75a480",
-   "size": 1702369
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "4c1031448947c849ef52d432e1944d06",
+   "size": 1702697
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v012.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "3614f05dde66faaa6716dc23fb850bfb",
-   "size": 1770921
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "6b2a574c6ce9e3592b10617c650da4e0",
+   "size": 1770760
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v013.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -145911,9 +146866,9 @@
    "size": 1772618
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v014.png": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "5d7c9e479480cd8a43b228700622dee8",
-   "size": 2117560
+   "at": "2026-12-25T19:51:18+00:00",
+   "md5": "28d77601ad06984a8c4e3dfc9dadafea",
+   "size": 2117545
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v015.png": {
    "at": "2026-12-25T04:03:07+00:00",
