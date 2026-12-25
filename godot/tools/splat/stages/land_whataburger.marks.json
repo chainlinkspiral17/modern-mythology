@@ -1,0 +1,46 @@
+[
+ {
+  "what": "orange and white striped burger place itself (its roof, its glass front, its dining room)",
+  "box": [
+   -6.8,
+   0.05,
+   -18.2,
+   6.8,
+   9.5,
+   -3.1
+  ]
+ },
+ {
+  "what": "big plain orange sign on its pole",
+  "box": [
+   -15.6,
+   6.9,
+   -0.6,
+   -11.4,
+   11.2,
+   0.6
+  ]
+ },
+ {
+  "what": "raised freeway with its lamps",
+  "box": [
+   -97,
+   5.4,
+   26.4,
+   97,
+   14,
+   39.4
+  ]
+ },
+ {
+  "what": "old white van",
+  "box": [
+   9,
+   0.3,
+   2.6,
+   11.4,
+   2.4,
+   8.5
+  ]
+ }
+]

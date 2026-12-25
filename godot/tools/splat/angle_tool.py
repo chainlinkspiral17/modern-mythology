@@ -565,7 +565,7 @@ SEEN = .0004       # a thing that takes less of the picture than this is not in 
 
 def seen_of(V, thing):
     """how much of the picture a named thing takes, and where: things that exist once are in the plan as "once": what, and a box in metres (or "dir": a direction, for what hangs in the sky)"""
-    if 'dir' in thing: x, y, z = V.look(V.pos + np.array(thing['dir'], float) * 1e4); on = z > 0 and 0 < x < V.w and 0 < y < V.h; return (.01 if on and V.z[int(y), int(x)] > .98 * V.reach else 0.), (float(x) / V.w if on else .5), None
+    if 'dir' in thing: x, y, z = V.look(V.pos + np.array(thing['dir'], float) * 1e4); on = z > 0 and 0 < x < V.w and 0 < y < V.h; r = V.w // 48; return (.01 if on and V.z[max(0, int(y) - r):int(y) + r, max(0, int(x) - r):int(x) + r].max() > .98 * V.reach else 0.), (float(x) / V.w if on else .5), None      # a beam or a branch right before it does not hide the sun
     P = V.points(); b = np.array(thing['box'], float); m = ((P > b[:3]) & (P < b[3:])).all(-1); return float(m.mean()), (float(np.where(m)[1].mean()) / V.w if m.any() else .5), m
 
 

@@ -1,5 +1,5 @@
 {"title": "Don Ezequiel's van, inside", "order": 5, "stage": "avenida_sin_nombre", "far": 48, "art": "tools/splat/plans/vol9_ezequiel_van.jpg", "test": 4, "more": "Inside Don Ezequiel's old por puesto van at night: six seats of red vinyl mended with every colour of tape, three plastic saints on the dashboard, a rosary of bottle caps on the mirror, his thermos on the front seat. Outside the windows the wet avenue in neon and lamplight, vans, almond trees, the mountain with its lit barrios.",
- "angles": [
+ "once": [{"what": "dashboard with its three plastic saints", "box": [-1.05, 0.8, -2.1, 1.05, 1.5, -1.62]}, {"what": "rosary of bottle caps on the inside mirror", "box": [-0.24, 1.2, -1.73, 0.24, 2.1, -1.6]}, {"what": "steering wheel", "box": [-0.85, 1.0, -1.72, -0.38, 1.45, -1.44]}, {"what": "steel thermos, on the front seat beside the driver", "box": [0.44, 0.94, -1.47, 0.6, 1.3, -1.33]}, {"what": "mountain with its lit barrios, ahead of the van", "box": [-40, 0.5, -46, 40, 20, -29.5]}, {"what": "broken overpass across the avenue, ahead of the van", "box": [-39.5, 5.5, -37, 29.5, 8.8, -29.4]}], "angles": [
   {"name": "from the back row", "at": [0, 1.68, 0.8, -0.11, 0, 62]},
   {"name": "from behind the driver", "at": [-0.05, 1.7, 0.02, -0.13, -0.12, 62]},
   {"name": "from the open door", "at": [1.42, 1.7, -0.16, -0.14, 0.85, 68]},

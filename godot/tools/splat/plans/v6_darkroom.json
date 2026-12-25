@@ -1,4 +1,5 @@
 {"title": "Mr. Henderson's darkroom", "order": 64, "preset": "darkroom", "far": 22, "art": "assets/cg/panel_vol6_first_print.jpg", "test": 4, "more": "A cramped home darkroom in the old half-bath off the garage, everything in deep red safelight and black: 1974 avocado wall tile turned dark by the red light, a wet bench with three trays of chemistry and tongs, an enlarger on the dry bench, a notebook, a sink, brown bottles on a shelf, and prints pegged along a line overhead.",
+ "once": [{"what": "enlarger on its tall post", "box": [-0.62, 0.95, -3.4, 0.06, 2.15, -2.6], "not": ", not on another bench either"}, {"what": "stone sink", "box": [0.4, 0.7, -3.4, 1.1, 1.25, -2.9]}, {"what": "round wall clock", "box": [-0.02, 1.8, -3.4, 0.28, 2.12, -3.2]}],
  "angles": [
   {"name": "where he stands, over the developer", "at": [-0.35, 1.6, -0.6, -0.457, 0.514, 64]},
   {"name": "from the door to the enlarger", "at": [0.95, 1.5, -0.8, -0.169, 0.583, 66]},

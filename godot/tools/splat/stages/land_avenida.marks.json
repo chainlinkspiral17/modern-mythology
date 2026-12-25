@@ -1,0 +1,46 @@
+[
+ {
+  "what": "broken overpass",
+  "box": [
+   -39.5,
+   5.5,
+   -37,
+   29.5,
+   8.8,
+   -29.4
+  ]
+ },
+ {
+  "what": "mountain with its lit houses",
+  "box": [
+   -40,
+   0.5,
+   -46,
+   40,
+   20,
+   -29.5
+  ]
+ },
+ {
+  "what": "pale cathedral with its two bell towers",
+  "box": [
+   -18.5,
+   0.2,
+   79,
+   6.5,
+   25,
+   93
+  ]
+ },
+ {
+  "what": "red shrine pillar",
+  "box": [
+   4.4,
+   0.1,
+   -4.2,
+   5.4,
+   3.6,
+   -3.0
+  ]
+ }
+]
