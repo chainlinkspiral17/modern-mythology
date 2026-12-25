@@ -31,31 +31,32 @@ extends Node3D
 const V := 0.0084
 const HOME := "res://scripts/vn/spots/"
 ## They stand where Andy's locale map has them, pushed apart until none hides another from the front.
+## (The casino is where chapter 1 has it, down on the Boll Parish side.)
 ## card: [file, x, z, turn, half its board in cells, how high its middle is]
 const PLACES := {
 	"0": ["SpotDAmbrosios", -0.215, -0.22, 0.0, 0, 24],
 	"I": ["SpotWarehouse", 0.919, -1.80, -0.12, 17, 14],
 	"II": ["SpotCurio", -1.040, -0.610, 0.06, 17, 14],
-	"V": ["SpotChurch", 1.05, -0.171, -0.10, 26, 22],
+	"V": ["SpotChurch", -0.945, -1.335, 0.07, 26, 22],
 	"VI": ["SpotChapel", -1.98, -0.341, 0.22, 17, 13],
 	"VII": ["SpotGarage", -0.768, -0.222, 0.08, 17, 9],
 	"VIII": ["SpotCarnival", -1.669, -1.82, 0.12, 17, 10],
 	"IX": ["SpotLighthouse", -0.031, 0.40, 0.0, 17, 18],
 	"X": ["SpotCasino", -1.254, -0.171, 0.16, 26, 22],
-	"XI": ["SpotCourthouse", -0.848, -1.447, 0.06, 17, 15],
+	"XI": ["SpotCourthouse", -0.800, -1.745, 0.06, 17, 15],
 	"XII": ["SpotWalkup", -1.420, -0.930, 0.12, 17, 17],
 	"XIII": ["SpotHospital", -1.990, 0.300, 0.20, 17, 12],
-	"XIV": ["SpotMixing", -1.175, -1.335, 0.08, 17, 13],
+	"XIV": ["SpotMixing", -1.345, -1.290, 0.10, 17, 13],
 	"XV": ["SpotDaigles", 0.824, 0.400, -0.10, 17, 9],
 	"XVI": ["SpotMast", 1.268, -1.80, -0.12, 17, 30],
 	"XVII": ["SpotIce", 0.476, 0.197, -0.05, 17, 12],
 	"XVIII": ["SpotDriveIn", -1.805, -1.298, 0.18, 17, 14],
-	"XIX": ["SpotGarden", -0.752, -1.059, 0.05, 17, 12],
+	"XIX": ["SpotGarden", -0.740, -0.940, 0.05, 17, 12],
 	"XX": ["SpotCemetery", -1.640, -0.080, 0.16, 17, 7],
 	"XXI": ["SpotFrog", 0.412, -1.597, -0.04, 17, 11],
 }
 ## and street corners where nothing stands: they wake and doze as the places do, so that no end of the table is left out
-const CORNERS := {"a": [1.66, -1.18], "b": [1.72, -0.42], "c": [1.52, 0.34], "d": [0.42, -0.92], "e": [1.02, -1.02], "f": [0.38, -0.34], "g": [-0.42, 0.42], "h": [-0.30, -1.62]}
+const CORNERS := {"a": [1.66, -1.18], "b": [1.72, -0.42], "c": [1.52, 0.34], "d": [0.42, -0.92], "e": [1.02, -1.02], "f": [0.38, -0.34], "g": [-0.42, 0.42], "i": [1.05, -0.17], "h": [-0.30, -1.62]}
 const FEWEST := 8                         # at least so many are awake, somewhere on the table
 const MOST := 18
 const STREET := 0.702
