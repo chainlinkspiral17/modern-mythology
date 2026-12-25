@@ -130160,6 +130160,696 @@
    "md5": "ffa0adbb78db2cc41be841a3218ce59b",
    "size": 1624339
   },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v000.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "e1d68a60d5848d521d6b763bd5a8ed6f",
+   "size": 3555554
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v000.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "accc0518ddc3869f1c9e9dc1b61c1583",
+   "size": 1541732
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v001.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "866dc3781f4943b4322a10054260ab04",
+   "size": 3725746
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v001.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0bba623391756e18a7fddb1c4e68e48b",
+   "size": 1520346
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v001.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v002.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "92f1bfbb61241869ee5c146214dde0e1",
+   "size": 3950236
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v002.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1546b066f03b6c38d66dc8ecd3a51781",
+   "size": 1740214
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v002.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v002.ref2.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v003.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "4c3da282174a29778992c038c5e5544a",
+   "size": 3780268
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v003.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "237774d6a8c9a72caf130e20f17dc695",
+   "size": 1459123
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v003.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v004.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "54b66da7fdbe3dac7f12633cdc6eb904",
+   "size": 4147884
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v004.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "727506d8bcc7094f5408136f51cb74b8",
+   "size": 1781579
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v004.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "00c120cb4408abb45a7423e0567c8d8b",
+   "size": 4545917
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v004.ref2.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v005.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6660aede3048b7c115eb4995374a5ee4",
+   "size": 3570049
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v005.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "9583c8897f1cbf8de7b6a270cd469be6",
+   "size": 1937054
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v005.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v005.ref2.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "5f58ba8541820b16c660586796cd2e18",
+   "size": 4386822
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v006.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ffa97eb7758cfafeac374d7e37aef9ba",
+   "size": 3292038
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v006.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "c1af0beb1d407ab7cbd74b9d2c9379c9",
+   "size": 1415124
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v006.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "36d420fc5df82f9b7dff4960f62601ef",
+   "size": 3778287
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v007.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "c709861cd42b6f75d286ad9a491e2470",
+   "size": 4005495
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v007.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6d4fa038a2512ce661c12882015eb4e9",
+   "size": 1946753
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v007.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v007.ref2.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0d429925e9b821f542be0f0b4663eea5",
+   "size": 4264091
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v008.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "864c8dd0791cb9a26d2ad5fd25d374d6",
+   "size": 4307344
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v008.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ed87828016af2d1ed6412faee6c0f519",
+   "size": 1578768
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v008.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v008.ref2.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v009.back.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "19cd9c6be66e5f41320ee72561699ffa",
+   "size": 3751514
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v009.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1d8e5f3c262622287c9aef9ad4151306",
+   "size": 1480966
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/ask/v009.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0d429925e9b821f542be0f0b4663eea5",
+   "size": 4264091
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "71072b9ceb1f7027f0b8cb4accbb8fd6",
+   "size": 1081851
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "18c53882db4d44325aada6554132067a",
+   "size": 980172
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ab75f2c4216bb4fb9536cd7edd60979e",
+   "size": 1300407
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "20671cd7be489f59428bdc289c8cec86",
+   "size": 1061550
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "585d5e138072f46311a70a18a0473b13",
+   "size": 1413981
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "72551cb09146171e0e8ffa1d3748b415",
+   "size": 1883547
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2e4e41ec60f2de8be21e79d19ea1c774",
+   "size": 913993
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "244b0399b08168513d9590074ba86abd",
+   "size": 1876831
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1c4031b5969a3869f17fc6dd31c9a75b",
+   "size": 1550843
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/d009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6d843b9d8f46fbf2844c99bf3ce82076",
+   "size": 1044229
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "71072b9ceb1f7027f0b8cb4accbb8fd6",
+   "size": 1081851
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "18c53882db4d44325aada6554132067a",
+   "size": 980172
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ab75f2c4216bb4fb9536cd7edd60979e",
+   "size": 1300407
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "20671cd7be489f59428bdc289c8cec86",
+   "size": 1061550
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "585d5e138072f46311a70a18a0473b13",
+   "size": 1413981
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "72551cb09146171e0e8ffa1d3748b415",
+   "size": 1883547
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2e4e41ec60f2de8be21e79d19ea1c774",
+   "size": 913993
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "244b0399b08168513d9590074ba86abd",
+   "size": 1876831
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1c4031b5969a3869f17fc6dd31c9a75b",
+   "size": 1550843
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/d009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6d843b9d8f46fbf2844c99bf3ce82076",
+   "size": 1044229
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "567889fce7ab955e4a995c5d31dcae2b",
+   "size": 4114820
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0d429925e9b821f542be0f0b4663eea5",
+   "size": 4264091
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ea3320242e372fcd33a5dd4472f690d6",
+   "size": 4438928
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "5c28afd374fef99ae6be0db94d8cdfb8",
+   "size": 4047477
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0cafcf5f3a37c78e69ba0bee00b92c4c",
+   "size": 3676016
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "69dce84ff3f5b7d90a16bad8c6f86380",
+   "size": 4357684
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "00c120cb4408abb45a7423e0567c8d8b",
+   "size": 4545917
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/fuse/v009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "8f0981593c2ad5d33ed19eb9f5df4961",
+   "size": 4045456
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "71072b9ceb1f7027f0b8cb4accbb8fd6",
+   "size": 1081851
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "18c53882db4d44325aada6554132067a",
+   "size": 980172
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ab75f2c4216bb4fb9536cd7edd60979e",
+   "size": 1300407
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "20671cd7be489f59428bdc289c8cec86",
+   "size": 1061550
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "585d5e138072f46311a70a18a0473b13",
+   "size": 1413981
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "72551cb09146171e0e8ffa1d3748b415",
+   "size": 1883547
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2e4e41ec60f2de8be21e79d19ea1c774",
+   "size": 913993
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "244b0399b08168513d9590074ba86abd",
+   "size": 1876831
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1c4031b5969a3869f17fc6dd31c9a75b",
+   "size": 1550843
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/g009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6d843b9d8f46fbf2844c99bf3ce82076",
+   "size": 1044229
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look000.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "fc3084221ca56f27a18ad09199400437",
+   "size": 1421399
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look001.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "9433533afc4e6289ba75a71c1b3f9f80",
+   "size": 1423118
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look002.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "40673de71ec581a298e2c031c0440354",
+   "size": 1425523
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look003.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "da48ec3b61630c180fc9388483964404",
+   "size": 1422506
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look004.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2fab837ba7779065ebe56f344b9e4af2",
+   "size": 1421100
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look005.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "eeaa6ac78215b140f6c4781c3b4bc358",
+   "size": 1419385
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look006.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "9e7e68f247e2bb113b5cd994e54bc917",
+   "size": 1420576
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look007.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "d6ba2e606c60a9b946f73919a362abd5",
+   "size": 1419832
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look008.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1302f09ba62a2ab56bc2044bc00c8d2d",
+   "size": 1419359
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look009.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "3b0a2d4d0c5bf0775742d4b7ba775407",
+   "size": 1419594
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look010.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "8e0898774626bcf193f4c5ee90504f20",
+   "size": 1418535
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look011.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "31079d17812ad2802b0c804b603bb33a",
+   "size": 1419669
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look012.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "bda582ec2a8cf0aac988e4baf3b6be59",
+   "size": 1419459
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look013.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "392a94052390740db2f7527a92845f79",
+   "size": 1422429
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look014.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "592d5187037e89e4a9a8ed41372e0118",
+   "size": 1422890
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look015.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "483d1c69909e49fd456576dcd0794547",
+   "size": 1426437
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look016.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "75b896e3afb17bef3f9b728f57ab250e",
+   "size": 1428224
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look017.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "3afb5af6b97fc6da2f5b4861fe8cb7d2",
+   "size": 1428670
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look018.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2d4e30f3983762e8b19056d807c2d04c",
+   "size": 1427598
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look019.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "51c0c32aae4033977161d3352c37c84d",
+   "size": 1427787
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look020.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "4792e86e5d0ec905fa49a465b3eb68dd",
+   "size": 1426203
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look021.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "df4fe84f697d4b7b78855d00bee6e7b7",
+   "size": 1424030
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look022.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ad767b5584be226e9d9f0930f6a0d95d",
+   "size": 1424378
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/look023.jpg": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "6e99734e77f831a778411e9d0c41728f",
+   "size": 1423790
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v000.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "d54db1a9c438e9076bdc898e5f7686fd",
+   "size": 191760
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "1a0cab7d03c5a270f8ca39745e9b7e42",
+   "size": 3849466
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v001.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "b333530a114488479d439199ef54408b",
+   "size": 188264
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "567889fce7ab955e4a995c5d31dcae2b",
+   "size": 4114820
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v002.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "48a2b7b6deb527152315817eb425340e",
+   "size": 176379
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0d429925e9b821f542be0f0b4663eea5",
+   "size": 4264091
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v003.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "c77dfd712ba60f8795c3da78646d6cae",
+   "size": 168031
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "791cb532c2965bba1dcc605e21bbf0fe",
+   "size": 4296840
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v004.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "7aa4ae97ae95e383f46d037f6deffd8e",
+   "size": 164403
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "ea3320242e372fcd33a5dd4472f690d6",
+   "size": 4438928
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v005.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "fa7ef1beb381b3c8f5c89a94b917efd2",
+   "size": 186080
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "5c28afd374fef99ae6be0db94d8cdfb8",
+   "size": 4047477
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v006.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "cb4deb3d8a8a396f31334d0668f8fe10",
+   "size": 115819
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "0cafcf5f3a37c78e69ba0bee00b92c4c",
+   "size": 3676016
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v007.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "c235ac7f149197cc4243584fa66e4ad3",
+   "size": 248059
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "69dce84ff3f5b7d90a16bad8c6f86380",
+   "size": 4357684
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v008.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "8c7bdcfecdb9155192b1806666617a73",
+   "size": 142174
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "00c120cb4408abb45a7423e0567c8d8b",
+   "size": 4545917
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v009.fits.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "20c46380e857e382910ce55ce7369d9d",
+   "size": 140976
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/painted/v009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "8f0981593c2ad5d33ed19eb9f5df4961",
+   "size": 4045456
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v000.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "4b485dae82e4287df854109e1f1cbb51",
+   "size": 256094
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v001.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "7a6778eb9343d20fad92ec3372b8cf4c",
+   "size": 160118
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v002.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "88e05d887b86ec598c838f44ca9f4189",
+   "size": 256296
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "b5bb35bc213f97310b47c5a6f0fba52a",
+   "size": 188915
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v004.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "2399adcc3e2e7a286cc373879f492014",
+   "size": 269946
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v005.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "7aadd3ca42cd90af2913e3c48f1b2da8",
+   "size": 425178
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v006.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "745318632bd2b11c7551f9f6394fe30c",
+   "size": 118122
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v007.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "c28d94af087d993ad0371d16b8d0df5b",
+   "size": 303699
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v008.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "599aaa018ac3cfc3a392638af22ac791",
+   "size": 332929
+  },
+  "godot/assets/concept/scenes/angles/v5p_steamship_gallery/v009.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "9b9a13ee73b8c1ce508f3c1efc7f6033",
+   "size": 140818
+  },
   "godot/assets/concept/scenes/angles/v5p_steamship_interior/ask/v000.back.png": {
    "at": "2026-12-25T21:53:01+00:00",
    "md5": "d3cc93c3e953b09b5b3550951db6fa18",
@@ -135384,6 +136074,21 @@
    "at": "2026-12-25T21:53:01+00:00",
    "md5": "1e29fd7719db8918ccab3161efb56c30",
    "size": 2587872
+  },
+  "godot/assets/concept/scenes/angles/v6_gas_go/ask/v003.open.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_gas_go/ask/v003.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "be69514b6fb173b709e0ed8d061df1e3",
+   "size": 2557482
+  },
+  "godot/assets/concept/scenes/angles/v6_gas_go/ask/v003.ref.png": {
+   "at": "2026-12-25T22:07:56+00:00",
+   "md5": "edd2f6d7f6145b48ca3f51a943c9227e",
+   "size": 4058659
   },
   "godot/assets/concept/scenes/angles/v6_gas_go/d000.png": {
    "at": "2026-12-25T21:53:01+00:00",
