@@ -423,6 +423,41 @@ APPROVE puts one where AudioMgr looks.
 - ⇣ SHRINK converts temps approved as WAV before this change, and
   records `shrink` in each track's history.
 
+### 2026-12-25 — THE SCORE: a scene that owns its music (chapters 0 and 1)
+
+- The user: "music cues aren't great in chapter 1, need more fitting
+  tunes, especially in the latter half. timing the chapters, they need
+  tracks to fill their length and should be better produced in the audio
+  department."
+- **Measure how long the scene plays before you pick.** Chapter 1 is 17
+  minutes hands-free (24 for a slow reader) and had one drone of 2:54.
+  `VnAutoTrace` with voices on gives the node times; it also writes
+  `music` rows now (file, position, bus level).
+- **The rest of the chapter was the jukebox.** `Settings.music_jukebox`
+  is on by default and turns through the whole catalog, so a scene's own
+  request is ignored as soon as anything plays.
+- **The duck was applied twice** in a 3D room (the room's hum level times
+  the dialogue level), about 30 dB under the voices.
+- A cue sheet in direction.json with `"score": true` fixes all three. The
+  scene owns the music until a scene that doesn't:
+
+```json
+"vol5_ch1_magician": {"score": true, "track": "vol5_pd_god_of_rust",
+  "beats": [{"at": "ch1_magician_begin:9", "track": "vol5_pd_kingdom_floor", "fade": 5.0}]}
+```
+
+- `mix` in direction.json holds each track's measured loudness and loop
+  points (`lufs`, `in`, `out`, `xfade`). A track is brought to one level
+  by those numbers and goes round by crossfading its end into its start.
+  A track without a `mix` entry still plays, at its own level.
+- Levels (a mixdown of the game itself, chapter 1): voices -17.5 LUFS a
+  line, music -30 to -33 under them and up to -24 in a pause. The first
+  try (-23 LUFS target) was 18 dB under the voices, which reads as
+  nothing at all on a television.
+- What this does not tell you: whether a tune is right. Every pick was
+  made from the text, the title and measurements (tempo, key, brightness,
+  spectrogram). The user's ear decides.
+
 ## TEMPLATE
 
 ```

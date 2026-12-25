@@ -169,6 +169,47 @@ var _stem_gain: PackedFloat32Array = PackedFloat32Array()
 var _stem_target: PackedFloat32Array = PackedFloat32Array()
 var _stem_rate: float = 1.0 / STEM_FADE
 
+# ── THE SCORE (2026-12-25) ────────────────────────────────────────
+# Andy on chapters 0 and 1: "music cues aren't great in chapter 1 … they
+# need tracks to fill their length and should be better produced".
+# Measured first: chapter 1 is 17 minutes in auto-play and had one drone of
+# 2:54. The Music Player's jukebox is on by default and turns through the
+# WHOLE catalog, so its other fourteen minutes were whatever came next in
+# the list, 30 dB under the voices (the room's duck times the page's).
+#
+# A scene with a cue sheet that says `"score": true` (direction.json,
+# MusicDirector) now owns the music until it lets go:
+#   · each track at ONE loudness (SCORE_LUFS), by its own measured level;
+#   · it follows the VOICE, not the text box: down while somebody speaks,
+#     part of the way up in a pause, full when the page is empty. It holds
+#     between two lines of one exchange instead of pumping;
+#   · a cue is a true crossfade: both tracks sound, equal power;
+#   · a track shorter than its scene goes round by crossfading its own end
+#     into its own beginning ("mix": in, out, xfade), never by a restart;
+#   · the room tone stays up under it, and a character's theme does not cut
+#     across it (cue_signature).
+# The player choosing a track in the Music Player takes the music back.
+const SCORE_BUS := "Score"
+const SCORE_LUFS := -17.5            # what every score track is brought to
+# (measured from the game's own mixdown, chapter 1, with these: the voices at
+# -17.5 LUFS a line, the music -30 to -33 under them, up to -24 in a pause)
+const SCORE_GAIN_MAX_DB := 6.0
+const SCORE_UNDER_VOICE := 0.50      # -6 dB while a voice is speaking
+const SCORE_UNDER_TEXT := 0.72       # -3 dB with a page up and nobody speaking
+const SCORE_DOWN_S := 0.35           # out of a voice's way
+const SCORE_UP_S := 2.2              # and back, slowly
+const SCORE_HOLD_S := 0.9            # a pause shorter than this is still the scene talking
+const SCORE_XFADE := 4.0
+var _score_on: bool = false
+var _score_mix: Dictionary = {}      # the track now up: {lufs, in, out, xfade, db}
+var _score_level: float = 1.0        # the follower, 0..1
+var _score_hold: float = 0.0
+var _score_out: AudioStreamPlayer = null     # the one leaving
+var _score_t: float = 0.0            # the crossfade: seconds left …
+var _score_len: float = 0.0          # … of this many
+var _score_out_db: float = 0.0       # the leaving one's own gain
+var _score_ending: bool = false      # fading to nothing, then the Music Player has it back
+
 
 func _ready() -> void:
 	_setup_buses()
@@ -203,6 +244,25 @@ func _setup_buses() -> void:
 		AudioServer.add_bus_effect(pidx, lp)
 		# the band is narrower, so the same take is quieter: give some back
 		AudioServer.set_bus_volume_db(pidx, PHONE_MAKEUP_DB)
+	# the score's own bus, sent on into BGM (so the music volume and the
+	# visualizers still have it): a slow 2:1 compressor that keeps a swell
+	# from climbing over a line, and a shallow dip where a voice is
+	# understood (1 - 3 kHz)
+	if AudioServer.get_bus_index(SCORE_BUS) == -1:
+		AudioServer.add_bus()
+		var sidx := AudioServer.get_bus_count() - 1
+		AudioServer.set_bus_name(sidx, SCORE_BUS)
+		AudioServer.set_bus_send(sidx, "BGM")
+		var glue := AudioEffectCompressor.new()
+		glue.threshold = -14.0
+		glue.ratio = 2.0
+		glue.attack_us = 2000.0
+		glue.release_ms = 900.0
+		AudioServer.add_bus_effect(sidx, glue)
+		var room := AudioEffectEQ6.new()        # 32 · 100 · 320 · 1000 · 3200 · 10000 Hz
+		room.set_band_gain_db(3, -2.5)
+		room.set_band_gain_db(4, -2.5)
+		AudioServer.add_bus_effect(sidx, room)
 	set_bus_volume("BGM",   Settings.bgm_vol)
 	set_bus_volume("SFX",   Settings.sfx_vol)
 	set_bus_volume("Voice", Settings.voice_vol)
@@ -281,8 +341,14 @@ func get_bgm_magnitude(freq_low: float, freq_high: float) -> float:
 func _setup_players() -> void:
 	_bgm = AudioStreamPlayer.new()
 	_bgm.bus = "BGM"
-	_bgm.finished.connect(_on_bgm_finished)
+	_bgm.finished.connect(_on_player_finished.bind(_bgm))
 	add_child(_bgm)
+
+	# the score's second player: a crossfade is both of them at once
+	_score_out = AudioStreamPlayer.new()
+	_score_out.bus = SCORE_BUS
+	_score_out.finished.connect(_on_player_finished.bind(_score_out))
+	add_child(_score_out)
 
 	_sfx = AudioStreamPlayer.new()
 	_sfx.bus = "SFX"
@@ -316,6 +382,7 @@ func _setup_players() -> void:
 func _process(delta: float) -> void:
 	_step_stems(delta)
 	_keep_to_part()
+	_step_score(delta)
 	if _fade_timer <= 0.0:
 		return
 	_fade_timer -= delta
@@ -352,6 +419,7 @@ func play_bgm(src: String) -> void:
 	src = src.trim_prefix("res://")
 	if src == _current_src and _bgm.playing and not _paused:
 		return
+	_leave_score()               # somebody chose this track: it is theirs now
 	_mark_heard(src)
 	if _bgm.playing or _paused:
 		_paused = false
@@ -372,6 +440,9 @@ func request_scene_bgm(src: String, loop: bool = true) -> void:
 	src = src.trim_prefix("res://")
 	_scene_src  = src
 	_scene_loop = loop
+	if _score_on:
+		_mark_heard(src)
+		return
 	if not jukebox_on:
 		play_bgm(src)
 		return
@@ -385,6 +456,9 @@ func request_scene_bgm(src: String, loop: bool = true) -> void:
 # jukebox owns playback — the rotation keeps rolling.
 func stop_scene_bgm() -> void:
 	_scene_src = ""
+	if _score_on:
+		end_score()
+		return
 	if not jukebox_on:
 		stop_bgm()
 
@@ -422,6 +496,9 @@ func play_oneshot_bgm(src: String, resume_src: String = "") -> void:
 func stop_bgm() -> void:
 	_pending_src = ""
 	_paused = false
+	if _score_on:
+		end_score()
+		return
 	if _bgm.playing:
 		_fade_out()
 
@@ -429,12 +506,14 @@ func stop_bgm() -> void:
 func pause_bgm() -> void:
 	if _bgm.playing and not _paused:
 		_bgm.stream_paused = true
+		_score_out.stream_paused = true
 		_paused = true
 
 
 func resume_bgm() -> void:
 	if _paused:
 		_bgm.stream_paused = false
+		_score_out.stream_paused = false
 		_paused = false
 
 
@@ -483,6 +562,8 @@ func _bgm_bus_target() -> float:
 
 
 func _retarget_bgm_bus(duration: float) -> void:
+	if _score_on:
+		return                       # the follower has the bus (_step_score)
 	_tween_bgm_bus(_bgm_bus_target(), duration)
 
 
@@ -520,7 +601,7 @@ func _is_signature(src: String) -> bool:
 # `any_volume` lifts the volume scope — the gauntlet board cues its
 # visitors' themes from vol 5 and the Stranger's is vol 1's.
 func cue_signature(char_key: String, any_volume: bool = false) -> String:
-	if char_key == "":
+	if char_key == "" or _score_on:
 		return ""
 	if _pending_src != "" or _is_signature(_current_src):
 		return ""
@@ -1387,7 +1468,7 @@ func get_queue() -> Array:
 
 func enqueue_music(src: String) -> bool:
 	# Strict dedupe — already queued or currently playing → drop.
-	if src == "" or src == _current_src or src in _queue:
+	if src == "" or src == _current_src or src in _queue or is_scoring():
 		return false
 	_queue.append(src)
 	queue_changed.emit()
@@ -1562,6 +1643,7 @@ func _start_bgm(src: String, fade: bool = true) -> void:
 	# and so does the hum's (a signature pushes it down; its end lets it back)
 	_retarget_bgm_bus(SIGNATURE_FADE)
 	_retarget_ambient_bus(SIGNATURE_FADE)
+	_bgm.bus = "BGM"
 	if fade:
 		_bgm.volume_db = linear_to_db(0.0001)
 		_bgm.play()
@@ -1613,6 +1695,17 @@ func _fade_out() -> void:
 	_fade_from   = db_to_linear(_bgm.volume_db)
 	_fade_target = 0.0
 	_fade_timer  = FADE_DURATION
+
+
+## Both players report here; only the one that is the music now is acted on.
+func _on_player_finished(who: AudioStreamPlayer) -> void:
+	if who != _bgm:
+		return
+	if _score_on:
+		if not _score_ending:
+			_bgm.play(float(_score_mix.get("in", 0.0)))      # past its last crossfade: never silence
+		return
+	_on_bgm_finished()
 
 
 func _on_bgm_finished() -> void:
@@ -1828,3 +1921,163 @@ func _load_audio(src: String) -> AudioStream:
 			return w
 	push_warning("AudioMgr: unsupported audio extension '%s' for %s" % [ext, src])
 	return null
+
+
+# ── The score ─────────────────────────────────────────────────────
+
+## Play `src` as the scene's score. `mix`: lufs (measured), in / out (the
+## seconds its loop runs between; out 0 = its end), xfade (the loop's own
+## crossfade), db (this track a little up or down). `fade`: seconds of
+## crossfade from whatever is playing. Asked for the track that is already
+## up, it carries on.
+func play_score(src: String, mix: Dictionary = {}, fade: float = SCORE_XFADE) -> bool:
+	src = src.trim_prefix("res://")
+	if src == "" or not can_play(src):
+		return false
+	if _score_on and not _score_ending and src == _current_src and _bgm.playing:
+		_score_mix = mix
+		return true
+	var stream: AudioStream = _load_audio(src)
+	if stream == null:
+		return false
+	_mark_heard(src)
+	_pending_src = ""
+	_oneshot_resume_src = ""
+	_fade_timer = 0.0
+	_clear_stems()
+	if _paused:
+		resume_bgm()
+	if not _score_on:
+		# the track that was playing leaves at the level it is heard at now:
+		# the bus is the follower's from here on
+		var was: float = _score_heard_db() if _bgm.playing else -80.0
+		_score_on = true
+		_score_level = _score_wanted()
+		_score_hold = SCORE_HOLD_S
+		if _duck_tween and _duck_tween.is_valid():
+			_duck_tween.kill()
+		_set_score_bus()
+		_bgm.volume_db = was - linear_to_db(maxf(Settings.bgm_vol * _score_level, 0.0001))
+	_score_ending = false
+	_current_src = src
+	_score_mix = mix
+	_score_swap(_with_loop(stream, false), float(mix.get("start", 0.0)), fade)
+	_retarget_ambient_bus(SIGNATURE_FADE)
+	track_changed.emit(src)
+	return true
+
+
+## The score lets go: down to nothing over `fade` seconds, and the Music
+## Player is as it was (silent until something asks it to play).
+func end_score(fade: float = 3.0) -> void:
+	if not _score_on or _score_ending:
+		return
+	_score_ending = true
+	_score_len = maxf(fade, 0.05)
+	_score_t = _score_len
+	_score_out_db = _score_out.volume_db
+
+
+## Is a scene's score what is playing now?
+func is_scoring() -> bool:
+	return _score_on and not _score_ending
+
+
+func _leave_score() -> void:
+	if not _score_on:
+		return
+	_score_on = false
+	_score_ending = false
+	_score_out.stop()
+	_score_t = 0.0
+	_score_mix = {}
+	_retarget_bgm_bus(DUCK_FADE)
+
+
+func _score_heard_db() -> float:
+	return _bgm.volume_db + AudioServer.get_bus_volume_db(AudioServer.get_bus_index("BGM"))
+
+
+func _score_gain_db(mix: Dictionary) -> float:
+	var up: float = SCORE_LUFS - float(mix.get("lufs", SCORE_LUFS)) + float(mix.get("db", 0.0))
+	return minf(up, SCORE_GAIN_MAX_DB)
+
+
+## The player now up becomes the one leaving, and the new stream comes in on the other.
+func _score_swap(stream: AudioStream, from: float, fade: float) -> void:
+	var leaving := _bgm
+	_bgm = _score_out
+	_score_out = leaving
+	_score_out_db = _score_out.volume_db
+	_bgm.stop()
+	_bgm.bus = SCORE_BUS
+	_bgm.stream = stream
+	_score_len = maxf(fade, 0.05)
+	_score_t = _score_len
+	_bgm.volume_db = -80.0
+	_bgm.play(from)
+
+
+func _score_wanted() -> float:
+	var w: float = 1.0
+	if voice_speaking():
+		w = SCORE_UNDER_VOICE
+	elif _is_ducked:
+		w = SCORE_UNDER_TEXT
+	return w
+
+
+func _set_score_bus() -> void:
+	var idx := AudioServer.get_bus_index("BGM")
+	if idx != -1:
+		var still_mult: float = STILL_BGM_MULT if _still_active else 1.0
+		AudioServer.set_bus_volume_db(idx, linear_to_db(maxf(Settings.bgm_vol * _score_level * still_mult, 0.0001)))
+
+
+func _step_score(delta: float) -> void:
+	if not _score_on or _paused:
+		return
+	# the follower: straight down for a voice, and back only when the pause is a real one
+	var want: float = _score_wanted()
+	if want < _score_level:
+		_score_hold = SCORE_HOLD_S
+		_score_level = move_toward(_score_level, want, delta * (1.0 - SCORE_UNDER_VOICE) / SCORE_DOWN_S)
+	elif want > _score_level:
+		_score_hold -= delta
+		if _score_hold <= 0.0:
+			_score_level = move_toward(_score_level, want, delta * (1.0 - SCORE_UNDER_VOICE) / SCORE_UP_S)
+	else:
+		_score_hold = SCORE_HOLD_S
+	_set_score_bus()
+	# the crossfade, equal power
+	if _score_t > 0.0:
+		_score_t = maxf(_score_t - delta, 0.0)
+		var x: float = 1.0 - _score_t / _score_len
+		var gone: float = cos(x * PI * 0.5)
+		if _score_ending:
+			_bgm.volume_db = _score_gain_db(_score_mix) + linear_to_db(maxf(gone, 0.0001))
+		else:
+			_bgm.volume_db = _score_gain_db(_score_mix) + linear_to_db(maxf(sin(x * PI * 0.5), 0.0001))
+		_score_out.volume_db = _score_out_db + linear_to_db(maxf(gone, 0.0001))
+		if _score_t <= 0.0:
+			_score_out.stop()
+			if _score_ending:
+				_bgm.stop()
+				_current_src = ""
+				_leave_score()
+				# asked for while the score was going out
+				if _scene_src != "":
+					play_bgm(_scene_src)
+				elif not _queue.is_empty():
+					play_next()
+		return
+	# round again: its end into its own beginning
+	if not _bgm.playing or _bgm.stream == null:
+		return
+	var out: float = float(_score_mix.get("out", 0.0))
+	var long: float = _bgm.stream.get_length()
+	if out <= 0.0 or out > long:
+		out = long
+	var over: float = clampf(float(_score_mix.get("xfade", SCORE_XFADE)), 0.5, out * 0.4)
+	if _bgm.get_playback_position() >= out - over - 0.1:
+		_score_swap(_bgm.stream, float(_score_mix.get("in", 0.0)), over)

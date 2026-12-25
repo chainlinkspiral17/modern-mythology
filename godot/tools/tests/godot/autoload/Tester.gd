@@ -85,6 +85,25 @@ func _ready() -> void:
 	out["tp_blocked_stream"] = tpb.get_class() if tpb else "null"
 	out["tp_clean_still_plays"] = AudioMgr.can_play("assets/audio/bgm/tmp_loop.ogg")
 	ProjectSettings.set_setting("audio/block_third_party_temps", false)
+	# 8. THE SCORE: it holds the music — goes round by itself, keeps the
+	# jukebox, the queue and a character's theme out, and lets go when told
+	AudioMgr.jukebox_on = true
+	out["score_plays"] = AudioMgr.play_score("assets/audio/bgm/realwin.ogg", {"lufs": -20.0, "xfade": 0.5}, 0.3)
+	await get_tree().create_timer(3.4).timeout          # a 2 s file: past its own end
+	out["score_still"] = [AudioMgr.is_playing(), AudioMgr.get_current_track()]
+	out["score_round_at"] = snappedf(AudioMgr.get_playback_position(), 0.1)
+	out["score_queue_kept_out"] = AudioMgr.enqueue_music("assets/audio/bgm/plain.wav")
+	AudioMgr.request_scene_bgm("assets/audio/bgm/plain.wav")
+	out["score_scene_kept_out"] = AudioMgr.get_current_track()
+	AudioMgr.play_score("assets/audio/bgm/plain.wav", {"lufs": -20.0}, 0.6)
+	await get_tree().create_timer(0.3).timeout
+	out["score_both_sound"] = [AudioMgr._bgm.playing, AudioMgr._score_out.playing]
+	await get_tree().create_timer(0.5).timeout
+	out["score_after_fade"] = [AudioMgr._bgm.playing, AudioMgr._score_out.playing, AudioMgr.get_current_track()]
+	AudioMgr._scene_src = ""
+	AudioMgr.end_score(0.2)
+	await get_tree().create_timer(0.5).timeout
+	out["score_let_go"] = [AudioMgr.is_scoring(), AudioMgr.is_playing()]
 	print("RESULT " + JSON.stringify(out))
 	get_tree().quit()
 

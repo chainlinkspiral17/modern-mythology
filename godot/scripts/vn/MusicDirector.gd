@@ -31,6 +31,14 @@ extends Node
 ##   node — tension / calm words, exclamations, clipped lines, think =
 ##   quieter; choice = anticipation, interlude = breath, cg = lift.
 ##
+## THE SCORE (2026-12-25): a cue sheet with "score": true owns the music
+##   from its first node to its last. Its tracks play through
+##   AudioMgr.play_score: one loudness, out of the voices' way, true
+##   crossfades ("fade", seconds), a track shorter than its scene crossfaded
+##   round into itself. Each track's measured numbers are in "mix"
+##   (direction.json): lufs, in, out, xfade, db. Two scored scenes in a row
+##   with the same track up play on through the cut.
+##
 ## Readout: shown with the VN debug panel (Shift+F12), hidden by F4.
 ## ════════════════════════════════════════════════════════════════
 
@@ -59,6 +67,7 @@ var _track_reason := ""
 var _int_reason := ""
 var _focal := ""
 var _scene_has_bgm := false
+var _scored := false         # this scene's cue sheet is a score
 var _quiet := false          # replaying a save: compute, don't announce
 var _readout: Label = null
 var _readout_layer: CanvasLayer = null
@@ -106,6 +115,10 @@ func begin_scene(scene_id: String, scene_data: Dictionary) -> void:
 	_nodes = scene_data.get("nodes", [])
 	var cue = _section("scenes").get(scene_id, {})
 	_cue = cue if typeof(cue) == TYPE_DICTIONARY else {}
+	var was_scored := _scored
+	_scored = bool(_cue.get("score", false))
+	if was_scored and not _scored:
+		AudioMgr.end_score()
 	_pinned = false
 	_scene_has_bgm = _has_bgm_directive()
 	_focal = _focal_character()
@@ -120,7 +133,7 @@ func begin_scene(scene_id: String, scene_data: Dictionary) -> void:
 	# track
 	if bool(_cue.get("silence", false)):
 		_set_silence("cue sheet")
-	elif _cue.has("track") and _play_track(str(_cue.track), true, "cue sheet"):
+	elif _cue.has("track") and _play_track(str(_cue.track), true, "cue sheet", float(_cue.get("fade", -1.0))):
 		pass
 	elif _scene_has_bgm:
 		_track_reason = "scene's bgm / music directives"
@@ -172,6 +185,13 @@ func on_node(idx: int, n: Dictionary) -> void:
 	_emit()
 
 
+# Leaving the novel in the middle of a scored scene: the score goes with it.
+func _exit_tree() -> void:
+	if _scored:
+		_scored = false
+		AudioMgr.end_score()
+
+
 # Fast-forward for a mid-scene save load: rebuild the intensity state.
 func replay(upto: int) -> void:
 	_quiet = true
@@ -183,7 +203,10 @@ func replay(upto: int) -> void:
 	_level = _target
 	_send(true)
 	# a locale / leitmotif track chosen while replaying hasn't been started yet
-	if _track_src != "" and not AudioMgr.is_playing():
+	if _scored:
+		if _track_src != "":
+			AudioMgr.play_score(_track_src, _mix_of(_track_src), 1.5)
+	elif _track_src != "" and not AudioMgr.is_playing():
 		AudioMgr.play_bgm(_track_src)
 
 
@@ -195,7 +218,7 @@ func apply(d: Dictionary, why: String) -> void:
 		_set_silence(why)
 		return
 	if typeof(d.get("track")) == TYPE_STRING and str(d.track) != "":
-		_play_track(str(d.track), bool(d.get("hard", true)), why)
+		_play_track(str(d.track), bool(d.get("hard", true)), why, float(d.fade) if num.call(d.get("fade")) else -1.0)
 	if num.call(d.get("intensity")):
 		_target = clampf(float(d.intensity), 0.0, 1.0)
 		_pinned = true
@@ -219,12 +242,14 @@ func _infer(v: float, why: String, peak: bool) -> void:
 	_int_reason = why
 
 
-func _play_track(track_id: String, hard: bool, why: String) -> bool:
+func _play_track(track_id: String, hard: bool, why: String, fade: float = -1.0) -> bool:
 	var src := _src_of(track_id) if not track_id.contains("/") else track_id
 	if src == "" or not AudioMgr.can_play(src):
 		return false
 	_track_src = src
 	_track_reason = why
+	if _scored:
+		return true if _quiet else AudioMgr.play_score(src, _mix_of(src), fade if fade >= 0.0 else AudioMgr.SCORE_XFADE)
 	if _quiet or src == AudioMgr.get_current_track():
 		return true
 	if hard or not AudioMgr.is_playing():
@@ -232,6 +257,15 @@ func _play_track(track_id: String, hard: bool, why: String) -> bool:
 	else:
 		AudioMgr.enqueue_music(src)
 	return true
+
+
+## The track's measured numbers (direction.json "mix", keyed by catalog id).
+func _mix_of(src: String) -> Dictionary:
+	for id: String in _section("mix"):
+		if id != "_doc" and _src_of(id) == src:
+			var m: Variant = _section("mix")[id]
+			return m if m is Dictionary else {}
+	return {}
 
 
 func _set_silence(why: String) -> void:

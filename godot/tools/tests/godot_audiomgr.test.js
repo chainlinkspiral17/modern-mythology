@@ -91,4 +91,12 @@ suite('godot · AudioMgr stems, intensity, fallbacks, Ogg temps + loops', async 
     t.eq([res.tp_can_play, res.tp_blocked_can_play, res.tp_blocked_stream, res.tp_clean_still_plays], [true, false, 'null', true]);
   });
   fs.rmSync(proj, { recursive: true, force: true });
+  await t.test('a score holds the music: goes round by itself, keeps the jukebox and the queue out, crossfades, lets go', async () => {
+    t.eq([res.score_plays, res.score_still], [true, [true, 'assets/audio/bgm/realwin.ogg']]);
+    t.ok(res.score_round_at < 1.95, 'still inside the file: ' + res.score_round_at);
+    t.eq([res.score_queue_kept_out, res.score_scene_kept_out], [false, 'assets/audio/bgm/realwin.ogg']);
+    t.eq(res.score_both_sound, [true, true], 'both tracks sound in a crossfade');
+    t.eq(res.score_after_fade, [true, false, 'assets/audio/bgm/plain.wav']);
+    t.eq(res.score_let_go, [false, false]);
+  });
 });

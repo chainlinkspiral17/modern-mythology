@@ -25,6 +25,8 @@ extends Node
 ##   air       the weather changed (detail: layer|where — "rain|in", "clear")
 ##   lvl       (--levels) once a second, the loudest peak on each bus, dB:
 ##             Voice | BGM | Ambient | Weather | SFX — which one is the bed
+##   music     another track came up, or the same one went round again
+##             (detail: file|where in it, s|the music bus, dB)
 ##   hitch     a frame that took over 80 ms of REAL time (detail: ms) — a
 ##             load on the line; the picture froze and the voice came late
 ##   card      a title card
@@ -51,6 +53,8 @@ var _running: bool = false
 var _idle_t: float = 0.0
 var _sfx_seen: Dictionary = {}      # pool player id -> [stream, last position]
 var _last_air: String = ""          # "layer|where" last written
+var _music_was: String = ""         # the track last written, and where it was
+var _music_at: float = 0.0
 var _lvl_t: float = 0.0             # --levels: time since the last `lvl` row
 var _lvl_peak: Dictionary = {}      # bus -> the loudest peak since then (dB)
 const LVL_BUSES: Array[String] = ["Voice", "BGM", "Ambient", "Weather", "SFX"]
@@ -165,6 +169,12 @@ func _process(delta: float) -> void:
 	if air_now != _last_air and not (_last_air == "" and air_now == "clear"):
 		_row("air", air_now, idx)
 	_last_air = air_now
+	var tune: String = String(AudioMgr.get_current_track()) if AudioMgr.is_playing() else ""
+	var tune_at: float = float(AudioMgr.get_playback_position()) if tune != "" else 0.0
+	if tune != _music_was or tune_at < _music_at - 1.0:
+		_row("music", "%s|%.1f|%.1f" % [tune.get_file(), tune_at, AudioServer.get_bus_volume_db(maxi(AudioServer.get_bus_index("BGM"), 0))], idx)
+	_music_was = tune
+	_music_at = tune_at
 	if idx != _last_idx:
 		_idle_t = 0.0
 		for j in range(max(_last_idx + 1, 0), idx + 1):
