@@ -126,6 +126,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const place = () => st.d && (st.d.places.find(p => p.id === st.id) || st.d.places[0]);
 const ticks = p => st.ticks[p.id] || (st.ticks[p.id] = new Set(first(p)));
 function first(p) {                                   // what to paint next: angle 1 alone, then the rest of the test, then everything
+  if (p.unread || !p.angles.length) return [];        // it can't be read just now: nothing is bought
   if (p.older) return [];                             // painted on an earlier set: nothing here asks to be bought again
   if (!p.angles[0].painted) return [0];
   // a painting that strays is not ticked again by itself: only you buy it twice
@@ -165,6 +166,7 @@ function render() {
   if (last) { $('b-back').textContent = `Bring back my ${last.n} earlier paintings`; $('b-back').onclick = () => run('back', { set: last.name }); }
   for (const b of ['b-setup', 'b-shoot', 'b-paint', 'b-redo', 'b-patch', 'b-tick', 'b-build', 'b-adopt', 'b-back']) $(b).disabled = busy || (b !== 'b-setup' && !st.d.python);
   $('b-build').disabled = $('b-build').disabled || !p.angles.some(a => a.painted); cost();
+  if (p.unread) { for (const b of ['b-shoot', 'b-paint', 'b-redo', 'b-patch', 'b-tick', 'b-build', 'b-adopt', 'b-back']) $(b).disabled = true; if (!busy) msg(`This place can't be read just now. Your paintings here are safe, and the other places work. Send Claude this line: ${p.id}, ${p.unread}`, 'err'); return; }
   if (!st.d.python && !busy) msg('Press SET UP once. It downloads three free picture-math packages (numpy, OpenCV, SciPy) into a folder of their own.');
   else if (p.older && !busy) msg(`Your ${p.angles.filter(a => a.painted).length} paintings here belong to an earlier set of this place. They are safe and stay in use: you can build from them as they are. There is a newer set too. "Start on the newer set" puts these away whole, and one button brings them back.`);
   else if (p.aside && !busy && !p.angles.some(a => a.painted)) msg(`${p.aside} paintings of an earlier set of this place are kept in painted/older_set.`);
@@ -172,7 +174,7 @@ function render() {
   else if (!st.d.godot && !busy) msg('Godot was not found. Start the Studio with GODOT_BIN set to its path.', 'err');
   if (p.patches && st.d.python && !busy) { const one = p.patches === 1, rest = $('msg').className.includes('err') || !(p.older || p.aside || p.redo) ? '' : ' ' + $('msg').textContent; msg(`${p.patches} picture${one ? '' : 's'} here ${one ? 'has a small fault' : 'have small faults'} I can patch for nothing: extra posters, palms, a second sign. Your original${one ? ' stays as it is' : 's stay as they are'}, and nothing is painted.${rest}`); }
 }
-function cost() { const p = place(), n = ticks(p).size, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python; }
+function cost() { const p = place(), n = ticks(p).size, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python || !!p.unread; }
 function turn(p) {
   const box = $('look'); if (!p.looks.length) { box.replaceChildren(); return; }
   if (box.dataset.for === p.looks[0]) return; box.dataset.for = p.looks[0]; p.looks.forEach(u => { new Image().src = u; });

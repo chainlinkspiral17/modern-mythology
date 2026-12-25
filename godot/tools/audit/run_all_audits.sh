@@ -784,6 +784,10 @@ echo "── surface_gaps.py (report) ── t+${SECONDS}s"
 python3 ../surface_gaps.py 15 || true
 echo ""
 
+echo "── angles_page_audit.py ── t+${SECONDS}s"
+python3 angles_page_audit.py || { echo "REGRESSION  angles_page_audit (ceiling 0)"; DEFERRED="$DEFERRED angles_page_audit"; }
+echo ""
+
 echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
 python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""

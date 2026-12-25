@@ -84,20 +84,34 @@ def _due(place, w):
     return [k for k, made in mend.state(place, w / "ask").items() if (w / "painted" / ("v%03d.png" % k)).exists() and not (made and note(k).exists() and json.loads(note(k).read_text()).get("patched"))]
 
 
+def _place(f):
+    """what the page shows of one place"""
+    plan = json.loads(f.read_text(encoding="utf-8")); w = WORK / f.stem; a = []; q = w / "walls.json"; seen = json.loads(q.read_text(encoding="utf-8")) if q.exists() else {}
+    older = _older(plan, w); names = plan["angles"]
+    if older: q = w / "names.json"; old_names = json.loads(q.read_text(encoding="utf-8")) if q.exists() else []; names = [{"name": old_names[i] if i < len(old_names) else "angle %d of the earlier set" % (i + 1)} for i in range(len(older))]
+    for k, v in enumerate(names):
+        note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None, **seen.get(str(k), {})})
+    blind = lambda c: plan.get("reach", 50) > 100 and not c.get("good") and "as_far" not in c      # an exterior called a stray before the check could judge views from far off
+    old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (blind(x["check"] or {}) or (x["check"] or {}).get("take", 1) < (3 if (x["check"] or {}).get("twice") else 4 if plan.get("reach", 50) <= 100 and not (x["check"] or {}).get("good") else 2)))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
+    splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
+    due = _due(f.stem, w)
+    for x in a: x["patched"] = bool((x["check"] or {}).get("patched"))
+    return {"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks}
+
+
+def _unread(f, e):
+    """a place that can't be read just now (a file cut off by a save, a fault of ours): it stays on the list and says so, and every other place works. One such place had taken the whole page down (2026-12-24, "angles not loading")"""
+    try: plan = json.loads(f.read_text(encoding="utf-8"))
+    except Exception: plan = {}
+    a = [{"k": k, "name": str(v.get("name", "")), "blocking": None, "ask": None, "painted": _url(WORK / f.stem / "painted" / ("v%03d.png" % k)), "check": None} for k, v in enumerate(plan.get("angles", []))]
+    return {"id": f.stem, "title": plan.get("title", f.stem), "order": plan.get("order", 99), "art": None, "test": 4, "more": "", "angles": a, "redo": 0, "patches": 0, "older": False, "earlier": [], "aside": 0, "splat_mb": None, "looks": [], "unread": "%s: %s" % (type(e).__name__, str(e)[:200])}
+
+
 def places(cost_each):
     out = []
     for f in sorted(PLANS.glob("*.json")):
-        plan = json.loads(f.read_text(encoding="utf-8")); w = WORK / f.stem; a = []; q = w / "walls.json"; seen = json.loads(q.read_text(encoding="utf-8")) if q.exists() else {}
-        older = _older(plan, w); names = plan["angles"]
-        if older: q = w / "names.json"; old_names = json.loads(q.read_text(encoding="utf-8")) if q.exists() else []; names = [{"name": old_names[i] if i < len(old_names) else "angle %d of the earlier set" % (i + 1)} for i in range(len(older))]
-        for k, v in enumerate(names):
-            note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None, **seen.get(str(k), {})})
-        blind = lambda c: plan.get("reach", 50) > 100 and not c.get("good") and "as_far" not in c      # an exterior called a stray before the check could judge views from far off
-        old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (blind(x["check"] or {}) or (x["check"] or {}).get("take", 1) < (3 if (x["check"] or {}).get("twice") else 4 if plan.get("reach", 50) <= 100 and not (x["check"] or {}).get("good") else 2)))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
-        splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
-        due = _due(f.stem, w)
-        for x in a: x["patched"] = bool((x["check"] or {}).get("patched"))
-        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
+        try: out.append(_place(f))
+        except Exception as e: out.append(_unread(f, e))
     out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "job": job()}
 
 

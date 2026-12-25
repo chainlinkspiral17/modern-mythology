@@ -42,6 +42,10 @@ python3 godot/tools/audit/window_api_audit.py || { echo "EXIT 1"; exit 1; }
 python3 godot/tools/lambda_capture_check.py | tail -1
 python3 godot/tools/lambda_capture_check.py >/dev/null || { python3 godot/tools/lambda_capture_check.py | grep CAPTURE; echo "EXIT 1"; exit 1; }
 
+# and Hero Studio's ANGLES page opens with saved paintings in place (2026-12-24:
+# "angles not loading": a name used in one file and defined in another)
+python3 godot/tools/audit/angles_page_audit.py || { echo "EXIT 1"; exit 1; }
+
 # the hand-directed flanks name real views
 python3 godot/tools/audit/portrait_side_audit.py --check || { echo "EXIT 1"; exit 1; }
 # no installed model is in shards (2026-11-10, the riverboat: 10,000 triangles

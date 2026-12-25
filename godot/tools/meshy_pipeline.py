@@ -3876,7 +3876,11 @@ def make_handler(runner, roster_path):
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
                 return self._json(voice_recast.performance((q.get("key") or [""])[0]))
             if p == "/api/angles":                  # ANGLES: a place painted from many angles → one splat
-                return self._json(_angle_studio().places({"low": 0.05, "medium": 0.07, "high": 0.12, "xhigh": 0.17}))
+                try:
+                    return self._json(_angle_studio().places({"low": 0.05, "medium": 0.07, "high": 0.12, "xhigh": 0.17}))
+                except Exception as e:                  # the page says what went wrong instead of "failed to fetch"
+                    import traceback; traceback.print_exc()
+                    return self._json({"error": "the list of angles could not be made. Send Claude this line: %s: %s" % (type(e).__name__, str(e)[:300])}, 500)
             if p == "/api/characters":              # CHARACTERS: bones and joints for a model, and its checks
                 return self._json(_character_studio().figures(load_roster(roster_path)))
             if p == "/api/angles/job":
