@@ -122690,6 +122690,11 @@
    "md5": "aec8045000b8c6dd6f22fee91decb549",
    "size": 4830
   },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/ask/v010.patch.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "d3a942e3985bbb10d7c389187cb53954",
+   "size": 4711143
+  },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/ask/v010.png": {
    "at": "2026-12-25T05:56:07+00:00",
    "md5": "b9dfefaa7f022fcf578061e9cabd2916",
@@ -122714,6 +122719,11 @@
    "at": "2026-12-25T05:56:07+00:00",
    "md5": "aec8045000b8c6dd6f22fee91decb549",
    "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/ask/v011.patch.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "9e18ca670abb0a6203cac2233e305385",
+   "size": 4625772
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/ask/v011.png": {
    "at": "2026-12-25T05:56:07+00:00",
@@ -123041,9 +123051,9 @@
    "size": 3906958
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v004.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "79590127d8699473cc3e1758831208b8",
-   "size": 4244165
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "0db3b06c8f04d60ac68de64d56da402c",
+   "size": 4245050
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v005.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -123061,9 +123071,9 @@
    "size": 3983870
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v008.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "cae21605cd5188ed2aa7df1632306ce4",
-   "size": 4091291
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "9763921d93928ca1c8b777040243b50c",
+   "size": 4092394
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v009.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -123071,14 +123081,14 @@
    "size": 4020386
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v010.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "39d9c8d2f425b822b84fa39fd3f08149",
-   "size": 4715186
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "9094b42bcfea9888544a7b8b361c096c",
+   "size": 4702321
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v011.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "81db37cc82dd7e9cf20805ada778dde2",
-   "size": 4601675
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "c645006a2afb6dae0a7f5454b67aae32",
+   "size": 4597627
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/fuse/v012.png": {
    "at": "2026-12-25T05:56:07+00:00",
@@ -123191,124 +123201,124 @@
    "size": 527198
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look000.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "bd1a725e5d1ce62f30af9fa6141787db",
-   "size": 1634749
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "e9e645a535904f121be0f2ba43f4f554",
+   "size": 1635437
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look001.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "9cf4efa57cb21b5d390138ad9fc0ac2c",
-   "size": 1628135
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "56a36b24f2b622db150e207ccef34fb4",
+   "size": 1629430
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look002.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "8bdb7fb369e5817801aee6ab959a6a3b",
-   "size": 1624770
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "72ded3576ccb5cdf262320aa41cfaf08",
+   "size": 1626038
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look003.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "a924bcccd72c98d5c11983285fdfc68d",
-   "size": 1622506
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "d4548d1d534a654911be4d9895ebaeb3",
+   "size": 1623517
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look004.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "61cf9014bd8983088dc2501c697d5555",
-   "size": 1597679
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "fce5b21a72f7068c1697534d7b331543",
+   "size": 1598528
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look005.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "1011b0df4c42f80976f335cae87c3b9e",
-   "size": 1568063
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "a9212b408b305e571a33a5210ed31e7d",
+   "size": 1568275
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look006.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "5813a71396c01b3f5578b98b23e449e9",
-   "size": 1556609
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "b3ea3da09e63d115a562bfab822980d8",
+   "size": 1557547
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look007.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "44905d63dd8c9e58feafa03323c6010c",
-   "size": 1570386
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "449d39bd1dffffb49db96f69c34137db",
+   "size": 1570839
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look008.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "06d8e350eb60451ac6cdac793c96036d",
-   "size": 1588301
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "284e24b8906329d1f5ee5e9e3964d6d4",
+   "size": 1588661
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look009.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "b047d6842af97799190f85ea8fec264f",
-   "size": 1542281
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "64fdf69face2c85b70b20ddafe75d8f3",
+   "size": 1541998
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look010.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "289c0f761eca615dc4b0e835470da176",
-   "size": 1439419
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "1f2ba2d981ac77df15b314366717fc11",
+   "size": 1438778
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look011.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "36646e36a43c5357f17a450df8890112",
-   "size": 1296357
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "ca91f36f2d70f56a59da58f7ee97da2e",
+   "size": 1295082
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look012.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "9a1d491edb1f23f23e987d12d30c7f67",
-   "size": 1185224
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "2404a5e96c8802b07ee7373341eaa023",
+   "size": 1184154
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look013.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "ed01778ffc406474b47e14199abcdebc",
-   "size": 1305263
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "6b53510ed3d473863322d8f0bc61b247",
+   "size": 1304185
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look014.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "b654eb9c0833aa5895f0645bc4c5ed96",
-   "size": 1467575
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "fcd3a85fb6fa1c263d540fb65b24aaaf",
+   "size": 1466825
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look015.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "a3cd9b4d05d62b591eb51f8cf265b2b6",
-   "size": 1582964
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "7f2c6a35819ead2b9ec20de98a0cb421",
+   "size": 1583069
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look016.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "d4522ef6752a6e0d0da30c13908548e0",
-   "size": 1639249
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "aafe5b418a506352a5b44d9d8ab18302",
+   "size": 1640021
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look017.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "29d9bf9b5e6dc3c67b6a6cb8cc034c0a",
-   "size": 1660562
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "549bc8bc9f96187c79918c6b7349e1c8",
+   "size": 1659344
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look018.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "56d621f60a01a9fdfc3f781f8915e9a7",
-   "size": 1668933
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "c012a75584c751f3f82e54e6f5255ba0",
+   "size": 1667383
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look019.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "182c222fc852da05042704c2baf7935d",
-   "size": 1665626
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "aa3ecbb687a139cdc2916375992601b4",
+   "size": 1664100
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look020.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "3eb1a92ba2fffd58c4a3a5036106bfcb",
-   "size": 1652319
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "7dc52a9a775765815e3756252b1a6e2f",
+   "size": 1650951
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look021.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "d8b0e73ae41e7c79388841b79e571c17",
-   "size": 1640634
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "de4f9276b9f6d7557daefc05ce3e9d06",
+   "size": 1639730
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look022.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "264baa3fab912dfda9b9f8a8bd76de70",
-   "size": 1630120
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "66219664039e3da904e5b9416a141e10",
+   "size": 1630440
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/look023.jpg": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "2d56ccb4315a576b812675387d3ade22",
-   "size": 1634786
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "17e577f9c115fc557a6f4fc429a5eaa4",
+   "size": 1635883
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before/v000.fits.png": {
    "at": "2026-12-25T05:56:07+00:00",
@@ -123319,6 +123329,46 @@
    "at": "2026-12-25T05:56:07+00:00",
    "md5": "133f5a12ff2acde94f116e7c770db190",
    "size": 4142910
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v004.fits.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "f39efd77dbb1e8ce3f7e0ceb31c57096",
+   "size": 294964
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v004.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "79590127d8699473cc3e1758831208b8",
+   "size": 4244165
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v008.fits.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "6a3bfa3da91976964df52287d5c16291",
+   "size": 373855
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v008.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "cae21605cd5188ed2aa7df1632306ce4",
+   "size": 4091291
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v010.fits.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "4ad1ea2d3afaea6d138f1f6fd9a55172",
+   "size": 272110
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v010.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "39d9c8d2f425b822b84fa39fd3f08149",
+   "size": 4715186
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v011.fits.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "566a801567804c0f9ab3d8999ec27773",
+   "size": 267264
+  },
+  "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/before_patch/v011.png": {
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "81db37cc82dd7e9cf20805ada778dde2",
+   "size": 4601675
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/laid_over/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -123411,14 +123461,14 @@
    "size": 3906958
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v004.fits.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "f39efd77dbb1e8ce3f7e0ceb31c57096",
-   "size": 294964
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "e1e6eb6a291c85b1328a1457ee82948c",
+   "size": 309851
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v004.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "79590127d8699473cc3e1758831208b8",
-   "size": 4244165
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "0db3b06c8f04d60ac68de64d56da402c",
+   "size": 4245050
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v005.fits.png": {
    "at": "2026-12-25T05:56:07+00:00",
@@ -123451,14 +123501,14 @@
    "size": 3983870
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v008.fits.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "6a3bfa3da91976964df52287d5c16291",
-   "size": 373855
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "e6ba4dbceaf03a3f16854c76f2a93a5d",
+   "size": 376477
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v008.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "cae21605cd5188ed2aa7df1632306ce4",
-   "size": 4091291
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "9763921d93928ca1c8b777040243b50c",
+   "size": 4092394
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v009.fits.png": {
    "at": "2026-12-25T05:56:07+00:00",
@@ -123471,24 +123521,24 @@
    "size": 4020386
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v010.fits.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "4ad1ea2d3afaea6d138f1f6fd9a55172",
-   "size": 272110
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "98a94d82662cdcfdc331e81820fd0b2b",
+   "size": 268463
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v010.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "39d9c8d2f425b822b84fa39fd3f08149",
-   "size": 4715186
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "9094b42bcfea9888544a7b8b361c096c",
+   "size": 4702321
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v011.fits.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "566a801567804c0f9ab3d8999ec27773",
-   "size": 267264
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "b16899ebaf152e5db471b3bc0a88a6a8",
+   "size": 268544
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v011.png": {
-   "at": "2026-12-25T05:56:07+00:00",
-   "md5": "81db37cc82dd7e9cf20805ada778dde2",
-   "size": 4601675
+   "at": "2026-12-25T23:35:12+00:00",
+   "md5": "c645006a2afb6dae0a7f5454b67aae32",
+   "size": 4597627
   },
   "godot/assets/concept/scenes/angles/sam_kwik_stop/painted/v012.fits.png": {
    "at": "2026-12-25T05:56:07+00:00",
