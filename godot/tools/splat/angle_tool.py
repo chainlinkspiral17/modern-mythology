@@ -605,7 +605,7 @@ def here_hangs(at, plan, listed):
     keep = at + '/hangs.json'; shots = at + '/views.json'; src = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); mine = None
     try:
         import walls
-        g = walls.model(plan)[0]; m = os.path.join(GODOT, 'assets/3d/locales', '%s.glb' % g); born = max(os.path.getmtime(p) for p in (shots, src, walls.__file__) if os.path.exists(p))
+        g = walls.model(plan)[0]; m = walls.built(g); born = max(os.path.getmtime(p) for p in (shots, src, walls.__file__) if os.path.exists(p))
         if os.path.exists(keep) and os.path.getmtime(keep) >= born: return json.load(open(keep))
         if g and os.path.exists(m) and os.path.getmtime(m) <= os.path.getmtime(shots) + 5: mine = walls.walls(plan['name'])      # the model has not been built again since these pictures were taken
     except Exception as e: print('the hangings of this room could not be read from its model (%s): I go by the list' % e)

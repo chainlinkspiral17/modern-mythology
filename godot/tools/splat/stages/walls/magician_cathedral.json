@@ -1,0 +1,18 @@
+[
+ {"what": "the window", "wall": "W", "box": [-12.09, 1.4, -3.75, -11.95, 5.53, 3.75], "kind": "opening", "out": "the river at night and the long lit bridge", "by_hand": true},
+ {"what": "the faded wall painting of a heron", "wall": "N", "box": [8.7, 2.0, -9.02, 11.9, 6.2, -8.95], "kind": "hangs", "by_hand": true, "drawn": true},
+ {"what": "the second faded wall painting of a heron", "wall": "S", "box": [-6.8, 1.55, 8.95, -4.3, 4.75, 9.02], "kind": "hangs", "by_hand": true, "drawn": true},
+ {"what": "the tall grimy window in the corner by the river", "wall": "S", "box": [-11.6, 1.6, 8.96, -8.4, 6.4, 9.03], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the third tall grimy window of the south wall", "wall": "S", "box": [3.9, 1.05, 8.96, 7.6, 6.2, 9.03], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the second tall grimy window of the south wall", "wall": "S", "box": [-0.2, 1.05, 8.96, 3.5, 6.2, 9.03], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the first tall grimy window of the south wall", "wall": "S", "box": [-3.7, 1.05, 8.96, -0.65, 6.2, 9.03], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the third tall grimy window of the north wall", "wall": "N", "box": [4.5, 2.95, -9.03, 7.75, 6.2, -8.96], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the second tall grimy window of the north wall", "wall": "N", "box": [0.5, 2.95, -9.03, 3.6, 6.2, -8.96], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the first tall grimy window of the north wall", "wall": "N", "box": [-3.4, 2.95, -9.03, -0.25, 6.2, -8.96], "kind": "opening", "out": "the dark city across the river, small lights in the rain", "by_hand": true, "drawn": true},
+ {"what": "the door", "wall": "S", "box": [11.93, 0.0, 2.53, 12.07, 4.2, 2.63], "kind": "opening"},
+ {"what": "the door", "wall": "N", "box": [11.93, 0.0, -2.63, 12.07, 4.2, -2.53], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [5.4, 0.0, 8.92, 6.6, 2.2, 8.97], "kind": "opening"},
+ {"what": "the pegboard", "wall": "S", "box": [-1.75, 1.17, 8.86, 1.75, 2.73, 8.93], "kind": "hangs"},
+ {"what": "the empress corkboard", "wall": "N", "box": [-7.4, 1.1, -8.82, -4.6, 2.5, -8.78], "kind": "hangs"},
+ {"what": "the door", "wall": "E", "box": [3.9, 0.0, -2.8, 4.1, 1.7, -1.7], "kind": "opening"}
+]

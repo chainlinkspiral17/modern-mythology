@@ -76,6 +76,10 @@ be checking and updating as it goes along." / "tool seems broken, no continuinty
   horse and a boy were hung in another place in each angle. The list now comes from the model the angles
   were shot from (`here_hangs`), what stands on furniture is told as standing (`walls.py`), and a picture
   the painter added that stays gets an empty frame, one place for every angle (`"drawn"`, `frames`).
+- **Chapters 0 and 1** ("0/1 with interior and exteriors as a priority"). The diner's booth windows and its three boat
+  pictures, and the warehouse cathedral's herons and tall windows, are in the wall lists, so a new angle puts them where
+  the finished ones have them. Free patches: the plank slab over the riverboat (angles 5, 8, 9, 12), the second water
+  tower outside the warehouse (11, 15, 16) and a pasted corner of sky (9). Recipes only, the pictures stay with Andy.
 
 ## Hero Studio ANGLES, draft 4 (2026-12-24, night)
 

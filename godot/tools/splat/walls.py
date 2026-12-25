@@ -44,7 +44,12 @@ def nodes(f):
 def model(plan):
     if 'glb' in plan: return plan['glb'], None
     bg = open(os.path.join(GODOT, 'scripts/vn/Background3D.gd')).read(); i = bg.find('"%s": {' % plan.get('preset', '?')); b = bg[i:i + 1500] if i >= 0 else ''
-    g = re.search(r'"requires_glb": "res://assets/3d/locales/(\w+)\.glb"', b); s = re.search(r'"scene": "res://scenes/locales/(\w+)\.tscn"', b); return (g and g.group(1)), (s and s.group(1))
+    g = re.search(r'"requires_glb": "res://assets/3d/((?:\w+/)*\w+)\.glb"', b); s = re.search(r'"scene": "res://scenes/(?:locales/)?(\w+)\.tscn"', b); return (g and re.sub('^locales/', '', g.group(1))), (s and s.group(1))
+
+
+def built(g):
+    """the model's file: most are in assets/3d/locales, the warehouse cathedral has a folder of its own"""
+    return os.path.join(GODOT, 'assets/3d', g + '.glb' if '/' in str(g) else 'locales/%s.glb' % g)
 
 
 def side_of(lo, hi, mid):
@@ -55,7 +60,7 @@ def side_of(lo, hi, mid):
 
 
 def walls(name, file=False):
-    plan = json.load(open(os.path.join(HERE, 'plans', name + '.json'))); g, scene = model(plan); f = os.path.join(GODOT, 'assets/3d/locales', '%s.glb' % g)
+    plan = json.load(open(os.path.join(HERE, 'plans', name + '.json'))); g, scene = model(plan); f = built(g)
     if not g or not os.path.exists(f): return None
     eye = np.array([a['at'][:3] for a in plan['angles']], float); mid = np.median(eye, 0); near = lambda lo, hi: (hi > eye.min(0) - [9, 4, 9]).all() and (lo < eye.max(0) + [9, 4, 9]).all(); floor = 0. if eye[:, 1].min() > .2 and eye[:, 1].max() < 3 else float(np.median(eye[:, 1])) - 1.5
     out, hidden, looks = [], [], {}
