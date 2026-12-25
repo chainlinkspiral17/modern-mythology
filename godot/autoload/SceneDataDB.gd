@@ -5,15 +5,19 @@ extends Node
 const SCENES_BASE  := "res://resources/scenes/"
 const SCENES_USER  := "user://scenes/"
 const MUSIC_PATH   := "res://resources/music_catalog.json"
+const INTERLUDES   := "res://resources/scenes/vol5_interludes.json"
 
 var _cache:     Dictionary = {}
 var _vol_index: Dictionary = {}
 var _music:     Array      = []
+var _interludes: Dictionary = {}      # the plan (INTERLUDES)
+var _lock_flags: Dictionary = {}      # every flag an interlude waits for
 
 
 func _ready() -> void:
 	_load_index()
 	_load_music_catalog()
+	_load_interludes()
 
 
 # ── Scene API ─────────────────────────────────────────────────────────────────
@@ -100,6 +104,70 @@ func get_opening_scene_id(vol_num: int) -> String:
 		if not is_between_volumes(get_scene(sid)):
 			return sid
 	return ""
+
+
+# LOCKS (2026-12-25). Andy: "only the Liar King is unlocked from the beginning.
+# The others are unlocked from meeting certain conditions in reading vol 1-4."
+# and "For the sake of development, all unlocked for now." (all_open in the plan).
+# What was read outlives the save it was read in: a volume begun from the menu
+# starts with no flags. So the flags an interlude waits for are also kept beside
+# the unlocks ("read:<flag>"), and saves made before this are read once at boot.
+
+func note_read(flag: String) -> void:
+	if _lock_flags.has(flag):
+		SaveSystem.mark_unlocked("read:" + flag)
+
+
+func is_scene_open(scene: Dictionary) -> bool:
+	if not is_between_volumes(scene) or bool(_interludes.get("all_open", true)):
+		return true
+	var n: int = str(scene.get("chapter", "")).trim_prefix("Interlude ").to_int()
+	var list: Array = _interludes.get("interludes", [])
+	if n < 1 or n > list.size():
+		return true
+	var ways: Array = (list[n - 1] as Dictionary).get("unlock", [])
+	for way_v: Variant in ways:
+		var met: bool = true
+		for flag_v: Variant in (way_v as Array):
+			met = met and SaveSystem.is_unlocked("read:" + String(flag_v))
+		if met:
+			return true
+	return ways.is_empty()
+
+
+## Where the story goes when it is about to enter `next`: a locked interlude is
+## passed over for the next open one, or the volume's own first page. A reader
+## already inside it (a save from before) stays.
+func pass_locked(next: String, from: Dictionary) -> String:
+	var sc: Dictionary = get_scene(next)
+	if is_scene_open(sc) or str(sc.get("chapter", "")) == str(from.get("chapter", "")):
+		return next
+	var list: Array = _vol_index.get(str(int(sc.get("vol", 0))), [])
+	for i in range(maxi(list.find(next), 0), list.size()):
+		if is_scene_open(get_scene(String(list[i]))):
+			return String(list[i])
+	return next
+
+
+func _load_interludes() -> void:
+	var parsed: Variant = JSON.parse_string(_read_file(INTERLUDES))
+	if not parsed is Dictionary:
+		return
+	_interludes = parsed as Dictionary
+	for g_v: Variant in _interludes.get("interludes", []):
+		for way_v: Variant in (g_v as Dictionary).get("unlock", []):
+			for flag_v: Variant in (way_v as Array):
+				_lock_flags[String(flag_v)] = true
+	_note_old_saves.call_deferred()       # SaveSystem loads after this node
+
+
+func _note_old_saves() -> void:
+	for save_v: Variant in SaveSystem.list_saves():
+		var flags_v: Variant = (save_v as Dictionary).get("flags", {})
+		if flags_v is Dictionary:
+			for k: Variant in (flags_v as Dictionary):
+				if bool((flags_v as Dictionary)[k]):
+					note_read(String(k))
 
 
 ## How a chapter is named on a title page, in the HUD and in the menu:

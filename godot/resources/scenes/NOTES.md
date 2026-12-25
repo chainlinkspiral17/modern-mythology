@@ -37,6 +37,13 @@ python3 godot/tools/arcana_interludes.py --check  # exit 1 when something is out
   to `_c`): not in `index.json`, but a save made inside it still opens.
 - A `"keep": true` interlude card plays even right after a title page.
 - Volume 5's opening credits play at its first scene that is not an interlude.
+- LOCKS. Andy: "only the Liar King is unlocked from the beginning. The others
+  are unlocked from meeting certain conditions in reading vol 1-4." and "For the
+  sake of development, all unlocked for now." Each interlude's `unlock` lists the
+  ways in; a way is a list of flags Volumes 1 to 4 set. While `all_open` is true
+  nothing is locked; `arcana_interludes.py --locks on` turns the locks on. A
+  locked interlude is passed over in play and shows a lock in the menu. What was
+  read is kept beside the unlocks (`read:<flag>`), not only in the save.
 
 ## Files intentionally absent from index.json
 

@@ -18,6 +18,7 @@ into everything that reads it:
 
     python3 godot/tools/arcana_interludes.py           # write
     python3 godot/tools/arcana_interludes.py --check   # exit 1 if anything is out of step
+    python3 godot/tools/arcana_interludes.py --locks on    # interludes wait for what was read (off: all open)
 
 Scene ids never change (paintings, sets and saves point at them), and no node
 moves inside an existing scene, so a save made before the split opens where it
@@ -93,8 +94,28 @@ def keep_card(scene):
             return
 
 
+def check_unlocks(plan):
+    """Every flag an interlude waits for is one that Volumes 1 to 4 set."""
+    known = set()
+    for v in "1234":
+        for f in (SCENES / f"vol{v}").glob("*.json"):
+            known |= {n.get("key") for n in json.loads(f.read_text(encoding="utf-8"))["nodes"] if n.get("t") == "flag"}
+    for g in plan["interludes"]:
+        for flag in (k for way in g.get("unlock", []) for k in way):
+            if flag not in known:
+                sys.exit(f"{g['title']}: nothing in Volumes 1 to 4 sets {flag!r}")
+
+
+def set_locks(on):
+    text = PLAN.read_text(encoding="utf-8")
+    new = re.sub(r'"all_open": (true|false)', f'"all_open": {"false" if on else "true"}', text)
+    PLAN.write_text(new, encoding="utf-8")
+    print("interludes 2 and on wait for what was read" if on else "every interlude is open")
+
+
 def build():
     plan = json.loads(PLAN.read_text(encoding="utf-8"))
+    check_unlocks(plan)
     words, between = plan["channel"], plan["between"]
     groups = plan["interludes"]
     out, order, hubs = Out(), [], []
@@ -216,6 +237,12 @@ def build():
 
 
 def main():
+    if "--locks" in sys.argv:
+        want = sys.argv[sys.argv.index("--locks") + 1:][:1]
+        if want not in (["on"], ["off"]):
+            sys.exit("--locks on | off")
+        set_locks(want == ["on"])
+        return 0
     out, gone, n_ep, n = build()
     stale = out.stale()
     if "--check" in sys.argv:

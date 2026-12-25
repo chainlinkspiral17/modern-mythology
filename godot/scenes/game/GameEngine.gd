@@ -2891,6 +2891,8 @@ func _do_sfx(n: Dictionary) -> void:
 
 func _do_flag(n: Dictionary) -> void:
 	_flags[n.get("key", "")] = n.get("val", true)
+	if not test_run and bool(n.get("val", true)):
+		SceneDataDB.note_read(String(n.get("key", "")))
 
 
 func _do_jump(n: Dictionary) -> void:
@@ -4346,6 +4348,7 @@ func _end_scene() -> void:
 ## when it opens a new chapter or volume (else fade back in). Shared by
 ## `end` and a `jump` to another scene.
 func _change_scene(next: String) -> void:
+	next = SceneDataDB.pass_locked(next, _scene_data)
 	# Producer sequencing: the music dips WITH the fade-out; the bed
 	# stops and the camera releases only at full black. (Before this,
 	# BGM hard-cut and the camera snapped while the scene was still

@@ -47,6 +47,7 @@ func _ready() -> void:
 	_build_ui()
 	_build_overlays()
 	_select_vol(1)
+	visibility_changed.connect(_refresh_locks)
 	_play_title_music()
 	# Pad support · give the d-pad somewhere to start.
 	GamepadMgr.focus_first.call_deferred(self)
@@ -363,7 +364,26 @@ func _select_vol(vol: int) -> void:
 		AudioMgr.unlock_volume(vol)
 
 
+# The menu stays in the tree while the game runs: what was read meanwhile may
+# have opened a row (2026-12-25, the interludes before volume 5).
+var _rows_open: String = ""
+
+
+func _open_rows(vol: int) -> String:
+	var sig: String = str(vol)
+	for scene: Dictionary in SceneDataDB.get_volume_chapters(vol):
+		sig += "1" if SceneDataDB.is_scene_open(scene) else "0"
+	return sig
+
+
+func _refresh_locks() -> void:
+	if visible and _rows_open != "" and _rows_open != _open_rows(_sel_vol):
+		_populate_chapters(_sel_vol)
+		GamepadMgr.focus_first.call_deferred(self)
+
+
 func _populate_chapters(vol: int) -> void:
+	_rows_open = _open_rows(vol)
 	for ch in _chapter_vbox.get_children():
 		ch.queue_free()
 
@@ -429,7 +449,8 @@ func _populate_chapters(vol: int) -> void:
 		row.mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 		var title_lbl := Label.new()
-		title_lbl.text = scene_title
+		var locked: bool = not SceneDataDB.is_scene_open(scene)
+		title_lbl.text = scene_title + ("    🔒" if locked else "")
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		title_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 		title_lbl.clip_text = true
@@ -438,7 +459,7 @@ func _populate_chapters(vol: int) -> void:
 		if ResourceLoader.exists(SkinDB.F_LITERATA):
 			title_lbl.add_theme_font_override("font", load(SkinDB.F_LITERATA) as Font)
 		title_lbl.add_theme_font_size_override("font_size", 17)
-		title_lbl.add_theme_color_override("font_color", C_TXT)
+		title_lbl.add_theme_color_override("font_color", C_LOCKED if locked else C_TXT)
 		row.add_child(title_lbl)
 
 		# Badge: "Ch N · n scenes · TYPE" — the count says a row is a
@@ -470,7 +491,12 @@ func _populate_chapters(vol: int) -> void:
 
 		var v: int    = vol
 		var s: String = sid
-		btn.pressed.connect(func() -> void: _on_chapter_selected(v, s))
+		if locked:
+			btn.disabled = true
+			btn.focus_mode = Control.FOCUS_NONE
+			btn.add_theme_stylebox_override("disabled", normal_st)
+		else:
+			btn.pressed.connect(func() -> void: _on_chapter_selected(v, s))
 		_chapter_vbox.add_child(btn)
 
 
