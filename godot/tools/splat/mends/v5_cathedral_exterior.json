@@ -1,0 +1,38 @@
+{
+ "paintings": 16,
+ "model": "graustark",
+ "within": [
+  -60,
+  -30,
+  -800,
+  720,
+  200,
+  -60
+ ],
+ "wet": [
+  "Cath_Lot_Ground*",
+  "Cath_Yard*",
+  "Graustark_Road_*"
+ ],
+ "sky_not": {
+  "8": [
+   [
+    0.86,
+    0,
+    1,
+    0.55
+   ]
+  ]
+ },
+ "sky_mend": true,
+ "sky_low": 0.22,
+ "_drop": "the far woods (pines and the wall of trees north of the yard) and the oaks on the west side: the set's round crowns showed as floating lids once a camera left the painted spot, so the painted woods stand in the sky picture instead",
+ "drop": [
+  "land_*_169?",
+  "land_*_1[789]??",
+  "land_*_2[0-7]??",
+  "land_*_93[1-9]",
+  "land_*_9[456]?",
+  "land_ball_970"
+ ]
+}
