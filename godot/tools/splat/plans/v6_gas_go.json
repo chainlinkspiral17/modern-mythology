@@ -1,13 +1,454 @@
-{"title": "The Gas & Go, Skip's counter", "order": 71, "preset": "nexcorp_gas_go", "far": 40, "art": "assets/vn/plates/chapter_v6_ch02.jpg", "test": 4, "more": "A chain gas station store repainted in navy blue, a bright June afternoon outside: a counter with a register, a pump controller and a stool behind it, a wall of cigarettes, one long shelf of snacks, a coffee counter, a beer cooler, staff lockers, and through the front glass the pumps under their wide canopy. The painting is of an evening in another store: take its hand, its deep colour and its neon reflections, but keep this place in daylight.",
+{
+ "title": "The Gas & Go, Skip's counter",
+ "order": 71,
+ "preset": "nexcorp_gas_go",
+ "set": "nexcorp_gas_go",
+ "far": 175,
+ "reach": 175,
+ "art": "assets/vn/plates/chapter_v6_ch02.jpg",
+ "test": 4,
+ "more": "A chain gas station's store in a planned Texas suburb, three in the afternoon on a hot, bright day in June. It was a Texaco until 2021; the new owners painted it navy blue, a blue like a bruise. Daylight pours in from the pumps through the big front windows and the double glass door; the ceiling's tubes are on and lose against it. The surfaces: white painted walls with a navy rail, pale wood-look floor tiles with a few blue-grey ones, a white tiled ceiling, dark laminate counters and cupboards, grey steel lockers, glass in aluminium frames, cardboard, bright plastic packages. Outside the front glass, to the south: white and navy pumps on four islands under a wide flat canopy, the hot grey lot, a four-lane avenue with pink crepe myrtles on its median, signals at the corner, another chain's red-fronted store across the road, low shops, live oaks, roofs, a clean pale blue sky. East of the store: a car wash and its lane. No palm trees anywhere. This store's own name and sign are never on a building outside. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Nobody is in the picture. Signs, screens, posters and packages carry colour and shape but no readable words and no numbers. The painting is of an evening in another store: take its hand, its deep colour and its rich glow on glass and packages, but keep this place in full afternoon daylight.",
+ "stand": [
+  [
+   3.4,
+   1.6,
+   -3.4
+  ],
+  [
+   -0.5,
+   1.6,
+   -2.4
+  ],
+  [
+   -1.4,
+   1.6,
+   -5.7
+  ]
+ ],
+ "once": [
+  {
+   "what": "cash register",
+   "box": [
+    2.3,
+    1.05,
+    -1.76,
+    2.7,
+    1.47,
+    -1.28
+   ]
+  },
+  {
+   "what": "pump console with its row of green lamps",
+   "box": [
+    2.85,
+    1.05,
+    -1.75,
+    3.95,
+    1.55,
+    -1.15
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "counter where Skip works, with a stool behind it",
+   "box": [
+    1.43,
+    -0.02,
+    -2.225,
+    5.57,
+    1.09,
+    -1.03
+   ]
+  },
+  {
+   "what": "round wall clock",
+   "box": [
+    5.7,
+    2.1,
+    -3.6,
+    5.95,
+    2.75,
+    -2.85
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "yellow poster",
+   "box": [
+    5.87,
+    1.22,
+    -1.65,
+    5.918,
+    1.88,
+    -1.15
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "two dark monitors of the security cameras",
+   "box": [
+    5.3,
+    1.1,
+    -3.75,
+    5.9,
+    1.75,
+    -2.75
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wall of cigarettes over low cupboards",
+   "box": [
+    -1.12,
+    -0.02,
+    -8.91,
+    2.32,
+    2.94,
+    -8.199
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "glass-door beer cooler",
+   "box": [
+    -3.82,
+    -0.02,
+    -8.92,
+    -2.78,
+    2.34,
+    -7.957
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "open grey door to the stockroom",
+   "box": [
+    -2.62,
+    0.0,
+    -9.95,
+    -1.5,
+    2.25,
+    -8.85
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "ice cream chest with a glass top",
+   "box": [
+    0.41,
+    -0.02,
+    -6.76,
+    2.09,
+    0.945,
+    -5.94
+   ]
+  },
+  {
+   "what": "coffee counter with two pots and a cappuccino machine",
+   "box": [
+    -5.92,
+    -0.02,
+    -5.05,
+    -4.321,
+    2.74,
+    -1.95
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "three framed coffee pictures in one board, over the coffee counter",
+   "box": [
+    -5.95,
+    2.1,
+    -4.95,
+    -5.8,
+    2.75,
+    -2.6
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "restroom door",
+   "box": [
+    -5.92,
+    -0.02,
+    -1.97,
+    -5.76,
+    2.41,
+    -0.83
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "red fire extinguisher in its red case",
+   "box": [
+    -4.05,
+    0.85,
+    -5.4,
+    -3.6,
+    1.65,
+    -5.15
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "nook with six grey staff lockers and a bench",
+   "box": [
+    -5.89,
+    -0.02,
+    -8.742,
+    -4.84,
+    1.92,
+    -5.407
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "small manager's office behind clear glass",
+   "box": [
+    2.89,
+    -0.021,
+    -8.92,
+    5.92,
+    3.33,
+    -5.92
+   ]
+  },
+  {
+   "what": "cash machine",
+   "box": [
+    5.32,
+    -0.02,
+    -5.37,
+    5.92,
+    1.82,
+    -4.73
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "blue barrel of small toys and candy",
+   "box": [
+    -3.95,
+    0.0,
+    -2.75,
+    -3.05,
+    0.98,
+    -1.85
+   ]
+  },
+  {
+   "what": "white ice merchandiser outside by the wall",
+   "box": [
+    1.78,
+    -0.02,
+    0.22,
+    3.12,
+    1.92,
+    1.055
+   ]
+  },
+  {
+   "what": "red-fronted store across the avenue",
+   "box": [
+    -9.02,
+    -0.12,
+    35.28,
+    21.02,
+    7.32,
+    55.72
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from behind the counter to the pumps", "at": [3.4, 1.65, -3.4, -0.11, 2.897, 64]},
-  {"name": "where Skip sits, close", "at": [5.3, 1.55, -3.3, -0.148, 2.208, 62]},
-  {"name": "across the store", "at": [-3.9, 1.65, -1.1, -0.09, -1.282, 64]},
-  {"name": "the counter from the door", "at": [-0.7, 1.65, -0.9, -0.119, -1.161, 62]},
-  {"name": "out through the door", "at": [-1.7, 1.6, -3.0, -0.057, -2.627, 62]},
-  {"name": "the coffee counter", "at": [-2.3, 1.6, -1.7, -0.177, 0.922, 62]},
-  {"name": "low, along the shelf", "at": [-3.9, 0.85, -2.6, 0.015, -1.663, 62]},
-  {"name": "high, over the counter", "at": [5.5, 2.6, -5.6, -0.28, 2.183, 66]},
-  {"name": "the cigarettes and the cooler", "at": [2.1, 1.6, -5.2, -0.073, 0.969, 64]},
-  {"name": "the lockers", "at": [-2.6, 1.6, -5.4, -0.165, 0.983, 64]}],
- "look": [[3.4, 1.65, -3.4, -0.11, 2.897, 56], [3.9, 1.62, -2.95, -0.112, 2.801, 56], [4.45, 1.6, -3.3, -0.118, 2.689, 56], [2.9, 1.65, -3.6, -0.108, 3.055, 56]]}
+  {
+   "name": "over Skip's counter to the door and the pumps",
+   "at": [
+    3.3,
+    1.7,
+    -5.35,
+    -0.13,
+    2.87,
+    68
+   ]
+  },
+  {
+   "name": "across the store from the west window",
+   "at": [
+    -4.5,
+    1.65,
+    -1.0,
+    -0.09,
+    -0.95,
+    68
+   ]
+  },
+  {
+   "name": "the cigarettes, the cooler and the staff nook",
+   "at": [
+    2.45,
+    1.65,
+    -5.15,
+    -0.08,
+    0.9,
+    68
+   ]
+  },
+  {
+   "name": "from the back, past the ice cream chest",
+   "at": [
+    -3.25,
+    2.2,
+    -7.65,
+    -0.19,
+    -2.17,
+    72
+   ]
+  },
+  {
+   "name": "from the ATM, along Skip's side",
+   "at": [
+    4.9,
+    1.65,
+    -4.6,
+    -0.11,
+    1.36,
+    68
+   ]
+  },
+  {
+   "name": "the forecourt from the front walk",
+   "at": [
+    -0.3,
+    1.75,
+    1.05,
+    -0.04,
+    3.0,
+    70
+   ]
+  },
+  {
+   "name": "the lane to the car wash, from outside the east window",
+   "at": [
+    4.5,
+    1.75,
+    1.0,
+    -0.05,
+    -2.25,
+    68
+   ]
+  },
+  {
+   "name": "the coffee counter and the restroom door",
+   "at": [
+    -2.3,
+    1.6,
+    -2.95,
+    -0.12,
+    1.2,
+    68
+   ]
+  },
+  {
+   "name": "the counter from the door",
+   "at": [
+    -1.2,
+    1.65,
+    -0.8,
+    -0.1,
+    -1.18,
+    68
+   ]
+  },
+  {
+   "name": "high over the counter",
+   "at": [
+    4.6,
+    2.7,
+    -0.7,
+    -0.31,
+    0.79,
+    70
+   ]
+  },
+  {
+   "name": "past the office glass to the cooler",
+   "at": [
+    2.5,
+    1.65,
+    -7.7,
+    -0.1,
+    1.62,
+    68
+   ]
+  },
+  {
+   "name": "the manager's office",
+   "at": [
+    5.45,
+    1.7,
+    -6.4,
+    -0.15,
+    0.62,
+    68
+   ]
+  },
+  {
+   "name": "the stockroom through its door",
+   "at": [
+    -1.45,
+    1.6,
+    -7.0,
+    -0.05,
+    0.3,
+    66
+   ]
+  },
+  {
+   "name": "the east window from the aisle",
+   "at": [
+    -1.0,
+    1.65,
+    -3.0,
+    -0.1,
+    -2.36,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   3.0,
+   1.7,
+   -5.5,
+   -0.12,
+   2.98,
+   56
+  ],
+  [
+   3.4,
+   1.65,
+   -3.4,
+   -0.11,
+   2.897,
+   56
+  ],
+  [
+   3.9,
+   1.62,
+   -2.95,
+   -0.112,
+   2.801,
+   56
+  ],
+  [
+   2.4,
+   1.65,
+   -5.0,
+   -0.1,
+   2.7,
+   56
+  ]
+ ],
+ "inside": true
+}

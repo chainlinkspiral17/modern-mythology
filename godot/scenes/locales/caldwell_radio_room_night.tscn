@@ -211,6 +211,43 @@ light_energy = 0.40
 shadow_enabled = false
 omni_range = 2.4
 
+; (2026-12-24) past the door and the window: the lamp left on in the upstairs hall, the
+; fairy lights in Maya's room across it, the three street lamps the window sees
+[node name="Hall_Lamp_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-4.200, 1.250, -0.550)
+light_color = Color(0.98, 0.84, 0.56, 1)
+light_energy = 0.70
+shadow_enabled = false
+omni_range = 3.4
+
+[node name="Maya_Room_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-9.600, 2.150, -0.850)
+light_color = Color(1.0, 0.80, 0.62, 1)
+light_energy = 0.55
+shadow_enabled = false
+omni_range = 4.5
+
+[node name="Street_Lamp_0_Practical" type="OmniLight3D" parent="."]
+position = Vector3(4.350, 2.550, 9.300)
+light_color = Color(1.0, 0.84, 0.54, 1)
+light_energy = 1.60
+shadow_enabled = false
+omni_range = 13.0
+
+[node name="Street_Lamp_1_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-14.150, 2.550, 9.300)
+light_color = Color(1.0, 0.84, 0.54, 1)
+light_energy = 1.60
+shadow_enabled = false
+omni_range = 13.0
+
+[node name="Street_Lamp_3_Practical" type="OmniLight3D" parent="."]
+position = Vector3(24.500, 2.550, 15.600)
+light_color = Color(1.0, 0.84, 0.54, 1)
+light_energy = 1.60
+shadow_enabled = false
+omni_range = 13.0
+
 [node name="Interior" parent="." instance=ExtResource("1_glb")]
 
 [node name="PostProcess" type="CanvasLayer" parent="."]
@@ -335,7 +372,7 @@ script = ExtResource("14_dbgm")
 ; (2026-10-08) over her chair onto the transceiver, the key, the log
 [node name="shot_insert_radio" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.050, 1.300, -1.000)
-rotation = Vector3(-0.7947, -1.0785, 0.0)
+rotation = Vector3(-0.6089, -1.1349, 0.0)
 metadata/fov = 42.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):

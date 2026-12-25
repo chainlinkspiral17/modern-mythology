@@ -186,7 +186,7 @@ shadow_enabled = false
 
 ; moved onto its fixture by orphan_practical_audit (2026-09-18): the light stood at a template position no lamp occupied
 [node name="Bedside_Lamp_Shade_Practical" type="OmniLight3D" parent="."]
-transform = Transform3D(1,  0,  0,  0,  1,  0,  0,  0,  1, -0.170, 0.840, -4.250)
+transform = Transform3D(1,  0,  0,  0,  1,  0,  0,  0,  1, -0.265, 0.880, -4.800)   ; (2026-12-24, draft 6) at the lamp on the nightstand: it had stayed 0.7 m out in the room when the bed moved to the N wall
 light_color = Color(0.72, 0.82, 1.0, 1)
 light_energy = 1.5
 omni_range = 2.8
@@ -209,7 +209,7 @@ rotation = Vector3(-0.1946, -0.3268, 0.0)   ; the desk top + what's on it
 ; insert: the window from the room (it stood 50 cm from the frame's side, looking down it)
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.000, 1.500, -3.200)
-rotation = Vector3(0.0000, 0.0000, 0.0)
+rotation = Vector3(0.1509, -0.0000, 0.0)
 metadata/fov = 42.0
 
 [node name="shot_insert_bed" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -224,7 +224,7 @@ rotation = Vector3(-0.2550, 0.4390, 0.0)
 
 [node name="shot_insert_guitar" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.200, 1.050, -0.950)
-rotation = Vector3(0.0000, -1.6595, 0.0)
+rotation = Vector3(-0.1535, -1.6601, 0.0)
 metadata/fov = 50.0
 
 ; ── THE DAY (pass 60): jesse_bedroom_day — the N window
@@ -373,7 +373,7 @@ metadata/fov = 36.0
 ; insert: the Telecaster from its stand, plugged into the practice setting
 [node name="shot_insert_telecaster" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.200, 1.050, -0.950)
-rotation = Vector3(0.0000, -1.6595, 0.0)
+rotation = Vector3(-0.1535, -1.6601, 0.0)
 metadata/fov = 50.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):
@@ -393,7 +393,7 @@ metadata/fov = 45.0
 ; practicals authored by practical_author.py (2026-09-11):
 ; every visible fixture is also a light (_LIGHTING_PLAYBOOK.md)
 [node name="Lamp_Head_Practical" type="OmniLight3D" parent="."]
-position = Vector3(0.800, 1.160, -4.250)
+position = Vector3(0.940, 1.060, -4.680)   ; (2026-12-24, draft 6) under the desk lamp's shade
 light_color = Color(0.950, 0.780, 0.500, 1)
 light_energy = 1.30
 shadow_enabled = false
@@ -451,3 +451,11 @@ light_energy = 0.9
 omni_range = 4.0
 shadow_enabled = false
 
+; (2026-12-24, draft 6) the foot of the stair: the light the ground floor throws up it
+; (Hall_Stair_Foot, blender y -5.4, z -2.9)
+[node name="Hall_Stair_Foot_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-3.050, -1.350, 5.350)
+light_color = Color(1.0, 0.84, 0.60, 1)
+light_energy = 1.4
+omni_range = 5.0
+shadow_enabled = false

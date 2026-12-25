@@ -1,11 +1,437 @@
-{"title": "The grandmother's bedroom and her radio", "order": 77, "preset": "caldwell_radio_room_night", "far": 22, "art": "assets/vn/plates/chapter_v6_ch17.jpg", "test": 4, "more": "An upstairs bedroom at night belonging to Maya's grandmother: a desk by the window with an old shortwave radio set, a chair, a lamp and cards pinned above it, a bed under a patchwork quilt, a nightstand lamp, a dresser with a mirror, a small bookshelf, an armchair with an afghan, one pool of warm light and the rest in shadow. The painting is of a kitchen with an old radio: take its warm light, its wood and its hand.",
+{
+ "title": "The grandmother's bedroom and her radio",
+ "order": 77,
+ "preset": "caldwell_radio_room_night",
+ "set": "caldwell_radio_room_night",
+ "far": 240,
+ "reach": 240,
+ "art": "assets/vn/plates/chapter_v6_ch17.jpg",
+ "test": 4,
+ "stand": [
+  [
+   -2.4,
+   1.6,
+   -1.85
+  ],
+  [
+   -0.3,
+   1.6,
+   -2.45
+  ],
+  [
+   0.55,
+   1.55,
+   -1.55
+  ],
+  [
+   0.15,
+   1.5,
+   -3.3
+  ]
+ ],
+ "more": "An upstairs bedroom in a quiet Texas suburb, close to eleven at night in early summer. It belongs to Maya's grandmother, who keeps her late husband's shortwave set here. The light is warm and low and comes from the desk lamp, the radio's amber dial and the bedside lamp; the corners are in soft shadow, but everything in them can still be made out. The surfaces: cream plaster walls over a white beadboard dado, a white tray ceiling, honey-coloured pine boards, dark turned wood, small-squared patchwork cotton, teal wool, striped crochet, wicker, old brass, brown leather. Out of the south window, one storey down: a cul-de-sac at night, the porch roof, dark lawns, an empty street under street lamps, low houses with a lit window or a porch light here and there, big live oaks, roofs behind roofs, a pale water tower far off, a deep blue night sky. No palm trees. The white panelled door stands open on the upstairs hall, where one small lamp was left on: a red runner, black-and-white photographs, a stair going down, and across it the open door of a lavender room with a string of small warm lights. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people. No readable writing anywhere. The painting is of a kitchen with an old radio: take its warm light, its wood and its hand, not its things.",
+ "once": [
+  {
+   "what": "cork board of postcards from other radio operators, over the desk",
+   "box": [
+    2.091,
+    1.255,
+    -1.85,
+    2.17,
+    1.975,
+    -0.65
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "round wall clock",
+   "box": [
+    2.099,
+    1.665,
+    -3.235,
+    2.19,
+    2.135,
+    -2.765
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wooden desk with a black shortwave set, a lamp, headphones and an open logbook",
+   "box": [
+    1.49,
+    -0.02,
+    -2.1,
+    2.166,
+    1.146,
+    -0.53
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "small framed photograph of a man, on the desk",
+   "box": [
+    2.063,
+    0.72,
+    -1.82,
+    2.135,
+    0.94,
+    -1.64
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wooden chair at the desk",
+   "box": [
+    0.999,
+    -0.02,
+    -1.481,
+    1.461,
+    0.926,
+    -1.019
+   ]
+  },
+  {
+   "what": "wide window with rust-red curtains",
+   "box": [
+    0.088,
+    0.66,
+    -0.365,
+    2.168,
+    2.472,
+    0.21
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "blue robe on a peg",
+   "box": [
+    -2.821,
+    0.75,
+    -0.3,
+    -2.259,
+    1.91,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dark dresser with an old, dim mirror that shows only soft brown shadow",
+   "box": [
+    -3.057,
+    -0.02,
+    -3.64,
+    -2.476,
+    1.97,
+    -2.24
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "wall calendar without lettering",
+   "box": [
+    -3.07,
+    1.42,
+    -4.27,
+    -3.012,
+    1.94,
+    -3.91
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "low bookcase",
+   "box": [
+    -3.064,
+    -0.02,
+    -4.445,
+    -2.704,
+    1.263,
+    -3.715
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "white folding closet",
+   "box": [
+    -2.475,
+    -0.02,
+    -4.92,
+    -0.625,
+    2.195,
+    -4.795
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "bed with turned posts and a patchwork quilt",
+   "box": [
+    0.579,
+    -0.02,
+    -4.83,
+    2.121,
+    1.18,
+    -2.73
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "nightstand with a lit lamp, a book and a glass of water",
+   "box": [
+    0.05,
+    -0.02,
+    -4.84,
+    0.55,
+    1.062,
+    -4.4
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "wicker hamper",
+   "box": [
+    -0.602,
+    -0.02,
+    -4.842,
+    -0.118,
+    0.7,
+    -4.358
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "brown armchair with a striped crocheted afghan",
+   "box": [
+    -1.76,
+    -0.02,
+    -1.21,
+    -0.72,
+    1.0,
+    -0.242
+   ]
+  },
+  {
+   "what": "little table with a reading lamp",
+   "box": [
+    -2.23,
+    -0.02,
+    -0.57,
+    -1.81,
+    1.04,
+    -0.15
+   ]
+  },
+  {
+   "what": "wooden ceiling fan with a round globe",
+   "box": [
+    -1.171,
+    2.4,
+    -3.232,
+    0.26,
+    2.82,
+    -1.853
+   ]
+  },
+  {
+   "what": "oval braided rug",
+   "box": [
+    -1.255,
+    -0.02,
+    -3.295,
+    1.295,
+    0.034,
+    -1.505
+   ]
+  },
+  {
+   "what": "walking cane",
+   "box": [
+    0.512,
+    -0.02,
+    -4.586,
+    0.598,
+    0.933,
+    -4.322
+   ]
+  },
+  {
+   "what": "pair of slippers",
+   "box": [
+    0.285,
+    -0.02,
+    -3.687,
+    0.555,
+    0.088,
+    -3.352
+   ]
+  },
+  {
+   "what": "fern in a pot",
+   "box": [
+    -3.016,
+    -0.02,
+    -4.988,
+    -2.434,
+    0.931,
+    -4.373
+   ]
+  },
+  {
+   "what": "water tower",
+   "box": [
+    26.08,
+    -3.046,
+    140.08,
+    37.92,
+    16.67,
+    151.92
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from the door to the radio and the bed", "at": [-0.75, 1.6, -0.5, -0.244, -0.818, 64]},
-  {"name": "the radio, close", "at": [0.35, 1.5, -2.2, -0.314, -2.144, 62]},
-  {"name": "from the bed to the radio", "at": [0.3, 1.3, -3.7, -0.144, -2.62, 62]},
-  {"name": "the armchair and the door", "at": [0.3, 1.6, -3.4, -0.247, 2.65, 64]},
-  {"name": "the dresser and the bookshelf", "at": [0.2, 1.5, -1.9, -0.243, 1.144, 62]},
-  {"name": "low, across the floor", "at": [-1.2, 0.75, -3.5, -0.015, -2.075, 62]},
-  {"name": "the edge of the bed", "at": [-0.2, 1.4, -2.9, -0.395, -0.896, 60]},
-  {"name": "high, down on the room", "at": [-1.5, 2.25, -4.3, -0.474, -2.376, 66]}],
- "look": [[-0.75, 1.6, -0.5, -0.244, -0.818, 56], [-0.18, 1.58, -1.07, -0.31, -0.829, 56], [-0.96, 1.62, -1.27, -0.274, -1.062, 56], [-1.52, 1.6, -0.71, -0.213, -1.003, 56]]}
+  {
+   "name": "from the door: the bed, the radio, the window",
+   "at": [
+    -2.72,
+    1.62,
+    -1.72,
+    -0.1423,
+    -1.5176,
+    64
+   ]
+  },
+  {
+   "name": "the radio and the window",
+   "at": [
+    0.1,
+    1.5,
+    -2.45,
+    -0.1824,
+    -2.3417,
+    62
+   ]
+  },
+  {
+   "name": "from the radio back to the bed",
+   "at": [
+    0.8,
+    1.5,
+    -0.95,
+    -0.1492,
+    0.0684,
+    66
+   ]
+  },
+  {
+   "name": "from the bed to the open door and the hall",
+   "at": [
+    0.45,
+    1.5,
+    -2.85,
+    -0.122,
+    1.8753,
+    66
+   ]
+  },
+  {
+   "name": "the closet and the ceiling, from the window",
+   "at": [
+    0.3,
+    1.25,
+    -0.75,
+    0.1983,
+    0.6837,
+    68
+   ]
+  },
+  {
+   "name": "her chair, the robe and the window",
+   "at": [
+    -2.1,
+    1.5,
+    -3.93,
+    0.0365,
+    -2.7683,
+    68
+   ]
+  },
+  {
+   "name": "the bed and the pictures over it",
+   "at": [
+    -2.3,
+    1.7,
+    -0.95,
+    -0.136,
+    -0.852,
+    64
+   ]
+  },
+  {
+   "name": "out of the window: the street at night",
+   "at": [
+    0.95,
+    1.6,
+    -1.15,
+    -0.1894,
+    -3.0336,
+    76
+   ]
+  },
+  {
+   "name": "in the doorway: the hall and Maya's room",
+   "at": [
+    -3.27,
+    1.6,
+    -1.56,
+    -0.2602,
+    2.0344,
+    74
+   ]
+  },
+  {
+   "name": "low, from beside the bed",
+   "at": [
+    0.02,
+    0.75,
+    -3.8,
+    0.0265,
+    2.9494,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   -2.72,
+   1.62,
+   -1.72,
+   -0.1423,
+   -1.5176,
+   56
+  ],
+  [
+   -1.95,
+   1.6,
+   -1.95,
+   -0.1674,
+   -1.5849,
+   56
+  ],
+  [
+   -0.6,
+   1.6,
+   -0.6,
+   -0.2185,
+   -0.734,
+   60
+  ],
+  [
+   -1.5,
+   1.58,
+   -2.45,
+   -0.1566,
+   -2.0011,
+   56
+  ]
+ ],
+ "inside": true
+}

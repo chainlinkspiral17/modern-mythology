@@ -38,7 +38,7 @@ OWNED = {
          ("highway_101", "Tem_Wagon")}),
     "Sam's Corolla (vol6)": (
         (0.60, 0.64, 0.68), "sedan",
-        {("meadowlark_circle", "Corolla"), ("meadowlark_circle", "Home_Corolla")}),
+        {("meadowlark_circle", "Corolla"), ("meadowlark_circle", "Home_Corolla"), ("nexcorp_gas_go", "Corolla")}),
     "Ben's truck (vol6 ch5-ch7: \"The Green Pickup\")": (
         (0.22, 0.34, 0.24), "pickup",
         {("henderson_porch_front", "BenTruck"), ("henderson_garage", "Ben_Truck"), ("meadowlark_circle", "Ben_Truck"),

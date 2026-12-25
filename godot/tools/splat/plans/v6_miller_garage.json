@@ -1,11 +1,422 @@
-{"title": "Chief Miller's garage", "order": 70, "preset": "miller_garage", "far": 22, "art": "assets/vn/plates/chapter_v6_ch19.jpg", "test": 4, "more": "Chief Miller's two-car garage at five on a Sunday afternoon in June: a long workbench with a pegboard of tools, a tool chest, steel shelves of bins and paint, a push mower, a bicycle, a furnace and water heater, a chest freezer, oil-stained concrete and the big sectional door. The painting is of an equipment shed: take only its light, its colours and its hand.",
+{
+ "title": "Chief Miller's garage",
+ "order": 70,
+ "preset": "miller_garage",
+ "set": "miller_garage",
+ "far": 170,
+ "reach": 170,
+ "art": "assets/vn/plates/chapter_v6_ch19.jpg",
+ "test": 4,
+ "more": "Chief Miller's two-car garage on Meadowlark Circle, in a tidy planned Texas suburb, just after five on a Sunday afternoon in June. The big sectional door is up, folded back under the ceiling on its tracks; low warm sun comes in from the street across the concrete floor, two fluorescent shop lights are on, and a warm light is on in the house beyond the open side door. An orderly man's garage, everything in its place. The surfaces: smooth poured concrete with saw-cut joints and a few old oil stains, painted drywall with its taped joints showing, galvanised steel tracks and ducts, varnished pine and plywood, enamelled red and grey steel, brown perforated board, labelled plastic bins, cardboard. Through the big door, to the south: the concrete drive, mown lawns, the round end of the street, neat one-storey brick and siding houses, a green-screened chain-link fence with a white van beside it, live oaks, the town's white water tower with a blue band, a clear pale summer sky. Through the small north window: the back yard with grass, a board fence, a young oak and the neighbours' roofs. Through the side door, to the west: a small lit mudroom. No palm trees. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No people. Any label or sign is blank. The painting is of an equipment shed: take only its light, its colours and its hand.",
+ "stand": [
+  [
+   0.3,
+   1.6,
+   -3.5
+  ],
+  [
+   -0.35,
+   1.6,
+   -1.2
+  ],
+  [
+   -3.1,
+   1.6,
+   -5.35
+  ]
+ ],
+ "once": [
+  {
+   "what": "brown pegboard of hand tools over the workbench",
+   "box": [
+    2.425,
+    1.075,
+    -4.92,
+    2.62,
+    2.325,
+    -1.32
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "long wooden workbench",
+   "box": [
+    1.22,
+    -0.02,
+    -4.97,
+    2.615,
+    1.641,
+    -1.23
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "red rolling tool chest",
+   "box": [
+    2.046,
+    -0.018,
+    -1.149,
+    2.586,
+    1.465,
+    -0.272
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "tall grey steel cabinet",
+   "box": [
+    2.038,
+    -0.02,
+    -6.08,
+    2.585,
+    2.163,
+    -5.12
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "yellow step-ladder",
+   "box": [
+    2.385,
+    -0.021,
+    -6.892,
+    2.595,
+    2.02,
+    -6.308
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "round wall clock",
+   "box": [
+    2.524,
+    1.845,
+    -0.895,
+    2.62,
+    2.195,
+    -0.545
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "red fire extinguisher",
+   "box": [
+    1.81,
+    1.0,
+    -0.191,
+    2.036,
+    1.528,
+    0.02
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "wall of steel shelves with bins and boxes",
+   "box": [
+    -4.485,
+    -0.02,
+    -4.7,
+    -3.967,
+    2.48,
+    -1.04
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "blue bicycle",
+   "box": [
+    -4.067,
+    -0.022,
+    -2.977,
+    -3.387,
+    1.093,
+    -1.145
+   ]
+  },
+  {
+   "what": "open white door to the lit mudroom",
+   "box": [
+    -4.75,
+    0.28,
+    -6.6,
+    -4.4,
+    2.52,
+    -5.55
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "window onto the back yard",
+   "box": [
+    -2.925,
+    1.065,
+    -7.419,
+    -1.475,
+    2.22,
+    -7.095
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "white chest freezer",
+   "box": [
+    -2.83,
+    -0.02,
+    -7.16,
+    -1.57,
+    1.086,
+    -6.428
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "grey breaker panel",
+   "box": [
+    -4.0,
+    1.04,
+    -7.22,
+    -3.58,
+    2.48,
+    -7.095
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "white water heater",
+   "box": [
+    -1.19,
+    0.44,
+    -7.128,
+    -0.49,
+    1.872,
+    -6.403
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "grey furnace",
+   "box": [
+    -0.12,
+    0.44,
+    -7.14,
+    0.57,
+    1.72,
+    -6.37
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "red push mower",
+   "box": [
+    0.989,
+    -0.019,
+    -6.998,
+    1.849,
+    1.056,
+    -5.644
+   ]
+  },
+  {
+   "what": "garage door opener on its rail, under the ceiling",
+   "box": [
+    -1.142,
+    2.082,
+    -3.88,
+    -0.758,
+    2.82,
+    -0.016
+   ]
+  },
+  {
+   "what": "old silver-blue Corolla, its nose in the mouth of the bay",
+   "box": [
+    -3.24,
+    -0.086,
+    -0.482,
+    -1.1,
+    1.418,
+    4.001
+   ]
+  },
+  {
+   "what": "water tower",
+   "box": [
+    2.18,
+    -0.156,
+    49.73,
+    13.72,
+    21.9,
+    61.27
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from the door down the bay", "at": [1.35, 1.6, -0.5, -0.15, 0.437, 66]},
-  {"name": "the workbench", "at": [-1.2, 1.55, -1.7, -0.129, -1.2, 64]},
-  {"name": "the shelves", "at": [1.3, 1.55, -3.7, -0.128, 1.966, 64]},
-  {"name": "the furnace and the freezer", "at": [1.4, 1.45, -3.0, -0.171, 0.887, 64]},
-  {"name": "low, past the mower", "at": [0.95, 0.75, -0.75, -0.013, 0.71, 64]},
-  {"name": "back to the garage door", "at": [0.5, 1.6, -4.5, -0.159, 2.98, 66]},
-  {"name": "the bench, close, where he stands", "at": [0.95, 1.5, -4.0, -0.175, -2.419, 62]},
-  {"name": "high, down on the floor", "at": [1.75, 2.25, -5.0, -0.425, 2.48, 66]}],
- "look": [[1.35, 1.6, -0.5, -0.15, 0.437, 58], [0.95, 1.6, -1.19, -0.178, 0.42, 58], [1.75, 1.62, -1.19, -0.168, 0.581, 58], [0.58, 1.6, -0.71, -0.165, 0.3, 58]]}
+  {
+   "name": "from the big door across both bays to the house",
+   "at": [
+    1.0,
+    1.62,
+    -0.5,
+    -0.07,
+    0.5,
+    64
+   ]
+  },
+  {
+   "name": "from the back of the garage out to the street",
+   "at": [
+    0.4,
+    1.6,
+    -5.9,
+    -0.03,
+    -3.0,
+    68
+   ]
+  },
+  {
+   "name": "the workbench, the pegboard, the tool chest",
+   "at": [
+    -1.35,
+    1.6,
+    -2.9,
+    -0.12,
+    -1.5,
+    66
+   ]
+  },
+  {
+   "name": "the shelves, the bicycle, the house door",
+   "at": [
+    0.55,
+    1.6,
+    -3.7,
+    -0.1,
+    1.42,
+    66
+   ]
+  },
+  {
+   "name": "the open door into the lit mudroom, the window",
+   "at": [
+    -1.4,
+    1.5,
+    -4.9,
+    0.02,
+    1.1,
+    66
+   ]
+  },
+  {
+   "name": "the back wall: heater, furnace, mower, ladder",
+   "at": [
+    -3.1,
+    1.5,
+    -3.9,
+    -0.05,
+    -0.65,
+    66
+   ]
+  },
+  {
+   "name": "from the house step back to the street",
+   "at": [
+    -3.3,
+    1.65,
+    -5.75,
+    -0.1,
+    -2.4,
+    68
+   ]
+  },
+  {
+   "name": "up at the big door on its tracks, the lights",
+   "at": [
+    1.0,
+    1.1,
+    -5.4,
+    0.4,
+    2.4,
+    72
+   ]
+  },
+  {
+   "name": "high, down on the floor and the bench",
+   "at": [
+    -3.4,
+    2.25,
+    -5.6,
+    -0.42,
+    -2.25,
+    68
+   ]
+  },
+  {
+   "name": "from the mouth of the bay, the circle, the tower",
+   "at": [
+    -0.6,
+    1.6,
+    -0.6,
+    -0.05,
+    -2.3,
+    74
+   ]
+  },
+  {
+   "name": "over the hood to the houses down the block",
+   "at": [
+    0.2,
+    1.62,
+    -0.55,
+    -0.06,
+    2.2,
+    68
+   ]
+  },
+  {
+   "name": "from the drive, past the Corolla, into the garage",
+   "at": [
+    0.3,
+    1.62,
+    1.4,
+    -0.02,
+    0.3,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.0,
+   1.62,
+   -0.5,
+   -0.07,
+   0.5,
+   58
+  ],
+  [
+   0.7,
+   1.62,
+   -0.95,
+   -0.07,
+   0.44,
+   58
+  ],
+  [
+   1.3,
+   1.62,
+   -1.0,
+   -0.07,
+   0.62,
+   58
+  ],
+  [
+   0.35,
+   1.6,
+   -0.8,
+   -0.07,
+   0.32,
+   58
+  ]
+ ],
+ "inside": true
+}

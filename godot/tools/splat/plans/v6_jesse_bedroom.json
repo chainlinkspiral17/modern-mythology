@@ -1,11 +1,524 @@
-{"title": "Jesse's bedroom, night", "order": 79, "preset": "jesse_bedroom", "far": 22, "art": "assets/vn/plates/chapter_v6_ch05.jpg", "test": 4, "more": "Jesse Henderson's bedroom at a quarter to ten at night: a bed with a dark blanket, clear floor beside it where he sits with his back against the bed, a Telecaster on its stand and its open case, a small amplifier, a crate of records, a turntable on the desk, a dresser, band posters, a plant, two windows with the night behind them, one lamp. The painting is of a garage at a band's night: take its rose and blue light, its dark and its hand.",
+{
+ "title": "Jesse's bedroom, night",
+ "order": 79,
+ "preset": "jesse_bedroom",
+ "set": "jesse_bedroom",
+ "far": 130,
+ "reach": 130,
+ "art": "assets/vn/plates/chapter_v6_ch05.jpg",
+ "test": 4,
+ "stand": [
+  [
+   1.1,
+   1.6,
+   -1.1
+  ],
+  [
+   0.35,
+   1.6,
+   -3.3
+  ],
+  [
+   -0.7,
+   1.6,
+   -2.2
+  ],
+  [
+   -1.6,
+   1.6,
+   0.75
+  ]
+ ],
+ "more": "Jesse Henderson's bedroom upstairs at a quarter to ten on a warm June night in a planned Texas suburb. One bedside lamp is lit, a small ceiling light is low, a phone glows on the rug; the corners are dark and can still be read. The surfaces: plum-dark painted walls with dark trim, a pale ceiling, worn grey-violet carpet, dark stained wood, white painted window frames, black cloth curtains, a rust-red striped blanket, white cotton, egg-crate foam, black tolex, red plush, denim. Out of the west window: the brick house next door and its side yard. Out of the north window: the back yard with its tree, its board fence and a garden shed, the houses behind with a few lit panes, one street light, dark live oaks to the horizon under a deep blue night. No palm trees. Behind his closed door is the upstairs hall: cream walls, a red runner, family pictures, a small nightlight, a closed white door at the end and a stair going down to warm light. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Posters carry shapes and colour, no lettering. No people. The painting is of a garage at a band's night: take its rose and blue light, its dark and its hand, not its things.",
+ "once": [
+  {
+   "what": "dark poster of orange half circles, like a sunrise",
+   "box": [
+    -2.32,
+    1.13,
+    -1.16,
+    -2.261,
+    1.97,
+    -0.52
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "red poster of a guitar's neck",
+   "box": [
+    -2.32,
+    1.13,
+    -1.94,
+    -2.249,
+    1.97,
+    -1.3
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "teal poster with one orange shape",
+   "box": [
+    -2.32,
+    1.18,
+    -4.78,
+    -2.254,
+    2.02,
+    -4.14
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "violet poster of a mountain under a moon",
+   "box": [
+    -1.94,
+    1.3,
+    -5.02,
+    -1.3,
+    2.14,
+    -4.964
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "black poster of orange sound bars",
+   "box": [
+    2.253,
+    1.3,
+    -1.62,
+    2.32,
+    2.14,
+    -0.98
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "cork board with lyric sheets, over the desk",
+   "box": [
+    0.98,
+    1.29,
+    -5.02,
+    2.08,
+    2.07,
+    -4.938
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "panel of egg-crate foam",
+   "box": [
+    2.228,
+    0.93,
+    -4.73,
+    2.32,
+    2.29,
+    -3.03
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "window with black curtains, onto the house next door",
+   "box": [
+    -2.59,
+    0.47,
+    -4.27,
+    -2.01,
+    2.412,
+    -1.83
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "window with a rolled-up shade, onto the back yard",
+   "box": [
+    -0.895,
+    0.805,
+    -5.29,
+    0.895,
+    2.405,
+    -4.87
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "string of small amber bulbs along the top of the wall",
+   "box": [
+    -2.243,
+    2.278,
+    -5.02,
+    2.243,
+    2.485,
+    -4.932
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "bed",
+   "box": [
+    -1.79,
+    -0.02,
+    -5.025,
+    -0.61,
+    0.907,
+    -3.035
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "nightstand with a lit lamp, an alarm clock and two notebooks",
+   "box": [
+    -0.607,
+    -0.02,
+    -5.033,
+    0.059,
+    0.96,
+    -4.462
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "desk with a turntable, headphones and a small orange lamp",
+   "box": [
+    0.66,
+    -0.02,
+    -4.98,
+    1.74,
+    1.235,
+    -3.93
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "dark dresser",
+   "box": [
+    1.803,
+    -0.02,
+    -5.015,
+    2.318,
+    1.034,
+    -4.074
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "closet with two louvred doors",
+   "box": [
+    2.248,
+    -0.05,
+    -3.085,
+    2.53,
+    2.14,
+    -1.92
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "butterscotch Telecaster on its stand",
+   "box": [
+    1.845,
+    -0.02,
+    -0.997,
+    2.237,
+    1.288,
+    -0.583
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "open guitar case lined with red plush",
+   "box": [
+    0.78,
+    -0.02,
+    -0.632,
+    1.88,
+    0.52,
+    -0.049
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "small amplifier",
+   "box": [
+    1.802,
+    -0.023,
+    -1.971,
+    2.3,
+    0.612,
+    -1.454
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "crate of records",
+   "box": [
+    1.845,
+    -0.02,
+    -1.455,
+    2.295,
+    0.372,
+    -0.945
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "closed brown bedroom door",
+   "box": [
+    -0.59,
+    -0.02,
+    -0.157,
+    0.59,
+    2.18,
+    0.15
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "rail of hooks with a jacket and a hooded sweatshirt",
+   "box": [
+    0.889,
+    0.96,
+    -0.32,
+    1.843,
+    1.76,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "low bookcase with a stereo on it",
+   "box": [
+    -2.132,
+    -0.02,
+    -0.455,
+    -1.088,
+    1.158,
+    -0.095
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "wooden basket of clothes",
+   "box": [
+    -1.118,
+    -0.02,
+    -0.555,
+    -0.682,
+    0.606,
+    -0.125
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "round braided rug",
+   "box": [
+    -1.472,
+    -0.022,
+    -3.072,
+    0.672,
+    0.036,
+    -0.928
+   ]
+  },
+  {
+   "what": "lit phone on the rug",
+   "box": [
+    -0.612,
+    -0.002,
+    -2.002,
+    -0.488,
+    0.049,
+    -1.798
+   ]
+  },
+  {
+   "what": "plant in a clay pot",
+   "box": [
+    -2.272,
+    -0.02,
+    -2.983,
+    -1.553,
+    0.603,
+    -2.261
+   ]
+  },
+  {
+   "what": "green school bag",
+   "box": [
+    1.945,
+    -0.027,
+    -3.864,
+    2.26,
+    0.529,
+    -3.376
+   ]
+  },
+  {
+   "what": "white closed door at the end of the hall",
+   "box": [
+    3.533,
+    -0.02,
+    0.17,
+    3.85,
+    2.18,
+    1.33
+   ]
+  }
+ ],
  "angles": [
-  {"name": "from the door to the bed", "at": [1.25, 1.55, -0.95, -0.218, 0.693, 64]},
-  {"name": "low, on the floor by the bed", "at": [0.95, 0.8, -2.1, -0.156, 0.945, 62]},
-  {"name": "the posters", "at": [1.2, 1.55, -2.9, -0.1, 1.802, 64]},
-  {"name": "from the window back to the door", "at": [0.35, 1.6, -4.1, -0.195, -3.128, 66]},
-  {"name": "the guitar and the amplifier", "at": [-0.35, 1.45, -2.1, -0.338, -1.868, 62]},
-  {"name": "the desk and the window", "at": [-0.3, 1.5, -2.6, -0.228, -0.62, 64]},
-  {"name": "the bed, from the window side", "at": [-0.1, 1.5, -4.0, -0.428, 2.324, 62]},
-  {"name": "high, down on the room", "at": [1.85, 2.25, -3.6, -0.543, 2.124, 66]}],
- "look": [[1.25, 1.55, -0.95, -0.218, 0.693, 56], [0.68, 1.53, -1.52, -0.265, 0.669, 56], [1.46, 1.55, -1.72, -0.243, 0.884, 56], [0.48, 1.57, -0.74, -0.24, 0.488, 56]]}
+  {
+   "name": "from the door to the bed",
+   "at": [
+    1.25,
+    1.55,
+    -0.95,
+    -0.218,
+    0.693,
+    64
+   ]
+  },
+  {
+   "name": "from the bookcase across the room",
+   "at": [
+    -1.75,
+    1.6,
+    -1.0,
+    0.08,
+    -1.08,
+    68
+   ]
+  },
+  {
+   "name": "from the closet to the posters and the door",
+   "at": [
+    1.55,
+    1.5,
+    -3.3,
+    -0.1,
+    2.02,
+    68
+   ]
+  },
+  {
+   "name": "high, from the window down to the door",
+   "at": [
+    -0.5,
+    2.05,
+    -4.1,
+    -0.34,
+    -2.62,
+    68
+   ]
+  },
+  {
+   "name": "low, from where he sits to his door",
+   "at": [
+    -0.35,
+    0.85,
+    -2.9,
+    0.06,
+    -2.75,
+    68
+   ]
+  },
+  {
+   "name": "the desk and the window",
+   "at": [
+    -0.3,
+    1.5,
+    -2.6,
+    -0.228,
+    -0.62,
+    64
+   ]
+  },
+  {
+   "name": "out of the open window, the back yard",
+   "at": [
+    0.15,
+    1.65,
+    -3.7,
+    -0.22,
+    0.36,
+    66
+   ]
+  },
+  {
+   "name": "out of the side window, the house next door",
+   "at": [
+    -1.4,
+    1.6,
+    -2.6,
+    -0.24,
+    1.2,
+    66
+   ]
+  },
+  {
+   "name": "the hall, from the stair to his parents' door",
+   "at": [
+    -3.1,
+    1.62,
+    1.0,
+    -0.12,
+    -1.7,
+    68
+   ]
+  },
+  {
+   "name": "the hall, back to the stair",
+   "at": [
+    2.0,
+    1.62,
+    0.8,
+    -0.12,
+    1.65,
+    70
+   ]
+  },
+  {
+   "name": "the end of the hall and the top of the stair",
+   "at": [
+    -1.3,
+    1.65,
+    0.53,
+    -0.21,
+    1.93,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.25,
+   1.55,
+   -0.95,
+   -0.218,
+   0.693,
+   56
+  ],
+  [
+   0.68,
+   1.53,
+   -1.52,
+   -0.265,
+   0.669,
+   56
+  ],
+  [
+   1.46,
+   1.55,
+   -1.72,
+   -0.243,
+   0.884,
+   56
+  ],
+  [
+   0.48,
+   1.57,
+   -0.74,
+   -0.24,
+   0.488,
+   56
+  ]
+ ],
+ "inside": true
+}

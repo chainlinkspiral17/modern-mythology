@@ -284,6 +284,20 @@ def install_stubs():
     def _rec_prism_poly(name, center, polygon, length, color=None, axis="Z", yaw=0.0, *a, **k):
         import math as _m
         us = [float(p[0]) for p in polygon]; vs = [float(p[1]) for p in polygon]
+        if yaw and str(axis).upper() != "Z":
+            # (2026-12-24) the yaw turns the finished solid about z, not the
+            # profile in its own plane: a guitar's body on its stand recorded
+            # half a metre from its own knobs
+            c_, s_ = _m.cos(float(yaw)), _m.sin(float(yaw)); hl = abs(float(length)) / 2.0; P = []
+            for u, v in zip(us, vs):
+                for q in (-hl, hl):
+                    dx, dy = (q, u) if str(axis).upper() == "X" else (u, q)
+                    dz = v
+                    P.append((float(center[0]) + dx * c_ - dy * s_, float(center[1]) + dx * s_ + dy * c_, float(center[2]) + dz))
+            lo = [min(p[k] for p in P) for k in range(3)]; hi = [max(p[k] for p in P) for k in range(3)]
+            BOXES.append((str(name), tuple((a + b) / 2.0 for a, b in zip(lo, hi)), tuple((b - a) / 2.0 for a, b in zip(lo, hi))))
+            RAW_IMPRECISE.add(str(name))
+            return _obj_stub(name)
         if yaw:
             c_, s_ = _m.cos(float(yaw)), _m.sin(float(yaw))
             pts = [(u * c_ - v * s_, u * s_ + v * c_) for u, v in zip(us, vs)]
@@ -495,6 +509,29 @@ def install_stubs():
         exec(compile(open(mpath).read(), mpath, "exec"), real.__dict__)
         if real_mod in RAW_MESH_MODULES:
             real.__dict__["_finalize_mesh"] = _rec_raw_mesh
+    # (2026-12-24) THE STAGE KITS (walls with openings, windows, doors, cars,
+    # shelves). 68 builders use them, stubbed: their walls recorded as nothing,
+    # so a room of theirs read as things in mid-air or as no finding at all.
+    # Run for real they turn up findings in about 30 finished sets, so a
+    # builder opts IN, with the line "# AUDIT: real kits" in its source
+    # (use_kits below, called per builder), as each set is gone over.
+    KITS.clear()
+    for kit in ("stage_kit", "stage_kit_b"):
+        mpath = os.path.join(BLENDER, "_props", kit + ".py")
+        if not os.path.exists(mpath):
+            continue
+        real = types.ModuleType("_props." + kit)
+        real.__package__ = "_props"
+        real.__file__ = mpath
+        KITS[kit] = (sys.modules.get("_props." + kit), real)
+        sys.modules["_props." + kit] = real          # stage_kit_b draws on stage_kit
+        setattr(pkg, kit, real)
+        exec(compile(open(mpath).read(), mpath, "exec"), real.__dict__)
+        if "_finalize_mesh" in real.__dict__:
+            real.__dict__["_finalize_mesh"] = _rec_raw_mesh
+        if "placed" in real.__dict__:
+            real.__dict__["placed"] = _rec_placed
+    use_kits("")
     # (pass 376) THE OTHER PEOPLE. human_sculpt.human_figure builds a person
     # straight on bpy, past every recorder: Graustark's street people, the
     # parishioners at St. Jude, Harmony Creek's neighbours and the New
@@ -529,6 +566,39 @@ def install_stubs():
         sys.modules[hs_name] = hs
     global STUBS_ON
     STUBS_ON = True
+
+
+def _rec_placed(build, at=(0, 0, 0), yaw=0.0, pitch=0.0, roll=0.0, s=1.0):
+    """stage_kit_b.placed: what build() records, turned and moved as the real one moves it"""
+    n0 = len(BOXES)
+    build()
+    cr, sr, cp, sp, cy, sy = (math.cos(roll), math.sin(roll), math.cos(pitch), math.sin(pitch), math.cos(yaw), math.sin(yaw))
+    for i in range(n0, len(BOXES)):
+        nm, c, h = BOXES[i]
+        P = []
+        for k in range(8):
+            x, y, z = ((c[j] + (h[j] if k >> j & 1 else -h[j])) * s for j in range(3))
+            x, z = x * cr + z * sr, -x * sr + z * cr
+            y, z = y * cp - z * sp, y * sp + z * cp
+            P.append((at[0] + x * cy - y * sy, at[1] + x * sy + y * cy, at[2] + z))
+        lo = [min(p[j] for p in P) for j in range(3)]
+        hi = [max(p[j] for p in P) for j in range(3)]
+        BOXES[i] = (nm, tuple((a + b) / 2.0 for a, b in zip(lo, hi)), tuple((b - a) / 2.0 for a, b in zip(lo, hi)))
+        if any(min(q % 1.0, 1.0 - q % 1.0) > 1e-3 for q in (float(t) / (math.pi / 2.0) for t in (yaw, pitch, roll))):
+            RAW_IMPRECISE.add(nm)
+
+
+KITS = {}
+KITS_MARK = "# AUDIT: real kits"
+
+
+def use_kits(src):
+    """Before a builder is recorded: the real stage kits if its source asks for them, else the stand-ins."""
+    for kit, pair in KITS.items():
+        mod = pair[1 if KITS_MARK in src else 0]
+        if mod is not None:
+            sys.modules["_props." + kit] = mod
+            setattr(sys.modules["_props"], kit, mod)
 
 
 # set by install_stubs(); vantage_obstruction_audit.boxes_for checks it

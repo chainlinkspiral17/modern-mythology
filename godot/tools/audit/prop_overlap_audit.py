@@ -23,6 +23,7 @@ Usage:
     python3 godot/tools/audit/prop_overlap_audit.py <builder> [...]
     python3 godot/tools/audit/prop_overlap_audit.py --all
 """
+import contextlib
 import math
 import os
 import re
@@ -174,6 +175,7 @@ def record_builder(path):
         _saf.CEILING_GRIDS.clear()
     src = open(path).read()
     src = re.sub(r"^if __name__.*$[\s\S]*", "", src, flags=re.M)
+    A.use_kits(src)
     g = {"__name__": "_overlap_probe", "__file__": path}
     mod_dir = os.path.dirname(path)
     if mod_dir not in sys.path:
@@ -247,6 +249,25 @@ def record_builder(path):
         g["_make_box_local"] = _keep_slabs(g, rec_box)
     if "_make_cyl_local" in g:
         g["_make_cyl_local"] = rec_cyl
+
+    # (2026-12-24) a builder on the real kits that groups its parts with
+    # `with one("Mower"):` names each part for its group here (Mower_Wheel),
+    # as the joined mesh in the GLB is: "Wheel" alone told a gate nothing
+    if A.KITS_MARK in src and callable(g.get("one")):
+        @contextlib.contextmanager
+        def rec_one(name, *a, **k):
+            n0 = len(A.BOXES)
+            yield
+            for i in range(n0, len(A.BOXES)):
+                b = A.BOXES[i]
+                if b[0].startswith(str(name)):
+                    continue
+                full = "%s_%s" % (name, b[0])
+                for tags in (A.TRUE_BOXES, A.RAW_IMPRECISE, A.Z_CYLS, MESH_NAMES):
+                    if b[0] in tags:
+                        tags.add(full)
+                A.BOXES[i] = (full, b[1], b[2])
+        g["one"] = rec_one
 
     # Vendored SPHERE helpers (2026-09-23, the "sphere recorder gap"):
     # the diner's 27 make_sphere_low calls (door bell, expo bell, lamp

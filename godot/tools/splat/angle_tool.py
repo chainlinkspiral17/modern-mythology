@@ -437,7 +437,7 @@ def once_words(V, plan):
     """what exists once: told where it is, or that it is not in this view, so that no angle grows another one"""
     out = ''
     for t in plan.get('once', []):
-        if t.get('wall') and plan.get('reach', 50) <= 100: continue      # in a room the walls tell it (room_words)
+        if t.get('wall') and is_room(plan): continue      # in a room the walls tell it (room_words)
         n, x, _ = seen_of(V, t); side = 'at the left' if x < .36 else 'at the right' if x > .64 else 'in the middle'
         out += ('- There is only one %s, and it is the one %s of the first image. Paint no second one anywhere, near or far.\n' % (t['what'], side)) if n > SEEN else ('- NOT in this view: %s. We look away from it. Do not paint it or anything like it here%s.\n' % (t['what'], t.get('not', '')))
     return 'THINGS THAT EXIST ONLY ONCE:\n' + out if out else ''
@@ -447,6 +447,11 @@ HUNG = re.compile(r'(?i)poster|picture|photograph(?!ic)|calendar|chart|cork boar
 WALL = {'N': 'north', 'E': 'east', 'S': 'south', 'W': 'west'}      # north is -z, as the set builders have it
 
 
+def is_room(plan):
+    """a room, told by its walls. One with a long view out of its windows reaches farther than 100 m and says "inside": true"""
+    return bool(plan.get('inside')) or plan.get('reach', 50) <= 100
+
+
 def read_plan(path):
     p = json.load(open(path)); p['name'] = os.path.splitext(os.path.basename(path))[0]; return p
 
@@ -454,7 +459,7 @@ def read_plan(path):
 def hangings(plan):
     """what hangs on the walls of a room, and its windows and doors, each on its wall (walls.py reads them from the set)"""
     if plan.get('earlier'): return []
-    own = [t for t in plan.get('once', []) if 'box' in t and t.get('wall') in tuple('NESW')] if plan.get('reach', 50) <= 100 else []
+    own = [t for t in plan.get('once', []) if 'box' in t and t.get('wall') in tuple('NESW')] if is_room(plan) else []
     if own: return [{'what': 'the ' + t['what'], 'wall': t['wall'], 'box': t['box'], 'kind': 'opening' if re.match(r'(?:small |large )?(?:window|door)\b', t['what']) else 'hangs' if HUNG.search(t['what']) else 'stands'} for t in own]      # the plan names them itself
     f = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); return json.load(open(f)) if os.path.exists(f) else []
 
@@ -473,7 +478,7 @@ def walls_seen(V):
 
 def room_words(V, plan, views=(), out=''):
     """Andy, 2026-12-24: "it keeps repeating wall hangings", "maybe label each wall as NESW". The words of a plan name everything in the room, and each angle hung all of it on whatever wall it saw. Now each hears which walls it faces and what hangs there, and that a bare wall stays bare"""
-    if plan.get('reach', 50) > 100: return ''
+    if not is_room(plan): return ''
     here, away, H = {}, [], hangings(plan); others = [View(out, v, (512, 288)) for v in views if v['k'] != V.k] if H else []
     for h in H:
         n, x = on_wall(V, h); name = h['what'] + (' of ' + h['shows'] if h.get('shows') and 'calendar' not in h['what'] else ', its picture ' + h['shows'] if h.get('shows') else '') + (' (part of it, cut by the edge of the picture)' if n < .55 and h['kind'] == 'hangs' else '')
@@ -530,7 +535,7 @@ def shape_of(e, V, grow=0):
 def extras(img, V, plan):
     """what the painter hung on a wall that is bare in the set: [x, y, wide, high, wall, outline]. A poster, a chart or a shelf has fine lines all over; plaster, cracks and the light of a window do not"""
     H = [h for h in hangings(plan) if on_wall(V, h)[0] > 0]
-    if plan.get('reach', 50) > 100 or not hangings(plan): return []
+    if not is_room(plan) or not hangings(plan): return []
     wall, N = wall_of(V); own = np.zeros((V.h, V.w), np.uint8)
     for h in H: own |= outline(V, h, 61)
     bare = cv2.morphologyEx(cv2.morphologyEx((wall & (own == 0)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), cv2.MORPH_OPEN, np.ones((61, 61), np.uint8)) > 0
@@ -550,7 +555,7 @@ def extras(img, V, plan):
 
 def lit_signs(img, V, plan):
     """lit lettering out of a window where the set has none: often the place's own sign, on a building across the road. [x, y, wide, high]"""
-    if plan.get('reach', 50) > 100: return []
+    if not is_room(plan): return []
     pane = V.glass.astype(np.uint8)
     for h in hangings(plan):
         if h['kind'] == 'opening' and 'window' in h['what'] and on_wall(V, h)[0] > .05: pane |= outline(V, h)
@@ -568,7 +573,7 @@ def lettering(img, pane):
 def note_walls(out, views, plan):
     """which walls each angle of a room sees and what hangs there, for the Studio's page"""
     f = out + '/walls.json'; src = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json')
-    if plan.get('reach', 50) > 100 or (os.path.exists(f) and os.path.getmtime(f) > max(os.path.getmtime(p) for p in (out + '/views.json', src) if os.path.exists(p))): return
+    if not is_room(plan) or (os.path.exists(f) and os.path.getmtime(f) > max(os.path.getmtime(p) for p in (out + '/views.json', src) if os.path.exists(p))): return
     r = {}
     for v in views:
         V = View(out, v, (1024, 576)); H = [(h, *on_wall(V, h)) for h in hangings(plan)]; seen = {h['wall'] for h, n, _ in H if n > .08} | set(walls_seen(V)); r[v['k']] = {'walls': ''.join(w for w in 'NESW' if w in seen), 'hangs': ['%s: %s' % (h['wall'], h['what']) for h, n, _ in H if n > .08]}
@@ -614,7 +619,7 @@ def marks_of(plan):
 
 def far_words(V, plan):
     """the words of a plan tell of the whole country round a place, and the painter put all of it on every horizon. So each angle hears what this one look shows, and which landmarks (land.py mark) it does not"""
-    if plan.get('reach', 50) <= 100: return ''
+    if is_room(plan): return ''
     marks = marks_of(plan); here, away = {}, []
     for t in marks:
         n, x, _ = seen_of(V, t)
@@ -628,7 +633,7 @@ def far_words(V, plan):
 
 def reference(out, to, views, plan):
     """the finished angle that shares most with this one, cut so that it shows nothing that exists once and is not in this view"""
-    T = View(out, next(v for v in views if v['k'] == to)); room = plan.get('reach', 50) <= 100; away = [t for t in plan.get('once', []) if not (room and 'box' in t) and seen_of(T, t)[0] <= SEEN]; far = [t for t in marks_of(plan) if seen_of(T, t)[0] <= SEEN / 4]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
+    T = View(out, next(v for v in views if v['k'] == to)); room = is_room(plan); away = [t for t in plan.get('once', []) if not (room and 'box' in t) and seen_of(T, t)[0] <= SEEN]; far = [t for t in marks_of(plan) if seen_of(T, t)[0] <= SEEN / 4]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
     for v in views:
         f = '%s/painted/v%03d.png' % (out, v['k'])
         if v['k'] == to or not os.path.exists(f) or (os.path.exists(f[:-3] + 'json') and (lambda n: n.get('twice') or n.get('hanging'))(json.load(open(f[:-3] + 'json')))): continue
@@ -692,7 +697,7 @@ def main():
     if plan and os.path.exists(a.out + '/set.json') and json.load(open(a.out + '/set.json')).get('set') != set_id(plan): plan = dict(plan, earlier=True, once=[t for t in plan.get('once', []) if 'wall' not in t])      # these pictures belong to an earlier set: its things stood elsewhere
     art = a.art or art_of(plan); note_walls(a.out, views, plan)
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
-        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away = reference(a.out, a.to, views, plan) if a.to else (None, False); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or plan.get('reach', 50) <= 100) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
+        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away = reference(a.out, a.to, views, plan) if a.to else (None, False); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
         look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else LOOK_ONLY if ref else ''
         return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views)

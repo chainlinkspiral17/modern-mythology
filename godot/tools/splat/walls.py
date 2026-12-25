@@ -108,7 +108,8 @@ def walls(name):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True); every = sys.argv[1:] != ['--all']
     for n in (sys.argv[1:] if every else sorted(os.path.basename(f)[:-5] for f in glob.glob(HERE + '/plans/*.json'))):
-        if json.load(open(HERE + '/plans/%s.json' % n)).get('reach', 50) > 100: continue
+        p = json.load(open(HERE + '/plans/%s.json' % n))
+        if p.get('reach', 50) > 100 and not p.get('inside'): continue
         w = walls(n)
         if w is None: print(n, ': its model is not built here'); continue
         open(os.path.join(OUT, n + '.json'), 'w').write('[\n' + ',\n'.join(' ' + json.dumps(o, ensure_ascii=False) for o in w) + '\n]\n'); print(n, ':', '; '.join('%s %s' % (o['wall'], o['what']) for o in w))

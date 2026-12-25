@@ -7,6 +7,28 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Volume 6, chapters 1 to 3: the first four sets built deep (2026-12-24, night)
+
+Andy: "Can we get multiple agents working on building out those 3D backgrounds as reference for the splats, starting with the
+vol 6 prologue and early chapters and the exteriors."
+
+The Millers' garage and the NexCorp Gas & Go (chapter 1), Jesse's bedroom (3), the Caldwells' radio room (2). Before: solid
+rooms with holes under windows, flat boards outside, corners no angle saw. Now: real walls, real yards and streets out of every
+window and door, nothing afloat, and no big blank face.
+
+- 12, 14, 11 and 10 angles. Walking round inside, 97 % of what stands near was seen by an angle (garage 97.4, Gas & Go 97.0,
+  Jesse 97.7, radio room 97.4), and 81 to 94 % of what is far.
+- Each plan has `set`, `once` with its wall, and `more` that tells only light, surfaces and what each window looks on.
+- **A room with a long view is still a room.** These see 130 to 240 m out of their windows, and the tool took a reach over 100 m
+  for outdoors: no walls named, no check for extra posters or lit signs. `"inside": true` in a plan settles it (`is_room`).
+- The Gas & Go's palms are crape myrtles.
+- Audits: a builder that stands on `_props.stage_kit` was recorded without its kit, so walls were missing and whatever leaned
+  on them read as floating. A line `# AUDIT: real kits` in the builder runs the real kit. About 60 builders still go without it;
+  switching it on for all of them turns up old findings in about 30 sets.
+
+Draft 2 targets: the seven other places of these chapters (Graciela's kitchen by morning, Cosmic Comics and its office, the Kwik
+Stop, the Bindery, the Pit Stop's kitchen, the Corolla, the Hendersons' kitchen); read the first paintings of these four.
+
 ## Volume 6's prologue, nine sets built deep (2026-12-25)
 
 Andy: "the vol 6 prologue locales are going to need a deeper build. they break too easily." /

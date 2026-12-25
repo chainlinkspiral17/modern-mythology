@@ -34,9 +34,14 @@ class _VC(dict):
         return dict.__getitem__(self, k)
     @property
     def active(self): return list(self.values())[0] if self else None
+class _Vec3:
+    x = y = z = 0.0
+
+
 class _Poly:
     def __init__(self, start, n, verts=()):
         self.loop_indices = range(start, start + n); self.vertices = tuple(verts); self.material_index = 0
+        self.center = _Vec3()               # (2026-12-24) stage_kit_b.sheet paints by where a face is
 class _Co:
     """A vertex's position, read and written in place (the diner turns its
     clock hands by assigning v.co[1], v.co[2])."""
