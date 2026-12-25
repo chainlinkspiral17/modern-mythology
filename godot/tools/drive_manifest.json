@@ -140540,6 +140540,521 @@
    "md5": "a90d541bab14621cb505bb7fe6caae3c",
    "size": 1809045
   },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v000.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "544f38b996f570e7084113e1b3ce0c39",
+   "size": 3640985
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v000.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8f4b6d833505e6f9d75c29ad9809b6f9",
+   "size": 2462379
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v001.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "45af9eb9eb143c80bc16fa18b0437371",
+   "size": 3762369
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v001.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4678fa7a09fccd5d81980b0904e40bca",
+   "size": 2479418
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v001.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2dd98272a089f6050e350021fd7a11e5",
+   "size": 3558497
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v002.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "819b2bd36074aeb831b7e93ef5f29db2",
+   "size": 3407627
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v002.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8e72999244f8c65d87c736cd6677d016",
+   "size": 2595505
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v002.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "074ded931197df3466433c10b3cc7d26",
+   "size": 3530354
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v003.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ddd84765d6b1d1f86304dc051b497c44",
+   "size": 3329476
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v003.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "69d51818a00bd26f6d0f3b7c1340af50",
+   "size": 2322243
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v003.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "155565bfafd56f6b27cbd0e65032a97e",
+   "size": 3539115
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8f780ed41de972c09f9959569e19ed2b",
+   "size": 1088028
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d58a7b2d61a6c5bd709e249c92dde3df",
+   "size": 1028611
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cc9c969b41d84682a2ee85fed9f31251",
+   "size": 720246
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "541c21a968d5823629cbadbd171b9ebe",
+   "size": 880105
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "86307afd14e17f0731fa37aceb959e96",
+   "size": 499837
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "64a33a789e37831f4f80c7380fbdd978",
+   "size": 935393
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "61cf28301a01cd3caea1cd65bf3db9e6",
+   "size": 1188871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "452edb4b5e606dd7774eb802ff8a5e9e",
+   "size": 573356
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8e1fd97e9ebfb62bd4f542eac14f4ec9",
+   "size": 641974
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c4ee73977a190cd5a7c6d40ea0c3d0ec",
+   "size": 585639
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b92fa2d80a11d3389a982bc091ab50a4",
+   "size": 588200
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ca31b11359cf2852837745b06b1e0b56",
+   "size": 983158
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "dd18da7d48b743a7a0fc3a9b14bd6145",
+   "size": 1175464
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4c370bb3d0155a1fe2dc7beba46be32f",
+   "size": 1031761
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "13789c04d03a163708b1288509c83b47",
+   "size": 428859
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/d015.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "034d712ca29e19d859a0e205336ca74c",
+   "size": 1047770
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8f780ed41de972c09f9959569e19ed2b",
+   "size": 1088028
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d58a7b2d61a6c5bd709e249c92dde3df",
+   "size": 1028611
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cc9c969b41d84682a2ee85fed9f31251",
+   "size": 720246
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "541c21a968d5823629cbadbd171b9ebe",
+   "size": 880105
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f2c6ac58b1bd1c9e9a844e555b9522b2",
+   "size": 3597164
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d7a717a92549063b2fa43984b0c90262",
+   "size": 3754314
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "19c25001b7b2add9fb1ab8e918c836c0",
+   "size": 3532218
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ae5831d00883374c7a6b597afc7a8d82",
+   "size": 3464445
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "345627dda93627f189ea084dba767660",
+   "size": 1084612
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4e369dcc55a1e942e6abcc60a5eeb28e",
+   "size": 1012173
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "70fd356eb5bd76e54bfe0a6b66b9c33d",
+   "size": 723295
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b2764fdbe93b9dd3eff7bd5e5b1bb73a",
+   "size": 871522
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "20bd5170fe08608eba981e9922587b9a",
+   "size": 451951
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a6c5ddb07a8c34c7d40ef4dcc58f8444",
+   "size": 935605
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1795d91fbaf16757cb38844940409b8f",
+   "size": 1128998
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "38bdd1ba74e4f8c4b29b81346070c42d",
+   "size": 566098
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9ac276e4dcf6a27d96cc0dd049fa5d33",
+   "size": 627150
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9cb5125170935e50a4859b94d116870f",
+   "size": 577354
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2b899b27657cf7c81132f37420b4255e",
+   "size": 557278
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ef088ea9248c7ad4adb5d989a0fdee76",
+   "size": 950458
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "27a5ede23e738741bece175f174c3167",
+   "size": 1175495
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f4fc59ff3f1e592a240fa1c29740a50a",
+   "size": 948012
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "0968b4fddc8c3025ac36e4d819ca2bce",
+   "size": 372032
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/g015.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "e0208717510126ac5b365906cddedf61",
+   "size": 1014930
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look000.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "5dc6089f6cf8a5cdd34ab50d5b698749",
+   "size": 1190407
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look001.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8c0995c27bbe66a1716311834eae23c7",
+   "size": 1187785
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look002.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "35be7de479a2413efbce5ea2680d4fa9",
+   "size": 1182130
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look003.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "e58b6279a145c6031e86d89b65f8a878",
+   "size": 1166586
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look004.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9c784a530187b5689daa1ddf52047400",
+   "size": 1152369
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look005.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d87cbd1c2a622b5f127915bdc29299b7",
+   "size": 1137765
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look006.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "83ed39024428f95a722803ec0d8fcbbb",
+   "size": 1127994
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look007.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f1238fecb60acfb4440bed7f2e0de360",
+   "size": 1136896
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look008.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "020192a69b735b5b9eacf04cb6cf3a8e",
+   "size": 1150349
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look009.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d4df936f29493aabd05f6b7a5a02da77",
+   "size": 1164842
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look010.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "437d1246432b31010b865d293c69b6bf",
+   "size": 1179035
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look011.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "6cf5891378e40c5654685ca67b7a46dd",
+   "size": 1180609
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look012.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9fdf377b8582608ee24097903bdf8f04",
+   "size": 1180460
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look013.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "da2d99a3afe90ada353e96c405c8ad73",
+   "size": 1183878
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look014.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "55a1df79d2b3f8ee2e27917e033a2a75",
+   "size": 1183040
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look015.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d19d5ebd0669fd091f80f6294994a4b9",
+   "size": 1184699
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look016.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ec22e52f6de109310d5168fed163eaa7",
+   "size": 1182657
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look017.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a068cf491086c5dcaee43f205f1b871a",
+   "size": 1165935
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look018.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "daea127150298c95ac360810c8e13903",
+   "size": 1163126
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look019.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "dd3dd97502f6b0b58eea2e134c1c0b92",
+   "size": 1165350
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look020.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "307b746dc77bb290ec156aefbd966d72",
+   "size": 1172528
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look021.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "040f249c24ba3e68935841e3b43b3698",
+   "size": 1179512
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look022.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f7be249f7951710f15ca0dd2c7803e1d",
+   "size": 1186984
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/look023.jpg": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "60f39a6b5fdf2225aa4230815ad37c61",
+   "size": 1189732
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v000.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "0832d4280b114748ffbb2834db86466b",
+   "size": 196734
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f2c6ac58b1bd1c9e9a844e555b9522b2",
+   "size": 3597164
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v001.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1ccd56572deee38c90f8686dde5e54a0",
+   "size": 102517
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d7a717a92549063b2fa43984b0c90262",
+   "size": 3754314
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v002.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "6ce851d0ccdc82536a3d7698e4452e16",
+   "size": 89099
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "19c25001b7b2add9fb1ab8e918c836c0",
+   "size": 3532218
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v003.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "265cf3b8b3b571b980f391e2cafc28cb",
+   "size": 112771
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ae5831d00883374c7a6b597afc7a8d82",
+   "size": 3464445
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "09c4d4f28cb29a82f89623c083464ecf",
+   "size": 3077844
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4746bae87b14eefaf474d456d5f29d69",
+   "size": 3094821
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d08a182f4383468e8e1df88b8f0958ff",
+   "size": 2915929
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "90e9bb3260df874d9c4c915e7dd4f417",
+   "size": 3162739
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3c4aaf1a5d002db313f95416482fb051",
+   "size": 2858335
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f9849f5cad824b44b08c4c081e2e6a04",
+   "size": 3082096
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "fa0dd0e1156ec9a5825c9a123d2913d7",
+   "size": 3279737
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a4650c887f465efdb8b267aa0e78d5bb",
+   "size": 2770674
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3df76fc9763df0d16022a017cc315dd5",
+   "size": 2966706
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "010d4b027445357e595034b88daa05a7",
+   "size": 2741023
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4728f5cb139a346805a2aa4df1b5484a",
+   "size": 3031609
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c80e03a00b2b1a7ec27b7208387a5fa4",
+   "size": 3017934
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b0abce5bcee7a43dd6891b709796c860",
+   "size": 3140612
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "64b543004731aa43d56f317fa9e0d270",
+   "size": 3513133
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "17d7b208af894fe304a638ffdf22df53",
+   "size": 2873944
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/v015.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "5a17a3958b4247ea3f57b247e7c3d2fc",
+   "size": 3007372
+  },
   "godot/assets/concept/scenes/angles/v6_pit_stop_kitchen/ask/swatches.png": {
    "at": "2026-12-25T05:37:53+00:00",
    "md5": "e9b64c5ab02605f80fe66dd7598a168f",
@@ -143315,6 +143830,11 @@
    "md5": "65c23c014d746f28b75367b19be9a869",
    "size": 3375349
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/before/v014.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "940624df81f7ef03637922f06e89f126",
+   "size": 4703200
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v000.back.png": {
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "c6240127dec8831f8f49e66d0d5745c3",
@@ -143350,15 +143870,35 @@
    "md5": "1580db0f67d075a87c66aa87c9cac2bd",
    "size": 4083407
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v004.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "61458961d2c48fdaddd00fa2350f2191",
+   "size": 5041986
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v004.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ff6decc90df6931d899fbae6f6397624",
+   "size": 2182783
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/ask/v009.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "23673618b99108fbc95303e0bc476a5b",
+   "size": 5054037
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v009.open.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "93b61749292647386533faaa63152bd7",
-   "size": 6219
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v009.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "9707d9ddb3e13a0bc938f3414ea92113",
-   "size": 1465146
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "6ade48045cd985e6c279944f4056e5e1",
+   "size": 1969170
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v009.ref.png": {
    "at": "2026-12-25T04:03:07+00:00",
@@ -143406,109 +143946,184 @@
    "size": 4502808
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v014.back.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "940624df81f7ef03637922f06e89f126",
-   "size": 4703200
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f2ebb04ecce5dbc7cccd0fff868ff2f5",
+   "size": 5155760
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v014.open.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "4d81903c546dc3e44c33f9530c6380bf",
-   "size": 5694
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v014.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "cc3441d0eb8e3c992ca6b345840cc7b6",
-   "size": 1379085
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "669078bd17501a379256869e8b49643a",
+   "size": 2000328
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/ask/v014.ref.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
-   "size": 4083407
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
+   "size": 4967403
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d000.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "751d5178f788425391cfc63fc2ca6c88",
-   "size": 654592
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cba81bca432476d667d707ff79c0cf6b",
+   "size": 1078297
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d001.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "07d396e841040371666d7447b32cc188",
-   "size": 548414
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4d56444dce2a7ef8ab2f872ec1929067",
+   "size": 831753
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d002.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "357f4f001ddc6cdae7a23c9a21dd83bf",
-   "size": 490478
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a481ebeb94e1870a19b2fffdcddf620e",
+   "size": 706404
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d003.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "719072d3d5ae43b32c73f7fb307ea1fd",
-   "size": 714965
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2aba69d208f279f4fca4833bc081a5b8",
+   "size": 928280
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d004.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "0c6e786ba0b247fc3b25762ca3ee102f",
-   "size": 597635
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "5f68034347de1da907d7ba063a543c7f",
+   "size": 1023564
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d005.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "e476eac9e821a4e08787e2a5ec86c1e2",
-   "size": 335247
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8a753466aa544c10a148776428c5f734",
+   "size": 693816
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d006.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "950cca11df08ad661e0613deef7a32a2",
-   "size": 310000
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "89fe43ea9ebffa3a758360098ad1693b",
+   "size": 891916
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d007.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "cc29c2d9e28dca6803d5d548c543e981",
-   "size": 341601
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b5106ddc3f02dc2099b285080d31255c",
+   "size": 733193
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d008.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "da55fe95b1b6f8d6a39b6a9d2cc5d6cb",
-   "size": 462253
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "390e1155b0354be003ce0865f8f11f77",
+   "size": 746060
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d009.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "07fa706b1344edce4449b92dc927a7a6",
-   "size": 227367
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d259944921fda2e0b40135d0fbcd545f",
+   "size": 728101
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d010.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "aa4f9323b9b8bcef5b8b3784446af59c",
-   "size": 238835
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a2db431636c67456fb08868bd807ffe3",
+   "size": 571879
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d011.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "dfde2f6e818e7c467e4208f6884d97b8",
-   "size": 637552
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a1ffdeb57e2ea78eb11fd008701e1aba",
+   "size": 786539
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d012.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "8ca5499a40c8980b430d223ea741aca8",
-   "size": 235979
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a052e7d8ccc357dac16438d9dbee35ae",
+   "size": 881239
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d013.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "7c91919c71a5c3d1dde015bbde450105",
-   "size": 346505
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3cfab5bf67f847c63f5ad281bf9d4581",
+   "size": 799396
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d014.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "91ce282c58c9e57602b2c7c658b36338",
-   "size": 408069
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3c69303b43341c78936df404775368d4",
+   "size": 688398
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/d015.png": {
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "6b2cabd9c79209b10d3e2280e4bbbdb8",
    "size": 564547
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "207fccb14a7a2e94ceba15f98aa1e0ed",
+   "size": 1077462
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "01ef7a45c2386016e2689ba82c5de517",
+   "size": 829842
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d9b228430c1f58315ce4967ec0e2fce0",
+   "size": 684937
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2aba69d208f279f4fca4833bc081a5b8",
+   "size": 928280
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cc172d805e7dbdab82386ad5fbe8b198",
+   "size": 1020852
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8a753466aa544c10a148776428c5f734",
+   "size": 693816
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "89fe43ea9ebffa3a758360098ad1693b",
+   "size": 891916
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "218b6f8d317f56c3b1cb779194263f86",
+   "size": 731600
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "390e1155b0354be003ce0865f8f11f77",
+   "size": 746060
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d259944921fda2e0b40135d0fbcd545f",
+   "size": 728101
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a2db431636c67456fb08868bd807ffe3",
+   "size": 571879
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a1ffdeb57e2ea78eb11fd008701e1aba",
+   "size": 786539
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "7cd10aae28a1450522bb1af59add4453",
+   "size": 879014
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3cfab5bf67f847c63f5ad281bf9d4581",
+   "size": 799396
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/g014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3c69303b43341c78936df404775368d4",
+   "size": 688398
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v000.fits.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "ff9e1cd291e75097af983b00b04c592d",
-   "size": 152156
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b6371826f3c43b90b6de8ab28486a728",
+   "size": 209632
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v000.png": {
    "at": "2026-12-25T04:03:07+00:00",
@@ -143516,19 +144131,39 @@
    "size": 4083407
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v002.fits.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "c8ec32a39c89d1e5634d3f69e9bb3c7e",
-   "size": 204214
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "517f2f9f2ded895445bb4b28f570f9b9",
+   "size": 4253
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v002.png": {
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "23e5fc5ab3132fa4623dffcc414028e9",
    "size": 4502808
   },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v004.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "7104a7ae5dee20c8f50c774d194c4a62",
+   "size": 179825
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "bf54582437137f00003b5b660a92ec25",
+   "size": 4877404
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v009.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "92b17996bcf9bccfc4f9170f1ea5eb17",
+   "size": 201155
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/painted/v009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2a28c5d71ef40b0aff7b270ba17dcad7",
+   "size": 4967403
+  },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v010.fits.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "640df7b94ea2f91246d58b060c79668d",
-   "size": 114542
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "014d2bd55700c98c24b4481c56370021",
+   "size": 81018
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v010.png": {
    "at": "2026-12-25T04:03:07+00:00",
@@ -143536,9 +144171,9 @@
    "size": 4659445
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v011.fits.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "c8a4efe37986149d84358eb710b30a98",
-   "size": 99691
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "535d47e826bb30690a83f488f1b7c5a0",
+   "size": 62757
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v011.png": {
    "at": "2026-12-25T04:03:07+00:00",
@@ -143546,89 +144181,409 @@
    "size": 4776399
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v014.fits.png": {
-   "at": "2026-12-25T04:03:07+00:00",
-   "md5": "7a75195596f0b7bc8f5af3a71334e776",
-   "size": 162632
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9382620222c47ab6e3447884d9837db7",
+   "size": 53165
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/painted/v014.png": {
    "at": "2026-12-25T04:03:07+00:00",
    "md5": "07b39c8e2f774c8de4ed69d1edb69753",
    "size": 4742618
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v000.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v000.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c6240127dec8831f8f49e66d0d5745c3",
+   "size": 4149208
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v000.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "f9baaa3d5945bc6d700248b7832fe6b4",
+   "size": 1214643
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v002.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c81e65dc5e32d8a3a44e3516bc1fd32b",
+   "size": 4560477
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v002.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b2280794492f8c933c119e6c56df79b7",
+   "size": 5804
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "0984b070faccbcd7b7167b623c09f4fa",
+   "size": 1690507
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v002.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v009.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "93b61749292647386533faaa63152bd7",
+   "size": 6219
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "9707d9ddb3e13a0bc938f3414ea92113",
+   "size": 1465146
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v009.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v010.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "2aadd7670af4b7f72480d8991c9cf11b",
+   "size": 4772106
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v010.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3647c4263c935b678d1acb2f248e8c08",
+   "size": 7964
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "b0a941ed5777e84298382a35fdd4ecc1",
+   "size": 1755667
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v010.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v011.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "91a3330f428b4260a157538ceff55bc6",
+   "size": 4879494
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v011.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d2c3f37355a227106774f40712e97b10",
+   "size": 7373
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a012478869dc0e97f566a4b3b23aa904",
+   "size": 1919628
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v011.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "23e5fc5ab3132fa4623dffcc414028e9",
+   "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v014.back.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "940624df81f7ef03637922f06e89f126",
+   "size": 4703200
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v014.open.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4d81903c546dc3e44c33f9530c6380bf",
+   "size": 5694
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cc3441d0eb8e3c992ca6b345840cc7b6",
+   "size": 1379085
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/ask/v014.ref.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "751d5178f788425391cfc63fc2ca6c88",
+   "size": 654592
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "07d396e841040371666d7447b32cc188",
+   "size": 548414
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "357f4f001ddc6cdae7a23c9a21dd83bf",
+   "size": 490478
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "719072d3d5ae43b32c73f7fb307ea1fd",
+   "size": 714965
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "0c6e786ba0b247fc3b25762ca3ee102f",
+   "size": 597635
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "e476eac9e821a4e08787e2a5ec86c1e2",
+   "size": 335247
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "950cca11df08ad661e0613deef7a32a2",
+   "size": 310000
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "cc29c2d9e28dca6803d5d548c543e981",
+   "size": 341601
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "da55fe95b1b6f8d6a39b6a9d2cc5d6cb",
+   "size": 462253
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "07fa706b1344edce4449b92dc927a7a6",
+   "size": 227367
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "aa4f9323b9b8bcef5b8b3784446af59c",
+   "size": 238835
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "dfde2f6e818e7c467e4208f6884d97b8",
+   "size": 637552
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "8ca5499a40c8980b430d223ea741aca8",
+   "size": 235979
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "7c91919c71a5c3d1dde015bbde450105",
+   "size": 346505
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "91ce282c58c9e57602b2c7c658b36338",
+   "size": 408069
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/d015.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "6b2cabd9c79209b10d3e2280e4bbbdb8",
+   "size": 564547
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v000.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ff9e1cd291e75097af983b00b04c592d",
+   "size": 152156
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1580db0f67d075a87c66aa87c9cac2bd",
+   "size": 4083407
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v002.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c8ec32a39c89d1e5634d3f69e9bb3c7e",
+   "size": 204214
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "23e5fc5ab3132fa4623dffcc414028e9",
+   "size": 4502808
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v010.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "640df7b94ea2f91246d58b060c79668d",
+   "size": 114542
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "e0ca18e4889b1e3976a8633dc1421a78",
+   "size": 4659445
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v011.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "c8a4efe37986149d84358eb710b30a98",
+   "size": 99691
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "60d68e04635912965a893a4559a10072",
+   "size": 4776399
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v014.fits.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "7a75195596f0b7bc8f5af3a71334e776",
+   "size": 162632
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/painted/v014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "07b39c8e2f774c8de4ed69d1edb69753",
+   "size": 4742618
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "1f3da6d12e9ed175dd12b0988a1af94f",
    "size": 1479140
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v001.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "e4c8b26a1ee83736c22bee2af7c69a55",
    "size": 1308420
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v002.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "553911844d1f58e87ddeb3b1b27450e2",
    "size": 1495112
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v003.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "91f4f4d5bee6d6bbd42a6e899da8889e",
    "size": 1428170
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v004.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "4a52f02b811c791469dc1df821ef882f",
    "size": 1154880
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v005.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "d88c2bb99304088959fe463c2b0fb49e",
    "size": 1578998
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v006.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "1a20636c7f1a8c893c341d2ac9b33b3f",
    "size": 1671623
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v007.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "34d545da93f80139f5e5a586cb8b6139",
    "size": 1692168
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v008.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "43104e5e4782551bdbc2ac1aac068ec5",
    "size": 1430769
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v009.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "8b16386ec6bbc0c229b98ad331ec639b",
    "size": 1985612
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v010.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "aff44044737141ecc28978f3ac06de6e",
    "size": 2069355
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v011.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "6e3985aff3c5f5fa77bbb0fc10242c57",
    "size": 1475262
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v012.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "3d2876931b0fd4f2cef8fbc11c31b2af",
    "size": 1380432
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v013.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "5fc84ad624102c60cfef353cc8587b8e",
    "size": 1691299
   },
-  "godot/assets/concept/scenes/angles/v6_water_tower/v014.png": {
-   "at": "2026-12-25T04:03:07+00:00",
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
    "md5": "db3afa564066ae42391431e06033f2d4",
    "size": 1353192
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/sets/346b09427a20/v015.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "e6289f96f5562b0b54d8e4bcd3fc6a20",
+   "size": 1820028
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v000.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "d4f831879ceb97358ebc55322f609ae4",
+   "size": 1847851
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v001.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "a276cf1ecd4363975ef0def46b7b5de1",
+   "size": 1539472
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v002.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1d748126e359b6a854646a43112444eb",
+   "size": 1471340
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v003.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "4668de7a2742056efe82969c8c52d4b1",
+   "size": 1992201
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v004.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "fe612ee198ead6f9186eff9ea4fc0ad0",
+   "size": 1853644
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v005.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "1528d25bd132a486f9cd1089da05bcda",
+   "size": 1994959
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v006.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "837df3978ac529d3e3a91a18b5949f49",
+   "size": 2251854
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v007.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "ddd4a45576ba4383a2a31c6e4c25f4e6",
+   "size": 1573845
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v008.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "14f1fe0755e200fd32f6ca0f73e6df63",
+   "size": 1978719
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v009.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "19424de3facfc9c13e170afaef787c6f",
+   "size": 2033667
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v010.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "6804caf4222c66f653a00fddeacbaa88",
+   "size": 2224650
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v011.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "fc16af053d73c74c8e6a386d4d75a480",
+   "size": 1702369
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v012.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "3614f05dde66faaa6716dc23fb850bfb",
+   "size": 1770921
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v013.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "25360a8e8be77b343e915b96a0b51176",
+   "size": 1772618
+  },
+  "godot/assets/concept/scenes/angles/v6_water_tower/v014.png": {
+   "at": "2026-12-25T19:12:13+00:00",
+   "md5": "5d7c9e479480cd8a43b228700622dee8",
+   "size": 2117560
   },
   "godot/assets/concept/scenes/angles/v6_water_tower/v015.png": {
    "at": "2026-12-25T04:03:07+00:00",
