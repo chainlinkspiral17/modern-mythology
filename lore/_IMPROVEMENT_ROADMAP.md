@@ -7,6 +7,24 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Hero Studio ANGLES, draft 4 (2026-12-25): a mistake can be undone
+
+Andy: "can't fix a mistake in the angle tool. once a pic is rendered, it overrides the rest, even if
+it's the first." Painting angle 1 again carried another angle's paint into it ("view 0: 20% carried
+over from 1 painted angles") and told the painter to keep it exactly, so the mistake came back in
+every repaint. Now (tools/splat/angle_tool.py `carry`, angle_studio.py, hero_uploader/angles.html):
+- angle 1 sets the look and takes paint from NO other angle: painted again, it starts from the stage
+  and the concept art alone (also when a picture is dropped on it, and in REDO);
+- THROW AWAY THE TICKED: the ticked paintings stop lending their paint; each goes, with the
+  half-painted request and the painter's own picture, into `painted/thrown/<when>/` (nothing bought
+  is deleted);
+- FRESH (a tick by the paint button): any angle painted with nothing carried over;
+- after a new angle 1 the log says how many angles still carry the old one's paint.
+Verified on a synthetic two-angle set: the old code carried 98% of a painted angle 2 into angle 1,
+the new one 0%; fresh does the same for angle 2. Draft 5 targets: BRING BACK (a thrown painting
+returned), the order of carrying follow the order of painting (an angle never takes paint from one
+that was painted from it), a side-by-side of the old and new angle 1 before the others are thrown.
+
 ## Hero Studio ANGLES, draft 3 (2026-12-24, evening)
 
 Andy: "the tool for checking if it matches is failing." / "the close-up details on the
@@ -3937,6 +3955,61 @@ of the window (sink, two burners, uppers, a mini fridge, the kettle, a
 dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
+
+**2026-12-25 · pass 855: the light synth, draft 4 (Andy: "the visualizers should also be
+expanded" / "a splat of the album art might be neat as a visualizer").** Three new modes in
+scenes/menu/MusicVisualizer.gd. ALBUM IN DEPTH: the playing track's cover stood up as ~10,800 soft
+splats in a 3D view of its own (assets/shaders/album_splat.gdshader): the bright forward of the dark,
+each ring of the cover lifted by its band of the spectrum, a ring of light out from the centre on the
+beat, the camera drifting slowly round it; no cover on the machine: the mood's own field of light.
+CARNIVAL MASK (Por Puesto, palette "jungle": greens, oranges, pinks, purples) and COLOUR CYCLE (SCUMM,
+palette "arcade", Andy's 256-colour exception). music_liner_notes.py gives vol 8 tracks "arcade" and
+vol 9 tracks "jungle" (a register belongs to its volume). MusicPlayerShot takes `--art` to try a
+cover. Draft 5 targets: a real depth for each cover (image_to_splat.py's Depth Anything, baked once
+per cover) instead of brightness; the masks drawn from the text's own (gourd, jaguar, mountain);
+Ravensway's bed reads "tide" off the word "river" (moon on the water: calm where the book is ominous);
+a Deck read of the new modes' cost. Rendered (MusicPlayerShot, demo signal): the title theme's cover
+stands up as the city through the window, the sill forward; the mask in Por Puesto's greens, pinks and
+purples; the colour bands in a teal-violet-pink dusk ramp.
+
+**2026-12-25 · pass 854: vols 8-9 music, draft 1 — the spots (Andy: "we are going to need
+placeholder spots and temp tracks for the new tracks that are going to be in vol 8/9").** Two readers
+read the books for their music: 54 tracks (resources/music/placeholder_tracks.json): vol 8, 5 beds
+(Small Wood, Small Wood two hundred years on, Ravensway, Htown, the Arcadeum), 9 places (the Missing
+Link jukebox, the club Sharp, the black cabinet, the chapel organ, the Whispering Coil, Houston's
+freeways, the tire shop's radio, the Old Player's cabinet, the vigil songs), 6 themes, Margit's four
+lullabies with their words; vol 9, 8 beds, 5 places (the music-room piano's eleven bars, Lavandería
+Sydney, Papa's boleros, the old parade on the televisions, the clinic lullaby), 3 themes, La
+Colectora's sung route, the East Wind, the Bird Seller's whistle and RUTA 99's eleven songs (words
+verbatim where the text gives them). tools/audio/add_volume_tracks.py writes them into the catalog
+(`placeholder: true`, a src with no audio, so the director falls through until a take exists); the
+score bible gained vol8.json / vol9.json (a cue for every track, in the composer's vocabulary: FM
+and early-MIDI timbres for SCUMM, the city's own instruments for Por Puesto); `suggest` matched the
+backgrounds to the beds and the themes to their people; `brief` lists them for the AUDIO DIRECTOR.
+Aria keeps her vol 7 theme across volumes (one theme per character); SCUMM's "A Beat Like a Heart"
+quotes her motif in the FM register. The temp takes are Andy's to make and approve (AUDIO DIRECTOR,
+MAKE then APPROVE). Draft 2 targets: cue sheets for the songs at the node where they start (RUTA 99's
+sets, the parade, the lullabies), the songs' words in the liner notes, the real songs the text names
+(left out: no real songs in the game), a Gaunt Man theme (cut at 24), ch 66's five-songs line vs the
+eleven on the set lists (a knot for Andy). Found on the way: the director's auto matches had gone stale
+(`suggest` regenerated them: 387 locale matches; six vol 6 kitchens had pointed at a track no longer in
+the catalog), and 40 tracks the score bible describes for vols 5-7 (vol6_four_thirty_kitchen,
+vol7_tide_pool, vol5_the_weighing ...) went missing from the catalog in the 2026-10-16 unification merge
+(93407711); data.test.js's score-bible check fails on them (it did before this pass). A knot for a
+later pass: bring them back through a tool from that merge's second parent, after checking none was
+dropped on purpose.
+
+**2026-12-25 · pass 852: the splat branch merged; the stand-in stages and the room gates.** Andy chose
+to merge claude/splat-scenes-and-figures into the working branch (28 commits: ANGLES, the splat
+stages, SplatStage, the live figures). Its 62 stand-in stages had never been measured: their kit
+crashed the geometry recorder (`import *` against a stub; a face's centre the build check's bpy
+lacked). Fixed in the recorder (the kit runs for real; `placed()` and `placed_last()` move the
+recorded boxes as they move the vertices, so a street's houses no longer stack at the origin:
+Poblano's street 28,128 clips -> 319), then measured: the rest was mostly the recorder's own limit (a
+turned part recorded by its square bounds). The room gates now skip the splat stages by rule
+(locale_geometry_audit.is_splat_stage; MEASURE_STAGES=1 measures them; the build check runs them
+all). stage_people.gdshader listed as a screen pass. Draft 2 targets: oriented boxes for turned parts,
+then the stages measured with baselines of their own.
 
 **2026-12-24 · pass 851: Por Puesto errata, round 2.** The direction and map
 readers found more slips; 15 more edits (`lore/manuscripts/vol9_por_puesto/errata.json`,

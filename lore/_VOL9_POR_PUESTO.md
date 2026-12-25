@@ -143,6 +143,17 @@ names, Ofelia's stall and cart (one business), the ch 69 ride (seen from the hig
 flagged for Andy: in ch 66 Miriam walks forty-one steps to the corner before the
 laundromat "two doors down".
 
+## Music, draft 1 — the spots (2026-12-25)
+
+Thirty tracks for the book (resources/music/placeholder_tracks.json, the catalog's vol 9 entries,
+the score bible's vol9.json): eight beds that follow the city (the stand and the vans, the market,
+the grove and the Mother's Tree, the road and the tunnel, carnival, Poblano and the professor's
+house, La Costilla, Miriam's house), five places, three themes (Torso, the Seventh Fare, the Cantora),
+La Colectora's route, the East Wind, the Bird Seller's whistle, and RUTA 99's eleven songs from the
+five set lists (ch 7, 15, 24, 50, 65), with their words where the text gives them. No audio yet: the
+AUDIO DIRECTOR makes the temp takes from the briefs and the score. Knot for Andy: in ch 65 Timtam
+says "I only ever had five songs"; the set lists name eleven.
+
 ## Draft 4 — the personality pass and the map (2026-12-24)
 
 As SCUMM's (`lore/_VOL8_SCUMM.md`, drafts 4–5), in Andy's register for this book.

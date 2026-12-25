@@ -137,12 +137,15 @@ def edges(z):
     return cv2.dilate(step.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
 
 
-def carry(out, to, views, write=True):
+def carry(out, to, views, write=True, fresh=False):
     """what is painted already, brought into this angle. Returns (sharp, colour, near enough): `sharp` marks paint that
     arrives as fine as it left, and only that goes to the painter as finished; the rest only says what colour things have.
     DRAFT 3 (2026-12-24, Andy: "the close-up details on the location are muddy and smeared"): paint seen from far off
-    was stretched over what stands close, sent as finished, and laid over the new picture again when it came back."""
-    done = [v for v in views if v['k'] != to and os.path.exists('%s/painted/v%03d.png' % (out, v['k']))]
+    was stretched over what stands close, sent as finished, and laid over the new picture again when it came back.
+    DRAFT 4 (2026-12-25, Andy: "can't fix a mistake in the angle tool. once a pic is rendered, it overrides the rest, even if
+    it's the first"): angle 1 sets the look, so it takes paint from no other angle: painted again, it starts from the stage and
+    the concept art alone, never from angles that were painted from the old angle 1. `fresh` does the same for any angle."""
+    done = [] if fresh or to == 0 else [v for v in views if v['k'] != to and os.path.exists('%s/painted/v%03d.png' % (out, v['k']))]
     stage = cv2.imread('%s/v%03d.png' % (out, to)); T = View(out, next(v for v in views if v['k'] == to)); P = T.points(); N = T.normals(P)
     best = np.zeros((T.h, T.w), np.float32); col = np.zeros((T.h, T.w, 3), np.float32); fine = np.zeros((T.h, T.w), bool); sky = T.z > .98 * T.reach
     here = T.pos - P; here /= np.maximum(np.linalg.norm(here, axis=-1, keepdims=True), 1e-6); facing = np.abs((N * here).sum(-1)); step = T.z * T.ty / T.h; low = (-here[..., 1] < .16) if T.reach > 100 else np.zeros_like(fine)      # outdoors, a strip of sky over the horizon is painted anew each time: chimneys and masts another picture put there stay its own
@@ -284,9 +287,9 @@ def fit(picture, w, h):
 TAKE = 2      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent
 
 
-def take(out, to, picture, views, plan={}, keep=True, write=True):
+def take(out, to, picture, views, plan={}, keep=True, write=True, fresh=False):
     """a finished picture comes in. Every stroke in it stays: it is only put back over the set where it drifted, and brought to the general light of the angles beside it"""
-    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; new = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); new, off = true_up(new, stage, z); new = new.astype(np.float32); _, col, some = carry(out, to, views, write); apart = 0.
+    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; new = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); new, off = true_up(new, stage, z); new = new.astype(np.float32); _, col, some = carry(out, to, views, write, fresh); apart = 0.
     if keep and some.mean() > .02:
         mm = soft(some.astype(np.float32), 160)[..., None] + 1e-3; light = soft((col - new) * some[..., None], 160) / mm * np.clip(mm * 1.5, 0, 1); grey = light.mean(-1, keepdims=True); new = np.clip(new + np.clip(grey, -22, 22) + np.clip(light - grey, -7, 7), 0, 255); apart = float(np.abs(soft(new, 12) - soft(col, 12))[some].mean())
     same, lost, fits = verdict(new, stage, z); V = View(out, next(v for v in views if v['k'] == to)); odd = strangers(new, V, plan)
@@ -412,7 +415,7 @@ def blocking(stage, V):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('do', choices=['shoot', 'carry', 'paint', 'take', 'redo', 'order', 'build', 'set', 'look', 'words']); ap.add_argument('--out', required=True); ap.add_argument('--to', type=int, default=0)
     ap.add_argument('--preset'); ap.add_argument('--plan'); ap.add_argument('--godot', default=os.environ.get('GODOT', 'godot')); ap.add_argument('--size', default='2048x1152')
-    ap.add_argument('--art'); ap.add_argument('--more', default=''); ap.add_argument('--frames', default='24'); ap.add_argument('--model', default='gpt-image-2.5-sunburst'); ap.add_argument('--quality', default='high'); ap.add_argument('--yes', action='store_true'); ap.add_argument('--fill', action='store_true', help='let the stage show, in the paint\'s colours, where no painted angle looked')
+    ap.add_argument('--art'); ap.add_argument('--more', default=''); ap.add_argument('--frames', default='24'); ap.add_argument('--model', default='gpt-image-2.5-sunburst'); ap.add_argument('--quality', default='high'); ap.add_argument('--yes', action='store_true'); ap.add_argument('--fill', action='store_true', help='let the stage show, in the paint\'s colours, where no painted angle looked'); ap.add_argument('--fresh', action='store_true', help='carry no paint over from the other angles')
     ap.add_argument('--picture'); ap.add_argument('--name'); ap.add_argument('--cell', type=float, default=.0022); ap.add_argument('--min', type=float, default=.003)
     a = ap.parse_args(); a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True)
     if a.do == 'shoot':
@@ -435,16 +438,16 @@ def main():
         look = LOOK_ART + (LOOK_REF if ref else '') if plate else LOOK_ONLY if ref else ''
         return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan)), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views)
-    elif a.do == 'words': w, r = asking(carry(a.out, a.to, views)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
-    elif a.do == 'take': take(a.out, a.to, a.picture, views, plan)
+    elif a.do == 'words': w, r = asking(carry(a.out, a.to, views, fresh=a.fresh)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
+    elif a.do == 'take': take(a.out, a.to, a.picture, views, plan, fresh=a.fresh)
     elif a.do == 'redo': redo(a.out, views, plan)
     elif a.do == 'order': json.dump(order(views, a.out), open(a.out + '/order.json', 'w'))
     elif a.do == 'paint':
-        have, _, _ = carry(a.out, a.to, views)
+        have, _, _ = carry(a.out, a.to, views, fresh=a.fresh)
         if not a.yes: print('This buys one picture from OpenAI (%s, %s). Say --yes to go ahead.' % (a.model, a.quality)); return
         sys.path.insert(0, os.path.dirname(HERE)); import meshy_pipeline as mp; w, r = asking(have.any()); open('%s/ask/v%03d.txt' % (a.out, a.to), 'w').write(w)
         got = mp.openai_generate(w, '16:9', a.model, mp.get_api_key('openai'), refs=r, quality=a.quality, size=a.size); tmp = '%s/ask/v%03d.back.png' % (a.out, a.to)
-        open(tmp, 'wb').write(got[0][0]); take(a.out, a.to, tmp, views, plan)
+        open(tmp, 'wb').write(got[0][0]); take(a.out, a.to, tmp, views, plan, fresh=a.fresh)
     elif a.do == 'build':
         have = [v for v in views if os.path.exists('%s/painted/v%03d.png' % (a.out, v['k']))]; tmp = a.out + '/fuse'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
         for v in have: shutil.copy('%s/painted/v%03d.png' % (a.out, v['k']), tmp); shutil.copy('%s/d%03d.png' % (a.out, v['k']), tmp)

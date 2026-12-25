@@ -94,6 +94,8 @@
       <button id="b-setup" class="secondary" style="display:none">SET UP (one time)</button>
       <button id="b-shoot" class="secondary">1 · Show the angles</button>
       <button id="b-paint">2 · Paint the ticked angles</button>
+      <label class="help" title="The painter gets only the stage and the look, no paint from the other angles. Angle 1 is always painted this way."><input type="checkbox" id="fresh" style="width:auto"> fresh</label>
+      <button id="b-throw" class="secondary" title="The ticked paintings stop lending their paint to the others. They are kept in painted/thrown/.">Throw away the ticked</button>
       <button id="b-redo" class="secondary" style="display:none">Redo the finish (free)</button>
       <button id="b-tick" class="secondary" style="display:none"></button>
       <button id="b-build" class="secondary">3 · Build the splat</button>
@@ -104,10 +106,11 @@
     <div class="log" id="log"></div>
     <div id="look"></div>
     <div class="angles" id="angles"></div>
-    <p class="help">The first angle sets the look, so check it before you paint the rest. Each later angle starts from the paint already there and only fills what is new. The pale shapes only tell the painter where things stand; they never appear in the splat. You can also drop a picture you painted elsewhere onto an angle.</p>
+    <p class="help">The first angle sets the look, so check it before you paint the rest. It never takes paint from the others: painted again, it starts fresh. Each later angle starts from the paint already there and only fills what is new. A painting that is wrong: tick it and THROW AWAY, and it stops lending its paint (it is kept, not deleted); tick FRESH to paint an angle with nothing carried over. The pale shapes only tell the painter where things stand; they never appear in the splat. You can also drop a picture you painted elsewhere onto an angle.</p>
   </div>
 </div>
 <dialog id="ask"><p id="ask-text" style="margin:0 0 14px;font-size:14px"></p><div class="steps"><button id="ask-yes">Buy and paint</button><button id="ask-no" class="secondary">Not now</button></div></dialog>
+<dialog id="throw"><p id="throw-text" style="margin:0 0 14px;font-size:14px"></p><div class="steps"><button id="throw-yes">Throw away</button><button id="throw-no" class="secondary">Keep them</button></div></dialog>
 <dialog id="zoom" class="big"><img id="zoom-img" alt=""></dialog>
 <script>
 const $ = id => document.getElementById(id);
@@ -154,6 +157,7 @@ function render() {
   $('b-redo').style.display = p.redo ? '' : 'none';
   const stray = p.redo ? [] : p.angles.filter(a => a.painted && a.check && !a.check.good).map(a => a.k); $('b-tick').style.display = stray.length ? '' : 'none'; $('b-tick').textContent = `Tick the ${stray.length} that stray`; $('b-tick').onclick = () => { stray.forEach(k => t.add(k)); render(); };
   for (const b of ['b-setup', 'b-shoot', 'b-paint', 'b-redo', 'b-tick', 'b-build']) $(b).disabled = busy || (b !== 'b-setup' && !st.d.python);
+  const tossable = [...t].filter(k => p.angles[k] && (p.angles[k].painted || p.angles[k].ask)); $('b-throw').disabled = busy || !tossable.length; $('b-throw').textContent = tossable.length ? `Throw away ${tossable.length === 1 ? 'angle ' + (tossable[0] + 1) : 'the ' + tossable.length + ' ticked'}` : 'Throw away the ticked';
   $('b-build').disabled = $('b-build').disabled || !p.angles.some(a => a.painted); cost();
   if (!st.d.python && !busy) msg('Press SET UP once. It downloads three free picture-math packages (numpy, OpenCV, SciPy) into a folder of their own.');
   else if (p.redo && !busy) msg(`${p.redo} painting${p.redo > 1 ? 's' : ''} here had old paint laid over the painter's sharp picture. Press "Redo the finish (free)" to get the sharp ones back before you paint or build.`);
@@ -180,7 +184,9 @@ setInterval(async () => {
 async function run(what, more) { try { const r = await api('POST', '/api/angles/run', { what, place: place().id, ...more }); st.d.job = r.job; st.poke = true; render(); showJob(r.job); } catch (e) { msg(e.message, 'err'); } }
 $('b-setup').onclick = () => run('setup'); $('b-shoot').onclick = () => run('shoot'); $('b-build').onclick = () => run('build'); $('b-redo').onclick = () => run('redo'); $('b-stop').onclick = () => run('stop'); $('quality').onchange = cost;
 $('b-paint').onclick = () => { const n = ticks(place()).size, e = st.d.cost_each[$('quality').value]; $('ask-text').textContent = `This buys ${n} picture${n > 1 ? 's' : ''} from OpenAI on your key, about $${(n * e).toFixed(2)}. It stops by itself if a picture strays from the rest.`; $('ask').showModal(); };
-$('ask-no').onclick = () => $('ask').close(); $('ask-yes').onclick = () => { $('ask').close(); run('paint', { angles: [...ticks(place())], model: $('model').value, quality: $('quality').value, ok_cost: true }); };
+$('b-throw').onclick = () => { const p = place(), ks = [...ticks(p)].filter(k => p.angles[k] && (p.angles[k].painted || p.angles[k].ask)); if (!ks.length) return; const later = ks.includes(0) ? ' Angle 1 sets the look: the angles painted from it keep its paint until you throw them away too.' : ''; $('throw-text').textContent = `Throw away ${ks.length === 1 ? 'angle ' + (ks[0] + 1) : ks.length + ' angles'}? ${ks.length === 1 ? 'It stops' : 'They stop'} lending paint to the others and ${ks.length === 1 ? 'is' : 'are'} kept in painted/thrown/, not deleted.${later}`; $('throw').showModal(); };
+$('throw-no').onclick = () => $('throw').close(); $('throw-yes').onclick = async () => { $('throw').close(); const p = place(), ks = [...ticks(p)].filter(k => p.angles[k] && (p.angles[k].painted || p.angles[k].ask)); try { const r = await api('POST', '/api/angles/run', { what: 'throw', place: p.id, angles: ks }); await load(); st.ticks[p.id] = new Set(ks); render(); msg(`${r.thrown} painting${r.thrown === 1 ? '' : 's'} thrown away (kept in painted/thrown/). The ticked angles are ready to paint again.`, 'ok'); } catch (e) { msg(e.message, 'err'); } };
+$('ask-no').onclick = () => $('ask').close(); $('ask-yes').onclick = () => { $('ask').close(); run('paint', { angles: [...ticks(place())], model: $('model').value, quality: $('quality').value, ok_cost: true, fresh: $('fresh').checked }); };
 load();
 </script>
 </body>

@@ -311,6 +311,21 @@ APPROVE puts one where AudioMgr looks.
 
 ## Recent lessons
 
+### 2026-12-25 · a new volume's music starts as placeholder tracks (pass 854)
+
+- The tracks a new book needs are read off its manuscript (beds per part, places with their own
+  sound, themes, the songs the text names) into `resources/music/placeholder_tracks.json`, and
+  `tools/audio/add_volume_tracks.py` writes them into the catalog (`placeholder: true`, a src with no
+  audio). A missing file never silences a scene, so they are safe to add before any audio exists;
+  the take Andy approves lands beside the src.
+- Every catalog track wants a cue in the score bible (`resources/music/score/vol<N>.json`) in the
+  composer's own vocabulary, or its temp takes come out of the title's words alone.
+- A theme is a leitmotif only by its id: `vol<N>_<who>_theme` (the composer reads the motif from the
+  id, `suggest` reads the chars of `*_theme` tracks). One theme per character across volumes: Aria
+  keeps vol 7's; a later volume's track for her quotes the motif (`"motif": "aria"`) instead.
+- A song only plays over its bed where a cue sheet puts it: a matched background beats the
+  chapter list.
+
 ### 2026-12-19 · the liner notes read the director, not the catalog (pass 779)
 
 - `tools/music_liner_notes.py` writes what the music player says about each

@@ -1,0 +1,2239 @@
+{
+ "_doc": "Score bible · VOL 8 · SCUMM (Small Wood · Ravensway · Htown · the Arcadeum). See README.md for the schema. The register is Andy's deliberate exception to the no-retro rule: a 256-colour graphic adventure of the early 1990s, scored on an FM sound card and early General MIDI (FM bass, FM bells, electric pianos and organs, plucked mallets, the chip arp used sparingly), little themes that loop, quirky and a little wrong, never clean or normal. Tonal plan: Small Wood is G (mixolydian in town, lydian at the coil, major in the arcade); its chapel bell sits a half-step off in Ab, as near as twelve keys get to 'a key that wasn't there', and Sharp's top floor keeps the E it has had since vol 1, lifted to dorian. Ravensway is Db, a tritone from Small Wood and phrygian for the iron town; Margit's lullabies sit in its relative minor, Bb, and the two strange ones whose words belong to Htown drop a half-step into Htown's A. Htown is A (mixolydian heat, dorian freeways at night), the tire-bay radio on its fourth (D), Esther on its fifth (E), always leaning out. The Arcadeum's ground is C lydian and each hall takes a key of its own (the farthest hall F#, the eastern halls Eb). Aria keeps the A she brought from vol 7; Dickens keeps F in every world, because whatever world he is in it is the same night; Wagner's war is D harmonic minor. Ravensway's one figure is the six o'clock whistle (a long note that sags and climbs). THE TICS ('full of tics that grow the longer it runs'): every chapter names the voice of its tic on the counter part, and in the Arcadeum on the arp too; the cues that put a counter or arp in their shape without naming it pick the chapter's up, so the tics change chapter by chapter and multiply: a handful of small bells in Part I, low reeds and bowed things in Ravensway, slide, organ and accordion in Htown, two at a time in the Arcadeum, and ch 39 brings the first two home.",
+ "volumes": {
+  "8": {
+   "feel": "SCUMM: four worlds in two hundred and fifty-six colours, scored the way that era's graphic adventures were, on an FM sound card and early General MIDI: FM bass, FM bells, electric pianos, combo and flute-stop organs, marimba and glockenspiel, a chip arp kept for the arcades. Small themes that loop and come round changed. Quirky and never clean: every loop has a tic (a note that repeats once too often, a phrase back a beat late, a voice that drops out and returns wrong), and the tics multiply the longer the game runs. Small Wood bright and fond, Ravensway black and tea and genuinely ominous, Htown sodium heat and freeways, the Arcadeum cabinet glow with every hall its own.",
+   "key": [
+    "G",
+    "Db",
+    "A",
+    "C"
+   ],
+   "mode": [
+    "mixolydian",
+    "lydian",
+    "phrygian",
+    "dorian",
+    "minor"
+   ],
+   "bpm": [
+    50,
+    120
+   ],
+   "style": [
+    "folk",
+    "minimal",
+    "ambient",
+    "shuffle",
+    "hymn",
+    "lullaby",
+    "dark_drone",
+    "chiptune"
+   ],
+   "density": [
+    0.3,
+    0.55
+   ],
+   "voices": {
+    "drums": "kit",
+    "bass": [
+     "bass_fm",
+     "bass_square_sub",
+     "bass_pluck"
+    ],
+    "chords": [
+     "keys_ep",
+     "keys_mk1",
+     "keys_organ",
+     "keys_combo_organ",
+     "pad_fm_bell",
+     "pluck_marimba"
+    ],
+    "pad": [
+     "pad_fm_bell",
+     "pad_pwm",
+     "keys_organ_flute",
+     "pad_glass"
+    ],
+    "lead": [
+     "lead_fm",
+     "pluck_bell",
+     "bell_glock",
+     "lead_square"
+    ],
+    "counter": [
+     "pluck_bell",
+     "bell_glock",
+     "keys_harpsichord"
+    ],
+    "arp": [
+     "arp_chip",
+     "pluck_arp",
+     "keys_harpsichord"
+    ],
+    "double": [
+     "lead_fm",
+     "keys_vibes"
+    ]
+   },
+   "textures": [
+    "amb_harbor",
+    "amb_fluor_hum",
+    "amb_tape_hiss"
+   ],
+   "fx": [
+    "fx_flicker",
+    "fx_reverse_swell",
+    "fx_noise_sweep"
+   ],
+   "hit": [
+    "fx_glass_ping",
+    "fx_bell_hit",
+    "fx_wood_knock",
+    "none"
+   ]
+  }
+ },
+ "chapters": {
+  "vol8_ch1": {
+   "feel": "Part I, Small Wood. The room Doll Pruitt kept empty above the Missing Link for eight years, and seventeen years of Dickens Dean in it, in five visits. The town's loops at their plainest and fondest; the first tic is one glockenspiel note that rings once too often.",
+   "density": 0.35,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "bell_glock"
+   }
+  },
+  "vol8_ch2": {
+   "feel": "The Coil: the sculptor's yard, the ledgers kept in the bread box, the bronze spiral the southwest wind plays. Hushed and lydian; the tic is a breath of whistle that the coil seems to answer.",
+   "density": 0.25,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_whistle"
+   }
+  },
+  "vol8_ch3": {
+   "feel": "The Glass House: the night Lars Pruitt drowned with the Sorensen brothers on the same boat, and all night trying to bring him back. The town's brightness holds over grief; the tic is a celesta that comes in a beat late.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_celesta"
+   }
+  },
+  "vol8_ch4": {
+   "feel": "The Man Who Pays for Plain Wood: Jay Rose's last wedding at the Elks Lodge on the real Front Street, the plain Oregon town, then the white sleeves on Sharp's top floor. The chapter that dances; the tic is a vibraphone that keeps a wedding band's habits.",
+   "density": 0.5,
+   "mode": "major",
+   "voices": {
+    "counter": "keys_vibes"
+   }
+  },
+  "vol8_ch5": {
+   "feel": "The Housekeeper: the Ocampos, the only family in Small Wood who spoke Spanish at the dinner table, and the chapel she stood in. The hymns hang a quarter inch off level; the tic is a harpsichord that ornaments where nobody asked.",
+   "density": 0.35,
+   "mode": "major",
+   "voices": {
+    "counter": "keys_harpsichord"
+   }
+  },
+  "vol8_ch6": {
+   "feel": "Six Years: a ginger beer at the Missing Link, Pearl Pruitt, the arcade under Sharp, Wagner's war off the deck of the Marit. 'We're practicing, you know. Dying.' The fondest chapter in Part I; the tic is a kalimba that won't stay in tune.",
+   "density": 0.45,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "pluck_kalimba"
+   }
+  },
+  "vol8_ch7": {
+   "feel": "Portraits That Talk Back: the Missing Link speaks for itself at seven in the morning on the ninth of May. Counter, booth and jukebox in one breath; the tic is a toy piano in the booth.",
+   "density": 0.4,
+   "mode": "major",
+   "voices": {
+    "counter": "keys_toy_piano"
+   }
+  },
+  "vol8_ch8": {
+   "feel": "Crab Claw Chaos: a cartridge out of the fish-market dumpster, the black cabinet under Sharp, the phone in the booth that rang every Thursday at eight, the key. The chiptune is allowed in here; the tic is a chip arpeggio that crawls into the other cues.",
+   "density": 0.55,
+   "mode": "major",
+   "voices": {
+    "counter": "arp_chip"
+   }
+  },
+  "vol8_ch9": {
+   "feel": "The Girl Carried Through the Chapel: Bea Lund's father stopped singing the year the new bell went into the chapel; the painter sat down beside her and didn't talk for a long time. Grave and luminous; the tic is the new bell itself, a tubular bell struck where the phrase doesn't want it.",
+   "density": 0.3,
+   "mode": "major",
+   "voices": {
+    "counter": "bell_tubular"
+   }
+  },
+  "vol8_ch10": {
+   "feel": "The Made Woman: he came back in the ninetieth year, and he had aged; Beatriz Ocampo died that summer in the room at the top of the stairs with the round window. The tic is a music box that skips the same tooth.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "bell_music_box"
+   }
+  },
+  "vol8_ch11": {
+   "feel": "Ariaster: she came in at nine in the morning, in the fog, on a Saturday, and Aria's beat arrives in Small Wood. The tic is a xylophone answering her a bar late.",
+   "density": 0.4,
+   "mode": "lydian",
+   "voices": {
+    "counter": "orch_xylophone"
+   }
+  },
+  "vol8_ch12": {
+   "feel": "Part II, Ravensway. Shift Change: the whistle at six and Hedda at the stove at twenty to; the quiet man on the steps of number two. Iron, soot and tea, and genuinely ominous; the tic is a low bassoon breathing in the gaps.",
+   "density": 0.3,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "winds_bassoon"
+   }
+  },
+  "vol8_ch13": {
+   "feel": "The Quiet Man: Gregor Halasz carried the key to the gate on a bootlace around his neck for thirty-one years. 'Who did this?' Patient and cold; the tic is a solo cello that starts a phrase and won't finish it.",
+   "density": 0.3,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol8_ch14": {
+   "feel": "Lullabies: nobody in Ravensway sang except to babies, and there were almost no babies; then Margit Szabo's choir, and the cry from the empty loft. The only warmth in the part, and the most frightening; the tic is a reed organ that belongs to nobody, heard in a church that never got its organ.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "keys_harmonium"
+   }
+  },
+  "vol8_ch15": {
+   "feel": "Places Set for the Dead: her father died in the week of the first snow, in his sleep; Emil in the doorway in his nightshirt; the casting house and the kitchen table. The tic is an English horn that sets one more place.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_english_horn"
+   }
+  },
+  "vol8_ch16": {
+   "feel": "Ilse: Marta Kos did not set a place for her husband; the dead buildings of the foundry, the crack in the south wall. The tic is a theremin like someone breathing behind the wall.",
+   "density": 0.3,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol8_ch17": {
+   "feel": "The Pour: the stick came to Ines Rocha in a waxed-paper sleeve in the winter of 2027; the pour itself, bright on the black floor; 'I've been away a long time.' Ravensway's one blaze; the tic is a ring-mod lead like heat on iron.",
+   "density": 0.45,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol8_ch18": {
+   "feel": "The Last Ghost: 'I died in my sleep with my hand on my chest, and that was the last thing I chose.' The humming room, and the water carrying him out past the casting house. The tic is a viola keeping a dead man's pulse.",
+   "density": 0.25,
+   "mode": "minor",
+   "voices": {
+    "counter": "solo_viola"
+   }
+  },
+  "vol8_ch19": {
+   "feel": "Her Actual Face: when the river went down the church had a new back wall; she held them very carefully, one in each hand. Awe in the dark; the tic is a singing bowl struck once too often.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "bell_bowl"
+   }
+  },
+  "vol8_ch20": {
+   "feel": "The Count: nothing on the stacks the first morning, and Lutz on his bucket; then the count from the pattern-shop roof. Spare and faithful; the tic is a prepared piano knocking the count.",
+   "density": 0.25,
+   "mode": "minor",
+   "voices": {
+    "counter": "keys_prepared"
+   }
+  },
+  "vol8_ch21": {
+   "feel": "Part III, Htown. The One Tree: a hundred and three degrees for thirty-one days the summer Delia Moreau was eleven, and her sister riding a bicycle in a circle round the only tree on Larkspur Drive. Sodium and sweat; the tic is a pedal steel that slides into every chord a little late.",
+   "density": 0.4,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "gtr_pedal_steel"
+   }
+  },
+  "vol8_ch22": {
+   "feel": "Freon: the secret of the business, Ray Moreau told every apprentice, is that you don't fix heat, you move it. 'Sixty-eight on the low.' The window unit hums in key; the tic is a combo organ that holds a note past its chord.",
+   "density": 0.4,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_combo_organ"
+   }
+  },
+  "vol8_ch23": {
+   "feel": "The Man in Booth Six: he came in at ten past one every time, sat in booth six and ordered a water; then the loops and the spokes of the city at night with the windows down and the radio low. The tic is a Wurlitzer that repeats the last bar.",
+   "density": 0.4,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_wurli"
+   }
+  },
+  "vol8_ch24": {
+   "feel": "The First Husband: Joel Treviño could change a tire in four minutes and eleven seconds; the radio in the bay, the church lot, the hospital garage. Proud and sweaty; the tic is an accordion that plays the radio's tag one more time.",
+   "density": 0.5,
+   "mode": "major",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol8_ch25": {
+   "feel": "The Door: the night her sister left, Delia on her knees on the bathroom floor. 'I know, Daddy.' The heat at its stillest; the tic is a dobro that slides down and doesn't come back up.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "pluck_dobro"
+   }
+  },
+  "vol8_ch26": {
+   "feel": "The Books at the Tire Shop: Ruth Moreau kept the books for Alvarado Tire & Brake for forty-one years; the key, and who let everybody think. The tic is a clavinet ticking like a ledger.",
+   "density": 0.4,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_clav"
+   }
+  },
+  "vol8_ch27": {
+   "feel": "Visits: the first time her sister came back, Delia hit her; then the years of visits, the hospital, the front yard at dusk. Heavy and loving; the tic is a harmonica left out on the porch.",
+   "density": 0.35,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_harmonica"
+   }
+  },
+  "vol8_ch28": {
+   "feel": "The Niece: Teo Ortega was six the first time he met his cousin. 'What do they want?' The tic is a melodica, a child's instrument, a little too loud.",
+   "density": 0.4,
+   "mode": "major",
+   "voices": {
+    "counter": "keys_melodica"
+   }
+  },
+  "vol8_ch29": {
+   "feel": "The Place at the Table: at ninety-one Delia Ruiz had outlived everybody she'd ever argued with. The heat at rest at last; the tic is a muted trumpet two rooms away.",
+   "density": 0.3,
+   "mode": "major",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol8_ch30": {
+   "feel": "Part IV, the Arcadeum. A New Inquiry: the Collector's first memory was of being told what to do; the first hall, the stacks, the farthest hall. The tics come two at a time now: a square-wave answer and a plucked arp, each hall its own loop.",
+   "density": 0.4,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_square",
+    "arp": "pluck_arp"
+   }
+  },
+  "vol8_ch31": {
+   "feel": "The Schism: Ellery Voss had seven lines when she came out of her cabinet; the partition, the Singular's chapel, the ferry river. The tics: a vocoder voice that answers back and a harpsichord loop out of step.",
+   "density": 0.45,
+   "mode": "dorian",
+   "voices": {
+    "counter": "choir_robot",
+    "arp": "keys_harpsichord"
+   }
+  },
+  "vol8_ch32": {
+   "feel": "The Index of Lives: the Analyst had never left a question unanswered; the shelf of three worlds; 'the ravens are your father.' The tics: a sync lead that tears at its edges and a neon pluck counting.",
+   "density": 0.4,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_sync",
+    "arp": "pluck_neon"
+   }
+  },
+  "vol8_ch33": {
+   "feel": "One Point: the Dreamer dreamed what he dreamed; the girl beside the empty stool in the farthest hall; the beach. The tics: a bitcrushed answer and gamelan kettles that don't share a tuning with anything.",
+   "density": 0.35,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_glitch",
+    "arp": "world_bonang"
+   }
+  },
+  "vol8_ch34": {
+   "feel": "Forty-One Seconds: the Collector had a card for every day the Old Player came, and the last day came; the Analyst thought of something the Collector hadn't. The tics: a piccolo fife and a steel-pan loop.",
+   "density": 0.45,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_piccolo",
+    "arp": "pluck_steel_pan"
+   }
+  },
+  "vol8_ch35": {
+   "feel": "Commentaries on the Last Game: seven readings from the lectern of the Long Reading Room over the hundred-and-fiftieth years (the text, the Singular, the makers, a reading by number, a speedrunner, an unsigned one). Every reading its own small loop; the tics: an oboe disputing the melody and gamelan bars that agree with nobody.",
+   "density": 0.45,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_oboe",
+    "arp": "world_gender"
+   }
+  },
+  "vol8_ch36": {
+   "feel": "The Dreamer Kneels: it is sitting on a floor. 'Did she say anything?' The hush of the farthest hall; the tics: a low clarinet in the dark and a harp glissando that loops.",
+   "density": 0.25,
+   "mode": "lydian",
+   "voices": {
+    "counter": "winds_clarinet",
+    "arp": "orch_harp"
+   }
+  },
+  "vol8_ch37": {
+   "feel": "The Letter: she asked it to come. 'Dark.' The cabinet on the beach and the hall of unfinished games. The tics: a lone French horn and an electric-piano loop that keeps restarting.",
+   "density": 0.3,
+   "mode": "major",
+   "voices": {
+    "counter": "winds_horn_solo",
+    "arp": "keys_ep"
+   }
+  },
+  "vol8_ch38": {
+   "feel": "Goodbyes: Ilka had got as far as forty-one on the pattern-shop roof; 'Tell them they can go in now'; the cemetery and the back room on Larkspur. Two worlds say goodbye at once; the tics thin to a solo violin and a single chip loop left running.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "solo_violin",
+    "arp": "arp_chip"
+   }
+  },
+  "vol8_ch39": {
+   "feel": "The Last Visit: the coil has not stopped talking in nine years; round the loop where Front Street turns into itself; the tide comes in over the shelf and the picture goes. Small Wood two hundred years on, going gray one square at a time; the first tics come home: the coil's whistle from ch 2 and the glockenspiel from ch 1.",
+   "density": 0.2,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "lead_whistle",
+    "arp": "bell_glock"
+   }
+  }
+ },
+ "characters": {
+  "wagner": {
+   "feel": "Wagner off the deck of the Marit: a war happening in a cathedral through a speaker the size of a lunchbox. A tremolo-picked guitar figure that climbs from the fifth to the leading tone and the octave and falls back, furious and strangely holy; in the arcade game the same figure returns tinny, small enough to sit and listen to for an hour.",
+   "instrument": "gtr_lead",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     8,
+     12,
+     16,
+     24
+    ],
+    "degrees": [
+     4,
+     6,
+     7,
+     5,
+     4
+    ]
+   },
+   "mode": "harmonic"
+  },
+  "esther": {
+   "feel": "Esther riding round and round the only tree on Larkspur Drive, wearing a ring in the dirt like a record: a small circling FM figure in the rhythm of the workbook sentences (je m'appelle Esther, j'habite à Houston) that comes round a second time with one new note in it. Restless, stubborn and sweet; practicing for going somewhere.",
+   "instrument": "lead_fm",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     2,
+     3,
+     4,
+     8,
+     16,
+     18,
+     19,
+     20,
+     24
+    ],
+    "degrees": [
+     0,
+     2,
+     4,
+     2,
+     0,
+     0,
+     2,
+     4,
+     5,
+     2
+    ]
+   },
+   "mode": "mixolydian"
+  },
+  "dickens": {
+   "feel": "Dickens Dean sitting up all night beside someone he loves who is dying: a breath counted in two-note sighs on a far, soft vibraphone (in, out; in, out; then the rest). Whatever world he is in it is the same night, so his figure never changes key.",
+   "instrument": "keys_vibes",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     4,
+     16,
+     20,
+     24
+    ],
+    "degrees": [
+     2,
+     1,
+     2,
+     1,
+     0
+    ]
+   },
+   "mode": "dorian"
+  },
+  "rosa": {
+   "feel": "Rosa's hum coming up to the pattern-shop roof from the street: two notes, the second lower, the way you'd say a number back, and then said back again. A low reed over a wood-block count; spare and faithful, it can go on all night.",
+   "instrument": "winds_clarinet",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     6,
+     16,
+     22
+    ],
+    "degrees": [
+     2,
+     0,
+     2,
+     0
+    ]
+   },
+   "mode": "minor"
+  },
+  "margit": {
+   "feel": "Margit Szabo's lullabies, the only songs Ravensway has: the Benedeks' tune, up three steps and down four and again, rocking like a hand on a back, sung low by six women and a boy. Every one of them is about it being all right.",
+   "instrument": "choir_vox",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     4,
+     6,
+     8,
+     16,
+     20,
+     22,
+     24
+    ],
+    "degrees": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1,
+     0,
+     -1
+    ]
+   },
+   "mode": "minor"
+  },
+  "six_oclock_whistle": {
+   "feel": "The foundry's six o'clock whistle, Ravensway's one figure: one long note that sags in the middle and climbs again, on low FM brass. Katarin's last held note in the first lullaby is exactly this sound.",
+   "instrument": "lead_brass",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     12,
+     20
+    ],
+    "degrees": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "mode": "phrygian"
+  }
+ },
+ "tracks": {
+  "vol8_tides_coming_in": {
+   "feel": "Small Wood's ground, a coast town of two hundred and fifty-six colours on a gray sea, in the adventure-game register: FM bells over a soft marimba ostinato and a warm flute-stop organ, an FM bass that sways two-beat like a boat on its mooring, a brushed kit that barely touches. Fond and a little uncanny, the way a town tune in an old graphic adventure is. The loop comes round twice, and the second time the chapter's tic is in it (a note that repeats once too often, a phrase back a beat late); it should still be the place you come home to. 'Tide's coming in,' every morning of the world.",
+   "style": [
+    "folk",
+    "minimal"
+   ],
+   "form": "bed",
+   "bpm": 84,
+   "key": "G",
+   "mode": "mixolydian",
+   "density": [
+    0.35,
+    0.45
+   ],
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "pluck_marimba",
+    "pad": "keys_organ_flute",
+    "lead": "pluck_bell"
+   },
+   "textures": [
+    "amb_harbor"
+   ],
+   "fx": "none",
+   "hit": "fx_bell_hit",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_almost_dusk": {
+   "feel": "Small Wood two hundred years on, its colours going gray one square of the chart at a time. The town bed's FM bells and organ, thinned: a voice fewer each time round, then a long rest where a gull hangs in the air over the bay for an afternoon, and then remembers, and goes on. Very slow, tender and worn smooth; fog, and a bell buoy once out in the bay. It's slow. Everything stops more.",
+   "style": "ambient",
+   "form": "bed",
+   "bpm": 56,
+   "key": "G",
+   "mode": "mixolydian",
+   "density": 0.2,
+   "voices": {
+    "bass": "bass_fm",
+    "chords": "pad_fm_bell",
+    "pad": "keys_organ_flute",
+    "lead": "pluck_bell"
+   },
+   "textures": [
+    "amb_harbor"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "brk",
+     4,
+     [
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_strong_tea": {
+   "feel": "Ravensway, an iron-foundry town of black brick, soot and seven stacks on a river the colour of strong tea. Low FM brass and organ drones, a bass that hardly moves, and a slow iron pulse like a struck rail rung low on a tubular bell; cold as the casting-house floor in August. Very slow and patient, and genuinely ominous: nothing here is kind yet. Its one figure is the six o'clock whistle's shape, one long note that sags in the middle and climbs again, and now and then the steam whistle itself sounds across the yard.",
+   "style": "dark_drone",
+   "form": "bed",
+   "bpm": 50,
+   "key": "Db",
+   "mode": "phrygian",
+   "density": 0.3,
+   "voices": {
+    "bass": "bass_fm",
+    "chords": "pad_brass_80s",
+    "pad": "keys_organ",
+    "arp": "bell_tubular"
+   },
+   "textures": [
+    "drone_engine",
+    "amb_wind"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "fx_steam_whistle",
+   "motif": "six_oclock_whistle",
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "arp",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "arp",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_nobody_fixes_heat": {
+   "feel": "Htown, Houston flat and hot under the freeways, a hundred and three degrees for thirty-one days. FM pads that waver like the air over the street, a window unit's hum tuned into the chord, a round FM bass, an early stage-piano comping and a lazy brushed shuffle, sodium-orange and wet with sweat, cicadas in the live oak. Heavy and loving: you don't fix heat, nobody fixes heat, heat is the house, so the loop never lifts; you only move it. The warmest of the four worlds.",
+   "style": "shuffle",
+   "form": "bed",
+   "bpm": 72,
+   "key": "A",
+   "mode": "mixolydian",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "keys_mk1",
+    "pad": "pad_pwm",
+    "lead": "lead_fm"
+   },
+   "textures": [
+    "amb_fluor_hum",
+    "amb_cicadas"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_city_breathing": {
+   "feel": "The Arcadeum, a library of every game, whose halls grow: a sound like a city breathing, made of ten million cabinets all playing their attract modes at once. FM and square-wave loops heard from far off, blurred into one slow chord that swells and falls like breath, one breath every five or six seconds. Vast, dusty and kind, cabinet glow in the dark. Over it each hall lays its own small loop a little out of time with the rest; the chapter chooses the hall (its arp and its tic), so no two takes share one.",
+   "style": "ambient",
+   "form": "bed",
+   "bpm": 64,
+   "key": "C",
+   "mode": "lydian",
+   "density": 0.3,
+   "voices": {
+    "bass": "bass_square_sub",
+    "chords": "pad_fm_bell",
+    "pad": "pad_grain"
+   },
+   "textures": [
+    "amb_fluor_hum",
+    "amb_tape_hiss"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "arp",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_songs_not_on_it": {
+   "feel": "The jukebox at the Missing Link: he fixed it, and when it played again it played songs that hadn't been on it, so the cards say one thing and the record says another. Each take is another record (an FM slow-dance, a man with a voice like gravel in a coffee can close on the mic, or just the polka, which is somehow the strangest of all), and the instruments are allowed not to match the card. Mid-tempo, warm and slightly wrong; the girls dancing between the booths and the blue neon buzzing OPEN to nobody.",
+   "style": [
+    "lofi",
+    "shuffle",
+    "folk"
+   ],
+   "form": "song",
+   "bpm": [
+    88,
+    104
+   ],
+   "key": "D",
+   "mode": "major",
+   "density": 0.45,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": [
+     "keys_ep",
+     "keys_combo_organ"
+    ],
+    "pad": "pad_fm_bell",
+    "lead": [
+     "lead_fm",
+     "winds_sax",
+     "keys_accordion"
+    ]
+   },
+   "textures": [
+    "amb_vinyl",
+    "amb_fluor_hum"
+   ],
+   "fx": "none",
+   "hit": "fx_flicker",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "pad",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_white_sleeves": {
+   "feel": "Sharp's top floor under a glass ceiling that shows the stars over the bay: Jay Rose at two turntables with crates of records nobody had ever heard and he somehow knew. Club records off plain white sleeves in the early-nineties FM register: a four-on-the-floor kick, a round FM bass, bright house-organ stabs, a plucked arp, a glassy pad for the stars, a scratch now and then. Dance tempo and joyous; the whole town dancing like people who have just been told they are allowed to. Sharp keeps the E he has had since vol 1, lifted from phrygian to dorian.",
+   "style": "four_floor",
+   "form": "bed",
+   "bpm": 118,
+   "key": "E",
+   "mode": "dorian",
+   "density": 0.65,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "keys_house_organ",
+    "pad": "pad_glass",
+    "lead": "lead_fm",
+    "arp": "pluck_arp"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "fx_riser",
+   "hit": "fx_vinyl_scratch",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "arp",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_crab_claw_chaos": {
+   "feel": "The black cabinet with no name in the corner of the arcade under Sharp, playing a cartridge out of a fish-market dumpster. The one cue that is pure chiptune: cheap square waves, blocky as a child's drawing on graph paper, a sideways-scuttling bass and a jaunty lead that keeps getting killed by gulls (the fall, a silence) and starting over from the top, exactly the same. Brisk, terrible, stubborn and glad: the worst game he had ever played, and he played it every night for four years. Under it the cartridge clicks faintly, like a clock in another room.",
+   "style": "chiptune",
+   "form": "song",
+   "bpm": 140,
+   "key": "G",
+   "mode": "major",
+   "density": 0.6,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_square_sub",
+    "chords": "arp_chip",
+    "lead": "lead_square",
+    "double": "pluck_neon"
+   },
+   "textures": [
+    "amb_clock"
+   ],
+   "fx": "fx_downer",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     1,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_key_that_wasnt": {
+   "feel": "The chapel on the bluff: an old three-keyboard pipe organ (an FM organ for the temp) playing the old hymns under a tower bell tuned between the keys, so every chord hangs a quarter inch off level. The cue sits in A-flat, a half-step off the town's G, as near as twelve keys get to a key that isn't there; let the bell land against the chord, never with it. Slow hymn time, grave and luminous, light moving through a round window of two hundred and fifty-six colours, until the note pressed in the crack between a white key and a black one fills the room.",
+   "style": "hymn",
+   "form": "song",
+   "bpm": 60,
+   "key": "Ab",
+   "mode": "major",
+   "density": 0.35,
+   "voices": {
+    "bass": "bass_fm",
+    "chords": "keys_organ",
+    "pad": "pad_organ_swell",
+    "lead": "keys_organ_flute"
+   },
+   "textures": [
+    "drone_cathedral",
+    "amb_wind"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "fx_church_bell",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "pad",
+      "counter",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "pad",
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_whispering_coil": {
+   "feel": "A tall bronze spiral in the sculptor's side yard that the southwest wind plays: low and thin, a breath through teeth. A thin FM tone full of breath over a bowed-bronze pad that beats slowly as the wind turns, the metal ticking as it cools, and far inside it now and then a small voice almost making words. Beatless, hushed and uncanny, lydian on the town's G. By the last visit it never stops, like a radio left on in an empty house with the dial slipping.",
+   "style": "ambient",
+   "form": "bed",
+   "bpm": 56,
+   "key": "G",
+   "mode": "lydian",
+   "density": 0.2,
+   "voices": {
+    "bass": "bass_fm",
+    "chords": "pad_bowed_metal",
+    "pad": "pad_hollow",
+    "lead": "lead_fm",
+    "counter": "vox_whisper"
+   },
+   "textures": [
+    "amb_wind",
+    "amb_radio_tuning"
+   ],
+   "fx": "fx_noise_sweep",
+   "hit": "fx_glass_ping",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_loops_and_spokes": {
+   "feel": "Houston's freeways at night, the feeder road, the overpass, the high interchange where five freeways come together: he drove the loops and the spokes of the city with the windows down and the radio low, around and around the way she had ridden around the tree, so Esther's circling figure goes round in it at freeway scale. A long low FM drone that never stops (like breathing, like the ocean), truck lights sweeping past in long pale filtered whooshes, a slow electric-piano arpeggio going round and round on a steady cruising pulse. Wide, lonely and in love.",
+   "style": "motorik",
+   "form": "bed",
+   "bpm": 90,
+   "key": "A",
+   "mode": "dorian",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "pad_pwm",
+    "pad": "pad_sub_drone",
+    "arp": "keys_mk1"
+   },
+   "textures": [
+    "amb_city",
+    "drone_engine"
+   ],
+   "fx": "fx_whoosh",
+   "hit": "none",
+   "motif": "esther",
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "arp",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "arp",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_tire_bay_radio": {
+   "feel": "The radio in the bay at Alvarado Tire & Brake at a hundred and five degrees, the impact guns going and the radio playing something he didn't know, something new: a bright Tejano-style radio song, an original, the accordion and the bajo sexto voiced in early-nineties FM over a two-step bass, a Tejano keyboard answering. Through a cheap speaker and half drowned by the impact gun; upbeat, sweaty and proud, for a man who can change a tire in four minutes and eleven seconds.",
+   "style": "folk",
+   "form": "song",
+   "bpm": 100,
+   "key": "D",
+   "mode": "major",
+   "density": 0.55,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "gtr_twelve",
+    "lead": "keys_accordion",
+    "counter": "keys_combo_organ",
+    "double": "lead_fm",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_radio",
+    "amb_cicadas"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_tide_pool": {
+   "feel": "The oldest cabinet in the farthest hall: fake woodgrain, one joystick worn to the bare metal, one red button. On the screen, in two colours, a crab scuttles across a tide pool dodging falling stars: a two-colour game's two-note bleep, bip, bip, very old, over a patient square-wave loop. Each loop is a run, slow at first and busier as the stars fall faster, and then it starts again slow. Lonely and patient; at the end of a run, a laugh held in, like a man trying not to laugh in church. The farthest hall has the farthest key: F-sharp, a tritone from the Arcadeum's C.",
+   "style": "minimal",
+   "form": "bed",
+   "bpm": [
+    76,
+    88
+   ],
+   "key": "F#",
+   "mode": "dorian",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_square_sub",
+    "chords": "lead_square",
+    "lead": "arp_chip"
+   },
+   "textures": [
+    "amb_fluor_hum"
+   ],
+   "fx": "fx_flicker",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "lead",
+      "arp",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "arp",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_broken_toy": {
+   "feel": "The Singular's vigils in the eastern halls, in front of the wall: readers in gray coats singing songs made out of music from a hundred games, which sound like nothing so much as a lullaby played on a broken toy. Plain voices in a chorale over a music box of mismatched chip loops that skip and drift out of tune (a warped-cassette pad under it), with the hall's own loop and tic taken from the chapter. Slow, devout and cracked, sweet and a little wrong; the eastern halls sit in E-flat.",
+   "style": "hymn",
+   "form": "song",
+   "bpm": 66,
+   "key": "Eb",
+   "mode": "mixolydian",
+   "density": 0.35,
+   "voices": {
+    "bass": "bass_square_sub",
+    "chords": "bell_music_box",
+    "pad": "pad_tape_wobble",
+    "lead": "choir_vox"
+   },
+   "textures": [
+    "amb_fluor_hum",
+    "amb_room_tone"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "lead",
+      "bass",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "chords",
+      "lead",
+      "bass",
+      "pad",
+      "arp",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "lead",
+      "bass",
+      "pad",
+      "arp",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_beat_like_a_heart": {
+   "feel": "Aria's music in the 256-colour world, the kind that goes on under everything like a heart: a soft double-beat kick and a warm FM bass, low through the floorboards at two in the morning, and over them a woman's voice singing in a language that isn't any language (a breathy voice lead for the temp). It quotes her vol 7 figure (one note, a long held silence, the note again) on the voice, with her bell answering in FM. Heartbeat tempo, intimate and late, heard through a floor or a door; it starts and ends on the heartbeat and never quite resolves.",
+   "style": "trip_hop",
+   "form": "song",
+   "bpm": 66,
+   "key": "A",
+   "mode": "lydian",
+   "density": 0.3,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "keys_mk1",
+    "pad": "pad_fm_bell",
+    "lead": "vox_soprano",
+    "counter": "pluck_bell"
+   },
+   "textures": [
+    "amb_room_tone"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": "aria",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "drums",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "pad",
+      "lead",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "pad",
+      "lead",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "drums",
+      "bass",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_wagner_theme": {
+   "feel": "Wagner's music, loud off the deck of the Marit through a speaker the size of a lunchbox while he works on the boat: music Pearl had never heard, music that sounded like a war happening in a cathedral (Norwegians, he said). Fast tremolo-picked FM guitars, a battering drum machine, a huge cold pipe-organ pad and a low chanting choir, furious and strangely holy, heard faint across the water from the mooring. In the lift the lead is doubled by a tinny chip voice: the same music as it comes back inside the arcade game, small enough to sit and listen to for an hour.",
+   "style": "surf",
+   "form": "song",
+   "bpm": 170,
+   "key": "D",
+   "mode": "harmonic",
+   "density": 0.75,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "gtr_crunch",
+    "pad": "keys_pipe_organ",
+    "counter": "choir_chant",
+    "double": "arp_chip"
+   },
+   "textures": [
+    "amb_harbor"
+   ],
+   "fx": "fx_noise_sweep",
+   "hit": "fx_impact",
+   "motif": "wagner",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "pad",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "pad",
+      "counter",
+      "double",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "pad"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_esther_theme": {
+   "feel": "Où est la gare. Esther riding round and round the only tree on Larkspur Drive, wearing a ring in the dirt like a record: a small circling FM melody in the rhythm of the workbook sentences (je m'appelle Esther, j'habite à Houston, il fait très chaud) over a marimba ostinato that goes round with her, a bicycle bell now and then. Restless, stubborn and sweet, practicing for going somewhere, so she sits on E, the fifth above Htown's A, always leaning out. Each time round one more part comes in, the way she adds one new note.",
+   "style": "minimal",
+   "form": "song",
+   "bpm": 92,
+   "key": "E",
+   "mode": "mixolydian",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "pluck_marimba",
+    "pad": "pad_fm_bell",
+    "arp": "keys_harpsichord"
+   },
+   "textures": [
+    "amb_cicadas"
+   ],
+   "fx": "none",
+   "hit": "fx_bell_hit",
+   "motif": "esther",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "drums",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "drums",
+      "pad",
+      "arp",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "drums",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_dickens_theme": {
+   "feel": "Dickens Dean's theme, the man who sits up all night beside someone he loves who is dying: the little humming room, the blue light, the radio low, the old man's hand, the waiting. A soft FM song heard from far off, from a box turned down so it won't wake anyone, over a dusty electric piano, a low electrical hum and a slow counted breath. Very slow, patient, exhausted and kind. It keeps F in every world, because whatever world he is in it is the same night; only the tic beside it changes with the world.",
+   "style": "lofi",
+   "form": "song",
+   "bpm": 52,
+   "key": "F",
+   "mode": "dorian",
+   "density": 0.25,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fm",
+    "chords": "keys_tape_ep",
+    "pad": "vox_whisper"
+   },
+   "textures": [
+    "amb_fluor_hum",
+    "amb_radio"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "dickens",
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "chords",
+      "bass",
+      "lead",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol8_rosa_theme": {
+   "feel": "The count on the pattern-shop roof, ravens on seven stacks chalked every morning from an upturned bucket, and Rosa's hum coming up to the roof from the street: two notes, the second lower, the way you'd say a number back. A low reed for the hum over a soft wood-block count and an FM bell haze, in Ravensway's own D-flat; slow, spare and faithful. It can go on all night.",
+   "style": "minimal",
+   "form": "song",
+   "bpm": 60,
+   "key": "Db",
+   "mode": "minor",
+   "density": 0.2,
+   "voices": {
+    "bass": "bass_fm",
+    "pad": "pad_fm_bell",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_wind"
+   ],
+   "fx": "none",
+   "hit": "fx_wood_knock",
+   "motif": "rosa",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "perc",
+      "bass",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "perc",
+      "bass",
+      "lead",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "perc",
+      "bass",
+      "lead",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "perc",
+      "bass",
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "perc",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_margit_theme": {
+   "feel": "Margit Szabo's lullabies, the only songs Ravensway has, in the church on Cinder Hill with its loft for an organ that never came down the line: a choir of six women and a boy, unaccompanied, and the whole nave swaying side to side in time like one body walking a floor at three in the morning. Low FM voice patches for the temp, rocking in a slow 6/8 (women's voices low, the boy's above them); tender and frightening at once. Every one of them is about it being all right. B-flat minor, Ravensway's relative minor.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 54,
+   "key": "Bb",
+   "mode": "minor",
+   "density": 0.3,
+   "voices": {
+    "bass": "choir_chant",
+    "chords": "choir_ooh",
+    "pad": "pad_cathedral_air",
+    "counter": "vox_soprano"
+   },
+   "textures": [
+    "amb_room_tone",
+    "amb_wind"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "margit",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "counter"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "chords",
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_river_slow": {
+   "feel": "Margit's first lullaby, set to the Benedeks' tune (up three steps and down four, and again): her choir of six women and a boy, unaccompanied, and then the whole town in the snow, swaying. A slow rocking 6/8, hushed: the river and the whistle twice, the 'somebody will keep the floor' lines lifting a little, then go to sleep, go to sleep. At the end Katarin holds the last low note alone with a sag in the middle and a climb, exactly the sound of the six o'clock whistle.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 52,
+   "key": "Bb",
+   "mode": "minor",
+   "density": 0.3,
+   "voices": {
+    "bass": "choir_chant",
+    "chords": "choir_ooh",
+    "pad": "choir_angel",
+    "lead": "choir_vox",
+    "counter": "vox_soprano"
+   },
+   "textures": [
+    "amb_wind",
+    "amb_river"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "margit",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "lead",
+      "counter",
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_stacks_tall": {
+   "feel": "One of Margit's ordinary lullabies, for the seven stacks and the ravens counted on them: the choir's low women's voices, unaccompanied, in the same swaying rock as the first one. Plain and comforting, in Ravensway's D-flat major; Rosa's two-note count is woven into the tune (somebody says the number right), and a wood block keeps the count very gently under the middle lines.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 54,
+   "key": "Db",
+   "mode": "major",
+   "density": 0.25,
+   "voices": {
+    "bass": "choir_chant",
+    "chords": "choir_ooh",
+    "pad": "pad_cathedral_air",
+    "lead": "choir_vox",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_wind"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "rosa",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "perc"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_fan_and_freeway": {
+   "feel": "Margit's strange lullabies, with words that arrived in her mouth already worn smooth by someone else's use and don't belong in Ravensway: a ceiling fan turning all night over a bed in a room that is too hot, with a soft tick at the top of every turn, and a freeway far away where the trucks go all night. The choir unaccompanied over a faint ticking pulse (the fan) and a low far-off FM drone (the freeway). It drops a half-step out of the lullabies' B-flat into Htown's A, sleepy and homesick for a place nobody in the church has seen; Katarin sings it as if she'd known it before she was born.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 50,
+   "key": "A",
+   "mode": "mixolydian",
+   "density": 0.22,
+   "voices": {
+    "bass": "bass_fm",
+    "chords": "choir_ooh",
+    "pad": "choir_vox",
+    "lead": "vox_soprano"
+   },
+   "textures": [
+    "amb_clock",
+    "amb_city"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol8_car_seat_song": {
+   "feel": "The last of Margit's strange lullabies, the one the whole congregation goes on singing without her when a baby cries in the empty loft: a church full of voices swaying, low and perfect, and a car radio's song faint underneath on an FM lead that threads through their rests. Slow 6/8, lulling and eerie, rocking the way you rock when the thing against your shoulder has just started to cry; in Htown's A, minor, and the radio is the last thing left.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 50,
+   "key": "A",
+   "mode": "minor",
+   "density": 0.25,
+   "voices": {
+    "bass": "choir_chant",
+    "chords": "choir_ooh",
+    "pad": "choir_angel",
+    "lead": "choir_vox",
+    "counter": "lead_fm"
+   },
+   "textures": [
+    "amb_radio",
+    "amb_room_tone"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "pad",
+      "counter",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "counter",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  }
+ }
+}

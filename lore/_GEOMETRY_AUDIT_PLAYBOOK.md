@@ -158,6 +158,22 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-25 · a kit that moves vertices after it builds moves nothing in the recorder (pass 852)
+
+- The splat stages' kit builds a thing at the origin and then moves its vertices
+  (`stage_kit_b.placed`, `stage_kit_c8.placed_last`). The recorder saw the boxes where they were
+  made: every house of a street stood at (0,0,0), 28,128 "clips" on one street. A helper that moves
+  geometry after the fact needs a recorder twin that moves the recorded boxes the same way
+  (`_rec_placed`, `_rec_placed_last`).
+- A module the builders take with `from _props.X import *` cannot be stubbed (a stub's `__all__`
+  is not strings): run it for real (the list in `install_stubs`).
+- Square bounds of a turned part over-report: a turned chair's back "pokes" its seat, a curved
+  street's row houses "clip" by metres. Until the recorder keeps a turned box turned, the splat
+  stand-in stages are skipped by rule (`is_splat_stage`, `MEASURE_STAGES=1` to measure them), never
+  baselined by the thousand.
+- A merged branch whose builders never reached the recorder brings its findings all at once: read
+  which rooms they are before reading the counts.
+
 ### 2026-12-21 · hung fabric is rigid; a moved rod moves its hand-hung panels (pass 820)
 
 - The overlap gate let every curtain through: hung cloth matched "draped

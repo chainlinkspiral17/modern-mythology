@@ -1,0 +1,2821 @@
+{
+ "_doc": "Score bible · VOL 9 · POR PUESTO. See README.md for the schema. Modern South American magickal realism: a half-awake fever dream leaning to nightmare, with some pretty in it, never a hazy pleasant postcard. Grungy and alive, with the city's own instruments (cuatro strums on ukulele / mandolin / nylon guitar, hand drums, güiro, timbales and cowbell, an accordion, a bolero on a scratchy radio, a piano in a music room), carnival brass and drums, and RUTA 99 as a real working band: Timtam on his mother's guitar, Lázaro's bin-bag bass through a lunchbox amp, Yaya on drums hard and slightly ahead, Wilmer's cowbells on the float. Tonal plan: the city's spine is D (the stand and the vans, the colectora's route, carnival, and the cowbell song the whole avenue sings back); the old parade off the 16 mm reel is the same D in harmonic minor; the Seventh Fare sits in Db, the city's leading tone, the seventh degree that never gets its seat. The market is G (the bird seller, the boleros in G harmonic minor, Arepa Moon); Poblano is B minor (the darkroom, the eleven bars, and Six Seats, the van's D in shadow); Calle Vidrio is E (Miriam's held note in phrygian, the laundromat in mixolydian, and the E of Timtam's mother's guitar, which RUTA 99's loud songs keep); La Costilla and Torso are A (lydian for his promised land; The Kid on the Bumper is his song and carries his figure); the grove is C (lydian for the east wind's steps 'higher than you think', minor for the tree that lay down); the roads out are F dorian; the clinic's cradle tune is in Bb, nowhere near the city's key. THE FEVER: every bed that runs through the book puts a counter-voice at its edge and leaves its instrument to the chapter, so each take leans into its chapter's stage of the fever: ch 1–20 almost normal and strange at the edges (melodica, accordion, a trumpet on a balcony, clarinet in Poblano, oboe on Calle Vidrio, a whistle in the grove); ch 21–39 the road works cut in and the beauty curdles (the trumpet muted, theremin, cello, the road works on a prepared piano); ch 40–55 the road eats the city (ring-mod, siren, blown speaker, sync tear); ch 56–62 carnival brass; ch 63–70 the old voices come home (accordion, Torso's pedal steel seated at last, the first melodica, Gris's flute going east).",
+ "volumes": {
+  "9": {
+   "feel": "Por Puesto: a valley city between a jungle mountain and the sea, not founded but filled, the way a van is filled. Modern, grungy and colourful, hazy with smoke and full of life in motion and interrupted: a cuatro strummed on a step, hand drums leaking through walls, a bolero very scratchy on a radio up the row, an accordion, brass bands, overpasses and LED and the van engines ticking at the stand. A half-awake fever dream leaning to nightmare with something lovely caught in it, never a pleasant dream of somewhere else, and the fever deepens chapter by chapter at the edge of every bed.",
+   "key": [
+    "D",
+    "G",
+    "A",
+    "E",
+    "B"
+   ],
+   "mode": [
+    "mixolydian",
+    "dorian",
+    "minor",
+    "harmonic",
+    "phrygian"
+   ],
+   "bpm": [
+    56,
+    126
+   ],
+   "style": [
+    "folk",
+    "boom_bap",
+    "minimal",
+    "four_floor",
+    "noir",
+    "ambient",
+    "shuffle"
+   ],
+   "density": [
+    0.35,
+    0.6
+   ],
+   "voices": {
+    "drums": "kit",
+    "perc": "kit",
+    "bass": [
+     "bass_fender",
+     "bass_picked",
+     "bass_upright",
+     "bass_contra_pizz"
+    ],
+    "chords": [
+     "gtr_ukulele",
+     "pluck_nylon",
+     "gtr_mandolin",
+     "keys_grand",
+     "gtr_steel"
+    ],
+    "pad": [
+     "pad_dusk",
+     "pad_hollow",
+     "choir_ooh",
+     "pad_grain"
+    ],
+    "lead": [
+     "winds_trumpet",
+     "keys_accordion",
+     "pluck_nylon",
+     "vox_soprano"
+    ],
+    "counter": [
+     "keys_melodica",
+     "keys_accordion",
+     "winds_trumpet"
+    ],
+    "arp": [
+     "gtr_mandolin",
+     "gtr_ukulele",
+     "pluck_nylon"
+    ],
+    "double": [
+     "winds_trumpet",
+     "gtr_lead"
+    ]
+   },
+   "textures": [
+    "amb_city",
+    "amb_crowd",
+    "amb_frogs"
+   ],
+   "fx": [
+    "fx_whoosh",
+    "fx_noise_sweep"
+   ],
+   "hit": [
+    "perc_timbale",
+    "perc_guiro",
+    "perc_cowbell",
+    "none"
+   ]
+  }
+ },
+ "chapters": {
+  "vol9_ch1": {
+   "feel": "Prologue, Seat Paid: the city was not founded but filled, the way a van is filled. The stand on Avenida Sin Nombre, Don Ezequiel's van, the stairs of Los Escalones; teeming from the first bar and strange only at the edges, where a melodica sits a little out of tune.",
+   "density": 0.45,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_melodica"
+   }
+  },
+  "vol9_ch2": {
+   "feel": "Six Bodies: we know them already, the six, the way the city knows everyone eventually, from the wrong side. The van fills seat by seat over the engine; an accordion at the edge.",
+   "density": 0.4,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch3": {
+   "feel": "Stopover 1, Payday. The Hand in the Dust: an exposure as long as she could hold it, in Poblano, the music room by night and by day and her mother's eleven bars. The first long exposure and the first figure at its edge; a clarinet a floor away.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  },
+  "vol9_ch4": {
+   "feel": "Low Nest: Gris, four or so dozen days old, exploring the ground round her Mother's Tree; the Cantora back from the city; at dusk the Minister, a black tomcat with a white bib like a priest; after dark a man with a lamp and a long yellow tape. The grove at its greenest and already measured; a whistle at the edge.",
+   "density": 0.3,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_whistle"
+   }
+  },
+  "vol9_ch5": {
+   "feel": "The Wrapper: Torso, a skaterboy sin piernas, at La Costilla and the market corner, and the first entry on his map in ballpoint on a cigarette carton. Scrappy and proud; a trumpet somewhere above the street.",
+   "density": 0.5,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_trumpet"
+   }
+  },
+  "vol9_ch6": {
+   "feel": "Label Weight: Farmacia Kalb's delivery log, payday, 07:30; Stuttgart's parcels through the market, Calle Vidrio and the highway hoardings, a bolero up the row, and boxes that weigh more than their labels. The accordion at the edge.",
+   "density": 0.45,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch7": {
+   "feel": "Grill: RUTA 99 rehearse in the TropiArepa kitchen after close with the shutters down, Yaya on upturned paint buckets and a cymbal off a wrecked car, Lázaro on the bin-bag bass through an amp the size of a lunchbox, Timtam on his mother's guitar; the working titles go on the list, Lavandería Sydney on the way. The band's home; a trumpet at its edge.",
+   "density": 0.55,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_trumpet"
+   }
+  },
+  "vol9_ch8": {
+   "feel": "Touch: Miriam wakes at five because she says the dark is quieter then; the house where every mirror wears a pillowcase, the city bus, the market by touch. Tender and careful; an oboe at the edge.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_oboe"
+   }
+  },
+  "vol9_ch9": {
+   "feel": "Arrival: 'Page 1. Draft. Do not show anyone.' The airport, the van through the tunnel mouth, Poblano, the hall, a letter on the hall table and her arrival. Dry and watchful; a clarinet.",
+   "density": 0.4,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  },
+  "vol9_ch10": {
+   "feel": "The Queue: the evening run, the fussion stall, the butchers' wall, the highway hoardings and the queue of children at Clínica del Puente. The first wrongness nobody names; the accordion again, quieter.",
+   "density": 0.4,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch11": {
+   "feel": "Developer: three hours in red light under the stairs, the piano coming up in the tray, print by print. Patient; a clarinet at the edge, where the figure stands.",
+   "density": 0.25,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  },
+  "vol9_ch12": {
+   "feel": "The Accursed Fortnight: once every two weeks the city gets paid, and once every two weeks it forgets what it was paid for; the van at night, the darkroom, the butchers' wall, Miriam's house and the laundromat by night. Payday's fever, still sweet; a trumpet.",
+   "density": 0.55,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_trumpet"
+   }
+  },
+  "vol9_ch13": {
+   "feel": "Stopover 2, Overpass. A Thousand Steps: the crew holds court under La Costilla on the second morning; Los Mil Escalones, a barrio made only of stairs; Torso's second entry. Climbing, hungry and loud; a trumpet.",
+   "density": 0.5,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_trumpet"
+   }
+  },
+  "vol9_ch14": {
+   "feel": "Glide: the sisters do not come back; Gris practises, hunts, and hears the Cantora sing the oldest song in the grove; in the night the orange flags come and point at the tree. The grove's first hole; a whistle at the edge.",
+   "density": 0.3,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_whistle"
+   }
+  },
+  "vol9_ch15": {
+   "feel": "Bumper: RUTA 99's regional run, eleven towns in fourteen days, out by the new road in La Tia, and a boy with no legs on a skateboard towed on the bumper through the morning traffic with his chin up. The band's road, bright and loose; the melodica.",
+   "density": 0.55,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_melodica"
+   }
+  },
+  "vol9_ch16": {
+   "feel": "Dr. R.: Day 2, eleven parcels and two for Clínica del Puente; Señor Kalb always on the phone; Stuttgart at the kitchen table in his flat at night. The edges darken first; the accordion.",
+   "density": 0.4,
+   "mode": "minor",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch17": {
+   "feel": "Books for a Blind Woman: Miriam's house and its pillowcased mirrors, the van by day out to Playa Reinas, books read aloud. Tender; an oboe.",
+   "density": 0.3,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_oboe"
+   }
+  },
+  "vol9_ch18": {
+   "feel": "Never Bound: pages 31 and 33, drafts, and a letter on the hall table in the morning. The professor's house holds its breath; a clarinet.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  },
+  "vol9_ch19": {
+   "feel": "The Unfinished: thirty seconds at f/16, the tripod on a broken railing of the last overpass, developed at two in the morning under the stairs in the red light. The melodica, stranger now.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "keys_melodica"
+   }
+  },
+  "vol9_ch20": {
+   "feel": "Three Hustles and a Parrot: Torso's third entry, drawn small to save room; the market corner, the ministry fountain, the long wall, the Bird Seller's stall, and the long hill back up to La Costilla. The last of the teeming band, strange at every edge; a trumpet going sour.",
+   "density": 0.5,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_trumpet"
+   }
+  },
+  "vol9_ch21": {
+   "feel": "Under the Tongue: La Costilla, and the boy does not answer the question. From here the road works cut in and the beauty begins to curdle: the trumpet at the edge is muted now.",
+   "density": 0.45,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol9_ch22": {
+   "feel": "Three Tellings: on the third night of the fortnight three people get into Don Ezequiel's van one after another; between Poblano and the Plaza nobody talks; a field that was poured over, a pipe in a mountain you can only find by ear. A theremin at the edge.",
+   "density": 0.35,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol9_ch23": {
+   "feel": "Stopover 3, Market. Reagent: Day 4, three parcels for the clinic; the father's stall, the saint shop in the white noon, Benavides' pharmacy; a bolero on the radio and something sweet under the bleach. A cello at the edge.",
+   "density": 0.4,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol9_ch24": {
+   "feel": "The Bar With No Name: Los Caños, the set list on a beer mat, the jukebox's old bolero very scratchy, the green amp the colour of a sick hospital, the mountain cold on the step outside. The band's longest night; the muted trumpet.",
+   "density": 0.55,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol9_ch25": {
+   "feel": "The Route: 'Describe it.' Avenida Sin Nombre photographed, then described to Miriam; home the long way down Calle Vidrio past the laundromat. The road works knock at the edge on a prepared piano.",
+   "density": 0.35,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_prepared"
+   }
+  },
+  "vol9_ch26": {
+   "feel": "East Wind: the fence comes on the fifth day, carried up the hill on the shoulders of men in orange, and the grove learns it; the Cantora flies over it twice a day; the east wind song comes out wrong, and that night Gris sings it three hundred times. A theremin.",
+   "density": 0.3,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol9_ch27": {
+   "feel": "Live on the News: twenty-four frames a second, eleven minutes: the old parade off the projector, and then her father sitting in the dark without the lamp. The seventies' carnival as a nightmare; a cello.",
+   "density": 0.5,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol9_ch28": {
+   "feel": "Ledger: pages 58 and 60, drafts (do not show anyone, especially not her); the hall at night, the kitchen. The muted trumpet.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol9_ch29": {
+   "feel": "Los Planchados: Day 5, the market, the father's stall, the TropiArepa by day, and the men in pressed white shirts. The road works under the stalls on the prepared piano.",
+   "density": 0.45,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "keys_prepared"
+   }
+  },
+  "vol9_ch30": {
+   "feel": "Barrier Line: Torso's map as of Day 5, and La Costilla at night behind a barrier line. The edge is fenced; a theremin.",
+   "density": 0.4,
+   "mode": "dorian",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol9_ch31": {
+   "feel": "The Small Print: Miriam wants to see the end of the route; the van by day out to La Costilla and the clinic, then home in the dark, not naming the barrios, holding his wrist. A cello.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol9_ch32": {
+   "feel": "The Middle of the Fortnight: on the sixth day the money runs out; the Bird Seller gets on at the foot of the spice row at half past ten, backwards. The van carries the city's hunger; the muted trumpet.",
+   "density": 0.4,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol9_ch33": {
+   "feel": "Stopover 4, Fever. The Tree Comes Down: the machines come into the grove before light, yellow and patient; the Mother's Tree leans and does not fall, and then it does; Gris falls, flies up, badly, roof to roof across the valley, and sleeps the first night on the roof of a laundromat. The book's hinge, where the beauty curdles; a theremin.",
+   "density": 0.4,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol9_ch34": {
+   "feel": "The Cemetery of Elevators: trucks under La Costilla an hour before dawn on the seventh day; El Cementerio de Ascensores, a barrio built from the elevator cars of demolished towers. The road works on the prepared piano.",
+   "density": 0.45,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "keys_prepared"
+   }
+  },
+  "vol9_ch35": {
+   "feel": "La Hondonada: an exposure of the whole afternoon, and one second on a lane of children in masks; every television in the hollow playing the old parade. A cello.",
+   "density": 0.45,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol9_ch36": {
+   "feel": "The First Parade: page 74 ('I did not plan to write this. It came out of the pen'), the first lake and the first tree, and a list, for fear of a conclusion. A theremin.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_theremin"
+   }
+  },
+  "vol9_ch37": {
+   "feel": "The Face of the New Road: white roses every year on the date; the mirrors, a black car, an office; 'I tell them I need to think.' The muted trumpet.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_harmon"
+   }
+  },
+  "vol9_ch38": {
+   "feel": "The Road Through the Green: RUTA 99's revised run (El Peñón road closed, Cumbre fever, Tres Cruces fever); the jungle begins all at once; at dusk the whole fevered city below them in its bowl of lights. The road works.",
+   "density": 0.5,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_prepared"
+   }
+  },
+  "vol9_ch39": {
+   "feel": "The Second Doll: Day 7, no clinic parcels, the first day in a week; noon at his father's stall, because it was noon; La Costilla. A cello.",
+   "density": 0.4,
+   "mode": "minor",
+   "voices": {
+    "counter": "solo_cello"
+   }
+  },
+  "vol9_ch40": {
+   "feel": "The High Place: Torso's map as of Day 8 (Ofelia's cart, the market kiosk, the Vialsol fence, the fallen tree, the deck's edge at dusk); the bird lands just after dark. From here the road eats the city: a ring-mod voice at every edge.",
+   "density": 0.45,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol9_ch41": {
+   "feel": "The Binder: one night, no camera; the darkroom and the music room. A sync lead tearing quietly.",
+   "density": 0.25,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_sync"
+   }
+  },
+  "vol9_ch42": {
+   "feel": "What the Road Carries: the van speaks ('You think we are a van. We are a van. We are also older than that'), and Don Ezequiel has not slept since the night of the old parade. A siren at the edge.",
+   "density": 0.4,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_siren"
+   }
+  },
+  "vol9_ch43": {
+   "feel": "Stopover 5, Nesting Dolls. The Deepest House in Poblano: Day 9, 06:50, home, the door open, not by him; three streets walked the way you walk in a dream. A blown speaker.",
+   "density": 0.4,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_fuzz"
+   }
+  },
+  "vol9_ch44": {
+   "feel": "Forty: RUTA 99's homecoming show cancelled (reason: fever; also: life); the laundromat yard, Timtam's walls; Stuttgart tells it from the beginning; the ledger tour routed on the back of a ministry flyer. Ring-mod.",
+   "density": 0.45,
+   "mode": "dorian",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol9_ch45": {
+   "feel": "The Humboldt: pages 91 and 93, the second copied out exactly by candle; down from Poblano to the pavement of Calle Vidrio and Miriam's house. A sync lead.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_sync"
+   }
+  },
+  "vol9_ch46": {
+   "feel": "The Night Ward: a mirror hung in her room at the clinic and her nightdress hung over it; the children's ward long and dim, sixty-one children sleeping; the green corridor, the records room. The quietest chapter of the band; ring-mod, barely.",
+   "density": 0.2,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol9_ch47": {
+   "feel": "Everybody Stays Awake: Torso's map as of Day 10, drawn on the back of the clinic flyer with a stolen marker; Doña Ofelia at five; around three in the morning the city's lights go out below the deck block by block. A blown speaker.",
+   "density": 0.35,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_fuzz"
+   }
+  },
+  "vol9_ch48": {
+   "feel": "Receipts: forty minutes a page, twenty-two pages, two nights and the day between; her father at one in the morning with two coffees, not coming into the dark. A sync lead.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "lead_sync"
+   }
+  },
+  "vol9_ch49": {
+   "feel": "Last Delivery: Day 11, the sub rider; the Ministry of Roads, market row C, the father's stall; 'The first parcel I ever weighed was my mother's'; 23:02, delivered, TropiArepa front counter. A siren.",
+   "density": 0.45,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_siren"
+   }
+  },
+  "vol9_ch50": {
+   "feel": "Who Paid for the Road: RUTA 99, one night only, venue the whole city; the market at two in the morning under blue tarps; the pineapple painted twice. The cowbell song is written here; a blown speaker.",
+   "density": 0.55,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "lead_fuzz"
+   }
+  },
+  "vol9_ch51": {
+   "feel": "The Cage: the boy with no legs comes down the fallen tree in the dark and the young grey bird with him; the Bird Seller's wall of cages, none of them locked; the Minister at the eighth door; her sister does not come out, and then they go up together, and the market tells it for years. Ring-mod.",
+   "density": 0.45,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol9_ch52": {
+   "feel": "The Last Doll: the van runs the first route of Day 12 the way it has run it for fifty years; at the Calle Vidrio stop a woman with a face that language has nowhere to put. A siren.",
+   "density": 0.4,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_siren"
+   }
+  },
+  "vol9_ch53": {
+   "feel": "Stopover 6, Carne Calle Valle. Twenty-Two: on the eve of a parade the masks come out of the cellar under the cathedral. That is twenty-two. The carnival tunes up with the fever in it; a blown speaker.",
+   "density": 0.5,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_fuzz"
+   }
+  },
+  "vol9_ch54": {
+   "feel": "Barrio Espejo: four years of going the long way round; first the girl back to her road; 'I am not going to describe what I saw.' A sync lead.",
+   "density": 0.3,
+   "mode": "phrygian",
+   "voices": {
+    "counter": "lead_sync"
+   }
+  },
+  "vol9_ch55": {
+   "feel": "La Tierra de Leche y Miel: the map as of the night of Day 12, the gap crossed out; at dusk the city lights its carnival lamps; they ride it until the moon is over the mountain. The promised land found at the worst hour; ring-mod with the shimmer left in.",
+   "density": 0.45,
+   "mode": "lydian",
+   "voices": {
+    "counter": "lead_ring"
+   }
+  },
+  "vol9_ch56": {
+   "feel": "The Apron: Day 13, off shift, personal; Papa's sausage stand, Benavides, market row C; the parade committee has hired one television camera for the broadcast. One. The carnival band begins: the horns warming up at the edge.",
+   "density": 0.5,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_horns"
+   }
+  },
+  "vol9_ch57": {
+   "feel": "RUTA 99 #1 (One Night Only): Timtam's comic on the back of eleven TropiArepa receipts: the avenue in the last gold of the afternoon, the flatbed nosing into the parade, the market wall of gold names, the pillars, the crowd coming up onto the truck, not violently, joyfully. Carnival at full size; a brass section.",
+   "density": 0.75,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_brass"
+   }
+  },
+  "vol9_ch58": {
+   "feel": "What a Bird Sees: a bird does not see the colours you see, it sees more of them; the gold on the walls, the people's threads, six of them different and a seventh; the van at the foot of the ramp beside the stump; the drums come up the avenue like weather. The grove's piccolo at the edge, a bird over the parade.",
+   "density": 0.6,
+   "mode": "lydian",
+   "voices": {
+    "counter": "winds_piccolo"
+   }
+  },
+  "vol9_ch59": {
+   "feel": "Open: an exposure from the first drum to the fall of the ribbon, about two hours at f/64, from the TropiArepa roof; the parade comes up the avenue like a river coming up a valley in flood. A brass section.",
+   "density": 0.7,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_brass"
+   }
+  },
+  "vol9_ch60": {
+   "feel": "The Hotel on the Mountain: page 140, written the night before the parade and put after it; Poblano at night, the cable station, the cable car. A trombone, far off.",
+   "density": 0.35,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_trombone"
+   }
+  },
+  "vol9_ch61": {
+   "feel": "Ribbon: at the top of the on-ramp where the new highway rises out of La Costilla on its fresh grey legs, the names still gold on the pillars because the city ran out of white paint at four in the morning; the minister and the ribbon. A chrome synth fanfare, sharp, for the ministry.",
+   "density": 0.6,
+   "mode": "harmonic",
+   "voices": {
+    "counter": "lead_brass"
+   }
+  },
+  "vol9_ch62": {
+   "feel": "The Morning After: a city after carnival smells of wet ash and spilled rum; a butcher's boy in the Fool's dog-chewed trousers; the stump, the cathedral steps; at La Costilla the road is open. A trombone.",
+   "density": 0.35,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "winds_trombone"
+   }
+  },
+  "vol9_ch63": {
+   "feel": "Terminus, Next Payday: the stand where the vans line up nose to tail with their engines ticking; payday comes up the avenue around them like a tide over flats; at eleven they leave the stand. The old voices come home: the accordion again.",
+   "density": 0.45,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch64": {
+   "feel": "Fare: the map's final version pinned to the guardrail at the top of the on-ramp; Chispa does his hands; they lift him into the front seat beside Don Ezequiel, where nobody ever sits. Torso's own pedal steel at the edge, seated at last.",
+   "density": 0.35,
+   "mode": "lydian",
+   "voices": {
+    "counter": "gtr_pedal_steel"
+   }
+  },
+  "vol9_ch65": {
+   "feel": "Back Row: Day 14, the final entry; Papa at nine; the butchers' wall, the ramp by day, the pharmacy; pickup at the market gate, two passengers; Timtam's last set list, one seat only. The melodica from the first chapter, back.",
+   "density": 0.4,
+   "mode": "dorian",
+   "voices": {
+    "counter": "keys_melodica"
+   }
+  },
+  "vol9_ch66": {
+   "feel": "Two Seats to the Coast: Miriam decided in the night; at five she read my face; in the hall she stopped by the old mirror; her mother's door on the coast. Toward the sea; the oboe she had in the first band.",
+   "density": 0.3,
+   "mode": "major",
+   "voices": {
+    "counter": "winds_oboe"
+   }
+  },
+  "vol9_ch67": {
+   "feel": "Binding: no exposure (for once she did not open the shutter, she only watched); Mark at the library door with two cups of coffee; then the van on the hill, which everybody in Poblano hears. The clarinet from Poblano's first chapters.",
+   "density": 0.3,
+   "mode": "minor",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  },
+  "vol9_ch68": {
+   "feel": "East: the roof rack; the van stops and starts and grows heavier through the city, and something sits down inside it that weighs almost nothing at all; the road climbs, the tunnel, a long way up; this is the direction she first walked. The mountain and the sea; Gris's flute at the edge.",
+   "density": 0.35,
+   "mode": "lydian",
+   "voices": {
+    "counter": "winds_flute"
+   }
+  },
+  "vol9_ch69": {
+   "feel": "Terminal Cielo: 'We have carried this city for fifty years'; over the stump of the Mother's Tree, which is under the road now; into the tunnel. The accordion, last.",
+   "density": 0.35,
+   "mode": "mixolydian",
+   "voices": {
+    "counter": "keys_accordion"
+   }
+  },
+  "vol9_ch70": {
+   "feel": "The Seventh Fare: page 212, a draft, and a letter in her hand left on the hall table for the post; the music room, the darkroom and the library by day. The house in daylight; the Poblano clarinet at the edge.",
+   "density": 0.25,
+   "mode": "dorian",
+   "voices": {
+    "counter": "winds_clarinet"
+   }
+  }
+ },
+ "characters": {
+  "torso": {
+   "feel": "Torso's promised land, the skatepark nobody can find: a rolling figure that climbs like a board up the wall of a smooth concrete bowl and leaves the lip on a long high note, on a pedal steel that glides. Hopeful and just out of reach.",
+   "instrument": "gtr_pedal_steel",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     3,
+     6,
+     8,
+     10,
+     24
+    ],
+    "degrees": [
+     0,
+     2,
+     4,
+     6,
+     7,
+     9
+    ]
+   },
+   "mode": "lydian"
+  },
+  "seventh_fare": {
+   "feel": "The figure in the long coat with a smooth pale oval for a face, at the edge of every long exposure: one held, breathless glass tone, then counted twice, the second a step higher, like one more fare. It leaves room on the bench.",
+   "instrument": "pad_glass",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     24,
+     28
+    ],
+    "degrees": [
+     0,
+     0,
+     1
+    ]
+   },
+   "mode": "phrygian"
+  },
+  "cantora": {
+   "feel": "The Cantora, three branches up, singing what she has seen the way the old ones do: a worn high phrase that turns around the fifth, stops in the middle where the hole is, and starts over from the beginning.",
+   "instrument": "vox_soprano",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     4,
+     6,
+     8,
+     20,
+     22,
+     24
+    ],
+    "degrees": [
+     4,
+     5,
+     4,
+     2,
+     4,
+     5,
+     4
+    ]
+   },
+   "mode": "dorian"
+  },
+  "east_wind": {
+   "feel": "The grove's leaving-song: it starts low in the chest, rises in three steps each a little higher than you think, holds at the top, then falls in a long slide the way a leaf slides on a puddle. It cannot be written down; this is the description of it.",
+   "instrument": "winds_flute",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     4,
+     8,
+     12,
+     24,
+     26,
+     28,
+     30
+    ],
+    "degrees": [
+     0,
+     2,
+     5,
+     9,
+     7,
+     4,
+     2,
+     0
+    ]
+   },
+   "mode": "lydian"
+  },
+  "bird_seller": {
+   "feel": "The Bird Seller's morning whistle at the market gate: three plain falling notes (seed, sit still, you are mine), the song caged birds learn instead of their own. It falls where the east wind rises.",
+   "instrument": "lead_whistle",
+   "motifSpec": {
+    "rhythm": [
+     0,
+     4,
+     8
+    ],
+    "degrees": [
+     4,
+     2,
+     0
+    ]
+   },
+   "mode": "major"
+  }
+ },
+ "tracks": {
+  "vol9_carnival": {
+   "feel": "Ground for carnival: the drums came up the avenue like weather. On the eve the city tunes up in pieces (a trumpet on a balcony tries three notes and stops, a drum answers wrong two streets away); on the day the brass bands and drummers of every barrio lock into one beat behind the twenty-two masks. A modern street carnival: a hard kick, tuba bass, brass stabs and horns, congas and bongos, a cuatro strummed somewhere inside it, the timbales cracking on the lift. Huge, hot and joyous in the city's own D, with fever under it: the voice at its edge is the chapter's (a blown speaker on the eve, brass on the day).",
+   "style": "four_floor",
+   "form": "bed",
+   "bpm": 120,
+   "key": "D",
+   "mode": "mixolydian",
+   "density": [
+    0.6,
+    0.75
+   ],
+   "voices": {
+    "drums": "kit",
+    "bass": "winds_tuba",
+    "chords": "winds_brass",
+    "pad": "winds_horns",
+    "lead": "winds_trumpet",
+    "arp": "gtr_mandolin",
+    "double": "winds_trombone",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd",
+    "amb_city"
+   ],
+   "fx": "fx_riser",
+   "hit": "perc_timbale",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "perc",
+      "bass",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "arp",
+      "double",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_miriam_house": {
+   "feel": "Miriam's house on Calle Vidrio, where every mirror wears a pillowcase, and Chupa's long way round: the refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn, the hall clock, and over them a hushed line like the sea wind through the old pageant stages, a hymn with no words. Very slow; dark, tender and careful, on one held E that never resolves. The fever reaches it only at the edge, in the counter-voice the chapter names.",
+   "style": "ambient",
+   "form": "bed",
+   "bpm": 56,
+   "key": "E",
+   "mode": "phrygian",
+   "density": 0.2,
+   "voices": {
+    "bass": "bass_sub",
+    "chords": "choir_ooh",
+    "pad": "pad_bowed_glass",
+    "lead": "winds_flute"
+   },
+   "textures": [
+    "amb_fluor_hum",
+    "amb_clock"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_poblano_darkroom": {
+   "feel": "Poblano, the bookbinders' barrio, which smells of old paper going slowly back to wood, and the professor's house: halls of books, the green lamp, the red light of the darkroom under the stairs. Sparse and slow in B minor: a dry pizzicato bass, a dark piano, someone playing the guitar badly a floor up (it stops and starts again, worse), and the street's drums leaking through the walls as muffled hand drums. Patient, watchful, dry as a page; now and then a door creaks under the stairs.",
+   "style": "noir",
+   "form": "bed",
+   "bpm": 66,
+   "key": "B",
+   "mode": "minor",
+   "density": 0.25,
+   "voices": {
+    "bass": "bass_contra_pizz",
+    "chords": "keys_grand_dark",
+    "arp": "pluck_nylon",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_room_tone",
+    "amb_city"
+   ],
+   "fx": "none",
+   "hit": "fx_door_creak",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "arp",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "arp",
+      "counter",
+      "perc",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_costilla": {
+   "feel": "La Costilla, the unfinished rib of highway that stopped in the air with iron curling out of it, and Torso's crew under it and on its broken deck: wheels on concrete, a rail singing under the trucks like a finger round the rim of a glass (a bowed-glass pad), a kid singing tourist songs for coins, the twins' dance that is half cumbia and half a fit (a güiro scrape now and then). A loose rolling street groove in A dorian on crunchy guitar and fingered bass, hand drums in the lift; scrappy, proud, hungry, wide open at the edge where the road stops.",
+   "style": "boom_bap",
+   "form": "bed",
+   "bpm": 96,
+   "key": "A",
+   "mode": "dorian",
+   "density": 0.5,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fender",
+    "chords": "gtr_crunch",
+    "pad": "pad_bowed_glass",
+    "lead": "vox_soprano",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_city",
+    "amb_wind"
+   ],
+   "fx": "fx_whoosh",
+   "hit": "perc_guiro",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_grove_tree": {
+   "feel": "The grove and the Mother's Tree at the hour when the grove comes home: a low hum from the old roots and, over it, the canopy's birds quarrelling and swooping (a piccolo that won't sit still), unsubtle and mean and ever sweet, the noise of it going up out of the canopy like steam out of a pot, with tropical frogs and birdsong in the leaves. Slow and humid, green and huge, in C lydian. The tape, the orange flags, the fence and the machines darken it chapter by chapter in the counter-voice at its edge, until the tree lies down.",
+   "style": "ambient",
+   "form": "bed",
+   "bpm": 60,
+   "key": "C",
+   "mode": "lydian",
+   "density": 0.3,
+   "voices": {
+    "bass": "drone_horizon",
+    "chords": "pad_grain",
+    "pad": "pad_dusk",
+    "lead": "winds_piccolo"
+   },
+   "textures": [
+    "amb_dawn_chorus",
+    "amb_frogs"
+   ],
+   "fx": "fx_noise_sweep",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "bass",
+      "chords",
+      "pad",
+      "lead",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_market_stall": {
+   "feel": "El Mercado de Abajo, which smells of coffee and blood and the first oranges, the TropiArepa grill and Stuttgart's delivery runs: a modern South American street groove in G dorian, a piano montuno going round, a cuatro strum, the clave in the hand percussion, a bass that walks or pumps by the take, a trumpet off a radio up the row (salsa in the TropiArepa kitchen) and the flat-top hissing. Sweaty and bright by day; then the two-in-the-morning section, under the blue tarps, thins to a cat-quiet pulse of bass and hand drum.",
+   "style": [
+    "minimal",
+    "shuffle"
+   ],
+   "form": "bed",
+   "bpm": 100,
+   "key": "G",
+   "mode": "dorian",
+   "density": [
+    0.5,
+    0.6
+   ],
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_upright",
+    "chords": "keys_grand",
+    "lead": "winds_trumpet",
+    "arp": "gtr_mandolin",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd",
+    "amb_kitchen"
+   ],
+   "fx": "none",
+   "hit": "perc_cowbell",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "arp",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "arp",
+      "lead",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "brk",
+     8,
+     [
+      "bass",
+      "perc",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_road_tunnel": {
+   "feel": "The roads out of the valley: the road to Los Caños goes up the way a thought goes up when you can't sleep, in loops; La Tia complaining on the hills like an old woman on stairs, cloud-forest hairpins, the old road down through the green, the new highway and the tunnel east. A loping guitar-and-bass groove that climbs in loops (a twelve-string going round and up), drums counting the gears in fours, rain on the windscreen and the engine under everything. F dorian; wide, wet, a little haunted.",
+   "style": "motorik",
+   "form": "bed",
+   "bpm": 92,
+   "key": "F",
+   "mode": "dorian",
+   "density": 0.45,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_jangle",
+    "pad": "pad_hollow",
+    "arp": "gtr_twelve"
+   },
+   "textures": [
+    "drone_engine",
+    "amb_rain"
+   ],
+   "fx": "fx_whoosh",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "arp",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "arp",
+      "pad",
+      "counter",
+      "texture",
+      "fx"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_the_van": {
+   "feel": "The stand on Avenida Sin Nombre, where the vans line up nose to tail with their engines ticking, and Don Ezequiel's van on its routes: the city's spine, in D. An idling engine for a pulse, a cuatro strum and a slow hand drum, a warm worn bass, a far voice calling the stops, and on payday two drunks singing a third apart (the line under the voice is the chapter's fever voice). Modern South American and unhurried; warm, worn, a little feverish after dark.",
+   "style": "folk",
+   "form": "bed",
+   "bpm": 84,
+   "key": "D",
+   "mode": "mixolydian",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fender",
+    "chords": "gtr_ukulele",
+    "pad": "pad_dusk",
+    "lead": "vox_soprano",
+    "perc": "kit"
+   },
+   "textures": [
+    "drone_engine",
+    "amb_city"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "pad",
+      "perc",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_music_room_piano": {
+   "feel": "Maribel's mother at the piano in the music room every evening, playing the same eleven bars and stopping, and playing them again, and stopping, as though the piece had a door in it that would not open. Solo piano, slow, in B minor: eleven bars, a breath, the same eleven bars, a shorter breath, and a third time that breaks off two bars early, near the place where the left hand goes down and down and does not come back up. Intimate and haunted; let it end unresolved, as if someone had sat down at the other end of the bench to listen.",
+   "style": "piano",
+   "form": "song",
+   "bpm": 58,
+   "key": "B",
+   "mode": "minor",
+   "density": 0.35,
+   "voices": {
+    "bass": "keys_grand",
+    "chords": "keys_grand",
+    "lead": "keys_grand"
+   },
+   "textures": [
+    "amb_room_tone"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     11,
+     [
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     11,
+     [
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ],
+    [
+     "brk",
+     1,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     9,
+     [
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_lavanderia_laundromat": {
+   "feel": "Lavandería Sydney on Calle Vidrio, its red letters sun-bleached to a shy pink: eight machines turning behind round glass doors like the portholes of the boat she came on, and the Australian woman singing along to her machines and the radio in English, always half a beat behind, songs from home about a river that only runs in the wet. One woman's voice over a steel-string radio song, a shaker turning like the drums; homesick, dry-humoured, warm as hot cotton. E mixolydian: the guitar came off that boat with her, and Timtam plays it now.",
+   "style": "folk",
+   "form": "bed",
+   "bpm": 76,
+   "key": "E",
+   "mode": "mixolydian",
+   "density": 0.35,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fender",
+    "chords": "gtr_steel",
+    "pad": "pad_warm",
+    "lead": "vox_soprano",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_radio",
+    "amb_room_tone"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_papas_boleros": {
+   "feel": "The city's radios and one jukebox: Papa's at the sausage stand tuned to the station that plays boleros all night, a radio up the market row, the jukebox at the bar with no name. An old bolero very scratchy, under surface hiss: nylon guitars, a requinto answering, bongos and brushes, and a crooning voice (a clarinet for the temp) that will wait at the station until the trains forget his name. G harmonic minor, romantic and far away; a bolero about a woman who left on a train, which is all boleros.",
+   "style": "noir",
+   "form": "song",
+   "bpm": 70,
+   "key": "G",
+   "mode": "harmonic",
+   "density": 0.35,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_upright",
+    "chords": "pluck_nylon",
+    "lead": "winds_clarinet",
+    "counter": "gtr_jazz",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_vinyl",
+    "amb_radio"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_old_parade_hondonada": {
+   "feel": "The big parade of the seventies off a sixteen-millimetre reel and on every television in La Hondonada, the drums so loud on the old soundtrack that the speaker on the projector buzzed: a wall of drummers in white pouring down the cathedral steps, a brass band, a screaming crowd, an announcer nobody can quite make out, slightly out of step from window to window. The carnival's own D turned harmonic minor: a loud stomping march with tuba, brass, trumpet and cowbell, a warping film pad under it. A nightmare dressed as a party that never ends, only runs out: the tape stops at the end.",
+   "style": "industrial",
+   "form": "song",
+   "bpm": 112,
+   "key": "D",
+   "mode": "harmonic",
+   "density": 0.75,
+   "voices": {
+    "drums": "kit",
+    "bass": "winds_tuba",
+    "chords": "winds_brass",
+    "pad": "pad_tape_wobble",
+    "lead": "winds_trumpet",
+    "counter": "winds_trombone",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd",
+    "amb_fluor_hum"
+   ],
+   "fx": "fx_tape_stop",
+   "hit": "perc_bass_drum",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "drums",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "pad",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_clinica_clinic": {
+   "feel": "Clínica del Puente under the overpass, bleach with something sweet over it: somewhere along the corridor a radio playing a lullaby, the old one about the little boat, turned down low, on a loop. A simple cradle tune on a music box and celesta, in B-flat, nowhere near the city's key; a fretless bass and a bowed-glass pad come in the second time round and make it wrong. Gentle and wrong: free vitamins, a queue of children, and nobody waking up.",
+   "style": "lullaby",
+   "form": "bed",
+   "bpm": 64,
+   "key": "Bb",
+   "mode": "major",
+   "density": 0.22,
+   "voices": {
+    "bass": "bass_fretless",
+    "chords": "keys_celesta",
+    "pad": "pad_bowed_glass",
+    "lead": "bell_music_box"
+   },
+   "textures": [
+    "amb_radio",
+    "amb_fluor_hum"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "lead",
+      "bass",
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_torso_theme": {
+   "feel": "Torso's promised land, the skatepark nobody can find: rain in a smooth concrete bowl like milk being poured, insects around it like bees, music that is only the wind going over the lip. They said you could hear it, going past. A shimmering drone and nave air under his gliding, rolling figure on pedal steel, a jangling arp rolling under the lift, the kit hushed; A lydian, La Costilla's A with the fourth raised. Hopeful and just out of reach, like a board leaving the lip.",
+   "style": "post_rock",
+   "form": "song",
+   "bpm": 84,
+   "key": "A",
+   "mode": "lydian",
+   "density": 0.35,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fretless",
+    "chords": "pad_shimmer",
+    "pad": "pad_cathedral_air",
+    "arp": "gtr_jangle"
+   },
+   "textures": [
+    "amb_rain",
+    "amb_cicadas"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": "torso",
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "chords",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "pad",
+      "bass",
+      "lead",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "chords",
+      "pad",
+      "bass",
+      "lead",
+      "arp",
+      "drums"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "pad",
+      "bass",
+      "lead",
+      "arp",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_seventh_fare_theme": {
+   "feel": "It's a passenger. It's been waiting fifty years for a seat. The figure in the long coat with a smooth pale oval for a face, at the edge of every long exposure, sitting at one end of the piano bench, leaving room. One held, breathless glass tone with almost nothing moving in it, counted twice; a sub, a frost pad, the clock. D-flat: the city's leading tone, the seventh degree that never gets to sit down. Sparse and cold, the feeling of being counted.",
+   "style": "dark_drone",
+   "form": "song",
+   "bpm": 50,
+   "key": "Db",
+   "mode": "phrygian",
+   "density": 0.12,
+   "voices": {
+    "bass": "bass_sub",
+    "chords": "pad_bowed_glass",
+    "pad": "pad_frost"
+   },
+   "textures": [
+    "amb_room_tone",
+    "amb_clock"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": "seventh_fare",
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "pad",
+      "bass",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "brk",
+     4,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "pad",
+      "bass",
+      "lead",
+      "chords",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_cantora_theme": {
+   "feel": "The Cantora, the old grey singer three branches up, who sings what she has seen the way the old ones do: songs for telling, not for learning (a van at a stand, a road that stopped in the air, the oldest song in the grove, about the tree that holds the sky up). One worn, high, birdlike voice over a low drone, in free time with no drums; wise and tired. Every song has a hole in it where she stops, and then she starts over from the beginning: the section repeats exactly after the silence.",
+   "style": "ambient",
+   "form": "song",
+   "bpm": 58,
+   "key": "C",
+   "mode": "dorian",
+   "density": 0.15,
+   "voices": {
+    "bass": "bass_sub",
+    "pad": "pad_hollow"
+   },
+   "textures": [
+    "amb_wind",
+    "amb_dawn_chorus"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "cantora",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "pad",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "pad",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "pad",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_colectora_route": {
+   "feel": "La Colectora, twelve or thirteen, with a voice like a car alarm, leaning out of the sliding door of Don Ezequiel's van and singing the routes as if they were the names of saints (Poblano, Mercado, Puente, Escalones, Cielo), debtors' names slipped in among them. A short bright call that repeats over the engine and a cuatro strum, in the van's D; her voice is doubled an octave by a siren-edged lead, the car alarm in it. When the singing stops in a por puesto you do not ask why: the last section has no voice.",
+   "style": "minimal",
+   "form": "song",
+   "bpm": 96,
+   "key": "D",
+   "mode": "mixolydian",
+   "density": 0.5,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_fender",
+    "chords": "gtr_ukulele",
+    "lead": "vox_soprano",
+    "double": "lead_siren",
+    "perc": "kit"
+   },
+   "textures": [
+    "drone_engine",
+    "amb_city"
+   ],
+   "fx": "fx_tape_stop",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "drums",
+      "bass",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": true
+  },
+  "vol9_east_wind": {
+   "feel": "The grove's leaving-song, sung by the Cantora every morning and learned by Gris. The east wind song goes like this: it cannot be written down, it can only be described. It starts low in the chest, rises in three steps, each a little higher than you think (lydian's raised fourth helps), holds at the top, then falls in a long slide the way a leaf slides on a puddle. One high birdlike voice (a flute for Gris), unaccompanied but for the air, in free time; the first tries come out wrong, then surer every time it returns.",
+   "style": "ambient",
+   "form": "song",
+   "bpm": 60,
+   "key": "C",
+   "mode": "lydian",
+   "density": 0.15,
+   "voices": {
+    "pad": "pad_cathedral_air"
+   },
+   "textures": [
+    "amb_wind",
+    "amb_dawn_chorus"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "east_wind",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "lead",
+      "pad",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_seed_sit_still": {
+   "feel": "The Bird Seller's morning whistle at his stall by the market gate, where the buses come in: a little three-note thing he whistles to all of them when he feeds them, three plain falling notes that mean seed, sit still, you are mine, the song caged birds learn instead of their own. One small whistled phrase, close and unhurried, a nylon guitar plucked under it, and a sub underneath that pushes the old song down the way a slab of concrete pushes down a river. Kindly and possessive at once, in the market's G major.",
+   "style": "lullaby",
+   "form": "song",
+   "bpm": 68,
+   "key": "G",
+   "mode": "major",
+   "density": 0.15,
+   "voices": {
+    "bass": "bass_sub",
+    "chords": "pluck_nylon"
+   },
+   "textures": [
+    "amb_dawn_chorus",
+    "amb_city"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "bird_seller",
+   "shape": [
+    [
+     "A",
+     4,
+     [
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     4,
+     [
+      "lead",
+      "chords",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     4,
+     [
+      "lead",
+      "chords",
+      "bass",
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     4,
+     [
+      "lead",
+      "bass",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_fourteen_days": {
+   "feel": "RUTA 99's opener: song one, 'Fourteen Days', loud. Timtam on his mother's guitar driven hard, Lázaro's bin-bag bass through an amp the size of a lunchbox, Yaya on drums, hard and slightly ahead of everyone, the crash off a wrecked car on every chorus. A driving garage shout-along in E minor, a payday count (fourteen days and the rent comes due), the chorus doubled an octave down like a room shouting it back. Played in a church hall, the bar with no name, three times at a wedding with no bride, and off the flatbed float on carnival night.",
+   "style": "surf",
+   "form": "song",
+   "bpm": 140,
+   "key": "E",
+   "mode": "minor",
+   "density": 0.8,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_crunch",
+    "lead": "lead_fuzz",
+    "double": "gtr_lead"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "cym_crash",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "drums"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "B2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "drums",
+      "chords"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_arepa_moon": {
+   "feel": "RUTA 99, second in every early set: from the TropiArepa kitchen to the church hall at San Ramón, where the fourteen nuns liked it, and the bar with no name. The text gives only the title, so write it as the sweeter one: a swaying song in G major for steel-string guitar, bin-bag bass and Yaya's kit kept soft, a second guitar answering the tune. Warm and a little shy, the kitchen's song.",
+   "style": "folk",
+   "form": "song",
+   "bpm": 100,
+   "key": "G",
+   "mode": "major",
+   "density": 0.5,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_steel",
+    "lead": "gtr_lead",
+    "counter": "gtr_jangle"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "chords",
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_six_seats": {
+   "feel": "Timtam's dream song, a dark love song about a van with six seats, one of them empty, and everybody looking at the empty one: a riff that goes round like a van looking for a parking space, a stop in the middle where everyone listens, Yaya on brushes under the words. RUTA 99 rehearse it and keep skipping it; its one performance is Timtam under his breath in the van's back row, no guitar, Stuttgart a beat late on the last line. B minor, the van's D in shadow: the riff alone first, the stop, and an outro that is only the voice.",
+   "style": "noir",
+   "form": "song",
+   "bpm": 88,
+   "key": "B",
+   "mode": "minor",
+   "density": 0.4,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_steel",
+    "lead": "gtr_lead",
+    "arp": "gtr_jangle"
+   },
+   "textures": [
+    "drone_engine"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "arp"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "arp",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "arp",
+      "lead"
+     ]
+    ],
+    [
+     "brk",
+     4,
+     [
+      "texture"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "arp",
+      "lead"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "lead",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_song_about_your_sister": {
+   "feel": "A cheeky RUTA 99 crowd song they never renamed (introduced at San Ramón, at the priest's request, as That Song About Your Cousin): on the TropiArepa working list, in the church hall, and last at the bar with no name. Only the title is given: a grinning, slightly rude shuffle in D mixolydian on crunchy guitar, bin-bag bass and Yaya's drums, a tambourine from the crowd on the chorus and the wrecked car's crash.",
+   "style": "shuffle",
+   "form": "song",
+   "bpm": 112,
+   "key": "D",
+   "mode": "mixolydian",
+   "density": 0.65,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_crunch",
+    "lead": "gtr_lead",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "cym_crash",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "drums",
+      "chords"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "drums",
+      "bass",
+      "chords"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_yaya_solo": {
+   "feel": "'La Tia', RUTA 99's instrumental and Yaya's drum solo, named for their old bus: she plays the drum kit as if she were driving it up the mountain again, every hairpin, every flick of the saint. Short in the church hall at San Ramón because the priest was watching, long at the bar with no name. Drums alone, hard and on the beat (tom runs for the hairpins, the wrecked car's cymbal on the turns), with bass and guitar back in E for the last bars.",
+   "style": "surf",
+   "form": "song",
+   "bpm": 132,
+   "key": "E",
+   "mode": "mixolydian",
+   "density": 0.8,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_crunch",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "cym_crash",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "drums"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "texture"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "perc",
+      "fx"
+     ]
+    ],
+    [
+     "C",
+     4,
+     [
+      "drums",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "drums",
+      "bass",
+      "chords"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_kid_on_the_bumper": {
+   "feel": "RUTA 99's song for the boy with no legs who rode La Tia's bumper (Torso, so it sits in his A and carries his rolling figure on the band's guitar): one line at San Ramón, half the words at Los Caños, where a trucker, a girl of twelve and an old woman with a dog sang the rest. An open, rolling sing-along on steel-string guitar, bin-bag bass and drums, joyful with a catch in it; leave room in the middle for a room to add lines, and let the room come in as voices.",
+   "style": "folk",
+   "form": "song",
+   "bpm": 108,
+   "key": "A",
+   "mode": "mixolydian",
+   "density": 0.6,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_steel",
+    "lead": "gtr_lead",
+    "counter": "choir_vox",
+    "double": "choir_ooh",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "none",
+   "motif": "torso",
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc"
+     ]
+    ],
+    [
+     "brk",
+     2,
+     [
+      "chords"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "B2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "counter",
+      "double",
+      "perc",
+      "texture"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords",
+      "lead"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_planchado_blues": {
+   "feel": "RUTA 99's song about the men in pressed white shirts (his shirt is flat, his face is flat), second off the flatbed float past the market wall of gold names, with Wilmer on the cowbells. A slow, swaggering, mocking blues in E on crunchy guitar, bin-bag bass and Yaya's drums; in the B a grandmother in a sequined headdress takes the microphone and sings it in a key that does not exist (a voice that will not sit on the band's chord).",
+   "style": "bayou",
+   "form": "song",
+   "bpm": 76,
+   "key": "E",
+   "mode": "mixolydian",
+   "density": 0.5,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_crunch",
+    "lead": "gtr_lead",
+    "counter": "vox_soprano",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "none",
+   "hit": "perc_cowbell",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "counter",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "drums",
+      "chords",
+      "lead"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_lay_down": {
+   "feel": "This is the slow one. Lázaro cries every time; he says it's the bass. RUTA 99's lament, third on the float as it passes the stump of the Mother's Tree ringed with candles: Lázaro's bass carrying it the way a man walks home from a funeral, guitar soft, drums hushed, the cowbells held still. C minor, the grove's key gone dark; the old refrain in it is taken from the Cantora's phrase, the grove's oldest song, played on the band's guitar. The bass starts alone and ends alone.",
+   "style": "folk",
+   "form": "song",
+   "bpm": 64,
+   "key": "C",
+   "mode": "minor",
+   "density": 0.3,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_steel",
+    "lead": "gtr_lead"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "fx_reverse_swell",
+   "hit": "none",
+   "motif": "cantora",
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "bass"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "bass",
+      "chords",
+      "lead",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "bass",
+      "texture"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_who_paid": {
+   "feel": "A receipt on a wall is a song. RUTA 99's fifth song, the cowbell song, with no encore: written a line at a time on the back of a beer mat and an order pad, then painted as a chorus under the gold names. A huge stomping chorus in the city's D for a whole avenue to sing back over the carnival drums (the chorus doubled by the avenue's voices), crunchy guitar, bin-bag bass, Yaya's drums and Wilmer with a cowbell in each hand. At the end only a drum and a bass, on the TropiArepa roof.",
+   "style": "industrial",
+   "form": "song",
+   "bpm": 126,
+   "key": "D",
+   "mode": "mixolydian",
+   "density": 0.8,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_picked",
+    "chords": "gtr_crunch",
+    "lead": "gtr_lead",
+    "double": "choir_vox",
+    "perc": "kit"
+   },
+   "textures": [
+    "amb_crowd"
+   ],
+   "fx": "fx_riser",
+   "hit": "perc_cowbell",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     4,
+     [
+      "drums",
+      "perc"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "fx"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "perc",
+      "fx"
+     ]
+    ],
+    [
+     "B2",
+     8,
+     [
+      "drums",
+      "bass",
+      "chords",
+      "lead",
+      "double",
+      "perc",
+      "texture",
+      "fx"
+     ]
+    ],
+    [
+     "outro",
+     4,
+     [
+      "drums",
+      "bass"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_hang_up": {
+   "feel": "First on Timtam's last set list (ONE SEAT ONLY), the morning he leaves the band and the city, marked acoustic: his mother's guitar has gone home, so the temp gives him a borrowed nylon-string, barely there, and one voice, small and close. The text gives only the title: plain and rueful in G, no drums, no bass.",
+   "style": "folk",
+   "form": "song",
+   "bpm": 92,
+   "key": "G",
+   "mode": "major",
+   "density": 0.3,
+   "voices": {
+    "chords": "pluck_nylon",
+    "lead": "gtr_lead"
+   },
+   "textures": "none",
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "lead"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords"
+     ]
+    ]
+   ],
+   "stems": false
+  },
+  "vol9_forty": {
+   "feel": "Second on the same ONE SEAT ONLY set list, marked new and never heard in the text: the number that has gone back and forth between Timtam and Stuttgart for twelve years. Everybody in this city is owed forty. The text gives only the title: wry and warm and small, a brushed shuffle in A for a nylon guitar, an upright bass and a lead that keeps the score.",
+   "style": "shuffle",
+   "form": "song",
+   "bpm": 104,
+   "key": "A",
+   "mode": "major",
+   "density": 0.35,
+   "voices": {
+    "drums": "kit",
+    "bass": "bass_upright",
+    "chords": "pluck_nylon",
+    "lead": "gtr_lead"
+   },
+   "textures": "none",
+   "fx": "none",
+   "hit": "none",
+   "motif": null,
+   "shape": [
+    [
+     "intro",
+     2,
+     [
+      "chords"
+     ]
+    ],
+    [
+     "A",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ],
+    [
+     "B",
+     8,
+     [
+      "drums",
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ],
+    [
+     "A2",
+     8,
+     [
+      "chords",
+      "bass",
+      "lead"
+     ]
+    ],
+    [
+     "outro",
+     2,
+     [
+      "chords"
+     ]
+    ]
+   ],
+   "stems": false
+  }
+ }
+}

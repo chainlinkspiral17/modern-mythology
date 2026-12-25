@@ -102,29 +102,236 @@
   "_doc": "AUTHORED character key → {\"theme\": catalog id, \"leitmotif\": bool}. leitmotif false = never auto-queue."
  },
  "locales_auto": {
+  "3d:bianca_kitchen_day": {
+   "6": "vol6_new_auburn_kitchen"
+  },
   "3d:bianca_kitchen_morning": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:bianca_kitchen_morning_ch17": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:bianca_kitchen_morning_dark": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:bianca_kitchen_morning_predawn": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:bianca_kitchen_morning_sat": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:bianca_kitchen_morning_sat_worn": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:board_lords_interior_bread": {
+   "7": "vol7_bread_table"
+  },
+  "3d:briar_falls_building": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:briar_falls_overlook": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:briar_falls_picnic": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:briar_falls_rest_stop": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:briar_falls_trail": {
+   "2": "vol2_briar_falls_night"
   },
   "3d:cabin_interior": {
    "7": "vol7_cabin_woodstove"
   },
+  "3d:cabin_interior_bed": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_bed_night": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_arrival": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_breakfast": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_disc": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_early": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_four": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_four_crow": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_headset": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_hexagon": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_package": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_package_away": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_package_open": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_day_sticks": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_early": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_eddvard": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_four": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_four_crow": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_four_perch": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_hexagon": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_marit": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_piece": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_three": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_interior_three_dawn": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_ch13": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_dawn": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day_cedar": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day_kai": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day_per": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day_rail": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_day_roy": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_porch_eight": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_dusk": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck_hexagon": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck_kai": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck_kai_night": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck_two": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cabin_road_truck_wood": {
+   "7": "vol7_cabin_woodstove"
+  },
+  "3d:cafe_olimpico": {
+   "5": "vol5_cafe_ambient"
+  },
+  "3d:caldwell_kitchen_dark": {
+   "6": "vol6_new_auburn_kitchen"
+  },
   "3d:caldwell_kitchen_night": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
   },
-  "3d:caldwell_porch_night": {
-   "6": "vol6_porch_light_watch"
+  "3d:cathedral_exterior": {
+   "5": "vol5_cathedral_drone"
   },
-  "3d:chillwave_interior": {
-   "7": "vol7_chillwave_back_room"
+  "3d:cathedral_interior": {
+   "5": "vol5_cathedral_drone"
+  },
+  "3d:club_sharp": {
+   "1": "vol1_club_thump"
+  },
+  "3d:club_sharp_arcade": {
+   "1": "vol1_club_thump"
+  },
+  "3d:club_sharp_cage": {
+   "1": "vol1_club_thump"
+  },
+  "3d:club_sharp_cage_up": {
+   "1": "vol1_club_thump"
+  },
+  "3d:club_street_arrive": {
+   "1": "vol1_club_thump"
   },
   "3d:cosmic_comics_back_office": {
+   "6": "vol6_cosmic_comics_interior"
+  },
+  "3d:cosmic_comics_back_office_coda": {
+   "6": "vol6_cosmic_comics_interior"
+  },
+  "3d:cosmic_comics_back_office_coda_dark": {
    "6": "vol6_cosmic_comics_interior"
   },
   "3d:cosmic_comics_interior": {
    "6": "vol6_cosmic_comics_interior"
   },
-  "3d:daily_grind_interior": {
-   "7": "vol7_daily_grind"
+  "3d:cosmic_comics_interior_morning": {
+   "6": "vol6_cosmic_comics_interior"
+  },
+  "3d:daily_grind_interior_table": {
+   "7": "vol7_bread_table"
+  },
+  "3d:diner_interior": {
+   "5": "vol5_diner_roomtone"
+  },
+  "3d:drugstore_purgatory": {
+   "1": "vol1_pd_drugstore"
+  },
+  "3d:drugstore_purgatory_cat": {
+   "1": "vol1_pd_drugstore"
+  },
+  "3d:el_rancho_drive_thru": {
+   "6": "vol6_el_rancho_interior"
   },
   "3d:el_rancho_taqueria": {
    "6": "vol6_el_rancho_interior"
@@ -132,25 +339,145 @@
   "3d:finn_apartment": {
    "7": "vol7_apartment_rain"
   },
+  "3d:finn_apartment_day": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_hexagon": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_hexagon_crow": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_hexagon_hole": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_night": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_night_hole": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_night_stick": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:finn_apartment_stick": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:grandmother_kitchen_evening": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:grandmother_kitchen_evening_caldo": {
+   "6": "vol6_new_auburn_kitchen"
+  },
   "3d:grandmother_kitchen_morning": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:grandmother_kitchen_night": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:grandmother_kitchen_sunday": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:grandmother_kitchen_sunday_plate": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:graustark_post_office": {
+   "5": "vol5_cameo_mailbox_post"
   },
   "3d:henderson_kitchen": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_lyrics": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_night": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_night_late": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_prints": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_supper": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:henderson_kitchen_tea": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:houston_office_dusk": {
+   "5": "vol5_cicadas_dusk"
   },
   "3d:kai_apartment": {
    "7": "vol7_apartment_rain"
   },
-  "3d:kowalski_kitchen": {
-   "6": "vol6_four_thirty_kitchen"
+  "3d:kestrel_mountain": {
+   "7": "vol7_kestrel_circle"
+  },
+  "3d:kestrel_mountain_golden": {
+   "7": "vol7_kestrel_circle"
+  },
+  "3d:kestrel_mountain_square": {
+   "7": "vol7_kestrel_circle"
+  },
+  "3d:kowalski_kitchen_coffee": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_dinner": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_friday": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_friday_feet": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_morning": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_morning_eggs": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_morning_phone": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_night": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_night_coffee": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_stickers": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kowalski_kitchen_sunday": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:kwik_stop_after": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:kwik_stop_hood": {
+   "6": "vol6_kwik_stop_interior"
   },
   "3d:kwik_stop_interior": {
    "6": "vol6_kwik_stop_interior"
   },
-  "3d:kwik_stop_peugeot": {
+  "3d:kwik_stop_interior_card": {
    "6": "vol6_kwik_stop_interior"
   },
-  "3d:kwik_stop_hood": {
+  "3d:kwik_stop_interior_van": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:kwik_stop_lot_night": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:kwik_stop_lot_night_gone": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:kwik_stop_morning": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:kwik_stop_peugeot": {
    "6": "vol6_kwik_stop_interior"
   },
   "3d:kwik_stop_tow": {
@@ -159,71 +486,782 @@
   "3d:kwik_stop_towed": {
    "6": "vol6_kwik_stop_interior"
   },
+  "3d:lake_dock_sunrise": {
+   "3": "vol3_pd_lake_house"
+  },
   "3d:lena_apartment": {
    "7": "vol7_apartment_rain"
   },
-  "3d:miller_back_porch": {
-   "6": "vol6_porch_light_watch"
+  "3d:lena_apartment_bedroom": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_bedroom_night": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_bedroom_tem": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_bedroom_tem_night": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_ch8": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_ch8_sweater": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_couch": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_hexagon": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_letter": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_night": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_night_ch10": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_night_ch10_floor": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_night_ch8": {
+   "7": "vol7_apartment_rain"
+  },
+  "3d:lena_apartment_supper": {
+   "7": "vol7_apartment_rain"
   },
   "3d:miller_kitchen": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch0": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch11": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch11_plate": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch11e": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch17": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch3": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch4": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch4_late": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch5": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_ch9": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_kitchen_night": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:miller_office": {
+   "6": "vol6_planning_office"
+  },
+  "3d:miller_office_bianca": {
+   "6": "vol6_planning_office"
+  },
+  "3d:new_auburn_bypass": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_cedar_route": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_courtroom": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_courtroom_empty": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_lot": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_strip_mall": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_strip_mall_early": {
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:new_auburn_two_lane": {
+   "6": "vol6_two_lane"
   },
   "3d:new_orleans_bar": {
    "5": "vol5_where_the_bar_used_to_be"
   },
+  "3d:nexcorp_gas_go": {
+   "6": "vol6_gas_and_go_interior"
+  },
+  "3d:nexcorp_gas_go_dream": {
+   "6": "vol6_gas_and_go_interior"
+  },
+  "3d:nexcorp_gas_go_handoff": {
+   "6": "vol6_gas_and_go_interior"
+  },
+  "3d:nick_drafting": {
+   "3": "vol3_pd_nick_echo"
+  },
+  "3d:nick_living_night": {
+   "3": "vol3_pd_nick_echo"
+  },
+  "3d:nick_room": {
+   "3": "vol3_pd_nick_echo"
+  },
+  "3d:pharmacy_floor": {
+   "1": "vol1_pharmacy"
+  },
+  "3d:pharmacy_office": {
+   "1": "vol1_pharmacy"
+  },
+  "3d:pit_stop_back_booth": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:pit_stop_back_booth_bill": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:pit_stop_back_lot": {
+   "6": "vol6_kwik_stop_interior"
+  },
   "3d:pit_stop_interior": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:pit_stop_kitchen": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:pit_stop_kitchen_phone": {
+   "6": "vol6_kwik_stop_interior"
+  },
+  "3d:pit_stop_kitchen_ten": {
    "6": "vol6_kwik_stop_interior"
   },
   "3d:pit_stop_office": {
    "6": "vol6_kwik_stop_interior"
   },
+  "3d:ramos_kitchen_eggs": {
+   "6": "vol6_new_auburn_kitchen"
+  },
   "3d:ramos_kitchen_morning": {
-   "6": "vol6_four_thirty_kitchen"
+   "6": "vol6_new_auburn_kitchen"
+  },
+  "3d:ramos_kitchen_soup": {
+   "6": "vol6_new_auburn_kitchen"
   },
   "3d:riverboat_interior": {
    "5": "vol5_riverboat_drone"
   },
+  "3d:sapo_falls": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:sapo_falls_behind": {
+   "2": "vol2_briar_falls_night"
+  },
+  "3d:school_field_day": {
+   "6": "vol6_live_oak_field"
+  },
+  "3d:school_field_day_chart": {
+   "6": "vol6_live_oak_field"
+  },
+  "3d:school_field_day_vinton": {
+   "6": "vol6_live_oak_field"
+  },
   "3d:school_field_evening": {
    "6": "vol6_live_oak_field"
   },
-  "assets/backgrounds/vol1_club_dance.jpg": {
+  "3d:school_field_lot": {
+   "6": "vol6_live_oak_field"
+  },
+  "3d:school_field_lot_arrivals": {
+   "6": "vol6_live_oak_field"
+  },
+  "3d:small_wood_field_dusk": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "3d:small_wood_field_may": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "3d:small_wood_rec_center": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "3d:small_wood_road": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "3d:small_wood_roadside": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "assets/backgrounds/vol1_battle_painting.jpg": {
+   "1": "vol1_painting"
+  },
+  "assets/backgrounds/vol1_city_color_night.jpg": {
+   "4": "vol4_city_pulse"
+  },
+  "assets/backgrounds/vol1_club_office_night.jpg": {
    "1": "vol1_club_thump"
   },
-  "assets/backgrounds/vol1_club_sharp.jpg": {
+  "assets/backgrounds/vol1_club_street_dawn.jpg": {
    "1": "vol1_club_thump"
   },
   "assets/backgrounds/vol1_dream_bar.jpg": {
    "1": "vol1_dream_drone"
   },
-  "assets/backgrounds/vol1_dream_bed.jpg": {
-   "1": "vol1_dream_drone"
+  "assets/backgrounds/vol1_drugstore_aisles.jpg": {
+   "1": "vol1_pd_drugstore"
   },
-  "assets/backgrounds/vol1_pharmacy_floor.jpg": {
-   "1": "vol1_pharmacy"
+  "assets/backgrounds/vol1_drugstore_purgatory.jpg": {
+   "1": "vol1_pd_drugstore"
   },
-  "assets/backgrounds/vol1_pharmacy_office.jpg": {
-   "1": "vol1_pharmacy"
+  "assets/backgrounds/vol1_painting_interior.jpg": {
+   "1": "vol1_painting"
   },
-  "assets/backgrounds/vol2_briar_falls_building.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_beach_overcast.jpg": {
+   "4": "vol4_beach_wind"
   },
-  "assets/backgrounds/vol2_briar_falls_overlook.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_scumm_hemlock_vga.jpg": {
+   "2": "vol2_scumm_adlib"
   },
-  "assets/backgrounds/vol2_briar_falls_picnic.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_scumm_inventory_vga.jpg": {
+   "2": "vol2_scumm_adlib"
   },
-  "assets/backgrounds/vol2_briar_falls_rest_stop.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_scumm_missing_link_vga.jpg": {
+   "2": "vol2_scumm_adlib"
   },
-  "assets/backgrounds/vol2_briar_falls_trail.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_scumm_save_screen_vga.jpg": {
+   "2": "vol2_scumm_adlib"
   },
-  "assets/backgrounds/vol2_sapo_falls.jpg": {
-   "2": "vol2_briar_falls_night"
+  "assets/backgrounds/vol2_scumm_spiral_vga.jpg": {
+   "2": "vol2_scumm_adlib"
   },
-  "assets/backgrounds/vol2_seagash_circus_old.jpg": {
-   "2": "vol2_milestone_seagash"
+  "assets/backgrounds/vol2_scumm_theater_vga.jpg": {
+   "2": "vol2_scumm_adlib"
+  },
+  "assets/backgrounds/vol2_scumm_tideflats_crab_vga.jpg": {
+   "2": "vol2_scumm_adlib"
+  },
+  "assets/backgrounds/vol2_small_wood_scrapbook.jpg": {
+   "2": "vol2_pd_drift_wood"
+  },
+  "assets/backgrounds/vol3_caltech_bare_room.jpg": {
+   "3": "vol3_pd_caltech_night"
+  },
+  "assets/backgrounds/vol3_caltech_campus_afternoon.jpg": {
+   "3": "vol3_pd_dabney_afternoon"
+  },
+  "assets/backgrounds/vol3_caltech_dabney_day.jpg": {
+   "3": "vol3_pd_dabney_afternoon"
+  },
+  "assets/backgrounds/vol3_caltech_hallway_1945.jpg": {
+   "3": "vol3_pd_caltech_night"
+  },
+  "assets/backgrounds/vol3_caltech_tunnels_night.jpg": {
+   "3": "vol3_pd_caltech_night"
+  },
+  "assets/backgrounds/vol3_car_coast_dusk.jpg": {
+   "3": "vol3_coast_radio"
+  },
+  "assets/backgrounds/vol3_car_coast_night.jpg": {
+   "3": "vol3_coast_radio"
+  },
+  "assets/backgrounds/vol3_coast_home_studio.jpg": {
+   "3": "vol3_coast_radio"
+  },
+  "assets/backgrounds/vol3_coast_road_forest.jpg": {
+   "3": "vol3_coast_radio"
+  },
+  "assets/backgrounds/vol3_coast_studio_bathroom.jpg": {
+   "3": "vol3_coast_radio"
+  },
+  "assets/backgrounds/vol3_dabney_courtyard_day.jpg": {
+   "3": "vol3_pd_dabney_afternoon"
+  },
+  "assets/backgrounds/vol3_dabney_game_room.jpg": {
+   "3": "vol3_pd_dabney_afternoon"
+  },
+  "assets/backgrounds/vol3_dance_floor_fog.jpg": {
+   "3": "vol3_pd_dance_band_ghosts"
+  },
+  "assets/backgrounds/vol3_dust_storm_highway.jpg": {
+   "3": "vol3_pd_red_dust"
+  },
+  "assets/backgrounds/vol3_honolulu_highrise_lobby.jpg": {
+   "3": "vol3_arcadeum_lobby"
+  },
+  "assets/backgrounds/vol3_hospital_catwalk_night.jpg": {
+   "3": "vol3_hospital_hum"
+  },
+  "assets/backgrounds/vol3_hospital_elevator_benches.jpg": {
+   "3": "vol3_hospital_hum"
+  },
+  "assets/backgrounds/vol3_hospital_lobby_night.jpg": {
+   "3": "vol3_arcadeum_lobby"
+  },
+  "assets/backgrounds/vol3_hospital_room_night.jpg": {
+   "3": "vol3_hospital_hum"
+  },
+  "assets/backgrounds/vol3_hospital_room_window_night.jpg": {
+   "3": "vol3_hospital_hum"
+  },
+  "assets/backgrounds/vol3_lake_dock_dawn.jpg": {
+   "3": "vol3_pd_lake_house"
+  },
+  "assets/backgrounds/vol3_lake_dock_day.jpg": {
+   "3": "vol3_pd_lake_house"
+  },
+  "assets/backgrounds/vol3_lake_house_day.jpg": {
+   "3": "vol3_pd_lake_house"
+  },
+  "assets/backgrounds/vol3_nick_bedroom_drawings.jpg": {
+   "3": "vol3_pd_nick_echo"
+  },
+  "assets/backgrounds/vol3_nick_garage_workshop.jpg": {
+   "3": "vol3_pd_nick_echo"
+  },
+  "assets/backgrounds/vol3_ruined_city_night.jpg": {
+   "4": "vol4_city_pulse"
+  },
+  "assets/backgrounds/vol3_suburban_garage_night.jpg": {
+   "3": "vol3_suburban_hum"
+  },
+  "assets/backgrounds/vol3_suburban_street_ambulance.jpg": {
+   "3": "vol3_suburban_hum"
+  },
+  "assets/backgrounds/vol3_texas_highway_rain.jpg": {
+   "3": "vol3_texas_summer"
+  },
+  "assets/backgrounds/vol3_tulsa_backyard_night.jpg": {
+   "3": "vol3_backyard_night"
+  },
+  "assets/backgrounds/vol3_vacant_gallery_lobby.jpg": {
+   "3": "vol3_arcadeum_lobby"
+  },
+  "assets/backgrounds/vol3_warehouse_club_night.jpg": {
+   "3": "vol3_club_pulse"
+  },
+  "assets/backgrounds/vol4_airplane_cabin.jpg": {
+   "4": "vol4_cabin_hum"
+  },
+  "assets/backgrounds/vol4_beach_daycare.jpg": {
+   "4": "vol4_beach_wind"
+  },
+  "assets/backgrounds/vol4_beach_daycare_kitchen.jpg": {
+   "4": "vol4_beach_wind"
+  },
+  "assets/backgrounds/vol4_beach_daycare_red.jpg": {
+   "4": "vol4_beach_wind"
+  },
+  "assets/backgrounds/vol4_beach_daycare_yellow.jpg": {
+   "4": "vol4_beach_wind"
+  },
+  "assets/backgrounds/vol4_blue_sand_beach.jpg": {
+   "4": "vol4_beach_wind"
+  },
+  "assets/backgrounds/vol4_classroom.jpg": {
+   "4": "vol4_classroom_hum"
+  },
+  "assets/backgrounds/vol4_classroom_afternoon.jpg": {
+   "4": "vol4_classroom_hum"
+  },
+  "assets/backgrounds/vol4_drawer_open.jpg": {
+   "4": "vol4_pd_drawer_pitches"
+  },
+  "assets/backgrounds/vol4_glass_tower.jpg": {
+   "4": "vol4_glass_tower"
+  },
+  "assets/backgrounds/vol4_ivy_wall_door.jpg": {
+   "4": "vol4_pd_casper_wall"
+  },
+  "assets/backgrounds/vol4_machine_cell.jpg": {
+   "4": "vol4_machine_hum"
+  },
+  "assets/backgrounds/vol4_monitor_wall.jpg": {
+   "4": "vol4_pd_casper_wall"
+  },
+  "assets/backgrounds/vol4_workshop_classroom_day.jpg": {
+   "4": "vol4_classroom_hum"
+  },
+  "assets/backgrounds/vol4_xerox_sky.jpg": {
+   "4": "vol4_xerox_hum"
+  },
+  "assets/backgrounds/vol5_prelude_ep01_umbra.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep02_in_flux.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep04_iris_title.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep05_iris.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep06_old_woman.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg": {
+   "5": "vol5_pd_backyard_dogs"
+  },
+  "assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg": {
+   "5": "vol5_pd_autumn_crop"
+  },
+  "assets/backgrounds/vol5_prelude_ep10_sound_of_silence.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep11_writ_fer_rain.jpg": {
+   "5": "vol5_pd_writ_fer_rain"
+  },
+  "assets/backgrounds/vol5_prelude_ep12_pour_1.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep13_paper_cuts.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep14_milk_and_honey.jpg": {
+   "5": "vol5_pd_milk_and_honey"
+  },
+  "assets/backgrounds/vol5_prelude_ep15_lynchs_peak.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep17_one_hundred_places.jpg": {
+   "5": "vol5_pd_one_hundred_places"
+  },
+  "assets/backgrounds/vol5_prelude_ep18_sigsbees_deep.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep19_ravensway.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg": {
+   "5": "vol5_pd_sisters_wyrd"
+  },
+  "assets/backgrounds/vol5_prelude_ep21_field_guide.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep22_hanged_man.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_ep23_waking.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_low_bar.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_minstrals_green_hull.jpg": {
+   "5": "vol5_green_phosphor"
+  },
+  "assets/backgrounds/vol5_prelude_restaurant_floor.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_river_shallows.jpg": {
+   "5": "vol5_finale_river_takes_bank"
+  },
+  "assets/backgrounds/vol5_prelude_steamship_gallery.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_steamship_interior.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_waiter_pen.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol5_prelude_whispers_channel.jpg": {
+   "5": "vol5_prelude_low_bar"
+  },
+  "assets/backgrounds/vol8_airline_public_pool.jpg": {
+   "8": "vol8_tide_pool"
+  },
+  "assets/backgrounds/vol8_alvarado_tire_brake.jpg": {
+   "8": "vol8_tire_bay_radio"
+  },
+  "assets/backgrounds/vol8_coast_store_crab.jpg": {
+   "8": "vol8_crab_claw_chaos"
+  },
+  "assets/backgrounds/vol8_ferry_river.jpg": {
+   "8": "vol8_river_slow"
+  },
+  "assets/backgrounds/vol8_foundry_gate_dusk.jpg": {
+   "8": "vol8_almost_dusk"
+  },
+  "assets/backgrounds/vol8_larkspur_front_yard_dusk.jpg": {
+   "8": "vol8_almost_dusk"
+  },
+  "assets/backgrounds/vol8_long_reading_room_dusk.jpg": {
+   "8": "vol8_almost_dusk"
+  },
+  "assets/backgrounds/vol8_low_tide_shelf.jpg": {
+   "8": "vol8_tide_pool"
+  },
+  "assets/backgrounds/vol8_pattern_shop_roof_dusk.jpg": {
+   "8": "vol8_almost_dusk"
+  },
+  "assets/backgrounds/vol8_river_road_bend.jpg": {
+   "8": "vol8_river_slow"
+  },
+  "assets/backgrounds/vol8_the_stacks.jpg": {
+   "8": "vol8_stacks_tall"
+  },
+  "assets/backgrounds/vol9_barrios_carnival_night.jpg": {
+   "9": "vol9_carnival"
+  },
+  "assets/backgrounds/vol9_bird_seller_stall.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_carnival_eve_streets.jpg": {
+   "9": "vol9_carnival"
+  },
+  "assets/backgrounds/vol9_clinic_back_gate.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_childrens_ward.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_cot_ward.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_front_steps.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_green_corridor.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_lobby.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_records_room.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_rest_room.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinic_room.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_clinica_del_puente.jpg": {
+   "9": "vol9_clinica_clinic"
+  },
+  "assets/backgrounds/vol9_costilla_deck_edge.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_costilla_deck_edge_dusk.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_costilla_deck_edge_night.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_costilla_hill.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_costilla_pillars.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_darkroom.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_darkroom_day.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_ezequiel_van.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_ezequiel_van_day.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_fallen_tree.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_father_stall.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_first_lake_tree.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_footballer_van.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_fussion_stall.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_grove_canopy.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_grove_edge.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_grove_river.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_la_costilla.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_la_costilla_night.jpg": {
+   "9": "vol9_costilla"
+  },
+  "assets/backgrounds/vol9_la_hondonada_lanes.jpg": {
+   "9": "vol9_old_parade_hondonada"
+  },
+  "assets/backgrounds/vol9_la_hondonada_lip.jpg": {
+   "9": "vol9_old_parade_hondonada"
+  },
+  "assets/backgrounds/vol9_la_hondonada_square.jpg": {
+   "9": "vol9_old_parade_hondonada"
+  },
+  "assets/backgrounds/vol9_laundromat_roof.jpg": {
+   "9": "vol9_lavanderia_laundromat"
+  },
+  "assets/backgrounds/vol9_laundromat_yard.jpg": {
+   "9": "vol9_lavanderia_laundromat"
+  },
+  "assets/backgrounds/vol9_lavanderia_sydney.jpg": {
+   "9": "vol9_lavanderia_laundromat"
+  },
+  "assets/backgrounds/vol9_lavanderia_sydney_night.jpg": {
+   "9": "vol9_lavanderia_laundromat"
+  },
+  "assets/backgrounds/vol9_los_canos_road.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_market_alleys.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_avenue.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_corner.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_entrance.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_kiosk.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_quarter_roofs.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_row_c.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_stop.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_market_tarps_above.jpg": {
+   "9": "vol9_market_stall"
+  },
+  "assets/backgrounds/vol9_miriam_bedroom.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_miriam_house.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_miriam_house_dawn.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_miriam_house_mirrors.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_miriam_house_night.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_miriam_kitchen.jpg": {
+   "9": "vol9_miriam_house"
+  },
+  "assets/backgrounds/vol9_mothers_tree.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_dusk.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_grove.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_grove_dawn.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_grove_night.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_night.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mothers_tree_stump.jpg": {
+   "9": "vol9_grove_tree"
+  },
+  "assets/backgrounds/vol9_mountain_road_tunnel.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_mountain_tunnel.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_music_room.jpg": {
+   "9": "vol9_music_room_piano"
+  },
+  "assets/backgrounds/vol9_music_room_day.jpg": {
+   "9": "vol9_music_room_piano"
+  },
+  "assets/backgrounds/vol9_new_road.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_new_road_deck.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_new_road_deck_dawn.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_old_road_jungle.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_old_road_shoulder.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_papas_room_upstairs.jpg": {
+   "9": "vol9_papas_boleros"
+  },
+  "assets/backgrounds/vol9_papas_sausage_stand.jpg": {
+   "9": "vol9_papas_boleros"
+  },
+  "assets/backgrounds/vol9_poblano_candle_street.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_poblano_descent.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_poblano_street.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_poblano_street_night.jpg": {
+   "9": "vol9_poblano_darkroom"
+  },
+  "assets/backgrounds/vol9_the_van.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_the_van_dawn.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_the_van_night.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_tunnel_mouth.jpg": {
+   "9": "vol9_road_tunnel"
+  },
+  "assets/backgrounds/vol9_van_depot.jpg": {
+   "9": "vol9_the_van"
+  },
+  "assets/backgrounds/vol9_van_roof_rack.jpg": {
+   "9": "vol9_the_van"
   }
  },
  "characters_auto": {
@@ -256,6 +1294,10 @@
    "theme": "vol5_bbs_caller_theme",
    "leitmotif": true
   },
+  "betty": {
+   "theme": "vol3_pulp_theme",
+   "leitmotif": true
+  },
   "bus_kid": {
    "theme": "vol5_bus_kid_theme",
    "leitmotif": true
@@ -267,6 +1309,15 @@
   "dante": {
    "theme": "vol4_dante_theme",
    "leitmotif": true
+  },
+  "dickens": {
+   "theme": "vol8_dickens_theme",
+   "leitmotif": true
+  },
+  "dickens_dean": {
+   "theme": "vol8_dickens_theme",
+   "leitmotif": true,
+   "alias_of": "dickens"
   },
   "diego": {
    "theme": "vol6_diego_theme",
@@ -280,12 +1331,11 @@
    "theme": "vol5_elicia_theme_solo",
    "leitmotif": true
   },
-  "faust": {
-   "theme": "vol1_faust_theme",
-   "leitmotif": true,
-   "alias_of": "faust3"
+  "esther": {
+   "theme": "vol8_esther_theme",
+   "leitmotif": true
   },
-  "faust3": {
+  "faust": {
    "theme": "vol1_faust_theme",
    "leitmotif": true
   },
@@ -306,12 +1356,29 @@
    "theme": "vol7_gable_theme",
    "leitmotif": true
   },
+  "ilka": {
+   "theme": "vol8_rosa_theme",
+   "leitmotif": true
+  },
+  "jack": {
+   "theme": "vol3_pulp_theme",
+   "leitmotif": true,
+   "alias_of": "jack_parsons"
+  },
+  "jack_parsons": {
+   "theme": "vol3_pulp_theme",
+   "leitmotif": true
+  },
   "john": {
    "theme": "vol5_john_theme",
    "leitmotif": true
   },
   "kai": {
    "theme": "vol7_kai_theme",
+   "leitmotif": true
+  },
+  "katarin": {
+   "theme": "vol8_margit_theme",
    "leitmotif": true
   },
   "lena": {
@@ -322,8 +1389,16 @@
    "theme": "vol5_line_cook_theme",
    "leitmotif": true
   },
+  "lutz": {
+   "theme": "vol8_rosa_theme",
+   "leitmotif": true
+  },
   "mackenzie": {
    "theme": "vol5_mackenzie_theme",
+   "leitmotif": true
+  },
+  "margit": {
+   "theme": "vol8_margit_theme",
    "leitmotif": true
   },
   "marit": {
@@ -352,6 +1427,10 @@
   },
   "rick": {
    "theme": "vol6_rick_theme",
+   "leitmotif": true
+  },
+  "rosa": {
+   "theme": "vol8_rosa_theme",
    "leitmotif": true
   },
   "sal": {
@@ -386,6 +1465,10 @@
    "theme": "vol5_birdwatcher_theme",
    "leitmotif": true
   },
+  "the_cantora": {
+   "theme": "vol9_cantora_theme",
+   "leitmotif": true
+  },
   "the_college_friend": {
    "theme": "vol5_college_friend_theme",
    "leitmotif": true
@@ -402,6 +1485,14 @@
    "theme": "vol5_drifter_theme",
    "leitmotif": true
   },
+  "the_figure_in_the_long_coat": {
+   "theme": "vol9_seventh_fare_theme",
+   "leitmotif": true
+  },
+  "the_quiet_man": {
+   "theme": "vol8_dickens_theme",
+   "leitmotif": true
+  },
   "the_superfan": {
    "theme": "vol5_superfan_theme",
    "leitmotif": true
@@ -412,6 +1503,14 @@
   },
   "tobor": {
    "theme": "vol3_tobor_theme",
+   "leitmotif": true
+  },
+  "torso": {
+   "theme": "vol9_torso_theme",
+   "leitmotif": true
+  },
+  "wagner": {
+   "theme": "vol8_wagner_theme",
    "leitmotif": true
   },
   "werner": {

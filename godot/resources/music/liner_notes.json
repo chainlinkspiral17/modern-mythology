@@ -311,11 +311,6 @@
      "title": "Act One — Dream States"
     },
     {
-     "vol": 1,
-     "scene": "vol1_ch4_interstitial",
-     "title": "Act One — Kindred Souls"
-    },
-    {
      "vol": 2,
      "scene": "meld_seam_1_2",
      "title": "a beginning, now"
@@ -354,15 +349,20 @@
      "vol": 1,
      "scene": "vol1_ch4_waking",
      "title": "Act One — Waking"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch6_tutorial",
+     "title": "Act Two — The Tutorial"
     }
    ],
-   "plays_in_more": 2,
+   "plays_in_more": 1,
    "heard_in": "",
    "quote": {
-    "text": "You perceive on a different frequency, you see the unreality of things. You're becoming a superhero.",
-    "who": "Joan",
-    "scene": "vol1_ch4_interstitial",
-    "scene_title": "Act One — Kindred Souls"
+    "text": "I think I found your girl. Or a girl. In the record. She's — they're burning her. They're about to. It's a long time ago.",
+    "who": "Jacob",
+    "scene": "vol1_ch12_history",
+    "scene_title": "Act Three — History"
    },
    "art": [
     "res://assets/cg/sleeve_vol1_dream_drone.jpg",
@@ -465,11 +465,6 @@
     },
     {
      "vol": 1,
-     "scene": "vol1_ch2_skatepark",
-     "title": "Act One — The Skatepark"
-    },
-    {
-     "vol": 1,
      "scene": "vol1_ch3_bar",
      "title": "Act One — A Hip Bar"
     },
@@ -480,16 +475,21 @@
     },
     {
      "vol": 1,
-     "scene": "vol1_ch3_outside_b",
-     "title": "Act One — Black Lodge"
+     "scene": "vol1_ch4_club_sharp_b",
+     "title": "Act One — Too Real"
     },
     {
      "vol": 1,
-     "scene": "vol1_ch4_club_sharp_b",
-     "title": "Act One — Too Real"
+     "scene": "vol1_ch4_dream_bar",
+     "title": "Act One — Summoned"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch4_dream_bed",
+     "title": "Act One — The Dream Bed"
     }
    ],
-   "plays_in_more": 6,
+   "plays_in_more": 4,
    "heard_in": "",
    "quote": {
     "text": "Look what I've trapped. I think three elementals — water on the left, fire on the right, air in the middle.",
@@ -780,11 +780,68 @@
    "source": "",
    "theme_of": [],
    "lore": "Pine-wind drone, owl on a far ridge. Late at Briar Falls.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 2,
+     "scene": "vol2_bf_building",
+     "title": "Briar Falls — the building"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_dog",
+     "title": "Briar Falls — the dog"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_end",
+     "title": "Briar Falls — leaving"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_hub",
+     "title": "Briar Falls — what to look at"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_lot",
+     "title": "Briar Falls — the family"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_overlook",
+     "title": "Briar Falls — the falls"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_picnic",
+     "title": "Briar Falls — the picnic shelter"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_bf_trail",
+     "title": "Briar Falls — the trailhead"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_ch2_interlude_one",
+     "title": "ii. Interlude — The Dream of the Sapo Falls"
+    }
+   ],
    "plays_in_more": 0,
    "heard_in": "",
+   "quote": {
+    "text": "Her name was May. And she was fun to think about — amid all the poundings in pads, the forced repetition of drilling, distracting my thoughts from the sounds of whistles and grunts.",
+    "who": "",
+    "scene": "vol2_ch2_interlude_one",
+    "scene_title": "ii. Interlude — The Dream of the Sapo Falls"
+   },
    "art": [
-    "res://assets/cg/sleeve_vol2_briar_falls_night.jpg"
+    "res://assets/cg/sleeve_vol2_briar_falls_night.jpg",
+    "res://assets/art/hero/briar_falls_alcove_flyer.png",
+    "res://assets/art/hero/briar_falls_brochure_covered_bridges.png",
+    "res://assets/art/hero/briar_falls_brochure_missing_link.png",
+    "res://assets/art/hero/briar_falls_brochure_smolvud.png",
+    "res://assets/art/hero/sapo_falls_tepui_far.png"
    ],
    "mood": {
     "palette": "fog",
@@ -1971,11 +2028,6 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_ch20_judgement",
-     "title": "Judgement"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_ch3_empress",
      "title": "The Empress"
     },
@@ -1995,11 +2047,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_riverboat_drone.jpg",
-    "res://assets/art/hero/graustark_post_office_window.png",
     "res://assets/art/hero/diner_folded_note.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
-    "res://assets/vn/plates/chapter_v5_ch20.jpg",
-    "res://assets/vn/plates/chapter_v5_ch03.jpg"
+    "res://assets/vn/plates/chapter_v5_ch03.jpg",
+    "res://assets/vn/plates/chapter_v5_ch04.jpg",
+    "res://assets/gallery/nicola.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -3523,8 +3575,33 @@
     },
     {
      "vol": 6,
+     "scene": "vol6_ch2_dumpster",
+     "title": "Ch 2 — Back Dumpster"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
+    },
+    {
+     "vol": 6,
      "scene": "vol6_ch3_pit_stop_office",
      "title": "Ch 3 — Pit Stop Back Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_pit_stop",
+     "title": "Ch 4 — The Booth"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_pit_stop",
+     "title": "Ch 6 — He's Safe"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
     },
     {
      "vol": 6,
@@ -3535,31 +3612,6 @@
      "vol": 6,
      "scene": "vol6_ch15_kwik_stop",
      "title": "Ch 15 — The Red Peugeot"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch16_dawn",
-     "title": "Ch 16 — Dawn"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch18_stockroom",
-     "title": "Ch 18 — Diego's Star"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch1_stranger",
-     "title": "Ch 1 — The Man at the Cooler"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch22_inventory",
-     "title": "Ch 22 — Inventory"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch2_dumpster",
-     "title": "Ch 2 — Back Dumpster"
     }
    ],
    "plays_in_more": 9,
@@ -3574,9 +3626,9 @@
     "res://assets/cg/sleeve_vol6_kwik_stop_interior.jpg",
     "res://assets/cg/panel_vol6_first_print.jpg",
     "res://assets/cg/panel_vol6_water_tower.jpg",
+    "res://assets/cg/panel_vol6_bill_note.jpg",
     "res://assets/art/hero/calendar_diego.png",
-    "res://assets/art/hero/darkroom_dryprint.png",
-    "res://assets/art/hero/darkroom_dryprint_2.png"
+    "res://assets/art/hero/darkroom_dryprint.png"
    ],
    "mood": {
     "palette": "fog",
@@ -3594,6 +3646,11 @@
    "theme_of": [],
    "lore": "Bagged-and-boarded shuffle + a vintage Casio demo loop from a hand-me-down keyboard in the back room.",
    "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_coda",
+     "title": "Ch 3 — Rick Reads the Note"
+    },
     {
      "vol": 6,
      "scene": "vol6_ch12_cosmic",
@@ -3642,9 +3699,9 @@
     "res://assets/cg/sleeve_vol6_cosmic_comics_interior.jpg",
     "res://assets/cg/panel_vol6_rick_notebook.jpg",
     "res://assets/cg/panel_vol6_speak_and_spell.jpg",
-    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
     "res://assets/art/hero/bindery_plain_envelope.png",
-    "res://assets/art/hero/cosmic_comics_interior_ft_map.png"
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/art/hero/cosmic_comics_interior_thomas_polaroid.png"
    ],
    "mood": {
     "palette": "fog",
@@ -3763,40 +3820,40 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch22_vinton",
-     "title": "Ch 22 — Vinton"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch13_two_a_days",
      "title": "Ch 13 — Two-a-Days"
     },
     {
      "vol": 6,
-     "scene": "vol6_ch14_live_oak",
-     "title": "Ch 14 — Live Oak"
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
     },
     {
      "vol": 6,
-     "scene": "vol6_ch19_depthchart",
-     "title": "Ch 19 — The Depth Chart"
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Coach Guidry's kid kicker misses the PAT. 0-7. The home crowd is quiet. The visiting bench is loud.",
+    "text": "Coach K finishes the cart, closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
     "who": "",
-    "scene": "vol6_ch22_vinton",
-    "scene_title": "Ch 22 — Vinton"
+    "scene": "vol6_ch13_two_a_days",
+    "scene_title": "Ch 13 — Two-a-Days"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_live_oak_field.jpg",
     "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
     "res://assets/art/hero/jesse_bedroom_bridge_page.png",
     "res://assets/art/hero/new_auburn_road_unit_1.png",
-    "res://assets/art/hero/school_field_evening_depthchart.png",
-    "res://assets/vn/plates/chapter_v6_ch22.jpg"
+    "res://assets/vn/plates/chapter_v6_ch13.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -4030,11 +4087,32 @@
    "source": "",
    "theme_of": [],
    "lore": "Office-air recirc + a single fluorescent buzz, no human movement.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_miller_office",
+     "title": "Ch 4 — The Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_porch",
+     "title": "Ch 17 — Elsewhere"
+    }
+   ],
    "plays_in_more": 0,
    "heard_in": "",
+   "quote": {
+    "text": "which is to sit in her own house at an ordinary hour with nothing in front of her and not fill the quiet with an argument about whether she's okay.",
+    "who": "",
+    "scene": "vol6_ch17_porch",
+    "scene_title": "Ch 17 — Elsewhere"
+   },
    "art": [
-    "res://assets/cg/sleeve_vol6_planning_office.jpg"
+    "res://assets/cg/sleeve_vol6_planning_office.jpg",
+    "res://assets/cg/panel_vol6_transport_order.jpg",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg",
+    "res://assets/vn/plates/chapter_v6_ch17.jpg",
+    "res://assets/art/hero/miller_office_bianca_laptop_display.png"
    ],
    "mood": {
     "palette": "fog",
@@ -4939,8 +5017,18 @@
    "plays_in": [
     {
      "vol": 7,
+     "scene": "vol7_ch4_alone",
+     "title": "Tem at the Cabin"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch13_cale",
      "title": "The Cabin, Evening"
+    },
+    {
+     "vol": 7,
+     "scene": "vol7_ch20_each",
+     "title": "vol7_ch20_each"
     },
     {
      "vol": 7,
@@ -4976,16 +5064,6 @@
      "vol": 7,
      "scene": "vol7_ch17_dawn",
      "title": "Sunday"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch18_home",
-     "title": "vol7_ch18_home"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch19_cedar",
-     "title": "vol7_ch19_cedar"
     }
    ],
    "plays_in_more": 19,
@@ -4998,11 +5076,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol7_cabin_woodstove.jpg",
-    "res://assets/cg/panel_vol7_three_instructions.jpg",
+    "res://assets/art/hero/lena_apartment_study_mural.png",
+    "res://assets/art/hero/lena_apartment_study_octopus.png",
     "res://assets/art/hero/lena_apartment_front_window_night.png",
     "res://assets/art/hero/lena_apartment_nebula_1.png",
-    "res://assets/art/hero/lena_apartment_nook_window_0_night.png",
-    "res://assets/art/hero/lena_apartment_nook_window_1_night.png"
+    "res://assets/art/hero/lena_apartment_nook_window_0_night.png"
    ],
    "mood": {
     "palette": "ember",
@@ -7037,8 +7115,28 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch10_home",
-     "title": "Ch 10 — Sopa de Pollo"
+     "scene": "vol6_ch1_graciela",
+     "title": "Ch 1 — Graciela"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_miller_drive",
+     "title": "Ch 5 — Two Houses Down"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_truck",
+     "title": "Ch 6 — Service Roads"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_kitchen",
+     "title": "Ch 7 — Pot Roast"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
     },
     {
      "vol": 6,
@@ -7047,60 +7145,40 @@
     },
     {
      "vol": 6,
-     "scene": "vol6_ch11_kitchen",
-     "title": "Ch 11 — The Kitchen at Four Thirty"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch12_porch",
-     "title": "Ch 12 — The Staying"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch13_home",
-     "title": "Ch 13 — The Chart"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch15_home",
-     "title": "Ch 15 — Room 7"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch17_porch",
-     "title": "Ch 17 — Elsewhere"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch17_table",
      "title": "Ch 17 — The Four-Thirty Table"
     },
     {
      "vol": 6,
-     "scene": "vol6_ch18_letter",
-     "title": "Ch 18 — The Letter"
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
     },
     {
      "vol": 6,
-     "scene": "vol6_ch19_chains",
-     "title": "Ch 19 — The Chains"
+     "scene": "vol6_ch20_bridge",
+     "title": "Ch 20 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_bianca",
+     "title": "Ch 22 — Saturday"
     }
    ],
-   "plays_in_more": 30,
+   "plays_in_more": 36,
    "heard_in": "",
    "quote": {
-    "text": "The tape — I've stopped arguing with the tape. It plays. I let it. It's not the project. The four-thirty hour is the project. That sounds insane out loud.",
-    "who": "Bianca",
-    "scene": "vol6_ch11_eileen",
-    "scene_title": "Ch 11 — Tomorrow, Five AM"
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
+    "who": "",
+    "scene": "vol6_ch20_bridge",
+    "scene_title": "Ch 20 — Substation Nine"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_new_auburn_kitchen.jpg",
-    "res://assets/art/hero/kowalski_kitchen_window_view.png",
-    "res://assets/vn/plates/chapter_v6_ch10.jpg",
-    "res://assets/vn/plates/chapter_v6_ch11.jpg",
-    "res://assets/art/hero/kowalski_kitchen_tv_1.png",
-    "res://assets/art/hero/miller_office_bianca_laptop_display.png"
+    "res://assets/art/hero/miller_kitchen_photo_sam_fourteen.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_one.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_six.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_ten.png",
+    "res://assets/art/hero/new_auburn_road_substation_3.png"
    ],
    "mood": {
     "palette": "tide",
@@ -7610,6 +7688,11 @@
     {
      "vol": 3,
      "scene": "vol3_ch5_md_anderson",
+     "title": "v. non-stop flights"
+    },
+    {
+     "vol": 3,
+     "scene": "vol3_ch5_yellow_card",
      "title": "v. non-stop flights"
     },
     {
@@ -8997,20 +9080,27 @@
     "frasier"
    ],
    "lore": "Lovers cameo · Frasier at the Roberts ambient. The four-verb manual labor as a sustained piece: post-hole digger biting soil + the cypress 4x4 sliding in + the level's bubble settling + the tamper packing down. The work is the cue. Loops.",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Frasier",
+   "heard_in": "",
    "quote": {
-    "text": "\"Because someone has to be the witness, Johnny. That's your job. I appreciate that you take it seriously.\"",
-    "who": "Frasier",
-    "scene": "vol5_ch0_model_city",
-    "scene_title": "Ch 0 — Model City"
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_cameo_mailbox_post.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg",
     "res://assets/gallery/frasier_face.png",
-    "res://assets/gallery/frasiertemple.png",
-    "res://assets/art/hero/diner_john_notebook.png"
+    "res://assets/gallery/frasiertemple.png"
    ],
    "mood": {
     "palette": "ember",
@@ -9173,22 +9263,70 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_prelude_arcana_john_bar",
-     "title": "John. — after work"
+     "scene": "vol5_prelude_arcana_ep01_umbra",
+     "title": "Whispers from the Liminal — ep. 1 · UMBRA"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep02_in_flux",
+     "title": "Whispers from the Liminal — ep. 2 · In/Flux"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep04_iris_title",
+     "title": "Whispers from the Liminal — ep. 3 · Iris · title screen"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep05_iris",
+     "title": "Whispers from the Liminal — ep. 4 · iris"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep06_old_woman",
+     "title": "Whispers from the Liminal — ep. 5 · The old woman before you"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep10_sound_of_silence",
+     "title": "Whispers from the Liminal — ep. 8 · the sound of the silence of"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep12_pour_1",
+     "title": "Whispers from the Liminal — ep. 10 · pour 1"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep13_paper_cuts",
+     "title": "Whispers from the Liminal — ep. 11 · paper cuts & the star key"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep15_lynchs_peak",
+     "title": "Whispers from the Liminal — ep. 13 · hometown something? (excerpt)"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_prelude_arcana_ep18_sigsbees_deep",
+     "title": "Whispers from the Liminal — ep. 15 · the city in miniature"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 5,
    "heard_in": "",
    "quote": {
-    "text": "A female arm on each shoulder, everyone watches as it comes down, settles, moves her way between each one.",
+    "text": "Someone starts singing, they turn to look, he is singing the meow mix song. Another boy shouts out across the room a knowing, \"I'm a kitty cat!\"",
     "who": "",
-    "scene": "vol5_prelude_arcana_john_bar",
-    "scene_title": "John. — after work"
+    "scene": "vol5_prelude_arcana_ep02_in_flux",
+    "scene_title": "Whispers from the Liminal — ep. 2 · In/Flux"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_prelude_low_bar.jpg",
-    "res://assets/backgrounds/vol5_prelude_low_bar.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/backgrounds/vol5_prelude_ep01_umbra.jpg",
+    "res://assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
+    "res://assets/backgrounds/vol5_prelude_ep04_iris_title.jpg",
+    "res://assets/backgrounds/vol5_prelude_ep05_iris.jpg",
+    "res://assets/backgrounds/vol5_prelude_ep06_old_woman.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -9600,12 +9738,28 @@
    "plays_in": [
     {
      "vol": 2,
+     "scene": "vol2_ch2_disappearance",
+     "title": "ii. Disappearances"
+    },
+    {
+     "vol": 2,
+     "scene": "vol2_ch2_interlude_two",
+     "title": "ii. Second Interlude — The Grunion Festival"
+    },
+    {
+     "vol": 2,
      "scene": "vol2_drift_wood",
      "title": "xii. drift wood — the strips"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
+   "quote": {
+    "text": "We could stonewall it together if we were careful — block out the horrible spectacle playing itself out.",
+    "who": "",
+    "scene": "vol2_ch2_interlude_two",
+    "scene_title": "ii. Second Interlude — The Grunion Festival"
+   },
    "art": [
     "res://assets/cg/sleeve_vol2_pd_drift_wood.jpg",
     "res://assets/backgrounds/vol2_small_wood_scrapbook.jpg",
@@ -9899,13 +10053,8 @@
    "plays_in": [
     {
      "vol": 4,
-     "scene": "vol4_drawer_menu",
-     "title": "the bottom drawer"
-    },
-    {
-     "vol": 4,
-     "scene": "vol4_drawer_prospectus",
-     "title": "Oneironautics · prospectus"
+     "scene": "vol4_drawer_creche",
+     "title": "Creche"
     },
     {
      "vol": 4,
@@ -9914,13 +10063,28 @@
     },
     {
      "vol": 4,
+     "scene": "vol4_drawer_iris",
+     "title": "Iris"
+    },
+    {
+     "vol": 4,
+     "scene": "vol4_drawer_komodo_dawn",
+     "title": "Komodo Dawn"
+    },
+    {
+     "vol": 4,
+     "scene": "vol4_drawer_menu",
+     "title": "the bottom drawer"
+    },
+    {
+     "vol": 4,
      "scene": "vol4_drawer_pantheon",
      "title": "Pantheon"
     },
     {
      "vol": 4,
-     "scene": "vol4_drawer_creche",
-     "title": "Creche"
+     "scene": "vol4_drawer_prospectus",
+     "title": "Oneironautics · prospectus"
     },
     {
      "vol": 4,
@@ -9929,8 +10093,13 @@
     },
     {
      "vol": 4,
-     "scene": "vol4_drawer_komodo_dawn",
-     "title": "Komodo Dawn"
+     "scene": "vol4_drawer_staturo",
+     "title": "Staturo: A Collected History"
+    },
+    {
+     "vol": 4,
+     "scene": "vol4_drawer_timber_grande",
+     "title": "a Dickens Dean story"
     }
    ],
    "plays_in_more": 0,
@@ -9943,8 +10112,8 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol4_pd_drawer_pitches.jpg",
-    "res://assets/cg/vol4_oneironautics_prospectus.jpg",
     "res://assets/cg/vol4_komodo_dawn_slate.jpg",
+    "res://assets/cg/vol4_oneironautics_prospectus.jpg",
     "res://assets/backgrounds/vol4_drawer_open.jpg",
     "res://assets/vn/plates/chapter_v4_ch01.jpg"
    ],
@@ -11234,6 +11403,3822 @@
     "viz": "cassette_reels"
    },
    "hue": 0.133
+  },
+  "vol8_tides_coming_in": {
+   "title": "Tide’s Coming In",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "“Tide’s coming in,” and he held out his cup, every morning of the world.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_first_winter",
+     "title": "The Room Above the Diner — The first winter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_second_year",
+     "title": "The Room Above the Diner — The second year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_fourth_year",
+     "title": "The Room Above the Diner — The fourth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_eleventh_year",
+     "title": "The Room Above the Diner — The eleventh year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_seventeenth_year",
+     "title": "The Room Above the Diner — The seventeenth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil_b",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house",
+     "title": "The Glass House"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house_b",
+     "title": "The Glass House"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch4_man_who_pays_for_plain",
+     "title": "The Man Who Pays for Plain Wood"
+    }
+   ],
+   "plays_in_more": 17,
+   "heard_in": "",
+   "quote": {
+    "text": "He played music up there she’d never heard, a woman singing over a beat like a heart, low through the floorboards at two in the morning. He filled the room with paper.",
+    "who": "",
+    "scene": "vol8_ch1_first_winter",
+    "scene_title": "The Room Above the Diner — The first winter"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_tides_coming_in.jpg",
+    "res://assets/backgrounds/vol8_doll_house_bed.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter_day.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner_day.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.912
+  },
+  "vol8_almost_dusk": {
+   "title": "Almost Dusk",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "It’s slow. Everything stops more.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse_b",
+     "title": "Ilse"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch18_last_ghost",
+     "title": "The Last Ghost"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch25_door",
+     "title": "The Door"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch28_niece_b",
+     "title": "The Niece"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_vii_from_the_lectern",
+     "title": "Commentaries on the Last Game — VII. From the Lectern"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_b",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_c",
+     "title": "The Last Visit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nobody has played the organ properly since Bea Lund. No singing. Just the fog against the windows and the bell buoy once out in the bay.",
+    "who": "",
+    "scene": "vol8_ch39_last_visit_b",
+    "scene_title": "The Last Visit"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_almost_dusk.jpg",
+    "res://assets/backgrounds/vol8_foundry_dead_buildings.jpg",
+    "res://assets/backgrounds/vol8_foundry_gate_dusk.jpg",
+    "res://assets/backgrounds/vol8_south_wall_crack.jpg",
+    "res://assets/backgrounds/vol8_humming_room.jpg",
+    "res://assets/backgrounds/vol8_varga_landing.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.557
+  },
+  "vol8_strong_tea": {
+   "title": "The Color of Strong Tea",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The river stayed the color of strong tea.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change_b",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch13_quiet_man",
+     "title": "The Quiet Man"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch13_quiet_man_b",
+     "title": "The Quiet Man"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead_b",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse",
+     "title": "Ilse"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse_b",
+     "title": "Ilse"
+    }
+   ],
+   "plays_in_more": 11,
+   "heard_in": "",
+   "quote": {
+    "text": "It was exactly the sound of the six o’clock whistle coming up out of the ground, and when Katarin held a note at the end of a song the dogs on Tannery Street lay down.",
+    "who": "",
+    "scene": "vol8_ch14_lullabies_b",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_strong_tea.jpg",
+    "res://assets/backgrounds/vol8_casting_house_floor.jpg",
+    "res://assets/backgrounds/vol8_casting_house_pit.jpg",
+    "res://assets/backgrounds/vol8_fence_gap.jpg",
+    "res://assets/backgrounds/vol8_foundry_gate.jpg",
+    "res://assets/backgrounds/vol8_hedda_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.564
+  },
+  "vol8_nobody_fixes_heat": {
+   "title": "Nobody Fixes Heat",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "You don’t fix heat. Nobody fixes heat. Heat is the house.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree_b",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon_b",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger_b",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband_b",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch25_door",
+     "title": "The Door"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch25_door_b",
+     "title": "The Door"
+    }
+   ],
+   "plays_in_more": 10,
+   "heard_in": "",
+   "quote": {
+    "text": "That was the thing. Esther was listening. Ray had never in fifteen years seen his older daughter listen to anyone like that.",
+    "who": "",
+    "scene": "vol8_ch22_freon",
+    "scene_title": "Freon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_nobody_fixes_heat.jpg",
+    "res://assets/backgrounds/vol8_botanica_airline.jpg",
+    "res://assets/backgrounds/vol8_esther_bedroom.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard_night.jpg",
+    "res://assets/backgrounds/vol8_moreau_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.596
+  },
+  "vol8_city_breathing": {
+   "title": "A City Breathing",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "A sound like a city breathing, made of ten million cabinets all playing their attract modes at once.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry_b",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism_b",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives",
+     "title": "The Index of Lives"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch32_index_of_lives_b",
+     "title": "The Index of Lives"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point_b",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds",
+     "title": "Forty-One Seconds"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds_b",
+     "title": "Forty-One Seconds"
+    }
+   ],
+   "plays_in_more": 12,
+   "heard_in": "",
+   "quote": {
+    "text": "The Analyst was quiet for longer than the Collector had ever known it to be quiet.",
+    "who": "",
+    "scene": "vol8_ch30_new_inquiry_b",
+    "scene_title": "A New Inquiry"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_city_breathing.jpg",
+    "res://assets/backgrounds/vol8_analysts_room.jpg",
+    "res://assets/backgrounds/vol8_arcadeum_halls.jpg",
+    "res://assets/backgrounds/vol8_farthest_hall.jpg",
+    "res://assets/backgrounds/vol8_first_hall.jpg",
+    "res://assets/backgrounds/vol8_the_stacks.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.962
+  },
+  "vol8_songs_not_on_it": {
+   "title": "Songs That Hadn’t Been on It",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "He fixed the jukebox, and when it played again it played songs that hadn’t been on it.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_first_winter",
+     "title": "The Room Above the Diner — The first winter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_second_year",
+     "title": "The Room Above the Diner — The second year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_fourth_year",
+     "title": "The Room Above the Diner — The fourth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_eleventh_year",
+     "title": "The Room Above the Diner — The eleventh year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_seventeenth_year",
+     "title": "The Room Above the Diner — The seventeenth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house",
+     "title": "The Glass House"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years_b",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch7_portraits_that_talk_back",
+     "title": "Portraits That Talk Back"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_phone",
+     "title": "Crab Claw Chaos — THE PHONE"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "He played music on the deck while he worked, loud, through a speaker the size of a lunchbox, music Pearl had never heard, music that sounded like a war happening in a cathedral,",
+    "who": "",
+    "scene": "vol8_ch6_six_years",
+    "scene_title": "Six Years"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_songs_not_on_it.jpg",
+    "res://assets/backgrounds/vol8_doll_house_bed.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter_day.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner_day.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.382
+  },
+  "vol8_white_sleeves": {
+   "title": "The White Sleeves",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "After that he only played the white sleeves.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch4_man_who_pays_for_plain",
+     "title": "The Man Who Pays for Plain Wood"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_game",
+     "title": "Crab Claw Chaos — THE GAME"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "There’s Sharp. It’s got three dance floors. It’s got a jukebox. It doesn’t have a—",
+    "who": "Dickens",
+    "scene": "vol8_ch4_man_who_pays_for_plain",
+    "scene_title": "The Man Who Pays for Plain Wood"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_white_sleeves.jpg",
+    "res://assets/backgrounds/vol8_beach_below_pier.jpg",
+    "res://assets/backgrounds/vol8_pier7_shed.jpg",
+    "res://assets/backgrounds/vol8_pier_end.jpg",
+    "res://assets/backgrounds/vol8_real_elks_lodge.jpg",
+    "res://assets/backgrounds/vol8_real_garage_apartment.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.187
+  },
+  "vol8_crab_claw_chaos": {
+   "title": "Crab Claw Chaos",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "It was a terrible game. It was the worst game he had ever played, and he played it every night for four years.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_insert_key",
+     "title": "Crab Claw Chaos — INSERT KEY"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster",
+     "title": "Ariaster"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_dumpster",
+     "title": "Crab Claw Chaos — THE DUMPSTER"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_high_score",
+     "title": "Crab Claw Chaos — HIGH SCORE"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_game",
+     "title": "Crab Claw Chaos — THE GAME"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A sound like static on an old radio, sharp and dry. And the fog went wrong.",
+    "who": "",
+    "scene": "vol8_ch11_ariaster",
+    "scene_title": "Ariaster"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_crab_claw_chaos.jpg",
+    "res://assets/backgrounds/vol8_gull_lane_door.jpg",
+    "res://assets/backgrounds/vol8_real_driftwood_motel_office.jpg",
+    "res://assets/backgrounds/vol8_arcade_under_sharp.jpg",
+    "res://assets/backgrounds/vol8_faust_bookstore.jpg",
+    "res://assets/backgrounds/vol8_marit_cabin.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.672
+  },
+  "vol8_key_that_wasnt": {
+   "title": "The Key That Wasn’t",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The bell was in a key that wasn’t there.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch5_housekeeper",
+     "title": "The Housekeeper"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch5_housekeeper_b",
+     "title": "The Housekeeper"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch9_girl_carried_through_the_chapel",
+     "title": "The Girl Carried Through the Chapel"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch9_girl_carried_through_the_chapel_b",
+     "title": "The Girl Carried Through the Chapel"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch10_made_woman",
+     "title": "The Made Woman"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Not the bell’s note. There was no note. The bell.",
+    "who": "",
+    "scene": "vol8_ch9_girl_carried_through_the_chapel",
+    "scene_title": "The Girl Carried Through the Chapel"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_key_that_wasnt.jpg",
+    "res://assets/backgrounds/vol8_chapel_interior.jpg",
+    "res://assets/backgrounds/vol8_coast_store_crab.jpg",
+    "res://assets/backgrounds/vol8_front_street.jpg",
+    "res://assets/backgrounds/vol8_glass_house_study_night.jpg",
+    "res://assets/backgrounds/vol8_ocampo_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "night_signal"
+   },
+   "hue": 0.378
+  },
+  "vol8_whispering_coil": {
+   "title": "The Whispering Coil",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "Low and thin, a breath through teeth. That was the whisper.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil_b",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster",
+     "title": "Ariaster"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_b",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_c",
+     "title": "The Last Visit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "A sound like static on an old radio, sharp and dry. And the fog went wrong.",
+    "who": "",
+    "scene": "vol8_ch11_ariaster",
+    "scene_title": "Ariaster"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_whispering_coil.jpg",
+    "res://assets/backgrounds/vol8_agnes_house_gull_lane.jpg",
+    "res://assets/backgrounds/vol8_sculptor_kitchen.jpg",
+    "res://assets/backgrounds/vol8_sculptors_yard.jpg",
+    "res://assets/backgrounds/vol8_sculptors_yard_day.jpg",
+    "res://assets/backgrounds/vol8_gull_lane_door.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.151
+  },
+  "vol8_loops_and_spokes": {
+   "title": "The Loops and the Spokes",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "He drove the loops and the spokes of the city at night with the windows down and the radio low.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree_b",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger_b",
+     "title": "The Man at the Whataburger"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "That was the thing. Esther was listening. Ray had never in fifteen years seen his older daughter listen to anyone like that.",
+    "who": "",
+    "scene": "vol8_ch22_freon",
+    "scene_title": "Freon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_loops_and_spokes.jpg",
+    "res://assets/backgrounds/vol8_botanica_airline.jpg",
+    "res://assets/backgrounds/vol8_esther_bedroom.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard_night.jpg",
+    "res://assets/backgrounds/vol8_moreau_kitchen.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.582
+  },
+  "vol8_tire_bay_radio": {
+   "title": "Alvarado Tire & Brake · The Radio",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The impact guns going and the radio playing something he didn’t know, something new.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband_b",
+     "title": "The First Husband"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch26_books_at_the_tire_shop",
+     "title": "The Books at the Tire Shop"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "And the man, from across the lot, said something to her. Not loud. Just enough to carry in the quiet after the bells.",
+    "who": "",
+    "scene": "vol8_ch24_first_husband",
+    "scene_title": "The First Husband"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_tire_bay_radio.jpg",
+    "res://assets/backgrounds/vol8_alvarado_tire_brake.jpg",
+    "res://assets/backgrounds/vol8_fountain_terrace.jpg",
+    "res://assets/backgrounds/vol8_hospital_garage.jpg",
+    "res://assets/backgrounds/vol8_moreau_carport.jpg",
+    "res://assets/backgrounds/vol8_northwest_hospital_room.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.73
+  },
+  "vol8_tide_pool": {
+   "title": "Tide Pool",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "On the screen, in two colors, a crab scuttled across a tide pool, dodging falling stars.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch39_last_visit_c",
+     "title": "The Last Visit"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch30_new_inquiry_b",
+     "title": "A New Inquiry"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism_b",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch33_one_point_b",
+     "title": "One Point"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds",
+     "title": "Forty-One Seconds"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds_b",
+     "title": "Forty-One Seconds"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_i_the_text",
+     "title": "Commentaries on the Last Game — I. The Text"
+    }
+   ],
+   "plays_in_more": 4,
+   "heard_in": "",
+   "quote": {
+    "text": "That was the thing. Esther was listening. Ray had never in fifteen years seen his older daughter listen to anyone like that.",
+    "who": "",
+    "scene": "vol8_ch22_freon",
+    "scene_title": "Freon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_tide_pool.jpg",
+    "res://assets/backgrounds/vol8_airline_public_pool.jpg",
+    "res://assets/backgrounds/vol8_attic_spring_branch.jpg",
+    "res://assets/backgrounds/vol8_feeder_road.jpg",
+    "res://assets/backgrounds/vol8_fiesta_bus_shelter.jpg",
+    "res://assets/backgrounds/vol8_moreau_front_room.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "moon_water"
+   },
+   "hue": 0.005
+  },
+  "vol8_broken_toy": {
+   "title": "A Lullaby Played on a Broken Toy",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "Songs made out of music from a hundred games, that sounded like nothing so much as a lullaby played on a broken toy.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch34_forty_one_seconds",
+     "title": "Forty-One Seconds"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch35_ii_the_reading_of_the",
+     "title": "Commentaries on the Last Game — II. The Reading of the Singular"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The low ceaseless noise that had been under everything since the first day, the noise like a city breathing, stopped.",
+    "who": "",
+    "scene": "vol8_ch34_forty_one_seconds",
+    "scene_title": "Forty-One Seconds"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_broken_toy.jpg",
+    "res://assets/backgrounds/vol8_ferry_river.jpg",
+    "res://assets/backgrounds/vol8_singular_chapel.jpg",
+    "res://assets/backgrounds/vol8_the_partition.jpg",
+    "res://assets/backgrounds/vol8_glass_house_room.jpg",
+    "res://assets/backgrounds/vol8_unfinished_games_hall.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.876
+  },
+  "vol8_beat_like_a_heart": {
+   "title": "A Beat Like a Heart",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "aria"
+   ],
+   "lore": "A woman singing over a beat like a heart, low through the floorboards at two in the morning.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_first_winter",
+     "title": "The Room Above the Diner — The first winter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_seventeenth_year",
+     "title": "The Room Above the Diner — The seventeenth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch4_man_who_pays_for_plain",
+     "title": "The Man Who Pays for Plain Wood"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch9_girl_carried_through_the_chapel",
+     "title": "The Girl Carried Through the Chapel"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster",
+     "title": "Ariaster"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch11_ariaster_b",
+     "title": "Ariaster"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face_b",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch27_visits",
+     "title": "Visits"
+    }
+   ],
+   "plays_in_more": 16,
+   "heard_in": "",
+   "quote": {
+    "text": "Yeah. That sounds like him. That sounds exactly like him. He used to say that about everything. You have to choose. You decide. It’s your choice.",
+    "who": "Aria",
+    "scene": "vol8_ch19_her_actual_face",
+    "scene_title": "Her Actual Face"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_beat_like_a_heart.jpg",
+    "res://assets/backgrounds/vol8_doll_house_bed.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner.jpg",
+    "res://assets/backgrounds/vol8_beach_below_pier.jpg",
+    "res://assets/backgrounds/vol8_pier7_shed.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.028
+  },
+  "vol8_wagner_theme": {
+   "title": "A War in a Cathedral",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "wagner"
+   ],
+   "lore": "Music Pearl had never heard, music that sounded like a war happening in a cathedral.",
+   "plays_in": [
+    {
+     "vol": 1,
+     "scene": "vol1_ch2_skatepark",
+     "title": "Act One — The Skatepark"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch3_outside_b",
+     "title": "Act One — Black Lodge"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_phone",
+     "title": "Crab Claw Chaos — THE PHONE"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch6_six_years_b",
+     "title": "Six Years"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch8_game",
+     "title": "Crab Claw Chaos — THE GAME"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Metal-sad — those folk so wrapped up in the story, can't see past what they are creating.",
+    "who": "Wagner",
+    "scene": "vol1_ch2_skatepark",
+    "scene_title": "Act One — The Skatepark"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_wagner_theme.jpg",
+    "res://assets/backgrounds/vol8_arcade_under_sharp.jpg",
+    "res://assets/backgrounds/vol8_faust_bookstore.jpg",
+    "res://assets/backgrounds/vol8_marit_cabin.jpg",
+    "res://assets/backgrounds/vol8_missing_link_phone_booth.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter_day.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.962
+  },
+  "vol8_esther_theme": {
+   "title": "Où est la gare",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "esther"
+   ],
+   "lore": "Où est la gare. Where’s the train station, round and round the only tree on Larkspur Drive.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch10_made_woman",
+     "title": "The Made Woman"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch21_one_tree_b",
+     "title": "The One Tree"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon_b",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch23_man_at_the_whataburger_b",
+     "title": "The Man at the Whataburger"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch27_visits",
+     "title": "Visits"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch27_visits_b",
+     "title": "Visits"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch22_freon",
+     "title": "Freon"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch24_first_husband",
+     "title": "The First Husband"
+    }
+   ],
+   "plays_in_more": 5,
+   "heard_in": "",
+   "quote": {
+    "text": "You made a window of a little girl and put it over an altar in a town that never had anything to want.",
+    "who": "Esther",
+    "scene": "vol8_ch10_made_woman",
+    "scene_title": "The Made Woman"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_esther_theme.jpg",
+    "res://assets/backgrounds/vol8_glass_house_kitchen.jpg",
+    "res://assets/backgrounds/vol8_botanica_airline.jpg",
+    "res://assets/backgrounds/vol8_esther_bedroom.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard.jpg",
+    "res://assets/backgrounds/vol8_larkspur_front_yard_night.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.03
+  },
+  "vol8_dickens_theme": {
+   "title": "The Radio Low",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "dickens",
+    "the_quiet_man"
+   ],
+   "lore": "The little humming room, the blue light, the radio low. The old man’s hand. The waiting.",
+   "plays_in": [
+    {
+     "vol": 1,
+     "scene": "vol1_ch4_club_sharp",
+     "title": "Act One — Club #"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch4_interstitial",
+     "title": "Act One — Kindred Souls"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch5_proposition",
+     "title": "Act Two — The Proposition"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch6_debrief",
+     "title": "Act Two — Space Fetus"
+    },
+    {
+     "vol": 1,
+     "scene": "vol1_ch8_lifelines",
+     "title": "Act Two — Lifelines"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_first_winter",
+     "title": "The Room Above the Diner — The first winter"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_fourth_year",
+     "title": "The Room Above the Diner — The fourth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch1_seventeenth_year",
+     "title": "The Room Above the Diner — The seventeenth year"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch2_coil",
+     "title": "The Coil"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch3_glass_house",
+     "title": "The Glass House"
+    }
+   ],
+   "plays_in_more": 15,
+   "heard_in": "",
+   "quote": {
+    "text": "It was a month. For me. It was one month. I had—there was stuff at home, my dad, I had to—it was one month, Doll.",
+    "who": "Dickens",
+    "scene": "vol8_ch1_fourth_year",
+    "scene_title": "The Room Above the Diner — The fourth year"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_dickens_theme.jpg",
+    "res://assets/backgrounds/vol8_doll_house_bed.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner.jpg",
+    "res://assets/backgrounds/vol8_missing_link_counter_day.jpg",
+    "res://assets/backgrounds/vol8_room_above_diner_day.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.812
+  },
+  "vol8_rosa_theme": {
+   "title": "The Way You’d Say a Number Back",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "rosa",
+    "lutz",
+    "ilka"
+   ],
+   "lore": "Two notes. The second lower. The way you’d say a number back.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch20_count",
+     "title": "The Count"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch20_count_b",
+     "title": "The Count"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead_b",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face_b",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes",
+     "title": "Goodbyes"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes_b",
+     "title": "Goodbyes"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "It’s all right. It’s all right. You don’t have to be anything. It’s all right.",
+    "who": "Rosa",
+    "scene": "vol8_ch19_her_actual_face_b",
+    "scene_title": "Her Actual Face"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_rosa_theme.jpg",
+    "res://assets/backgrounds/vol8_pattern_shop_roof_dusk.jpg",
+    "res://assets/backgrounds/vol8_casting_house_floor.jpg",
+    "res://assets/backgrounds/vol8_casting_house_pit.jpg",
+    "res://assets/backgrounds/vol8_fence_gap.jpg",
+    "res://assets/backgrounds/vol8_foundry_gate.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.482
+  },
+  "vol8_margit_theme": {
+   "title": "Like a Hand on a Back",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "margit",
+    "katarin",
+    "rosa"
+   ],
+   "lore": "Women’s voices, low and slow, songs that went up and down like a hand on a back.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch12_shift_change_b",
+     "title": "Shift Change"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse",
+     "title": "Ilse"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch17_pour",
+     "title": "The Pour"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch18_last_ghost",
+     "title": "The Last Ghost"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch19_her_actual_face_b",
+     "title": "Her Actual Face"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch38_goodbyes",
+     "title": "Goodbyes"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "I don’t know any songs either. Just the one. Just the tune.",
+    "who": "Margit",
+    "scene": "vol8_ch14_lullabies",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_margit_theme.jpg",
+    "res://assets/backgrounds/vol8_church_vestry.jpg",
+    "res://assets/backgrounds/vol8_margit_house.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_cinder_row.jpg",
+    "res://assets/backgrounds/vol8_varga_bedroom.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.989
+  },
+  "vol8_river_slow": {
+   "title": "Go to Sleep, the River’s Slow",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "margit",
+    "katarin"
+   ],
+   "lore": "They sang the first one, the river and the whistle and the floor and the door.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch17_pour_b",
+     "title": "The Pour"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch18_last_ghost_b",
+     "title": "The Last Ghost"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch31_schism",
+     "title": "The Schism"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch15_places_set_for_the_dead",
+     "title": "Places Set for the Dead"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch16_ilse",
+     "title": "Ilse"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I don’t know any songs either. Just the one. Just the tune.",
+    "who": "Margit",
+    "scene": "vol8_ch14_lullabies",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_river_slow.jpg",
+    "res://assets/backgrounds/vol8_foundry_yard.jpg",
+    "res://assets/backgrounds/vol8_ferry_river.jpg",
+    "res://assets/backgrounds/vol8_singular_chapel.jpg",
+    "res://assets/backgrounds/vol8_the_partition.jpg",
+    "res://assets/backgrounds/vol8_church_vestry.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.982
+  },
+  "vol8_stacks_tall": {
+   "title": "Hush, the Stacks Are Tall and Still",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "margit"
+   ],
+   "lore": "They were about the river and the stacks and the cold of the floor and the ravens.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I don’t know any songs either. Just the one. Just the tune.",
+    "who": "Margit",
+    "scene": "vol8_ch14_lullabies",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_stacks_tall.jpg",
+    "res://assets/backgrounds/vol8_church_vestry.jpg",
+    "res://assets/backgrounds/vol8_margit_house.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_cinder_row.jpg",
+    "res://assets/backgrounds/vol8_church_nave.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.264
+  },
+  "vol8_fan_and_freeway": {
+   "title": "The Fan and the Freeway",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "margit",
+    "katarin"
+   ],
+   "lore": "Words that arrived in her mouth already worn smooth by someone else’s use.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I don’t know any songs either. Just the one. Just the tune.",
+    "who": "Margit",
+    "scene": "vol8_ch14_lullabies",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_fan_and_freeway.jpg",
+    "res://assets/backgrounds/vol8_church_vestry.jpg",
+    "res://assets/backgrounds/vol8_margit_house.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_cinder_row.jpg",
+    "res://assets/backgrounds/vol8_church_nave.jpg"
+   ],
+   "mood": {
+    "palette": "arcade",
+    "viz": "colour_cycle"
+   },
+   "hue": 0.946
+  },
+  "vol8_car_seat_song": {
+   "title": "The Car Seat Song",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "margit"
+   ],
+   "lore": "The car seat and the radio and Mama singing with the song.",
+   "plays_in": [
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies",
+     "title": "Lullabies"
+    },
+    {
+     "vol": 8,
+     "scene": "vol8_ch14_lullabies_b",
+     "title": "Lullabies"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I don’t know any songs either. Just the one. Just the tune.",
+    "who": "Margit",
+    "scene": "vol8_ch14_lullabies",
+    "scene_title": "Lullabies"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol8_car_seat_song.jpg",
+    "res://assets/backgrounds/vol8_church_vestry.jpg",
+    "res://assets/backgrounds/vol8_margit_house.jpg",
+    "res://assets/backgrounds/vol8_wash_stones.jpg",
+    "res://assets/backgrounds/vol8_cinder_row.jpg",
+    "res://assets/backgrounds/vol8_church_nave.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.945
+  },
+  "vol9_carnival": {
+   "title": "Drums First, Then the Whole Valley",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The drums came up the avenue like weather.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch60_hotel_on_the_mountain_c",
+     "title": "The Hotel on the Mountain"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch53_twenty_two",
+     "title": "Twenty-Two"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch53_twenty_two_b",
+     "title": "Twenty-Two"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo_b",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch55_la_tierra_de_leche_y_b",
+     "title": "La Tierra de Leche y Miel"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch56_apron_b",
+     "title": "The Apron"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_ruta_99_1_one_night",
+     "title": "RUTA 99 #1 (One Night Only)"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_one",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE ONE"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_two",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE TWO"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_three",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE THREE"
+    }
+   ],
+   "plays_in_more": 25,
+   "heard_in": "",
+   "quote": {
+    "text": "We have carried a great deal of weight in fifty years. Sacks of rice and coffins and once a piano, upright, with a man playing it.",
+    "who": "",
+    "scene": "vol9_ch53_twenty_two_b",
+    "scene_title": "Twenty-Two"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_carnival.jpg",
+    "res://assets/backgrounds/vol9_barrios_carnival_night.jpg",
+    "res://assets/backgrounds/vol9_professor_library.jpg",
+    "res://assets/backgrounds/vol9_carnival_eve_streets.jpg",
+    "res://assets/backgrounds/vol9_new_road.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.486
+  },
+  "vol9_miriam_house": {
+   "title": "Miriam's House · One Note All Night",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch8_touch",
+     "title": "Touch"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch17_books_for_a_blind_woman",
+     "title": "Books for a Blind Woman"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch37_face_of_the_new_road",
+     "title": "The Face of the New Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch45_humboldt_b",
+     "title": "The Humboldt"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo_b",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch54_barrio_espejo_c",
+     "title": "Barrio Espejo"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch66_two_seats_to_the_coast",
+     "title": "Two Seats to the Coast"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch66_two_seats_to_the_coast_b",
+     "title": "Two Seats to the Coast"
+    }
+   ],
+   "plays_in_more": 9,
+   "heard_in": "",
+   "quote": {
+    "text": "The only sounds are the refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn, and the clock in the hall, and Miriam breathing through the wall,",
+    "who": "",
+    "scene": "vol9_ch8_touch",
+    "scene_title": "Touch"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_miriam_house.jpg",
+    "res://assets/backgrounds/vol9_city_bus.jpg",
+    "res://assets/backgrounds/vol9_miriam_house.jpg",
+    "res://assets/backgrounds/vol9_miriam_house_dawn.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van_day.jpg",
+    "res://assets/backgrounds/vol9_playa_reinas.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.189
+  },
+  "vol9_poblano_darkroom": {
+   "title": "The Old Quarter of Candles",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "the smell of Poblano itself, which was the smell of old paper going slowly back to wood",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer_b",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished",
+     "title": "The Unfinished"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished_b",
+     "title": "The Unfinished"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent_b",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch36_first_parade_b",
+     "title": "The First Parade"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch41_binder",
+     "title": "The Binder"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch43_deepest_house_in_poblano_b",
+     "title": "The Deepest House in Poblano"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch45_humboldt",
+     "title": "The Humboldt"
+    }
+   ],
+   "plays_in_more": 26,
+   "heard_in": "",
+   "quote": {
+    "text": "A radio playing a cumbia, then a bolero, then the news. The great low hum that the valley makes at dusk, which is the sound of a million people all going home at once.",
+    "who": "",
+    "scene": "vol9_ch19_unfinished",
+    "scene_title": "The Unfinished"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_poblano_darkroom.jpg",
+    "res://assets/backgrounds/vol9_darkroom.jpg",
+    "res://assets/backgrounds/vol9_darkroom_day.jpg",
+    "res://assets/backgrounds/vol9_last_overpass.jpg",
+    "res://assets/backgrounds/vol9_house_kitchen.jpg",
+    "res://assets/backgrounds/vol9_old_streets_plateros.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.561
+  },
+  "vol9_costilla": {
+   "title": "The Road That Stopped in the Air",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "She sang the end of the road, stopped in the air, with iron curling out of it.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch5_wrapper",
+     "title": "The Wrapper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch13_thousand_steps",
+     "title": "A Thousand Steps"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch20_three_hustles_and_a_parrot_b",
+     "title": "Three Hustles and a Parrot"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch30_barrier_line",
+     "title": "Barrier Line"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_13",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch39_second_doll",
+     "title": "The Second Doll"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake_b",
+     "title": "Everybody Stays Awake"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_1",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_14",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_2",
+     "title": "The Cage"
+    }
+   ],
+   "plays_in_more": 16,
+   "heard_in": "",
+   "quote": {
+    "text": "The plaza went quiet the way a market goes quiet when somebody drops a crate of eggs.",
+    "who": "",
+    "scene": "vol9_ch13_thousand_steps",
+    "scene_title": "A Thousand Steps"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_costilla.jpg",
+    "res://assets/backgrounds/vol9_la_costilla.jpg",
+    "res://assets/backgrounds/vol9_market_corner.jpg",
+    "res://assets/backgrounds/vol9_plaza_liberators.jpg",
+    "res://assets/backgrounds/vol9_costilla_hill.jpg",
+    "res://assets/backgrounds/vol9_costilla_deck_edge.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.526
+  },
+  "vol9_grove_tree": {
+   "title": "The Hour When the Grove Comes Home",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The noise of it went up out of the canopy like steam out of a pot.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_1",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_2",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_3",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_4",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_5",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_6",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_7",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_1",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_10",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_11",
+     "title": "Glide"
+    }
+   ],
+   "plays_in_more": 43,
+   "heard_in": "",
+   "quote": {
+    "text": "She sang a white van at a stand with saints on its dashboard. She sang a girl leaning out of a door, singing places.",
+    "who": "",
+    "scene": "vol9_ch4_low_nest_3",
+    "scene_title": "Low Nest"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_grove_tree.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree.jpg",
+    "res://assets/backgrounds/vol9_grove_edge.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_dusk.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_night.jpg",
+    "res://assets/vn/plates/chapter_v9_ch04.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.629
+  },
+  "vol9_market_stall": {
+   "title": "El Mercado de Abajo · Coffee and Blood",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The whole market smelled of coffee and blood and the first oranges.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch5_wrapper_b",
+     "title": "The Wrapper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch6_label_weight",
+     "title": "Label Weight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch10_queue",
+     "title": "The Queue"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch16_dr_r",
+     "title": "Dr. R."
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch29_los_planchados",
+     "title": "Los Planchados"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch39_second_doll_b",
+     "title": "The Second Doll"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch43_deepest_house_in_poblano",
+     "title": "The Deepest House in Poblano"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch49_last_delivery",
+     "title": "Last Delivery"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch49_last_delivery_b",
+     "title": "Last Delivery"
+    }
+   ],
+   "plays_in_more": 27,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere along it a radio was playing a lullaby, the old one about the little boat, turned down low, on a loop. He did not ask about that either.",
+    "who": "",
+    "scene": "vol9_ch10_queue",
+    "scene_title": "The Queue"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_market_stall.jpg",
+    "res://assets/backgrounds/vol9_calle_vidrio.jpg",
+    "res://assets/backgrounds/vol9_clinica_del_puente.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg",
+    "res://assets/backgrounds/vol9_fussion_stall.jpg",
+    "res://assets/backgrounds/vol9_highway_hoardings.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.188
+  },
+  "vol9_road_tunnel": {
+   "title": "The Road Before the Tunnel",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The road to Los Caños goes up the way a thought goes up when you can’t sleep, in loops",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_b",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch58_what_a_bird_sees_11",
+     "title": "What a Bird Sees"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch62_morning_after_c",
+     "title": "The Morning After"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch64_fare",
+     "title": "Fare"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_6",
+     "title": "East"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_7",
+     "title": "East"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_8",
+     "title": "East"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_9",
+     "title": "East"
+    }
+   ],
+   "plays_in_more": 11,
+   "heard_in": "",
+   "quote": {
+    "text": "Behind her the boy’s crew had gone quiet, all of them, the small ones and the loud ones, the way the grove goes quiet when the oldest bird lands.",
+    "who": "",
+    "scene": "vol9_ch58_what_a_bird_sees_11",
+    "scene_title": "What a Bird Sees"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_road_tunnel.jpg",
+    "res://assets/backgrounds/vol9_bar_with_no_name.jpg",
+    "res://assets/backgrounds/vol9_los_canos_bar_step.jpg",
+    "res://assets/backgrounds/vol9_los_canos_road.jpg",
+    "res://assets/backgrounds/vol9_herminia_kitchen.jpg",
+    "res://assets/backgrounds/vol9_old_road_shoulder.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.39
+  },
+  "vol9_the_van": {
+   "title": "The Stand · Engines Ticking",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The vans line up nose to tail with their engines ticking.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch1_seat_paid",
+     "title": "Seat Paid"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch2_six_bodies",
+     "title": "Six Bodies"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch9_arrival",
+     "title": "Arrival"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch12_accursed_fortnight",
+     "title": "The Accursed Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings_b",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch22_three_tellings_c",
+     "title": "Three Tellings"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print",
+     "title": "The Small Print"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print_b",
+     "title": "The Small Print"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch32_middle_of_the_fortnight",
+     "title": "The Middle of the Fortnight"
+    }
+   ],
+   "plays_in_more": 25,
+   "heard_in": "",
+   "quote": {
+    "text": "El Gordo Anís is the dispatcher. He has a whistle and a clipboard and no authority whatsoever, and he blows the whistle every time a van leaves, after it has left, so that it will know.",
+    "who": "",
+    "scene": "vol9_ch1_seat_paid",
+    "scene_title": "Seat Paid"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_the_van.jpg",
+    "res://assets/backgrounds/vol9_escalones_steps.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van.jpg",
+    "res://assets/backgrounds/vol9_the_stand.jpg",
+    "res://assets/backgrounds/vol9_airport_terminal.jpg",
+    "res://assets/backgrounds/vol9_house_hall.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.045
+  },
+  "vol9_music_room_piano": {
+   "title": "The Same Eleven Bars",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "Her mother at the piano every evening playing the same eleven bars and stopping, and playing them again, and stopping, as though the piece had a door in it that would not open.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch3_hand_in_the_dust",
+     "title": "The Hand in the Dust"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch70_seventh_fare",
+     "title": "The Seventh Fare"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch9_arrival",
+     "title": "Arrival"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer_b",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch41_binder",
+     "title": "The Binder"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch45_humboldt_b",
+     "title": "The Humboldt"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch48_receipts",
+     "title": "Receipts"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Her mother at the piano every evening playing the same eleven bars and stopping, and playing them again, and stopping, as though the piece had a door in it that would not open.",
+    "who": "",
+    "scene": "vol9_ch3_hand_in_the_dust",
+    "scene_title": "The Hand in the Dust"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_music_room_piano.jpg",
+    "res://assets/backgrounds/vol9_house_hall_night.jpg",
+    "res://assets/backgrounds/vol9_maribel_room.jpg",
+    "res://assets/backgrounds/vol9_music_room.jpg",
+    "res://assets/backgrounds/vol9_music_room_day.jpg",
+    "res://assets/backgrounds/vol9_poblano_street.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.502
+  },
+  "vol9_lavanderia_laundromat": {
+   "title": "Lavandería Sydney · Songs About Rivers",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "Sings along to her machines in English, songs about rivers I have never heard of.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_c",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route_c",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_11",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_c",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch44_forty",
+     "title": "Forty"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch8_touch",
+     "title": "Touch"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch12_accursed_fortnight",
+     "title": "The Accursed Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent_b",
+     "title": "Reagent"
+    }
+   ],
+   "plays_in_more": 5,
+   "heard_in": "",
+   "quote": {
+    "text": "The only sounds are the refrigerator, which hums one note all night like a nun who has forgotten the rest of the hymn, and the clock in the hall, and Miriam breathing through the wall,",
+    "who": "",
+    "scene": "vol9_ch8_touch",
+    "scene_title": "Touch"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_lavanderia_laundromat.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_day.jpg",
+    "res://assets/backgrounds/vol9_la_tia.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.185
+  },
+  "vol9_papas_boleros": {
+   "title": "A Bolero, Very Scratchy",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "The radio tuned to the station that plays boleros all night.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch56_apron",
+     "title": "The Apron"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row_b",
+     "title": "Back Row"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch6_label_weight",
+     "title": "Label Weight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished",
+     "title": "The Unfinished"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_b",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_c",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch30_barrier_line",
+     "title": "Barrier Line"
+    }
+   ],
+   "plays_in_more": 5,
+   "heard_in": "",
+   "quote": {
+    "text": "A radio playing a cumbia, then a bolero, then the news. The great low hum that the valley makes at dusk, which is the sound of a million people all going home at once.",
+    "who": "",
+    "scene": "vol9_ch19_unfinished",
+    "scene_title": "The Unfinished"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_papas_boleros.jpg",
+    "res://assets/backgrounds/vol9_papas_sausage_stand.jpg",
+    "res://assets/backgrounds/vol9_papas_room_upstairs.jpg",
+    "res://assets/backgrounds/vol9_calle_vidrio.jpg",
+    "res://assets/backgrounds/vol9_clinica_del_puente.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.163
+  },
+  "vol9_old_parade_hondonada": {
+   "title": "The Night of the Old Parade",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "the drums so loud on the old soundtrack that the speaker on the projector buzzed",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_10",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada_b",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch25_route_b",
+     "title": "The Route"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news_b",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch42_what_the_road_carries",
+     "title": "What the Road Carries"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake",
+     "title": "Everybody Stays Awake"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch53_twenty_two_b",
+     "title": "Twenty-Two"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch59_open_b",
+     "title": "Open"
+    }
+   ],
+   "plays_in_more": 2,
+   "heard_in": "",
+   "quote": {
+    "text": "The radios were all tuned to the same station and the station was playing nothing, a long low hiss, the sound of a lake.",
+    "who": "",
+    "scene": "vol9_ch35_la_hondonada",
+    "scene_title": "La Hondonada"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_old_parade_hondonada.jpg",
+    "res://assets/backgrounds/vol9_la_hondonada_lanes.jpg",
+    "res://assets/backgrounds/vol9_la_hondonada_square.jpg",
+    "res://assets/backgrounds/vol9_anselmo_office.jpg",
+    "res://assets/backgrounds/vol9_the_van.jpg",
+    "res://assets/backgrounds/vol9_the_van_night.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.458
+  },
+  "vol9_clinica_clinic": {
+   "title": "The Old One About the Little Boat",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [],
+   "lore": "Somewhere along it a radio was playing a lullaby, the old one about the little boat, turned down low, on a loop.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch37_face_of_the_new_road_b",
+     "title": "The Face of the New Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch46_night_ward",
+     "title": "The Night Ward"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch46_night_ward_b",
+     "title": "The Night Ward"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road_b",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch6_label_weight",
+     "title": "Label Weight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch10_queue",
+     "title": "The Queue"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch16_dr_r",
+     "title": "Dr. R."
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch23_reagent",
+     "title": "Reagent"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print",
+     "title": "The Small Print"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere along it a radio was playing a lullaby, the old one about the little boat, turned down low, on a loop. He did not ask about that either.",
+    "who": "",
+    "scene": "vol9_ch10_queue",
+    "scene_title": "The Queue"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_clinica_clinic.jpg",
+    "res://assets/backgrounds/vol9_clinic_cot_ward.jpg",
+    "res://assets/backgrounds/vol9_clinic_rest_room.jpg",
+    "res://assets/backgrounds/vol9_clinic_green_corridor.jpg",
+    "res://assets/backgrounds/vol9_clinic_records_room.jpg",
+    "res://assets/backgrounds/vol9_clinic_room.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.47
+  },
+  "vol9_torso_theme": {
+   "title": "Like Water. Like Bees.",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "torso"
+   ],
+   "lore": "They said you could hear it, going past. Like water. Like bees.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch20_three_hustles_and_a_parrot",
+     "title": "Three Hustles and a Parrot"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch21_under_the_tongue",
+     "title": "Under the Tongue"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch34_cemetery_of_elevators",
+     "title": "The Cemetery of Elevators"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch40_high_place",
+     "title": "The High Place"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch40_high_place_b",
+     "title": "The High Place"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake",
+     "title": "Everybody Stays Awake"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch47_everybody_stays_awake_c",
+     "title": "Everybody Stays Awake"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road_c",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch55_la_tierra_de_leche_y_c",
+     "title": "La Tierra de Leche y Miel"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch64_fare_b",
+     "title": "Fare"
+    }
+   ],
+   "plays_in_more": 20,
+   "heard_in": "",
+   "quote": {
+    "text": "Some are in the market. You fly better than you did. Go and sing that song at them.",
+    "who": "Torso",
+    "scene": "vol9_ch47_everybody_stays_awake",
+    "scene_title": "Everybody Stays Awake"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_torso_theme.jpg",
+    "res://assets/backgrounds/vol9_bird_seller_stall.jpg",
+    "res://assets/backgrounds/vol9_leche_wall.jpg",
+    "res://assets/backgrounds/vol9_ministry_fountain.jpg",
+    "res://assets/backgrounds/vol9_wilmer_scrap_cart.jpg",
+    "res://assets/backgrounds/vol9_costilla_deck_edge_dusk.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.394
+  },
+  "vol9_seventh_fare_theme": {
+   "title": "The Seventh Fare",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "the_figure_in_the_long_coat"
+   ],
+   "lore": "It’s a passenger. It’s been waiting fifty years for a seat.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch60_hotel_on_the_mountain_b",
+     "title": "The Hotel on the Mountain"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch1_seat_paid",
+     "title": "Seat Paid"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch3_hand_in_the_dust",
+     "title": "The Hand in the Dust"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch11_developer_b",
+     "title": "Developer"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch19_unfinished_b",
+     "title": "The Unfinished"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch27_live_on_the_news_b",
+     "title": "Live on the News"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch35_la_hondonada_b",
+     "title": "La Hondonada"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch36_first_parade",
+     "title": "The First Parade"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch42_what_the_road_carries_b",
+     "title": "What the Road Carries"
+    }
+   ],
+   "plays_in_more": 15,
+   "heard_in": "",
+   "quote": {
+    "text": "Every so often it fills up, all but one seat. Then it waits. Then someone like you turns up.",
+    "who": "The Figure in the Long Coat",
+    "scene": "vol9_ch60_hotel_on_the_mountain_b",
+    "scene_title": "The Hotel on the Mountain"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_seventh_fare_theme.jpg",
+    "res://assets/backgrounds/vol9_escalones_steps.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van.jpg",
+    "res://assets/backgrounds/vol9_the_stand.jpg",
+    "res://assets/backgrounds/vol9_house_hall_night.jpg",
+    "res://assets/backgrounds/vol9_maribel_room.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.822
+  },
+  "vol9_cantora_theme": {
+   "title": "Three Branches Up",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "the_cantora"
+   ],
+   "lore": "She landed three branches up and sang what she had seen, the way the old ones do",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch4_low_nest_3",
+     "title": "Low Nest"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_2",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_7",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_11",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_13",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_4",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_5",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_6",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_2",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_5",
+     "title": "The Tree Comes Down"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "She sang the east wind, three branches up, the song she sang every morning, only this time she sang it at Gris. The shape of it said that nobody leaves without it.",
+    "who": "",
+    "scene": "vol9_ch26_east_wind_4",
+    "scene_title": "East Wind"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_cantora_theme.jpg",
+    "res://assets/backgrounds/vol9_grove_river.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_night.jpg",
+    "res://assets/backgrounds/vol9_grove_edge.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_grove.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.852
+  },
+  "vol9_colectora_route": {
+   "title": "Poblano, Mercado, Puente, Escalones, Cielo",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "la_colectora"
+   ],
+   "lore": "The colectoras lean out of the doors and sing the routes as if the routes were the names of saints.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch1_seat_paid",
+     "title": "Seat Paid"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch2_six_bodies",
+     "title": "Six Bodies"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch3_hand_in_the_dust",
+     "title": "The Hand in the Dust"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch9_arrival",
+     "title": "Arrival"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch12_accursed_fortnight",
+     "title": "The Accursed Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch13_thousand_steps_b",
+     "title": "A Thousand Steps"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch17_books_for_a_blind_woman",
+     "title": "Books for a Blind Woman"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch31_small_print",
+     "title": "The Small Print"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch32_middle_of_the_fortnight",
+     "title": "The Middle of the Fortnight"
+    }
+   ],
+   "plays_in_more": 13,
+   "heard_in": "",
+   "quote": {
+    "text": "Poblano, Mercado, Puente, Escalones, Cielo.",
+    "who": "La Colectora",
+    "scene": "vol9_ch1_seat_paid",
+    "scene_title": "Seat Paid"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_colectora_route.jpg",
+    "res://assets/backgrounds/vol9_escalones_steps.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van.jpg",
+    "res://assets/backgrounds/vol9_the_stand.jpg",
+    "res://assets/backgrounds/vol9_house_hall_night.jpg",
+    "res://assets/backgrounds/vol9_maribel_room.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.482
+  },
+  "vol9_east_wind": {
+   "title": "The East Wind",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "gris",
+    "the_cantora"
+   ],
+   "lore": "The east wind song goes like this. It cannot be written down. It can only be described.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch14_glide_15",
+     "title": "Glide"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_4",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_6",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_7",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_9",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_12",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch26_east_wind_13",
+     "title": "East Wind"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch32_middle_of_the_fortnight_b",
+     "title": "The Middle of the Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_5",
+     "title": "The Tree Comes Down"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch33_tree_comes_down_12",
+     "title": "The Tree Comes Down"
+    }
+   ],
+   "plays_in_more": 9,
+   "heard_in": "",
+   "quote": {
+    "text": "She sang the east wind, three branches up, the song she sang every morning, only this time she sang it at Gris. The shape of it said that nobody leaves without it.",
+    "who": "",
+    "scene": "vol9_ch26_east_wind_4",
+    "scene_title": "East Wind"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_east_wind.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_grove_night.jpg",
+    "res://assets/backgrounds/vol9_city_rooftops.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_night.jpg",
+    "res://assets/backgrounds/vol9_mothers_tree_grove.jpg",
+    "res://assets/backgrounds/vol9_ezequiel_van_day.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.998
+  },
+  "vol9_seed_sit_still": {
+   "title": "Seed, Sit Still, You Are Mine",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "the_bird_seller"
+   ],
+   "lore": "a little three-note thing the Bird Seller whistled to all of them in the mornings when he fed them",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_5",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch51_cage_6",
+     "title": "The Cage"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch58_what_a_bird_sees_11",
+     "title": "What a Bird Sees"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_2",
+     "title": "East"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch68_east_8",
+     "title": "East"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She was singing a little three-note thing the Bird Seller whistled to all of them in the mornings when he fed them, a song that meant seed[/i] and sit still[/i] and you are mine.[/i]",
+    "who": "",
+    "scene": "vol9_ch51_cage_5",
+    "scene_title": "The Cage"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_seed_sit_still.jpg",
+    "res://assets/backgrounds/vol9_market_tarps_above.jpg",
+    "res://assets/backgrounds/vol9_bird_seller_stall.jpg",
+    "res://assets/backgrounds/vol9_new_road_deck.jpg",
+    "res://assets/backgrounds/vol9_van_roof_rack.jpg",
+    "res://assets/backgrounds/vol9_mountain_road_tunnel.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "murmuration"
+   },
+   "hue": 0.208
+  },
+  "vol9_fourteen_days": {
+   "title": "Fourteen Days",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "Song one. “Fourteen Days.” Loud.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_three",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE THREE"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The cheese is fine. The cheese is singing.",
+    "who": "Timtam",
+    "scene": "vol9_ch7_grill",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_fourteen_days.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_day.jpg",
+    "res://assets/backgrounds/vol9_new_highway.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.195
+  },
+  "vol9_arepa_moon": {
+   "title": "Arepa Moon",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "The nuns had liked “Arepa Moon.”",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The cheese is fine. The cheese is singing.",
+    "who": "Timtam",
+    "scene": "vol9_ch7_grill",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_arepa_moon.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_day.jpg",
+    "res://assets/backgrounds/vol9_new_highway.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "moon_water"
+   },
+   "hue": 0.571
+  },
+  "vol9_six_seats": {
+   "title": "Six Seats",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro",
+    "stuttgart"
+   ],
+   "lore": "A van with six seats and one of them empty and everybody looking at the empty one.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill_b",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch12_accursed_fortnight",
+     "title": "The Accursed Fortnight"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_eight",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE EIGHT"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_nine",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE NINE"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row_c",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The cheese is fine. The cheese is singing.",
+    "who": "Timtam",
+    "scene": "vol9_ch7_grill",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_six_seats.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_day.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall_night.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.184
+  },
+  "vol9_song_about_your_sister": {
+   "title": "That Song About Your Sister",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "introduced, at the priest’s request, as That Song About Your Cousin",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch7_grill",
+     "title": "Grill"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The cheese is fine. The cheese is singing.",
+    "who": "Timtam",
+    "scene": "vol9_ch7_grill",
+    "scene_title": "Grill"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_song_about_your_sister.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa_day.jpg",
+    "res://assets/backgrounds/vol9_new_highway.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.16
+  },
+  "vol9_yaya_solo": {
+   "title": "La Tia",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "yaya"
+   ],
+   "lore": "played the drum kit as if she were driving it up the mountain again, every hairpin, every flick of the saint",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "RUTA 99. SAN RAMÓN. CHURCH HALL. SET LIST (on the back of a hymn sheet; the priest asked for it back afterward, and was refused)[/i]:",
+    "who": "",
+    "scene": "vol9_ch15_bumper_b",
+    "scene_title": "Bumper"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_yaya_solo.jpg",
+    "res://assets/backgrounds/vol9_new_highway.jpg",
+    "res://assets/backgrounds/vol9_san_ramon_hall.jpg",
+    "res://assets/backgrounds/vol9_san_ramon_square.jpg",
+    "res://assets/backgrounds/vol9_bar_with_no_name.jpg",
+    "res://assets/backgrounds/vol9_los_canos_bar_step.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.151
+  },
+  "vol9_kid_on_the_bumper": {
+   "title": "The Kid on the Bumper",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "the kid on the bumper don’t pay no fare",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch15_bumper_b",
+     "title": "Bumper"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_c",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "No. But I’m going to eleven towns. I’ll ask.",
+    "who": "Timtam",
+    "scene": "vol9_ch15_bumper",
+    "scene_title": "Bumper"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_kid_on_the_bumper.jpg",
+    "res://assets/backgrounds/vol9_la_tia.jpg",
+    "res://assets/backgrounds/vol9_laundromat_yard.jpg",
+    "res://assets/backgrounds/vol9_market_entrance.jpg",
+    "res://assets/backgrounds/vol9_new_highway.jpg",
+    "res://assets/backgrounds/vol9_san_ramon_hall.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "murmuration"
+   },
+   "hue": 0.65
+  },
+  "vol9_planchado_blues": {
+   "title": "Planchado Blues",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "his shirt is flat, his face is flat",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_four",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE FOUR"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_five",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE FIVE"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_eight",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE EIGHT"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court.",
+    "who": "Timtam",
+    "scene": "vol9_ch50_who_paid_for_the_road",
+    "scene_title": "Who Paid for the Road"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_planchado_blues.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp.jpg",
+    "res://assets/vn/plates/chapter_v9_ch50.jpg",
+    "res://assets/vn/plates/chapter_v9_ch57.jpg",
+    "res://assets/gallery/timtam.png"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.933
+  },
+  "vol9_lay_down": {
+   "title": "The Tree That Lay Down",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "This is the slow one. Lázaro cries every time. He says it’s the bass.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_six",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE SIX"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court.",
+    "who": "Timtam",
+    "scene": "vol9_ch50_who_paid_for_the_road",
+    "scene_title": "Who Paid for the Road"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_lay_down.jpg",
+    "res://assets/backgrounds/vol9_tropiarepa.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp.jpg",
+    "res://assets/vn/plates/chapter_v9_ch50.jpg",
+    "res://assets/vn/plates/chapter_v9_ch57.jpg",
+    "res://assets/gallery/timtam.png"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.625
+  },
+  "vol9_who_paid": {
+   "title": "Who Paid for the Road",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam",
+    "yaya",
+    "lázaro"
+   ],
+   "lore": "A receipt on a wall is a song.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch24_bar_with_no_name_c",
+     "title": "The Bar With No Name"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch38_road_through_the_green_c",
+     "title": "The Road Through the Green"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch44_forty_c",
+     "title": "Forty"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch50_who_paid_for_the_road_b",
+     "title": "Who Paid for the Road"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_nine",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE NINE"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch57_page_ten",
+     "title": "RUTA 99 #1 (One Night Only) — PAGE TEN"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch59_open_c",
+     "title": "Open"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch61_ribbon",
+     "title": "Ribbon"
+    },
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "Nena left the light on. And a note that says she doesn’t know anything. That’s a woman who wants to be able to say so in court.",
+    "who": "Timtam",
+    "scene": "vol9_ch50_who_paid_for_the_road",
+    "scene_title": "Who Paid for the Road"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_who_paid.jpg",
+    "res://assets/backgrounds/vol9_valley_edge.jpg",
+    "res://assets/backgrounds/vol9_calle_vidrio_pavement.jpg",
+    "res://assets/backgrounds/vol9_clinic_front_steps.jpg",
+    "res://assets/backgrounds/vol9_lavanderia_sydney.jpg",
+    "res://assets/backgrounds/vol9_los_canos_bar_step.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "highway_tunnel"
+   },
+   "hue": 0.327
+  },
+  "vol9_hang_up": {
+   "title": "Hang Up",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam"
+   ],
+   "lore": "Hang Up (acoustic)",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "07:40. Note: the satchel is lighter without anything in it to deliver. I keep putting my hand on it to check it’s there.",
+    "who": "",
+    "scene": "vol9_ch65_back_row",
+    "scene_title": "Back Row"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_hang_up.jpg",
+    "res://assets/backgrounds/vol9_papas_sausage_stand.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp_day.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg",
+    "res://assets/vn/plates/chapter_v9_ch65.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.082
+  },
+  "vol9_forty": {
+   "title": "Forty",
+   "artist": "",
+   "original_title": "",
+   "licence": "",
+   "status": "original score",
+   "source": "",
+   "theme_of": [
+    "timtam"
+   ],
+   "lore": "Everybody in this city is owed forty.",
+   "plays_in": [
+    {
+     "vol": 9,
+     "scene": "vol9_ch65_back_row",
+     "title": "Back Row"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "07:40. Note: the satchel is lighter without anything in it to deliver. I keep putting my hand on it to check it’s there.",
+    "who": "",
+    "scene": "vol9_ch65_back_row",
+    "scene_title": "Back Row"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol9_forty.jpg",
+    "res://assets/backgrounds/vol9_papas_sausage_stand.jpg",
+    "res://assets/backgrounds/vol9_butchers_wall.jpg",
+    "res://assets/backgrounds/vol9_avenue_ribbon_onramp_day.jpg",
+    "res://assets/backgrounds/vol9_farmacia_kalb.jpg",
+    "res://assets/vn/plates/chapter_v9_ch65.jpg"
+   ],
+   "mood": {
+    "palette": "jungle",
+    "viz": "carnival_mask"
+   },
+   "hue": 0.94
   }
  }
 }

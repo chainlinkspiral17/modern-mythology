@@ -90,6 +90,17 @@ def _stale(plan, w):
     return bool(now) and (not f.exists() or json.loads(f.read_text()).get("set") != now)
 
 
+def throw_away(place, ks):
+    """(2026-12-25) paintings that are wrong stop lending their paint: each goes, with the half-painted picture it was
+    asked from and the painter's own picture, into painted/thrown/<when>/. Nothing is deleted: it was bought."""
+    w = WORK / place; dest = w / "painted" / "thrown" / time.strftime("%Y%m%d-%H%M%S"); n = 0
+    for k in ks:
+        for f in [w / "painted" / ("v%03d.%s" % (k, e)) for e in ("png", "json", "fits.png")] + [w / "ask" / ("v%03d.%s" % (k, e)) for e in ("png", "open.png", "txt", "back.png")]:
+            if f.exists():
+                dest.mkdir(parents=True, exist_ok=True); os.replace(f, dest / (f.parent.name + "_" + f.name)); n += 1 if f.parent.name == "painted" and f.suffix == ".png" and not f.name.endswith(".fits.png") else 0
+    return n
+
+
 def _work(what, place, req):
     try:
         if what == "setup":
@@ -113,11 +124,14 @@ def _work(what, place, req):
                         if f.exists(): (w / "painted" / "before").mkdir(exist_ok=True); os.replace(f, w / "painted" / "before" / f.name)
                 for i, k in enumerate(req["angles"]):
                     if _stop[0]: raise RuntimeError("stopped")
-                    _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
+                    _say("Painting %d of %d: %s%s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"], ", fresh: nothing carried over" if req.get("fresh") or k == 0 else "")); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes", *(["--fresh"] if req.get("fresh") else []))
                     note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
                     if not note["good"]:
                         _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
                         raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
+                if 0 in req["angles"]:
+                    rest = [x for x in range(len(json.loads(plan.read_text())["angles"])) if x not in req["angles"] and (w / "painted" / ("v%03d.png" % x)).exists()]
+                    if rest: _say("Angle 1 sets the look, and %d other angle%s still carr%s the old angle 1's paint. If the new look is the one, tick %s, THROW AWAY, and paint %s again." % (len(rest), "s" if len(rest) > 1 else "", "y" if len(rest) > 1 else "ies", "them" if len(rest) > 1 else "it", "them" if len(rest) > 1 else "it"))
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
         _say("Done.")
@@ -132,7 +146,7 @@ def start(req, models, qualities):
         _stop[0] = True; p = _proc[0]
         if p: p.terminate()
         return {"job": job()}
-    if what not in ("setup", "shoot", "paint", "redo", "build"): raise ValueError("unknown step")
+    if what not in ("setup", "shoot", "paint", "redo", "build", "throw"): raise ValueError("unknown step")
     if what != "setup" and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")
     if what == "paint":
         n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
@@ -140,7 +154,13 @@ def start(req, models, qualities):
         if ks[0] != 0 and not (WORK / place / "painted" / "v000.png").exists(): raise ValueError("paint the first angle first: it sets the look for all the others")
         if req.get("ok_cost") is not True: raise ValueError("the cost was not confirmed")
         if req.get("model") not in models or req.get("quality") not in qualities: raise ValueError("unknown model or quality")
-        req = {"angles": ks, "model": req["model"], "quality": req["quality"]}
+        req = {"angles": ks, "model": req["model"], "quality": req["quality"], "fresh": req.get("fresh") is True}
+    if what == "throw":
+        n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
+        if not ks or ks[0] < 0 or ks[-1] >= n: raise ValueError("tick the angles to throw away")
+        with _lock:
+            if _job["running"]: raise ValueError("one step at a time: %s is still running" % _job["what"])
+        got = throw_away(place, ks); return {"job": job(), "thrown": got}
     with _lock:
         if _job["running"]: raise ValueError("one step at a time: %s is still running" % _job["what"])
         _stop[0] = False; _job.update(running=True, what=what, place=place, log=[], ok=None, started=time.time())

@@ -25,11 +25,15 @@ Everything here is READ from files that already hold it; nothing is invented:
     hero art is not in git) and draws a sleeve of its own when none does.
 
 Each track also gets a MOOD for the light synth (scenes/menu/MusicVisualizer.gd):
-{"palette": moonlight | tide | fog | ember | violet | bone | sodium | neon, "viz": mode}.
+{"palette": moonlight | tide | fog | ember | violet | bone | sodium | neon | jungle | arcade, "viz": mode}.
 The user (same day): "A bit too bright and colorful for the mood of most the volumes.
 More visualizers that evoke the mood of the music. Ethereal, haunting, interesting."
 The palette is the one whose words the track's own title and note use most, else its
 volume's; the slowstick banks keep the neon (the Minter register lives on the shelf).
+(2026-12-25, draft 4) The two new volumes have registers of their own: Por Puesto (vol 9)
+"jungle" (greens, oranges, pinks and purples, never a yellow wash) drawn as CARNIVAL MASK,
+SCUMM (vol 8, Andy's 256-colour exception) "arcade" drawn as COLOUR CYCLE; a track whose
+words ask for a darker mood (fog, moonlight, tide) still gets it.
 
 The music player (scenes/menu/MusicPlayerOverlay.gd) reads the output. Generated —
 never hand-edit it; re-run this after the catalog, the placements or the direction
@@ -74,6 +78,9 @@ MOOD_WORDS = {
     "bone": "bird birds starling flock wind sky forest wings moth paper zine scraps xerox letter page",
     "violet": "dream dreams sleep memory liminal imagination meld kaleidoscope seam spirit ritual tarot "
               "magic mystery priestess vision",
+    "jungle": "carnival parade drums drum mask masks jungle market mercado fever bolero boleros macaw frog "
+              "mango arepa cuatro salsa",
+    "arcade": "cabinet cabinets game games coil claw crab token tokens pixel colors colours chaos",
 }
 MOOD_WORDS = {k: set(v.split()) for k, v in MOOD_WORDS.items()}
 VIZ_WORDS = [  # a word that asks for one mode (first match wins)
@@ -85,14 +92,17 @@ VIZ_WORDS = [  # a word that asks for one mode (first match wins)
     ({"moon", "lake", "pool", "bay"}, "moon_water"),
     ({"highway", "road", "drive", "driving"}, "highway_tunnel"),
 ]
-VOL_MOOD = {0: "violet", 1: "sodium", 2: "fog", 3: "moonlight", 4: "bone", 5: "ember", 6: "fog", 7: "moonlight"}
+REGISTER_OF = {"jungle": 9, "arcade": 8}      # a register belongs to its volume: no other volume's track turns jungle or arcade on a word
+VOL_MOOD = {0: "violet", 1: "sodium", 2: "fog", 3: "moonlight", 4: "bone", 5: "ember", 6: "fog", 7: "moonlight",
+            8: "arcade", 9: "jungle"}
 # a palette's modes when no word asks for one: the track's id picks among them,
 # so a volume's tracks do not all draw the same picture
 PALETTE_VIZ = {"neon": ["neon_rose"], "sodium": ["fog_lantern", "ghost_wire", "veil"],
                "ember": ["fog_lantern", "cathedral_drift", "veil"],
                "moonlight": ["ghost_wire", "moon_water", "veil"], "tide": ["moon_water", "ghost_wire"],
                "fog": ["fog_lantern", "murmuration", "ghost_wire"], "violet": ["veil", "fog_lantern"],
-               "bone": ["murmuration", "ghost_wire"]}
+               "bone": ["murmuration", "ghost_wire"],
+               "jungle": ["carnival_mask", "carnival_mask", "murmuration"], "arcade": ["colour_cycle", "colour_cycle", "night_signal"]}
 SHELF_VIZ = ["neon_rose", "night_signal", "highway_tunnel", "butterfly_beams", "spectrum_bars"]
 
 
@@ -104,7 +114,8 @@ def mood_of(t):
         if not viz:
             viz = SHELF_VIZ[sum(ord(c) for c in t["id"]) % len(SHELF_VIZ)]
         return {"palette": "neon", "viz": viz}
-    scores = {k: len(words & ws) for k, ws in MOOD_WORDS.items()}
+    vol = int(t.get("vol", 0) or 0)
+    scores = {k: len(words & ws) for k, ws in MOOD_WORDS.items() if REGISTER_OF.get(k, vol) == vol}
     best = max(scores.values())
     vol_pal = VOL_MOOD.get(int(t.get("vol", 0) or 0), "moonlight")
     if best == 0:
@@ -114,6 +125,8 @@ def mood_of(t):
         pal = vol_pal if vol_pal in tied else tied[0]
     pick = PALETTE_VIZ[pal][sum(ord(c) for c in t["id"]) % len(PALETTE_VIZ[pal])]
     viz = next((v for ws, v in VIZ_WORDS if words & ws), pick)
+    if vol == 9 and words & {"carnival", "parade", "mask", "masks", "drums", "drum"}:
+        viz = "carnival_mask"          # Por Puesto's carnival wears the mask (a register belongs to its volume)
     return {"palette": pal, "viz": viz}
 
 

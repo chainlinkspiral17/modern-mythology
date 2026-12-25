@@ -870,6 +870,16 @@ func _apply_mood(src: String, instant: bool = false) -> void:
 		return
 	var mood: Variant = _note_for(src).get("mood", {})
 	_viz.call("set_mood", mood if mood is Dictionary else {}, instant)
+	# ALBUM IN DEPTH stands up the PLAYING track's cover (draft 4)
+	if _viz.has_method("set_art"):
+		var cover: Texture2D = null
+		var art_v: Variant = _note_for(src).get("art", [])
+		if art_v is Array:
+			for pv in (art_v as Array):
+				cover = _art_texture(String(pv))
+				if cover != null:
+					break
+		_viz.call("set_art", cover)
 
 
 # Unified unlock check that handles both MusicVisualizer.VIZ entries

@@ -20,6 +20,7 @@ var _previews: PackedStringArray = PackedStringArray()
 var _moods: PackedStringArray = PackedStringArray()
 var _frames: int = 90
 var _ov: Control = null
+var _art_path: String = ""     # --art: a picture ALBUM IN DEPTH stands up instead of the track's cover
 
 
 func _ready() -> void:
@@ -35,6 +36,7 @@ func _ready() -> void:
 			"--preview": _previews = v.split(",", false)
 			"--moods": _moods = v.split(",", false)
 			"--frames": _frames = int(v)
+			"--art": _art_path = v
 		i += 2 if a.begins_with("--") else 1
 	DirAccess.make_dir_recursive_absolute(_out)
 	if _modes.is_empty():
@@ -69,6 +71,11 @@ func _run() -> void:
 		if viz is Object and (viz as Object).get("demo") != null:
 			(viz as Object).set("demo", true)
 		_ov.call("_refresh")
+		# after the refresh, which hands the visualizer the playing track's own cover
+		if _art_path != "" and viz is Object and (viz as Object).has_method("set_art"):
+			var pic := Image.load_from_file(_art_path if _art_path.begins_with("/") else ProjectSettings.globalize_path(_art_path))
+			if pic != null and not pic.is_empty():
+				(viz as Object).call("set_art", ImageTexture.create_from_image(pic))
 		await _wait(_frames)
 		await _save("mode_%s" % id)
 	if not _modes.is_empty():

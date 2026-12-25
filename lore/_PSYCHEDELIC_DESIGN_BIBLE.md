@@ -365,6 +365,17 @@ free enough on the Deck in the biggest locale walks (graustark).
 
 ## Recent lessons
 
+### 2026-12-25 · the cover in depth; a register per new volume (pass 855)
+
+- A splat of the album art (Andy's idea) is a MultiMesh of soft quads in a SubViewport of its own
+  (own_world_3d, transparent), drawn into the trail buffer like any pen: the trail gives it a short
+  ghost for free. Depth from brightness (softened) reads at once; the beat lights a ring running out
+  at a constant rate and never moves the camera (rule 0).
+- Build per cover, not per frame: one `mm.buffer` of 20 floats an instance (transform, colour,
+  custom) is ~10,800 splats at a song change.
+- A new volume's register enters the light synth as a palette and a mode, scoped to its volume
+  (`REGISTER_OF` in music_liner_notes.py): no other book turns jungle on the word "market".
+
 ### 2026-12-19 · the music player's light synth: feedback inside a panel (pass 779)
 
 - The user: "the visualizers are fine and simple but need to be more of the

@@ -131,6 +131,19 @@ giant plaster crab on a green-board coast store; an attic of shelves round a
 knotted stone idol — uncanny, warm, a little psychedelic. These, not the vol 2
 VGA set, are the register; the `scumm` style in the roster says it in words.
 
+## Music, draft 1 — the spots (2026-12-25)
+
+Twenty-four tracks (resources/music/placeholder_tracks.json, the catalog's vol 8 entries, the score
+bible's vol8.json): a bed per world (Tide's Coming In for Small Wood, Almost Dusk for Small Wood two
+hundred years on, The Color of Strong Tea for Ravensway, Nobody Fixes Heat for Htown, A City
+Breathing for the Arcadeum), nine places with their own sound (the Missing Link jukebox, the club
+Sharp, the black cabinet, the chapel organ, the Whispering Coil, Houston's freeways, the tire shop's
+radio, the Old Player's cabinet, the Singular's vigil songs), themes for Wagner, Esther, Dickens,
+Rosa and Margit, A Beat Like a Heart for Aria (her vol 7 motif in FM), and Margit's four lullabies
+with their words. Scored for an early-90s FM card and General MIDI, quirky and never clean, as the
+pictures are. The real songs the text names ("Mustang Sally", "Crazy", a Manchester band, Selena on
+the radio) get no tracks: the places play their own music.
+
 ## Draft 3 — the places (2026-12-23)
 
 A picture per place, not per chapter. Four readers (one per part, on
