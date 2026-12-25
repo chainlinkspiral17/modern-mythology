@@ -11,7 +11,7 @@ sends only after its own "this buys N pictures" question. Stdlib only; the
 tool itself needs numpy, opencv and scipy, which SET UP puts in a folder of
 their own (~/.cache/hero_studio_py) and nowhere else.
 """
-import json, os, re, shutil, subprocess, sys, threading, time
+import importlib.util, json, os, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import running            # ends a step whole, with all it started
@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; PLANS = HERE
 WORK = GODOT / "assets" / "concept" / "scenes" / "angles"          # on the Drive with SAVE, never in git
 SPLATS = GODOT / "assets" / "3d" / "splats"; ENV = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache")) / "hero_studio_py"
 NAME = re.compile(r"^[a-z0-9_]+$"); NEEDS = ["numpy", "opencv-python-headless", "scipy"]
-_job = {"running": False, "what": "", "place": "", "log": [], "ok": None, "started": 0, "now": None, "todo": [], "landed": 0}; _lock = threading.Lock(); _proc = [None]; _stop = [False]; _py = [None]
+_job = {"running": False, "what": "", "place": "", "log": [], "ok": None, "started": 0, "now": None, "todo": [], "landed": 0}; _lock = threading.Lock(); _proc = [None]; _stop = [False]; _py = [None]; _titles = None
 
 
 def python():
@@ -107,12 +107,30 @@ def _unread(f, e):
     return {"id": f.stem, "title": plan.get("title", f.stem), "order": plan.get("order", 99), "art": None, "test": 4, "more": "", "angles": a, "redo": 0, "patches": 0, "older": False, "earlier": [], "aside": 0, "splat_mb": None, "looks": [], "unread": "%s: %s" % (type(e).__name__, str(e)[:200])}
 
 
+def _title_tool():
+    """patches/titles/titles.py: Volume 6's title pictures without the palms (Andy: "Swap them")"""
+    global _titles
+    if _titles is None:
+        s = importlib.util.spec_from_file_location("title_patches", HERE / "patches/titles/titles.py"); _titles = importlib.util.module_from_spec(s); s.loader.exec_module(_titles)
+    return _titles
+
+
+def titles():
+    """how the title pictures stand on this machine, for the panel under the places: None when none of them is here, or when it can't be told"""
+    try:
+        t = _title_tool(); a = GODOT / "assets"; s = t.state(a); made = [n for n, m in s["pictures"].items() if m]
+        pics = [{"name": n, "url": _url(a / t.GAME / Path(t.OF[n][0]).name) if s["on"] and m else _url(a / t.OF[n][0])} for n, m in s["pictures"].items()]
+        return {"of": len(pics), "made": len(made), "on": s["on"], "pictures": pics} if pics else None
+    except Exception as e:  # noqa: BLE001 — the angles come first: the page opens without this panel
+        print("angles: the title pictures could not be looked at: %s: %s" % (type(e).__name__, e), flush=True); return None
+
+
 def places(cost_each):
     out = []
     for f in sorted(PLANS.glob("*.json")):
         try: out.append(_place(f))
         except Exception as e: out.append(_unread(f, e))
-    out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "job": job()}
+    out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "titles": titles(), "job": job()}
 
 
 def job():
@@ -157,6 +175,8 @@ def _work(what, place, req):
         else:
             py = python()
             if not py: raise RuntimeError("press SET UP first")
+            if what == "titles": _say("Patching the title pictures. This buys nothing, and your originals stay as they are."); _run([py, str(HERE / "patches/titles/titles.py"), "--game"])
+        if what not in ("setup", "titles"):
             plan = PLANS / (place + ".json"); w = WORK / place; w.mkdir(parents=True, exist_ok=True); g = godot()
             tool = lambda do, *more: _run([py, str(HERE / "angle_tool.py"), do, "--out", str(w), "--plan", str(plan), "--name", place, *(["--godot", g] if g else []), *more])
             if what in ("shoot", "paint", "redo", "build") and (what == "shoot" or _stale(plan, w)):
@@ -216,8 +236,12 @@ def start(req, models, qualities):
         _stop[0] = True; p = _proc[0]
         if p: running.end(p)
         return {"job": job()}
-    if what not in ("setup", "shoot", "paint", "redo", "build", "adopt", "back", "patch"): raise ValueError("unknown step")
-    if what != "setup" and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")
+    if what not in ("setup", "shoot", "paint", "redo", "build", "adopt", "back", "patch", "titles", "titles_old", "titles_new"): raise ValueError("unknown step")
+    if what in ("titles_old", "titles_new"):                              # a note is all that changes: every picture stays where it is
+        with _lock:
+            if _job["running"]: raise ValueError("one step at a time: %s is still running" % _job["what"])
+        t = _title_tool(); t.write(dict(t.notes(GODOT / "assets"), on=what == "titles_new"), GODOT / "assets"); return {"job": job(), "titles": titles()}
+    if what not in ("setup", "titles") and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")
     if what == "paint":
         n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
         if not ks or ks[0] < 0 or ks[-1] >= n: raise ValueError("pick at least one angle")

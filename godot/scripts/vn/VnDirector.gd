@@ -30,6 +30,7 @@ signal featured_changed(key: String)
 const HeroImageScript := preload("res://scenes/games/estuary_3/HeroImage.gd")
 
 const PANEL_DIR := "res://resources/vn/panels/"
+const TITLE_PATCH := preload("res://scripts/vn/TitlePatch.gd")
 
 # Letterbox bars — the comic's panel crop on closeup/insert.
 const BAR_HEIGHT := 54.0       # px at 720p reference
@@ -923,7 +924,9 @@ func _build_panel_card(id: String) -> Control:
 		if art_pic != "":
 			pic_path = art_pic
 	if ResourceLoader.exists(pic_path):
-		var tex: Texture2D = load(pic_path) as Texture2D
+		var tex: Texture2D = TITLE_PATCH.texture(pic_path)
+		if tex == null:
+			tex = load(pic_path) as Texture2D
 		var pr := TextureRect.new()
 		pr.texture = tex
 		pr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE

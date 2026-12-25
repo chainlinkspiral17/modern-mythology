@@ -38,6 +38,7 @@ func _ready() -> void:
 # plate's deckle edges fall to).
 const PLATE_DIR := "res://assets/vn/plates/"
 const PLATE_VARIANTS := 3
+const TITLE_PATCH := preload("res://scripts/vn/TitlePatch.gd")
 var _plate: TextureRect = null
 # (2026-10-17, the user: "the chapter plates need the text for the chapters
 # as well as imagery from that chapter") A chapter's painted plate is its
@@ -185,6 +186,9 @@ static func chapter_key(chapter_v: Variant) -> String:
 ## import yet, so it is read straight off disk the way backgrounds are.
 func _plate_texture(stem: String) -> Texture2D:
 	var jpg: String = stem + ".jpg"
+	var patched: Texture2D = TITLE_PATCH.texture(jpg)      # without the palms, on the machine that made it
+	if patched != null:
+		return patched
 	if ResourceLoader.exists(jpg):
 		var t: Texture2D = load(jpg) as Texture2D
 		if t != null:

@@ -210,6 +210,7 @@ class SleeveArt extends Control:
 				HORIZONTAL_ALIGNMENT_LEFT, -1, fs, ink)
 
 
+const TITLE_PATCH := preload("res://scripts/vn/TitlePatch.gd")
 const _VizScene  := preload("res://scenes/menu/MusicVisualizer.gd")
 const _SynthScene := preload("res://scenes/menu/DinerPulseSynth.gd")
 
@@ -1081,10 +1082,10 @@ func _art_texture(path: String) -> Texture2D:
 		return null
 	if _art_cache.has(path):
 		return _art_cache[path] as Texture2D
-	var tex: Texture2D = null
-	if ResourceLoader.exists(path):
+	var tex: Texture2D = TITLE_PATCH.texture(path)
+	if tex == null and ResourceLoader.exists(path):
 		tex = load(path) as Texture2D
-	elif FileAccess.file_exists(path):
+	elif tex == null and FileAccess.file_exists(path):
 		var img := Image.load_from_file(ProjectSettings.globalize_path(path))
 		if img != null and not img.is_empty():
 			tex = ImageTexture.create_from_image(img)

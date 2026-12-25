@@ -79,6 +79,12 @@
 </header>
 <div class="layout">
   <div class="panel">
+    <div id="titles" style="display:none;margin-bottom:16px">
+      <h2>Title pictures, Volume 6</h2>
+      <p class="help" id="titles-says" style="margin:4px 0 8px"></p>
+      <button id="b-titles"></button>
+      <details style="margin-top:8px"><summary class="help" style="cursor:pointer">see what the game shows</summary><div class="fgrid" id="titles-pics" style="margin-top:6px"></div></details>
+    </div>
     <h2>Places</h2>
     <div class="places" id="places"><div class="help">loading…</div></div>
     <h2 style="margin-top:16px">Concept art: the look</h2>
@@ -144,7 +150,7 @@ function render() {
     e.onclick = () => { st.id = q.id; st.frame = 0; render(); }; return e;
   }));
   $('title').textContent = p.title; $('art').replaceChildren(); if (p.art) { const a = el('img', 'art'); a.src = p.art; a.alt = 'concept art'; $('art').append(a); }
-  const t = ticks(p), busy = st.d.job.running;
+  titles(); const t = ticks(p), busy = st.d.job.running;
   $('angles').replaceChildren(...p.angles.map(a => {
     const c = el('div', 'angle'), src = a.painted || a.ask || a.blocking; c.append(src ? picture(src, a.name) : el('div', 'none', 'press 1 to see this angle'));
     const bar = el('div', 'bar'), lab = el('label'), tick = el('input'); tick.type = 'checkbox'; tick.checked = t.has(a.k); tick.onchange = () => { tick.checked ? t.add(a.k) : t.delete(a.k); cost(); };
@@ -174,6 +180,17 @@ function render() {
   else if (!st.d.godot && !busy) msg('Godot was not found. Start the Studio with GODOT_BIN set to its path.', 'err');
   if (p.patches && st.d.python && !busy) { const one = p.patches === 1, rest = $('msg').className.includes('err') || !(p.older || p.aside || p.redo) ? '' : ' ' + $('msg').textContent; msg(`${p.patches} picture${one ? '' : 's'} here ${one ? 'has a small fault' : 'have small faults'} I can patch for nothing: extra posters, palms, a second sign. Your original${one ? ' stays as it is' : 's stay as they are'}, and nothing is painted.${rest}`); }
 }
+function titles() {                                    // Volume 6's title pictures without the palms: made on this machine, the old ones kept
+  const t = st.d.titles, b = $('b-titles'); $('titles').style.display = t ? '' : 'none'; if (!t) return;
+  const left = t.of - t.made, many = n => `${n} title picture${n > 1 ? 's' : ''}`, what = left ? 'titles' : t.on ? 'titles_old' : 'titles_new';
+  $('titles-says').textContent = left ? `${many(left)} can lose the palms for nothing. The copies are made on this machine and go to your Drive with SAVE, never to GitHub. Your originals are kept.` : t.on ? `The game shows ${many(t.of)} without palms. Your originals are kept.` : `The game shows the old title pictures. The ${t.of} without palms are kept too.`;
+  b.textContent = left ? `Swap ${many(left)} (free)` : t.on ? 'Put the old ones back' : 'Use the ones without palms'; b.className = what === 'titles_old' ? 'secondary' : ''; b.disabled = st.d.job.running || (left && !st.d.python);
+  b.onclick = async () => {
+    if (what === 'titles') return run(what);
+    try { await api('POST', '/api/angles/run', { what }); await load(); msg(what === 'titles_old' ? 'The game shows the old title pictures again.' : 'The game shows the title pictures without palms again.', 'ok'); } catch (e) { msg(e.message, 'err'); }
+  };
+  const box = $('titles-pics'), now = t.pictures.map(p => p.url).join(); if (box.dataset.for !== now) { box.dataset.for = now; box.replaceChildren(...t.pictures.map(p => { const c = el('div', 'fthumb'); c.append(picture(p.url, p.name)); return c; })); }
+}
 function cost() { const p = place(), n = ticks(p).size, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python || !!p.unread; }
 function turn(p) {
   const box = $('look'); if (!p.looks.length) { box.replaceChildren(); return; }
@@ -190,7 +207,7 @@ function showJob(j) {
 }
 setInterval(async () => {
   if (!st.d) return; const was = st.d.job; if (!was.running && !st.poke) return; st.poke = false;
-  try { const j = await api('GET', '/api/angles/job'), stamp = q => q.landed + '|' + (q.now ? q.now.k + q.now.step : ''), n = stamp(was); st.d.job = j; showJob(j); if (!j.running) { st.ticks = {}; await load(); msg(j.ok ? 'Done. ' + ({ shoot: 'Now paint the first angle.', paint: 'Check it, then paint the next ones or build.', redo: 'The sharp pictures are back. Look at the ones marked in red: tick those you want painted again, or build.', patch: 'Look at the pictures marked "patched". Your originals are kept.', build: 'Drag the picture below to move through it.', setup: 'Now show the angles.' }[j.what] || '') : (j.log[j.log.length - 1] || 'It stopped.'), j.ok ? 'ok' : 'err'); } else if (stamp(j) !== n && j.what === 'paint') { const keep = st.ticks; await load(); st.ticks = keep; } } catch (e) { msg(e.message, 'err'); }
+  try { const j = await api('GET', '/api/angles/job'), stamp = q => q.landed + '|' + (q.now ? q.now.k + q.now.step : ''), n = stamp(was); st.d.job = j; showJob(j); if (!j.running) { st.ticks = {}; await load(); msg(j.ok ? 'Done. ' + ({ shoot: 'Now paint the first angle.', paint: 'Check it, then paint the next ones or build.', redo: 'The sharp pictures are back. Look at the ones marked in red: tick those you want painted again, or build.', patch: 'Look at the pictures marked "patched". Your originals are kept.', build: 'Drag the picture below to move through it.', titles: 'The game shows the title pictures without palms now. Your originals are kept.', setup: 'Now show the angles.' }[j.what] || '') : (j.log[j.log.length - 1] || 'It stopped.'), j.ok ? 'ok' : 'err'); } else if (stamp(j) !== n && j.what === 'paint') { const keep = st.ticks; await load(); st.ticks = keep; } } catch (e) { msg(e.message, 'err'); }
 }, 1500);
 async function run(what, more) { try { const r = await api('POST', '/api/angles/run', { what, place: place().id, ...more }); st.d.job = r.job; st.poke = true; render(); showJob(r.job); } catch (e) { msg(e.message, 'err'); } }
 $('b-setup').onclick = () => run('setup'); $('b-shoot').onclick = () => run('shoot'); $('b-build').onclick = () => run('build'); $('b-redo').onclick = () => run('redo'); $('b-patch').onclick = () => run('patch'); $('b-stop').onclick = () => run('stop'); $('b-adopt').onclick = () => run('adopt'); $('quality').onchange = cost;

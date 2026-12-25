@@ -55,7 +55,7 @@ def paint(work, plan, name, state):
     if state == "one waiting for a newer set": (w / "next").mkdir(exist_ok=True); (w / "next/moved.json").write_text(json.dumps({str(k): .3 for k in range(n)}))
 
 
-files = [SPLAT / f for f in ("angle_studio.py", "angle_tool.py", "patch.py", "running.py", "paint_set.py", "walls.py", "set_fix.py", "in_shots.py", "supports.py", "views_to_splat.py")]
+files = [SPLAT / f for f in ("angle_studio.py", "angle_tool.py", "patch.py", "running.py", "paint_set.py", "walls.py", "set_fix.py", "in_shots.py", "supports.py", "views_to_splat.py", "patches/titles/titles.py")]
 for f in files:
     if f.exists(): bad += ["%s:%d uses %s, which is defined nowhere in it" % (f.name, l, x) for l, x in undefined(f)]
 plans = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((SPLAT / "plans").glob("*.json"))}; cost = {"high": .12}
