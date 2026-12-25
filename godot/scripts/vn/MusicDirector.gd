@@ -206,6 +206,8 @@ func replay(upto: int) -> void:
 	if _scored:
 		if _track_src != "":
 			AudioMgr.play_score(_track_src, _mix_of(_track_src), 1.5)
+		elif _track_reason.begins_with("silence"):
+			AudioMgr.rest_score(1.5)
 	elif _track_src != "" and not AudioMgr.is_playing():
 		AudioMgr.play_bgm(_track_src)
 
@@ -215,7 +217,7 @@ func apply(d: Dictionary, why: String) -> void:
 	var num := func(v) -> bool: return typeof(v) == TYPE_INT or typeof(v) == TYPE_FLOAT
 	var fade := float(d.fade) if num.call(d.get("fade")) else 2.0
 	if bool(d.get("silence", false)):
-		_set_silence(why)
+		_set_silence(why, float(d.fade) if num.call(d.get("fade")) else -1.0)
 		return
 	if typeof(d.get("track")) == TYPE_STRING and str(d.track) != "":
 		_play_track(str(d.track), bool(d.get("hard", true)), why, float(d.fade) if num.call(d.get("fade")) else -1.0)
@@ -268,10 +270,14 @@ func _mix_of(src: String) -> Dictionary:
 	return {}
 
 
-func _set_silence(why: String) -> void:
+func _set_silence(why: String, fade: float = -1.0) -> void:
 	_track_src = ""
 	_track_reason = "silence · " + why
-	if not _quiet:
+	if _quiet:
+		return
+	if _scored:
+		AudioMgr.rest_score(fade if fade >= 0.0 else AudioMgr.SCORE_XFADE)
+	else:
 		AudioMgr.stop_bgm()
 
 

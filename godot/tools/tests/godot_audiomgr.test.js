@@ -97,6 +97,8 @@ suite('godot · AudioMgr stems, intensity, fallbacks, Ogg temps + loops', async 
     t.eq([res.score_queue_kept_out, res.score_scene_kept_out], [false, 'assets/audio/bgm/realwin.ogg']);
     t.eq(res.score_both_sound, [true, true], 'both tracks sound in a crossfade');
     t.eq(res.score_after_fade, [true, false, 'assets/audio/bgm/plain.wav']);
+    t.eq(res.score_rest, [true, false, false], 'a rest stays silent and still belongs to the score');
+    t.eq(res.score_after_rest, [true, 'assets/audio/bgm/realwin.ogg']);
     t.eq(res.score_let_go, [false, false]);
   });
 });

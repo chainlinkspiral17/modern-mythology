@@ -100,6 +100,13 @@ func _ready() -> void:
 	out["score_both_sound"] = [AudioMgr._bgm.playing, AudioMgr._score_out.playing]
 	await get_tree().create_timer(0.5).timeout
 	out["score_after_fade"] = [AudioMgr._bgm.playing, AudioMgr._score_out.playing, AudioMgr.get_current_track()]
+	# a rest: silence, held — the Music Player must not fill it — and the next cue comes out of it
+	AudioMgr.rest_score(0.2)
+	await get_tree().create_timer(1.2).timeout
+	out["score_rest"] = [AudioMgr.is_scoring(), AudioMgr.is_playing(), AudioMgr.enqueue_music("assets/audio/bgm/plain.wav")]
+	AudioMgr.play_score("assets/audio/bgm/realwin.ogg", {"lufs": -20.0}, 0.2)
+	await get_tree().create_timer(0.4).timeout
+	out["score_after_rest"] = [AudioMgr.is_playing(), AudioMgr.get_current_track()]
 	AudioMgr._scene_src = ""
 	AudioMgr.end_score(0.2)
 	await get_tree().create_timer(0.5).timeout

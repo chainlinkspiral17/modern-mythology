@@ -4942,7 +4942,20 @@
    "vol6_ch0_prelude",
    "vol6_ch1_stranger",
    "vol6_ch1_bedroom",
-   "vol6_ch2_kwik_stop"
+   "vol6_ch2_kwik_stop",
+   "vol6_ch3_circle_k",
+   "vol6_ch3_sam_bedroom",
+   "vol6_ch4_sam_list",
+   "vol6_ch4_kwik_stop",
+   "vol6_ch4_kitchen",
+   "vol6_ch5_garage",
+   "vol6_ch5_truck",
+   "vol6_ch5_meadowlark",
+   "vol6_ch6_kwik_stop_text",
+   "vol6_ch8_courthouse",
+   "vol6_ch11_kitchen",
+   "vol6_ch15_kwik_stop",
+   "vol6_ch17_table"
   ],
   "pd_bed": true
  },
@@ -4960,7 +4973,20 @@
   "chapters": [
    "vol6_ch0_prelude",
    "vol6_ch1_graciela",
-   "vol6_ch2_pit_stop_kitchen"
+   "vol6_ch2_pit_stop_kitchen",
+   "vol6_ch3_back_room",
+   "vol6_ch4_sam_list",
+   "vol6_ch5_truck",
+   "vol6_ch6_kwik_stop_open",
+   "vol6_ch6_fueling_station",
+   "vol6_ch8_hospital_318",
+   "vol6_ch8_courthouse",
+   "vol6_ch9_room",
+   "vol6_ch9_safehouse",
+   "vol6_ch10_night_shift",
+   "vol6_ch12_cosmic",
+   "vol6_ch18_stockroom",
+   "vol6_ch22_inventory"
   ],
   "pd_bed": true
  },
@@ -4979,7 +5005,18 @@
    "vol6_ch0_prelude",
    "vol6_ch1_shift_change",
    "vol6_ch1_graciela",
-   "vol6_ch2_kwik_stop"
+   "vol6_ch2_kwik_stop",
+   "vol6_ch6_safehouse",
+   "vol6_ch7_safehouse",
+   "vol6_ch9_room",
+   "vol6_ch9_safehouse",
+   "vol6_ch10_home",
+   "vol6_ch16_el_rancho",
+   "vol6_ch16_dawn",
+   "vol6_ch18_stockroom",
+   "vol6_ch18_letter",
+   "vol6_ch22_inventory",
+   "vol6_ch23_sunday"
   ],
   "pd_bed": true
  },
@@ -4995,7 +5032,11 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch0_prelude"
+   "vol6_ch0_prelude",
+   "vol6_ch7_henderson_kitchen",
+   "vol6_ch14_live_oak",
+   "vol6_ch20_prints",
+   "vol6_ch23_sleep"
   ],
   "pd_bed": true
  },
@@ -5013,7 +5054,11 @@
   "chapters": [
    "vol6_ch0_prelude",
    "vol6_ch2_cosmic",
-   "vol6_ch2_maya_bedroom"
+   "vol6_ch2_maya_bedroom",
+   "vol6_ch3_back_room",
+   "vol6_ch5_truck",
+   "vol6_ch6_maya_bedroom",
+   "vol6_ch14_live_oak"
   ],
   "pd_bed": true
  },
@@ -5031,7 +5076,20 @@
   "chapters": [
    "vol6_ch0_prelude",
    "vol6_ch2_pit_stop_kitchen",
-   "vol6_ch2_dumpster"
+   "vol6_ch2_dumpster",
+   "vol6_ch3_pit_stop_office",
+   "vol6_ch4_pit_stop",
+   "vol6_ch5_garage",
+   "vol6_ch5_truck",
+   "vol6_ch7_pit_stop",
+   "vol6_ch7_henderson_driveway",
+   "vol6_ch10_night_shift",
+   "vol6_ch13_two_a_days",
+   "vol6_ch13_home",
+   "vol6_ch16_el_rancho",
+   "vol6_ch19_depthchart",
+   "vol6_ch19_chains",
+   "vol6_ch23_sleep"
   ],
   "pd_bed": true
  },
@@ -5049,7 +5107,10 @@
   "chapters": [
    "vol6_ch0_prelude",
    "vol6_ch1_gas_and_go",
-   "vol6_ch2_gas_oracles"
+   "vol6_ch2_gas_oracles",
+   "vol6_ch4_kitchen",
+   "vol6_ch9_room",
+   "vol6_ch21_porch"
   ],
   "pd_bed": true
  },
@@ -5065,7 +5126,17 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch0_prelude"
+   "vol6_ch0_prelude",
+   "vol6_ch3_circle_k",
+   "vol6_ch3_sam_bedroom",
+   "vol6_ch4_miller_office",
+   "vol6_ch4_kitchen",
+   "vol6_ch5_miller_drive",
+   "vol6_ch5_truck",
+   "vol6_ch6_miller_truck",
+   "vol6_ch6_miller_kitchen",
+   "vol6_ch8_miller_truck",
+   "vol6_ch8_courthouse"
   ],
   "pd_bed": true
  },
@@ -5083,7 +5154,11 @@
   "chapters": [
    "vol6_ch1_stranger",
    "vol6_ch1_shift_change",
-   "vol6_ch2_kwik_stop"
+   "vol6_ch2_kwik_stop",
+   "vol6_ch3_parking_lot",
+   "vol6_ch6_kwik_stop_open",
+   "vol6_ch6_kwik_stop_slushie",
+   "vol6_ch15_kwik_stop"
   ],
   "pd_bed": true
  },
@@ -5133,7 +5208,10 @@
   "chars": [],
   "chapters": [
    "vol6_ch1_cosmic_comics",
-   "vol6_ch2_cosmic"
+   "vol6_ch2_cosmic",
+   "vol6_ch4_speak_spell",
+   "vol6_ch12_cosmic",
+   "vol6_ch21_cosmic"
   ],
   "pd_bed": true
  },
@@ -5150,7 +5228,16 @@
   "chars": [],
   "chapters": [
    "vol6_ch1_cosmic_comics",
-   "vol6_ch1_maya_bedroom"
+   "vol6_ch1_maya_bedroom",
+   "vol6_ch3_coda",
+   "vol6_ch5_radio",
+   "vol6_ch6_maya_bedroom",
+   "vol6_ch8_hospital_318",
+   "vol6_ch8_courthouse",
+   "vol6_ch9_room",
+   "vol6_ch14_live_oak",
+   "vol6_ch21_cosmic",
+   "vol6_ch21_porch"
   ],
   "pd_bed": true
  },
@@ -5168,7 +5255,19 @@
   "chapters": [
    "vol6_ch1_maya_bedroom",
    "vol6_ch2_cosmic",
-   "vol6_ch2_maya_bedroom"
+   "vol6_ch2_maya_bedroom",
+   "vol6_ch3_jesse_bedroom",
+   "vol6_ch4_speak_spell",
+   "vol6_ch5_radio",
+   "vol6_ch6_maya_bedroom",
+   "vol6_ch7_hospital",
+   "vol6_ch8_hospital_318",
+   "vol6_ch12_cosmic",
+   "vol6_ch12_porch",
+   "vol6_ch20_prints",
+   "vol6_ch21_cosmic",
+   "vol6_ch21_porch",
+   "vol6_ch23_sleep"
   ],
   "pd_bed": true
  },
@@ -5185,7 +5284,14 @@
   "chars": [],
   "chapters": [
    "vol6_ch1_garage",
-   "vol6_ch2_gas_go_lot"
+   "vol6_ch2_gas_go_lot",
+   "vol6_ch3_circle_k",
+   "vol6_ch3_parking_lot",
+   "vol6_ch4_kitchen",
+   "vol6_ch5_meadowlark",
+   "vol6_ch6_miller_kitchen",
+   "vol6_ch6_sam_bedroom",
+   "vol6_ch8_miller_truck"
   ],
   "pd_bed": true
  },
@@ -5201,7 +5307,16 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch1_bedroom"
+   "vol6_ch1_bedroom",
+   "vol6_ch3_back_room",
+   "vol6_ch4_sam_list",
+   "vol6_ch6_kwik_stop_open",
+   "vol6_ch6_kwik_stop_text",
+   "vol6_ch6_pit_stop",
+   "vol6_ch6_sam_bedroom",
+   "vol6_ch7_safehouse",
+   "vol6_ch8_lake_palestine",
+   "vol6_ch23_sunday"
   ],
   "pd_bed": true
  },
@@ -5218,7 +5333,13 @@
   "chars": [],
   "chapters": [
    "vol6_ch1_bedroom",
-   "vol6_ch2_coda"
+   "vol6_ch2_coda",
+   "vol6_ch3_sam_bedroom",
+   "vol6_ch3_coda",
+   "vol6_ch4_kitchen",
+   "vol6_ch6_sam_bedroom",
+   "vol6_ch7_hospital",
+   "vol6_ch8_courthouse"
   ],
   "pd_bed": true
  },
@@ -5234,7 +5355,9 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_cosmic"
+   "vol6_ch2_cosmic",
+   "vol6_ch4_storm",
+   "vol6_ch8_courthouse"
   ],
   "pd_bed": true
  },
@@ -5250,7 +5373,11 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_pit_stop_kitchen"
+   "vol6_ch2_pit_stop_kitchen",
+   "vol6_ch3_pit_stop_office",
+   "vol6_ch4_pit_stop",
+   "vol6_ch6_pit_stop",
+   "vol6_ch7_pit_stop"
   ],
   "pd_bed": true
  },
@@ -5267,7 +5394,17 @@
   "chars": [],
   "chapters": [
    "vol6_ch2_pit_stop_kitchen",
-   "vol6_ch2_dumpster"
+   "vol6_ch2_dumpster",
+   "vol6_ch3_jesse_bedroom",
+   "vol6_ch5_garage",
+   "vol6_ch6_jesse_bedroom",
+   "vol6_ch7_henderson_kitchen",
+   "vol6_ch7_henderson_driveway",
+   "vol6_ch14_substation_nine",
+   "vol6_ch14_live_oak",
+   "vol6_ch19_depthchart",
+   "vol6_ch20_bridge",
+   "vol6_ch22_foxhole"
   ],
   "pd_bed": true
  },
@@ -5283,7 +5420,14 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_dumpster"
+   "vol6_ch2_dumpster",
+   "vol6_ch3_jesse_bedroom",
+   "vol6_ch7_pit_stop",
+   "vol6_ch7_henderson_kitchen",
+   "vol6_ch14_live_oak",
+   "vol6_ch20_bridge",
+   "vol6_ch20_prints",
+   "vol6_ch22_foxhole"
   ],
   "pd_bed": true
  },
@@ -5299,7 +5443,9 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_bindery"
+   "vol6_ch2_bindery",
+   "vol6_ch12_cosmic",
+   "vol6_ch21_cosmic"
   ],
   "pd_bed": true
  },
@@ -5315,7 +5461,9 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_bindery"
+   "vol6_ch2_bindery",
+   "vol6_ch12_porch",
+   "vol6_ch21_cosmic"
   ],
   "pd_bed": true
  },
@@ -5331,7 +5479,9 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_gas_go_lot"
+   "vol6_ch2_gas_go_lot",
+   "vol6_ch3_parking_lot",
+   "vol6_ch15_home"
   ],
   "pd_bed": true
  },
@@ -5347,7 +5497,707 @@
   },
   "chars": [],
   "chapters": [
-   "vol6_ch2_maya_bedroom"
+   "vol6_ch2_maya_bedroom",
+   "vol6_ch4_maya_floor",
+   "vol6_ch5_radio",
+   "vol6_ch7_ben_room",
+   "vol6_ch8_hospital_318",
+   "vol6_ch8_courthouse",
+   "vol6_ch21_porch"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_who_starts",
+  "vol": 6,
+  "title": "Nobody Knows Who's Supposed to Start",
+  "src": "assets/audio/bgm/vol6_pd_who_starts.mp3",
+  "composer": "Monplaisir",
+  "desc": "Sam slips into the back room of Cosmic Comics 'and immediately knocks over a stack of something'. Maya slides a bolt and checks it, and checks it again. 'The bolt is for the boxes.' A pause. 'It's also a little ominous.' By the end there are two of them.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch3_back_room",
+   "vol6_ch5_garage",
+   "vol6_ch5_truck",
+   "vol6_ch14_substation_nine",
+   "vol6_ch19_chains"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_nobodys_cat",
+  "vol": 6,
+  "title": "Nobody's Cat",
+  "src": "assets/audio/bgm/vol6_pd_nobodys_cat.mp3",
+  "composer": "X-zlif",
+  "desc": "It walks north into the cedar scrub on a Sunday and just keeps going west. By Wednesday it is asleep in the back seat of the reporter's sedan. 'At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch3_coda",
+   "vol6_ch4_kitchen"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_static",
+  "vol": 6,
+  "title": "Static on the Line",
+  "src": "assets/audio/bgm/vol6_pd_static.mp3",
+  "composer": "Mystified",
+  "desc": "The storm comes in eight hours early. 'Then the first transformer on Gallatin trips.' Every clock in town is forty-six seconds wrong, 'except for the microwave at the Kwik Stop which was already nine minutes fast'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_storm",
+   "vol6_ch4_kwik_stop",
+   "vol6_ch14_substation_nine",
+   "vol6_ch22_foxhole"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_triumvirate",
+  "vol": 6,
+  "title": "Triumvirate. Correct. Try Again.",
+  "src": "assets/audio/bgm/vol6_pd_triumvirate.mp3",
+  "composer": "Brevyn",
+  "desc": "A battered 1978 Speak & Spell, given to Rick because 'you seem like the kind of guy who would appreciate something weird', switches itself on and spells: 'T. R. I. U. M. V. I. R. A. T. E. Triumvirate. Correct. Try again.' Later it falls still, 'smiling'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_speak_spell",
+   "vol6_ch21_cosmic"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_one_who_asks",
+  "vol": 6,
+  "title": "The One Who Asks",
+  "src": "assets/audio/bgm/vol6_pd_one_who_asks.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "A dock at dusk, two men, a photograph that cost fifteen years. 'Your grandfather called him the one who asks.' The handle was Dean. It still is. 'Well. He has, apparently, not needed to update his business cards.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_maya_floor",
+   "vol6_ch8_lake_palestine",
+   "vol6_ch8_hospital_318",
+   "vol6_ch8_courthouse"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_dr_nakamura",
+  "vol": 6,
+  "title": "Save It Under Dr. Nakamura",
+  "src": "assets/audio/bgm/vol6_pd_dr_nakamura.mp3",
+  "composer": "Brevyn",
+  "desc": "A detective out of uniform, dripping on the mat, tells Sam she isn't crazy and gives her a number. She saves it under a doctor from a book she read in ninth grade: 'she noticed the thing, she said the thing, and she didn't need a thank-you for it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_grid_failure",
+  "vol": 6,
+  "title": "Grid Failure",
+  "src": "assets/audio/bgm/vol6_pd_grid_failure.mp3",
+  "composer": "Bordo",
+  "desc": "Suburban Blight, in Jesse's garage, third run-through. 'It's loud. It's exactly, completely what the three on the workbench need.' Sam laughs for the first time since Sunday. Ben: 'Write that down. No. Don't write that down. Just know it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch5_garage",
+   "vol6_ch6_jesse_bedroom",
+   "vol6_ch14_substation_nine",
+   "vol6_ch20_bridge",
+   "vol6_ch22_foxhole"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_green_pickup",
+  "vol": 6,
+  "title": "The Green Pickup",
+  "src": "assets/audio/bgm/vol6_pd_green_pickup.mp3",
+  "composer": "Brevyn",
+  "desc": "Claire takes a call from a man she has only met in emails. Eight days got cut to two, and there is a van. 'Trust the green pickup. Everybody should trust a green pickup once in their life.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch6_interstate"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_sixty_seconds",
+  "vol": 6,
+  "title": "Sixty Seconds. Fifty-Nine.",
+  "src": "assets/audio/bgm/vol6_pd_sixty_seconds.mp3",
+  "composer": "Brevyn",
+  "desc": "Pump six. 'The kid in the back stays alive. So do you, if you walk now. Sixty seconds. Fifty-nine.' Vince drops his cigarette. 'Burger King's better.' 'Then go to Burger King.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch6_fueling_station",
+   "vol6_ch6_tome",
+   "vol6_ch6_boyd"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_nine_minutes",
+  "vol": 6,
+  "title": "Nine Minutes",
+  "src": "assets/audio/bgm/vol6_pd_nine_minutes.mp3",
+  "composer": "Brevyn",
+  "desc": "A demon in the plumbing gives a man a stomach bug, for a good cause. 'It does not pass. It gets worse.' The demon is mildly bored: for its class this is 'the equivalent of a very long red light'. 'The Demon waits out the red light.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch6_interstate",
+   "vol6_ch6_boyd"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_took_so_long",
+  "vol": 6,
+  "title": "Sorry It Took So Long",
+  "src": "assets/audio/bgm/vol6_pd_took_so_long.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "He unlocks the phone and opens the thread with Sam. At the top, unread since Sunday: 'bored. u alive?' He types with both thumbs, slowly. 'yes. sorry it took so long.' He sends it. He closes his eyes. He sleeps.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch6_boyd",
+   "vol6_ch6_kwik_stop_slushie",
+   "vol6_ch6_safehouse",
+   "vol6_ch6_sam_bedroom",
+   "vol6_ch7_safehouse",
+   "vol6_ch9_room",
+   "vol6_ch9_safehouse",
+   "vol6_ch10_night_shift",
+   "vol6_ch15_kwik_stop",
+   "vol6_ch18_stockroom",
+   "vol6_ch22_inventory",
+   "vol6_ch23_sleep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_still_warm",
+  "vol": 6,
+  "title": "It's Still Warm",
+  "src": "assets/audio/bgm/vol6_pd_still_warm.mp3",
+  "composer": "Monplaisir",
+  "desc": "Mr. Henderson comes up the stairs by himself after eight days. 'Could I have some pot roast.' 'You've been eating pot roast for ten minutes, Jim.' 'Have I?' 'Yes, love. You have. And it's still warm.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch3_jesse_bedroom",
+   "vol6_ch4_pit_stop",
+   "vol6_ch5_garage",
+   "vol6_ch7_pit_stop",
+   "vol6_ch7_henderson_kitchen",
+   "vol6_ch7_henderson_driveway",
+   "vol6_ch13_home",
+   "vol6_ch19_chains",
+   "vol6_ch20_prints",
+   "vol6_ch22_foxhole",
+   "vol6_ch23_sunday",
+   "vol6_ch23_sleep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_butterfly_leaves",
+  "vol": 6,
+  "title": "The Butterfly Leaves",
+  "src": "assets/audio/bgm/vol6_pd_butterfly_leaves.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Ben's back yard: a dog named Daisy, a sister named Gracie, a lawn chair. 'Your house is, it's just a house. It's so normal. I'm kind of freaking out about how normal it is.' 'I think I needed to come over today.' 'I know.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch5_radio",
+   "vol6_ch7_ben_room",
+   "vol6_ch7_hospital",
+   "vol6_ch8_kowalski_kitchen",
+   "vol6_ch8_hospital_318",
+   "vol6_ch13_home",
+   "vol6_ch17_table",
+   "vol6_ch19_depthchart",
+   "vol6_ch19_chains",
+   "vol6_ch23_sunday",
+   "vol6_ch23_sleep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_boat_ramp",
+  "vol": 6,
+  "title": "The Boat Ramp",
+  "src": "assets/audio/bgm/vol6_pd_boat_ramp.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Sam's father drives her to the lake at dawn and tells her. 'I wasn't managing anything, Sammy. I was being managed.' Her mother packed sandwiches. 'Dad. I haven't eaten mayo since I was twelve.' He stares at her. 'What do you eat instead.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_miller_office",
+   "vol6_ch4_kitchen",
+   "vol6_ch6_miller_truck",
+   "vol6_ch8_lake_palestine",
+   "vol6_ch8_courthouse",
+   "vol6_ch11_kitchen",
+   "vol6_ch17_porch"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_courtroom",
+  "vol": 6,
+  "title": "Courtroom 4",
+  "src": "assets/audio/bgm/vol6_pd_courtroom.mp3",
+  "composer": "X-zlif",
+  "desc": "Judge Halverson takes her glasses off and puts them back on. Dean walks to the bench 'the way the man in her dream walked', like somebody 'who has, in some sense, already arrived everywhere he's going'. Sam's father puts his hand up and lies.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch8_courthouse"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_bulb_hums",
+  "vol": 6,
+  "title": "The Bulb Hums",
+  "src": "assets/audio/bgm/vol6_pd_bulb_hums.mp3",
+  "composer": "Sean Derrick Cooper Marquardt",
+  "desc": "A room, number unknown. The light is in a wire cage, 'less to protect the bulb than to protect the room from him'. It is the hum from the gas station. 'He is, he understands, inside the network now.' On the wall a small device looks back.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch9_room"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_centro",
+  "vol": 6,
+  "title": "Ambient Music",
+  "src": "assets/audio/bgm/vol6_pd_centro.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "Three in the morning at Centro, the quiet 'of a building that hasn't seen a customer since eleven'. The corporate playlist goes round. 'Somewhere around midnight he stopped hearing it.' Whoever stacked the pallet on days: 'Vernon will learn by September. Vernon is fifty-eight years old, Diego.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch10_night_shift",
+   "vol6_ch16_el_rancho",
+   "vol6_ch16_dawn",
+   "vol6_ch18_stockroom",
+   "vol6_ch22_inventory"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_smear",
+  "vol": 6,
+  "title": "Not-Nothing",
+  "src": "assets/audio/bgm/vol6_pd_smear.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "From the dock at Centro, for nine minutes before dawn, you can see it: the haze still venting off what had been Graustark. 'The not-nothing is, he has decided, the closest thing he has, this summer, to prayer. He does not call it prayer.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch10_night_shift",
+   "vol6_ch10_home",
+   "vol6_ch16_dawn",
+   "vol6_ch18_stockroom",
+   "vol6_ch18_letter",
+   "vol6_ch22_inventory"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_still_life",
+  "vol": 6,
+  "title": "The Only BT in the Car",
+  "src": "assets/audio/bgm/vol6_pd_still_life.mp3",
+  "composer": "Xtremlawyer",
+  "desc": "Four minutes there, four back, in a beige Altima. BT plays Diego the one song he really likes and doesn't explain it, and then does. 'It's spelled wrong.' 'Yeah.' 'On purpose?' 'Yeah. Look.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch16_el_rancho",
+   "vol6_ch16_dawn"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_extra_sauce",
+  "vol": 6,
+  "title": "Extra Sauce",
+  "src": "assets/audio/bgm/vol6_pd_extra_sauce.mp3",
+  "composer": "Topi Reta",
+  "desc": "Taqueria El Rancho, red paint on yellow, open all night. A steak burrito with potatoes in it. 'You're a legend, Hugo.' 'You guys want extra sauce.' Hugo, by Diego's count, 'throws fourteen packets in'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch10_night_shift",
+   "vol6_ch16_el_rancho",
+   "vol6_ch18_stockroom",
+   "vol6_ch22_inventory",
+   "vol6_ch22_vinton"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_four_eleven",
+  "vol": 6,
+  "title": "Four Eleven",
+  "src": "assets/audio/bgm/vol6_pd_four_eleven.mp3",
+  "composer": "Cvijaxo",
+  "desc": "Bianca hasn't set an alarm in weeks. 'Her body is the instrument.' The four-thirty hour is the one hour she won't think about him; she remembers things from before instead. Her father's radio will go on a shelf. 'I am going to look at it for a year.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_kitchen",
+   "vol6_ch5_miller_drive",
+   "vol6_ch5_meadowlark",
+   "vol6_ch6_jesse_bedroom",
+   "vol6_ch6_miller_kitchen",
+   "vol6_ch8_lake_palestine",
+   "vol6_ch8_courthouse",
+   "vol6_ch11_kitchen",
+   "vol6_ch11_eileen",
+   "vol6_ch15_home",
+   "vol6_ch17_table",
+   "vol6_ch17_porch",
+   "vol6_ch22_bianca",
+   "vol6_ch22_sunday",
+   "vol6_ch23_sunday",
+   "vol6_ch23_sleep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_friday_table",
+  "vol": 6,
+  "title": "The Four-Thirty Table",
+  "src": "assets/audio/bgm/vol6_pd_friday_table.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "Bianca, Eileen and Anita, coffee cake and kolaches, before the sun. 'the four-thirty table doesn't perform okay.' Anita has a go-bag in her trunk and a mother in Pharr who laughs about it. 'My mother recognizes me. Her middle of the middle. She always has.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch7_pit_stop",
+   "vol6_ch7_hospital",
+   "vol6_ch11_kitchen",
+   "vol6_ch11_eileen",
+   "vol6_ch17_table",
+   "vol6_ch17_porch",
+   "vol6_ch19_chains",
+   "vol6_ch22_bianca",
+   "vol6_ch23_sunday"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_say_her_name",
+  "vol": 6,
+  "title": "You Said It Today",
+  "src": "assets/audio/bgm/vol6_pd_say_her_name.mp3",
+  "composer": "Monplaisir",
+  "desc": "Her brother calls from Houston. 'I think about Rosa.' They have been thinking the same thing, alone in two kitchens, on the same Saturdays, for eight years. 'I should have said it eight years ago.' 'You said it today. That is when you said it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch11_kitchen",
+   "vol6_ch11_eileen",
+   "vol6_ch17_porch",
+   "vol6_ch18_letter",
+   "vol6_ch22_bianca",
+   "vol6_ch22_inventory",
+   "vol6_ch23_sunday"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_cosmic_saturday",
+  "vol": 6,
+  "title": "I'm Not Bragging",
+  "src": "assets/audio/bgm/vol6_pd_cosmic_saturday.mp3",
+  "composer": "Brevyn",
+  "desc": "Maya runs the shop alone. The keys are not heavy any more. Fifty-four customers. 'Curtis's good-Saturday number is forty-five. I beat it. I'm not bragging.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch12_cosmic",
+   "vol6_ch21_cosmic"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_the_staying",
+  "vol": 6,
+  "title": "The Staying",
+  "src": "assets/audio/bgm/vol6_pd_the_staying.mp3",
+  "composer": "Cvijaxo",
+  "desc": "Linda Caldwell, forty-one years the assistant while the partners came and went. 'The good ones had the staying. They stayed for the work, not for the title.' She falls asleep in the wicker. Maya gets the small light blanket. 'The night holds.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch4_maya_floor",
+   "vol6_ch7_hospital",
+   "vol6_ch8_kowalski_kitchen",
+   "vol6_ch8_hospital_318",
+   "vol6_ch12_cosmic",
+   "vol6_ch12_porch",
+   "vol6_ch14_live_oak",
+   "vol6_ch17_table",
+   "vol6_ch19_chains",
+   "vol6_ch21_porch",
+   "vol6_ch23_sunday"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_two_a_days",
+  "vol": 6,
+  "title": "Two-a-Days",
+  "src": "assets/audio/bgm/vol6_pd_two_a_days.mp3",
+  "composer": "Brevyn",
+  "desc": "Coach K has a playlist. 'My Sharona mornings are Mondays.' Eye of the Tiger is for the middle of the week. Africa turns up about twice a week. He 'does not do mornings out loud'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch13_two_a_days",
+   "vol6_ch13_home",
+   "vol6_ch19_depthchart",
+   "vol6_ch19_chains",
+   "vol6_ch22_vinton"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_missing_bolt",
+  "vol": 6,
+  "title": "The Rack with the Missing Bolt",
+  "src": "assets/audio/bgm/vol6_pd_missing_bolt.mp3",
+  "composer": "Xtremlawyer",
+  "desc": "The weight room smells of 'rubber and chalk'. The squat rack has had a bolt missing 'since at least the 2017 season', and nobody tells the assistant principal, because 'the team prefers the rack with the missing bolt to no rack at all'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch13_two_a_days",
+   "vol6_ch19_depthchart"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_ordinary_thing",
+  "vol": 6,
+  "title": "The First Ordinary Thing",
+  "src": "assets/audio/bgm/vol6_pd_ordinary_thing.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "In the equipment shed Coach Dale sorts kicking tees and tells Ben why. She'll be in the third row, watching her husband work 'for the first time in five months'. 'Tomorrow's the first ordinary thing.' You're not going to look up at her. You're knowing.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch13_two_a_days",
+   "vol6_ch19_depthchart",
+   "vol6_ch19_chains",
+   "vol6_ch22_vinton"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_so_open",
+  "vol": 6,
+  "title": "He Is So Open",
+  "src": "assets/audio/bgm/vol6_pd_so_open.mp3",
+  "composer": "Brevyn",
+  "desc": "Friday-night lights on a Saturday. The ball snaps, Ben chips the end and runs the drag. 'He is so open he does not, for a half second, believe he is open.' He turns his head. The ball is in the air. 'Twenty-two yards.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch19_depthchart",
+   "vol6_ch22_vinton"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_red_peugeot",
+  "vol": 6,
+  "title": "The Red Peugeot",
+  "src": "assets/audio/bgm/vol6_pd_red_peugeot.mp3",
+  "composer": "4.09",
+  "desc": "A forty-year-old French car dies in the far corner of the Kwik Stop lot with Mark and Lucy in it. 'I told you in El Paso the car was not going to make it.' They have three hundred and twenty dollars.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch15_kwik_stop"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_one_twenty",
+  "vol": 6,
+  "title": "So This Is the Help I Can Give",
+  "src": "assets/audio/bgm/vol6_pd_one_twenty.mp3",
+  "composer": "Brevyn",
+  "desc": "Sam takes six twenties out of her own wallet. 'sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.' 'You don't have to. Drink your water.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch15_kwik_stop",
+   "vol6_ch15_home"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_every_third_beat",
+  "vol": 6,
+  "title": "Every Third Beat",
+  "src": "assets/audio/bgm/vol6_pd_every_third_beat.mp3",
+  "composer": "Chump Change",
+  "desc": "The Foxhole, afternoon, deep blue into deep purple. Chess, the DJ: 'Stand against the back wall. Don't move for thirty seconds.' 'Well?' 'There's a bass thing on the back wall. Every third beat. It's doubling.' 'Take three off the eighty hertz.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch20_bridge",
+   "vol6_ch22_foxhole"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_here_we_are",
+  "vol": 6,
+  "title": "Here We Are Anyway",
+  "src": "assets/audio/bgm/vol6_pd_here_we_are.mp3",
+  "composer": "Bordo",
+  "desc": "The song is called Substation Nine, second in the set. 'here we are anyway / with the thing we have been carrying'. The bridge ends 'and we are in the parking lot / but not closer'. 'The room, on the last line, does the thing.' His father is at the back for three songs.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch14_substation_nine",
+   "vol6_ch14_live_oak",
+   "vol6_ch20_bridge",
+   "vol6_ch20_prints",
+   "vol6_ch22_foxhole",
+   "vol6_ch23_sleep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_just_folding",
+  "vol": 6,
+  "title": "I Was Just Folding the Cardboard",
+  "src": "assets/audio/bgm/vol6_pd_just_folding.mp3",
+  "composer": "Monplaisir",
+  "desc": "The stockroom, the baler, the eighth pallet. 'The watcher behind his eyes has been off.' Five minutes. Maybe more. 'He puts his gloved hand on the side of the baler. The metal's cold.' 'I was just folding the cardboard.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch10_night_shift",
+   "vol6_ch16_el_rancho",
+   "vol6_ch16_dawn",
+   "vol6_ch18_stockroom",
+   "vol6_ch22_inventory"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol6_pd_one_day_left",
+  "vol": 6,
+  "title": "One Day Left",
+  "src": "assets/audio/bgm/vol6_pd_one_day_left.mp3",
+  "composer": "Brevyn",
+  "desc": "One fifteen, Sunday morning, the town in the dark. 'The summer has, by Sunday, exactly one day left.' The cars are in the driveways. The rosary is on the nightstand. 'The town holds.' 'The year starts.' 'Sleep.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol6_ch7_hospital",
+   "vol6_ch22_sunday",
+   "vol6_ch23_sunday",
+   "vol6_ch23_sleep"
   ],
   "pd_bed": true
  }

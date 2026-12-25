@@ -2366,7 +2366,20 @@
      "vol6_ch0_prelude",
      "vol6_ch1_stranger",
      "vol6_ch1_bedroom",
-     "vol6_ch2_kwik_stop"
+     "vol6_ch2_kwik_stop",
+     "vol6_ch3_circle_k",
+     "vol6_ch3_sam_bedroom",
+     "vol6_ch4_sam_list",
+     "vol6_ch4_kwik_stop",
+     "vol6_ch4_kitchen",
+     "vol6_ch5_garage",
+     "vol6_ch5_truck",
+     "vol6_ch5_meadowlark",
+     "vol6_ch6_kwik_stop_text",
+     "vol6_ch8_courthouse",
+     "vol6_ch11_kitchen",
+     "vol6_ch15_kwik_stop",
+     "vol6_ch17_table"
     ],
     "share": true
    }
@@ -2397,7 +2410,20 @@
     "chapters": [
      "vol6_ch0_prelude",
      "vol6_ch1_graciela",
-     "vol6_ch2_pit_stop_kitchen"
+     "vol6_ch2_pit_stop_kitchen",
+     "vol6_ch3_back_room",
+     "vol6_ch4_sam_list",
+     "vol6_ch5_truck",
+     "vol6_ch6_kwik_stop_open",
+     "vol6_ch6_fueling_station",
+     "vol6_ch8_hospital_318",
+     "vol6_ch8_courthouse",
+     "vol6_ch9_room",
+     "vol6_ch9_safehouse",
+     "vol6_ch10_night_shift",
+     "vol6_ch12_cosmic",
+     "vol6_ch18_stockroom",
+     "vol6_ch22_inventory"
     ],
     "share": true
    }
@@ -2429,7 +2455,18 @@
      "vol6_ch0_prelude",
      "vol6_ch1_shift_change",
      "vol6_ch1_graciela",
-     "vol6_ch2_kwik_stop"
+     "vol6_ch2_kwik_stop",
+     "vol6_ch6_safehouse",
+     "vol6_ch7_safehouse",
+     "vol6_ch9_room",
+     "vol6_ch9_safehouse",
+     "vol6_ch10_home",
+     "vol6_ch16_el_rancho",
+     "vol6_ch16_dawn",
+     "vol6_ch18_stockroom",
+     "vol6_ch18_letter",
+     "vol6_ch22_inventory",
+     "vol6_ch23_sunday"
     ],
     "share": true
    }
@@ -2458,7 +2495,11 @@
     "title": "You Have to Wait",
     "desc": "In the old half-bath off the garage, under the red light, Mr. Henderson slides paper into the tray. 'That's the thing about film. You have to wait.' Then the van comes up out of the grey, and at the edge of the frame a black pickup with Louisiana plates.",
     "chapters": [
-     "vol6_ch0_prelude"
+     "vol6_ch0_prelude",
+     "vol6_ch7_henderson_kitchen",
+     "vol6_ch14_live_oak",
+     "vol6_ch20_prints",
+     "vol6_ch23_sleep"
     ],
     "share": true
    }
@@ -2489,7 +2530,11 @@
     "chapters": [
      "vol6_ch0_prelude",
      "vol6_ch2_cosmic",
-     "vol6_ch2_maya_bedroom"
+     "vol6_ch2_maya_bedroom",
+     "vol6_ch3_back_room",
+     "vol6_ch5_truck",
+     "vol6_ch6_maya_bedroom",
+     "vol6_ch14_live_oak"
     ],
     "share": true
    }
@@ -2520,7 +2565,20 @@
     "chapters": [
      "vol6_ch0_prelude",
      "vol6_ch2_pit_stop_kitchen",
-     "vol6_ch2_dumpster"
+     "vol6_ch2_dumpster",
+     "vol6_ch3_pit_stop_office",
+     "vol6_ch4_pit_stop",
+     "vol6_ch5_garage",
+     "vol6_ch5_truck",
+     "vol6_ch7_pit_stop",
+     "vol6_ch7_henderson_driveway",
+     "vol6_ch10_night_shift",
+     "vol6_ch13_two_a_days",
+     "vol6_ch13_home",
+     "vol6_ch16_el_rancho",
+     "vol6_ch19_depthchart",
+     "vol6_ch19_chains",
+     "vol6_ch23_sleep"
     ],
     "share": true
    }
@@ -2551,7 +2609,10 @@
     "chapters": [
      "vol6_ch0_prelude",
      "vol6_ch1_gas_and_go",
-     "vol6_ch2_gas_oracles"
+     "vol6_ch2_gas_oracles",
+     "vol6_ch4_kitchen",
+     "vol6_ch9_room",
+     "vol6_ch21_porch"
     ],
     "share": true
    }
@@ -2580,7 +2641,17 @@
     "title": "Give Me the Week",
     "desc": "Chief Mike Miller, a man who is 'always the last person in any room to say what he actually thinks'. A reporter has texted before sunrise. He types: 'Understood. Give me the week.' He's buying time, 'which is what he does when he doesn't know yet what he thinks'.",
     "chapters": [
-     "vol6_ch0_prelude"
+     "vol6_ch0_prelude",
+     "vol6_ch3_circle_k",
+     "vol6_ch3_sam_bedroom",
+     "vol6_ch4_miller_office",
+     "vol6_ch4_kitchen",
+     "vol6_ch5_miller_drive",
+     "vol6_ch5_truck",
+     "vol6_ch6_miller_truck",
+     "vol6_ch6_miller_kitchen",
+     "vol6_ch8_miller_truck",
+     "vol6_ch8_courthouse"
     ],
     "share": true
    }
@@ -2599,7 +2670,11 @@
    "credit": "Batteries (Recharge) — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
    "flag": "none",
    "why": "The Kwik Stop's theme: a flickering, over-caffeinated little machine tune called Batteries.",
-   "art": [],
+   "art": [
+    "art/hero/kwik_stop_brochure_channel_islands.png",
+    "art/hero/kwik_stop_window_1.png",
+    "art/hero/kwik_stop_window_2.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "Buzz Is Not Fine",
@@ -2607,7 +2682,11 @@
     "chapters": [
      "vol6_ch1_stranger",
      "vol6_ch1_shift_change",
-     "vol6_ch2_kwik_stop"
+     "vol6_ch2_kwik_stop",
+     "vol6_ch3_parking_lot",
+     "vol6_ch6_kwik_stop_open",
+     "vol6_ch6_kwik_stop_slushie",
+     "vol6_ch15_kwik_stop"
     ],
     "share": true
    }
@@ -2679,14 +2758,21 @@
    "credit": "Hyperion — Galactic1 — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
    "flag": "none",
    "why": "The shop's theme: a clattering space beat called Hyperion, by somebody who signs himself Galactic1.",
-   "art": [],
+   "art": [
+    "cg/panel_vol6_speak_and_spell.jpg",
+    "cg/panel_vol6_rick_notebook.jpg",
+    "art/hero/cosmic_comics_interior_rick_notebook.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "The Mural on Linden",
     "desc": "Cosmic Comics sits 'wedged between the Sally Beauty and the Great Clips', under a painted Galactus the owner 'has been meaning to update since 2018 and has not'. Maya sorts the pile marked DO NOT SORT YET.",
     "chapters": [
      "vol6_ch1_cosmic_comics",
-     "vol6_ch2_cosmic"
+     "vol6_ch2_cosmic",
+     "vol6_ch4_speak_spell",
+     "vol6_ch12_cosmic",
+     "vol6_ch21_cosmic"
     ],
     "share": true
    }
@@ -2705,14 +2791,27 @@
    "credit": "track 14681419.3 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
    "flag": "license_check",
    "why": "A slow pulse with a click in it, cut together out of other people's radio.",
-   "art": [],
+   "art": [
+    "art/hero/bindery_plain_envelope.png",
+    "art/hero/cosmic_comics_interior_ft_map.png",
+    "art/hero/cosmic_comics_interior_thomas_polaroid.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "1776 kHz",
     "desc": "Maya's grandmother runs a shortwave at 1776 kHz. The water tower picks it up and sends it back through the subdivision, lower. 'The dogs hear it. You hear it.' And under the vacuum cleaner, 'four beats on, four beats off', a clicking that doesn't belong to a vacuum.",
     "chapters": [
      "vol6_ch1_cosmic_comics",
-     "vol6_ch1_maya_bedroom"
+     "vol6_ch1_maya_bedroom",
+     "vol6_ch3_coda",
+     "vol6_ch5_radio",
+     "vol6_ch6_maya_bedroom",
+     "vol6_ch8_hospital_318",
+     "vol6_ch8_courthouse",
+     "vol6_ch9_room",
+     "vol6_ch14_live_oak",
+     "vol6_ch21_cosmic",
+     "vol6_ch21_porch"
     ],
     "share": true
    }
@@ -2731,7 +2830,11 @@
    "credit": "Free To Use 6 — Monplaisir — CC0 1.0 — Free To Use (2017), CC0 on its Internet Archive page",
    "flag": "none",
    "why": "MOVING. A soft figure that turns over and over, like someone sitting up with you.",
-   "art": [],
+   "art": [
+    "art/hero/kowalski_kitchen_window_night.png",
+    "cg/panel_vol6_rick_notebook.jpg",
+    "art/hero/cosmic_comics_interior_rick_notebook.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "Keep Noticing",
@@ -2739,7 +2842,19 @@
     "chapters": [
      "vol6_ch1_maya_bedroom",
      "vol6_ch2_cosmic",
-     "vol6_ch2_maya_bedroom"
+     "vol6_ch2_maya_bedroom",
+     "vol6_ch3_jesse_bedroom",
+     "vol6_ch4_speak_spell",
+     "vol6_ch5_radio",
+     "vol6_ch6_maya_bedroom",
+     "vol6_ch7_hospital",
+     "vol6_ch8_hospital_318",
+     "vol6_ch12_cosmic",
+     "vol6_ch12_porch",
+     "vol6_ch20_prints",
+     "vol6_ch21_cosmic",
+     "vol6_ch21_porch",
+     "vol6_ch23_sleep"
     ],
     "share": true
    }
@@ -2765,7 +2880,14 @@
     "desc": "'Your shift ended at four.' The big easy Dad smile she's been getting her whole life. 'She has never once, until right now, wondered what's behind it.' Under the table his phone is tipped so she can't see the screen.",
     "chapters": [
      "vol6_ch1_garage",
-     "vol6_ch2_gas_go_lot"
+     "vol6_ch2_gas_go_lot",
+     "vol6_ch3_circle_k",
+     "vol6_ch3_parking_lot",
+     "vol6_ch4_kitchen",
+     "vol6_ch5_meadowlark",
+     "vol6_ch6_miller_kitchen",
+     "vol6_ch6_sam_bedroom",
+     "vol6_ch8_miller_truck"
     ],
     "share": true
    }
@@ -2786,14 +2908,24 @@
    "why": "MOVING. A steady guitar with a light rising behind it.",
    "art": [
     "art/hero/sam_bedroom_window.png",
-    "art/hero/sam_bedroom_window_view.png"
+    "art/hero/sam_bedroom_window_view.png",
+    "cg/panel_vol6_diego_letter.jpg"
    ],
    "catalog_new": {
     "vol": 6,
     "title": "I'm Going to Find You",
     "desc": "'And I'm going to find you, Diego. You absolute idiot. I'm going to find you.' Under the panic and the jokes 'something has already been decided. Whatever this costs, she's going to pay it.'",
     "chapters": [
-     "vol6_ch1_bedroom"
+     "vol6_ch1_bedroom",
+     "vol6_ch3_back_room",
+     "vol6_ch4_sam_list",
+     "vol6_ch6_kwik_stop_open",
+     "vol6_ch6_kwik_stop_text",
+     "vol6_ch6_pit_stop",
+     "vol6_ch6_sam_bedroom",
+     "vol6_ch7_safehouse",
+     "vol6_ch8_lake_palestine",
+     "vol6_ch23_sunday"
     ],
     "share": true
    }
@@ -2813,7 +2945,9 @@
    "flag": "none",
    "why": "The hum itself: a low bed with something moving about in it.",
    "art": [
-    "art/hero/sam_bedroom_window_view.png"
+    "art/hero/sam_bedroom_window_view.png",
+    "art/hero/sam_bedroom_dream_notebook.png",
+    "art/hero/cosmic_comics_interior_ft_map.png"
    ],
    "catalog_new": {
     "vol": 6,
@@ -2821,7 +2955,13 @@
     "desc": "Under the subdivision the water tower begins its evening cycle, 'below human hearing, but felt, if you were listening the way Maya Daigle had been learning to listen, in the teeth.' The dogs on Meadowlark bark once. 'The summer, as promised, has begun.'",
     "chapters": [
      "vol6_ch1_bedroom",
-     "vol6_ch2_coda"
+     "vol6_ch2_coda",
+     "vol6_ch3_sam_bedroom",
+     "vol6_ch3_coda",
+     "vol6_ch4_kitchen",
+     "vol6_ch6_sam_bedroom",
+     "vol6_ch7_hospital",
+     "vol6_ch8_courthouse"
     ],
     "share": true
    }
@@ -2840,13 +2980,19 @@
    "credit": "Raqs Sharqi — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
    "flag": "none",
    "why": "Spy music from a much warmer country, a little pleased with itself.",
-   "art": [],
+   "art": [
+    "art/hero/new_auburn_courtroom_window_1.png",
+    "art/hero/new_auburn_courtroom_window_2.png",
+    "art/hero/new_auburn_courtroom_window_3.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "The Friend of the Friend",
     "desc": "A woman with a press lanyard asks for Rick. 'Tell him it's the friend of the friend. From the piece.' Which is 'the most spy-novel sentence anyone has ever said in this store'. If anybody else walks in: 'tap the glass twice with your key.'",
     "chapters": [
-     "vol6_ch2_cosmic"
+     "vol6_ch2_cosmic",
+     "vol6_ch4_storm",
+     "vol6_ch8_courthouse"
     ],
     "share": true
    }
@@ -2871,7 +3017,11 @@
     "title": "The Quiet Type",
     "desc": "The lunch rush at the Pit Stop is 'a steady shuffle', and Ben can handle it one-handed, because his left wrist is in a brace he hasn't explained. 'thought so. you're the quiet type, aren't ya.' Ben had nodded.",
     "chapters": [
-     "vol6_ch2_pit_stop_kitchen"
+     "vol6_ch2_pit_stop_kitchen",
+     "vol6_ch3_pit_stop_office",
+     "vol6_ch4_pit_stop",
+     "vol6_ch6_pit_stop",
+     "vol6_ch7_pit_stop"
     ],
     "share": true
    }
@@ -2892,7 +3042,8 @@
    "why": "Jesse's theme: a wobbling, sorry-for-itself keyboard tune by Toxic Chicken.",
    "art": [
     "art/hero/pit_stop_interior_print.png",
-    "art/hero/pit_stop_interior_prints.png"
+    "art/hero/pit_stop_interior_prints.png",
+    "cg/panel_vol6_foxhole_flyer.jpg"
    ],
    "catalog_new": {
     "vol": 6,
@@ -2900,7 +3051,17 @@
     "desc": "Jesse Henderson, 'all knees and elbows', in a tee shirt for Suburban Blight, which is his own band. 'It's not a big thing. It's a big thing.' He looks like a kid who didn't sleep because of something he saw.",
     "chapters": [
      "vol6_ch2_pit_stop_kitchen",
-     "vol6_ch2_dumpster"
+     "vol6_ch2_dumpster",
+     "vol6_ch3_jesse_bedroom",
+     "vol6_ch5_garage",
+     "vol6_ch6_jesse_bedroom",
+     "vol6_ch7_henderson_kitchen",
+     "vol6_ch7_henderson_driveway",
+     "vol6_ch14_substation_nine",
+     "vol6_ch14_live_oak",
+     "vol6_ch19_depthchart",
+     "vol6_ch20_bridge",
+     "vol6_ch22_foxhole"
     ],
     "share": true
    }
@@ -2920,14 +3081,23 @@
    "flag": "none",
    "why": "Something that might be a voice, bending slowly, a long way back in the picture.",
    "art": [
-    "art/hero/pit_stop_interior_prints.png"
+    "art/hero/pit_stop_interior_prints.png",
+    "art/hero/jesse_bedroom_bridge_page.png",
+    "art/hero/new_auburn_road_unit_1.png"
    ],
    "catalog_new": {
     "vol": 6,
     "title": "The Negatives Don't Have the People",
     "desc": "'The negatives don't have the people. The prints do.' A tall woman with blue dreadlocks. A small figure on the far lawn, waiting 'in the patient way adults get bored at school pageants'. A man in a charcoal suit. 'This one's looking at your dad.'",
     "chapters": [
-     "vol6_ch2_dumpster"
+     "vol6_ch2_dumpster",
+     "vol6_ch3_jesse_bedroom",
+     "vol6_ch7_pit_stop",
+     "vol6_ch7_henderson_kitchen",
+     "vol6_ch14_live_oak",
+     "vol6_ch20_bridge",
+     "vol6_ch20_prints",
+     "vol6_ch22_foxhole"
     ],
     "share": true
    }
@@ -2947,15 +3117,18 @@
    "flag": "none",
    "why": "MOVING. The bookshop's theme: old warm chords that lean on each other like the shelves.",
    "art": [
-    "art/hero/bindery_plain_envelope.png",
-    "art/hero/cosmic_comics_interior_ft_map.png"
+    "art/hero/cosmic_comics_interior_ft_map.png",
+    "cg/panel_vol6_rick_notebook.jpg",
+    "art/hero/cosmic_comics_interior_rick_notebook.png"
    ],
    "catalog_new": {
     "vol": 6,
     "title": "The Borges Section",
     "desc": "The Bindery on Live Oak Street has 'stopped trying to sell its books' and reached 'a kind of stable ecology with them'. Hal reads a Portuguese hardcover and doesn't look up. 'You didn't ask my name.' 'Was I supposed to?' 'Good girl.'",
     "chapters": [
-     "vol6_ch2_bindery"
+     "vol6_ch2_bindery",
+     "vol6_ch12_cosmic",
+     "vol6_ch21_cosmic"
     ],
     "share": true
    }
@@ -2975,14 +3148,16 @@
    "flag": "none",
    "why": "A bright, blinking bicycle of a tune called Birds.",
    "art": [
-    "art/hero/cosmic_comics_interior_ft_map.png"
+    "art/hero/cosmic_comics_interior_rick_notebook.png"
    ],
    "catalog_new": {
     "vol": 6,
     "title": "She Pedals",
     "desc": "New Auburn is forty minutes each way, on a bike, in June, in Texas. The envelope is warm against her ribs and she hasn't opened it. Overhead, a crow. 'This crow is simply a crow.' She doesn't know yet that most of them aren't.",
     "chapters": [
-     "vol6_ch2_bindery"
+     "vol6_ch2_bindery",
+     "vol6_ch12_porch",
+     "vol6_ch21_cosmic"
     ],
     "share": true
    }
@@ -3007,7 +3182,9 @@
     "title": "A Period Means You're in Trouble",
     "desc": "Sam sits in a parked Corolla with both hands on the wheel, looking at 'the place the truck was the day before it wasn't. Different thing.' She texts a girl from bio. 'Do you want to come by, with a period. Not a question mark. A period.'",
     "chapters": [
-     "vol6_ch2_gas_go_lot"
+     "vol6_ch2_gas_go_lot",
+     "vol6_ch3_parking_lot",
+     "vol6_ch15_home"
     ],
     "share": true
    }
@@ -3026,13 +3203,1100 @@
    "credit": "Voyage III - The Space Between Us — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
    "flag": "license_check",
    "why": "MOVING. The Caldwell house's theme: it takes its time, then opens all the way.",
-   "art": [],
+   "art": [
+    "art/hero/caldwell_porch_night_framed_print.png",
+    "art/hero/maya_bedroom_dock_photograph.png",
+    "art/hero/maya_bedroom_framed_print.png"
+   ],
    "catalog_new": {
     "vol": 6,
     "title": "Done Pretending",
     "desc": "Her grandmother is awake in the dark, waiting for this exact knock. The radio, 1989, a grandfather who took a picture he should not have taken. 'It cost him fifteen years.' 'I am still afraid. But I'm done pretending I'm not.'",
     "chapters": [
-     "vol6_ch2_maya_bedroom"
+     "vol6_ch2_maya_bedroom",
+     "vol6_ch4_maya_floor",
+     "vol6_ch5_radio",
+     "vol6_ch7_ben_room",
+     "vol6_ch8_hospital_318",
+     "vol6_ch8_courthouse",
+     "vol6_ch21_porch"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_who_starts.mp3",
+   "catalog_id": "vol6_pd_who_starts",
+   "catalog_title": "Nobody Knows Who's Supposed to Start",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 05 Free To Use 5.mp3",
+   "file_id": "1w6qvhwMg3LHUl4bizJ7kOxUYaIDulrTh",
+   "ext": "mp3",
+   "title": "Free To Use 5",
+   "artist": "Monplaisir",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/Monplaisir-FreeToUse",
+   "credit": "Free To Use 5 — Monplaisir — CC0 1.0 — Free To Use (2017), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Two shy guitars finding out they know the same song.",
+   "art": [
+    "cg/panel_vol6_foxhole_flyer.jpg",
+    "cg/panel_vol6_jesse_map.jpg",
+    "art/hero/foxhole_bar_flyer_aug22.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Nobody Knows Who's Supposed to Start",
+    "desc": "Sam slips into the back room of Cosmic Comics 'and immediately knocks over a stack of something'. Maya slides a bolt and checks it, and checks it again. 'The bolt is for the boxes.' A pause. 'It's also a little ominous.' By the end there are two of them.",
+    "chapters": [
+     "vol6_ch3_back_room",
+     "vol6_ch5_garage",
+     "vol6_ch5_truck",
+     "vol6_ch14_substation_nine",
+     "vol6_ch19_chains"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_nobodys_cat.mp3",
+   "catalog_id": "vol6_pd_nobodys_cat",
+   "catalog_title": "Nobody's Cat",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/08X-zlif-AtnmAboutThatCat.mp3",
+   "file_id": "1B9AkitreJ83ILSQM8K1421rLIe8ZEXj0",
+   "ext": "mp3",
+   "title": "Atnm (About That Cat)",
+   "artist": "X-zlif",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Atnm (About That Cat) — X-zlif — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A slinking, dusty little beat that really is called About That Cat.",
+   "art": [
+    "art/hero/cosmic_comics_interior_thomas_polaroid.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Nobody's Cat",
+    "desc": "It walks north into the cedar scrub on a Sunday and just keeps going west. By Wednesday it is asleep in the back seat of the reporter's sedan. 'At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it.'",
+    "chapters": [
+     "vol6_ch3_coda",
+     "vol6_ch4_kitchen"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_static.mp3",
+   "catalog_id": "vol6_pd_static",
+   "catalog_title": "Static on the Line",
+   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/06_Radar_Jam.mp3",
+   "file_id": "1uNQvCe5F3K0ZdRns8GZeg5Z9BrAopFbB",
+   "ext": "mp3",
+   "title": "Radar Jam",
+   "artist": "Mystified",
+   "license": "Public Domain Mark 1.0",
+   "source_url": "https://archive.org/details/MystifiedSecretOps",
+   "credit": "Radar Jam — Mystified — Public Domain Mark 1.0 — Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page",
+   "flag": "none",
+   "why": "Weather heard through a bad radio. It is called Radar Jam.",
+   "art": [
+    "cg/panel_vol6_jesse_map.jpg",
+    "art/hero/foxhole_bar_flyer_aug22.png",
+    "art/hero/foxhole_bar_flyer_dj_saturdays.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Static on the Line",
+    "desc": "The storm comes in eight hours early. 'Then the first transformer on Gallatin trips.' Every clock in town is forty-six seconds wrong, 'except for the microwave at the Kwik Stop which was already nine minutes fast'.",
+    "chapters": [
+     "vol6_ch4_storm",
+     "vol6_ch4_kwik_stop",
+     "vol6_ch14_substation_nine",
+     "vol6_ch22_foxhole"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_triumvirate.mp3",
+   "catalog_id": "vol6_pd_triumvirate",
+   "catalog_title": "Triumvirate. Correct. Try Again.",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/20 The Tower.mp3",
+   "file_id": "1PrGRnCj9t3JQhTfexDVhUARM_m7qyshN",
+   "ext": "mp3",
+   "title": "The Tower",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "The Tower — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A bright toy tune with too many fingers: an imp learning the keyboard.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Triumvirate. Correct. Try Again.",
+    "desc": "A battered 1978 Speak & Spell, given to Rick because 'you seem like the kind of guy who would appreciate something weird', switches itself on and spells: 'T. R. I. U. M. V. I. R. A. T. E. Triumvirate. Correct. Try again.' Later it falls still, 'smiling'.",
+    "chapters": [
+     "vol6_ch4_speak_spell",
+     "vol6_ch21_cosmic"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_one_who_asks.mp3",
+   "catalog_id": "vol6_pd_one_who_asks",
+   "catalog_title": "The One Who Asks",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/10_Pharaoh.mp3",
+   "file_id": "1LAkLy_WLRQz6yUGz7vXtMQndZ-1d134C",
+   "ext": "mp3",
+   "title": "Pharaoh",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "credit": "Pharaoh — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Mr. Dean's theme: a court procession for somebody who is never in a hurry. It is called Pharaoh.",
+   "art": [
+    "art/hero/maya_bedroom_dock_photograph.png",
+    "art/hero/maya_bedroom_framed_print.png",
+    "art/hero/maya_bedroom_hall_photo_1.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The One Who Asks",
+    "desc": "A dock at dusk, two men, a photograph that cost fifteen years. 'Your grandfather called him the one who asks.' The handle was Dean. It still is. 'Well. He has, apparently, not needed to update his business cards.'",
+    "chapters": [
+     "vol6_ch4_maya_floor",
+     "vol6_ch8_lake_palestine",
+     "vol6_ch8_hospital_318",
+     "vol6_ch8_courthouse"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_dr_nakamura.mp3",
+   "catalog_id": "vol6_pd_dr_nakamura",
+   "catalog_title": "Save It Under Dr. Nakamura",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/28 Credits Theme.mp3",
+   "file_id": "1GnwW40W0fEQZ-Urhho9Fy3MknTB3EHxV",
+   "ext": "mp3",
+   "title": "Credits Theme",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Credits Theme — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A late, tired cop-show tune with its collar up.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Save It Under Dr. Nakamura",
+    "desc": "A detective out of uniform, dripping on the mat, tells Sam she isn't crazy and gives her a number. She saves it under a doctor from a book she read in ninth grade: 'she noticed the thing, she said the thing, and she didn't need a thank-you for it.'",
+    "chapters": [
+     "vol6_ch4_kwik_stop"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_grid_failure.mp3",
+   "catalog_id": "vol6_pd_grid_failure",
+   "catalog_title": "Grid Failure",
+   "drive_path": "rj001/rj001_03_dewiacje.mp3",
+   "file_id": "1yQB0wuHU6CB24PYjboQkljzcYdF0VmOd",
+   "ext": "mp3",
+   "title": "Dewiacje",
+   "artist": "Bordo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Dewiacje — Bordo — CC BY 3.0 — rj001, CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "The band's own noise: guitars, a room, nobody watching.",
+   "art": [
+    "art/hero/foxhole_bar_flyer_aug22.png",
+    "art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "art/hero/foxhole_bar_flyer_open_mic.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Grid Failure",
+    "desc": "Suburban Blight, in Jesse's garage, third run-through. 'It's loud. It's exactly, completely what the three on the workbench need.' Sam laughs for the first time since Sunday. Ben: 'Write that down. No. Don't write that down. Just know it.'",
+    "chapters": [
+     "vol6_ch5_garage",
+     "vol6_ch6_jesse_bedroom",
+     "vol6_ch14_substation_nine",
+     "vol6_ch20_bridge",
+     "vol6_ch22_foxhole"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_green_pickup.mp3",
+   "catalog_id": "vol6_pd_green_pickup",
+   "catalog_title": "The Green Pickup",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/04 Temple.mp3",
+   "file_id": "10mLMC0OyKTNeliNPMyRhP_DmCMbtDlHz",
+   "ext": "mp3",
+   "title": "Temple",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Temple — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A heist in sixteenth notes: everybody in their place, everybody pretending.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Green Pickup",
+    "desc": "Claire takes a call from a man she has only met in emails. Eight days got cut to two, and there is a van. 'Trust the green pickup. Everybody should trust a green pickup once in their life.'",
+    "chapters": [
+     "vol6_ch6_interstate"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_sixty_seconds.mp3",
+   "catalog_id": "vol6_pd_sixty_seconds",
+   "catalog_title": "Sixty Seconds. Fifty-Nine.",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/05 Cleanup.mp3",
+   "file_id": "1_BuoyGDAfl8t1lAsFUNE2tNqOUGL2EKq",
+   "ext": "mp3",
+   "title": "Cleanup",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Cleanup — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A clock with its heart in its mouth. It is called Cleanup.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Sixty Seconds. Fifty-Nine.",
+    "desc": "Pump six. 'The kid in the back stays alive. So do you, if you walk now. Sixty seconds. Fifty-nine.' Vince drops his cigarette. 'Burger King's better.' 'Then go to Burger King.'",
+    "chapters": [
+     "vol6_ch6_fueling_station",
+     "vol6_ch6_tome",
+     "vol6_ch6_boyd"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_nine_minutes.mp3",
+   "catalog_id": "vol6_pd_nine_minutes",
+   "catalog_title": "Nine Minutes",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/32 Demented Daze.mp3",
+   "file_id": "1ma68ERJDGmRsLdIUKPaoq5Vxw65NWspk",
+   "ext": "mp3",
+   "title": "Demented Daze",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Demented Daze — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The silliest thing in the volume, for the worst nine minutes of Boyd's professional life. It is called Demented Daze.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Nine Minutes",
+    "desc": "A demon in the plumbing gives a man a stomach bug, for a good cause. 'It does not pass. It gets worse.' The demon is mildly bored: for its class this is 'the equivalent of a very long red light'. 'The Demon waits out the red light.'",
+    "chapters": [
+     "vol6_ch6_interstate",
+     "vol6_ch6_boyd"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_took_so_long.mp3",
+   "catalog_id": "vol6_pd_took_so_long",
+   "catalog_title": "Sorry It Took So Long",
+   "drive_path": "WakeUp_TheKyotoConnection/03 Voyage I - Waterfall.mp3",
+   "file_id": "1_NGd4xZs5HXVv74ydm1VzuWYIE4L_P-l",
+   "ext": "mp3",
+   "title": "Voyage I - Waterfall",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "Voyage I - Waterfall — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "MOVING. Sam and Diego's theme: a piano that keeps falling and is caught every time. It is called Waterfall.",
+   "art": [
+    "art/hero/nightmare_cell_may_calendar.png",
+    "art/hero/miller_kitchen_diego_notebook.png",
+    "art/hero/safehouse_bedroom_kwik_stop_notebook.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Sorry It Took So Long",
+    "desc": "He unlocks the phone and opens the thread with Sam. At the top, unread since Sunday: 'bored. u alive?' He types with both thumbs, slowly. 'yes. sorry it took so long.' He sends it. He closes his eyes. He sleeps.",
+    "chapters": [
+     "vol6_ch6_boyd",
+     "vol6_ch6_kwik_stop_slushie",
+     "vol6_ch6_safehouse",
+     "vol6_ch6_sam_bedroom",
+     "vol6_ch7_safehouse",
+     "vol6_ch9_room",
+     "vol6_ch9_safehouse",
+     "vol6_ch10_night_shift",
+     "vol6_ch15_kwik_stop",
+     "vol6_ch18_stockroom",
+     "vol6_ch22_inventory",
+     "vol6_ch23_sleep"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_still_warm.mp3",
+   "catalog_id": "vol6_pd_still_warm",
+   "catalog_title": "It's Still Warm",
+   "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 04 une fleur pour recouvrir mon corps.mp3",
+   "file_id": "1ygWkD6HxHJ5KS3cD8E4TMX56x0OP-4Y1",
+   "ext": "mp3",
+   "title": "une fleur pour recouvrir mon corps",
+   "artist": "Monplaisir",
+   "license": "CC0 1.0",
+   "source_url": "",
+   "credit": "une fleur pour recouvrir mon corps — Monplaisir — CC0 1.0 — Un jour je saurai (2019), CC0",
+   "flag": "none",
+   "why": "MOVING. A heavy, kind chord that takes a very long time to put down.",
+   "art": [
+    "art/hero/kowalski_kitchen_window_view.png",
+    "art/hero/henderson_kitchen_contact_prints.png",
+    "art/hero/jesse_bedroom_bridge_page.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "It's Still Warm",
+    "desc": "Mr. Henderson comes up the stairs by himself after eight days. 'Could I have some pot roast.' 'You've been eating pot roast for ten minutes, Jim.' 'Have I?' 'Yes, love. You have. And it's still warm.'",
+    "chapters": [
+     "vol6_ch3_jesse_bedroom",
+     "vol6_ch4_pit_stop",
+     "vol6_ch5_garage",
+     "vol6_ch7_pit_stop",
+     "vol6_ch7_henderson_kitchen",
+     "vol6_ch7_henderson_driveway",
+     "vol6_ch13_home",
+     "vol6_ch19_chains",
+     "vol6_ch20_prints",
+     "vol6_ch22_foxhole",
+     "vol6_ch23_sunday",
+     "vol6_ch23_sleep"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_butterfly_leaves.mp3",
+   "catalog_id": "vol6_pd_butterfly_leaves",
+   "catalog_title": "The Butterfly Leaves",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/13 Marilyn Roxie - Seaside Marketplace.mp3",
+   "file_id": "1wwXxLpczPLilAdsfdo0zR3n02aUpRFhV",
+   "ext": "mp3",
+   "title": "Seaside Marketplace",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Seaside Marketplace — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A small sunny music box of a tune, left out on the grass. It is called Seaside Marketplace.",
+   "art": [
+    "cg/panel_vol6_corkboard_sheet.jpg",
+    "art/hero/school_field_evening_depthchart.png",
+    "cg/panel_vol6_diego_letter.jpg"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Butterfly Leaves",
+    "desc": "Ben's back yard: a dog named Daisy, a sister named Gracie, a lawn chair. 'Your house is, it's just a house. It's so normal. I'm kind of freaking out about how normal it is.' 'I think I needed to come over today.' 'I know.'",
+    "chapters": [
+     "vol6_ch5_radio",
+     "vol6_ch7_ben_room",
+     "vol6_ch7_hospital",
+     "vol6_ch8_kowalski_kitchen",
+     "vol6_ch8_hospital_318",
+     "vol6_ch13_home",
+     "vol6_ch17_table",
+     "vol6_ch19_depthchart",
+     "vol6_ch19_chains",
+     "vol6_ch23_sunday",
+     "vol6_ch23_sleep"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_boat_ramp.mp3",
+   "catalog_id": "vol6_pd_boat_ramp",
+   "catalog_title": "The Boat Ramp",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/4 Marilyn Roxie - Sundown.mp3",
+   "file_id": "1HhiVKy4oagq_pBOX0CUN1Gfxfd3z_GRu",
+   "ext": "mp3",
+   "title": "Sundown",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Sundown — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Long organ light over water, going down. It is called Sundown.",
+   "art": [
+    "cg/panel_vol6_transport_order.jpg",
+    "art/hero/new_auburn_road_substation_3.png",
+    "art/hero/new_auburn_courtroom_window_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Boat Ramp",
+    "desc": "Sam's father drives her to the lake at dawn and tells her. 'I wasn't managing anything, Sammy. I was being managed.' Her mother packed sandwiches. 'Dad. I haven't eaten mayo since I was twelve.' He stares at her. 'What do you eat instead.'",
+    "chapters": [
+     "vol6_ch4_miller_office",
+     "vol6_ch4_kitchen",
+     "vol6_ch6_miller_truck",
+     "vol6_ch8_lake_palestine",
+     "vol6_ch8_courthouse",
+     "vol6_ch11_kitchen",
+     "vol6_ch17_porch"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_courtroom.mp3",
+   "catalog_id": "vol6_pd_courtroom",
+   "catalog_title": "Courtroom 4",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/79X-zlif-Gregorian.mp3",
+   "file_id": "1TG9ZL794Pm7OfmovIm2sc-GDv7saYnkD",
+   "ext": "mp3",
+   "title": "Gregorian",
+   "artist": "X-zlif",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Gregorian — X-zlif — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A chant for a room where everybody already knows the answer. It is called Gregorian.",
+   "art": [
+    "art/hero/new_auburn_courtroom_window_2.png",
+    "art/hero/new_auburn_courtroom_window_3.png",
+    "art/hero/sam_bedroom_dream_notebook.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Courtroom 4",
+    "desc": "Judge Halverson takes her glasses off and puts them back on. Dean walks to the bench 'the way the man in her dream walked', like somebody 'who has, in some sense, already arrived everywhere he's going'. Sam's father puts his hand up and lies.",
+    "chapters": [
+     "vol6_ch8_courthouse"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_bulb_hums.mp3",
+   "catalog_id": "vol6_pd_bulb_hums",
+   "catalog_title": "The Bulb Hums",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/69SeanDerrickCooperMarquardt-TheRadiantChild_FirstAct_TheAwakingAssiduousAwareness.mp3",
+   "file_id": "1pQsXL0TJhs8goVNdTkBMUuBiep8VwMfQ",
+   "ext": "mp3",
+   "title": "The Radiant Child (First Act: The Awaking Assiduous Awareness)",
+   "artist": "Sean Derrick Cooper Marquardt",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "The Radiant Child (First Act: The Awaking Assiduous Awareness) — Sean Derrick Cooper Marquardt — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Eight minutes of electric light with something awake inside it.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Bulb Hums",
+    "desc": "A room, number unknown. The light is in a wire cage, 'less to protect the bulb than to protect the room from him'. It is the hum from the gas station. 'He is, he understands, inside the network now.' On the wall a small device looks back.",
+    "chapters": [
+     "vol6_ch9_room"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_centro.mp3",
+   "catalog_id": "vol6_pd_centro",
+   "catalog_title": "Ambient Music",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/01-1540299-Oilboy_s Aftersun-Eat the beat.mp3",
+   "file_id": "1meXVcFa2hsk0rJxvIWAoSTHNypsapuPg",
+   "ext": "mp3",
+   "title": "Eat the beat",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Eat the beat — Oilboy's Aftersun — CC BY 3.0 — Nothing to lose (Jamendo, 2018), CC BY 3.0 in the file's own tags",
+   "flag": "none",
+   "why": "Night-shift music: four on the floor and nothing on its mind for seven minutes.",
+   "art": [
+    "art/hero/centro_break_room_bulletinboard.png",
+    "art/hero/centro_grocery_aisle_office_corkboard_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Ambient Music",
+    "desc": "Three in the morning at Centro, the quiet 'of a building that hasn't seen a customer since eleven'. The corporate playlist goes round. 'Somewhere around midnight he stopped hearing it.' Whoever stacked the pallet on days: 'Vernon will learn by September. Vernon is fifty-eight years old, Diego.'",
+    "chapters": [
+     "vol6_ch10_night_shift",
+     "vol6_ch16_el_rancho",
+     "vol6_ch16_dawn",
+     "vol6_ch18_stockroom",
+     "vol6_ch22_inventory"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_smear.mp3",
+   "catalog_id": "vol6_pd_smear",
+   "catalog_title": "Not-Nothing",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/10 Marilyn Roxie - Arabian Prince.mp3",
+   "file_id": "1jqlRSSe2JdHrdZoBt5MQdAVIsqZREyr1",
+   "ext": "mp3",
+   "title": "Arabian Prince",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Arabian Prince — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "One reed, one long breath, a silence, another breath.",
+   "art": [
+    "art/hero/centro_grocery_aisle_office_corkboard_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Not-Nothing",
+    "desc": "From the dock at Centro, for nine minutes before dawn, you can see it: the haze still venting off what had been Graustark. 'The not-nothing is, he has decided, the closest thing he has, this summer, to prayer. He does not call it prayer.'",
+    "chapters": [
+     "vol6_ch10_night_shift",
+     "vol6_ch10_home",
+     "vol6_ch16_dawn",
+     "vol6_ch18_stockroom",
+     "vol6_ch18_letter",
+     "vol6_ch22_inventory"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_still_life.mp3",
+   "catalog_id": "vol6_pd_still_life",
+   "catalog_title": "The Only BT in the Car",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/66Xtremlawyer-InTheSky.mp3",
+   "file_id": "11XjLQxfZYmrqe3hXv6fKQjUq3brS-QU1",
+   "ext": "mp3",
+   "title": "In The Sky",
+   "artist": "Xtremlawyer",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "In The Sky — Xtremlawyer — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Fast, weightless, a little sad electronic music for a car at four in the morning.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Only BT in the Car",
+    "desc": "Four minutes there, four back, in a beige Altima. BT plays Diego the one song he really likes and doesn't explain it, and then does. 'It's spelled wrong.' 'Yeah.' 'On purpose?' 'Yeah. Look.'",
+    "chapters": [
+     "vol6_ch16_el_rancho",
+     "vol6_ch16_dawn"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_extra_sauce.mp3",
+   "catalog_id": "vol6_pd_extra_sauce",
+   "catalog_title": "Extra Sauce",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/48TopiReta-BackToTheFlowerPower.mp3",
+   "file_id": "1ZWLleCnyLIXL9nCLfbt_wVwAvEA0X_7r",
+   "ext": "mp3",
+   "title": "Back To The Flower Power",
+   "artist": "Topi Reta",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Back To The Flower Power — Topi Reta — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A greasy, joyful funk break with the window open.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Extra Sauce",
+    "desc": "Taqueria El Rancho, red paint on yellow, open all night. A steak burrito with potatoes in it. 'You're a legend, Hugo.' 'You guys want extra sauce.' Hugo, by Diego's count, 'throws fourteen packets in'.",
+    "chapters": [
+     "vol6_ch10_night_shift",
+     "vol6_ch16_el_rancho",
+     "vol6_ch18_stockroom",
+     "vol6_ch22_inventory",
+     "vol6_ch22_vinton"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_four_eleven.mp3",
+   "catalog_id": "vol6_pd_four_eleven",
+   "catalog_title": "Four Eleven",
+   "drive_path": "mt028/06_-_True_Story_-_Forest_Path.mp3",
+   "file_id": "1WU1HuwEHKUU7D463qqhH9WAvIcrNV1sV",
+   "ext": "mp3",
+   "title": "True Story - Forest Path",
+   "artist": "Cvijaxo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "True Story - Forest Path — Cvijaxo — CC BY 3.0 — Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "MOVING. Bianca's theme: careful steps in a dark kitchen, and then the window.",
+   "art": [
+    "art/hero/miller_kitchen_photo_sam_fourteen.png",
+    "art/hero/miller_kitchen_photo_sam_one.png",
+    "art/hero/miller_kitchen_photo_sam_six.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Four Eleven",
+    "desc": "Bianca hasn't set an alarm in weeks. 'Her body is the instrument.' The four-thirty hour is the one hour she won't think about him; she remembers things from before instead. Her father's radio will go on a shelf. 'I am going to look at it for a year.'",
+    "chapters": [
+     "vol6_ch4_kitchen",
+     "vol6_ch5_miller_drive",
+     "vol6_ch5_meadowlark",
+     "vol6_ch6_jesse_bedroom",
+     "vol6_ch6_miller_kitchen",
+     "vol6_ch8_lake_palestine",
+     "vol6_ch8_courthouse",
+     "vol6_ch11_kitchen",
+     "vol6_ch11_eileen",
+     "vol6_ch15_home",
+     "vol6_ch17_table",
+     "vol6_ch17_porch",
+     "vol6_ch22_bianca",
+     "vol6_ch22_sunday",
+     "vol6_ch23_sunday",
+     "vol6_ch23_sleep"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_friday_table.mp3",
+   "catalog_id": "vol6_pd_friday_table",
+   "catalog_title": "The Four-Thirty Table",
+   "drive_path": "WakeUp_TheKyotoConnection/04 The Music In You.mp3",
+   "file_id": "1Gcc9aN8O-PpMUGGS03YEUBdvCe4H72LQ",
+   "ext": "mp3",
+   "title": "The Music In You",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "The Music In You — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "MOVING. Warm and plain, with a little step in it: three women who can finally sit down.",
+   "art": [
+    "cg/panel_vol6_diego_letter.jpg"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Four-Thirty Table",
+    "desc": "Bianca, Eileen and Anita, coffee cake and kolaches, before the sun. 'the four-thirty table doesn't perform okay.' Anita has a go-bag in her trunk and a mother in Pharr who laughs about it. 'My mother recognizes me. Her middle of the middle. She always has.'",
+    "chapters": [
+     "vol6_ch7_pit_stop",
+     "vol6_ch7_hospital",
+     "vol6_ch11_kitchen",
+     "vol6_ch11_eileen",
+     "vol6_ch17_table",
+     "vol6_ch17_porch",
+     "vol6_ch19_chains",
+     "vol6_ch22_bianca",
+     "vol6_ch23_sunday"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_say_her_name.mp3",
+   "catalog_id": "vol6_pd_say_her_name",
+   "catalog_title": "You Said It Today",
+   "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 02 un drapeau fait de jupons.mp3",
+   "file_id": "1cxrzFR9FR6rQrSzHxMaVZsrq1oWr4WaY",
+   "ext": "mp3",
+   "title": "un drapeau fait de jupons",
+   "artist": "Monplaisir",
+   "license": "CC0 1.0",
+   "source_url": "",
+   "credit": "un drapeau fait de jupons — Monplaisir — CC0 1.0 — Un jour je saurai (2019), CC0",
+   "flag": "none",
+   "why": "MOVING. One line with nobody beside it, and then somebody beside it.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "You Said It Today",
+    "desc": "Her brother calls from Houston. 'I think about Rosa.' They have been thinking the same thing, alone in two kitchens, on the same Saturdays, for eight years. 'I should have said it eight years ago.' 'You said it today. That is when you said it.'",
+    "chapters": [
+     "vol6_ch11_kitchen",
+     "vol6_ch11_eileen",
+     "vol6_ch17_porch",
+     "vol6_ch18_letter",
+     "vol6_ch22_bianca",
+     "vol6_ch22_inventory",
+     "vol6_ch23_sunday"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_cosmic_saturday.mp3",
+   "catalog_id": "vol6_pd_cosmic_saturday",
+   "catalog_title": "I'm Not Bragging",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/13 Up a Tree.mp3",
+   "file_id": "17wKTBNvec2VkTyaLh3JTtGVsFS_QMb-i",
+   "ext": "mp3",
+   "title": "Up a Tree",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Up a Tree — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A busy, climbing thing with somebody capable in the middle of it. It is called Up a Tree.",
+   "art": [
+    "cg/panel_vol6_rick_notebook.jpg"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "I'm Not Bragging",
+    "desc": "Maya runs the shop alone. The keys are not heavy any more. Fifty-four customers. 'Curtis's good-Saturday number is forty-five. I beat it. I'm not bragging.'",
+    "chapters": [
+     "vol6_ch12_cosmic",
+     "vol6_ch21_cosmic"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_the_staying.mp3",
+   "catalog_id": "vol6_pd_the_staying",
+   "catalog_title": "The Staying",
+   "drive_path": "mt028/10_-_Ordinary_Snake_Instrumental.mp3",
+   "file_id": "1cc2k8R8n8jUQFSD4VJw_IE5BNpV0oc1t",
+   "ext": "mp3",
+   "title": "Ordinary Snake (Instrumental)",
+   "artist": "Cvijaxo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Ordinary Snake (Instrumental) — Cvijaxo — CC BY 3.0 — Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "MOVING. The porch's theme: nothing happens in it, for a long time, on purpose.",
+   "art": [
+    "art/hero/maya_bedroom_framed_print.png",
+    "art/hero/maya_bedroom_hall_photo_1.png",
+    "art/hero/maya_bedroom_hall_photo_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Staying",
+    "desc": "Linda Caldwell, forty-one years the assistant while the partners came and went. 'The good ones had the staying. They stayed for the work, not for the title.' She falls asleep in the wicker. Maya gets the small light blanket. 'The night holds.'",
+    "chapters": [
+     "vol6_ch4_maya_floor",
+     "vol6_ch7_hospital",
+     "vol6_ch8_kowalski_kitchen",
+     "vol6_ch8_hospital_318",
+     "vol6_ch12_cosmic",
+     "vol6_ch12_porch",
+     "vol6_ch14_live_oak",
+     "vol6_ch17_table",
+     "vol6_ch19_chains",
+     "vol6_ch21_porch",
+     "vol6_ch23_sunday"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_two_a_days.mp3",
+   "catalog_id": "vol6_pd_two_a_days",
+   "catalog_title": "Two-a-Days",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/29 Hunt for Success.mp3",
+   "file_id": "17IfF7wF6Lk50953nkvcJ4YdB1OVKHZ4Z",
+   "ext": "mp3",
+   "title": "Hunt for Success",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Hunt for Success — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A cheap trumpet of a tune that makes you jog. It is called Hunt for Success.",
+   "art": [
+    "art/hero/school_field_evening_depthchart.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Two-a-Days",
+    "desc": "Coach K has a playlist. 'My Sharona mornings are Mondays.' Eye of the Tiger is for the middle of the week. Africa turns up about twice a week. He 'does not do mornings out loud'.",
+    "chapters": [
+     "vol6_ch13_two_a_days",
+     "vol6_ch13_home",
+     "vol6_ch19_depthchart",
+     "vol6_ch19_chains",
+     "vol6_ch22_vinton"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_missing_bolt.mp3",
+   "catalog_id": "vol6_pd_missing_bolt",
+   "catalog_title": "The Rack with the Missing Bolt",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/20Xtremlawyer-BirdsAndTigers.mp3",
+   "file_id": "1wPOpOH8RnvfztZ9D-asz7g23tq9iSb-X",
+   "ext": "mp3",
+   "title": "Birds And Tigers",
+   "artist": "Xtremlawyer",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Birds And Tigers — Xtremlawyer — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Heavy, patient, a bit cross-eyed.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Rack with the Missing Bolt",
+    "desc": "The weight room smells of 'rubber and chalk'. The squat rack has had a bolt missing 'since at least the 2017 season', and nobody tells the assistant principal, because 'the team prefers the rack with the missing bolt to no rack at all'.",
+    "chapters": [
+     "vol6_ch13_two_a_days",
+     "vol6_ch19_depthchart"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_ordinary_thing.mp3",
+   "catalog_id": "vol6_pd_ordinary_thing",
+   "catalog_title": "The First Ordinary Thing",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/25 Marilyn Roxie - Credits Rolling.mp3",
+   "file_id": "1Vs3bBi2X1BC2MSZ1tAVY97dmTOytR_3e",
+   "ext": "mp3",
+   "title": "Credits Rolling",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Credits Rolling — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. It begins as nothing much and ends with the whole sky in it. It is called Credits Rolling.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The First Ordinary Thing",
+    "desc": "In the equipment shed Coach Dale sorts kicking tees and tells Ben why. She'll be in the third row, watching her husband work 'for the first time in five months'. 'Tomorrow's the first ordinary thing.' You're not going to look up at her. You're knowing.",
+    "chapters": [
+     "vol6_ch13_two_a_days",
+     "vol6_ch19_depthchart",
+     "vol6_ch19_chains",
+     "vol6_ch22_vinton"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_so_open.mp3",
+   "catalog_id": "vol6_pd_so_open",
+   "catalog_title": "He Is So Open",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/25 Finale.mp3",
+   "file_id": "1lLSVuWhaOZEMjmOpNfzCTWc4mWfAP1oV",
+   "ext": "mp3",
+   "title": "Finale",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Finale — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A stadium in a tin box, and it means every note.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "He Is So Open",
+    "desc": "Friday-night lights on a Saturday. The ball snaps, Ben chips the end and runs the drag. 'He is so open he does not, for a half second, believe he is open.' He turns his head. The ball is in the air. 'Twenty-two yards.'",
+    "chapters": [
+     "vol6_ch19_depthchart",
+     "vol6_ch22_vinton"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_red_peugeot.mp3",
+   "catalog_id": "vol6_pd_red_peugeot",
+   "catalog_title": "The Red Peugeot",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/054.09-Table-talk1882.mp3",
+   "file_id": "1pMvsbYM1_uMmbz19-DqhjddzXK2Ydq8k",
+   "ext": "mp3",
+   "title": "Table-talk 1882",
+   "artist": "4.09",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Table-talk 1882 — 4.09 — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A low, stubborn argument of a tune with a Paris address. It is called Table-talk 1882.",
+   "art": [
+    "art/hero/kwik_stop_window_1.png",
+    "art/hero/kwik_stop_window_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Red Peugeot",
+    "desc": "A forty-year-old French car dies in the far corner of the Kwik Stop lot with Mark and Lucy in it. 'I told you in El Paso the car was not going to make it.' They have three hundred and twenty dollars.",
+    "chapters": [
+     "vol6_ch15_kwik_stop"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_one_twenty.mp3",
+   "catalog_id": "vol6_pd_one_twenty",
+   "catalog_title": "So This Is the Help I Can Give",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/11 Frozen Lake.mp3",
+   "file_id": "1tbKm8eqOsmT6qLm-wCN5T3d1N_J-NzGz",
+   "ext": "mp3",
+   "title": "Frozen Lake",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Frozen Lake — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Cold air, wide space, something slowly coming up through it.",
+   "art": [
+    "art/hero/kwik_stop_window_2.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "So This Is the Help I Can Give",
+    "desc": "Sam takes six twenties out of her own wallet. 'sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.' 'You don't have to. Drink your water.'",
+    "chapters": [
+     "vol6_ch15_kwik_stop",
+     "vol6_ch15_home"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_every_third_beat.mp3",
+   "catalog_id": "vol6_pd_every_third_beat",
+   "catalog_title": "Every Third Beat",
+   "drive_path": "yarn014/02-Chump_Change-East_feat._Deserved.mp3",
+   "file_id": "1QwtLuPk15hw11LbVRCkk-EhobjThRYt4",
+   "ext": "mp3",
+   "title": "East (feat. Deserved)",
+   "artist": "Chump Change",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "East (feat. Deserved) — Chump Change — CC BY 3.0 — Footage / East (Yarn Audio YARN014, 2015), CC BY in the files' own tags",
+   "flag": "none",
+   "why": "Quick drums in an empty club, before anyone has paid to get in.",
+   "art": [
+    "art/hero/jesse_bedroom_bridge_page.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Every Third Beat",
+    "desc": "The Foxhole, afternoon, deep blue into deep purple. Chess, the DJ: 'Stand against the back wall. Don't move for thirty seconds.' 'Well?' 'There's a bass thing on the back wall. Every third beat. It's doubling.' 'Take three off the eighty hertz.'",
+    "chapters": [
+     "vol6_ch20_bridge",
+     "vol6_ch22_foxhole"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_here_we_are.mp3",
+   "catalog_id": "vol6_pd_here_we_are",
+   "catalog_title": "Here We Are Anyway",
+   "drive_path": "rj001/rj001_10_niepamietany.mp3",
+   "file_id": "1PmKzDKXRLa8IrHOf2cxbAO1tph5oHSOL",
+   "ext": "mp3",
+   "title": "Niepamiętany",
+   "artist": "Bordo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Niepamiętany — Bordo — CC BY 3.0 — rj001, CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "MOVING. The band's best song, played properly once.",
+   "art": [
+    "art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "art/hero/foxhole_bar_flyer_open_mic.png",
+    "art/hero/henderson_garage_corridor_map.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "Here We Are Anyway",
+    "desc": "The song is called Substation Nine, second in the set. 'here we are anyway / with the thing we have been carrying'. The bridge ends 'and we are in the parking lot / but not closer'. 'The room, on the last line, does the thing.' His father is at the back for three songs.",
+    "chapters": [
+     "vol6_ch14_substation_nine",
+     "vol6_ch14_live_oak",
+     "vol6_ch20_bridge",
+     "vol6_ch20_prints",
+     "vol6_ch22_foxhole",
+     "vol6_ch23_sleep"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_just_folding.mp3",
+   "catalog_id": "vol6_pd_just_folding",
+   "catalog_title": "I Was Just Folding the Cardboard",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 08 Free To Use 8.mp3",
+   "file_id": "1PHO4rvovtbs428YD7TIkU1QcX3FS59us",
+   "ext": "mp3",
+   "title": "Free To Use 8",
+   "artist": "Monplaisir",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/Monplaisir-FreeToUse",
+   "credit": "Free To Use 8 — Monplaisir — CC0 1.0 — Free To Use (2017), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. It comes in after a silence: small, plain, and not watching itself.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "I Was Just Folding the Cardboard",
+    "desc": "The stockroom, the baler, the eighth pallet. 'The watcher behind his eyes has been off.' Five minutes. Maybe more. 'He puts his gloved hand on the side of the baler. The metal's cold.' 'I was just folding the cardboard.'",
+    "chapters": [
+     "vol6_ch10_night_shift",
+     "vol6_ch16_el_rancho",
+     "vol6_ch16_dawn",
+     "vol6_ch18_stockroom",
+     "vol6_ch22_inventory"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol6_pd_one_day_left.mp3",
+   "catalog_id": "vol6_pd_one_day_left",
+   "catalog_title": "One Day Left",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/22 Raindrop.mp3",
+   "file_id": "1sgiLyjkc5diK0NmL-Z_nioGRyORbPQ0U",
+   "ext": "mp3",
+   "title": "Raindrop",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Raindrop — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Drops falling into a very still pool, further and further apart.",
+   "art": [],
+   "catalog_new": {
+    "vol": 6,
+    "title": "One Day Left",
+    "desc": "One fifteen, Sunday morning, the town in the dark. 'The summer has, by Sunday, exactly one day left.' The cars are in the driveways. The rosary is on the nightstand. 'The town holds.' 'The year starts.' 'Sleep.'",
+    "chapters": [
+     "vol6_ch7_hospital",
+     "vol6_ch22_sunday",
+     "vol6_ch23_sunday",
+     "vol6_ch23_sleep"
     ],
     "share": true
    }
@@ -3269,22 +4533,8 @@
    "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
   },
   {
-   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 05 Free To Use 5.mp3",
-   "file_id": "1w6qvhwMg3LHUl4bizJ7kOxUYaIDulrTh",
-   "license": "CC0",
-   "flag": "none",
-   "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 07 Free To Use 7.mp3",
    "file_id": "1yzhRPz5QcDD6EJ-uwdNFNlz6wFhPcK7c",
-   "license": "CC0",
-   "flag": "none",
-   "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 08 Free To Use 8.mp3",
-   "file_id": "1PHO4rvovtbs428YD7TIkU1QcX3FS59us",
    "license": "CC0",
    "flag": "none",
    "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
@@ -7546,13 +8796,6 @@
    "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
   },
   {
-   "drive_path": "public domain and creative commons tunes/jamendo-176235/01-1540299-Oilboy_s Aftersun-Eat the beat.mp3",
-   "file_id": "1meXVcFa2hsk0rJxvIWAoSTHNypsapuPg",
-   "license": "CC (Jamendo, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/jamendo-176235/08-1540303-Oilboy_s Aftersun-A love bizarre_Instrumental_.mp3",
    "file_id": "1IxWCM2HNp-Gd5fXH-Cst0GtirtWQJ3gv",
    "license": "CC (Jamendo, variant unverified)",
@@ -7833,13 +9076,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/48TopiReta-BackToTheFlowerPower.mp3",
-   "file_id": "1ZWLleCnyLIXL9nCLfbt_wVwAvEA0X_7r",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/72PregnantSpore-PurpleSunlightRise.mp3",
    "file_id": "1B3NYtwterXxCmB31fVh5Qs4WqLhxboUL",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -7917,20 +9153,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/66Xtremlawyer-InTheSky.mp3",
-   "file_id": "11XjLQxfZYmrqe3hXv6fKQjUq3brS-QU1",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/20Xtremlawyer-BirdsAndTigers.mp3",
-   "file_id": "1wPOpOH8RnvfztZ9D-asz7g23tq9iSb-X",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/32Gert3000-BabyICyberstalkYou.mp3",
    "file_id": "136Az6CFI26Aw3fBifMEglaah8et6XP3u",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -8001,13 +9223,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/79X-zlif-Gregorian.mp3",
-   "file_id": "1TG9ZL794Pm7OfmovIm2sc-GDv7saYnkD",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/53ZreenToyz-InnsmouthsRustleslovecraftMemoriesOp.5.mp3",
    "file_id": "1RS-Ast52m0rWx01oAV7YAh7aqrjWYRpu",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -8059,13 +9274,6 @@
   {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/71ThirstForConsumption-Scissors.mp3",
    "file_id": "1a6BS7VVUhyKPj2t7eSsOMJgFs8jy-1ot",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/08X-zlif-AtnmAboutThatCat.mp3",
-   "file_id": "1B9AkitreJ83ILSQM8K1421rLIe8ZEXj0",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
@@ -8239,13 +9447,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/054.09-Table-talk1882.mp3",
-   "file_id": "1pMvsbYM1_uMmbz19-DqhjddzXK2Ydq8k",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/57HollywoodVideoGameKill-bot-HesACyborg.mp3",
    "file_id": "1Cph3gDc8Sxk9ybekTxe5185sWzmlIyjB",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -8353,13 +9554,6 @@
   {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/01MarshGoblins-TunguskaInMyHeartintro.mp3",
    "file_id": "1e6-aN_GmYcv6-XEs1iAttTr0CzVFMBCE",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/69SeanDerrickCooperMarquardt-TheRadiantChild_FirstAct_TheAwakingAssiduousAwareness.mp3",
-   "file_id": "1pQsXL0TJhs8goVNdTkBMUuBiep8VwMfQ",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
@@ -8486,13 +9680,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/04_Old_Tape_Noise.mp3",
    "file_id": "1u6Gvp5hv2m4mqeRZ2YJEtq6mBsbpLM6j",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/06_Radar_Jam.mp3",
-   "file_id": "1uNQvCe5F3K0ZdRns8GZeg5Z9BrAopFbB",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
@@ -10486,13 +11673,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/4 Marilyn Roxie - Sundown.mp3",
-   "file_id": "1HhiVKy4oagq_pBOX0CUN1Gfxfd3z_GRu",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/24 Marilyn Roxie - Final Boss.mp3",
    "file_id": "1t1cqFWjiYoM1R2wfYn0ff3aA43JqspPC",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -10514,22 +11694,8 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/10 Marilyn Roxie - Arabian Prince.mp3",
-   "file_id": "1jqlRSSe2JdHrdZoBt5MQdAVIsqZREyr1",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/2 Marilyn Roxie - Asia.mp3",
    "file_id": "1kc6cp7gzLEk0FSsqccJhcZcNwRnavcC4",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/13 Marilyn Roxie - Seaside Marketplace.mp3",
-   "file_id": "1wwXxLpczPLilAdsfdo0zR3n02aUpRFhV",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
@@ -10549,13 +11715,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/25 Marilyn Roxie - Credits Rolling.mp3",
-   "file_id": "1Vs3bBi2X1BC2MSZ1tAVY97dmTOytR_3e",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/17_Friggjar Rockr.mp3",
    "file_id": "1-vSFlb3bO2uvKHdrYT5EJTnG1g8aNTSY",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -10565,13 +11724,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/8_Glacier.mp3",
    "file_id": "1SDS2FjTspOFwJKi4_qCpYul90GJ03QBQ",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/10_Pharaoh.mp3",
-   "file_id": "1LAkLy_WLRQz6yUGz7vXtMQndZ-1d134C",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
@@ -10731,13 +11883,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-NewLimerentObject2009'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 02 un drapeau fait de jupons.mp3",
-   "file_id": "1cxrzFR9FR6rQrSzHxMaVZsrq1oWr4WaY",
-   "license": "CC0",
-   "flag": "none",
-   "why": "added 2026-12-18 (round 3, folder 'monplaisir-unjourjesaurai2019'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 03 silencié·e.mp3",
    "file_id": "14yDarkLIENSw_G_2YXSmZIflkHr1CHOZ",
    "license": "CC0",
@@ -10747,13 +11892,6 @@
   {
    "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 01 on est d'accord on est d'accord on est d'accord on est d'accord on est d'accord on est d'accord.mp3",
    "file_id": "1pGthA5jE1B44enCID7vR43dMtzTwoJhe",
-   "license": "CC0",
-   "flag": "none",
-   "why": "added 2026-12-18 (round 3, folder 'monplaisir-unjourjesaurai2019'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/monplaisir-unjourjesaurai2019/Monplaisir - Un jour je saurai - 04 une fleur pour recouvrir mon corps.mp3",
-   "file_id": "1ygWkD6HxHJ5KS3cD8E4TMX56x0OP-4Y1",
    "license": "CC0",
    "flag": "none",
    "why": "added 2026-12-18 (round 3, folder 'monplaisir-unjourjesaurai2019'); not placed in draft 1"
@@ -11151,22 +12289,8 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/22 Raindrop.mp3",
-   "file_id": "1sgiLyjkc5diK0NmL-Z_nioGRyORbPQ0U",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/16 Entering the Citadel.mp3",
    "file_id": "1ryPhfYEvLliTduLpUAc8oxp7kdSUIAoY",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/13 Up a Tree.mp3",
-   "file_id": "17wKTBNvec2VkTyaLh3JTtGVsFS_QMb-i",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
@@ -11193,34 +12317,6 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/20 The Tower.mp3",
-   "file_id": "1PrGRnCj9t3JQhTfexDVhUARM_m7qyshN",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/05 Cleanup.mp3",
-   "file_id": "1_BuoyGDAfl8t1lAsFUNE2tNqOUGL2EKq",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/25 Finale.mp3",
-   "file_id": "1lLSVuWhaOZEMjmOpNfzCTWc4mWfAP1oV",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/29 Hunt for Success.mp3",
-   "file_id": "17IfF7wF6Lk50953nkvcJ4YdB1OVKHZ4Z",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/30 Toppling Floors.mp3",
    "file_id": "1ayoJkDjm23CkkacLBUtiDOinAfLkah5m",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -11230,13 +12326,6 @@
   {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/14 West Forest (Bit Version).mp3",
    "file_id": "1pdVzf8NsCFK0TX-woN1nazj7T0Y-UO46",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/28 Credits Theme.mp3",
-   "file_id": "1GnwW40W0fEQZ-Urhho9Fy3MknTB3EHxV",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
@@ -11258,13 +12347,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/02 Off Into the World.mp3",
    "file_id": "1im7fUWKV_lCZcoh-cQwVlXgcu1xUmrIl",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/32 Demented Daze.mp3",
-   "file_id": "1ma68ERJDGmRsLdIUKPaoq5Vxw65NWspk",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
@@ -11300,20 +12382,6 @@
   {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/16 Entering the Citadel.mp3",
    "file_id": "1Gm-TqhuEEzBeM_96y5owgjgoQPrb3oRJ",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/11 Frozen Lake.mp3",
-   "file_id": "1tbKm8eqOsmT6qLm-wCN5T3d1N_J-NzGz",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/04 Temple.mp3",
-   "file_id": "10mLMC0OyKTNeliNPMyRhP_DmCMbtDlHz",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"

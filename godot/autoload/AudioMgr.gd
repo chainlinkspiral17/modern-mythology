@@ -1702,7 +1702,7 @@ func _on_player_finished(who: AudioStreamPlayer) -> void:
 	if who != _bgm:
 		return
 	if _score_on:
-		if not _score_ending:
+		if not _score_ending and _bgm.stream:
 			_bgm.play(float(_score_mix.get("in", 0.0)))      # past its last crossfade: never silence
 		return
 	_on_bgm_finished()
@@ -1947,6 +1947,32 @@ func play_score(src: String, mix: Dictionary = {}, fade: float = SCORE_XFADE) ->
 	_clear_stems()
 	if _paused:
 		resume_bgm()
+	_score_takes_over()
+	_current_src = src
+	_score_mix = mix
+	_score_swap(_with_loop(stream, false), float(mix.get("start", 0.0)), fade)
+	_retarget_ambient_bus(SIGNATURE_FADE)
+	track_changed.emit(src)
+	return true
+
+
+## A rest in the score: down to silence over `fade` seconds, and it holds until
+## the next cue. (Ending the score here instead handed the scene back to the
+## Music Player, which filled the silence with whatever was next.)
+func rest_score(fade: float = SCORE_XFADE) -> void:
+	_pending_src = ""
+	_oneshot_resume_src = ""
+	_fade_timer = 0.0
+	_clear_stems()
+	if _paused:
+		resume_bgm()
+	_score_takes_over()
+	_current_src = ""
+	_score_swap(null, 0.0, fade)
+	track_changed.emit("")
+
+
+func _score_takes_over() -> void:
 	if not _score_on:
 		# the track that was playing leaves at the level it is heard at now:
 		# the bus is the follower's from here on
@@ -1959,12 +1985,6 @@ func play_score(src: String, mix: Dictionary = {}, fade: float = SCORE_XFADE) ->
 		_set_score_bus()
 		_bgm.volume_db = was - linear_to_db(maxf(Settings.bgm_vol * _score_level, 0.0001))
 	_score_ending = false
-	_current_src = src
-	_score_mix = mix
-	_score_swap(_with_loop(stream, false), float(mix.get("start", 0.0)), fade)
-	_retarget_ambient_bus(SIGNATURE_FADE)
-	track_changed.emit(src)
-	return true
 
 
 ## The score lets go: down to nothing over `fade` seconds, and the Music
@@ -2015,7 +2035,8 @@ func _score_swap(stream: AudioStream, from: float, fade: float) -> void:
 	_score_len = maxf(fade, 0.05)
 	_score_t = _score_len
 	_bgm.volume_db = -80.0
-	_bgm.play(from)
+	if stream:
+		_bgm.play(from)
 
 
 func _score_wanted() -> float:

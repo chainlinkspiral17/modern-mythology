@@ -1701,26 +1701,20 @@
     "frasier"
    ],
    "lore": "The pen scratch behind the warehouse drone — distinct from the chapter ambient.",
-   "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_interstate",
-     "title": "Ch 6 — The Green Pickup"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Frasier",
    "quote": {
-    "text": "Frasier Temple. Hi. Wow. You sound exactly like your emails. That's a compliment. Mostly.",
-    "who": "Frasier Temple",
-    "scene": "vol6_ch6_interstate",
-    "scene_title": "Ch 6 — The Green Pickup"
+    "text": "\"You feel it, don't you. Don't lie. You feel it in your teeth. They say the Architect is getting sloppy. Or maybe —\"",
+    "who": "Frasier",
+    "scene": "vol5_ch0_frasier",
+    "scene_title": "Ch 0 — Frasier Temple"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_frasier_theme_solo.jpg",
-    "res://assets/vn/plates/chapter_v6_ch06.jpg",
     "res://assets/gallery/frasier_face.png",
-    "res://assets/gallery/frasiertemple.png"
+    "res://assets/gallery/frasiertemple.png",
+    "res://assets/art/hero/diner_john_notebook.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -3096,71 +3090,21 @@
     "sam"
    ],
    "lore": "Register clerk's steady. Low sine + a paper-thin chime on the entry bell, half a beat behind where you'd expect.",
-   "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch3_jesse_bedroom",
-     "title": "Ch 3 — Jesse's Bedroom"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch3_parking_lot",
-     "title": "Ch 3 — Parking Lot"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch4_kitchen",
-     "title": "Ch 4 — Chicken Cacciatore"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch4_kwik_stop",
-     "title": "Ch 4 — The Detective"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch4_sam_list",
-     "title": "Ch 4 — Wednesday List"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch5_meadowlark",
-     "title": "Ch 5 — Three Things"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_kwik_stop_open",
-     "title": "Ch 6 — The Actual Clock"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_kwik_stop_slushie",
-     "title": "Ch 6 — Blue Raspberry"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_kwik_stop_text",
-     "title": "Ch 6 — In Sixty-Two Minutes"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_miller_kitchen",
-     "title": "Ch 6 — The Chicken"
-    }
-   ],
-   "plays_in_more": 5,
-   "heard_in": "",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Sam",
    "quote": {
-    "text": "Yeah. It was — yeah. Jesse's band played a song for me.",
+    "text": "\"What about him? He's said, like, eleven words to me total. Nice words. Quiet ones.\"",
     "who": "Sam",
-    "scene": "vol6_ch5_meadowlark",
-    "scene_title": "Ch 5 — Three Things"
+    "scene": "vol6_ch3_back_room",
+    "scene_title": "Ch 3 — Cosmic Comics Back Room"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_sam_theme.jpg",
-    "res://assets/vn/plates/chapter_v6_ch03.jpg",
-    "res://assets/vn/plates/chapter_v6_ch04.jpg",
-    "res://assets/gallery/sam.png"
+    "res://assets/gallery/sam.png",
+    "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/art/hero/kwik_stop_window_2.png",
+    "res://assets/art/hero/kwik_stop_brochure_channel_islands.png"
    ],
    "mood": {
     "palette": "bone",
@@ -3179,68 +3123,18 @@
     "diego"
    ],
    "lore": "Sneaker squeak on gym lacquer + a held breath at the line of scrimmage. Diego's signature.",
-   "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_boyd",
-     "title": "Ch 6 — Nine Minutes"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_safehouse",
-     "title": "Ch 6 — Yes"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch9_room",
-     "title": "Ch 9 — Diego's Nightmare"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch9_safehouse",
-     "title": "Ch 9 — Hi, Sam"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch10_home",
-     "title": "Ch 10 — Sopa de Pollo"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch16_dawn",
-     "title": "Ch 16 — Dawn"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch16_el_rancho",
-     "title": "Ch 16 — Taqueria El Rancho"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch18_letter",
-     "title": "Ch 18 — The Letter"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch18_stockroom",
-     "title": "Ch 18 — Diego's Star"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Diego",
    "quote": {
-    "text": "Enough that Boyd believes Diego is being broken. Not enough that Boyd believes Diego is, in fact, broken.",
+    "text": "hey. love u too. sorry i've been quiet. it's just the shift.",
     "who": "Diego",
-    "scene": "vol6_ch9_room",
-    "scene_title": "Ch 9 — Diego's Nightmare"
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_diego_theme.jpg",
-    "res://assets/art/hero/nightmare_cell_may_calendar.png",
-    "res://assets/art/hero/miller_kitchen_diego_notebook.png",
-    "res://assets/art/hero/safehouse_bedroom_kwik_stop_notebook.png",
-    "res://assets/vn/plates/chapter_v6_ch06.jpg",
-    "res://assets/vn/plates/chapter_v6_ch09.jpg"
+    "res://assets/gallery/diego.png"
    ],
    "mood": {
     "palette": "fog",
@@ -3259,73 +3153,20 @@
     "maya"
    ],
    "lore": "Cassette-deck hiss + a half-strummed guitar through the wall. Maya's signature.",
-   "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch3_back_room",
-     "title": "Ch 3 — Cosmic Comics Back Room"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch4_maya_floor",
-     "title": "Ch 4 — For Whoever Is Ready"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch5_radio",
-     "title": "Ch 5 — 1776 kHz"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch6_maya_bedroom",
-     "title": "Ch 6 — A Daigle"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch7_ben_room",
-     "title": "Ch 7 — Daisy and the Butterfly"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch7_hospital",
-     "title": "Ch 7 — The Week"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch8_kowalski_kitchen",
-     "title": "Ch 8 — Anita's Kitchen"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch12_cosmic",
-     "title": "Ch 12 — Cosmic, Without Rick"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch12_porch",
-     "title": "Ch 12 — The Staying"
-    },
-    {
-     "vol": 6,
-     "scene": "vol6_ch14_live_oak",
-     "title": "Ch 14 — Live Oak"
-    }
-   ],
-   "plays_in_more": 2,
-   "heard_in": "",
+   "plays_in": [],
+   "plays_in_more": 0,
+   "heard_in": "the theme of Maya",
    "quote": {
-    "text": "I sat with my grandmother at the radio last night for an hour. She sent Morse to my grandfather. She's done it every night since Thursday — since you and me in the truck.",
+    "text": "i love this for you. and for em. and the band. this is the most normal thing that's happened to anyone i know in months",
     "who": "Maya",
-    "scene": "vol6_ch7_ben_room",
-    "scene_title": "Ch 7 — Daisy and the Butterfly"
+    "scene": "vol6_ch14_live_oak",
+    "scene_title": "Ch 14 — Live Oak"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_maya_theme.jpg",
-    "res://assets/cg/panel_vol6_rick_notebook.jpg",
-    "res://assets/art/hero/caldwell_porch_night_framed_print.png",
-    "res://assets/art/hero/maya_bedroom_dock_photograph.png",
-    "res://assets/art/hero/maya_bedroom_framed_print.png",
-    "res://assets/art/hero/maya_bedroom_hall_photo_1.png"
+    "res://assets/gallery/maya.png",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -3344,15 +3185,9 @@
     "rick"
    ],
    "lore": "Bagged-and-boarded mylar shuffle + a vintage-store CRT hum at 60 Hz. Rick Cosmic's signature.",
-   "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch4_speak_spell",
-     "title": "Ch 4 — Triumvirate"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Rick",
    "quote": {
     "text": "No, kiddo. He knows what he knows about Diego because his imps are, as far as I can figure, eavesdropping on every electronic signal in this subdivision. That is how he knows where Diego is.",
     "who": "Rick",
@@ -3361,9 +3196,8 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_rick_theme.jpg",
-    "res://assets/cg/panel_vol6_speak_and_spell.jpg",
-    "res://assets/vn/plates/chapter_v6_ch04.jpg",
-    "res://assets/gallery/rick.png"
+    "res://assets/gallery/rick.png",
+    "res://assets/cg/panel_vol6_speak_and_spell.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -3486,11 +3320,6 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch3_pit_stop_office",
-     "title": "Ch 3 — Pit Stop Back Office"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch10_night_shift",
      "title": "Ch 10 — Centro"
     },
@@ -3533,6 +3362,11 @@
      "vol": 6,
      "scene": "vol6_ch2_kwik_stop",
      "title": "Ch 2 — Kwik Stop"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch2_pit_stop_kitchen",
+     "title": "Ch 2 — Pit Stop Kitchen"
     }
    ],
    "plays_in_more": 8,
@@ -3736,11 +3570,6 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch22_vinton",
-     "title": "Ch 22 — Vinton"
-    },
-    {
-     "vol": 6,
      "scene": "vol6_ch13_two_a_days",
      "title": "Ch 13 — Two-a-Days"
     },
@@ -3753,15 +3582,20 @@
      "vol": 6,
      "scene": "vol6_ch19_depthchart",
      "title": "Ch 19 — The Depth Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Coach Guidry's kid kicker misses the PAT. 0-7. The home crowd is quiet. The visiting bench is loud.",
-    "who": "",
-    "scene": "vol6_ch22_vinton",
-    "scene_title": "Ch 22 — Vinton"
+    "text": "i love this for you. and for em. and the band. this is the most normal thing that's happened to anyone i know in months",
+    "who": "Maya",
+    "scene": "vol6_ch14_live_oak",
+    "scene_title": "Ch 14 — Live Oak"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_live_oak_field.jpg",
@@ -3769,7 +3603,7 @@
     "res://assets/art/hero/jesse_bedroom_bridge_page.png",
     "res://assets/art/hero/new_auburn_road_unit_1.png",
     "res://assets/art/hero/school_field_evening_depthchart.png",
-    "res://assets/vn/plates/chapter_v6_ch22.jpg"
+    "res://assets/vn/plates/chapter_v6_ch13.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -3864,11 +3698,6 @@
    "theme_of": [],
    "lore": "Sixty-eight degrees, year-round, by corporate decree.",
    "plays_in": [
-    {
-     "vol": 6,
-     "scene": "vol6_ch3_circle_k",
-     "title": "Ch 3 — Last Seen at the Circle K (Or Was It?)"
-    },
     {
      "vol": 6,
      "scene": "vol6_ch0_prelude",
@@ -11384,6 +11213,21 @@
      "vol": 5,
      "scene": "vol5_ch1_magician",
      "title": "The Magician"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_speak_spell",
+     "title": "Ch 4 — Triumvirate"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_interstate",
+     "title": "Ch 6 — The Green Pickup"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_safehouse",
+     "title": "Ch 9 — Hi, Sam"
     }
    ],
    "plays_in_more": 0,
@@ -11398,8 +11242,9 @@
     "res://assets/cg/sleeve_vol5_pd_rattling_bones.jpg",
     "res://assets/gallery/frasiertemple.png",
     "res://assets/cg/panel_vol5_model_city.jpg",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg",
-    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+    "res://assets/cg/panel_vol6_speak_and_spell.jpg",
+    "res://assets/art/hero/miller_kitchen_diego_notebook.png",
+    "res://assets/art/hero/safehouse_bedroom_kwik_stop_notebook.png"
    ],
    "mood": {
     "palette": "ember",
@@ -11994,15 +11839,45 @@
      "vol": 6,
      "scene": "vol6_ch2_kwik_stop",
      "title": "Ch 2 — Kwik Stop"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_circle_k",
+     "title": "Ch 3 — Last Seen at the Circle K (Or Was It?)"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_sam_bedroom",
+     "title": "Ch 3 — Sam's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kwik_stop",
+     "title": "Ch 4 — The Detective"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_sam_list",
+     "title": "Ch 4 — Wednesday List"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 7,
    "heard_in": "",
    "quote": {
-    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
-    "who": "Sam",
-    "scene": "vol6_ch1_bedroom",
-    "scene_title": "Ch 1 — I Am Going to Find Diego"
+    "text": "The riff is: distorted Telecaster doing a three-chord ascending figure over a driving eighth-note bass and a snare that hits on the and of two and four.",
+    "who": "",
+    "scene": "vol6_ch5_garage",
+    "scene_title": "Ch 5 — Garage Band Catharsis"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_missing_step.jpg",
@@ -12042,9 +11917,44 @@
      "vol": 6,
      "scene": "vol6_ch2_pit_stop_kitchen",
      "title": "Ch 2 — Pit Stop Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_back_room",
+     "title": "Ch 3 — Cosmic Comics Back Room"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_sam_list",
+     "title": "Ch 4 — Wednesday List"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_truck",
+     "title": "Ch 5 — Eight Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_fueling_station",
+     "title": "Ch 6 — Vince Walks"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_open",
+     "title": "Ch 6 — The Actual Clock"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 6,
    "heard_in": "",
    "quote": {
     "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
@@ -12095,15 +12005,45 @@
      "vol": 6,
      "scene": "vol6_ch2_kwik_stop",
      "title": "Ch 2 — Kwik Stop"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_safehouse",
+     "title": "Ch 6 — Yes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_safehouse",
+     "title": "Ch 7 — Family Only"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_room",
+     "title": "Ch 9 — Diego's Nightmare"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_safehouse",
+     "title": "Ch 9 — Hi, Sam"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_home",
+     "title": "Ch 10 — Sopa de Pollo"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_dawn",
+     "title": "Ch 16 — Dawn"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 5,
    "heard_in": "",
    "quote": {
-    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "text": "The water tastes faintly of the substation hum. He does not know how water can taste of a hum. But it does.",
     "who": "",
-    "scene": "vol6_ch0_prelude",
-    "scene_title": "Prelude — Harmony Creek Estates"
+    "scene": "vol6_ch9_room",
+    "scene_title": "Ch 9 — Diego's Nightmare"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_waiting_words.jpg",
@@ -12133,15 +12073,35 @@
      "vol": 6,
      "scene": "vol6_ch0_prelude",
      "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_kitchen",
+     "title": "Ch 7 — Pot Roast"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_prints",
+     "title": "Ch 20 — The Prints"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sleep",
+     "title": "Ch 23 — Sleep"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
-    "who": "",
-    "scene": "vol6_ch0_prelude",
-    "scene_title": "Prelude — Harmony Creek Estates"
+    "text": "What — what piano? We have a piano? Since when do we have a piano?",
+    "who": "Jesse",
+    "scene": "vol6_ch23_sleep",
+    "scene_title": "Ch 23 — Sleep"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_you_have_to_wait.jpg",
@@ -12181,6 +12141,26 @@
      "vol": 6,
      "scene": "vol6_ch2_maya_bedroom",
      "title": "Ch 2 — Maya's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_back_room",
+     "title": "Ch 3 — Cosmic Comics Back Room"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_truck",
+     "title": "Ch 5 — Eight Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_maya_bedroom",
+     "title": "Ch 6 — A Daigle"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
     }
    ],
    "plays_in_more": 0,
@@ -12229,15 +12209,50 @@
      "vol": 6,
      "scene": "vol6_ch2_pit_stop_kitchen",
      "title": "Ch 2 — Pit Stop Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_pit_stop_office",
+     "title": "Ch 3 — Pit Stop Back Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_pit_stop",
+     "title": "Ch 4 — The Booth"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_truck",
+     "title": "Ch 5 — Eight Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_driveway",
+     "title": "Ch 7 — The First Part Is Done"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 6,
    "heard_in": "",
    "quote": {
-    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
     "who": "",
-    "scene": "vol6_ch2_pit_stop_kitchen",
-    "scene_title": "Ch 2 — Pit Stop Kitchen"
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_what_i_know.jpg",
@@ -12277,15 +12292,30 @@
      "vol": 6,
      "scene": "vol6_ch2_gas_oracles",
      "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_room",
+     "title": "Ch 9 — Diego's Nightmare"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_porch",
+     "title": "Ch 21 — The Porch"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "text": "The water tastes faintly of the substation hum. He does not know how water can taste of a hum. But it does.",
     "who": "",
-    "scene": "vol6_ch0_prelude",
-    "scene_title": "Prelude — Harmony Creek Estates"
+    "scene": "vol6_ch9_room",
+    "scene_title": "Ch 9 — Diego's Nightmare"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_bruise.jpg",
@@ -12315,15 +12345,60 @@
      "vol": 6,
      "scene": "vol6_ch0_prelude",
      "title": "Prelude — Harmony Creek Estates"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_circle_k",
+     "title": "Ch 3 — Last Seen at the Circle K (Or Was It?)"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_sam_bedroom",
+     "title": "Ch 3 — Sam's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_miller_office",
+     "title": "Ch 4 — The Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_miller_drive",
+     "title": "Ch 5 — Two Houses Down"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_truck",
+     "title": "Ch 5 — Eight Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_kitchen",
+     "title": "Ch 6 — The Chicken"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_truck",
+     "title": "Ch 6 — Service Roads"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 1,
    "heard_in": "",
    "quote": {
-    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "text": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody.",
     "who": "",
-    "scene": "vol6_ch0_prelude",
-    "scene_title": "Prelude — Harmony Creek Estates"
+    "scene": "vol6_ch5_miller_drive",
+    "scene_title": "Ch 5 — Two Houses Down"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_give_me_the_week.jpg",
@@ -12363,6 +12438,26 @@
      "vol": 6,
      "scene": "vol6_ch2_kwik_stop",
      "title": "Ch 2 — Kwik Stop"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_parking_lot",
+     "title": "Ch 3 — Parking Lot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_open",
+     "title": "Ch 6 — The Actual Clock"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_slushie",
+     "title": "Ch 6 — Blue Raspberry"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_kwik_stop",
+     "title": "Ch 15 — The Red Peugeot"
     }
    ],
    "plays_in_more": 0,
@@ -12375,6 +12470,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_buzz.jpg",
+    "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
+    "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/art/hero/kwik_stop_window_2.png",
     "res://assets/vn/plates/chapter_v6_ch01.jpg",
     "res://assets/vn/plates/chapter_v6_ch02.jpg"
    ],
@@ -12478,6 +12576,21 @@
      "vol": 6,
      "scene": "vol6_ch2_cosmic",
      "title": "Ch 2 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_speak_spell",
+     "title": "Ch 4 — Triumvirate"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
     }
    ],
    "plays_in_more": 0,
@@ -12490,6 +12603,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_mural.jpg",
+    "res://assets/cg/panel_vol6_speak_and_spell.jpg",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
     "res://assets/vn/plates/chapter_v6_ch01.jpg",
     "res://assets/vn/plates/chapter_v6_ch02.jpg"
    ],
@@ -12518,20 +12634,63 @@
      "vol": 6,
      "scene": "vol6_ch1_maya_bedroom",
      "title": "Ch 1 — The Message"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_coda",
+     "title": "Ch 3 — Rick Reads the Note"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_radio",
+     "title": "Ch 5 — 1776 kHz"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_maya_bedroom",
+     "title": "Ch 6 — A Daigle"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_room",
+     "title": "Ch 9 — Diego's Nightmare"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 1,
    "heard_in": "",
    "quote": {
-    "text": "\"Yes! Totally. I just forgot my charger. Which is a thing people forget. Constantly.\"",
-    "who": "Maya",
-    "scene": "vol6_ch1_cosmic_comics",
-    "scene_title": "Ch 1 — Cosmic Comics"
+    "text": "Her grandmother smiles. Her grandmother keys the Morse: Maya says hi. She releases the key. The radio hums. The dogs, outside, are silent now.",
+    "who": "",
+    "scene": "vol6_ch5_radio",
+    "scene_title": "Ch 5 — 1776 kHz"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_shortwave.jpg",
-    "res://assets/vn/plates/chapter_v6_ch01.jpg",
-    "res://assets/art/hero/maya_bedroom_laptop_screen.png"
+    "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/art/hero/cosmic_comics_interior_thomas_polaroid.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_1.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_2.png"
    ],
    "mood": {
     "palette": "tide",
@@ -12563,21 +12722,58 @@
      "vol": 6,
      "scene": "vol6_ch2_maya_bedroom",
      "title": "Ch 2 — Maya's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_jesse_bedroom",
+     "title": "Ch 3 — Jesse's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_speak_spell",
+     "title": "Ch 4 — Triumvirate"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_radio",
+     "title": "Ch 5 — 1776 kHz"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_maya_bedroom",
+     "title": "Ch 6 — A Daigle"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 5,
    "heard_in": "",
    "quote": {
-    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
-    "who": "Maya",
-    "scene": "vol6_ch2_maya_bedroom",
-    "scene_title": "Ch 2 — Maya's Bedroom"
+    "text": "Her grandmother smiles. Her grandmother keys the Morse: Maya says hi. She releases the key. The radio hums. The dogs, outside, are silent now.",
+    "who": "",
+    "scene": "vol6_ch5_radio",
+    "scene_title": "Ch 5 — 1776 kHz"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_keep_noticing.jpg",
-    "res://assets/vn/plates/chapter_v6_ch01.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg",
-    "res://assets/art/hero/maya_bedroom_laptop_screen.png"
+    "res://assets/art/hero/kowalski_kitchen_window_night.png",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/cg/panel_vol6_speak_and_spell.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -12604,20 +12800,56 @@
      "vol": 6,
      "scene": "vol6_ch2_gas_go_lot",
      "title": "Ch 2 — The Gas & Go Lot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_circle_k",
+     "title": "Ch 3 — Last Seen at the Circle K (Or Was It?)"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_parking_lot",
+     "title": "Ch 3 — Parking Lot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_meadowlark",
+     "title": "Ch 5 — Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_kitchen",
+     "title": "Ch 6 — The Chicken"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_sam_bedroom",
+     "title": "Ch 6 — Tonight, It Is Enough"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_miller_truck",
+     "title": "Ch 8 — Two Vehicles"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She tosses the phone on the seat, starts the Corolla, and drives home with the radio up too loud so she doesn't have to think.",
-    "who": "",
-    "scene": "vol6_ch2_gas_go_lot",
-    "scene_title": "Ch 2 — The Gas & Go Lot"
+    "text": "Yeah. It was — yeah. Jesse's band played a song for me.",
+    "who": "Sam",
+    "scene": "vol6_ch5_meadowlark",
+    "scene_title": "Ch 5 — Three Things"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_ordinary_day.jpg",
     "res://assets/vn/plates/chapter_v6_ch01.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -12639,6 +12871,51 @@
      "vol": 6,
      "scene": "vol6_ch1_bedroom",
      "title": "Ch 1 — I Am Going to Find Diego"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_back_room",
+     "title": "Ch 3 — Cosmic Comics Back Room"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_sam_list",
+     "title": "Ch 4 — Wednesday List"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_open",
+     "title": "Ch 6 — The Actual Clock"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_text",
+     "title": "Ch 6 — In Sixty-Two Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_pit_stop",
+     "title": "Ch 6 — He's Safe"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_sam_bedroom",
+     "title": "Ch 6 — Tonight, It Is Enough"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_safehouse",
+     "title": "Ch 7 — Family Only"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_lake_palestine",
+     "title": "Ch 8 — The Boat Ramp"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sunday",
+     "title": "Ch 23 — Sunday"
     }
    ],
    "plays_in_more": 0,
@@ -12653,7 +12930,9 @@
     "res://assets/cg/sleeve_vol6_pd_find_you.jpg",
     "res://assets/art/hero/sam_bedroom_window.png",
     "res://assets/art/hero/sam_bedroom_window_view.png",
-    "res://assets/vn/plates/chapter_v6_ch01.jpg"
+    "res://assets/cg/panel_vol6_diego_letter.jpg",
+    "res://assets/vn/plates/chapter_v6_ch01.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -12680,6 +12959,36 @@
      "vol": 6,
      "scene": "vol6_ch2_coda",
      "title": "Ch 2 — The Hum, Everywhere, Holds"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_coda",
+     "title": "Ch 3 — Rick Reads the Note"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_sam_bedroom",
+     "title": "Ch 3 — Sam's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_sam_bedroom",
+     "title": "Ch 6 — Tonight, It Is Enough"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
     }
    ],
    "plays_in_more": 0,
@@ -12693,9 +13002,10 @@
    "art": [
     "res://assets/cg/sleeve_vol6_pd_hum_holds.jpg",
     "res://assets/art/hero/sam_bedroom_window_view.png",
+    "res://assets/art/hero/sam_bedroom_dream_notebook.png",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
     "res://assets/art/hero/sam_bedroom_window.png",
-    "res://assets/vn/plates/chapter_v6_ch01.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/art/hero/bindery_plain_envelope.png"
    ],
    "mood": {
     "palette": "tide",
@@ -12717,18 +13027,32 @@
      "vol": 6,
      "scene": "vol6_ch2_cosmic",
      "title": "Ch 2 — Cosmic Comics"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_storm",
+     "title": "Ch 4 — Static on the Line"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She returns to alphabetizing. Twenty minutes later, the reporter leaves. She nods at Maya again on the way out. She does not speak. The bell chimes.",
+    "text": "The HOA has, in a memo circulated in 2014, described this arrangement as the grid's quiet efficiency.",
     "who": "",
-    "scene": "vol6_ch2_cosmic",
-    "scene_title": "Ch 2 — Cosmic Comics"
+    "scene": "vol6_ch4_storm",
+    "scene_title": "Ch 4 — Static on the Line"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_friend_of_friend.jpg",
+    "res://assets/art/hero/new_auburn_courtroom_window_1.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_2.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_3.png",
+    "res://assets/art/hero/sam_bedroom_dream_notebook.png",
     "res://assets/vn/plates/chapter_v6_ch02.jpg"
    ],
    "mood": {
@@ -12751,6 +13075,26 @@
      "vol": 6,
      "scene": "vol6_ch2_pit_stop_kitchen",
      "title": "Ch 2 — Pit Stop Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_pit_stop_office",
+     "title": "Ch 3 — Pit Stop Back Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_pit_stop",
+     "title": "Ch 4 — The Booth"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_pit_stop",
+     "title": "Ch 6 — He's Safe"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
     }
    ],
    "plays_in_more": 0,
@@ -12763,7 +13107,10 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_quiet_type.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/cg/panel_vol6_bill_note.jpg",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -12790,21 +13137,63 @@
      "vol": 6,
      "scene": "vol6_ch2_pit_stop_kitchen",
      "title": "Ch 2 — Pit Stop Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_jesse_bedroom",
+     "title": "Ch 3 — Jesse's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_jesse_bedroom",
+     "title": "Ch 6 — Blowback"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_driveway",
+     "title": "Ch 7 — The First Part Is Done"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_kitchen",
+     "title": "Ch 7 — Pot Roast"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_substation_nine",
+     "title": "Ch 14 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
     }
    ],
-   "plays_in_more": 0,
+   "plays_in_more": 2,
    "heard_in": "",
    "quote": {
-    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
+    "text": "The riff is: distorted Telecaster doing a three-chord ascending figure over a driving eighth-note bass and a snare that hits on the and of two and four.",
     "who": "",
-    "scene": "vol6_ch2_pit_stop_kitchen",
-    "scene_title": "Ch 2 — Pit Stop Kitchen"
+    "scene": "vol6_ch5_garage",
+    "scene_title": "Ch 5 — Garage Band Catharsis"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_big_thing.jpg",
     "res://assets/art/hero/pit_stop_interior_print.png",
     "res://assets/art/hero/pit_stop_interior_prints.png",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
+    "res://assets/cg/panel_vol6_jesse_map.jpg",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -12826,21 +13215,58 @@
      "vol": 6,
      "scene": "vol6_ch2_dumpster",
      "title": "Ch 2 — Back Dumpster"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_jesse_bedroom",
+     "title": "Ch 3 — Jesse's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_kitchen",
+     "title": "Ch 7 — Pot Roast"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_bridge",
+     "title": "Ch 20 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_prints",
+     "title": "Ch 20 — The Prints"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "\"Can I take pictures of them with my phone, give them back, and you put them back on the line before he's home.\"",
-    "who": "Ben",
-    "scene": "vol6_ch2_dumpster",
-    "scene_title": "Ch 2 — Back Dumpster"
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
+    "who": "",
+    "scene": "vol6_ch20_bridge",
+    "scene_title": "Ch 20 — Substation Nine"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_negatives.jpg",
     "res://assets/art/hero/pit_stop_interior_prints.png",
-    "res://assets/art/hero/pit_stop_interior_print.png",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/art/hero/jesse_bedroom_bridge_page.png",
+    "res://assets/art/hero/new_auburn_road_unit_1.png",
+    "res://assets/cg/panel_vol6_bill_note.jpg",
+    "res://assets/art/hero/pit_stop_interior_print.png"
    ],
    "mood": {
     "palette": "fog",
@@ -12862,6 +13288,16 @@
      "vol": 6,
      "scene": "vol6_ch2_bindery",
      "title": "Ch 2 — The Bindery"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
     }
    ],
    "plays_in_more": 0,
@@ -12874,10 +13310,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_borges_section.jpg",
-    "res://assets/art/hero/bindery_plain_envelope.png",
     "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg",
-    "res://assets/art/hero/bindery_display.png"
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/vn/plates/chapter_v6_ch02.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -12899,6 +13336,16 @@
      "vol": 6,
      "scene": "vol6_ch2_bindery",
      "title": "Ch 2 — The Bindery"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_porch",
+     "title": "Ch 12 — The Staying"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
     }
    ],
    "plays_in_more": 0,
@@ -12911,10 +13358,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_she_pedals.jpg",
-    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
     "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
     "res://assets/vn/plates/chapter_v6_ch02.jpg",
-    "res://assets/art/hero/bindery_display.png"
+    "res://assets/vn/plates/chapter_v6_ch12.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -12936,6 +13384,16 @@
      "vol": 6,
      "scene": "vol6_ch2_gas_go_lot",
      "title": "Ch 2 — The Gas & Go Lot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_parking_lot",
+     "title": "Ch 3 — Parking Lot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_home",
+     "title": "Ch 15 — Room 7"
     }
    ],
    "plays_in_more": 0,
@@ -12948,7 +13406,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_period.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/vn/plates/chapter_v6_ch02.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg",
+    "res://assets/vn/plates/chapter_v6_ch15.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -12970,25 +13430,1974 @@
      "vol": 6,
      "scene": "vol6_ch2_maya_bedroom",
      "title": "Ch 2 — Maya's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_maya_floor",
+     "title": "Ch 4 — For Whoever Is Ready"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_radio",
+     "title": "Ch 5 — 1776 kHz"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_ben_room",
+     "title": "Ch 7 — Daisy and the Butterfly"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_porch",
+     "title": "Ch 21 — The Porch"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
-    "who": "Maya",
-    "scene": "vol6_ch2_maya_bedroom",
-    "scene_title": "Ch 2 — Maya's Bedroom"
+    "text": "Her grandmother smiles. Her grandmother keys the Morse: Maya says hi. She releases the key. The radio hums. The dogs, outside, are silent now.",
+    "who": "",
+    "scene": "vol6_ch5_radio",
+    "scene_title": "Ch 5 — 1776 kHz"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_done_pretending.jpg",
-    "res://assets/vn/plates/chapter_v6_ch02.jpg"
+    "res://assets/art/hero/caldwell_porch_night_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_dock_photograph.png",
+    "res://assets/art/hero/maya_bedroom_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_1.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_2.png"
    ],
    "mood": {
     "palette": "fog",
     "viz": "fog_lantern"
    },
    "hue": 0.009
+  },
+  "vol6_pd_who_starts": {
+   "title": "Nobody Knows Who's Supposed to Start",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 5",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "Sam slips into the back room of Cosmic Comics 'and immediately knocks over a stack of something'. Maya slides a bolt and checks it, and checks it again. 'The bolt is for the boxes.' A pause. 'It's also a little ominous.' By the end there are two of them.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_back_room",
+     "title": "Ch 3 — Cosmic Comics Back Room"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_truck",
+     "title": "Ch 5 — Eight Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_substation_nine",
+     "title": "Ch 14 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The riff is: distorted Telecaster doing a three-chord ascending figure over a driving eighth-note bass and a snare that hits on the and of two and four.",
+    "who": "",
+    "scene": "vol6_ch5_garage",
+    "scene_title": "Ch 5 — Garage Band Catharsis"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_who_starts.jpg",
+    "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
+    "res://assets/cg/panel_vol6_jesse_map.jpg",
+    "res://assets/art/hero/foxhole_bar_flyer_aug22.png",
+    "res://assets/art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "res://assets/art/hero/foxhole_bar_flyer_open_mic.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.454
+  },
+  "vol6_pd_nobodys_cat": {
+   "title": "Nobody's Cat",
+   "artist": "X-zlif",
+   "original_title": "Atnm (About That Cat)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "It walks north into the cedar scrub on a Sunday and just keeps going west. By Wednesday it is asleep in the back seat of the reporter's sedan. 'At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_coda",
+     "title": "Ch 3 — Rick Reads the Note"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She keeps every sound. She waits for morning like it owes her money.",
+    "who": "",
+    "scene": "vol6_ch4_kitchen",
+    "scene_title": "Ch 4 — Chicken Cacciatore"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_nobodys_cat.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_thomas_polaroid.png",
+    "res://assets/art/hero/bindery_plain_envelope.png",
+    "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.929
+  },
+  "vol6_pd_static": {
+   "title": "Static on the Line",
+   "artist": "Mystified",
+   "original_title": "Radar Jam",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "The storm comes in eight hours early. 'Then the first transformer on Gallatin trips.' Every clock in town is forty-six seconds wrong, 'except for the microwave at the Kwik Stop which was already nine minutes fast'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kwik_stop",
+     "title": "Ch 4 — The Detective"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_storm",
+     "title": "Ch 4 — Static on the Line"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_substation_nine",
+     "title": "Ch 14 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She is eighteen and she is the front of a band that has, tonight, played the song the band had been waiting to play.",
+    "who": "",
+    "scene": "vol6_ch22_foxhole",
+    "scene_title": "Ch 22 — The Foxhole"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_static.jpg",
+    "res://assets/cg/panel_vol6_jesse_map.jpg",
+    "res://assets/art/hero/foxhole_bar_flyer_aug22.png",
+    "res://assets/art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
+    "res://assets/art/hero/foxhole_bar_flyer_open_mic.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.925
+  },
+  "vol6_pd_triumvirate": {
+   "title": "Triumvirate. Correct. Try Again.",
+   "artist": "Brevyn",
+   "original_title": "The Tower",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "A battered 1978 Speak & Spell, given to Rick because 'you seem like the kind of guy who would appreciate something weird', switches itself on and spells: 'T. R. I. U. M. V. I. R. A. T. E. Triumvirate. Correct. Try again.' Later it falls still, 'smiling'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_speak_spell",
+     "title": "Ch 4 — Triumvirate"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "fine. Bought three issues. No harm. It stayed dim under the register the rest of the day. Note on your desk. Sorry this is long. See you tomorrow.",
+    "who": "Maya",
+    "scene": "vol6_ch21_cosmic",
+    "scene_title": "Ch 21 — Cosmic, Saturday"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_triumvirate.jpg",
+    "res://assets/cg/panel_vol6_speak_and_spell.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg",
+    "res://assets/vn/plates/chapter_v6_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.415
+  },
+  "vol6_pd_one_who_asks": {
+   "title": "The One Who Asks",
+   "artist": "Marilyn Roxie",
+   "original_title": "Pharaoh",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "A dock at dusk, two men, a photograph that cost fifteen years. 'Your grandfather called him the one who asks.' The handle was Dean. It still is. 'Well. He has, apparently, not needed to update his business cards.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_maya_floor",
+     "title": "Ch 4 — For Whoever Is Ready"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_lake_palestine",
+     "title": "Ch 8 — The Boat Ramp"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "I waited. I worked. I — I kept the apartment. I learned the radio. The radio was your grandfather's. He had built it himself.",
+    "who": "Linda Caldwell",
+    "scene": "vol6_ch8_hospital_318",
+    "scene_title": "Ch 8 — Room 318"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_one_who_asks.jpg",
+    "res://assets/art/hero/maya_bedroom_dock_photograph.png",
+    "res://assets/art/hero/maya_bedroom_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_1.png",
+    "res://assets/art/hero/caldwell_porch_night_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_2.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.143
+  },
+  "vol6_pd_dr_nakamura": {
+   "title": "Save It Under Dr. Nakamura",
+   "artist": "Brevyn",
+   "original_title": "Credits Theme",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "A detective out of uniform, dripping on the mat, tells Sam she isn't crazy and gives her a number. She saves it under a doctor from a book she read in ninth grade: 'she noticed the thing, she said the thing, and she didn't need a thank-you for it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kwik_stop",
+     "title": "Ch 4 — The Detective"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He shrugs the jacket back on and goes out into the rain. The bell chimes like it didn't hear any of that.",
+    "who": "",
+    "scene": "vol6_ch4_kwik_stop",
+    "scene_title": "Ch 4 — The Detective"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_dr_nakamura.jpg",
+    "res://assets/vn/plates/chapter_v6_ch04.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.793
+  },
+  "vol6_pd_grid_failure": {
+   "title": "Grid Failure",
+   "artist": "Bordo",
+   "original_title": "Dewiacje",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Suburban Blight, in Jesse's garage, third run-through. 'It's loud. It's exactly, completely what the three on the workbench need.' Sam laughs for the first time since Sunday. Ben: 'Write that down. No. Don't write that down. Just know it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_jesse_bedroom",
+     "title": "Ch 6 — Blowback"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_substation_nine",
+     "title": "Ch 14 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_bridge",
+     "title": "Ch 20 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
+    "who": "",
+    "scene": "vol6_ch20_bridge",
+    "scene_title": "Ch 20 — Substation Nine"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_grid_failure.jpg",
+    "res://assets/art/hero/foxhole_bar_flyer_aug22.png",
+    "res://assets/art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "res://assets/art/hero/foxhole_bar_flyer_open_mic.png",
+    "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
+    "res://assets/cg/panel_vol6_jesse_map.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.901
+  },
+  "vol6_pd_green_pickup": {
+   "title": "The Green Pickup",
+   "artist": "Brevyn",
+   "original_title": "Temple",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Claire takes a call from a man she has only met in emails. Eight days got cut to two, and there is a van. 'Trust the green pickup. Everybody should trust a green pickup once in their life.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_interstate",
+     "title": "Ch 6 — The Green Pickup"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Frasier Temple. Hi. Wow. You sound exactly like your emails. That's a compliment. Mostly.",
+    "who": "Frasier Temple",
+    "scene": "vol6_ch6_interstate",
+    "scene_title": "Ch 6 — The Green Pickup"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_green_pickup.jpg",
+    "res://assets/vn/plates/chapter_v6_ch06.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.135
+  },
+  "vol6_pd_sixty_seconds": {
+   "title": "Sixty Seconds. Fifty-Nine.",
+   "artist": "Brevyn",
+   "original_title": "Cleanup",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Pump six. 'The kid in the back stays alive. So do you, if you walk now. Sixty seconds. Fifty-nine.' Vince drops his cigarette. 'Burger King's better.' 'Then go to Burger King.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_boyd",
+     "title": "Ch 6 — Nine Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_fueling_station",
+     "title": "Ch 6 — Vince Walks"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_tome",
+     "title": "Ch 6 — Three Hundred in Twenties"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Diego. I'm Doyle. We've got you. We're going somewhere safe. Nobody's going to hurt you now. You're okay. You're okay.",
+    "who": "Doyle",
+    "scene": "vol6_ch6_boyd",
+    "scene_title": "Ch 6 — Nine Minutes"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_sixty_seconds.jpg",
+    "res://assets/vn/plates/chapter_v6_ch06.jpg",
+    "res://assets/art/hero/nexcorp_fueling_station_counter_register_screen.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.788
+  },
+  "vol6_pd_nine_minutes": {
+   "title": "Nine Minutes",
+   "artist": "Brevyn",
+   "original_title": "Demented Daze",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "A demon in the plumbing gives a man a stomach bug, for a good cause. 'It does not pass. It gets worse.' The demon is mildly bored: for its class this is 'the equivalent of a very long red light'. 'The Demon waits out the red light.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_boyd",
+     "title": "Ch 6 — Nine Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_interstate",
+     "title": "Ch 6 — The Green Pickup"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Frasier Temple. Hi. Wow. You sound exactly like your emails. That's a compliment. Mostly.",
+    "who": "Frasier Temple",
+    "scene": "vol6_ch6_interstate",
+    "scene_title": "Ch 6 — The Green Pickup"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_nine_minutes.jpg",
+    "res://assets/vn/plates/chapter_v6_ch06.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.408
+  },
+  "vol6_pd_took_so_long": {
+   "title": "Sorry It Took So Long",
+   "artist": "The Kyoto Connection",
+   "original_title": "Voyage I - Waterfall",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "He unlocks the phone and opens the thread with Sam. At the top, unread since Sunday: 'bored. u alive?' He types with both thumbs, slowly. 'yes. sorry it took so long.' He sends it. He closes his eyes. He sleeps.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_boyd",
+     "title": "Ch 6 — Nine Minutes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_kwik_stop_slushie",
+     "title": "Ch 6 — Blue Raspberry"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_safehouse",
+     "title": "Ch 6 — Yes"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_sam_bedroom",
+     "title": "Ch 6 — Tonight, It Is Enough"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_safehouse",
+     "title": "Ch 7 — Family Only"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_room",
+     "title": "Ch 9 — Diego's Nightmare"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_safehouse",
+     "title": "Ch 9 — Hi, Sam"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_kwik_stop",
+     "title": "Ch 15 — The Red Peugeot"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_stockroom",
+     "title": "Ch 18 — Diego's Star"
+    }
+   ],
+   "plays_in_more": 2,
+   "heard_in": "",
+   "quote": {
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
+    "who": "",
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_took_so_long.jpg",
+    "res://assets/art/hero/nightmare_cell_may_calendar.png",
+    "res://assets/art/hero/miller_kitchen_diego_notebook.png",
+    "res://assets/art/hero/safehouse_bedroom_kwik_stop_notebook.png",
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.227
+  },
+  "vol6_pd_still_warm": {
+   "title": "It's Still Warm",
+   "artist": "Monplaisir",
+   "original_title": "une fleur pour recouvrir mon corps",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Un jour je saurai (2019), CC0",
+   "theme_of": [],
+   "lore": "Mr. Henderson comes up the stairs by himself after eight days. 'Could I have some pot roast.' 'You've been eating pot roast for ten minutes, Jim.' 'Have I?' 'Yes, love. You have. And it's still warm.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch3_jesse_bedroom",
+     "title": "Ch 3 — Jesse's Bedroom"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_pit_stop",
+     "title": "Ch 4 — The Booth"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_garage",
+     "title": "Ch 5 — Garage Band Catharsis"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_driveway",
+     "title": "Ch 7 — The First Part Is Done"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_henderson_kitchen",
+     "title": "Ch 7 — Pot Roast"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_home",
+     "title": "Ch 13 — The Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_prints",
+     "title": "Ch 20 — The Prints"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
+    }
+   ],
+   "plays_in_more": 2,
+   "heard_in": "",
+   "quote": {
+    "text": "The riff is: distorted Telecaster doing a three-chord ascending figure over a driving eighth-note bass and a snare that hits on the and of two and four.",
+    "who": "",
+    "scene": "vol6_ch5_garage",
+    "scene_title": "Ch 5 — Garage Band Catharsis"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_still_warm.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_view.png",
+    "res://assets/art/hero/henderson_kitchen_contact_prints.png",
+    "res://assets/art/hero/jesse_bedroom_bridge_page.png",
+    "res://assets/cg/panel_vol6_bill_note.jpg",
+    "res://assets/vn/plates/chapter_v6_ch03.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.158
+  },
+  "vol6_pd_butterfly_leaves": {
+   "title": "The Butterfly Leaves",
+   "artist": "Marilyn Roxie",
+   "original_title": "Seaside Marketplace",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Ben's back yard: a dog named Daisy, a sister named Gracie, a lawn chair. 'Your house is, it's just a house. It's so normal. I'm kind of freaking out about how normal it is.' 'I think I needed to come over today.' 'I know.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_radio",
+     "title": "Ch 5 — 1776 kHz"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_ben_room",
+     "title": "Ch 7 — Daisy and the Butterfly"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_kowalski_kitchen",
+     "title": "Ch 8 — Anita's Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_home",
+     "title": "Ch 13 — The Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_table",
+     "title": "Ch 17 — The Four-Thirty Table"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sleep",
+     "title": "Ch 23 — Sleep"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "Her grandmother smiles. Her grandmother keys the Morse: Maya says hi. She releases the key. The radio hums. The dogs, outside, are silent now.",
+    "who": "",
+    "scene": "vol6_ch5_radio",
+    "scene_title": "Ch 5 — 1776 kHz"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_butterfly_leaves.jpg",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
+    "res://assets/cg/panel_vol6_diego_letter.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_night.png",
+    "res://assets/art/hero/kowalski_kitchen_window_view.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.025
+  },
+  "vol6_pd_boat_ramp": {
+   "title": "The Boat Ramp",
+   "artist": "Marilyn Roxie",
+   "original_title": "Sundown",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Sam's father drives her to the lake at dawn and tells her. 'I wasn't managing anything, Sammy. I was being managed.' Her mother packed sandwiches. 'Dad. I haven't eaten mayo since I was twelve.' He stares at her. 'What do you eat instead.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_miller_office",
+     "title": "Ch 4 — The Office"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_truck",
+     "title": "Ch 6 — Service Roads"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_lake_palestine",
+     "title": "Ch 8 — The Boat Ramp"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_kitchen",
+     "title": "Ch 11 — The Kitchen at Four Thirty"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_porch",
+     "title": "Ch 17 — Elsewhere"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "By the seventh week the tape was playing in the shower, in the car, while she was running the dishwasher, in the small spaces between sentences in conversations with neighbors.",
+    "who": "",
+    "scene": "vol6_ch11_kitchen",
+    "scene_title": "Ch 11 — The Kitchen at Four Thirty"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_boat_ramp.jpg",
+    "res://assets/cg/panel_vol6_transport_order.jpg",
+    "res://assets/art/hero/new_auburn_road_substation_3.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_2.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_1.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_3.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.92
+  },
+  "vol6_pd_courtroom": {
+   "title": "Courtroom 4",
+   "artist": "X-zlif",
+   "original_title": "Gregorian",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Judge Halverson takes her glasses off and puts them back on. Dean walks to the bench 'the way the man in her dream walked', like somebody 'who has, in some sense, already arrived everywhere he's going'. Sam's father puts his hand up and lies.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Bianca. They're suspending it. The inquiry. Everything Mike just said stays in the record. Sealed.",
+    "who": "Ramirez",
+    "scene": "vol6_ch8_courthouse",
+    "scene_title": "Ch 8 — Courtroom 4"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_courtroom.jpg",
+    "res://assets/art/hero/new_auburn_courtroom_window_2.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_3.png",
+    "res://assets/art/hero/sam_bedroom_dream_notebook.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_1.png",
+    "res://assets/vn/plates/chapter_v6_ch08.jpg"
+   ],
+   "mood": {
+    "palette": "violet",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.591
+  },
+  "vol6_pd_bulb_hums": {
+   "title": "The Bulb Hums",
+   "artist": "Sean Derrick Cooper Marquardt",
+   "original_title": "The Radiant Child (First Act: The Awaking Assiduous Awareness)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "A room, number unknown. The light is in a wire cage, 'less to protect the bulb than to protect the room from him'. It is the hum from the gas station. 'He is, he understands, inside the network now.' On the wall a small device looks back.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch9_room",
+     "title": "Ch 9 — Diego's Nightmare"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The water tastes faintly of the substation hum. He does not know how water can taste of a hum. But it does.",
+    "who": "",
+    "scene": "vol6_ch9_room",
+    "scene_title": "Ch 9 — Diego's Nightmare"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_bulb_hums.jpg",
+    "res://assets/art/hero/nightmare_cell_may_calendar.png",
+    "res://assets/vn/plates/chapter_v6_ch09.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.096
+  },
+  "vol6_pd_centro": {
+   "title": "Ambient Music",
+   "artist": "Oilboy's Aftersun",
+   "original_title": "Eat the beat",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Nothing to lose (Jamendo, 2018), CC BY 3.0 in the file's own tags",
+   "theme_of": [],
+   "lore": "Three in the morning at Centro, the quiet 'of a building that hasn't seen a customer since eleven'. The corporate playlist goes round. 'Somewhere around midnight he stopped hearing it.' Whoever stacked the pallet on days: 'Vernon will learn by September. Vernon is fifty-eight years old, Diego.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_dawn",
+     "title": "Ch 16 — Dawn"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_el_rancho",
+     "title": "Ch 16 — Taqueria El Rancho"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_stockroom",
+     "title": "Ch 18 — Diego's Star"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_inventory",
+     "title": "Ch 22 — Inventory"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
+    "who": "",
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_centro.jpg",
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png",
+    "res://assets/vn/plates/chapter_v6_ch10.jpg",
+    "res://assets/vn/plates/chapter_v6_ch16.jpg",
+    "res://assets/art/hero/centro_grocery_aisle_office_monitor.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.059
+  },
+  "vol6_pd_smear": {
+   "title": "Not-Nothing",
+   "artist": "Marilyn Roxie",
+   "original_title": "Arabian Prince",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "From the dock at Centro, for nine minutes before dawn, you can see it: the haze still venting off what had been Graustark. 'The not-nothing is, he has decided, the closest thing he has, this summer, to prayer. He does not call it prayer.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_home",
+     "title": "Ch 10 — Sopa de Pollo"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_dawn",
+     "title": "Ch 16 — Dawn"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_letter",
+     "title": "Ch 18 — The Letter"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_stockroom",
+     "title": "Ch 18 — Diego's Star"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_inventory",
+     "title": "Ch 22 — Inventory"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
+    "who": "",
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_smear.jpg",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png",
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/vn/plates/chapter_v6_ch10.jpg",
+    "res://assets/vn/plates/chapter_v6_ch16.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.397
+  },
+  "vol6_pd_still_life": {
+   "title": "The Only BT in the Car",
+   "artist": "Xtremlawyer",
+   "original_title": "In The Sky",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Four minutes there, four back, in a beige Altima. BT plays Diego the one song he really likes and doesn't explain it, and then does. 'It's spelled wrong.' 'Yeah.' 'On purpose?' 'Yeah. Look.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_dawn",
+     "title": "Ch 16 — Dawn"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_el_rancho",
+     "title": "Ch 16 — Taqueria El Rancho"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "It is — Diego does not, in the moment, recognize the song. The opening is electronic, a small repeating synth figure with a small drum loop underneath. The song is from another time.",
+    "who": "",
+    "scene": "vol6_ch16_el_rancho",
+    "scene_title": "Ch 16 — Taqueria El Rancho"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_still_life.jpg",
+    "res://assets/vn/plates/chapter_v6_ch16.jpg",
+    "res://assets/art/hero/centro_grocery_aisle_office_monitor.png",
+    "res://assets/art/hero/el_rancho_taqueria_sign.png",
+    "res://assets/art/hero/el_rancho_taqueria_speaker_broke_sign.png"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "veil"
+   },
+   "hue": 0.772
+  },
+  "vol6_pd_extra_sauce": {
+   "title": "Extra Sauce",
+   "artist": "Topi Reta",
+   "original_title": "Back To The Flower Power",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Taqueria El Rancho, red paint on yellow, open all night. A steak burrito with potatoes in it. 'You're a legend, Hugo.' 'You guys want extra sauce.' Hugo, by Diego's count, 'throws fourteen packets in'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_el_rancho",
+     "title": "Ch 16 — Taqueria El Rancho"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_stockroom",
+     "title": "Ch 18 — Diego's Star"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_inventory",
+     "title": "Ch 22 — Inventory"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
+    "who": "",
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_extra_sauce.jpg",
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png",
+    "res://assets/vn/plates/chapter_v6_ch10.jpg",
+    "res://assets/vn/plates/chapter_v6_ch16.jpg",
+    "res://assets/vn/plates/chapter_v6_ch18.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.858
+  },
+  "vol6_pd_four_eleven": {
+   "title": "Four Eleven",
+   "artist": "Cvijaxo",
+   "original_title": "True Story - Forest Path",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Bianca hasn't set an alarm in weeks. 'Her body is the instrument.' The four-thirty hour is the one hour she won't think about him; she remembers things from before instead. Her father's radio will go on a shelf. 'I am going to look at it for a year.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_kitchen",
+     "title": "Ch 4 — Chicken Cacciatore"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_meadowlark",
+     "title": "Ch 5 — Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch5_miller_drive",
+     "title": "Ch 5 — Two Houses Down"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_jesse_bedroom",
+     "title": "Ch 6 — Blowback"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch6_miller_kitchen",
+     "title": "Ch 6 — The Chicken"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_courthouse",
+     "title": "Ch 8 — Courtroom 4"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_lake_palestine",
+     "title": "Ch 8 — The Boat Ramp"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_eileen",
+     "title": "Ch 11 — Tomorrow, Five AM"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_kitchen",
+     "title": "Ch 11 — The Kitchen at Four Thirty"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_home",
+     "title": "Ch 15 — Room 7"
+    }
+   ],
+   "plays_in_more": 6,
+   "heard_in": "",
+   "quote": {
+    "text": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody.",
+    "who": "",
+    "scene": "vol6_ch5_miller_drive",
+    "scene_title": "Ch 5 — Two Houses Down"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_four_eleven.jpg",
+    "res://assets/art/hero/miller_kitchen_photo_sam_fourteen.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_one.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_six.png",
+    "res://assets/art/hero/miller_kitchen_photo_sam_ten.png",
+    "res://assets/art/hero/new_auburn_courtroom_window_1.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.029
+  },
+  "vol6_pd_friday_table": {
+   "title": "The Four-Thirty Table",
+   "artist": "The Kyoto Connection",
+   "original_title": "The Music In You",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "Bianca, Eileen and Anita, coffee cake and kolaches, before the sun. 'the four-thirty table doesn't perform okay.' Anita has a go-bag in her trunk and a mother in Pharr who laughs about it. 'My mother recognizes me. Her middle of the middle. She always has.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_pit_stop",
+     "title": "Ch 7 — The Three Things"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_eileen",
+     "title": "Ch 11 — Tomorrow, Five AM"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_kitchen",
+     "title": "Ch 11 — The Kitchen at Four Thirty"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_porch",
+     "title": "Ch 17 — Elsewhere"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_table",
+     "title": "Ch 17 — The Four-Thirty Table"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_bianca",
+     "title": "Ch 22 — Saturday"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sunday",
+     "title": "Ch 23 — Sunday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The tape — I've stopped arguing with the tape. It plays. I let it. It's not the project. The four-thirty hour is the project. That sounds insane out loud.",
+    "who": "Bianca",
+    "scene": "vol6_ch11_eileen",
+    "scene_title": "Ch 11 — Tomorrow, Five AM"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_friday_table.jpg",
+    "res://assets/cg/panel_vol6_diego_letter.jpg",
+    "res://assets/cg/panel_vol6_bill_note.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_night.png",
+    "res://assets/art/hero/kowalski_kitchen_window_view.png",
+    "res://assets/vn/plates/chapter_v6_ch07.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.686
+  },
+  "vol6_pd_say_her_name": {
+   "title": "You Said It Today",
+   "artist": "Monplaisir",
+   "original_title": "un drapeau fait de jupons",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Un jour je saurai (2019), CC0",
+   "theme_of": [],
+   "lore": "Her brother calls from Houston. 'I think about Rosa.' They have been thinking the same thing, alone in two kitchens, on the same Saturdays, for eight years. 'I should have said it eight years ago.' 'You said it today. That is when you said it.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_eileen",
+     "title": "Ch 11 — Tomorrow, Five AM"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch11_kitchen",
+     "title": "Ch 11 — The Kitchen at Four Thirty"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_porch",
+     "title": "Ch 17 — Elsewhere"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_letter",
+     "title": "Ch 18 — The Letter"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_bianca",
+     "title": "Ch 22 — Saturday"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_inventory",
+     "title": "Ch 22 — Inventory"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sunday",
+     "title": "Ch 23 — Sunday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She has the radio on the windowsill — the kitchen radio, just a radio — playing the morning Spanish-language news from San Antonio.",
+    "who": "",
+    "scene": "vol6_ch22_inventory",
+    "scene_title": "Ch 22 — Inventory"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_say_her_name.jpg",
+    "res://assets/cg/panel_vol6_diego_letter.jpg",
+    "res://assets/vn/plates/chapter_v6_ch11.jpg",
+    "res://assets/vn/plates/chapter_v6_ch17.jpg",
+    "res://assets/art/hero/miller_office_bianca_laptop_display.png",
+    "res://assets/art/hero/caldwell_porch_night_anita_phone_photo.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.731
+  },
+  "vol6_pd_cosmic_saturday": {
+   "title": "I'm Not Bragging",
+   "artist": "Brevyn",
+   "original_title": "Up a Tree",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Maya runs the shop alone. The keys are not heavy any more. Fifty-four customers. 'Curtis's good-Saturday number is forty-five. I beat it. I'm not bragging.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_cosmic",
+     "title": "Ch 21 — Cosmic, Saturday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The shop is doing the quiet a comic shop does in the hour before it opens on a Tuesday in August.",
+    "who": "",
+    "scene": "vol6_ch12_cosmic",
+    "scene_title": "Ch 12 — Cosmic, Without Rick"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_cosmic_saturday.jpg",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
+    "res://assets/vn/plates/chapter_v6_ch12.jpg",
+    "res://assets/vn/plates/chapter_v6_ch21.jpg",
+    "res://assets/art/hero/cosmic_comics_interior_open_sign.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.422
+  },
+  "vol6_pd_the_staying": {
+   "title": "The Staying",
+   "artist": "Cvijaxo",
+   "original_title": "Ordinary Snake (Instrumental)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Linda Caldwell, forty-one years the assistant while the partners came and went. 'The good ones had the staying. They stayed for the work, not for the title.' She falls asleep in the wicker. Maya gets the small light blanket. 'The night holds.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch4_maya_floor",
+     "title": "Ch 4 — For Whoever Is Ready"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_hospital_318",
+     "title": "Ch 8 — Room 318"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch8_kowalski_kitchen",
+     "title": "Ch 8 — Anita's Kitchen"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_cosmic",
+     "title": "Ch 12 — Cosmic, Without Rick"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch12_porch",
+     "title": "Ch 12 — The Staying"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch17_table",
+     "title": "Ch 17 — The Four-Thirty Table"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch21_porch",
+     "title": "Ch 21 — The Porch"
+    }
+   ],
+   "plays_in_more": 1,
+   "heard_in": "",
+   "quote": {
+    "text": "I waited. I worked. I — I kept the apartment. I learned the radio. The radio was your grandfather's. He had built it himself.",
+    "who": "Linda Caldwell",
+    "scene": "vol6_ch8_hospital_318",
+    "scene_title": "Ch 8 — Room 318"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_the_staying.jpg",
+    "res://assets/art/hero/maya_bedroom_framed_print.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_1.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_2.png",
+    "res://assets/cg/panel_vol6_rick_notebook.jpg",
+    "res://assets/art/hero/caldwell_porch_night_framed_print.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.114
+  },
+  "vol6_pd_two_a_days": {
+   "title": "Two-a-Days",
+   "artist": "Brevyn",
+   "original_title": "Hunt for Success",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Coach K has a playlist. 'My Sharona mornings are Mondays.' Eye of the Tiger is for the middle of the week. Africa turns up about twice a week. He 'does not do mornings out loud'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_home",
+     "title": "Ch 13 — The Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_two_a_days",
+     "title": "Ch 13 — Two-a-Days"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Coach K finishes the cart, closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
+    "who": "",
+    "scene": "vol6_ch13_two_a_days",
+    "scene_title": "Ch 13 — Two-a-Days"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_two_a_days.jpg",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_view.png",
+    "res://assets/vn/plates/chapter_v6_ch13.jpg",
+    "res://assets/vn/plates/chapter_v6_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.906
+  },
+  "vol6_pd_missing_bolt": {
+   "title": "The Rack with the Missing Bolt",
+   "artist": "Xtremlawyer",
+   "original_title": "Birds And Tigers",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "The weight room smells of 'rubber and chalk'. The squat rack has had a bolt missing 'since at least the 2017 season', and nobody tells the assistant principal, because 'the team prefers the rack with the missing bolt to no rack at all'.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_two_a_days",
+     "title": "Ch 13 — Two-a-Days"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Coach K finishes the cart, closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
+    "who": "",
+    "scene": "vol6_ch13_two_a_days",
+    "scene_title": "Ch 13 — Two-a-Days"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_missing_bolt.jpg",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
+    "res://assets/vn/plates/chapter_v6_ch13.jpg",
+    "res://assets/vn/plates/chapter_v6_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.236
+  },
+  "vol6_pd_ordinary_thing": {
+   "title": "The First Ordinary Thing",
+   "artist": "Marilyn Roxie",
+   "original_title": "Credits Rolling",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "In the equipment shed Coach Dale sorts kicking tees and tells Ben why. She'll be in the third row, watching her husband work 'for the first time in five months'. 'Tomorrow's the first ordinary thing.' You're not going to look up at her. You're knowing.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch13_two_a_days",
+     "title": "Ch 13 — Two-a-Days"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_chains",
+     "title": "Ch 19 — The Chains"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Coach K finishes the cart, closes the tailgate, turns off the cab music, locks the truck, and walks the cart to the field gate.",
+    "who": "",
+    "scene": "vol6_ch13_two_a_days",
+    "scene_title": "Ch 13 — Two-a-Days"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_ordinary_thing.jpg",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_view.png",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
+    "res://assets/vn/plates/chapter_v6_ch13.jpg",
+    "res://assets/vn/plates/chapter_v6_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.856
+  },
+  "vol6_pd_so_open": {
+   "title": "He Is So Open",
+   "artist": "Brevyn",
+   "original_title": "Finale",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Friday-night lights on a Saturday. The ball snaps, Ben chips the end and runs the drag. 'He is so open he does not, for a half second, believe he is open.' He turns his head. The ball is in the air. 'Twenty-two yards.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch19_depthchart",
+     "title": "Ch 19 — The Depth Chart"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_vinton",
+     "title": "Ch 22 — Vinton"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Coach Guidry's kid kicker misses the PAT. 0-7. The home crowd is quiet. The visiting bench is loud.",
+    "who": "",
+    "scene": "vol6_ch22_vinton",
+    "scene_title": "Ch 22 — Vinton"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_so_open.jpg",
+    "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
+    "res://assets/art/hero/school_field_evening_depthchart.png",
+    "res://assets/vn/plates/chapter_v6_ch19.jpg",
+    "res://assets/vn/plates/chapter_v6_ch22.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.567
+  },
+  "vol6_pd_red_peugeot": {
+   "title": "The Red Peugeot",
+   "artist": "4.09",
+   "original_title": "Table-talk 1882",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "A forty-year-old French car dies in the far corner of the Kwik Stop lot with Mark and Lucy in it. 'I told you in El Paso the car was not going to make it.' They have three hundred and twenty dollars.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_kwik_stop",
+     "title": "Ch 15 — The Red Peugeot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Mark and Lucy, at the table, drink their water and talk in the small quiet way Sam can hear without being able to make out the words.",
+    "who": "",
+    "scene": "vol6_ch15_kwik_stop",
+    "scene_title": "Ch 15 — The Red Peugeot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_red_peugeot.jpg",
+    "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/art/hero/kwik_stop_window_2.png",
+    "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
+    "res://assets/vn/plates/chapter_v6_ch15.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "veil"
+   },
+   "hue": 0.015
+  },
+  "vol6_pd_one_twenty": {
+   "title": "So This Is the Help I Can Give",
+   "artist": "Brevyn",
+   "original_title": "Frozen Lake",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Sam takes six twenties out of her own wallet. 'sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.' 'You don't have to. Drink your water.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_home",
+     "title": "Ch 15 — Room 7"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch15_kwik_stop",
+     "title": "Ch 15 — The Red Peugeot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He sleeps when the street sounds outside blur to a nothing in his mind.",
+    "who": "",
+    "scene": "vol6_ch15_home",
+    "scene_title": "Ch 15 — Room 7"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_one_twenty.jpg",
+    "res://assets/art/hero/kwik_stop_window_2.png",
+    "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
+    "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/vn/plates/chapter_v6_ch15.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.491
+  },
+  "vol6_pd_every_third_beat": {
+   "title": "Every Third Beat",
+   "artist": "Chump Change",
+   "original_title": "East (feat. Deserved)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Footage / East (Yarn Audio YARN014, 2015), CC BY in the files' own tags",
+   "theme_of": [],
+   "lore": "The Foxhole, afternoon, deep blue into deep purple. Chess, the DJ: 'Stand against the back wall. Don't move for thirty seconds.' 'Well?' 'There's a bass thing on the back wall. Every third beat. It's doubling.' 'Take three off the eighty hertz.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_bridge",
+     "title": "Ch 20 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
+    "who": "",
+    "scene": "vol6_ch20_bridge",
+    "scene_title": "Ch 20 — Substation Nine"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_every_third_beat.jpg",
+    "res://assets/art/hero/jesse_bedroom_bridge_page.png",
+    "res://assets/vn/plates/chapter_v6_ch20.jpg",
+    "res://assets/vn/plates/chapter_v6_ch22.jpg",
+    "res://assets/art/hero/new_auburn_road_lighting_van_logo.png",
+    "res://assets/art/hero/new_auburn_road_marquee_1.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.388
+  },
+  "vol6_pd_here_we_are": {
+   "title": "Here We Are Anyway",
+   "artist": "Bordo",
+   "original_title": "Niepamiętany",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The song is called Substation Nine, second in the set. 'here we are anyway / with the thing we have been carrying'. The bridge ends 'and we are in the parking lot / but not closer'. 'The room, on the last line, does the thing.' His father is at the back for three songs.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_live_oak",
+     "title": "Ch 14 — Live Oak"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch14_substation_nine",
+     "title": "Ch 14 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_bridge",
+     "title": "Ch 20 — Substation Nine"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch20_prints",
+     "title": "Ch 20 — The Prints"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_foxhole",
+     "title": "Ch 22 — The Foxhole"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sleep",
+     "title": "Ch 23 — Sleep"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The bridge, in his garage, in the four-fifty-three PM heat, sounds — by his own listening, which is the listening of a kid who has been writing songs since he was fourteen and who is,",
+    "who": "",
+    "scene": "vol6_ch20_bridge",
+    "scene_title": "Ch 20 — Substation Nine"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_here_we_are.jpg",
+    "res://assets/art/hero/foxhole_bar_flyer_dj_saturdays.png",
+    "res://assets/art/hero/foxhole_bar_flyer_open_mic.png",
+    "res://assets/art/hero/henderson_garage_corridor_map.png",
+    "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
+    "res://assets/cg/panel_vol6_jesse_map.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.514
+  },
+  "vol6_pd_just_folding": {
+   "title": "I Was Just Folding the Cardboard",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 8",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "The stockroom, the baler, the eighth pallet. 'The watcher behind his eyes has been off.' Five minutes. Maybe more. 'He puts his gloved hand on the side of the baler. The metal's cold.' 'I was just folding the cardboard.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch10_night_shift",
+     "title": "Ch 10 — Centro"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_dawn",
+     "title": "Ch 16 — Dawn"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch16_el_rancho",
+     "title": "Ch 16 — Taqueria El Rancho"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch18_stockroom",
+     "title": "Ch 18 — Diego's Star"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_inventory",
+     "title": "Ch 22 — Inventory"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "This hum is a fluorescent's hum, which is a thing buildings do because buildings have ballasts, and ballasts make a sound, and the sound is the sound of an electrical thing being electrical.",
+    "who": "",
+    "scene": "vol6_ch10_night_shift",
+    "scene_title": "Ch 10 — Centro"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_just_folding.jpg",
+    "res://assets/art/hero/centro_break_room_bulletinboard.png",
+    "res://assets/art/hero/centro_grocery_aisle_office_corkboard_2.png",
+    "res://assets/vn/plates/chapter_v6_ch10.jpg",
+    "res://assets/vn/plates/chapter_v6_ch16.jpg",
+    "res://assets/art/hero/centro_grocery_aisle_office_monitor.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.13
+  },
+  "vol6_pd_one_day_left": {
+   "title": "One Day Left",
+   "artist": "Brevyn",
+   "original_title": "Raindrop",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "One fifteen, Sunday morning, the town in the dark. 'The summer has, by Sunday, exactly one day left.' The cars are in the driveways. The rosary is on the nightstand. 'The town holds.' 'The year starts.' 'Sleep.'",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch7_hospital",
+     "title": "Ch 7 — The Week"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch22_sunday",
+     "title": "Ch 22 — Sunday"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sleep",
+     "title": "Ch 23 — Sleep"
+    },
+    {
+     "vol": 6,
+     "scene": "vol6_ch23_sunday",
+     "title": "Ch 23 — Sunday"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "What — what piano? We have a piano? Since when do we have a piano?",
+    "who": "Jesse",
+    "scene": "vol6_ch23_sleep",
+    "scene_title": "Ch 23 — Sleep"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_one_day_left.jpg",
+    "res://assets/cg/panel_vol6_diego_letter.jpg",
+    "res://assets/art/hero/kowalski_kitchen_window_night.png",
+    "res://assets/vn/plates/chapter_v6_ch07.jpg",
+    "res://assets/vn/plates/chapter_v6_ch22.jpg",
+    "res://assets/vn/plates/chapter_v6_ch23.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.807
   }
  }
 }
