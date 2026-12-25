@@ -273,10 +273,18 @@ static func make(id: String) -> Node3D:
 				_round(n, 0.0028, 0.0034, 0.052, Vector3(0.036, 0.074, side * 0.009), Color(0.07, 0.06, 0.06))
 			for i in 8:
 				_box(n, Vector3(0.002, 0.034, 0.030), Vector3(-0.082, 0.020, 0), Color(0.22, 0.06, 0.045), Vector3(0, 0, i * PI / 8.0))
-		"iron":                           # a soldering iron, lit
-			_round(n, 0.011, 0.009, 0.115, Vector3.ZERO, Color(0.10, 0.20, 0.24))
-			_round(n, 0.0030, 0.0035, 0.070, Vector3(0, -0.090, 0), Color(0.42, 0.40, 0.38))
-			_glow(n, Vector3(0.003, 0.018, 0.003), Vector3(0, -0.130, 0), Color(1.0, 0.42, 0.10))
+		"iron":                           # a soldering iron, lit: a slim handle held like a pen, a collar, the hot end
+			_round(n, 0.0062, 0.0078, 0.034, Vector3(0, -0.046, 0), Color(0.09, 0.17, 0.20))
+			_round(n, 0.0078, 0.0070, 0.075, Vector3(0, 0.0085, 0), Color(0.10, 0.20, 0.24))
+			for i in 4:
+				_round(n, 0.0082, 0.0082, 0.0022, Vector3(0, -0.034 + 0.006 * i, 0), Color(0.06, 0.11, 0.13))
+			_round(n, 0.0078, 0.0078, 0.004, Vector3(0, -0.065, 0), Color(0.40, 0.37, 0.33))
+			_round(n, 0.0030, 0.0035, 0.054, Vector3(0, -0.094, 0), Color(0.42, 0.40, 0.38))
+			_round(n, 0.0007, 0.0024, 0.018, Vector3(0, -0.130, 0), Color(1.0, 0.42, 0.10))
+			((n.get_child(n.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D).shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			for i in 7:                    # its lead, over the back of the hand and down
+				var u := i / 7.0
+				_round(n, 0.0022, 0.0022, 0.017, Vector3(0, 0.052 + 0.045 * sin(u * 2.2), 0.055 * u * u + 0.004 * i), Color(0.05, 0.05, 0.05), Vector3(0.25 + 1.75 * u, 0, 0))
 			var hot := OmniLight3D.new()
 			hot.light_color = Color(1.0, 0.55, 0.22)
 			hot.light_energy = 0.7

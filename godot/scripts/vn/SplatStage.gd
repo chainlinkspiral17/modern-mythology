@@ -1115,7 +1115,7 @@ func _hands(id: String) -> void:
 				if o.has(k):
 					order[k] = _v(o[k])
 			if o.has("writes"):                              # the point of the pen is what goes where it was told, and the wrist follows
-				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point("pen", h, Vector3(0, -0.0675, 0))) as Vector3
+				at -= b.call("reach_of", h, order["fingers"], order["palm"], (Fingers.point("iron", h, Vector3(0, -0.139, 0)) if String(o["writes"]) == "iron" else Fingers.point("pen", h, Vector3(0, -0.0675, 0)))) as Vector3
 				order["through"] = true
 			order["at"] = at
 			for k: String in ["pose", "through"]:
