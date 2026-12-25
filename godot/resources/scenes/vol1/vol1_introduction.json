@@ -141,7 +141,10 @@
       "char": "The Writer",
       "expr": "neutral",
       "text": "(waiting in line for a movie) A beautiful mythology built just for me — hired hands and artisans giving upon dreams to birth collective dreams within dreams.",
-      "voice": "assets/audio/voice/vol1_introduction/020.mp3"
+      "voice": "assets/audio/voice/vol1_introduction/020.mp3",
+      "voice_part": {
+        "from": 2.75
+      }
     },
     {
       "t": "say",

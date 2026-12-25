@@ -458,12 +458,12 @@
      "fade": 3
     },
     {
-     "at": 33,
+     "at": 35,
      "track": "vol6_pd_missing_step",
      "fade": 5
     },
     {
-     "at": 36,
+     "at": 38,
      "track": "vol6_pd_waiting_words",
      "fade": 6
     }
@@ -475,22 +475,22 @@
    "fade": 5,
    "beats": [
     {
-     "at": 15,
+     "at": 16,
      "track": "vol6_pd_negatives",
      "fade": 5
     },
     {
-     "at": 27,
+     "at": 28,
      "track": "vol6_pd_what_i_know",
      "fade": 5
     },
     {
-     "at": 52,
+     "at": 53,
      "track": "vol6_pd_negatives",
      "fade": 5
     },
     {
-     "at": 71,
+     "at": 72,
      "track": "vol6_pd_what_i_know",
      "fade": 6
     }
@@ -502,7 +502,7 @@
    "fade": 5,
    "beats": [
     {
-     "at": 41,
+     "at": 43,
      "track": "vol6_pd_she_pedals",
      "fade": 5
     }
@@ -554,12 +554,12 @@
      "fade": 5
     },
     {
-     "at": 37,
+     "at": 39,
      "track": "vol6_pd_ordinary_day",
      "fade": 5
     },
     {
-     "at": 53,
+     "at": 56,
      "track": "vol6_pd_missing_step",
      "fade": 5
     }
@@ -571,32 +571,32 @@
    "fade": 4,
    "beats": [
     {
-     "at": 27,
+     "at": 31,
      "track": "vol6_pd_lists",
      "fade": 5
     },
     {
-     "at": 43,
+     "at": 51,
      "track": "vol6_pd_who_starts",
      "fade": 6
     },
     {
-     "at": 58,
+     "at": 66,
      "track": "vol6_pd_not_there",
      "fade": 5
     },
     {
-     "at": 72,
+     "at": 80,
      "track": "vol6_pd_who_starts",
      "fade": 6
     },
     {
-     "at": 82,
+     "at": 90,
      "track": "vol6_pd_lists",
      "fade": 5
     },
     {
-     "at": 92,
+     "at": 100,
      "track": "vol6_pd_find_you",
      "fade": 6
     }

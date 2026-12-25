@@ -105,7 +105,7 @@
    "t": "say",
    "char": "Tem",
    "expr": "softening",
-   "text": "She said, \"Yeah, Finn.\""
+   "text": "\"Yeah, Finn.\""
   },
   {
    "t": "narrate",

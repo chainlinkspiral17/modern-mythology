@@ -120,7 +120,9 @@ def main(argv):
         for i, n in enumerate(nodes):
             if isinstance(n, dict) and n.get("voice"):
                 groups[n["voice"]].append(i)
-        shared = {k: v for k, v in groups.items() if len(v) > 1}
+        # lines that each say their own PART of one recording share it on purpose
+        shared = {k: v for k, v in groups.items()
+                  if len(v) > 1 and not all(nodes[i].get("voice_part") for i in v)}
         if not shared:
             continue
         scenes_hit += 1

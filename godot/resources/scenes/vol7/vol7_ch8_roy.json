@@ -48,7 +48,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"All right,\" Lena said. \"Roy.\""
+      "text": "\"All right. Roy.\""
     },
     {
       "t": "say",
@@ -166,7 +166,7 @@
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"That's the surface,\" Kai said. \"What's under it.\""
+      "text": "\"That's the surface. What's under it.\""
     },
     {
       "t": "say",

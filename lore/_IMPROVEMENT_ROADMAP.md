@@ -27240,6 +27240,22 @@ prompts. The leakage grep (commit/TODO/authored/playable/
 placeholder/scaffold — minus diegetic scaffolding) runs in every
 voice pass.
 
+## NOBODY SPEAKS THEIR OWN STAGE DIRECTION, volumes 1, 6 and 7 (2026-12-25)
+
+Andy, of chapters 0 and 1: "fix dialogue in those chapters where the character speaks their stage
+direction, he said and such." The same fault in the other volumes, listed for him first (50 lines):
+"Make and push all 50".
+
+- **Vol 6, 27 lines · vol 7, 17 lines**: the speaker keeps every word that was theirs. Something seen
+  is a page of the narrator's (20 new pages, no recording yet); "he said" and one-word manner notes
+  are gone; a bare "a beat" is the silence in the recording.
+- **Recordings**: 16 in vol 6 and 6 in vol 1 said the direction aloud. Each line now plays its own part
+  (`"voice_part"`); the files are untouched. Vol 1 is laid out like a script, so its brackets stay on
+  the page.
+- A split line's halves name one recording on purpose: `voice_in_game.py` and `voice_repair_shared.py`
+  know it, and KEEP / RESTORE / the drop-in importer take a line's `voice_part` off with its old take.
+- Music beats and `cue_meaning_scan.py` keys moved with the inserted pages.
+
 ## STAGED SCENES, draft 6: the rooms themselves (2026-12-25)
 
 Andy: "0/1 with interior and exteriors as a priority."; of draft 3: "The diner is coming along, lots

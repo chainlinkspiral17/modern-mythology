@@ -77,11 +77,18 @@
       "voice": "assets/audio/voice/vol6_ch2_dumpster/012.mp3"
     },
     {
+      "t": "narrate",
+      "text": "[shot:closeup jesse]No hello, no anything."
+    },
+    {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse](no hello, no anything) \"My dad took pictures. Takes. He takes pictures.\"",
-      "voice": "assets/audio/voice/vol6_ch2_dumpster/013.mp3"
+      "text": "\"My dad took pictures. Takes. He takes pictures.\"",
+      "voice": "assets/audio/voice/vol6_ch2_dumpster/013.mp3",
+      "voice_part": {
+        "from": 2.45
+      }
     },
     {
       "t": "say",
@@ -232,7 +239,7 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "(carefully) \"License plates. Cars that idle in the lot too long. Cops who come in off-duty and act on-duty. Which parents at McClary's push what. Which kids come back. Which kids don't.\"",
+      "text": "\"License plates. Cars that idle in the lot too long. Cops who come in off-duty and act on-duty. Which parents at McClary's push what. Which kids come back. Which kids don't.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/035.mp3"
     },
     {
@@ -464,7 +471,7 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "(eventually) \"Can I keep these?\"",
+      "text": "\"Can I keep these?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/071.mp3"
     },
     {
@@ -529,10 +536,14 @@
       "voice": "assets/audio/voice/vol6_ch2_dumpster/080.mp3"
     },
     {
+      "t": "narrate",
+      "text": "[shot:closeup jesse]A short laugh."
+    },
+    {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse](short laugh) \"Sam's going to have her hands full.\"",
+      "text": "\"Sam's going to have her hands full.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/081.mp3"
     },
     {

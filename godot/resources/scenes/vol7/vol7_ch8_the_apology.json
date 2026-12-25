@@ -149,7 +149,7 @@
    "t": "say",
    "char": "Tem",
    "expr": "softening",
-   "text": "\"All right,\" she said."
+   "text": "\"All right.\""
   },
   {
    "t": "jump",
@@ -164,7 +164,7 @@
    "t": "say",
    "char": "Tem",
    "expr": "softening",
-   "text": "[shot:establish]\"All right,\" she said."
+   "text": "[shot:establish]\"All right.\""
   },
   {
    "t": "jump",

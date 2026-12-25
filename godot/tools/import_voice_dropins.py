@@ -245,12 +245,14 @@ def dump_like(orig, data):
 
 
 _VOICE_VAL = re.compile(r'("voice"\s*:\s*)"(?:[^"\\]|\\.)*"')
+_VOICE_PART = re.compile(r',\s*"voice_part"\s*:\s*\{[^{}]*\}')
 
 
 def patch_text(orig, data):
     """The scene file with ONLY its "voice" keys touched: each changed node's
-    key is set or inserted in place, in that node's own layout, and the
-    rest of the file is left byte for byte. Falls back to dump_like when
+    key is set or inserted in place, in that node's own layout (and its
+    "voice_part" taken out when `data` has none), and the rest of the file is
+    left byte for byte. Falls back to dump_like when
     the file cannot be walked (the result must parse back to `data`)."""
     try:
         old = json.loads(orig)
@@ -273,9 +275,12 @@ def patch_text(orig, data):
         for i in range(len(spans) - 1, -1, -1):
             s0, e0, o = spans[i]
             want = data["nodes"][i].get("voice") if isinstance(data["nodes"][i], dict) else None
-            if not want or (isinstance(o, dict) and o.get("voice") == want):
+            unpart = isinstance(o, dict) and "voice_part" in o and "voice_part" not in data["nodes"][i]
+            if not want or (isinstance(o, dict) and o.get("voice") == want and not unpart):
                 continue
             t = out[s0:e0]
+            if unpart:
+                t = _VOICE_PART.sub("", t, count=1)
             val = json.dumps(want, ensure_ascii=False)
             if "voice" in o:
                 t = _VOICE_VAL.sub(lambda mm: mm.group(1) + val, t, count=1)
@@ -457,6 +462,7 @@ def main(argv=None):
                     if sib != dst and sib.suffix.lower() in KEEP_EXTS | CONVERT_EXTS:
                         sib.unlink()
             node["voice"] = rel
+            node.pop("voice_part", None)     # it told which part of the OLD take was the line's
             set_this_run.add((sid, new_i))
             wired += 1
             if how != "exact":
@@ -487,6 +493,7 @@ def main(argv=None):
                             sib.unlink()
             for n, r in zip(run, rels):
                 nodes[n]["voice"] = r
+                nodes[n].pop("voice_part", None)
                 set_this_run.add((sid, n))
             wired += len(run)
             nsplit += 1

@@ -69,8 +69,25 @@
       "t": "say",
       "char": "Chief Miller",
       "expr": "warm",
-      "text": "\"Don't get smart.\" A beat. The smile again, like it never left. \"Dinner's at six-thirty. Be at it.\"",
-      "voice": "assets/audio/voice/vol6_ch1_garage/010.mp3"
+      "text": "\"Don't get smart.\"",
+      "voice": "assets/audio/voice/vol6_ch1_garage/010.mp3",
+      "voice_part": {
+        "to": 1.25
+      }
+    },
+    {
+      "t": "narrate",
+      "text": "A beat. The smile again, like it never left."
+    },
+    {
+      "t": "say",
+      "char": "Chief Miller",
+      "expr": "warm",
+      "text": "\"Dinner's at six-thirty. Be at it.\"",
+      "voice": "assets/audio/voice/vol6_ch1_garage/010.mp3",
+      "voice_part": {
+        "from": 4.95
+      }
     },
     {
       "t": "narrate",

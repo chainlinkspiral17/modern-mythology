@@ -475,7 +475,13 @@
       "char": "Faust",
       "expr": "neutral",
       "text": "That's not — (he looks again) That's Joan.",
-      "voice": "assets/audio/voice/vol1_ch14_painting/076.mp3"
+      "voice": "assets/audio/voice/vol1_ch14_painting/076.mp3",
+      "voice_part": {
+        "skip": [
+          1.1,
+          3.2
+        ]
+      }
     },
     {
       "t": "say",
@@ -764,7 +770,10 @@
       "char": "Dickens Dean",
       "expr": "neutral",
       "text": "(in the frame, watching her go) That's how she always leaves.",
-      "voice": "assets/audio/voice/vol1_ch14_painting/121.mp3"
+      "voice": "assets/audio/voice/vol1_ch14_painting/121.mp3",
+      "voice_part": {
+        "from": 3.1
+      }
     },
     {
       "t": "say",

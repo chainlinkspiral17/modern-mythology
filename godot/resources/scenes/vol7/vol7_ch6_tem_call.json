@@ -60,7 +60,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"All right,\" she said. \"Six. My place. Anything you need from me until then?\""
+   "text": "\"All right. Six. My place. Anything you need from me until then?\""
   },
   {
    "via": "call",

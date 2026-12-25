@@ -421,6 +421,7 @@ def _set_voice_key(scene_file, data, index, rel):
     import import_voice_dropins as IVD
     orig = scene_file.read_text(encoding="utf-8")
     data["nodes"][index]["voice"] = rel
+    data["nodes"][index].pop("voice_part", None)     # it told which part of the OLD take was the line's
     scene_file.write_text(IVD.patch_text(orig, data), encoding="utf-8")
 
 

@@ -50,7 +50,10 @@
       "char": "Jacob",
       "expr": "neutral",
       "text": "(before anyone else can answer) Me. Get it over with. History's the oldest. It goes first. That's how history works.",
-      "voice": "assets/audio/voice/vol1_ch12_history/008.mp3"
+      "voice": "assets/audio/voice/vol1_ch12_history/008.mp3",
+      "voice_part": {
+        "from": 2.15
+      }
     },
     {
       "t": "say",
