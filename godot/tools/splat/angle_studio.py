@@ -15,6 +15,7 @@ import importlib.util, json, os, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import running            # ends a step whole, with all it started
+import paid               # pictures that came back and were never finished: they are never bought twice
 import patch as mend      # small faults mended by recipe (patch.py); needs no picture maths until it runs
 
 HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; PLANS = HERE / "plans"
@@ -94,9 +95,9 @@ def _place(f):
     blind = lambda c: plan.get("reach", 50) > 100 and not c.get("good") and "as_far" not in c      # an exterior called a stray before the check could judge views from far off
     old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (blind(x["check"] or {}) or (x["check"] or {}).get("take", 1) < (3 if (x["check"] or {}).get("twice") else 4 if plan.get("reach", 50) <= 100 and not (x["check"] or {}).get("good") else 2)))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
     splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
-    due = _due(f.stem, w)
+    due = _due(f.stem, w); idle = not older and not (_job["running"] and _job["place"] == f.stem); late = sorted(k for k in paid.owed(w) if k < len(a)) if idle else []; again = [k for k in paid.again(w) if k < len(a) and k not in late] if idle else []
     for x in a: x["patched"] = bool((x["check"] or {}).get("patched"))
-    return {"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks}
+    return {"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "late": late, "again": again, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks}
 
 
 def _unread(f, e):
@@ -104,7 +105,7 @@ def _unread(f, e):
     try: plan = json.loads(f.read_text(encoding="utf-8"))
     except Exception: plan = {}
     a = [{"k": k, "name": str(v.get("name", "")), "blocking": None, "ask": None, "painted": _url(WORK / f.stem / "painted" / ("v%03d.png" % k)), "check": None} for k, v in enumerate(plan.get("angles", []))]
-    return {"id": f.stem, "title": plan.get("title", f.stem), "order": plan.get("order", 99), "art": None, "test": 4, "more": "", "angles": a, "redo": 0, "patches": 0, "older": False, "earlier": [], "aside": 0, "splat_mb": None, "looks": [], "unread": "%s: %s" % (type(e).__name__, str(e)[:200])}
+    return {"id": f.stem, "title": plan.get("title", f.stem), "order": plan.get("order", 99), "art": None, "test": 4, "more": "", "angles": a, "redo": 0, "late": [], "again": [], "patches": 0, "older": False, "earlier": [], "aside": 0, "splat_mb": None, "looks": [], "unread": "%s: %s" % (type(e).__name__, str(e)[:200])}
 
 
 def _title_tool():
@@ -167,6 +168,25 @@ def _stale(plan, w):
     return bool(now) and (not f.exists() or json.loads(f.read_text()).get("set") != now)
 
 
+def _buy(tool, w, k, req):
+    """one picture. When the tool falls over after it came back, the picture is paid for and saved, and the message says so"""
+    f = w / "ask" / ("v%03d.back.png" % k); was = f.stat().st_mtime_ns if f.exists() else 0
+    try: tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
+    except RuntimeError as e:
+        if _stop[0] or not f.exists() or f.stat().st_mtime_ns == was: raise
+        raise RuntimeError("the picture of angle %d came back and is saved, but I could not finish it (%s). You don't have to buy it again: send Claude this line, and once it is mended \"Finish\" does it for nothing" % (k + 1, e))
+
+
+def _judge(w, k):
+    """says how a new painting turned out, and stops before more is bought when it strays"""
+    note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
+    if note["good"]: _say("Angle %d is done and matches." % (k + 1))
+    elif note.get("unsure"): _say("Angle %d is done. This one can't be told by its outlines (too dark or too soft), so look at it yourself. It counts, and I go on." % (k + 1))
+    else:
+        _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d something solid hangs in the open sky, where the set has nothing." % (k + 1) if note.get("hanging") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
+        raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
+
+
 def _work(what, place, req):
     try:
         if what == "setup":
@@ -196,8 +216,14 @@ def _work(what, place, req):
                 left = mend.waiting(place, w / "ask"); ok = [k for k in ks if k not in left]
                 if ok: _say("Finishing the patched pictures"); tool("redo", "--only", ",".join(map(str, ok)))
                 if len(ok) < len(ks): raise RuntimeError("%d of %d could not be patched (see above). Their originals stay in use" % (len(ks) - len(ok), len(ks)))
-            if what == "redo": _say("Making the paintings again from the painter's own pictures. This buys nothing."); tool("redo")
-            if what == "paint":
+            late = sorted(k for k in {*paid.owed(w), *paid.again(w)} if k < len(json.loads(plan.read_text())["angles"])) if what in ("redo", "paint") and not _older(json.loads(plan.read_text()), w) else []      # paid for and saved, and never finished, or finished badly by a step that is mended now
+            owe = paid.owed(w) if late else {}
+            for i, k in enumerate(late):                                 # nothing is bought: they are finished first, because the others go by their paint
+                _at(k, late[i + 1:]); _say("Finishing angle %d, which you already paid for. This buys nothing." % (k + 1)); tool("redo", "--only", str(k)); _at(None, late[i + 1:], True)
+                if what == "paint": _judge(w, k)
+            if what == "redo" and (not late or _place(plan)["redo"]): _say("Making the paintings again from the painter's own pictures. This buys nothing."); tool("redo")
+            if what == "paint": req["angles"] = [k for k in req["angles"] if k not in owe]
+            if what == "paint" and req["angles"]:
                 f = w / "order.json"; turn = json.loads(f.read_text()) if f.exists() else []; req["angles"].sort(key=lambda k: turn.index(k) if k in turn else 99)      # closest things first: far angles take their paint from near ones
                 if 0 not in req["angles"] and not (w / "painted" / "v000.png").exists(): raise RuntimeError("the set of this place has changed since angle 1 was painted: paint angle 1 again first")
                 put = {}
@@ -213,13 +239,8 @@ def _work(what, place, req):
                 for i, k in enumerate(req["angles"]):
                     if _stop[0]: raise RuntimeError("stopped")
                     _at(k, req["angles"][i + 1:])
-                    _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
-                    note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text()); _at(None, req["angles"][i + 1:], True)
-                    if note["good"]: _say("Angle %d is done and matches." % (k + 1))
-                    elif note.get("unsure"): _say("Angle %d is done. This one can't be told by its outlines (too dark or too soft), so look at it yourself. It counts, and I go on." % (k + 1))
-                    else:
-                        _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d something solid hangs in the open sky, where the set has nothing." % (k + 1) if note.get("hanging") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
-                        raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
+                    _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); _buy(tool, w, k, req)
+                    _at(None, req["angles"][i + 1:], True); _judge(w, k)
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
         _say("Done.")
@@ -245,7 +266,7 @@ def start(req, models, qualities):
     if what == "paint":
         n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
         if not ks or ks[0] < 0 or ks[-1] >= n: raise ValueError("pick at least one angle")
-        if ks[0] != 0 and not (WORK / place / "painted" / "v000.png").exists(): raise ValueError("paint the first angle first: it sets the look for all the others")
+        if ks[0] != 0 and not (WORK / place / "painted" / "v000.png").exists() and 0 not in paid.owed(WORK / place): raise ValueError("paint the first angle first: it sets the look for all the others")
         if req.get("ok_cost") is not True: raise ValueError("the cost was not confirmed")
         if req.get("model") not in models or req.get("quality") not in qualities: raise ValueError("unknown model or quality")
         req = {"angles": ks, "model": req["model"], "quality": req["quality"]}

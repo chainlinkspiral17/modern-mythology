@@ -30,6 +30,7 @@ angles near what the scene looks at; soft splats at the edges of things.
 import argparse, hashlib, json, os, re, shutil, subprocess, sys
 import numpy as np, cv2
 import running            # beside this file: long steps, with their seconds and a time limit
+import paid               # beside this file: pictures that came back and were never finished
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.dirname(os.path.dirname(HERE))
 
 
@@ -473,6 +474,20 @@ def refit(out, k, plan):
     cv2.imwrite(p + '.fits.png', np.clip(not_from(plan, k, fits, out) * 255, 0, 255).astype(np.uint8)); print('angle %d was painted before the set was built round it: %.0f%% of the outlines in place, kept' % (k + 1, 100 * same))
 
 
+OUTSHINES, ROUND = 30, .5      # of 255, and of the circle round it. 14 painted moons and 2 suns (Dec 24): 2 suns 49 and 54 brighter than the rest of the sky, .76 and .81 round, the bright moons 56 to 90 and .60 to .82; 17 clouds and one white tank: 1 to 19 brighter, .12 to .55 round
+
+
+def shines(l, p, sky, x, y, own):
+    """is this bright spot a sun or a moon? One outshines all the rest of the sky, and it is round. (2026-12-25, Andy's water tower at sunrise: lit clouds and the white tank passed for a second sun, and
+    sky was laid over them, over the tank and over a tree.) l, p: how light the picture is, softened by 9 and by 3; own: where the real one stands, which does not count"""
+    h, w = sky.shape; yy, xx = np.ogrid[0:h, 0:w]; rest = sky & (np.hypot(xx - x, yy - y) > 170)
+    if own: rest &= np.hypot(xx - own[0], yy - own[1]) > 170
+    if rest.sum() < 2000 or l[y, x] - np.percentile(l[rest], 98) < OUTSHINES: return False
+    a, b = max(0, y - 140), max(0, x - 140); q = p[a:y + 140, b:x + 140]; near = np.where(np.hypot(*(np.mgrid[a:a + q.shape[0], b:b + q.shape[1]] - np.array([y, x])[:, None, None])) < 30, q, -1); at = np.unravel_index(int(near.argmax()), q.shape); far = np.hypot(*(np.mgrid[a:a + q.shape[0], b:b + q.shape[1]] - np.array([y, x])[:, None, None])); ring = (far > 90) & (far < 140) & sky[a:y + 140, b:x + 140]
+    if not ring.any(): return False
+    base = float(np.median(q[ring])); _, L = cv2.connectedComponents((q > base + .5 * (q[at] - base)).astype(np.uint8)); m = L == L[at]; R = cv2.minEnclosingCircle(np.argwhere(m).astype(np.float32))[1]; return bool(R < 90 and m.sum() > ROUND * np.pi * R * R)
+
+
 def strangers(img, V, plan):
     """things that exist once, found a second time: a lit sign of the same colour above the ground and off its place, a second moon. Returns [(what, x, y, radius)]"""
     out = []; P = V.points(); pic = np.clip(img, 0, 255).astype(np.float32)
@@ -483,12 +498,12 @@ def strangers(img, V, plan):
             m &= ~(up > 0); d = cv2.blur(m.astype(np.float32), (61, 61))
             while d.max() > .05: y, x = np.unravel_index(int(d.argmax()), d.shape); out.append((t.get('name', t['what']), int(x), int(y), 90)); d[max(0, y - 160):y + 160, max(0, x - 260):x + 260] = 0
         if 'dir' in t:
-            sky = V.z > .98 * V.reach; l = np.where(sky, soft(pic.min(-1), 9), 0); x, y, z = V.look(V.pos + np.array(t['dir'], float) * 1e4)
+            sky = V.z > .98 * V.reach; l = np.where(sky, soft(pic.min(-1), 9), 0); x, y, z = V.look(V.pos + np.array(t['dir'], float) * 1e4); whole_, p = l.copy(), soft(pic.min(-1), 3)
             for _ in range(3):
                 j, i = np.unravel_index(int(l.argmax()), l.shape)
                 if l[j, i] < 112: break
                 ring = l[max(0, j - 70):j + 70, max(0, i - 70):i + 70]
-                if (z < 0 or np.hypot(i - x, j - y) > 130) and l[j, i] - np.median(ring) > 25: out.append((t.get('name', t['what']), int(i), int(j), 170))
+                if (z < 0 or np.hypot(i - x, j - y) > 130) and l[j, i] - np.median(ring) > 25 and shines(whole_, p, sky, int(i), int(j), (float(x), float(y)) if z > 0 else None): out.append((t.get('name', t['what']), int(i), int(j), 170))
                 l[max(0, j - 170):j + 170, max(0, i - 170):i + 170] = 0
     return out
 
@@ -507,12 +522,15 @@ def hanging(img, V):
 def clear_sky(img, V, x, y, r):
     """paints a second moon out: the cloudy sky from beside it is laid over, softly"""
     sky = V.z > .98 * V.reach; h, w = sky.shape; yy, xx = np.mgrid[0:h, 0:w]; d = np.hypot(xx - x, yy - y); m = np.clip((r * 1.25 - d) / (r * .5), 0, 1) * (d < r * 1.3); best = None
+    by, bx = np.where((m > 0) & sky); rim = d[by, bx] > r
+    if not len(by): return img
+    if not rim.any(): rim[:] = True
     for dx in range(-900, 901, 60):
         for dy in (-90, -45, 0, 45, 90):
             if abs(dx) < 2.4 * r: continue
-            X, Y = xx + dx, yy + dy; b = (m > 0) & sky; on = b & (X >= 0) & (X < w) & (Y >= 0) & (Y < h)
-            if on.sum() < .98 * b.sum() or not sky[np.clip(Y[b], 0, h - 1), np.clip(X[b], 0, w - 1)].all(): continue
-            rim = b & (d > r); e = float(np.abs(img[rim] - img[Y[rim], X[rim]]).mean()) + .02 * float(img[Y[b], X[b]].max())
+            X, Y = bx + dx, by + dy; on = (X >= 0) & (X < w) & (Y >= 0) & (Y < h); X, Y = np.clip(X, 0, w - 1), np.clip(Y, 0, h - 1)      # up to 2 % of it may lie past the edge of the picture: the last pixel stands in for it (2026-12-25, the water tower: it was read anyway, and the tool stopped)
+            if on.sum() < .98 * len(on) or not sky[Y, X].all(): continue
+            e = float(np.abs(img[by[rim], bx[rim]] - img[Y[rim], X[rim]]).mean()) + .02 * float(img[Y, X].max())
             if best is None or e < best[0]: best = (e, dx, dy)
     if best is None: return img
     src = img[np.clip(yy + best[2], 0, h - 1), np.clip(xx + best[1], 0, w - 1)]; k = (m * sky)[..., None]; return img * (1 - k) + src * k
@@ -525,7 +543,7 @@ def fit(picture, w, h):
     H = int(round(new.shape[1] * h / w)); return cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[max(0, (new.shape[0] - H) // 2):][:H], (w, h), interpolation=cv2.INTER_AREA)
 
 
-TAKE = 4      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits
+TAKE = 5      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt)
 
 
 def sent(out, k):
@@ -568,8 +586,12 @@ def take(out, to, picture, views, plan={}, keep=True, write=True):
 
 
 def redo(out, views, plan={}, only=None):
-    """painted/ made again from what the painter sent (ask/v###.back.png, or its patched copy), in the order it was painted. Buys nothing. only: just these angles, after a patch"""
-    have = [v['k'] for v in views if (only is None or v['k'] in only) and os.path.exists('%s/painted/v%03d.png' % (out, v['k'])) and os.path.exists('%s/ask/v%03d.back.png' % (out, v['k']))]; have.sort(key=lambda k: (k > 0, os.path.getmtime('%s/ask/v%03d.back.png' % (out, k)), k))
+    """painted/ made again from what the painter sent (ask/v###.back.png, or its patched copy), in the order it was painted. Buys nothing. only: just these angles, after a patch, or
+    because their picture came back and was never finished (paid.py)"""
+    late = {k: f for k, f in paid.owed(out).items() if only is not None and k in only}
+    for k, f in late.items():
+        if not os.path.exists('%s/ask/v%03d.back.png' % (out, k)): os.makedirs(out + '/ask', exist_ok=True); shutil.copy2(f, '%s/ask/v%03d.back.png' % (out, k))
+    have = [v['k'] for v in views if (only is None or v['k'] in only) and (v['k'] in late or os.path.exists('%s/painted/v%03d.png' % (out, v['k']))) and os.path.exists('%s/ask/v%03d.back.png' % (out, v['k']))]; have.sort(key=lambda k: (k > 0, os.path.getmtime('%s/ask/v%03d.back.png' % (out, k)), k))
     if not have: print('nothing to redo: no picture from the painter is here'); return
     for k in have:
         if only is None: aside(out, k, 'laid_over'); continue

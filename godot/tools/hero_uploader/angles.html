@@ -134,9 +134,9 @@ const ticks = p => st.ticks[p.id] || (st.ticks[p.id] = new Set(first(p)));
 function first(p) {                                   // what to paint next: angle 1 alone, then the rest of the test, then everything
   if (p.unread || !p.angles.length) return [];        // it can't be read just now: nothing is bought
   if (p.older) return [];                             // painted on an earlier set: nothing here asks to be bought again
-  if (!p.angles[0].painted) return [0];
+  if (!p.angles[0].painted) return p.late.includes(0) ? [] : [0];      // paid for and never finished: that comes first, for nothing
   // a painting that strays is not ticked again by itself: only you buy it twice
-  const open = p.angles.filter(a => !a.painted).map(a => a.k), test = open.filter(k => k < p.test);
+  const open = p.angles.filter(a => !a.painted && !p.late.includes(a.k)).map(a => a.k), test = open.filter(k => k < p.test);
   return test.length ? test : open;
 }
 function picture(src, alt) { const i = el('img', 'pic'); i.src = src; i.alt = alt; i.loading = 'lazy'; i.onclick = () => { $('zoom-img').src = src; $('zoom').showModal(); }; return i; }
@@ -159,6 +159,7 @@ function render() {
     if (a.check && a.check.good && (a.check.extra || []).length) { s.textContent = `matches, but something extra hangs on wall ${[...new Set(a.check.extra.map(x => x[4]))].join(' and ')}`; s.className = 'state off'; }
     else if (a.check && a.check.good && (a.check.signs || []).length) { s.textContent = 'matches, but look at the window: there may be a lit sign out there'; s.className = 'state off'; }
     if (a.patched) s.textContent += ', patched';
+    if (p.late.includes(a.k)) { s.textContent = 'paid for, not finished yet'; s.className = 'state off'; } else if (p.again.includes(a.k)) { s.textContent = 'lost a little paint: finish it again, free'; s.className = 'state off'; }
     const J = st.d.job; if (J.running && J.what === 'paint' && J.place === p.id) { if (J.now && J.now.k === a.k) { s.textContent = J.now.step === 'checking' ? 'being checked now…' : 'being painted now…'; s.className = 'state good'; } else if ((J.todo || []).includes(a.k)) { s.textContent = 'waiting its turn'; s.className = 'state'; } }
     bar.append(lab, s); c.append(bar); if (a.walls) { const wl = el('div', 'state', `walls ${[...a.walls].join(' ')}${(a.hangs || []).length ? ` · ${a.hangs.join(', ')}` : ''}`); wl.title = 'North, east, south and west, as the set is built. The painter hears which of them this angle sees and what hangs there.'; c.append(wl); }
     c.ondragover = e => { e.preventDefault(); c.classList.add('drop'); }; c.ondragleave = () => c.classList.remove('drop');
@@ -166,7 +167,7 @@ function render() {
     return c;
   }));
   turn(p); $('b-setup').style.display = st.d.python ? 'none' : ''; $('b-stop').style.display = busy ? '' : 'none';
-  $('b-redo').style.display = p.redo ? '' : 'none'; $('b-patch').style.display = p.patches ? '' : 'none'; $('b-patch').textContent = `Patch ${p.patches} picture${p.patches > 1 ? 's' : ''} (free)`;
+  const owe = p.late.length + p.again.length; $('b-redo').style.display = p.redo || owe ? '' : 'none'; $('b-redo').textContent = owe ? `Finish ${owe} picture${owe > 1 ? 's' : ''} (free)` : 'Redo the finish (free)'; $('b-patch').style.display = p.patches ? '' : 'none'; $('b-patch').textContent = `Patch ${p.patches} picture${p.patches > 1 ? 's' : ''} (free)`;
   const stray = p.redo ? [] : p.angles.filter(a => a.painted && a.check && !a.check.good && !a.check.unsure).map(a => a.k); $('b-tick').style.display = stray.length ? '' : 'none'; $('b-tick').textContent = `Tick the ${stray.length} that stray`; $('b-tick').onclick = () => { stray.forEach(k => t.add(k)); render(); };
   $('b-adopt').style.display = p.older ? '' : 'none'; const last = p.older ? null : [...p.earlier].reverse().find(s => s.n); $('b-back').style.display = last ? '' : 'none';
   if (last) { $('b-back').textContent = `Bring back my ${last.n} earlier paintings`; $('b-back').onclick = () => run('back', { set: last.name }); }
@@ -176,6 +177,7 @@ function render() {
   if (!st.d.python && !busy) msg('Press SET UP once. It downloads three free picture-math packages (numpy, OpenCV, SciPy) into a folder of their own.');
   else if (p.older && !busy) msg(`Your ${p.angles.filter(a => a.painted).length} paintings here belong to an earlier set of this place. They are safe and stay in use: you can build from them as they are. There is a newer set too. "Start on the newer set" puts these away whole, and one button brings them back.`);
   else if (p.aside && !busy && !p.angles.some(a => a.painted)) msg(`${p.aside} paintings of an earlier set of this place are kept in painted/older_set.`);
+  else if (owe && !busy) { const many = (l, a, b) => `${l.length > 1 ? 'Angles' : 'Angle'} ${l.map(k => k + 1).join(' and ')} ${l.length > 1 ? b : a}`; msg([p.late.length ? many(p.late, 'came back from the painter and was never finished. It is saved and paid for.', 'came back from the painter and were never finished. They are saved and paid for.') : '', p.again.length ? many(p.again, 'lost a little paint when I finished it.', 'lost a little paint when I finished them.') : '', 'Press "Finish" and I do it from the painter\'s own pictures, for nothing.'].filter(Boolean).join(' ')); }
   else if (p.redo && !busy) msg(`${p.redo} painting${p.redo > 1 ? 's' : ''} here ${p.redo > 1 ? 'were' : 'was'} finished and checked by an older version of this tool. Press "Redo the finish (free)" before you paint or build: it starts again from the painter's own pictures and checks them the new way.`);
   else if (!st.d.godot && !busy) msg('Godot was not found. Start the Studio with GODOT_BIN set to its path.', 'err');
   if (p.patches && st.d.python && !busy) { const one = p.patches === 1, rest = $('msg').className.includes('err') || !(p.older || p.aside || p.redo) ? '' : ' ' + $('msg').textContent; msg(`${p.patches} picture${one ? '' : 's'} here ${one ? 'has a small fault' : 'have small faults'} I can patch for nothing: extra posters, palms, a second sign. Your original${one ? ' stays as it is' : 's stay as they are'}, and nothing is painted.${rest}`); }
@@ -191,7 +193,8 @@ function titles() {                                    // Volume 6's title pictu
   };
   const box = $('titles-pics'), now = t.pictures.map(p => p.url).join(); if (box.dataset.for !== now) { box.dataset.for = now; box.replaceChildren(...t.pictures.map(p => { const c = el('div', 'fthumb'); c.append(picture(p.url, p.name)); return c; })); }
 }
-function cost() { const p = place(), n = ticks(p).size, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python || !!p.unread; }
+const buys = p => [...ticks(p)].filter(k => !p.late.includes(k));      // what is paid for already is not bought again
+function cost() { const p = place(), n = buys(p).length, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python || !!p.unread; }
 function turn(p) {
   const box = $('look'); if (!p.looks.length) { box.replaceChildren(); return; }
   if (box.dataset.for === p.looks[0]) return; box.dataset.for = p.looks[0]; p.looks.forEach(u => { new Image().src = u; });
@@ -207,12 +210,12 @@ function showJob(j) {
 }
 setInterval(async () => {
   if (!st.d) return; const was = st.d.job; if (!was.running && !st.poke) return; st.poke = false;
-  try { const j = await api('GET', '/api/angles/job'), stamp = q => q.landed + '|' + (q.now ? q.now.k + q.now.step : ''), n = stamp(was); st.d.job = j; showJob(j); if (!j.running) { st.ticks = {}; await load(); msg(j.ok ? 'Done. ' + ({ shoot: 'Now paint the first angle.', paint: 'Check it, then paint the next ones or build.', redo: 'The sharp pictures are back. Look at the ones marked in red: tick those you want painted again, or build.', patch: 'Look at the pictures marked "patched". Your originals are kept.', build: 'Drag the picture below to move through it.', titles: 'The game shows the title pictures without palms now. Your originals are kept.', setup: 'Now show the angles.' }[j.what] || '') : (j.log[j.log.length - 1] || 'It stopped.'), j.ok ? 'ok' : 'err'); } else if (stamp(j) !== n && j.what === 'paint') { const keep = st.ticks; await load(); st.ticks = keep; } } catch (e) { msg(e.message, 'err'); }
+  try { const j = await api('GET', '/api/angles/job'), stamp = q => q.landed + '|' + (q.now ? q.now.k + q.now.step : ''), n = stamp(was); st.d.job = j; showJob(j); if (!j.running) { st.ticks = {}; await load(); msg(j.ok ? 'Done. ' + ({ shoot: 'Now paint the first angle.', paint: 'Check it, then paint the next ones or build.', redo: 'The pictures are finished. Look at the ones marked in red: tick those you want painted again, or build.', patch: 'Look at the pictures marked "patched". Your originals are kept.', build: 'Drag the picture below to move through it.', titles: 'The game shows the title pictures without palms now. Your originals are kept.', setup: 'Now show the angles.' }[j.what] || '') : (j.log[j.log.length - 1] || 'It stopped.'), j.ok ? 'ok' : 'err'); } else if (stamp(j) !== n && j.what === 'paint') { const keep = st.ticks; await load(); st.ticks = keep; } } catch (e) { msg(e.message, 'err'); }
 }, 1500);
 async function run(what, more) { try { const r = await api('POST', '/api/angles/run', { what, place: place().id, ...more }); st.d.job = r.job; st.poke = true; render(); showJob(r.job); } catch (e) { msg(e.message, 'err'); } }
 $('b-setup').onclick = () => run('setup'); $('b-shoot').onclick = () => run('shoot'); $('b-build').onclick = () => run('build'); $('b-redo').onclick = () => run('redo'); $('b-patch').onclick = () => run('patch'); $('b-stop').onclick = () => run('stop'); $('b-adopt').onclick = () => run('adopt'); $('quality').onchange = cost;
-$('b-paint').onclick = () => { const n = ticks(place()).size, e = st.d.cost_each[$('quality').value]; $('ask-text').textContent = `This buys ${n} picture${n > 1 ? 's' : ''} from OpenAI on your key, about $${(n * e).toFixed(2)}. It stops by itself if a picture strays from the rest.`; $('ask').showModal(); };
-$('ask-no').onclick = () => $('ask').close(); $('ask-yes').onclick = () => { $('ask').close(); run('paint', { angles: [...ticks(place())], model: $('model').value, quality: $('quality').value, ok_cost: true }); };
+$('b-paint').onclick = () => { const n = buys(place()).length, e = st.d.cost_each[$('quality').value]; $('ask-text').textContent = `This buys ${n} picture${n > 1 ? 's' : ''} from OpenAI on your key, about $${(n * e).toFixed(2)}. It stops by itself if a picture strays from the rest.`; $('ask').showModal(); };
+$('ask-no').onclick = () => $('ask').close(); $('ask-yes').onclick = () => { $('ask').close(); run('paint', { angles: buys(place()), model: $('model').value, quality: $('quality').value, ok_cost: true }); };
 load();
 </script>
 </body>

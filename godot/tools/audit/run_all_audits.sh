@@ -786,6 +786,8 @@ echo ""
 
 echo "── angles_page_audit.py ── t+${SECONDS}s"
 python3 angles_page_audit.py || { echo "REGRESSION  angles_page_audit (ceiling 0)"; DEFERRED="$DEFERRED angles_page_audit"; }
+echo "── angle_edges_audit.py ── t+${SECONDS}s"
+python3 angle_edges_audit.py || { echo "REGRESSION  angle_edges_audit (ceiling 0)"; DEFERRED="$DEFERRED angle_edges_audit"; }
 echo ""
 
 echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
