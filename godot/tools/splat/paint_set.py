@@ -24,7 +24,7 @@ Draft 2 targets: real space behind panes; lamps on their own layer, to flicker.
 import argparse, gzip, json, os, struct, sys, time
 import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from angle_tool import reach_of, View, sky_beside
+from angle_tool import reach_of, View, sky_beside, made_for
 import set_fix, in_shots
 T0 = time.time()
 def say(*a): print('%5.1f s ' % (time.time() - T0), *a, flush=True)
@@ -110,8 +110,9 @@ def main():
         # where the painting drew something else than the set has there, another angle's paint comes first; a box in the fixes ("skip": {"angle, from 0": [[left, top, right, bottom] in shares of the picture]}) is never used
         f = '%s/v%03d.fits.png' % (a.painted, v.k); v.ok = np.ones((v.h, v.w), 'f')
         if os.path.exists(f) and not (v.k in fix.get('trust', []) and lines_up(f)): v.ok = .15 + .85 * np.clip((cv2.resize(cv2.imread(f, 0), (v.w, v.h)).astype('f') / 255 - .15) / .3, 0, 1)
-        for x0, y0, x1, y1 in fix.get('skip', {}).get(str(v.k), []): v.ok[int(y0 * v.h):int(np.ceil(y1 * v.h)), int(x0 * v.w):int(np.ceil(x1 * v.w))] = 0
-        if fix.get('sky', {}).get(str(v.k)):                    # what was painted into the open sky and does not stand there ("sky": the same kind of boxes)
+        ours = made_for(a.painted, v.k, fix)      # an angle painted again since owes the boxes nothing
+        for x0, y0, x1, y1 in fix.get('skip', {}).get(str(v.k), []) if ours else []: v.ok[int(y0 * v.h):int(np.ceil(y1 * v.h)), int(x0 * v.w):int(np.ceil(x1 * v.w))] = 0
+        if ours and fix.get('sky', {}).get(str(v.k)):                    # what was painted into the open sky and does not stand there ("sky": the same kind of boxes)
             up = cv2.resize((v.z > .98 * v.reach).astype(np.uint8), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST) > 0; im, mended = sky_beside(im, up, fix['sky'][str(v.k)]); v.im = im.astype('f'); v.low = cv2.GaussianBlur(v.im, (0, 0), im.shape[1] / 90); v.ok = np.where(cv2.resize(mended.astype(np.uint8), (v.w, v.h), interpolation=cv2.INTER_NEAREST) > 0, 1, v.ok)
     # the glare of one painting against the next: each is brought to what they agree on, slowly over the picture (draft 2: more than one number a painting)
     def seen(Q, N, two, v):
