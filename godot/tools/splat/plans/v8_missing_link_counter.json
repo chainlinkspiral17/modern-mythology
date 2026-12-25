@@ -1,0 +1,156 @@
+{
+ "title": "The Missing Link, the counter",
+ "order": 179,
+ "glb": "missing_link_front_street",
+ "far": 260,
+ "reach": 260,
+ "art": "assets/backgrounds/vol8_missing_link_counter.jpg",
+ "test": 4,
+ "more": "A small diner on the waterfront of a foggy coast town, late, after closing, rain running down the windows: a long wooden counter with a pale green top and a chrome strip, eight red stools on chrome posts, a seaman's cap left on the fourth, an old brass cash register and above it a shelf with two cupped bronze hands full of buttons, keys and feathers, stacks of thick white plates and cups, two coffee pots, a pie case, a radio. Red booths under the dark bay windows, chairs turned up on the tables, a checked tile floor, a jukebox, a wooden telephone booth with a folding door at the back beside the restrooms, the kitchen door open on the bottom steps of a back stair. A neon word OPEN buzzes red in the street window; amber lamps, deep blue night outside. No people, no lettering but the neon. The painting shows the same room: take its light and its hand; no bottles of spirits, no other sign.",
+ "angles": [
+  {
+   "name": "in from the street door",
+   "at": [
+    -0.35,
+    1.6,
+    -0.75,
+    -0.064,
+    -0.326,
+    66
+   ]
+  },
+  {
+   "name": "the register and the bronze hands",
+   "at": [
+    1.6,
+    1.62,
+    -3.55,
+    -0.065,
+    -1.918,
+    58
+   ]
+  },
+  {
+   "name": "along the stools to the door",
+   "at": [
+    0.45,
+    1.6,
+    -9.3,
+    -0.072,
+    -3.01,
+    62
+   ]
+  },
+  {
+   "name": "behind the counter",
+   "at": [
+    3.15,
+    1.62,
+    -8.9,
+    -0.067,
+    3.09,
+    66
+   ]
+  },
+  {
+   "name": "from the third stool, across the counter",
+   "at": [
+    1.05,
+    1.32,
+    -4.15,
+    0.027,
+    -1.249,
+    64
+   ]
+  },
+  {
+   "name": "the kitchen doorway and the back stairs",
+   "at": [
+    1.15,
+    1.6,
+    -7.55,
+    -0.118,
+    -0.397,
+    60
+   ]
+  },
+  {
+   "name": "the telephone booth, the restrooms, the jukebox",
+   "at": [
+    -0.3,
+    1.6,
+    -6.75,
+    -0.1,
+    0.389,
+    64
+   ]
+  },
+  {
+   "name": "the neon in the window",
+   "at": [
+    3.15,
+    1.6,
+    -4.1,
+    0.004,
+    2.934,
+    62
+   ]
+  },
+  {
+   "name": "across the floor from the back booth",
+   "at": [
+    -2.9,
+    1.4,
+    -8.6,
+    -0.032,
+    -2.257,
+    68
+   ]
+  },
+  {
+   "name": "from the bay windows to the counter",
+   "at": [
+    -3.0,
+    1.6,
+    -3.05,
+    -0.075,
+    -1.064,
+    66
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.35,
+   1.6,
+   -0.75,
+   -0.064,
+   -0.326,
+   56
+  ],
+  [
+   0.14,
+   1.6,
+   -0.795,
+   -0.066,
+   -0.26,
+   56
+  ],
+  [
+   -0.111,
+   1.52,
+   -1.144,
+   -0.056,
+   -0.311,
+   56
+  ],
+  [
+   -0.716,
+   1.65,
+   -0.979,
+   -0.072,
+   -0.387,
+   56
+  ]
+ ]
+}

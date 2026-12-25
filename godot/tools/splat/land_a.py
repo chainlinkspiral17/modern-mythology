@@ -357,6 +357,8 @@ def steamship_wreck():
     to the east, tanks and the refinery to the south (some of them the game's own), the town past the bridge"""
     g = heights(); s = LandA(g, 53)
     for x, z, h in ((63.6, 101, 13), (66, 111, 11), (65, 121, 14), (67.6, 131, 12), (64.4, 139.4, 11), (72, 106, 13), (74, 118, 12), (73, 128, 14), (75, 140, 12), (32.6, 146.4, 10), (22, 143.6, 11), (29.6, 104, 11), (24, 113.4, 10), (14.6, 140, 12)): s.cypress(x, z, h)
+    # the game's own cypresses are two stacked barrels: the plan drops them, and these stand where they stood
+    for x, z, h in ((60.5, 134, 11.5), (61.5, 124.5, 12), (60, 114, 11), (62, 104.5, 12), (29.5, 141, 11), (30.8, 127, 12.5), (39.3, 138.6, 11), (47.6, 129.4, 10.5)): s.cypress(x, z, h)
     for x0, x1, z0, z1, n in ((59.4, 61.4, 99, 143, 60), (40, 58, 143.4, 145, 26), (34.4, 36, 100, 110, 14), (31, 33.4, 138, 143, 8)): s.reeds(x0, x1, z0, z1, n, 1.05)
     for i in range(26): s.ripple(s.u(44, 58), s.u(101, 142), s.u(.5, 1.6), -2.47)
     for i in range(18): x, z = s.u(43, 57), s.u(101, 141); s.add('cone', x, -2.2, z, .3, s.u(.6, 1.1), .3, '#5c5248')

@@ -31,6 +31,13 @@ process." / "recursive d'ambrosio's leaking everywhere" / "paddlewheel issue".
   stages/land_*.marks.json), and each angle hears which it faces and which it doesn't.
   A builder can mark more of them: s.mark(what, corner, corner).
 
+## Exteriors at full scale, batch 3 (2026-12-24, night)
+
+The steamship wreck and the seven outdoor places of volume 5's prologue scenes (Clinton's porch, the milk and honey lot, the river
+shallows, the hill, Liza's hillside, Iris's caravan, the rainy bench), each with its country round it and 12 to 16 angles that see
+94 to 97 % of what stands near. Also three rooms of volume 8 (the Missing Link's counter and booth, the first cabinet).
+Next: volumes 2 to 4 (tools/splat/land_c.py), then the sets the other threads rebuild.
+
 ## Exteriors at full scale, batch 1 of the rest (2026-12-24)
 
 Meadowlark Circle, the New Auburn lot, the Pit Stop's back lot, the

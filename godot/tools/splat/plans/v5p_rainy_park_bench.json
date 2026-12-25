@@ -1,155 +1,18 @@
-{
- "title": "A field guide left on a park bench",
- "order": 119,
- "glb": "rainy_park_bench",
- "far": 48,
- "art": "assets/backgrounds/vol5_prelude_ep21_field_guide.jpg",
- "test": 4,
- "more": "A park at dusk in steady rain: an old bench of black iron and dark wet boards beside a walk of flat stones, a book lying open on it whose clear plastic pages glow blue-green and violet like a screen, one iron lamp post burning gold behind it, bronze autumn leaves stuck to everything, heavy trees, a low iron rail and a dark lake with the lights of a city beyond. Every surface is slick and throws back the lamp; the only colours are the gold of the lamp and the cold glow of the book. No people, no readable lettering. The painting shows the same bench: take its rain, its two lights and its hand.",
+{"title": "A field guide left on a park bench", "order": 119, "glb": "rainy_park_bench", "far": 400, "art": "assets/backgrounds/vol5_prelude_ep21_field_guide.jpg", "test": 1, "more": "A park at dusk in steady rain: an old bench of black iron and dark wet boards beside a walk of flat stones, a book lying open on it whose clear plastic pages glow blue-green and violet like a screen, one iron lamp post burning gold behind it, bronze autumn leaves stuck to everything, heavy trees, a low iron rail and a dark lake with the lights of a city beyond. Every surface is slick and throws back the lamp; the only colours are the gold of the lamp and the cold glow of the book. No people, no readable lettering. Paint the whole park round it as far as the first image shows it: lawns and big autumn trees with their walks and lamps, the first houses of the city behind the last trees, the lake running on between wooded banks, and the lit towers along its far side, tall in the middle and lower to both ends. The farther off, the paler, softer and simpler. The painting shows the same bench: take its rain, its two lights and its hand.", "reach": 420, "add": "land_rainy_park_bench", "stand": [[-1.7, 1.5, 2.4], [2.4, 1.55, 2.4], [6.2, 1.6, 3.6], [-6, 1.6, 2.8]], "named": 7,
  "angles": [
-  {
-   "name": "the bench and the lamp",
-   "at": [
-    -1.7,
-    1.45,
-    1.9,
-    -0.172,
-    -0.768,
-    66
-   ]
-  },
-  {
-   "name": "the open book",
-   "at": [
-    -0.95,
-    1.25,
-    1.05,
-    -0.492,
-    -0.69,
-    64
-   ]
-  },
-  {
-   "name": "straight at the bench",
-   "at": [
-    0.35,
-    1.55,
-    3.5,
-    -0.168,
-    0.085,
-    66
-   ]
-  },
-  {
-   "name": "to the lake and the towers",
-   "at": [
-    1.0,
-    1.55,
-    2.9,
-    -0.024,
-    -1.107,
-    66
-   ]
-  },
-  {
-   "name": "from the lamp, along the boards",
-   "at": [
-    2.2,
-    1.5,
-    1.1,
-    -0.202,
-    1.242,
-    68
-   ]
-  },
-  {
-   "name": "down the walk to the west",
-   "at": [
-    4.4,
-    1.65,
-    2.2,
-    -0.041,
-    1.481,
-    66
-   ]
-  },
-  {
-   "name": "over the back of the bench",
-   "at": [
-    1.55,
-    1.6,
-    -1.35,
-    -0.315,
-    2.449,
-    70
-   ]
-  },
-  {
-   "name": "the rail and the water",
-   "at": [
-    6.2,
-    1.6,
-    3.6,
-    -0.082,
-    -0.276,
-    68
-   ]
-  },
-  {
-   "name": "from the west, back to the lamp",
-   "at": [
-    -6.0,
-    1.6,
-    2.8,
-    -0.055,
-    -1.225,
-    64
-   ]
-  },
-  {
-   "name": "across the walk, the other side",
-   "at": [
-    -0.6,
-    1.65,
-    -0.75,
-    -0.072,
-    2.917,
-    70
-   ]
-  }
- ],
- "look": [
-  [
-   -1.7,
-   1.45,
-   1.9,
-   -0.172,
-   -0.768,
-   56
-  ],
-  [
-   -1.203,
-   1.45,
-   2.033,
-   -0.182,
-   -0.649,
-   56
-  ],
-  [
-   -1.256,
-   1.37,
-   1.634,
-   -0.174,
-   -0.73,
-   56
-  ],
-  [
-   -1.885,
-   1.5,
-   1.444,
-   -0.192,
-   -0.885,
-   56
-  ]
- ]
-}
+  {"name": "the bench, the park, the lake and the city", "at": [-6.4, 2.6, 6.4, -0.08, -1.0, 66]},
+  {"name": "the bench and the lamp", "at": [-1.7, 1.45, 1.9, -0.172, -0.768, 66]},
+  {"name": "the open book", "at": [-0.95, 1.25, 1.05, -0.492, -0.69, 64]},
+  {"name": "to the lake and the towers", "at": [1.0, 1.55, 2.9, -0.024, -1.107, 66]},
+  {"name": "down the walk to the west", "at": [4.4, 1.65, 2.2, -0.041, 1.481, 66]},
+  {"name": "over the back of the bench", "at": [1.55, 1.6, -1.35, -0.315, 2.449, 70]},
+  {"name": "the rail and the water", "at": [6.2, 1.6, 3.6, -0.082, -0.276, 68]},
+  {"name": "up past the lamp to the towers", "at": [-1.7, 1.5, 2.4, 0.5, -2.749, 68]},
+  {"name": "the lamp and the crowns", "at": [-6, 1.6, 2.8, 0.5, 0.393, 68]},
+  {"name": "between the two walks", "at": [6.2, 1.6, 3.6, -0.05, 2.356, 68]},
+  {"name": "up into the trees, west", "at": [6.2, 1.6, 3.6, 0.5, 1.178, 68]},
+  {"name": "up into the trees, over the bench", "at": [-6, 1.6, 2.8, 0.5, 2.749, 68]},
+  {"name": "the bin, the bench and the lamp from behind", "at": [-1.7, 1.5, 2.4, -0.05, 0.785, 68]},
+  {"name": "along the rail", "at": [6.2, 1.6, 3.6, -0.55, -2.356, 68]},
+  {"name": "under the trees to the lake", "at": [-6, 1.6, 2.8, -0.05, -3.142, 68]}],
+ "look": [[-1.7, 1.45, 1.9, -0.172, -0.768, 56], [-1.203, 1.45, 2.033, -0.182, -0.649, 56], [-1.256, 1.37, 1.634, -0.174, -0.73, 56], [-1.885, 1.5, 1.444, -0.192, -0.885, 56]]}

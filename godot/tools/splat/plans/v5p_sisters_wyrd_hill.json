@@ -1,155 +1,19 @@
-{
- "title": "The east hill, on the way to Tulsa",
- "order": 118,
- "glb": "sisters_wyrd_hill",
- "far": 48,
- "art": "assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg",
- "test": 4,
- "more": "A steep bare hill in a howling wind, on a narrow stony trail cut across its face: broken grey rock and a jagged crest going up on one side, a long drop to an empty plain on the other, pale dead grass all blown flat one way, small cairns, bent leafless trees, and a string of four loaded mules standing head to tail on the trail with canvas packs and rolled blankets. Low torn grey cloud with one break of cold light far out over the plain, dust in the air. No people. The painting shows the same hill: take its storm light, its greys and straw and its hand.",
+{"title": "The east hill, on the way to Tulsa", "order": 118, "glb": "sisters_wyrd_hill", "far": 400, "art": "assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg", "test": 1, "more": "A steep bare hill in a howling wind, on a narrow stony trail cut across its face: broken grey rock and a jagged crest going up on one side, a long drop to an empty plain on the other, pale dead grass all blown flat one way, small cairns, bent leafless trees, and a string of four loaded mules standing head to tail on the trail with canvas packs and rolled blankets. Low torn grey cloud with one break of cold light far out over the plain, dust in the air. No people. Paint the whole country round it as far as the first image shows it: the hill's bare face running on both ways and bending out over the plain, and far below the empty plain going to the sky with a few buttes, a dry river bed and one line of low mesas. The farther off, the paler, softer and simpler. The painting shows the same hill: take its storm light, its greys and straw and its hand.", "reach": 420, "add": "land_sisters_wyrd_hill", "stand": [[-1.1, 1.6, 8.6], [0.2, 2.6, -5], [0.75, 3.6, -17.6], [2.6, 1.3, 2.6]], "named": 7,
  "angles": [
-  {
-   "name": "up the trail to the mules",
-   "at": [
-    -1.1,
-    1.42,
-    8.6,
-    0.02,
-    -0.168,
-    62
-   ]
-  },
-  {
-   "name": "low on the stones",
-   "at": [
-    -0.9,
-    0.75,
-    13.2,
-    0.046,
-    -0.092,
-    62
-   ]
-  },
-  {
-   "name": "from the edge, the first mule",
-   "at": [
-    3.0,
-    0.95,
-    2.6,
-    0.143,
-    0.469,
-    68
-   ]
-  },
-  {
-   "name": "from below the edge",
-   "at": [
-    5.2,
-    0.15,
-    3.4,
-    0.261,
-    0.637,
-    68
-   ]
-  },
-  {
-   "name": "from the bank above",
-   "at": [
-    -6.39,
-    4.06,
-    3,
-    -0.235,
-    -0.735,
-    68
-   ]
-  },
-  {
-   "name": "the crest",
-   "at": [
-    -1.41,
-    1.78,
-    4,
-    0.346,
-    0.636,
-    70
-   ]
-  },
-  {
-   "name": "across the packs to the plain",
-   "at": [
-    -2.6,
-    4.1,
-    -5.6,
-    -0.378,
-    -1.76,
-    70
-   ]
-  },
-  {
-   "name": "from the shoulder, all of it",
-   "at": [
-    -1.6,
-    4.7,
-    -21.6,
-    -0.173,
-    -2.982,
-    66
-   ]
-  },
-  {
-   "name": "back down the string",
-   "at": [
-    0.75,
-    3.6,
-    -17.6,
-    -0.15,
-    -3.124,
-    64
-   ]
-  },
-  {
-   "name": "over the drop",
-   "at": [
-    1.28,
-    3.53,
-    -24,
-    -0.383,
-    -2.365,
-    68
-   ]
-  }
- ],
- "look": [
-  [
-   -1.1,
-   1.42,
-   8.6,
-   0.02,
-   -0.168,
-   56
-  ],
-  [
-   -0.615,
-   1.42,
-   8.429,
-   0.021,
-   -0.134,
-   56
-  ],
-  [
-   -0.884,
-   1.34,
-   8.13,
-   0.027,
-   -0.157,
-   56
-  ],
-  [
-   -1.51,
-   1.47,
-   8.328,
-   0.017,
-   -0.201,
-   56
-  ]
- ]
-}
+  {"name": "the hill, the trail and the plain below", "at": [6, 5.4, 18, -0.1, -0.12, 66]},
+  {"name": "up the trail to the mules", "at": [-1.1, 1.42, 8.6, 0.02, -0.168, 62]},
+  {"name": "from the edge, the first mule", "at": [3.0, 0.95, 2.6, 0.143, 0.469, 68]},
+  {"name": "the crest", "at": [-1.41, 1.78, 4, 0.346, 0.636, 70]},
+  {"name": "across the packs to the plain", "at": [-2.6, 4.1, -5.6, -0.378, -1.76, 70]},
+  {"name": "from the shoulder, all of it", "at": [-1.6, 4.7, -21.6, -0.173, -2.982, 66]},
+  {"name": "over the drop", "at": [1.28, 3.53, -24, -0.383, -2.365, 68]},
+  {"name": "back up the slope, the dead tree", "at": [2.6, 1.3, 2.6, -0.05, 2.356, 68]},
+  {"name": "the big boulders over the trail", "at": [0.75, 3.6, -17.6, -0.05, 2.356, 68]},
+  {"name": "down among the boulders", "at": [0.2, 2.6, -5, -0.05, 0.785, 68]},
+  {"name": "past a mule's ears to the next", "at": [0.2, 2.6, -5, -0.05, -3.142, 68]},
+  {"name": "straight up the hillside", "at": [-1.1, 1.6, 8.6, 0.5, 1.178, 68]},
+  {"name": "the dead tree against the crest", "at": [0.75, 3.6, -17.6, 0.5, 1.178, 68]},
+  {"name": "the plain from the lip", "at": [2.6, 1.3, 2.6, -0.55, -1.571, 68]},
+  {"name": "the lip and the last mule", "at": [0.75, 3.6, -17.6, -0.55, -2.356, 68]},
+  {"name": "the cairn and the trail ahead", "at": [-1.1, 1.6, 8.6, -0.55, -2.356, 68]}],
+ "look": [[-1.1, 1.42, 8.6, 0.02, -0.168, 56], [-0.615, 1.42, 8.429, 0.021, -0.134, 56], [-0.884, 1.34, 8.13, 0.027, -0.157, 56], [-1.51, 1.47, 8.328, 0.017, -0.201, 56]]}
