@@ -1256,6 +1256,8 @@ def build_back_office_2026_10():
     this doorway (office (x, y) -> shop (x + 3.6, y + 8.0)) and prefixed
     BO_; the cosmic_comics_back_office preset loads this scene. One
     office, seen from both sides."""
+    _here = os.path.dirname(os.path.abspath(__file__))      # Blender doesn't put a script's own folder on the path
+    if _here not in sys.path: sys.path.insert(0, _here)
     import build_cosmic_comics_back_office as BO
     from _props.plan import shifted
     DX, DY = 3.6, ROOM_D
