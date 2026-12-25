@@ -90,6 +90,13 @@ def godot(a, scene, args, size):
     if r.returncode: sys.exit('Godot stopped: ' + '\n'.join([l for l in r.stdout.splitlines() if 'rror' in l][-6:] or r.stdout.splitlines()[-6:]))
 
 
+def why_not(out):
+    """what Blender really stumbled over, in one line: the error itself and the file and line it came from. Its own last word ("script failed, file ..") names only a file"""
+    L = out.splitlines(); err = [i for i, l in enumerate(L) if re.match(r'\s*(?:[\w.]*(?:Error|Exception|Interrupt)|AssertionError)\b(?!: script failed)', l)]
+    if not err: return ' '.join(([l for l in L if 'Error' in l or l.startswith('✗')] or L or [''])[-1:])[:300]
+    i = err[-1]; at = next((m for m in (re.search(r'File "(?:.*/)?([^"/]+)", line (\d+)', l) for l in reversed(L[:i])) if m), None); return (L[i].strip()[:260] + (' (%s, line %s)' % at.groups() if at else ''))
+
+
 def built(name, kits=False):
     """a set's model from tools/blender/locales. It is built here the first time, and again when its builder (or, with kits, a
     _props file the builder draws from) is newer than it: nobody has to remember to. Says where it is, and whether it is new"""
@@ -101,7 +108,7 @@ def built(name, kits=False):
     print('Building the 3D set with Blender first. Most take under a minute, a big one a few', flush=True)
     code, out = running.watched(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], lambda s: print('Blender is still building the set, %d seconds so far' % s, flush=True), 60 * BLENDER_MINUTES)
     if code is None: sys.exit("Blender was still building this set after %d minutes, so I ended it. Nothing was bought. Send Claude this line" % BLENDER_MINUTES)
-    if code or not finished(p) or new > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in out.splitlines() if 'Error' in l or l.startswith('✗')] or out.splitlines() or [''])[-1:])[:200])
+    if code or not finished(p) or new > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + why_not(out))
     print('Looking at the finished set in Godot', flush=True); return p, True
 
 

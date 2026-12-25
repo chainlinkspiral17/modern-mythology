@@ -85,6 +85,11 @@ def turn(v, yaw=0., pitch=0., roll=0., at=(0, 0, 0)):
 
 
 # ── the solver ───────────────────────────────────────────────────────────────
+def curves(action):
+    """the curves of an action. Blender 5 took Action.fcurves away: they lie in the action's layers now (2026-12-25: her room stopped on Andy's Blender 5, and built here on 4)"""
+    return list(action.fcurves) if hasattr(action, 'fcurves') else [c for l in action.layers for s in l.strips for b in s.channelbags for c in b.fcurves]
+
+
 def sim(v, f, cols, pins=None, frames=70, release=None, mass=.3, tension=25, shear=8, bend=3, damp=5, air=1., selfd=.012, dist=.008, fric=25, quality=6, press=0.):
     """pins: {vertex: [(frame, (x, y, z)), ...]} held (and carried) until `release`"""
     import bpy
@@ -106,7 +111,7 @@ def sim(v, f, cols, pins=None, frames=70, release=None, mass=.3, tension=25, she
             s.value = 0; s.keyframe_insert('value', frame=1 if j == 0 else fr[j - 1]); s.value = 1; s.keyframe_insert('value', frame=k)
             if j + 1 < len(fr): s.value = 0; s.keyframe_insert('value', frame=fr[j + 1])
         if fr:
-            for fc in o.data.shape_keys.animation_data.action.fcurves:
+            for fc in curves(o.data.shape_keys.animation_data.action):
                 for kp in fc.keyframe_points: kp.interpolation = 'LINEAR'
     m = o.modifiers.new('cl', 'CLOTH'); s = m.settings; s.quality = quality; s.mass = mass; s.tension_stiffness = s.compression_stiffness = tension; s.shear_stiffness = shear; s.bending_stiffness = bend; s.air_damping = air; s.tension_damping = s.compression_damping = damp
     if press: s.use_pressure = True; s.uniform_pressure_force = press

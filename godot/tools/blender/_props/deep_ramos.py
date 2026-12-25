@@ -27,7 +27,8 @@ def points(piece):
     and keeps it in cloth_made/ beside this file, which is not in git: a script can make it, so the repo does not carry it"""
     if piece not in _kept:
         import hashlib, subprocess, numpy as np, bpy
-        code = os.path.join(HERE, 'deep_ramos_cloth.py'); f = os.path.join(HERE, 'cloth_made', '%s-%s.npz' % (piece, hashlib.sha1(open(code, 'rb').read()).hexdigest()[:8]))
+        code = os.path.join(HERE, 'deep_ramos_cloth.py'); f, old = [os.path.join(HERE, 'cloth_made', '%s-%s.npz' % (piece, h)) for h in (hashlib.sha1(open(code, 'rb').read()).hexdigest()[:8], '3d0bf45f')]
+        if os.path.exists(old) and not os.path.exists(f): f = old             # made before the solver file learned Blender 5: the same cloth, no need to let it fall again
         if not os.path.exists(f):
             print('[cloth] letting %s fall, once' % piece, flush=True); r = subprocess.run([bpy.app.binary_path, '-b', '--factory-startup', '--python-exit-code', '3', '--python', code, '--', '--to', f, piece], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             if not os.path.exists(f): raise RuntimeError('the cloth %s could not be made:\n%s' % (piece, r.stdout[-1500:]))
