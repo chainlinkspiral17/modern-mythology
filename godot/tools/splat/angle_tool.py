@@ -95,7 +95,7 @@ def built(name, kits=False):
     _props file the builder draws from) is newer than it: nobody has to remember to. Says where it is, and whether it is new"""
     import re
     kit = os.path.join(GODOT, 'tools/blender'); by = os.path.join(kit, 'locales/build_%s.py' % name); p = os.path.join(GODOT, 'assets/3d/locales', name + '.glb'); src = [by] if os.path.exists(by) else []
-    for f in src if kits else []: src += [q for w in re.findall(r'^\s*from (?:_props)?\.?(?:(\w+) import|\s*import ([\w, ]+))', open(f, errors='replace').read(), re.M) for m in (w[0] or w[1]).split(',') if m.strip().startswith(('deep_', name)) for q in [os.path.join(kit, '_props', m.split()[0] + '.py')] if os.path.exists(q) and q not in src]
+    for f in src if kits else []: src += [q for w in re.findall(r'^\s*from (?:_props)?\.?(?:(\w+) import|\s*import ([\w, ]+))', open(f, errors='replace').read(), re.M) for m in (w[0] or w[1]).split(',') if m.strip().startswith(('deep_', 'fit_', name)) for q in [os.path.join(kit, '_props', m.split()[0] + '.py')] if os.path.exists(q) and q not in src]
     new = max([os.path.getmtime(f) for f in src] or [0])
     if finished(p) and new <= os.path.getmtime(p) + 1: return p, False
     print('Building the 3D set with Blender first. Most take under a minute, a big one a few', flush=True)

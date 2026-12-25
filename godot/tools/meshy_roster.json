@@ -24188,18 +24188,16 @@
           "locale": "darkroom",
           "label": "DryPrint",
           "center": [
-            -0.2,
-            1.4,
-            1.945
+            -1.137,
+            1.105,
+            1.493
           ],
           "size": [
-            0.24,
-            0.26
+            0.334,
+            0.243
           ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_1"
-          ]
+          "facing": "+x",
+          "hide": []
         }
       ],
       "inspect": true
@@ -24237,18 +24235,16 @@
           "locale": "darkroom",
           "label": "DryPrint",
           "center": [
-            0.42,
-            1.4,
-            1.945
+            -1.131,
+            1.593,
+            1.478
           ],
           "size": [
-            0.24,
-            0.26
+            0.347,
+            0.265
           ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_3"
-          ],
+          "facing": "+x",
+          "hide": [],
           "fallback_stem": "darkroom_dryprint",
           "fallback_crop": [
             0.36,
@@ -24293,18 +24289,16 @@
           "locale": "darkroom",
           "label": "DryPrint",
           "center": [
-            0.98,
-            1.4,
-            1.945
+            -1.151,
+            2.419,
+            1.427
           ],
           "size": [
-            0.24,
-            0.26
+            0.174,
+            0.313
           ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_5"
-          ],
+          "facing": "+x",
+          "hide": [],
           "fallback_stem": "darkroom_dryprint",
           "fallback_crop": [
             0.0,
@@ -24349,18 +24343,16 @@
           "locale": "darkroom",
           "label": "DryPrint",
           "center": [
-            -1.02,
-            1.4,
-            1.935
+            -1.157,
+            1.841,
+            1.455
           ],
           "size": [
-            0.2,
-            0.28
+            0.378,
+            0.302
           ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_0"
-          ],
+          "facing": "+x",
+          "hide": [],
           "fallback_stem": "darkroom_dryprint",
           "fallback_crop": [
             0.36,
@@ -24400,32 +24392,6 @@
       "art_cat": "PICTURE",
       "score_lines": 9,
       "score_mentions": 0,
-      "apply": [
-        {
-          "locale": "darkroom",
-          "label": "DryPrint",
-          "center": [
-            0.13,
-            1.4,
-            1.935
-          ],
-          "size": [
-            0.2,
-            0.28
-          ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_2"
-          ],
-          "fallback_stem": "darkroom_dryprint",
-          "fallback_crop": [
-            0.18,
-            0.18,
-            0.82,
-            0.82
-          ]
-        }
-      ],
       "inspect": true
     },
     {
@@ -24456,32 +24422,6 @@
       "art_cat": "PICTURE",
       "score_lines": 9,
       "score_mentions": 0,
-      "apply": [
-        {
-          "locale": "darkroom",
-          "label": "DryPrint",
-          "center": [
-            0.7,
-            1.4,
-            1.935
-          ],
-          "size": [
-            0.2,
-            0.28
-          ],
-          "facing": "-y",
-          "hide": [
-            "DryPrint_4"
-          ],
-          "fallback_stem": "darkroom_dryprint",
-          "fallback_crop": [
-            0.18,
-            0.0,
-            0.82,
-            0.64
-          ]
-        }
-      ],
       "inspect": true
     },
     {
@@ -24503,26 +24443,6 @@
       "art_cat": "PICTURE",
       "score_lines": 9,
       "score_mentions": 3,
-      "apply": [
-        {
-          "locale": "darkroom",
-          "label": "Sink_Print",
-          "center": [
-            0.945,
-            1.65,
-            0.828
-          ],
-          "size": [
-            0.3,
-            0.15
-          ],
-          "facing": "up",
-          "hide": [
-            "Basin_Print_0",
-            "Basin_Print_1"
-          ]
-        }
-      ],
       "inspect": true
     },
     {

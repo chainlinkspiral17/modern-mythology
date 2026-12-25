@@ -23,8 +23,12 @@ class _Any:
     def __float__(self): return 0.0
 STATS = {"meshes": 0, "verts": 0, "faces": 0, "bad": []}
 
+class _Seq(list):
+    """a list that also takes Blender's foreach_set / foreach_get, which the deep kits use (2026-12-25)"""
+    def foreach_set(self, what, flat): pass
+    def foreach_get(self, what, flat): pass
 class _Layer:
-    def __init__(self, n): self.data = [types.SimpleNamespace(color=None) for _ in range(n)]
+    def __init__(self, n): self.data = _Seq(types.SimpleNamespace(color=None) for _ in range(n))
 class _VC(dict):
     def __init__(self, mesh): super().__init__(); self._m = mesh
     def new(self, name="Col"):
@@ -75,7 +79,7 @@ class Mesh(_Any):
     def __init__(self, name):
         object.__setattr__(self, "name", name); object.__setattr__(self, "_loops", 0)
         object.__setattr__(self, "vertices", _Verts())
-        object.__setattr__(self, "polygons", []); object.__setattr__(self, "vertex_colors", _VC(self))
+        object.__setattr__(self, "polygons", _Seq()); object.__setattr__(self, "vertex_colors", _VC(self))
         object.__setattr__(self, "materials", []); object.__setattr__(self, "users", 0)
     def from_pydata(self, verts, edges, faces):
         nv = len(verts)

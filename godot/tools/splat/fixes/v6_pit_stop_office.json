@@ -1,0 +1,33 @@
+{
+ "_note": "angle 1 (0): the lit PIT STOP sign and its building across the lot, seen from inside the Pit Stop itself; the sliver of a green cabinet at the left edge; a strip of skirting painted where the set has floor. angle 3 (2): painted by feel, not from its own camera: nothing in it stands where that camera has it (outlines in place 14 %, corners off by 290 pixels of 2048 on the average), so none of it is used.",
+ "skip": {
+  "0": [
+   [
+    0.0,
+    0.335,
+    0.172,
+    0.46
+   ],
+   [
+    0.0,
+    0.745,
+    0.012,
+    1.0
+   ],
+   [
+    0.637,
+    0.643,
+    0.722,
+    0.672
+   ]
+  ],
+  "2": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ]
+ }
+}

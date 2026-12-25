@@ -1,12 +1,527 @@
-{"title": "Mr. Henderson's darkroom", "order": 64, "preset": "darkroom", "far": 22, "art": "assets/cg/panel_vol6_first_print.jpg", "test": 4, "more": "A cramped home darkroom in the old half-bath off the garage, everything in deep red safelight and black: 1974 avocado wall tile turned dark by the red light, a wet bench with three trays of chemistry and tongs, an enlarger on the dry bench, a notebook, a sink, brown bottles on a shelf, and prints pegged along a line overhead.",
- "once": [{"what": "enlarger on its tall post", "box": [-0.62, 0.95, -3.4, 0.06, 2.15, -2.6], "not": ", not on another bench either"}, {"what": "stone sink", "box": [0.4, 0.7, -3.4, 1.1, 1.25, -2.9]}, {"what": "round wall clock", "box": [-0.02, 1.8, -3.4, 0.28, 2.12, -3.2]}],
+{
+ "title": "Mr. Henderson's darkroom",
+ "order": 64,
+ "preset": "darkroom",
+ "set": "darkroom",
+ "far": 22,
+ "art": "assets/cg/panel_vol6_first_print.jpg",
+ "test": 6,
+ "more": "A cramped half-bathroom off a garage in a Texas tract house of 1974, turned into a home darkroom by the father of the house. The light is deep red and nothing else: a round red safelight high on the right-hand wall, five small red lamps along a black cable across the room, the red glow of a frosted pane in the door; everything red and black, wet highlights on the trays and the tile, far corners nearly gone; the picture given shows shapes in plain grey light, do not copy that light. The surfaces: large square glazed avocado-green tile, old, stained and wet, with thin joints, from floor to ceiling on three walls; the right-hand wall is tiled to chest height from the sink to the middle of the room, rough bare plaster above that and from floor to ceiling near the door; a low plain skirting all round; thin dark pipes up the two far corners and along under the ceiling between them; a stained plaster ceiling, wet square brown floor tile with two black rubber grid mats, dark speckled stone-like bench tops on pale worn legs, white enamel trays gone rusty, brown glass bottles with paper labels, chipped enamel, dull steel, wooden clothes pegs, wet photographic paper with black-and-white pictures on it. Nobody is there. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare.",
+ "once": [
+  {
+   "what": "photographic enlarger on its steel column",
+   "box": [
+    -0.56,
+    0.91,
+    -3.3,
+    -0.14,
+    2.18,
+    -2.91
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "round clock-like darkroom timer",
+   "box": [
+    -0.04,
+    1.85,
+    -3.304,
+    0.184,
+    2.074,
+    -3.25
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "pair of prints pegged one over the other's edge, under the timer",
+   "box": [
+    -0.144,
+    1.468,
+    -3.298,
+    0.262,
+    1.798,
+    -3.26
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "narrow shelf with brown bottles behind the enlarger",
+   "box": [
+    -1.2,
+    1.225,
+    -3.3,
+    0.48,
+    1.686,
+    -3.195
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "white enamel sink with one tap",
+   "box": [
+    0.47,
+    0.906,
+    -3.3,
+    0.97,
+    1.212,
+    -2.87
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "spiral notebook, open, with handwriting too small to read",
+   "box": [
+    0.211,
+    0.909,
+    -3.215,
+    0.389,
+    0.931,
+    -2.944
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "steel paper safe, a box with a lid and a drawer pull",
+   "box": [
+    -0.774,
+    0,
+    -3.285,
+    -0.326,
+    0.49,
+    -2.868
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "small worn cloth on a bar, low on the wall under the bench",
+   "box": [
+    0.365,
+    0.171,
+    -3.3,
+    0.648,
+    0.688,
+    -3.212
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "long wooden shelf with chemical bottles",
+   "box": [
+    -1.2,
+    1.395,
+    -2.6,
+    -1.04,
+    1.945,
+    -0.7
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "small box lamp with a red window, at the shelf's end",
+   "box": [
+    -1.193,
+    1.635,
+    -2.571,
+    -1.076,
+    1.985,
+    -2.422
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "print of a van, men and a pickup, pegged under the shelf",
+   "box": [
+    -1.155,
+    1.373,
+    -1.27,
+    -1.124,
+    1.636,
+    -0.94
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "two prints pegged side by side, the edge of one over the other: fields and poles",
+   "box": [
+    -1.174,
+    1.306,
+    -2.028,
+    -1.124,
+    1.632,
+    -1.422
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "small print pegged at the shelf's far end",
+   "box": [
+    -1.168,
+    1.273,
+    -2.504,
+    -1.144,
+    1.606,
+    -2.334
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "roll of paper towels on a bar",
+   "box": [
+    -1.2,
+    1.236,
+    -1.021,
+    -1.069,
+    1.36,
+    -0.755
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "narrow metal strip with five clips",
+   "box": [
+    -1.2,
+    1.375,
+    -2.955,
+    -1.176,
+    1.725,
+    -2.835
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "tall brown bottle at the end of the bench",
+   "box": [
+    -1.19,
+    0.885,
+    -2.722,
+    -1.08,
+    1.245,
+    -2.614
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "developer tray with the print of the van in it and black tongs with red handles",
+   "box": [
+    -1.19,
+    0.885,
+    -1.23,
+    -0.81,
+    0.994,
+    -0.69
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "second tray",
+   "box": [
+    -1.18,
+    0.885,
+    -1.915,
+    -0.8,
+    0.97,
+    -1.395
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "third tray",
+   "box": [
+    -1.18,
+    0.885,
+    -2.585,
+    -0.8,
+    0.97,
+    -2.065
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "round red safelight",
+   "box": [
+    0.968,
+    1.93,
+    -1.96,
+    1.2,
+    2.11,
+    -1.78
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "three prints pegged in a row on the plaster",
+   "box": [
+    1.171,
+    1.41,
+    -1.652,
+    1.196,
+    2.061,
+    -0.246
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "dark red towel on a hook",
+   "box": [
+    1.123,
+    0.498,
+    -1.329,
+    1.192,
+    1.262,
+    -1.046
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wide wooden door, shut, with a frosted pane glowing red",
+   "box": [
+    -0.745,
+    0,
+    -0.219,
+    0.745,
+    1.885,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "black cable across the room with five small red lamps",
+   "box": [
+    -1.2,
+    1.914,
+    -1.372,
+    1.2,
+    1.994,
+    -1.328
+   ]
+  },
+  {
+   "what": "low wooden stool",
+   "box": [
+    0.395,
+    0,
+    -1.135,
+    0.705,
+    0.455,
+    -0.865
+   ]
+  }
+ ],
+ "painted_on": [
+  "89e3db743538",
+  "37b770f1dc91"
+ ],
  "angles": [
-  {"name": "where he stands, over the developer", "at": [-0.35, 1.6, -0.6, -0.457, 0.514, 64]},
-  {"name": "from the door to the enlarger", "at": [0.95, 1.5, -0.8, -0.169, 0.583, 66]},
-  {"name": "the trays", "at": [0.35, 1.6, -2.3, -0.361, 2.191, 64]},
-  {"name": "low, along the wet bench", "at": [-0.15, 1.12, -0.5, -0.028, 0.225, 64]},
-  {"name": "the enlarger, close", "at": [0.45, 1.5, -1.95, -0.199, 0.569, 62]},
-  {"name": "the sink and the safelight", "at": [-0.45, 1.55, -1.75, -0.192, -0.805, 64]},
-  {"name": "from the bench back to the door", "at": [0.1, 1.6, -2.65, -0.201, 3.121, 66]},
-  {"name": "up at the prints on the line", "at": [0.45, 1.25, -2.5, 0.378, 2.544, 66]}],
- "look": [[-0.35, 1.6, -0.6, -0.457, 0.514, 56], [0.0, 1.59, -0.95, -0.46, 0.9, 56], [-0.53, 1.6, -0.9, -0.59, 0.511, 56], [0.15, 1.59, -0.6, -0.372, 0.785, 56]]}
+  {
+   "name": "where he stands, over the developer",
+   "at": [
+    -0.35,
+    1.6,
+    -0.6,
+    -0.457,
+    0.514,
+    64
+   ]
+  },
+  {
+   "name": "from the door to the enlarger",
+   "at": [
+    0.95,
+    1.5,
+    -0.8,
+    -0.169,
+    0.583,
+    66
+   ]
+  },
+  {
+   "name": "the trays",
+   "at": [
+    0.35,
+    1.6,
+    -2.3,
+    -0.361,
+    2.191,
+    64
+   ]
+  },
+  {
+   "name": "low, along the wet bench",
+   "at": [
+    -0.15,
+    1.12,
+    -0.5,
+    -0.028,
+    0.225,
+    64
+   ]
+  },
+  {
+   "name": "the enlarger, close",
+   "at": [
+    0.45,
+    1.5,
+    -1.95,
+    -0.199,
+    0.569,
+    62
+   ]
+  },
+  {
+   "name": "the sink and the safelight",
+   "at": [
+    -0.45,
+    1.55,
+    -1.75,
+    -0.192,
+    -0.805,
+    64
+   ]
+  },
+  {
+   "name": "from the bench back to the door",
+   "at": [
+    0.1,
+    1.6,
+    -2.65,
+    -0.201,
+    3.121,
+    66
+   ]
+  },
+  {
+   "name": "up at the prints on the line",
+   "at": [
+    0.45,
+    1.25,
+    -2.5,
+    0.378,
+    2.544,
+    66
+   ]
+  },
+  {
+   "name": "down the right-hand wall",
+   "at": [
+    -0.4,
+    1.6,
+    -0.45,
+    -0.08,
+    -0.34,
+    68
+   ]
+  },
+  {
+   "name": "down the trays from the door",
+   "at": [
+    0.82,
+    1.62,
+    -0.62,
+    -0.42,
+    1.02,
+    66
+   ]
+  },
+  {
+   "name": "the right-hand wall, straight on",
+   "at": [
+    -0.62,
+    1.5,
+    -1.65,
+    -0.12,
+    -1.5708,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   -0.35,
+   1.6,
+   -0.6,
+   -0.457,
+   0.514,
+   56
+  ],
+  [
+   0.0,
+   1.59,
+   -0.95,
+   -0.46,
+   0.9,
+   56
+  ],
+  [
+   -0.53,
+   1.6,
+   -0.9,
+   -0.59,
+   0.511,
+   56
+  ],
+  [
+   0.15,
+   1.59,
+   -0.6,
+   -0.372,
+   0.785,
+   56
+  ]
+ ],
+ "inside": true,
+ "reach": 90,
+ "light": 1,
+ "stand": [
+  [
+   0.2,
+   1.6,
+   -0.55
+  ],
+  [
+   -0.2,
+   1.6,
+   -1.25
+  ],
+  [
+   0.25,
+   1.55,
+   -1.75
+  ],
+  [
+   -0.3,
+   1.6,
+   -2.3
+  ],
+  [
+   0.55,
+   1.6,
+   -1.35
+  ]
+ ],
+ "moves": [
+  [
+   1.05,
+   1.55,
+   -0.5,
+   -0.1,
+   0.4276,
+   64
+  ],
+  [
+   -0.55,
+   1.3,
+   -0.6,
+   -0.515,
+   0.9039,
+   42
+  ],
+  [
+   1.115,
+   1.556,
+   -0.478,
+   -0.2618,
+   1.2462,
+   35
+  ]
+ ]
+}

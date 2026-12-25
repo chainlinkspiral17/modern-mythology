@@ -1087,6 +1087,6 @@ def old_yard(prefix, P, G, seed=6):
     for e in (-1, 1): b.box(W(u - w / 2 - .055, v - .1, .92 + e * .55), (.02, .92, .09), wood)
     b.box(W(u + .45, v - d / 2 - .03, 1.25), (.62, .05, .55), (0.90, 0.88, 0.84, 1.0)); b.box(W(u + .45, v - d / 2 - .05, 1.25), (.50, .04, .43), (0.34, 0.40, 0.46, 1.0)); b.emit()
     T = G.Shape(); at = lambda u, v: P(u, v, 0.0)[:2]; z0 = P(0, 0, 0.0)[2]
-    G.make_live_oak('', *at(-6.8, 6.6), 6.6, spread=7.2, z0=z0, seed=seed + 3, detail=2, S=T); G.make_crape_myrtle('', *at(7.0, 7.6), 4.0, z0=z0, seed=seed + 4, detail=1, S=T)
-    for i, (u, v, h) in enumerate(((10, 13, 9), (-14, 13, 9.5), (-27, 6, 8), (27, 5.5, 8), (-27, 13, 9), (29, 13, 9), (9, 33, 10), (-9, 33, 11), (28, 33, 10), (-29, 33, 10))): G.make_live_oak('', *at(u, v), h, z0=z0, seed=seed * 7 + i, detail=1 if i < 2 else .5 if v < 19 else 0, S=T)
+    G.make_live_oak('', *at(-6.8, 6.6), 4.3, spread=4.6, z0=z0, seed=seed + 3, detail=2, S=T); G.make_crape_myrtle('', *at(7.0, 7.6), 3.6, z0=z0, seed=seed + 4, detail=1, S=T)
+    for i, (u, v, h) in enumerate(((10.5, 13, 5.6), (-9.5, 13.5, 6.0), (-27, 6, 6), (27, 5.5, 6), (-24, 13, 6.4), (29, 13, 6.4), (9, 33, 7.2), (-9, 33, 7.6), (28, 33, 7.2), (-29, 33, 7.6))): G.make_live_oak('', *at(u, v), h, z0=z0, seed=seed * 7 + i, detail=1 if i < 2 else .5 if v < 19 else 0, S=T)
     G.make_shrub_bed('', at(-12.6, 8.85), at(-5.2, 8.85), depth=1.1, z0=z0, seed=seed, out=(0, -1), S=T, tall=1.0); G.make_shrub_bed('', at(1.0, 8.85), at(7.6, 8.85), depth=.9, z0=z0, seed=seed + 2, out=(0, -1), S=T, tall=.8); T.emit(prefix + '_Trees')

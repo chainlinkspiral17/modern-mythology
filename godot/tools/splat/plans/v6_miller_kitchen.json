@@ -1,13 +1,569 @@
-{"title": "The Millers' kitchen, morning", "order": 68, "preset": "miller_kitchen_ch0", "far": 30, "art": "assets/vn/plates/chapter_v6_ch03.jpg", "test": 4, "more": "The Miller family's kitchen on Meadowlark Circle early on a June morning: teal-painted cabinets, a wooden breakfast table with a woven runner and a newspaper, a refrigerator covered in photographs, a sink under a window on the cul-de-sac, a range with a hood, an island with stools, a coffee maker on the counter, a pendant lamp, pale rose dawn in the windows and soft shadow in the room.",
+{
+ "title": "The Millers' kitchen, morning",
+ "order": 68,
+ "preset": "miller_kitchen_ch0",
+ "set": "miller_kitchen",
+ "far": 30,
+ "art": "assets/vn/plates/chapter_v6_ch03.jpg",
+ "test": 4,
+ "more": "The Miller family's kitchen, breakfast table, family room and front hall on Meadowlark Circle, one large L-shaped ground floor, early on a June morning before anybody is down: pale rose dawn in the windows, the kitchen lamps warm, soft shadow in the rest. A police chief's house, lived in for years. The surfaces: cream shiplap walls over white panelling, a white boarded ceiling with shallow beams, red-brown plank floor, dark green painted cabinets with white stone tops and white brick tile, a dark blue island, plain wooden chairs, brushed steel, woven cloth, blue upholstery, green house plants. Outside the windows: a yard, a board fence, live oaks, neighbours' houses. No palm trees. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare.",
+ "once": [
+  {
+   "what": "round wall clock",
+   "box": [
+    2.31,
+    1.71,
+    -6.907,
+    2.79,
+    2.19,
+    -6.818
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "small flat television on the kitchen wall",
+   "box": [
+    2.903,
+    1.673,
+    -6.863,
+    3.697,
+    2.127,
+    -6.817
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "kitchen island with three stools",
+   "box": [
+    -2.55,
+    -0.02,
+    -5.157,
+    0.15,
+    1.0,
+    -4.05
+   ]
+  },
+  {
+   "what": "range with a steel hood over it",
+   "box": [
+    -2.71,
+    -0.02,
+    -6.93,
+    -1.89,
+    2.77,
+    -6.125
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "refrigerator covered in photographs and papers",
+   "box": [
+    -4.377,
+    -0.01,
+    -6.92,
+    -3.483,
+    1.82,
+    -6.018
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "sink under a window",
+   "box": [
+    -1.5,
+    0.732,
+    -7.14,
+    0.3,
+    2.241,
+    -6.372
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "coffee maker",
+   "box": [
+    -3.293,
+    0.961,
+    -6.904,
+    -2.775,
+    1.381,
+    -6.478
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "breakfast table with a woven runner, under a black pendant lamp",
+   "box": [
+    1.88,
+    0.7,
+    -3.895,
+    3.52,
+    2.77,
+    -2.905
+   ]
+  },
+  {
+   "what": "wooden hutch with plates",
+   "box": [
+    -4.015,
+    -0.02,
+    -0.579,
+    -2.655,
+    2.195,
+    -0.113
+   ]
+  },
+  {
+   "what": "wall telephone",
+   "box": [
+    -4.407,
+    1.05,
+    -3.483,
+    -4.244,
+    1.605,
+    -3.318
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "calendar",
+   "box": [
+    -4.407,
+    1.315,
+    -2.76,
+    -4.344,
+    1.901,
+    -2.34
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "cork board",
+   "box": [
+    -4.407,
+    1.19,
+    -6.11,
+    -4.333,
+    1.81,
+    -5.29
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "pantry door, shut",
+   "box": [
+    -4.506,
+    -0.02,
+    -5.155,
+    -4.254,
+    2.248,
+    -4.045
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "green robe on a hook",
+   "box": [
+    4.097,
+    0.563,
+    -2.006,
+    4.372,
+    1.782,
+    -1.294
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "back door with a glass pane",
+   "box": [
+    3.787,
+    -0.02,
+    -1.4,
+    4.649,
+    2.089,
+    -0.5
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "staircase",
+   "box": [
+    -6.523,
+    -0.02,
+    -1.107,
+    -5.247,
+    4.295,
+    3.533
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "front door",
+   "box": [
+    -6.18,
+    -0.02,
+    -7.176,
+    -4.92,
+    2.258,
+    -6.28
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "sofa, blue",
+   "box": [
+    -0.575,
+    -0.02,
+    0.924,
+    1.775,
+    0.91,
+    1.875
+   ]
+  },
+  {
+   "what": "large television on a console",
+   "box": [
+    -0.37,
+    -0.02,
+    4.358,
+    1.57,
+    1.73,
+    4.92
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "window bench with cushions",
+   "box": [
+    -3.34,
+    -0.02,
+    4.396,
+    -1.46,
+    0.89,
+    4.895
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "armchair",
+   "box": [
+    2.798,
+    -0.02,
+    2.169,
+    3.838,
+    1.005,
+    3.239
+   ]
+  },
+  {
+   "what": "ceiling fan",
+   "box": [
+    -0.055,
+    2.073,
+    1.9,
+    1.292,
+    2.77,
+    3.229
+   ]
+  }
+ ],
  "angles": [
-  {"name": "over the table to the sink", "at": [3.95, 1.6, -1.85, -0.102, 0.919, 64]},
-  {"name": "from the family room", "at": [1.5, 1.65, 0.3, -0.109, 0.401, 64]},
-  {"name": "the counter, where he stands", "at": [0.75, 1.6, -4.55, -0.17, 0.918, 62]},
-  {"name": "the table, close", "at": [1.0, 1.5, -1.9, -0.248, -0.862, 62]},
-  {"name": "from the refrigerator end", "at": [-3.2, 1.6, -5.3, -0.126, -1.791, 64]},
-  {"name": "low, by the table", "at": [0.75, 0.85, -5.05, -0.014, -2.336, 62]},
-  {"name": "to the hall doorway", "at": [1.3, 1.6, -5.0, -0.086, 2.076, 64]},
-  {"name": "back to the family room", "at": [-1.6, 1.6, -3.0, -0.138, -2.554, 66]},
-  {"name": "the back door and the east window", "at": [-0.3, 1.6, -1.0, -0.102, -1.281, 64]},
-  {"name": "high, down on the room", "at": [-3.9, 2.4, -0.7, -0.328, -0.822, 66]}],
- "look": [[3.95, 1.6, -1.85, -0.102, 0.919, 56], [3.38, 1.58, -2.42, -0.113, 0.94, 56], [3.18, 1.62, -1.64, -0.115, 0.801, 56], [3.74, 1.6, -1.08, -0.096, 0.799, 56]]}
+  {
+   "name": "over the table to the sink",
+   "at": [
+    3.95,
+    1.62,
+    -1.85,
+    -0.1,
+    0.92,
+    66
+   ]
+  },
+  {
+   "name": "from the family room",
+   "at": [
+    1.6,
+    1.65,
+    0.5,
+    -0.07,
+    0.39,
+    66
+   ]
+  },
+  {
+   "name": "the coffee and the phone, close",
+   "at": [
+    -2.8,
+    1.47,
+    -5.7,
+    -0.32,
+    0.47,
+    52
+   ]
+  },
+  {
+   "name": "past the island to the front hall",
+   "at": [
+    -1.3,
+    1.55,
+    -4.15,
+    -0.04,
+    2.356,
+    72
+   ]
+  },
+  {
+   "name": "across the family room",
+   "at": [
+    0.65,
+    1.55,
+    2.35,
+    -0.04,
+    1.571,
+    72
+   ]
+  },
+  {
+   "name": "the hall and the stairs",
+   "at": [
+    -5.45,
+    1.55,
+    -4.3,
+    -0.04,
+    2.749,
+    72
+   ]
+  },
+  {
+   "name": "the table",
+   "at": [
+    0.65,
+    1.55,
+    -2.85,
+    -0.22,
+    -0.785,
+    72
+   ]
+  },
+  {
+   "name": "the sofa and the television",
+   "at": [
+    -3.25,
+    1.55,
+    2.35,
+    -0.04,
+    -1.571,
+    72
+   ]
+  },
+  {
+   "name": "the phone wall and the island",
+   "at": [
+    -3.9,
+    1.55,
+    -0.9,
+    -0.04,
+    0.0,
+    72
+   ]
+  },
+  {
+   "name": "from the front door",
+   "at": [
+    -5.9,
+    1.55,
+    -0.4,
+    -0.22,
+    0.0,
+    72
+   ]
+  },
+  {
+   "name": "the stools and the range",
+   "at": [
+    1.95,
+    1.55,
+    -4.8,
+    -0.04,
+    1.571,
+    72
+   ]
+  },
+  {
+   "name": "from the sink to the hutch",
+   "at": [
+    -0.0,
+    1.55,
+    -5.45,
+    -0.04,
+    -2.356,
+    72
+   ]
+  },
+  {
+   "name": "the stairs",
+   "at": [
+    -4.95,
+    1.55,
+    -1.8,
+    0.14,
+    -2.749,
+    72
+   ]
+  },
+  {
+   "name": "the nook windows",
+   "at": [
+    1.95,
+    1.55,
+    -2.2,
+    -0.04,
+    -0.393,
+    72
+   ]
+  },
+  {
+   "name": "the window bench",
+   "at": [
+    -1.95,
+    1.55,
+    2.35,
+    -0.04,
+    -3.142,
+    72
+   ]
+  },
+  {
+   "name": "up at the beams",
+   "at": [
+    -1.95,
+    1.55,
+    -2.2,
+    0.14,
+    -1.963,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   3.95,
+   1.6,
+   -1.85,
+   -0.102,
+   0.919,
+   56
+  ],
+  [
+   3.38,
+   1.58,
+   -2.42,
+   -0.113,
+   0.94,
+   56
+  ],
+  [
+   3.18,
+   1.62,
+   -1.64,
+   -0.115,
+   0.801,
+   56
+  ],
+  [
+   3.74,
+   1.6,
+   -1.08,
+   -0.096,
+   0.799,
+   56
+  ]
+ ],
+ "inside": true,
+ "reach": 90,
+ "stand": [
+  [
+   0.9,
+   1.6,
+   -2.3
+  ],
+  [
+   1.0,
+   1.6,
+   -4.9
+  ],
+  [
+   -2.8,
+   1.6,
+   -2.4
+  ],
+  [
+   -1.9,
+   1.6,
+   2.6
+  ],
+  [
+   -5.0,
+   1.58,
+   -1.9
+  ]
+ ],
+ "moves": [
+  [
+   1.6,
+   1.65,
+   0.5,
+   -0.061,
+   0.391,
+   62
+  ],
+  [
+   -2.5,
+   1.5,
+   -5.6,
+   -0.2454,
+   0.5337,
+   36
+  ],
+  [
+   -3.05,
+   1.45,
+   -5.8,
+   -0.6208,
+   0.4568,
+   30
+  ],
+  [
+   2.4,
+   1.4,
+   -2.45,
+   -0.1453,
+   -0.9812,
+   42
+  ],
+  [
+   2.0,
+   1.15,
+   -2.75,
+   -0.2,
+   -1.2278,
+   45
+  ],
+  [
+   -4.0,
+   1.62,
+   -1.9,
+   -0.0539,
+   -1.3507,
+   58
+  ],
+  [
+   4.0,
+   1.62,
+   -5.6,
+   -0.0624,
+   2.0183,
+   58
+  ]
+ ]
+}

@@ -46,9 +46,58 @@ the chair and her cardigan, the low shelf under the tapestry, the coat
 pegs, the wall shelf over the desk, a ceiling fan over the old dome.
 Taken out: the wear patches and tints on the floor (they read as mats).
 
-DRAFT 8 targets: a real hollow under the third board (it is still a dark
-sheet on the planks); her bed slept in for ch14, ch21 and ch23; Linda's
-room to the same depth; a figure's sitting dent that follows her pose.
+DRAFT 8 (2026-12-25): fitted to the eight pictures that are painted
+already. They were painted over the first, simple set (draft 5), so the
+paintings lead and this set stands where they have things; most of what
+draft 7 added and they do not show is out again (the closet, the low and
+the wall shelf, the chair, the stars, the curtains, the piles of filled
+notebooks, the ceiling fan). New shapes: _props/fit_maya.py. Read off the
+paintings with the cameras of tools/splat/plans/v6_maya_bedroom.json:
+  - the bed, its rail and headboard, the quilt, the plaid throw and the
+    pillows (painting 1); the nightstand, the bookcase and the row over
+    it (1); the dresser (1 and 8); the round mirror and the strip of
+    snapshots (2); the desk, laptop, tub and the corner's pictures (3);
+    the narrow bookcase, the hamper and the pegs by the door (5); the
+    cork board, the hook rail, the record player on its crate, the box
+    fan and the fan's empty shell (6); door, notes and lampshade (2, 5).
+  - the comic-book giant hangs on BOTH long walls: the paintings show a
+    cloth on each, so there are two spots. The west one is wider than
+    painting 1 has it, because painting 6 has its south edge 20 cm nearer
+    the cork board: 6 paints that border, 1 the rest.
+  - her door is SHUT now, as painted; the hall behind it still stands.
+  - outside: roofs and trees lower, to the painted skyline. The paintings
+    have palms there; the set has none (a Texas suburb).
+Where the paintings disagree the loser's patch is on the skip list,
+tools/splat/fixes/v6_maya_bedroom.json. Paintings 4 and 7 are skipped
+whole: no camera matches them. The best one solved from the pictures
+still misses by 55 (4) and 35 (7) points in the middle at 2048 wide.
+
+DRAFT 9 (2026-12-25): the same fit, corrected after looking at the paint on
+the set at the game's own fineness.
+  - bed: the west post of its foot, the headboard and the ledge stood 10 to 20
+    points off painting 1 (at 2048 wide); they are moved in.
+  - the jointed wooden hand of painting 2 stands on the dresser (its paint
+    lay on the wall behind); the army jacket on the tub is a draped cloth,
+    the lamp's stem one curve, a small box with a drawer on the dresser.
+  - the desk: its top 2 cm higher and its outline within 10 points of
+    painting 3 (it was 21 off); books, laptop, lamp and mug moved with it. The
+    mug has two handles and is crammed with pencils, as painted (their paint
+    lay on the wall behind).
+  - skip list: what one painting laid on the wall behind another's things is
+    out (the desk of painting 8, the cork board and the cloth's edge of
+    painting 5, the crate, the corner's pictures and the outlet of painting
+    6, the corner's pictures of painting 2).
+  - the plan is cut to the 8 painted angles and 6 new ones; "once" and "more"
+    name the room as it is painted. No palms outside: oaks, pecans, houses.
+
+DRAFT 10 targets: look at the 6 new angles once they are painted, and take
+painting 1's panes off the yard then (its far things are a haze with palms);
+the west side of the bed, the desk's underside and the wall round the scarf
+have no paint until then; a real hollow under the third board (it is still a
+dark sheet on the planks); her bed slept in for ch14, ch21 and ch23; Linda's
+room to the same depth; a figure's sitting dent that follows her pose; the
+filled notebooks back in one place where no painting looks, if a scene needs
+them.
 """
 import os, sys, math
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -60,18 +109,19 @@ from _props.furniture import make_bed, make_lamp
 from _props.structure import make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings
 from _props.safety import make_smoke_detector, make_hvac_vent
 from _props import geometry as GEO
-from _props import deep_maya as M, deep_in as DI, deep_out as DO
+from _props import deep_maya as M, fit_maya as F, deep_out as DO
 
 ROOM_W = 4.8; ROOM_D = 5.6; CEIL = 2.6
 FACE_W, FACE_E, FACE_N, FACE_S = -ROOM_W / 2.0 + 0.10, ROOM_W / 2.0 - 0.10, ROOM_D - 0.10, 0.10     # the walls' room faces
-GROUND = -2.95                           # the yard: this room is upstairs
+GROUND = -3.30                           # the yard: this room is upstairs
 # Lavender walls, teal accent: cool, distinct from the boys' tan rooms.
-PAL_WALL = {"wall": (0.74, 0.68, 0.86, 1.0), "baseboard": (0.50, 0.44, 0.62, 1.0)}
+PAL_WALL = {"wall": (0.60, 0.57, 0.65, 1.0), "baseboard": (0.47, 0.43, 0.49, 1.0)}      # as painted: a greyed lavender, its woodwork a shade deeper
 TRIM = (0.86, 0.83, 0.88, 1.0)
 COL_WOOD = (0.56, 0.42, 0.52, 1.0)
 COL_ACCENT = (0.36, 0.72, 0.70, 1.0)     # teal
-PINE = (0.78, 0.62, 0.38, 1.0)           # worn honey pine
-CLOSET = (2.12, 3.62)                    # the closet's opening in the east wall
+PINE = (0.60, 0.42, 0.29, 1.0)           # the honey pine, as brown as it is painted
+DOOR_X, DOOR_W, DOOR_H = -0.015, 0.90, 2.17   # her door in the south wall, as painted
+DESK_TOP = 0.778                         # as high as painting 3 has it
 THIRD = 3.30                             # the third board in from the window: the middle of its row
 
 
@@ -88,86 +138,93 @@ def drop_parts(*prefixes):
 def build_shell():
     GEO.AUTO_CHAMFER = False             # a wall is cut round its openings into pieces: their eased edges drew seams across it
     # the dark between the boards, and the boards
-    make_box("Floor_Slab", (0.0, ROOM_D / 2.0 + 0.05, -0.05), (ROOM_W + 0.2, ROOM_D + 0.1, 0.10), (0.30, 0.22, 0.15, 1.0))
+    make_box("Floor_Slab", (0.0, ROOM_D / 2.0 + 0.05, -0.05), (ROOM_W + 0.2, ROOM_D + 0.1, 0.10), (0.24, 0.17, 0.14, 1.0))
     M.planks("Plank_Field", FACE_W, FACE_E, FACE_S, FACE_N, THIRD, pine=PINE)
     make_wall("Wall_W", (-ROOM_W / 2.0, ROOM_D / 2.0, 0), length=ROOM_D + 0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=+1)
-    make_wall_with_openings("Wall_E", (ROOM_W / 2.0, ROOM_D / 2.0, 0), length=ROOM_D + 0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=-1,
-                            openings=[((CLOSET[0] + CLOSET[1]) / 2.0, 1.025, CLOSET[1] - CLOSET[0], 2.05)])
+    make_wall("Wall_E", (ROOM_W / 2.0, ROOM_D / 2.0, 0), length=ROOM_D + 0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=-1)
     make_wall_with_openings("Wall_N", (0.0, ROOM_D, 0), length=ROOM_W + 0.4, height=CEIL, axis='X',
               palette=PAL_WALL, baseboard_face_sign=-1, openings=[(0.0, 1.60, 1.60, 1.30)])
-    make_wall_with_openings("Wall_S", (0.0, 0.0, 0), length=ROOM_W + 0.4, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(0.0, 1.02, 0.94, 2.04)])
+    make_wall_with_openings("Wall_S", (0.0, 0.0, 0), length=ROOM_W + 0.4, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(DOOR_X, DOOR_H / 2, DOOR_W, DOOR_H)])
     make_ceiling("Ceil", (0.0, ROOM_D/2.0, CEIL), size_x=ROOM_W+0.4, size_y=ROOM_D+0.4,
                  with_grid=False, with_stains=False,
-                 palette={"tile": (0.96, 0.93, 0.74, 1.0)})  # the pale yellow ceiling
+                 palette={"tile": (0.80, 0.75, 0.62, 1.0)})  # the pale yellow ceiling (ch6, ch21)
     for nm, ax, length, wx, wy in [
             ("Crown_W", 'Y', ROOM_D, -ROOM_W/2.0+0.10, ROOM_D/2.0),
             ("Crown_E", 'Y', ROOM_D, +ROOM_W/2.0-0.10, ROOM_D/2.0),
             ("Crown_N", 'X', ROOM_W, 0.0, ROOM_D-0.10),
             ("Crown_S", 'X', ROOM_W, 0.0, +0.10)]:
-        make_crown_molding(nm, wall_x=wx, wall_y=wy, length=length, axis=ax, ceil_z=CEIL, palette={"wood": COL_WOOD})
+        make_crown_molding(nm, wall_x=wx, wall_y=wy, length=length, axis=ax, ceil_z=CEIL, palette={"wood": (0.48, 0.42, 0.52, 1.0)})
     GEO.AUTO_CHAMFER = True
     b = M.Bulk("Skirting_Boards"); c = PAL_WALL["baseboard"]
-    M.skirting(b, 'Y', FACE_W, 1, FACE_S, FACE_N, c); M.skirting(b, 'X', FACE_N, -1, FACE_W, FACE_E, c)
-    M.skirting(b, 'Y', FACE_E, -1, FACE_S, CLOSET[0] - 0.08, c); M.skirting(b, 'Y', FACE_E, -1, CLOSET[1] + 0.08, FACE_N, c)
-    M.skirting(b, 'X', FACE_S, 1, FACE_W, -0.55, c); M.skirting(b, 'X', FACE_S, 1, 0.55, FACE_E, c); b.emit()
+    M.skirting(b, 'Y', FACE_W, 1, FACE_S, FACE_N, c); M.skirting(b, 'X', FACE_N, -1, FACE_W, FACE_E, c); M.skirting(b, 'Y', FACE_E, -1, FACE_S, FACE_N, c)
+    M.skirting(b, 'X', FACE_S, 1, FACE_W, DOOR_X - DOOR_W / 2 - .07, c); M.skirting(b, 'X', FACE_S, 1, DOOR_X + DOOR_W / 2 + .07, FACE_E, c)
+    # the south wall is boarded beside the door: two battens to the ceiling and a rail across to the casing
+    w = tuple(k * .92 for k in PAL_WALL["wall"][:3]) + (1.0,)
+    for x in (.985, -.990): b.box((x, FACE_S + .008, CEIL / 2 + .07), (.046, .016, CEIL - .16), w, cut=.003)
+    for x0, x1 in ((DOOR_X + DOOR_W / 2 + .07, .965), (-.970, DOOR_X - DOOR_W / 2 - .07)): b.box(((x0 + x1) / 2, FACE_S + .008, 2.195), (x1 - x0, .016, .036), w, cut=.003)
+    b.emit()
 
 
 def build_bed():
     # bed under the N window since 2026-07-15; its foot stays clear of the third board
-    B = M.bed("Bed", x=0.0, foot=3.40, head=5.262, half=0.55)
-    M.bed_pillows("Bed", B, x=0.0, head=5.262)
-    b = M.Bulk("Bed_Top_Things"); z = 0.592                    # what a morning's writing leaves on the spread
-    b.soft((0.40, 4.33, z + .016), (.21, .085, .055), M.BLUSH, yaw=.5, round=.45); b.tube([(0.305, 4.305, z + .030), (0.40, 4.350, z + .045), (0.485, 4.385, z + .030)], .0045, M.STEEL, 5); M.papers(b, 0.30, 4.16, z + .006, n=5, w=.127, l=.076, seed=5, yaw=.5); b.emit()
-    # under it: two flat boxes and a pair of slippers kicked in (the frame is open underneath)
-    u = M.Bulk("Under_Bed")
-    for y, x, c in ((4.72, -0.20, (0.80, 0.84, 0.86, 1.0)), (4.16, 0.14, (0.76, 0.62, 0.44, 1.0))):
-        u.box((x, y, 0.070), (0.62, 0.42, 0.125), c, cut=.010); u.box((x, y, 0.140), (0.65, 0.45, 0.022), M.tint(c, 1.1), cut=.006)
-    u.emit()
+    F.bed("Bed", foot=3.32)
 
 
 def build_desk():
-    dx, dy = FACE_E - 0.50, 1.5          # its end against the E wall; the sitter faces north
-    M.desk("Desk", dx, dy, wood=COL_WOOD); M.desk_lamp(1.46, 1.69, 0.76)
+    F.desk("Desk", 1.327, FACE_E, 1.190, 1.795, DESK_TOP); F.desk_lamp(1.515, 1.682, DESK_TOP)
     # THE THINKPAD: "The message from F.T. sits at the top of the chat window" (pass 458)
     from _props.objects import make_laptop
-    make_laptop("Laptop", dx + 0.16, dy + 0.06, 0.76, screen="chat")
-    b = M.Bulk("Desk_Book_Pile"); M.pile_of_books(b, 1.655, 1.665, 0.760, 4, 71, w=.215, d=.150); b.emit()
-    M.open_notebook("Spiral_Notebook", 1.685, 1.335, 0.760)         # "her rapid, cramped hand"
-    b = M.Bulk("Desk_Things"); M.mug(b, 2.215, 1.725, 0.760, COL_ACCENT, pens=7, seed=3); M.mug(b, 2.215, 1.605, 0.760, M.BLUSH, yaw=2.6)
-    M.papers(b, 2.170, 1.365, 0.760, n=6, w=.185, l=.250, seed=8); b.box((1.375, 1.285, 0.768), (.076, .076, .016), (0.96, 0.88, 0.46, 1.0), yaw=.3, cut=.002); b.emit()
-    L = M.chair("Desk_Chair", 1.60, 0.80, 0.30); M.cardigan_on_chair("Desk_Chair_Cardigan", L)
-    M.wall_shelf("Desk_Shelf", FACE_E, 0.98, 1.92, 1.44)
-    # her lists, stuck up over the desk
-    b = M.Bulk("Desk_Lists"); R = __import__("random").Random(9)
-    for k, (y, z, w, h) in enumerate(((1.30, 1.12, .125, .076), (1.455, 1.135, .076, .125), (1.60, 1.11, .125, .076), (1.31, 1.225, .076, .076), (1.62, 1.215, .10, .10), (1.76, 1.15, .125, .076))):
-        a = R.uniform(-.10, .10); c = (M.PAPER, (0.96, 0.88, 0.46, 1.0), (0.80, 0.90, 0.92, 1.0))[k % 3]
-        b.cloth(8, 10, lambda u, v, y=y, z=z, w=w, h=h, a=a: (FACE_E - .004 - .016 * (1 - v) ** 2, y + (u - .5) * w * math.cos(a) - (v - .5) * h * math.sin(a), z + (u - .5) * w * math.sin(a) + (v - .5) * h * math.cos(a)), c, thick=.003, flip=True,
-                cfn=lambda u, v, c=c, k=k: M.INK if int(v * 10) % 2 and .12 < u < (.86 if int(v * 5 + k) % 3 else .5) and .1 < v < .9 else c)
-    b.emit()
-    # the paper basket at the desk's end
-    b = M.Bulk("Waste_Basket"); x, y = 1.135, 1.86
-    b.lathe((x, y, 0.0), [(0, 0), (.100, 0), (.130, .26), (.136, .265), (.136, .282), (.124, .282), (.096, .012), (0, .012)], (0.36, 0.40, 0.48, 1.0), 22)
-    for k in range(5):
-        b.tube([(x + (.104 + .026 * (z / .27)) * math.cos(a), y + (.104 + .026 * (z / .27)) * math.sin(a), z) for z in (.05 + .045 * k,) for a in [2 * math.pi * i / 22 for i in range(23)]], .0055, (0.30, 0.34, 0.42, 1.0), 5)
-    for k, (u, v, z) in enumerate(((-.04, .03, .20), (.045, .02, .21), (.0, -.05, .20), (.01, .02, .27))):
-        b.ball((x + u, y + v, z), .046, M.PAPER, noise=.22, seed=k + 3, rings=6, segments=8, smooth=False)
-    b.ball((x - .22, y - .10, .036), .036, M.PAPER, noise=.24, seed=11, rings=6, segments=8, smooth=False); b.emit()
+    make_laptop("Laptop", 1.905, 1.555, DESK_TOP, screen="chat")
+    F.desk_things(DESK_TOP); F.tub("Storage_Tub")            # "her rapid, cramped hand": the notebook lies open on her books
 
 
 def build_walls():
-    # HER west wall: the mandala in her lavender and teal hangs from its rod by loops; the corkboard; between them her pegs
-    M.tapestry("Tapestry", FACE_W, 2.10, 1.62, 1.50, 1.10)
-    M.wall_hooks("Pegs", FACE_W, 3.42, 1.73, 0.92)
-    M.corkboard("Cork_Board", FACE_W, ROOM_D - 1.0, 1.55)
-    M.round_mirror("Vanity_Mirror", FACE_E, ROOM_D - 1.2, 1.36)
-    # her grandfather's black-and-white prints: "the framed prints her grandfather had left around this house" (ch4)
-    b = M.Bulk("Grandfather_Prints"); M.framed(b, (-1.70, FACE_N, 1.83), .56, .44, '-Y', pic=M.PHOTOS[0]); M.framed(b, (-1.52, FACE_N, 1.36), .34, .42, '-Y', pic=M.PHOTOS[1]); M.framed(b, (FACE_E, 1.36, 2.00), .72, .50, '-X', pic=M.PHOTOS[3]); M.framed(b, (FACE_E, 0.52, 2.06), .34, .34, '-X', pic=M.PHOTOS[1], tilt=-.02); b.emit()
-    # south wall: two comic-shop prints without a word on them, and a small one
-    b = M.Bulk("Posters"); M.framed(b, (1.78, FACE_S, 1.76), .62, .86, '+Y', bar=.026, mat=.0, pic=M.SPACE, col=(0.24, 0.22, 0.28, 1.0)); M.framed(b, (-1.42, FACE_S, 1.66), .56, .82, '+Y', bar=.026, mat=.0, pic=M.HERO, col=(0.24, 0.22, 0.28, 1.0)); M.framed(b, (0.90, FACE_S, 1.72), .30, .38, '+Y', pic=M.PHOTOS[2], tilt=.03); M.calendar(b, (0.93, FACE_S, 1.10), '+Y')
-    for z, k in ((1.36, 0), (1.76, 1)):              # two record sleeves in frames by the hamper
-        M.framed(b, (FACE_W, 0.64, z), .345, .345, '+X', bar=.016, deep=.022, mat=0, col=(0.24, 0.22, 0.28, 1.0), pic=([(0, 0, 1, 1, (0.86, 0.60, 0.46, 1.0), 0), (.12, .12, .88, .88, (0.92, 0.80, 0.56, 1.0), .002), (.30, .30, .70, .70, (0.44, 0.34, 0.52, 1.0), .004)], [(0, 0, 1, 1, (0.30, 0.44, 0.52, 1.0), 0), (.08, .18, .92, .30, M.CREAM, .002), (.08, .40, .70, .52, M.BLUSH, .003), (.08, .62, .50, .74, M.CREAM, .002)])[k])
-    b.emit(); M.headphones_on_peg("Headphones", FACE_E, 0.54, 1.62)
-    M.poster_tubes("Poster_Tubes", -0.92, 0.30)
+    """what hangs on her walls, where the paintings have it (a0, a1, z0, z1 on the wall; read off with work/bin/spot.py). The comic-book
+    giant hangs on both long walls: the paintings show a cloth on each."""
+    W, E, N, S = ('W', FACE_W), ('E', FACE_E), ('N', FACE_N), ('S', FACE_S); k = (0.13, 0.11, 0.18, 1.0); v = (0.36, 0.20, 0.38, 1.0); bl = (0.18, 0.28, 0.40, 1.0)
+    giant = lambda u, q: v if (abs(u - .5) < .20 and .12 < q < .92 and abs(u - .5) > .05 * (1 - q)) or (q > .74 and abs(u - .5) < .42) else (bl if (u * 7 + q * 5) % 3 < .8 else k)
+    F.cloth_hanging("Tapestry_Body", W, ((2.875, 2.53), (4.90, 2.46), (4.775, .545), (2.755, .560)), k, giant, seed=1)
+    F.cloth_hanging("Tapestry_East", E, ((2.84, 2.38), (1.57, 2.46), (1.64, .775), (2.90, .760)), k, giant, seed=2)
+    c4 = lambda c: (*c, 1.0)
+    F.corkboard("Corkboard", W, 1.635, 2.490, 1.165, 2.165, notes=[(a, b, c, d, c4(q)) for a, b, c, d, q in (
+        (1.70, 1.81, 1.89, 2.10, (.22, .30, .36)), (1.92, 2.05, 1.77, 1.99, (.22, .26, .32)), (2.13, 2.34, 1.71, 2.01, (.56, .50, .54)), (1.69, 1.79, 1.50, 1.70, (.54, .48, .50)), (1.94, 2.19, 1.28, 1.64, (.12, .13, .22)), (2.22, 2.33, 1.44, 1.64, (.42, .36, .40)), (1.70, 1.82, 1.27, 1.46, (.36, .34, .38)), (2.08, 2.23, 1.20, 1.34, (.56, .50, .52)), (1.83, 1.93, 1.34, 1.46, (.20, .26, .34)))])
+    b = M.Bulk("Hook_Rail"); y0, y1 = 1.33, 2.50; b.box((FACE_W + .013, (y0 + y1) / 2, 1.158), (.026, y1 - y0, .034), (0.50, 0.40, 0.42, 1.0), cut=.004)
+    for y in (1.42, 1.535, 1.64, 1.795, 1.93, 2.06, 2.195, 2.33, 2.455): b.box((FACE_W + .007, y, 1.075), (.014, .020, .075), M.BRASS, cut=.003); b.tube([(FACE_W + .012, y, 1.050), (FACE_W + .036, y, 1.046), (FACE_W + .042, y, 1.066)], .006, M.BRASS, 6)
+    for y, z, d in ((2.06, 1.04, .13), (2.195, 1.04, .33), (2.33, 1.04, .38)):       # beads and a pendant on the hooks
+        w = .012 + .09 * d; b.tube([(FACE_W + .040, y - w * math.cos(math.pi * i / 14), z + .008 - d * math.sin(math.pi * i / 14) ** .8) for i in range(15)], .0085, (0.22, 0.17, 0.18, 1.0), 6); b.ball((FACE_W + .040, y, z - d - .012), .017, (0.22, 0.17, 0.18, 1.0), rings=5, segments=8)
+    b.emit(); b = M.Bulk("Hook_Scarf"); cs = (0.17, 0.15, 0.22, 1.0)
+    b.loft([[(FACE_W + .045 + d * math.sin(a) + .012 * math.sin(3 * a + z * 9), 1.80 + o + w * math.cos(a), z) for a in [2 * math.pi * i / 18 for i in range(18)]] for z, w, d, o in ((1.085, .020, .018, 0), (1.04, .040, .030, 0), (.92, .058, .036, .0), (.72, .078, .040, .005), (.50, .092, .042, .005), (.36, .105, .040, .0), (.27, .115, .030, -.01))], cs); b.emit()
+    b = M.Bulk("Wall_Pictures_W"); PICS = {
+        'W6': [(2.17, 2.295, 2.265, 2.42, (.30, .22, .29)), (2.52, 2.66, 2.29, 2.575, (.29, .23, .28)), (2.68, 2.85, 2.29, 2.55, (.31, .24, .31)), (2.66, 2.81, 2.01, 2.215, (.32, .28, .30)), (2.495, 2.61, 1.955, 2.13, (.35, .29, .35)), (2.65, 2.795, 1.70, 1.875, (.29, .24, .33)), (2.50, 2.60, 1.595, 1.785, (.30, .24, .32)), (2.63, 2.78, 1.34, 1.66, (.26, .24, .30)), (2.495, 2.595, 1.28, 1.55, (.27, .25, .33)), (2.635, 2.75, 1.045, 1.24, (.59, .53, .55)), (2.56, 2.73, .60, .98, (.45, .30, .30))],
+        'W1': [(4.90, 5.19, 1.665, 2.195, (.29, .24, .31)), (4.865, 5.115, 1.185, 1.565, (.30, .25, .32)), (5.27, 5.40, 1.285, 1.49, (.53, .45, .54)), (4.94, 5.11, .695, .98, (.24, .21, .28))],
+        'W5': [(.36, .905, 1.515, 2.29, (.19, .15, .20)), (1.00, 1.245, 1.28, 1.93, (.27, .23, .31)), (.41, .59, .96, 1.42, (.26, .22, .28)), (.60, .735, 1.10, 1.43, (.32, .29, .36)), (1.04, 1.23, .785, 1.225, (.32, .23, .28))],
+        'E2': [(4.67, 5.00, 1.445, 2.28, (.27, .24, .32)), (4.41, 4.63, 1.73, 2.25, (.29, .22, .30)), (4.67, 4.98, 1.04, 1.43, (.32, .29, .37)), (2.90, 3.16, 1.835, 2.28, (.21, .19, .23)), (2.94, 3.11, 1.445, 1.75, (.37, .30, .35)), (2.915, 3.11, 1.09, 1.43, (.36, .34, .42))],
+        'E3': [(1.38, 1.535, 1.53, 1.81, (.34, .30, .36)), (1.50, 1.61, 1.27, 1.48, (.34, .29, .35)), (.885, 1.00, 2.05, 2.30, (.25, .22, .26)), (.595, .875, 1.99, 2.30, (.27, .25, .30)), (.245, .55, 1.885, 2.17, (.24, .20, .28)), (.70, .82, 1.717, 1.955, (.26, .23, .27)), (.44, .663, 1.627, 1.84, (.33, .30, .37)), (.22, .36, 1.665, 1.873, (.24, .21, .26)), (.678, .826, 1.43, 1.677, (.26, .25, .31)), (.175, .617, 1.16, 1.612, (.38, .31, .36)), (.70, .89, 1.17, 1.42, (.42, .35, .41)), (.56, .69, 1.015, 1.155, (.37, .31, .36))],
+        'S3': [(1.60, 1.955, 1.54, 1.97, (.19, .18, .24)), (1.35, 1.535, 1.32, 1.68, (.36, .30, .36)), (1.555, 1.715, 1.265, 1.535, (.28, .23, .26)), (1.80, 1.935, 1.24, 1.46, (.37, .32, .37)), (1.67, 1.79, 1.055, 1.262, (.24, .20, .21))],
+        'N1': [(-2.11, -1.94, 1.53, 1.88, (.23, .19, .24)), (-2.01, -1.83, 1.16, 1.47, (.23, .20, .24)), (-1.93, -1.86, 1.55, 1.70, (.38, .32, .41)), (-1.435, -1.325, 1.53, 1.715, (.28, .24, .30)), (-1.445, -1.33, 1.20, 1.413, (.28, .26, .32)), (.655, .78, .56, .73, (.30, .25, .32)), (.81, .96, .61, .74, (.34, .30, .31)), (1.05, 1.22, 2.155, 2.33, (.21, .18, .24)), (1.045, 1.13, 1.93, 2.12, (.23, .21, .29)), (1.145, 1.24, 1.93, 2.12, (.33, .31, .38)), (1.27, 1.64, 1.955, 2.33, (.25, .18, .26)), (1.69, 2.02, 1.975, 2.365, (.24, .19, .24))]}
+    for y, z, r, c in ((1.515, 2.112, .100, (.23, .19, .27, 1.0)), (1.505, 1.315, .086, (.32, .28, .37, 1.0))): F.disc(b, W, y, z, r, c)
+    for key, wall in (('W', W), ('E', E), ('S', S), ('N', N)):
+        if key != 'W': b = M.Bulk("Wall_Pictures_" + key)
+        for n in PICS:
+            if n[0] == key:
+                for a0, a1, z0, z1, c in PICS[n]: F.card(b, wall, a0, a1, z0, z1, c4(c))
+        b.emit()
+    # the east wall: the round mirror over the dresser, her strip of cork with snapshots, the bead hooks under it
+    y, z, r = 3.975, 1.495, .385; f = M.Bulk("Vanity_MirrorFrame"); m = 44; prof = [(0, 0), (0, .034), (.010, .046), (.030, .046), (.040, .030), (.040, 0)]; V = [(FACE_E - o, y + (r + q) * math.cos(a), z + (r + q) * 1.09 * math.sin(a)) for q, o in prof for a in [2 * math.pi * i / m for i in range(m)]]
+    f.raw(V, [[q * m + i, q * m + (i + 1) % m, ((q + 1) % 6) * m + (i + 1) % m, ((q + 1) % 6) * m + i][::-1] for q in range(6) for i in range(m)], (0.44, 0.32, 0.30, 1.0), True); f.emit()
+    g = M.Bulk("Vanity_Mirror"); g.prism((FACE_E - .010, y, z), [((r + .005) * math.cos(a), (r + .005) * 1.09 * math.sin(a)) for a in [2 * math.pi * i / m for i in range(m)]], .016, (0.52, 0.52, 0.60, 1.0), 'X'); g.emit()
+    F.corkboard("Corkstrip", E, 3.20, 3.565, 1.013, 2.017, notes=[(a, b_, c, d, c4(q)) for a, b_, c, d, q in ((3.43, 3.53, 1.72, 1.94, (.30, .26, .30)), (3.33, 3.42, 1.76, 1.94, (.34, .30, .34)), (3.24, 3.32, 1.72, 1.92, (.30, .28, .34)), (3.43, 3.53, 1.42, 1.64, (.34, .30, .34)), (3.33, 3.42, 1.50, 1.70, (.40, .34, .38)), (3.24, 3.32, 1.46, 1.66, (.30, .26, .30)), (3.41, 3.53, 1.10, 1.32, (.36, .32, .36)), (3.26, 3.38, 1.14, 1.38, (.40, .36, .40)))], bar=.024, deep=.030)
+    b = M.Bulk("Bead_Hooks"); b.box((FACE_E - .013, 3.005, 1.035), (.026, .215, .032), (0.46, 0.34, 0.28, 1.0), cut=.004)
+    for q, d in ((3.075, .36), (3.02, .30), (2.955, .44)):
+        w = .010 + .05 * d; b.tube([(FACE_E - .030, q - w * math.cos(math.pi * i / 12), 1.03 - d * math.sin(math.pi * i / 12) ** .8) for i in range(13)], .0075, (0.36, 0.26, 0.22, 1.0), 6)
+    b.emit()
+    # by the door: her black jacket and the canvas bag, on two wooden pegs
+    b = M.Bulk("Pegs_Board")
+    for x in (-.815, -1.150): b.box((x, FACE_S + .011, 1.775), (.085, .022, .085), (0.46, 0.34, 0.28, 1.0), cut=.004); b.tube([(x - .045, FACE_S + .02, 1.80), (x - .045, FACE_S + .06, 1.805), (x - .045, FACE_S + .07, 1.825)], .008, M.BRASS, 7)
+    b.emit(); b = M.Bulk("Pegs_Jacket"); b.loft([[(x + w * math.cos(a), FACE_S + .062 + d * math.sin(a) + .010 * math.sin(4 * a + z * 7), z) for a in [2 * math.pi * i / 20 for i in range(20)]] for z, x, w, d in ((1.835, -.905, .022, .020), (1.79, -.905, .045, .040), (1.66, -.905, .085, .055), (1.45, -.895, .125, .058), (1.20, -.885, .160, .058), (.96, -.880, .185, .056), (.86, -.895, .170, .054), (.70, -.950, .100, .050), (.555, -.945, .070, .044))], (0.17, 0.16, 0.20, 1.0)); b.emit()
+    b = M.Bulk("Pegs_Tote"); zt = 1.365; bag = (0.46, 0.38, 0.38, 1.0); b.soft((-1.265, FACE_S + .055, 1.120), (.285, .075, .490), bag, round=.16, segments=22, rings=12, roll=0, pitch=.03); b.box((-1.262, FACE_S + .0945, 1.10), (.215, .003, .36), (0.18, 0.16, 0.18, 1.0), pitch=.03)
+    for e in (-1, 1): b.cloth(3, 10, lambda u, v, e=e: (-1.265 + e * .085 * (1 - v) + (.075 - .012 * e) * v + (u - .5) * .022, FACE_S + .060 + .012 * v, zt - .02 + v * .455), (0.34, 0.22, 0.18, 1.0), thick=.010, flip=True)
+    b.emit()
 
 
 def build_rug():
@@ -175,84 +232,67 @@ def build_rug():
     #   mb_base   the room on every other night and day: the rug over the boards, nothing to see
     #   mb_floor  ch4, both halves: the rug pulled back, the knife
     #   maya_bedroom_floor_open  ch4 from n16: the board out, the cavity, the envelope, the photograph
-    M.rag_rug("Rug__mb_base", 0.0, 2.58, 1.30, 1.02)
-    M.rag_rug("Rug__mb_floor", 0.0, 2.58, 1.30, 1.02, fold=2.86)
+    F.rug("Rug__mb_base", -1.62, 1.66, .56, 3.42)
+    F.rug("Rug__mb_floor", -1.62, 1.66, .56, 3.42, fold=2.86)
 
 
 def build_win():
-    make_window("Window_N", (0.0, FACE_N, 1.60), width=1.60, height=1.30, see_through=True, palette={"frame": (0.88, 0.87, 0.84, 1.0)}); drop_parts("Window_N_Glint")
+    c = (0.62, 0.57, 0.62, 1.0)
+    make_window("Window_N", (0.0, FACE_N, 1.60), width=1.60, height=1.30, see_through=True, palette={"frame": c, "casing": c}); drop_parts("Window_N_Glint")
     make_box("Window_N_Glass", (0.0, ROOM_D + 0.03, 1.60), (1.60, 0.006, 1.30), (0.80, 0.88, 0.92, 0.10))
-    b = M.Bulk("Window_N_Reveal"); c = (0.88, 0.87, 0.84, 1.0)          # the wall's thickness round the sash
+    b = M.Bulk("Window_N_Reveal")
     for s in (-1, 1):
         b.box((s * 0.79, ROOM_D + 0.01, 1.60), (0.024, 0.18, 1.30), c); b.box((0.0, ROOM_D + 0.01, 1.60 + s * 0.64), (1.60, 0.18, 0.024), c)
-    b.box((0.0, FACE_N - 0.080, 1.632), (.070, .030, .020), M.BRASS, cut=.004); b.emit()
-    # a roller shade a third down, its bar and its pull
-    b = M.Bulk("Window_N_Shade"); y = FACE_N - 0.120; b.tube([(-0.80, y, 2.235), (0.80, y, 2.235)], .024, M.CREAM, 12)
-    b.cloth(30, 10, lambda u, v: (-0.775 + u * 1.55, y - .024 + .005 * math.sin(u * 9 + 2) * v, 2.235 - v * .315), M.CREAM, thick=.006, flip=False, cfn=lambda u, v: M.LAV if .80 < v < .90 else M.CREAM); b.tube([(-0.775, y - .026, 1.918), (0.775, y - .026, 1.918)], .0125, M.tint(M.CREAM, .88), 8)
-    b.tube([(0, y - .028, 1.915), (0, y - .030, 1.862)], .0045, M.CREAM, 5); b.tube([(.019 * math.cos(a), y - .030, 1.842 + .019 * math.sin(a)) for a in [2 * math.pi * i / 12 for i in range(13)]], .0055, M.CREAM, 6); b.emit()
-    b = M.Bulk("Curtain_Rod"); y = FACE_N - 0.110; b.tube([(-1.24, y, 2.405), (1.13, y, 2.405)], .0155, (0.30, 0.27, 0.30, 1.0), 10)
-    for x, e in ((-1.24, -1), (1.13, 1)):
-        b.ball((x + e * .020, y, 2.405), .030, (0.30, 0.27, 0.30, 1.0)); b.box((x - e * .06, FACE_N - 0.050, 2.395), (.022, .11, .026), (0.30, 0.27, 0.30, 1.0), cut=.003)
-    b.emit(); c = (0.72, 0.62, 0.80, 1.0)
-    M.curtain("Curtain_W", -1.20, -0.74, y, 2.420, 0.74, c, folds=5, seed=1, hem=M.CREAM); M.curtain("Curtain_E", 0.74, 1.10, y, 2.420, 0.74, c, folds=4, seed=2, hem=M.CREAM)
-    b = M.Bulk("Sill_Things"); M.succulent(b, -0.50, 5.435, 0.900, r=.040, seed=1); M.succulent(b, -0.36, 5.440, 0.900, r=.032, seed=2, col=COL_ACCENT)
-    b.lathe((0.42, 5.435, 0.900), [(0, 0), (.032, 0), (.036, .01), (.036, .10), (.022, .125), (.024, .142), (0, .142)], (0.60, 0.74, 0.70, 1.0), 16); b.tube([(0.42, 5.435, 1.03), (0.425, 5.43, 1.14), (0.44, 5.42, 1.22)], .0045, M.LEAF2, 5)
-    for k in range(4): M.leaf(b, (0.425 + .004 * k, 5.43 - .003 * k, 1.12 + .03 * k), 2.4 * k + 1, .6, .085, .045, M.LEAF, droop=.8)
-    b.emit()
+    for x, w in ((-.742, .120), (-.388, .066), (-.285, .030), (-.208, .034), (.408, .092)): b.box((x, FACE_N - .038, 1.60), (w, .062, 1.28), c)            # stiles and uprights as heavy as painted, the thin one beside the west one
+    b.box((0.0, FACE_N - .038, 1.020), (1.60, .062, .070), c)
+    b.box((0.0, FACE_N - .020, 2.372), (2.02, .044, .050), c, cut=.004); b.emit()
+    # wooden blinds, drawn up under the head: a stack of slats and three hanging a little open, the pull cord at the east end
+    b = M.Bulk("Window_N_Blinds"); y = FACE_N - .112; w = (0.60, 0.55, 0.58, 1.0); b.box((0.010, y, 2.262), (1.68, .055, .045), w, cut=.004)
+    b.box((0.010, y + .006, 2.152), (1.65, .036, .180), M.tint(w, .85))
+    for k in range(6): b.box((0.010, y - .004, 2.226 - k * .025), (1.66, .050, .014), w, cut=.004)
+    b.box((0.010, y, 2.066), (1.66, .050, .026), w, cut=.004); b.tube([(.745, y - .03, 2.24), (.750, y - .032, 1.5), (.742, y - .03, 1.05)], .0062, w, 6); b.lathe((.742, y - .03, .985), [(0, 0), (.011, .006), (.012, .035), (.005, .070), (0, .070)], M.BRASS, 10); b.emit()
+    # on the sill: two pots and a snapshot at its west end, a creeper that hangs down past the bed; little bottles at the east end
+    z = FACE_N * 0 + .902; b = M.Bulk("Sill_Things"); F.pot(b, -.785, 5.415, z, .062, .098, (0.20, 0.38, 0.42, 1.0)); F.lump(b, (-.785, 5.415, z + .205), (.105, .060, .125), M.LEAF2, 3, .26); F.pot(b, -.600, 5.420, z, .050, .110, (0.50, 0.32, 0.28, 1.0)); F.lump(b, (-.600, 5.420, z + .230), (.085, .055, .130), M.tint(M.LEAF2, 1.1), 4, .28)
+    M.framed(b, (-.462, 5.435, z + .082), .105, .160, '-Y', bar=.014, deep=.022, mat=0, col=(0.36, 0.24, 0.20, 1.0), pic=[(0, 0, 1, 1, (0.34, 0.28, 0.32, 1.0), 0)])
+    for x, r, h in ((.565, .020, .055), (.605, .014, .085), (.665, .018, .060)): b.lathe((x, 5.42, z), [(0, 0), (r, 0), (r, h * .6), (r * .4, h * .75), (r * .4, h), (0, h)], (0.30, 0.42, 0.50, 1.0), 12)
+    b.emit(); b = M.Bulk("Sill_Creeper"); F.ivy(b, [(-1.000, 5.405, 1.120, .130, .075, .150), (-1.065, 5.400, .930, .120, .070, .150), (-1.075, 5.395, .740, .085, .060, .150), (-1.060, 5.400, .560, .060, .045, .120)], seed=31, away=(0, -1)); b.emit()
 
 
 def build_ceiling_infra():
-    # "The fan is on" (ch23) is the box fan's; over the old dome hangs the ceiling fan every upstairs in this town has
-    M.ceiling_fan("Ceiling_Fan", 0.0, 2.45, CEIL)
-    make_smoke_detector("Smoke", (0.9, ROOM_D / 2.0 + 1.0, CEIL)); make_hvac_vent("HVAC", (-ROOM_W / 4.0, ROOM_D - 0.55, CEIL), width=0.60, depth=0.30)
-    # the globe lights: along the north wall, on round the west wall over the tapestry
-    z = 2.485; k = M.fairy("Fairy", [(x, FACE_N - 0.055, z) for x in (2.22, 1.48, 0.74, 0.0, -0.74, -1.48, -2.20)], 2, sag=.060, seed=4)
-    M.fairy("Fairy", [(FACE_W + 0.055, y, z) for y in (5.42, 4.62, 3.82, 3.02, 2.22, 1.42, 0.62)], 2, sag=.10, seed=5, first=k)
-    M.fairy("FairyS", [(x, FACE_S + 0.055, z) for x in (2.22, 1.34, 0.45, -0.45, -1.34, -2.22)], 3, sag=.14, seed=8)
-    M.fairy("FairyE", [(FACE_E - 0.055, y, z) for y in (5.42, 4.50, 3.58, 2.66, 1.74, 0.82)], 3, sag=.15, seed=6)
-    M.ceiling_stars("Ceiling_Stars", CEIL, M.star_spots(FACE_W + .15, FACE_E - .15, FACE_S + .15, FACE_N - .15, .43, 5, keep=((0.0, 2.45, .18), (0.9, 3.8, .14), (-1.2, 5.05, .42))))
+    # "The fan is on" (ch23) is the box fan's; on the ceiling her drum lampshade, as in the first set
+    make_cyl("Ceiling_Dome", (0.0, 2.5, CEIL - 0.080), 0.16, 0.16, (0.62, 0.54, 0.54, 1.0), segments=28)
+    make_smoke_detector("Smoke", (0.93, 2.83, CEIL)); make_hvac_vent("HVAC", (-1.255, 5.175, CEIL), width=0.86, depth=0.44, palette={"frame": (0.56, 0.50, 0.54, 1.0), "slat": (0.24, 0.21, 0.24, 1.0)})
+    # the globe lights, each where the paintings light one: over the window, round the east wall, over the door
+    z = 2.44; y = FACE_N - .045
+    n = [(-1.43, 2.390), (-.965, 2.431), (-.568, 2.424), (-.354, 2.399), (-.187, 2.439), (.212, 2.422), (.415, 2.396), (.604, 2.433), (1.008, 2.430), (1.381, 2.436), (1.80, 2.45)]
+    k = F.globes("FairyN", [(x, y, q) for x, q in n], [(-1.55, y + .02, 2.45)] + [(x + e, y + .015, q + .040 + (.012 if e else 0)) for x, q in n for e in (0, .09)] + [(2.20, y + .015, 2.50)])
+    e = [(5.30, 2.52), (5.00, 2.51), (4.725, 2.52), (4.269, 2.52), (3.965, 2.53), (3.712, 2.53), (3.511, 2.53), (3.286, 2.525), (3.072, 2.53), (2.864, 2.525), (2.626, 2.52), (2.372, 2.512), (2.098, 2.52), (1.875, 2.513), (1.628, 2.515), (1.407, 2.501), (1.147, 2.515), (.915, 2.505), (.698, 2.488), (.432, 2.486), (.211, 2.476)]; x = FACE_E - .045
+    k = F.globes("FairyE", [(x, a, c) for a, c in e], [(x + .015, a + d, c + .040 + (.012 if d else 0)) for a, c in e for d in (0, -.07)], first=k)
+    q = [(1.996, 2.472), (1.701, 2.489), (1.339, 2.479), (.996, 2.483), (.698, 2.483), (.383, 2.494), (.073, 2.503), (-.203, 2.512), (-.510, 2.517), (-.814, 2.520), (-1.088, 2.519), (-1.314, 2.522), (-1.515, 2.525), (-1.783, 2.528)]; y = FACE_S + .045
+    F.globes("FairyS", [(a, y, c) for a, c in q], [(a + d, y - .015, c + .040 + (.012 if d else 0)) for a, c in q for d in (0, -.08)], first=k)
 
 
 def build_dressing():
-    """The vanity and its mirror, the nightstand, the bookcase, the closet, the hamper, the plants, what lies about."""
-    nx, ny = 0.95, 5.06
-    M.nightstand("Nightstand", nx, ny, wood=COL_WOOD); b = M.Bulk("Clock"); b.box((nx - .105, ny + .080, .605), (.135, .085, .080), M.DARK, cut=.012); b.box((nx - .105, ny + .036, .607), (.108, .006, .050), (0.34, 0.12, 0.12, 1.0)); b.box((nx - .105, ny + .080, .650), (.050, .020, .010), M.tint(M.DARK, 2.0), cut=.003); b.emit()
-    make_chamfer_box("Phone", (nx - .105, ny - .090, .5665), (.078, .155, .011), (0.12, 0.12, 0.14, 1.0), chamfer=.003)        # "with her phone on the nightstand" (ch14)
-    M.bedside_lamp("Nightstand_Lamp", nx + .095, ny + .085, .560); b = M.Bulk("Nightstand_Notebooks"); M.spiral_notebook(b, nx + .085, ny - .100, .560, (0.56, 0.34, 0.40, 1.0), w=.15, l=.21, yaw=.12); M.spiral_notebook(b, nx + .080, ny - .095, .5745, (0.24, 0.40, 0.38, 1.0), w=.15, l=.21, yaw=-.10); b.emit()
-    M.dresser("Vanity", FACE_E, ROOM_D - 1.2, wood=COL_WOOD); M.dresser_top("Vanity_Top", FACE_E - .25, ROOM_D - 1.2, .84)
-    top = M.bookcase("Bookshelf", 1.17, FACE_E - 0.015, FACE_N, 1.92, .30, 100, wood=COL_WOOD)
-    b = M.Bulk("Bookshelf_Top_Things"); M.trailing_plant(b, 1.36, FACE_N - .185, top + .002); M.globe(b, 1.72, FACE_N - .16, top + .002); z = M.pile_of_books(b, 2.08, FACE_N - .16, top + .002, 5, 44, w=.25); b.emit()
-    M.closet("Closet", FACE_E, *CLOSET, wall_col=(0.82, 0.79, 0.86, 1.0), trim=TRIM, leaf=(0.90, 0.88, 0.92, 1.0), ceil=CEIL)
-    M.record_player("RecordPlayer", FACE_E - 0.27, FACE_S + 0.265, yaw=math.pi)
-    M.hamper("Hamper", FACE_W + 0.40, 0.56); M.floor_plant("Plant", FACE_W + 0.34, FACE_N - 0.36)
-    M.box_fan("Box_Fan", -1.28, 4.42, yaw=0.30)
-    y0, y1 = 1.34, 2.76; h = M.low_shelf("Low_Shelf", FACE_W, y0, y1); b = M.Bulk("Low_Shelf_Top"); x = FACE_W
-    M.pile_of_books(b, x + .17, y0 + .17, h, 5, 81, w=.23, yaw=.2); M.succulent(b, x + .17, y0 + .17, h + .135, r=.050, seed=7, col=M.CREAM)
-    for k, (dy, w, hh, pic) in enumerate(((.47, .19, .27, M.HERO), (.69, .19, .27, M.SPACE), (.90, .19, .27, M.HERO))):       # three comics leaning on the wall, faces out
-        q = M.Bulk("tmp"); M.framed(q, (0.0, 0.0, hh / 2), w, hh, '+X', bar=.007, deep=.010, mat=0, pic=pic, col=M.WHITE); a = -.20; b.raw([(x + .075 + p[0] * math.cos(a) + p[2] * math.sin(a), y0 + dy + p[1], h + .002 - p[0] * math.sin(a) + p[2] * math.cos(a)) for p in q.v], q.f, q.c)
-    M.mug(b, x + .20, y1 - .36, h, M.LAV, yaw=1.0, pens=5, seed=9); b.lathe((x + .16, y1 - .17, h), [(0, 0), (.055, 0), (.060, .012), (.060, .085), (.052, .085), (.050, .070), (0, .070)], (0.86, 0.74, 0.62, 1.0), 18); b.tube([(x + .16, y1 - .17, h + .068), (x + .162, y1 - .168, h + .092)], .004, M.DARK, 5); b.emit()
-    # her filled notebooks, in piles along the wall under the board; the school bag; shoes; what she had on
-    b = M.Bulk("Notebook_Piles"); R = __import__("random").Random(14); cols = [(0.30, 0.44, 0.62, 1.0), (0.56, 0.34, 0.40, 1.0), (0.24, 0.40, 0.38, 1.0), (0.20, 0.21, 0.26, 1.0), (0.86, 0.72, 0.36, 1.0), (0.66, 0.56, 0.78, 1.0), (0.80, 0.42, 0.34, 1.0)]
-    for y, n in ((4.10, 13), (4.38, 21), (4.67, 9)):
-        z = .004
-        for k in range(n):
-            M.spiral_notebook(b, FACE_W + .165 + R.uniform(-.014, .014), y + R.uniform(-.012, .012), z, R.choice(cols), yaw=math.pi / 2 + R.uniform(-.16, .16)); z += .0148
-    b.emit()
-    M.backpack("School_Bag", FACE_W + 0.20, 3.13, .004, 0.12); b = M.Bulk("Shoes"); M.sneaker(b, FACE_W + .20, 3.60, .004, 0.10, M.NAVY); M.sneaker(b, FACE_W + .19, 3.73, .004, -0.02, M.NAVY, left=True); M.sneaker(b, 0.92, 3.42, .004, 2.3, (0.72, 0.30, 0.32, 1.0)); M.sneaker(b, 1.09, 3.60, .004, 1.6, (0.72, 0.30, 0.32, 1.0), left=True); b.emit()
-    b = M.Bulk("Clothes_On_Floor"); M.heap(b, -1.02, 3.78, .004, M.DENIM, 3, r=.25, h=.10, yaw=.6); M.heap(b, -0.90, 3.90, .045, (0.86, 0.80, 0.66, 1.0), 8, r=.17, h=.09, yaw=2.0); b.emit()
-    b = M.Bulk("Floor_Cushion"); b.pillow((-1.30, 1.78, .115), (.62, .62, .22), (0.82, 0.52, 0.58, 1.0), yaw=.35, seed=12, pipe=M.CREAM, dent=.045, n=18); M.book(b, -1.27, 1.80, .204, .022, .17, .25, M.BOOKS[3], flat=True, yaw=.8); b.emit()
-    b = M.Bulk("Bedside_Books"); M.pile_of_books(b, -0.86, 5.08, .004, 7, 95, w=.24, yaw=.3); M.mug(b, -0.88, 5.07, .195, M.CREAM, yaw=3.6); b.emit()
+    """The nightstand, the dresser, the bookcases, the crate and the fans, the hamper, the hanging plants."""
+    F.nightstand("Nightstand", 0.765, 1.145, 4.95, 5.31, .555); b = M.Bulk("Clock"); b.box((.955, 5.045, .612), (.190, .085, .095), M.DARK, cut=.010); b.box((.955, 5.001, .612), (.150, .004, .060), (0.24, 0.20, 0.22, 1.0)); b.box((.985, 5.000, .5605), (.24, .06, .008), (0.40, 0.32, 0.34, 1.0), cut=.002); b.lathe((1.100, 5.055, .555), [(0, 0), (.028, 0), (.032, .06), (.028, .06), (.026, .01), (0, .01)], (0.46, 0.38, 0.40, 1.0), 14); b.emit()
+    make_chamfer_box("Phone", (.905, 5.165, .5615), (.078, .155, .011), (0.12, 0.12, 0.14, 1.0), chamfer=.003)        # "with her phone on the nightstand" (ch14)
+    F.dresser("Vanity", FACE_E, 3.880, 4.830); F.dresser_things(FACE_E - .25, 4.365, .84); F.wooden_hand(2.205, 4.470, .84)
+    F.bookcase_n("Bookshelf", 1.062, 1.970, FACE_N, 5.22, 1.82, (.322, .722, 1.075, 1.448))
+    F.bookcase_sw("Corner_Bookcase", -2.115, -1.555, FACE_S, .42, 2.08); F.hamper("Hamper", -2.032, .830)
+    F.milk_crate("Crate", -2.235, -1.775, 4.825, 5.430, .475); F.fan_shell("Fan_Shell", -1.275, 4.440, .16); F.box_fan("Box_Fan", -2.215, 3.075, .49, .575, .115)
+    F.hanging_pot("Plant", -1.525, 5.370, 2.245, [(-1.530, 5.365, 2.295, .285, .105, .130), (-1.535, 5.385, 2.090, .250, .095, .150), (-1.540, 5.400, 1.870, .200, .080, .160), (-1.540, 5.415, 1.640, .150, .070, .160), (-1.535, 5.425, 1.410, .115, .055, .150), (-1.540, 5.435, 1.190, .085, .045, .150), (-1.545, 5.445, .960, .055, .035, .150)], seed=41, away=(0, -1))
+    F.hanging_pot("Plant_SE", 2.175, 1.195, 1.870, [(2.175, 1.215, 1.905, .215, .095, .115), (2.200, 1.215, 1.700, .195, .080, .150), (2.215, 1.210, 1.480, .175, .068, .160), (2.225, 1.210, 1.270, .125, .058, .150), (2.235, 1.200, 1.080, .070, .045, .130)], r=.092, h=.185, seed=43, away=(-1, 0))
 
 
 def build_hero_props():
     """THE LOOSE THIRD FLOORBOARD, counted in from the N window, under the pulled-back rug, with the shallow cavity and the
     sealed manila envelope (the whole of vol6_ch4_maya_floor); the school supplies of ch23."""
-    pine = PINE; pine_dk = (0.66, 0.52, 0.30, 1.0)
+    pine = PINE; pine_dk = (0.50, 0.35, 0.23, 1.0)
     # The loose board, lifted a crack at one end
     # (pass 580) …and SEATED, before she lifts it: "The third board looks no
     # different from the others" — a plank like its neighbours, a hair proud
     make_box("Floorboard_Third__maya_bedroom_floor", (0.0, 3.30, 0.0052), (0.90, 0.128, 0.0015), pine)
-    make_box("Loose_Board__maya_bedroom_floor_open", (0.0, 3.50, 0.020), (0.90, 0.13, 0.018), pine_dk)   # set aside beside its hole (2026-11-04: it lay over the envelope)
+    make_box("Loose_Board__maya_bedroom_floor_open", (-0.28, 3.125, 0.020), (0.90, 0.13, 0.018), pine_dk)   # set aside beside its hole, on the room's side (the painted bed's boxes stand behind it)
     # The cavity + the envelope
     # (2026-09-24: the cavity and the envelope were INSIDE the floor slab,
     # under the plank field — never visible. The dark of the gap and the
@@ -275,18 +315,18 @@ def build_hero_props():
     # maya_bedroom_supplies, which strips the books and the open notebook they
     # would lie on.
     SUP = "__maya_bedroom_supplies"
-    dz0 = 0.76
+    dz0 = DESK_TOP
     make_chamfer_box("Supplies_Binder" + SUP, (1.46, 1.39, dz0 + 0.020), (0.27, 0.31, 0.040), (0.28, 0.34, 0.46, 1.0), chamfer=0.006)
     make_box("Supplies_Binder_Spine" + SUP, (1.329, 1.39, dz0 + 0.020), (0.008, 0.31, 0.042), (0.20, 0.25, 0.35, 1.0))
     make_box("Supplies_Binder_Label" + SUP, (1.47, 1.46, dz0 + 0.0405), (0.14, 0.05, 0.001), (0.94, 0.92, 0.86, 1.0))
     make_box("Supplies_Pens_Card" + SUP, (1.665, 1.31, dz0 + 0.003), (0.070, 0.165, 0.006), (0.94, 0.93, 0.90, 1.0))
     for pi_, pc in enumerate(((0.16, 0.22, 0.52, 1.0), (0.16, 0.22, 0.52, 1.0), (0.10, 0.10, 0.12, 1.0), (0.10, 0.10, 0.12, 1.0))):
         make_box(f"Supplies_Pen_{pi_}" + SUP, (1.644 + pi_ * 0.014, 1.31, dz0 + 0.0105), (0.009, 0.140, 0.009), pc)
-    make_chamfer_box("Supplies_Index_Cards" + SUP, (1.785, 1.30, dz0 + 0.015), (0.080, 0.127, 0.030), (0.95, 0.94, 0.90, 1.0), chamfer=0.003)
-    make_box("Supplies_Index_Cards_Band" + SUP, (1.785, 1.30, dz0 + 0.0155), (0.082, 0.006, 0.031), (0.70, 0.56, 0.36, 1.0))
-    make_box("Supplies_New_Notebook" + SUP, (1.935, 1.325, dz0 + 0.007), (0.135, 0.185, 0.014), (0.22, 0.44, 0.38, 1.0))
+    make_chamfer_box("Supplies_Index_Cards" + SUP, (1.773, 1.30, dz0 + 0.015), (0.080, 0.127, 0.030), (0.95, 0.94, 0.90, 1.0), chamfer=0.003)
+    make_box("Supplies_Index_Cards_Band" + SUP, (1.773, 1.30, dz0 + 0.0155), (0.082, 0.006, 0.031), (0.70, 0.56, 0.36, 1.0))
+    make_box("Supplies_New_Notebook" + SUP, (1.895, 1.325, dz0 + 0.007), (0.135, 0.185, 0.014), (0.22, 0.44, 0.38, 1.0))
     for k in range(8):
-        make_box(f"Supplies_New_Notebook_Coil_{k}" + SUP, (1.866, 1.325 - 0.077 + k * 0.022, dz0 + 0.008), (0.008, 0.006, 0.018), (0.62, 0.64, 0.66, 1.0))
+        make_box(f"Supplies_New_Notebook_Coil_{k}" + SUP, (1.826, 1.325 - 0.077 + k * 0.022, dz0 + 0.008), (0.008, 0.006, 0.018), (0.62, 0.64, 0.66, 1.0))
     from _props.objects import make_open_box
     make_open_box("Supplies_Box" + SUP, 1.08, 1.50, 0.0, w=0.26, d=0.20, h=0.14, fill=0.12)
 
@@ -319,41 +359,32 @@ def build_hero_props_2026_09():
 
 
 def build_door():
-    """HER DOOR, standing open on the upstairs hall: a panelled leaf hinged on the west jamb, stickers on her side of it, her
-    robe on its hook; jambs, casing on both faces, the sill board."""
-    b = M.Bulk("Bedroom_Entry_Trim"); c = (0.80, 0.77, 0.83, 1.0)
-    M.casing(b, 'X', FACE_S, 1, -0.47, 0.47, 2.04, c); M.casing(b, 'X', -0.10, -1, -0.47, 0.47, 2.04, (0.46, 0.38, 0.30, 1.0))
-    for s in (-1, 1):
-        b.box((s * 0.460, 0.0, 1.02), (0.022, 0.206, 2.04), c); b.box((s * 0.443, -0.012, 1.01), (0.014, 0.040, 2.02), c)
-    b.box((0.0, 0.0, 2.030), (0.94, 0.206, 0.022), c); b.box((0.0, 0.0, 0.004), (0.94, 0.21, 0.020), (0.52, 0.40, 0.28, 1.0), cut=.004); b.emit()
-    a = math.radians(98.0); hx, hy = -0.430, FACE_S + 0.018; leaf = (0.90, 0.88, 0.86, 1.0)
-    b = M.Bulk("Bedroom_Doorleaf"); M.panel_leaf(b, (hx, hy), a, 0.855, 2.005, leaf); ux, uy, nx, ny = math.cos(a), math.sin(a), -math.sin(a), math.cos(a)       # n: her side of the leaf
-    for z in (0.25, 1.05, 1.80):
-        b.tube([(hx - .012, hy - .004, z - .045), (hx - .012, hy - .004, z + .045)], .009, M.BRASS, 8)
-    b.emit(); b = M.Bulk("Bedroom_Door_Knob"); kx, ky = hx + ux * .795, hy + uy * .795
-    for e in (-1, 1): M.knob(b, kx + nx * .018 * e, ky + ny * .018 * e, 0.98, nx * e, ny * e)
-    b.emit(); at = lambda u, o, z: (hx + ux * u + nx * o, hy + uy * u + ny * o, z)
-    for k, (u, z, c, r) in enumerate(((.30, 1.30, COL_ACCENT, .045), (.52, 1.42, (0.86, 0.62, 0.72, 1.0), .055), (.62, 1.24, (0.92, 0.82, 0.42, 1.0), .040))):
-        b = M.Bulk("Sticker_%d" % k); n = 24; star = k != 1; b.lathe(at(u, .030, z), [(0, 0), (r, 0), (r, .004), (0, .004)], c, 20, pitch=math.pi / 2, yaw=a + math.pi / 2, smooth=False); b.emit()
-    b = M.Bulk("Robe_Hook"); b.box(at(.43, .024, 1.79), (.12, .014, .040), M.BRASS, yaw=a, cut=.004); b.tube([at(.43, .028, 1.785), at(.43, .070, 1.790), at(.43, .078, 1.815)], .009, M.BRASS, 8); b.emit()
-    b = M.Bulk("Robe_On_Hook"); M.garment(b, at(.43, .012, 1.790), (nx, ny), (0.60, 0.74, 0.74, 1.0), w=.50, l=1.16, d=.11, seed=11, sleeves=.55, out=.050, open_front=True); b.tube([at(.24, .150, .98), at(.43, .185, .955), at(.62, .150, .98)], .013, (0.52, 0.66, 0.66, 1.0), 8); b.tube([at(.47, .180, .955), at(.485, .172, .80), at(.48, .165, .66)], .011, (0.52, 0.66, 0.66, 1.0), 7); b.emit()
+    """HER DOOR, shut, as in the paintings: a leaf of upright boards painted a worn grey, a brass knob, three paper notes on her side of
+    it; casing on both faces, the hall behind it for ch2."""
+    b = M.Bulk("Bedroom_Entry_Trim"); c = (0.54, 0.49, 0.52, 1.0); x0, x1 = DOOR_X - DOOR_W / 2, DOOR_X + DOOR_W / 2
+    for s, x in ((-1, x0), (1, x1)): b.box((x + s * .035, FACE_S + .014, DOOR_H / 2 + .02), (.078, .028, DOOR_H + .04), c, cut=.004); b.box((x - s * .008, 0.0, DOOR_H / 2), (.018, .200, DOOR_H), c)
+    b.box((DOOR_X, FACE_S + .015, DOOR_H + .072), (DOOR_W + .16, .030, .086), c, cut=.004); b.box((DOOR_X, FACE_S + .019, DOOR_H + .118), (DOOR_W + .20, .042, .022), c, cut=.004); b.box((DOOR_X, 0.0, DOOR_H + .006), (DOOR_W, .200, .018), c)
+    M.casing(b, 'X', -0.10, -1, x0, x1, DOOR_H, (0.46, 0.38, 0.30, 1.0)); b.box((DOOR_X, 0.0, .004), (DOOR_W, .21, .020), (0.40, 0.28, 0.20, 1.0), cut=.004); b.emit()
+    b = M.Bulk("Bedroom_Door"); d = (0.56, 0.51, 0.52, 1.0); n = 7; w = (DOOR_W - .02) / n
+    for k in range(n): b.box((x0 + .010 + w * (k + .5), .060, DOOR_H / 2 + .008), (w - .003, .040, DOOR_H - .020), M.tint(d, (1.0, .97, 1.02)[k % 3]), cut=.003)
+    b.box((DOOR_X, .058, DOOR_H / 2 + .008), (DOOR_W - .03, .034, DOOR_H - .03), M.tint(d, .8)); b.emit()
+    b = M.Bulk("Bedroom_Door_Knob"); M.knob(b, .345, .080, .992, 0, 1); M.knob(b, .345, .040, .992, 0, -1); b.emit()
+    for k, (x, z, c, y) in enumerate(((.195, 1.503, (0.62, 0.34, 0.44, 1.0), .02), (.052, 1.365, (0.34, 0.56, 0.56, 1.0), -.02), (-.175, 1.465, (0.68, 0.54, 0.32, 1.0), .03))): b = M.Bulk("Sticker_%d" % k); b.box((x, .084, z), (.088, .010, .088), c, pitch=y); b.emit()
 
 
 def build_electrics():
-    """the switch by the door, the outlets, the cords (Draft 4's D3), a power strip under the desk"""
-    from _props.detail import make_light_switch, make_wall_outlet, make_cord_run
-    make_light_switch("Switch_Door", (0.68, 0.0), axis='X', face_sign=1, z=1.20, aged=True)
-    make_wall_outlet("Outlet_E_1", (ROOM_W/2.0, 1.20), axis='Y', face_sign=-1, z=0.30, aged=True); make_wall_outlet("Outlet_S_1", (1.60, 0.0), axis='X', face_sign=1, z=0.30, aged=True); make_wall_outlet("Outlet_N_1", (-1.62, ROOM_D), axis='X', face_sign=-1, z=0.30, aged=True)
-    b = M.Bulk("Cords"); k = (0.20, 0.20, 0.22, 1.0)
-    b.box((2.16, 1.66, .026), (.075, .30, .042), M.WHITE, cut=.006); b.tube([(2.16, 1.51, .026), (2.18, 1.36, .012), (2.24, 1.24, .05), (2.285, 1.205, .29)], .0065, M.WHITE, 6)
-    b.tube([(1.46, 1.765, .775), (1.47, 1.835, .70), (1.62, 1.86, .30), (1.95, 1.80, .03), (2.14, 1.72, .045)], .0065, k, 6); b.tube([(2.00, 1.76, .775), (2.02, 1.84, .70), (2.10, 1.84, .22), (2.16, 1.62, .055)], .0065, k, 6)
-    b.tube([(-2.255, 5.455, 2.47), (-2.262, 5.462, 1.4), (-2.262, 5.462, .34), (-2.10, 5.470, .19), (-1.72, 5.476, .20), (-1.62, 5.480, .28)], .0065, (0.22, 0.24, 0.24, 1.0), 6); b.tube([(-1.24, 4.50, .10), (-1.30, 4.80, .012), (-1.52, 5.20, .012), (-1.61, 5.40, .012), (-1.63, 5.478, .27)], .0065, k, 6)
-    b.tube([(1.86, .16, .52), (1.72, .135, .30), (1.62, .125, .28)], .0065, k, 6); b.tube([(1.06, 5.26, .575), (1.12, 5.33, .30), (1.12, 5.46, .03)], .0065, k, 6); b.emit()
+    """the switch by the door, the outlets, the cords (Draft 4's D3)"""
+    from _props.detail import make_light_switch, make_wall_outlet
+    make_light_switch("Switch_Door", (1.155, 0.0), axis='X', face_sign=1, z=1.21, aged=True)
+    make_wall_outlet("Outlet_S_1", (1.790, 0.0), axis='X', face_sign=1, z=0.31, aged=True); make_wall_outlet("Outlet_W_1", (-ROOM_W / 2.0, 4.150), axis='Y', face_sign=1, z=0.36, aged=True); make_wall_outlet("Outlet_N_1", (-1.600, ROOM_D), axis='X', face_sign=-1, z=0.62, aged=True)
+    b = M.Bulk("Cords"); k = (0.16, 0.15, 0.18, 1.0)
+    b.tube([(-2.14, 3.52, .06), (-2.24, 3.72, .010), (-2.22, 4.02, .010), (-2.26, 4.12, .012), (-2.285, 4.15, .32)], .0065, k, 6); b.tube([(-1.84, 5.38, .53), (-1.76, 5.47, .20), (-1.68, 5.485, .30), (-1.60, 5.485, .58)], .0065, k, 6)
+    b.tube([(1.79, .12, .30), (1.80, .14, .20), (1.90, .16, .012), (2.18, .30, .012), (2.24, .90, .012), (2.28, 1.30, .30), (2.286, 1.45, .74)], .0065, k, 6); b.emit()
 
 
 def build_outside():
     """past the north window: the back yard a storey down, the board fence, the neighbours' backs, trees, roofs, the woods"""
-    w = DO.make_window_world("View_Back", "N", ROOM_D, 0.0, "back", ground_z=GROUND, seed=6, win=(1.60, 1.30, 1.60), eave_z=CEIL + 0.10, skip=("trees", "patio"))
+    w = DO.make_window_world("View_Back", "N", ROOM_D, 0.0, "back", ground_z=GROUND, seed=8, win=(1.60, 1.30, 1.60), eave_z=CEIL + 0.10, skip=("trees", "patio"))
     M.old_yard("View_Back", w["P"], DO)
 
 
