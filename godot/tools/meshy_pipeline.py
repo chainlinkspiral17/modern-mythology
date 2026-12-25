@@ -1501,8 +1501,8 @@ def load_roster(path=ROSTER_PATH):
             if not e["file"].endswith(".png"):
                 sys.exit(f"roster entry {e['slug']}: an art file must end in .png")
             rows = e.get("apply")
-            if not isinstance(rows, list):      # an empty list is a picture that hangs nowhere at the moment
-                sys.exit(f"roster entry {e['slug']}: art needs an `apply` list of surfaces")
+            if not isinstance(rows, list):      # a picture that hangs nowhere at the moment: twice on 2026-12-24 one such entry kept the whole Studio from opening
+                rows = e["apply"] = []
             for r in rows:
                 ok = (isinstance(r, dict) and r.get("locale") and isinstance(r.get("center"), list) and len(r["center"]) == 3
                       and isinstance(r.get("size"), list) and len(r["size"]) == 2 and r.get("facing") in ART_FACINGS)

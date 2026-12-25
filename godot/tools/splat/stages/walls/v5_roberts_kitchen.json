@@ -19,7 +19,7 @@
  {"what": "the gallery framed picture", "wall": "E", "box": [-1.39, 1.87, -2.77, -1.37, 2.05, -2.55], "kind": "hangs", "shows": "a snowy lane"},
  {"what": "the gallery framed picture", "wall": "E", "box": [-1.39, 1.47, -3.29, -1.37, 1.96, -2.85], "kind": "hangs", "shows": "a sailing boat"},
  {"what": "the door", "wall": "E", "box": [4.87, 0.07, -2.15, 4.89, 0.77, -1.05], "kind": "opening"},
- {"what": "the hutch photograph", "wall": "E", "box": [5.0, 0.92, -2.03, 5.03, 1.04, -1.89], "kind": "hangs", "shows": "two horses at a gate"},
- {"what": "the dining photograph", "wall": "E", "box": [1.37, 1.58, -0.9, 1.39, 1.82, -0.6], "kind": "hangs", "shows": "geese in flight"},
- {"what": "the dining photograph", "wall": "E", "box": [1.37, 1.57, -1.32, 1.39, 1.87, -1.08], "kind": "hangs", "shows": "a heron in the reeds"}
+ {"what": "the hutch photograph", "wall": "E", "box": [5.0, 0.92, -2.03, 5.03, 1.04, -1.89], "kind": "stands"},
+ {"what": "the dining photograph", "wall": "E", "box": [1.37, 1.58, -0.9, 1.39, 1.82, -0.6], "kind": "hangs", "shows": "two horses at a gate"},
+ {"what": "the dining photograph", "wall": "E", "box": [1.37, 1.57, -1.32, 1.39, 1.87, -1.08], "kind": "hangs", "shows": "geese in flight"}
 ]

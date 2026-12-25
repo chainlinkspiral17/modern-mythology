@@ -199,7 +199,7 @@ def edges(z):
     return cv2.dilate(step.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
 
 
-def carry(out, to, views, write=True):
+def carry(out, to, views, write=True, plan=None):
     """what is painted already, brought into this angle. Returns (sharp, colour, near enough): `sharp` marks paint that
     arrives as fine as it left, and only that goes to the painter as finished; the rest only says what colour things have.
     DRAFT 3 (2026-12-24, Andy: "the close-up details on the location are muddy and smeared"): paint seen from far off
@@ -223,7 +223,7 @@ def carry(out, to, views, write=True):
             w = np.where(sky & (z > 0) & far & (bad < .05) & (pane == T.glass), .5, 0).astype(np.float32); c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; fine[take] = ~low[take] & (not loose); best = np.maximum(best, w)
     some = best > .02; have = cv2.morphologyEx((fine & some).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)) > 0; have &= cv2.blur(have.astype(np.float32), (61, 61)) > .35; have = whole(have, T.z, sky, T.reach <= 100)
     if write:
-        os.makedirs(out + '/ask', exist_ok=True); clay = blocking(stage, T)
+        os.makedirs(out + '/ask', exist_ok=True); clay = blocking(frames(stage, T, plan) if plan else stage, T)
         if some.any():                                      # what is known only in part gives the clay its colour, fading out, and nothing else
             m = soft(some.astype(np.float32), 12); hue = soft(col * some[..., None], 12) / (m[..., None] + 1e-3); hue = hue - hue.mean(-1, keepdims=True); clay = np.clip(clay + np.clip(hue * .5, -26, 26) * (np.clip(m * 2 - 1, 0, 1) * ~sky)[..., None], 0, 255)
         k = np.clip(cv2.distanceTransform(cv2.copyMakeBorder(have.astype(np.uint8), 1, 1, 1, 1, cv2.BORDER_REPLICATE), cv2.DIST_L2, 5)[1:-1, 1:-1] / (28 if T.reach <= 100 else 48), 0, 1)[..., None] if have.any() else 0.; ask = col * k + clay * (1 - k); cv2.imwrite('%s/ask/v%03d.png' % (out, to), np.clip(ask, 0, 255).astype(np.uint8)); cv2.imwrite('%s/ask/v%03d.open.png' % (out, to), np.where(have, 0, 255).astype(np.uint8))
@@ -596,7 +596,49 @@ def hangings(plan):
     if plan.get('earlier'): return []
     own = [t for t in plan.get('once', []) if 'box' in t and t.get('wall') in tuple('NESW')] if is_room(plan) else []
     if own: return [{'what': 'the ' + t['what'], 'wall': t['wall'], 'box': t['box'], 'kind': 'opening' if re.match(r'(?:small |large )?(?:window|door)\b', t['what']) else 'hangs' if HUNG.search(t['what']) else 'stands'} for t in own]      # the plan names them itself
-    f = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); return json.load(open(f)) if os.path.exists(f) else []
+    f = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); listed = json.load(open(f)) if os.path.exists(f) else []; at = plan.get('_at')
+    return listed if not at or not is_room(plan) else plan.setdefault('_hangs', here_hangs(at, plan, listed))
+
+
+def here_hangs(at, plan, listed):
+    """the hangings of the model these pictures were taken of. Graciela's room, 2026-12-24: the list came from a newer model than the one on Andy's machine, so the painter was told of pictures that no angle showed, and hung them somewhere else each time"""
+    keep = at + '/hangs.json'; shots = at + '/views.json'; src = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); mine = None
+    try:
+        import walls
+        g = walls.model(plan)[0]; m = os.path.join(GODOT, 'assets/3d/locales', '%s.glb' % g); born = max(os.path.getmtime(p) for p in (shots, src, walls.__file__) if os.path.exists(p))
+        if os.path.exists(keep) and os.path.getmtime(keep) >= born: return json.load(open(keep))
+        if g and os.path.exists(m) and os.path.getmtime(m) <= os.path.getmtime(shots) + 5: mine = walls.walls(plan['name'])      # the model has not been built again since these pictures were taken
+    except Exception as e: print('the hangings of this room could not be read from its model (%s): I go by the list' % e)
+    if mine is None: mine = [h for h in listed if h['kind'] != 'hangs' or h.get('drawn') or in_picture(at, h)]
+    if any(not (h.get('drawn') or h['kind'] == 'opening') for h in mine) or not listed: json.dump(mine, open(keep, 'w'), ensure_ascii=False)
+    return mine
+
+
+def in_picture(at, h):
+    """whether any angle of the set shows this hanging: something of another colour than the wall round it"""
+    best = 0.; seen = False
+    for v in json.load(open(at + '/views.json')):
+        V = View(at, v, (1024, 576))
+        if on_wall(V, h)[0] < .5: continue
+        m = outline(V, h) > 0
+        if m.sum() < 40: continue
+        r = max(5, int(.25 * np.sqrt(m.sum()))) | 1; one = m.astype(np.uint8); ring = (cv2.dilate(one, np.ones((2 * r + 5, 2 * r + 5), np.uint8)) > 0) & ~(cv2.dilate(one, np.ones((5, 5), np.uint8)) > 0); L = cv2.cvtColor(cv2.resize(cv2.imread('%s/v%03d.png' % (at, v['k'])), (V.w, V.h)), cv2.COLOR_BGR2LAB).astype(np.float32)
+        if ring.sum() > 40: seen = True; d = np.abs(L - np.median(L[ring], 0)).sum(-1); best = max(best, float(np.percentile(d[m], 92) - np.percentile(d[ring], 80)))
+    return best > 9 or not seen
+
+
+def frames(stage, V, plan):
+    """an empty frame where a picture hangs that the painter once added and that stays: with a shape to fill it comes to the same place in every angle"""
+    for h in hangings(plan) if is_room(plan) else ():
+        if not h.get('drawn') or on_wall(V, h)[0] < .04: continue
+        b = np.array(h['box'], float); w = h['wall']; f = b[0] if w == 'E' else b[3] if w == 'W' else b[5] if w == 'N' else b[2]
+        def ring(e): return np.array([[f, y, z] for y, z in ((b[1] + e, b[2] + e), (b[1] + e, b[5] - e), (b[4] - e, b[5] - e), (b[4] - e, b[2] + e))] if w in 'EW' else [[x, y, f] for x, y in ((b[0] + e, b[1] + e), (b[3] - e, b[1] + e), (b[3] - e, b[4] - e), (b[0] + e, b[4] - e))], float)
+        free = V.z > 0; x, y, z = V.look(ring(0.))
+        if (z < .1).any(): continue
+        near = V.z < float(z.mean()) - .12 - .06 * float(z.mean()); stage = stage.copy()      # what stands before it stays before it
+        for e, c in ((0., (38, 44, 52)), (.035, (150, 156, 160))):
+            x, y, _ = V.look(ring(e)); m = np.zeros((V.h, V.w), np.uint8); cv2.fillConvexPoly(m, np.stack([x, y], -1).astype(np.int32), 1, cv2.LINE_AA); stage[(m > 0) & ~near] = c
+    return stage
 
 
 def on_wall(V, h, n=9):
@@ -614,9 +656,12 @@ def walls_seen(V):
 def room_words(V, plan, views=(), out=''):
     """Andy, 2026-12-24: "it keeps repeating wall hangings", "maybe label each wall as NESW". The words of a plan name everything in the room, and each angle hung all of it on whatever wall it saw. Now each hears which walls it faces and what hangs there, and that a bare wall stays bare"""
     if not is_room(plan): return ''
-    here, away, H = {}, [], hangings(plan); others = [View(out, v, (512, 288)) for v in views if v['k'] != V.k] if H else []
+    here, away, stood, H = {}, [], [], hangings(plan); others = [View(out, v, (512, 288)) for v in views if v['k'] != V.k] if H else []
     for h in H:
         n, x = on_wall(V, h); name = h['what'] + (' of ' + h['shows'] if h.get('shows') and 'calendar' not in h['what'] else ', its picture ' + h['shows'] if h.get('shows') else '') + (' (part of it, cut by the edge of the picture)' if n < .55 and h['kind'] == 'hangs' else '')
+        if h['kind'] == 'stands':
+            if n > .08: stood.append((x, '%s %s' % (h['what'], 'at the left' if x < .36 else 'at the right' if x > .64 else 'in the middle')))
+            continue
         if n > .08: here.setdefault(h['wall'], []).append((x, '%s %s' % (name, 'at the left' if x < .36 else 'at the right' if x > .64 else 'in the middle') + (', looking out on ' + h['out'] if h.get('out') else '')))
         elif any(on_wall(O, h)[0] > .08 for O in others): away.append((h['what'], WALL[h['wall']]))
     for w in walls_seen(V): here.setdefault(w, [])
@@ -625,6 +670,7 @@ def room_words(V, plan, views=(), out=''):
         s += ' The walls are called north, east, south and west here only to tell them apart: never write that in the picture.'
         for w in 'NESW':
             if w in here: s += ' On the %s wall: %s.' % (WALL[w], ', '.join(t for _, t in sorted(here[w])) if here[w] else 'nothing hangs in this view')
+        if stood: s += ' Standing on the furniture, never hanging on a wall: %s.' % ', '.join(t for _, t in sorted(stood))
         gone = sorted(set(away)); s += ' Not in this view: %s.' % ', '.join('%s (%s wall)' % g for g in gone[:14]) if gone else ''
     return s + ' Where a wall is bare in the first image it stays bare, however empty: no poster, picture, photograph, calendar, chart, map, flag, mirror or shelf that the first image does not have. No two pictures on the walls are alike, and none shows this place itself unless it says so here.' + INSIDE
 
@@ -708,7 +754,8 @@ def lettering(img, pane):
 def note_walls(out, views, plan):
     """which walls each angle of a room sees and what hangs there, for the Studio's page"""
     f = out + '/walls.json'; src = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json')
-    if not is_room(plan) or (os.path.exists(f) and os.path.getmtime(f) > max(os.path.getmtime(p) for p in (out + '/views.json', src) if os.path.exists(p))): return
+    if not is_room(plan) or (os.path.exists(f) and os.path.getmtime(f) > max(os.path.getmtime(p) for p in (out + '/views.json', src, __file__) if os.path.exists(p))): return
+    plan = {k: v for k, v in dict(plan, _at=out).items() if k != '_hangs'}
     r = {}
     for v in views:
         V = View(out, v, (1024, 576)); H = [(h, *on_wall(V, h)) for h in hangings(plan)]; seen = {h['wall'] for h, n, _ in H if n > .08} | set(walls_seen(V)); r[v['k']] = {'walls': ''.join(w for w in 'NESW' if w in seen), 'hangs': ['%s: %s' % (h['wall'], h['what']) for h, n, _ in H if n > .08]}
@@ -849,7 +896,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(HERE, 'paint_set.py'), '--set', shape, '--views', a.out, '--painted', a.out + '/painted', '--out', os.path.join(GODOT, 'assets/3d/splats', a.name + '.set.bin'), '--fixes', os.path.join(HERE, 'fixes', a.name + '.json'), '--marks', a.out + '/marks.json'] + (['--shots', a.shots] if a.shots else []), check=True); return
     if a.do == 'look':
         godot(a, 'res://tools/splat/AngleLook.tscn', ['--splat', os.path.join(GODOT, 'assets/3d/splats', a.name + '.walk.bin'), '--plan', os.path.abspath(a.plan), '--out', a.out, '--frames', a.frames], '1280x720'); print(a.frames, 'looks taken'); return
-    views = json.load(open(a.out + '/views.json')); plan = read_plan(a.plan) if a.plan else {}
+    views = json.load(open(a.out + '/views.json')); plan = dict(read_plan(a.plan), _at=a.out) if a.plan else {}
     if plan and os.path.exists(a.out + '/set.json') and json.load(open(a.out + '/set.json')).get('set') != set_id(plan): plan = dict(plan, earlier=True, once=[t for t in plan.get('once', []) if 'wall' not in t])      # these pictures belong to an earlier set: its things stood elsewhere
     art = a.art or art_of(plan); note_walls(a.out, views, plan)
     shared = [0.]                                              # how much of this view the finished angles have seen
@@ -857,13 +904,13 @@ def main():
         V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away, shared[0] = reference(a.out, a.to, views, plan) if a.to else ([], False, 0.); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or is_room(plan)) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
         look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else LOOK_ROOM.format(images='image is' if len(ref) == 1 else 'images are', spots='another spot' if len(ref) == 1 else 'other spots', them='it' if len(ref) == 1 else 'them') if ref and is_room(plan) else LOOK_ONLY if ref else ''
         return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ref + ([plate] if plate else [])
-    if a.do == 'carry': carry(a.out, a.to, views)
-    elif a.do == 'words': w, r = asking(carry(a.out, a.to, views)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
+    if a.do == 'carry': carry(a.out, a.to, views, plan=plan)
+    elif a.do == 'words': w, r = asking(carry(a.out, a.to, views, plan=plan)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
     elif a.do == 'take': take(a.out, a.to, a.picture or sent(a.out, a.to), views, plan)
     elif a.do == 'redo': redo(a.out, views, plan, [int(k) for k in a.only.split(',')] if a.only else None)
     elif a.do == 'order': json.dump(order(views, a.out), open(a.out + '/order.json', 'w'))
     elif a.do == 'paint':
-        have, _, _ = carry(a.out, a.to, views)
+        have, _, _ = carry(a.out, a.to, views, plan=plan)
         if not a.yes: print('This buys one picture from OpenAI (%s, %s). Say --yes to go ahead.' % (a.model, a.quality)); return
         sys.path.insert(0, os.path.dirname(HERE)); import meshy_pipeline as mp; w, r = asking(have.any())
         refs = sum('.ref' in x for x in r); print('going along: %.0f%% finished paint, and %d finished picture%s of this place to go by' % (100 * have.mean(), refs, '' if refs == 1 else 's'))

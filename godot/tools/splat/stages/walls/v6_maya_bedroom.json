@@ -1,5 +1,5 @@
 [
- {"what": "her grandfather's framed photograph", "wall": "E", "box": [2.05, 0.95, 2.82, 2.13, 1.25, 3.08], "kind": "hangs"},
+ {"what": "her grandfather's framed photograph", "wall": "E", "box": [2.05, 0.95, 2.82, 2.13, 1.25, 3.08], "kind": "stands"},
  {"what": "the first of her grandfather's photographs", "wall": "S", "box": [-2.08, 1.4, 1.23, -1.82, 1.7, 1.31], "kind": "hangs"},
  {"what": "the second of her grandfather's photographs", "wall": "S", "box": [-1.48, 1.46, 1.23, -1.22, 1.76, 1.31], "kind": "hangs"},
  {"what": "the third of her grandfather's photographs", "wall": "S", "box": [-0.88, 1.4, 1.23, -0.62, 1.7, 1.31], "kind": "hangs"},

@@ -6,7 +6,9 @@ window and door, its wall (N is -z, E is +x, S is +z, W is -x, as the builders n
 angle only what hangs on the walls it sees. Needs the model built (assets/3d/locales/<name>.glb); run it again when a builder moves a hanging.
 
   python3 walls.py v6_diego_bedroom        one room        python3 walls.py --all        every plan that is a room
-A line changed or added by hand stays when it says "by_hand": true."""
+A line changed or added by hand stays when it says "by_hand": true; with "drawn": true the set does not have the thing (the painter hung it,
+and it was liked), so an empty frame is drawn there for the painter to fill; "unless": "Name" leaves it out for a model that has a part of
+that name. angle_tool.py reads the model on the machine it runs on (here), so that it never tells of a hanging which a newer model has."""
 import glob, json, os, re, struct, sys
 import numpy as np
 
@@ -52,7 +54,7 @@ def side_of(lo, hi, mid):
     return 'S' if c[2] > mid[2] else 'N'
 
 
-def walls(name):
+def walls(name, file=False):
     plan = json.load(open(os.path.join(HERE, 'plans', name + '.json'))); g, scene = model(plan); f = os.path.join(GODOT, 'assets/3d/locales', '%s.glb' % g)
     if not g or not os.path.exists(f): return None
     eye = np.array([a['at'][:3] for a in plan['angles']], float); mid = np.median(eye, 0); near = lambda lo, hi: (hi > eye.min(0) - [9, 4, 9]).all() and (lo < eye.max(0) + [9, 4, 9]).all(); floor = 0. if eye[:, 1].min() > .2 and eye[:, 1].max() < 3 else float(np.median(eye[:, 1])) - 1.5
@@ -68,7 +70,8 @@ def walls(name):
                 x, y, z = a['center']; w, h = a['size']; c = np.array([x, z, -y]); half = np.array([.04, h / 2, w / 2] if a['facing'][1] == 'x' else [w / 2, h / 2, .04])
                 if near(c - half, c + half) and c[1] - h / 2 > floor + .8: out.append({'what': re.sub(r"\s+(?:in|on|over|above|at|by|under|from) (?:the |an? |her |his |their |[A-Z][\w.]*(?:'s)? )[\w' .-]+$", '', re.sub(r'\s*\(.*?\)', '', e['name']).split(';')[0].split(':')[0].strip()), 'wall': {'-x': 'E', '+x': 'W', '-y': 'N', '+y': 'S'}[a['facing']], 'box': [*(c - half), *(c + half)], 'kind': 'hangs'})
     group, beyond = {}, {}
-    for n, lo, hi in nodes(f):
+    every = nodes(f)
+    for n, lo, hi in every:
         if n.startswith('View_') and '__' not in n and near(lo - 30, hi + 30):
             T = n.split('_'); w = T[1] if T[1] in 'NESW' else side_of(np.array([0, 0, 0]) + (lo + hi) / 2 - [5, 0, .1], (lo + hi) / 2 + [5, 0, .1], mid); beyond.setdefault(w, set()).update(t for p, t in OUT_OF if re.search(p, n))
         if NOT.search(n) or not near(lo, hi) or any(n == h or (h.endswith('_') and n.startswith(h)) or n.startswith(h + '_') for h in hidden): continue
@@ -93,6 +96,10 @@ def walls(name):
         elif same['what'].split()[-1] != o['what'].split()[-1] and size(o) > 2.5 * size(same): done.append(o)      # a photograph tucked into a mirror leaves the mirror there
         elif same['what'].split()[-1] == o['what'].split()[-1]: same['box'] = [*np.minimum(same['box'][:3], o['box'][:3]), *np.maximum(same['box'][3:], o['box'][3:])]
     out = done
+    tops = [(lo, hi) for n, lo, hi in every if min(hi[0] - lo[0], hi[2] - lo[2]) > .12 and floor + .3 < hi[1] < floor + 1.6 and max(hi[0] - lo[0], hi[2] - lo[2]) < 4]      # a photograph on the dresser stands there: called a wall hanging, it was painted on the wall, each time in another place
+    for o in out:
+        b = o['box']; x, z = (b[0] + b[3]) / 2, (b[2] + b[5]) / 2
+        if o['kind'] == 'hangs' and b[4] - b[1] < .5 and any(-.07 < b[1] - hi[1] < .09 and lo[0] - .02 < x < hi[0] + .02 and lo[2] - .02 < z < hi[2] + .02 for lo, hi in tops): o['kind'] = 'stands'
     k = 0
     for o in out:
         if o['kind'] == 'opening' and 'window' in o['what']:
@@ -102,7 +109,8 @@ def walls(name):
     for o in out: o['what'] = re.sub(r'(?<= )(?:[a-z]|bo|ext) (?=\w)', '', o['what'])
     for o in out: o['box'] = [round(float(v), 2) for v in o['box']]
     f = os.path.join(OUT, name + '.json'); hand = [o for o in json.load(open(f)) if o.get('by_hand')] if os.path.exists(f) else []; names = {o['what'] for o in hand}
-    return hand + [o for o in out if o['what'] not in names]
+    whole = hand; hand = [o for o in hand if not (o.get('unless') and any(n.startswith(o['unless']) for n, _, _ in every))]; names = {o['what'] for o in hand}      # "unless": a newer model that has the thing itself needs no line by hand
+    return (whole if file else hand) + [o for o in out if o['what'] not in names]
 
 
 if __name__ == '__main__':
@@ -110,6 +118,6 @@ if __name__ == '__main__':
     for n in (sys.argv[1:] if every else sorted(os.path.basename(f)[:-5] for f in glob.glob(HERE + '/plans/*.json'))):
         p = json.load(open(HERE + '/plans/%s.json' % n))
         if p.get('reach', 50) > 100 and not p.get('inside'): continue
-        w = walls(n)
+        w = walls(n, True)
         if w is None: print(n, ': its model is not built here'); continue
         open(os.path.join(OUT, n + '.json'), 'w').write('[\n' + ',\n'.join(' ' + json.dumps(o, ensure_ascii=False) for o in w) + '\n]\n'); print(n, ':', '; '.join('%s %s' % (o['wall'], o['what']) for o in w))

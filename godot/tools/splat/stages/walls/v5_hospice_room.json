@@ -1,6 +1,6 @@
 [
  {"what": "the beach print over the bed — its sky half", "wall": "N", "box": [-0.5, 1.5, -5.4, 0.1, 1.92, -5.32], "kind": "hangs"},
- {"what": "the framed photo", "wall": "W", "box": [-2.8, 0.94, -3.75, -2.72, 1.1, -3.61], "kind": "hangs"},
+ {"what": "the framed photo", "wall": "W", "box": [-2.8, 0.94, -3.75, -2.72, 1.1, -3.61], "kind": "stands"},
  {"what": "the window", "wall": "N", "box": [0.6, 1.0, -5.53, 2.4, 2.4, -5.49], "kind": "opening"},
  {"what": "the cross", "wall": "W", "box": [-2.9, 1.58, -3.52, -2.88, 1.92, -3.28], "kind": "hangs"},
  {"what": "the clock", "wall": "W", "box": [-2.92, 1.88, -1.72, -2.87, 2.32, -1.28], "kind": "hangs"},

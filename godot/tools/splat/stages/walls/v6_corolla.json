@@ -1,5 +1,5 @@
 [
  {"what": "the sedan mirror", "wall": "S", "box": [-9.61, 1.01, 1.8, -7.39, 1.15, 1.9], "kind": "hangs"},
- {"what": "the corolla mirror", "wall": "N", "box": [-15.16, 1.06, -1.87, -12.84, 1.18, -1.73], "kind": "hangs"},
+ {"what": "the corolla mirror", "wall": "N", "box": [-15.16, 1.06, -1.87, -12.84, 1.18, -1.73], "kind": "stands"},
  {"what": "the door", "wall": "N", "box": [-13.79, 0.57, -1.45, -13.29, 0.83, -1.44], "kind": "opening"}
 ]

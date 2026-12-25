@@ -71,6 +71,11 @@ be checking and updating as it goes along." / "tool seems broken, no continuinty
 - **A loosely drawn room is pulled into place** (`pull`), for nothing, before it is judged.
 - **The page follows the job** (`now`, `todo`, `landed`): painted, checked, done, one by one.
 - Paintings put aside for a run that stops come back into use.
+- **A room's pictures stay where they hang.** Graciela's list of hangings came from a newer model than the
+  one Andy's angles were shot from, and the photographs on her dresser counted as hanging, so geese, a
+  horse and a boy were hung in another place in each angle. The list now comes from the model the angles
+  were shot from (`here_hangs`), what stands on furniture is told as standing (`walls.py`), and a picture
+  the painter added that stays gets an empty frame, one place for every angle (`"drawn"`, `frames`).
 
 ## Hero Studio ANGLES, draft 4 (2026-12-24, night)
 
