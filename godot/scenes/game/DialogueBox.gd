@@ -340,6 +340,14 @@ func _anchor_to(slot: String) -> void:
 	elif side == "right":
 		target_l = left_pad + spare
 		target_r = -right_pad
+	# (2026-12-25, Andy's pictures from an ultrawide: the words over Frasier and
+	# over the model city.) A staged scene fills the whole width, so words that
+	# take a side may go some of the way past the centre band, off the people
+	# and the thing being looked at. Not all the way: the eye has to get there.
+	if _scene_slots != null and side != "" and band_x > 0.0:
+		var out: float = minf(band_x * 0.75, 300.0) * (-1.0 if side == "left" else 1.0)
+		target_l += out
+		target_r += out
 	# (2026-11-10, the user: "text is partially rendering outside the
 	# background box on the right before it continues to the next line" /
 	# "make the text work. don't break it on screen like this.") The column

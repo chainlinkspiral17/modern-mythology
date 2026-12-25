@@ -27191,6 +27191,30 @@ prompts. The leakage grep (commit/TODO/authored/playable/
 placeholder/scaffold — minus diegetic scaffolding) runs in every
 voice pass.
 
+## STAGED SCENES, draft 5: hands, and who says what (2026-12-25)
+
+Andy, of draft 4: "they were great. Lots of small issues still" / "Usual issues with hands and
+holding and such. John can carry the coffee cup in the saucer from underneath in his palm. FT's
+pat of John's shoulder should look like a pat, wrist straight, hand open, but curving slightly to
+pat." / "fix dialogue in those chapters where the character speaks their stage direction, he said
+and such."
+
+- **Five fingers** (`scripts/vn/Fingers.gd`, `resources/figures/hands.json`, `tools/figure/fingers.md`):
+  joints and skin added to the hands when a figure loads; shapes by name; cup, riverboat, phone and
+  pen lie where they were tried on the skin. The pen's point is what goes to the page.
+- **The 12 marked shots** redone and looked at with the words on, at ultrawide: the tapped notebook
+  (it is there now, circuits woven into mandalas), phone, "You feel it", the pat, the door, John at
+  the counter, writing (two), the shut notebook with the napkin between its pages, the coffee, the
+  city, the riverboat in the palm.
+- **Words off the picture**: a shot may say which side its text takes (`"words"`), and in a staged
+  scene on a wide screen the text moves part of the way past the centre band.
+- **A shut eye reads as shut** (`Lashes.gd`): a blink looked like a blank white eye.
+- **Nobody speaks their own "he said"**: three lines. A line may use part of a recording
+  (`"voice_part"`: from, to, skip; AudioMgr.gd). Two beats are pages of the narrator's now and have
+  no recording: "He grinned, a flash of brilliance and madness." and "A chuckle dry as snakeskin."
+- Next: a cloth in John's wipe; the counter up close; softer cuffs at John's elbows; the stranger's
+  hands; other chapters have the same fault in their dialogue (about 27 tags and 17 bracketed directions).
+
 ## SPLAT SCENES + MADE FIGURES — draft 1 (2026-12-23)
 
 Andy asked about World Labs' Martel (backgrounds) and Humanoit (figures),

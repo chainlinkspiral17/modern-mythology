@@ -37,7 +37,7 @@ const SCENES := [
 	{"id": "diner_full", "kind": "book", "title": "The diner, whole scene", "how": "The chapter as written, with the live faces",
 		"scene": "vol5_ch0_frasier", "from": 1, "talk": false},
 	{"id": "cathedral_talk", "kind": "book", "title": "The Magician, in the cathedral", "how": "Frasier and the imp: a live face among the servers, chapter I",
-		"scene": "vol5_ch1_magician", "from": 6, "cut": [6, 18, 25, 33, 34, 35, 37, 38, 39, 40]},
+		"scene": "vol5_ch1_magician", "from": 6, "cut": [6, 18, 25, 33, 34, 35, 37, 38, 39, 40, 41]},
 	{"id": "sam_opening", "kind": "book", "title": "Planned Community, the opening", "how": "Sam awake before dawn: her thoughts, then her answer down the stairs",
 		"scene": "vol6_ch0_prelude", "from": 12, "cut": [12, 13, 14, 16, 18, 20, 23, 24, 121, 122, 123, 125, 126]},
 	{"id": "scumm_look", "kind": "place", "title": "SCUMM, the Missing Link", "how": "A LOOK in splats: the lens leaves the room for the neon in the window",

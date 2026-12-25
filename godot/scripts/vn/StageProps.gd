@@ -131,16 +131,43 @@ static func make(id: String) -> Node3D:
 		"closed_notebook":
 			_box(n, Vector3(0.150, 0.022, 0.215), Vector3.ZERO, Color(0.16, 0.10, 0.07))
 			_box(n, Vector3(0.144, 0.016, 0.209), Vector3(0.004, 0, 0.001), Color(0.80, 0.70, 0.52))
+		"kept_notebook":                  # shut on the napkin: it lies between the pages, its folds out past the edge
+			_box(n, Vector3(0.150, 0.0035, 0.215), Vector3(0, -0.0100, 0), Color(0.16, 0.10, 0.07))
+			_box(n, Vector3(0.144, 0.0080, 0.209), Vector3(0.004, -0.0045, 0.001), Color(0.80, 0.70, 0.52))
+			_box(n, Vector3(0.144, 0.0075, 0.209), Vector3(0.004, 0.0050, 0.001), Color(0.78, 0.68, 0.50), Vector3(0, 0, 0.012))
+			_box(n, Vector3(0.150, 0.0035, 0.215), Vector3(0, 0.0108, 0), Color(0.17, 0.105, 0.075), Vector3(0, 0, 0.012))
+			_box(n, Vector3(0.010, 0.022, 0.215), Vector3(-0.073, 0.0003, 0), Color(0.13, 0.08, 0.055))      # its spine
+			for i in 5:
+				_petal(n, 0.042, 0.088, 0.10, Vector3(0.040, 0.0004 + 0.0007 * (i % 3), -0.028), Color(0.93, 0.90, 0.83).darkened(0.05 * (i % 2)), Vector3(-0.05 + 0.05 * (i % 2), 1.57 + (i - 2) * 0.30, 0))
+		"mandala_notebook":               # Frasier's: circuit boards woven into mandalas, in gold and copper pen
+			_box(n, Vector3(0.158, 0.022, 0.215), Vector3.ZERO, Color(0.085, 0.105, 0.095))
+			_box(n, Vector3(0.150, 0.016, 0.209), Vector3(0.005, 0, 0), Color(0.74, 0.66, 0.50))
+			_box(n, Vector3(0.156, 0.001, 0.213), Vector3(0, 0.0111, 0), Color(0.10, 0.13, 0.115))
+			for k in 4:
+				var r := 0.014 + 0.0165 * k
+				var many: int = [6, 8, 12, 16][k]
+				for i in many:
+					var a0 := (i + 0.5 * (k % 2)) * TAU / many
+					var ink: Color = [Color(0.78, 0.55, 0.22), Color(0.45, 0.66, 0.50), Color(0.80, 0.42, 0.20), Color(0.72, 0.60, 0.32)][k]
+					_box(n, Vector3(r * TAU / many * 0.66, 0.0007, 0.0013), Vector3(sin(a0) * r, 0.0119, cos(a0) * r), ink, Vector3(0, a0, 0))
+					if i % 2 == 0:
+						_box(n, Vector3(0.0012, 0.0007, 0.0145), Vector3(sin(a0) * (r + 0.008), 0.0119, cos(a0) * (r + 0.008)), ink.darkened(0.15), Vector3(0, a0, 0))
+						_box(n, Vector3(0.0040, 0.0010, 0.0040), Vector3(sin(a0) * (r + 0.0155), 0.0120, cos(a0) * (r + 0.0155)), ink, Vector3(0, a0 + 0.785, 0))
+			for cx in [-1.0, 1.0]:             # leads out to the corners
+				for cz in [-1.0, 1.0]:
+					for i in 3:
+						_box(n, Vector3(0.0011, 0.0007, 0.030 - 0.006 * i), Vector3(cx * (0.052 + 0.007 * i), 0.0119, cz * 0.086), Color(0.62, 0.50, 0.27))
 		"paperback":
 			_box(n, Vector3(0.105, 0.17, 0.004), Vector3(-0.047, 0, 0.012), Color(0.36, 0.12, 0.08), Vector3(0, 0.45, 0))
 			_box(n, Vector3(0.105, 0.17, 0.004), Vector3(0.047, 0, 0.012), Color(0.36, 0.12, 0.08), Vector3(0, -0.45, 0))
 			_box(n, Vector3(0.100, 0.163, 0.008), Vector3(-0.046, 0, 0.018), Color(0.74, 0.65, 0.48), Vector3(0, 0.45, 0))
 			_box(n, Vector3(0.100, 0.163, 0.008), Vector3(0.046, 0, 0.018), Color(0.74, 0.65, 0.48), Vector3(0, -0.45, 0))
 		"flower":                         # not quite anything; generously, a flower
-			for i in 7:
-				var a := i * TAU / 7.0
-				_box(n, Vector3(0.030, 0.0016, 0.042), Vector3(sin(a) * 0.024, 0.010 + 0.004 * (i % 3), cos(a) * 0.024), Color(0.90, 0.86, 0.78), Vector3(-0.55 - 0.2 * (i % 2), a, 0.15 * sin(i * 2.0)))
-			_box(n, Vector3(0.020, 0.012, 0.020), Vector3(0, 0.010, 0), Color(0.84, 0.79, 0.70), Vector3(0.3, 0.6, 0))
+			for i in 9:                        # paper folded four times and let spring open: cupped, not stiff
+				var a := i * TAU / 9.0 + 0.25 * sin(i * 3.1)
+				var inner := i % 3 == 0
+				_petal(n, 0.036 if not inner else 0.026, 0.052 if not inner else 0.034, 0.55, Vector3(sin(a) * 0.004, 0.003 + 0.0015 * (i % 3), cos(a) * 0.004), Color(0.93, 0.90, 0.83).darkened(0.04 * (i % 4)), Vector3(-0.25 - 0.45 * float(inner) - 0.12 * (i % 2), a, 0.10 * sin(i * 2.0)))
+			_petal(n, 0.022, 0.020, 0.9, Vector3(0, 0.008, -0.006), Color(0.86, 0.82, 0.74), Vector3(-0.9, 0.7, 0))
 		"napkin":
 			_box(n, Vector3(0.125, 0.004, 0.125), Vector3.ZERO, Color(0.88, 0.84, 0.76), Vector3(0, 0.2, 0))
 			_box(n, Vector3(0.115, 0.003, 0.066), Vector3(0.004, 0.006, 0.020), Color(0.92, 0.88, 0.80), Vector3(0.12, 0.23, 0))
@@ -235,6 +262,22 @@ static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3
 	c.radial_segments = 28
 	c.rings = 1
 	_piece(to, c, at, color, turned)
+
+
+## a fold of paper: narrow where it starts, round and turned up where it ends, with the crease it was given down its middle
+static func _petal(to: Node3D, wide: float, long: float, cup: float, at: Vector3, color: Color, turned: Vector3) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var spot := func(u: float, v: float) -> Vector3:
+		var w := wide * (0.30 + 0.70 * sin(minf(v * 1.25, 1.0) * PI * 0.5)) * sqrt(maxf(0.0, 1.0 - pow(maxf(0.0, v - 0.72) / 0.30, 2.0)))
+		return Vector3((u - 0.5) * w, long * (cup * 0.55 * v * v + 0.10 * absf(u - 0.5)), v * long * (1.0 - 0.22 * cup * v))
+	for i in 6:
+		for j in 8:
+			for c: Vector2 in [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 0), Vector2(1, 1), Vector2(0, 1)]:
+				st.add_vertex(spot.call((i + c.x) / 6.0, (j + c.y) / 8.0))
+	st.generate_normals()
+	_piece(to, st.commit(), at, color, turned)
+	((to.get_child(to.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D).cull_mode = BaseMaterial3D.CULL_DISABLED
 
 
 ## the ear of a cup

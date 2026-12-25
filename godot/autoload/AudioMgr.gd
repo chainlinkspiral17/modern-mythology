@@ -315,6 +315,7 @@ func _setup_players() -> void:
 
 func _process(delta: float) -> void:
 	_step_stems(delta)
+	_keep_to_part()
 	if _fade_timer <= 0.0:
 		return
 	_fade_timer -= delta
@@ -1013,7 +1014,11 @@ const PHONE_MAKEUP_DB := 4.0
 
 ## `phone`: the line is the far end of a call ("via": "call", the speaker
 ## not in the room) and is heard through the phone.
-func play_voice(src: String, phone: bool = false) -> void:
+## `part`: which of the recording is this line's, in its own seconds:
+## {"from": 9.7} · {"to": 7.4} · {"skip": [0.3, 1.4]}. A take in which somebody
+## speaks their own "he said" says only what is theirs, and the recording stays
+## as it is (Andy, 2026-12-24).
+func play_voice(src: String, phone: bool = false, part: Dictionary = {}) -> void:
 	if src == "":
 		return
 	# (2026-12-23) a line's key names its take EXACTLY. _load_audio's fallback
@@ -1029,7 +1034,38 @@ func play_voice(src: String, phone: bool = false) -> void:
 		_voice.bus = PHONE_BUS if (phone and AudioServer.get_bus_index(PHONE_BUS) != -1) else "Voice"
 		_voice.stream = stream
 		_voice.volume_db = _voice_level_db(src)
-		_voice.play()
+		var long: float = maxf(stream.get_length(), 0.0)
+		_part_from = clampf(float(part.get("from", 0.0)), 0.0, long)
+		_part_to = clampf(float(part.get("to", 0.0)), 0.0, long)
+		var hole: Array = part.get("skip", [])
+		_part_skip = Vector2(float(hole[0]), float(hole[1])) if hole.size() == 2 else Vector2.ZERO
+		if _part_to > 0.0:
+			_voice_tail_s = 0.0
+		_voice.play(_part_from)
+
+
+var _part_from: float = 0.0
+var _part_to: float = 0.0           # 0: to its end
+var _part_skip := Vector2.ZERO
+
+
+func _keep_to_part() -> void:
+	if not _voice.playing:
+		return
+	var at: float = _voice.get_playback_position()
+	if _part_to > 0.0 and at >= _part_to:
+		_voice.stop()
+	elif _part_skip.y > _part_skip.x and at >= _part_skip.x and at < _part_skip.y:
+		_voice.seek(_part_skip.y)
+
+
+## Where in the RECORDING the voice is: the mouth curves are told by that.
+func voice_at() -> float:
+	return _voice.get_playback_position() if _voice.playing else 0.0
+
+
+func _part_end() -> float:
+	return _part_to if _part_to > 0.0 else maxf(_voice.stream.get_length(), 0.0)
 
 
 ## THE LEVELS (2026-12-17, THE SOUND PASS draft 1): one loudness for every
@@ -1072,7 +1108,7 @@ func voice_speaking() -> bool:
 		return false
 	if _voice_tail_s <= 0.0 or _voice.stream == null:
 		return true
-	return _voice.stream.get_length() - _voice.get_playback_position() > _voice_tail_s
+	return _part_end() - _voice.get_playback_position() > _voice_tail_s
 
 
 ## The current voice line's whole length and how far in it is (0 when none
@@ -1080,7 +1116,7 @@ func voice_speaking() -> bool:
 func voice_length() -> float:
 	if _voice.stream == null:
 		return 0.0
-	return maxf(_voice.stream.get_length(), 0.0)
+	return maxf(_part_end() - _part_from - (_part_skip.y - _part_skip.x), 0.0)
 
 
 ## The take's speech: its length less the silence the survey measured at
@@ -1092,7 +1128,10 @@ func voice_speech_length() -> float:
 func voice_position() -> float:
 	if not _voice.playing:
 		return 0.0
-	return _voice.get_playback_position()
+	var at: float = _voice.get_playback_position()
+	if _part_skip.y > _part_skip.x and at > _part_skip.x:
+		at = maxf(_part_skip.x, at - (_part_skip.y - _part_skip.x))
+	return maxf(at - _part_from, 0.0)
 
 
 func stop_voice() -> void:
@@ -1110,10 +1149,10 @@ func is_voice_playing() -> bool:
 func voice_time_left() -> float:
 	if not _voice.playing or _voice.stream == null:
 		return 0.0
-	var total: float = _voice.stream.get_length()
+	var total: float = voice_length()
 	if total <= 0.0:
 		return 0.0
-	return maxf(total - _voice.get_playback_position(), 0.0)
+	return maxf(total - voice_position(), 0.0)
 
 
 func get_current_track() -> String:

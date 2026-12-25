@@ -904,6 +904,8 @@ var _face_ids: Dictionary = {}     # morph name -> index
 var _face_now: Dictionary = {}     # morph name -> weight on screen
 var _play: FacePlay = null         # what the face does by itself (draft 2)
 var _bones: Skeleton3D = null
+const Lashes := preload("res://scripts/vn/Lashes.gd")
+var _lashes: Node3D = null         ## what a shut eye shows (Lashes.gd)
 var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
 var aim := Vector2.ZERO            ## where the head is turned on top of its own play: pitch down, yaw left (SplatStage.gd)
 var calm := 0.0                       ## 0 the portrait's own liveliness .. 1 somebody in a scene who stays put (FacePlay)
@@ -915,6 +917,7 @@ func _find_face(root: Node3D) -> void:
 	_face = null
 	_play = null
 	_bones = null
+	_lashes = null
 	body = null
 	_bone.clear()
 	_face_ids.clear()
@@ -929,6 +932,7 @@ func _find_face(root: Node3D) -> void:
 				_face_now[m] = 0.0
 			_play = FacePlay.new(hash(root.name) ^ hash(_loaded_glb_path))
 			_bones = mi.get_node_or_null(mi.skeleton) as Skeleton3D
+			_lashes = Lashes.wear(mi)
 			if _bones != null:
 				for b: String in ["neck", "head", "eye_l", "eye_r"]:
 					_bone[b] = _bones.find_bone(b)
@@ -983,6 +987,8 @@ func _move_face(delta: float) -> void:
 		if absf(v - float(_face_now[m])) > 0.0005 or v == 0.0:
 			_face_now[m] = v
 			_face.set_blend_shape_value(int(_face_ids[m]), v)
+			if m == "blink" and _lashes != null and is_instance_valid(_lashes):
+				_lashes.call("shut", v)
 	if _bones == null or not is_instance_valid(_bones):
 		return
 	var h: Vector3 = _play.head

@@ -26,6 +26,7 @@ const LipSync := preload("res://scripts/vn/LipSync.gd")
 const FacePlay := preload("res://scripts/vn/FacePlay.gd")
 const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
 const PORTRAIT := preload("res://scenes/vn/Portrait3D.tscn")
+const Fingers := preload("res://scripts/vn/Fingers.gd")
 const StageProps := preload("res://scripts/vn/StageProps.gd")
 const StageBeyond := preload("res://scripts/vn/StageBeyond.gd")
 const StageLife := preload("res://scripts/vn/StageLife.gd")
@@ -853,6 +854,8 @@ func slots() -> Array:
 	var out: Array = []
 	if _shot.is_empty():
 		return out
+	if _shot.has("words"):                       # the shot says where its words go: "left" or "right"
+		return ["right" if String(_shot["words"]) == "left" else "left"]
 	# where the camera will be a few seconds into the line
 	var on := clampf((_cam_t + 4.0) / float(_shot.get("over", _shot.get("t", 12.0))), 0.0, 1.0) if _shot.has("over") else 0.75
 	var from := _v(_shot["from"]).lerp(_v(_shot.get("to", _shot["from"])), on)
@@ -1039,6 +1042,11 @@ func _carry(p: Node3D) -> void:
 	if p.has_meta("held"):                     # {"by": who, "side", "along", "out", "aside", "turn"}: lies in that hand and turns with it, its face out of the palm
 		var h: Dictionary = p.get_meta("held")
 		var g: Transform3D = _who[String(h["by"])]["body"].call("grip", String(h.get("side", "r")))
+		if h.has("as"):                        # {"by", "side", "as": "cup"}: the way that thing is held (resources/figures/hands.json)
+			var how: Dictionary = Fingers.hold(String(h["as"]), String(h.get("side", "r")))
+			if not how.is_empty():
+				p.transform = _bones_to(String(h["by"])) * g * (how["at"] as Transform3D)
+				return
 		if h.has("pos"):                       # fitted to the skin of that very hand (tools/figure/hold_fit.py): where its middle is, and its three axes
 			var ax: Array = h["axes"]
 			p.transform = _bones_to(String(h["by"])) * g * Transform3D(Basis(_v(ax[0]), _v(ax[1]), _v(ax[2])), _v(h["pos"]))
@@ -1101,10 +1109,17 @@ func _hands(id: String) -> void:
 				var j: Array = o["jig"]
 				var c := _clock * float(j[3]) * TAU
 				at += Vector3(sin(c) * float(j[0]), absf(sin(c * 0.5)) * float(j[1]), cos(c * 0.63) * float(j[2]))
-			var order := {"at": at}
+			var order := {}
 			for k: String in ["fingers", "palm", "elbow"]:
 				if o.has(k):
 					order[k] = _v(o[k])
+			if o.has("writes"):                              # the point of the pen is what goes where it was told, and the wrist follows
+				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point("pen", h, Vector3(0, -0.0675, 0))) as Vector3
+				order["through"] = true
+			order["at"] = at
+			for k: String in ["pose", "through"]:
+				if o.has(k):
+					order[k] = o[k]
 			order["with"] = float(o.get("with", 0.0 if o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
 			for k: String in ["curl", "ease", "thumb"]:
 				if o.has(k):

@@ -2914,7 +2914,7 @@ func _process(delta: float) -> void:
 ## is shut. A portrait with no mouth shapes ignores it.
 func _tick_mouths() -> void:
 	var on: bool = _line_has_voice and AudioMgr.is_voice_playing() and not _mouth_track.is_empty()
-	var at: float = AudioMgr.voice_position() if on else 0.0
+	var at: float = AudioMgr.voice_at() if on else 0.0
 	var who: String = String(_chars.call("char_key", String(_mouth_track.get("who", "")))) if on else ""
 	var cast: Array = _chars.call("get_active_portrait3d_list")
 	var heard := false                       # is the one who says it on stage?
@@ -4010,7 +4010,7 @@ func _start_line_voice(n: Dictionary) -> void:
 	# portrait in the room; the reader's own side of the call does)
 	var far_end: bool = _s(n, "via") == "call" and _chars != null \
 			and not bool(_chars.call("has_character", _s(n, "char")))
-	AudioMgr.play_voice(src, far_end)
+	AudioMgr.play_voice(src, far_end, n.get("voice_part", {}))
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
 	_mouth_track = LipSync.track(src) if src != "" else {}
 	if src != "":
@@ -4021,7 +4021,7 @@ func _start_line_voice(n: Dictionary) -> void:
 		_vspan_last = _vspan_first
 		_vspan_cum = PackedFloat32Array([1.0])
 	if _stage_on() and src != "":
-		_stage_view.call("hear", _mouth_track, _s(n, "char") if _s(n, "t") == "say" else "", Callable(AudioMgr, "voice_position"))
+		_stage_view.call("hear", _mouth_track, _s(n, "char") if _s(n, "t") == "say" else "", Callable(AudioMgr, "voice_at"))
 	_sfx_schedule_pending(n, _line_has_voice)
 	if src == "":
 		_pace_page_to_voice()   # a later page of a reading types at the voice's pace

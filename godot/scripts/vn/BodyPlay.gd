@@ -104,6 +104,10 @@ func wear(skeleton: Skeleton3D, seed_: float = 0.0, who: String = "") -> bool:
 	if _sk == null or _sk.find_bone("arm_l") < 0:
 		return false
 	_soft = _sk.find_bone("elbb_l") >= 0
+	if Fingers.fit(_sk, who):
+		for s_: String in SIDES:
+			if _sk.find_bone("fi_index1_" + s_) >= 0:
+				_shape[s_] = Fingers.shape("easy")
 	_open()
 	ways.merge(WAYS.get(who, {}), true)
 	for i in _sk.get_bone_count():
@@ -213,7 +217,7 @@ func _layer(kind: String, delta: float, rate: float = 1.0) -> Array:
 
 
 ## tell a hand where to be. Keys: at (the wrist), fingers (where they point),
-## palm (where it looks), curl 0..1, elbow (which way it points), {} gives it back to the recording
+## palm (where it looks), curl 0..1 or pose (a shape of resources/figures/hands.json), elbow (which way it points), {} gives it back to the recording
 func hand(side: String, order: Dictionary) -> void:
 	if order.has("at") and (size != 1.0 or off != Vector3.ZERO):
 		order = order.duplicate()
@@ -234,6 +238,11 @@ func grip(s: String) -> Transform3D:
 	var b := Basis(f.cross(p), f, p)
 	var h: Basis = _rot.get("hand_" + s, Basis.IDENTITY)
 	return Transform3D(h * b, where("hand_" + s))
+
+
+## how far a spot of the hand's own space is from the wrist when the hand faces like that, in real metres
+func reach_of(_s: String, f: Vector3, p: Vector3, spot: Vector3) -> Vector3:
+	return Basis(_facing(f, p)) * spot * size
 
 
 ## which way a hand faces: y along the fingers, z out of the palm
@@ -543,9 +552,29 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 			_put(String(g_[0]) + s, Basis(sq * Quaternion.IDENTITY.slerp(swung, g_[1]) * Quaternion(up_ax, r2 * float(g_[2]))))
 		_between(arm, fore, ["elba_", "elbb_", "elbc_"], s)
 	var line := Vector3(-x, 0, -0.1).cross(rest_f).normalized()     # knuckles bend toward the palm about this
+	if _shape.has(s):                         # five fingers (Fingers.gd): a shape by its name, or as closed as was asked
+		var goes_to: Dictionary = _closed(0.30 - _speaks * 0.12)
+		if own > 0.001:
+			goes_to = Fingers.mix(goes_to, Fingers.shape(order["pose"]) if order.has("pose") else _closed(curl), own)
+		var k2 := 1.0 if bool(order.get("at_once", false)) or own < 0.02 and not _shaped.has(s) else 1.0 - exp(-8.0 * delta)
+		_shaped[s] = true
+		_shape[s] = Fingers.mix(_shape[s], goes_to, k2)
+		var by_: Dictionary = Fingers.bend(_sk, s, _shape[s])
+		for b_: String in by_:
+			_put(b_, h * (by_[b_] as Basis))
 	_put("fing1_" + s, h * Basis(line, -curl * 1.25))
 	_put("fing2_" + s, (_rot["fing1_" + s] as Basis) * Basis(line, -curl * 1.35))
 	_put("thumb_" + s, h * Basis(rest_f, x * (curl * 0.35 + _thumb[s])))
+
+
+const Fingers := preload("res://scripts/vn/Fingers.gd")
+var _shape := {}                             # side -> the hand's shape just now, where it has fingers
+var _shaped := {}
+
+static func _closed(curl: float) -> Dictionary:
+	if curl < 0.28:
+		return Fingers.mix(Fingers.shape("flat"), Fingers.shape("easy"), clampf(curl / 0.28, 0.0, 1.0))
+	return Fingers.mix(Fingers.shape("easy"), Fingers.shape("fist"), clampf((curl - 0.28) / 0.72, 0.0, 1.0))
 
 
 ## how much of a turn goes about this line

@@ -99,8 +99,14 @@
       "t": "say",
       "char": "Frasier",
       "expr": "amused",
-      "text": "\"Or,\" Frasier said, \"at the very least — learn how to write about the landing.\"",
-      "voice": "assets/audio/voice/vol5_ch0_model_city/012.mp3"
+      "text": "\"Or, at the very least — learn how to write about the landing.\"",
+      "voice": "assets/audio/voice/vol5_ch0_model_city/012.mp3",
+      "voice_part": {
+        "skip": [
+          0.36,
+          1.4
+        ]
+      }
     },
     {
       "t": "hide",

@@ -134,8 +134,25 @@
       "t": "say",
       "char": "Frasier",
       "expr": "amused",
-      "text": "\"You feel it, don't you. Don't lie. You feel it in your teeth. They say the Architect is getting sloppy. Or maybe — \" he grinned, a flash of brilliance and madness, \"— maybe the decay is the design.\"",
-      "voice": "assets/audio/voice/vol5_ch0_frasier/019.mp3"
+      "text": "\"You feel it, don't you. Don't lie. You feel it in your teeth. They say the Architect is getting sloppy. Or maybe —\"",
+      "voice": "assets/audio/voice/vol5_ch0_frasier/019.mp3",
+      "voice_part": {
+        "to": 7.42
+      }
+    },
+    {
+      "t": "narrate",
+      "text": "He grinned, a flash of brilliance and madness."
+    },
+    {
+      "t": "say",
+      "char": "Frasier",
+      "expr": "amused",
+      "text": "\"— maybe the decay is the design.\"",
+      "voice": "assets/audio/voice/vol5_ch0_frasier/019.mp3",
+      "voice_part": {
+        "from": 9.7
+      }
     },
     {
       "t": "think",
