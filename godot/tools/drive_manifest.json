@@ -127305,6 +127305,11 @@
    "md5": "75355b66b1952409957770e205ed4c88",
    "size": 1971371
   },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/before/v016.back.png": {
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "f124717aa8f500427f654297993747be",
+   "size": 4241627
+  },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v000.back.png": {
    "at": "2026-12-24T22:50:39+00:00",
    "md5": "d060bdf570fa07124bf53b378ca4c7d4",
@@ -127616,9 +127621,9 @@
    "size": 2248053
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v016.back.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "f124717aa8f500427f654297993747be",
-   "size": 4241627
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "89af4cd82fb4ff7ef233b53368816103",
+   "size": 4276761
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v016.open.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127626,14 +127631,19 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v016.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "79473c085e8fede6c7454a08cf85d5ef",
-   "size": 1875059
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "c716e352a328c407bb42b72cb84f85f9",
+   "size": 1875833
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v016.ref.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "b4700189697b13a02decaa11020d63e4",
-   "size": 3953232
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "e62c8f21c3ed3d07649df872e41bbd11",
+   "size": 3969939
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/ask/v016.ref2.png": {
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "55e7f396d49df503e4cbfba9316c88f8",
+   "size": 3802098
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/v017.back.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127856,9 +127866,9 @@
    "size": 4124342
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v004.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "3ca4687670590fe6e1b2fa3e233cfac9",
-   "size": 3807378
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "2da55781258310ec9962bd0784917410",
+   "size": 3792613
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v005.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127871,14 +127881,14 @@
    "size": 4321537
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v007.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "5e933c9b6df28a7230f0bc5d443a001f",
-   "size": 3774473
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "02acfe0b8ffc97933f1c9e07f6a2175f",
+   "size": 3761978
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v008.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "370299e07bee48a9774ce5df765eea07",
-   "size": 3777816
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "27f3080e9d798853e7535ec885141b7c",
+   "size": 3766875
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v009.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127891,9 +127901,9 @@
    "size": 4045009
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v011.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "55e7f396d49df503e4cbfba9316c88f8",
-   "size": 3802098
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "402e906d6690f695557ea2a175cd01b5",
+   "size": 3788811
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v012.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127916,9 +127926,9 @@
    "size": 4128965
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v016.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "085dd9e8319bd6b4d0195fe6ac0c1ffa",
-   "size": 4074319
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "9a682e27b0bc3367add6aea692d83ad8",
+   "size": 4138937
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/fuse/v017.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -127926,124 +127936,124 @@
    "size": 3969939
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look000.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "f5c876a49c5588dae27e0d94ff989059",
-   "size": 1356597
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "1370c327af8a714135bdbccc19cdccc5",
+   "size": 1356648
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look001.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "1b093cbd67e0b1bf6129b6946bef72cd",
-   "size": 1359331
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "8c2330cce790cf74e4be00d5a25b2900",
+   "size": 1359490
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look002.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "9c8fbe5a980673a1ea7b22fc7f1405bf",
-   "size": 1361110
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "b7339ed3f8b958f27462c45edb8ea4bd",
+   "size": 1361815
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look003.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "8b4901632a40e889dcfdc9f25661f98e",
-   "size": 1367920
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "fe0fa51ffeccb268f3b692e2d3bdc431",
+   "size": 1368172
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look004.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "4d8b99cf22ffd417867ae772a88115b1",
-   "size": 1375108
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "2fdab8c8ad2aded4bb10b505ac6aa952",
+   "size": 1376089
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look005.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "5f6590c44ef097d26da83af444499a1f",
-   "size": 1377765
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "0b9416849eb0282e571e88d5bb0ecf94",
+   "size": 1378322
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look006.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "a82ab8dbbd853a98dc75aa6233d2ebfe",
-   "size": 1379130
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "d350c4109b0eb3ffc9a08b76739b8b46",
+   "size": 1380571
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look007.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "c2f55bc85eb0e7a2043f3349872f76ae",
-   "size": 1381260
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "3a28bdb0da0dc641e25151ee57cb60f9",
+   "size": 1382363
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look008.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "ebf93e36eda0e32df6765cbdae31a003",
-   "size": 1383592
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "4da63697529e5af1dffdd8587c7ca152",
+   "size": 1385047
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look009.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "0b5ce62db86b4242ad3557f682d8797a",
-   "size": 1387197
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "e2cdd5eae7f2297b03fb2a52e96f29c0",
+   "size": 1388579
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look010.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "b633c58d3117756ead338a83d3b715da",
-   "size": 1388368
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "858ad56815f4b072c19e87d97dafa8d9",
+   "size": 1390621
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look011.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "2030684e8a1ad3d79d3b55cc65d48cbe",
-   "size": 1395443
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "33c9d1b404f07f1d029b8d1d12944942",
+   "size": 1397713
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look012.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "e7e0c1e4ec135a9c862e6adc22f71753",
-   "size": 1394667
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "da0a99821deb133e7497e320f933fd90",
+   "size": 1397440
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look013.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "6aa0b3f1aa7b82c526239e449c6b9ad2",
-   "size": 1394181
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "765a2b8825fc65e3d1f65b15e2d318e9",
+   "size": 1396943
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look014.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "edca9d4d5cf6479410d24f618c819216",
-   "size": 1388603
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "de38edfdad0cefc0f43b00ba988dcca2",
+   "size": 1390802
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look015.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "1d29f00dd08b453b2dd8cb7069e41e3d",
-   "size": 1383811
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "e26d3d0719df85cf2c7e4a22dcf3be12",
+   "size": 1386028
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look016.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "cde900cb2e408afccddc4e1375d3588e",
-   "size": 1381084
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "0064933e8969f88362645e98a840d710",
+   "size": 1382794
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look017.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "cf8d705d4067ddd8a988ac919f8b74f3",
-   "size": 1383798
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "97ef299ccddf197d953faa4540249370",
+   "size": 1385876
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look018.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "077efa2f4e8e8ffade0db39f1e4f93aa",
-   "size": 1382824
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "a3ae944deb9c37e14955b73054d63be0",
+   "size": 1384882
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look019.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "7d39fdd3bac02c18c376cfd4cd67c2aa",
-   "size": 1380829
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "77aa552d73ce70d065dae5dcda50a2f7",
+   "size": 1382828
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look020.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "3ea595ed1384283398b20e3b06f9a7d8",
-   "size": 1375151
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "c3a2f008667adea46bd87719b6785ac6",
+   "size": 1377161
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look021.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "f7b65193c8eea1b484d699cca1d3db7b",
-   "size": 1368009
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "cf1a9dbb7d497388037d0ed8e66844f2",
+   "size": 1370015
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look022.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "4a340c0c7cb2c13f45d4193e8bf2cedf",
-   "size": 1365167
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "b4e8793965c3169dc446e7c568836ee8",
+   "size": 1366166
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/look023.jpg": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "af456a37e736e7a9bc55e1221c5f64f7",
-   "size": 1359012
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "8776fa4c46a2bbc55f87bc91368099e1",
+   "size": 1360171
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/before/v000.png": {
    "at": "2026-12-24T22:50:39+00:00",
@@ -128094,6 +128104,16 @@
    "at": "2026-12-25T01:33:29+00:00",
    "md5": "f7d2e11bd0a755ae8ccb472d2536cee6",
    "size": 4245028
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/before/v016.fits.png": {
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "adff308912b51d6115d87b8738ec8f3b",
+   "size": 19904
+  },
+  "godot/assets/concept/scenes/angles/v5_riverfront/painted/before/v016.png": {
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "085dd9e8319bd6b4d0195fe6ac0c1ffa",
+   "size": 4074319
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/before_patch/v004.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -128366,14 +128386,14 @@
    "size": 4124342
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v004.fits.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "3f12da4fd925f1f0d500a03a9fbcc20d",
-   "size": 181198
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "ce5e74a24baf867df9ecbdf03ea6de55",
+   "size": 178704
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v004.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "3ca4687670590fe6e1b2fa3e233cfac9",
-   "size": 3807378
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "2da55781258310ec9962bd0784917410",
+   "size": 3792613
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v005.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -128396,14 +128416,14 @@
    "size": 4321537
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v007.fits.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "9576d5b09cfcc967a37686dce4aa857e",
-   "size": 210147
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "6aee39930445ba680df21ca56d0910a5",
+   "size": 212048
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v007.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "5e933c9b6df28a7230f0bc5d443a001f",
-   "size": 3774473
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "02acfe0b8ffc97933f1c9e07f6a2175f",
+   "size": 3761978
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v008.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -128411,9 +128431,9 @@
    "size": 136242
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v008.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "370299e07bee48a9774ce5df765eea07",
-   "size": 3777816
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "27f3080e9d798853e7535ec885141b7c",
+   "size": 3766875
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v009.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -128436,14 +128456,14 @@
    "size": 4045009
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v011.fits.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "def9dfeaf5bdf74818d0a632902bcbf5",
-   "size": 103359
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "be7083fd492b10fa8b5cb71da1f87a46",
+   "size": 104819
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v011.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "55e7f396d49df503e4cbfba9316c88f8",
-   "size": 3802098
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "402e906d6690f695557ea2a175cd01b5",
+   "size": 3788811
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v012.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
@@ -128486,14 +128506,14 @@
    "size": 4128965
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v016.fits.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "adff308912b51d6115d87b8738ec8f3b",
-   "size": 19904
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "3e56135cae8d6ffabbe325ce777ab02f",
+   "size": 207809
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v016.png": {
-   "at": "2026-12-25T05:37:53+00:00",
-   "md5": "085dd9e8319bd6b4d0195fe6ac0c1ffa",
-   "size": 4074319
+   "at": "2026-12-25T05:57:34+00:00",
+   "md5": "9a682e27b0bc3367add6aea692d83ad8",
+   "size": 4138937
   },
   "godot/assets/concept/scenes/angles/v5_riverfront/painted/v017.fits.png": {
    "at": "2026-12-25T05:37:53+00:00",
