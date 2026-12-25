@@ -2821,6 +2821,1488 @@
      "fade": 7
     }
    ]
+  },
+  "vol5_ch2_priestess": {
+   "score": true,
+   "track": "vol5_pd_option_c",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 16,
+     "track": "vol5_whispers_theme",
+     "fade": 5
+    },
+    {
+     "at": 27,
+     "track": "vol5_pd_mirror_shard",
+     "fade": 4
+    },
+    {
+     "at": 33,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch2_priestess_b": {
+   "score": true,
+   "track": "vol5_pd_option_c",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 5,
+     "track": "vol5_pd_casserole",
+     "fade": 5
+    },
+    {
+     "at": 12,
+     "track": "vol5_pd_b_flat_dirge",
+     "fade": 6
+    },
+    {
+     "at": 20,
+     "track": "vol5_whispers_theme",
+     "fade": 5
+    },
+    {
+     "at": 36,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    },
+    {
+     "at": 42,
+     "track": "vol5_pd_casserole",
+     "fade": 5
+    },
+    {
+     "at": 47,
+     "track": "vol5_pd_option_c",
+     "fade": 6
+    },
+    {
+     "at": 60,
+     "track": "vol5_pd_mirror_shard",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch3_empress": {
+   "score": true,
+   "track": "vol5_pd_static_cling",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 20,
+     "track": "vol5_pd_who_am_i",
+     "fade": 4
+    },
+    {
+     "at": 35,
+     "track": "vol5_pd_static_cling",
+     "fade": 5
+    },
+    {
+     "at": 44,
+     "track": "vol5_pd_who_am_i",
+     "fade": 5
+    },
+    {
+     "at": 48,
+     "track": "vol5_pd_two_heartbeats",
+     "fade": 5
+    },
+    {
+     "at": 65,
+     "track": "vol5_pd_static_cling",
+     "fade": 5
+    },
+    {
+     "at": 71,
+     "track": "vol5_pd_who_am_i",
+     "fade": 5
+    },
+    {
+     "at": 78,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 103,
+     "track": "vol5_pd_two_heartbeats",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch4_emperor": {
+   "score": true,
+   "track": "vol5_pd_helm_of_nothing",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 20,
+     "track": "vol5_pd_riverboat_sign",
+     "fade": 6
+    },
+    {
+     "at": 28,
+     "track": "vol5_pd_helm_of_nothing",
+     "fade": 6
+    },
+    {
+     "at": 45,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 66,
+     "track": "vol5_pd_calling_card",
+     "fade": 7
+    },
+    {
+     "at": 104,
+     "track": "vol5_pd_riverboat_sign",
+     "fade": 5
+    },
+    {
+     "at": 111,
+     "track": "vol5_pd_helm_of_nothing",
+     "fade": 7
+    }
+   ]
+  },
+  "vol5_ch5_hierophant": {
+   "score": true,
+   "track": "vol5_pd_tight_smiles",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 19,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 4
+    },
+    {
+     "at": 31,
+     "track": "vol5_pd_tight_smiles",
+     "fade": 6
+    },
+    {
+     "at": 34,
+     "track": "vol5_pd_hollandaise",
+     "fade": 4
+    },
+    {
+     "at": 40,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 5
+    },
+    {
+     "at": 50,
+     "track": "vol5_pd_hollandaise",
+     "fade": 5
+    },
+    {
+     "at": 58,
+     "track": "vol5_pd_two_speeds",
+     "fade": 4
+    },
+    {
+     "at": 68,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 4
+    },
+    {
+     "at": 78,
+     "track": "vol5_pd_two_speeds",
+     "fade": 4
+    },
+    {
+     "at": 89,
+     "track": "vol5_pd_b_flat_dirge",
+     "fade": 6
+    },
+    {
+     "at": 94,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 5
+    },
+    {
+     "at": 104,
+     "track": "vol5_pd_paper_flower",
+     "fade": 6
+    },
+    {
+     "at": 109,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch6_lovers": {
+   "score": true,
+   "track": "vol5_pd_casserole",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 17,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 21,
+     "track": "vol5_pd_casserole",
+     "fade": 5
+    },
+    {
+     "at": 47,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 55,
+     "track": "vol5_pd_casserole",
+     "fade": 5
+    },
+    {
+     "at": 68,
+     "silence": true,
+     "fade": 2
+    },
+    {
+     "at": 73,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 6
+    },
+    {
+     "at": 84,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 98,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 106,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 112,
+     "track": "vol5_pd_casserole",
+     "fade": 5
+    },
+    {
+     "at": 118,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch7_chariot": {
+   "score": true,
+   "track": "vol5_pd_two_speeds",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 17,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 4
+    },
+    {
+     "at": 31,
+     "track": "vol5_pd_straight_enough",
+     "fade": 5
+    },
+    {
+     "at": 50,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 5
+    },
+    {
+     "at": 58,
+     "track": "vol5_pd_two_speeds",
+     "fade": 4
+    },
+    {
+     "at": 76,
+     "track": "vol5_pd_gutter_saints",
+     "fade": 6
+    },
+    {
+     "at": 79,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 94,
+     "track": "vol5_pd_option_four",
+     "fade": 5
+    },
+    {
+     "at": 134,
+     "track": "vol5_pd_straight_enough",
+     "fade": 4
+    },
+    {
+     "at": 141,
+     "track": "vol5_pd_option_four",
+     "fade": 4
+    },
+    {
+     "at": 155,
+     "track": "vol5_pd_two_speeds",
+     "fade": 7
+    },
+    {
+     "at": 162,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 166,
+     "track": "vol5_pd_two_speeds",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch8_strength": {
+   "score": true,
+   "track": "vol5_pd_the_score",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 14,
+     "track": "vol5_pd_ouroboros",
+     "fade": 6
+    },
+    {
+     "at": 24,
+     "track": "vol5_pd_the_score",
+     "fade": 5
+    },
+    {
+     "at": 30,
+     "track": "vol5_pd_option_four",
+     "fade": 5
+    },
+    {
+     "at": 38,
+     "track": "vol5_pd_ouroboros",
+     "fade": 6
+    },
+    {
+     "at": 40,
+     "track": "vol5_pd_the_score",
+     "fade": 5
+    },
+    {
+     "at": 44,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    },
+    {
+     "at": 53,
+     "track": "vol5_pd_ouroboros",
+     "fade": 6
+    },
+    {
+     "at": 57,
+     "track": "vol5_pd_two_speeds",
+     "fade": 5
+    },
+    {
+     "at": 67,
+     "track": "vol5_pd_the_score",
+     "fade": 5
+    },
+    {
+     "at": 73,
+     "track": "vol5_pd_ouroboros",
+     "fade": 5
+    },
+    {
+     "at": 87,
+     "track": "vol5_pd_the_score",
+     "fade": 5
+    },
+    {
+     "at": 94,
+     "track": "vol5_pd_gutter_saints",
+     "fade": 6
+    },
+    {
+     "at": 100,
+     "track": "vol5_pd_letter_to_j",
+     "fade": 7
+    },
+    {
+     "at": 117,
+     "track": "vol5_pd_the_score",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch9_hermit": {
+   "score": true,
+   "track": "vol5_pd_library_of_decay",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 27,
+     "track": "vol5_pd_void_breathes",
+     "fade": 7
+    },
+    {
+     "at": 33,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    },
+    {
+     "at": 47,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 64,
+     "track": "vol5_pd_cork_hat",
+     "fade": 4
+    },
+    {
+     "at": 76,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 7
+    },
+    {
+     "at": 80,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 94,
+     "track": "vol5_pd_void_breathes",
+     "fade": 6
+    },
+    {
+     "at": 102,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 107,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 111,
+     "track": "vol5_pd_cork_hat",
+     "fade": 5
+    },
+    {
+     "at": 115,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 7
+    }
+   ]
+  },
+  "vol5_ch10_wheel": {
+   "score": true,
+   "track": "vol5_pd_temple_to_control",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 28,
+     "track": "vol5_pd_the_wheel",
+     "fade": 6
+    },
+    {
+     "at": 32,
+     "track": "vol5_pd_kind_of_contract",
+     "fade": 5
+    },
+    {
+     "at": 43,
+     "track": "vol5_pd_the_painter",
+     "fade": 6
+    },
+    {
+     "at": 52,
+     "track": "vol5_pd_temple_to_control",
+     "fade": 5
+    },
+    {
+     "at": 56,
+     "track": "vol5_pd_white_rose",
+     "fade": 7
+    },
+    {
+     "at": 67,
+     "track": "vol5_pd_the_wheel",
+     "fade": 6
+    },
+    {
+     "at": 84,
+     "track": "vol5_pd_kind_of_contract",
+     "fade": 4
+    },
+    {
+     "at": 121,
+     "track": "vol5_pd_the_wheel",
+     "fade": 7
+    },
+    {
+     "at": 135,
+     "track": "vol5_pd_temple_to_control",
+     "fade": 5
+    },
+    {
+     "at": 140,
+     "track": "vol5_pd_the_painter",
+     "fade": 6
+    },
+    {
+     "at": 147,
+     "track": "vol5_pd_the_wheel",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch11_justice": {
+   "score": true,
+   "track": "vol5_pd_the_painter",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 20,
+     "track": "vol5_pd_temple_to_control",
+     "fade": 5
+    },
+    {
+     "at": 29,
+     "track": "vol5_pd_kind_of_contract",
+     "fade": 6
+    },
+    {
+     "at": 42,
+     "track": "vol5_pd_temple_to_control",
+     "fade": 5
+    },
+    {
+     "at": 49,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 75,
+     "track": "vol5_pd_the_wheel",
+     "fade": 6
+    },
+    {
+     "at": 81,
+     "track": "vol5_pd_kerning",
+     "fade": 4
+    },
+    {
+     "at": 108,
+     "track": "vol5_pd_kind_of_contract",
+     "fade": 5
+    },
+    {
+     "at": 114,
+     "track": "vol5_pd_corporate_idol",
+     "fade": 5
+    },
+    {
+     "at": 125,
+     "silence": true,
+     "fade": 1
+    },
+    {
+     "at": 127,
+     "track": "vol5_pd_corporate_idol",
+     "fade": 3
+    },
+    {
+     "at": 135,
+     "track": "vol5_pd_kerning",
+     "fade": 5
+    },
+    {
+     "at": 142,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch12_hanged": {
+   "score": true,
+   "track": "vol5_pd_older_weather",
+   "fade": 6,
+   "beats": [
+    {
+     "at": 33,
+     "track": "vol5_pd_step_stool",
+     "fade": 4
+    },
+    {
+     "at": 45,
+     "track": "vol5_pd_needle_kissed",
+     "fade": 3
+    },
+    {
+     "at": 48,
+     "track": "vol5_pd_step_stool",
+     "fade": 4
+    },
+    {
+     "at": 52,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 74,
+     "track": "vol5_pd_static_cling",
+     "fade": 6
+    },
+    {
+     "at": 79,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 5
+    },
+    {
+     "at": 110,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 118,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 122,
+     "track": "vol5_pd_older_weather",
+     "fade": 7
+    },
+    {
+     "at": 128,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 5
+    },
+    {
+     "at": 142,
+     "silence": true,
+     "fade": 3
+    },
+    {
+     "at": 143,
+     "track": "vol5_pd_who_am_i",
+     "fade": 3
+    },
+    {
+     "at": 147,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch13_death": {
+   "score": true,
+   "track": "vol5_pd_older_weather",
+   "fade": 8,
+   "beats": [
+    {
+     "at": 24,
+     "track": "vol5_pd_white_rose",
+     "fade": 8
+    },
+    {
+     "at": 39,
+     "track": "vol5_pd_older_weather",
+     "fade": 7
+    },
+    {
+     "at": 53,
+     "track": "vol5_pd_white_rose",
+     "fade": 8
+    },
+    {
+     "at": 64,
+     "track": "vol5_pd_two_presences",
+     "fade": 8
+    },
+    {
+     "at": 83,
+     "track": "vol5_pd_paper_flower",
+     "fade": 7
+    },
+    {
+     "at": 90,
+     "track": "vol5_pd_two_presences",
+     "fade": 7
+    },
+    {
+     "at": 104,
+     "track": "vol5_pd_white_rose",
+     "fade": 8
+    },
+    {
+     "at": 112,
+     "track": "vol5_pd_paper_flower",
+     "fade": 7
+    },
+    {
+     "at": 118,
+     "silence": true,
+     "fade": 6
+    },
+    {
+     "at": 121,
+     "track": "vol5_pd_older_weather",
+     "fade": 7
+    },
+    {
+     "at": 127,
+     "track": "vol5_pd_white_rose",
+     "fade": 7
+    }
+   ]
+  },
+  "vol5_ch14_temperance": {
+   "score": true,
+   "track": "vol5_pd_narwhal",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 31,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 38,
+     "track": "vol5_pd_b_flat_dirge",
+     "fade": 6
+    },
+    {
+     "at": 47,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 53,
+     "track": "vol5_pd_the_wheel",
+     "fade": 6
+    },
+    {
+     "at": 58,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 67,
+     "track": "vol5_pd_rattling_bones",
+     "fade": 5
+    },
+    {
+     "at": 85,
+     "silence": true,
+     "fade": 4
+    },
+    {
+     "at": 91,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 99,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 105,
+     "track": "vol5_pd_rattling_bones",
+     "fade": 5
+    },
+    {
+     "at": 110,
+     "track": "vol5_pd_narwhal",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch15_devil": {
+   "score": true,
+   "track": "vol5_pd_operated",
+   "fade": 4,
+   "beats": [
+    {
+     "at": 23,
+     "track": "vol5_pd_gutter_saints",
+     "fade": 6
+    },
+    {
+     "at": 29,
+     "track": "vol5_pd_option_four",
+     "fade": 5
+    },
+    {
+     "at": 32,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 40,
+     "track": "vol5_pd_ouroboros",
+     "fade": 6
+    },
+    {
+     "at": 51,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 58,
+     "track": "vol5_pd_gutter_saints",
+     "fade": 6
+    },
+    {
+     "at": 68,
+     "track": "vol5_pd_letter_to_j",
+     "fade": 7
+    },
+    {
+     "at": 79,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 83,
+     "track": "vol5_pd_fear_of_him",
+     "fade": 4
+    },
+    {
+     "at": 101,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 111,
+     "track": "vol5_pd_two_speeds",
+     "fade": 3
+    },
+    {
+     "at": 128,
+     "track": "vol5_pd_option_four",
+     "fade": 5
+    },
+    {
+     "at": 144,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 149,
+     "silence": true,
+     "fade": 3
+    },
+    {
+     "at": 151,
+     "track": "vol5_pd_ouroboros",
+     "fade": 5
+    },
+    {
+     "at": 162,
+     "track": "vol5_pd_gutter_saints",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch16_tower": {
+   "score": true,
+   "track": "vol5_pd_chair_down",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 14,
+     "track": "vol5_pd_option_c",
+     "fade": 6
+    },
+    {
+     "at": 23,
+     "track": "vol5_pd_chair_down",
+     "fade": 5
+    },
+    {
+     "at": 35,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    },
+    {
+     "at": 50,
+     "track": "vol5_pd_chair_down",
+     "fade": 6
+    },
+    {
+     "at": 58,
+     "track": "vol5_pd_he_waved",
+     "fade": 7
+    },
+    {
+     "at": 64,
+     "track": "vol5_pd_chair_down",
+     "fade": 6
+    },
+    {
+     "at": 79,
+     "silence": true,
+     "fade": 4
+    },
+    {
+     "at": 84,
+     "track": "vol5_pd_letter_to_j",
+     "fade": 8
+    },
+    {
+     "at": 92,
+     "silence": true,
+     "fade": 6
+    },
+    {
+     "at": 102,
+     "track": "vol5_pd_take_two",
+     "fade": 8
+    },
+    {
+     "at": 111,
+     "track": "vol5_pd_option_c",
+     "fade": 6
+    },
+    {
+     "at": 118,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 126,
+     "track": "vol5_pd_chair_down",
+     "fade": 6
+    },
+    {
+     "at": 131,
+     "track": "vol5_pd_take_two",
+     "fade": 7
+    }
+   ]
+  },
+  "vol5_ch17_star": {
+   "score": true,
+   "track": "vol5_pd_void_breathes",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 14,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 30,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    },
+    {
+     "at": 38,
+     "track": "vol5_pd_displaced_dreamers",
+     "fade": 5
+    },
+    {
+     "at": 50,
+     "track": "vol5_pd_void_breathes",
+     "fade": 5
+    },
+    {
+     "at": 57,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 61,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    },
+    {
+     "at": 74,
+     "track": "vol5_pd_letter_to_j",
+     "fade": 7
+    },
+    {
+     "at": 89,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 5
+    },
+    {
+     "at": 99,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 7
+    },
+    {
+     "at": 112,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 120,
+     "track": "vol5_pd_void_breathes",
+     "fade": 6
+    },
+    {
+     "at": 124,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch18_moon": {
+   "score": true,
+   "track": "vol5_pd_older_weather",
+   "fade": 6,
+   "beats": [
+    {
+     "at": 16,
+     "track": "vol5_pd_needle_kissed",
+     "fade": 7
+    },
+    {
+     "at": 34,
+     "track": "vol5_pd_step_stool",
+     "fade": 4
+    },
+    {
+     "at": 37,
+     "silence": true,
+     "fade": 2
+    },
+    {
+     "at": 40,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 55,
+     "track": "vol5_pd_who_am_i",
+     "fade": 5
+    },
+    {
+     "at": 68,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 6
+    },
+    {
+     "at": 76,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 83,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 5
+    },
+    {
+     "at": 105,
+     "track": "vol5_pd_who_am_i",
+     "fade": 5
+    },
+    {
+     "at": 112,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 6
+    },
+    {
+     "at": 124,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 131,
+     "track": "vol5_pd_where_were_going",
+     "fade": 7
+    },
+    {
+     "at": 149,
+     "track": "vol5_pd_who_am_i",
+     "fade": 6
+    },
+    {
+     "at": 154,
+     "track": "vol5_pd_where_were_going",
+     "fade": 6
+    },
+    {
+     "at": 164,
+     "track": "vol5_pd_do_it_twice",
+     "fade": 6
+    },
+    {
+     "at": 176,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 6
+    },
+    {
+     "at": 182,
+     "track": "vol5_pd_where_were_going",
+     "fade": 6
+    },
+    {
+     "at": 188,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch19_sun": {
+   "score": true,
+   "track": "vol5_pd_narwhal",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 17,
+     "track": "vol5_pd_twelve_minutes",
+     "fade": 4
+    },
+    {
+     "at": 43,
+     "track": "vol5_pd_take_two",
+     "fade": 6
+    },
+    {
+     "at": 53,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    },
+    {
+     "at": 55,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    },
+    {
+     "at": 57,
+     "track": "vol5_pd_option_c",
+     "fade": 5
+    },
+    {
+     "at": 59,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 70,
+     "track": "vol5_pd_tem_waiting",
+     "fade": 5
+    },
+    {
+     "at": 78,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 85,
+     "track": "vol5_pd_twelve_minutes",
+     "fade": 4
+    },
+    {
+     "at": 108,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 117,
+     "track": "vol5_pd_twelve_minutes",
+     "fade": 5
+    },
+    {
+     "at": 124,
+     "track": "vol5_pd_tem_waiting",
+     "fade": 5
+    },
+    {
+     "at": 140,
+     "track": "vol5_pd_begun_planting",
+     "fade": 6
+    },
+    {
+     "at": 155,
+     "track": "vol5_pd_something_starting",
+     "fade": 6
+    },
+    {
+     "at": 159,
+     "track": "vol5_pd_begun_planting",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch20_judgement": {
+   "score": true,
+   "track": "vol5_pd_void_breathes",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 11,
+     "track": "vol5_pd_azrael",
+     "fade": 2
+    },
+    {
+     "at": 29,
+     "track": "vol5_pd_restless",
+     "fade": 5
+    },
+    {
+     "at": 37,
+     "track": "vol5_pd_temple_to_control",
+     "fade": 5
+    },
+    {
+     "at": 43,
+     "track": "vol5_pd_the_painter",
+     "fade": 6
+    },
+    {
+     "at": 57,
+     "track": "vol5_pd_narwhal",
+     "fade": 5
+    },
+    {
+     "at": 63,
+     "track": "vol5_pd_rattling_bones",
+     "fade": 4
+    },
+    {
+     "at": 72,
+     "track": "vol5_pd_azrael",
+     "fade": 4
+    },
+    {
+     "at": 83,
+     "track": "vol5_pd_library_of_decay",
+     "fade": 5
+    },
+    {
+     "at": 91,
+     "track": "vol5_pd_displaced_dreamers",
+     "fade": 5
+    },
+    {
+     "at": 99,
+     "track": "vol5_pd_calling_card",
+     "fade": 7
+    },
+    {
+     "at": 126,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 133,
+     "track": "vol5_pd_letter_to_j",
+     "fade": 7
+    },
+    {
+     "at": 151,
+     "track": "vol5_pd_needle_kissed",
+     "fade": 5
+    },
+    {
+     "at": 162,
+     "silence": true,
+     "fade": 3
+    },
+    {
+     "at": 164,
+     "track": "vol5_pd_older_weather",
+     "fade": 6
+    },
+    {
+     "at": 166,
+     "track": "vol5_pd_white_rose",
+     "fade": 7
+    },
+    {
+     "at": 172,
+     "track": "vol5_pd_corporate_idol",
+     "fade": 5
+    },
+    {
+     "at": 182,
+     "track": "vol5_pd_the_score",
+     "fade": 6
+    },
+    {
+     "at": 188,
+     "track": "vol5_pd_chalk_verses",
+     "fade": 6
+    },
+    {
+     "at": 196,
+     "track": "vol5_pd_the_score",
+     "fade": 6
+    },
+    {
+     "at": 202,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 213,
+     "track": "vol5_pd_take_two",
+     "fade": 6
+    },
+    {
+     "at": 226,
+     "track": "vol5_pd_where_were_going",
+     "fade": 6
+    },
+    {
+     "at": 241,
+     "track": "vol5_pd_stars_collapsing",
+     "fade": 5
+    },
+    {
+     "at": 253,
+     "track": "vol5_pd_cork_hat",
+     "fade": 6
+    },
+    {
+     "at": 258,
+     "silence": true,
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch21_world": {
+   "score": true,
+   "track": "vol5_pd_cork_hat",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 13,
+     "track": "vol5_pd_pink_one",
+     "fade": 5
+    },
+    {
+     "at": 24,
+     "track": "vol5_pd_cork_hat",
+     "fade": 5
+    },
+    {
+     "at": 28,
+     "track": "vol5_pd_begun_planting",
+     "fade": 6
+    },
+    {
+     "at": 33,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 38,
+     "track": "vol5_pd_begun_planting",
+     "fade": 5
+    },
+    {
+     "at": 43,
+     "track": "vol5_pd_he_waved",
+     "fade": 6
+    },
+    {
+     "at": 54,
+     "track": "vol5_pd_rattling_bones",
+     "fade": 5
+    },
+    {
+     "at": 61,
+     "track": "vol5_pd_cork_hat",
+     "fade": 4
+    },
+    {
+     "at": 63,
+     "track": "vol5_pd_operated",
+     "fade": 5
+    },
+    {
+     "at": 69,
+     "track": "vol5_pd_the_score",
+     "fade": 6
+    },
+    {
+     "at": 76,
+     "track": "vol5_pd_restless",
+     "fade": 5
+    },
+    {
+     "at": 80,
+     "track": "vol5_pd_the_painter",
+     "fade": 6
+    },
+    {
+     "at": 87,
+     "track": "vol5_pd_corporate_idol",
+     "fade": 5
+    },
+    {
+     "at": 90,
+     "track": "vol5_pd_two_speeds",
+     "fade": 5
+    },
+    {
+     "at": 93,
+     "track": "vol5_pd_calling_card",
+     "fade": 6
+    },
+    {
+     "at": 95,
+     "track": "vol5_pd_take_two",
+     "fade": 6
+    },
+    {
+     "at": 99,
+     "track": "vol5_pd_narwhal",
+     "fade": 6
+    },
+    {
+     "at": 106,
+     "track": "vol5_pd_pink_one",
+     "fade": 5
+    },
+    {
+     "at": 115,
+     "track": "vol5_pd_cork_hat",
+     "fade": 5
+    },
+    {
+     "at": 127,
+     "track": "vol5_pd_where_were_going",
+     "fade": 5
+    },
+    {
+     "at": 136,
+     "track": "vol5_pd_luminous_bruise",
+     "fade": 6
+    },
+    {
+     "at": 144,
+     "track": "vol5_pd_tem_waiting",
+     "fade": 6
+    },
+    {
+     "at": 154,
+     "track": "vol5_pd_cork_hat",
+     "fade": 5
+    },
+    {
+     "at": 163,
+     "track": "vol5_pd_fool_took_his",
+     "fade": 7
+    }
+   ]
   }
  },
  "locales": {
@@ -3562,6 +5044,258 @@
   "vol6_pd_one_day_left": {
    "lufs": -20.6,
    "out": 82.0,
+   "xfade": 5
+  },
+  "vol5_pd_option_c": {
+   "lufs": -10.2,
+   "out": 291.0,
+   "xfade": 5
+  },
+  "vol5_pd_mirror_shard": {
+   "lufs": -14.9,
+   "out": 32.5,
+   "xfade": 3
+  },
+  "vol5_pd_casserole": {
+   "lufs": -17.4,
+   "out": 47.5,
+   "xfade": 5
+  },
+  "vol5_pd_he_waved": {
+   "lufs": -21.3,
+   "out": 134.5,
+   "xfade": 5
+  },
+  "vol5_pd_static_cling": {
+   "lufs": -6.6,
+   "db": -1,
+   "out": 269.5,
+   "xfade": 5
+  },
+  "vol5_pd_who_am_i": {
+   "lufs": -13.2,
+   "start": 12,
+   "in": 16,
+   "out": 153.0,
+   "xfade": 5
+  },
+  "vol5_pd_two_heartbeats": {
+   "lufs": -19.0,
+   "out": 112.5,
+   "xfade": 5
+  },
+  "vol5_pd_where_were_going": {
+   "lufs": -14.2,
+   "out": 137.4,
+   "xfade": 5
+  },
+  "vol5_pd_helm_of_nothing": {
+   "lufs": -18.0,
+   "out": 156.5,
+   "xfade": 5
+  },
+  "vol5_pd_calling_card": {
+   "lufs": -10.2,
+   "out": 484.5,
+   "xfade": 5
+  },
+  "vol5_pd_fear_of_him": {
+   "lufs": -16.0,
+   "out": 309.0,
+   "xfade": 5
+  },
+  "vol5_pd_tight_smiles": {
+   "lufs": -13.7,
+   "out": 173.0,
+   "xfade": 5
+  },
+  "vol5_pd_hollandaise": {
+   "lufs": -15.1,
+   "out": 180.0,
+   "xfade": 5
+  },
+  "vol5_pd_two_speeds": {
+   "lufs": -11.9,
+   "db": -1,
+   "out": 190.5,
+   "xfade": 5
+  },
+  "vol5_pd_straight_enough": {
+   "lufs": -14.2,
+   "db": -1,
+   "out": 178.0,
+   "xfade": 5
+  },
+  "vol5_pd_option_four": {
+   "lufs": -20.5,
+   "out": 435.0,
+   "xfade": 5
+  },
+  "vol5_pd_operated": {
+   "lufs": -25.1,
+   "db": 2,
+   "out": 373.5,
+   "xfade": 5
+  },
+  "vol5_pd_gutter_saints": {
+   "lufs": -13.1,
+   "out": 313.0,
+   "xfade": 5
+  },
+  "vol5_pd_the_score": {
+   "lufs": -13.5,
+   "out": 383.5,
+   "xfade": 5
+  },
+  "vol5_pd_ouroboros": {
+   "lufs": -15.3,
+   "out": 228.5,
+   "xfade": 5
+  },
+  "vol5_pd_letter_to_j": {
+   "lufs": -15.0,
+   "out": 167.5,
+   "xfade": 5
+  },
+  "vol5_pd_library_of_decay": {
+   "lufs": -17.0,
+   "out": 263.0,
+   "xfade": 5
+  },
+  "vol5_pd_chalk_verses": {
+   "lufs": -13.6,
+   "out": 297.0,
+   "xfade": 5
+  },
+  "vol5_pd_void_breathes": {
+   "lufs": -18.8,
+   "out": 298.5,
+   "xfade": 5
+  },
+  "vol5_pd_cork_hat": {
+   "lufs": -14.5,
+   "out": 476.0,
+   "xfade": 5
+  },
+  "vol5_pd_pink_one": {
+   "lufs": -21.4,
+   "out": 91.5,
+   "xfade": 5
+  },
+  "vol5_pd_temple_to_control": {
+   "lufs": -14.2,
+   "db": -2,
+   "out": 86.4,
+   "xfade": 5
+  },
+  "vol5_pd_the_wheel": {
+   "lufs": -18.3,
+   "out": 171.0,
+   "xfade": 5
+  },
+  "vol5_pd_kind_of_contract": {
+   "lufs": -18.5,
+   "out": 131.8,
+   "xfade": 5
+  },
+  "vol5_pd_the_painter": {
+   "lufs": -19.7,
+   "out": 69.0,
+   "xfade": 5
+  },
+  "vol5_pd_kerning": {
+   "lufs": -22.6,
+   "out": 63.3,
+   "xfade": 5
+  },
+  "vol5_pd_corporate_idol": {
+   "lufs": -9.4,
+   "db": -2,
+   "out": 114.0,
+   "xfade": 5
+  },
+  "vol5_pd_older_weather": {
+   "lufs": -15.4,
+   "out": 210.0,
+   "xfade": 5
+  },
+  "vol5_pd_step_stool": {
+   "lufs": -9.6,
+   "db": 1,
+   "out": 329.0,
+   "xfade": 5
+  },
+  "vol5_pd_do_it_twice": {
+   "lufs": -11.9,
+   "out": 256.6,
+   "xfade": 5
+  },
+  "vol5_pd_needle_kissed": {
+   "lufs": -17.8,
+   "out": 242.5,
+   "xfade": 5
+  },
+  "vol5_pd_white_rose": {
+   "lufs": -11.9,
+   "out": 147.5,
+   "xfade": 5
+  },
+  "vol5_pd_two_presences": {
+   "lufs": -20.7,
+   "db": 1,
+   "out": 210.0,
+   "xfade": 5
+  },
+  "vol5_pd_narwhal": {
+   "lufs": -14.1,
+   "out": 271.0,
+   "xfade": 5
+  },
+  "vol5_pd_twelve_minutes": {
+   "lufs": -18.2,
+   "out": 100.5,
+   "xfade": 5
+  },
+  "vol5_pd_chair_down": {
+   "lufs": -10.0,
+   "out": 213.0,
+   "xfade": 5
+  },
+  "vol5_pd_take_two": {
+   "lufs": -9.2,
+   "out": 251.5,
+   "xfade": 5
+  },
+  "vol5_pd_begun_planting": {
+   "lufs": -23.5,
+   "out": 47.0,
+   "xfade": 5
+  },
+  "vol5_pd_azrael": {
+   "lufs": -18.6,
+   "out": 213.5,
+   "xfade": 5
+  },
+  "vol5_pd_displaced_dreamers": {
+   "lufs": -13.3,
+   "db": -1,
+   "out": 156.0,
+   "xfade": 5
+  },
+  "vol5_pd_stars_collapsing": {
+   "lufs": -0.6,
+   "db": -3,
+   "out": 360.9,
+   "xfade": 5
+  },
+  "vol5_pd_tem_waiting": {
+   "lufs": -13.3,
+   "out": 74.7,
+   "xfade": 5
+  },
+  "vol5_whispers_theme": {
+   "lufs": -19.7,
+   "out": 61.8,
    "xfade": 5
   }
  }

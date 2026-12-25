@@ -6200,5 +6200,831 @@
    "vol6_ch23_sleep"
   ],
   "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_option_c",
+  "vol": 5,
+  "title": "The Comforting Void",
+  "src": "assets/audio/bgm/vol5_pd_option_c.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "Elicia Duchane, packing a rented bungalow like a set she's about to strike. Option A is the slaughterhouse. Option B is tea with the mannequins. 'Option C — Realize free will is an illusion and embrace the comforting void.' It 'didn't test well with focus groups'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch2_priestess",
+   "vol5_ch2_priestess_b",
+   "vol5_ch16_tower",
+   "vol5_ch19_sun"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_mirror_shard",
+  "vol": 5,
+  "title": "A Dozen Elicias",
+  "src": "assets/audio/bgm/vol5_pd_mirror_shard.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "A cracked piece of mirror from the edge of the sinkhole. 'She had thrown it out twice. It had returned twice.' She holds it up. 'A dozen Elicias staring back, each slightly different, none quite whole.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch2_priestess",
+   "vol5_ch2_priestess_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_casserole",
+  "vol": 5,
+  "title": "Casserole?",
+  "src": "assets/audio/bgm/vol5_pd_casserole.mp3",
+  "composer": "Monplaisir",
+  "desc": "'Philip had texted Mackenzie, that night, a single word: casserole?' She had texted back: casserole. 'The casserole had not, in the end, helped.' It is now in the freezer. 'They did not discuss the casserole.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch2_priestess_b",
+   "vol5_ch6_lovers"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_he_waved",
+  "vol": 5,
+  "title": "He Waved",
+  "src": "assets/audio/bgm/vol5_pd_he_waved.mp3",
+  "composer": "Brevyn",
+  "desc": "A Polaroid on a Saturday morning: Houston Street, the part that went into the sinkhole, and Mackenzie's older brother walking away. On the back, two words. 'He never waved at anybody he didn't know. He used to make fun of dad for it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch6_lovers",
+   "vol5_ch16_tower",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_static_cling",
+  "vol": 5,
+  "title": "Labels Were Just Static Cling",
+  "src": "assets/audio/bgm/vol5_pd_static_cling.mp3",
+  "composer": "Oldboy Melody",
+  "desc": "Nicola Greer, nineteen, hostess, 'chaos wrapped in a too-tight hostess uniform'. She gives them the standard-issue smile. 'Honed to perfection. Sharp enough to cut glass.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch3_empress",
+   "vol5_ch12_hanged"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_who_am_i",
+  "vol": 5,
+  "title": "Who Am I. Where Is My Father.",
+  "src": "assets/audio/bgm/vol5_pd_who_am_i.mp3",
+  "composer": "Xtremlawyer",
+  "desc": "Aria, the other one behind Nicola's eyes, on being in a body. 'This is not a body. This is a protocol.' 'Run. Find the exit node.' 'Aria. There is no exit node.' 'That is statistically improbable.' 'Welcome to meat.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch3_empress",
+   "vol5_ch12_hanged",
+   "vol5_ch18_moon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_two_heartbeats",
+  "vol": 5,
+  "title": "Two Heartbeats. Maybe Three.",
+  "src": "assets/audio/bgm/vol5_pd_two_heartbeats.mp3",
+  "composer": "Brevyn",
+  "desc": "'The first kick was the old kick. The second kick was new.' It was, somehow, articulate. Aria translates: 'Not yet. But soon.' 'Two heartbeats inside her, now. Maybe three.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch3_empress"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_where_were_going",
+  "vol": 5,
+  "title": "I Know Where We're Going",
+  "src": "assets/audio/bgm/vol5_pd_where_were_going.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The third one speaks from the back seat, before she's born. 'Mama. Mom. It's okay. I know where we're going. Stay in the car.' Later she would like a film recommendation. 'Princess Mononoke. Start there.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch18_moon",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_helm_of_nothing",
+  "vol": 5,
+  "title": "At the Helm of Nothing",
+  "src": "assets/audio/bgm/vol5_pd_helm_of_nothing.mp3",
+  "composer": "Brevyn",
+  "desc": "Dante D'Ambrosio, sixty, in the upper office of a boat that has never sailed. He polishes a brass rail that is the wrong brass, 'on the principle that a man who maintains the wrong thing maintains something'. 'The Emperor, at the helm of nothing, drank.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch4_emperor"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_calling_card",
+  "vol": 5,
+  "title": "Time's Calling Card",
+  "src": "assets/audio/bgm/vol5_pd_calling_card.mp3",
+  "composer": "Mugwump",
+  "desc": "Plain white stock. Consulting. 'I know you, you sonofabitch. I knew you in 1987. You haven't aged.' He sets the empty glass on top of the card and walks out on deck. 'The river, in its slow indifferent program, received him.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch4_emperor",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_fear_of_him",
+  "vol": 5,
+  "title": "The Fear of Him Was the Point",
+  "src": "assets/audio/bgm/vol5_pd_fear_of_him.mp3",
+  "composer": "Mystified",
+  "desc": "Quentin Paul, seminary school dropout, holding court over untouched coffee. 'He gonna eat?' 'He's never gonna eat, Hector.' 'The fear of him was the point. The empire was just the means.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant",
+   "vol5_ch7_chariot",
+   "vol5_ch15_devil"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_tight_smiles",
+  "vol": 5,
+  "title": "Tight Smiles and Too Much Hairspray",
+  "src": "assets/audio/bgm/vol5_pd_tight_smiles.mp3",
+  "composer": "Softspace",
+  "desc": "Maya Daigle, age seven, outside St. Jude's in a dress with a tag that bites. 'Grown-ups were weird. Especially the scary ones who looked like they had swallowed God whole and were still hungry.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_hollandaise",
+  "vol": 5,
+  "title": "Its Own Special Circle of Hell",
+  "src": "assets/audio/bgm/vol5_pd_hollandaise.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Gloria Reyes, working Sunday brunch since 1996. 'The mimosas were too sweet. The eggs Florentine had a hollandaise that broke if you looked at it wrong.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_two_speeds",
+  "vol": 5,
+  "title": "Gone and About to Be Gone",
+  "src": "assets/audio/bgm/vol5_pd_two_speeds.mp3",
+  "composer": "Chump Change",
+  "desc": "Antonio D'Ambrosio 'had two speeds: gone and about to be gone'. A girlfriend said it. 'The girlfriend had not, at the time, intended it as a compliment.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant",
+   "vol5_ch7_chariot",
+   "vol5_ch8_strength",
+   "vol5_ch15_devil",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_straight_enough",
+  "vol": 5,
+  "title": "It's Straight Enough",
+  "src": "assets/audio/bgm/vol5_pd_straight_enough.mp3",
+  "composer": "Mystified",
+  "desc": "A cypress beam two days in the hanging. 'Boss, it's straight enough.' 'It needs to be straight, not straight enough.' 'Boss, in this building, in this town, in this neighborhood, that is the same word.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch7_chariot"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_option_four",
+  "vol": 5,
+  "title": "Option Four",
+  "src": "assets/audio/bgm/vol5_pd_option_four.mp3",
+  "composer": "Mystified",
+  "desc": "'Option four is you let me handle it.' 'What does that mean.' 'It means you let me handle it.' Then, very gently: 'It means you don't ask me what it means.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch7_chariot",
+   "vol5_ch8_strength",
+   "vol5_ch15_devil"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_operated",
+  "vol": 5,
+  "title": "I Am the Operated",
+  "src": "assets/audio/bgm/vol5_pd_operated.mp3",
+  "composer": "Mystified",
+  "desc": "The ceiling fan wobbles 'like a dying pelican'. The Devil looks back out of the microwave door, afraid. 'The chains, this morning, were pointing back.' 'The grift, today, was him.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch15_devil",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_gutter_saints",
+  "vol": 5,
+  "title": "The One He Played for No Audience",
+  "src": "assets/audio/bgm/vol5_pd_gutter_saints.mp3",
+  "composer": "Bordo",
+  "desc": "Before the tourists are awake a man plays his only true song in a New Orleans doorway, 'because there was no audience to play it for, and because the playing was the point'. He 'did not, in any obvious sense, want anything from anyone'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch7_chariot",
+   "vol5_ch8_strength",
+   "vol5_ch15_devil"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_the_score",
+  "vol": 5,
+  "title": "The Score",
+  "src": "assets/audio/bgm/vol5_pd_the_score.mp3",
+  "composer": "Bordo",
+  "desc": "Douglas Forte in the corner booth of the Iron Crow, watching a muted game. 'The beer was piss-warm. Tasted like regret strained through an old sock.' 'The Saints, on the new screen, were behind by ten.' There was every reason, now, to keep watching anyway.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch8_strength",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_ouroboros",
+  "vol": 5,
+  "title": "A Picture of Itself Eating Itself",
+  "src": "assets/audio/bgm/vol5_pd_ouroboros.mp3",
+  "composer": "lo-fi is sci-fi",
+  "desc": "The snake on Doug's forearm. She said it was the only honest piece of him. 'Because it's a picture of itself eating itself, and that's true.' 'The anchor, cut loose to save the ship. Or maybe just to save Jimmy.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch8_strength",
+   "vol5_ch15_devil"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_letter_to_j",
+  "vol": 5,
+  "title": "Tell Maya I Think About Her",
+  "src": "assets/audio/bgm/vol5_pd_letter_to_j.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "A small desk over a laundromat, a third-grade hand. 'I know what option four is. I figured it out tonight at the bar.' 'You should not change your plan.' 'Tell Maya I think about her. Don't tell her how.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch8_strength",
+   "vol5_ch15_devil",
+   "vol5_ch16_tower",
+   "vol5_ch17_star",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_library_of_decay",
+  "vol": 5,
+  "title": "The Crow Had No Name",
+  "src": "assets/audio/bgm/vol5_pd_library_of_decay.mp3",
+  "composer": "Cvijaxo",
+  "desc": "Joanna LeMoine, librarian of the ruins, and her staff: a three-legged cat, a one-eyed dog, and a crow that 'refused all names, in the way crows do, by simply continuing to be a crow regardless of what you called it'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant",
+   "vol5_ch9_hermit",
+   "vol5_ch17_star",
+   "vol5_ch18_moon",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_chalk_verses",
+  "vol": 5,
+  "title": "I Am Only Beginning to Learn, to Read",
+  "src": "assets/audio/bgm/vol5_pd_chalk_verses.mp3",
+  "composer": "Softspace",
+  "desc": "Chalk, then charcoal, on whatever wall is clean enough. 'And the bird brings me the past / In small bright pieces.' Months later, different ink: 'I did not lose Douglas. I sent him.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch8_strength",
+   "vol5_ch9_hermit",
+   "vol5_ch17_star",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_void_breathes",
+  "vol": 5,
+  "title": "The Void Breathed Up",
+  "src": "assets/audio/bgm/vol5_pd_void_breathes.mp3",
+  "composer": "Softspace",
+  "desc": "The lip of the sinkhole. Joanna went down once, in the bad winter, and has told nobody what she found. 'The void had received the answer.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch9_hermit",
+   "vol5_ch17_star",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_cork_hat",
+  "vol": 5,
+  "title": "The Figure in the Cork Hat",
+  "src": "assets/audio/bgm/vol5_pd_cork_hat.mp3",
+  "composer": "The Finer Points Of Sadism",
+  "desc": "On a deli receipt from 1987: 'a small four-foot-tall figure in a cork hat, smoking a hand-rolled cigarette, sitting beside a river'. And: 'See you soon.' He's in no hurry. 'Seven years. Pfft. I can do seven years standing on my head.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch9_hermit",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_pink_one",
+  "vol": 5,
+  "title": "Pink One",
+  "src": "assets/audio/bgm/vol5_pd_pink_one.mp3",
+  "composer": "Brevyn",
+  "desc": "'Poke that hole much harder, pink one. And somethin' uglier than you gonna come lookin'.' 'Ain't scared.' 'Course not. Ignorance is bliss, ain't it?'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_temple_to_control",
+  "vol": 5,
+  "title": "A Temple to Control",
+  "src": "assets/audio/bgm/vol5_pd_temple_to_control.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Erica Campbell, twelve floors over Houston. 'Black and white. Plaintiff and defendant.' Chrome, glass, and a bird that can't make up its mind. 'Hawks did not, in her experience, indecide.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch10_wheel",
+   "vol5_ch11_justice",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_the_wheel",
+  "vol": 5,
+  "title": "The Wheel Is Simply the Wheel",
+  "src": "assets/audio/bgm/vol5_pd_the_wheel.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'The wheel is not cruel. The wheel is not kind. The wheel is simply the wheel.' 'The wheel kept spinning. She, for once, allowed it to.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch10_wheel",
+   "vol5_ch11_justice",
+   "vol5_ch14_temperance"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_kind_of_contract",
+  "vol": 5,
+  "title": "It's Not That Kind of Contract",
+  "src": "assets/audio/bgm/vol5_pd_kind_of_contract.mp3",
+  "composer": "Brevyn",
+  "desc": "Alberto D'Ambrosio, Houston, calling for a favor. 'If this is about your brother, the answer is no.' 'How did you know it was about Antonio.' 'Because everything's about Antonio with you.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch10_wheel",
+   "vol5_ch11_justice"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_the_painter",
+  "vol": 5,
+  "title": "Three-Eleven AM",
+  "src": "assets/audio/bgm/vol5_pd_the_painter.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "He's saved in her phone under J, 'on the theory that calling him Jordan would make the sleeping-together feel like a relationship'. He calls at three AM about 'the hidden geometry of despair'. 'She still picked up.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch10_wheel",
+   "vol5_ch11_justice",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_kerning",
+  "vol": 5,
+  "title": "Still Wrong",
+  "src": "assets/audio/bgm/vol5_pd_kerning.mp3",
+  "composer": "Brevyn",
+  "desc": "Anna Logue against a headline. 'She adjusted the kerning by .05 points. Still wrong.' 'brain empty. send artisanal pastry gifs.' The sixth one was 'a croissant rotating slowly on a turntable'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch11_justice"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_corporate_idol",
+  "vol": 5,
+  "title": "The Perfect Shade of Millennial Pink",
+  "src": "assets/audio/bgm/vol5_pd_corporate_idol.mp3",
+  "composer": "Galactic1",
+  "desc": "'She took a deep breath and hit delete. Blank screen. Terrifying. Perfect.' She builds a courtroom out of the client's logo, 'Subtle enough to deny. Specific enough to read.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch11_justice",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_older_weather",
+  "vol": 5,
+  "title": "Weather Belonging to the Older System",
+  "src": "assets/audio/bgm/vol5_pd_older_weather.mp3",
+  "composer": "Softspace",
+  "desc": "'Natalie David did not so much unlock her apartment door as phase through it.' Tonight the air tastes of ozone. 'The ozone-and-asphalt taste was a reading. She did not, yet, know what it was reading.' She would find out. She always did.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch12_hanged",
+   "vol5_ch13_death",
+   "vol5_ch18_moon",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_step_stool",
+  "vol": 5,
+  "title": "Slightly Above the Right Shoulder",
+  "src": "assets/audio/bgm/vol5_pd_step_stool.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "She puts on a record. The voice comes from nowhere near the speaker. 'Slightly above. About the height a person standing on the small step-stool by her bookshelf would be, if a person were standing on the small step-stool.' 'She moved.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch12_hanged",
+   "vol5_ch18_moon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_do_it_twice",
+  "vol": 5,
+  "title": "We'll Do It Twice",
+  "src": "assets/audio/bgm/vol5_pd_do_it_twice.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Three forty-two in the morning, shoes off, kettle on. 'How many of you came in just now.' 'Two. There are two of us. Which one of us would you like to read.' 'Both. I'll read for both. We'll do it twice.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch12_hanged",
+   "vol5_ch18_moon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_needle_kissed",
+  "vol": 5,
+  "title": "The Needle Kissed Anyway",
+  "src": "assets/audio/bgm/vol5_pd_needle_kissed.mp3",
+  "composer": "Mystified",
+  "desc": "Five oh-seven. 'The tonearm had lifted itself.' 'The unit was still off. The unit did not have electricity to kiss with. The needle kissed anyway.' 'You have a visitor coming. Wake the girl. Both of her.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch12_hanged",
+   "vol5_ch18_moon",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_white_rose",
+  "vol": 5,
+  "title": "Well. There You Are.",
+  "src": "assets/audio/bgm/vol5_pd_white_rose.mp3",
+  "composer": "Softspace",
+  "desc": "Room 217, before dawn. Nobody brought the rose. 'Alice looked at the rose. The rose looked back.' 'She approved.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch10_wheel",
+   "vol5_ch13_death",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_two_presences",
+  "vol": 5,
+  "title": "Is One of You Henry, After All",
+  "src": "assets/audio/bgm/vol5_pd_two_presences.mp3",
+  "composer": "Softspace",
+  "desc": "Something sits down in the chair and doesn't move it. 'Alice approved.' After a while there are two of them. 'She thought, Henry. I'm coming. Don't dig anything up.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch13_death"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_narwhal",
+  "vol": 5,
+  "title": "The Narwhal Mug",
+  "src": "assets/audio/bgm/vol5_pd_narwhal.mp3",
+  "composer": "Cvijaxo",
+  "desc": "John Frank in Montreal, years on. The narwhal is holding 'what appeared to be a tiny accordion'. 'The mug was, by any aesthetic measure, ridiculous.' It was also perfect. 'The dates were not random. The dates clustered.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch14_temperance",
+   "vol5_ch16_tower",
+   "vol5_ch19_sun",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_twelve_minutes",
+  "vol": 5,
+  "title": "I Want a Croissant",
+  "src": "assets/audio/bgm/vol5_pd_twelve_minutes.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'I'm fourteen minutes late.' 'Twelve. I was generous.' 'You are always generous.' 'I've earned a croissant.' 'Get two.' 'One, Elicia.' 'One. Fine.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch19_sun"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_chair_down",
+  "vol": 5,
+  "title": "The Chair Had to Come Down",
+  "src": "assets/audio/bgm/vol5_pd_chair_down.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "The Tower, Montreal, three months behind on the rent. 'It felt mostly like eviction.' 'The Tower was the realization that the chair was the failure.' 'The chair had to come down.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch16_tower"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_take_two",
+  "vol": 5,
+  "title": "Take Two",
+  "src": "assets/audio/bgm/vol5_pd_take_two.mp3",
+  "composer": "The Kyoto Connection",
+  "desc": "'Hi. My name is Elicia. I have been telling stories about other people for a long time.' She drinks from her mother's cup. 'The tea was the cheapest tea in the cupboard. The tea was excellent.' 'It was, for the first time in twelve years, enough.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch16_tower",
+   "vol5_ch19_sun",
+   "vol5_ch20_judgement",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_begun_planting",
+  "vol": 5,
+  "title": "She Had, on Waking, Begun Planting",
+  "src": "assets/audio/bgm/vol5_pd_begun_planting.mp3",
+  "composer": "Brevyn",
+  "desc": "'Joanna had slept, that night, for fourteen hours. The first real sleep in three years.' And in a café window, for the length of one warm Tuesday: 'The light held.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch19_sun",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_azrael",
+  "vol": 5,
+  "title": "The Mail Was Received",
+  "src": "assets/audio/bgm/vol5_pd_azrael.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "10:47 AM, a Tuesday, and 'a low groan from the gut of the earth'. 'The scales tilted. The mail was received. The next movement began.' The reply had taken thirty-nine years. 'The addressee did not consider this unusual.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_displaced_dreamers",
+  "vol": 5,
+  "title": "From a Chorus of Displaced Dreamers",
+  "src": "assets/audio/bgm/vol5_pd_displaced_dreamers.mp3",
+  "composer": "Mystified",
+  "desc": "'the lovers cling like roots exposed', 'the lawyer sees the scales shatter', 'the Fool understands nothing, and everything'. The car's radio, 'which has been off, plays a single note of a melody nobody in the car has ever heard'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch17_star",
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_stars_collapsing",
+  "vol": 5,
+  "title": "The Sound of Stars Collapsing",
+  "src": "assets/audio/bgm/vol5_pd_stars_collapsing.mp3",
+  "composer": "Postmeshische",
+  "desc": "'Ethereal music soared, discordant and terrifyingly beautiful, the sound of stars collapsing and novas igniting.' 'And the first note of the music to come was the sound of the world screaming.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch20_judgement"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_tem_waiting",
+  "vol": 5,
+  "title": "She Was, Without Yet Knowing It, Waiting",
+  "src": "assets/audio/bgm/vol5_pd_tem_waiting.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Blue dreadlocks, a yellow slicker, no rain. She looks at John in a Montreal café for a fraction of a second. Later, on a pier in Oregon, she's reading his novel 'for the third time'. 'Soon, she would find out what for.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch19_sun",
+   "vol5_ch21_world"
+  ],
+  "pd_bed": true
  }
 ]

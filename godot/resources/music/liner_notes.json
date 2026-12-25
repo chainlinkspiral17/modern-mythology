@@ -1127,38 +1127,12 @@
     "antonio"
    ],
    "lore": "Single piano figure on the upbeat, returning each time the call doesn't connect.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch15_devil",
-     "title": "The Devil"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch5_hierophant",
-     "title": "The Hierophant"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch7_chariot",
-     "title": "The Chariot"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
-   "quote": {
-    "text": "No, Quentin, listen to me for one goddamn second.",
-    "who": "antonio",
-    "scene": "vol5_ch5_hierophant",
-    "scene_title": "The Hierophant"
-   },
+   "heard_in": "the theme of Antonio",
    "art": [
     "res://assets/cg/sleeve_vol3_antonio_theme.jpg",
-    "res://assets/cg/panel_vol5_q_paul.jpg",
-    "res://assets/art/hero/new_orleans_apartment_window_1.png",
-    "res://assets/art/hero/new_orleans_apartment_window_2.png",
-    "res://assets/art/hero/new_orleans_apartment_window_e.png",
-    "res://assets/art/hero/new_orleans_apartment_window_w.png"
+    "res://assets/gallery/antonio.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -1270,25 +1244,11 @@
     "dante"
    ],
    "lore": "A bowed double-bass note held until the bow leaves the string. The father.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch4_emperor",
-     "title": "The Emperor"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
-   "quote": {
-    "text": "The gentleman who just left from Table 14. Did he leave a card with you earlier.",
-    "who": "dante",
-    "scene": "vol5_ch4_emperor",
-    "scene_title": "The Emperor"
-   },
+   "heard_in": "the theme of Dante",
    "art": [
     "res://assets/cg/sleeve_vol4_dante_theme.jpg",
-    "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
-    "res://assets/vn/plates/chapter_v5_ch04.jpg",
     "res://assets/gallery/dante.png"
    ],
    "mood": {
@@ -1329,25 +1289,11 @@
     "nicola"
    ],
    "lore": "A short three-note descending figure on a detuned upright piano. Nicola's signature.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch12_hanged",
-     "title": "The Hanged Man"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
-   "quote": {
-    "text": "I know. I'm sorry. I just — I needed to leave the building, and once I was driving I didn't know where else to go.",
-    "who": "nicola",
-    "scene": "vol5_ch12_hanged",
-    "scene_title": "The Hanged Man"
-   },
+   "heard_in": "the theme of Nicola",
    "art": [
     "res://assets/cg/sleeve_vol4_nicola_theme.jpg",
-    "res://assets/art/hero/natalie_apartment_window.png",
-    "res://assets/vn/plates/chapter_v5_ch12.jpg",
     "res://assets/gallery/nicola.png",
     "res://assets/gallery/nicola_face.png"
    ],
@@ -1395,15 +1341,9 @@
     "alberto"
    ],
    "lore": "Bowed cello single note, dampened. The grieving son.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch10_wheel",
-     "title": "Wheel of Fortune"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Alberto",
    "quote": {
     "text": "Yeah. You are. Listen. Antonio's about to make a decision. I want to be in a position to help him after he makes it. Not before. Before, he wouldn't take help.",
     "who": "alberto",
@@ -1412,8 +1352,6 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_alberto_theme.jpg",
-    "res://assets/vn/plates/chapter_v5_ch10.jpg",
-    "res://assets/art/hero/houston_office_erica_monitor.png",
     "res://assets/gallery/alberto.png"
    ],
    "mood": {
@@ -1579,11 +1517,6 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_ch2_priestess",
-     "title": "The High Priestess"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_prelude_arcana_liar_king",
      "title": "Prologue :: The Liar King"
     },
@@ -1596,6 +1529,11 @@
      "vol": 5,
      "scene": "vol5_ch21_world",
      "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
     },
     {
      "vol": 5,
@@ -1628,11 +1566,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_cicadas_dusk.jpg",
-    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/backgrounds/vol5_prelude_minstrals_green_hull.jpg",
     "res://assets/backgrounds/vol5_prelude_river_shallows.jpg",
     "res://assets/backgrounds/vol5_prelude_steamship_gallery.jpg",
-    "res://assets/backgrounds/vol5_prelude_steamship_interior.jpg"
+    "res://assets/backgrounds/vol5_prelude_steamship_interior.jpg",
+    "res://assets/cg/vol5_prelude_crystal_lattice.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -1651,25 +1589,9 @@
     "elicia"
    ],
    "lore": "Cassette-spool noise + a soft sustained voice-tone (no vocal). Elicia's signature.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch16_tower",
-     "title": "The Tower"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch19_sun",
-     "title": "The Sun"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Elicia",
    "quote": {
     "text": "Because you're writing about dust motes again, and you only write about dust motes when you're avoiding telling me something.",
     "who": "elicia",
@@ -1678,11 +1600,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_elicia_theme_solo.jpg",
-    "res://assets/art/hero/elicia_apartment_skyline.png",
-    "res://assets/art/hero/cafe_olimpico_out_facade.png",
-    "res://assets/vn/plates/chapter_v5_ch16.jpg",
-    "res://assets/vn/plates/chapter_v5_ch19.jpg",
-    "res://assets/vn/plates/chapter_v5_ch02.jpg"
+    "res://assets/gallery/elicia.png",
+    "res://assets/gallery/elicia_face.png",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -1830,15 +1750,9 @@
     "mackenzie"
    ],
    "lore": "Phone-line static + a single piano left-hand figure.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch6_lovers",
-     "title": "The Lovers"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of Mackenzie",
    "quote": {
     "text": "Maybe it's trying to tell us something. About acceptance. Or maybe it's just a metaphor for our bank account.",
     "who": "mackenzie",
@@ -1847,10 +1761,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_mackenzie_theme.jpg",
+    "res://assets/gallery/mackenzie.png",
     "res://assets/art/hero/roberts_kitchen_polaroid.png",
-    "res://assets/art/hero/roberts_kitchen_window_view.png",
-    "res://assets/vn/plates/chapter_v5_ch06.jpg",
-    "res://assets/gallery/mackenzie.png"
+    "res://assets/art/hero/roberts_kitchen_window_view.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -1939,11 +1852,6 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_ch20_judgement",
-     "title": "Judgement"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_ch3_empress",
      "title": "The Empress"
     },
@@ -1963,11 +1871,11 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol5_riverboat_drone.jpg",
-    "res://assets/art/hero/graustark_post_office_window.png",
     "res://assets/art/hero/diner_folded_note.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
-    "res://assets/vn/plates/chapter_v5_ch20.jpg",
-    "res://assets/vn/plates/chapter_v5_ch03.jpg"
+    "res://assets/vn/plates/chapter_v5_ch03.jpg",
+    "res://assets/vn/plates/chapter_v5_ch04.jpg",
+    "res://assets/gallery/nicola.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -2056,28 +1964,11 @@
    "source": "",
    "theme_of": [],
    "lore": "Tarot Gauntlet · Evening Service jukebox B-side. Solo after-hours piano recorded in the diner in 1979.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch8_strength",
-     "title": "Strength"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Evening Service jukebox B-side",
-   "quote": {
-    "text": "Quiet strength. Endurance. Taming the inner beast. Or maybe just letting it sleep, heavily chained, in the corner.",
-    "who": "",
-    "scene": "vol5_ch8_strength",
-    "scene_title": "Strength"
-   },
    "art": [
-    "res://assets/cg/sleeve_vol5_where_the_bar_used_to_be.jpg",
-    "res://assets/art/hero/new_orleans_room_window.png",
-    "res://assets/vn/plates/chapter_v5_ch08.jpg",
-    "res://assets/art/hero/new_orleans_bar_bar_tv_1.png",
-    "res://assets/art/hero/new_orleans_bar_beerneon_1.png",
-    "res://assets/art/hero/new_orleans_bar_beerneon_2.png"
+    "res://assets/cg/sleeve_vol5_where_the_bar_used_to_be.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -7007,9 +6898,9 @@
    "title": "Sixteen Colors",
    "artist": "brevyn",
    "original_title": "Hidden Area",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Dream journal, 1994. A point-and-click nightmare on a cheap FM sound card; the cursor never stops blinking.",
    "plays_in": [
@@ -8922,12 +8813,22 @@
    "title": "Whispers from the Liminal",
    "artist": "brevyn",
    "original_title": "Into the Mist",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "Prelude · a channel page past midnight. Late-night broadcast theme for the episode hub; every episode already up.",
    "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
     {
      "vol": 5,
      "scene": "vol5_prelude_arcana_channel",
@@ -8942,15 +8843,18 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Somewhere a laptop has been left open. A channel page, dark theme, a row of thumbnails the color of rooms with the lights off.",
+    "text": "She had directed the town's ambient despair the way a method actor directed her own breakdown — intimately, with notes.",
     "who": "",
-    "scene": "vol5_prelude_arcana_channel",
-    "scene_title": "Whispers from the Liminal"
+    "scene": "vol5_ch2_priestess",
+    "scene_title": "The High Priestess"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_whispers_theme.jpg",
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/backgrounds/vol5_prelude_whispers_channel.jpg",
-    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
+    "res://assets/vn/plates/chapter_v5_ch_prologue.jpg",
+    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -10965,9 +10869,9 @@
    "title": "In/Flux (Prelude) · Second Reel",
    "artist": "brevyn",
    "original_title": "Off Into the World",
-   "licence": "unknown (Internet Archive upload)",
-   "status": "placeholder · licence to confirm",
-   "source": "via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
    "theme_of": [],
    "lore": "The prelude telling of the teacher's day: 'Caution, brains at work', the drama kid in 'Trust me, I'm Irish', sixth graders rushing to lunch 'bouncing off the walls', a boy who never looks up from The Dead Zone.",
    "plays_in": [
@@ -11046,6 +10950,11 @@
      "vol": 5,
      "scene": "vol5_ch0_booth6",
      "title": "A Fool Between Acts"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch4_emperor",
+     "title": "The Emperor"
     }
    ],
    "plays_in_more": 0,
@@ -11060,9 +10969,9 @@
     "res://assets/cg/sleeve_vol5_pd_riverboat_sign.jpg",
     "res://assets/cg/fool_finale_24_hour_diner.png",
     "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
     "res://assets/vn/plates/chapter_v5_ch00.jpg",
-    "res://assets/art/hero/diner_neonopensign.png",
-    "res://assets/art/hero/riverfront_sign_1.png"
+    "res://assets/vn/plates/chapter_v5_ch04.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -11089,6 +10998,21 @@
      "vol": 5,
      "scene": "vol5_ch0_closing",
      "title": "Ch 0 — The Notebook"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch14_temperance",
+     "title": "Temperance"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
     }
    ],
    "plays_in_more": 0,
@@ -11130,25 +11054,60 @@
     },
     {
      "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
      "scene": "vol5_ch1_magician",
      "title": "The Magician"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch4_emperor",
+     "title": "The Emperor"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch6_lovers",
+     "title": "The Lovers"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+    "text": "When the voicemail notification appeared, she did not, this time, listen to it. She did not listen to it at the office. She did not listen to it in the elevator down.",
     "who": "",
-    "scene": "vol5_ch0_booth6",
-    "scene_title": "A Fool Between Acts"
+    "scene": "vol5_ch11_justice",
+    "scene_title": "Justice"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_walls_are_thin.jpg",
     "res://assets/cg/fool_leap_precipice_door.png",
     "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
     "res://assets/cg/panel_vol5_model_city.jpg",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg",
-    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+    "res://assets/art/hero/houston_office_mother_photo.png"
    ],
    "mood": {
     "palette": "fog",
@@ -11170,6 +11129,16 @@
      "vol": 5,
      "scene": "vol5_ch0_booth6",
      "title": "A Fool Between Acts"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch13_death",
+     "title": "Death"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
     }
    ],
    "plays_in_more": 0,
@@ -11183,10 +11152,10 @@
    "art": [
     "res://assets/cg/sleeve_vol5_pd_paper_flower.jpg",
     "res://assets/cg/panel_vol5_folded_napkin.jpg",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg",
-    "res://assets/art/hero/diner_neonopensign.png",
-    "res://assets/art/hero/riverfront_sign_1.png",
-    "res://assets/art/hero/riverfront_sign_2.png"
+    "res://assets/art/hero/hospice_room_beach_print_1.png",
+    "res://assets/art/hero/hospice_room_beach_print_2.png",
+    "res://assets/art/hero/hospice_room_window.png",
+    "res://assets/art/hero/hospice_room_window_view.png"
    ],
    "mood": {
     "palette": "ember",
@@ -11211,8 +11180,23 @@
     },
     {
      "vol": 5,
+     "scene": "vol5_ch14_temperance",
+     "title": "Temperance"
+    },
+    {
+     "vol": 5,
      "scene": "vol5_ch1_magician",
      "title": "The Magician"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
     },
     {
      "vol": 6,
@@ -11233,18 +11217,18 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Frasier laughed, a sound like rocks tumbling in a metal drum.",
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
     "who": "",
-    "scene": "vol5_ch0_frasier",
-    "scene_title": "Ch 0 — Frasier Temple"
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_rattling_bones.jpg",
     "res://assets/gallery/frasiertemple.png",
     "res://assets/cg/panel_vol5_model_city.jpg",
     "res://assets/cg/panel_vol6_speak_and_spell.jpg",
-    "res://assets/art/hero/miller_kitchen_diego_notebook.png",
-    "res://assets/art/hero/safehouse_bedroom_kwik_stop_notebook.png"
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/montreal_apartment_poster_1.png"
    ],
    "mood": {
     "palette": "ember",
@@ -11271,20 +11255,31 @@
      "vol": 5,
      "scene": "vol5_ch1_magician",
      "title": "The Magician"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Frasier laughed, a sound like rocks tumbling in a metal drum.",
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
     "who": "",
-    "scene": "vol5_ch0_frasier",
-    "scene_title": "Ch 0 — Frasier Temple"
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_restless.jpg",
     "res://assets/cg/sleeve_vol5_demon_moth.jpg",
     "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
     "res://assets/vn/plates/chapter_v5_ch00.jpg",
     "res://assets/vn/plates/chapter_v5_ch01.jpg"
    ],
@@ -11308,21 +11303,27 @@
      "vol": 5,
      "scene": "vol5_ch0_model_city",
      "title": "Ch 0 — Model City"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Hello, the jolt seemed to say, on a frequency below speech. Hello. Stay alert. Sorry about what's coming.",
-    "who": "John",
-    "scene": "vol5_ch0_model_city",
-    "scene_title": "Ch 0 — Model City"
+    "text": "That black egg doohickey hangs quiet 'round the neck today — dark and cool against the skin. Not humming like sometimes.",
+    "who": "",
+    "scene": "vol5_ch21_world",
+    "scene_title": "The World"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_luminous_bruise.jpg",
     "res://assets/cg/vol5_prelude_crystal_lattice.jpg",
     "res://assets/art/hero/diner_john_notebook.png",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -11418,15 +11419,40 @@
      "vol": 5,
      "scene": "vol5_ch0_closing",
      "title": "Ch 0 — The Notebook"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch14_temperance",
+     "title": "Temperance"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch6_lovers",
+     "title": "The Lovers"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch9_hermit",
+     "title": "The Hermit"
     }
    ],
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "He did not put a quarter in. It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.",
+    "text": "Also: I feel, faintly, a hum at the base of my skull that I have not felt since the text in December. The hum is not the same hum. Different vector. Still a hum.",
     "who": "",
-    "scene": "vol5_ch0_closing",
-    "scene_title": "Ch 0 — The Notebook"
+    "scene": "vol5_ch19_sun",
+    "scene_title": "The Sun"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_pd_something_starting.jpg",
@@ -11434,7 +11460,7 @@
     "res://assets/art/hero/diner_john_notebook.png",
     "res://assets/art/hero/diner_rv_distant_1.png",
     "res://assets/art/hero/diner_rv_distant_2.png",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+    "res://assets/art/hero/natalie_apartment_window.png"
    ],
    "mood": {
     "palette": "ember",
@@ -11456,6 +11482,11 @@
      "vol": 5,
      "scene": "vol5_ch0_closing",
      "title": "Ch 0 — The Notebook"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
     }
    ],
    "plays_in_more": 0,
@@ -15398,6 +15429,2122 @@
     "viz": "murmuration"
    },
    "hue": 0.807
+  },
+  "vol5_pd_option_c": {
+   "title": "The Comforting Void",
+   "artist": "The Kyoto Connection",
+   "original_title": "Reveal the Magic",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "Elicia Duchane, packing a rented bungalow like a set she's about to strike. Option A is the slaughterhouse. Option B is tea with the mannequins. 'Option C — Realize free will is an illusion and embrace the comforting void.' It 'didn't test well with focus groups'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Also: I feel, faintly, a hum at the base of my skull that I have not felt since the text in December. The hum is not the same hum. Different vector. Still a hum.",
+    "who": "",
+    "scene": "vol5_ch19_sun",
+    "scene_title": "The Sun"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_option_c.jpg",
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
+    "res://assets/art/hero/elicia_apartment_skyline.png",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png",
+    "res://assets/vn/plates/chapter_v5_ch16.jpg",
+    "res://assets/vn/plates/chapter_v5_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.173
+  },
+  "vol5_pd_mirror_shard": {
+   "title": "A Dozen Elicias",
+   "artist": "Marilyn Roxie",
+   "original_title": "Fairy Music Box",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "A cracked piece of mirror from the edge of the sinkhole. 'She had thrown it out twice. It had returned twice.' She holds it up. 'A dozen Elicias staring back, each slightly different, none quite whole.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She had directed the town's ambient despair the way a method actor directed her own breakdown — intimately, with notes.",
+    "who": "",
+    "scene": "vol5_ch2_priestess",
+    "scene_title": "The High Priestess"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_mirror_shard.jpg",
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
+    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.187
+  },
+  "vol5_pd_casserole": {
+   "title": "Casserole?",
+   "artist": "Monplaisir",
+   "original_title": "Free To Use 7",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Free To Use (2017), CC0 on its Internet Archive page · https://archive.org/details/Monplaisir-FreeToUse",
+   "theme_of": [],
+   "lore": "'Philip had texted Mackenzie, that night, a single word: casserole?' She had texted back: casserole. 'The casserole had not, in the end, helped.' It is now in the freezer. 'They did not discuss the casserole.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch6_lovers",
+     "title": "The Lovers"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Nah. Radio silence. Which is probably worse.",
+    "who": "philip",
+    "scene": "vol5_ch6_lovers",
+    "scene_title": "The Lovers"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_casserole.jpg",
+    "res://assets/art/hero/roberts_kitchen_polaroid.png",
+    "res://assets/art/hero/roberts_kitchen_window_view.png",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
+    "res://assets/vn/plates/chapter_v5_ch06.jpg",
+    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.056
+  },
+  "vol5_pd_he_waved": {
+   "title": "He Waved",
+   "artist": "Brevyn",
+   "original_title": "Mountain View",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "A Polaroid on a Saturday morning: Houston Street, the part that went into the sinkhole, and Mackenzie's older brother walking away. On the back, two words. 'He never waved at anybody he didn't know. He used to make fun of dad for it.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch6_lovers",
+     "title": "The Lovers"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_he_waved.jpg",
+    "res://assets/art/hero/roberts_kitchen_window_view.png",
+    "res://assets/art/hero/elicia_apartment_skyline.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/roberts_kitchen_polaroid.png",
+    "res://assets/vn/plates/chapter_v5_ch16.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.972
+  },
+  "vol5_pd_static_cling": {
+   "title": "Labels Were Just Static Cling",
+   "artist": "Oldboy Melody",
+   "original_title": "Different But Equivalent",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Nicola Greer, nineteen, hostess, 'chaos wrapped in a too-tight hostess uniform'. She gives them the standard-issue smile. 'Honed to perfection. Sharp enough to cut glass.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Inside: the quiet hum of the ancient refrigerator, the scent of dust motes dancing in moonlight slanting through the blinds, and the low crackle of vinyl anticipation before the needle drop.",
+    "who": "",
+    "scene": "vol5_ch12_hanged",
+    "scene_title": "The Hanged Man"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_static_cling.jpg",
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/art/hero/natalie_apartment_window.png",
+    "res://assets/vn/plates/chapter_v5_ch12.jpg",
+    "res://assets/vn/plates/chapter_v5_ch03.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.839
+  },
+  "vol5_pd_who_am_i": {
+   "title": "Who Am I. Where Is My Father.",
+   "artist": "Xtremlawyer",
+   "original_title": "Ghost In The Shell",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Aria, the other one behind Nicola's eyes, on being in a body. 'This is not a body. This is a protocol.' 'Run. Find the exit node.' 'Aria. There is no exit node.' 'That is statistically improbable.' 'Welcome to meat.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Because you've been broadcasting on a frequency Joanna LeMoine has been listening to for thirty-eight years, dear.",
+    "who": "miriam",
+    "scene": "vol5_ch18_moon",
+    "scene_title": "The Moon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_who_am_i.jpg",
+    "res://assets/art/hero/natalie_apartment_window.png",
+    "res://assets/art/hero/natalie_apartment_moon_card.png",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/vn/plates/chapter_v5_ch12.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.889
+  },
+  "vol5_pd_two_heartbeats": {
+   "title": "Two Heartbeats. Maybe Three.",
+   "artist": "Brevyn",
+   "original_title": "(Re)Discovery",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "'The first kick was the old kick. The second kick was new.' It was, somehow, articulate. Aria translates: 'Not yet. But soon.' 'Two heartbeats inside her, now. Maybe three.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Aria felt the jolt too, somewhere in the non-space she navigated. An echo of gravity. A phantom nausea.",
+    "who": "",
+    "scene": "vol5_ch3_empress",
+    "scene_title": "The Empress"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_two_heartbeats.jpg",
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/vn/plates/chapter_v5_ch03.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.764
+  },
+  "vol5_pd_where_were_going": {
+   "title": "I Know Where We're Going",
+   "artist": "Marilyn Roxie",
+   "original_title": "Tiger Lotus",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "The third one speaks from the back seat, before she's born. 'Mama. Mom. It's okay. I know where we're going. Stay in the car.' Later she would like a film recommendation. 'Princess Mononoke. Start there.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_where_were_going.jpg",
+    "res://assets/art/hero/natalie_apartment_moon_card.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/vn/plates/chapter_v5_ch18.jpg",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.475
+  },
+  "vol5_pd_helm_of_nothing": {
+   "title": "At the Helm of Nothing",
+   "artist": "Brevyn",
+   "original_title": "Entering the Citadel",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Dante D'Ambrosio, sixty, in the upper office of a boat that has never sailed. He polishes a brass rail that is the wrong brass, 'on the principle that a man who maintains the wrong thing maintains something'. 'The Emperor, at the helm of nothing, drank.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch4_emperor",
+     "title": "The Emperor"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The man left a folded note on the table. He left a hundred-dollar bill weighted on top of it.",
+    "who": "",
+    "scene": "vol5_ch4_emperor",
+    "scene_title": "The Emperor"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_helm_of_nothing.jpg",
+    "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
+    "res://assets/vn/plates/chapter_v5_ch04.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.997
+  },
+  "vol5_pd_calling_card": {
+   "title": "Time's Calling Card",
+   "artist": "Mugwump",
+   "original_title": "Sad Ballad",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "Plain white stock. Consulting. 'I know you, you sonofabitch. I knew you in 1987. You haven't aged.' He sets the empty glass on top of the card and walks out on deck. 'The river, in its slow indifferent program, received him.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch4_emperor",
+     "title": "The Emperor"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_calling_card.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg",
+    "res://assets/vn/plates/chapter_v5_ch04.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.457
+  },
+  "vol5_pd_fear_of_him": {
+   "title": "The Fear of Him Was the Point",
+   "artist": "Mystified",
+   "original_title": "track 16933748.27",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "Quentin Paul, seminary school dropout, holding court over untouched coffee. 'He gonna eat?' 'He's never gonna eat, Hector.' 'The fear of him was the point. The empire was just the means.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Below, the sounds of the construction crew on their thirty-minute lunch — Spanish on the radio, a hammer doing the slow bored work of hanging a thing the hanger had no opinion about.",
+    "who": "",
+    "scene": "vol5_ch5_hierophant",
+    "scene_title": "The Hierophant"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_fear_of_him.jpg",
+    "res://assets/art/hero/graustark_john_notebook.png",
+    "res://assets/art/hero/riverboat_interior_t17_1.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.472
+  },
+  "vol5_pd_tight_smiles": {
+   "title": "Tight Smiles and Too Much Hairspray",
+   "artist": "Softspace",
+   "original_title": "Smiling Eyes",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "Maya Daigle, age seven, outside St. Jude's in a dress with a tag that bites. 'Grown-ups were weird. Especially the scary ones who looked like they had swallowed God whole and were still hungry.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Below, the sounds of the construction crew on their thirty-minute lunch — Spanish on the radio, a hammer doing the slow bored work of hanging a thing the hanger had no opinion about.",
+    "who": "",
+    "scene": "vol5_ch5_hierophant",
+    "scene_title": "The Hierophant"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_tight_smiles.jpg",
+    "res://assets/art/hero/riverboat_interior_t17_1.png",
+    "res://assets/art/hero/graustark_john_notebook.png",
+    "res://assets/vn/plates/chapter_v5_ch05.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.28
+  },
+  "vol5_pd_hollandaise": {
+   "title": "Its Own Special Circle of Hell",
+   "artist": "Marilyn Roxie",
+   "original_title": "Asia",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Gloria Reyes, working Sunday brunch since 1996. 'The mimosas were too sweet. The eggs Florentine had a hollandaise that broke if you looked at it wrong.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Below, the sounds of the construction crew on their thirty-minute lunch — Spanish on the radio, a hammer doing the slow bored work of hanging a thing the hanger had no opinion about.",
+    "who": "",
+    "scene": "vol5_ch5_hierophant",
+    "scene_title": "The Hierophant"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_hollandaise.jpg",
+    "res://assets/art/hero/graustark_john_notebook.png",
+    "res://assets/art/hero/riverboat_interior_t17_1.png",
+    "res://assets/vn/plates/chapter_v5_ch05.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.699
+  },
+  "vol5_pd_two_speeds": {
+   "title": "Gone and About to Be Gone",
+   "artist": "Chump Change",
+   "original_title": "Footage (feat. Deserved)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Footage / East (Yarn Audio YARN014, 2015), CC BY in the files' own tags",
+   "theme_of": [],
+   "lore": "Antonio D'Ambrosio 'had two speeds: gone and about to be gone'. A girlfriend said it. 'The girlfriend had not, at the time, intended it as a compliment.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "That black egg doohickey hangs quiet 'round the neck today — dark and cool against the skin. Not humming like sometimes.",
+    "who": "",
+    "scene": "vol5_ch21_world",
+    "scene_title": "The World"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_two_speeds.jpg",
+    "res://assets/art/hero/new_orleans_room_window.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png",
+    "res://assets/art/hero/new_orleans_apartment_window_e.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.096
+  },
+  "vol5_pd_straight_enough": {
+   "title": "It's Straight Enough",
+   "artist": "Mystified",
+   "original_title": "track 16933748.6",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "A cypress beam two days in the hanging. 'Boss, it's straight enough.' 'It needs to be straight, not straight enough.' 'Boss, in this building, in this town, in this neighborhood, that is the same word.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The downstairs hammer started up again. The crew was back from lunch. A radio came on, salsa this time, somebody's choice.",
+    "who": "",
+    "scene": "vol5_ch7_chariot",
+    "scene_title": "The Chariot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_straight_enough.jpg",
+    "res://assets/vn/plates/chapter_v5_ch07.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.265
+  },
+  "vol5_pd_option_four": {
+   "title": "Option Four",
+   "artist": "Mystified",
+   "original_title": "track 14681419.12",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "'Option four is you let me handle it.' 'What does that mean.' 'It means you let me handle it.' Then, very gently: 'It means you don't ask me what it means.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The downstairs hammer started up again. The crew was back from lunch. A radio came on, salsa this time, somebody's choice.",
+    "who": "",
+    "scene": "vol5_ch7_chariot",
+    "scene_title": "The Chariot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_option_four.jpg",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png",
+    "res://assets/art/hero/new_orleans_apartment_window_e.png",
+    "res://assets/art/hero/new_orleans_apartment_window_w.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.398
+  },
+  "vol5_pd_operated": {
+   "title": "I Am the Operated",
+   "artist": "Mystified",
+   "original_title": "track 40531585.9",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "The ceiling fan wobbles 'like a dying pelican'. The Devil looks back out of the microwave door, afraid. 'The chains, this morning, were pointing back.' 'The grift, today, was him.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_operated.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png",
+    "res://assets/art/hero/new_orleans_apartment_window_e.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_w.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.123
+  },
+  "vol5_pd_gutter_saints": {
+   "title": "The One He Played for No Audience",
+   "artist": "Bordo",
+   "original_title": "Budyń",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Before the tourists are awake a man plays his only true song in a New Orleans doorway, 'because there was no audience to play it for, and because the playing was the point'. He 'did not, in any obvious sense, want anything from anyone'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The downstairs hammer started up again. The crew was back from lunch. A radio came on, salsa this time, somebody's choice.",
+    "who": "",
+    "scene": "vol5_ch7_chariot",
+    "scene_title": "The Chariot"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_gutter_saints.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png",
+    "res://assets/art/hero/new_orleans_apartment_window_e.png",
+    "res://assets/art/hero/new_orleans_apartment_window_w.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.861
+  },
+  "vol5_pd_the_score": {
+   "title": "The Score",
+   "artist": "Bordo",
+   "original_title": "Psy",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "rj001, CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Douglas Forte in the corner booth of the Iron Crow, watching a muted game. 'The beer was piss-warm. Tasted like regret strained through an old sock.' 'The Saints, on the new screen, were behind by ten.' There was every reason, now, to keep watching anyway.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_the_score.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/new_orleans_room_window.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg",
+    "res://assets/vn/plates/chapter_v5_ch08.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.953
+  },
+  "vol5_pd_ouroboros": {
+   "title": "A Picture of Itself Eating Itself",
+   "artist": "lo-fi is sci-fi",
+   "original_title": "Phase IV",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "The snake on Doug's forearm. She said it was the only honest piece of him. 'Because it's a picture of itself eating itself, and that's true.' 'The anchor, cut loose to save the ship. Or maybe just to save Jimmy.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Quiet strength. Endurance. Taming the inner beast. Or maybe just letting it sleep, heavily chained, in the corner.",
+    "who": "",
+    "scene": "vol5_ch8_strength",
+    "scene_title": "Strength"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_ouroboros.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_e.png",
+    "res://assets/art/hero/new_orleans_apartment_window_w.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/new_orleans_apartment_window_2.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.557
+  },
+  "vol5_pd_letter_to_j": {
+   "title": "Tell Maya I Think About Her",
+   "artist": "Nine Inch Nails",
+   "original_title": "1 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "A small desk over a laundromat, a third-grade hand. 'I know what option four is. I figured it out tonight at the bar.' 'You should not change your plan.' 'Tell Maya I think about her. Don't tell her how.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch15_devil",
+     "title": "The Devil"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch17_star",
+     "title": "The Star"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_letter_to_j.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_w.png",
+    "res://assets/art/hero/elicia_apartment_skyline.png",
+    "res://assets/art/hero/graustark_joanna_letter.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png"
+   ],
+   "mood": {
+    "palette": "sodium",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.994
+  },
+  "vol5_pd_library_of_decay": {
+   "title": "The Crow Had No Name",
+   "artist": "Cvijaxo",
+   "original_title": "Noah's Raven",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "Joanna LeMoine, librarian of the ruins, and her staff: a three-legged cat, a one-eyed dog, and a crow that 'refused all names, in the way crows do, by simply continuing to be a crow regardless of what you called it'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch17_star",
+     "title": "The Star"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch9_hermit",
+     "title": "The Hermit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_library_of_decay.jpg",
+    "res://assets/art/hero/graustark_folded_receipt.png",
+    "res://assets/art/hero/graustark_joanna_notebook.png",
+    "res://assets/art/hero/graustark_joanna_letter.png",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.199
+  },
+  "vol5_pd_chalk_verses": {
+   "title": "I Am Only Beginning to Learn, to Read",
+   "artist": "Softspace",
+   "original_title": "Off Her Lips",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "Chalk, then charcoal, on whatever wall is clean enough. 'And the bird brings me the past / In small bright pieces.' Months later, different ink: 'I did not lose Douglas. I sent him.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch17_star",
+     "title": "The Star"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch8_strength",
+     "title": "Strength"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch9_hermit",
+     "title": "The Hermit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_chalk_verses.jpg",
+    "res://assets/art/hero/graustark_joanna_notebook.png",
+    "res://assets/art/hero/graustark_joanna_letter.png",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/new_orleans_room_window.png"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "murmuration"
+   },
+   "hue": 0.178
+  },
+  "vol5_pd_void_breathes": {
+   "title": "The Void Breathed Up",
+   "artist": "Softspace",
+   "original_title": "Shadowed Forest",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "The lip of the sinkhole. Joanna went down once, in the bad winter, and has told nobody what she found. 'The void had received the answer.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch17_star",
+     "title": "The Star"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch9_hermit",
+     "title": "The Hermit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_void_breathes.jpg",
+    "res://assets/art/hero/graustark_joanna_letter.png",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/graustark_folded_receipt.png",
+    "res://assets/art/hero/graustark_joanna_notebook.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.163
+  },
+  "vol5_pd_cork_hat": {
+   "title": "The Figure in the Cork Hat",
+   "artist": "The Finer Points Of Sadism",
+   "original_title": "Frog Eats Mouse (Feline Persuasion)",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "On a deli receipt from 1987: 'a small four-foot-tall figure in a cork hat, smoking a hand-rolled cigarette, sitting beside a river'. And: 'See you soon.' He's in no hurry. 'Seven years. Pfft. I can do seven years standing on my head.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch9_hermit",
+     "title": "The Hermit"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_cork_hat.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/art/hero/graustark_folded_receipt.png",
+    "res://assets/art/hero/graustark_joanna_notebook.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.066
+  },
+  "vol5_pd_pink_one": {
+   "title": "Pink One",
+   "artist": "Brevyn",
+   "original_title": "West Forest (Bit Version)",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "'Poke that hole much harder, pink one. And somethin' uglier than you gonna come lookin'.' 'Ain't scared.' 'Course not. Ignorance is bliss, ain't it?'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "That black egg doohickey hangs quiet 'round the neck today — dark and cool against the skin. Not humming like sometimes.",
+    "who": "",
+    "scene": "vol5_ch21_world",
+    "scene_title": "The World"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_pink_one.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.132
+  },
+  "vol5_pd_temple_to_control": {
+   "title": "A Temple to Control",
+   "artist": "Marilyn Roxie",
+   "original_title": "Clouds Cast Shadows",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "Erica Campbell, twelve floors over Houston. 'Black and white. Plaintiff and defendant.' Chrome, glass, and a bird that can't make up its mind. 'Hawks did not, in her experience, indecide.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch10_wheel",
+     "title": "Wheel of Fortune"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_temple_to_control.jpg",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch10.jpg",
+    "res://assets/vn/plates/chapter_v5_ch11.jpg",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "bone",
+    "viz": "murmuration"
+   },
+   "hue": 0.829
+  },
+  "vol5_pd_the_wheel": {
+   "title": "The Wheel Is Simply the Wheel",
+   "artist": "Marilyn Roxie",
+   "original_title": "Battleground",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'The wheel is not cruel. The wheel is not kind. The wheel is simply the wheel.' 'The wheel kept spinning. She, for once, allowed it to.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch10_wheel",
+     "title": "Wheel of Fortune"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch14_temperance",
+     "title": "Temperance"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "When the voicemail notification appeared, she did not, this time, listen to it. She did not listen to it at the office. She did not listen to it in the elevator down.",
+    "who": "",
+    "scene": "vol5_ch11_justice",
+    "scene_title": "Justice"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_the_wheel.jpg",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/montreal_apartment_poster_1.png",
+    "res://assets/art/hero/montreal_apartment_poster_2.png",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/art/hero/montreal_apartment_window.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.836
+  },
+  "vol5_pd_kind_of_contract": {
+   "title": "It's Not That Kind of Contract",
+   "artist": "Brevyn",
+   "original_title": "Temple II",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Alberto D'Ambrosio, Houston, calling for a favor. 'If this is about your brother, the answer is no.' 'How did you know it was about Antonio.' 'Because everything's about Antonio with you.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch10_wheel",
+     "title": "Wheel of Fortune"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "When the voicemail notification appeared, she did not, this time, listen to it. She did not listen to it at the office. She did not listen to it in the elevator down.",
+    "who": "",
+    "scene": "vol5_ch11_justice",
+    "scene_title": "Justice"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_kind_of_contract.jpg",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/vn/plates/chapter_v5_ch10.jpg",
+    "res://assets/vn/plates/chapter_v5_ch11.jpg",
+    "res://assets/art/hero/houston_office_erica_monitor.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.52
+  },
+  "vol5_pd_the_painter": {
+   "title": "Three-Eleven AM",
+   "artist": "Marilyn Roxie",
+   "original_title": "Guru",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "He's saved in her phone under J, 'on the theory that calling him Jordan would make the sleeping-together feel like a relationship'. He calls at three AM about 'the hidden geometry of despair'. 'She still picked up.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch10_wheel",
+     "title": "Wheel of Fortune"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_the_painter.jpg",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch10.jpg",
+    "res://assets/vn/plates/chapter_v5_ch11.jpg",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.983
+  },
+  "vol5_pd_kerning": {
+   "title": "Still Wrong",
+   "artist": "Brevyn",
+   "original_title": "Climbing the Citadel",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "Anna Logue against a headline. 'She adjusted the kerning by .05 points. Still wrong.' 'brain empty. send artisanal pastry gifs.' The sixth one was 'a croissant rotating slowly on a turntable'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "When the voicemail notification appeared, she did not, this time, listen to it. She did not listen to it at the office. She did not listen to it in the elevator down.",
+    "who": "",
+    "scene": "vol5_ch11_justice",
+    "scene_title": "Justice"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_kerning.jpg",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/vn/plates/chapter_v5_ch11.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.518
+  },
+  "vol5_pd_corporate_idol": {
+   "title": "The Perfect Shade of Millennial Pink",
+   "artist": "Galactic1",
+   "original_title": "M110",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "'She took a deep breath and hit delete. Blank screen. Terrifying. Perfect.' She builds a courtroom out of the client's logo, 'Subtle enough to deny. Specific enough to read.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch11_justice",
+     "title": "Justice"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_corporate_idol.jpg",
+    "res://assets/art/hero/houston_office_mother_photo.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch11.jpg",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.641
+  },
+  "vol5_pd_older_weather": {
+   "title": "Weather Belonging to the Older System",
+   "artist": "Softspace",
+   "original_title": "Contemplation",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "'Natalie David did not so much unlock her apartment door as phase through it.' Tonight the air tastes of ozone. 'The ozone-and-asphalt taste was a reading. She did not, yet, know what it was reading.' She would find out. She always did.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch13_death",
+     "title": "Death"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_older_weather.jpg",
+    "res://assets/art/hero/hospice_room_beach_print_1.png",
+    "res://assets/art/hero/hospice_room_beach_print_2.png",
+    "res://assets/art/hero/hospice_room_window.png",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/natalie_apartment_window.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.287
+  },
+  "vol5_pd_step_stool": {
+   "title": "Slightly Above the Right Shoulder",
+   "artist": "The Kyoto Connection",
+   "original_title": "Ume No Kaori (feat. Sunawai)",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "She puts on a record. The voice comes from nowhere near the speaker. 'Slightly above. About the height a person standing on the small step-stool by her bookshelf would be, if a person were standing on the small step-stool.' 'She moved.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Because you've been broadcasting on a frequency Joanna LeMoine has been listening to for thirty-eight years, dear.",
+    "who": "miriam",
+    "scene": "vol5_ch18_moon",
+    "scene_title": "The Moon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_step_stool.jpg",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/natalie_apartment_window.png",
+    "res://assets/art/hero/natalie_apartment_moon_card.png",
+    "res://assets/vn/plates/chapter_v5_ch12.jpg",
+    "res://assets/vn/plates/chapter_v5_ch18.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.38
+  },
+  "vol5_pd_do_it_twice": {
+   "title": "We'll Do It Twice",
+   "artist": "Marilyn Roxie",
+   "original_title": "Arabian Princess",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Three forty-two in the morning, shoes off, kettle on. 'How many of you came in just now.' 'Two. There are two of us. Which one of us would you like to read.' 'Both. I'll read for both. We'll do it twice.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Because you've been broadcasting on a frequency Joanna LeMoine has been listening to for thirty-eight years, dear.",
+    "who": "miriam",
+    "scene": "vol5_ch18_moon",
+    "scene_title": "The Moon"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_do_it_twice.jpg",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/natalie_apartment_window.png",
+    "res://assets/art/hero/natalie_apartment_moon_card.png",
+    "res://assets/vn/plates/chapter_v5_ch12.jpg",
+    "res://assets/vn/plates/chapter_v5_ch18.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.825
+  },
+  "vol5_pd_needle_kissed": {
+   "title": "The Needle Kissed Anyway",
+   "artist": "Mystified",
+   "original_title": "UFO 1 (Mister Vapor Remix)",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "Five oh-seven. 'The tonearm had lifted itself.' 'The unit was still off. The unit did not have electricity to kiss with. The needle kissed anyway.' 'You have a visitor coming. Wake the girl. Both of her.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch12_hanged",
+     "title": "The Hanged Man"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch18_moon",
+     "title": "The Moon"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_needle_kissed.jpg",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/natalie_apartment_window.png",
+    "res://assets/art/hero/natalie_apartment_moon_card.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch12.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.981
+  },
+  "vol5_pd_white_rose": {
+   "title": "Well. There You Are.",
+   "artist": "Softspace",
+   "original_title": "Summer Longings",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "Room 217, before dawn. Nobody brought the rose. 'Alice looked at the rose. The rose looked back.' 'She approved.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch10_wheel",
+     "title": "Wheel of Fortune"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch13_death",
+     "title": "Death"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_white_rose.jpg",
+    "res://assets/art/hero/hospice_room_beach_print_2.png",
+    "res://assets/art/hero/hospice_room_window.png",
+    "res://assets/art/hero/hospice_room_window_view.png",
+    "res://assets/art/hero/hospice_room_beach_print_1.png",
+    "res://assets/art/hero/graustark_post_office_window.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.097
+  },
+  "vol5_pd_two_presences": {
+   "title": "Is One of You Henry, After All",
+   "artist": "Softspace",
+   "original_title": "Improvised One",
+   "licence": "CC BY 2.5",
+   "status": "free to use · CC BY 2.5",
+   "source": "Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page · https://archive.org/details/mt007",
+   "theme_of": [],
+   "lore": "Something sits down in the chair and doesn't move it. 'Alice approved.' After a while there are two of them. 'She thought, Henry. I'm coming. Don't dig anything up.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch13_death",
+     "title": "Death"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "quieter than the staff chapel on the third floor where the night nurses sometimes sat to cry without being seen. Hospice quiet was a particular quiet.",
+    "who": "",
+    "scene": "vol5_ch13_death",
+    "scene_title": "Death"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_two_presences.jpg",
+    "res://assets/art/hero/hospice_room_window.png",
+    "res://assets/art/hero/hospice_room_window_view.png",
+    "res://assets/art/hero/hospice_room_beach_print_1.png",
+    "res://assets/art/hero/hospice_room_beach_print_2.png",
+    "res://assets/vn/plates/chapter_v5_ch13.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.572
+  },
+  "vol5_pd_narwhal": {
+   "title": "The Narwhal Mug",
+   "artist": "Cvijaxo",
+   "original_title": "In Cities",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "theme_of": [],
+   "lore": "John Frank in Montreal, years on. The narwhal is holding 'what appeared to be a tiny accordion'. 'The mug was, by any aesthetic measure, ridiculous.' It was also perfect. 'The dates were not random. The dates clustered.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch14_temperance",
+     "title": "Temperance"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_narwhal.jpg",
+    "res://assets/art/hero/montreal_apartment_poster_1.png",
+    "res://assets/art/hero/montreal_apartment_poster_2.png",
+    "res://assets/art/hero/montreal_apartment_window.png",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/montreal_apartment_window_view.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.492
+  },
+  "vol5_pd_twelve_minutes": {
+   "title": "I Want a Croissant",
+   "artist": "Marilyn Roxie",
+   "original_title": "Back in Arabia",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'I'm fourteen minutes late.' 'Twelve. I was generous.' 'You are always generous.' 'I've earned a croissant.' 'Get two.' 'One, Elicia.' 'One. Fine.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Also: I feel, faintly, a hum at the base of my skull that I have not felt since the text in December. The hum is not the same hum. Different vector. Still a hum.",
+    "who": "",
+    "scene": "vol5_ch19_sun",
+    "scene_title": "The Sun"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_twelve_minutes.jpg",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png",
+    "res://assets/vn/plates/chapter_v5_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.282
+  },
+  "vol5_pd_chair_down": {
+   "title": "The Chair Had to Come Down",
+   "artist": "The Kyoto Connection",
+   "original_title": "The Calm Before The Storm",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "The Tower, Montreal, three months behind on the rent. 'It felt mostly like eviction.' 'The Tower was the realization that the chair was the failure.' 'The chair had to come down.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The red light blinked. The room was very quiet. Outside, the November Montreal evening did its grey careful work.",
+    "who": "",
+    "scene": "vol5_ch16_tower",
+    "scene_title": "The Tower"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_chair_down.jpg",
+    "res://assets/art/hero/elicia_apartment_skyline.png",
+    "res://assets/vn/plates/chapter_v5_ch16.jpg",
+    "res://assets/art/hero/elicia_apartment_laptop_screen.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.886
+  },
+  "vol5_pd_take_two": {
+   "title": "Take Two",
+   "artist": "The Kyoto Connection",
+   "original_title": "Voyage II - Satori",
+   "licence": "CC BY-SA 3.0",
+   "status": "placeholder · licence to confirm",
+   "source": "Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release · https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "theme_of": [],
+   "lore": "'Hi. My name is Elicia. I have been telling stories about other people for a long time.' She drinks from her mother's cup. 'The tea was the cheapest tea in the cupboard. The tea was excellent.' 'It was, for the first time in twelve years, enough.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch16_tower",
+     "title": "The Tower"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_take_two.jpg",
+    "res://assets/art/hero/elicia_apartment_skyline.png",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch16.jpg",
+    "res://assets/vn/plates/chapter_v5_ch19.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.349
+  },
+  "vol5_pd_begun_planting": {
+   "title": "She Had, on Waking, Begun Planting",
+   "artist": "Brevyn",
+   "original_title": "Regrowth",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "'Joanna had slept, that night, for fourteen hours. The first real sleep in three years.' And in a café window, for the length of one warm Tuesday: 'The light held.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Also: I feel, faintly, a hum at the base of my skull that I have not felt since the text in December. The hum is not the same hum. Different vector. Still a hum.",
+    "who": "",
+    "scene": "vol5_ch19_sun",
+    "scene_title": "The Sun"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_begun_planting.jpg",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png",
+    "res://assets/vn/plates/chapter_v5_ch19.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.669
+  },
+  "vol5_pd_azrael": {
+   "title": "The Mail Was Received",
+   "artist": "Marilyn Roxie",
+   "original_title": "Final Boss",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "10:47 AM, a Tuesday, and 'a low groan from the gut of the earth'. 'The scales tilted. The mail was received. The next movement began.' The reply had taken thirty-nine years. 'The addressee did not consider this unusual.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_azrael.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.852
+  },
+  "vol5_pd_displaced_dreamers": {
+   "title": "From a Chorus of Displaced Dreamers",
+   "artist": "Mystified",
+   "original_title": "track 30318078.16",
+   "licence": "CC BY-SA 4.0",
+   "status": "placeholder · licence to confirm",
+   "source": "My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release · https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "theme_of": [],
+   "lore": "'the lovers cling like roots exposed', 'the lawyer sees the scales shatter', 'the Fool understands nothing, and everything'. The car's radio, 'which has been off, plays a single note of a melody nobody in the car has ever heard'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch17_star",
+     "title": "The Star"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_displaced_dreamers.jpg",
+    "res://assets/art/hero/graustark_joanna_letter.png",
+    "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch17.jpg",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.631
+  },
+  "vol5_pd_stars_collapsing": {
+   "title": "The Sound of Stars Collapsing",
+   "artist": "Postmeshische",
+   "original_title": "Luminous Blue Variables",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "'Ethereal music soared, discordant and terrifyingly beautiful, the sound of stars collapsing and novas igniting.' 'And the first note of the music to come was the sound of the world screaming.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch20_judgement",
+     "title": "Judgement"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Sub-sub-note: it is humming. We did not make it hum. It is nevertheless humming.",
+    "who": "",
+    "scene": "vol5_ch20_judgement",
+    "scene_title": "Judgement"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_stars_collapsing.jpg",
+    "res://assets/art/hero/graustark_post_office_window.png",
+    "res://assets/vn/plates/chapter_v5_ch20.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.885
+  },
+  "vol5_pd_tem_waiting": {
+   "title": "She Was, Without Yet Knowing It, Waiting",
+   "artist": "Marilyn Roxie",
+   "original_title": "Glacier",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "Blue dreadlocks, a yellow slicker, no rain. She looks at John in a Montreal café for a fraction of a second. Later, on a pier in Oregon, she's reading his novel 'for the third time'. 'Soon, she would find out what for.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch19_sun",
+     "title": "The Sun"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch21_world",
+     "title": "The World"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Also: I feel, faintly, a hum at the base of my skull that I have not felt since the text in December. The hum is not the same hum. Different vector. Still a hum.",
+    "who": "",
+    "scene": "vol5_ch19_sun",
+    "scene_title": "The Sun"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_tem_waiting.jpg",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png",
+    "res://assets/vn/plates/chapter_v5_ch19.jpg",
+    "res://assets/vn/plates/chapter_v5_ch21.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.994
   }
  }
 }

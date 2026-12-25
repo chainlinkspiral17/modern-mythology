@@ -243,10 +243,10 @@
    "ext": "mp3",
    "title": "Hidden Area",
    "artist": "brevyn",
-   "license": "unknown (Internet Archive upload)",
+   "license": "CC BY 4.0",
    "source_url": "",
-   "credit": "Hidden Area — brevyn — unknown (Internet Archive upload) — via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
-   "flag": "license_check",
+   "credit": "Hidden Area — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
    "why": "vol2_ch7_scumm_a-d is a dream journal played as an old six-disk adventure game: the pointer, '> LOOK AT minivan', an inventory 'I never picked up', 'SAVE GAME'. Short Circuits is a whole album shaped like a game soundtrack (intro, levels, 'Credits Theme'), and 'Hidden Area' is the dream town's secret room. Replaces Wisp, whose licence leans all-rights-reserved.",
    "silent_nodes_filled": 117,
    "replaced_from": "1HMLDuF1sU41NOvbQkFKL-RfKkI6uuSOV",
@@ -497,10 +497,10 @@
    "ext": "mp3",
    "title": "Into the Mist",
    "artist": "brevyn",
-   "license": "unknown (Internet Archive upload)",
+   "license": "CC BY 4.0",
    "source_url": "",
-   "credit": "Into the Mist — brevyn — unknown (Internet Archive upload) — via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
-   "flag": "license_check",
+   "credit": "Into the Mist — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
    "why": "vol5_prelude_arcana_channel: 'a channel page, dark theme, a row of thumbnails the color of rooms with the lights off.' The old pick was chosen for the arcana register (swampy + arcade); a game-soundtrack-shaped album's 'Into the Mist' keeps both halves and is not someone's copyrighted game score.",
    "silent_nodes_filled": 16,
    "replaced_from": "1mvYJoSrFUVVs6xD3UCUdf_yjNruNGWjh",
@@ -1735,10 +1735,10 @@
    "ext": "mp3",
    "title": "Off Into the World",
    "artist": "brevyn",
-   "license": "unknown (Internet Archive upload)",
+   "license": "CC BY 4.0",
    "source_url": "",
-   "credit": "Off Into the World — brevyn — unknown (Internet Archive upload) — via the Internet Archive item 'brevyn-short-circuits-2020' (brevyn, Short Circuits, 2020; no licence in the Drive)",
-   "flag": "license_check",
+   "credit": "Off Into the World — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
    "why": "ep02_in_flux is 149 nodes on one bed (Wisp '11 Years Old'). A bright melodic instrumental from a game-shaped album for the hall full of 'tiny little apes'; same electronic register as the first.",
    "confidence": "low",
    "catalog_new": {
@@ -4300,6 +4300,1344 @@
     ],
     "share": true
    }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_option_c.mp3",
+   "catalog_id": "vol5_pd_option_c",
+   "catalog_title": "The Comforting Void",
+   "drive_path": "WakeUp_TheKyotoConnection/08 Reveal the Magic.mp3",
+   "file_id": "18EJJ0TbFp1vphlZ3iGU3H2OvgyA5dNvs",
+   "ext": "mp3",
+   "title": "Reveal the Magic",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "Reveal the Magic — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "Elicia's theme: slow, glossy, a bit too beautiful to be trusted. It is called Reveal the Magic.",
+   "art": [
+    "cg/panel_vol5_packing_boxes.jpg",
+    "art/hero/elicia_apartment_skyline.png",
+    "art/hero/cafe_olimpico_out_facade.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Comforting Void",
+    "desc": "Elicia Duchane, packing a rented bungalow like a set she's about to strike. Option A is the slaughterhouse. Option B is tea with the mannequins. 'Option C — Realize free will is an illusion and embrace the comforting void.' It 'didn't test well with focus groups'.",
+    "chapters": [
+     "vol5_ch2_priestess",
+     "vol5_ch2_priestess_b",
+     "vol5_ch16_tower",
+     "vol5_ch19_sun"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_mirror_shard.mp3",
+   "catalog_id": "vol5_pd_mirror_shard",
+   "catalog_title": "A Dozen Elicias",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/14_Fairy Music Box.mp3",
+   "file_id": "1whsJXwRmcb2d3m9EXpCR9hysJ5kLP3AO",
+   "ext": "mp3",
+   "title": "Fairy Music Box",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "credit": "Fairy Music Box — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Thirty seconds of music box with a tooth missing. It is called Fairy Music Box.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Dozen Elicias",
+    "desc": "A cracked piece of mirror from the edge of the sinkhole. 'She had thrown it out twice. It had returned twice.' She holds it up. 'A dozen Elicias staring back, each slightly different, none quite whole.'",
+    "chapters": [
+     "vol5_ch2_priestess",
+     "vol5_ch2_priestess_b"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_casserole.mp3",
+   "catalog_id": "vol5_pd_casserole",
+   "catalog_title": "Casserole?",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 07 Free To Use 7.mp3",
+   "file_id": "1yzhRPz5QcDD6EJ-uwdNFNlz6wFhPcK7c",
+   "ext": "mp3",
+   "title": "Free To Use 7",
+   "artist": "Monplaisir",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/Monplaisir-FreeToUse",
+   "credit": "Free To Use 7 — Monplaisir — CC0 1.0 — Free To Use (2017), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The Roberts at home: a small plinking tune that keeps time with the faucet.",
+   "art": [
+    "art/hero/roberts_kitchen_polaroid.png",
+    "art/hero/roberts_kitchen_window_view.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Casserole?",
+    "desc": "'Philip had texted Mackenzie, that night, a single word: casserole?' She had texted back: casserole. 'The casserole had not, in the end, helped.' It is now in the freezer. 'They did not discuss the casserole.'",
+    "chapters": [
+     "vol5_ch2_priestess_b",
+     "vol5_ch6_lovers"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_he_waved.mp3",
+   "catalog_id": "vol5_pd_he_waved",
+   "catalog_title": "He Waved",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/07 Mountain View.mp3",
+   "file_id": "19tWAJHNgFMG2-7jgwd9I1rVirBivN4tK",
+   "ext": "mp3",
+   "title": "Mountain View",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Mountain View — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Mackenzie and Philip's love theme: one slow tune with the whole view behind it. It is called Mountain View.",
+   "art": [
+    "art/hero/roberts_kitchen_window_view.png",
+    "art/hero/elicia_apartment_skyline.png",
+    "art/hero/graustark_post_office_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "He Waved",
+    "desc": "A Polaroid on a Saturday morning: Houston Street, the part that went into the sinkhole, and Mackenzie's older brother walking away. On the back, two words. 'He never waved at anybody he didn't know. He used to make fun of dad for it.'",
+    "chapters": [
+     "vol5_ch6_lovers",
+     "vol5_ch16_tower",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_static_cling.mp3",
+   "catalog_id": "vol5_pd_static_cling",
+   "catalog_title": "Labels Were Just Static Cling",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/02OldboyMelody-DifferentButEquivalent.mp3",
+   "file_id": "1X3IMkwT8UV-B2GFYVIidCZdKNJ5ncy23",
+   "ext": "mp3",
+   "title": "Different But Equivalent",
+   "artist": "Oldboy Melody",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Different But Equivalent — Oldboy Melody — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Nicola's theme: loud, sweet, cheap champagne synths. It is called Different But Equivalent, and there are two of her.",
+   "art": [
+    "art/hero/diner_folded_note.png",
+    "art/hero/natalie_apartment_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Labels Were Just Static Cling",
+    "desc": "Nicola Greer, nineteen, hostess, 'chaos wrapped in a too-tight hostess uniform'. She gives them the standard-issue smile. 'Honed to perfection. Sharp enough to cut glass.'",
+    "chapters": [
+     "vol5_ch3_empress",
+     "vol5_ch12_hanged"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_who_am_i.mp3",
+   "catalog_id": "vol5_pd_who_am_i",
+   "catalog_title": "Who Am I. Where Is My Father.",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/77Xtremlawyer-GhostInTheShell.mp3",
+   "file_id": "1Qce5fS_LsC9CmUKuLa6tG5a15aKf9Xxy",
+   "ext": "mp3",
+   "title": "Ghost In The Shell",
+   "artist": "Xtremlawyer",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Ghost In The Shell — Xtremlawyer — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Aria's theme: a clever, quick, slightly frightened machine. It is called Ghost In The Shell.",
+   "art": [
+    "art/hero/natalie_apartment_window.png",
+    "art/hero/natalie_apartment_moon_card.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Who Am I. Where Is My Father.",
+    "desc": "Aria, the other one behind Nicola's eyes, on being in a body. 'This is not a body. This is a protocol.' 'Run. Find the exit node.' 'Aria. There is no exit node.' 'That is statistically improbable.' 'Welcome to meat.'",
+    "chapters": [
+     "vol5_ch3_empress",
+     "vol5_ch12_hanged",
+     "vol5_ch18_moon"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_two_heartbeats.mp3",
+   "catalog_id": "vol5_pd_two_heartbeats",
+   "catalog_title": "Two Heartbeats. Maybe Three.",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/23 (Re)Discovery.mp3",
+   "file_id": "1jY616LNhxNWvgDRo30xznWYNSVVV48a9",
+   "ext": "mp3",
+   "title": "(Re)Discovery",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "(Re)Discovery — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. A pulse, then another pulse under it. It is called (Re)Discovery.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Two Heartbeats. Maybe Three.",
+    "desc": "'The first kick was the old kick. The second kick was new.' It was, somehow, articulate. Aria translates: 'Not yet. But soon.' 'Two heartbeats inside her, now. Maybe three.'",
+    "chapters": [
+     "vol5_ch3_empress"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_where_were_going.mp3",
+   "catalog_id": "vol5_pd_where_were_going",
+   "catalog_title": "I Know Where We're Going",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/1 Marilyn Roxie - Tiger Lotus.mp3",
+   "file_id": "1I8ZvG0PqnSv7AgnGEGKLzjy7gIlaQUio",
+   "ext": "mp3",
+   "title": "Tiger Lotus",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Tiger Lotus — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. The Third Consciousness: clean glass tones with nothing under them at all, like somebody who hasn't learned gravity yet.",
+   "art": [
+    "art/hero/natalie_apartment_moon_card.png",
+    "art/hero/graustark_post_office_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "I Know Where We're Going",
+    "desc": "The third one speaks from the back seat, before she's born. 'Mama. Mom. It's okay. I know where we're going. Stay in the car.' Later she would like a film recommendation. 'Princess Mononoke. Start there.'",
+    "chapters": [
+     "vol5_ch18_moon",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_helm_of_nothing.mp3",
+   "catalog_id": "vol5_pd_helm_of_nothing",
+   "catalog_title": "At the Helm of Nothing",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/16 Entering the Citadel.mp3",
+   "file_id": "1ryPhfYEvLliTduLpUAc8oxp7kdSUIAoY",
+   "ext": "mp3",
+   "title": "Entering the Citadel",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Entering the Citadel — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Dante's theme: a court march under water. It is called Entering the Citadel.",
+   "art": [
+    "art/hero/riverboat_interior_helm_wifephoto.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "At the Helm of Nothing",
+    "desc": "Dante D'Ambrosio, sixty, in the upper office of a boat that has never sailed. He polishes a brass rail that is the wrong brass, 'on the principle that a man who maintains the wrong thing maintains something'. 'The Emperor, at the helm of nothing, drank.'",
+    "chapters": [
+     "vol5_ch4_emperor"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_calling_card.mp3",
+   "catalog_id": "vol5_pd_calling_card",
+   "catalog_title": "Time's Calling Card",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/94Mugwump-SadBallad.mp3",
+   "file_id": "10G5iXmh8JvnYfMBOIcv0TUAQEGVsB60h",
+   "ext": "mp3",
+   "title": "Sad Ballad",
+   "artist": "Mugwump",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Sad Ballad — Mugwump — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING, and strange: a sad ballad played inside a rainstorm, for eight minutes.",
+   "art": [
+    "art/hero/graustark_post_office_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Time's Calling Card",
+    "desc": "Plain white stock. Consulting. 'I know you, you sonofabitch. I knew you in 1987. You haven't aged.' He sets the empty glass on top of the card and walks out on deck. 'The river, in its slow indifferent program, received him.'",
+    "chapters": [
+     "vol5_ch4_emperor",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_fear_of_him.mp3",
+   "catalog_id": "vol5_pd_fear_of_him",
+   "catalog_title": "The Fear of Him Was the Point",
+   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417183516933748.27.mp3",
+   "file_id": "1HpZFay-EdEO50fEJlSox3BaNSUZwvWNN",
+   "ext": "mp3",
+   "title": "track 16933748.27",
+   "artist": "Mystified",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "credit": "track 16933748.27 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
+   "flag": "license_check",
+   "why": "Mr. Paul's theme: a preaching rhythm cut to pieces and put back in the wrong order.",
+   "art": [
+    "art/hero/graustark_john_notebook.png",
+    "art/hero/riverboat_interior_t17_1.png",
+    "cg/panel_vol5_q_paul.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Fear of Him Was the Point",
+    "desc": "Quentin Paul, seminary school dropout, holding court over untouched coffee. 'He gonna eat?' 'He's never gonna eat, Hector.' 'The fear of him was the point. The empire was just the means.'",
+    "chapters": [
+     "vol5_ch5_hierophant",
+     "vol5_ch7_chariot",
+     "vol5_ch15_devil"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_tight_smiles.mp3",
+   "catalog_id": "vol5_pd_tight_smiles",
+   "catalog_title": "Tight Smiles and Too Much Hairspray",
+   "drive_path": "mt007/06_-_Smiling_Eyes.mp3",
+   "file_id": "1iHoYKWFguuF0vsseC8T0DK-XMz5M5nay",
+   "ext": "mp3",
+   "title": "Smiling Eyes",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Smiling Eyes — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "Heat coming off asphalt. It is called Smiling Eyes and it isn't.",
+   "art": [
+    "art/hero/riverboat_interior_t17_1.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Tight Smiles and Too Much Hairspray",
+    "desc": "Maya Daigle, age seven, outside St. Jude's in a dress with a tag that bites. 'Grown-ups were weird. Especially the scary ones who looked like they had swallowed God whole and were still hungry.'",
+    "chapters": [
+     "vol5_ch5_hierophant"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_hollandaise.mp3",
+   "catalog_id": "vol5_pd_hollandaise",
+   "catalog_title": "Its Own Special Circle of Hell",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/2 Marilyn Roxie - Asia.mp3",
+   "file_id": "1kc6cp7gzLEk0FSsqccJhcZcNwRnavcC4",
+   "ext": "mp3",
+   "title": "Asia",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Asia — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Eleven plates, both arms, a swinging door.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Its Own Special Circle of Hell",
+    "desc": "Gloria Reyes, working Sunday brunch since 1996. 'The mimosas were too sweet. The eggs Florentine had a hollandaise that broke if you looked at it wrong.'",
+    "chapters": [
+     "vol5_ch5_hierophant"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_two_speeds.mp3",
+   "catalog_id": "vol5_pd_two_speeds",
+   "catalog_title": "Gone and About to Be Gone",
+   "drive_path": "yarn014/01-Chump_Change-Footage_feat._Deserved.mp3",
+   "file_id": "1pciCyUaK_UryXBMt_Mc1CRjoWEh7j8QV",
+   "ext": "mp3",
+   "title": "Footage (feat. Deserved)",
+   "artist": "Chump Change",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Footage (feat. Deserved) — Chump Change — CC BY 3.0 — Footage / East (Yarn Audio YARN014, 2015), CC BY in the files' own tags",
+   "flag": "none",
+   "why": "Antonio's theme: big drums, heat, nobody holding the reins.",
+   "art": [
+    "art/hero/new_orleans_room_window.png",
+    "cg/panel_vol5_q_paul.jpg",
+    "art/hero/new_orleans_apartment_window_1.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Gone and About to Be Gone",
+    "desc": "Antonio D'Ambrosio 'had two speeds: gone and about to be gone'. A girlfriend said it. 'The girlfriend had not, at the time, intended it as a compliment.'",
+    "chapters": [
+     "vol5_ch5_hierophant",
+     "vol5_ch7_chariot",
+     "vol5_ch8_strength",
+     "vol5_ch15_devil",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_straight_enough.mp3",
+   "catalog_id": "vol5_pd_straight_enough",
+   "catalog_title": "It's Straight Enough",
+   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417183516933748.6.mp3",
+   "file_id": "1PvCxemc04Z8cpK5Obvz2p5wPgAGX3M4P",
+   "ext": "mp3",
+   "title": "track 16933748.6",
+   "artist": "Mystified",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "credit": "track 16933748.6 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
+   "flag": "license_check",
+   "why": "A work-crew groove with one leg shorter than the other.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "It's Straight Enough",
+    "desc": "A cypress beam two days in the hanging. 'Boss, it's straight enough.' 'It needs to be straight, not straight enough.' 'Boss, in this building, in this town, in this neighborhood, that is the same word.'",
+    "chapters": [
+     "vol5_ch7_chariot"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_option_four.mp3",
+   "catalog_id": "vol5_pd_option_four",
+   "catalog_title": "Option Four",
+   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418043914681419.12.mp3",
+   "file_id": "1MNT5x-gnH-cQ6n1g2yUxDuv4ryc4uMeE",
+   "ext": "mp3",
+   "title": "track 14681419.12",
+   "artist": "Mystified",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "credit": "track 14681419.12 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
+   "flag": "license_check",
+   "why": "Jimmy Daigle's theme: a hi-hat, a small smile, seven minutes of not answering the question.",
+   "art": [
+    "cg/panel_vol5_q_paul.jpg",
+    "art/hero/new_orleans_apartment_window_1.png",
+    "art/hero/new_orleans_apartment_window_2.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Option Four",
+    "desc": "'Option four is you let me handle it.' 'What does that mean.' 'It means you let me handle it.' Then, very gently: 'It means you don't ask me what it means.'",
+    "chapters": [
+     "vol5_ch7_chariot",
+     "vol5_ch8_strength",
+     "vol5_ch15_devil"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_operated.mp3",
+   "catalog_id": "vol5_pd_operated",
+   "catalog_title": "I Am the Operated",
+   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417193540531585.9.mp3",
+   "file_id": "1MkztALYsyQGF9zQ3d8uW1VmDIY_zkV7D",
+   "ext": "mp3",
+   "title": "track 40531585.9",
+   "artist": "Mystified",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "credit": "track 40531585.9 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
+   "flag": "license_check",
+   "why": "A con with a hangover: it starts, it stops, it checks its pockets.",
+   "art": [
+    "art/hero/new_orleans_apartment_window_1.png",
+    "art/hero/new_orleans_apartment_window_2.png",
+    "art/hero/new_orleans_apartment_window_e.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "I Am the Operated",
+    "desc": "The ceiling fan wobbles 'like a dying pelican'. The Devil looks back out of the microwave door, afraid. 'The chains, this morning, were pointing back.' 'The grift, today, was him.'",
+    "chapters": [
+     "vol5_ch15_devil",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_gutter_saints.mp3",
+   "catalog_id": "vol5_pd_gutter_saints",
+   "catalog_title": "The One He Played for No Audience",
+   "drive_path": "rj001/rj001_07_budyn.mp3",
+   "file_id": "1XmUsV18C0gppIUs_klpqZk1euW1tBbvO",
+   "ext": "mp3",
+   "title": "Budyń",
+   "artist": "Bordo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Budyń — Bordo — CC BY 3.0 — rj001, CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "MOVING. Slow, blue, heavy and sweet.",
+   "art": [
+    "art/hero/new_orleans_apartment_window_2.png",
+    "art/hero/new_orleans_apartment_window_e.png",
+    "art/hero/new_orleans_apartment_window_w.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The One He Played for No Audience",
+    "desc": "Before the tourists are awake a man plays his only true song in a New Orleans doorway, 'because there was no audience to play it for, and because the playing was the point'. He 'did not, in any obvious sense, want anything from anyone'.",
+    "chapters": [
+     "vol5_ch7_chariot",
+     "vol5_ch8_strength",
+     "vol5_ch15_devil"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_the_score.mp3",
+   "catalog_id": "vol5_pd_the_score",
+   "catalog_title": "The Score",
+   "drive_path": "rj001/rj001_05_psy.mp3",
+   "file_id": "1skpEOniLOQeZxl4LGaqkhTDrixrB6Pm3",
+   "ext": "mp3",
+   "title": "Psy",
+   "artist": "Bordo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Psy — Bordo — CC BY 3.0 — rj001, CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "Doug's refrain. It comes back every time the game does.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Score",
+    "desc": "Douglas Forte in the corner booth of the Iron Crow, watching a muted game. 'The beer was piss-warm. Tasted like regret strained through an old sock.' 'The Saints, on the new screen, were behind by ten.' There was every reason, now, to keep watching anyway.",
+    "chapters": [
+     "vol5_ch8_strength",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_ouroboros.mp3",
+   "catalog_id": "vol5_pd_ouroboros",
+   "catalog_title": "A Picture of Itself Eating Itself",
+   "drive_path": "ThisSilentBloodyNight/lo-fi_is_sci-fi_-_10_-_Phase_IV.mp3",
+   "file_id": "1gCA59_64OzUiEm64rIA80dp6E58bvB9z",
+   "ext": "mp3",
+   "title": "Phase IV",
+   "artist": "lo-fi is sci-fi",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Phase IV — lo-fi is sci-fi — CC BY 3.0 — This Silent Bloody Night (2008), CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "Patience over brute force: one figure going round, getting heavier.",
+   "art": [
+    "art/hero/new_orleans_apartment_window_e.png",
+    "art/hero/new_orleans_apartment_window_w.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Picture of Itself Eating Itself",
+    "desc": "The snake on Doug's forearm. She said it was the only honest piece of him. 'Because it's a picture of itself eating itself, and that's true.' 'The anchor, cut loose to save the ship. Or maybe just to save Jimmy.'",
+    "chapters": [
+     "vol5_ch8_strength",
+     "vol5_ch15_devil"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_letter_to_j.mp3",
+   "catalog_id": "vol5_pd_letter_to_j",
+   "catalog_title": "Tell Maya I Think About Her",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 01 - 1 Ghosts I.mp3",
+   "file_id": "14g6Sb3WSLdIek_26StfNgQekya3xIcL4",
+   "ext": "mp3",
+   "title": "1 Ghosts I",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "1 Ghosts I — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "MOVING. A few piano notes with a long way between them.",
+   "art": [
+    "art/hero/new_orleans_apartment_window_w.png",
+    "art/hero/elicia_apartment_skyline.png",
+    "art/hero/graustark_joanna_letter.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Tell Maya I Think About Her",
+    "desc": "A small desk over a laundromat, a third-grade hand. 'I know what option four is. I figured it out tonight at the bar.' 'You should not change your plan.' 'Tell Maya I think about her. Don't tell her how.'",
+    "chapters": [
+     "vol5_ch8_strength",
+     "vol5_ch15_devil",
+     "vol5_ch16_tower",
+     "vol5_ch17_star",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_library_of_decay.mp3",
+   "catalog_id": "vol5_pd_library_of_decay",
+   "catalog_title": "The Crow Had No Name",
+   "drive_path": "mt028/08_-_Noahs_Raven.mp3",
+   "file_id": "1QB-H8evnVcO5Jw9_-GS3H6jJk5lZmmMp",
+   "ext": "mp3",
+   "title": "Noah's Raven",
+   "artist": "Cvijaxo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Noah's Raven — Cvijaxo — CC BY 3.0 — Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "Joanna's theme. It really is called Noah's Raven.",
+   "art": [
+    "art/hero/graustark_folded_receipt.png",
+    "art/hero/graustark_joanna_notebook.png",
+    "art/hero/graustark_joanna_letter.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Crow Had No Name",
+    "desc": "Joanna LeMoine, librarian of the ruins, and her staff: a three-legged cat, a one-eyed dog, and a crow that 'refused all names, in the way crows do, by simply continuing to be a crow regardless of what you called it'.",
+    "chapters": [
+     "vol5_ch5_hierophant",
+     "vol5_ch9_hermit",
+     "vol5_ch17_star",
+     "vol5_ch18_moon",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_chalk_verses.mp3",
+   "catalog_id": "vol5_pd_chalk_verses",
+   "catalog_title": "I Am Only Beginning to Learn, to Read",
+   "drive_path": "mt007/10_-_Off_Her_Lips.mp3",
+   "file_id": "17_L0rSiws61Z8UfXuCzr44BUTSIYnLKv",
+   "ext": "mp3",
+   "title": "Off Her Lips",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Off Her Lips — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. The verses' theme: a long held chord with something surfacing in it.",
+   "art": [
+    "art/hero/graustark_joanna_notebook.png",
+    "art/hero/graustark_joanna_letter.png",
+    "art/hero/montreal_apartment_john_notebook.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "I Am Only Beginning to Learn, to Read",
+    "desc": "Chalk, then charcoal, on whatever wall is clean enough. 'And the bird brings me the past / In small bright pieces.' Months later, different ink: 'I did not lose Douglas. I sent him.'",
+    "chapters": [
+     "vol5_ch8_strength",
+     "vol5_ch9_hermit",
+     "vol5_ch17_star",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_void_breathes.mp3",
+   "catalog_id": "vol5_pd_void_breathes",
+   "catalog_title": "The Void Breathed Up",
+   "drive_path": "mt007/11_-_Shadowed_Forest.mp3",
+   "file_id": "1Bxb25mQXPejcNO0WXY6034BORqyXkwGX",
+   "ext": "mp3",
+   "title": "Shadowed Forest",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Shadowed Forest — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "Wind with a note in it. It is called Shadowed Forest.",
+   "art": [
+    "art/hero/graustark_joanna_letter.png",
+    "art/hero/montreal_apartment_john_notebook.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Void Breathed Up",
+    "desc": "The lip of the sinkhole. Joanna went down once, in the bad winter, and has told nobody what she found. 'The void had received the answer.'",
+    "chapters": [
+     "vol5_ch9_hermit",
+     "vol5_ch17_star",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_cork_hat.mp3",
+   "catalog_id": "vol5_pd_cork_hat",
+   "catalog_title": "The Figure in the Cork Hat",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/59TheFinerPointsOfSadism-FrogEatsMouse_felinePersuasion.mp3",
+   "file_id": "1PYfkl96mw6loff6M9-6LnwU6nEloBihp",
+   "ext": "mp3",
+   "title": "Frog Eats Mouse (Feline Persuasion)",
+   "artist": "The Finer Points Of Sadism",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Frog Eats Mouse (Feline Persuasion) — The Finer Points Of Sadism — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The Frog's theme: one string, struck, and then he waits to see what it does. It is called Frog Eats Mouse.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Figure in the Cork Hat",
+    "desc": "On a deli receipt from 1987: 'a small four-foot-tall figure in a cork hat, smoking a hand-rolled cigarette, sitting beside a river'. And: 'See you soon.' He's in no hurry. 'Seven years. Pfft. I can do seven years standing on my head.'",
+    "chapters": [
+     "vol5_ch9_hermit",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_pink_one.mp3",
+   "catalog_id": "vol5_pd_pink_one",
+   "catalog_title": "Pink One",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/14 West Forest (Bit Version).mp3",
+   "file_id": "1pdVzf8NsCFK0TX-woN1nazj7T0Y-UO46",
+   "ext": "mp3",
+   "title": "West Forest (Bit Version)",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "West Forest (Bit Version) — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The Child's theme: mud, sticks, and a cheerful little eight-bit forest.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Pink One",
+    "desc": "'Poke that hole much harder, pink one. And somethin' uglier than you gonna come lookin'.' 'Ain't scared.' 'Course not. Ignorance is bliss, ain't it?'",
+    "chapters": [
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_temple_to_control.mp3",
+   "catalog_id": "vol5_pd_temple_to_control",
+   "catalog_title": "A Temple to Control",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/19_Clouds Cast Shadows.mp3",
+   "file_id": "1AdLMDfHs9uGM-bVtC1iQ0TPDoDLBgB3E",
+   "ext": "mp3",
+   "title": "Clouds Cast Shadows",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "credit": "Clouds Cast Shadows — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Erica's theme: every note filed. It is called Clouds Cast Shadows.",
+   "art": [
+    "art/hero/houston_office_mother_photo.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Temple to Control",
+    "desc": "Erica Campbell, twelve floors over Houston. 'Black and white. Plaintiff and defendant.' Chrome, glass, and a bird that can't make up its mind. 'Hawks did not, in her experience, indecide.'",
+    "chapters": [
+     "vol5_ch10_wheel",
+     "vol5_ch11_justice",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_the_wheel.mp3",
+   "catalog_id": "vol5_pd_the_wheel",
+   "catalog_title": "The Wheel Is Simply the Wheel",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/26 Marilyn Roxie - Battleground.mp3",
+   "file_id": "1KFArzd4ZBrdljRSBUfKnd3YX4G6NiCTe",
+   "ext": "mp3",
+   "title": "Battleground",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Battleground — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The wheel's theme. It turns up wherever the wheel does.",
+   "art": [
+    "art/hero/montreal_apartment_john_notebook.png",
+    "art/hero/montreal_apartment_poster_1.png",
+    "art/hero/montreal_apartment_poster_2.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Wheel Is Simply the Wheel",
+    "desc": "'The wheel is not cruel. The wheel is not kind. The wheel is simply the wheel.' 'The wheel kept spinning. She, for once, allowed it to.'",
+    "chapters": [
+     "vol5_ch10_wheel",
+     "vol5_ch11_justice",
+     "vol5_ch14_temperance"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_kind_of_contract.mp3",
+   "catalog_id": "vol5_pd_kind_of_contract",
+   "catalog_title": "It's Not That Kind of Contract",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/09 Temple II.mp3",
+   "file_id": "1V06hMuxYPhi2jqrQIAPkasGSFomZBozU",
+   "ext": "mp3",
+   "title": "Temple II",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Temple II — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Alberto's theme: polite, exact, closing in.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "It's Not That Kind of Contract",
+    "desc": "Alberto D'Ambrosio, Houston, calling for a favor. 'If this is about your brother, the answer is no.' 'How did you know it was about Antonio.' 'Because everything's about Antonio with you.'",
+    "chapters": [
+     "vol5_ch10_wheel",
+     "vol5_ch11_justice"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_the_painter.mp3",
+   "catalog_id": "vol5_pd_the_painter",
+   "catalog_title": "Three-Eleven AM",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/23 Marilyn Roxie - Guru.mp3",
+   "file_id": "1M78Ej96dDL2zm4FB6lXoisGuplUvVtYo",
+   "ext": "mp3",
+   "title": "Guru",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Guru — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A big slow colour washing over the edge of the frame.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Three-Eleven AM",
+    "desc": "He's saved in her phone under J, 'on the theory that calling him Jordan would make the sleeping-together feel like a relationship'. He calls at three AM about 'the hidden geometry of despair'. 'She still picked up.'",
+    "chapters": [
+     "vol5_ch10_wheel",
+     "vol5_ch11_justice",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_kerning.mp3",
+   "catalog_id": "vol5_pd_kerning",
+   "catalog_title": "Still Wrong",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/15 Climbing the Citadel.mp3",
+   "file_id": "151wWqyhzkGPB-PtOp7LzQbO7yah68w8k",
+   "ext": "mp3",
+   "title": "Climbing the Citadel",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Climbing the Citadel — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Neat little steps up a staircase that isn't level. It is called Climbing the Citadel.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Still Wrong",
+    "desc": "Anna Logue against a headline. 'She adjusted the kerning by .05 points. Still wrong.' 'brain empty. send artisanal pastry gifs.' The sixth one was 'a croissant rotating slowly on a turntable'.",
+    "chapters": [
+     "vol5_ch11_justice"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_corporate_idol.mp3",
+   "catalog_id": "vol5_pd_corporate_idol",
+   "catalog_title": "The Perfect Shade of Millennial Pink",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/86Galactic1-M110.mp3",
+   "file_id": "1FhjmBkzrt_QgzNOYTLr7HOqvgjxg337u",
+   "ext": "mp3",
+   "title": "M110",
+   "artist": "Galactic1",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "M110 — Galactic1 — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Too bright, too clean, with something slamming behind it.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Perfect Shade of Millennial Pink",
+    "desc": "'She took a deep breath and hit delete. Blank screen. Terrifying. Perfect.' She builds a courtroom out of the client's logo, 'Subtle enough to deny. Specific enough to read.'",
+    "chapters": [
+     "vol5_ch11_justice",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_older_weather.mp3",
+   "catalog_id": "vol5_pd_older_weather",
+   "catalog_title": "Weather Belonging to the Older System",
+   "drive_path": "mt007/08_-_Contemplation.mp3",
+   "file_id": "19X6u8ougpnErBGTiNcKQUiWl_CztDJ4z",
+   "ext": "mp3",
+   "title": "Contemplation",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Contemplation — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "Natalie's theme: a slow bell in a small room, breathing.",
+   "art": [
+    "art/hero/hospice_room_beach_print_1.png",
+    "art/hero/hospice_room_beach_print_2.png",
+    "art/hero/hospice_room_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Weather Belonging to the Older System",
+    "desc": "'Natalie David did not so much unlock her apartment door as phase through it.' Tonight the air tastes of ozone. 'The ozone-and-asphalt taste was a reading. She did not, yet, know what it was reading.' She would find out. She always did.",
+    "chapters": [
+     "vol5_ch12_hanged",
+     "vol5_ch13_death",
+     "vol5_ch18_moon",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_step_stool.mp3",
+   "catalog_id": "vol5_pd_step_stool",
+   "catalog_title": "Slightly Above the Right Shoulder",
+   "drive_path": "WakeUp_TheKyotoConnection/12 Ume No Kaori (feat. Sunawai).mp3",
+   "file_id": "1z7Pb0dCwtj63tbn9cg01LfClKCzRh3k7",
+   "ext": "mp3",
+   "title": "Ume No Kaori (feat. Sunawai)",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "Ume No Kaori (feat. Sunawai) — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "MOVING. The only song with a singer in it, standing in for the record on Natalie's turntable.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Slightly Above the Right Shoulder",
+    "desc": "She puts on a record. The voice comes from nowhere near the speaker. 'Slightly above. About the height a person standing on the small step-stool by her bookshelf would be, if a person were standing on the small step-stool.' 'She moved.'",
+    "chapters": [
+     "vol5_ch12_hanged",
+     "vol5_ch18_moon"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_do_it_twice.mp3",
+   "catalog_id": "vol5_pd_do_it_twice",
+   "catalog_title": "We'll Do It Twice",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/12 Marilyn Roxie - Arabian Princess.mp3",
+   "file_id": "1EsvXxoW_owdX6Zo03yP59quNzBvEozmE",
+   "ext": "mp3",
+   "title": "Arabian Princess",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Arabian Princess — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Natalie and Nicola: a plain kind tune going over and over the same ground.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "We'll Do It Twice",
+    "desc": "Three forty-two in the morning, shoes off, kettle on. 'How many of you came in just now.' 'Two. There are two of us. Which one of us would you like to read.' 'Both. I'll read for both. We'll do it twice.'",
+    "chapters": [
+     "vol5_ch12_hanged",
+     "vol5_ch18_moon"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_needle_kissed.mp3",
+   "catalog_id": "vol5_pd_needle_kissed",
+   "catalog_title": "The Needle Kissed Anyway",
+   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/09_UFO_1_Mister_Vapor_Remix.mp3",
+   "file_id": "1RbvvLwHOeVXaWWB6DGFz2X-GufBWy0-K",
+   "ext": "mp3",
+   "title": "UFO 1 (Mister Vapor Remix)",
+   "artist": "Mystified",
+   "license": "Public Domain Mark 1.0",
+   "source_url": "https://archive.org/details/MystifiedSecretOps",
+   "credit": "UFO 1 (Mister Vapor Remix) — Mystified — Public Domain Mark 1.0 — Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page",
+   "flag": "none",
+   "why": "A dead stereo talking. It is called UFO 1, and it was remixed by somebody called Mister Vapor.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Needle Kissed Anyway",
+    "desc": "Five oh-seven. 'The tonearm had lifted itself.' 'The unit was still off. The unit did not have electricity to kiss with. The needle kissed anyway.' 'You have a visitor coming. Wake the girl. Both of her.'",
+    "chapters": [
+     "vol5_ch12_hanged",
+     "vol5_ch18_moon",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_white_rose.mp3",
+   "catalog_id": "vol5_pd_white_rose",
+   "catalog_title": "Well. There You Are.",
+   "drive_path": "mt007/07_-_Summer_Longings.mp3",
+   "file_id": "1TOKETygW6xFKIMQSVdrInAJUGehAKACZ",
+   "ext": "mp3",
+   "title": "Summer Longings",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Summer Longings — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Alice Newsom's theme: one enormous warm chord that arrives and doesn't leave.",
+   "art": [
+    "art/hero/hospice_room_beach_print_2.png",
+    "art/hero/hospice_room_window.png",
+    "art/hero/hospice_room_window_view.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Well. There You Are.",
+    "desc": "Room 217, before dawn. Nobody brought the rose. 'Alice looked at the rose. The rose looked back.' 'She approved.'",
+    "chapters": [
+     "vol5_ch10_wheel",
+     "vol5_ch13_death",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_two_presences.mp3",
+   "catalog_id": "vol5_pd_two_presences",
+   "catalog_title": "Is One of You Henry, After All",
+   "drive_path": "mt007/09_-_Improvised_One.mp3",
+   "file_id": "1lg99PGcnC4MnEBe2fnlDfPEEIuTV688A",
+   "ext": "mp3",
+   "title": "Improvised One",
+   "artist": "Softspace",
+   "license": "CC BY 2.5",
+   "source_url": "https://archive.org/details/mt007",
+   "credit": "Improvised One — Softspace — CC BY 2.5 — Experiments at the Edge of Time (Musictrade MT007, 2006), CC BY 2.5 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Very quiet company.",
+   "art": [
+    "art/hero/hospice_room_window.png",
+    "art/hero/hospice_room_window_view.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Is One of You Henry, After All",
+    "desc": "Something sits down in the chair and doesn't move it. 'Alice approved.' After a while there are two of them. 'She thought, Henry. I'm coming. Don't dig anything up.'",
+    "chapters": [
+     "vol5_ch13_death"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_narwhal.mp3",
+   "catalog_id": "vol5_pd_narwhal",
+   "catalog_title": "The Narwhal Mug",
+   "drive_path": "mt028/09_-_In_Cities.mp3",
+   "file_id": "1lCefWcRsrJurU15GKucwgsvQu8N4YaWp",
+   "ext": "mp3",
+   "title": "In Cities",
+   "artist": "Cvijaxo",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "In Cities — Cvijaxo — CC BY 3.0 — Pagans (Musictrade MT028, 2010), CC BY 3.0 in the files' own tags",
+   "flag": "none",
+   "why": "John's Montreal theme: grey stone, good coffee, a low hum he isn't mentioning. It is called In Cities.",
+   "art": [
+    "art/hero/montreal_apartment_poster_1.png",
+    "art/hero/montreal_apartment_poster_2.png",
+    "art/hero/montreal_apartment_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Narwhal Mug",
+    "desc": "John Frank in Montreal, years on. The narwhal is holding 'what appeared to be a tiny accordion'. 'The mug was, by any aesthetic measure, ridiculous.' It was also perfect. 'The dates were not random. The dates clustered.'",
+    "chapters": [
+     "vol5_ch14_temperance",
+     "vol5_ch16_tower",
+     "vol5_ch19_sun",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_twelve_minutes.mp3",
+   "catalog_id": "vol5_pd_twelve_minutes",
+   "catalog_title": "I Want a Croissant",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/22 Marilyn Roxie - Back in Arabia.mp3",
+   "file_id": "13UYeApZky8T4rTlV8z1n6hN2rpywfqKd",
+   "ext": "mp3",
+   "title": "Back in Arabia",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Back in Arabia — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Two old enemies being funny at a metal table.",
+   "art": [
+    "art/hero/cafe_olimpico_out_facade.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "I Want a Croissant",
+    "desc": "'I'm fourteen minutes late.' 'Twelve. I was generous.' 'You are always generous.' 'I've earned a croissant.' 'Get two.' 'One, Elicia.' 'One. Fine.'",
+    "chapters": [
+     "vol5_ch19_sun"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_chair_down.mp3",
+   "catalog_id": "vol5_pd_chair_down",
+   "catalog_title": "The Chair Had to Come Down",
+   "drive_path": "WakeUp_TheKyotoConnection/05 The Calm Before The Storm.mp3",
+   "file_id": "1sJ1Y9IZWV_s-C61qhG7OWgcVsqFgMKKi",
+   "ext": "mp3",
+   "title": "The Calm Before The Storm",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "The Calm Before The Storm — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "Something tall, about to go. It is called The Calm Before The Storm.",
+   "art": [
+    "art/hero/elicia_apartment_skyline.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Chair Had to Come Down",
+    "desc": "The Tower, Montreal, three months behind on the rent. 'It felt mostly like eviction.' 'The Tower was the realization that the chair was the failure.' 'The chair had to come down.'",
+    "chapters": [
+     "vol5_ch16_tower"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_take_two.mp3",
+   "catalog_id": "vol5_pd_take_two",
+   "catalog_title": "Take Two",
+   "drive_path": "WakeUp_TheKyotoConnection/07 Voyage II - Satori.mp3",
+   "file_id": "1EfQXgrb_6Qy_pQmVM8ae8IfIVv1vFvJn",
+   "ext": "mp3",
+   "title": "Voyage II - Satori",
+   "artist": "The Kyoto Connection",
+   "license": "CC BY-SA 3.0",
+   "source_url": "https://freemusicarchive.org/music/The_Kyoto_Connection/Wake_Up_1957/",
+   "credit": "Voyage II - Satori — The Kyoto Connection — CC BY-SA 3.0 — Wake Up, CC BY-SA 3.0 on its Free Music Archive page: share alike, so check before a release",
+   "flag": "license_check",
+   "why": "MOVING. The same woman with the lights on. It is called Satori.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Take Two",
+    "desc": "'Hi. My name is Elicia. I have been telling stories about other people for a long time.' She drinks from her mother's cup. 'The tea was the cheapest tea in the cupboard. The tea was excellent.' 'It was, for the first time in twelve years, enough.'",
+    "chapters": [
+     "vol5_ch16_tower",
+     "vol5_ch19_sun",
+     "vol5_ch20_judgement",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_begun_planting.mp3",
+   "catalog_id": "vol5_pd_begun_planting",
+   "catalog_title": "She Had, on Waking, Begun Planting",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/27 Regrowth.mp3",
+   "file_id": "12mWQQW49BwP27bV6w-FshnKLp4reRiIh",
+   "ext": "mp3",
+   "title": "Regrowth",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Regrowth — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Very small and new. It is called Regrowth.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "She Had, on Waking, Begun Planting",
+    "desc": "'Joanna had slept, that night, for fourteen hours. The first real sleep in three years.' And in a café window, for the length of one warm Tuesday: 'The light held.'",
+    "chapters": [
+     "vol5_ch19_sun",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_azrael.mp3",
+   "catalog_id": "vol5_pd_azrael",
+   "catalog_title": "The Mail Was Received",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/24 Marilyn Roxie - Final Boss.mp3",
+   "file_id": "1t1cqFWjiYoM1R2wfYn0ff3aA43JqspPC",
+   "ext": "mp3",
+   "title": "Final Boss",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Final Boss — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "The ground goes. It is called Final Boss, which seems only fair.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Mail Was Received",
+    "desc": "10:47 AM, a Tuesday, and 'a low groan from the gut of the earth'. 'The scales tilted. The mail was received. The next movement began.' The reply had taken thirty-nine years. 'The addressee did not consider this unusual.'",
+    "chapters": [
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_displaced_dreamers.mp3",
+   "catalog_id": "vol5_pd_displaced_dreamers",
+   "catalog_title": "From a Chorus of Displaced Dreamers",
+   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418005830318078.16.mp3",
+   "file_id": "11jMON-2PC7pxEyKYPKOYCKnaRY_qrQbn",
+   "ext": "mp3",
+   "title": "track 30318078.16",
+   "artist": "Mystified",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://archive.org/details/MyVisionInTheBushOfGhosts",
+   "credit": "track 30318078.16 — Mystified — CC BY-SA 4.0 — My Vision In The Bush Of Ghosts (2021), CC BY-SA 4.0 on its Internet Archive page; built from Brian Eno and David Byrne's released parts, so check before a release",
+   "flag": "license_check",
+   "why": "Everybody at once, chopped small, in rhythm.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "From a Chorus of Displaced Dreamers",
+    "desc": "'the lovers cling like roots exposed', 'the lawyer sees the scales shatter', 'the Fool understands nothing, and everything'. The car's radio, 'which has been off, plays a single note of a melody nobody in the car has ever heard'.",
+    "chapters": [
+     "vol5_ch17_star",
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_stars_collapsing.mp3",
+   "catalog_id": "vol5_pd_stars_collapsing",
+   "catalog_title": "The Sound of Stars Collapsing",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/74Postmeshische-LuminousBlueVariables.mp3",
+   "file_id": "1LfjKcn0Ylxd0tBSCPolDi_cBxmW2XIfG",
+   "ext": "mp3",
+   "title": "Luminous Blue Variables",
+   "artist": "Postmeshische",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Luminous Blue Variables — Postmeshische — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Your own stage direction, taken literally: a piece called Luminous Blue Variables, which are stars that blow themselves apart.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Sound of Stars Collapsing",
+    "desc": "'Ethereal music soared, discordant and terrifyingly beautiful, the sound of stars collapsing and novas igniting.' 'And the first note of the music to come was the sound of the world screaming.'",
+    "chapters": [
+     "vol5_ch20_judgement"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_tem_waiting.mp3",
+   "catalog_id": "vol5_pd_tem_waiting",
+   "catalog_title": "She Was, Without Yet Knowing It, Waiting",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/8_Glacier.mp3",
+   "file_id": "1SDS2FjTspOFwJKi4_qCpYul90GJ03QBQ",
+   "ext": "mp3",
+   "title": "Glacier",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "credit": "Glacier — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Tem's theme: something enormous moving very slowly. It is called Glacier.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "She Was, Without Yet Knowing It, Waiting",
+    "desc": "Blue dreadlocks, a yellow slicker, no rain. She looks at John in a Montreal café for a fraction of a second. Later, on a pier in Oregon, she's reading his novel 'for the third time'. 'Soon, she would find out what for.'",
+    "chapters": [
+     "vol5_ch19_sun",
+     "vol5_ch21_world"
+    ],
+    "share": true
+   }
   }
  ],
  "unassigned_targets": [
@@ -4528,13 +5866,6 @@
   {
    "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 03 Free To Use 3.mp3",
    "file_id": "1hmQwt-avW_mH8g3DlN8Jz1KL7MO8Mvcy",
-   "license": "CC0",
-   "flag": "none",
-   "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 07 Free To Use 7.mp3",
-   "file_id": "1yzhRPz5QcDD6EJ-uwdNFNlz6wFhPcK7c",
    "license": "CC0",
    "flag": "none",
    "why": "CC0 spare — numbered titles give no mood; audition and use for any remaining bed (cleanest licence in the folder)"
@@ -8985,13 +10316,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/74Postmeshische-LuminousBlueVariables.mp3",
-   "file_id": "1LfjKcn0Ylxd0tBSCPolDi_cBxmW2XIfG",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/61Trianov-Tableforest.mp3",
    "file_id": "1QJ-IWhAMY6kIwe8Du_4d6yavh9UWME5C",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9036,13 +10360,6 @@
   {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/63Bedawang-VictoryTheBitchBrokeMySignalLineOut.mp3",
    "file_id": "1vamVkV7yViKfzLP8_CHHfWBlt76S-IbT",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/77Xtremlawyer-GhostInTheShell.mp3",
-   "file_id": "1Qce5fS_LsC9CmUKuLa6tG5a15aKf9Xxy",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
@@ -9286,13 +10603,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/59TheFinerPointsOfSadism-FrogEatsMouse_felinePersuasion.mp3",
-   "file_id": "1PYfkl96mw6loff6M9-6LnwU6nEloBihp",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/16SaschaMller-RaggaSchredder.mp3",
    "file_id": "1YIXStRObJ1ImO94uLjQGtQupir1Yeu3W",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9358,13 +10668,6 @@
   {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/44MushroomwavvedCollar--beat.mp3",
    "file_id": "1K4Y3CJNcL4K2x1YUuaayo2PZXp9AxEKm",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/02OldboyMelody-DifferentButEquivalent.mp3",
-   "file_id": "1X3IMkwT8UV-B2GFYVIidCZdKNJ5ncy23",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
@@ -9517,13 +10820,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/86Galactic1-M110.mp3",
-   "file_id": "1FhjmBkzrt_QgzNOYTLr7HOqvgjxg337u",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/06Razxca-332-towelrailexercistiiiVers2.mp3",
    "file_id": "1VBMsyP57r71530LoilKdOSHmDPJgDH-l",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9533,13 +10829,6 @@
   {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/10Menok-.mp3",
    "file_id": "1AzFlUJBIxJMic4jElDHPEBR-YOInweoz",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/94Mugwump-SadBallad.mp3",
-   "file_id": "10G5iXmh8JvnYfMBOIcv0TUAQEGVsB60h",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
@@ -9685,13 +10974,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/09_UFO_1_Mister_Vapor_Remix.mp3",
-   "file_id": "1RbvvLwHOeVXaWWB6DGFz2X-GufBWy0-K",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/02_Red_Pink_and_Blue_2.mp3",
    "file_id": "1I-P9Ozy8xu0_Km4Yls5hEqPxCnz5MeNT",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9788,27 +11070,6 @@
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'AFlameWasBehindTheMountain'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418005830318078.16.mp3",
-   "file_id": "11jMON-2PC7pxEyKYPKOYCKnaRY_qrQbn",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418043914681419.12.mp3",
-   "file_id": "1MNT5x-gnH-cQ6n1g2yUxDuv4ryc4uMeE",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417183516933748.27.mp3",
-   "file_id": "1HpZFay-EdEO50fEJlSox3BaNSUZwvWNN",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
   },
   {
    "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418043914681419.14.mp3",
@@ -10021,13 +11282,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417183516933748.6.mp3",
-   "file_id": "1PvCxemc04Z8cpK5Obvz2p5wPgAGX3M4P",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417183516933748.31.mp3",
    "file_id": "1MOJ970cUHWKWAPqs9VdfuCTTWM2PlDEa",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -10114,13 +11368,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210418043914681419.19.mp3",
    "file_id": "1OvFWdmfPFyRoYclshNTpm7wrQzJblM5a",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MyVisionInTheBushOfGhosts/Track20210417193540531585.9.mp3",
-   "file_id": "1MkztALYsyQGF9zQ3d8uW1VmDIY_zkV7D",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MyVisionInTheBushOfGhosts'); not placed in draft 1"
@@ -11666,64 +12913,8 @@
    "why": "added 2026-12-18 (round 3, folder 'Weakling_Dead-As-Dreams'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/1 Marilyn Roxie - Tiger Lotus.mp3",
-   "file_id": "1I8ZvG0PqnSv7AgnGEGKLzjy7gIlaQUio",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/24 Marilyn Roxie - Final Boss.mp3",
-   "file_id": "1t1cqFWjiYoM1R2wfYn0ff3aA43JqspPC",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/26 Marilyn Roxie - Battleground.mp3",
-   "file_id": "1KFArzd4ZBrdljRSBUfKnd3YX4G6NiCTe",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/23 Marilyn Roxie - Guru.mp3",
-   "file_id": "1M78Ej96dDL2zm4FB6lXoisGuplUvVtYo",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/2 Marilyn Roxie - Asia.mp3",
-   "file_id": "1kc6cp7gzLEk0FSsqccJhcZcNwRnavcC4",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/22 Marilyn Roxie - Back in Arabia.mp3",
-   "file_id": "13UYeApZky8T4rTlV8z1n6hN2rpywfqKd",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/12 Marilyn Roxie - Arabian Princess.mp3",
-   "file_id": "1EsvXxoW_owdX6Zo03yP59quNzBvEozmE",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/17_Friggjar Rockr.mp3",
    "file_id": "1-vSFlb3bO2uvKHdrYT5EJTnG1g8aNTSY",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/8_Glacier.mp3",
-   "file_id": "1SDS2FjTspOFwJKi4_qCpYul90GJ03QBQ",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
@@ -11780,20 +12971,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/9_Cafe in Paris.mp3",
    "file_id": "114gyo69EHYrxfbmXWj7rKfdTsSL-6LWv",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/14_Fairy Music Box.mp3",
-   "file_id": "1whsJXwRmcb2d3m9EXpCR9hysJ5kLP3AO",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/19_Clouds Cast Shadows.mp3",
-   "file_id": "1AdLMDfHs9uGM-bVtC1iQ0TPDoDLBgB3E",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
@@ -12289,20 +13466,6 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/16 Entering the Citadel.mp3",
-   "file_id": "1ryPhfYEvLliTduLpUAc8oxp7kdSUIAoY",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/15 Climbing the Citadel.mp3",
-   "file_id": "1xlHQrsjEmdAzhkBST3MwFy9W2L8pmjvO",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/26 Recharge.mp3",
    "file_id": "1hlFe0vp4GfuHY0TQPqPxjzlZ42oILFpc",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -12310,36 +13473,8 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/27 Regrowth.mp3",
-   "file_id": "17jf5PeONG-iYxAmdwaHRX0JyV6biFBfT",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/30 Toppling Floors.mp3",
    "file_id": "1ayoJkDjm23CkkacLBUtiDOinAfLkah5m",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/14 West Forest (Bit Version).mp3",
-   "file_id": "1pdVzf8NsCFK0TX-woN1nazj7T0Y-UO46",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/09 Temple II.mp3",
-   "file_id": "1V06hMuxYPhi2jqrQIAPkasGSFomZBozU",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/07 Mountain View.mp3",
-   "file_id": "19tWAJHNgFMG2-7jgwd9I1rVirBivN4tK",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
@@ -12382,13 +13517,6 @@
   {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/16 Entering the Citadel.mp3",
    "file_id": "1Gm-TqhuEEzBeM_96y5owgjgoQPrb3oRJ",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/27 Regrowth.mp3",
-   "file_id": "12mWQQW49BwP27bV6w-FshnKLp4reRiIh",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
@@ -12450,13 +13578,6 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/23 (Re)Discovery.mp3",
-   "file_id": "15On_FfKhpkCS2HcINmoNsB2t0DHcZLvI",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/11 Frozen Lake.mp3",
    "file_id": "1TLNd2d2PmzJZYNztoQVNbmsMtZyakr9Z",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -12506,13 +13627,6 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/15 Climbing the Citadel.mp3",
-   "file_id": "151wWqyhzkGPB-PtOp7LzQbO7yah68w8k",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/05 Cleanup.mp3",
    "file_id": "1bYqCO_MbouX89LYUECHVgeOVKi6RA9eV",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -12550,13 +13664,6 @@
   {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/08 Batteries (Recharge).mp3",
    "file_id": "1UWYyvJtubtaYEwMNO5AyxL4pZ1TaELyF",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/23 (Re)Discovery.mp3",
-   "file_id": "1jY616LNhxNWvgDRo30xznWYNSVVV48a9",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
