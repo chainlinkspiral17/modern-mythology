@@ -27211,6 +27211,25 @@ Tried here with a stand-in painter only. Next targets: the first real painting;
 gaps behind things (more angles where the splat is open); live 3D John and
 Frasier inside; the Deck's ms a frame at 2 to 3 million splats.
 
+### STAGED SCENES, draft 4 (2026-12-24, night): Andy's play notes on chapters 0 and 1
+
+In: John stands at a working height; Frasier's phone has a back and a grip; the
+shoulder pat is a close-up; Imp (`StageImp.gd`) rises off the phone's glass and
+speaks; things that hung in the air have something under them
+(`tools/splat/fixes/*.json`, `support`); the model city runs with light; the
+warehouse lamps swing on their wires; Frasier's letters show only where he
+touches; the verb menu lies in a soft band low on the screen.
+
+Next:
+- The stranger's exit is staged on the riverboat's steps (booth6 node 26). It
+  needs `v5_riverfront.paints.bin` and `.steps.laid.bin`, which hold paintings and
+  are NOT in the repo until Andy says so. Without them the game leaves the shot out.
+- The diner's counter top and a few plain patches still want detail.
+- Play the closing nodes of booth6 (9 to 24) and magician 47 to 54 and 62 to 88 in
+  the real game: they have been seen as stills only.
+- Lamp hum is in and nobody has listened to it yet.
+- Bungalow and D'Ambrosio's dining room are baked and have not been looked at.
+
 ### STAGED SCENES, draft 3 (2026-12-24, evening): calmer people, real hands, hints instead of effects
 
 Andy's notes on draft 2, and what changed: "animation is juddery and characters tremble" (the paint's own noise and restless
