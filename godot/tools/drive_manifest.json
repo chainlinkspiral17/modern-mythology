@@ -140540,6 +140540,821 @@
    "md5": "a90d541bab14621cb505bb7fe6caae3c",
    "size": 1809045
   },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/swatches.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "71739b143a3f09f3e6972e742720ca6e",
+   "size": 1611431
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v000.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "d40dee835cfbb022bd8e88d969121811",
+   "size": 4136813
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v000.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "649605fb5f0a2a46bd5a814fedc78daa",
+   "size": 2349026
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v001.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "4477339bfc8e2dc8d944290b5311b481",
+   "size": 4281819
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v001.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "bf9fd966478b80135acfb897bdc859f4",
+   "size": 2301620
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v001.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v002.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b34a119033e65855eef61b66a9090bfc",
+   "size": 3987912
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v002.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e91a8ee1daee38faf80120605b35f652",
+   "size": 2274425
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v002.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "53c49030aed85257e50f7b71385bff64",
+   "size": 4126899
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v002.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v003.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "9b4a75a9c5a1255ff95ba5bc81e4b830",
+   "size": 4073665
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v003.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "67855b961718c9bc14c01b792deebace",
+   "size": 2290543
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v003.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v003.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "c0eb5f8541610d6ecae88f7a1914e358",
+   "size": 4126713
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v004.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "ac2bac2558c08c7f2879e9063a19a4e8",
+   "size": 3723177
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v004.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "945db15f17437abd58673b53abeb185a",
+   "size": 2608363
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v004.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8fd1da464fd1a2b860835134a58334a1",
+   "size": 4162378
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v005.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "80f5a84332d7418ed2acaad94b215326",
+   "size": 4060136
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v005.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "494bc5b61692b761880669988626671d",
+   "size": 2284708
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v005.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v006.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "ff56cf7b0a4880e55e63e79391c06a38",
+   "size": 4191763
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v006.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b40e5d7215ca9ed69ba8b53b73f87a43",
+   "size": 2202362
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v006.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "329773e911c62472600d4f3a55c8ce6d",
+   "size": 4076732
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v006.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0b9dc6edfba80a603e2011ed38af752d",
+   "size": 3743892
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v007.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "fa7f8cb467f59aa71d76d4eeb13340c0",
+   "size": 3759852
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v007.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "7651d76c099e53f0e40a1fdc01eb7b50",
+   "size": 2350293
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v007.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v007.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "c0eb5f8541610d6ecae88f7a1914e358",
+   "size": 4126713
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v008.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e1cb05ed01bbee98220cec3e898dec63",
+   "size": 4545139
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v008.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "7ac737d136db8c20cb375dd53999d4f7",
+   "size": 2197046
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v008.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "886b33c25dd93bca321c573f994cbff9",
+   "size": 4133641
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v008.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v009.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a8e2671a5158b9e36e9c78e6bd4a4ea2",
+   "size": 4273648
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v009.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "141085464d569ae6698763ad316cca82",
+   "size": 2037661
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v009.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "53c49030aed85257e50f7b71385bff64",
+   "size": 4126899
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v010.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3866dec9cf1da7be2ff2e457f0a8c0dc",
+   "size": 4416699
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v010.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "76b4e23b44e2f0d8323eeee0f4a13df0",
+   "size": 2036693
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v010.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "c0eb5f8541610d6ecae88f7a1914e358",
+   "size": 4126713
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v010.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8fd1da464fd1a2b860835134a58334a1",
+   "size": 4162378
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v011.back.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0043184ea787c07b3c4f6dd7b59ca88a",
+   "size": 4026790
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v011.open.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "6701e580ceef26a13051558f7aa1438b",
+   "size": 2555921
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v011.ref.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "6b663581b49501ab35ab12bc47a4c1e5",
+   "size": 4124119
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/ask/v011.ref2.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "385929fccd81868517b8b35d9bd0ba4d",
+   "size": 695883
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a002e47bb3881e02aba40227641973f4",
+   "size": 582806
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1787763721550b1492554decc57b8889",
+   "size": 518653
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1afb47dea53890440ed2960c6e965bca",
+   "size": 592809
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "facc61cbe32a911b67bdfa3b66c19214",
+   "size": 613887
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3ec7b665c8242a11aa744a53313595fe",
+   "size": 645525
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "ac3dad47515d507d97a3f28b2a2021cd",
+   "size": 734572
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e0e797e08fbb0facac86c3ccc6ad0308",
+   "size": 893546
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "47654f4357f8e9779566c9a0767d7acf",
+   "size": 774379
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "18ae1d3eef469cde6c6066b0115a0b10",
+   "size": 676604
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0374c49125095b62deeaeedb7ff30be8",
+   "size": 908913
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/d011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "35e42717c5742051ed83dafb0c4deabb",
+   "size": 663345
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "385929fccd81868517b8b35d9bd0ba4d",
+   "size": 695883
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a002e47bb3881e02aba40227641973f4",
+   "size": 582806
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1787763721550b1492554decc57b8889",
+   "size": 518653
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1afb47dea53890440ed2960c6e965bca",
+   "size": 592809
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "facc61cbe32a911b67bdfa3b66c19214",
+   "size": 613887
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3ec7b665c8242a11aa744a53313595fe",
+   "size": 645525
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "ac3dad47515d507d97a3f28b2a2021cd",
+   "size": 734572
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e0e797e08fbb0facac86c3ccc6ad0308",
+   "size": 893546
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "47654f4357f8e9779566c9a0767d7acf",
+   "size": 774379
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "18ae1d3eef469cde6c6066b0115a0b10",
+   "size": 676604
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0374c49125095b62deeaeedb7ff30be8",
+   "size": 908913
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/d011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "35e42717c5742051ed83dafb0c4deabb",
+   "size": 663345
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "7cf4dd8919efe6bc145926b2978e0e93",
+   "size": 4272506
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "5bf4303be2031f3bad6717775c8ee324",
+   "size": 4032356
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8fd1da464fd1a2b860835134a58334a1",
+   "size": 4162378
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2986320da9cbe440719cdff083515ca8",
+   "size": 3871218
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0446198f22527fd2277670d9ce4265b5",
+   "size": 4121746
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "886b33c25dd93bca321c573f994cbff9",
+   "size": 4133641
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "5e8a0d2b2243ff40f17edb284060d2a6",
+   "size": 3779871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "91a36e2c047b1dcb23305ead68263f19",
+   "size": 4425809
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2f06cd2575c2dae2fe31ce8c36e83d29",
+   "size": 4186625
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "756d0374595419865503b30cefa390e9",
+   "size": 4383758
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/fuse/v011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "dc3593dc3c4392143e7f3d0fdcc5ed30",
+   "size": 4099533
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "15cfd19d358af6ba4bfeece1581c02d4",
+   "size": 684926
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a002e47bb3881e02aba40227641973f4",
+   "size": 582806
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1787763721550b1492554decc57b8889",
+   "size": 518653
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "6c5abb425bac683358d31b7f861362db",
+   "size": 582380
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "fffc1b1470c679ae7154cec763610192",
+   "size": 540806
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "eb814cb8343beb9d1e4b41344f5318df",
+   "size": 597233
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "ac3dad47515d507d97a3f28b2a2021cd",
+   "size": 734572
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e0e797e08fbb0facac86c3ccc6ad0308",
+   "size": 893546
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "47654f4357f8e9779566c9a0767d7acf",
+   "size": 774379
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "18ae1d3eef469cde6c6066b0115a0b10",
+   "size": 676604
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0374c49125095b62deeaeedb7ff30be8",
+   "size": 908913
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/g011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "46789cf164b76c34632a7a1548ce67d4",
+   "size": 657053
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look000.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e32fb9f1d9d2f95f45d16c0dae2a4ac6",
+   "size": 1290952
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look001.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a53efe7263c3f66eb61a7b66bb77e897",
+   "size": 1292000
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look002.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "425ff67418d32d1607e82cf0db398bd7",
+   "size": 1280762
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look003.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1eee77627f856ae17c41236b051cfbc5",
+   "size": 1264581
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look004.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "24275dbc1f9dfc65dd6f63e7584da038",
+   "size": 1249126
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look005.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "19f550891ccc21306a16b7981c5ce9be",
+   "size": 1234682
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look006.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "4b82955327d90cf56d11aa5df363a6c9",
+   "size": 1228689
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look007.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2cd130582e86c8dae98b3982cbbac03c",
+   "size": 1235486
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look008.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "459b2d391ff45c4bfe91fab3086c8419",
+   "size": 1243159
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look009.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "fb960ec53d7dca07b3fd7fae080d297a",
+   "size": 1254501
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look010.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "5f6e4904647921979a95f29c05d55f7f",
+   "size": 1267042
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look011.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "99312d200c5a122e082e321267ba618a",
+   "size": 1272163
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look012.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "9a98b978c1f361309cb56459da1a53d6",
+   "size": 1278093
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look013.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "679ec02218338b38c2096dd6d80e6448",
+   "size": 1273344
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look014.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "c392336e3ba2aa378c22db1622e6b41d",
+   "size": 1261354
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look015.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8549bc2c87a53e35565849fee278b65f",
+   "size": 1246777
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look016.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "57fc611849758f581dfce30c0e37fda2",
+   "size": 1223323
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look017.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "c0b6e3e85626d8e80a5a3c65efa82d19",
+   "size": 1204995
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look018.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "77a7d48abbcd0e62035092b3cc49923e",
+   "size": 1198671
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look019.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e67828a0227f6b7023eee2eaedd5171c",
+   "size": 1206268
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look020.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "4d1d67a4a5f75de21a39222e7604f26b",
+   "size": 1229320
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look021.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3a977bb3fae6e8fcc4324822ee876050",
+   "size": 1259860
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look022.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "6f91bde96162c00a8f8da9e096cb3a09",
+   "size": 1279095
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/look023.jpg": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "f36caeeb593484674c9deeefdb11bf89",
+   "size": 1291191
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v000.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8201d193c7884dfd65c16629cef2d2b9",
+   "size": 145012
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "b8031a7ecc3fe5dbc9b0afa781f995a2",
+   "size": 4141475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v001.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "83a98349c48480bd173ebc23e4c608d3",
+   "size": 156372
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "7cf4dd8919efe6bc145926b2978e0e93",
+   "size": 4272506
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v002.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "91c79ab9e68a80870a4ac716f14974ea",
+   "size": 73751
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "5bf4303be2031f3bad6717775c8ee324",
+   "size": 4032356
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v003.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3bd52ac052551d58954035c34d0c884b",
+   "size": 102794
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8fd1da464fd1a2b860835134a58334a1",
+   "size": 4162378
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v004.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "e6e2d81ada1cb199d83b7891ae517b3d",
+   "size": 160764
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2986320da9cbe440719cdff083515ca8",
+   "size": 3871218
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v005.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "84a8511f0b979dacb327cf358c5bf614",
+   "size": 140064
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "0446198f22527fd2277670d9ce4265b5",
+   "size": 4121746
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v006.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "1dd9bba8c140a91905ef4d59dd235a52",
+   "size": 153536
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "886b33c25dd93bca321c573f994cbff9",
+   "size": 4133641
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v007.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "da782121ac3c2702b8b071ab399ec0cf",
+   "size": 182727
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "5e8a0d2b2243ff40f17edb284060d2a6",
+   "size": 3779871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v008.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "61baa1300b2ddb5dbba7a2312bd253c7",
+   "size": 175748
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "91a36e2c047b1dcb23305ead68263f19",
+   "size": 4425809
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v009.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "66d7af23f7f7320423bcf7beddd509a4",
+   "size": 110588
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2f06cd2575c2dae2fe31ce8c36e83d29",
+   "size": 4186625
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v010.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "3a1744924217cd842b788ffd5762b497",
+   "size": 230026
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "756d0374595419865503b30cefa390e9",
+   "size": 4383758
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v011.fits.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "787ce2df9d36551aa0a70034ac6dd1d1",
+   "size": 163375
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/painted/v011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "dc3593dc3c4392143e7f3d0fdcc5ed30",
+   "size": 4099533
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v000.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "9aa2955cba63fe7906ef1b88e888cd6b",
+   "size": 2871407
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v001.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "89e64c2cd752eb3ad018795c96dd7ff2",
+   "size": 2783191
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v002.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "505b7aea7c1123fe8b4a9451205b6bd8",
+   "size": 2861871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v003.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "6c9ba35a021a4e674817b1b4ff2e0a46",
+   "size": 2892569
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v004.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "63939742419e726dce435a5706572ca2",
+   "size": 3186113
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v005.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "79aaa2fa214c2799e6a09ad8149c4245",
+   "size": 2811891
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v006.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "edfca1ec6ba3cd6c18856957fa813bbe",
+   "size": 2622871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v007.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "8797544dc8573286fdc137830fcf3aa5",
+   "size": 3009475
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v008.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "a1cde071f26298827164608bb62c4d23",
+   "size": 2704073
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v009.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "7fb6f0e813d620e605ac11b6c8733b69",
+   "size": 2721916
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v010.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "bcaa1a58ab195c2e1ef2e2e867970a81",
+   "size": 2231526
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_garage/v011.png": {
+   "at": "2026-12-25T19:29:16+00:00",
+   "md5": "2dd429feec71f2e44085641e0d9f5fd9",
+   "size": 2920374
+  },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v000.back.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "544f38b996f570e7084113e1b3ce0c39",
