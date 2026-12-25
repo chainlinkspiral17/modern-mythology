@@ -82,7 +82,9 @@ quilt (Blender's own cloth, kept as points), a door stands open on a real hall, 
   rooms and Meadowlark Circle: every painted angle is kept, first in the plan (`"painted_on"`), and 8, 5 and 7 new ones fill the
   gaps. Then Maya's room (6 of 8 used: angles 4 and 7 have the bed elsewhere), the darkroom (8 of 8) and the Pit Stop office
   (angle 1 to the pixel; angle 3 was drawn from no place this room has, so it wants painting again). The Millers' kitchen had no
-  paint yet and goes up as built. Graciela's room and the tower follow.
+  paint yet and goes up as built. The tower street stands where angle 1 has it; the other four paintings
+  show the same tower wherever they look, so of 3 nothing is used, of 11, 12 and 15 the house, the lawn and the lane. A box in
+  `fixes` is now also kept out of what the painter is shown. Graciela's room follows.
 
 Draft 2 targets: read the first paintings and thicken what the painter lost; Graciela's own hour in her .tscn (one candle); the
 people of the prologue stood in the painted rooms; the darkroom's red light over the paint.

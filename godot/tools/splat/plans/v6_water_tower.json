@@ -1,19 +1,367 @@
-{"title": "The water tower on Gallatin", "order": 67, "preset": "gallatin_water_tower", "far": 400, "art": "assets/cg/panel_vol6_water_tower.jpg", "test": 1, "more": "The south end of Gallatin Avenue in Harmony Creek, Texas, at sunrise: a worn residential road ending at a chain-link fence with green privacy screen, a plain white van parked beside the fence, yellow machines and site lights behind it, sidewalks and low houses, and the sixty-two foot water tower on steel legs with HARMONY CREEK in blue block letters and a small painted creek, against an orange sky. Paint the whole town end as far as the first image shows it: the avenue running back north, straight, between small houses, poles and wires; board fences and the roofs of the next streets on both sides with live oaks over them; inside the fence raw red earth, spoil heaps, pipe and machines; and past the tower the dark trees along the creek, then a last flat line of woods. The farther off, the paler, softer and simpler.", "reach": 420, "add": "land_gallatin", "drop": ["House_*_Roof_*"], "stand": [[3.3, 1.65, 29.5], [-2.5, 1.6, 34], [2, 1.65, 36], [9.5, 1.65, 35], [-12.5, 1.7, 32]], "named": 6,
+{
+ "title": "The water tower on Gallatin",
+ "order": 67,
+ "preset": "gallatin_water_tower",
+ "set": "gallatin_water_tower",
+ "far": 400,
+ "art": "assets/cg/panel_vol6_water_tower.jpg",
+ "test": 1,
+ "more": "The south end of Gallatin Avenue in Harmony Creek, Texas, a little after sunrise, exactly the place of the first image: a worn, cracked asphalt road with one thin yellow line, old rounded concrete kerbs and slab sidewalks, rough gold-lit grass, low one-storey houses of pale buff brick with brown shingle roofs, white trim, a brown door under a small flat metal porch roof on thin dark posts, loose dark bushes at their walls, live oaks, wooden utility poles down the west side only. The road ends at a chain-link fence with dark green privacy screen; a plain white van with no lettering stands on the verge there, its nose to the fence. WHAT LIES WHICH WAY, and it never changes: SOUTH, over the green fence, and only there: the building lot with red earth, a yellow digger, a red heap, a long white box, floodlights on poles, a grey shed; behind it the ONE white water tower, sixty-two feet tall, on six legs, HARMONY CREEK in blue block letters over a small painted river; behind that a dark wood, and the low orange sun to the left of the tower. NORTH: the avenue running back straight and level between two rows of the same low brick houses with oaks and poles, to a far pale point; nothing stands over the roofs but trees and sky. EAST: a worn paved lane with kerbs along the green fence, board fences, the backs of low houses and oaks, open sky. WEST: a strip of grass and old paving along the green fence, oaks, a board fence, low roofs, woods, open sky. Seen from any side but the south there is no tower, no tank on legs, no sun disc, no second van, no second fence across the road, no building lot: where the drawing shows plain sky, paint plain dawn sky, softer and cooler the farther from the sun, with the same small ribbed clouds. Every thing stands where the drawing has it and nothing big is added. The light comes low and warm from the sun's side, long soft shadows, the other side cool. The farther off, the paler, softer and simpler. No palm trees: this is inland Texas, with live oaks, pecans and crape myrtles.",
+ "once": [
+  {
+   "what": "white water tower on six steel legs, HARMONY CREEK on its tank",
+   "box": [
+    -1.4,
+    -1.5,
+    57.0,
+    9.6,
+    25.0,
+    68.4
+   ],
+   "not": ", and no other tank, tower or tall white thing over the roofs or the trees"
+  },
+  {
+   "what": "low orange sun",
+   "dir": [
+    0.531,
+    0.051,
+    0.846
+   ],
+   "not": "; the sky here is lit softly from behind us or from the side"
+  },
+  {
+   "what": "plain white van",
+   "box": [
+    -9.2,
+    -1.4,
+    33.0,
+    -5.5,
+    2.8,
+    39.4
+   ],
+   "not": ", and no other van"
+  },
+  {
+   "what": "yellow digger with its arm raised",
+   "box": [
+    5.0,
+    -1.1,
+    45.6,
+    13.4,
+    6.4,
+    49.6
+   ]
+  },
+  {
+   "what": "heap of red earth",
+   "box": [
+    -18.5,
+    -0.45,
+    53.4,
+    -3.4,
+    3.2,
+    66.6
+   ]
+  },
+  {
+   "what": "long white box on the building lot",
+   "box": [
+    -28.6,
+    -1.0,
+    53.6,
+    -15.8,
+    2.5,
+    56.8
+   ]
+  },
+  {
+   "what": "grey metal shed with a brick chimney",
+   "box": [
+    -52.5,
+    -0.5,
+    67.5,
+    -40.2,
+    5.2,
+    80.5
+   ]
+  },
+  {
+   "what": "small old pale sign on a post at the kerb",
+   "box": [
+    4.2,
+    -0.9,
+    33.5,
+    5.0,
+    2.5,
+    33.9
+   ]
+  }
+ ],
+ "reach": 420,
+ "add": "land_gallatin",
+ "stand": [
+  [
+   3.3,
+   1.65,
+   29.5
+  ],
+  [
+   -2.5,
+   1.6,
+   34
+  ],
+  [
+   2,
+   1.65,
+   35.6
+  ],
+  [
+   9.5,
+   1.65,
+   35
+  ],
+  [
+   -12.5,
+   1.7,
+   32
+  ],
+  [
+   0.5,
+   1.65,
+   16
+  ]
+ ],
  "angles": [
-  {"name": "Gallatin, the lot and the tower", "at": [2.2, 5.6, 12.0, -0.02, 3.1, 64.0]},
-  {"name": "down Gallatin to the tower", "at": [3.5, 1.65, 29.5, 0.145, 2.913, 64.0]},
-  {"name": "the van at the fence", "at": [-2.5, 1.6, 35.4, -0.012, 1.973, 62.0]},
-  {"name": "the machines behind the screen", "at": [-5.0, 2.1, 42.5, 0.059, -2.241, 62.0]},
-  {"name": "along the fence from the west", "at": [-14.5, 1.7, 33.0, 0.102, -2.342, 62.0]},
-  {"name": "back up Gallatin", "at": [1.5, 1.65, 36.8, 0.002, 0.093, 62.0]},
-  {"name": "the dead-end sign and the side yard", "at": [2.0, 1.65, 36.0, -0.05, -1.571, 68.0]},
-  {"name": "the end of the road and the fence", "at": [9.5, 1.65, 35.0, -0.05, 1.571, 68.0]},
-  {"name": "the east side of the road", "at": [-3.3, 1.65, 30.0, 0.028, -0.942, 62.0]},
-  {"name": "the first house from its side", "at": [-12.5, 1.7, 32.0, -0.05, 0.0, 68.0]},
-  {"name": "the first house and the avenue", "at": [9.5, 1.65, 35.0, -0.05, 0.0, 68.0]},
-  {"name": "the fence and the oaks", "at": [-12.5, 1.7, 32.0, -0.05, 2.356, 68.0]},
-  {"name": "the van and the houses across", "at": [-12.5, 1.7, 32.0, -0.05, -1.571, 68.0]},
-  {"name": "the avenue from the porch", "at": [3.3, 1.65, 29.5, -0.05, 0.0, 68.0]},
-  {"name": "between the house and the fence", "at": [9.5, 1.65, 35.0, -0.05, -1.571, 68.0]},
-  {"name": "the west side of the avenue", "at": [-2.5, 1.6, 34.0, -0.05, 0.785, 68.0]}],
- "look": [[3.5, 1.65, 29.5, 0.145, 2.913, 56], [2.98, 1.65, 31.43, 0.151, 2.914, 56], [4.91, 1.59, 30.91, 0.149, 2.873, 56], [1.57, 1.71, 30.02, 0.146, 2.954, 56]]}
+  {
+   "name": "Gallatin, the lot and the tower",
+   "at": [
+    2.2,
+    5.6,
+    12.0,
+    -0.02,
+    3.1,
+    64.0
+   ]
+  },
+  {
+   "name": "the tower over the gate",
+   "at": [
+    2.6,
+    1.65,
+    26.5,
+    0.2,
+    3.11,
+    62
+   ]
+  },
+  {
+   "name": "the van at the fence",
+   "at": [
+    -2.5,
+    1.6,
+    35.4,
+    -0.012,
+    1.973,
+    62.0
+   ]
+  },
+  {
+   "name": "back up Gallatin from the fence",
+   "at": [
+    1.5,
+    3.4,
+    36.0,
+    -0.18,
+    0.08,
+    72
+   ]
+  },
+  {
+   "name": "the van at the kerb",
+   "at": [
+    -2.8,
+    2.1,
+    32.0,
+    -0.25,
+    2.35,
+    80
+   ]
+  },
+  {
+   "name": "up the middle of the avenue",
+   "at": [
+    0.3,
+    2.4,
+    20.0,
+    -0.06,
+    0.02,
+    86
+   ]
+  },
+  {
+   "name": "the first house's end and the lane's trees",
+   "at": [
+    8.0,
+    1.65,
+    36.5,
+    0.05,
+    -0.75,
+    68
+   ]
+  },
+  {
+   "name": "the van, the fence and the tower from the west",
+   "at": [
+    -12.5,
+    1.7,
+    32.0,
+    0.05,
+    -2.644,
+    68
+   ]
+  },
+  {
+   "name": "the west house's end wall",
+   "at": [
+    -9.5,
+    1.7,
+    34.5,
+    -0.02,
+    0.35,
+    68
+   ]
+  },
+  {
+   "name": "the lane east along the fence",
+   "at": [
+    10.5,
+    1.65,
+    36.5,
+    -0.02,
+    -1.5,
+    68
+   ]
+  },
+  {
+   "name": "the first house and the avenue",
+   "at": [
+    9.5,
+    1.65,
+    35.0,
+    -0.05,
+    0.0,
+    68.0
+   ]
+  },
+  {
+   "name": "the fence and the oaks",
+   "at": [
+    -12.5,
+    1.7,
+    32.0,
+    -0.05,
+    2.356,
+    68.0
+   ]
+  },
+  {
+   "name": "across the road's end, west",
+   "at": [
+    9.5,
+    1.65,
+    35.0,
+    -0.04,
+    1.45,
+    68
+   ]
+  },
+  {
+   "name": "the first house, east",
+   "at": [
+    -2.5,
+    1.65,
+    29.5,
+    -0.02,
+    -0.95,
+    74
+   ]
+  },
+  {
+   "name": "between the house and the fence",
+   "at": [
+    9.5,
+    1.65,
+    35.0,
+    -0.05,
+    -1.571,
+    68.0
+   ]
+  }
+ ],
+ "look": [
+  [
+   3.5,
+   1.65,
+   29.5,
+   0.145,
+   2.913,
+   56
+  ],
+  [
+   2.98,
+   1.65,
+   31.43,
+   0.151,
+   2.914,
+   56
+  ],
+  [
+   4.91,
+   1.59,
+   30.91,
+   0.149,
+   2.873,
+   56
+  ],
+  [
+   1.57,
+   1.71,
+   30.02,
+   0.146,
+   2.954,
+   56
+  ]
+ ],
+ "inside": false,
+ "moves": [
+  [
+   1.5,
+   1.65,
+   22.0,
+   0.145,
+   3.117,
+   56
+  ],
+  [
+   -4.0,
+   1.5,
+   33.5,
+   -0.0865,
+   2.4669,
+   46
+  ],
+  [
+   3.2,
+   1.7,
+   38.0,
+   0.0062,
+   0.0873,
+   60
+  ]
+ ],
+ "painted_on": [
+  "346b09427a20",
+  "b9642466a2cd"
+ ],
+ "named": 15
+}

@@ -212,10 +212,10 @@ def pit_stop():
 
 def gallatin():
     """the south end of Gallatin Avenue: "The creek behind the Albertsons moves at the pace it always moves. The water
-    tower stands at the south end of Gallatin." DRAFT 2 (2026-12-25): the set (draft 2 of its own) now has the avenue for 160 m, its
+    tower stands at the south end of Gallatin." DRAFT 2 (2026-12-25): the set (draft 2 of its own, 3 now) now has the avenue for 160 m, its
     houses, the next two streets, the creek's oaks and a wood all round; here is only what lies past that: the avenue's far end and
     its one big plain store, the streets beyond the first wood, the fields and the last woods"""
-    s = Kit(seed=17); s.g = lambda x, z: -.12; b = s.box; s.ground(0, 0, 640, 640, -.16)
+    s = Kit(seed=17); s.g = lambda x, z: -.12; b = s.box; [s.ground(x, z, w, d, -.16) for x, z, w, d in ((0, -148, 640, 344), (0, 250, 640, 140), (-181, 102, 278, 156), (181, 102, 278, 156))]      # open where the set's own ground falls to the lot (draft 3 of the set)
     s.road((0, -122), (0, -250), 7, -.06)
     for k in (-1, 1): b(k * 5.6, -.02, -186, 1.6, .12, 128, '#a8a49a'); b(k * 3.85, .0, -186, .6, .20, 128, '#a8a49a')
     # a cross street, the store across its corner with its lot, small shops the other side

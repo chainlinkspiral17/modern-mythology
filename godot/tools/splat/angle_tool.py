@@ -422,12 +422,16 @@ def sky_beside(img, sky, boxes):
     return img, done
 
 
+def boxes_of(plan, k, h, w):
+    """the part of painting k that fixes/<place>.json says is used nowhere, as a mask"""
+    f = os.path.join(HERE, 'fixes', plan.get('name', '') + '.json'); F = json.load(open(f)) if plan.get('name') and os.path.exists(f) else {}; m = np.zeros((h, w), bool)
+    for x0, y0, x1, y1 in F.get('skip', {}).get(str(k), []) + F.get('sky', {}).get(str(k), []): m[int(y0 * h):int(np.ceil(y1 * h)), int(x0 * w):int(np.ceil(x1 * w))] = True
+    return m
+
+
 def not_from(plan, k, fits):
     """paint that is used nowhere: the boxes under "skip" in fixes/<place>.json ({"angle, from 0": [[left, top, right, bottom] in shares of the picture]}), where two paintings contradict each other and this one lost"""
-    f = os.path.join(HERE, 'fixes', plan.get('name', '') + '.json'); h, w = fits.shape[:2]
-    F = json.load(open(f)) if os.path.exists(f) else {}
-    for x0, y0, x1, y1 in F.get('skip', {}).get(str(k), []) + F.get('sky', {}).get(str(k), []): fits[int(y0 * h):int(np.ceil(y1 * h)), int(x0 * w):int(np.ceil(x1 * w))] = 0
-    return fits
+    fits[boxes_of(plan, k, *fits.shape[:2])] = 0; return fits
 
 
 def built_round(out, plan):
@@ -858,7 +862,9 @@ def reference(out, to, views, plan):
         f = '%s/painted/v%03d.png' % (out, v['k'])
         if v['k'] == to or not os.path.exists(f) or (os.path.exists(f[:-3] + 'json') and (lambda n: n.get('twice') or n.get('hanging'))(json.load(open(f[:-3] + 'json')))): continue
         S = View(out, v); x, y, z = S.look(P); on = (z > .2) & (x > 0) & (y > 0) & (x < S.w - 1) & (y < S.h - 1); seen = S.z[np.where(on, y, 0).astype(int), np.where(on, x, 0).astype(int)]; both = on & N & (np.abs(seen - z) < .1 + .05 * z); share = float(both.mean()); knows[f] = both
-        full = np.zeros((S.h, S.w), np.uint8)
+        full = boxes_of(plan, v['k'], S.h, S.w).astype(np.uint8)        # a tower painted where there is none is shown to nobody
+        if full.mean() > .75: knows.pop(f); continue
+        if room: full[:] = 0
         for t in away + far:
             n, at, m = seen_of(S, t)
             if m is not None: full |= m.astype(np.uint8)
