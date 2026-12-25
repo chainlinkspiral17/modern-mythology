@@ -117986,19 +117986,19 @@
    "size": 2926644
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v000.back.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "2e402fb762e09f37f8be162446f361b3",
-   "size": 4416727
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "e4b208791497c509869dd47c85c4157d",
+   "size": 4502175
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v000.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "aec8045000b8c6dd6f22fee91decb549",
-   "size": 4830
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "303dd06df7460e8f615e82db5b290062",
+   "size": 6974
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "18428804eaf33157d1ae7cdfac17cc97",
-   "size": 820897
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "dc867e78fee7b99cb3946aca4ecb39d9",
+   "size": 1101287
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v001.back.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -118061,94 +118061,224 @@
    "size": 4269847
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v004.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "dfe10aff815febfc31c373637d6dd443",
-   "size": 3807915
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a17a7183371d105e8e5e3407676d6a83",
+   "size": 4127591
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v004.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "861c4d18cc31d266ca2003555e00850d",
-   "size": 55078
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "9f403cbbd5c87711a01997029cf024a1",
+   "size": 4900
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9b2b2468b27b9d42a9e32029f456a20c",
-   "size": 2300029
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "3172c47201cba2be0ff24c6f01db10d5",
+   "size": 1398314
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v004.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v005.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "34e1ee552a8f8cb1724b678aaa0ab20c",
-   "size": 4221714
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "9e291793684369f7fe3d37b1c1627cc6",
+   "size": 4431782
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v005.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bb96bbe64652a506c8269e42367b05ae",
-   "size": 38334
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "53f7cc50e0f83e0d3ce9a3d1de5f8cb3",
+   "size": 10473
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "87368a902b66bf673ccabf213fba8a41",
-   "size": 2036902
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "533b33b36f9873cef617aaf1fac29d1c",
+   "size": 1606461
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v005.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "99ada60fd4f88579b6933308ea73a875",
+   "size": 4946643
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v006.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "63c99c781160c227fddccfe6bd2c7e9c",
-   "size": 3728653
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "bd51a05866242bc570e9b509d25c48dd",
+   "size": 4214848
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v006.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "580027fd62ed71aa3a1ba15305ccad39",
-   "size": 34270
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d2fe8ce58ba2a3e30768b2caed173cb9",
-   "size": 1395674
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "9597ea9c94c3011b05c31382560d9d87",
+   "size": 1094779
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v006.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v007.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "213ddb16bc115d01cb218111057ba138",
-   "size": 4157130
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "190b92dcc82b5ca8f0ca0baa549aa351",
+   "size": 4341779
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v007.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "3947a7a3f538ae4cc99bd8d4dc1004c9",
-   "size": 59286
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "efdcbdc6a9415b4298b072f8637d3de3",
+   "size": 6344
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "37efa37aa47b2c4df1265915dbf4f46a",
-   "size": 2265466
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "98af98d7df7cccfa49cd9895aa89101f",
+   "size": 920443
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v007.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v008.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6617fc429aec950739c6c7e6b257f7d0",
-   "size": 3618391
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b42ae792c7de4c8ee41f5fcab82b0ca9",
+   "size": 4831736
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v008.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "912da412538abc9dbf2b7c250ca790d8",
-   "size": 29315
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "0d56c2a7061be336c3b2a6b6c7cad373",
+   "size": 7492
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "29b4582fa6a42957297bf1b892d40cdd",
-   "size": 1872323
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5df8393e6af4c7f7e8e31f903c040f6d",
+   "size": 1549150
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v008.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c3e524106dcc2673d4e333d7cd8141a6",
+   "size": 4546229
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v009.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "94a340416d3b4ae93df8f5528a77eccf",
-   "size": 4481163
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5e133ae218dcdfc531c645a04c5ee3d6",
+   "size": 4292275
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v009.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a08bb2ae032e117bab5eea0ae6c3774b",
-   "size": 65731
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "6a1c6e53a0e0e110f5dec59d6c85439b",
+   "size": 5775
   },
   "godot/assets/concept/scenes/angles/glass_house/ask/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "82ad478ac3c62d287fa728619e327efa",
-   "size": 2771481
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "6f63e051fdd026a40aa4da381e8ba68e",
+   "size": 1374666
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v009.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v010.back.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "8d6dbbe0e6585850de67509011621e8d",
+   "size": 4538787
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v010.open.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "239af6cb1702b3a01025c79e5788b9c6",
+   "size": 12859
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v010.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "21bd34b4ca11ad12656f1b3c5dad4ddf",
+   "size": 1837212
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v010.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c3e524106dcc2673d4e333d7cd8141a6",
+   "size": 4546229
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v011.back.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d6633f1feefb22cdec5a97f9eda8e4cf",
+   "size": 4632668
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v011.open.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "4711142b4aa3fe1adad35cf56f4e1a27",
+   "size": 14142
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v011.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c3ad07548d33c93ffc3f669101eb3290",
+   "size": 1433582
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v011.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v012.back.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "53d87f2671871a3ea931d27fe42be76f",
+   "size": 4169592
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v012.open.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "18fc8b988eb08baa2f6d1cb6aa4c54ff",
+   "size": 19419
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v012.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "ac3f5269378d592428878d94e04e3f1a",
+   "size": 1806971
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v012.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "abefabd5d9d763240ec87ff51915af29",
+   "size": 4304253
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v013.back.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a6686374719a081bc9e7acb8933ce288",
+   "size": 4854769
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v013.open.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "1420c87dd985b9d4a22a5ad285e3341c",
+   "size": 6418
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v013.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "e3361d9fc5e927a500a1926f99398687",
+   "size": 1597261
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v013.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "99ada60fd4f88579b6933308ea73a875",
+   "size": 4946643
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v014.back.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "1daf1ef4590048c631295502ffd7cabd",
+   "size": 4753183
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v014.open.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "23eab8605491ab08b35129a434346f30",
+   "size": 20420
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v014.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "ed5b8c70385b95f6cf9593b6546e4bf6",
+   "size": 1720277
+  },
+  "godot/assets/concept/scenes/angles/glass_house/ask/v014.ref.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/d000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -118226,104 +118356,154 @@
    "size": 554676
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "b1dc5bf8773e019de734ddba9ebd1f0d",
-   "size": 1543994
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "00b9acf63240af4dfa83931f0c12016d",
+   "size": 574821
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "72b167794912eaacfdf82117b0564407",
-   "size": 1730987
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "089f7d33895bea40b675466a7c52262f",
+   "size": 619588
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "84c1b26219cf9d1762dee5e7d3371374",
-   "size": 1318802
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "66228a72c9ae7525087145a66f09f55e",
+   "size": 814200
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d003.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "7e491b1d7bba38f8bfab0935873b313d",
-   "size": 1333508
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "438d909917392b2a925338aebd456177",
+   "size": 497795
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "7b0c1c272df24d193ac04d179e765826",
-   "size": 1536445
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "eb84a01323a763ce10b3e4f69e7f4a8a",
+   "size": 689460
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "2e957cdbcc28d7eb17edbef932b07d41",
-   "size": 1471677
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "8b175958fea41d480ddbe8ec4b61c4ea",
+   "size": 552679
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9671335d6971ce78383b1d61552feaa0",
-   "size": 1237801
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "713fca8e4315d709c2af0b10727b7086",
+   "size": 480986
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "8d5021a11c56ceeabbb277829ae7f6b0",
-   "size": 1354906
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "4a8778a4fc59f4f1ad267d473589ea7e",
+   "size": 852545
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "2af841176b30106aa308eb74f6ad14ae",
-   "size": 2240333
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "554718f997c1b13a4054e8f916544a43",
+   "size": 564029
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/d009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6606dd90cdac9a2b2a808210ce9e77dd",
-   "size": 1495829
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "40327b645d67ac0d1095963554fe1334",
+   "size": 474889
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/d010.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "e9ef8bb424d80b3e5fb51d317766052b",
+   "size": 774855
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/d011.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "11342a10b73528e4abab2533c1f77aa5",
+   "size": 527463
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/d012.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "13687d7775b6b1cb157bc540fd4410f7",
+   "size": 496365
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/d013.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "fda24fa29d35899ebdb9a247b6874f9e",
+   "size": 558076
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/d014.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "ed18ba66976fb3a1ec794631f062b1cf",
+   "size": 554676
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bc6ebe3e209457a6d41b1ccdc94244e9",
-   "size": 4285298
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "72dcb1581059795e01deb8641a056037",
-   "size": 4347743
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "f29babfcb235e3419080353671e74fc6",
+   "size": 4494740
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "32859cd5c1a5dfb0e151c83dbfbab3fb",
-   "size": 4055256
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c3e524106dcc2673d4e333d7cd8141a6",
+   "size": 4546229
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v003.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "4085b51fb1e35caf620b9346e32e80da",
-   "size": 4147399
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d1169e0347c9f3398f2606a2feb87266",
+   "size": 4146866
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a74dbe2ac79f9beb6c8011d3a9e9f4e5",
-   "size": 3868069
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b57305ee464f08e36a199495ec780d1b",
+   "size": 4107091
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "682b44471cd4d8f9bc065ad758b87469",
-   "size": 4285811
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "25f3675b3462b7ae7dfc21ef0e792c10",
+   "size": 4622226
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "abbd9e810639d94dc0837c9395f0bb72",
-   "size": 3772169
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d713b75156776ccf9a1f8479890cfe2c",
+   "size": 4223547
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "3e7385f2399feefee6121e9b3f8bdbbd",
-   "size": 4314597
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5a7b81caa4910bcb81336a08609f14fe",
+   "size": 4265911
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "03ed5ce99d1cd7206c3d3fed87191060",
-   "size": 3667590
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "99ada60fd4f88579b6933308ea73a875",
+   "size": 4946643
   },
   "godot/assets/concept/scenes/angles/glass_house/fuse/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "782bc1a583e8ff4fe6fd6f2716604634",
-   "size": 4412766
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "abefabd5d9d763240ec87ff51915af29",
+   "size": 4304253
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/v010.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "add207fcdeeb3c240ad50e1e2ad4c9db",
+   "size": 4518101
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/v011.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b2254c2b40bb1a71d77e9c0f66925d84",
+   "size": 4636959
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/v012.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "e0cc5b6f91cdecc912f7152d809e41fa",
+   "size": 4290105
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/v013.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a5f4b59607a7eb1a9f833f6afe57e802",
+   "size": 4976749
+  },
+  "godot/assets/concept/scenes/angles/glass_house/fuse/v014.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "00eae1b05a9767a03db71defcc127d72",
+   "size": 4628631
   },
   "godot/assets/concept/scenes/angles/glass_house/g000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -118401,124 +118581,134 @@
    "size": 505663
   },
   "godot/assets/concept/scenes/angles/glass_house/look000.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "76014d484d21e2a9fa83836d0c266316",
-   "size": 1333538
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "0638bdd0a20bcdedcad6aba657095b37",
+   "size": 1512920
   },
   "godot/assets/concept/scenes/angles/glass_house/look001.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "367ebb036a5c20e293ab3dca6f0eb35e",
-   "size": 1338116
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d0ed719d9976c1ca8de6f7b7efded0ff",
+   "size": 1510646
   },
   "godot/assets/concept/scenes/angles/glass_house/look002.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ab59cd76f5de862a24738a3d9c75770a",
-   "size": 1330063
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a8b79d1e10e8964df456e3b4a53861b6",
+   "size": 1504980
   },
   "godot/assets/concept/scenes/angles/glass_house/look003.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ccb373dda47622c60095f5808855c9b3",
-   "size": 1312489
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "093d9db5d22b270319dc894d3ce21ae3",
+   "size": 1496152
   },
   "godot/assets/concept/scenes/angles/glass_house/look004.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bc229e50c7abc3506c5009440e31a7e3",
-   "size": 1292033
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5442c5af7b7fc6585bf6c766d25973a9",
+   "size": 1484365
   },
   "godot/assets/concept/scenes/angles/glass_house/look005.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "753b7e840e0214dc4d4cbbd8a7ef3ac3",
-   "size": 1293128
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "744bc6720502d4da7dc5465e4af5f69f",
+   "size": 1473428
   },
   "godot/assets/concept/scenes/angles/glass_house/look006.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ea300ca9e914e8674f51eeea1ead4a20",
-   "size": 1287324
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "860b8bb5087395edfb004801b799dab4",
+   "size": 1480227
   },
   "godot/assets/concept/scenes/angles/glass_house/look007.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "96e4755311ecd7013a5ae5f9bc609928",
-   "size": 1280342
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "90c41c6dd4d4996c358bd0c095040b0a",
+   "size": 1467779
   },
   "godot/assets/concept/scenes/angles/glass_house/look008.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "dcbc33767010b0b5b3dad730d2151fce",
-   "size": 1240564
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "103321ec719fc8055e8a96dbefbe815f",
+   "size": 1407515
   },
   "godot/assets/concept/scenes/angles/glass_house/look009.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "4d1002560785c93cb0e9a485740279ec",
-   "size": 1139101
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7a03bf6200c57cb619966af39c1c7a6c",
+   "size": 1223931
   },
   "godot/assets/concept/scenes/angles/glass_house/look010.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a2418d66f304056e2dd7a30b9df887e9",
-   "size": 1264761
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "4b530050409519eee226a551cf7d0a0f",
+   "size": 1399366
   },
   "godot/assets/concept/scenes/angles/glass_house/look011.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d3237d02a2749ab9e70b91a4c40eda63",
-   "size": 1254458
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "f7f1f39f558697925f5d53d2475727f5",
+   "size": 1382001
   },
   "godot/assets/concept/scenes/angles/glass_house/look012.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "47b1d183ef99baf3e9778d448c483339",
-   "size": 1253001
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "918de1472982abf2bf14ef150cf41fd7",
+   "size": 1366680
   },
   "godot/assets/concept/scenes/angles/glass_house/look013.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "2d6ce9661ba58c2dc8e544d02a8d0796",
-   "size": 1262469
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "9754bad51658c8b1a7a9ece97090ea91",
+   "size": 1392230
   },
   "godot/assets/concept/scenes/angles/glass_house/look014.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9f085b7a3ca76ee9d599642b4ab4479d",
-   "size": 1244047
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "12ed8b8b2940e41c77134215829a9b64",
+   "size": 1396191
   },
   "godot/assets/concept/scenes/angles/glass_house/look015.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "3518edae0a5451efc04d87bc81ef1bdf",
-   "size": 1218501
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "eaa62de595735de3ce5be1c2320d09b2",
+   "size": 1367157
   },
   "godot/assets/concept/scenes/angles/glass_house/look016.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "e7ce97e2c27877b0b4073a55ba605104",
-   "size": 1313320
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "fa74695bf608117be3b754199f8d912b",
+   "size": 1474039
   },
   "godot/assets/concept/scenes/angles/glass_house/look017.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "12ecf11e991201a2bb23273f614d90f2",
-   "size": 1344469
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5fb2e24eb2bb1ac2249af28113eaa9cd",
+   "size": 1492303
   },
   "godot/assets/concept/scenes/angles/glass_house/look018.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "3526c1a13494e84a0619118398c62fd4",
-   "size": 1354174
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5960a97521f5fd9b7994b83ed20983a2",
+   "size": 1504212
   },
   "godot/assets/concept/scenes/angles/glass_house/look019.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "876393088037f9178a7f8acd238f2626",
-   "size": 1366439
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "8babe795e6c230345bc2fff20f7b14ef",
+   "size": 1507496
   },
   "godot/assets/concept/scenes/angles/glass_house/look020.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "8622dc522f74fc4de35283d29269fcd2",
-   "size": 1352326
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d14893bc8474be9c4bc74569d4d601e0",
+   "size": 1511517
   },
   "godot/assets/concept/scenes/angles/glass_house/look021.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "722649db3ab6bbb6571d028d86eb4e9f",
-   "size": 1348701
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "2db8e72e095a5ceba0b0f287fa5dabd5",
+   "size": 1514958
   },
   "godot/assets/concept/scenes/angles/glass_house/look022.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "07986a286c69699fe1bc8f0d0cd28b85",
-   "size": 1336181
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "583a3f685b04911d23c88b73169ef57d",
+   "size": 1512122
   },
   "godot/assets/concept/scenes/angles/glass_house/look023.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9bd037da6ff0eab2a46e844c5f6a934a",
-   "size": 1335886
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7850586ebfdf056b7b1cabb9eee8653e",
+   "size": 1512663
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/before/v000.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "12e8f528d1f34d52948587e0a855cbb3",
+   "size": 4269847
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/before/v007.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d569e36f2cd3a4810d13630808faa1b7",
+   "size": 4310808
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/older_set/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -118571,14 +118761,14 @@
    "size": 4412766
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v000.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "9422f319ae1d2d152cd7038492eb0c0e",
-   "size": 67292
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7ea3a203281aa6194cc2b21cf8e54606",
+   "size": 110534
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "12e8f528d1f34d52948587e0a855cbb3",
-   "size": 4269847
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "7025c22d590fec61c2e132df964fc2fb",
+   "size": 4327766
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v001.fits.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -118610,35 +118800,115 @@
    "md5": "d1169e0347c9f3398f2606a2feb87266",
    "size": 4146866
   },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v004.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5475893a3b104fc4cc9109a9a3b6c74e",
+   "size": 218197
+  },
   "godot/assets/concept/scenes/angles/glass_house/painted/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a74dbe2ac79f9beb6c8011d3a9e9f4e5",
-   "size": 3868069
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b57305ee464f08e36a199495ec780d1b",
+   "size": 4107091
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v005.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c9919a9feeace8701fc43e24f2fb42bb",
+   "size": 139462
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "682b44471cd4d8f9bc065ad758b87469",
-   "size": 4285811
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "25f3675b3462b7ae7dfc21ef0e792c10",
+   "size": 4622226
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v006.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d18f696e48e8ae70ce504205526dc971",
+   "size": 133013
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "abbd9e810639d94dc0837c9395f0bb72",
-   "size": 3772169
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "d713b75156776ccf9a1f8479890cfe2c",
+   "size": 4223547
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v007.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "c7d16b3ba043f3785803693cba89fd0f",
+   "size": 100568
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "3e7385f2399feefee6121e9b3f8bdbbd",
-   "size": 4314597
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "5a7b81caa4910bcb81336a08609f14fe",
+   "size": 4265911
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v008.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a72d31d81a82c72da4c1a536596dcb1d",
+   "size": 198404
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "03ed5ce99d1cd7206c3d3fed87191060",
-   "size": 3667590
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "99ada60fd4f88579b6933308ea73a875",
+   "size": 4946643
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v009.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "fb4585eb941b154208cb8ce26a6e7436",
+   "size": 147340
   },
   "godot/assets/concept/scenes/angles/glass_house/painted/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "782bc1a583e8ff4fe6fd6f2716604634",
-   "size": 4412766
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "abefabd5d9d763240ec87ff51915af29",
+   "size": 4304253
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v010.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "0a380787917d5eea470eae77448350dc",
+   "size": 167914
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v010.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "add207fcdeeb3c240ad50e1e2ad4c9db",
+   "size": 4518101
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v011.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "83039cba780642750b104a00f40ab511",
+   "size": 137940
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v011.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b2254c2b40bb1a71d77e9c0f66925d84",
+   "size": 4636959
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v012.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "0672dc822e2180380da1c50d43b20769",
+   "size": 206945
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v012.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "e0cc5b6f91cdecc912f7152d809e41fa",
+   "size": 4290105
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v013.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "b117f692f7f0fce40f24afe5f927188d",
+   "size": 101614
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v013.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "a5f4b59607a7eb1a9f833f6afe57e802",
+   "size": 4976749
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v014.fits.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "193abaa1b3898959f927d0b39e844a77",
+   "size": 221742
+  },
+  "godot/assets/concept/scenes/angles/glass_house/painted/v014.png": {
+   "at": "2026-12-25T01:53:11+00:00",
+   "md5": "00eae1b05a9767a03db71defcc127d72",
+   "size": 4628631
   },
   "godot/assets/concept/scenes/angles/glass_house/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
