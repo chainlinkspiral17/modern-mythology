@@ -4601,5 +4601,313 @@
    "vol5_prelude_arcana_ep07_backyard_dogs"
   ],
   "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_riverboat_sign",
+  "vol": 5,
+  "title": "Open 24 Hours",
+  "src": "assets/audio/bgm/vol5_pd_riverboat_sign.mp3",
+  "composer": "Brevyn",
+  "desc": "The sign outside D'Ambrosio's 'was technically right', but its light 'had the unsteady pulse of a heart that wanted to stop and was being talked out of it.' Past the parking lot the river runs 'slow and silty, indifferent to whether the sign was on or off'. The river has its own program.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_booth6"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_b_flat_dirge",
+  "vol": 5,
+  "title": "A B-Flat Dirge",
+  "src": "assets/audio/bgm/vol5_pd_b_flat_dirge.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Three forty-seven AM, or three forty-eight. The tubes over the counter hum, and John has stopped hearing it, 'which is to say he heard it constantly, in his molars, in his sinuses, in the soft place behind his sternum where things he was trying not to think about made their nest.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_booth6",
+   "vol5_ch0_closing"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_walls_are_thin",
+  "vol": 5,
+  "title": "The Walls Are Thin",
+  "src": "assets/audio/bgm/vol5_pd_walls_are_thin.mp3",
+  "composer": "Mystified",
+  "desc": "The man from booth six leaves two dollars, folds his paperback into his coat and says it at the door 'without turning around': 'Watch yourself tonight, brother.' In the warehouse the Demon says its own version: 'do not place.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_booth6",
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_paper_flower",
+  "vol": 5,
+  "title": "Something Like a Flower",
+  "src": "assets/audio/bgm/vol5_pd_paper_flower.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "John folds the napkin from booth six 'once, twice, three times, and then a fourth into a shape that was not quite anything', tucks it into the back of his notebook, and does not, 'for the next several months, understand why he had done it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_booth6"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_rattling_bones",
+  "vol": 5,
+  "title": "Coalesced from the Shadows",
+  "src": "assets/audio/bgm/vol5_pd_rattling_bones.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Frasier Temple 'did not so much walk in as coalesce from the shadows of the kitchen alcove.' Hair 'defying gravity and three of the laws of thermodynamics', a notebook under his arm 'like a holy text or a bomb schematic, and possibly both.' His steps have 'a chaotic rhythm'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_frasier",
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_restless",
+  "vol": 5,
+  "title": "The Demons Are Restless",
+  "src": "assets/audio/bgm/vol5_pd_restless.mp3",
+  "composer": "Mystified",
+  "desc": "'The Demons are restless tonight. They feel something coming.' Frasier calls them humorous electronic imps. 'The truth was uglier and more interesting': they feed on data 'the way mold fed on damp'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_frasier",
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_luminous_bruise",
+  "vol": 5,
+  "title": "A Kind of Luminous Bruise",
+  "src": "assets/audio/bgm/vol5_pd_luminous_bruise.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "On Frasier's screen, shapes turn in 'blue and green and a color John had never seen on a screen before, a kind of luminous bruise'. They are, perhaps, a city seen from above. They are, perhaps, a circuit.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_model_city"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_way_down",
+  "vol": 5,
+  "title": "How to Fly on the Way Down",
+  "src": "assets/audio/bgm/vol5_pd_way_down.mp3",
+  "composer": "Brevyn",
+  "desc": "'Surviving? Where's the fun in that? The trick isn't to survive the fall, Johnny. It's to learn how to fly on the way down.' The hand on John's shoulder lands like 'a small, deliberate transmission': stay alert, sorry about what's coming.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_model_city"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_booth_six_song",
+  "vol": 5,
+  "title": "The Song from Booth Six",
+  "src": "assets/audio/bgm/vol5_pd_booth_six_song.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The jukebox has been 'blinking through its red eye all night, unfed'. John does not put a quarter in. 'It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_closing"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_something_starting",
+  "vol": 5,
+  "title": "Something Is Starting",
+  "src": "assets/audio/bgm/vol5_pd_something_starting.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "John writes it all down: the patterns, the walls, the colour with no name. 'I think something is starting. I think something has been starting for a long time and I am only now noticing.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_closing"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_fool_took_his",
+  "vol": 5,
+  "title": "The Fool, Listening",
+  "src": "assets/audio/bgm/vol5_pd_fool_took_his.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'Suspended between acts. The Fool, on the cliff edge, one foot already out over the abyss.' Across the river something that is not exactly thunder rolls once. 'The cycle, paused, took its breath. The Fool, listening, took his.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch0_closing"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_god_of_rust",
+  "vol": 5,
+  "title": "A God of Rust",
+  "src": "assets/audio/bgm/vol5_pd_god_of_rust.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "'If any god worshipped here, it was a god of rust. Of solder smoke. Of obsolete frequencies still leaking from machines too old to remember what they had been built to do.' The warehouse does not stand. It slumps.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_kingdom_floor",
+  "vol": 5,
+  "title": "The Kingdom Covered the Floor",
+  "src": "assets/audio/bgm/vol5_pd_kingdom_floor.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Graustark in miniature: motherboards for plazas, 'heat sinks rose like Brutalist monuments', a casino in a gutted CRT spitting digital confetti. 'It was a city breathing a low, electric sigh. Beautiful in its intricate brokenness.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_ninety_three_seven",
+  "vol": 5,
+  "title": "Ninety-Three Point Seven Percent",
+  "src": "assets/audio/bgm/vol5_pd_ninety_three_seven.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "'Probability of existential navel-gazing: ninety-three point seven percent.' The Demon on the phone proposes 'synthesized alligator mating call'. Denied: too unsubtle. The Demon does not know what texture is for.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_gods_eye",
+  "vol": 5,
+  "title": "God's-Eye View",
+  "src": "assets/audio/bgm/vol5_pd_gods_eye.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "With a pad on his temple Frasier sees the town's data over the model: 'Traffic patterns like panicked fireflies', John's notebook 'a small persistent signal trying very hard to be a witness', and himself from above, a small bright figure with 'a faint corona of noise around it'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_also_lonely",
+  "vol": 5,
+  "title": "It Was Also Lonely",
+  "src": "assets/audio/bgm/vol5_pd_also_lonely.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "'It was intoxicating, this god's-eye view.' And then: 'It was also lonely.' He remembers the kitchen: 'The shouting. The heat. The shared purpose.' He sometimes misses Johnny Frank's earnest attempts 'to find a why where Frasier only saw an is.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_impossible_weight",
+  "vol": 5,
+  "title": "Impossible Weight",
+  "src": "assets/audio/bgm/vol5_pd_impossible_weight.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "A tiny riverboat made of tarnished silver spoons, months old, never placed. 'Every time he set the riverboat down on the river, something in the room hummed wrong.' He puts it back on the workbench each time.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_tempting_the_void",
+  "vol": 5,
+  "title": "Tempting the Void",
+  "src": "assets/audio/bgm/vol5_pd_tempting_the_void.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "He picks up the soldering iron. 'Master of his own chaos? Maybe. Or maybe just its most dedicated servant.' The Demon chuckles: 'Tempting the void again, Architect. Careful it doesn't swallow you whole.' 'That's the point, isn't it.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_soldered_on",
+  "vol": 5,
+  "title": "The Magician Soldered On",
+  "src": "assets/audio/bgm/vol5_pd_soldered_on.mp3",
+  "composer": "Nine Inch Nails",
+  "desc": "'The cathedral hummed around him. The model city breathed.' Across the river John is circling the words Architect of Decay. 'The Magician, in his cathedral, soldered on.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch1_magician"
+  ],
+  "pd_bed": true
  }
 ]

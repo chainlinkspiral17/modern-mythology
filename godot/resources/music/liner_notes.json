@@ -1703,16 +1703,6 @@
    "lore": "The pen scratch behind the warehouse drone — distinct from the chapter ambient.",
    "plays_in": [
     {
-     "vol": 5,
-     "scene": "vol5_ch0_frasier",
-     "title": "Ch 0 — Frasier Temple"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch0_model_city",
-     "title": "Ch 0 — Model City"
-    },
-    {
      "vol": 6,
      "scene": "vol6_ch6_interstate",
      "title": "Ch 6 — The Green Pickup"
@@ -1721,15 +1711,13 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "\"Because someone has to be the witness, Johnny. That's your job. I appreciate that you take it seriously.\"",
-    "who": "Frasier",
-    "scene": "vol5_ch0_model_city",
-    "scene_title": "Ch 0 — Model City"
+    "text": "Frasier Temple. Hi. Wow. You sound exactly like your emails. That's a compliment. Mostly.",
+    "who": "Frasier Temple",
+    "scene": "vol6_ch6_interstate",
+    "scene_title": "Ch 6 — The Green Pickup"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_frasier_theme_solo.jpg",
-    "res://assets/art/hero/diner_john_notebook.png",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg",
     "res://assets/vn/plates/chapter_v6_ch06.jpg",
     "res://assets/gallery/frasier_face.png",
     "res://assets/gallery/frasiertemple.png"
@@ -1793,33 +1781,19 @@
     "john"
    ],
    "lore": "An apron-tied phrase: a single mid-range pad, a slow heartbeat below. John's signature.",
-   "plays_in": [
-    {
-     "vol": 5,
-     "scene": "vol5_ch0_booth6",
-     "title": "A Fool Between Acts"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch0_closing",
-     "title": "Ch 0 — The Notebook"
-    }
-   ],
+   "plays_in": [],
    "plays_in_more": 0,
-   "heard_in": "",
+   "heard_in": "the theme of John",
    "quote": {
-    "text": "He chronicled Graustark's oddities for a website nobody he knew read. His thesis advisor included.",
+    "text": "Hello, the jolt seemed to say, on a frequency below speech. Hello. Stay alert. Sorry about what's coming.",
     "who": "John",
-    "scene": "vol5_ch0_booth6",
-    "scene_title": "A Fool Between Acts"
+    "scene": "vol5_ch0_model_city",
+    "scene_title": "Ch 0 — Model City"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_john_theme.jpg",
-    "res://assets/cg/panel_vol5_folded_napkin.jpg",
-    "res://assets/art/hero/diner_john_notebook.png",
-    "res://assets/art/hero/diner_rv_distant_1.png",
-    "res://assets/art/hero/diner_rv_distant_2.png",
-    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+    "res://assets/gallery/johnfrank_face.png",
+    "res://assets/art/hero/cafe_olimpico_out_facade.png"
    ],
    "mood": {
     "palette": "ember",
@@ -2060,7 +2034,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "(a chuckle dry as snakeskin) \"He's documenting the decay, imp. Let him wallow. Adds texture.\"",
+    "text": "\"He's documenting the decay, imp. Let him wallow. Adds texture.\"",
     "who": "Frasier",
     "scene": "vol5_ch1_magician",
     "scene_title": "The Magician"
@@ -9001,10 +8975,10 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Frasier",
    "quote": {
-    "text": "\"Because someone has to be the witness, Johnny. That's your job. I appreciate that you take it seriously.\"",
+    "text": "\"You feel it, don't you. Don't lie. You feel it in your teeth. They say the Architect is getting sloppy. Or maybe —\"",
     "who": "Frasier",
-    "scene": "vol5_ch0_model_city",
-    "scene_title": "Ch 0 — Model City"
+    "scene": "vol5_ch0_frasier",
+    "scene_title": "Ch 0 — Frasier Temple"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_cameo_mailbox_post.jpg",
@@ -9068,10 +9042,10 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Frasier, Antonio",
    "quote": {
-    "text": "\"Because someone has to be the witness, Johnny. That's your job. I appreciate that you take it seriously.\"",
+    "text": "\"You feel it, don't you. Don't lie. You feel it in your teeth. They say the Architect is getting sloppy. Or maybe —\"",
     "who": "Frasier",
-    "scene": "vol5_ch0_model_city",
-    "scene_title": "Ch 0 — Model City"
+    "scene": "vol5_ch0_frasier",
+    "scene_title": "Ch 0 — Frasier Temple"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_cameo_cypress_beam_choice.jpg",
@@ -11234,6 +11208,725 @@
     "viz": "cassette_reels"
    },
    "hue": 0.133
+  },
+  "vol5_pd_riverboat_sign": {
+   "title": "Open 24 Hours",
+   "artist": "Brevyn",
+   "original_title": "Riverboat",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "The sign outside D'Ambrosio's 'was technically right', but its light 'had the unsteady pulse of a heart that wanted to stop and was being talked out of it.' Past the parking lot the river runs 'slow and silty, indifferent to whether the sign was on or off'. The river has its own program.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_booth6",
+     "title": "A Fool Between Acts"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+    "who": "",
+    "scene": "vol5_ch0_booth6",
+    "scene_title": "A Fool Between Acts"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_riverboat_sign.jpg",
+    "res://assets/cg/fool_finale_24_hour_diner.png",
+    "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/art/hero/diner_neonopensign.png",
+    "res://assets/art/hero/riverfront_sign_1.png"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.77
+  },
+  "vol5_pd_b_flat_dirge": {
+   "title": "A B-Flat Dirge",
+   "artist": "Marilyn Roxie",
+   "original_title": "In the Basement (At Night)",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Three forty-seven AM, or three forty-eight. The tubes over the counter hum, and John has stopped hearing it, 'which is to say he heard it constantly, in his molars, in his sinuses, in the soft place behind his sternum where things he was trying not to think about made their nest.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_booth6",
+     "title": "A Fool Between Acts"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_closing",
+     "title": "Ch 0 — The Notebook"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+    "who": "",
+    "scene": "vol5_ch0_booth6",
+    "scene_title": "A Fool Between Acts"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_b_flat_dirge.jpg",
+    "res://assets/cg/fool_finale_three_forty_seven.png",
+    "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/art/hero/diner_rv_distant_1.png",
+    "res://assets/art/hero/diner_rv_distant_2.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.522
+  },
+  "vol5_pd_walls_are_thin": {
+   "title": "The Walls Are Thin",
+   "artist": "Mystified",
+   "original_title": "Lost In Prehistory",
+   "licence": "CC0 1.0",
+   "status": "free to use · CC0 1.0",
+   "source": "Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page · https://archive.org/details/gt390FandorinProjet2",
+   "theme_of": [],
+   "lore": "The man from booth six leaves two dollars, folds his paperback into his coat and says it at the door 'without turning around': 'Watch yourself tonight, brother.' In the warehouse the Demon says its own version: 'do not place.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_booth6",
+     "title": "A Fool Between Acts"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+    "who": "",
+    "scene": "vol5_ch0_booth6",
+    "scene_title": "A Fool Between Acts"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_walls_are_thin.jpg",
+    "res://assets/cg/fool_leap_precipice_door.png",
+    "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.528
+  },
+  "vol5_pd_paper_flower": {
+   "title": "Something Like a Flower",
+   "artist": "Marilyn Roxie",
+   "original_title": "Something, Softly",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "John folds the napkin from booth six 'once, twice, three times, and then a fourth into a shape that was not quite anything', tucks it into the back of his notebook, and does not, 'for the next several months, understand why he had done it.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_booth6",
+     "title": "A Fool Between Acts"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He heard it in the static between radio stations late at night, whispers that sounded suspiciously like stage directions.",
+    "who": "",
+    "scene": "vol5_ch0_booth6",
+    "scene_title": "A Fool Between Acts"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_paper_flower.jpg",
+    "res://assets/cg/panel_vol5_folded_napkin.jpg",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/art/hero/diner_neonopensign.png",
+    "res://assets/art/hero/riverfront_sign_1.png",
+    "res://assets/art/hero/riverfront_sign_2.png"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.27
+  },
+  "vol5_pd_rattling_bones": {
+   "title": "Coalesced from the Shadows",
+   "artist": "Marilyn Roxie",
+   "original_title": "Rattling Bones",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "Frasier Temple 'did not so much walk in as coalesce from the shadows of the kitchen alcove.' Hair 'defying gravity and three of the laws of thermodynamics', a notebook under his arm 'like a holy text or a bomb schematic, and possibly both.' His steps have 'a chaotic rhythm'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_frasier",
+     "title": "Ch 0 — Frasier Temple"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Frasier laughed, a sound like rocks tumbling in a metal drum.",
+    "who": "",
+    "scene": "vol5_ch0_frasier",
+    "scene_title": "Ch 0 — Frasier Temple"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_rattling_bones.jpg",
+    "res://assets/gallery/frasiertemple.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.738
+  },
+  "vol5_pd_restless": {
+   "title": "The Demons Are Restless",
+   "artist": "Mystified",
+   "original_title": "Secret Tapes 9",
+   "licence": "Public Domain Mark 1.0",
+   "status": "free to use · Public Domain Mark 1.0",
+   "source": "Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page · https://archive.org/details/MystifiedSecretOps",
+   "theme_of": [],
+   "lore": "'The Demons are restless tonight. They feel something coming.' Frasier calls them humorous electronic imps. 'The truth was uglier and more interesting': they feed on data 'the way mold fed on damp'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_frasier",
+     "title": "Ch 0 — Frasier Temple"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Frasier laughed, a sound like rocks tumbling in a metal drum.",
+    "who": "",
+    "scene": "vol5_ch0_frasier",
+    "scene_title": "Ch 0 — Frasier Temple"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_restless.jpg",
+    "res://assets/cg/sleeve_vol5_demon_moth.jpg",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.603
+  },
+  "vol5_pd_luminous_bruise": {
+   "title": "A Kind of Luminous Bruise",
+   "artist": "Marilyn Roxie",
+   "original_title": "Potion II",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "On Frasier's screen, shapes turn in 'blue and green and a color John had never seen on a screen before, a kind of luminous bruise'. They are, perhaps, a city seen from above. They are, perhaps, a circuit.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_model_city",
+     "title": "Ch 0 — Model City"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Hello, the jolt seemed to say, on a frequency below speech. Hello. Stay alert. Sorry about what's coming.",
+    "who": "John",
+    "scene": "vol5_ch0_model_city",
+    "scene_title": "Ch 0 — Model City"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_luminous_bruise.jpg",
+    "res://assets/cg/vol5_prelude_crystal_lattice.jpg",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "veil"
+   },
+   "hue": 0.695
+  },
+  "vol5_pd_way_down": {
+   "title": "How to Fly on the Way Down",
+   "artist": "Brevyn",
+   "original_title": "(Re)Discovery II",
+   "licence": "CC BY 4.0",
+   "status": "free to use · CC BY 4.0",
+   "source": "Short Circuits (2020), CC BY 4.0 on its Internet Archive page · https://archive.org/details/brevyn-short-circuits-2020",
+   "theme_of": [],
+   "lore": "'Surviving? Where's the fun in that? The trick isn't to survive the fall, Johnny. It's to learn how to fly on the way down.' The hand on John's shoulder lands like 'a small, deliberate transmission': stay alert, sorry about what's coming.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_model_city",
+     "title": "Ch 0 — Model City"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Hello, the jolt seemed to say, on a frequency below speech. Hello. Stay alert. Sorry about what's coming.",
+    "who": "John",
+    "scene": "vol5_ch0_model_city",
+    "scene_title": "Ch 0 — Model City"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_way_down.jpg",
+    "res://assets/cg/fool_leap_river_window.png",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.437
+  },
+  "vol5_pd_booth_six_song": {
+   "title": "The Song from Booth Six",
+   "artist": "Marilyn Roxie",
+   "original_title": "Cafe in Paris",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "The jukebox has been 'blinking through its red eye all night, unfed'. John does not put a quarter in. 'It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_closing",
+     "title": "Ch 0 — The Notebook"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He did not put a quarter in. It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.",
+    "who": "",
+    "scene": "vol5_ch0_closing",
+    "scene_title": "Ch 0 — The Notebook"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_booth_six_song.jpg",
+    "res://assets/cg/panel_vol5_record_player.jpg",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/art/hero/diner_rv_distant_1.png",
+    "res://assets/art/hero/diner_rv_distant_2.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.987
+  },
+  "vol5_pd_something_starting": {
+   "title": "Something Is Starting",
+   "artist": "Marilyn Roxie",
+   "original_title": "Turning 'Round",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "John writes it all down: the patterns, the walls, the colour with no name. 'I think something is starting. I think something has been starting for a long time and I am only now noticing.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_closing",
+     "title": "Ch 0 — The Notebook"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He did not put a quarter in. It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.",
+    "who": "",
+    "scene": "vol5_ch0_closing",
+    "scene_title": "Ch 0 — The Notebook"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_something_starting.jpg",
+    "res://assets/cg/fool_finale_room_listens.png",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/art/hero/diner_rv_distant_1.png",
+    "res://assets/art/hero/diner_rv_distant_2.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.578
+  },
+  "vol5_pd_fool_took_his": {
+   "title": "The Fool, Listening",
+   "artist": "Marilyn Roxie",
+   "original_title": "Mountain",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'Suspended between acts. The Fool, on the cliff edge, one foot already out over the abyss.' Across the river something that is not exactly thunder rolls once. 'The cycle, paused, took its breath. The Fool, listening, took his.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch0_closing",
+     "title": "Ch 0 — The Notebook"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "He did not put a quarter in. It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.",
+    "who": "",
+    "scene": "vol5_ch0_closing",
+    "scene_title": "Ch 0 — The Notebook"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_fool_took_his.jpg",
+    "res://assets/gallery/fool.png",
+    "res://assets/art/hero/diner_john_notebook.png",
+    "res://assets/art/hero/diner_rv_distant_1.png",
+    "res://assets/art/hero/diner_rv_distant_2.png",
+    "res://assets/vn/plates/chapter_v5_ch00.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.421
+  },
+  "vol5_pd_god_of_rust": {
+   "title": "A God of Rust",
+   "artist": "Nine Inch Nails",
+   "original_title": "2 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "'If any god worshipped here, it was a god of rust. Of solder smoke. Of obsolete frequencies still leaking from machines too old to remember what they had been built to do.' The warehouse does not stand. It slumps.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_god_of_rust.jpg",
+    "res://assets/cg/gauntlet_magician_warehouse_bay.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.204
+  },
+  "vol5_pd_kingdom_floor": {
+   "title": "The Kingdom Covered the Floor",
+   "artist": "Marilyn Roxie",
+   "original_title": "Space Jungles",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "theme_of": [],
+   "lore": "Graustark in miniature: motherboards for plazas, 'heat sinks rose like Brutalist monuments', a casino in a gutted CRT spitting digital confetti. 'It was a city breathing a low, electric sigh. Beautiful in its intricate brokenness.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_kingdom_floor.jpg",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.425
+  },
+  "vol5_pd_ninety_three_seven": {
+   "title": "Ninety-Three Point Seven Percent",
+   "artist": "Nine Inch Nails",
+   "original_title": "6 Ghosts I",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "'Probability of existential navel-gazing: ninety-three point seven percent.' The Demon on the phone proposes 'synthesized alligator mating call'. Denied: too unsubtle. The Demon does not know what texture is for.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_ninety_three_seven.jpg",
+    "res://assets/cg/sleeve_vol5_demon_starling.jpg",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.364
+  },
+  "vol5_pd_gods_eye": {
+   "title": "God's-Eye View",
+   "artist": "Marilyn Roxie",
+   "original_title": "Yomi",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "With a pad on his temple Frasier sees the town's data over the model: 'Traffic patterns like panicked fireflies', John's notebook 'a small persistent signal trying very hard to be a witness', and himself from above, a small bright figure with 'a faint corona of noise around it'.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_gods_eye.jpg",
+    "res://assets/cg/gauntlet_magician_roof_hatch.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "moon_water"
+   },
+   "hue": 0.122
+  },
+  "vol5_pd_also_lonely": {
+   "title": "It Was Also Lonely",
+   "artist": "Marilyn Roxie",
+   "original_title": "Moon",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page · https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "theme_of": [],
+   "lore": "'It was intoxicating, this god's-eye view.' And then: 'It was also lonely.' He remembers the kitchen: 'The shouting. The heat. The shared purpose.' He sometimes misses Johnny Frank's earnest attempts 'to find a why where Frasier only saw an is.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_also_lonely.jpg",
+    "res://assets/cg/gauntlet_magician_the_room_walked_out.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "fog_lantern"
+   },
+   "hue": 0.226
+  },
+  "vol5_pd_impossible_weight": {
+   "title": "Impossible Weight",
+   "artist": "Nine Inch Nails",
+   "original_title": "13 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "A tiny riverboat made of tarnished silver spoons, months old, never placed. 'Every time he set the riverboat down on the river, something in the room hummed wrong.' He puts it back on the workbench each time.",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_impossible_weight.jpg",
+    "res://assets/cg/sleeve_vol5_demon_steamboat.jpg",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "tide",
+    "viz": "moon_water"
+   },
+   "hue": 0.468
+  },
+  "vol5_pd_tempting_the_void": {
+   "title": "Tempting the Void",
+   "artist": "Nine Inch Nails",
+   "original_title": "18 Ghosts II",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "He picks up the soldering iron. 'Master of his own chaos? Maybe. Or maybe just its most dedicated servant.' The Demon chuckles: 'Tempting the void again, Architect. Careful it doesn't swallow you whole.' 'That's the point, isn't it.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_tempting_the_void.jpg",
+    "res://assets/cg/gauntlet_magician_the_maker_breaks.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "ghost_wire"
+   },
+   "hue": 0.322
+  },
+  "vol5_pd_soldered_on": {
+   "title": "The Magician Soldered On",
+   "artist": "Nine Inch Nails",
+   "original_title": "36 Ghosts IV",
+   "licence": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "status": "placeholder · non-commercial · CC BY-NC-SA 3.0 US",
+   "source": "Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold · https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "theme_of": [],
+   "lore": "'The cathedral hummed around him. The model city breathed.' Across the river John is circling the words Architect of Decay. 'The Magician, in his cathedral, soldered on.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch1_magician",
+     "title": "The Magician"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Somewhere across both rivers, in a town that did not yet exist, a substation that had not yet been built was beginning to learn the sound of its own hum.",
+    "who": "",
+    "scene": "vol5_ch1_magician",
+    "scene_title": "The Magician"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_soldered_on.jpg",
+    "res://assets/cg/gauntlet_magician_the_maker_forgets_the_make.png",
+    "res://assets/cg/panel_vol5_model_city.jpg",
+    "res://assets/vn/plates/chapter_v5_ch01.jpg"
+   ],
+   "mood": {
+    "palette": "ember",
+    "viz": "cathedral_drift"
+   },
+   "hue": 0.802
   }
  }
 }

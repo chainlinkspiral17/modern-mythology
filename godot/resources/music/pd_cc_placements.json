@@ -1791,6 +1791,523 @@
    "flag": "third_party",
    "why": "The only country-adjacent cut in round 3: a raw transfer of the 1956 ballad, to be TAPE'd into a cartridge. Weak by the text: vol3_ch4_four_screens describes a four-screen film screening and never mentions an 8-track or country music (the catalog desc does). Leave the id unfilled if it jars under the screening.",
    "confidence": "low"
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_riverboat_sign.mp3",
+   "catalog_id": "vol5_pd_riverboat_sign",
+   "catalog_title": "Open 24 Hours",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/19 Riverboat.mp3",
+   "file_id": "1t700l98CZ-2sLaVeH-Hz7x4ze8HhPCU8",
+   "ext": "mp3",
+   "title": "Riverboat",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "Riverboat — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A riverboat tune for a riverboat-shaped diner: it starts almost by itself and grows a small, odd band.",
+   "art": [
+    "cg/fool_finale_24_hour_diner.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Open 24 Hours",
+    "desc": "The sign outside D'Ambrosio's 'was technically right', but its light 'had the unsteady pulse of a heart that wanted to stop and was being talked out of it.' Past the parking lot the river runs 'slow and silty, indifferent to whether the sign was on or off'. The river has its own program.",
+    "chapters": [
+     "vol5_ch0_booth6"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_b_flat_dirge.mp3",
+   "catalog_id": "vol5_pd_b_flat_dirge",
+   "catalog_title": "A B-Flat Dirge",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/Marilyn Roxie - In the Basement (At Night).mp3",
+   "file_id": "1cbcGnKHyU-X-imb5KV9NzQBUi7o_FtjC",
+   "ext": "mp3",
+   "title": "In the Basement (At Night)",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "In the Basement (At Night) — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Long, slow, dim keys with a lot of dark between them: a night shift. Nearly five minutes, as long as the scene.",
+   "art": [
+    "cg/fool_finale_three_forty_seven.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A B-Flat Dirge",
+    "desc": "Three forty-seven AM, or three forty-eight. The tubes over the counter hum, and John has stopped hearing it, 'which is to say he heard it constantly, in his molars, in his sinuses, in the soft place behind his sternum where things he was trying not to think about made their nest.'",
+    "chapters": [
+     "vol5_ch0_booth6",
+     "vol5_ch0_closing"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_walls_are_thin.mp3",
+   "catalog_id": "vol5_pd_walls_are_thin",
+   "catalog_title": "The Walls Are Thin",
+   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/12Mystified-LostInPrehistory.mp3",
+   "file_id": "1NpaJ-CRQGBEevmmzSYbE7XGXh00HQ-0C",
+   "ext": "mp3",
+   "title": "Lost In Prehistory",
+   "artist": "Mystified",
+   "license": "CC0 1.0",
+   "source_url": "https://archive.org/details/gt390FandorinProjet2",
+   "credit": "Lost In Prehistory — Mystified — CC0 1.0 — Fandorin Projet 2 (GT390, 2012), CC0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Something very large and very old breathing in and out under the room.",
+   "art": [
+    "cg/fool_leap_precipice_door.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Walls Are Thin",
+    "desc": "The man from booth six leaves two dollars, folds his paperback into his coat and says it at the door 'without turning around': 'Watch yourself tonight, brother.' In the warehouse the Demon says its own version: 'do not place.'",
+    "chapters": [
+     "vol5_ch0_booth6",
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_paper_flower.mp3",
+   "catalog_id": "vol5_pd_paper_flower",
+   "catalog_title": "Something Like a Flower",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/11 Marilyn Roxie - Something, Softly.mp3",
+   "file_id": "16IpPuO7may-UFvPgIPWbySzaVpaS27LX",
+   "ext": "mp3",
+   "title": "Something, Softly",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Something, Softly — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. A small, bare tune for a small thing done without thinking.",
+   "art": [
+    "cg/panel_vol5_folded_napkin.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Something Like a Flower",
+    "desc": "John folds the napkin from booth six 'once, twice, three times, and then a fourth into a shape that was not quite anything', tucks it into the back of his notebook, and does not, 'for the next several months, understand why he had done it.'",
+    "chapters": [
+     "vol5_ch0_booth6"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_rattling_bones.mp3",
+   "catalog_id": "vol5_pd_rattling_bones",
+   "catalog_title": "Coalesced from the Shadows",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/7 Marilyn Roxie - Rattling Bones.mp3",
+   "file_id": "1TkHWwj_T1qIQOjiv9Kd3j2i1KGAHu6Zg",
+   "ext": "mp3",
+   "title": "Rattling Bones",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Rattling Bones — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Frasier's motif in both chapters: dry knocks and a tune with elbows, plenty of air for him to talk in.",
+   "art": [
+    "gallery/frasiertemple.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Coalesced from the Shadows",
+    "desc": "Frasier Temple 'did not so much walk in as coalesce from the shadows of the kitchen alcove.' Hair 'defying gravity and three of the laws of thermodynamics', a notebook under his arm 'like a holy text or a bomb schematic, and possibly both.' His steps have 'a chaotic rhythm'.",
+    "chapters": [
+     "vol5_ch0_frasier",
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_restless.mp3",
+   "catalog_id": "vol5_pd_restless",
+   "catalog_title": "The Demons Are Restless",
+   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/05_Secret_Tapes_9.mp3",
+   "file_id": "17JnxJde0pSR7-LcmgBr-RS_IYif5juKA",
+   "ext": "mp3",
+   "title": "Secret Tapes 9",
+   "artist": "Mystified",
+   "license": "Public Domain Mark 1.0",
+   "source_url": "https://archive.org/details/MystifiedSecretOps",
+   "credit": "Secret Tapes 9 — Mystified — Public Domain Mark 1.0 — Secret Ops (treetrunk 338, 2016), public domain on its Internet Archive page",
+   "flag": "none",
+   "why": "Tape, clicks and a low pulse: something listening in.",
+   "art": [
+    "cg/sleeve_vol5_demon_moth.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Demons Are Restless",
+    "desc": "'The Demons are restless tonight. They feel something coming.' Frasier calls them humorous electronic imps. 'The truth was uglier and more interesting': they feed on data 'the way mold fed on damp'.",
+    "chapters": [
+     "vol5_ch0_frasier",
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_luminous_bruise.mp3",
+   "catalog_id": "vol5_pd_luminous_bruise",
+   "catalog_title": "A Kind of Luminous Bruise",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/15 Marilyn Roxie - Potion II.mp3",
+   "file_id": "1ZETqErkZQodYG8iEFFcqz-aOHV8dwhFl",
+   "ext": "mp3",
+   "title": "Potion II",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Potion II — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "High glassy notes with nothing underneath them: a colour that isn't in the visible spectrum.",
+   "art": [
+    "cg/vol5_prelude_crystal_lattice.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Kind of Luminous Bruise",
+    "desc": "On Frasier's screen, shapes turn in 'blue and green and a color John had never seen on a screen before, a kind of luminous bruise'. They are, perhaps, a city seen from above. They are, perhaps, a circuit.",
+    "chapters": [
+     "vol5_ch0_model_city"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_way_down.mp3",
+   "catalog_id": "vol5_pd_way_down",
+   "catalog_title": "How to Fly on the Way Down",
+   "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/24 (Re)Discovery II.mp3",
+   "file_id": "1-LKyl9nrUErzsN4GSHRDTieawSsCF7so",
+   "ext": "mp3",
+   "title": "(Re)Discovery II",
+   "artist": "Brevyn",
+   "license": "CC BY 4.0",
+   "source_url": "https://archive.org/details/brevyn-short-circuits-2020",
+   "credit": "(Re)Discovery II — Brevyn — CC BY 4.0 — Short Circuits (2020), CC BY 4.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. A plain, bright tune, one note at a time, for the kindest thing Frasier says all night.",
+   "art": [
+    "cg/fool_leap_river_window.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "How to Fly on the Way Down",
+    "desc": "'Surviving? Where's the fun in that? The trick isn't to survive the fall, Johnny. It's to learn how to fly on the way down.' The hand on John's shoulder lands like 'a small, deliberate transmission': stay alert, sorry about what's coming.",
+    "chapters": [
+     "vol5_ch0_model_city"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_booth_six_song.mp3",
+   "catalog_id": "vol5_pd_booth_six_song",
+   "catalog_title": "The Song from Booth Six",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/6 Marilyn Roxie - Cafe in Paris.mp3",
+   "file_id": "1NvGRgkpkO2P2alCtUv5zEo1oNA9kmFEC",
+   "ext": "mp3",
+   "title": "Cafe in Paris",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Cafe in Paris — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "What the jukebox plays when it isn't asked: a wheezy little dance, always the same steps.",
+   "art": [
+    "cg/panel_vol5_record_player.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Song from Booth Six",
+    "desc": "The jukebox has been 'blinking through its red eye all night, unfed'. John does not put a quarter in. 'It played anyway, low — the song the man in booth six had been humming. The machine had a working theory too.'",
+    "chapters": [
+     "vol5_ch0_closing"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_something_starting.mp3",
+   "catalog_id": "vol5_pd_something_starting",
+   "catalog_title": "Something Is Starting",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/17 Marilyn Roxie - Turning 'Round.mp3",
+   "file_id": "1d1R-SO8Nc8_Ui3_dHQxNwRy5DxaVBeoQ",
+   "ext": "mp3",
+   "title": "Turning 'Round",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Turning 'Round — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "A figure that keeps turning over and coming up slightly different.",
+   "art": [
+    "cg/fool_finale_room_listens.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Something Is Starting",
+    "desc": "John writes it all down: the patterns, the walls, the colour with no name. 'I think something is starting. I think something has been starting for a long time and I am only now noticing.'",
+    "chapters": [
+     "vol5_ch0_closing"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_fool_took_his.mp3",
+   "catalog_id": "vol5_pd_fool_took_his",
+   "catalog_title": "The Fool, Listening",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/14 Marilyn Roxie - Mountain.mp3",
+   "file_id": "16EU888IogGFx5rregKZYT1n62PpVwTYP",
+   "ext": "mp3",
+   "title": "Mountain",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Mountain — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Great slow chords that swell and stop, like looking over an edge.",
+   "art": [
+    "gallery/fool.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Fool, Listening",
+    "desc": "'Suspended between acts. The Fool, on the cliff edge, one foot already out over the abyss.' Across the river something that is not exactly thunder rolls once. 'The cycle, paused, took its breath. The Fool, listening, took his.'",
+    "chapters": [
+     "vol5_ch0_closing"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_god_of_rust.mp3",
+   "catalog_id": "vol5_pd_god_of_rust",
+   "catalog_title": "A God of Rust",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 02 - 2 Ghosts I.mp3",
+   "file_id": "1DVCd_zHPQAtvRqauUhlSeHOOdfy861in",
+   "ext": "mp3",
+   "title": "2 Ghosts I",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "2 Ghosts I — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "A drone that comes up out of nothing with a few low piano notes in it: a cathedral with the roof half gone.",
+   "art": [
+    "cg/gauntlet_magician_warehouse_bay.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "A God of Rust",
+    "desc": "'If any god worshipped here, it was a god of rust. Of solder smoke. Of obsolete frequencies still leaking from machines too old to remember what they had been built to do.' The warehouse does not stand. It slumps.",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_kingdom_floor.mp3",
+   "catalog_id": "vol5_pd_kingdom_floor",
+   "catalog_title": "The Kingdom Covered the Floor",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/5_Space Jungles.mp3",
+   "file_id": "19xKFAMAPR4MyomCcmC6Lo4vCRoW1sHoY",
+   "ext": "mp3",
+   "title": "Space Jungles",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-TheBestOfTheBeginning2008",
+   "credit": "Space Jungles — Marilyn Roxie — CC BY 3.0 — The Best of the Beginning (2008), CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "Warm and strange at once: a toy planet with its lights on.",
+   "art": [
+    "cg/panel_vol5_model_city.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Kingdom Covered the Floor",
+    "desc": "Graustark in miniature: motherboards for plazas, 'heat sinks rose like Brutalist monuments', a casino in a gutted CRT spitting digital confetti. 'It was a city breathing a low, electric sigh. Beautiful in its intricate brokenness.'",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_ninety_three_seven.mp3",
+   "catalog_id": "vol5_pd_ninety_three_seven",
+   "catalog_title": "Ninety-Three Point Seven Percent",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 06 - 6 Ghosts I.mp3",
+   "file_id": "1JlNj1iW-98J1dBkx_U9z0yxdUJfTuy47",
+   "ext": "mp3",
+   "title": "6 Ghosts I",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "6 Ghosts I — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "A marimba going round and round and very pleased with itself: the imps at work.",
+   "art": [
+    "cg/sleeve_vol5_demon_starling.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Ninety-Three Point Seven Percent",
+    "desc": "'Probability of existential navel-gazing: ninety-three point seven percent.' The Demon on the phone proposes 'synthesized alligator mating call'. Denied: too unsubtle. The Demon does not know what texture is for.",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_gods_eye.mp3",
+   "catalog_id": "vol5_pd_gods_eye",
+   "catalog_title": "God's-Eye View",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/8 Marilyn Roxie - Yomi.mp3",
+   "file_id": "16iGQxiOOWhip9vBfdDmBZ3FdogDmNlrm",
+   "ext": "mp3",
+   "title": "Yomi",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Yomi — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "High bells over hiss, bright and slightly wrong, never landing. It is named for the land of the dead.",
+   "art": [
+    "cg/gauntlet_magician_roof_hatch.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "God's-Eye View",
+    "desc": "With a pad on his temple Frasier sees the town's data over the model: 'Traffic patterns like panicked fireflies', John's notebook 'a small persistent signal trying very hard to be a witness', and himself from above, a small bright figure with 'a faint corona of noise around it'.",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_also_lonely.mp3",
+   "catalog_id": "vol5_pd_also_lonely",
+   "catalog_title": "It Was Also Lonely",
+   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/16 Marilyn Roxie - Moon.mp3",
+   "file_id": "1FXiT6FO9sBYGn6MIFNXvKfM44sm83bEL",
+   "ext": "mp3",
+   "title": "Moon",
+   "artist": "Marilyn Roxie",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/MarilynRoxie-SelectedRecordings2005-2007",
+   "credit": "Moon — Marilyn Roxie — CC BY 3.0 — Selected Recordings 2005 - 2007, CC BY 3.0 on its Internet Archive page",
+   "flag": "none",
+   "why": "MOVING. Organ chords that arrive one at a time and are let go.",
+   "art": [
+    "cg/gauntlet_magician_the_room_walked_out.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "It Was Also Lonely",
+    "desc": "'It was intoxicating, this god's-eye view.' And then: 'It was also lonely.' He remembers the kitchen: 'The shouting. The heat. The shared purpose.' He sometimes misses Johnny Frank's earnest attempts 'to find a why where Frasier only saw an is.'",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_impossible_weight.mp3",
+   "catalog_id": "vol5_pd_impossible_weight",
+   "catalog_title": "Impossible Weight",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 13 - 13 Ghosts II.mp3",
+   "file_id": "1ecg2LAL9gBSGG_eY25t7HSWC8DWnDP-C",
+   "ext": "mp3",
+   "title": "13 Ghosts II",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "13 Ghosts II — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "A slow piano over a heartbeat: pretty, and heavier than it should be.",
+   "art": [
+    "cg/sleeve_vol5_demon_steamboat.jpg"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Impossible Weight",
+    "desc": "A tiny riverboat made of tarnished silver spoons, months old, never placed. 'Every time he set the riverboat down on the river, something in the room hummed wrong.' He puts it back on the workbench each time.",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_tempting_the_void.mp3",
+   "catalog_id": "vol5_pd_tempting_the_void",
+   "catalog_title": "Tempting the Void",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 18 - 18 Ghosts II.mp3",
+   "file_id": "1YDDzWZ7a8UqKQZVqB_v9RYB28rjd2Y9j",
+   "ext": "mp3",
+   "title": "18 Ghosts II",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "18 Ghosts II — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "Five minutes that lean forward the whole way: a machine warming up.",
+   "art": [
+    "cg/gauntlet_magician_the_maker_breaks.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Tempting the Void",
+    "desc": "He picks up the soldering iron. 'Master of his own chaos? Maybe. Or maybe just its most dedicated servant.' The Demon chuckles: 'Tempting the void again, Architect. Careful it doesn't swallow you whole.' 'That's the point, isn't it.'",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_soldered_on.mp3",
+   "catalog_id": "vol5_pd_soldered_on",
+   "catalog_title": "The Magician Soldered On",
+   "drive_path": "nine-inch-nails-ghosts-i-iv-2008-web/Nine Inch Nails - Ghosts I-IV - 36 - 36 Ghosts IV.mp3",
+   "file_id": "173SqdGgJHXaCw6eTIKKDnbkBXA6Sc7nJ",
+   "ext": "mp3",
+   "title": "36 Ghosts IV",
+   "artist": "Nine Inch Nails",
+   "license": "CC BY-NC-SA 3.0 US (non-commercial)",
+   "source_url": "https://creativecommons.org/2008/03/02/nine-inch-nails-releases-ghosts-i-iv-under-a-creative-commons-license/",
+   "credit": "36 Ghosts IV — Nine Inch Nails — CC BY-NC-SA 3.0 US (non-commercial) — Ghosts I-IV (2008), released under CC BY-NC-SA: it has to go if the game is ever sold",
+   "flag": "license_check",
+   "why": "MOVING. One piano to close the chapter, joined by everything else for the last minute.",
+   "art": [
+    "cg/gauntlet_magician_the_maker_forgets_the_make.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Magician Soldered On",
+    "desc": "'The cathedral hummed around him. The model city breathed.' Across the river John is circling the words Architect of Decay. 'The Magician, in his cathedral, soldered on.'",
+    "chapters": [
+     "vol5_ch1_magician"
+    ],
+    "share": true
+   }
   }
  ],
  "unassigned_targets": [
@@ -6868,13 +7385,6 @@
    "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/12Mystified-LostInPrehistory.mp3",
-   "file_id": "1NpaJ-CRQGBEevmmzSYbE7XGXh00HQ-0C",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'gt390FandorinProjet2'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/gt390FandorinProjet2/59TheFinerPointsOfSadism-FrogEatsMouse_felinePersuasion.mp3",
    "file_id": "1PYfkl96mw6loff6M9-6LnwU6nEloBihp",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -7304,13 +7814,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/07_Masking.mp3",
    "file_id": "1v9KFn77ow4OsEMxaBBnVC9vmdVWySuc4",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MystifiedSecretOps/05_Secret_Tapes_9.mp3",
-   "file_id": "17JnxJde0pSR7-LcmgBr-RS_IYif5juKA",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MystifiedSecretOps'); not placed in draft 1"
@@ -9297,13 +9800,6 @@
    "why": "added 2026-12-18 (round 3, folder 'Weakling_Dead-As-Dreams'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/16 Marilyn Roxie - Moon.mp3",
-   "file_id": "1FXiT6FO9sBYGn6MIFNXvKfM44sm83bEL",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/1 Marilyn Roxie - Tiger Lotus.mp3",
    "file_id": "1I8ZvG0PqnSv7AgnGEGKLzjy7gIlaQUio",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9332,13 +9828,6 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/7 Marilyn Roxie - Rattling Bones.mp3",
-   "file_id": "1TkHWwj_T1qIQOjiv9Kd3j2i1KGAHu6Zg",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/23 Marilyn Roxie - Guru.mp3",
    "file_id": "1M78Ej96dDL2zm4FB6lXoisGuplUvVtYo",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -9348,13 +9837,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/27 Marilyn Roxie - Tumble Out.mp3",
    "file_id": "1eiwsUdMCLjouVUWxsfbVZxtqHNs0_ahM",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/15 Marilyn Roxie - Potion II.mp3",
-   "file_id": "1ZETqErkZQodYG8iEFFcqz-aOHV8dwhFl",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
@@ -9388,22 +9870,8 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/6 Marilyn Roxie - Cafe in Paris.mp3",
-   "file_id": "1NvGRgkpkO2P2alCtUv5zEo1oNA9kmFEC",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/22 Marilyn Roxie - Back in Arabia.mp3",
    "file_id": "13UYeApZky8T4rTlV8z1n6hN2rpywfqKd",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/Marilyn Roxie - In the Basement (At Night).mp3",
-   "file_id": "1cbcGnKHyU-X-imb5KV9NzQBUi7o_FtjC",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
@@ -9423,36 +9891,8 @@
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/17 Marilyn Roxie - Turning 'Round.mp3",
-   "file_id": "1d1R-SO8Nc8_Ui3_dHQxNwRy5DxaVBeoQ",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/12 Marilyn Roxie - Arabian Princess.mp3",
    "file_id": "1EsvXxoW_owdX6Zo03yP59quNzBvEozmE",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/11 Marilyn Roxie - Something, Softly.mp3",
-   "file_id": "16IpPuO7may-UFvPgIPWbySzaVpaS27LX",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/14 Marilyn Roxie - Mountain.mp3",
-   "file_id": "16EU888IogGFx5rregKZYT1n62PpVwTYP",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-SelectedRecordings2005-2007/8 Marilyn Roxie - Yomi.mp3",
-   "file_id": "16iGQxiOOWhip9vBfdDmBZ3FdogDmNlrm",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-SelectedRecordings2005-2007'); not placed in draft 1"
@@ -9516,13 +9956,6 @@
   {
    "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/2_Asia.mp3",
    "file_id": "1QyVtIME2eQiFfCr4c1oE6fclesyCvQ3I",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-TheBestOfTheBeginning2008/5_Space Jungles.mp3",
-   "file_id": "19xKFAMAPR4MyomCcmC6Lo4vCRoW1sHoY",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'MarilynRoxie-TheBestOfTheBeginning2008'); not placed in draft 1"
@@ -10158,13 +10591,6 @@
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
   },
   {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/24 (Re)Discovery II.mp3",
-   "file_id": "1-LKyl9nrUErzsN4GSHRDTieawSsCF7so",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/15 Climbing the Citadel.mp3",
    "file_id": "1xlHQrsjEmdAzhkBST3MwFy9W2L8pmjvO",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
@@ -10398,13 +10824,6 @@
   {
    "drive_path": "public domain and creative commons tunes/brevyn-short-circuits-2020/06 Pachyderm Road.mp3",
    "file_id": "1QojfPRzdjybsT7eO1dqQ1DrH1PXZfVvq",
-   "license": "CC (netlabel / Internet Archive upload, variant unverified)",
-   "flag": "license_check",
-   "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/MarilynRoxie-NewLimerentObject2009/brevyn-short-circuits-2020/19 Riverboat.mp3",
-   "file_id": "1t700l98CZ-2sLaVeH-Hz7x4ze8HhPCU8",
    "license": "CC (netlabel / Internet Archive upload, variant unverified)",
    "flag": "license_check",
    "why": "added 2026-12-18 (round 3, folder 'brevyn-short-circuits-2020'); not placed in draft 1"

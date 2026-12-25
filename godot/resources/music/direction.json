@@ -93,7 +93,132 @@
   ]
  },
  "scenes": {
-  "_doc": "AUTHORED cue sheets, keyed by scene id: {\"track\": catalog id, \"intensity\": 0..1, \"silence\": bool, \"beats\": [{\"at\": node index | \"choice\" | \"cg\" | \"interlude\" | \"end\", \"intensity\": 0..1, \"track\": id, \"stinger\": name, \"silence\": bool, \"fade\": sec}]}. Scene nodes may also carry {\"t\": \"music\", …} directives with the same keys."
+  "_doc": "AUTHORED cue sheets, keyed by scene id: {\"track\": catalog id, \"intensity\": 0..1, \"silence\": bool, \"beats\": [{\"at\": node index | \"choice\" | \"cg\" | \"interlude\" | \"end\", \"intensity\": 0..1, \"track\": id, \"stinger\": name, \"silence\": bool, \"fade\": sec}]}. Scene nodes may also carry {\"t\": \"music\", …} directives with the same keys.",
+  "vol5_ch0_booth6": {
+   "score": true,
+   "track": "vol5_pd_riverboat_sign",
+   "fade": 2.5,
+   "beats": [
+    {
+     "at": 3,
+     "track": "vol5_pd_b_flat_dirge",
+     "fade": 6
+    },
+    {
+     "at": 21,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 5
+    },
+    {
+     "at": 29,
+     "track": "vol5_pd_paper_flower",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch0_frasier": {
+   "score": true,
+   "track": "vol5_pd_rattling_bones",
+   "fade": 2,
+   "beats": [
+    {
+     "at": 17,
+     "track": "vol5_pd_restless",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch0_model_city": {
+   "score": true,
+   "track": "vol5_pd_luminous_bruise",
+   "fade": 5,
+   "beats": [
+    {
+     "at": 11,
+     "track": "vol5_pd_way_down",
+     "fade": 5
+    }
+   ]
+  },
+  "vol5_ch0_closing": {
+   "score": true,
+   "track": "vol5_pd_b_flat_dirge",
+   "fade": 6,
+   "beats": [
+    {
+     "at": 7,
+     "track": "vol5_pd_booth_six_song",
+     "fade": 2
+    },
+    {
+     "at": 9,
+     "track": "vol5_pd_something_starting",
+     "fade": 5
+    },
+    {
+     "at": 18,
+     "track": "vol5_pd_fool_took_his",
+     "fade": 6
+    }
+   ]
+  },
+  "vol5_ch1_magician": {
+   "score": true,
+   "track": "vol5_pd_god_of_rust",
+   "fade": 3,
+   "beats": [
+    {
+     "at": 9,
+     "track": "vol5_pd_kingdom_floor",
+     "fade": 6
+    },
+    {
+     "at": 19,
+     "track": "vol5_pd_rattling_bones",
+     "fade": 4
+    },
+    {
+     "at": 28,
+     "track": "vol5_pd_ninety_three_seven",
+     "fade": 2
+    },
+    {
+     "at": 49,
+     "track": "vol5_pd_restless",
+     "fade": 6
+    },
+    {
+     "at": 54,
+     "track": "vol5_pd_gods_eye",
+     "fade": 3
+    },
+    {
+     "at": 73,
+     "track": "vol5_pd_also_lonely",
+     "fade": 6
+    },
+    {
+     "at": 80,
+     "track": "vol5_pd_impossible_weight",
+     "fade": 5
+    },
+    {
+     "at": 92,
+     "track": "vol5_pd_walls_are_thin",
+     "fade": 2.5
+    },
+    {
+     "at": 102,
+     "track": "vol5_pd_tempting_the_void",
+     "fade": 5
+    },
+    {
+     "at": 112,
+     "track": "vol5_pd_soldered_on",
+     "fade": 6
+    }
+   ]
+  }
  },
  "locales": {
   "_doc": "AUTHORED bg src → {\"<vol>\": catalog id} (or a plain id for every volume)."
@@ -421,6 +546,115 @@
   "wren": {
    "theme": "vol7_wren_theme",
    "leitmotif": true
+  }
+ },
+ "mix": {
+  "_doc": "MEASURED numbers for the score (AudioMgr.play_score), keyed by catalog id. lufs: the file's integrated loudness; in / out: the seconds its loop runs between (out 0 = its end); start: where it begins the first time; xfade: the loop's own crossfade; db: this track a little up or down.",
+  "vol5_pd_riverboat_sign": {
+   "lufs": -20.8,
+   "out": 105.0,
+   "xfade": 5
+  },
+  "vol5_pd_b_flat_dirge": {
+   "lufs": -21.1,
+   "in": 8,
+   "out": 278.5,
+   "xfade": 5
+  },
+  "vol5_pd_walls_are_thin": {
+   "lufs": -16.8,
+   "start": 2.5,
+   "in": 6,
+   "out": 188.0,
+   "xfade": 5
+  },
+  "vol5_pd_paper_flower": {
+   "lufs": -19.5,
+   "out": 157.5,
+   "xfade": 5
+  },
+  "vol5_pd_rattling_bones": {
+   "lufs": -18.4,
+   "out": 124.5,
+   "xfade": 5
+  },
+  "vol5_pd_restless": {
+   "lufs": -16.6,
+   "start": 2,
+   "out": 172.5,
+   "xfade": 5
+  },
+  "vol5_pd_luminous_bruise": {
+   "lufs": -19.2,
+   "out": 107.0,
+   "xfade": 5
+  },
+  "vol5_pd_way_down": {
+   "lufs": -20.9,
+   "out": 106.0,
+   "xfade": 5
+  },
+  "vol5_pd_booth_six_song": {
+   "lufs": -14.2,
+   "db": -3,
+   "out": 124.9,
+   "xfade": 5
+  },
+  "vol5_pd_something_starting": {
+   "lufs": -19.6,
+   "out": 119,
+   "xfade": 5
+  },
+  "vol5_pd_fool_took_his": {
+   "lufs": -19.0,
+   "start": 20,
+   "in": 23.5,
+   "out": 212,
+   "xfade": 5
+  },
+  "vol5_pd_god_of_rust": {
+   "lufs": -13.5,
+   "in": 8.5,
+   "out": 180,
+   "xfade": 5
+  },
+  "vol5_pd_kingdom_floor": {
+   "lufs": -14.6,
+   "in": 16,
+   "out": 149.0,
+   "xfade": 5
+  },
+  "vol5_pd_ninety_three_seven": {
+   "lufs": -14.7,
+   "out": 253.0,
+   "xfade": 5
+  },
+  "vol5_pd_gods_eye": {
+   "lufs": -17.9,
+   "out": 144.0,
+   "xfade": 5
+  },
+  "vol5_pd_also_lonely": {
+   "lufs": -19.6,
+   "out": 265.0,
+   "xfade": 5
+  },
+  "vol5_pd_impossible_weight": {
+   "lufs": -15.5,
+   "out": 190.0,
+   "xfade": 5
+  },
+  "vol5_pd_tempting_the_void": {
+   "lufs": -11.0,
+   "out": 308,
+   "xfade": 5
+  },
+  "vol5_pd_soldered_on": {
+   "lufs": -13.6,
+   "start": 1.5,
+   "in": 1.5,
+   "out": 124,
+   "xfade": 5
   }
  }
 }

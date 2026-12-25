@@ -18,6 +18,7 @@ Everything here is READ from files that already hold it; nothing is invented:
     plays in — verbatim, cleaned of directives (CANON = THE TEXT);
   - a sleeve made for the track (assets/cg/sleeve_<catalog id>.jpg, the roster's
     `sleeve_<id>` entries) if there is one;
+  - the pictures its Drive placement names ("art" in pd_cc_placements.json);
     then the Hero Studio roster (tools/meshy_roster.json): pictures whose canon lines
     come from those scenes (signs and screens last), then the scenes' own 2D
     backgrounds / CGs, then the chapter plate, then a theme's face or a gauntlet
@@ -131,6 +132,8 @@ def status_of(p):
     lic = p.get("license", "unknown")
     if flag == "third_party":
         return "placeholder · third-party recording · not for release"
+    if flag == "license_check" and "-NC" in lic and "unverified" not in lic:
+        return "placeholder · non-commercial · " + lic.replace(" (non-commercial)", "")
     if flag == "license_check":
         return "placeholder · licence to confirm"
     if lic.upper().startswith("CC0") or lic.lower().startswith("public domain"):
@@ -362,6 +365,10 @@ def build():
         # Studio roster's `sleeve_<id>` entries — the user's to generate),
         # then the pictures of its scenes
         add("res://assets/cg/sleeve_%s.jpg" % tid)
+        # then the pictures its placement names for it (2026-12-25: a scene
+        # scored with several tracks gives each its own picture first)
+        for path in (p or {}).get("art") or []:
+            add("res://assets/" + str(path))
         if str(t.get("section", "")).upper().startswith("SLOWSTICK"):
             # one sleeve for a slowstick's whole bank (roster `sleeve_stick_<stick>`)
             stick = re.sub(r"[^a-z0-9]+", "_", str(t["section"]).lower().replace("slowstick · ", "")).strip("_")
