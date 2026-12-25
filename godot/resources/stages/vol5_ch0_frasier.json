@@ -29,6 +29,20 @@
     "over": 30,
     "cues": [
      {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
+     },
+     {
       "who": "john",
       "do": "lean",
       "at": [

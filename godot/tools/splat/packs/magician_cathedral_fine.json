@@ -1,0 +1,49 @@
+{
+ "title": "Frasier's warehouse, with the paint of your newest angles",
+ "angles": "magician_cathedral",
+ "makes": [
+  "magician_cathedral.fine.set.bin"
+ ],
+ "reads": [
+  "painted/v*.png",
+  "d*.png",
+  "v*.png"
+ ],
+ "code": [
+  "tools/splat/plans/magician_cathedral.json",
+  "tools/splat/fixes/magician_cathedral.json",
+  "tools/splat/paint_set.py",
+  "tools/splat/set_fix.py"
+ ],
+ "steps": [
+  {
+   "unless": "views.json",
+   "do": [
+    "{python}",
+    "tools/splat/angle_tool.py",
+    "shoot",
+    "--out",
+    "{angles}",
+    "--plan",
+    "tools/splat/plans/magician_cathedral.json",
+    "--godot",
+    "{godot}"
+   ]
+  },
+  [
+   "{python}",
+   "tools/splat/angle_tool.py",
+   "set",
+   "--out",
+   "{angles}",
+   "--plan",
+   "tools/splat/plans/magician_cathedral.json",
+   "--name",
+   "magician_cathedral",
+   "--file",
+   "magician_cathedral.fine.set.bin",
+   "--godot",
+   "{godot}"
+  ]
+ ]
+}

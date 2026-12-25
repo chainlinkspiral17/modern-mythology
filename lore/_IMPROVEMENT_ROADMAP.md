@@ -27233,6 +27233,29 @@ prompts. The leakage grep (commit/TODO/authored/playable/
 placeholder/scaffold — minus diegetic scaffolding) runs in every
 voice pass.
 
+## STAGED SCENES, draft 6: the rooms themselves (2026-12-25)
+
+Andy: "0/1 with interior and exteriors as a priority."; of draft 3: "The diner is coming along, lots
+of areas missing texture or detail."
+
+- **The rooms are baked from the clean paintings.** Both packs that came with the game were made
+  from pictures an earlier tool had smeared (old paint pasted over sharp). Now the player's machine
+  bakes `diner_counter.fine.set.bin` and `magician_cathedral.fine.set.bin` from Andy's own paintings
+  (`tools/splat/packs/*_fine.json`, build_packs.py); SplatScene.gd takes the fine one when it is there
+  (`MM_SPLAT=old` leaves it out). No paint goes into git.
+- **New keys for a room's fixes** (`tools/splat/fixes/NAME.json`, read by paint_set.py):
+  `trust` (these angles line up, use them whatever their fits.png says: for towns of small boxes that
+  map was dark where nothing was wrong), `whole` (things up to this size take each side from ONE
+  painting: two paintings of the same small windows average to a smudge), `twins` (a small house wall
+  nobody painted wears the wall of another like it), `plain` (a table top without the ghosts of what
+  stood on it), `no_sky`.
+- **Up close** the paint goes on as strokes and a tooth instead of melting (painted_set.gdshader, `grain`).
+- **What only Frasier sees**: the text's "streams of pulsing data" run green through the model city
+  while he wears the shunt (a shot's fx `streams`), a hint, gone when he takes it off.
+- **John's cloth** is a cloth.
+- Next: the spots no painting looks at (new angles, listed for Andy); the riverfront with `whole` and
+  `trust`; what the grain costs on the Deck.
+
 ## STAGED SCENES, draft 5: hands, and who says what (2026-12-25)
 
 Andy, of draft 4: "they were great. Lots of small issues still" / "Usual issues with hands and

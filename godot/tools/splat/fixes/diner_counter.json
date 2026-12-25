@@ -10,7 +10,10 @@
   "NapkinDisp_Dome_5",
   "Napkins_5_",
   "Pepper_5",
-  "Pepper_Cap_5"
+  "Pepper_Cap_5",
+  "JFRag",
+  "Gauntlet_FanCard",
+  "Counter_WearSpot"
  ],
  "mend": [
   [
@@ -252,5 +255,36 @@
    1.026,
    5.361
   ]
+ ],
+ "plain": [
+  {
+   "_why": "the counter: ghosts of plates, cracks where two paintings meet",
+   "box": [
+    -7.0,
+    1.07,
+    3.08,
+    3.0,
+    1.115,
+    3.93
+   ],
+   "soft": 0.08,
+   "keep": 0.14
+  }
+ ],
+ "no_sky": true,
+ "whole": 0.6,
+ "trust": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
  ]
 }

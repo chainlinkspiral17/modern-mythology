@@ -220,6 +220,10 @@ func set_material() -> ShaderMaterial:
 	return null if _set == null else _set.material_override as ShaderMaterial
 
 func load_walk(path: String) -> bool:
+	# the one this machine baked from Andy's own paintings (tools/splat/packs/) is newer than the one that came along with the game
+	var fine := path.replace(".walk.bin", ".fine.set.bin")
+	if OS.get_environment("MM_SPLAT") not in ["dots", "old"] and FileAccess.file_exists(fine) and load_set(fine):
+		return true
 	if OS.get_environment("MM_SPLAT") != "dots" and load_set(path.replace(".walk.bin", ".set.bin")):
 		return true
 	var f := FileAccess.open(path, FileAccess.READ)

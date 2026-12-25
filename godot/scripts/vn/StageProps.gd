@@ -177,9 +177,32 @@ static func make(id: String) -> Node3D:
 			_round(n, 0.0375, 0.0375, 0.002, Vector3(0, 0.0895, 0), Color(0.09, 0.045, 0.025))
 			_ring(n, 0.013, 0.021, Vector3(0.050, 0.051, 0), Color(0.86, 0.81, 0.72))
 			_steam(n, Vector3(0, 0.205, 0), Vector2(0.13, 0.24))
-		"rag":
-			_box(n, Vector3(0.17, 0.010, 0.13), Vector3.ZERO, Color(0.70, 0.66, 0.58), Vector3(0, 0.3, 0.02))
-			_box(n, Vector3(0.12, 0.014, 0.10), Vector3(0.02, 0.006, 0.01), Color(0.74, 0.70, 0.62), Vector3(0.05, -0.4, 0))
+		"rag":                            # a bar towel, pressed flat under the hand and gathered round it
+			var st := SurfaceTool.new()
+			st.begin(Mesh.PRIMITIVE_TRIANGLES)
+			var spot := func(u: float, v: float) -> Vector3:
+				var x := (u - 0.5) * 2.0
+				var z := (v - 0.5) * 2.0
+				var far := clampf(sqrt(x * x + z * z), 0.0, 1.3)
+				var a := atan2(z, x)
+				var gather := smoothstep(0.42, 0.95, far)
+				var fold := pow(0.5 + 0.5 * sin(a * 7.0 + 1.3 * sin(a * 2.0) + far * 2.0), 1.6) * 0.020 + pow(0.5 + 0.5 * sin(x * 9.0 - z * 6.0 + 2.0), 2.0) * 0.007
+				var edge := smoothstep(1.0, 1.28, far)
+				return Vector3(x * 0.112 * (1.0 - 0.10 * sin(a * 3.0 + 0.6)) + 0.010 * sin(z * 4.0), 0.0025 + fold * gather * (1.0 - 0.75 * edge), z * 0.086 * (1.0 + 0.12 * sin(a * 2.0 + 2.0)) + 0.008 * sin(x * 5.0))
+			for i in 34 * 26:
+				for c: Vector2 in [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 0), Vector2(1, 1), Vector2(0, 1)]:
+					var uv := (Vector2(i % 34, i / 34) + c) / Vector2(34, 26)
+					var at: Vector3 = spot.call(uv.x, uv.y)
+					var line := 1.0 if absf(uv.x - 0.13) < 0.022 or absf(uv.x - 0.20) < 0.010 or absf(uv.x - 0.87) < 0.022 else 0.0
+					st.set_color(Color(0.80, 0.76, 0.68).lerp(Color(0.50, 0.17, 0.12), line * 0.8).darkened(0.25 * (1.0 - smoothstep(0.002, 0.014, at.y)) * smoothstep(0.4, 0.8, Vector2(uv.x - 0.5, uv.y - 0.5).length() * 2.0)))
+					st.set_smooth_group(0)
+					st.add_vertex(at)
+			st.index()
+			st.generate_normals()
+			_piece(n, st.commit(), Vector3.ZERO, Color.WHITE, Vector3.ZERO)
+			var cloth := (n.get_child(0) as MeshInstance3D).material_override as StandardMaterial3D
+			cloth.vertex_color_use_as_albedo = true
+			cloth.cull_mode = BaseMaterial3D.CULL_DISABLED
 		"riverboat":                      # D'Ambrosio's, small enough for a palm
 			_box(n, Vector3(0.150, 0.014, 0.046), Vector3(0, 0.007, 0), Color(0.13, 0.045, 0.035))
 			for k in 3:

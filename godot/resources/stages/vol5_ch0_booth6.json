@@ -37,6 +37,20 @@
       "yaw": 3.1416,
       "do": "wipe",
       "now": true
+     },
+     {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
      }
     ],
     "fx": {
@@ -183,6 +197,20 @@
       "yaw": 3.1416,
       "do": "wipe",
       "now": true
+     },
+     {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
      }
     ],
     "fx": {
@@ -517,6 +545,20 @@
       "yaw": 3.1416,
       "do": "wipe",
       "now": true
+     },
+     {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
      }
     ],
     "fx": {
@@ -755,6 +797,10 @@
       },
       "bow": 0.3,
       "now": true
+     },
+     {
+      "prop": "rag",
+      "gone": true
      },
      {
       "prop": "paperback",
@@ -1294,6 +1340,20 @@
     "t": 3.0,
     "cues": [
      {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
+     },
+     {
       "who": "stranger",
       "here": false
      },
@@ -1445,6 +1505,10 @@
     ],
     "over": 30,
     "cues": [
+     {
+      "prop": "rag",
+      "gone": true
+     },
      {
       "who": "john",
       "do": "hands",
@@ -1738,6 +1802,20 @@
       "yaw": 3.1416,
       "do": "wipe",
       "now": true
+     },
+     {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
      }
     ],
     "fx": {

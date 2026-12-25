@@ -1287,6 +1287,12 @@ func _turn_fx(u: float) -> void:
 			x = lerpf(float(_fx_was.get(k, x)), x, 1.0 - exp(-1.8 * d))
 		_fx_was[k] = x
 		pane.set_shader_parameter(k, x)
+	var st_: Variant = fx.get("streams", 0.0)
+	var streams: float = lerpf(float(st_[0]), float(st_[1]), u) if st_ is Array else float(st_)
+	streams = lerpf(float(_fx_was.get("streams", 0.0)), streams, 1.0 - exp(-1.3 * d))       # it comes up before his eyes, also after a cut
+	_fx_was["streams"] = streams
+	if _place.has_method("set_material") and _place.call("set_material") != null:
+		(_place.call("set_material") as ShaderMaterial).set_shader_parameter("streams", streams * fx_level)
 	var worn: Array[Vector4] = [Vector4.ZERO, Vector4.ZERO, Vector4.ZERO, Vector4.ZERO]       # "worn": [[x, y, z, wide], …], where the substrate shows
 	var spots: Array = fx.get("worn", [])
 	for i in mini(spots.size(), 4):

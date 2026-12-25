@@ -28,6 +28,20 @@
     "over": 40,
     "cues": [
      {
+      "prop": "rag",
+      "grip": [
+       "john",
+       "r",
+       0.75
+      ],
+      "off": [
+       0,
+       -0.03,
+       0.0
+      ],
+      "yaw": 18
+     },
+     {
       "who": "frasier",
       "here": true,
       "at": [
@@ -665,6 +679,11 @@
     ],
     "over": 40,
     "cues": [
+     {
+      "prop": "rag",
+      "gone": true,
+      "at_s": 0.4
+     },
      {
       "who": "john",
       "do": "lean",
