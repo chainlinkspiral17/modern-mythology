@@ -1,0 +1,5 @@
+{
+ "_note": "The painted way in to a scene: the place from outside, over the lines before its stage file's \"from\". scene id -> resources/stages/NAME.json, played by scripts/vn/PlaceOpening.gd (2026-12-25).",
+ "vol5_ch0_booth6": "vol5_open_riverboat",
+ "vol5_ch1_magician": "vol5_open_warehouse"
+}

@@ -6,10 +6,10 @@ shader_type spatial;
 render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled;
 
 uniform sampler2DArray paints : filter_linear_mipmap_anisotropic, repeat_disable;
-uniform vec3 eye[20];                    // the painted angles: where from,
-uniform vec3 across[20];                 // the picture's right and up over the half width and height of the lens,
-uniform vec3 above[20];
-uniform vec3 back[20];                   // and what lies behind the camera
+uniform vec3 eye[24];                    // the painted angles: where from,
+uniform vec3 across[24];                 // the picture's right and up over the half width and height of the lens,
+uniform vec3 above[24];
+uniform vec3 back[24];                   // and what lies behind the camera
 uniform float own = -1.0;                // the layer with the things made anew
 uniform float neon = 1.0;                // the sign's strength now: its red on wet boards goes with it
 uniform vec3 sign_at = vec3(0.0, -999.0, 0.0);
@@ -17,6 +17,17 @@ uniform float clock = 0.0;
 uniform float ripple = 1.0;
 uniform float breath = 1.0;
 uniform float sharp = 0.35;
+uniform vec4 haze = vec4(0.052, 0.064, 0.094, 0.0);   // the night air: its colour, and how much of it a metre
+uniform float mist = 0.0;                // the same, lying on the river
+uniform float cold = 0.0;                // how far the unlit parts turn from brown to blue
+uniform float dusk = 0.0;                // how far the evening has gone on since it was painted: lamps stay
+uniform float swell = 1.0;               // the river's own movement
+uniform float near_soft = 0.0;           // things nearer than this many metres are out of focus
+uniform sampler2D mirror : filter_linear_mipmap_anisotropic, repeat_disable;   // the river by direction (tools/splat/water_mirror.py)
+uniform vec4 mirror_from = vec4(0.0, 0.0, -2.5, 95.0);   // where it was gathered: x, z, the river's level, how far off its lights are
+uniform vec4 mirror_near = vec4(0.0);    // what stands in the water close by: x from, x to, z from, z to
+uniform vec2 mirror_turn = vec2(-3.14, 3.14);
+uniform float mirrors = 0.0;
 varying vec3 at;
 varying flat ivec3 which;
 varying vec3 share;
@@ -38,10 +49,10 @@ void vertex() {
 	share = vec3(c == 1 || c == 2 ? 0.0 : 1.0, c == 1 ? 1.0 : 0.0, c == 2 ? 1.0 : 0.0);
 }
 
-vec3 seen(int k, vec3 p) {
+vec3 seen(int k, vec3 p, float soft) {
 	vec3 d = p - eye[k];
 	float z = max(-dot(d, back[k]), 0.01);
-	return texture(paints, vec3(dot(d, across[k]) / z * 0.5 + 0.5, 0.5 - dot(d, above[k]) / z * 0.5, float(k)), -sharp).rgb;
+	return texture(paints, vec3(dot(d, across[k]) / z * 0.5 + 0.5, 0.5 - dot(d, above[k]) / z * 0.5, float(k)), soft - sharp).rgb;
 }
 
 float rise(vec2 p) {                      // small water: a few long waves crossing
@@ -52,20 +63,55 @@ float rise(vec2 p) {                      // small water: a few long waves cross
 void fragment() {
 	vec3 p = at;
 	vec3 c;
+	vec3 from = INV_VIEW_MATRIX[3].xyz;
+	float far = length(at - from);
+	float soft = clamp(1.0 - far / max(near_soft, 0.01), 0.0, 1.0) * 4.5;
+	float glint = 0.0;
+	float bare = wet > 0.5 ? 0.30 : mix(0.75, 0.30, smoothstep(6.0, 40.0, far));      // what no painting shows stays a dark shape
+	float far_water = 0.0;
+	vec2 river = vec2(0.0);
 	if (which.x == 254) {
-		c = texture(paints, vec3(UV, own), -sharp).rgb * gain.x;
+		c = texture(paints, vec3(UV, own), soft - sharp).rgb * gain.x;
 	} else {
 		if (wet > 0.5) {
-			float far = length(at - (INV_VIEW_MATRIX * vec4(0.0, 0.0, 0.0, 1.0)).xyz);
 			float much = (wet > 1.5 ? 0.085 : 0.006) * ripple * clamp(far * 0.06, 0.35, 2.5);
 			p.x += rise(at.xz * 1.1) * much;
 			p.z += rise(at.zx * 1.3 + 7.0) * much;
+			if (wet > 1.5) {                     // long low swells coming toward the eye: they bend the light that lies on them and make it come and go
+				vec2 to = normalize(at.xz - from.xz);
+				float w = rise(at.xz * 0.37);
+				float crest = sin(51.7 * log(1.0 + 0.06 * far) + clock * 1.25 + w * 2.6);
+				float small = rise(at.xz * 2.4 / (1.0 + far * 0.05) + 3.0);
+				p.xz += vec2(-to.y, to.x) * (crest * 0.6 + small * 0.5) * much * 0.9 * swell;
+				glint = (crest * 0.55 + small * 0.6) * swell;
+				if (mirrors > 0.0) {             // a light on water points at whoever looks: by direction from here, unless something close by is what it mirrors
+					vec2 dd = to + vec2(1e-5);
+					vec2 a = (mirror_near.xz - at.xz) / dd;
+					vec2 b = (mirror_near.yw - at.xz) / dd;
+					float lo = max(max(min(a.x, b.x), min(a.y, b.y)), 0.0);
+					float hi = min(max(a.x, b.x), max(a.y, b.y));
+					far_water = mirrors * (1.0 - smoothstep(0.0, 3.0, hi - lo));
+					vec2 q = from.xz + to * mirror_from.w - mirror_from.xy;
+					float az = atan(-q.x, -q.y);
+					az -= az > mirror_turn.y ? TAU : 0.0;
+					float up = max(from.y - mirror_from.z, 0.3);
+					float r = length(at.xz - from.xz);
+					r *= mix(3.6 / up, 1.0, smoothstep(15.0, 70.0, r));
+					vec2 bend = vec2(crest * 0.55 + small * 0.75, small * 0.8 - crest * 0.4) * swell / (1.0 + far * 0.03);
+					river = vec2((az - mirror_turn.x) / (mirror_turn.y - mirror_turn.x) + bend.x * 0.0021, log(max(r, 3.4) / 1.3) / log(170.0 / 1.3) + bend.y * 0.007);
+				}
+			} else {
+				glint = rise(at.xz * 7.0) * rise(at.zx * 5.3 + clock * 0.4) * 0.5 * ripple;
+			}
 		}
 		c = vec3(0.0);
 		for (int j = 0; j < 3; j++) {
 			if (share[j] > 0.002) {
-				c += share[j] * (which[j] == 255 ? fill : seen(which[j], p) * gain[j]);
+				c += share[j] * (which[j] == 255 ? fill * bare : seen(which[j], p, soft) * gain[j]);
 			}
+		}
+		if (far_water > 0.0) {
+			c = mix(c, texture(mirror, river, soft - sharp).rgb, far_water);
 		}
 		if (neon < 0.999) {                // the painted red of the sign on boards, asphalt and water
 			float red = smoothstep(0.02, 0.16, c.r - 1.75 * max(c.g, c.b)) * exp(-distance(at, sign_at) * 0.028) * (wet > 0.5 ? 1.0 : 0.55 * step(6.3, at.y));
@@ -74,6 +120,17 @@ void fragment() {
 		float warm = smoothstep(0.45, 0.9, c.r) * smoothstep(0.05, 0.3, c.r - c.b);
 		c *= 1.0 + warm * breath * 0.035 * (sin(clock * 1.3 + dot(floor(at * 0.45), vec3(3.1, 5.7, 9.2))) + 0.6 * sin(clock * 3.7 + dot(floor(at * 0.45), vec3(7.3, 1.7, 2.9))));
 	}
+	float lum = dot(c, vec3(0.3, 0.55, 0.15));
+	c *= 1.0 + glint * 0.42 * smoothstep(0.04, 0.30, lum);
+	// the night: what no lamp reaches is blue, and the air between lies over what is far
+	float lit = smoothstep(0.015, 0.17, c.r - c.b);
+	c = mix(c, mix(c * vec3(0.74, 0.96, 1.30) + vec3(0.0, 0.002, 0.007), c * 1.04, lit), cold);
+	float air = 1.0 - exp(-far * haze.a);
+	float low = exp(-max(at.y + 2.5, 0.0) * 0.55) * smoothstep(12.0, 75.0, far);
+	float drift = 0.62 + 0.38 * sin(at.x * 0.061 + clock * 0.05 + 1.7 * sin(at.z * 0.047 - clock * 0.031));
+	air = 1.0 - (1.0 - air) * (1.0 - mist * low * drift);
+	c = mix(c, haze.rgb, air * (1.0 - 0.62 * smoothstep(0.22, 0.75, lum)));
+	c = mix(c, c * vec3(0.46, 0.52, 0.70), dusk * (1.0 - smoothstep(0.40, 0.78, dot(c, vec3(0.45, 0.45, 0.1)))));
 	c = clamp(c, 0.0, 1.0);
 	ALBEDO = c;
 }

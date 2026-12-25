@@ -26,6 +26,7 @@ void fragment() {
 """
 
 static var _paints := {}                  # NAME -> Texture2DArray, kept while a scene of it is up
+static var _rivers := {}                  # NAME -> its river by direction: {"picture": Texture2D, "is": how to look it up}
 
 var mat: ShaderMaterial
 var neon := 1.0:
@@ -42,6 +43,24 @@ var clock := 0.0:
 			mat.set_shader_parameter("clock", v)
 		if _sky != null:
 			(_sky.material_override as ShaderMaterial).set_shader_parameter("clock", v)
+## how far the evening has gone on since it was painted, 0 to 1
+var dusk := 0.0:
+	set(v):
+		if is_equal_approx(v, dusk):
+			return
+		dusk = v
+		for m: ShaderMaterial in [mat, _sky.material_override if _sky != null else null]:
+			if m != null:
+				m.set_shader_parameter("dusk", v)
+## how the air stands here: {"haze": [r, g, b, a metre], "mist":, "cold":, "swell":, "near_soft":, "ripple":, "breath":}
+var air := {}:
+	set(v):
+		air = v
+		for k: String in v:
+			var x: Variant = Vector4(v[k][0], v[k][1], v[k][2], v[k][3]) if v[k] is Array else float(v[k])
+			for m: ShaderMaterial in [mat, _sky.material_override if _sky != null else null]:
+				if m != null:
+					m.set_shader_parameter(k, x)
 var _sign: MeshInstance3D
 var _sky: MeshInstance3D
 
@@ -59,19 +78,32 @@ static func _read(path: String) -> Dictionary:
 	return head
 
 
+static func _picture(webp: PackedByteArray, small := false) -> Image:
+	var im := Image.new()
+	im.load_webp_from_buffer(webp)
+	if small:
+		im.convert(Image.FORMAT_RGB8)
+		im.generate_mipmaps()
+	return im
+
+
 static func paints(place: String) -> Texture2DArray:
 	if _paints.has(place):
 		return _paints[place]
 	var h := _read(WHERE + place + ".paints.bin")
 	if h.is_empty():
 		return null
+	var parts: Array = h["parts"]
+	var got := []
+	got.resize(parts.size())
+	var job := WorkerThreadPool.add_group_task(func(i: int) -> void: got[i] = _picture(h[parts[i][0]], true), parts.size(), -1, true)
+	WorkerThreadPool.wait_for_group_task_completion(job)
 	var all: Array[Image] = []
-	for p: Array in h["parts"]:
-		var im := Image.new()
-		im.load_webp_from_buffer(h[p[0]])
-		im.convert(Image.FORMAT_RGB8)
-		im.generate_mipmaps()
-		all.append(im)
+	for i in parts.size():
+		if parts[i][0] == "mirror":
+			_rivers[place] = {"picture": ImageTexture.create_from_image(got[i]), "is": h["river"]}
+		else:
+			all.append(got[i])
 	var t := Texture2DArray.new()
 	t.create_from_images(all)
 	_paints[place] = t
@@ -81,21 +113,39 @@ static func paints(place: String) -> Texture2DArray:
 ## when the last scene of a place is over
 static func forget(place: String) -> void:
 	_paints.erase(place)
+	_rivers.erase(place)
 
 
-func load_place(place: String, shot := "all") -> bool:
+static func there(place: String, shot := "all") -> bool:
+	return FileAccess.file_exists(WHERE + place + ".paints.bin") and FileAccess.file_exists("%s%s.%s.laid.bin" % [WHERE, place, shot])
+
+
+## the slow half of load_place, which any thread may do ahead of time: the file unpacked and its pictures read
+static func unpack(place: String, shot := "all") -> Dictionary:
 	var h := _read("%s%s.%s.laid.bin" % [WHERE, place, shot])
-	var pictures := paints(place)
-	if h.is_empty() or pictures == null:
-		return false
+	if h.is_empty():
+		return h
 	var a := []
 	a.resize(Mesh.ARRAY_MAX)
 	a[Mesh.ARRAY_VERTEX] = (h["at"] as PackedByteArray).to_vector3_array()
 	a[Mesh.ARRAY_CUSTOM0] = (h["paint"] as PackedByteArray).to_float32_array()      # whole floats: of the smaller kinds this renderer hands a shader only half
 	a[Mesh.ARRAY_TEX_UV] = (h["uv"] as PackedByteArray).to_vector2_array()
 	a[Mesh.ARRAY_INDEX] = (h["index"] as PackedByteArray).to_int32_array()
+	h["shape"] = a
+	for part: String in ["sky", "light"]:
+		if h.has(part):
+			h[part] = _picture(h[part])
+	return h
+
+
+func load_place(place: String, shot := "all", h := {}) -> bool:
+	if h.is_empty():
+		h = unpack(place, shot)
+	var pictures := paints(place)
+	if h.is_empty() or pictures == null:
+		return false
 	var mesh := ArrayMesh.new()
-	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, Mesh.ARRAY_CUSTOM_RGBA_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT)
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, h["shape"], [], {}, Mesh.ARRAY_CUSTOM_RGBA_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT)
 	mat = ShaderMaterial.new()
 	mat.shader = PAINT
 	mat.set_shader_parameter("paints", pictures)
@@ -113,6 +163,13 @@ func load_place(place: String, shot := "all") -> bool:
 	mat.set_shader_parameter("above", above)
 	mat.set_shader_parameter("back", back)
 	mat.set_shader_parameter("own", float(pictures.get_layers() - 1))
+	if _rivers.has(place):
+		var r: Dictionary = _rivers[place]["is"]
+		mat.set_shader_parameter("mirror", _rivers[place]["picture"])
+		mat.set_shader_parameter("mirror_from", Vector4(r["from"][0], r["from"][1], r["level"], r["reach"]))
+		mat.set_shader_parameter("mirror_near", Vector4(r["near"][0], r["near"][1], r["near"][2], r["near"][3]))
+		mat.set_shader_parameter("mirror_turn", Vector2(r["turn"][0], r["turn"][1]))
+		mat.set_shader_parameter("mirrors", 1.0)
 	var mi := MeshInstance3D.new()
 	mi.mesh = mesh
 	mi.material_override = mat
@@ -133,9 +190,7 @@ func _process(_d: float) -> void:
 		_sky.global_position = cam.global_position
 
 
-func _dome(webp: PackedByteArray) -> MeshInstance3D:
-	var im := Image.new()
-	im.load_webp_from_buffer(webp)
+func _dome(im: Image) -> MeshInstance3D:
 	var ball := SphereMesh.new()
 	ball.radius = 480.0
 	ball.height = 960.0
@@ -152,9 +207,7 @@ func _dome(webp: PackedByteArray) -> MeshInstance3D:
 	return mi
 
 
-func _letters(webp: PackedByteArray, w: Dictionary) -> MeshInstance3D:
-	var im := Image.new()
-	im.load_webp_from_buffer(webp)
+func _letters(im: Image, w: Dictionary) -> MeshInstance3D:
 	im.generate_mipmaps()
 	var o := Vector3(w["corner"][0], w["corner"][1], w["corner"][2])
 	var r := Vector3(w["across"][0], w["across"][1], w["across"][2])

@@ -773,6 +773,7 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	# node before the target — bg / bgm / stage / flags — and re-assert
 	# the last mood/shot direction, so the resumed line lands in the
 	# world the reader left.
+	_opening_over()
 	_stage_plan = StageView.plan(scene_id) if OS.get_environment("MM_NO_STAGE") != "1" and not _no_renderer() else {}
 	_stage_tick(start_at, true)
 	if start_at > 0:
@@ -786,6 +787,10 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 		var first_bg: int = _next_bg_index(_node_idx)
 		if first_bg >= 0:
 			_preapply_bg(first_bg)
+	# a way in lies over all that the walk to the save point put up
+	if _opening != null:
+		_opening_tick(start_at, true)
+		_opening.get_parent().move_child(_opening, -1)
 	# Dispatch through the producer's curtain gate: across a real
 	# transition (veil/chapter card up) the first node waits for the
 	# reveal + settle beat; mid-story jumps pass straight through.
@@ -1131,6 +1136,7 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 			_stage_view.visible = false
 			_chars.visible = true
 			_dlg.call("set_scene_slots", null)
+		_opening_tick(idx, opening)
 		return
 	if _stage_view == null or not is_instance_valid(_stage_view):
 		_stage_view = StageView.new()
@@ -1144,6 +1150,7 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 		_stage_view.call("settle", idx)
 		_stage_view.visible = true
 		_stage_view.get_parent().move_child(_stage_view, -1)
+		_opening_over(true)
 		if _bg_3d_node != null and is_instance_valid(_bg_3d_node):
 			_bg_3d_node.visible = false
 		_bg.texture = null
@@ -1161,8 +1168,90 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 	_dlg.call("set_scene_slots", _stage_view.call("slots"))
 
 
+# THE WAY IN (2026-12-25): resources/stages/openings.json names a way in to a
+# staged scene: the place from outside, painted, over the lines before its
+# stage file's "from" (scripts/vn/PlaceOpening.gd). It has some quiet to itself
+# before a line where it was given it, a press moves it on, and it never runs
+# ahead of the reader. With no such file nothing changes.
+const PlaceOpening := preload("res://scripts/vn/PlaceOpening.gd")
+var _opening: Control = null
+var _opening_quiet: bool = false          # the picture is alone just now
+
+
+func _opening_tick(idx: int, laying_out: bool) -> void:
+	if _stage_plan.is_empty():
+		return
+	var name_: String = String(_stage_plan.get("opening", ""))
+	if not _stage_plan.has("opening"):
+		var all: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/openings.json"))
+		name_ = String((all as Dictionary).get(_scene_id, "")) if all is Dictionary else ""
+		_stage_plan["opening"] = name_
+	if name_ == "":
+		return
+	if _opening == null or not is_instance_valid(_opening):
+		_opening = PlaceOpening.new()
+		_opening.set("quiet", true)
+		_opening.set("fine", 1.0)
+		if not bool(_opening.call("raise", "res://resources/stages/%s.json" % name_)):
+			_opening.queue_free()
+			_opening = null
+			_stage_plan["opening"] = ""
+			return
+		_bg.add_sibling(_opening)
+		_opening.get_parent().move_child(_opening, -1)
+	if _bg_3d_node != null and is_instance_valid(_bg_3d_node):
+		_bg_3d_node.visible = false
+	_bg_composition.visible = false
+	_substrate.visible = false
+	_chars.call("hide_all")
+	_chars.visible = false
+	if not laying_out and not bool(_opening.get("running")) and float(_opening.get("clock")) <= 0.0:
+		_opening.call("begin", idx)
+
+
+## the quiet before a line, then its picture
+func _opening_due(idx: int) -> void:
+	var o: Control = _opening
+	if float(o.call("quiet_before", idx)) > 0.0:
+		_dlg.visible = false                   # the next line shows it again
+		_opening_quiet = true
+		_transition_lock = true
+		await o.call("due", idx)
+		if o != _opening:                      # another scene was opened meanwhile
+			return
+		_opening_quiet = false
+		_transition_lock = false
+	o.call("on_node", idx)
+
+
+func _opening_over(softly: bool = false) -> void:
+	if _opening_quiet:
+		_opening_quiet = false
+		_transition_lock = false
+	if _opening != null and is_instance_valid(_opening):
+		if softly:                             # the stage comes up out of its black
+			_dlg.visible = false
+			_opening.get_parent().move_child(_opening, -1)
+			_opening.call("leave")
+		else:
+			_opening.call("over")
+			_opening.queue_free()
+		_chars.visible = true
+	_opening = null
+
+
 func _dispatch(n: Dictionary) -> void:
+	var way_in: Control = _opening if _opening != null and bool(_opening.get("running")) else null
+	if way_in != null:                         # the picture this line waits for; or its last shot, before the stage
+		await _opening_due(_node_idx - 1)
+		if way_in != _opening or not is_inside_tree():
+			return
 	_stage_tick(_node_idx - 1)
+	if way_in == null and _opening != null:    # it has just begun
+		way_in = _opening
+		await _opening_due(_node_idx - 1)
+		if way_in != _opening or not is_inside_tree():
+			return
 	if test_talk_only and String(n.get("t", "")) in ["narrate", "think"]:
 		_run_next()
 		return
@@ -3473,6 +3562,10 @@ func _input(event: InputEvent) -> void:
 	# Scene transition in flight — the veil or a chapter card owns the
 	# screen. The ChapterCard handles its own advance input; nothing
 	# may reach the story underneath.
+	if _opening_quiet and (event.is_action_pressed("advance") or event.is_action_pressed("menu_back")):
+		_opening.call("hurry")
+		get_viewport().set_input_as_handled()
+		return
 	if _transition_lock:
 		return
 	# Modal fence: a full-screen overlay (the cabin TV / slowstock
