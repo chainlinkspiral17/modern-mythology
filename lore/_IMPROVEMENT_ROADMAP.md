@@ -7,6 +7,27 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Hero Studio ANGLES, draft 3 (2026-12-24, evening)
+
+Andy: "the tool for checking if it matches is failing." / "the close-up details on the
+location are muddy and smeared." / "find a max level of detail for every step of the
+process." / "recursive d'ambrosio's leaking everywhere" / "paddlewheel issue".
+
+- The check asked only for contrast near each outline, which a busy night picture has
+  everywhere: a painting of another view scored up to 72 with the line at 70. It now
+  compares the shape of the outlines. Riverboat, bungalow and dining room: the right
+  view scores 42 to 86, a wrong one 5 to 26, line at 40.
+- A plan can say what exists only once ("once": the boat, its wheel, the moon). Each
+  angle is told whether it is in view, the picture it copies the hand from is cut to
+  leave it out, and a second one is caught. A second moon is painted out.
+- The smears were the tool's: it stretched far paint over near things, sent that as
+  finished, and laid it over the painter's picture again. The painter's strokes now
+  stay. "Redo the finish (free)" does the saved paintings over from ask/v###.back.png.
+- The words name the detail by how close things stand; the closest angles go first.
+- The riverfront's painted set has an open paddlewheel (land.py paddlewheel), and lost
+  the D'Ambrosio's sign on a pole in the lot, which the painter grew into a second boat.
+Next: "once" for the other exteriors (the warehouse's water tower first).
+
 ## Exteriors at full scale, batch 1 of the rest (2026-12-24)
 
 Meadowlark Circle, the New Auburn lot, the Pit Stop's back lot, the

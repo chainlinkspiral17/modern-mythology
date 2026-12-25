@@ -57,8 +57,9 @@ def places(cost_each):
         plan = json.loads(f.read_text(encoding="utf-8")); w = WORK / f.stem; a = []
         for k, v in enumerate(plan["angles"]):
             note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None})
+        old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (x["check"] or {}).get("take") != 2)      # finished by the old step, which laid stretched paint over them: they can be done again for nothing
         splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
-        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
+        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
     out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "job": job()}
 
 
@@ -99,10 +100,12 @@ def _work(what, place, req):
             if not py: raise RuntimeError("press SET UP first")
             plan = PLANS / (place + ".json"); w = WORK / place; w.mkdir(parents=True, exist_ok=True); g = godot()
             tool = lambda do, *more: _run([py, str(HERE / "angle_tool.py"), do, "--out", str(w), "--plan", str(plan), "--name", place, *(["--godot", g] if g else []), *more])
-            if what in ("shoot", "paint", "build") and (what == "shoot" or _stale(plan, w)):
+            if what in ("shoot", "paint", "redo", "build") and (what == "shoot" or _stale(plan, w)):
                 if not g: raise RuntimeError("Godot was not found; set GODOT_BIN to its path and start the Studio again")
                 _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot")
+            if what == "redo": _say("Making the paintings again from the painter's own pictures. This buys nothing."); tool("redo")
             if what == "paint":
+                f = w / "order.json"; turn = json.loads(f.read_text()) if f.exists() else []; req["angles"].sort(key=lambda k: turn.index(k) if k in turn else 99)      # closest things first: far angles take their paint from near ones
                 if 0 not in req["angles"] and not (w / "painted" / "v000.png").exists(): raise RuntimeError("the set of this place has changed since angle 1 was painted: paint angle 1 again first")
                 for k in req["angles"]:                                  # a painting that is being done again must not lend its paint to the others meanwhile
                     for e in ("png", "json"):
@@ -113,7 +116,7 @@ def _work(what, place, req):
                     _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
                     note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
                     if not note["good"]:
-                        if note.get("elsewhere", 0) >= .18 or note["outlines"] <= .70: _say("The painter drew parts of angle %d in other places than the set has them. Paint from there would land on the wrong things." % (k + 1))
+                        _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
                         raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
@@ -129,7 +132,7 @@ def start(req, models, qualities):
         _stop[0] = True; p = _proc[0]
         if p: p.terminate()
         return {"job": job()}
-    if what not in ("setup", "shoot", "paint", "build"): raise ValueError("unknown step")
+    if what not in ("setup", "shoot", "paint", "redo", "build"): raise ValueError("unknown step")
     if what != "setup" and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")
     if what == "paint":
         n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
@@ -151,6 +154,6 @@ def take_picture(place, k, data):
     py = python(); w = WORK / place
     if not py or not (w / "views.json").exists(): raise ValueError("press SHOW THE ANGLES first")
     (w / "ask").mkdir(exist_ok=True); f = w / "ask" / ("v%03d.back.png" % int(k)); f.write_bytes(data)
-    r = subprocess.run([py, str(HERE / "angle_tool.py"), "take", "--out", str(w), "--to", str(int(k)), "--picture", str(f)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    r = subprocess.run([py, str(HERE / "angle_tool.py"), "take", "--out", str(w), "--plan", str(PLANS / (place + ".json")), "--to", str(int(k)), "--picture", str(f)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     if r.returncode: raise RuntimeError(r.stdout.strip().splitlines()[-1])
     return {"ok": True, "says": r.stdout.strip().splitlines()[-1]}

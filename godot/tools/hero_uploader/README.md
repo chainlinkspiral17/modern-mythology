@@ -333,7 +333,10 @@ place's concept art, and builds one 3D splat of them for the game.
 2. **Show the angles** opens Godot for a moment and photographs the stage.
 3. **Paint the ticked angles** buys pictures on your OpenAI key, after asking. Paint
    angle 1 alone first: it sets the look for the rest. A picture that strays from
-   the others stops the run.
+   the set, or that holds a second one of something that exists once (`once` in the
+   plan), stops the run and is marked in red. **Tick the N that stray** ticks those.
+   **Redo the finish (free)** makes paintings from before 24 December sharp again,
+   from the pictures the painter sent (`ask/v###.back.png`). It buys nothing.
 4. **Build the splat**, then drag sideways on the picture to move through it.
 
 The pictures live in `godot/assets/concept/scenes/angles/` (Google Drive, not git),

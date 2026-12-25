@@ -143,12 +143,25 @@ def warehouse():
     s.treeline((120, -482), (560, -482), 13, deep=12); s.treeline((90, -530), (600, -530), 17, deep=12, col=('#566052', '#5c6658')); s.save('land_warehouse')
 
 
+def paddlewheel(s, x, y, z, long=8.4, r=2.1, n=12):
+    """a stern-wheeler's wheel, open all through: rings of red spokes round one axle, and long boards across them. The old set had its housing, a flat red
+    slab, standing in the middle of the wheel (Andy, 2026-12-24: "paddlewheel issue"), so that every painting had to make something of a wall with spokes."""
+    red, dark, brass = '#8a2c22', '#6e241d', '#b08a44'; at = lambda a, k: (y + math.sin(a) * k, z + math.cos(a) * k)
+    s.cyl(x, y, z, .36, long + 1.0, .36, brass, roll=90)
+    for i in range(4):
+        h = x + long * (i / 3 - .5) * .92; s.cyl(h, y, z, .95, .26, .95, brass, roll=90)
+        for j in range(n):
+            a = 2 * math.pi * j / n; p, q = at(a, .3), at(a, r + .22); s.bar((h, *p), (h, *q), .11, red)
+            for k in (r * .62, r - .02): p, q = at(a, k), at(a + 2 * math.pi / n, k); s.bar((h, *p), (h, *q), .09, red)
+    for j in range(n): a = 2 * math.pi * j / n; p = at(a, r); s.box(x, *p, long, .62, .07, dark if j % 2 else red, pitch=90 - math.degrees(a))
+
+
 def riverboat():
     """D'Ambrosio's: the Texas side with the town behind the lot, the river, Louisiana flat and wooded on the other"""
     s = Land(lambda x, z: -.1, 5)
     s.treeline((168, -190), (168, 190), 14, deep=10); s.treeline((196, -230), (196, 230), 20, deep=12, col=('#4a5450', '#505a55')); s.refinery(182, -78, 70, 36, 'x', 11); s.refinery(186, 96, 50, 28, 'x', 8); s.water_tower(176, 36, 30)
     s.downtown((-150, -96), (-150, 96), 17, 8, 30, .3, 1); s.downtown((-176, -130), (-176, 130), 14, 14, 44, .22, 1, cols=('#565a62', '#5f6068', '#4f545c')); s.treeline((-200, 180), (-60, 186), 12, deep=9); s.treeline((-60, -184), (-200, -180), 12, deep=9)
-    s.treeline((180, 172), (-60, 176), 13, deep=10); s.treeline((-70, -178), (190, -178), 13, deep=10); s.downtown((-46, -168), (40, -168), 9, 6, 18, .35, 2); s.save('land_riverboat')
+    s.treeline((180, 172), (-60, 176), 13, deep=10); s.treeline((-70, -178), (190, -178), 13, deep=10); s.downtown((-46, -168), (40, -168), 9, 6, 18, .35, 2); paddlewheel(s, 0, -.1, 15.35); s.save('land_riverboat')
 
 
 if __name__ == '__main__': warehouse(); riverboat()
