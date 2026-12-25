@@ -139,6 +139,63 @@ static func make(id: String) -> Node3D:
 			_box(n, Vector3(0.010, 0.022, 0.215), Vector3(-0.073, 0.0003, 0), Color(0.13, 0.08, 0.055))      # its spine
 			for i in 5:
 				_petal(n, 0.042, 0.088, 0.10, Vector3(0.040, 0.0004 + 0.0007 * (i % 3), -0.028), Color(0.93, 0.90, 0.83).darkened(0.05 * (i % 2)), Vector3(-0.05 + 0.05 * (i % 2), 1.57 + (i - 2) * 0.30, 0))
+		"selection_card":                 # the jukebox's, lit from behind: a decade out of date, A7 crossed out in ballpoint and written back in
+			var cards := []
+			var lines := []
+			var type := []
+			var names := []
+			var rows := RandomNumberGenerator.new()
+			rows.seed = 47
+			for r in 2:
+				for c in 8:
+					var at := Vector3((c - 3.5) * 0.0655, 0.034 - 0.068 * r, 0.005)
+					cards.append(Transform3D(Basis.IDENTITY.scaled(Vector3(0.0615, 0.061, 0.0012)), at))
+					for e in [-1.0, 1.0]:
+						lines.append(Transform3D(Basis.IDENTITY.scaled(Vector3(0.0575, 0.0011, 0.0006)), at + Vector3(0, 0.0275 * e, 0.0008)))
+					lines.append(Transform3D(Basis.IDENTITY.scaled(Vector3(0.0575, 0.0007, 0.0006)), at + Vector3(0, -0.002, 0.0008)))
+					names.append(["AB"[r] + str(c + 1), at + Vector3(-0.0205, 0.0165, 0.0009)])
+					for l: Array in [[0.0185, -0.010, 0.026], [0.0095, -0.010, 0.026], [-0.0105, -0.026, 0.026], [-0.0195, -0.020, 0.018]]:      # a title, who sang it: typed, and too faded to read
+						var x: float = l[1]
+						var most: float = l[2] - rows.randf() * 0.012
+						while x < most:
+							var w := 0.0045 + rows.randf() * 0.0085
+							var left := x
+							while left < minf(x + w, most):
+								var tall := 0.0026 + 0.0012 * float(rows.randf() > 0.7)
+								type.append(Transform3D(Basis.IDENTITY.scaled(Vector3(0.00115, tall, 0.0005)), at + Vector3(left, float(l[0]) + tall * 0.5, 0.0008)))
+								left += 0.00185
+							x += w + 0.0022
+			_box(n, Vector3(0.548, 0.150, 0.008), Vector3.ZERO, Color(0.17, 0.115, 0.075))
+			for e in [-1.0, 1.0]:
+				_round(n, 0.0045, 0.0045, 0.552, Vector3(0, 0.0755 * e, 0.004), Color(0.66, 0.56, 0.40), Vector3(0, 0, PI / 2))
+				_round(n, 0.0045, 0.0045, 0.154, Vector3(0.274 * e, 0, 0.004), Color(0.66, 0.56, 0.40))
+			for r in 4:                        # two tubes behind it, and one of them older
+				_heap(n, cards.slice(r * 4, r * 4 + 4), [Color(0.90, 0.71, 0.42), Color(0.95, 0.79, 0.50), Color(0.86, 0.66, 0.37), Color(0.92, 0.74, 0.45)][r], true)
+			_heap(n, lines, Color(0.70, 0.17, 0.10), true)
+			_heap(n, type, Color(0.36, 0.25, 0.16), true)
+			for t: Array in names:
+				var tm := TextMesh.new()
+				tm.text = t[0]
+				tm.font_size = 16
+				tm.pixel_size = 0.00068
+				tm.depth = 0.0006
+				_piece(n, tm, t[1], Color(0.52, 0.11, 0.07), Vector3.ZERO)
+				((n.get_child(n.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D).shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			var pen := []
+			var a7 := Vector3(2.5 * 0.0655, 0.034, 0.0068)
+			for k in 5:                        # gone over and over
+				var p0 := a7 + Vector3(-0.0115 + 0.0015 * sin(k * 2.1), 0.0185 + 0.0021 * sin(k * 1.7), 0)
+				var p1 := a7 + Vector3(0.0265 + 0.0014 * sin(k * 3.3), 0.0195 + 0.0024 * sin(k * 2.9 + 1.0), 0)
+				_stroke(pen, p0, p1, 0.00062)
+			var was := Vector3.ZERO
+			for k in 74:                       # and the same title again, by hand
+				var u := k / 73.0
+				var gap := fposmod(u * 3.0, 1.0) > 0.88
+				var now := a7 + Vector3(-0.010 + 0.037 * u, 0.0115 + 0.0016 * sin(k * 1.35) + 0.0011 * sin(k * 0.61 + 1.0) - 0.0018 * u, 0.0002)
+				if k > 0 and not gap:
+					_stroke(pen, was, now, 0.00058)
+				was = now
+			_heap(n, pen, Color(0.07, 0.10, 0.36), true)
 		"mandala_notebook":               # Frasier's: circuit boards woven into mandalas, in gold and copper pen
 			_box(n, Vector3(0.158, 0.022, 0.215), Vector3.ZERO, Color(0.085, 0.105, 0.095))
 			_box(n, Vector3(0.150, 0.016, 0.209), Vector3(0.005, 0, 0), Color(0.74, 0.66, 0.50))
@@ -257,6 +314,23 @@ static func _box(to: Node3D, size: Vector3, at: Vector3, color: Color, turned :=
 	var b := BoxMesh.new()
 	b.size = size
 	_piece(to, b, at, color, turned)
+
+
+## many small boxes of one color, as one thing to draw: each a place with its size in it
+static func _heap(to: Node3D, boxes: Array, color: Color, lit := false) -> void:
+	var one := BoxMesh.new()
+	var st := SurfaceTool.new()
+	for t: Transform3D in boxes:
+		st.append_from(one, 0, t)
+	_piece(to, st.commit(), Vector3.ZERO, color, Vector3.ZERO)
+	if lit:
+		((to.get_child(to.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D).shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+
+
+# a line of a pen, for _heap
+static func _stroke(to: Array, a: Vector3, b: Vector3, wide: float) -> void:
+	var turned := Basis(Vector3(0, 0, 1), atan2(b.y - a.y, b.x - a.x))
+	to.append(Transform3D(turned * Basis.IDENTITY.scaled(Vector3(a.distance_to(b) + wide * 0.6, wide, 0.0004)), (a + b) * 0.5))
 
 
 ## a thing that gives its own light

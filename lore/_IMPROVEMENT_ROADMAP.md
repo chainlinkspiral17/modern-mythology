@@ -27262,6 +27262,7 @@ of areas missing texture or detail."
   his palms all along. John's rolled cuffs lie flat (`tools/figure/smooth_sleeves.py`). The models stay as they are.
 - The picture sits up for the words only as far as the heads allow (`_head_room`); the words stay off the notebook, the
   coffee and Imp; Imp hovers over the phone, not in Frasier's face; the rain is heard through the diner's walls (a sound's `dull`).
+- The jukebox has its selection card (a drawn prop, `selection_card`, always on it): A7 crossed out in ballpoint and written back in.
 - Next: the spots no painting looks at (new angles, listed for Andy); the riverfront with `whole` and
   `trust`; what the grain costs on the Deck.
 

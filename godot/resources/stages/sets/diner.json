@@ -354,6 +354,16 @@
  ],
  "locale": "diner",
  "preset": "diner_interior",
+ "dress": [
+  {
+   "prop": "selection_card",
+   "at": [
+    -7.55,
+    0.768,
+    -5.338
+   ]
+  }
+ ],
  "life": {
   "lights": [
    {
