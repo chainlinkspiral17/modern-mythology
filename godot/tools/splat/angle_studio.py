@@ -61,6 +61,11 @@ def _keep(f, folder):
     os.replace(f, to); return to
 
 
+def spots(angle):
+    """where the pictures of an angle may have been taken from: where it stands now, and where it stood before its set was fitted to them ("was"). The same as in angle_tool.py, which needs the picture maths"""
+    return [angle["at"]] + ([angle["was"]] if "was" in angle else [])
+
+
 def _older(plan, w):
     """the pictures here were painted from other camera spots than the plan has now: its set was built again since (angles added at the end change nothing for them). None, or the views they belong to"""
     f = w / "views.json"
